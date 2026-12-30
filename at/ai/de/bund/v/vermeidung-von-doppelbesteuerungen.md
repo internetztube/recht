@@ -14,7 +14,7 @@ Die Durchschnittsteuerbelastung ist in sinngemäßer Anwendung jener Grundsätze
 (2) Ist kein Doppelbesteuerungsabkommen anwendbar und wird der Eintritt einer internationalen Doppelbesteuerung nicht nach Abs. 1 beseitigt, sind bei unbeschränkt Steuerpflichtigen ausländische Steuern vom Einkommen auf die veranlagte österreichische Einkommensteuer oder Körperschaftsteuer anzurechnen. Der anzurechnende Betrag darf jedoch den Teil der österreichischen Steuer nicht übersteigen, der unmittelbar auf die im Ausland besteuerten Einkünfte entfällt (Anrechnungshöchstbetrag). Werden Einkünfte aus mehreren ausländischen Staaten bezogen, ist für die Einkünfte aus jedem Staat eine gesonderte Höchstbetragsberechnung anzustellen.
 (3) Besteht ein Doppelbesteuerungsabkommen, das zur Vermeidung der Doppelbesteuerung die Anrechnungsmethode vorsieht und das nicht für Steuern vom Einkommen lokaler Gebietskörperschaften des ausländischen Staates anwendbar ist, so gilt abweichend von Absatz 1 Folgendes: Die lokalen Steuern vom Einkommen sind in sinngemäßer Anwendung der im Abkommen vorgesehenen Anrechnungsmethode auf die österreichische Steuer vom Einkommen anzurechnen.
 (4) Positive Einkünfte, die von der Besteuerung ausgenommen werden, sind bei der Festsetzung der Steuer, die auf das übrige Einkommen entfällt, einzubeziehen (Progressionsvorbehalt).
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037918)
 
 ## § 2 Vermeidung von Doppelbesteuerungen
 § 2. (1) Eine Steuerentlastung gemäß § 1 kann nur für jene Einkünfte in Anspruch genommen werden, die in einem ordnungsgemäß geführten Verzeichnis ausgewiesen werden. Dieses Verzeichnis hat unter geordnetem Hinweis auf die den Eintragungen zugrunde liegenden Belege folgende Angaben für jede Einkunftsquelle zu enthalten:
@@ -25,14 +25,14 @@ Version since 2002-12-18
 - e) Höhe der anrechenbaren ausländischen Steuer in den Fällen des § 1 Abs. 2 und 3 und Darstellung der Berechnung des Anrechnungshöchstbetrages;
 - f) Angabe über die zeitliche Zuordnung (Zeitpunkt oder Zeitraum des Zuflusses oder der gewinnerhöhenden Erfassung in der Buchhaltung).
 (2) Bei Einkünften, die dem inländischen Lohnsteuerabzug unterliegen, ist insoweit keine Verzeichnisführung erforderlich, als die entsprechenden Informationen aus den der Lohnverrechnung zugrunde liegenden Unterlagen entnommen werden können.
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037919)
 
 ## § 3 Vermeidung von Doppelbesteuerungen
 § 3. (1) Die Bestimmungen des § 1 sind insoweit nicht anzuwenden, als sie zur Folge hätten, dass ausländische Verluste sowohl in Österreich wie auch im Ausland steuerlich berücksichtigt werden.
 (2) Die Verordnung ist erstmals anzuwenden
 - a) bei der Veranlagung zur Einkommen- und Körperschaftsteuer auf Einkünfte, die bei der Veranlagung für das Kalenderjahr 2002 zu erfassen sind,
 - b) beim Lohnsteuerabzug auf Einkünfte, die in Lohnzahlungszeiträumen zufließen, die nach dem In-Kraft-Treten der Verordnung enden.
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037920)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

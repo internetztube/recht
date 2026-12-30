@@ -8,7 +8,7 @@ Das Bundesministerium für öffentliche Wirtschaft und Verkehr hat den Eingang d
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 252/1977
 ---------------------------------------------------------------------
-Version since 1991-02-20
+Version since 1991-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152563)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

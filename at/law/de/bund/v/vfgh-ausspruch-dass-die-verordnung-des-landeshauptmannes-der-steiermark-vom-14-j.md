@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung des Landeshauptmannes der Steiermark
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 22/2022"
 source_id: "20011796"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011796"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

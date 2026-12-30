@@ -4,6 +4,8 @@ short: "Verlautbarung von Verordnungen des die Wiener Börse leitenden und verwa
 type: "verordnungen"
 first_published: "BGBl. II Nr. 335/2006"
 source_id: "20004975"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004975"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

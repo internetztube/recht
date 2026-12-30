@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 5 Abs. 8 des Bundestheaterpensionsgesetzes verfa
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 4/2005"
 source_id: "20003927"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003927"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

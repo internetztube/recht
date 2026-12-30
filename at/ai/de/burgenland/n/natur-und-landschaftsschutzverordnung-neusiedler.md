@@ -43,7 +43,7 @@ Zicklacken, Ziegelhof.
 - 11. St. Andrä bei Frauenkirchen:
 Äußere Hirschäcker, Breite Haidäcker, Binsenlacke, Dreivierteläcker, Furchäcker, Haidl, Huldenäcker, Hutweide um die Baderlacke, Neuaufriß, Neuäücker, Schmale Haidäcker, Seeäcker, Zickhaide, Zicksee.
 (3) Die im Abs. 2 umschriebene Ausdehnung des Schutzgebietes ist in der beim Amte der Landesregierung zur allgemeinen Einsicht aufliegenden Karte in roter Farbe ersichtlich gemacht.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006056)
 
 ## § 2 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 2**
@@ -58,12 +58,12 @@ Insbesondere ist es verboten:
 - g) ohne Genehmigung der Bezirksverwaltungsbehörde Verkaufsbuden zu errichten,
 - h) zu zelten, zu lagern sowie Wohnwagen abzustellen,
 - i) Wohnboote zu verwenden und abzustellen.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006057)
 
 ## § 3 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 3**
 In dem im § 1 bezeichneten Gebiet bedürfen Bauvorhaben aller Art einer Genehmigung der Landesregierung im Sinne des § 19 Abs. 2 des Naturschutzgesetzes.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006058)
 
 ## § 4 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 4**
@@ -73,13 +73,13 @@ Version since 1980-08-08
 Wallernerstraße (Grundstück Nr. 2006) – Weg Nr. 1958/2 – Verlängerung bis Südosteck des Grundstückes Nr. 1953/2 – Zusammenstoß der Grundstücke Nr. 1969, 1951/1 und 1952 – Weg Nr. 1969 – Weg Nr. 1920 bis Grundstücksgrenze Nr. 1878/2 mit Hutweide Nr. 1880 – Verlängerung bis Südende des Grundstückes Nr. 1919/3 – Grenze des Ackerlandes mit der Hutweide Nr. 1880 und 1881/1 bis zum Zusammenstoß mit Grundstück Nr. 1884/4 und 1884/5 – Linie zum Südende des Grundstückes Nr. 1566 – Grenze des Ackerlandes mit dem Windschutzgürtel nördlich der Wörthenlacke – Weg zum Stall der Urbarialgemeinde Apetlon – Südgrenze des Grundstückes Nr. 1660/2 – Weg Nr. 1664 – Grenze zwischen Hutweide Nr. 1695 und nördlich anstoßendem Ackerland bis zum Südende von Grundstück Nr. 1678 – Linie zum Weg Nr. 1746 – Weg Nr. 1760 – Wallernerstraße (Grundstück Nr. 2006).
 (4) Reichen Maßnahmen (z. B. Verjagen des Wildes), die für gewöhnlich übermäßige vom Wasserwild verursachte Wildschäden verhindern, nicht aus, kann die Landesregierung den Abschuß von Wasserwild im unbedingt erforderlichen Ausmaß genehmigen.
 (5) Die Futterrohrnutzung (Ernte) ist nur vom 15. Juli bis 15. März, die sonstige Rohrnutzung (Ernte) vom 15. September bis 15. März zulässig.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006059)
 
 ## § 5 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 5**
 (1) Innerhalb des im § 1 bezeichneten Gebietes ist außerhalb geschlossener Ortschaften das Anbringen oder Aufstellen jeder Art von Ankündigungen untersagt. Dies gilt nicht für amtliche Verlautbarungen, Verkehrszeichen, Wegweisertafeln u. dgl.
 (2) Das Anbringen von Ankündigungen, die zwar innerhalb geschlossener Ortschaften, jedoch derart angebracht sind, dass sie einer erhebliche Störung oder Verunstaltung des Landschaftsbildes verursachen, ist ebenfalls verboten.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006060)
 
 ## § 6 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 6**
@@ -87,19 +87,19 @@ Version since 1980-08-08
 (2) Eine Ausnahmebewilligung nach Abs. 1 ist, soweit dies erforderlich ist, befristet oder unter Auflagen und Bedingungen zu erteilen, um
 - a) den Schutzzweck soweit als möglich zu wahren oder
 - b) sicherzustellen, daß der Eingriff nur zum Zweck, den der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006061)
 
 ## § 7 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 7**
 Übertretungen der in den §§ 2 - 5 enthaltenen Bestimmungen werden gemäß § 29 des Naturschutzgesetzes, LGBl. Nr. 23/1961, in der Fassung LGBl. Nr. 9/1974 geahndet.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006062)
 
 ## § 8 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 8**
 (1) Unabhängig von einer Bestrafung hat die Landesregierung Personen, die entgegen den Bestimmungen dieser Verordnung oder den auf Grund dieser Verordnung erlassenen Bescheiden verbotene Eingriffe oder genehmigungspflichtige Eingriffe ohne Genehmigung vorgenommen haben, oder die genehmigungspflichtige Bauten ohne Genehmigung errichtet haben, aufzutragen, binnen einer angemessenen Frist die vorgenommenen Veränderungen, Anlagen oder Bauten zu beseitigen oder den früheren Zustand wiederherzustellen, soweit es die geschützten Interessen erfordern.
 (2) Die bei einem Auftrag gemäß Abs. 1 entstehenden Kosten hat der Verpflichtete zu tragen. Der Grundeigentümer hat die zur Erfüllung dieser Verpflichtung erforderlichen Maßnahmen zu dulden.
 (3) Ein Auftrag gemäß Abs. 1 ist nicht mehr zulässig, wenn nach Beendigung der rechtswidrigen Handlung mehr als drei Jahre verstrichen sind.
-Version since 1980-08-08
+Version since 1980-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006063)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

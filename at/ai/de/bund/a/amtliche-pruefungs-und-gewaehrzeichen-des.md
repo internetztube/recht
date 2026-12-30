@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 151/2004. [in force today (official)](https
 
 ## § 0 Amtliche Prüfungs- und Gewährzeichen des Königreichs der Niederlande für Edelmetallgegenstände
 *No text in this corpus, open it in RIS.*
-Version since 2004-04-06
+Version since 2004-04-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR30003565)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

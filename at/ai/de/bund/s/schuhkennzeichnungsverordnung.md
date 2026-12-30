@@ -9,11 +9,11 @@ Ordinance, first published BGBl. Nr. 587/1995. [in force today (official)](https
 - 2. Sicherheitsschuhwerk, das unter die PSA-Sicherheitsverordnung, BGBl. Nr. 596/1994, fällt;
 - 3. Schuherzeugnisse im Sinne der Richtlinie 76/769/EWG; ABl. Nr. L 262 vom 27. 9. 1976, S 201;
 - 4. Spielzeugschuhe.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037913)
 
 ## § 2 Schuhkennzeichnungsverordnung
 § 2. Schuherzeugnisse dürfen im Inland nur gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden, wenn sie nach den Bestimmungen dieser Verordnung gekennzeichnet sind.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037914)
 
 ## § 3 Schuhkennzeichnungsverordnung
 § 3. (1) Die Kennzeichnung muß Angaben über die Zusammensetzung der drei in der Anlage 1 definierten Bestandteile eines Schuherzeugnisses, das sind
@@ -23,31 +23,31 @@ Version since 1996-03-23
 enthalten.
 (2) Die Einstufung als Obermaterial sowie als Futter und Decksohle richtet sich nach der Fläche, die als Laufsohle nach dem Volumen des darin enthaltenen Materials.
 (3) Die Bestimmung der Materialien des Obermaterials erfolgt unabhängig von Zubehör oder Verstärkungsteilen wie Knöchelschützern, Randeinfassungen, Verzierungen, Schnallen, Laschen, Ösen oder ähnlichen Vorrichtungen.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037915)
 
 ## § 4 Schuhkennzeichnungsverordnung
 § 4. Die Kennzeichnung gemäß § 3 muß Angaben zu dem Material gemäß Anlage 1 enthalten, das mindestens 80% der Fläche von Obermaterial, Futter und Decksohle und mindestens 80% des Volumens der Laufsohle ausmacht. Entfallen auf kein Material mindestens 80%, so sind Angaben zu den beiden Hauptmaterialien zu machen.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037916)
 
 ## § 5 Schuhkennzeichnungsverordnung
 § 5. (1) Die Kennzeichnung gemäß §§ 3 und 4 hat wahlweise durch die schriftlichen Angaben in deutscher Sprache gemäß Anlage 1 oder durch die in dieser Anlage definierten und dargestellten Piktogramme, die so groß sein müssen, daß die Angaben leicht verständlich sind, zu erfolgen.
 (2) Die Kennzeichnung muß lesbar, haltbar und gut sichtbar an mindestens einem Schuherzeugnis eines jeden Paares angebracht werden, wobei die Angaben aufgedruckt, aufgeklebt, eingeprägt oder auf einem befestigten Anhänger angebracht werden können.
 (3) Wer Schuherzeugnisse gewerbsmäßig feilhält oder sonst in Verkehr setzt, hat für eine angemessene Unterrichtung der Verbraucher über die Bedeutung der Piktogramme zu sorgen.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037917)
 
 ## § 6 Schuhkennzeichnungsverordnung
 § 6. Zu den in dieser Verordnung vorgeschriebenen Angaben können weitere schriftliche Angaben hinzukommen, die gegebenenfalls auf der Kennzeichnung vermerkt werden.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037918)
 
 ## § 7 Schuhkennzeichnungsverordnung
 § 7. Der Hersteller oder sein im Europäischen Wirtschaftsraum niedergelassener Bevollmächtigter ist für die Anbringung der Kennzeichnung und die Richtigkeit der Angaben verantwortlich. Ist weder der Hersteller noch sein Bevollmächtigter im Europäischen Wirtschaftsraum niedergelassen, so muß der für das erste Inverkehrbringen im Europäischen Wirtschaftsraum Verantwortliche für diese Angaben sorgen. Der Einzelhändler ist dafür verantwortlich, daß die von ihm angebotenen Schuherzeugnisse entsprechend den Bestimmungen dieser Verordnung gekennzeichnet sind.
-Version since 1996-03-23 (BGBl. Nr. 129/1996)
+Version since 1996-03-23 (BGBl. Nr. 129/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038386)
 
 ## § 8 Schuhkennzeichnungsverordnung
 § 8. (1) Diese Verordnung tritt mit 23. März 1996 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt, soweit Abs. 3 nichts anderes bestimmt, die Schuhkennzeichnungsverordnung, BGBl. Nr. 44/1974, zuletzt geändert durch die Verordnung BGBl. Nr. 284/1978, außer Kraft.
 (3) Auf Schuherzeugnisse, die dem Einzelhändler vor dem Inkrafttreten dieser Verordnung geliefert oder fakturiert wurden, sind bis 23. September 1997 die Bestimmungen der Schuhkennzeichnungsverordnung, BGBl. Nr. 44/1974, zuletzt geändert durch die Verordnung BGBl. Nr. 284/1978, anzuwenden.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037920)
 
 ## Anl. 1 Schuhkennzeichnungsverordnung
 **Anlage 1**
@@ -62,7 +62,7 @@ Die Piktogramme für die verwendeten Materialien sind auf der Kennzeichnung nebe
 | a) ii) Beschichtetes Leder Erzeugnis, bei dem der Oberflächenüberzug oder die aufgeklebte Schicht nicht mehr als ein Drittel der Lederstärke ausmacht, aber stärker als 0,15 mm ist. | /Dokumente/Bundesnormen/NOR12037921/image005.png |
 | b) Natürliche und synthetische Textilien Textilien sind sämtliche Erzeugnisse, die in den Anwendungsbereich der Textilkennzeichnungsverordnung, BGBl. Nr. 890/1993, fallen. | /Dokumente/Bundesnormen/NOR12037921/image006.png |
 | c) Sonstiges Material | /Dokumente/Bundesnormen/NOR12037921/image007.png |
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037921)
 
 ## Anl. 2 Schuhkennzeichnungsverordnung
 **Anlage 2**
@@ -79,7 +79,7 @@ Version since 1996-03-23
 - 8. Einwegschuhe, mit angebrachten Sohlen, so beschaffen, daß sie im allgemeinen nur einmal verwendet werden;
 - 9. orthopädische Schuhe.
 Aus Gründen der Einheitlichkeit und Übersichtlichkeit kann vorbehaltlich der bei der Beschreibung der unter diese Verordnung fallenden Erzeugnisse genannten Bestimmungen generell davon ausgegangen werden, daß in den Geltungsbereich der Verordnung die Erzeugnisse fallen, die in Kapitel 64 der Kombinierten Nomenklatur (KN) erfaßt sind.
-Version since 1996-03-23
+Version since 1996-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037922)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

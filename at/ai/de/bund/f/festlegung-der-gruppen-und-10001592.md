@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 199/1999. [in force today (official)](ht
 
 ## § 1 Festlegung der Gruppen- und Abteilungsleiterfunktionen
 § 1. Funktionen, denen eine besonders wichtige Aufgabenstellung gemäß § 9 Abs. 3 Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung zukommt, sind im Planstellenbereich des Bundesministeriums für wirtschaftliche Angelegenheiten sämtliche Gruppen- und Abteilungsleiterfunktionen der Funktionsgruppen 5, 6 oder 7 der Verwendungsgruppe A1, sofern sie nicht mittels Dienstvertrag gemäß § 36 des Bundesgesetzes über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948), BGBl. Nr. 86/1948, in der jeweils geltenden Fassung, besetzt werden.
-Version since 1999-07-01
+Version since 1999-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12017569)
 
 ## § 2 Festlegung der Gruppen- und Abteilungsleiterfunktionen
 § 2. Diese Verordnung tritt mit Wirkung vom 1. Juli 1999 in Kraft.
-Version since 1999-07-01
+Version since 1999-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12017570)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

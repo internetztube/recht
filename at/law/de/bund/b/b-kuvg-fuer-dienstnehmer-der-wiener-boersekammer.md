@@ -4,6 +4,8 @@ short: "B-KUVG für Dienstnehmer der Wiener Börsekammer und der Kammer der Bör
 type: "verordnungen"
 first_published: "BGBl. Nr. 422/1968"
 source_id: "10008224"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008224"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

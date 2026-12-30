@@ -5,27 +5,27 @@ Federal act, first published BGBl. Nr. 176/1974. [in force today (official)](htt
 ## § 1 Änderung der Landesgrenze Burgenland - Steiermark
 § 1. (1) Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark verläuft im Bereich des Rittscheinbaches (burgenländische Gemeinde Jennersdorf, politischer Bezirk Jennersdorf steiermärkische Gemeinde Loipersdorf bei Fürstenfeld, politischer Bezirk Fürstenfeld) vom Grenzpunkt Nr. 5735 am rechten Bachufer geradlinig zum Grenzpunkt Nr. 12381, von dort in der Mitte des Rittscheinbaches geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 12426 und sodann von diesem geradlinig zum Grenzpunkt Nr. 31871 am linken Bachufer.
 (2) Der Verlauf der Landesgrenze in der im Abs. 1 genannten Grenzstrecke und die nach Abs. 1 maßgebenden Grenzpunkte sind im Plan im Maßstab 1 : 4000 (Anlage 1) dargestellt. Die Koordinaten der Grenzpunkte sind im Gauß-Krüger-System (Meridian 34 Grad östlich Ferro) berechnet und im Koordinatenverzeichnis (Anlage 2) ausgewiesen.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097474)
 
 ## § 2 Änderung der Landesgrenze Burgenland - Steiermark
 § 2. (1) Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark verläuft im Bereich des Raabflusses (burgenländische Gemeinden Sankt Martin an der Raab und Jennersdorf, politischer Bezirk Jennersdorf steiermärkische Gemeinde Hohenbrugg-Weinberg, politischer Bezirk Feldbach) vom Grenzpunkt Nr. 11715 am rechten Bachufer geradlinig zum Grenzpunkt Nr. 11717, von dort in der Mitte des Raabflusses geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 11322, von diesem geradlinig zum Grenzpunkt Nr. 11263 am linken Bachufer, sodann geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 16074.
 (2) Der Verlauf der Landesgrenze in der im Abs. 1 genannten Grenzstrecke und die nach Abs. 1 maßgebenden Grenzpunkte sind im Plan im Maßstab 1 : 4000 (Anlage 3 zwei Teile) dargestellt. Die Koordinaten der Grenzpunkte sind im Gauß-Krüger-System (Meridian 34 Grad östlich Ferro) berechnet und im Koordinatenverzeichnis (Anlage 4) ausgewiesen.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097475)
 
 ## § 3 Änderung der Landesgrenze Burgenland - Steiermark
 § 3. Spätere Änderungen der Mittellinie des Rittscheinbaches und des Raabflusses haben auf den Verlauf der Landesgrenze in den in den §§ 1 und 2 genannten Grenzstrecken keinen Einfluß.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097476)
 
 ## § 4 Änderung der Landesgrenze Burgenland - Steiermark
 § 4. (1) Dieses Bundesgesetz tritt gleichzeitig mit den nach Art. 3 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 erforderlichen übereinstimmenden Verfassungsgesetzen des Landes Burgenland und des Landes Steiermark mit dem der Kundmachung des zuletzt verlautbarten Verfassungsgesetzes folgenden Monatsersten in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097477)
 
 ## Anl. 1 Änderung der Landesgrenze Burgenland - Steiermark
 **Anlage 1**
 **zu § 1**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097478)
 
 ## Anl. 2 Änderung der Landesgrenze Burgenland - Steiermark
 **Anlage 2**
@@ -56,13 +56,13 @@ Version since 2008-01-01 (BGBl. I Nr. 2/2008)
 | 12401 | 14 242 77 | 205 904 94 | 12425 | 13 566 38 | 205 756 14 |
 | 12402 | 14 214 17 | 205 928 05 | 12426 | 13 517 29 | 205 752 08 |
 | 12403 | 14 197 76 | 205 936 62 | 31871 | 13 519 29 | 205 764 97 |
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097479)
 
 ## Anl. 3 Änderung der Landesgrenze Burgenland - Steiermark
 **Anlage 3**
 **zu § 2**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097480)
 
 ## Anl. 4 Änderung der Landesgrenze Burgenland - Steiermark
 **Anlage 4**
@@ -92,7 +92,7 @@ Version since 2008-01-01 (BGBl. I Nr. 2/2008)
 | 11750 | 19 011 69 | 199 546 56 | 11374 | 18 050 85 | 199 500 42 |
 | 11749 | 18 978 96 | 199 543 43 | 10949 | 18 055 12 | 199 528 07 |
 | 11747 | 18 893 61 | 199 524 66 | 16074 | 18 053 97 | 199 536 96 |
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097481)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

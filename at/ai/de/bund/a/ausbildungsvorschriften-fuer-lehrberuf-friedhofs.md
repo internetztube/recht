@@ -121,14 +121,14 @@ Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in de
 In Fällen der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sind dem Lehrling die Fertigkeiten und Kenntnisse beider Lehrberufe in der in den beiden Berufsbildern festgelegten zeitlichen Reihenfolge unter Bedachtnahme auf die sich gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer zu vermitteln.
 2. Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064650)
 
 ## Art. 2 Ausbildungsvorschriften für Lehrberuf Friedhofs- und Ziergärtner
 Artikel II
 - 1. Diese Verordnung tritt mit 1. Juli 1989 in Kraft.
 - 2. Die Ausbildungsvorschriften für den Lehrberuf Friedhofs- und Ziergärtner, Verordnung BGBl. Nr. 491/1973 (Anlage 3), in der Fassung der Verordnungen BGBl. Nr. 95/1976 (Art. IX) und BGBl. Nr. 291/1979 (Art. X Z 2) treten - unbeschadet der Bestimmung gemäß Z 3 - mit Ablauf des 30. Juni 1989 außer Kraft.
 - 3. Lehrlinge, die am 1. Juli 1989 im Lehrberuf Friedhofs- und Ziergärtner im 3. Lehrjahr ausgebildet werden, sind bis zum Ablauf der vereinbarten Lehrzeit nach dem Berufsbild der in Z 2 zitierten Ausbildungsvorschriften auszubilden.
-Version since 1989-07-01
+Version since 1989-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12076117)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

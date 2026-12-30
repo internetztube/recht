@@ -4,6 +4,8 @@ short: "Leistung eines weiteren Beitrages zur Weltbank-Konsultativgruppe für in
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 293/1987"
 source_id: "10004512"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004512"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

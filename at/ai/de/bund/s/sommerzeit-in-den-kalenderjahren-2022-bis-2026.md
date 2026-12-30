@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 58/2022. [in force today (official)](htt
 - 3. Im Kalenderjahr 2024 beginnt die Sommerzeit am 31. März 2024 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 27. Oktober 2024 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).
 - 4. Im Kalenderjahr 2025 beginnt die Sommerzeit am 30. März 2025 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 26. Oktober 2025 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).
 - 5. Im Kalenderjahr 2026 beginnt die Sommerzeit am 29. März 2026 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 25. Oktober 2026 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).
-Version since 2022-02-17
+Version since 2022-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242368)
 NOTE: in force only until 2026-12-31
 
 ---

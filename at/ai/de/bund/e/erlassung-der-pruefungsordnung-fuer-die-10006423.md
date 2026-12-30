@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 173/1975. [in force today (official)](https
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1975-05-01
+Version since 1975-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070504)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Durchführung der praktischen Prüfung**
@@ -30,7 +30,7 @@ Maßhaltigkeit und Sauberkeit,
 Winkeligkeit und Ebenheit,
 fachgerechtes Zusammenbauen,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1975-05-01
+Version since 1975-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070505)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Durchführung der theoretischen Prüfung**
@@ -54,26 +54,26 @@ Oberflächenbehandlung.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat die Anfertigung einer Fertigungszeichnung aus dem Fachgebiet des Wagners nach Angabe zu umfassen.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 105 Minuten zu beenden.
-Version since 1975-05-01
+Version since 1975-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070506)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1975-05-01
+Version since 1975-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070507)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Zusatzprüfung**
 § 5. Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Binder, Drechsler, Karosseur, Landmaschinenmechaniker, Leichflugzeugbauer, Skierzeuger oder Tischler kann eine Zusatzprüfung im Lehrberuf Wagner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen. Für diese Zusatzprüfung gelten § 2, § 4 und § 6 Abs. 1.
-Version since 1992-07-01 (BGBl. Nr. 365/1992)
+Version since 1992-07-01 (BGBl. Nr. 365/1992), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078555)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Wagner ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Mai 1975 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 1. Mai 1975 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben und die bis 31. Dezember 1975 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Jänner 1976 in Kraft.
-Version since 1975-05-01
+Version since 1975-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070508)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

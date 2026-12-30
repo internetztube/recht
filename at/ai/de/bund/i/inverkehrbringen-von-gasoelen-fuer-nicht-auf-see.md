@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 36/2013. [in force today (official)](ht
 ## § 1 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt das Inverkehrbringen von Gasölen zum Betrieb von nicht auf See befindlichen Binnenschiffen und Sportbooten sowie das Inverkehrbringen von Gasölen zum Betrieb von mobilen Maschinen und Geräten.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148322)
 
 ## § 2 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Begriffsbestimmungen**
@@ -16,45 +16,45 @@ Version since 2013-02-26
 - 4. „Inverkehrbringen von Gasölen“ ist das Liefern oder Bereitstellen von Gasölen an Dritte
   - a) zur Verfeuerung an Bord von nicht auf See befindlichen Binnenschiffen und Sportbooten oder
   - b) zum Betrieb von mobilen Maschinen und Geräten.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148323)
 
 ## § 3 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Maximaler Schwefelgehalt**
 § 3. Ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag dürfen ausschließlich Gasöle, die einen maximalen Schwefelgehalt von 10,0 mg/kg aufweisen, in Verkehr gebracht werden.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148324)
 
 ## § 4 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Probenahme**
 § 4. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie die von ihm herangezogenen Sachverständigen sind berechtigt, Gasöle auf die Einhaltung der Spezifikation gemäß § 3 zu kontrollieren, Proben in unbedingt erforderlichem Ausmaß zu entnehmen und zu diesem Zweck Betriebe und Lagerräume zu betreten. Die Entnahme von Proben kann an Tankstellen und anderen Abgabestellen erfolgen. Die Probeentnahme ist während der Betriebszeiten vorzunehmen.
 (2) Der Betriebsinhaber des beprobten Betriebes sowie ihm zurechenbare Personen haben den Organen der zur Vollziehung ermächtigten Behörden sowie den von diesen herangezogenen Sachverständigen das Betreten des Betriebes sowie der Lagerräume zu ermöglichen und die Entnahme der Proben zu dulden; weiters haben sie die notwendigen Auskünfte zu geben, notwendige Unterlagen auszufolgen und erforderlichenfalls Einblick in die Aufzeichnungen über den Lagerbestand sowie über die Warenein- und -ausgänge zu gewähren. Betriebsinhaber der zu beprobenden Betriebsstätten haben dafür Sorge zu tragen, dass ihnen zurechenbare Personen von den Bestimmungen dieses Bundesgesetzes betreffend die Probeentnahme Kenntnis erhalten. Im Falle der Behinderung oder Verweigerung der Probeentnahme durch den Betriebsinhaber oder diesem zurechenbare Personen, kann die Probeentnahme erzwungen werden. Die Bundespolizei hat den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß dem §4 Abs.1 und 2 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (3) Für die entnommene Probe gebührt keine Entschädigung. Die mit der Probeentnahme und mit der Überprüfung verbundenen Kosten hat derjenige zu tragen, auf dessen Rechnung der beprobte Betrieb geführt wird. Die Kosten sind von der Behörde, der die Beprobung zuzurechnen ist, mit Bescheid vorzuschreiben. Die eingehobenen Kostenersätze sind zweckgebunden für den Aufwand der Probenziehung und Auswertung durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu vereinnahmen. Eine für weitere Untersuchungen ausreichende Referenzmenge der gezogenen Probe ist im Falle des Nichtentsprechens der Probe für den Beprobten bis drei Monate nach der Verständigung über das Nichtentsprechen bei der Behörde beim durch die Behörde herangezogenen Sachverständigen zur Verfügung zu halten.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148325)
 
 ## § 5 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Verordnungsermächtigung**
 § 5. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann die Höhe der Kosten durch Verordnung tarifmäßig festlegen.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148326)
 
 ## § 6 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Strafbestimmung**
 § 6. (1) Wer diesem Bundesgesetz zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Wurde der Täter wegen der gleichen Zuwiderhandlung bereits einmal bestraft, so kann an Stelle der Geldstrafe eine Ersatzfreiheitsstrafe bis zu sechs Wochen verhängt werden.
 (2) Gasöle, die den Anforderungen nach § 3 nicht genügen, sind für verfallen zu erklären, wenn nicht auf andere Weise sichergestellt werden kann, dass sie nicht zum Verbraucher gelangen.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148327)
 
 ## § 7 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Vollzugsbestimmung**
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut. Er kann sich dabei unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Umweltbundesamt GmbH bedienen, die im Rahmen ihrer gemäß § 6 des Umweltkontrollgesetzes, BGBl. I Nr. 152/1998, in der jeweils geltenden Fassung, übertragenen Aufgaben tätig wird. In diesem Fall ist das Ergebnis der Prüfung in Form eines Kurzberichts an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148328)
 
 ## § 8 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Umsetzung von Unionsrecht**
 § 8. Durch dieses Bundesgesetz wird die Richtlinie 2009/30/EG zur Änderung der Richtlinie 98/70/EG im Hinblick auf die Spezifikationen für Otto-, Diesel- und Gasölkraftstoffe und die Einführung eines Systems zur Überwachung und Verringerung der Treibhausgasemissionen sowie zur Änderung der Richtlinie 1999/32/EG des Rates im Hinblick auf die Spezifikationen für von Binnenschiffen gebrauchte Kraftstoffe und zur Aufhebung der Richtlinie 93/12/EWG, ABl. Nr. L 140 vom 05.06.2009 S. 88, umgesetzt.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148329)
 
 ## § 9 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Inkrafttreten**
 § 9. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2013-02-26
+Version since 2013-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148330)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

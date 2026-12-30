@@ -22,7 +22,7 @@ Für das Kalenderjahr 2004 wird für die Aufteilung der Beiträge in der Kranken
 | Betriebskrankenkasse Kindberg | 0,11539 |
 | Betriebskrankenkasse Kapfenberg | 0,53778 |
 | Versicherungsanstalt des österreichischen Bergbaues | 0,06063 |
-Version since 2005-11-01
+Version since 2005-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40070341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

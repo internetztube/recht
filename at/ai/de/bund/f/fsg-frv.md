@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 378/1998. [in force today (official)](ht
 ## § 1 FSG-FRV
 **Form und Inhalt des Feuerwehrführerscheines**
 § 1. Der Feuerwehrführerschein hat nach Form und Inhalt dem Muster der Anlage zu entsprechen und hat die jeweilige Landesbezeichnung des Bundeslandes, in dem der Feuerwehrführerschein ausgestellt wird, zu enthalten. Die Farbe des Feuerwehrführerscheines ist rot.
-Version since 1998-10-31
+Version since 1998-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158876)
 
 ## § 2 FSG-FRV
 **Ausbildung von Bewerbern um einen Feuerwehrführerschein**
 § 2. Bewerber um einen Feuerwehrführerschein, die nicht im Besitz einer Lenkberechtigung für die Klasse C oder D oder die Unterklasse C1 gemäß § 20 Abs. 3 FSG sind, müssen die erforderlichen Kenntnisse zum Lenken von Feuerwehrfahrzeugen nachweisen. Dazu haben sie eine praktische Ausbildung von mindestens zwölf Unterrichtseinheiten gemäß dem in Anlage 10g der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399/1967, in der Fassung BGBl. II Nr. 136/1998 enthaltenen Lehrplan in einer Fahrschule oder einer Landesfeuerwehrschule gemäß § 120 Abs. 5 KFG 1967, BGBl. Nr. 267/1967, in der Fassung BGBl. I Nr. 93/1998 nachzuweisen.
-Version since 1998-10-31
+Version since 1998-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158877)
 
 ## § 3 FSG-FRV
 **Nachweis der praktischen Kenntnisse**
@@ -25,7 +25,7 @@ Besitzer der Lenkberechtigung für die Klasse B+E müssen nach erfolgreicher Abs
 - 3. die Fahrphysik von Feuerwehrfahrzeugen und
 - 4. die Absicherung und das richtige Verhalten am Einsatzort.
 (3) Der Landesfeuerwehrkommandant hat fachlich geeignete Personen zu Prüfern zwecks Beurteilung der erforderlichen Kenntnisse von Bewerbern um einen Feuerwehrführerschein zu bestellen. Diese müssen jedenfalls die Voraussetzungen des § 9 Abs. 1 Z 1 bis 5 FSG-PV erfüllen. Unter den im § 13 FSG-PV genannten Voraussetzungen ist die Bestellung zum Prüfer vom Landesfeuerwehrkommandanten zu widerrufen.
-Version since 1998-10-31
+Version since 1998-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158878)
 
 ## § 4 FSG-FRV
 **Gesundheitliche Eignung eines Besitzers eines**
@@ -35,7 +35,7 @@ Version since 1998-10-31
 (3) Ein Arzt, der als sachverständiger Arzt gemäß § 34 FSG bestellt ist, kann auf Grund der feuerwehrärztlichen Untersuchung auch ein Gutachten für die Gruppe 2 gemäß § 8 Abs. 1 FSG erstellen. Dieses hat den Anforderungen der §§ 3 bis 16 FSG-GV zu entsprechen, wobei die Bestimmungen des § 22 Abs. 3 und 4 FSG-GV anzuwenden sind.
 (4) Bei Besitzern von Lenkberechtigungen für die Klasse C oder D gilt der Nachweis der gesundheitlichen Eignung zur Ausstellung eines Feuerwehrführerscheines für die Dauer der Gültigkeit der Lenkberechtigung für die Klasse C oder D als erbracht.
 (5) Bestehen beim Landesfeuerwehrkommandanten Bedenken, ob die gesundheitliche Eignung des Besitzers des Feuerwehrführerscheines noch gegeben ist, so hat er ein ärztliches Gutachten gemäß Abs. 1 über dessen gesundheitliche Eignung zum Lenken von Kraftfahrzeugen der Gruppe 2 einzuholen. Ist der Besitzer des Feuerwehrführerscheines danach zum Lenken von Feuerwehrfahrzeugen gesundheitlich nicht geeignet, hat er den Feuerwehrführerschein dem Landesfeuerwehrkommandanten unverzüglich abzuliefern.
-Version since 1998-10-31
+Version since 1998-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158879)
 
 ## § 5 FSG-FRV
 **Ausbildung zum Erwerb der Berechtigung gemäß § 1 Abs. 3 vierter Satz FSG**
@@ -49,7 +49,7 @@ Version since 1998-10-31
 - 2. Zustandsüberprüfung des Fahrzeuges,
 - 3. Fahrübungen zum Kennenlernen des Fahrzeuges.
 Im Rahmen der praktischen Ausbildung können auch ein Fahrsicherheitstraining und/oder Übungsfahrten auf Straßen mit öffentlichem Verkehr durchgeführt werden. Die Dauer einer Unterrichtseinheit hat 50 Minuten zu betragen.
-Version since 2011-03-03 (BGBl. II Nr. 79/2011)
+Version since 2011-03-03 (BGBl. II Nr. 79/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127488)
 
 ## § 6 FSG-FRV
 **Fahrprüfung zum Erwerb der Berechtigung gemäß § 1 Abs. 3 vierter Satz FSG**
@@ -65,18 +65,18 @@ Version since 2011-03-03 (BGBl. II Nr. 79/2011)
 - 3. die persönlichen Daten des Inhabers der Bestätigung (Akademischer Grad, Nach- und Vornamen, Geburtsdatum, Angabe der Organisation, der der Inhaber der Bestätigung angehört),
 - 4. Ausstellungsdatum und Unterschrift des Inhabers der Bestätigung und der ausstellenden Person der jeweiligen Organisation,
 - 5. die Wortfolge „Der Inhaber dieser Bestätigung ist berechtigt, Feuerwehrfahrzeuge mit einer höchstzulässigen Gesamtmasse bis 5 500 kg zu lenken. Diese Bestätigung ist nur in Verbindung mit einer aufrechten Lenkberechtigung für die Klasse B gültig und ist bei Fahrten mitzuführen. Diese Bestätigung ist auf Verlangen der zuständigen Organe zur Überprüfung auszuhändigen.“ Wird die Bestätigung von einer Rettungsorganisation ausgestellt, hat anstelle des Wortes „Feuerwehrfahrzeuge“ die Wortfolge „Rettungs- und Krankentransportfahrzeuge“ zu treten.
-Version since 2011-03-03 (BGBl. II Nr. 79/2011)
+Version since 2011-03-03 (BGBl. II Nr. 79/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127489)
 
 ## § 7 FSG-FRV
 **Anrechenbarkeit von Ausbildungen und Berechtigungen**
 § 7. Ausbildungen gemäß § 5 oder Teile davon, Fahrprüfungen gemäß § 6 oder Teile davon, die bei einer Feuerwehr oder Rettungsorganisation absolviert wurden, können bei der Ausstellung einer Bestätigung gemäß § 1 Abs. 3 Z 3 FSG bei einer anderen der genannten Organisationen angerechnet werden. Ebenso können sonstige Fahrausbildungen angerechnet werden, die bei einer der genannten Organisationen absolviert wurden, sofern die in § 5 genannten Ausbildungsinhalte abgedeckt werden. Die Entscheidung, welche Ausbildungen oder Prüfungen angerechnet werden und in welchem Umfang, obliegt der Organisation, die die Bestätigung gemäß § 1 Abs. 3 Z 3 FSG ausstellt.
-Version since 2011-03-03 (BGBl. II Nr. 79/2011)
+Version since 2011-03-03 (BGBl. II Nr. 79/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127490)
 
 ## Anl. 1 FSG-FRV
 **Anlage**
 /Dokumente/Bundesnormen/NOR12158880/image001.jpg
 /Dokumente/Bundesnormen/NOR12158880/image002.jpg
-Version since 1998-10-31
+Version since 1998-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158880)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

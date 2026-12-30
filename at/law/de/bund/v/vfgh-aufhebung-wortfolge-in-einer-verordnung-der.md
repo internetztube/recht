@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung Wortfolge in einer Verordnung der Bundesministerin für V
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 234/2019"
 source_id: "20010738"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010738"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

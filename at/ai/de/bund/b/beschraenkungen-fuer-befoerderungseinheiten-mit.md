@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 395/2001. [in force today (official)](ht
 ## § 1 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Tunnel der im Anhang 1 angeführten Kategorien auf Autobahnen mit Ausnahme des Karawankentunnels.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024898)
 
 ## § 2 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Fahrverbot**
 § 2. In den unter § 1 fallenden Tunneln ist das Fahren mit Beförderungseinheiten, mit denen gefährliche Güter gemäß den Vorschriften über die Beförderung gefährlicher Güter befördert werden und die gemäß diesen Vorschriften zu kennzeichnen sind, verboten.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024899)
 
 ## § 3 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Ausnahmen**
@@ -28,13 +28,13 @@ Version since 2001-12-01
 - 1. deren Nummern zur Kennzeichnung der Gefahr andere sind als in Abs. 1 angeführt, oder
 - 2. die keine Nummern zur Kennzeichnung der Gefahr und des Stoffes aufweisen,
 darf in Tunneln der Kategorie A und B gemäß Anhang 1 gefahren werden, wenn mit einer Warnleuchte gemäß Anhang 2 wirksam gewarnt wird.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024900)
 
 ## § 4 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **In-Kraft-Treten, Außer-Kraft-Treten**
 § 4. (1) Diese Verordnung tritt am 1. Dezember 2001 in Kraft.
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Wissenschaft und Verkehr über Beschränkungen für Gefahrgutfahrzeuge beim Befahren von Autobahntunneln mit Gegenverkehr, BGBl. II Nr. 196/1999, außer Kraft.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024901)
 
 ## Anl. 1 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Anhang 1**
@@ -43,7 +43,7 @@ Version since 2001-12-01
 Tunnel, einschließlich Portalbauwerke, mit einer Länge von mindestens 1 000 m, jedoch weniger als 5 000 m.
 **Kategorie B**
 Tunnel, einschließlich Portalbauwerke, mit einer Länge von mindestens 5 000 m.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024902)
 
 ## Anl. 2 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Anhang 2**
@@ -53,7 +53,7 @@ Version since 2001-12-01
 - 3. Das Warnen gilt als wirksam, wenn
 - 3.1 das Licht der Warnleuchte nach allen Richtungen sichtbar und
 - 3.2 die Warnleuchte spätestens 200 m vor der Einfahrt in den Tunnel eingeschaltet und auf der gesamten Tunnelstrecke in Betrieb ist.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024903)
 
 ## Anl. 3 Beschränkungen für Beförderungseinheiten mit gefährlichen Gütern beim Befahren von Autobahntunneln
 **Anhang 3**
@@ -67,7 +67,7 @@ Mindestens ein Mitglied des Fahrpersonals im Begleitfahrzeug muss
 - 1. im Besitz einer Bescheinigung über die besondere Schulung der Lenker gemäß den Vorschriften über die Beförderung gefährlicher Güter für die der begleiteten Beförderungseinheit entsprechende(n) Klasse(n) und Beförderungsart(en) sein,
 - 2. Kenntnisse in der Handhabung der Sicherheitseinrichtungen der befahrenen Tunnel aufweisen und
 - 3. Fähigkeiten, Kenntnisse und Berechtigungen besitzen, die ausreichen, Maßnahmen gemäß den in den Vorschriften für die Beförderung gefährlicher Güter vorgeschriebenen schriftlichen Weisungen für den Lenker sowie sonstige Erstmaßnahmen bis zum Eintreffen der Einsatzkräfte zu setzen.
-Version since 2001-12-01
+Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024904)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

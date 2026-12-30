@@ -38,16 +38,16 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
   - f) Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (zB Sedimentation, Neutralisation, Flotation, thermische Oxidation, Extraktion, Strippung, Adsorption sowie deren Kombinationen) an Abwasserteilströmen oder am Gesamtabwasser sowie Einsatz biologischer Abwasserreinigungsverfahren (inklusive Nitrifikation und Denitrifikation) für das Gesamtabwasser bei Direkt- und Indirekteinleitern;
   - g) vom Abwasser gesonderte Erfassung und Verwertung der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG 2002); Rückführung organischer Abfälle aus der Abwasserreinigung in den Verkokungsprozess;
   - h) Monitoring der PAK-Emissionen durch regelmäßige PAK-Messungen inklusive der Stoffe Anthracen und Naphthalin.
-Version since 2016-08-17 (BGBl. II Nr. 226/2016)
+Version since 2016-08-17 (BGBl. II Nr. 226/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186234)
 
 ## § 2 AEV Kohleverarbeitung
 § 2. Durch nachstehend genannte Parameter der Anlage B werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG 1959) erfasst: Cyanid – leicht freisetzbar, Ges. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff, Summe von Ammonium-Stickstoff, Nitrat-Stickstoff und Nitrit-Stickstoff, Sulfide – leicht freisetzbar, Thiocyanat, Kohlenwasserstoff-Index, Phenolindex, BTXE und PAK.
-Version since 2016-08-17 (BGBl. II Nr. 226/2016)
+Version since 2016-08-17 (BGBl. II Nr. 226/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186235)
 
 ## § 3 AEV Kohleverarbeitung
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 oder 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieses Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Verkokungskapazität (ausgedrückt in Tonnen Steinkohle pro Tag) einer Anlage gemäß § 1 Abs. 2.
-Version since 2016-08-17 (BGBl. II Nr. 226/2016)
+Version since 2016-08-17 (BGBl. II Nr. 226/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186236)
 
 ## § 4 AEV Kohleverarbeitung
 § 4. (1) Ein Emissionsbegrenzung für einen Abwasserparameter der Anlagen A oder B ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -60,7 +60,7 @@ Version since 2016-08-17 (BGBl. II Nr. 226/2016)
 - 1. Sofern in der Z 2 keine anderen Regelungen getroffen werden, ist die Messung zu wiederholen, wenn bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Abwasserparameters der Anlagen A oder B ermittelt wird, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, gilt die Emissionsbegrenzung als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A und B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214975)
 
 ## § 5 AEV Kohleverarbeitung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 oder 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen A oder B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -68,13 +68,13 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (3) Die §§ 1 und 2, § 3 Abs. 2, § 4 Abs. 1, Abs. 2 Z 1 und 2 sowie Abs. 3 Z 1, § 5 Abs. 4 sowie § 6 und die Anlagen A bis C in der Fassung der Verordnung BGBl. II Nr. 226/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Bei Inkrafttreten der Verordnung BGBl. II Nr. 226/2016 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 und 2 haben, sofern weder unionsrechtliche Bestimmungen noch Gesetze, nach denen Wasserrecht mitangewendet wird, für die Anpassung von in § 33c Abs. 6 Z 1 WRG 1959 genannten Anlagen strengere Fristen vorsehen, innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlagen A und B (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (5) § 4 Abs. 4, Anlage B B.1 und Anlage B Fußnote i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214976)
 
 ## § 6 AEV Kohleverarbeitung
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17. Dezember 2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19. Juni 2012 S 25;
 - 2. Durchführungsbeschluss der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie in Bezug auf die Eisen- und Stahlerzeugung (ABl. Nr. L 70 vom 8.3.2012, S. 63-98).
-Version since 2016-08-17 (BGBl. II Nr. 226/2016)
+Version since 2016-08-17 (BGBl. II Nr. 226/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186239)
 
 ## Anl. 1 AEV Kohleverarbeitung
 **Anlage A**
@@ -90,7 +90,7 @@ Version since 2016-08-17 (BGBl. II Nr. 226/2016)
 - a) Im Einzelfall ist ein höherer Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass es zu keinen Ablagerungen auf Grund einer Einleitung gemäß § 1 Abs. 1 kommt, die den Betrieb der öffentlichen Kanalisation oder der öffentlichen Abwasserreinigungsanlage stören.
 - b) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Gesamter org. geb. Kohlenstoff und BSB5.
 - c) Bei ausschließlichem oder überwiegendem Einsatz von Kohle mit einem Kohlenstoffgehalt von größer als 40% in der Trockenmasse gilt ein Emissionsbegrenzung von 100 mg/l.
-Version since 2016-08-17 (BGBl. II Nr. 226/2016)
+Version since 2016-08-17 (BGBl. II Nr. 226/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186240)
 
 ## Anl. 2 AEV Kohleverarbeitung
 **Anlage B**
@@ -134,7 +134,7 @@ Version since 2016-08-17 (BGBl. II Nr. 226/2016)
 - k) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter TOC oder mit dem Parameter CSB erfolgen; die Überwachung mittels beider Parameter ist nicht erforderlich.
 - l) Liegt das Verhältnis von CSB zu TOC nachweislich unter 4, so ist die individuell anzuwendende Emissionsbegrenzung entsprechend des tatsächlichen Verhältnisses aus der Emissionsbegrenzung für CSB zu ermitteln.
 - m) Summe von Benzo(a)pyren, Fluoranthen, Benzo(b)fluoranthen, Benzo(k)fluoranthen, Benzo(ghi)perylen und Indeno(1,2,3-c,d)pyren, berechnet als Kohlenstoff.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214977)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

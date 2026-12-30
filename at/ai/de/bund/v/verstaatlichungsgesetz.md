@@ -6,36 +6,36 @@ Federal act, first published BGBl. Nr. 168/1946. [in force today (official)](htt
 § 1. (1) Mit dem Inkrafttreten dieses Bundesgesetzes gehen die Anteilsrechte an den in der Anlage genannten Gesellschaften und die dort angeführten Unternehmungen und Betriebe in das Eigentum der Republik Österreich über.
 (2) Hiefür ist eine angemessene Entschädigung zu leisten; die näheren Vorschriften trifft ein besonderes Bundesgesetz.
 (3) Durch Verordnung kann bestimmt werden, daß die in der Anlage angeführten Unternehmungen und Betriebe statt auf den Staat in das Eigentum staatseigener Gesellschaften übergehen.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068234)
 
 ## § 2 Verstaatlichungsgesetz
 § 2. (1) Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung hat unter dem Gesichtspunkte der zusammenfassenden Wirtschaftsplanung und lenkung die Anteilsrechte auszuüben und die Unternehmungen und Betriebe zu verwalten.
 (2) Die Bundesregierung kann durch Verordnung Ausnahmen bestimmen.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068235)
 
 ## § 5 Verstaatlichungsgesetz
 § 5. Die notwendigen Eintragungen in die öffentlichen Bücher und Register sind unter Berufung auf dieses Bundesgesetz auf Antrag der Finanzprokuratur durchzuführen; das Ansuchen gilt als Urkunde im Sinne des § 33 Grundbuchsgesetz.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068238)
 
 ## § 6 Verstaatlichungsgesetz
 § 6. (1) Zwischen dem 27. April 1945 und dem Inkrafttreten dieses Bundesgesetzes vorgenommene Rechtshandlungen, die sich auf verstaatlichte Gesellschaften, Unternehmungen und Betriebe beziehen, können durch die Finanzprokuratur angefochten werden, wenn sie geeignet sind, den Zweck dieses Bundesgesetzes zu vereiteln, oder offenkundig wirtschaftlich unbegründet sind, wie insbesondere die Vereinbarung unangemessen hoher Bezüge oder Zuwendungen.
 (2) Bestehen triftige Gründe zur Annahme, daß einer der Tatbestände des Abs. (1) vorliegt, so hat das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung der Finanzprokuratur die Anfechtung der Rechtshandlung aufzutragen.
 (3) Die Anfechtung kann innerhalb eines Jahres nach Inkrafttreten dieses Bundesgesetzes durch Klage oder Einrede geltend gemacht werden.
 (4) Die Bestimmungen der Anfechtungsordnung vom 10. Dezember 1914, R.G.Bl. Nr. 357, sind anzuwenden.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068239)
 
 ## § 7 Verstaatlichungsgesetz
 § 7. (Anm.: Abs. 1 gegenstandslos)
 (2) Die Bestimmungen des Abs. (1) treten nach Ablauf eines Jahres nach Inkrafttreten dieses Bundesgesetzes außer Kraft, falls das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung hiefür nicht einen früheren Zeitpunkt durch Verordnung bestimmt.
-Version since 1947-09-17
+Version since 1947-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251077)
 
 ## § 8 Verstaatlichungsgesetz
 § 8. Der Übergang von Rechten nach § 1 und die zur Durchführung der Bestimmungen des § 1 erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen unterliegen keiner öffentlichen Abgabe.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068241)
 
 ## § 9 Verstaatlichungsgesetz
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung im Einvernehmen mit den beteiligten Bundesministerien, hinsichtlich der Bestimmungen des § 2, Abs. (2), die Bundesregierung betraut. Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung kann erforderlichenfalls die Firmenbezeichnung der in der Anlage genannten Gesellschaften und der dort angeführten Unternehmungen und Betriebe durch Verordnung richtigstellen.
-Version since 1946-09-17
+Version since 1946-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068242)
 
 ## Anl. 1 Verstaatlichungsgesetz
 **Anlage.**
@@ -119,7 +119,7 @@ Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferbergbau
 der Betrieb Aluminiumwerk Mattighofen-Ranshofen der Vereinigten Aluminiumwerke Aktiengesellschaft, Berlin,
 der Betrieb Rohöl-Raffinerie Moosbierbaum der Donau Chemie-Aktiengesellschaft, Wien,
 der Betrieb Kohlenbergbau Grünbach der „Sirius-Grünbach“ Aktiengesellschaft für Industrie und Steinkohlenbergbau, Wien.
-Version since 1954-05-01 (BGBl. Nr. 80/1954)
+Version since 1954-05-01 (BGBl. Nr. 80/1954), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251078)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Festsetzung der Höhe der Pflichtnotstandsreserven, die zu bestimmten Ze
 type: "verordnungen"
 first_published: "BGBl. II Nr. 265/2022"
 source_id: "20011955"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011955"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

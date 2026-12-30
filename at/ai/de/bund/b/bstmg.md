@@ -4,14 +4,14 @@ Federal act, first published BGBl. I Nr. 109/2002. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/1.md): 1. Teil · Arten der Mauteinhebung · Mautgläubiger · Mautschuldner · Allgemeine Ausnahmen von der Mautpflicht · 2. Teil
-- [§ 7 to § 8d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/2.md): Mautentrichtung · Pflichten der Fahrzeuglenker und Arbeitgeber · Registrierung von Anbietern des europäischen elektronischen Mautdienstes · Register · Streitbeilegung · Benannte Stellen
-- [§ 9 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/3.md): Mauttarife · 3. Teil
-- [§ 11 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/4.md): Mautentrichtung · Vignettenpreise · Ausnahmen und Erleichterungen
-- [§ 14 to § 16b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/5.md): 4. Teil · Inhalt · Verlautbarung · Datenverarbeitung · Vignettenevidenz
-- [§ 17 to § 19a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/6.md): 5. Teil · Mitwirkung der Mautaufsichtsorgane · Ersatzmaut · Automatische Überwachung
-- [§ 20 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/7.md): 6. Teil · Verletzung der Informations-, Mitwirkungs- und Anhaltepflicht · Haftung für Geldstrafen und Verfahrenskosten · Widmung von Strafgeldern · Abfahrtsrecht nach Betretung · 7. Teil · Revision · Vorläufige Sicherheit · Fahrtunterbrechung · Mitwirkung der  …
-- [§ 30 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/8.md): Auskünfte aus der zentralen Zulassungsevidenz · Nationale Kontaktstelle im Sinne der Richtlinie (EU) 2019/520 · Grenzüberschreitende Aufforderung zur Zahlung der Ersatzmaut und Verfolgung von Mautprellerei · 8. Teil · Straßensonderfinanzierungsgesetze
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/1.md): 1. Teil · Arten der Mauteinhebung · Mautgläubiger · Mautschuldner · Allgemeine Ausnahmen von der Mautpflicht
+- [§ 6 to § 8b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/2.md): 2. Teil · Mautentrichtung · Pflichten der Fahrzeuglenker und Arbeitgeber · Registrierung von Anbietern des europäischen elektronischen Mautdienstes · Register
+- [§ 8c to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/3.md): Streitbeilegung · Benannte Stellen · Mauttarife
+- [§ 10 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/4.md): 3. Teil · Mautentrichtung · Vignettenpreise
+- [§ 13 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/5.md): Ausnahmen und Erleichterungen · 4. Teil · Inhalt
+- [§ 16 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/6.md): Verlautbarung · Datenverarbeitung · Vignettenevidenz · 5. Teil · Mitwirkung der Mautaufsichtsorgane · Ersatzmaut
+- [§ 19a to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/7.md): Automatische Überwachung · 6. Teil · Verletzung der Informations-, Mitwirkungs- und Anhaltepflicht · Haftung für Geldstrafen und Verfahrenskosten · Widmung von Strafgeldern · Abfahrtsrecht nach Betretung · 7. Teil · Revision · Vorläufige Sicherheit · Fahrtunte …
+- [§ 29 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/8.md): Mitwirkung der Organe der Straßenaufsicht · Auskünfte aus der zentralen Zulassungsevidenz · Nationale Kontaktstelle im Sinne der Richtlinie (EU) 2019/520 · Grenzüberschreitende Aufforderung zur Zahlung der Ersatzmaut und Verfolgung von Mautprellerei · 8. Teil  …
 - [§ 33 to § 38](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bstmg/9.md): Inkrafttreten · Außerkrafttreten · Verweisungen · Sprachliche Gleichbehandlung · Umsetzung von Unionsrecht · Vollziehung
 
 ---

@@ -9,7 +9,7 @@ V 6-8/98-9, der Bundesministerin für Arbeit, Gesundheit und Soziales zugestellt
   - 2. a) der letzte Absatz des Punktes 1 und der erste Absatz des Punktes 3 des Erlasses des Bundesministers für Arbeit und Soziales vom 28. August 1996, Zl. 35.402/24-A/96, und
   - b) die Z 5 und 6 des Erlasses des Bundesministers für Arbeit und Soziales vom 31. Oktober 1996, Zl. 35.402/36-7/96,
 gesetzwidrig waren.
-Version since 1998-08-08
+Version since 1998-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12017011)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

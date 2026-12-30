@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 338/2016. [in force today (official)](ht
 (2) Ausgenommen sind jene Ressortbediensteten,
   - a) die auf Grund ihrer Verwendung den Ausbildungs- und Prüfungsvorschriften gemäß Z 1 oder Z 4 der Anlage 2 zum BDG 1979 unterliegen und
 (3) Die Bestimmungen der §§ 23 bis 31 BDG 1979 i.d.F. BGBl. I Nr. 64/2016 sind sinngemäß anzuwenden, sofern die vorliegende Verordnung nichts anderes vorsieht.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187734)
 
 ## § 2 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Ziele der Grundausbildung**
@@ -17,19 +17,19 @@ Version since 2016-11-19
   - 1. die Vermittlung jener Kenntnisse, die zu einer qualitativ hochwertigen Erfüllung der Aufgaben auf dem Arbeitsplatz, den die/der Bedienstete innehat oder anstrebt, erforderlich sind,
   - 2. die Bediensteten mit den Besonderheiten des Dienstes im Ressortbereich des Bundesministeriums für Gesundheit und Frauen umfassend vertraut zu machen und
   - 3. weitreichende Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187735)
 
 ## § 3 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Ausbildungsleiter/in**
 § 3. Ausbildungsleiter/in ist die/derjenige, die-/der nach der Geschäftseinteilung des Bundesministeriums für Gesundheit und Frauen für die Ausbildung zuständig ist.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187736)
 
 ## § 4 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Ausbildungsmodule**
 § 4. (1) Die Grundausbildung ist aus Modulen zusammengesetzt.
 (2) Die einzelnen Module können in Seminarform, als Einzelunterricht, als e-learning-System oder als Training bzw. praktische Verwendung am Arbeitsplatz angeboten werden. Weiters können Projektarbeiten und Phasen des Selbststudiums vorgesehen sein.
 (3) Als Vortragende in den einzelnen Modulen sind nach Möglichkeit entsprechend qualifizierte Bedienstete des Bundesministeriums für Gesundheit und Frauen heranzuziehen. Diese sind von der/dem Ausbildungsleiter/in im Einvernehmen mit den, den Lehrbeauftragten dienstvorgesetzten, Sektionsleiter/innen oder den im Rahmen der Organisationsstrukturen höchsten Dienstvorgesetzten zu bestimmen.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187737)
 
 ## § 5 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Ausbildungsgang und Ausbildungsplan**
@@ -39,7 +39,7 @@ Version since 2016-11-19
 (4) Mit der nachweislichen Kenntnisnahme des Ausbildungsplanes gilt die/der Bedienstete der Grundausbildung zugewiesen.
 (5) Die Teilnahme an Lehrveranstaltungen im Rahmen der Ausbildung gilt als Dienst.
 (6) Nach Abschluss der Ausbildungsfächer ist den Bediensteten die Möglichkeit einer Stellungnahme für die Evaluierung einzuräumen. Zu diesem Zweck sind Evaluierungsbögen aufzulegen bzw. Befragungen durchzuführen.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187738)
 
 ## § 6 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Aufbau der Grundausbildung**
@@ -55,7 +55,7 @@ Version since 2016-11-19
   - für die Verwendungs- bzw. Entlohnungsgruppen A2, B, v2.......................................22 Tage,
   - für die Verwendungs- bzw. Entlohnungsgruppen A3, C, v3, h1.................................12 Tage,
   - für die Verwendungs- bzw. Entlohnungsgruppen A4, A5, D, E, v4, h2, h3...............8 Tage.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187739)
 
 ## § 7 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Allgemeine theoretische Ausbildung**
@@ -65,7 +65,7 @@ Version since 2016-11-19
   - c) Angehörige der Verwendungs- bzw. Entlohnungsgruppen C / A3, v3 und h1 haben sechs Module zu absolvieren,
   - d) Angehörige der Verwendungs- bzw. Entlohnungsgruppen D / A4, E /A5, v4, h2 und h3 haben vier Module zu absolvieren.
 (2) Das Einführungsmodul „Staat – Bundesverwaltung – Gesellschaft“ ist für alle Verwendungs- bzw. Entlohnungsgruppen verpflichtend, wenn organisatorisch möglich, als erstes Modul zu absolvieren.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187740)
 
 ## § 8 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Ressortspezifische theoretische Ausbildung**
@@ -101,7 +101,7 @@ Version since 2016-11-19
 * gilt analog für die Verwendungsgruppen A1, A2, A3, A4 und die Entlohnungsgruppen v1, v2, v3, v4 sowie h1, h2 und h3.
 (2) Für Bedienstete der Abteilung für Informationsmanagement und der Personalabteilung kann an Stelle eines Ressortfaches ein weiteres inhaltlich geeignetes Modul gem. § 6 Abs.1 Z 3 gewählt werden.
 (3) Für den Bereich der Facharbeiteraufstiegsausbildung sind § 7 Abs.1 und § 8 Abs. 1 betreffend die Verwendungsgruppe D / A4 analog anzuwenden.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187741)
 
 ## § 9 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Prüfungskommission**
@@ -110,7 +110,7 @@ Version since 2016-11-19
 (3) Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (4) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, Dienstzuteilung an eine ressortfremde Organisationeinheit, bei einer Außerdienststellung bzw. einer Karenzierung.
 (5) Die Mitglieder der Prüfungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187742)
 
 ## § 10 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Dienstprüfung**
@@ -121,19 +121,19 @@ Version since 2016-11-19
 (5) Über die bestandene Dienstprüfung ist von der/dem Leiter/in der Ausbildungsabteilung ein Dienstprüfungszeugnis auszustellen. Der Prüfungserfolg in jedem Ausbildungsmodul und Fachbereich ist im Dienstprüfungszeugnis zu vermerken. Als Kalkül sind „B“ für „Bestanden“, „N“ für „Nicht Bestanden“, „T“ „Teilgenommen“ und „A“ für „Mit Auszeichnung bestanden“ zu verwenden. Eine ausgezeichnete Bewertung ist anzuführen.
 (6) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt zwei Monate. Die zweite Wiederholung hat vor einem Prüfungssenat unter dem Vorsitz der/des Vorsitzenden der Dienstprüfungskommission stattzufinden.
 (7) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187743)
 
 ## § 11 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Anrechnung**
 § 11. (1) Nach den Grundsätzen des § 30 BDG 1979 können bestimmte, im Ermessen des Ressorts gelegene Ausbildungen, auf die Grundausbildung angerechnet werden. Anrechnungen sind im Zeugnis festzuhalten.
 (2) Bereits vorgelegte einschlägige wissenschaftliche Arbeiten können nicht angerechnet werden oder die Projektarbeit gem. § 6 Abs. 3 ersetzen.
 (3) Eine Anrechnung wird insbesondere bei Übernahme einer/eines Bediensteten aus einem anderen Ressort, die/der bereits die Grundausbildung absolviert hat, erfolgen.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187744)
 
 ## § 12 Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Frauen
 **Übergangsphase**
 § 12. Grundausbildungen, welche vor dem Inkrafttreten dieser Verordnung begonnen wurden, können nach den bis dahin gültigen Bestimmungen abgeschlossen werden.
-Version since 2016-11-19
+Version since 2016-11-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187745)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

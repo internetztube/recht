@@ -15,17 +15,17 @@ Der in Eisenstadt zu errichtenden Bundespolizeibehörde wird in den Gebieten der
   - 1. die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt;
   - 2. die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in den einschlägigen Verwaltungsvorschriften vorgesehen sind;
   - 3. sonstige Amtshandlungen, welche die auf diesem Gebiete jeweils geltenden landesgesetzlichen Vorschriften den Bundespolizeibehörden ausdrücklich zuweisen.
-Version since 1955-03-05
+Version since 1955-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000398)
 
 ## § 2 UEBERTRAGUNG-BESTIMMTER-POLIZEILICHER-GESCHAEFTE
 **§ 2**
 Die Freistädte Eisenstadt und Rust tragen zu den Kosten, die aus der Besorgung der im § 1 angeführten Geschäfte der Bundesverwaltung erwachsen, nach Maßgabe einer bezüglichen Vereinbarung dieser Stadtgemeinden mit der Bundesverwaltung bei.
-Version since 1955-03-05
+Version since 1955-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000400)
 
 ## § 3 UEBERTRAGUNG-BESTIMMTER-POLIZEILICHER-GESCHAEFTE
 **§ 3**
 Dieses Gesetz tritt gleichzeitig mit der Verordnung der Bundesregierung, betreffend die Errichtung einer Bundespolizeibehörde in Kraft.
-Version since 1955-03-05
+Version since 1955-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000399)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

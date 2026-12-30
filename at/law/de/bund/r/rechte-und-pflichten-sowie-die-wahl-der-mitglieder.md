@@ -4,6 +4,8 @@ short: "Rechte und Pflichten sowie die Wahl der Mitglieder des Vertrauensrates i
 type: "verordnungen"
 first_published: "BGBl. II Nr. 356/2010"
 source_id: "20006982"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006982"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

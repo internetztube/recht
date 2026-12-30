@@ -4,6 +4,8 @@ short: "Datenübermittlung im Zusammenhang mit der gemeinsamen Prüfung lohnabh�
 type: "verordnungen"
 first_published: "BGBl. II Nr. 453/2002"
 source_id: "20002336"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002336"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

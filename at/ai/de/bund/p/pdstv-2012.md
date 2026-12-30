@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 302/2012. [in force today (official)](ht
 ## § 1 PDStV 2012
 **Gegenstand**
 § 1. Diese Verordnung regelt den Umfang und die Art der von den Ländern an die Bundesanstalt Statistik Österreich zu übermittelnden Daten zur Einrichtung und Führung einer Pflegedienstleistungsdatenbank zum Zweck der Erstellung von Pflegedienstleistungsstatistiken und von weiterführenden statistischen Auswertungen im Auftrag des Bundesministers/der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz gemäß § 5 PFG.
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211319)
 
 ## § 2 PDStV 2012
 **Begriffsbestimmungen**
@@ -25,7 +25,7 @@ Version since 2018-12-29 (BGBl. II Nr. 376/2018)
 - 13. Beiträge und Ersätze: Summe der vom Bundesland oder von den Leistungserbringern vereinnahmten Beiträge und Ersätze der betreuten Personen, der Angehörigen sowie der Drittverpflichteten wie zB Erben/Erbinnen, Geschenknehmer/Geschenknehmerinnen.
 - 14. Sonstige Einnahmen: Summe allfälliger sonstiger Einnahmen im Bundesland wie zB Umsatzsteuerrefundierung, Mittel aus Landesgesundheitsfonds, außerordentliche Erträge im Berichtszeitraum.
 - 15. Nettoausgaben: Summe der Sozialhilfe- bzw. Mindestsicherungsausgaben für die jeweiligen Pflege- und Betreuungsdienste im Berichtszeitraum, die nicht durch vom Bundesland vereinnahmte Beiträge und Ersätze sowie sonstige Einnahmen gedeckt sind.
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211320)
 
 ## § 3 PDStV 2012
 **Erhebungsmerkmale**
@@ -112,57 +112,57 @@ Version since 2018-12-29 (BGBl. II Nr. 376/2018)
   - h. Kosten der Selbstzahler/Selbstzahlerinnen je Leistungserbringer oder je Bundesland im Berichtszeitraum (optional)
   - i. Sonstige Einnahmen je Bundesland im Berichtszeitraum
   - j. Nettoausgaben je Bundesland im Berichtszeitraum
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211321)
 
 ## § 4 PDStV 2012
 § 4. Die Länder haben der Bundesanstalt Statistik Österreich zum Zweck der Einrichtung der Online-Applikation und der Durchführung der Erhebungen weiters eine Liste der im Berichtsjahr in den Pflege- und Betreuungsdiensten gesetzlich oder vertraglich verpflichteten Leistungserbringer unter Anführung von Name und Adresse sowie der Pflege- und Betreuungsdienstleistungsbereiche des Leistungserbringers bis spätestens 30. Juni des Folgejahres in elektronischer Form zu übermitteln.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142365)
 
 ## § 5 PDStV 2012
 **Statistische Einheiten**
 § 5. Statistische Einheiten sind die Leistungserbringer gemäß § 4, die Pflege- und Betreuungsdienste innerhalb des festgelegten Leistungskataloges anbieten.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142366)
 
 ## § 6 PDStV 2012
 **Kontinuität, Periodizität**
 § 6. Die Daten gemäß § 3 sind einmal jährlich zu erheben. Mit der Übermittlung der Daten an die Bundesanstalt Statistik Österreich ist jeweils auch die Datenerhebung für den Sachleistungsteil des Österreichischen Pflegevorsorgeberichts gemäß Art. 12 Abs. 2 der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15 a B-VG über gemeinsame Maßnahmen des Bundes und der Länder für pflegebedürftige Personen, BGBl. Nr. 866/1993, abgedeckt.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142367)
 
 ## § 7 PDStV 2012
 **Art der Datenübermittlung an die Bundesanstalt Statistik Österreich**
 § 7. Die Übermittlung der Daten für den Berichtszeitraum erfolgt in automationsunterstützter Form über eine von der Bundesanstalt Statistik Österreich hierfür eingerichtete Online-Applikation und hat bis spätestens 30. September des Folgejahres, erstmals bis 30. September 2012, vollständig und unentgeltlich zu erfolgen.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142368)
 
 ## § 8 PDStV 2012
 **Mitwirkungspflicht**
 § 8. Die Länder können Leistungserbringer als Dritte mit der Wahrnehmung der Verpflichtungen aus § 3 dieser Verordnung betrauen. Die Leistungserbringer sind verpflichtet, die für die Erstellung der Statistik erforderlichen Daten zur Verfügung zu stellen.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142369)
 
 ## § 9 PDStV 2012
 **Berichtszeiträume, Stichtag**
 § 9. Berichtszeitraum (Darstellungsperiode) ist jeweils ein Kalenderjahr. Soweit Stichtagsdaten zu erheben sind, gilt als Stichtag der 31. Dezember des Berichtsjahres.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142370)
 
 ## § 10 PDStV 2012
 **Veröffentlichung**
 § 10. Die Bundesanstalt Statistik Österreich hat die Hauptergebnisse der Erhebung bis Ende des dem Berichtsjahr folgenden Kalenderjahres unentgeltlich im Internet zu veröffentlichen.
-Version since 2012-09-13
+Version since 2012-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142371)
 
 ## § 11 PDStV 2012
 **Kostenersatz**
 § 11. Der Bundesminister/Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat der Bundesanstalt Statistik Österreich den mit den Erhebungen, der Führung der Datenbank und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Berichtsjahr 2011 65 000 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2010“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl für den Monat Jänner 2012 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in zwei Teilraten. Die erste Rate ist bis 31. Dezember des Berichtsjahres im Ausmaß von 50 % des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des auf das Berichtsjahr folgenden Jahres im Ausmaß von 50 % des Gesamtbetrages zu leisten.
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211322)
 
 ## § 12 PDStV 2012
 **Übergangsbestimmung**
 § 12. Soweit Erhebungsmerkmale bzw. Merkmalsausprägungen gemäß § 3 über den von der Anlage 1 zum PFG umfassten Katalog von Erhebungsmerkmalen hinausgehen und zum Zeitpunkt des Inkrafttretens dieser Verordnung bei den Leistungserbringern nicht verfügbar sind, sind diese ab dem darauffolgenden Berichtszeitraum zu erheben und ehestmöglich, spätestens aber für die Erstellung der Dienstleistungsstatistik für den Berichtszeitraum 2013, in die Online-Applikation der Bundesanstalt Statistik Österreich einzuspeisen.
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211323)
 
 ## § 13 PDStV 2012
 **Inkrafttreten**
 (Anm.: § 13.) (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) § 1, § 2 Z 1, Z 7, Z 8, Z 10 und Z 13, § 3 samt Überschrift, § 11 sowie § 12 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 376/2018 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
-Version since 2018-12-29 (BGBl. II Nr. 376/2018)
+Version since 2018-12-29 (BGBl. II Nr. 376/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211324)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

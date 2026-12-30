@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 343/2025. [in force today (official)](ht
 
 ## Art. 1 Verlegung der Semesterferien im Bundesland Salzburg
 Abweichend von § 2 Abs. 2 Z 1 lit. b des Schulzeitgesetzes 1985 beginnen die Semesterferien im Schuljahr 2026/2027 im Bundesland Salzburg am dritten Montag im Februar.
-Version since 2025-12-31
+Version since 2025-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275095)
 NOTE: in force only until 2027-02-28
 
 ---

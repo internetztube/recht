@@ -4,6 +4,8 @@ short: "Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instan
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 62/1873"
 source_id: "10000007"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000007"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

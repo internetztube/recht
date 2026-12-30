@@ -64,7 +64,7 @@ es sei denn, ihre Einreise ist von dem Ausschuß nach Resolution 841 (1993) zu Z
 da die Erfüllung dieser Bedingungen für die vollinhaltliche Durchführung der Vereinbarung von Governors Island erforderlich ist;
 - 19. verurteilt jeden Versuch, dem rechtmäßig gewählten Präsidenten seine rechtlichen Befugnisse widerrechtlich zu entziehen, erklärt, daß er jede aus einem solchen Versuch hervorgehende vermeintliche Regierung als unrechtmäßig betrachten würde, und beschließt, in einem solchen Fall zu erwägen, nach Ziffer 17 aufgehobene Maßnahmen erneut zu verhängen;
 - 20. beschließt, mit der Angelegenheit aktiv befaßt zu bleiben.
-Version since 1994-06-15
+Version since 1994-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014957)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

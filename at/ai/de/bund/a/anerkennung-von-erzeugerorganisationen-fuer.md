@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 33/2009. [in force today (official)](htt
 § 1. Die Vorschriften dieser Verordnung dienen der Durchführung nachstehender Rechtsakte der Europäischen Gemeinschaften:
 - 1. der Verordnung (EG) Nr. 104/2000 über die gemeinsame Marktorganisation für Erzeugnisse der Fischerei und Aquakultur, ABl. Nr. L 17 vom 21.01.2000, S. 22, und
 - 2. der Verordnung (EG) Nr. 696/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 104/2000 des Rates im Hinblick auf die Ausdehnung bestimmter von Erzeugerorganisationen des Fischereisektors festgelegter Regeln auf Nichtmitglieder, ABl. Nr. L 195 vom 24.07.2008, S. 6.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104133)
 
 ## § 2 Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse
 **Zuständigkeit**
 § 2. Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zuständig.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104134)
 
 ## § 3 Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse
 **Anerkennung von Erzeugerorganisationen**
@@ -21,7 +21,7 @@ Version since 2009-02-06
 - 2. mindestens 40 % des Gewichts der österreichischen Gesamtproduktion der Art oder der Gruppe von Arten, für die die Anerkennung beantragt wird, absetzt,
 - 3. sich verpflichtet, die in § 5 genannten Aufbewahrungspflichten zu erfüllen, und
 - 4. sich verpflichtet, die in § 6 genannten Duldungs- und Mitwirkungspflichten zu erfüllen.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104135)
 
 ## § 4 Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse
 **Berichtslegung**
@@ -32,12 +32,12 @@ Version since 2009-02-06
 - 4. Angabe der Mengen der einzelnen Fischarten, die von den Erzeugern mit Ermächtigung der Erzeugerorganisation nicht über die Erzeugerorganisation abgesetzt worden ist,
 - 5. Darstellung allfälliger Änderungen der in § 3 genannten Unterlagen, und
 - 6. Darstellung der Umsetzung von Erzeugungs- und Vermarktungsvorschriften.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104136)
 
 ## § 5 Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse
 **Aufbewahrungspflichten**
 § 5. Die Erzeugerorganisation hat sämtliche Unterlagen vier Jahre vom Ende des Kalenderjahres an, auf das sie sich beziehen, mit der Sorgfalt eines ordentlichen Kaufmannes aufzubewahren, soweit nicht nach anderen Vorschriften längere Aufbewahrungspflichten bestehen.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104137)
 
 ## § 6 Anerkennung von Erzeugerorganisationen für Fischereierzeugnisse
 **Duldungs- und Mitwirkungspflichten**
@@ -48,7 +48,7 @@ Version since 2009-02-06
 (5) Im Falle automationsunterstützter Buchführung sind auf Kosten der Erzeugerorganisation den Prüforganen auf Verlangen Ausdrucke mit den erforderlichen Angaben zu erstellen.
 (6) Hat die Erzeugerorganisation Dritte eingeschaltet, gelten die Abs. 1 bis 5 auch gegenüber diesen.
 (7) Die in den Abs. 1 bis 6 angeführten Duldungs- und Mitwirkungspflichten gelten im Fall des vollständigen oder teilweisen Überganges der Erzeugerorganisation auch für den/die Rechtsnachfolger/in.
-Version since 2009-02-06
+Version since 2009-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104138)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

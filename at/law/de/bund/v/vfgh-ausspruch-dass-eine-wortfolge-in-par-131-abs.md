@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge in § 131 Abs. 1 des GSVG verfassung
 type: "kundmachungen"
 first_published: "BGBl. Nr. 687/1994"
 source_id: "10001312"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001312"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

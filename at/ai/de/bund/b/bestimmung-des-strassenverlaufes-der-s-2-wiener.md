@@ -8,7 +8,7 @@ Der gegenständliche Abschnitt beginnt nach der Kreuzung der bestehenden S 2 mit
 Im einzelnen ist der Verlauf der Trasse aus dem Verordnungsplan (Plannummer 233061/91200/402/00V02/SE im Maßstab 1:2000) zu ersehen. Die Festlegung der Straßenachsen erfolgt auf Grundlage des von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG) als Projektwerberin im Oktober 2004 eingereichten Projektes.
 Der vorgenannte Verordnungsplan, die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. BMVIT 311.402/0043-II/ST-ALG/2005, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Niederösterreichischen Landesregierung, beim Magistrat der Stadt Wien (Magistratsabteilung 18 und Magistratisches Bezirksamt für den 22. Bezirk) sowie in der Gemeinde Aderklaa zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2005-11-16
+Version since 2005-11-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40070999)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

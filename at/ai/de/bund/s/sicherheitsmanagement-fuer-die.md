@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 258/2011. [in force today (official)](ht
 ## § 1 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Berücksichtigung der Bedürfnisse ungeschützter Verkehrsteilnehmer**
 § 1. Bei den Verfahren nach dieser Verordnung ist den Bedürfnissen ungeschützter Verkehrsteilnehmer Rechnung zu tragen.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270416)
 
 ## § 2 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Folgenabschätzung hinsichtlich der Straßenverkehrssicherheit**
@@ -21,7 +21,7 @@ Version since 2025-07-10 (BGBl. II Nr. 155/2025)
 - 4. Straßenquerschnitt (zB Anzahl der Fahrstreifen, Breite der Fahrbahn, bauliche Mitteltrennung),
 - 5. Trassierung in Lage und Höhe (Straßenachse und Nivelette).
 (4) Für Vorhaben nach § 4 Abs. 3 BStG 1971 ist im Einreichprojekt eine vereinfachte Folgenabschätzung durchzuführen, welche die Elemente des Abs. 1 umfasst.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270407)
 
 ## § 3 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Straßenverkehrssicherheitsaudit**
@@ -60,7 +60,7 @@ Version since 2025-07-10 (BGBl. II Nr. 155/2025)
 - 2. für die Projektphasen „Bauprojekt“ und „Fertigstellung des Baus“ möglichst vor, spätestens aber innerhalb eines Jahres nach Verkehrsfreigabe
 vorzulegen.
 (6) Sollten bestimmte Sicherheitsdefizite gehäuft auftreten, so hat der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie dafür Sorge zu tragen, dass entsprechende Richtlinien zur Abhilfe erarbeitet werden.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270408)
 
 ## § 4 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Netzweite Straßenverkehrssicherheitsbewertung des in Betrieb befindlichen Bundesstraßennetzes und Veröffentlichung von Straßenabschnitten mit hoher Unfallhäufigkeit**
@@ -78,7 +78,7 @@ Version since 2025-07-10 (BGBl. II Nr. 155/2025)
 - 10. Abschnittsbezogene Geschwindigkeitsüberwachung und/oder Verkehrsbeeinflussungsanlage zur Verkehrssteuerung.
 (3) An jenen Straßenabschnitten, die gemäß der netzweiten Straßenverkehrssicherheitsbewertung das größte Potenzial für eine Erhöhung der Verkehrssicherheit und die Senkung der Unfallkosten haben, veranlasst der Bund (Bundesstraßenverwaltung) umgehend, spätestens aber binnen einem Jahr, eine gezielte Straßenverkehrssicherheitsüberprüfung durch ein Expertenteam, in dem mindestens ein gemäß § 5a oder § 5b BStG 1971 zertifizierter Straßenverkehrssicherheitsgutachter vertreten sein muss, sofern neue Erkenntnisse zur letzten durchgeführten gezielten Straßenverkehrssicherheitsüberprüfung zu erwarten sind.
 (4) Der Bund (Bundesstraßenverwaltung) hat Straßenabschnitte mit hoher Unfallhäufigkeit anhand von Karten auf seiner Internetseite zu veröffentlichen.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270409)
 
 ## § 5 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Straßenverkehrssicherheitsüberprüfungen**
@@ -101,7 +101,7 @@ Version since 2025-07-10 (BGBl. II Nr. 155/2025)
 - 7. kollisionsmechanische Gefährdungen.
 (4) Die Durchführung der gezielten Straßenverkehrssicherheitsüberprüfungen hat durch ein Expertenteam zu erfolgen, in dem zumindest der Leiter des Teams ein unabhängiger, gemäß § 5a oder § 5b BStG 1971 zertifizierter Straßenverkehrssicherheitsgutachter sein muss. Dieser hat die Ergebnisse der gezielten Straßenverkehrssicherheitsüberprüfungen inklusive Befund und Maßnahmenvorschläge in einem Bericht festzuhalten. Beabsichtigt der Bund (Bundesstraßenverwaltung) einen vom Gutachter in seinem Bericht aufgezeigten Sicherheitsmangel nicht zu beheben, so hat er dies in einem Anhang zum Bericht darzulegen und zu begründen. Der Bericht samt allfälligem Anhang ist dem Bundesminister/der Bundesministerin für Innovation, Mobilität und Infrastruktur binnen einem Monat nach Fertigstellung vorzulegen.
 (5) Die Umsetzung der nach Prioritäten gestaffelten Maßnahmen zur Behebung der Sicherheitsmängel nach Abs. 4 sind mittels eines regelmäßig aktualisierten Aktionsplans weiter zu verfolgen. Sollten im Zuge der gezielten Straßenverkehrssicherheitsüberprüfungen bestimmte Sicherheitsdefizite gehäuft auftreten, so hat der Bundesminister/die Bundesministerin für Innovation, Mobilität und Infrastruktur dafür Sorge zu tragen, dass entsprechende Richtlinien zur Abhilfe und netzweite risikobasierte Aktionspläne erarbeitet werden.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270410)
 
 ## § 6 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Straßenverkehrssicherheitsgutachter**
@@ -128,31 +128,31 @@ gleichzuhalten.
 (5) Auf die erforderliche Dauer der fachlichen Tätigkeit gemäß Abs. 2 und 3 sind Zeiten, die während der Ausbildung gemäß Abs. 1 Z 1 lit. a oder Z 2 lit. a absolviert wurden, bis zu einem Ausmaß von 50% anzurechnen.
 (6) Fachliche Tätigkeiten im Sinne der Abs. 2 und 3, die in Kurzarbeit erbracht wurden, werden verhältnismäßig zur tatsächlich geleisteten Arbeitszeit angerechnet.
 (7) Die fachliche Tätigkeit gemäß Abs. 1 Z 1 lit. b oder Z 2 lit. b oder die Ausstellung des Zeugnisses über den erfolgreichen Abschluss des Lehrganges gemäß § 7 darf zum Zeitpunkt der Stellung des Antrages auf Zertifizierung gemäß § 5a Abs. 3 und § 5b Abs. 2 BStG 1971 nicht länger als zehn Jahre zurückliegen.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270411)
 
 ## § 7 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Lehrgang für Straßenverkehrssicherheitsgutachter**
 § 7. (1) Ziel des Lehrganges ist die Erlangung der spezifischen Kenntnisse und Fähigkeiten, die für die Ausübung der Tätigkeit eines zertifizierten Straßenverkehrssicherheitsgutachters erforderlich sind.
 (2) Der Lehrgang hat die in der Anlage festgelegten Ausbildungsinhalte sowie die Mindestanzahl der Ausbildungseinheiten zu umfassen. Eine Ausbildungseinheit hat mindestens 45 Minuten zu betragen.
 (3) Der Lehrgang ist mit einer schriftlichen Prüfung abzuschließen. Über den erfolgreichen Abschluss des Lehrganges ist ein Zeugnis auszustellen. Darin müssen die Ausbildungsinhalte und deren zugeordnetes zeitliches Ausmaß ersichtlich sein.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270412)
 
 ## § 8 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Fortbildungslehrgang für Straßenverkehrssicherheitsgutachter**
 § 8. (1) Der Fortbildungslehrgang gemäß § 5a Abs. 5 BStG 1971 ist in Form von Vorlesungen, Seminaren und Übungen an einer anerkannten Ausbildungseinrichtung zu absolvieren. Davon sind mindestens 4 Ausbildungseinheiten in Form von Seminaren und Übungen zu absolvieren.
 (2) Der Nachweis über den erfolgreichen Abschluss der jeweiligen Fortbildung ist mittels Vorlage von Zertifikaten, Zeugnissen oder Teilnahmebestätigungen zu erbringen. Darin müssen die Ausbildungsinhalte und deren zugeordnetes zeitliches Ausmaß ersichtlich sein.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270417)
 
 ## § 9 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Umsetzung von Unionsrecht**
 § 9. Durch diese Verordnung wird die Richtlinie 2008/96/EG über ein Sicherheitsmanagement für die Straßenverkehrsinfrastruktur, ABl. Nr. L 319 vom 29.11.2008 S. 59, in der Fassung der Richtlinie (EU) 2019/1936, ABl. Nr. L 305 vom 26.11.2019 S. 1, umgesetzt.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270413)
 
 ## § 10 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 1 samt Überschrift, die Paragraphenbezeichnung des § 2, § 2 Abs. 1 und 3, die Paragraphenbezeichnung des § 3, § 3 Abs. 5, Paragraphenbezeichnung und Überschrift des § 4, § 4 Abs. 1 bis 3, die Paragraphenbezeichnung des § 5, § 5 Abs. 1, 3, 4 und 5, Paragraphenbezeichnung und Text des § 6, die Paragraphenbezeichnung des § 7, § 7 Abs. 3, § 8 samt Überschrift, Paragraphenbezeichnung und Text des § 9 sowie die Paragraphenbezeichnung des § 10 in der Fassung der Verordnung BGBl. II Nr. 155/2025 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270414)
 
 ## Anl. 1 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Anlage**
@@ -173,7 +173,7 @@ Version since 2025-07-10 (BGBl. II Nr. 155/2025)
 | Erstellung eines Prüfberichtes (Straßenverkehrssicherheitsaudit und Straßenverkehrssicherheitsüberprüfung) | 2 |
 | Vertiefungseinheiten | 3 |
 | Praktisches Auditbeispiel und Prüfung | 4 |
-Version since 2025-07-10 (BGBl. II Nr. 155/2025)
+Version since 2025-07-10 (BGBl. II Nr. 155/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270415)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

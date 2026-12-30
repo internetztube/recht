@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 273/2007. [in force today (official)](ht
 **Ausbildungsvoraussetzungen**
 § 1. (1) Zur Tätigkeit als Forstassistent ist befähigt, wer neben den in § 105 Abs. 1 Z 1 Forstgesetz 1975 genannten Ausbildungen die in den §§ 2, 3 oder 4 genannten Voraussetzungen erfüllt.
 (2) Als Lehrveranstaltung nach § 2, § 3 Abs. 3 oder § 4 Abs. 2 gelten auch Lehrveranstaltungen, die diesen nach Umbenennungen oder Äquivalenzbestimmungen der Universität für Bodenkultur Wien entsprechen oder inhaltlich gleichwertig sind.
-Version since 2024-08-27 (BGBl. II Nr. 228/2024)
+Version since 2024-08-27 (BGBl. II Nr. 228/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264877)
 
 ## § 2 Forstassistenten-Ausbildungsverordnung
 **Ergänzende Lehrveranstaltungen zum Diplomstudium**
@@ -22,7 +22,7 @@ Version since 2024-08-27 (BGBl. II Nr. 228/2024)
   - 3. a) Strategische Unternehmensführung und Controlling oder
   - b) Controlling oder
   - c) Controlling im Forstbetrieb.
-Version since 2007-10-10
+Version since 2007-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091340)
 
 ## § 3 Forstassistenten-Ausbildungsverordnung
 **Masterstudien und ergänzende Lehrveranstaltungen**
@@ -42,7 +42,7 @@ Version since 2007-10-10
 - 6. Holzernte,
 - 7. Erschließung und
 - 8. Controlling im Forstbetrieb.
-Version since 2019-08-22 (BGBl. II Nr. 247/2019)
+Version since 2019-08-22 (BGBl. II Nr. 247/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217150)
 
 ## § 4 Forstassistenten-Ausbildungsverordnung
 **Masterstudium „Alpine Naturgefahren/Wildbach- und Lawinenverbauung“ und Zusatzausbildung**
@@ -59,12 +59,12 @@ Version since 2019-08-22 (BGBl. II Nr. 247/2019)
 - 9. Praxisrelevante Rechtsmaterien für forstliche Geschäftsbereiche und
 - 10. Verwaltungsrecht für Forstwirte – ausgewählte Bereiche.
 (3) Die Zusatzausbildung kann durch den Nachweis der erfolgreichen Absolvierung der in Abs. 2 genannten Lehrveranstaltungen oder von dem Inhalt und Umfang nach vergleichbaren Ausbildungen nachgewiesen werden.
-Version since 2024-08-27 (BGBl. II Nr. 228/2024)
+Version since 2024-08-27 (BGBl. II Nr. 228/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264879)
 
 ## § 5 Forstassistenten-Ausbildungsverordnung
 **Aufhebung von Rechtsvorschriften**
 § 5. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Ausbildung zum Forstassistenten (Forstassistenten-Ausbildungsverordnung), BGBl. II Nr. 448/2006, außer Kraft.
-Version since 2024-08-27 (BGBl. II Nr. 228/2024)
+Version since 2024-08-27 (BGBl. II Nr. 228/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264878)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

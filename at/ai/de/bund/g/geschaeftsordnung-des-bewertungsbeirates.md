@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 328/2025. [in force today (official)](ht
 ## § 1 Geschäftsordnung des Bewertungsbeirates
 **Bewertungsbeirat**
 § 1. Der Bewertungsbeirat dient der Unterstützung und Beratung des Bundesministers für Finanzen bei der Einheitsbewertung des land- und forstwirtschaftlichen Vermögens.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274806)
 
 ## § 2 Geschäftsordnung des Bewertungsbeirates
 § 2. (1) Gemäß § 41 Abs. 2 des Bewertungsgesetzes 1955 (BewG 1955), BGBl. Nr. 148/1955, gehören dem Bewertungsbeirat an
@@ -24,11 +24,11 @@ Bei Bedarf kann vorübergehend die Zahl der in lit. a bis d genannten Mitglieder
   - d) in der gärtnerischen Abteilung (§ 49 Abs. 6 des Bewertungsgesetzes 1955) ein Mitglied, das auf dem Gebiet der landwirtschaftlichen Betriebswirtschaftslehre mit besonderer Ausrichtung auf Gartenbau ausübt oder als wissenschaftlicher Mitarbeiter tätig ist;
 - 5. ein unter Bedachtnahme auf den Vorschlag der Statistik Austria berufenes Mitglied.
 (2) Für den Fall einer Verhinderung werden hinsichtlich der in Abs. 1 Z 1 genannten Mitglieder vom Bundesminister für Finanzen, hinsichtlich der in Z 2 genannten auf Vorschlag der Verbindungsstelle der Bundesländer Vertreter bestimmt.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274807)
 
 ## § 3 Geschäftsordnung des Bewertungsbeirates
 § 3. Die gemäß § 2 Abs. 1 Z 3 bis 5 berufenen Mitglieder sind bei Eintritt in ihre Tätigkeit vom Vorsitzenden über die Aufgaben des Bewertungsbeirates und den sich daraus ergebenden Rechte und Verpflichtungen der Mitglieder zu belehren.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274808)
 
 ## § 4 Geschäftsordnung des Bewertungsbeirates
 § 4. Der Bundesminister für Finanzen hat ein in § 2 Abs. 1 angeführtes Mitglied abzuberufen
@@ -36,7 +36,7 @@ Version since 2025-12-30
 - 2. auf eigenes Ansuchen eines Mitglieds;
 - 3. bei Mitgliedern gemäß § 2 Abs. 1 Z 1 und 2, wenn das aktive Dienstverhältnis beendet wird oder bei aufrecht bleibendem Dienstverhältnis unter sinngemäßer Anwendung des § 38 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979;
 - 4. bei Mitgliedern gemäß § 2 Abs. 1 Z 3 bis 5 auf Ersuchen derjenigen Organisation, welche den Vorschlag zur Berufung als Mitglied in den Bewertungsbeirat vorgelegt hat.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274809)
 
 ## § 5 Geschäftsordnung des Bewertungsbeirates
 § 5. (1) Der Vorsitzende des Bewertungsbeirates leitet die Verhandlungen. Abstimmungen finden nicht statt.
@@ -45,27 +45,27 @@ Version since 2025-12-30
 (4) Die für die Beratungen des Bewertungsbeirates erforderlichen Sitzungsräume und Kraftfahrzeuge stellt das Bundesministerium für Finanzen zur Verfügung.
 (5) Die Beratungen sind nicht öffentlich.
 (6) Der Vorsitzende des Bewertungsbeirates ist berechtigt, zu Beratungen weitere fachkundige Personen zuzuziehen, soweit dies für die Beratungen zweckmäßig erscheint.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274810)
 
 ## § 6 Geschäftsordnung des Bewertungsbeirates
 § 6. Über jede Beratung des Bewertungsbeirates ist ein Protokoll zu führen. Dieses hat die Namen der anwesenden Personen, Ort, Zeit und Gegenstand der Beratungen sowie sonstige wichtige Vorkommnisse des Verhandlungsverlaufes zu enthalten. Der Vorsitzende hat nach Möglichkeit einen Schriftführer zu bestimmen. Das Protokoll ist vom Vorsitzenden und vom Schriftführer zu unterfertigen. Protokollabschriften und allfällige Beilagen sind den Mitgliedern des Bewertungsbeirates zuzusenden.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274811)
 
 ## § 7 Geschäftsordnung des Bewertungsbeirates
 **Aufwandsentschädigungen**
 § 7. (1) Die in § 2 Abs. 1 Z 1 und 2 genannten Mitglieder haben für Dienstreisen, die sich bei Amtshandlungen ergeben, Anspruch auf Reisegebühren nach den Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung.
 (2) Die für Bedienstete der Länder nach den entsprechenden landesrechtlichen Gebührenvorschriften auflaufenden Reisegebühren werden diesen Gebietskörperschaften von der Finanzverwaltung rückerstattet.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274812)
 
 ## § 8 Geschäftsordnung des Bewertungsbeirates
 § 8. Die in § 2 Abs. 1 Z 3 bis 5 genannten Mitglieder üben gemäß § 41 Abs. 3 des Bewertungsgesetzes 1955 ihre Funktion ehrenamtlich aus. Für Reisen, die sich bei Amtshandlungen nach dem Bewertungsgesetz 1955 ergeben, haben sie Anspruch auf Vergütung nach den Vorschriften der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung. Gleiches gilt für die gemäß § 5 Abs. 6 beigezogenen Experten.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274813)
 
 ## § 9 Geschäftsordnung des Bewertungsbeirates
 **In- und Außerkrafttreten**
 § 9. (1) Diese Geschäftsordnung in der Fassung der Verordnung BGBl. II Nr. 328/2025 tritt mit der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Finanzen vom 17. Juli 1974 über die Geschäftsordnung des Bewertungsbeirates und Gutachterausschüsse vom 30. Juni 1971, BGBl. Nr. 557/1974, in der Fassung BGBl. II Nr. 259/2005, außer Kraft.
 (2) Die zu diesem Zeitpunkt im Amt befindlichen Mitglieder bleiben bis zu deren Ausscheiden im Amt. Können Ladungen an Mitglieder gemäß § 2 Abs. 1 Z 4 und 5 nicht zugestellt werden, weil solche nicht ernannt sind, wurde die Beratung dennoch korrekt eingeladen.
-Version since 2025-12-30
+Version since 2025-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274814)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

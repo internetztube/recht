@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 284/2004. [in force today (official)](ht
 
 ## Art. 1 Durchführung des Einkommensteuergesetzes 1988
 Der Zinssatz für die Verzinsung des Eigenkapitalzuwachses für alle Wirtschaftsjahre die im Jahr 2004 beginnen beträgt 4,23%.
-Version since 2004-07-13
+Version since 2004-07-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054152)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

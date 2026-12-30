@@ -15,7 +15,7 @@ Notice, first published BGBl. II Nr. 421/1999. [in force today (official)](https
 - 10. Die Diakonie Wien wurde mit Wirkung vom 8. September 1999 als kirchliches Werk mit Rechtspersönlichkeit gemäß § 218 Abs. 1 der Verfassung der Evangelischen Kirche A. u. H. B. in Österreich errichtet und genießt gemäß § 4 Abs. 1 leg. cit. die Stellung einer Körperschaft des öffentlichen Rechts.
 - 11. Die Evangelische Pfarrgemeine A. B. Steyr-Münichholz wurde mit Wirkung vom 23. September 1999 aufgelöst. Sie hat damit die Stellung einer Körperschaft des öffentlichen Rechts verloren.
 - 12. Die Evangelische Tochtergemeinde A. B. Fohnsdorf, zugehörig zur weiterhin bestehen bleibenden Evangelischen Pfarrgemeinde A. B. Judenburg, wurde mit Wirkung vom 11. Oktober 1999 aufgelöst. Sie hat damit die Stellung einer Körperschaft des öffentlichen Rechts verloren.
-Version since 1999-11-04
+Version since 1999-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40001736)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

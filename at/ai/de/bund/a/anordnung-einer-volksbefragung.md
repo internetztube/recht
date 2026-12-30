@@ -7,11 +7,11 @@ Other, first published BGBl. II Nr. 377/2012. [in force today (official)](https:
   - „a) Sind Sie für die Einführung eines Berufsheeres und eines bezahlten freiwilligen Sozialjahres
 oder
   - b) sind Sie für die Beibehaltung der allgemeinen Wehrpflicht und des Zivildienstes?“
-Version since 2012-11-15
+Version since 2012-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143359)
 
 ## § 2 Anordnung einer Volksbefragung
 § 2. Im Sinn des § 2 Abs. 2 des Volksbefragungsgesetzes 1989 wurde von der Bundesregierung einem Beschluss des Nationalrates vom 16. Oktober 2012 entsprechend als Tag der Volksbefragung der 20. Jänner 2013 festgesetzt. Als Stichtag wurde der 28. November 2012 bestimmt.
-Version since 2012-11-15
+Version since 2012-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143360)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

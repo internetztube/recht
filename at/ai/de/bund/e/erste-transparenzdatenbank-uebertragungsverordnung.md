@@ -9,7 +9,7 @@ Folgende Einrichtungen, die im Wirkungsbereich der Bundesministerin oder des Bun
 - 3. Die Österreichische Akademie der Wissenschaften für Leistungsangebote im Bereich von wissenschaftlichen Preisen und Auszeichnungen, nationalen und internationalen Stipendienprogrammen sowie Mitgliedschaften.
 - 4. Die Österreichische Hochschülerinnen- und Hochschülerschaft für Leistungsangebote zur Unterstützung von Studierenden in finanziellen Notlagen und studentischen Projekten.
 Dadurch wird diesen Einrichtungen die eigenständige Wahrnehmung aller Rechte und Pflichten als leistungsdefinierende Stelle übertragen.
-Version since 2013-06-11
+Version since 2013-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151464)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

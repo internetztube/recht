@@ -4,13 +4,13 @@ Notice, first published BGBl. II Nr. 279/2016. [in force today (official)](https
 
 ## § 1 Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der Allgemein bildenden höheren Schulen
 § 1. Der in der Anlage wiedergegebene Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der Allgemein bildenden höheren Schulen wurde vom Evangelischen Oberkirchenrat A. und H.B. erlassen und wird gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten hinsichtlich der 5. Klassen mit Wirksamkeit vom 1. September 2016 und hinsichtlich der weiteren Klassen jeweils mit Wirksamkeit vom 1. September der Folgejahre klassenweise aufsteigend an die Stelle der Bekanntmachung BGBl. II Nr. 192/2005 und der Anlage zu dieser Bekanntmachung.
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187083)
 
 ## § 2 Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der Allgemein bildenden höheren Schulen
 § 2. In Anlage A (Lehrplan der allgemein bildenden höheren Schule) zur Verordnung des Bundesministers für Unterricht und Kunst über die Lehrpläne der allgemein bildenden höheren Schulen; Bekanntmachung der Lehrpläne für den Religionsunterricht an diesen Schulen, BGBl. Nr. 88/1985, zuletzt geändert durch die Verordnung und Bekanntmachung BGBl. II Nr. 219/2016, lautet im fünften Teil (Lehrpläne für den Religionsunterricht des Gymnasiums, des Realgymnasiums und des Wirtschaftskundlichen Realgymnasiums) lit. b (Evangelischer Religionsunterricht) sublit. aa (Pflichtgegenstand Evangelischer Religionsunterricht) der die Oberstufe betreffende Teil:
 **„Oberstufe**
 Siehe die Bekanntmachung BGBl. II Nr. 279/2016.“
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187084)
 
 ## Anl. 1 Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der Allgemein bildenden höheren Schulen
 **Anlage**
@@ -113,7 +113,7 @@ Bei fünfjährigen Schulformen der Oberstufe der allgemein bildenden höheren Sc
 Die Anwendungsbereiche bestehen in einer Vertiefung von Inhalten aus den vorangegangenen Semestern. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation sowie den Schulschwerpunkt am Beginn des 1. Semesters der 9. Klasse festgelegt und bekanntgemacht.
 2. Semester:
 Die Anwendungsbereiche bestehen in einer Vertiefung von Inhalten aus den vorangegangenen Semestern. Diese werden von der Lehrkraft unter Berücksichtigung der Interessen der Schülerinnen und Schüler und unter Bedachtnahme auf die konkrete Unterrichtssituation sowie den Schulschwerpunkt am Beginn des 2. Semesters der 9. Klasse festgelegt und bekanntgemacht.
-Version since 2020-09-01 (BGBl. II Nr. 395/2019)
+Version since 2020-09-01 (BGBl. II Nr. 395/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219807)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

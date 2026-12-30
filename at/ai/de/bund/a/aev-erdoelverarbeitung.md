@@ -43,11 +43,11 @@ sodass ein spezifischer Anfall des Abwassers aus Tätigkeiten gemäß Abs. 1 Z 2
 - 9. vom Abwasser gesonderte Erfassung und Verwertung von Verarbeitungs- oder Produktionsrückständen sowie von bei der Abwasserreinigung anfallenden Rückständen oder deren Entsorgung als Abfall (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102, zuletzt geändert durch BGBl. I Nr. 193/2013);
 - 10. Überwachung des folgenden Parameters mit der angegebenen Mindesthäufigkeit:
 wöchentliche Messung des Parameters Biochemischer Sauerstoffbedarf BSB5.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237902)
 
 ## § 2 AEV Erdölverarbeitung
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG), BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2017, erfasst: Toxizität, Blei, Cadmium, Kupfer, Nickel, Quecksilber, Vanadium, Ammonium, Cyanid leicht freisetzbar, Sulfid leicht freisetzbar, AOX, Kohlenwasserstoff-Index, Phenolindex und BTXE.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214755)
 
 ## § 3 AEV Erdölverarbeitung
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten (§ 6 AAEV) und eingeleiteten Jahresfrachten (Anm. 1) der Abwasserinhaltsstoffe zu beurteilen.
@@ -55,7 +55,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (3) Die höchstzulässige Jahresfracht eines Abwasserinhaltsstoffes ergibt sich durch Multiplikation des Jahreswertes (Tabelle 2 der Anlage A) mit der tatsächlichen Jahresabwassermenge einer Anlage gemäß § 1 Abs. 1.
 (________________________
 Anm. 1: Z 2 erster Satz der Novelle BGBl. II Nr. 275/2018 lautet: „In § 3 Abs. 1 wird nach dem Wort „Tagesfrachten“ die Wortfolge „(§ 6 AAEV) und eingeleiteten Jahresfrachten“ ersetzt. Richtig wäre: „In § 3 Abs. 1 wird nach dem Wort „Tagesfrachten“ die Wortfolge „(§ 6 AAEV) und eingeleiteten Jahresfrachten“ eingefügt“.)
-Version since 2018-11-06 (BGBl. II Nr. 275/2018)
+Version since 2018-11-06 (BGBl. II Nr. 275/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208867)
 
 ## § 4 AEV Erdölverarbeitung
 § 4. (1) Tageswerte und Jahreswerte sind einzuhalten. Ein Nachweis über die Einhaltung der Tageswerte ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung zu erbringen. Ein Nachweis über die Einhaltung der Jahreswerte ist im Rahmen der Eigenüberwachung zu erbringen. Sofern für einen Abwasserparameter sowohl ein Tageswert als auch ein Jahreswert vorgesehen ist, sind beide einzuhalten.
@@ -77,7 +77,7 @@ Version since 2018-11-06 (BGBl. II Nr. 275/2018)
 - 6. monatliche Messung des Parameters Benzol bzw. Summe BTXE;
 - 7. vierteljährliche Messung der Parameter Blei, Cadmium, Nickel, Quecksilber und Vanadium.
 (6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214756)
 
 ## § 5 AEV Erdölverarbeitung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sieben Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -88,13 +88,13 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 28. 10. 2018 den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (5) § 2, § 4 Abs. 6, Anlage A Fußnoten e) und h) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 (6) § 1 Abs. 3 und § 5 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 389/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237903)
 
 ## § 6 AEV Erdölverarbeitung
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung),
 - 2. Durchführungsbeschluss der Kommission vom 9. Oktober 2014 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates über Industrieemissionen in Bezug auf das Raffinieren von Mineralöl und Gas (2014/738/EU), kundgemacht am 28. Oktober 2014 im Amtsblatt der Europäischen Union, ABl. Nr. L 307.
-Version since 2018-11-06 (BGBl. II Nr. 275/2018)
+Version since 2018-11-06 (BGBl. II Nr. 275/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208872)
 
 ## Anl. 1 AEV Erdölverarbeitung
 **Anlage A**
@@ -168,7 +168,7 @@ Version since 2018-11-06 (BGBl. II Nr. 275/2018)
 - o) Bei Einsatz von Nitrifikation/Denitrifikation ist eine Emissionsbegrenzung von 15 mg/l einzuhalten.
 - p) Für den Parameter CSB bzw. TOC wird keine Emissionsbegrenzung festgelegt, da die Einhaltung der Vorgaben der BVT-Schlussfolgerungen „Raffinieren von Mineralöl und Gas“ durch den Tageswert für CBS bzw. TOC (Tabelle 1, Spalte 1) sichergestellt ist.
 - q) Die angegebene Emissionsbegrenzung bezieht sich auf den Benzolanteil in der Summe BTXE.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214758)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

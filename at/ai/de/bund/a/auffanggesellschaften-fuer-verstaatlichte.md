@@ -30,7 +30,7 @@ der Betrieb Kupferbergbau Mitterberg der Studiengesellschaft Deutscher Kupferber
 der Betrieb Aluminiumwerk Mattinghofen-Ranshofen der Vereinigte Aluminiumwerke Aktiengesellschaft, Berlin, auf die Aluminiumwerke Ranshofen Gesellschaft m. b. H., Wien,
 der Betrieb Rohöl-Raffinerie Moosbierbaum der Donau Chemie Aktiengesellschaft, Wien, auf die Rohöl-Raffenerie Moosbierbaum Gesellschaft m. b. H., Wien,
 der Betrieb Kohlenbergbau Grünbach der „Sirius-Grünbach“ Aktiengesellschaft für Industrie und Steinkohlenbergbau, Wien, auf die Kohlenbergbau Grünbach Gesellschaft m. b. H., Wien.
-Version since 1946-11-29
+Version since 1946-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068368)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

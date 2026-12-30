@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 344/2018. [in force today (official)](ht
 ## § 1 Zoll-TE-Inf-V 2019
 **Gegenstand**
 § 1. Diese Verordnung regelt die Voraussetzungen für die bescheidmäßige Übertragung der operationellen Abwicklung von Ausgangsbestätigungen im Sinne des § 6a ZollR-DG an private Unternehmen und deren Durchführung im Rahmen eines Informatikverfahrens.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210245)
 
 ## § 2 Zoll-TE-Inf-V 2019
 **Bewilligung**
@@ -14,7 +14,7 @@ Version since 2019-01-01
 (3) Die Bewilligung ist nur dann zu erteilen, wenn das bisherige Verhalten des Unternehmens Gewähr für die Einhaltung der Zoll- und Steuervorschriften bietet und das von ihm bereitgestellte Informatikverfahren die Richtigkeit und Vollständigkeit der operationellen Abwicklung von Ausgangsbestätigungen gewährleistet.
 (4) Das Informatikverfahren gemäß § 3 sowie die für die operationelle Abwicklung von Ausgangsbestätigungen im Sinne des § 6a ZollR-DG erforderlichen Infrastruktur- und Personalressourcen für den jeweiligen Standort sind durch das Unternehmen bereitzustellen. Die Standorte und Betriebszeiten sind durch das Zollamt Österreich unter Berücksichtigung der Zweckmäßigkeit, Wirtschaftlichkeit und Verwaltungsökonomie in der Bewilligung festzusetzen.
 (5) Die Nichtbeachtung der in dieser Verordnung und in der Bewilligung festgelegten Pflichten und Auflagen stellt einen Grund für den Widerruf der Bewilligung dar.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230732)
 
 ## § 3 Zoll-TE-Inf-V 2019
 **Operationelle Abwicklung und Informatikverfahren**
@@ -27,7 +27,7 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 (3) Der Bewilligungsinhaber hat den Steuer- und Zollbehörden einen uneingeschränkten Zugang zu den im Informatikverfahren elektronisch bereitgestellten Daten gemäß Abs. 1 Z 4 zu gewährleisten. Die Bereitstellung der Daten hat in Echtzeit zu erfolgen. Die erforderlichen Zugriffsberechtigungen sind den Steuer- und Zollbehörden zuzuweisen.
 (4) Unbeschadet der Bestimmungen gemäß § 4 (Notfallverfahren) kann die Zollbehörde auf Grund von Abfertigungsspitzen vorübergehend von der unmittelbaren elektronischen Bereitstellung der Daten durch den Bewilligungsinhaber absehen. Dies gilt ausschließlich für Rechnungen, die einen Gesamtbetrag von 200,00 Euro nicht übersteigen, und nur in den in der Bewilligung festgelegten Ausnahmefällen. Die Bestätigung dieser Rechnungen hat mittels Stempelabdruck auf der Rechnung zu erfolgen, der dem Muster gemäß Anlage 2 entspricht. Die Daten sind in diesen Fällen vom Bewilligungsinhaber innerhalb von drei Kalendertagen nach Ausstellung der Ausgangsbestätigung den Steuer- und Zollbehörden im Informatikverfahren elektronisch bereitzustellen.
 (5) Der Bewilligungsinhaber unterliegt im Rahmen der operationellen Abwicklung von Ausgangsbestätigungen der Zollaufsicht im Sinne des Abschnittes C des ZollR-DG, den Aufsichtsmaßnahmen gemäß den §§ 143 ff der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961 in der geltenden Fassung, sowie den Weisungen der Steuer- und Zollbehörden.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230733)
 
 ## § 4 Zoll-TE-Inf-V 2019
 **Notfallverfahren**
@@ -36,27 +36,27 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 - 1. erteilt die Zustimmung zur Erstellung der Ausgangsbestätigung auf der Rechnung mittels Stempelabdruck, der dem Muster gemäß Anlage 2 entspricht, durch den Bewilligungsinhaber oder
 - 2. untersagt die Erstellung der Ausgangsbestätigung durch den Bewilligungsinhaber.
 (3) Die im Rahmen des Notfallverfahrens manuell verarbeiteten Daten sind innerhalb von drei Kalendertagen ab Wiederverfügbarkeit des Informatikverfahrens den Steuer- und Zollbehörden im Informatikverfahren elektronisch bereitzustellen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230734)
 
 ## § 5 Zoll-TE-Inf-V 2019
 **Geheimhaltungspflicht**
 § 5. (1) Der Bewilligungsinhaber leistet Gewähr dafür, dass die abgabenrechtlichen Geheimhaltungspflichten gemäß § 48a BAO, sowie die datenschutzrechtlichen Geheimhaltungspflichten gemäß § 6 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in der geltenden Fassung, eingehalten werden.
 (2) Hinsichtlich der abgabenrechtlichen Geheimhaltungspflicht gemäß § 48a BAO gelten die Organe und Arbeitnehmer des Bewilligungsinhabers als Beamte im Sinne von § 74 Z 4 des Strafgesetzbuches, BGBl. Nr. 60/1974 in der geltenden Fassung.
 (3) Die Organe und die Arbeitnehmer des Bewilligungsinhabers sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen verpflichtet. Eine Entbindung von der Verpflichtung zur Verschwiegenheit kann nur durch die Zollbehörde erfolgen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230735)
 
 ## § 6 Zoll-TE-Inf-V 2019
 **Verantwortliche und Auftragsverarbeiter gemäß DSGVO**
 § 6. (1) Der Bundesminister für Finanzen und die sachlich zuständigen Steuer- und Zollbehörden sind bezüglich des Informatikverfahrens gemäß § 3 gemeinsam für die Verarbeitung Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO).
 (2) Der Bewilligungsinhaber ist bezüglich des durch ihn bereitgestellten Informatikverfahrens gemäß § 3 Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO und darf die verarbeiteten Daten ausschließlich zum Zweck der Auftragsverarbeitung und nach Weisung der Verantwortlichen verarbeiten. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230736)
 
 ## § 7 Zoll-TE-Inf-V 2019
 **Aufteilung der Pflichten gemäß DSGVO**
 § 7. (1) Die Wahrnehmung von Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Rechten der betroffenen Person und die Erfüllung von Informationspflichten nach den Bestimmungen des Kapitels III der DSGVO obliegen dem Zollamt Österreich. Es fungiert als Anlaufstelle für betroffene Personen.
 (2) Die Wahrnehmung der Pflichten der Verantwortlichen nach den Bestimmungen des Kapitels IV der DSGVO erfolgt durch das Zollamt Österreich nach den Vorgaben des Bundesministers für Finanzen.
 (3) Die gemeinsam Verantwortlichen haben einander bei der Erfüllung der Pflichten nach den Bestimmungen der DSGVO zu unterstützen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230737)
 
 ## § 8 Zoll-TE-Inf-V 2019
 **Datensicherheitsmaßnahmen**
@@ -75,7 +75,7 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 - 12. Gewährleistung, dass personenbezogene Daten, die im Auftrag verarbeitet werden, nur entsprechend den Weisungen des Auftraggebers verarbeitet werden können (Auftragskontrolle);
 - 13. Gewährleistung, dass personenbezogene Daten gegen Zerstörung oder Verlust geschützt sind (Verfügbarkeitskontrolle).
 (2) Zur Gewährleistung eines angemessenen Schutzniveaus ist die Wirksamkeit der getroffenen Maßnahmen durch den Bewilligungsinhaber regelmäßig zu überprüfen, zu bewerten und zu evaluieren.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210252)
 
 ## § 9 Zoll-TE-Inf-V 2019
 **Protokollierung**
@@ -87,7 +87,7 @@ Version since 2019-01-01
 - 4. die Identifizierung der Person, die die personenbezogenen Daten verarbeitet hat,
 hervorgehen.
 (3) Die Protokolldaten dürfen ausschließlich zur Überprüfung der Rechtmäßigkeit der Datenverarbeitung einschließlich der Eigenüberwachung sowie der Gewährleistung von Integrität und Sicherheit der personenbezogenen Daten verwendet werden. Nach Ablauf von drei Jahren ab Protokollierung sind die Protokolldaten sicher zu löschen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210253)
 
 ## § 10 Zoll-TE-Inf-V 2019
 **Dokumentation**
@@ -96,7 +96,7 @@ Version since 2019-01-01
 - 2. die Systemdokumentation und Benutzerhandbücher für das Informatikverfahren gemäß § 3 sowie
 - 3. die getroffenen Datensicherheitsmaßnahmen gemäß § 8
 zu dokumentieren und die Dokumentation aktuell zu halten.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210254)
 
 ## § 11 Zoll-TE-Inf-V 2019
 **Mitteilungen an das Zollamt Österreich**
@@ -107,7 +107,7 @@ Version since 2019-01-01
 - 4. die Einleitung eines Notfallverfahrens gemäß § 4 sowie die Wiederverfügbarkeit des Informatikverfahrens gemäß § 3;
 - 5. das Auftreten von Abweichungen im Zusammenhang mit den festgelegten Datensicherheitsmaßnahmen gemäß § 8;
 - 6. das Auftreten von Sicherheitsvorfällen im Zusammenhang mit dem Informatikverfahren und den verarbeiteten Daten gemäß § 3.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230738)
 
 ## § 12 Zoll-TE-Inf-V 2019
 **Kontrolle durch den Bundesminister für Finanzen**
@@ -116,18 +116,18 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 - 2. bei der Verarbeitung der Daten im Informatikverfahren gemäß § 3 die geltenden Datenschutzbestimmungen eingehalten werden und
 - 3. die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
 (2) Der Bewilligungsinhaber stellt sicher, dass sich die Kontrollorgane von der Einhaltung seiner Pflichten überzeugen können und stellt ihnen die dafür erforderlichen Zugänge, Informationen, Aufzeichnungen, Protokolldaten und Nachweise zur Verfügung.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230739)
 
 ## § 13 Zoll-TE-Inf-V 2019
 **Personenbezogene Bezeichnungen**
 § 13. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210257)
 
 ## § 14 Zoll-TE-Inf-V 2019
 **Schlussbestimmungen**
 § 14. (1) Diese Verordnung tritt mit 1. Jänner 2019 in Kraft; gleichzeitig tritt die Zoll-Touristenexport-Informatikverordnung 2015, BGBl. II Nr. 53/2016, außer Kraft.
 (2) § 2 Abs. 1 und 4, § 3 Abs. 4, § 4 Abs. 1 und 2, § 5 Abs. 3, § 6, § 7 Abs. 1 und 2, § 11, § 12 Abs. 1 und Anlage 1 Z 3 und 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230740)
 
 ## Anl. 1 Zoll-TE-Inf-V 2019
 **Anlage 1**
@@ -158,7 +158,7 @@ Erforderliche Daten und deren Formate laut § 3 der Verordnung:
 - 14. Andere: (Freitextfeld)
 - 15. Sonstige Anmerkungen (Freitextfeld)
 - 16. optional: Bilddaten mit einer Mindestauflösung von 300dpi der bezughabenden Unterlagen zu den betreffenden Punkten 1-7 und des im Flugverkehr erforderlichen Boardingpasses oder der Buchungsbestätigung
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230741)
 
 ## Anl. 2 Zoll-TE-Inf-V 2019
 **Anlage 2**
@@ -170,7 +170,7 @@ Sonderstempel:
 - 4. Datum – Format TT.MM.JJJJ
 - 5. Firma (Firmenbezeichnung)
 - 6. Bewilligung (Ausstellungsdaten)
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210260)
 
 ## Anl. 3 Zoll-TE-Inf-V 2019
 **Anlage 3**
@@ -187,7 +187,7 @@ Sonderstempel mit Rechnungsnummer und QR Code:
   - b) Identitätsnachweis (Reisepassnummer oder Personalausweisnummer)
   - c) Bruttorechnungsbetrag (Währung und Wert)
   - d) Ausgangssdatum (Datum der Ausgangsbestätigung)
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210261)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

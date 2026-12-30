@@ -15,7 +15,7 @@ Eine Sonderregistrierung gemäß Artikel 3 Abs. 6 der Verordnung (EG) Nr. 273/20
 - 2. dem Bundesheer, den Sicherheitsbehörden und den diesen zugewiesenen Wachkörpern, sowie der Zollverwaltung im Rahmen ihres jeweiligen Wirkungsbereiches,
 - 3. den Chemischen Laboratorien der mit der Vollziehung der für Drogenausgangsstoffe geltenden Vorschriften betrauten Behörden.
 Hinweis: Die Sonderregistrierung entbindet nicht von der Verpflichtung betreffend die Erklärung des Kunden bei Belieferung mit einem Drogenausgangsstoff der Kategorie 2 des Anhangs I (Art. 4 der Verordnung (EG) Nr. 273/2004).
-Version since 2010-04-22
+Version since 2010-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117357)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

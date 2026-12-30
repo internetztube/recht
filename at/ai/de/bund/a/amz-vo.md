@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 441/1996. [in force today (official)](https
 (2) Im Zentrum müssen weitere Arbeitsmediziner/innen beschäftigt werden, sodaß das Zentrum eine regelmäßige arbeitsmedizinische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Ärzten/Ärztinnen anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 (2a) In arbeitsmedizinischen Zentren, die als Ausbildungsstätte gemäß § 10 Abs. 1 Ärztegesetz 1998 (ÄrzteG 1998) anerkannt sind, kann die Tätigkeit auszubildender Fachärztinnen und Fachärzte im Sonderfach Arbeitsmedizin und angewandte Physiologie der Ärztinnen-/Ärzte-Ausbildungsordnung 2015 (ÄAO 2015), BGBl. II Nr. 147/2015, in die regelmäßige arbeitsmedizinische Betreuung gemäß Abs. 2 eingerechnet werden, sofern diese den Ausbildungslehrgang gemäß der Verordnung über die arbeitsmedizinische Ausbildung von Ärztinnen und Ärzten, BGBl. Nr. 489/1995, bereits abgeschlossen haben.
 (3) Zur arbeitsmedizinischen Betreuung im Sinne der Abs. 1 und 2 zählen die Beratung von Arbeitgeber/innen, Arbeitnehmer/innen, Sicherheitsvertrauenspersonen und Belegschaftsorganen auf dem Gebiet des Gesundheitsschutzes, der auf die Arbeitsbedingungen bezogenen Gesundheitsförderung und der menschengerechten Arbeitsgestaltung, die Unterstützung der Arbeitgeber/innen bei der Erfüllung ihrer Pflichten auf diesen Gebieten sowie die für die fachliche Leitung des Zentrums notwendigen Koordinations- und Leitungstätigkeiten.
-Version since 2022-07-01 (BGBl. II Nr. 218/2022)
+Version since 2022-07-01 (BGBl. II Nr. 218/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244751)
 
 ## § 2 AMZ-VO
 **Fachpersonal**
@@ -24,14 +24,14 @@ Version since 2022-07-01 (BGBl. II Nr. 218/2022)
 (3) Das Fachpersonal nach Abs. 2 Z 2 und 3 muß eine Ausbildung für arbeitsmedizinisches Fachpersonal in der Dauer von mindestens vier Wochen absolviert haben.
 (4) Fachpersonal ist in dem zur Unterstützung der Arbeitsmediziner/innen notwendigen Ausmaß zu beschäftigen. Als Mindestausmaß für die Beschäftigung des Fachpersonals gilt die Hälfte der Summe der Normalarbeitszeit der Arbeitsmediziner/innen, mindestens aber insgesamt ein Ausmaß von regelmäßig 38 Stunden wöchentlich.
 (5) Bei der Zusammensetzung des Fachpersonals ist eine Vertretung sowohl des Personenkreises nach Abs. 2 Z 2 und 3 als auch des Personenkreises nach Abs. 2 Z 4 bis 6 anzustreben.
-Version since 2022-07-01 (BGBl. II Nr. 218/2022)
+Version since 2022-07-01 (BGBl. II Nr. 218/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244752)
 
 ## § 3 AMZ-VO
 **Hilfspersonal**
 § 3. (1) Im arbeitsmedizinischen Zentrum muß geeignetes Hilfspersonal im erforderlichen Ausmaß beschäftigt werden.
 (2) Zum Hilfspersonal zählen Personen, die Sekretariatsarbeiten und Tätigkeiten wie Schriftverkehr, Telefondienst oder Ablage verrichten.
 (3) Hilfspersonal ist in dem zur Unterstützung der ArbeitsmedizinerInnen und des Fachpersonals notwendigen Ausmaß zu beschäftigen, mindestens aber insgesamt im Ausmaß von regelmäßig 38 Stunden wöchentlich.
-Version since 1998-12-18 (BGBl. II Nr. 441/1998)
+Version since 1998-12-18 (BGBl. II Nr. 441/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115235)
 
 ## § 4 AMZ-VO
 **Räumlichkeiten**
@@ -41,7 +41,7 @@ Version since 1998-12-18 (BGBl. II Nr. 441/1998)
 (4) Die Räumlichkeiten des arbeitsmedizinischen Zentrums sind durch eine entsprechende äußere Bezeichnung kenntlich zu machen und in einem solchen Zustand zu halten, daß sie den hygienischen Anforderungen entsprechen.
 (5) Durch entsprechende versperrbare Einrichtungen wie ein Archiv oder eine Ablage muß gewährleistet sein, daß betriebsbezogene Unterlagen und arbeitnehmerbezogene Unterlagen, insbesondere Befunde, Unbefugten nicht zugänglich sind.
 (6) Daten, die zu Zwecken der arbeitsmedizinischen Betreuung verarbeitet werden, müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
-Version since 1999-01-01 (BGBl. II Nr. 441/1998)
+Version since 1999-01-01 (BGBl. II Nr. 441/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115236)
 
 ## § 5 AMZ-VO
 **Ausstattung und Mittel**
@@ -53,7 +53,7 @@ Version since 1999-01-01 (BGBl. II Nr. 441/1998)
 - 3. Schallpegelmesser mit Prüfschallquelle geeignet für die Messung des A-bewerteten energieäquivalenten Dauerschallpegels,
 - 4. Prüfröhrchenpumpe mit Prüfröhrchenöffner für Prüfröhrchen zur Kurzzeitmessung,
 (Anm.: Z 5 aufgehoben durch BGBl. II Nr. 441/1998).
-Version since 1999-01-01 (BGBl. II Nr. 441/1998)
+Version since 1999-01-01 (BGBl. II Nr. 441/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115237)
 
 ## § 6 AMZ-VO
 **Arbeitsmedizinische Zentren für Bürobetriebe**
@@ -62,7 +62,7 @@ Version since 1999-01-01 (BGBl. II Nr. 441/1998)
 - 2. Abweichend von § 5 Abs. 2 sind folgende Geräte nicht erforderlich: Nasenspekulum, Otoskop, Audiometer, Spirometer, Zentrifuge, Photometer.
 (2) Zu den Bürobetrieben im Sinne des Abs. 1 gehören Arbeitsstätten des Geld- und Kreditwesens, des Versicherungswesens, des Realitätenwesens, der Rechts- und Wirtschaftsdienste, weiters sonstige Arbeitsstätten, in denen mindestens 80% der Arbeitnehmer/innen ausschließlich mit Bürotätigkeiten beschäftigt sind.
 (3) Arbeitsmedizinische Zentren, die eine eingeschränkte arbeitsmedizinische Betreuung von Bürobetrieben ausüben, müssen dies durch eine entsprechende Bezeichnung des Zentrums oder durch einen entsprechenden Zusatz zur Bezeichnung oder in sonst eindeutig erkennbarer Weise zum Ausdruck bringen.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112156)
 
 ## § 7 AMZ-VO
 **Schlußbestimmungen**
@@ -72,7 +72,7 @@ Version since 1997-01-01
 (4) § 4 Abs. 3 und § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 441/1998 treten mit 1. Jänner 1999 in Kraft. § 5 Abs. 3 Z 5 tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 (5) § 1 Abs. 1 in der Fassung BGBl. II Nr. 210/2013 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (6) § 1 Abs. 2a und § 2 Abs. 2 Z 6 und Z 7 in der Fassung BGBl. II Nr. 218/2022 treten mit 1. Juli 2022 in Kraft.
-Version since 2022-06-14 (BGBl. II Nr. 218/2022)
+Version since 2022-06-14 (BGBl. II Nr. 218/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244753)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

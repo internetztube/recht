@@ -4,6 +4,8 @@ short: "Section Control-Messstreckenverordnung A 21 Mayerling-Heiligenkreuz 2026
 type: "verordnungen"
 first_published: "BGBl. II Nr. 232/2026"
 source_id: "20013264"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013264"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

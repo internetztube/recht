@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 315/2019. [in force today (official)](ht
 **Beteiligte Unternehmer**
 § 1. Als Unternehmer, die gemäß § 27 Abs. 1 Z 2 Umsatzsteuergesetz 1994 (UStG 1994) an einem innergemeinschaftlichen Versandhandel oder einem Einfuhr-Versandhandel beteiligt sind, gelten:
 - 1. Unternehmer, die über eine elektronische Schnittstelle potentielle Kunden in den Webshop oder auf die Website des Lieferanten leiten, wenn die Höhe des Entgelts, das sie dafür vom Lieferanten erhalten zumindest teilweise vom Zustandekommen und der Höhe des Umsatzes des Lieferanten abhängt und diese Umsätze der Lieferanten insgesamt 1.000.000 Euro im Kalenderjahr übersteigen.
-Version since 2019-11-01
+Version since 2019-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219056)
 
 ## § 2 Sorgfaltspflichten-UStV
 § 2. Als Unternehmer, die gemäß § 27 Abs. 1 Z 3 UStG 1994 an einer sonstigen Leistung an einen Nichtunternehmer, die durch die Nutzung einer elektronischen Schnittstelle, beispielsweise eines Marktplatzes, einer Plattform, eines Portals oder Ähnlichem unterstützt oder angebahnt wird, beteiligt sind, gelten:
 - 1. Unternehmer, die über eine elektronische Schnittstelle potentielle Kunden in den Webshop oder auf die Website des Leistungserbringers leiten, wenn die Höhe des Entgelts, das sie dafür vom Leistungserbringer erhalten zumindest teilweise vom Zustandekommen und der Höhe des Umsatzes des Leistungserbringers abhängt und diese Umsätze der Leistungserbringer insgesamt 1.000.000 Euro im Kalenderjahr übersteigen.
-Version since 2019-11-01
+Version since 2019-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219057)
 
 ## § 3 Sorgfaltspflichten-UStV
 **Ausreichende Sorgfalt**
@@ -31,7 +31,7 @@ Version since 2019-11-01
     - – noch Informationen über den Mitgliedstaat, in dem die Sonderregelung gemäß Art. 369a bis 369k oder Art. 369l bis 369x der Richtlinie 2006/112/EG in Anspruch genommen wird samt Umsatzsteuer-Identifikationsnummer oder Identifikationsnummer gemäß Art. 369q der Richtlinie 2006/112/EG aus diesem Mitgliedstaat, mitgeteilt hat,
     - – noch andere Nachweise erbringt, dass er seinen steuerlichen Verpflichtungen nachkommt.
 Dies gilt sinngemäß für sonstige Leistungen, wobei der maßgebliche Gesamtbetrag 55.000 Euro im Kalenderjahr ist.
-Version since 2025-01-01 (BGBl. II Nr. 402/2024)
+Version since 2025-01-01 (BGBl. II Nr. 402/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267485)
 
 ## § 4 Sorgfaltspflichten-UStV
 **Aufzeichnungspflichten**
@@ -51,13 +51,13 @@ Version since 2025-01-01 (BGBl. II Nr. 402/2024)
   - c) die Informationen zur Feststellung des Ortes der sonstigen Leistung,
   - d) der Zeitpunkt, an dem die sonstige Leistung ausgeführt wird oder, falls nicht vorhanden, der Zeitpunkt der Bestellung und
   - e) falls erhältlich, eine einmalig vergebene Transaktionsnummer.
-Version since 2019-11-01
+Version since 2019-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219059)
 
 ## § 5 Sorgfaltspflichten-UStV
 § 5. Unterstützt ein Unternehmer die Vermietung von Grundstücken für Wohn- oder Campingzwecke oder die Beherbergung in eingerichteten Wohn- und Schlafräumen gilt folgendes:
 - 1. die Beschreibung der sonstigen Leistung gemäß § 4 Z 5 lit. a hat jedenfalls die Aufenthalts- bzw. Mietdauer und die Anzahl der Personen, die übernachten oder, falls nicht erhältlich, die Anzahl und Art der gebuchten Betten zu enthalten;
 - 2. die Informationen zur Feststellung des Ortes der sonstigen Leistung gemäß § 4 Z 5 lit. c haben jedenfalls die Postadresse des Grundstückes zu enthalten.
-Version since 2019-11-01
+Version since 2019-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219060)
 
 ## § 6 Sorgfaltspflichten-UStV
 **Übergangsvorschriften**
@@ -65,7 +65,7 @@ Version since 2019-11-01
 - 1. Die Verordnung ist auf Umsätze anzuwenden, die nach dem 30. Juni 2021 ausgeführt werden.
 - 2. Abweichend von Z 1 sind § 1, § 2 und § 3 Z 1 lit. c und Z 2 auf Umsätze anzuwenden, die nach dem 31. Dezember 2020 ausgeführt werden.
 - 3. § 3 Z 1 lit. b und Z 2 letzter Satz, jeweils in der Fassung der Verordnung BGBl. II Nr. 402/2024, treten mit 1. Jänner 2025 in Kraft und sind auf Umsätze anzuwenden, die nach dem 31. Dezember 2024 ausgeführt werden.
-Version since 2024-12-24 (BGBl. II Nr. 402/2024)
+Version since 2024-12-24 (BGBl. II Nr. 402/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267486)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

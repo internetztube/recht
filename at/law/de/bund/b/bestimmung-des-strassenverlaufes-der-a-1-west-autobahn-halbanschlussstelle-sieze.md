@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 1 West Autobahn – Halbanschluss
 type: "verordnungen"
 first_published: "BGBl. II Nr. 387/2003"
 source_id: "20002895"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002895"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

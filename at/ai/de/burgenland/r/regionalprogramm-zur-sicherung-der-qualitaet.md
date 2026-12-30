@@ -7,13 +7,13 @@ State law, first published LGBl. Nr. 33/2015. [in force today (official)](https:
 **Geltungsbereich**
 (1) Für die in der Anlage 1, Verzeichnis der Gemeinden, genannten, im Grundwassergebiet liegenden Katastralgemeinden mit betroffenem Flächenanteil und durch Anlage 1, Koordinatenverzeichnis, mittels Koordinaten der nördlichen Grenzlinie begrenzten Gemeindegebiete wird ein Regionalprogramm zum Schutz der Tiefengrundwässer erlassen. Die parzellenscharfe Abgrenzung ergibt sich durch Verbindung der angegebenen Koordinaten in nummerisch aufsteigender Reihenfolge. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Geltungsbereich, ist die Darstellung der Anlage 1 maßgeblich.
 (2) Die deklarative planliche Abgrenzung des Widmungsgebietes gemäß § 1 erfolgt durch Darstellung in Form eines Übersichtsplanes im Maßstab 1 : 500 000 (Anlage 2) und eines Detailplanes im Maßstab 1 : 200 000 (Anlage 3).
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017219)
 
 ## § 2 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **§ 2**
 **Ziele**
 Ziele dieser Verordnung sind die Sicherung der Qualität und Quantität der burgenländischen Tiefengrundwässer (guter Zustand) und die Festlegung eines Gebietes, das - unbeschadet bestehender Rechte - vorzugsweise der öffentlichen Trinkwasserversorgung und Trinkwassernotversorgung im Katastrophenfall gewidmet ist.
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017220)
 
 ## § 3 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **§ 3**
@@ -26,7 +26,7 @@ Version since 2015-07-10
 - 6. Thermalwasser: Grundwässer ab 20 Grad Celsius an der Entnahmestelle;
 - 7. Heilwässer: natürlich austretende oder künstlich erschlossene Grundwässer, die aufgrund besonderer Eigenschaften und ohne jede Veränderung ihrer natürlichen Zusammensetzung eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen;
 - 8. fachkundig, fachgerecht: von einer Brunnenmeisterin oder einem Brunnenmeister, von einer Baumeisterin oder einem Baumeister oder von einer Angehörigen oder einem Angehörigen einer den Befugnissen einer Baumeisterin oder eines Baumeisters gleichgestellten Berufssparte (zB Ingenieurbüro oder Zivilingenieurbüro für Kulturtechnik und Wasserwirtschaft oder Bauwesen) ausgeführt.
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017221)
 
 ## § 4 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **§ 4**
@@ -48,18 +48,18 @@ Version since 2015-07-10
 - 3. die Verrohrung vollständig und lagerichtig ausgeführt ist,
 - 4. das genutzte Grundwasserstockwerk von anderen Grundwasserstockwerken technisch einwandfrei getrennt ist und
 - 5. energetisch genutztes Thermalwasser vollständig in den Entnahmeaquifer rückgeführt wird.
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017222)
 
 ## § 5 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **§ 5**
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Anlagen 2 und 3 gemäß § 1 werden gemäß § 10 des Bgld. Verlautbarungsgesetzes 2015, LGBl. Nr. 65/2014, kundgemacht und sind für die Dauer der Wirksamkeit der Verordnung mit dieser bei der für die Vollziehung des Wasserrechtsgesetzes 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung und den Bezirkshauptmannschaften Oberwart, Güssing und Jennersdorf während der Amtsstunden zu öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung sind sie auch im Internet unter http://e.government.bgld.gv.at abrufbar.
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017223)
 
 ## Anl. 1 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **Anlage 1**
-Version since 2015-07-10
+Version since 2015-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017267)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

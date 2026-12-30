@@ -70,20 +70,20 @@ Ordinance, first published BGBl. II Nr. 615/2020. [in force today (official)](ht
 | Mit Finanzdienstleistungen verbundene Tätigkeiten | 661 |
 | Mit Versicherungsdienstleistungen und Pensionskassen verbundene Tätigkeiten | 662 |
 (2) Die in Abs. 1 genannten Branchenkennzahlen entsprechen den ersten drei Ziffern (mit führender Null) der ÖNACE 2025, das ist die österreichische Version der europäischen Wirtschaftstätigkeitenklassifikation (NACE).
-Version since 2025-12-19 (BGBl. II Nr. 300/2025)
+Version since 2025-12-19 (BGBl. II Nr. 300/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273555)
 
 ## § 2 DLB-V
 § 2. Bei Inanspruchnahme der Pauschalierung für einen Dienstleistungsbetrieb ist in der Abgabenerklärung die für den Betrieb maßgebende Branchenkennzahl gemäß § 1 Abs. 1 anzuführen.
-Version since 2020-12-29
+Version since 2020-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229628)
 
 ## § 3 DLB-V
 § 3. Bei einem Betrieb, der branchenbezogen nicht ausschließlich dem § 1 zuzuordnen ist, muss aus den Aufzeichnungen klar erkennbar sein, welche Betriebseinnahmen auf Tätigkeiten entfallen, für die branchenbezogen der Pauschalsatz von 20% maßgeblich ist und welche Betriebseinnahmen auf Tätigkeiten entfallen, für die branchenbezogen der Pauschalsatz von 45% maßgeblich ist. Für die Anwendung des einheitlichen Pauschalsatzes von 20% oder 45% ist die Tätigkeit maßgeblich, aus der die höheren Betriebseinnahmen stammen.
-Version since 2020-12-29
+Version since 2020-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229629)
 
 ## § 4 DLB-V
 § 4. (1) Diese Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2020 anzuwenden.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 300/2025 ist erstmalig bei der Veranlagung für das Kalenderjahr 2025 anzuwenden. Davon abweichend ist § 1 Abs. 1 für Tätigkeiten, die den Branchenkennzahlen 661 und 662 zuzuordnen sind, erstmalig bei der Veranlagung für das Kalenderjahr 2026 anzuwenden.
-Version since 2025-12-19 (BGBl. II Nr. 300/2025)
+Version since 2025-12-19 (BGBl. II Nr. 300/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273556)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

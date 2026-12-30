@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 54/2025. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung dient der Bekämpfung der Maul- und Klauenseuche (MKS).
 (2) Hinsichtlich des in Abs. 1 genannten Zieles dient diese Verordnung auch der Durchführung der Verordnung (EU) 2016/429 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit (im Folgenden: AHL) ABl. Nr. L 84 vom 31.03.2016 S.1, zuletzt geändert durch die delegierte Verordnung (EU) 2018/1629, ABl. Nr. L 272 vom 31.10.2018 S. 11, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 90182 vom 15.12.2023 S. 1 inklusive der einschlägigen darauf basierenden Rechtsakten der Europäischen Union insbesondere der delegierten Verordnung (EU) 2020/687 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. Nr. L 174 vom 03.06.2020 S. 64, zuletzt geändert durch die delegierte Verordnung (EU) 2023/751, ABl. Nr. L 100 vom 13.04.2023 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 096 vom 05.04.2023 S. 90.
-Version since 2025-03-27
+Version since 2025-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269029)
 
 ## § 2 MKS-BV
 **Begriffsbestimmungen**
@@ -16,14 +16,14 @@ Version since 2025-03-27
 (2) Im Sinne dieser Verordnung gelten außerdem folgende Begriffsbestimmungen:
 - 1. Tier gelisteter Art: die im Anhang der Durchführungsverordnung (EU) 2018/1882 für die Maul- und Klauenseuche gelisteten Arten.
 - 2. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687, bestehend aus Schutzzone, Überwachungszone und weiterer Sperrzone, sofern eingerichtet.
-Version since 2025-04-06 (BGBl. II Nr. 58/2025)
+Version since 2025-04-06 (BGBl. II Nr. 58/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269139)
 
 ## § 3 MKS-BV
 **2. Hauptstück**
 **Bekämpfungsmaßnahmen**
 **Sperrzone**
 § 3. Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz erklärt durch Veröffentlichung in einer Verordnung in den Amtlichen Verbraucher- und Veterinärnachrichten mit dem Titel „Kundmachung zur Festlegung einer Sperrzone zur Bekämpfung der Maul- und Klauenseuche“ Gebiete zur Sperrzone, bestehend aus Schutzzone, Überwachungszone und gegebenenfalls weitere Sperrzone.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269330)
 
 ## § 4 MKS-BV
 **Maßnahmen in der Sperrzone – Verbringungen von toten Tieren**
@@ -31,12 +31,12 @@ Version since 2025-05-21 (BGBl. II Nr. 89/2025)
 - 1. in Österreich befinden oder,
 - 2. wenn die Verarbeitung und Beseitigung in Österreich nicht möglich ist, in einem anderen Mitgliedsstaat der Europäischen Union befinden. In diesem Fall muss die Verbringung im Einklang mit den Bestimmungen des Art. 48 Abs. 1 und 3 der Verordnung (EG) Nr. 1069/2009 erfolgen.
 (2) Transportmittel für Verbringungen toter gehaltener Tiere gelisteter Arten aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
-Version since 2025-03-27
+Version since 2025-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269032)
 
 ## § 5 MKS-BV
 **Maßnahmen in der Sperrzone – Verbringungen von lebenden Tieren und deren Erzeugnissen**
 § 5. Transportmittel für Verbringungen gehaltener Tiere gelisteter Arten und Erzeugnisse davon aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
-Version since 2025-03-27
+Version since 2025-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269033)
 
 ## § 6 MKS-BV
 **Maßnahmen in einer Sperrzone – Betriebe in Sperrzonen**
@@ -50,7 +50,7 @@ Version since 2025-03-27
 - 5. Die Unternehmerin bzw. der Unternehmer hat Aufzeichnungen über alle Personen, die den Betrieb besuchen zu führen. Diese Aufzeichnungen sind jedoch nicht erforderlich, wenn die Besucherinnen und Besucher keinen Zugang zu den Bereichen haben, in denen die Tiere gehalten werden. Die Unternehmerin bzw. der Unternehmer hat diese Aufzeichnungen der Behörde auf Anfrage zur Verfügung zu stellen.
 (Anm.: Z 6 aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 89/2025)
 (2) Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor der Probenahme bei der Behörde meldet und diese die Probenahme nicht untersagt hat. Die Behörde hat die Probenahme zu untersagen, wenn gegen diese veterinärfachliche Bedenken bestehen. Von der Genehmigungspflicht des Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 wird in weiteren Sperrzonen gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269331)
 
 ## § 7 MKS-BV
 **Verbote in der Schutz- und Überwachungszone**
@@ -81,7 +81,7 @@ Version since 2025-05-21 (BGBl. II Nr. 89/2025)
 - 1. die Erzeugnisse während des Herstellungsprozesses, der Lagerung und des Transports nicht eindeutig von Erzeugnissen getrennt waren, die nicht für eine Versendung außerhalb der Sperrzone zugelassen sind, oder
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
 (5) Die Bezirksverwaltungsbehörde kann jedoch mittels Bescheid Ausnahmen vom Verbot in Abs. 1 Z 16 gewähren, wenn dies zur Erlangung von beprobbaren Tierkörpern im Rahmen der aktiven oder passiven Seuchenüberwachung, zur Hege des Wildtierbestandes sowie zur Vermeidung von Wildschäden in wertvollen Kulturlandschaften oder Schutzwäldern, erforderlich ist. Die Behörde hat dabei im Bescheid anzuordnen, dass die Jagd nicht in Form einer Bewegungsjagd erfolgen darf.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269338)
 
 ## § 8 MKS-BV
 **Verbote in der weiteren Sperrzone**
@@ -90,7 +90,7 @@ Version since 2025-05-21 (BGBl. II Nr. 89/2025)
 - 2. die Verbringung von gehaltenen Tieren gelisteter Arten aus Betrieben in der weiteren Sperrzone in Betriebe außerhalb der weiteren Sperrzone.
 (2) Die Bezirksverwaltungsbehörde kann Ausnahmen vom Verbot gemäß Abs. 1 Z 2 nach Durchführung einer Risikobewertung sowie einer klinischen Untersuchung der Tiere am Betrieb erteilen. In der Risikobewertung sind jedenfalls das Vorliegen etwaiger PCR-Testergebnisse und der Verbringungszweck (wie etwa die Verbringung zur direkten Schlachtung) zu berücksichtigen.
 (3) Von den Erfordernissen des Art. 28 und des Art. 43 der delegierten Verordnung (EU) 2020/687 wird gemäß Art. 23 Buchstabe a der delegierten Verordnung (EU) 2020/687 abgesehen.
-Version since 2025-04-12 (BGBl. II Nr. 66/2025)
+Version since 2025-04-12 (BGBl. II Nr. 66/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269337)
 
 ## § 9 MKS-BV
 **Verbringungen von Erzeugnissen**
@@ -102,7 +102,7 @@ Version since 2025-04-12 (BGBl. II Nr. 66/2025)
 - 1. außerhalb der Überwachungszone gehalten wurden,
 - 2. außerhalb der Überwachungszone gehalten und geschlachtet wurden oder
 - 3. außerhalb der Überwachungszone gehalten und in der Schutzzone geschlachtet wurden.
-Version since 2025-03-27
+Version since 2025-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269037)
 
 ## § 9a MKS-BV
 **Allgemeine Biosicherheit**
@@ -111,13 +111,13 @@ Version since 2025-03-27
 (3) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Transportmittel für die Verbringung gehaltener Tiere gelisteter Arten und Erzeugnisse von diesen Tieren sich in einem guten, den Mindestanforderungen der Art. 4 bis 6 der delegierten Verordnung (EU) 2020/688 hinsichtlich Tiergesundheitsanforderungen an Verbringungen von Landtieren und Bruteiern innerhalb der Union, ABl. Nr. L 174 vom 03.06.2020 S. 140, zuletzt geändert durch die delegierte Verordnung (EU) 2024/3160, ABl. Nr. L 3160 vom 20.12.2024 S. 1, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 90691 vom 06.11.2024 S. 1, entsprechenden Erhaltungszustand befinden, sodass Gewähr für die Einhaltung guter Hygienebedingungen gegeben ist.
 (4) Wirtschaftstreibende, die im Rahmen ihrer Tätigkeit regelmäßig Kontakt zu betriebsfremden Tieren gelisteter Arten haben oder deren Stallungen betreten, haben eine Risikoabschätzung in Hinblick auf die Verbreitung von Tierkrankheiten vorzunehmen, um Vorkehrungen zu treffen, damit eine Verbreitung der Maul- und Klauenseuche bestmöglich verhindert wird. Die Dokumentation der Risikoabschätzung ist den Organen der Behörde auf deren Verlangen vorzuweisen. In dieser Risikoabschätzung ist Vorsorge zu treffen, dass die Reinigung und Desinfektion des Transportmittels sowie des Transportcontainers an dafür geeigneten Orten erfolgen kann.
 (5) Veranstalter und Veranstalterinnen von Messen, Märkten, Tierschauen oder andere Zusammenführungen von gehaltenen Tieren gelisteter Arten haben die Örtlichkeiten nach jeder Veranstaltung angemessen zu reinigen und zu desinfizieren. Zudem haben sie geeignete Mittel zur Reinigung und Desinfektion von Transportmitteln und Transportcontainern zur Verfügung zu stellen. Im Rahmen von Biosicherheitskonzepten, welche der Behörde vorzulegen sind, haben sie geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche durch Personen, die die Örtlichkeit betreten, insbesondere Möglichkeiten zur Desinfektion von Händen und Schuhen an den Ein- und Ausgängen, vorzusehen.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269333)
 
 ## § 9b MKS-BV
 **Biosicherheit in Sperrzonen**
 § 9b. (1) Transportunternehmer und Transportunternehmerinnen, die Tiere gelisteter Arten und Erzeugnisse von diesen Tieren transportieren, haben dafür zu sorgen, dass Mittel zur Reinigung und Desinfektion der Transportmittel und Transportcontainer jederzeit mitgeführt werden.
 (2) Transportunternehmer und Transportunternehmerinnen haben dafür zu sorgen, dass Lenker und Lenkerinnen sowie weitere Insassen und Insassinnen ihrer Fahrzeuge, bevor sie Betriebe, in denen Tiere gelisteter Arten gehalten werden, betreten, geeignete Maßnahmen zur Prävention der Einschleppung der Maul- und Klauenseuche, wie beispielsweise die Verwendung von Einmalüberschuhen und Desinfektion der Hände, anwenden.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269335)
 
 ## § 10 MKS-BV
 **Inkrafttreten**
@@ -125,12 +125,12 @@ Version since 2025-05-21 (BGBl. II Nr. 89/2025)
 (2) Der Titel, § 2 Abs. 2 Z 2, § 6 Abs. 1 Z 6 und Abs. 2, § 7 Abs. 1 Z 9 und 10, § 8 sowie § 9a in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit der mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
 (3) § 7 Abs. 1 sowie § 8 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
 (4) § 3, § 7 Abs. 2 sowie Abs. 5, § 9a Abs. 3 und 4 sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 89/2025 treten mit dem 21. Mai 2025 in Kraft. Gleichzeitig treten § 6 Abs. 1 Z 6 sowie § 9a Abs. 2 außer Kraft.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269334)
 
 ## § 11 MKS-BV
 **Außerkrafttreten von Vorgängerbestimmungen**
 § 11. Die MKS-Verordnung, BGBl. II Nr. 199/2008, tritt mit dem Zeitpunkt der Kundmachung im Bundesgesetzblatt außer Kraft.
-Version since 2025-03-27
+Version since 2025-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269039)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

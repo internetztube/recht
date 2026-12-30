@@ -32,7 +32,7 @@ Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum A
 - 10. Zeugnisse über
   - a) den erfolgreichen Abschluss einer mindestens zweijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung, durch die schwerpunktmäßig die für das Handwerk spezifischen Qualifikationen vermittelt werden, und
   - b) eine nachfolgende ununterbrochene, mindestens sechsjährige einschlägige Tätigkeit als Unselbständiger.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102669)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -23,12 +23,12 @@ Ordinance, first published BGBl. II Nr. 76/2003. [in force today (official)](htt
 (2) Die Befähigung für eine auf Teiltätigkeiten, ausgenommen die Veranstaltung von Pauschalreisen gemäß Art. 2 Z1 der Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen (90/314/EWG), eingeschränkte Ausübung des Reisebürogewerbes ist nachzuweisen durch
 - 1. Zeugnisse über eine der im Abs. 1 Z 1 bis 6 genannten Ausbildungsarten, wobei die Dauer der fachlichen Tätigkeit jeweils ein halbes Jahr weniger beträgt, oder
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für die eingeschränkte Ausübung des Reisebürogewerbes.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102670)
 
 ## § 2 Reisebüro-Verordnung
 **Übergangsbestimmungen**
 § 2. Zeugnisse über bestandene Befähigungsnachweisprüfungen gemäß § 5 und gemäß § 32 Abs. 2 der Reisebürogewerbe-Befähigungsnachweisverordnung, BGBl. Nr. 451/1994, sowie gemäß § 3 der Reisebürogewerbe-Befähigungsnachweisverordnung, BGBl. II Nr. 95/1999, gelten als Zeugnisse über die Befähigungsprüfung gemäß § 1 Z 1. Ebenso gelten Zeugnisse gemäß § 7 in Verbindung mit Zeugnissen gemäß § 11 der Reisebürogewerbe-Befähigungsnachweisverordnung als Zeugnisse über die Befähigungsprüfung gemäß § 1 Z 1.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038946)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

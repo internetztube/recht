@@ -4,6 +4,8 @@ short: "Scheidemünzen zu 50 Schilling „100. Geburtstag von Bundespräsident D
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 336/1970"
 source_id: "10004076"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004076"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

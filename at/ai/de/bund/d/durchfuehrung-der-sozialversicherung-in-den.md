@@ -23,7 +23,7 @@ aufzuwerten. Dabei bedeutet (bedeuten):
 Leistungsteile, die auf unterschiedliche Bemessungsgrundlagen zurückzuführen sind, sind getrennt aufzuwerten.
 (2) (Anm.: aufgehoben durch BGBl. I Nr. 67/2001)
 (3) Bei der Feststellung von Leistungen aus der gesetzlichen Unfall- und Pensionsversicherung für Leistungsberechtigte, die ihren Hauptwohnsitz außerhalb der Zollausschlußgebiete haben, ist Abs. 1 anzuwenden, wenn Beiträge gemäß § 1 entrichtet wurden.
-Version since 2002-01-01 (BGBl. I Nr. 67/2001)
+Version since 2002-01-01 (BGBl. I Nr. 67/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021594)
 
 ## § 5 Durchführung der Sozialversicherung in den Zollausschlußgebieten
 § 5. (1) (Anm.: aufgehoben durch BGBl. I Nr. 67/2001)
@@ -32,7 +32,7 @@ Version since 2002-01-01 (BGBl. I Nr. 67/2001)
 - 1. die Erhöhung einer Leistung aus der gesetzlichen Sozialversicherung auf Grund der Pensionsanpassung;
 - 2. eine Minderung des Nettoeinkommens des Pensionsberechtigten, seines Ehegatten (seiner Ehegattin) oder des gegenüber dem Pensionsberechtigten Unterhaltspflichtigen (§§ 292 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, 149 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes, 140 Abs. 1 des Bauern-Sozialversicherungsgesetzes).
 (4) In den Fällen des Anspruches auf Kinderzuschuß zu laufenden Pensionen (Renten), die gemäß Abs. 1 neu festgestellt werden, ist der Kinderzuschuß bei unverändertem maßgebenden Sachverhalt in der am 1. Juli 1993 gemäß Abs. 1 festgestellten Höhe weiterzugewähren.
-Version since 2002-01-01 (BGBl. I Nr. 67/2001)
+Version since 2002-01-01 (BGBl. I Nr. 67/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021595)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

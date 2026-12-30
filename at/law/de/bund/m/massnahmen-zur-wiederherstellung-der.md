@@ -4,6 +4,8 @@ short: "Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rec
 type: "bundesgesetze"
 first_published: "StGBl. Nr. 188/1945"
 source_id: "10001884"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001884"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

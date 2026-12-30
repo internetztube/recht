@@ -8,7 +8,7 @@ Notice, first published BGBl. II Nr. 296/2003. [in force today (official)](https
 - 3. Die zur Evangelischen Pfarrgemeinde A.B. Wien – Floridsdorf gehörenden Ortsgemeinden 2213 Bockfließ, 2214 Auersthal, 2221 Groß-Schweinbarth, 2244 Spannberg, 2245 Velm-Götzendorf und die zur Evangelischen Pfarrgemeinde A.B. Wien – Leopoldau gehörenden Ortsgemeinden 2215 Raggendorf, 2242 Prottes, 2243 Matzen, 2251 Ebenthal, 2252 Ollersdorf, 2253 Tallesbrunn, 2261 Angern/March, 2261 Mannersdorf, 2261 Zwentendorf, 2262 Stillfried, 2263 Dürnkrut, 2263 Waidendorf, 2264 Jedenspeigen, 2264 Sierndorf wurden gemäß § 49 der Kirchenverfassung der Evangelischen Kirche A.u.H.B. in Österreich mit Wirkung vom 1. September 2002 zur Evangelischen Pfarrgemeinde A.B. Wien – Donaustadt umgepfarrt.
 - 4. Die Japanische Evangelische Gemeinde in Wien wurde mit Wirkung vom 14. Februar 2003 als Pfarrgemeinde (Personalgemeinde) der Evangelischen Kirche A.B. in Österreich errichtet und genießt gemäß § 4 Abs. 1 leg. cit. die Stellung einer Körperschaft des öffentlichen Rechts.
 - 5. Die Evangelische Pfarrgemeinde A.u.H.B. Klosterneuburg mit dem Sitz in Franz-Rumpler-Straße 14, 3403 Klosterneuburg, wurde mit Wirkung vom 28. April 2003 aus der Evangelischen Superintendenz A.B. Wien ausgegliedert und in die Evangelische Superintendenz A.B. Niederösterreich eingegliedert.
-Version since 2003-06-25
+Version since 2003-06-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041932)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

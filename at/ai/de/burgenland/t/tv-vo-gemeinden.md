@@ -16,17 +16,17 @@ State law, first published LGBl. Nr. 68/2015. [in force today (official)](https:
     - 3. Zu Abs. 1 Z 3: Tourismusverband Oggau am Neusiedler See
     - 4. Zu Abs. 1 Z 4: Tourismusverband Purbach am Neusiedler See
     - 5. Zu Abs. 1 Z 5: Tourismusverband Weiden am See
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017622)
 
 ## § 2 TV-VO-GEMEINDEN
 **§ 2**
 Die örtlichen Tourismusverbände in den Gemeinden Gols, Jois, Oggau am Neusiedler See, Purbach am See und Weiden am See werden aufgelöst.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017623)
 
 ## § 3 TV-VO-GEMEINDEN
 **§ 3**
 Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017624)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

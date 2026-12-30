@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 233/2003. [in force today (official)](ht
 - 2. der Durchführungsverordnung (EU) 2020/1197 zur Festlegung technischer Spezifikationen und Einzelheiten nach der Verordnung (EU) 2019/2152 und
 - 3. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union
 gemäß dieser Verordnung Konjunkturerhebungen durchzuführen und die entsprechenden Konjunkturstatistiken im Dienstleistungsbereich zu erstellen.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259454)
 
 ## § 2 Konjunkturstatistik im Dienstleistungsbereich
 **Statistische Einheiten, Erhebungsmasse**
@@ -18,14 +18,14 @@ Version since 2024-01-12 (BGBl. II Nr. 10/2024)
 - 2. Betriebe im Sinne des § 2 des Körperschaftsteuergesetzes 1988, sofern diese Unternehmer im Sinne des § 2 Abs. 3 des Umsatzsteuergesetzes 1994 sind,
 die eine Tätigkeit gemäß den Abschnitten G, H, I, J, L, M (ausgenommen der Gruppe M70.1 und den Abteilungen M72 und M75) oder N der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt Statistik Österreich aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
 (2) Von der Tätigkeit gemäß Abs. 1 sind die Privatzimmervermietung gemäß § 2 Abs. 1 Z 9 der Gewerbeordnung 1994 (GewO) und der Buschenschank gemäß § 2 Abs. 9 der GewO 1994 ausgenommen.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259455)
 
 ## § 3 Konjunkturstatistik im Dienstleistungsbereich
 **Periodizität, Kontinuität**
 § 3. Die Konjunkturerhebungen und -statistiken sind durchzuführen:
 - 1. monatlich über das jeweils vorangegangene Kalendermonat (Berichtsperiode) bei statistischen Einheiten gemäß § 2, die Tätigkeiten gemäß den Abschnitten G, H, I, J, L, M (ausgenommen der Gruppe M70.1 und den Abteilungen M72 und M75) oder N der ÖNACE 2008 verrichten, über die Merkmale gemäß § 4 Abs. 1 Z 1, 3 und 6 sowie die Tätigkeiten gemäß dem Abschnitt G der ÖNACE 2008 verrichten, über das Merkmal gemäß § 4 Abs. 1 Z 2;
 - 2. vierteljährlich über das jeweils vorangegangene Kalenderquartal (Berichtsperiode) bei statistischen Einheiten gemäß § 2, die eine Tätigkeit gemäß den Abschnitten G, H, I, J, L, M (ausgenommen der Gruppe M70.1 und den Abteilungen M72 und M75) oder N der ÖNACE 2008 verrichten, über die Merkmale gemäß § 4 Abs. 1 Z 4 und 5 sowie die Tätigkeiten gemäß den Abschnitten H, I, J, L, M (ausgenommen der Gruppe M70.1 und den Abteilungen M72 und M75) oder N der ÖNACE 2008 verrichten, über das Merkmal gemäß § 4 Abs. 1 Z 2.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259456)
 
 ## § 4 Konjunkturstatistik im Dienstleistungsbereich
 **Erhebungsmerkmale**
@@ -41,7 +41,7 @@ Version since 2024-01-12 (BGBl. II Nr. 10/2024)
 (2) Die Gesamtzahl der Beschäftigten gemäß Abs. 1 Z 2 ist bei den monatlichen Erhebungen (§ 3 Z 1) zum Ende der jeweiligen Berichtsperiode und bei den vierteljährlichen Erhebungen (§ 3 Z 2) im Durchschnitt der Berichtsperiode zu ermitteln.
 (3) Der Gesamtumsatz gemäß Abs. 1 Z 3 ist aus allen in der Berichtsperiode erzielten Umsätzen zu ermitteln.
 (4) Die Bruttolöhne und –gehälter gemäß Abs. 1 Z 4 sind aus den Dienstgeberbeiträgen zum Familienlastenausgleichsfonds sowie die geleisteten Arbeitsstunden gemäß Abs. 1 Z 5 als Gesamtsumme für die Berichtsperiode zu ermitteln.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259457)
 
 ## § 5 Konjunkturstatistik im Dienstleistungsbereich
 **Erhebungsart**
@@ -52,19 +52,19 @@ Version since 2024-01-12 (BGBl. II Nr. 10/2024)
 - 4. das Merkmal gemäß § 4 Abs. 1 Z 5 (Geleistete Arbeitsstunden) durch Heranziehung der aufgrund der Erwerbs- und Wohnungsstatistikverordnung 2010 erhobenen Daten.
 (2) Soweit die Merkmale gemäß Abs. 1 nicht durch Beschaffung von Verwaltungsdaten und Heranziehung von Statistikdaten ermittelt werden können, sind diese durch die aufgrund der Arbeitskostenstatistik-Verordnung und der Steuerstatistik-Verordnung erhobenen Daten sowie durch Anwendung geeigneter statistischer Schätzverfahren zu ergänzen. Ist dies nicht in der erforderlichen Qualität möglich, so sind die Erhebungsmerkmale gemäß § 4 Abs. 1 durch Befragung der statistischen Einheiten zu erheben.
 (3) Die Befragung gemäß Abs. 2 ist in Form einer Stichprobe vorzunehmen, wobei die Auswahl der Erhebungseinheiten von der Bundesanstalt Statistik Österreich auf Grund einer geschichteten Zufallsstichprobe zu erfolgen hat.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259458)
 
 ## § 6 Konjunkturstatistik im Dienstleistungsbereich
 **Auskunftspflicht**
 § 6. (1) Bei Befragungen im Rahmen der Stichprobe gemäß § 5 Abs. 2 besteht Auskunftspflicht gemäß § 9 Bundesstatistikgesetz 2000 über die Erhebungsmerkmale gemäß § 4 Abs. 1, soweit diese nicht durch Beschaffung von Register-, Statistik- und Verwaltungsdaten oder durch geeignete Schätzverfahren erhoben werden konnten.
 (2) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die eine statistische Einheit gemäß § 2 Abs. 1 im eigenen Namen betreiben.
 (3) Hat ein Unternehmer einen Fiskalvertreter (§ 27 Abs. 7 und 8 Umsatzsteuergesetz 1994) beauftragt, so ist der Fiskalvertreter zur Auskunftserteilung verpflichtet.
-Version since 2013-09-05 (BGBl. II Nr. 259/2013)
+Version since 2013-09-05 (BGBl. II Nr. 259/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155817)
 
 ## § 7 Konjunkturstatistik im Dienstleistungsbereich
 **Erhebungsunterlagen**
 § 7. Die Bundesanstalt Statistik Österreich hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen.
-Version since 2013-09-05 (BGBl. II Nr. 259/2013)
+Version since 2013-09-05 (BGBl. II Nr. 259/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155818)
 
 ## § 8 Konjunkturstatistik im Dienstleistungsbereich
 **Mitwirkungspflicht der Auskunftspflichtigen**
@@ -74,17 +74,17 @@ Version since 2013-09-05 (BGBl. II Nr. 259/2013)
 - 3. bei vierteljährlichen Erhebungen (§ 3 Z 2) der Merkmale gemäß § 4 Abs. 1 Z 4 und 5 bis zum 15. des der jeweiligen Berichtsperiode drittfolgenden Monats
 der Bundesanstalt Statistik Österreich zu übermitteln.
 (2) Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Wenn die technischen Voraussetzungen nicht gegeben sind, sind dem Auskunftspflichtigen auf Verlangen die Erhebungsformulare in Papierform zuzustellen.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259459)
 
 ## § 9 Konjunkturstatistik im Dienstleistungsbereich
 **Pflichten der Inhaber von Verwaltungsdaten**
 § 9. Das Bundesministerium für Finanzen hat die Daten gemäß § 4 Abs. 1 Z 3 und 4 und der Dachverband der Sozialversicherungsträger die Daten gemäß § 4 Abs. 1 Z 2 lit. b auf Verlangen, jedoch bis spätestens zum 19. des der jeweiligen Berichtsperiode folgenden Monats der Bundesanstalt Statistik Österreich kostenlos auf elektronischen Datenträgern oder im Wege eines Netzwerkverbundes mit der Bundesanstalt Statistik Österreich zur Verfügung zu stellen. Die Übermittlung der Daten gemäß § 4 Abs. 1 Z 4 und 5 hat unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) (Teil 1 der Anlage zu § 3 Abs. 1 E-Gov-BerAbgrV) ohne Namen der Betroffenen zu erfolgen.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259460)
 
 ## § 10 Konjunkturstatistik im Dienstleistungsbereich
 **Information über Auskunfts- und Mitwirkungspflichten**
 § 10. Die Bundesanstalt Statistik Österreich hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040650)
 
 ## § 10a Konjunkturstatistik im Dienstleistungsbereich
 **Publikation der Ergebnisse**
@@ -102,7 +102,7 @@ Version since 2003-04-26
   - b) über alle anderen in § 2 aufgezählten Tätigkeiten rückwirkend bis 2010;
 - 3. bezogen auf das Merkmal gemäß § 4 Abs. 1 Z 6 rückwirkend bis 2021.
 (6) Die Bundesanstalt Statistik Österreich hat die Berechnung der Ergebnisse der Konjunkturstatistik im Dienstleistungsbereich durch Metadaten zu dokumentieren.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259461)
 
 ## § 11 Konjunkturstatistik im Dienstleistungsbereich
 **Kostenersatz**
@@ -115,20 +115,20 @@ Version since 2024-01-12 (BGBl. II Nr. 10/2024)
 Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
 (2) Im Jahr 2028 sind die Kosten für die Erstellung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und für die Jahre ab 2029 neu festzulegen.
 (3) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Arbeit und Wirtschaft.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259466)
 
 ## § 12 Konjunkturstatistik im Dienstleistungsbereich
 **Inkrafttreten**
 § 12. (1) Die §§ 2 und 3 Z 1, §§ 4 und 5 Abs. 1, § 6 Abs. 2, § 8 Abs. 1, §§ 9 und 10a Abs. 1, 3 und 5 sowie §§ 13 und 14 in der Fassung der Verordnung BGBl. II Nr. 30/2009 treten mit 1. Jänner 2009 in Kraft.
 (2) Der Titel, die § 3, § 4 Abs. 1 Z 3 bis 5 und Abs. 4, § 5 Abs. 1 und 2, § 6 Abs. 1, §§ 7 bis 9, § 10a und § 14 in der Fassung der Verordnung BGBl. II Nr. 259/2013 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) Der Titel, § 1, § 2 Abs. 1, § 3, § 4 Abs. 1 Z 5 und 6 und Abs. 2 bis 4, § 5 Abs. 1 Z 2, § 8 Abs. 1 Z 1 und 2, § 9, § 10a Abs. 1 bis 3 und 5, § 11 samt Überschrift, § 13, § 14 und § 15 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 10/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259463)
 
 ## § 13 Konjunkturstatistik im Dienstleistungsbereich
 **Übergangsbestimmungen**
 § 13. (1) Die §§ 2, 4, 6, 8, 9 und 10a in der Fassung der Verordnung BGBl. II Nr. 49/2005 finden auf die Berichtsperioden bis einschließlich Dezember 2008 und des 4. Kalenderquartals 2008 Anwendung.
 (2) Die §§ 1 bis 5, 8, 9, 10a und 14 in der Fassung der Verordnung BGBl. II Nr. 259/2013 finden auf die Berichtsperioden bis einschließlich Dezember 2023 bzw. bis einschließlich das 4. Kalenderquartal 2023 Anwendung.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259464)
 
 ## § 14 Konjunkturstatistik im Dienstleistungsbereich
 **Verweisungen**
@@ -144,12 +144,12 @@ Version since 2024-01-12 (BGBl. II Nr. 10/2024)
 - 9. Arbeitskostenstatistik-Verordnung, BGBl. II Nr. 126/2006, in der Fassung BGBl. II Nr. 166/2017;
 - 10. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003, in der Fassung BGBl. II Nr. 477/2020;
 - 11. EGovernment-Bereichsabgrenzungsverordnung, BGBl. II Nr. 289/2004, in der Fassung BGBl. II Nr. 213/2013.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259465)
 
 ## § 15 Konjunkturstatistik im Dienstleistungsbereich
 **Verwendung der geschlechtsspezifischen Form**
 § 15. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2024-01-12 (BGBl. II Nr. 10/2024)
+Version since 2024-01-12 (BGBl. II Nr. 10/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259462)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

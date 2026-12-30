@@ -7,7 +7,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 18. März 2005,
 V 97/03-13, festgestellt, dass die Wortfolge „- die medizinische Hauskrankenpflege (§ 151 ASVG)“ in § 38 sowie im Anhang 6 die Z 3 der Satzung 1999 der Wiener Gebietskrankenkasse, Soziale Sicherheit 1999, Amtliche Verlautbarung Nr. 70/1999, in der Fassung der
 - 2. Änderung der Satzung 1999, Soziale Sicherheit 2001, Amtliche Verlautbarung Nr. 86/2001, der 3. Änderung der Satzung 1999, Soziale Sicherheit 2001, Amtliche Verlautbarung Nr. 99/2001, sowie der
 - 4. Änderung der Satzung 1999, Soziale Sicherheit 2001, Amtliche Verlautbarung Nr. 161/2001, gesetzwidrig waren.
-Version since 2005-06-14
+Version since 2005-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065300)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

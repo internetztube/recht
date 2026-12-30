@@ -15,7 +15,7 @@ kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 9. Mai 1974 Rechtspers
 Evangelischen Tochtergemeinde AB Bischofshofen
 mit dem Sitz in 5400 Hallein, Davisstraße 38,
 kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 14. Oktober 1974 Rechtspersönlichkeit des öffentlichen Rechts zu.
-Version since 1974-11-23
+Version since 1974-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006954)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

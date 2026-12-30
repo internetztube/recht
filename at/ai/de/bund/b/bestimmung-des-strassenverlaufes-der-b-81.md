@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 5,2 (neu), verläuft sodann
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei den Gemeinden Eberndorf und Globasnitz aufliegenden Planunterlagen im Maßstab 1 : 1 000 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Gleichzeitig mit dieser Verordnung wird die Verordnung vom 5. Dezember 1978, BGBl. Nr. 643, von Plan-km 4,95 bis km 8,90 (alt) aufgehoben.
-Version since 1987-05-01
+Version since 1987-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150756)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

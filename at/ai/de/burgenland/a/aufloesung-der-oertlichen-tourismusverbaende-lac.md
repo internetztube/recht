@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 5/2018. [in force today (official)](https:/
 ## § 1 AUFLOESUNG-DER-OERTLICHEN-TOURISMUSVERBAENDE-LAC
 **§ 1**
 Die örtlichen Tourismusverbände in den Gemeinden Lackenbach, Oberloisdorf und Stoob werden aufgelöst.
-Version since 2018-02-16
+Version since 2018-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019768)
 
 ## § 2 AUFLOESUNG-DER-OERTLICHEN-TOURISMUSVERBAENDE-LAC
 **§ 2**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2018-02-16
+Version since 2018-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019769)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

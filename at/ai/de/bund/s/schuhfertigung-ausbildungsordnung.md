@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 193/2000. [in force today (official)](ht
 Lehrberuf Schuhfertigung
 § 1. (1) Der Lehrberuf Schuhfertigung ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Schuhfertiger oder Schuhfertigerin) zu bezeichnen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008521)
 
 ## § 2 Schuhfertigung-Ausbildungsordnung
 Berufsprofil
@@ -24,7 +24,7 @@ Berufsprofil
 - 11. Einfache Instandhaltungsarbeiten an Werkzeugen, Maschinen und Anlagen durchführen,
 - 12. Arbeiten unter Berücksichtigung der einschlägigen Normen, Sicherheits- und Umweltstandards ausführen,
 - 13. Technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008522)
 
 ## § 3 Schuhfertigung-Ausbildungsordnung
 Berufsbild
@@ -209,7 +209,7 @@ Verpflichtungen
 (§§ 9 und 10 des Berufsausbildungsgesetzes)
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008523)
 
 ## § 4 Schuhfertigung-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -218,7 +218,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Fachkunde und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008524)
 
 ## § 5 Schuhfertigung-Ausbildungsordnung
 Praktische Prüfung
@@ -232,7 +232,7 @@ Prüfarbeit
 - 1. Sauberkeit der Ausführung,
 - 2. Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit,
 - 3. fachgerechtes Verhalten bei der Ausführung der Prüfarbeit.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008525)
 
 ## § 6 Schuhfertigung-Ausbildungsordnung
 Fachgespräch
@@ -240,7 +240,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen und die Fähigkeit zur fachgerechten Beratung eines Anwenders (Schulungsgespräch) festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Schautafeln, Materialproben und dergleichen heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen bzw. Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008526)
 
 ## § 7 Schuhfertigung-Ausbildungsordnung
 Theoretische Prüfung
@@ -249,7 +249,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008527)
 
 ## § 8 Schuhfertigung-Ausbildungsordnung
 Fachkunde
@@ -260,26 +260,26 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008528)
 
 ## § 9 Schuhfertigung-Ausbildungsordnung
 Fachzeichnen
 § 9. (1) Die Prüfung hat die Anfertigung der Zeichnung von einem Teilstück eines Schuhes nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008529)
 
 ## § 10 Schuhfertigung-Ausbildungsordnung
 Wiederholungsprüfung
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzulegen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nicht bestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nicht bestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008530)
 
 ## § 11 Schuhfertigung-Ausbildungsordnung
 Eingeschränkte Zusatzprüfung
 § 11. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Orthopädieschuhmacher oder im Lehrberuf Schuhmacher kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Schuhfertigung abgelegt werden. Diese erstreckt sich auf den Gegenstand "Fachgespräch". Für die Zusatzprüfung gilt § 6.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008531)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

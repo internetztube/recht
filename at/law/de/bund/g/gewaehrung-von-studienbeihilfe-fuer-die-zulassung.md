@@ -4,6 +4,8 @@ short: "Gewährung von Studienbeihilfe für die Zulassung zu einem Fachhochschul
 type: "verordnungen"
 first_published: "BGBl. II Nr. 247/2014"
 source_id: "20008945"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008945"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

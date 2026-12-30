@@ -4,6 +4,8 @@ short: "Österreichischer Beitrag zum HIPC-Treuhandfonds - Katastrophe in Mittel
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 33/1999"
 source_id: "10005139"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005139"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 448/2015. [in force today (official)](ht
 - 3. mindestens zehn der Expositur in Vollbeschäftigungsäquivalenten zugewiesenen Lehrpersonen der Erfüllung der Unterrichtsverpflichtung von 24 Wochenstunden (§ 40a Abs. 3 erster Satz Vertragsbedienstetengesetz 1948 – VBG, BGBl. Nr. 86/1948)
 gleichzuhalten.
 (2) § 40a Abs. 17 vorletzter und letzter Satz VBG ist sinngemäß anzuwenden.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177676)
 
 ## § 1a PD-Nebenleistungsverordnung
 § 1a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Lehrpersonen an Praxisschulen.
@@ -22,7 +22,7 @@ Version since 2015-09-01
 (6) Das für die Funktion des mittleren Managements gemäß Abs. 4 und 5 gebührende Ausmaß an Einrechnungsstunden verringert sich um die Anzahl an Werteinheiten, die Lehrpersonen für die Wahrnehmung derselben Tätigkeit gemäß § 1a Nebenleistungsverordnung, BGBl. II Nr. 481/2004, zur Herabsetzung der Lehrverpflichtung gegeben werden.
 (7) Die Schulleitung kann von der Betrauung eines mittleren Managements teilweise Abstand nehmen, wenn die zur Verfügung stehenden Ressourcen aufgrund des Organisationsplans nicht zweckmäßig eingesetzt werden können oder die personellen Voraussetzungen für eine sachgerechte Aufgabenwahrnehmung am Schulstandort nicht erfüllt sind.
 (8) Die Abs. 1 bis 7 sind sinngemäß auf das Bundes-Blindeninstitut in Wien und das Bundesinstitut für Gehörlosenbildung in Wien mit der Maßgabe anzuwenden, dass an die Stelle der Schulleitung die Institutsleitung tritt.
-Version since 2026-09-01 (BGBl. II Nr. 120/2026)
+Version since 2026-09-01 (BGBl. II Nr. 120/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277815)
 NOTE: in force only until 2027-08-31
 NOTE: new version from 2027-09-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277816)
 
@@ -33,7 +33,7 @@ NOTE: new version from 2027-09-01: [future text](https://www.ris.bka.gv.at/Dokum
 | 7,293 Wochenstunden ab vier Klassen, in denen lehrplanmäßig Betriebsküchenunterricht erteilt wird und dieser Unterricht in der Betriebsküche sechs Halbtage je Woche überschreitet. |
 | 2. Praktikumsbetreuung an Fachschulen für Sozialberufe, bei der die Vertragslehrperson in jeder Woche der Praxis Schülerinnen und Schüler auswärts betreut: | 0,275 Wochenstunden je Schülerin oder Schüler. |
 (2) Sind an einer Schule mehrere Vertragslehrpersonen mit der Wahrnehmung der in Z 1 und 2 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamtanzahl an Wochenstunden auf diese Vertragslehrpersonen in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 2 vorgesehene Gleichhaltung gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177677)
 
 ## § 3 PD-Nebenleistungsverordnung
 § 3. (1) Ist eine Lehrperson mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung an technischen Lehranstalten oder am Werkschulheim Felbertal in Ebenau betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
@@ -52,7 +52,7 @@ Version since 2015-09-01
 (6) Für die der Bundesministerin oder dem Bundesminister für Bildung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung tritt.
 (7) Sind an einer Schule mehrere Lehrpersonen mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung betraut, so ist die nach Abs. 1 bis 5 zu bestimmende Gesamteinrechnung auf diese Lehrpersonen unter Bedachtnahme auf die Anzahl der von diesen zu leitenden Werkstätten, Werkstättenlabore oder Bauhöfe und auf die Anzahl der Klassen, für die die betreffenden Werkstätten, Werkstättenlabore und Bauhöfe in Betracht kommen, aufzuteilen.
 (8) Jahrgänge gelten als Klassen.
-Version since 2025-06-18 (BGBl. II Nr. 109/2025)
+Version since 2025-06-18 (BGBl. II Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269618)
 
 ## § 4 PD-Nebenleistungsverordnung
 § 4. (1) Ist eine Vertragslehrperson mit der pädagogischen Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung betraut, ist diese Tätigkeit in dem in Abs. 2 angeführten Ausmaß der Unterrichtserteilung gleichzuhalten. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
@@ -106,7 +106,7 @@ für am informations- und kommunikationstechnologie-gestützten Unterricht gemä
 Abs. 2 vorletzter Satz ist anzuwenden.
 (5) Zur Ausübung der IT-Betreuung ist eine entsprechende fachliche Eignung durch einen facheinschlägigen Studienabschluss, durch den Nachweis einer mindestens dreijährigen facheinschlägigen Tätigkeit in der Schule oder Wirtschaft oder entsprechende IT-Zertifikate, die sich auf eine Betreuung von komplexen IT-Anlagen beziehen, nachzuweisen. Überdies ist je Schuljahr eine facheinschlägige Weiterbildung im Ausmaß von 15 Stunden zu absolvieren.
 (6) Die Gleichhaltungen gemäß Abs. 3, 4 und 4a gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Gleichhaltungen.
-Version since 2021-09-06 (BGBl. II Nr. 399/2021)
+Version since 2021-09-06 (BGBl. II Nr. 399/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237997)
 
 ## § 5 PD-Nebenleistungsverordnung
 § 5. Ist eine Vertragslehrperson mit der pädagogisch-fachlichen Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe, an Lehranstalten für Mode/Textil sowie an Lehranstalten für künstlerische Gestaltung erforderlichen facheinschlägigen betriebswirtschaftlichen und im Rechnungswesen eingesetzten serverunterstützten Software und webbasierten Arbeitsumgebungen wie mySAP, einschließlich der laufend zu aktualisierenden Programme und Datenbestände (beispielsweise im computerunterstützten Rechnungswesen: Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte sowie schulautonomen Vertiefungen notwendigen facheinschlägigen praxisrelevanten Anwendersoftware wie Kundenbetreuungs-, Buchungs- und Rezeptionsprogramme und eCommerce-Plattformen betraut, ist diese Tätigkeit zusätzlich zu den gemäß § 4 gebührenden Gleichhaltungen wie folgt der Unterrichtserteilung gleichzuhalten:
@@ -117,7 +117,7 @@ Version since 2021-09-06 (BGBl. II Nr. 399/2021)
 | 501 bis 800 | 3,038 |
 | mehr als 800 | 3,647 |
 § 4 Abs. 2 vorletzter Satz findet sinngemäß Anwendung.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177680)
 
 ## § 6 PD-Nebenleistungsverordnung
 § 6. (1) Ist eine Vertragslehrperson mit der pädagogisch-fachlichen Betreuung der für den lehrplanmäßigen Unterricht an technischen und gewerblichen Lehranstalten zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD-, CAM-, CAE- oder CAX-Anlagen) betraut, ist diese Tätigkeit in dem in Abs. 2 angeführten Ausmaß der Unterrichtserteilung gleichzuhalten. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
@@ -134,15 +134,15 @@ Version since 2015-09-01
 | für jede weitere begonnene Einheit von 5 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz: | je 1,216 Wochenstunden, höchstens jedoch 12,16 Wochenstunden. |
 (3) Für die Bemessung der Anzahl der IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz ist § 4 Abs. 3 letzter Satz sinngemäß anzuwenden.
 (4) Gebührt eine Gleichhaltung gemäß Abs. 1 und 2, so sind die von diesen Absätzen erfassten IT-Arbeitsplätze bei der Bemessung der Einrechnung nach § 4 nicht neuerlich zu berücksichtigen.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177681)
 
 ## § 7 PD-Nebenleistungsverordnung
 § 7. Sind an einer Schule mehrere Vertragslehrpersonen mit der Betreuung von IT-Arbeitsplätzen befasst, so sind die nach den §§ 4 bis 6 bestimmten Einrechnungen auf diese Vertragslehrpersonen unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177682)
 
 ## § 8 PD-Nebenleistungsverordnung
 § 8. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamtgleichhaltung gemäß den §§ 4 bis 6 nur einmal erfolgen, wobei im Fall der §§ 5 und 6 die Schülerinnen und Schüler der betreffenden Schulen zusammenzuzählen sind.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177683)
 
 ## § 9 PD-Nebenleistungsverordnung
 § 9. (1) Ist eine Vertragslehrperson mit der Betreuung einer nach dem Modell „Schulbibliothek an höheren Schulen unter Mitarbeit von Schülern“ eingerichteten Schulbibliothek an allgemein bildenden höheren Schulen oder (gemeinsam für mehr als eine Schule) an Schulzentren, denen eine allgemein bildende höhere Schule angehört, betraut, ist diese Tätigkeit in folgendem Ausmaß der Unterrichtserteilung gleichzuhalten:
@@ -160,15 +160,15 @@ Version since 2015-09-01
 - 1. an Praxis-NMS bis zu elf Klassen als 4,62 Wochenstunden,
 - 2. an Praxis-NMS ab zwölf Klassen als 5,775 Wochenstunden.
 (6) Gehört die Schule einem Schulzentrum an, für das eine gemeinsame Schulbibliothek (Bibliothek) eingerichtet ist, ist eine gesonderte Gleichhaltung für die Betreuung einer Schulbibliothek (Bibliothek) an dieser Schule unzulässig.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192152)
 
 ## § 10 PD-Nebenleistungsverordnung
 § 10. Mit jeder aufgrund §§ 2 bis 9 dieser Verordnung der Erfüllung der Unterrichtsverpflichtung gleichzuhaltenden Wochenstunde gelten weiters 3,273 Stunden für Tätigkeiten gemäß § 40a Abs. 3 Z 1 bis 5 VBG als erbracht. Für Bruchteile einer Wochenstunde gebührt der anteilige Wert von 3,273 Stunden.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177685)
 
 ## § 11 PD-Nebenleistungsverordnung
 § 11. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
-Version since 2015-09-01
+Version since 2015-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177686)
 
 ## § 12 PD-Nebenleistungsverordnung
 § 12. (1) Diese Verordnung tritt mit 1. September 2015 in Kraft. § 3 in der Fassung der Verordnung BGBl. II Nr. 448/2015 tritt mit Ablauf des 31. August 2019 außer Kraft.
@@ -179,7 +179,7 @@ Version since 2015-09-01
 - 1. § 1a Abs. 1 bis 3 und Abs. 5 bis 8 mit 1. September 2026,
 - 2. § 1a Abs. 4 mit 1. September 2027.
 § 12 Abs. 4 zweiter Satz tritt mit dem der Kundmachung folgenden Tag außer Kraft.
-Version since 2026-05-13 (BGBl. II Nr. 120/2026)
+Version since 2026-05-13 (BGBl. II Nr. 120/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277817)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

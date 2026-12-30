@@ -10,7 +10,7 @@ Federal act, first published BGBl. I Nr. 113/2011. [in force today (official)](h
 - 3. der Geschäftsordnung des Bundesrates
 eine Datenbank, die den Zugang zu den von dem/der jeweils zuständigen Bundesminister/in gemäß Art. 23e bis 23j B-VG und gemäß §§ 2 und 3 sowie von Organen der Europäischen Union übermittelten Dokumenten gewährleistet.
 (3) Der/die jeweils zuständige Bundesminister/in trägt dafür Sorge, dass die Unterrichtung über Vorhaben im Rahmen der Europäischen Union, die nicht auf Grund dieses Bundesgesetzes erfolgt, gemäß den Bestimmungen des B-VG oder anderer bundesgesetzlicher Vorschriften gewährleistet ist.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133658)
 
 ## § 2 EU-InfoG
 **Europäische Dokumente**
@@ -18,7 +18,7 @@ Version since 2012-01-01
 (2) Der/die Bundesminister/in für europäische und internationale Angelegenheiten macht dem Nationalrat und dem Bundesrat die vom Rat für die Übermittlung von als „Restreint UE/EU Restricted“ eingestuften EU-Verschlusssachen eingerichtete Datenbank zugänglich.
 (3) Der/die Bundesminister/in für europäische und internationale Angelegenheiten übermittelt dem Nationalrat und dem Bundesrat unverzüglich und zusätzlich die nach Abs. 1 und 2 zur Verfügung stehenden Dokumente zwecks Aufnahme in die Datenbank gemäß § 1 Abs. 2.
 (4) Stehen Dokumente der Europäischen Union dem Nationalrat und dem Bundesrat gemäß Abs. 1 bis 3 zur Verfügung, so gilt dies als Übermittlung durch den zuständigen Bundesminister/die zuständige Bundesministerin. Die Übermittlung sonstiger Dokumente obliegt dem/der zuständigen Bundesminister/in gemäß § 1 Abs. 3.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133659)
 
 ## § 3 EU-InfoG
 **Von österreichischen Organen erstellte Dokumente**
@@ -33,7 +33,7 @@ Version since 2012-01-01
 - 8. Unterrichtungen gemäß Art. 23i Abs. 3 letzter Satz B-VG,
 - 9. Berichte über Sitzungen des Europäischen Rates oder Rates und
 - 10. Berichte über Sitzungen von vorbereitenden Gremien des Rates und des Europäischen Rates, an denen ein/e Vertreter/in Österreichs teilgenommen hat.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133660)
 
 ## § 4 EU-InfoG
 **Formelle Angaben**
@@ -57,7 +57,7 @@ Version since 2012-01-01
 - 2. Begründung der Nichteignung zur Veröffentlichung gemäß den Bestimmungen des Geschäftsordnungsgesetzes 1975 sowie der Geschäftsordnung des Bundesrates über den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union,
 - 3. Informationssicherheitserfordernisse gemäß den Bestimmungen des Geschäftsordnungsgesetzes 1975 sowie der Geschäftsordnung des Bundesrates über den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union und
 - 4. Stand der Verhandlungen.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133661)
 
 ## § 5 EU-InfoG
 **Vorausinformation**
@@ -70,7 +70,7 @@ Version since 2012-01-01
 - 6. Verhandlungsmandate für die Kommission hinsichtlich völkerrechtlicher Verträge betreffen oder
 - 7. Verhandlungsrichtlinien für die Kommission im Rahmen der gemeinsamen Handelspolitik oder
 - 8. für die Republik Österreich von besonderer Bedeutung sind.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133662)
 
 ## § 6 EU-InfoG
 **Schriftliche Information**
@@ -85,47 +85,47 @@ Version since 2012-01-01
 - 6. bei Gesetzesvorhaben: Angaben zu Verhältnismäßigkeit und Subsidiarität und
 - 7. Stand der Verhandlungen inklusive Zeitplan.
 (4) Eine schriftliche Information kann außerdem eine Begründung der Nichteignung zur Veröffentlichung und Ausführungen über Informationssicherheitserfordernisse gemäß den Bestimmungen des Geschäftsordnungsgesetzes 1975 sowie der Geschäftsordnung des Bundesrates über den Umgang mit und die Verteilung von Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen zu Vorhaben im Rahmen der Europäischen Union enthalten.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133663)
 
 ## § 7 EU-InfoG
 **Jahresvorschau**
 § 7. Stehen der Übermittlung des Berichts gemäß Art. 23f Abs. 2 B-VG mit 31. Jänner des Jahres wichtige Gründe entgegen, unterrichtet der/die zuständige Bundesminister/in den Nationalrat und den Bundesrat darüber unverzüglich unter Nennung des wahrscheinlichen Übermittlungszeitpunktes.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133664)
 
 ## § 8 EU-InfoG
 **Unterrichtung hinsichtlich Klagen wegen Verstoßes gegen das Subsidiaritätsprinzip**
 § 8. Beschließt der Nationalrat oder Bundesrat, dass gegen einen Gesetzgebungsakt im Rahmen der Europäischen Union beim Gerichtshof der Europäischen Union Klage gemäß Art. 23h Abs. 1 B-VG wegen Verstoßes gegen das Subsidiaritätsprinzip erhoben wird, so unterrichtet das Bundeskanzleramt den Nationalrat und den Bundesrat durch Übermittlung von Schriftsätzen, Berichten über mündliche Verhandlungen sowie auf Grund der Bestimmungen des Geschäftsordnungsgesetzes 1975 oder der Geschäftsordnung des Bundesrates regelmäßig über den Fortgang des Verfahrens.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133665)
 
 ## § 9 EU-InfoG
 **Übermittlung und Behandlung**
 § 9. (1) Die Übermittlungen gemäß §§ 2 bis 8 haben in automationsunterstützter Form zu erfolgen, sofern es sich nicht um als „Confidentiel UE/EU Confidential“ oder höher eingestufte EU-Verschlusssachen handelt oder auf solche Bezug genommen wird.
 (2) EU-Verschlusssachen werden entsprechend den Vorschriften über Informationssicherheit des Geschäftsordnungsgesetzes 1975 und der Geschäftsordnung des Bundesrates behandelt.
 (3) Von österreichischen Organen erstellte Dokumente gemäß § 3, die sich auf EU-Verschlusssachen beziehen, werden entsprechend den Vorschriften über Informationssicherheit des Geschäftsordnungsgesetzes 1975 und der Geschäftsordnung des Bundesrates behandelt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133666)
 
 ## § 10 EU-InfoG
 **EU-Datenbank**
 § 10. (1) Die Datenbank gemäß § 1 Abs. 2 ist zum Zwecke der Übersichtlichkeit und der Benutzer/innenfreundlichkeit grundsätzlich nach fachlichen Gesichtspunkten zu gliedern.
 (2) Der Parlamentsdirektion obliegt die Erteilung von Auskünften über den Zugang der Öffentlichkeit zu den in der EU-Datenbank verfügbaren Dokumenten über Vorhaben im Rahmen der Europäischen Union.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133667)
 
 ## § 11 EU-InfoG
 **Informationssicherheit**
 § 11. (1) Im Bereich der Organe der Gesetzgebung ist die Informationssicherheit unter Beachtung der Sicherheitsvorschriften der Europäischen Union für den Schutz von EU-Verschlusssachen zu gewährleisten.
 (2) Der Zugang zu Dokumenten im Sinne dieses Bundesgesetzes wird entsprechend den Vorschriften des Geschäftsordnungsgesetzes 1975 und der Geschäftsordnung des Bundesrates gewährt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133668)
 
 ## § 12 EU-InfoG
 **Verpflichtung zur Übermittlung**
 § 12. (1) Die Übermittlung formeller Angaben gemäß § 4 erfolgt nach Schaffung der dafür notwendigen technischen Voraussetzungen in der Parlamentsdirektion. Der Bundeskanzler gibt diesen Tag nach Notifizierung durch den Präsidenten/die Präsidentin des Nationalrates im Bundesgesetzblatt II bekannt.
 (2) Die Übermittlung von als „Restreint UE/EU Restricted“ eingestuften EU-Verschlusssachen gemäß § 2 Abs. 2 und 3 erfolgt nach Schaffung der dafür notwendigen Voraussetzungen in der Parlamentsdirektion. Der Bundeskanzler gibt diesen Tag nach Notifizierung durch den Präsidenten/die Präsidentin des Nationalrates im Bundesgesetzblatt II bekannt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133669)
 
 ## § 13 EU-InfoG
 **Inkrafttreten**
 § 13. Dieses Bundesgesetz tritt mit 1. Jänner 2012 in Kraft.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133670)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

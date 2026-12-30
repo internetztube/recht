@@ -12,7 +12,7 @@ Federal act, first published BGBl. I Nr. 93/2022. [in force today (official)](ht
 - 1. Unterstützungsleistungen im Bereich Wohnen (§ 2) und
 - 2. Sachzuwendungen für Schülerinnen und Schüler (§ 3b).
 (2) Der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz werden für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 ab 2027 28 Millionen Euro jährlich und für Zuwendungen gemäß Abs. 1 Z 2 15 Millionen Euro jährlich zur Verfügung gestellt.
-Version since 2026-05-20 (BGBl. I Nr. 30/2026)
+Version since 2026-05-20 (BGBl. I Nr. 30/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277623)
 NOTE: in force only until 2029-12-30
 NOTE: new version from 2029-12-31: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277624)
 
@@ -32,7 +32,7 @@ geleistet werden.
 - 2. von einem teuerungsbedingten Energiekostenrückstand betroffen oder bedroht sind und
 - 3. nicht in der Lage sind, die Energiekosten selbstständig mit eigenen Mitteln zu entrichten.
 (4) Zuwendungen für die Zielgruppe gemäß Abs. 3 können in Form von Pauschalleistungen geleistet werden. Pro Haushalt kann eine Unterstützungsleistung zur Energiesicherung einmal pro Jahr gewährt werden. Die Höhe der Unterstützungsleistung richtet sich nach der Anzahl der Personen im Haushalt und wird in den Richtlinien des Bundes gemäß § 6 geregelt.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253497)
 NOTE: in force only until 2029-12-30
 Decisions (1 of 1):
 - [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte Anpassung des Tir MindestsicherungsG an die bundesgesetzlichen … | cites: … t dem Bundesminister für Finanzen erlassen hat und darin die näheren Voraussetzungen für die Verwendung der Mittel für Unterstützungsleistungen gemäß §1 Abs1 Z1 LWA-G (dh Unterstützungsleistungen im Bereich Wohnen gemäß §2 LWA-G) festlegte. §4 LWA-G bestimmt, dass Zuwendungen nach diesem Bundesgesetz als Leistungen nach §7 Abs5a SH-GG, BGBl I Nr 41/2019 zuletzt geändert durch BGBl I Nr 45/2023, gelten und bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regel …
@@ -45,14 +45,14 @@ Decisions (1 of 1):
 - 2. beginnend mit dem Jahr 2024 im 1. Halbjahr des jeweiligen Kalenderjahres eine weitere Zuwendung in Höhe von 150 Euro.
 (2) Die Zuwendung wird geleistet, wenn die Schülerin oder der Schüler in den Stichmonaten Juni oder Dezember des jeweiligen Kalenderjahres in einem Haushalt lebt, in dem zumindest eine Person im Bezug einer Sozialhilfe oder Mindestsicherung steht.
 (3) Die Zuwendung wird in Form einer Sachleistung gewährt und dient als Beitrag zur Deckung der mit dem Schulbesuch verbundenen Kosten sowie zur Befriedigung der Grundbedürfnisse wie Lebensmittel, Bekleidung und Hygieneartikel.
-Version since 2023-06-15
+Version since 2023-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253233)
 NOTE: in force only until 2029-12-30
 
 ## § 4 LWA-G
 **Berücksichtigung als Einkommen und Pfändungsverbot**
 § 4. (1) Zuwendungen nach diesem Abschnitt gelten als Leistung im Sinne des § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBI. 1 Nr. 41/2019, zuletzt geändert durch BGBI. 1 Nr. 45/2023, und sind bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einkommen zu berücksichtigen.
 (2) Zuwendungen nach diesem Abschnitt dürfen weder gepfändet noch verpfändet werden.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269828)
 Decisions (1 of 1):
 - [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25 [before current version]: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte Anpassung des Tir MindestsicherungsG an die bundesgesetzlichen … | cites: §4 LWA-G bestimmt, dass Zuwendungen nach diesem Bundesgesetz als Leistungen nach §7 Abs5a SH-GG, BGBl I Nr 41/2019 zuletzt geändert durch BGBl I Nr 45/2023, gelten und bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einko …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LWA-G%20%C2%A74)
@@ -68,7 +68,7 @@ durchzuführen, wobei die Abfrage ausschließlich zum jeweiligen Zeitpunkt der z
 (4) Alle personenbezogene Daten sind zu löschen, sobald sie für den Zweck ihrer Verarbeitung nicht mehr erforderlich sind, jedenfalls jedoch spätestens sieben Jahre nach ihrer letzten Verwendung, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
 (5) Die liquiden Mittel für die Abwicklung der Unterstützungsmaßnahmen gemäß § 1 Abs. 1 Z 1 werden den Abwicklungsstellen gemäß Abs. 1 über das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zur Verfügung gestellt.
 (6) Rückflüsse aus Unterstützungsleistungen gemäß § 2 Abs. 2 sind der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz von den Abwicklungsstellen gemäß Abs. 1 zurückzuerstatten.
-Version since 2026-05-20 (BGBl. I Nr. 30/2026)
+Version since 2026-05-20 (BGBl. I Nr. 30/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277625)
 
 ## § 6 LWA-G
 **Richtlinien des Bundes**
@@ -82,7 +82,7 @@ Version since 2026-05-20 (BGBl. I Nr. 30/2026)
 - 7. Maßnahmen zur Qualitätssicherung,
 - 8. Maßnahmen zur Vermeidung von Mehrfachförderungen.
 (2) Hinsichtlich dieser Richtlinie ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
-Version since 2024-10-10 (BGBl. I Nr. 144/2024)
+Version since 2024-10-10 (BGBl. I Nr. 144/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265493)
 
 ## § 7 LWA-G
 **2. Abschnitt**
@@ -90,7 +90,7 @@ Version since 2024-10-10 (BGBl. I Nr. 144/2024)
 **Errichtung und Fondszweck**
 § 7. (1) Zum Zweck der Verbesserung der Lebensbedingungen von armuts- und ausgrenzungsgefährdeten Menschen sowie vulnerablen Personengruppen und zur Erprobung neuer sozialer Maßnahmen und innovativer Instrumente zur Vermeidung von Armut wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Fonds zur Armutsbekämpfung und Sozialen Innovation“.
 (2) Der Fonds dient ausschließlich gemeinnützigen Zwecken und besitzt eigene Rechtspersönlichkeit. Er hat seinen Sitz und Gerichtsstand in Wien.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269831)
 
 ## § 8 LWA-G
 **Maßnahmen und Zuwendungen**
@@ -104,12 +104,12 @@ Version since 2025-07-01 (BGBl. I Nr. 25/2025)
 (4) Die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Richtlinien zu veröffentlichen und auf der Website des Bundesministeriums bereitzustellen.
 (5) Maßnahmen gemäß Abs. 1 können auf Grund eines Antrages oder eines Vorschlags der Bundesministerin bzw. des Bundesministers für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz gewährt werden und sind stets an den Nachweis der widmungsgemäßen Verwendung zu binden. Die Verwendung ist vom Fonds zu überprüfen. Hierbei hat sich der Fonds auszubedingen, dass die erforderlichen Auskünfte erteilt und die notwendigen Unterlagen vorgelegt werden.
 (6) Auf Leistungen des Fonds besteht kein Rechtsanspruch.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269832)
 
 ## § 9 LWA-G
 **Zuständigkeit**
 § 9. Ansuchen auf Gewährung von Förderungen und Zuwendungen sind schriftlich unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen gemäß den Richtlinien im Sinne des § 8 beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz einzubringen.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269833)
 
 ## § 10 LWA-G
 **Mittel**
@@ -118,25 +118,25 @@ Version since 2025-07-01 (BGBl. I Nr. 25/2025)
 - 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
 (2) Das Fondsvermögen ist ausschließlich im Sinne des Fondzweckes zu verwenden.
 (3) Der Fonds gilt abgabenrechtlich als Körperschaft öffentlichen Rechts.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269834)
 
 ## § 11 LWA-G
 **Verwaltung des Fonds**
 § 11. (1) Die Verwaltung und Vertretung des Fonds obliegt der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz.
 (2) Die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz entscheidet über die Gewährung von Förderungen und Zuwendungen an juristische Personen sowie über die Erteilung von Aufträgen.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269835)
 
 ## § 12 LWA-G
 **Kostentragung**
 § 12. Der aus der Vollziehung der Bestimmungen über den Fonds erwachsende Verwaltungsaufwand ist vom Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zu tragen.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269836)
 
 ## § 13 LWA-G
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
-Version since 2026-05-20 (BGBl. I Nr. 25/2025)
+Version since 2026-05-20 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269829)
 
 ## § 14 LWA-G
 **Inkrafttreten**
@@ -156,7 +156,7 @@ Version since 2026-05-20 (BGBl. I Nr. 25/2025)
 - 1. Die §§ 1 und 5 samt Überschriften und § 14 Abs. 9 Z 2 und 3 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 - 2. Die §§ 2a bis 3a und 3c bis 3e samt Überschriften entfallen.
 - 3. Die §§ 1 Abs. 2, 2 und 3b samt Überschrift treten mit 31. Dezember 2029 außer Kraft.
-Version since 2026-05-20 (BGBl. I Nr. 30/2026)
+Version since 2026-05-20 (BGBl. I Nr. 30/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277626)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

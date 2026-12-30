@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 294/2025. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Wals-Siezenheim
 Im Sprengel des Landesgerichts Salzburg wird mit Wirksamkeit vom 1. August 2026 eine weitere Notarstelle mit dem Amtssitz in Wals-Siezenheim errichtet.
-Version since 2025-12-16
+Version since 2025-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273388)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

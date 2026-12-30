@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 2 der Verordnung des Rektorats (der Leopold-Fran
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 364/2010"
 source_id: "20006986"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006986"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

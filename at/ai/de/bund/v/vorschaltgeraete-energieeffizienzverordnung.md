@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 210/2001. [in force today (official)](ht
 ## § 1 Vorschaltgeräte-Energieeffizienzverordnung
 **Zweck**
 § 1. Durch diese Verordnung wird die Richtlinie 2000/55/EG des Europäischen Parlamentes und des Rates vom 18. September 2000 über Energieeffizienzanforderungen an Vorschaltgeräte von Leuchtstofflampen, ABl. Nr. L 279/33 vom 1. November 2000, in österreichisches Recht umgesetzt.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018647)
 
 ## § 2 Vorschaltgeräte-Energieeffizienzverordnung
 **Geltungsbereich**
@@ -14,7 +14,7 @@ Version since 2001-06-09
 - 1. In Lampen integrierte Vorschaltgeräte;
 - 2. Vorschaltgeräte, die speziell für Leuchten zum Einbau in Möbel ausgelegt sind und einen nicht austauschbaren Teil der Leuchte bilden, der nicht getrennt von der Leuchte geprüft werden kann;
 - 3. Vorschaltgeräte, die entweder in Form von Einzelkomponenten oder in Leuchten eingebaut aus dem Gebiet des Europäischen Wirtschaftsraumes ausgeführt werden sollen.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018648)
 
 ## § 3 Vorschaltgeräte-Energieeffizienzverordnung
 **Zulässige Geräte**
@@ -23,18 +23,18 @@ Version since 2001-06-09
 (3) Bei der Ermittlung der für ein bestimmtes Vorschaltgerät zutreffenden maximalen Eingangsleistung der Vorschaltgeräte-Lampe-Schaltung ist Anhang II zu beachten.
 (4) Bei Vorschaltgeräten, die mit der CE-Kennzeichnung nach § 5 versehen sind, ist davon auszugehen, dass sie den Anforderungen des Abs. 1 entsprechen.
 (5) Der Hersteller eines von dieser Verordnung erfassten Vorschaltgerätes, sein im EWR ansässiger Bevollmächtigter oder die für das erstmalige Inverkehrbringen im EWR verantwortliche Person hat dafür zu sorgen, dass jedes in Verkehr gebrachte Vorschaltgerät den Anforderungen des Abs. 1 entspricht.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018649)
 
 ## § 4 Vorschaltgeräte-Energieeffizienzverordnung
 **Konformitätsbewertung**
 § 4. (1) Die auf Vorschaltgeräte anzuwendenden Verfahren der Konformitätsbewertung und die Pflichten hinsichtlich der Durchführung der Konformitätsbewertung und der Anbringung der CE-Kennzeichnung sind in Anhang V festgelegt.
 (2) Im Zuge der Konformitätsbewertung nach Abs. 1 hat der Hersteller des Vorschaltgerätes die Leistungsaufnahme jedes Vorschaltgerätes gemäß den in der Österreichischen Bestimmung für die Elektrotechnik ÖVE EN 50294:1998-11 (Anhang VI) festgelegten Verfahren festzustellen und die Konformität des Vorschaltgerätes mit den Anforderungen des § 3 Abs. 1 nachzuweisen.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018650)
 
 ## § 5 Vorschaltgeräte-Energieeffizienzverordnung
 **CE-Kennzeichnung**
 § 5. Jedes Vorschaltgerät, das entweder als Einzelkomponente oder in eine Leuchte eingebaut in Verkehr gebracht wird, muss die CE-Kennzeichnung tragen. Die weiteren Bestimmungen bezüglich Aussehen, Anbringung und Bedeutung der CE-Kennzeichnung sind in Anhang V angegeben.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018651)
 
 ## § 6 Vorschaltgeräte-Energieeffizienzverordnung
 **Verpflichtung zur Herstellung des gesetzmäßigen Zustandes, Untersagung**
@@ -42,20 +42,20 @@ Version since 2001-06-09
 - 1. wenn der Hersteller, sein Bevollmächtigter oder der für das Inverkehrbringen des Gerätes im EWR Verantwortliche in Österreich ansässig ist, diesem durch Bescheid und unter Setzung einer angemessenen Frist aufzutragen, das Produkt mit den Vorschriften in Einklang zu bringen und den Verstoß unter den im Bescheid festgelegten Auflagen zu beenden;
 - 2. wenn der Hersteller, sein Bevollmächtigter oder der für das Inverkehrbringen des Gerätes im EWR Verantwortliche nicht in Österreich ansässig ist, derjenige, der für das Inverkehrbringen in Österreich verantwortlich ist, auf die Folgen des Fortbestehens der Vorschriftswidrigkeit (Abs. 2) über eine zugleich mitgeteilte angemessene Frist hinaus ausdrücklich aufmerksam zu machen.
 (2) Falls die Gesetzwidrigkeit über die gemäß Abs. 1 festgesetzte Frist hinaus weiterbesteht, hat die Behörde gemäß § 8 Abs. 5 und § 9 ETG 1992 das Inverkehrbringen des betreffenden Produkts mit Bescheid zu untersagen.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018652)
 
 ## § 7 Vorschaltgeräte-Energieeffizienzverordnung
 **Schutzklausel**
 § 7. (1) Jede behördliche Maßnahme nach § 6 Abs. 2 ist zusammen mit ihrer Begründung vom Bundesminister für Wirtschaft und Arbeit unverzüglich der Europäischen Kommission mitzuteilen.
 (2) Sofern der Bescheid nach § 6 Abs. 2 nicht ohnedies an den Hersteller, seinen Bevollmächtigten oder den für das Inverkehrbringen des Gerätes im EWR Verantwortlichen ergangen ist, ist dieser von den behördlichen Maßnahmen unter Angabe der möglichen Rechtsmittel zu verständigen.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018653)
 
 ## § 8 Vorschaltgeräte-Energieeffizienzverordnung
 **Übergangsbestimmungen**
 § 8. (1) Vorschaltgeräte, die dieser Verordnung nicht entsprechen, dürfen noch bis 20. Mai 2002 in Verkehr gebracht werden.
 (2) Für Vorschaltgeräte, die im Zeitraum vom 21. Mai 2002 bis zum 20. November 2005 im EWR erstmals in Verkehr gebracht werden sind zur Bewertung der Konformität mit den Anforderungen dieser Verordnung die Werte des Anhanges III anzuwenden.
 (3) Für Vorschaltgeräte, die ab 21. November 2005 im EWR erstmals in Verkehr gebracht werden sind zur Bewertung der Konformität mit den Anforderungen dieser Verordnung die Werte des Anhanges IV anzuwenden.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018654)
 
 ## Anl. 1 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang I**
@@ -69,7 +69,7 @@ Zur Berechnung der maximalen Eingangsleistung der Vorschaltgerät-Lampe-Schaltun
 | 4 | Vorschaltgeräte für Kompaktlampen mit Vierfach-Rohr |
 | 5 | Vorschaltgeräte für Kompaktlampen mit Sechsfach-Rohr |
 | 6 | Vorschaltgeräte für Kompaktlampen in Doppel-D-Ausführung |
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018655)
 
 ## Anl. 2 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang II**
@@ -77,7 +77,7 @@ Version since 2001-06-09
 **BERECHNUNG DER MAXIMALEN EINGANGSLEISTUNG VON VORSCHALTGERÄT-LAMPE-SCHALTUNGEN BEI GEGEBENEM VORSCHALTGERÄTETYP**
 Die Energieeffizienz der Vorschaltgerät-Lampe-Schaltung ergibt sich aus der maximalen Eingangsleistung der Schaltung. Diese ist von der Lampenleistung und dem Vorschaltgerätetyp (induktives oder wechselstromversorgtes elektronisches Vorschaltgerät) abhängig; aus diesem Grund werden für jeden Vorschaltgerätetyp und jede Lampenleistung unterschiedliche Werte für die maximalen Eingangsleistung der Vorschaltgerät-Lampe-Schaltung definiert.
 Die in diesem Anhang verwendeten Begriffe entsprechen den Begriffsbestimmungen der Österreichischen Bestimmung für die Elektrotechnik ÖVE EN 50294:1998-11 (Anhang VI).
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018656)
 
 ## Anl. 3 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang III**
@@ -114,7 +114,7 @@ Wenn ein Vorschaltgerät für eine Lampe ausgelegt ist, die zwischen zwei Werten
 Beispiel:
 Wenn ein induktives Vorschaltgerät der Kategorie 1 für eine Lampenleistung von 48 W ausgelegt ist, wird die maximale Eingangsleistung der Vorschaltgerät-Lampe-Schaltung wie folgt berechnet:
 **47 + (48 – 38)(70 – 47)(58 – 38) = 58,5 W**
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018657)
 
 ## Anl. 4 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang IV**
@@ -151,7 +151,7 @@ Wenn ein Vorschaltgerät für eine Lampe ausgelegt ist, die zwischen zwei Werten
 Beispiel:
 Wenn ein induktives Vorschaltgerät der Kategorie 1 für eine Lampenleistung von 48 W ausgelegt ist, wird die maximale Eingangsleistung der Vorschaltgerät-Lampe-Schaltung wie folgt berechnet:
 **47 + (48 – 38)(67 – 45)(58 – 38) = 56 W**
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018658)
 
 ## Anl. 5 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang V**
@@ -180,13 +180,13 @@ Bei Verkleinerung oder Vergrößerung der CE-Kennzeichnung müssen die sich aus 
 **B. Über diese Verordnung hinausgehende Bedeutung der CE-Kennzeichnung**
 - 1. Falls die Vorschaltgeräte auch unter andere Richtlinien fallen, die andere Aspekte behandeln und in denen die CE-Kennzeichnung vorgesehen ist, wird mit dieser Kennzeichnung angegeben, dass auch von der Konformität der Erzeugnisse mit den Bestimmungen dieser anderen Richtlinien auszugehen ist.
 - 2. Steht jedoch laut einer oder mehrerer dieser Richtlinien dem Hersteller während einer Übergangszeit die Wahl der anzuwendenden Regelung frei, so wird durch die CE-Kennzeichnung lediglich die Konformität mit den Bestimmungen der vom Hersteller angewandten Richtlinien angezeigt. In diesem Fall müssen die den Erzeugnissen beiliegenden Unterlagen, Hinweise oder Anleitungen oder gegebenenfalls das Typenschild die Nummern der für die Erzeugnisse geltenden Richtlinien entsprechend ihrer Veröffentlichung im Amtsblatt der Europäischen Gemeinschaften tragen.
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018659)
 
 ## Anl. 6 Vorschaltgeräte-Energieeffizienzverordnung
 **Anhang VI**
 **(§ 2 Abs. 1, § 4 Abs. 2, Anhang II)**
 (Anm.: Anhang VI (ÖNORMEN) ist als PDF dokumentiert.)
-Version since 2001-06-09
+Version since 2001-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018660)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

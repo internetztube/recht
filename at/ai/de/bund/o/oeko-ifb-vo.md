@@ -18,7 +18,7 @@ Ordinance, first published BGBl. II Nr. 155/2023. [in force today (official)](ht
 - 6. Anlagen zur Speicherung von Strom in Form eines stationären Systems, das elektrische Energie (z. B. auf elektrochemischer Basis) aus erneuerbaren Quellen gemäß § 5 Abs. 1 Z 13 EAG in der geltenden Fassung in Akkumulatoren aufnimmt und in einer zeitlich verzögerten Nutzung wieder zur Verfügung stellt.
 - 7. Wirtschaftsgüter zur Erzeugung von Wasserstoff aus erneuerbaren Quellen gemäß § 5 Abs. 1 Z 13 EAG in der geltenden Fassung.
 (3) Für die Anwendung des Abs. 2 Z 1 und Z 4 lit. a gilt eine Förderung auch dann als gewährt, wenn von der zuständigen Förderstelle eine Förderzusage vorliegt. Wird entgegen dieser Förderzusage jedoch keine Förderung ausbezahlt, weil die inhaltlichen Voraussetzungen für eine Förderung nicht vorliegen, gilt dies als rückwirkendes Ereignis im Sinne des § 295a BAO.
-Version since 2023-05-25
+Version since 2023-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253067)
 
 ## § 2 Öko-IFB-VO
 § 2. (1) In Fällen des § 1 Abs. 2 Z 1 und Z 4 lit. a, in denen keine Förderung gewährt wird, kann das Vorliegen der materiellen Fördervoraussetzungen plausibilisiert werden durch
@@ -28,12 +28,12 @@ Version since 2023-05-25
 Die Plausibilisierung kann sich auf eine kursorische Prüfung der wesentlichen Förderkriterien beschränken.
 (2) Eine Plausibilisierung nach Abs. 1 Z 3 muss bis längstens drei Monate nach Ablauf des Wirtschaftsjahres der Anschaffung oder Herstellung des Wirtschaftsgutes bei der KPC oder SCHIG beantragt werden.
 (3) Abweichend von den vorangehenden Absätzen kann in den Fällen des § 1 Abs. 2 Z 1 bei einem Wirtschaftsgut mit Anschaffungs- oder Herstellungskosten von höchstens 50 000 Euro die Plausibilisierung durch den Steuerpflichtigen selbst erfolgen. Dazu ist auf Verlangen des Finanzamtes glaubhaft zu machen, dass die Voraussetzungen für die Gewährung einer Förderung zum Zeitpunkt der Anschaffung oder Herstellung erfüllt waren.
-Version since 2023-05-25
+Version since 2023-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253068)
 
 ## § 3 Öko-IFB-VO
 § 3. (1) Diese Verordnung ist erstmals auf Anschaffungen und Herstellungen nach dem 31. Dezember 2022 anzuwenden.
 (2) Die Plausibilisierung nach § 2 Abs. 1 Z 3 kann letztmalig für Anschaffungen und Herstellungen vor dem 1. Jänner 2026 beantragt werden.
-Version since 2023-05-25
+Version since 2023-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253069)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 16/2024. [in force today (official)](https:
 
 ## Art. 1 SAMMELGESETZ-ANPASSUNG-BLAUE-KARTE-EU-RICHTLINIE
 Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.
-Version since 2024-03-28
+Version since 2024-03-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029254)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

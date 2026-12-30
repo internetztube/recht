@@ -36,7 +36,7 @@ Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung
 (6) Die Betreiberinnen und Betreiber von Schnittweingärten zur Gewinnung von Unterlagsreben haben der Bezirksverwaltungsbehörde binnen dreier Monate nach dem Pflanzen Ort, Größe (und Rebsorten) des Schnittweingartens zu melden.
 (7) Unbeschadet einer allfälligen Bestrafung gemäß § 14 Abs. 1 Z 4 gilt eine Rodung als ordnungsgemäß gemeldet, wenn sie spätestens mit der Meldung der Wiederbepflanzung erstattet wird und an der Richtigkeit der gemachten Angaben keine Zweifel obwalten.
 (8) Die Landesregierung hat ein Muster des Meldebogens mit Verordnung kundzumachen.
-Version since 2018-11-30 (LGBl. Nr. 63/2018)
+Version since 2018-11-30 (LGBl. Nr. 63/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020362)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

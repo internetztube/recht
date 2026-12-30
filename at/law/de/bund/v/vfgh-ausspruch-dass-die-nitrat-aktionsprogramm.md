@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Nitrat-Aktionsprogramm-Verordnung, Amtsblatt de
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 496/2022"
 source_id: "20012135"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012135"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

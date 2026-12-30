@@ -15,11 +15,11 @@ Soweit für das Infrastrukturprojekt im Anhang II der Delegierten Verordnung (EU
 - 3. von der Umweltbundesamt GmbH oder
 - 4. einem unabhängigen, staatlich anerkannten Wissenschaftler
 zu erstellen.
-Version since 2023-11-09
+Version since 2023-11-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256867)
 
 ## § 2 Nicht klimaschädliche Infrastrukturprojekte-VO
 § 2. Diese Verordnung ist erstmals auf Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2020 beginnen. Wurden für Wirtschaftsjahre, die vor dem 1. Jänner 2023 begonnen haben, Zinsaufwendungen aufgrund von § 12a Abs. 9 KStG 1988 bei der Ermittlung des Zinsüberhangs vom Steuerpflichtigen bereits außer Ansatz gelassen, hat der Steuerpflichtige ein Gutachten nach Maßgabe von § 1 Abs. 3 und 4 dem zuständigen Finanzamt bis spätestens 30. Juni 2024 zu übermitteln; wurden Zinsaufwendungen bei der Ermittlung des Zinsüberhangs hingegen nicht außer Ansatz gelassen, gilt die Übermittlung des Gutachtens als rückwirkendes Ereignis im Sinne des § 295a BAO.
-Version since 2023-11-09
+Version since 2023-11-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256868)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ V 32-39/01-10, ausgesprochen, dass
 - 1. die Satzung der Vorsorgeeinrichtung der Kammer der Wirtschaftstreuhänder, beschlossen am 14. April 2000, kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 2/2000, und
 - 2. die Beitragsordnung für die Vorsorgeeinrichtung der Kammer der Wirtschaftstreuhänder, beschlossen vom Kammertag am 14. April 2000, kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 2/2000,
 gesetzwidrig waren.
-Version since 2001-08-08
+Version since 2001-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021106)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

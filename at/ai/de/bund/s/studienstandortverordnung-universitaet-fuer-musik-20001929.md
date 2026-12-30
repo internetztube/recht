@@ -19,16 +19,16 @@ Ordinance, first published BGBl. II Nr. 175/2002. [in force today (official)](ht
 | Magisterstudium „Komposition“ Magisterstudium „Musiktheorie“ Magisterstudium „Komposition – Computermusik“ Magisterstudium „Komposition – Musiktheater“ | 4 4 4 4 | für alle Magisterstudien: „Magistra der Künste“ bzw. „Magister der Künste“, abgekürzt jeweils „Mag. art.“ |
 | Instrumental-(Gesangs)-pädagogik | Bakkalaureatsstudium Instrumental-(Gesangs)-pädagogik – Klassik Bakkalaureatsstudium Instrumental-(Gesangs)-pädagogik – Jazz | 8 8 | für alle Bakkalaureatsstudien: „Bakkalaurea der Künste“ bzw. „Bakkalaureus der Künste“, abgekürzt jeweils „Bakk. art.“ |
 | Magisterstudium Instrumental-(Gesangs)pädagogik – Klassik Magisterstudium Instrumental-(Gesangs)-pädagogik – Jazz | 4 4 | für alle Magisterstudien: „Magistra der Künste“ bzw. „Magister der Künste“, abgekürzt jeweils „Mag. art.“ |
-Version since 2003-10-01 (BGBl. II Nr. 441/2003)
+Version since 2003-10-01 (BGBl. II Nr. 441/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045100)
 
 ## § 2 Studienstandortverordnung Universität für Musik und darstellende Kunst Graz
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2002-05-01
+Version since 2002-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030044)
 
 ## § 3 Studienstandortverordnung Universität für Musik und darstellende Kunst Graz
 § 3. (1) Diese Verordnung tritt mit 1. Mai 2002 in Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 441/2003 tritt mit 1. Oktober 2003 in Kraft.
-Version since 2003-09-17 (BGBl. II Nr. 441/2003)
+Version since 2003-09-17 (BGBl. II Nr. 441/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045101)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

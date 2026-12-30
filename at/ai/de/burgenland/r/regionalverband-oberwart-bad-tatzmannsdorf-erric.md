@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 30/1994. [in force today (official)](https:
 ## § 1 REGIONALVERBAND-OBERWART-BAD-TATZMANNSDORF-ERRIC
 **§ 1**
 In der Region Oberwart wird im Interesse der Förderung des Tourismus der Regionalverband Oberwart-Bad Tatzmannsdorf errichtet.
-Version since 1994-06-04
+Version since 1994-06-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005196)
 
 ## § 2 REGIONALVERBAND-OBERWART-BAD-TATZMANNSDORF-ERRIC
 **§ 2**
@@ -30,7 +30,7 @@ Stadtschlaining
 Unterkohlstätten
 Unterwart
 Wolfau
-Version since 2007-07-19 (LGBl. Nr. 47/2007)
+Version since 2007-07-19 (LGBl. Nr. 47/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007913)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

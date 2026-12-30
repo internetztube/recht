@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 77/2023. [in force today (official)](https:
 (1) Diese Tarifverordnung beinhaltet die Kostensätze für Einsatzleistungen der Freiwilligen Feuerwehren und Betriebsfeuerwehren sowie für die Beistellung und Benutzung von Feuerwehrgeräten und -einrichtungen.
 (2) In den Tarifen A bis C der Anlage sind die Kostensätze für Einsatzleistungen sowie für die Beistellung von Personal, Geräten und Ausrüstungsgegenständen festgesetzt.
 (3) Im Tarif D der Anlage sind die Kosten für Verbrauchsmaterialien (wie Bindemittel, Kraftstoffe, Löschmittel, Pölzmaterial, Reinigungsmittel etc.) festgelegt, die getrennt zu verrechnen sind.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025942)
 
 ## § 2 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 2**
@@ -19,7 +19,7 @@ Version since 2023-12-01
 - 2. Brandsicherheitswachen und Bereitschaftsdiensten bei Veranstaltungen,
 - 3. Beistellung von Personal, Geräten und Ausrüstungsgegenständen,
 - 4. Anschluss von Brandschutzanlagen an die öffentliche Alarmeinrichtung der Feuerwehr gemäß § 14 Abs. 4 Bgld. Feuerwehrgesetz 2019.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025943)
 
 ## § 3 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 3**
@@ -29,7 +29,7 @@ Version since 2023-12-01
 - 2. bei falschem Alarm, sofern dieser unbeabsichtigt war („Blinder Alarm“),
 - 3. wenn Personal und Gerät nicht zum Einsatz gekommen sind oder kommen konnten (versuchte Einsatzleistung), außer die Anforderung der Feuerwehr erfolgte mutwillig.
 (2) Kostenfreiheit besteht nicht bei Fehl- oder Täuschungsalarmen von Brandschutzanlagen.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025944)
 
 ## § 4 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 4**
@@ -44,38 +44,38 @@ Version since 2023-12-01
 (8) Der Zu- und Abtransport von beigestellten Geräten bzw. Ausrüstungsgegenständen nach Tarif A der Anlage wird nach Tarifposten 2.01 bis 2.20 berechnet, sofern nicht die Bestimmungen nach § 4 Abs. 6 zutreffen. Bedienungsmannschaften werden nach Tarifpost 1.01 verrechnet.
 (9) Zur Verrechnung dürfen nur jene Fahrzeuge, Geräte und Mannschaften gelangen, welche entsprechend den taktisch-technischen Dienstvorschriften der Feuerwehren für den Einsatz tatsächlich erforderlich waren.
 (10) Die Kostensätze für den Anschluss von Brandschutzanlagen an die öffentliche Alarmeinrichtung der Feuerwehr sind halbjährlich im Voraus an den Burgenländischen Landesfeuerwehrverband zu entrichten. Für Bruchteile eines Monats ist der volle Monatssatz zu verrechnen.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025945)
 
 ## § 5 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 5**
 **Reinigung und Wiederinstandsetzung**
 Für die Reinigung und Wiederinstandsetzung von Geräten und Ausrüstungsgegenständen einschließlich Schutzbekleidung nach besonderen Einsätzen, die über das normale Maß hinausgeht, wird der dafür erbrachte Zeit- und Materialaufwand gesondert berechnet. Dazu zählen beispielsweise Einsätze mit gefährlichen Stoffen oder technische Hilfeleistungen mit besonderer Schmutzbelastung. Erweist sich eine Reinigung oder Wiederinstandsetzung technisch oder wirtschaftlich als unmöglich, ist der Zeitwert (Wiederbeschaffungswert) zu verrechnen.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025946)
 
 ## § 6 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 6**
 **Sonstige Tarife**
 Für die in den Tarifen der Anlage nicht enthaltenen Leistungen sind unter sinngemäßer Anwendung vergleichbarer Tarifposten angemessene Kosten einzuheben.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025947)
 
 ## § 7 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 7**
 **Umsatzsteuer**
 Die nach dieser Tarifverordnung ermittelten Kostenersätze sind Umsätze, welche gemäß den steuer rechtlichen Bestimmungen keinem Betrieb gewerblicher Art zuzurechnen sind und unterliegen somit nicht der Umsatzsteuer.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025948)
 
 ## § 8 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 8**
 **Sprachliche Gleichbehandlung**
 Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt und nicht ausdrücklich anderes bestimmt ist, alle Geschlechter gleichermaßen.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025949)
 
 ## § 9 FEUERWEHR-TARIFVERORDNUNG-2023-FWTARIFV-2023
 **§ 9**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung sowie die Anlage treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 20. Februar 2018 über den Kostenersatz für Einsatzleistungen und Beistellungen von Geräten durch Feuerwehren (Feuerwehr-Tarifverordnung 2018 - FTVO 2018), LGBl. Nr. 9/2018, außer Kraft.
-Version since 2023-12-01
+Version since 2023-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025950)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

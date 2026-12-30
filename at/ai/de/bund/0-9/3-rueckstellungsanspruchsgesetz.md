@@ -27,33 +27,33 @@ Federal act, first published BGBl. Nr. 23/1954. [in force today (official)](http
 | 18. | Rechtsanwaltskammer Wien. | 18. | Witwen- und Waisen-Pensions-Gesellschaft des juridischen Doktoren-Kollegiums in Wien. |
 | 19. | Verband Österreichische Turnerschaft. | 19. | Vereine, die im „Reichsverband der christlich-deutschen Turnerschaft Österreichs“ zusammengeschlossen waren und nicht reaktiviert worden sind. |
 (2) Insoweit in diesem oder in dem 2. Rückstellungsanspruchsgesetz in Spalte B des § 1 von juristischen Personen die Rede ist, sind auch Stiftungen und Fonds, Organisationen, Einrichtungen und Unternehmungen inbegriffen, die den gleichen Zwecken gedient haben.
-Version since 2005-07-01 (BGBl. I Nr. 151/2005)
+Version since 2005-07-01 (BGBl. I Nr. 151/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101135)
 
 ## § 2 3. Rückstellungsanspruchsgesetz
 § 2. (1) War der Eigentümer ein Träger der Sozialversicherung (Verband, Arbeitsgemeinschaft), so ist zur Erhebung von Rückstellungsansprüchen der Versicherungsträger (Verband) berechtigt, auf den der gesamte örtliche und sachliche Wirkungsbereich des Eigentümers übergangen ist.
 (2) Ist der örtliche und sachliche Wirkungsbereich des Eigentümers auf mehrere Versicherungsträger (Verbände) übergegangen oder ist ein Übergang überhaupt nicht erfolgt, so bestimmt das Bundesministerium für soziale Verwaltung, nach Anhörung des Dachverbandes der Sozialversicherungsträger, die (den) anspruchsberechtigten Träger (Verband) durch Kundmachung, die im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren ist.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214638)
 
 ## § 3 3. Rückstellungsanspruchsgesetz
 § 3. Ein gemäß § 27 Abs. 2 des Vereinsgesetzes in der Fassung der Vereinsgesetz-Novelle 1950, BGBl. Nr. 166, etwa bestellter Liquidator – dem ansonsten alle den Vereinsorganen zukommenden Rechte zustehen, somit auch die Berechtigung zur Erhebung von Rückstellungsansprüchen – oder ein nach den Bestimmungen des Bundesgesetzes vom 22. Juni 1949, BGBl. Nr. 164 (Fünftes Rückstellungsgesetz), bestellter Sachwalter ist zur Erhebung von Rückstellungsansprüchen einer aufgelösten juristischen Person dann nicht berechtigt, wenn zufolge der Bestimmungen des 1., des 2. oder dieses Rückstellungsanspruchsgesetzes Vermögensträger zur Erhebung von Rückstellungsansprüchen berechtigt sind.
-Version since 1954-01-31
+Version since 1954-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025393)
 
 ## § 4 3. Rückstellungsanspruchsgesetz
 § 4. Der letzte Satz des Abs. 1 des § 2 des Bundesgestzes vom 11. Juli 1951, BGBl. Nr. 176 (2. Rückstellungsanspruchsgesetz), hat zu entfallen.
-Version since 1954-01-31
+Version since 1954-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025394)
 
 ## § 5 3. Rückstellungsanspruchsgesetz
 § 5. (1) Die Bestimmungen des § 2 des 2. Rückstellungsanspruchsgesetzes in der durch § 4 dieses Bundesgesetzes abgeänderten Fassung gelten auch für die Erhebung von Rückstellungsansprüchen nach diesem Bundesgesetz.
 (2) Die Bestimmungen des § 3 des 2. Rückstellungsanspruchsgesetzes gelten sowohl für die Übertragung der Ansprüche auf Rückstellung von Vermögen als auch für weitere Übertragungen auf Grund dieses Bundesgesetzes.
-Version since 1954-01-31
+Version since 1954-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025395)
 
 ## § 6 3. Rückstellungsanspruchsgesetz
 § 6. Rückstellungsansprüche der in § 1 Spalte A des 2. Rückstellungsanspruchsgesetzes genannten Vermögensträger auf Rückstellung von Vermögen der in Spalte B angeführten juristischen Personen können – falls nicht eine längere Frist offensteht – auch noch innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes erhoben werden.
-Version since 1954-01-31
+Version since 1954-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025396)
 
 ## § 7 3. Rückstellungsanspruchsgesetz
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen im Einvernehmen mit den beteiligten Bundesministerien betraut.
-Version since 1954-01-31
+Version since 1954-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025397)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

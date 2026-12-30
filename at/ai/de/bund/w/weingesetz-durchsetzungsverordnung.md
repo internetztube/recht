@@ -89,12 +89,12 @@ der Verordnung (EG) Nr. 1493/1999, den dort genannten vorhandenen Alkoholgehalt 
 32. Das Zuwiderhandeln gegen Aufzeichnungsvorschriften des Art. 1 Abs. 2 der Verordnung (EG) Nr. 122/94 in dem erforderliche Aufzeichnungen nicht, nicht richtig oder nicht vollständig erfolgt sind.
 **Verstoß gegen Vorschriften über Begleitpapiere**
 33. Das Zuwiderhandeln gegen eine Vorschrift des Art. 70 der Verordnung (EG) Nr. 1493/1999 oder einer darauf basierenden Durchführungsverordnung der Europäischen Kommission oder gegen eine Vorschrift einer entsprechenden Verordnung, die gemäß der Verordnung (EG) Nr. 1608/2000 mit Übergangsmaßnahmen bis zum Inkrafttreten der endgültigen Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 weiter gilt.
-Version since 2001-04-27
+Version since 2001-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017902)
 
 ## § 2 Weingesetz-Durchsetzungsverordnung
 **Außerkrafttreten**
 § 2. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchsetzung des gemeinschaftlichen Weinrechts, BGBl. II Nr. 312/1998, außer Kraft.
-Version since 2001-04-27
+Version since 2001-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017903)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

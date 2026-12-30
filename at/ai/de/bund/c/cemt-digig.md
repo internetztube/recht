@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 84/2025. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Digitalisierung der CEMT-Genehmigungen. Soweit dieses Bundesgesetz keine abweichenden Regelungen trifft, bleiben sämtliche Bestimmungen der Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Vergabe von CEMT-Genehmigungen (CEMTVV), BGBl. II Nr. 207/2016, unberührt.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273312)
 
 ## § 2 CEMT-DigiG
 **Begriffsbestimmungen und Funktionsweise**
@@ -50,7 +50,7 @@ Version since 2025-11-20
   - e) Bruttogewicht der Ladung in Tonnen mit einer Dezimalstelle;
   - f) Kilometerstand bei Abfahrt und Ankunft, wobei letzteres erst bei Erreichen des Ankunftsortes einzutragen ist;
   - g) die Bezeichnung der Genehmigungsinhaberin bzw. des Genehmigungsinhabers.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273313)
 
 ## § 3 CEMT-DigiG
 **Datenschutz**
@@ -59,12 +59,12 @@ Version since 2025-11-20
 - 1. zur Durchführung von Strafverfahren, Verwaltungsstrafverfahren und Verfahren zur Entziehung der Genehmigung verarbeitet sowie
 - 2. an die Genehmigungsbehörde und die zuständigen Verwaltungsstrafbehörden übermittelt
 werden.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273314)
 
 ## § 4 CEMT-DigiG
 **CEMT-Umzugsgenehmigung**
 § 4. Grenzüberschreitende Umzüge mit Spezialfahrzeugen sowie im Zusammenhang damit durchgeführte Leerfahrten können mit einer CEMT-Umzugsgenehmigung durchgeführt werden, welche als beförderungsrechtliche Berechtigung gemäß § 7 Abs. 1 GütbefG gilt. Diese Dauergenehmigungen sind ohne Eintragungen im Fahrtenberichtsheft gemäß § 10 CEMTVV zu verwenden. Die CEMT-Umzugsgenehmigung ist mitzuführen und den Aufsichtsorganen bei Kontrollen vorzuweisen.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273315)
 
 ## § 5 CEMT-DigiG
 **2. Abschnitt**
@@ -72,7 +72,7 @@ Version since 2025-11-20
 **Rolle der Genehmigungsbehörde**
 § 5. (1) Die Genehmigungsbehörde hat zum Zweck der elektronischen Zuteilung der CEMT-Genehmigungen in der CEMT-Plattform für die Unternehmen, an welche CEMT-Genehmigungen erteilt werden, Konten anzulegen, indem die Daten gemäß § 5 Abs. 3 Z 1 und 2 CEMTVV sowie eine EMail-Adresse des jeweiligen Unternehmens an die CEMT-Plattform übermittelt werden und den Unternehmen die Konten zuzuweisen. Zur Generierung der CEMT-Genehmigungen übermittelt die Genehmigungsbehörde den Namen der Genehmigungsinhaberin bzw. des Genehmigungsinhabers an die CEMT-Plattform und teilt die CEMT-Genehmigungen dann den Konten der jeweiligen Unternehmen zu.
 (2) Die Genehmigungsbehörde verarbeitet die Daten der Informationsdokumente gemäß § 2 Abs. 3 und 4 und übermittelt diese zum Zweck der Generierung der Informationsdokumente an die CEMT-Plattform. Die Informationsdokumente werden automatisiert an die Konten der jeweiligen Unternehmen zugeteilt.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273316)
 
 ## § 6 CEMT-DigiG
 **CEMT-Genehmigungsinhaberinnen bzw. -inhaber**
@@ -80,13 +80,13 @@ Version since 2025-11-20
 (2) Nach vollständigem Ausfüllen der Daten gemäß § 10 CEMT-VV generiert die CEMT-Plattform für die eingetragene Güterbeförderung die Informationsdokumente gemäß § 2 Abs. 3 und 4. Diese beiden Dokumente hat die Unternehmerin bzw. der Unternehmer der Lenkerin bzw. dem Lenker vor Antritt der Fahrt zu übermitteln. Sie sind von der Lenkerin bzw. dem Lenker bei jeder Fahrt entweder in elektronischer Form oder in Papierform mitzuführen und den Aufsichtsorganen bei Kontrollen vorzuweisen.
 (3) Die Unternehmen können für die Lenkerinnen bzw. Lenker in der CEMT-Plattform ein eigenes Konto zur leichteren Verwaltung der nach Abs. 2 erstellten Informationsdokumente anlegen.
 (4) Während der Beförderung können Änderungen bei den Fahrten in der CEMT-Plattform sowohl von den CEMT-Genehmigungsinhaberinnen bzw. -inhabern als auch von den Lenkerinnen bzw. Lenkern, wenn diese ein eigenes Konto haben, vorgenommen werden. Durch Änderungen an den Fahrten wird ein neues Genehmigungsinformationsdokument und ein neues Fahrteninformationsdokument von der CEMT-Plattform generiert. Bei Kontrollen hat die Lenkerin bzw. der Lenker verpflichtend die aktuellen für die Fahrt gültigen Informationsdokumente den Aufsichtsorganen vorzuweisen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273317)
 
 ## § 7 CEMT-DigiG
 **Aufsichtsorgane**
 § 7. (1) Bei straßenseitigen Kontrollen sind die Informationen der CEMT-Genehmigung bzw. des Fahrtenberichtsheftes entweder über das Scannen des QRCodes des jeweilig zugehörigen Informationsdokumentes oder mittels der von der CEMT-Plattform zufällig generierten Fahrtidentifizierungsnummer abzurufen. Werden Dokumente gemäß § 2 Abs. 3 und 4 in Papierform mitgeführt und ist eine Kontrolle gemäß dem ersten Satz nicht möglich, so kann die Kontrolle der erforderlichen Dokumente auf eine Prüfung der Papierdokumente beschränkt werden.
 (2) Das Ergebnis und die Informationen über die durchgeführte Kontrolle, insbesondere personenbezogene Daten oder ein möglicher Verstoß gegen Verwaltungsvorschriften, darf von den Aufsichtsorganen nicht in der CEMT-Plattform gespeichert werden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273318)
 
 ## § 8 CEMT-DigiG
 **Datenspeicherung**
@@ -94,13 +94,13 @@ Version since 2026-01-01
 (2) Die Daten der Fahrtenberichtshefte werden für eine Dauer von 36 Monaten ab dem Zeitpunkt der Erstellung der Daten gespeichert.
 (3) Die Daten der Unternehmen, die bei der Genehmigungsbehörde im Rahmen des nach der CEMTVV durchgeführten Vergabeverfahrens eingebracht wurden und die Daten, die von den Unternehmen auf der CEMT-Plattform in deren Konten eingepflegt wurden, sowie die Daten zu den von den Unternehmen verwendeten Kraftfahrzeugen, werden für eine Dauer von 24 Monaten ab dem Zeitpunkt der Erstellung der Daten gespeichert.
 (4) Nutzerdaten, einschließlich Nutzerprofilen, Zugangsberechtigungen und Aktivitätsprotokollen, werden für eine Dauer von 12 Monaten ab dem Datum der Kontoerstellung oder der letzten Aktivität gespeichert.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273319)
 
 ## § 9 CEMT-DigiG
 **Zugang zu den Daten**
 § 9. (1) Personenbezogene Daten, insbesondere jene, die sich aus den Unternehmensnamen und den EMail-Adressen ergeben, können nur von den Nutzern eingesehen werden, welche das Konto erstellt haben.
 (2) Die Genehmigungsbehörde hat über die CEMT-Plattform weiterhin Zugang zu den Informationen in den ausgefüllten Fahrtenberichtsheften, die der Genehmigungsbehörde nach Maßgabe des § 10 Abs. 4 CEMTVV zu übermitteln sind.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273320)
 
 ## § 10 CEMT-DigiG
 **3. Abschnitt**
@@ -114,33 +114,33 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von bis zu 7 26
 (2) Wer als Lenkerin bzw. Lenker bei Beförderungen, die mit einer CEMT-Genehmigung durchgeführt werden, nicht die gültige CEMT-Genehmigung in Form eines Genehmigungsinformationsdokumentes und das Fahrtenberichtsheft in Form eines Fahrteninformationsdokumentes mitführt bzw. nicht auf Verlangen den zuständigen Aufsichtsorganen vorweist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von bis zu 726 Euro zu bestrafen.
 (3) Strafbar gemäß Abs. 1 ist eine Unternehmerin bzw. ein Unternehmer auch, wenn die Verwaltungsübertretung gemäß Abs. 1 im Ausland stattgefunden hat. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel die Lenkerin bzw. der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
 (4) Die Unternehmerin bzw. der Unternehmer haftet für die gegen die von ihr bzw. ihm beschäftigten Lenkerinnen bzw. Lenker verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273321)
 
 ## § 11 CEMT-DigiG
 **Vorläufige Sicherheit**
 § 11. Bei Verdacht einer Übertretung der Unternehmerin bzw. des Unternehmers gilt für die Einhebung einer vorläufigen Sicherheit im Sinne des § 37a des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52/1991, die Lenkerin bzw. der Lenker als Vertreterin bzw. Vertreter der Unternehmerin bzw. des Unternehmers, falls nicht diese bzw. dieser selbst oder eine von ihr bestellte Vertreterin bzw. ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273322)
 
 ## § 12 CEMT-DigiG
 **Vollziehung**
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Innovation, Mobilität und Infrastruktur betraut.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273323)
 
 ## § 13 CEMT-DigiG
 **Mitwirkung an der Vollziehung**
 § 13. Die Aufsichtsorgane haben an der Vollziehung dieses Bundesgesetzes mitzuwirken und unterstehen dabei in fachlicher Hinsicht der Genehmigungsbehörde oder der jeweils zuständigen Verwaltungsstrafbehörde.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273324)
 
 ## § 14 CEMT-DigiG
 **Verweisungen**
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273325)
 
 ## § 15 CEMT-DigiG
 **Inkrafttreten**
 § 15. (1) Die §§ 1, 2, 3, 4, 5, 8 und 9 treten mit 20. November 2025 in Kraft.
 (2) Die §§ 6, 7, 10, 11, 12, 13 und 14 treten mit 1. Jänner 2026 in Kraft.
-Version since 2025-11-20
+Version since 2025-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273326)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

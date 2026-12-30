@@ -4,6 +4,8 @@ short: "Dienstabzeichen für Organe der Straßenaufsicht, ausgenommen Organe der
 type: "verordnungen"
 first_published: "BGBl. Nr. 95/1973"
 source_id: "10011453"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011453"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

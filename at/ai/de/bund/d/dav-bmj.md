@@ -5,28 +5,28 @@ Ordinance, first published BGBl. II Nr. 303/2008. [in force today (official)](ht
 ## § 1 DAV-BMJ
 **Anwendungsbereich**
 § 1. Diese Verordnung enthält nähere Bestimmungen über die Dienstausweise für die Bediensteten des Justizressorts.
-Version since 2008-09-01
+Version since 2008-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101446)
 
 ## § 2 DAV-BMJ
 **Dienstausweis**
 § 2. Der Dienstausweis (Anlage) ist eine beidseitig bedruckte Kunststoffkarte, die auf der Vorderseite die Merkmale eines Dienstabzeichens hat.
-Version since 2020-12-03 (BGBl. II Nr. 537/2020)
+Version since 2020-12-03 (BGBl. II Nr. 537/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228086)
 
 ## § 3 DAV-BMJ
 § 3. (1) Der Dienstausweis wird im Zuge der Aktivierung mit einem Signaturzertifikat mit Schlüsselpaar zur Erstellung qualifizierter elektronischer Signaturen gemäß Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. L 257 vom 28.8.2014, S. 73, in der Fassung ABl. L, 2024/1183, 30.4.2024, und zusätzlich einem vom Signaturzertifikat unabhängigen einfachen Zertifikat mit Geheimhaltungsschlüsselpaar versehen. Nach Maßgabe der technischen und organisatorischen Möglichkeiten kann ein E-ID (§ 2 Z 10 EGovernment-Gesetz, BGBl. I Nr. 10/2004) registriert und mit dem Dienstausweis verknüpft werden.
 (2) Nach Maßgabe der technischen Vorkehrungen ist der Dienstausweis auch zur Identifikation bei der Anmeldung in Verfahren der elektronischen Datenverarbeitung zu verwenden.
-Version since 2024-11-23 (BGBl. II Nr. 321/2024)
+Version since 2024-11-23 (BGBl. II Nr. 321/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266359)
 
 ## § 4 DAV-BMJ
 § 4. Bediensteten des Dienststandes ist auf deren Wunsch nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis auszustellen. Sind die technischen Vorkehrungen zur Identifikation gemäß § 3 Abs. 2 gegeben, ist der Dienstausweis von Amts wegen auszustellen.
-Version since 2008-09-01
+Version since 2008-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101449)
 
 ## § 5 DAV-BMJ
 § 5. (1) Im Falle des Abhandenkommens des Dienstausweises hat der/die Bedienstete umgehend die Sperre des Dienstausweises zu veranlassen und bei einer Sicherheitsdienststelle (Verlust)Anzeige zu erstatten. Eine Bestätigung der Anzeige ist der Dienstbehörde/Personalstelle unverzüglich vorzulegen.
 (2) Treten Umstände ein, die eine Änderung der auf dem Dienstausweis aufgedruckten Daten oder eine Erneuerung eines der darauf aufgebrachten Zertifikate erforderlich machen, ist nach Maßgabe des § 4 ein neuer Dienstausweis auszustellen. Nach Übergabe des neuen Dienstausweises ist der alte Dienstausweis durch die Dienstbehörde/Personalstelle einzuziehen und in weiterer Folge zu vernichten.
 (3) Die Gültigkeit des Dienstausweises ist zu befristen.
 (4) Scheidet ein/e öffentlich-rechtlich Bedienstete/r aus dem Dienststand oder ein/e Bedienstete/r aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis von der bisherigen Dienstbehörde/Personalstelle einzuziehen.
-Version since 2024-11-23 (BGBl. II Nr. 321/2024)
+Version since 2024-11-23 (BGBl. II Nr. 321/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266360)
 
 ## § 6 DAV-BMJ
 **Inhalt**
@@ -58,12 +58,12 @@ Version since 2024-11-23 (BGBl. II Nr. 321/2024)
 (4) Folgende Funktionsbezeichnungen sind vorgesehen: Richterin, Richter, Staatsanwältin, Staatsanwalt, Richteramtsanwärterin, Richteramtsanwärter, Diplomrechtspflegerin, Diplomrechtspfleger, Bezirksanwältin, Bezirksanwalt, Justizverwaltung, Exekutivdienst, Betreuungsdienst, Bundeskartellanwältin, Bundeskartellanwalt, stv. Bundeskartellanwältin oder stv. Bundeskartellanwalt.
 (5) Auf der Rückseite (Chipseite) ist gegebenenfalls ein Hinweis auf die Sonderbefugnisse als „Dienstwaffenträgerin“ oder „Dienstwaffenträger“ oder „Gerichtsvollzieherin (§§ 24 ff Exekutionsordnung)“ oder „Gerichtsvollzieher (§§ 24 ff Exekutionsordnung)“ anzuführen. Sollten die zitierten Bestimmungen der Exekutionsordnung geändert werden, bezieht sich die Verweisung auf die in Betracht kommenden Nachfolgebestimmungen.
 (6) Auf der Rückseite (Chipseite) ist gegebenenfalls die Zugehörigkeit von Bediensteten der Aufsichtsbehörde für Verwertungsgesellschaften durch die Anführung „Aufsichtsbehörde für Verwertungsgesellschaften“ auszuweisen.
-Version since 2020-12-03 (BGBl. II Nr. 537/2020)
+Version since 2020-12-03 (BGBl. II Nr. 537/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228088)
 
 ## § 7 DAV-BMJ
 **Gerichtsvollzieherausweis**
 § 7. Der Dienstausweis eines Gerichtsvollziehers oder einer Gerichtsvollzieherin ersetzt den Gerichtsvollzieherausweis und das Abzeichen gemäß § 41 der Geschäftsordnung für die Gerichte I. und II. Instanz, BGBl. Nr. 264/1951.
-Version since 2008-09-01
+Version since 2008-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101452)
 
 ## § 7a DAV-BMJ
 **Sonstige Ausweise**
@@ -75,7 +75,7 @@ ausgestellt werden.
 (2) Für die in Abs. 1 Z 1 genannten Personen sind folgende Funktionsbezeichnungen vorgesehen: Rechtspraktikantin, Rechtspraktikant, Verwaltungspraktikantin, Verwaltungspraktikant, Lehrling.
 (3) Hinsichtlich der in Abs. 1 Z 2 genannten Personen sind die nach der vorliegenden Verordnung den Dienstbehörden oder Personalstellen zukommenden Aufgaben von der Justizbetreuungsagentur wahrzunehmen. Die Justizbetreuungsagentur trägt auch alle mit der Herstellung, Ausgabe und Administrierung von Ausweisen verbundenen Kosten einschließlich jener für den Vertrag mit dem Zertifizierungsdiensteanbieter (vgl. § 60 Abs. 2b BDG 1979). Für die Ausweise ist jeweils die Bereichsbezeichnung ‚Justizbetreuungsagentur‘ zu verwenden. Folgende Funktionsbezeichnungen sind vorgesehen: Betreuungsdienst, Familien- und Jugendgerichtshilfe, Dolmetscherin, Dolmetscher, Expertin, Experte, Verwaltung.
 (4) Personen, die aufgrund einer sonstigen privatrechtlichen Vereinbarung vorübergehend Dienstleistungen für die Justiz erbringen, kann unter sinngemäßer Anwendung der Bestimmungen dieser Verordnung nach Maßgabe der jeweiligen aufgabenmäßigen Erfordernisse für die erforderliche Dauer eine als solche bezeichnete ‚Arbeitskarte‘ für die Zutritts- und Zugangskontrolle zur Verfügung gestellt werden. Die Arbeitskarte entspricht vom optischen Erscheinungsbild den Dienstausweisen (Anlage), jedoch ist abweichend von § 6 Abs. 1 Z 1 lit. b) der Schriftzug ‚Arbeitskarte‘ aufzubringen und entfällt der gemäß § 6 Abs. 1 Z 1 lit. g) vorgesehene Aufdruck ‚Personalnummer‘ samt Nummer. Als Funktionsbezeichnung ist ‚Externe Mitarbeiterin‘ oder ‚Externer Mitarbeiter‘ vorgesehen.
-Version since 2020-12-03 (BGBl. II Nr. 537/2020)
+Version since 2020-12-03 (BGBl. II Nr. 537/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228085)
 
 ## § 8 DAV-BMJ
 **Inkrafttreten und Übergangsbestimmungen**
@@ -86,13 +86,13 @@ Version since 2020-12-03 (BGBl. II Nr. 537/2020)
 (1d) § 2, § 3 Abs. 1, § 6 samt Überschrift, § 7a samt Überschrift sowie die neue Anlage in der Fassung der Verordnung BGBl. II Nr. 537/2020 treten mit dem der Kundmachung der Verordnung folgenden Tag in Kraft. Dienstausweise, die vor diesem Zeitpunkt ausgestellt wurden und nicht den Vorgaben dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 537/2020 entsprechen, behalten ihre Gültigkeit bis zum Ablauf des 31. Dezember 2020.
 (1e) Die §§ 3 Abs. 1 und 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 321/2024 treten mit dem der Kundmachung der Verordnung folgenden Tag in Kraft.
 (2) Die herkömmlichen Dienstausweise (graues Formular) verlieren mit Ablauf des 31. Dezember 2008 ihre Gültigkeit, sofern nicht von der Dienstbehörde der Vermerk „im Ruhestand“ angebracht worden ist. Die mit diesem Vermerk versehenen Dienstausweise (graues Formular) dienen nur mehr dem Nachweis der Identität des Inhabers/der Inhaberin.
-Version since 2024-11-23 (BGBl. II Nr. 321/2024)
+Version since 2024-11-23 (BGBl. II Nr. 321/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266361)
 
 ## Anl. 1 DAV-BMJ
 **Anlage**
 /Dokumente/Bundesnormen/NOR40228091/image001.jpg
 /Dokumente/Bundesnormen/NOR40228091/image002.jpg
-Version since 2020-12-03 (BGBl. II Nr. 537/2020)
+Version since 2020-12-03 (BGBl. II Nr. 537/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228091)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

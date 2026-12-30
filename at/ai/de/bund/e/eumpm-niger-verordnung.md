@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 68/2023. [in force today (official)](htt
 - 1. die Unterstützung der Einrichtung und des Aufbaus eines Zentrums für die Ausbildung der Techniker der Streitkräfte durch Beratung und Ausbildung, auch für Ausbilder,
 - 2. die Unterstützung des Aufbaus von Fachkapazitäten der nigrischen Streitkräfte durch Bereitstellung von Fachschulungen auf Abruf und
 - 3. die Unterstützung der Schaffung und des Aufbaus eines Bataillons für Kommunikation und Befehlsunterstützung durch Schulung und Betreuung seiner Einheiten, seiner Spezialisten und seiner Befehlskette, damit es anschließend zur Unterstützung der Operationen Nigers im Einklang mit den Menschenrechtsnormen und dem humanitären Völkerrecht eingesetzt werden kann.
-Version since 2023-03-18
+Version since 2023-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251621)
 
 ## § 2 EUMPM Niger-Verordnung
 **Befugnisse und Mittel**
@@ -21,12 +21,12 @@ Version since 2023-03-18
 - 4. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen gegen EUMPM Niger oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 5. Maßnahmen zum Schutz und zur Sicherung der EUMPM Niger oder anderer im Rahmen des Einsatzes zu schützender Personen und Sachen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019 betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 5 angewendet werden.
-Version since 2023-03-18
+Version since 2023-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251622)
 
 ## § 3 EUMPM Niger-Verordnung
 **Außerkrafttreten von Rechtsvorschriften**
 § 3. Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesregierung über die Befugnisse der zum Auslandseinsatz nach Afghanistan entsendeten Personen (RSM-Verordnung), BGBl. II Nr. 363/2014, außer Kraft.
-Version since 2023-03-18
+Version since 2023-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251623)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

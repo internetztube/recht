@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 433/2020. [in force today (official)](ht
 (3) Teilnehmer ist die Finanzmarktaufsichtsbehörde. Sie kann sich zur Datenübermittlung eines Auftragsverarbeiters bedienen, den sie dem Bundesminister für Finanzen namhaft machen muss. Die Beendigung des Auftragsverarbeitungsverhältnisses ist dem Bundesminister für Finanzen unverzüglich mitzuteilen.
 (4) Elektronisch zu übermitteln ist eine Liste aller Einrichtungen, welche zum 1. Oktober 2020 über eine Genehmigung aufgrund eines der in § 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001 in der jeweils geltenden Fassung, genannten Gesetzes verfügen. Die Übermittlung der Liste hat erstmals bis zum 30. Oktober 2020 zu erfolgen.
 (5) Alle nach dem 1. Oktober 2020 erfolgenden Änderungen sind innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Dabei ist das Datum der Änderung anzugeben.
-Version since 2020-10-09
+Version since 2020-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226856)
 
 ## § 2 DVZ
 **Übermittlung von Daten eines Revisionsverbands**
@@ -18,7 +18,7 @@ Version since 2020-10-09
 (3) Teilnehmer ist der Revisionsverband. Er kann sich zur Datenübermittlung eines Auftragsverarbeiters bedienen, den er dem Bundesminister für Finanzen namhaft machen muss. Die Beendigung des Auftragsverarbeitungsverhältnisses ist dem Bundesminister für Finanzen unverzüglich mitzuteilen.
 (4) Elektronisch zu übermitteln ist eine Liste aller dem Revisionsverband am 1. Oktober 2020 angehörenden Bauvereinigungen. Die Übermittlung der Liste hat erstmals bis zum 30. Oktober 2020 zu erfolgen.
 (5) Alle nach dem 1. Oktober 2020 erfolgenden Änderungen sind innerhalb einer Woche ab der Änderung elektronisch zu übermitteln. Dabei ist das Datum der Änderung anzugeben.
-Version since 2020-10-09
+Version since 2020-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226857)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

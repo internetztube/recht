@@ -17,7 +17,7 @@ Ordinance, first published BGBl. II Nr. 77/2026. [in force today (official)](htt
   - f) Brenner Straße B 182 im gesamten Bereich;
 - 4. an allen Samstagen vom 4. Juli 2026 bis einschließlich 5. September 2026 jeweils in der Zeit von 8 bis 15 Uhr auf der Ost Autobahn A 4 vom Knoten Schwechat bis zur Staatsgrenze Nickelsdorf in beiden Fahrtrichtungen, ausgenommen Ziel- und Quellverkehre nach und aus den Bezirken Neusiedl am See, Eisenstadt, Eisenstadt-Umgebung, Rust, Mattersburg, Bruck an der Leitha, Gänserndorf und Korneuburg
 verboten.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276924)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Fahrverbotskalender 2026
@@ -28,12 +28,12 @@ NOTE: in force only until 2026-12-31
 - 4. Fahrten, deren Ziel in Deutschland liegt oder über Deutschland erreicht wird, wenn sie während des Zeitraumes gemäß § 1 Z 1 auf der Inntalautobahn A 12 oder Brennerautobahn A 13 durchge-führt werden und glaubhaft gemacht wird, dass sie von bestehenden Fahrverboten in Deutschland ausgenommen sind;
 - 5. Fahrten, deren Ziel in Italien liegt oder über Italien erreicht wird, wenn sie während des Zeitraumes gemäß § 1 Z 2 auf der Inntalautobahn A 12 oder Brennerautobahn A 13 durchgeführt werden und glaubhaft gemacht wird, dass sie von bestehenden Fahrverboten in Italien ausgenommen sind.
 (2) Ausgenommen von den in § 1 Z 3 und 4 genannten Fahrverboten sind Fahrten mit Leerfahrzeugen in der Zeit bis 10 Uhr bis zum Wohnsitz des Lenkers, Sitz des Firmenunternehmens, Güterterminals, Lkw-Hofes, dauernden Standort des Fahrzeuges oder jenem Standort, an dem der Unternehmer dem Lenker eine entsprechende Rückfahrtmöglichkeit mit öffentlichen Verkehrsmitteln oder einem Firmenkraftfahrzeug bereitstellt.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276925)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Fahrverbotskalender 2026
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276926)
 NOTE: in force only until 2026-12-31
 
 ---

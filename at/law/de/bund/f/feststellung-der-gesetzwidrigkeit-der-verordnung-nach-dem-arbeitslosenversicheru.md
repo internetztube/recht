@@ -4,6 +4,8 @@ short: "Feststellung der Gesetzwidrigkeit der Verordnung nach dem Arbeitslosenve
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 194/2024"
 source_id: "20012641"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012641"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

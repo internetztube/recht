@@ -4,6 +4,8 @@ short: "Geltendmachung von Ansprüchen aus Dienstverhältnissen von Arbeitern in
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. Nr. 210/1949"
 source_id: "20010689"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010689"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

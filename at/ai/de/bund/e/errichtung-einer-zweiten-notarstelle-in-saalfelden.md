@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 694/1992. [in force today (official)](https
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Saalfelden am Steinernen Meer
 Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. Februar 1994 eine weitere Notarstelle mit dem Amtssitz in Saalfelden am Steinernen Meer errichtet.
-Version since 1992-11-14
+Version since 1992-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12036225)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

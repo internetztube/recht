@@ -12,7 +12,7 @@ Folgende Themenbereiche sind Prüfungsgegenstand für das Prüfungsgebiet „Gru
 - 6. Glaubensgemeinschaften im Burgenland;
 - 7. Herausragende Persönlichkeiten der Geschichte des Burgenlandes;
 - 8. Historische Gebäude und Denkmäler im Burgenland.
-Version since 2006-07-21
+Version since 2006-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007046)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

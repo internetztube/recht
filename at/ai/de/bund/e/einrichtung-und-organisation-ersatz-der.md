@@ -5,21 +5,21 @@ Ordinance, first published BGBl. II Nr. 400/2010. [in force today (official)](ht
 ## § 1 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Einsetzung des Beirats**
 § 1. Bei der KommAustria (§ 1 KOG) wird ein Beirat zur Bewertung der Angebotsvielfalt und -konzepte (Public-Value-Beirat) eingesetzt.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123352)
 
 ## § 2 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Aufgaben**
 § 2. Aufgabe des Beirats ist die Abgabe von Stellungnahmen
 - 1. zur Frage, ob ein neues Angebot des Österreichischen Rundfunks im Sinne von § 6 Abs. 1 und 2 ORFG aus publizistischer Sicht zur wirksamen Erbringung des öffentlich-rechtlichen Kernauftrags sowie der besonderen, im Gesetz geregelten Aufträge unter Berücksichtigung der in § 4 Abs. 2 bis 6 sowie § 10 ORF-G geregelten besonderen Anforderungen an den öffentlich-rechtlichen Rundfunk zweckmäßig erscheint sowie zur Frage der voraussichtlichen Auswirkungen auf die Angebotsvielfalt für die Seher, Hörer und Nutzer (§ 6a Abs. 4 Z 1 ORF-G) und
 - 2. in Verfahren, in denen durch die KommAustria festzustellen ist, ob ein vom ORF bereitgestelltes Angebot oder ein veranstaltetes Programm dem durch die §§ 4b bis 4f ORF-G und die Angebotskonzepte (§ 5a), einschließlich allfälliger nach § 6b Abs. 2 leg. cit. erteilter Auflagen, gezogenen Rahmen entsprechen (§ 6c Abs. 3 ORF-G).
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123353)
 
 ## § 3 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Zusammensetzung des Beirats**
 § 3. (1) Dem Beirat gehören fünf von der Bundesregierung für die Dauer von fünf Jahren bestellte Mitglieder an. Die Beiratsmitglieder haben über die Lehrbefugnis an einer in- oder ausländischen Universität oder eine sonstige hervorragende fachliche Qualifikation zu verfügen und sollen sich aufgrund ihrer bisherigen wissenschaftlichen Tätigkeit durch besondere Kenntnisse im Bereich des Medienrechts, der Medienwissenschaften oder der Wirtschaftswissenschaften auszeichnen. Eine Wiederbestellung ist zulässig.
 (2) Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (3) Der Beirat wählt aus seiner Mitte eine/n Vorsitzende/n und eine/n Stellvertreter/in auf fünf Jahre. Eine einmalige Wiederwahl ist zulässig.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123354)
 
 ## § 4 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Beginn und Ende der Funktionsperiode**
@@ -29,7 +29,7 @@ Version since 2010-12-01
 - 2. durch Tod,
 - 3. durch Verzicht auf die Funktion.
 (3) Scheidet ein Mitglied vor Ablauf seiner Funktionsperiode aus, so hat der Beirat dies dem Bundeskanzler mitzuteilen und es ist von der Bundesregierung (§ 6c Abs. 1 Satz 2 ORF-G) ein neues Mitglied für den Rest der Funktionsperiode zu bestellen.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123355)
 
 ## § 5 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Einberufung der Sitzungen**
@@ -37,7 +37,7 @@ Version since 2010-12-01
 (2) Die Sitzungen des Beirats sind nicht öffentlich.
 (3) Die Einladung zur Sitzung soll – soweit der Beirat nichts Anderes beschließt – spätestens eine Woche vor dem Sitzungstermin den Mitgliedern zugestellt werden und hat die vorläufige Tagesordnung zu enthalten.
 (4) Der Beirat kann beschließen, zu seinen Sitzungen, soweit es erforderlich ist, weitere Experten oder Expertinnen, die keine Mitglieder des Beirats sind, zur fachlichen Erörterung eines Tagesordnungspunktes bzw. sonstige Auskunftspersonen beizuziehen.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123356)
 
 ## § 6 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Vorsitz, Leitung, Beschlussfassung**
@@ -50,7 +50,7 @@ Version since 2010-12-01
 (7) Der Beirat kann zu seinen Sitzungen, soweit es erforderlich ist, Mitglieder der KommAustria beiziehen.
 (8) Dem Vorsitz obliegt die Vertretung des Beirates nach außen, sofern der Beirat nicht im Einzelfall anderes bestimmt.
 (9) Der Vorsitz führt die laufenden Geschäfte des Beirates und sorgt für die Durchführung der Beschlüsse. Er bedient sich bei der Erfüllung seiner Aufgaben der Geschäftsstelle.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123357)
 
 ## § 7 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Geschäftsstelle**
@@ -64,12 +64,12 @@ Version since 2010-12-01
 - 6. die Arbeitsunterlagen zu dokumentieren;
 - 7. die Stellungnahmen und Berichte des Beirates unter Anleitung des Vorsitzes vorzubereiten;
 - 8. die Reiseaufwendungen und Aufwandsentschädigungen zu administrieren.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123358)
 
 ## § 8 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Öffentlichkeitsarbeit**
 § 8. Über konkrete Angelegenheiten der Aufgabenerfüllung sind Auskünfte an Medien – sofern der Beirat nichts Anderes beschließt – dem Vorsitz vorbehalten; der Beirat kann in solchen Angelegenheiten jedoch auch Vertraulichkeit vereinbaren.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123359)
 
 ## § 9 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes**
@@ -79,12 +79,12 @@ Version since 2010-12-01
 (4) Durch die Vergütung gemäß Abs. 2 und 3 wird sämtlicher Zeit- und Arbeitsaufwand abgegolten.
 (5) Für Mitglieder, die in einem aktiven öffentlich-rechtlichen Dienstverhältnis zum Bund stehen, gilt der Ersatz gemäß Abs. 2 und 3 als Vergütung gemäß § 25 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010.
 (6) Die Kosten des Beirats gelten als Aufwand in Erfüllung der Aufgaben der KommAustria nach § 2 Abs. 1 Z 9 KOG idF BGBl. I Nr. 50/2010 und der Aufgaben der RTR-GmbH nach § 17 Abs. 1 Z 1 und 2 KOG idF BGBl. I Nr. 50/2010.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123360)
 
 ## § 10 Einrichtung und Organisation, Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes
 **Inkrafttreten**
 § 10. Diese Verordnung tritt am 1. Dezember 2010 in Kraft.
-Version since 2010-12-01
+Version since 2010-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123361)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

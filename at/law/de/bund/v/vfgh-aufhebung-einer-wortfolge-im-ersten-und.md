@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung einer Wortfolge im ersten und zweiten Satz des § 148i Ab
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 111/2006"
 source_id: "20004837"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004837"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

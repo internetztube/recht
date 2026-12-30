@@ -11,7 +11,7 @@ Federal act, first published BGBl. I Nr. 24/2020. [in force today (official)](ht
 (5) Der Kreditgeber soll dem Verbraucher ein Gespräch über die Möglichkeit einer einvernehmlichen Regelung und über mögliche Unterstützungsmaßnahmen anbieten. Für dieses können auch Fernkommunikationsmittel genutzt werden.
 (6) Kommt eine einvernehmliche Regelung für den Zeitraum nach dem 31. Jänner 2021 nicht zustande, so verlängert sich die Vertragslaufzeit um zehn Monate. Die jeweilige Fälligkeit der vertraglichen Leistungen wird um diese Frist hinausgeschoben. Der Kreditgeber hat dem Verbraucher eine Ausfertigung des Vertrags zur Verfügung zu stellen, in der die vereinbarten Vertragsänderungen oder die sich aus dem ersten Satz sowie aus Abs. 1 erster Satz ergebenden Vertragsänderungen berücksichtigt sind.
 (7) Die vorstehenden Absätze gelten auch für Kleinstunternehmen im Sinn von Art. 2 Abs. 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. L 124 vom 20.5.2003, S. 36, als Kreditnehmer, sofern der Kreditvertrag vor dem 15. März 2020 geschlossen wurde und das Unternehmen infolge von Umständen, die auf die COVID-19-Pandemie zurückzuführen sind, die Leistungen nicht erbringen kann oder dem Unternehmen die Erbringung der Leistungen ohne Gefährdung der wirtschaftlichen Grundlagen seines Erwerbsbetriebs nicht möglich wäre.
-Version since 2020-10-15 (BGBl. I Nr. 113/2020)
+Version since 2020-10-15 (BGBl. I Nr. 113/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226680)
 
 ## § 9 2. COVID-19-JuBG
 **Aussetzung der Insolvenzantragspflicht bei Überschuldung**
@@ -19,12 +19,12 @@ Version since 2020-10-15 (BGBl. I Nr. 113/2020)
 (2) Während des in Abs. 1 genannten Zeitraums ist ein Insolvenzverfahren auf Antrag eines Gläubigers nicht zu eröffnen, wenn der Schuldner überschuldet, aber nicht zahlungsunfähig ist.
 (3) Ist der Schuldner bei Ablauf des 30. Juni 2021 überschuldet, so hat er die Eröffnung des Insolvenzverfahrens ohne schuldhaftes Zögern, spätestens aber innerhalb von 60 Tagen nach Ablauf des 30. Juni 2021 oder 120 Tage nach Eintritt der Überschuldung, je nachdem welcher Zeitraum später endet, zu beantragen. Unberührt bleibt die Verpflichtung des Schuldners, bei Eintritt der Zahlungsunfähigkeit die Eröffnung des Insolvenzverfahrens zu beantragen.
 (4) Während des in Abs. 1 genannten Zeitraums entfällt die an die Überschuldung anknüpfende Haftung gemäß § 84 Abs. 3 Z 6 AktG.
-Version since 2021-03-25 (BGBl. I Nr. 48/2021)
+Version since 2021-03-25 (BGBl. I Nr. 48/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231655)
 
 ## § 10 2. COVID-19-JuBG
 **Überbrückungskredite**
 § 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
-Version since 2021-01-01 (BGBl. I Nr. 48/2021)
+Version since 2021-01-01 (BGBl. I Nr. 48/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231657)
 
 ## § 17 2. COVID-19-JuBG
 **VII. Hauptstück**
@@ -43,7 +43,7 @@ Version since 2021-01-01 (BGBl. I Nr. 48/2021)
 (12) § 17 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 246/2021 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (13) § 17 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2022 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (14) § 17 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2022 tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-Version since 2022-12-31 (BGBl. I Nr. 224/2022)
+Version since 2022-12-31 (BGBl. I Nr. 224/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249083)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

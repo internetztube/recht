@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 70/2017. [in force today (official)](https:
 **§ 1**
 **Bezeichnung als Grundwasserschongebiet**
 Zum Schutz der bestehenden Brunnenanlagen des Wasserverbandes Südliches Burgenland I in Oberwart, Unterwart und Rotenturm sowie zur Sicherung der Grundwasservorkommen zur Trink- und Nutzwasserversorgung im Verbandsbereich wird in den Gemeinden Oberwart, Unterwart und Rotenturm das in den im § 2 dieser Verordnung bezeichneten Anlagen dargestellte Grundwasserschongebiet, im Folgenden kurz als Schongebiet bezeichnet, bestimmt.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019690)
 
 ## § 2 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 2**
 **Geltungsbereich**
 (1) Das Schongebiet erstreckt sich über Teile der Katastralgemeinden Oberwart, Unterwart und Rotenturm. In der Anlage 1 dieser Verordnung sind die Außengrenzen des Schongebietes durch eine Übersichtskarte im Maßstab 1 : 15 000 darstellt. Die parzellenscharfe Abgrenzung des Schongebietes ist im als Anlage 2 bezeichneten Katasterlageplan Nordwest im Maßstab 1 : 2 500 und im Katasterlageplan Südost im Maßstab 1 : 2 500 dieser Verordnung dargestellt, wobei die das Schongebiet begrenzenden Grundstücke im Schongebiet liegen. Die Größe des Schongebiets beträgt ca. 594 ha.
 (2) Soweit im räumlichen Geltungsbereich gemäß Abs. 1 strengere Anordnungen gemäß § 34 Abs. 1 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 58/2017, mit Bescheid getroffen wurden oder werden (Brunnenschutzgebiete), gehen diese Anordnungen den Bestimmungen dieser Schongebietsverordnung vor.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019691)
 
 ## § 3 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 3**
@@ -42,7 +42,7 @@ in medienbeständigen und dicht verschließbaren Stahl- oder Kunststoffbehälter
 - 12. die Errichtung oder die wesentliche Abänderung von Anlagen zur Lagerung von Jauche, Gülle oder Festmist sowie die Anlage von Felddüngerlagerstätten;
 - 13. die Erweiterung und Errichtung von Inertabfall- und Bodenaushubdeponien gemäß Deponieverordnung 2008 - DVO 2008, BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016;
 - 14. die Errichtung oder wesentliche Änderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 10 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 10 625 Mastgeflügelplätze, 350 Mastschweinplätze oder 112 Sauenplätze vorgesehen hat.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019692)
 
 ## § 4 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 4**
@@ -51,7 +51,7 @@ Im Schongebiet (§ 2) unterliegen folgende Maßnahmen unter Vorlage von Plänen 
 - 1. die flächenhafte, landwirtschaftliche Bodenbearbeitung ab einer Tiefe von 80 cm unter Geländeoberkante;
 - 2. die Errichtung oder Erweiterung von Friedhöfen, Camping- und Mobilheimplätzen, Sportplätzen und Golfplätzen;
 - 3. die Durchführung von Großveranstaltungen außerhalb von Gebäuden jeglicher Art mit mehr als 2 000 zu erwartenden Besuchern oder besonderem Gefährdungspotential, wie z. B. Motorsport-veranstaltungen.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019693)
 
 ## § 5 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 5**
@@ -74,13 +74,13 @@ Die Aufzeichnungen sind mindestens zehn Jahre aufzubewahren und der Behörde auf
 - 9. die Ausbringung von Abwässern, Klärschlamm, Müllkompost und Senkgrubenräumgut;
 - 10. die Verwendung der Wirkstoffe Terbuthylazin und Metazachlor;
 - 11. die Errichtung von Wasser-Wasser-Wärmepumpen, ausgenommen jedoch für Einfamilienhäuser.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019694)
 
 ## § 6 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 6**
 **Strafbestimmungen**
 Übertretungen der §§ 3, 4 und 5 dieser Verordnung werden gemäß § 137 Abs. 1 Z 15 und Abs. 3 Z 4 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 58/2017, bestraft.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019695)
 
 ## § 7 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 7**
@@ -88,7 +88,7 @@ Version since 2017-12-21
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die in § 2 Abs. 1 genannten Anlagen 1 und 2 bilden einen wesentlichen Bestandteil dieser Verordnung und werden gemäß § 10 des Bgld. Verlautbarungsgesetzes 2015 - Bgld. VerlautG 2015, LGBl. Nr. 65/2014, kundgemacht.
 Sie sind für die Dauer der Wirksamkeit dieser Verordnung bei den Gemeindeämtern Oberwart, Unterwart und Rotenturm, bei der Bezirkshauptmannschaft Oberwart sowie bei der für die Vollziehung des WRG 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung sind die Anlagen 1 und 2 auch im Internet unter http://e.government.bgld.gv.at/landesrecht abrufbar.
-Version since 2017-12-21
+Version since 2017-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019696)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

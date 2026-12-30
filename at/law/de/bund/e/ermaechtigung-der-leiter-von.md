@@ -4,6 +4,8 @@ short: "Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG z
 type: "verordnungen"
 first_published: "BGBl. II Nr. 2/2007"
 source_id: "20005208"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005208"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

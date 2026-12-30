@@ -5,8 +5,8 @@ Ordinance, first published BGBl. II Nr. 309/2004. [in force today (official)](ht
 Open the part you need:
 
 - [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/1.md): 1. Abschnitt: Allgemeine Bestimmungen · Begriffsbestimmungen · Explosionsfähige Atmosphären und explosionsgefährdete Bereiche · Ermittlung und Beurteilung der Explosionsgefahren · Explosionsschutzdokument · Information, Unterweisung, Arbeitsfreigabe · Prüfunge …
-- [§ 11 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/2.md): Primärer Explosionsschutz: · Einstufen und Kennzeichnen explosionsgefährdeter Bereiche (Zonen) · Bauliche Ausführung von explosionsgefährdeten Bereichen · Sekundärer Explosionsschutz: Vermeiden von Zündquellen · Anforderungen an elektrische Anlagen und an Gege …
-- [§ 19 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/3.md): Bohr- und Behandlungsarbeiten · Konstruktiver Explosionsschutz: Begrenzung der Auswirkung von Explosionen · 3. Abschnitt: Übergangs- und Schlussbestimmungen · Schlussbestimmungen
+- [§ 11 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/2.md): Primärer Explosionsschutz: · Einstufen und Kennzeichnen explosionsgefährdeter Bereiche (Zonen) · Bauliche Ausführung von explosionsgefährdeten Bereichen · Sekundärer Explosionsschutz: Vermeiden von Zündquellen · Anforderungen an elektrische Anlagen und an Gege …
+- [§ 18 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/3.md): Untertagebauarbeiten · Bohr- und Behandlungsarbeiten · Konstruktiver Explosionsschutz: Begrenzung der Auswirkung von Explosionen · 3. Abschnitt: Übergangs- und Schlussbestimmungen · Schlussbestimmungen
 - [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vexat/4.md): Anhang
 
 ---

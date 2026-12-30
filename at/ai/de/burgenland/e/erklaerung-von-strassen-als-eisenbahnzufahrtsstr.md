@@ -79,7 +79,7 @@ Bahnhöfe
 **G. Im Bezirk Jennersdorf**
 Bahnhof
 (aufgelassen gem. der Verordnung LGBl. Nr. 50/1979)
-Version since 2012-08-15 (LGBl. Nr. 63/2012)
+Version since 2012-08-15 (LGBl. Nr. 63/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013695)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

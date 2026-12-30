@@ -4,6 +4,8 @@ short: "Unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialvers
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. Nr. 832/1992"
 source_id: "10008799"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008799"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

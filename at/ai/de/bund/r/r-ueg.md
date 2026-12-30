@@ -7,7 +7,7 @@ Federal constitutional act, first published StGBl. Nr. 6/1945. [in force today (
 (2) Die Bundesregierung kann durch Kundmachung feststellen, welche Rechtsvorschriften im Sinne des Abs. 1 als aufgehoben zu gelten haben. Alle Gerichte und Verwaltungsbehörden sind an die Feststellungen einer solchen Kundmachung gebunden.
 (3) Die Kundmachung kann auch bestimmen, ob und in welchem Umfang frühere Rechtsvorschriften an Stelle der aufgehobenen in Geltung treten.
 (4) Die Kundmachungen sind im Bundesgesetzblatt zu verlautbaren.
-Version since 2004-01-01 (BGBl. I Nr. 100/2003)
+Version since 2004-01-01 (BGBl. I Nr. 100/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045884)
 Decisions (5 of 5):
 - [VfGH WV1/2017](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/11/JFT_20171130_17WV00001_00.md) 2017-11-30: Abweisung eines Antrags auf Aufhebung einer Kundmachung der Bundesregierung über die Wiederverlautbarung von Rechtsvorschriften über Verschollenheit und das Verfahren zum Zwecke der Todeserklärung und der Beweisführung des Todes; keine Über … | cites: … en all jene Gesetzes und Verordnungen nach dem 1. Mai 1945 weiterhin in Geltung gesetzt worden, die nach dem 13. März 1938 für die Republik Österreich oder ihre Teilbereiche erlassen worden seien, soweit sie nicht gemäß §1 R-ÜG mit dem Bestand eines freien und unabhängigen Staates Österreich oder mit den Grundsätzen einer echten Demokratie unvereinbar gewesen seien.
 - [VfGH G454/97](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1998/06/JFT_10019381_97G00454_00.md) 1998-06-19 [before current version]: Gleichheitswidrigkeit der im EnergiewirtschaftsG idF der VereinfachungsV vorgesehenen Möglichkeit jederzeitiger Untersagung angezeigter Gasversorgungsanlagen durch den Bundesminister; Umdeutung des ausdrücklich festgelegten Untersagungsrech … | cites: … 3409/1958, 3640/1959, 4320/1962, 5801/1968, 8203/1977, 8434/1978) - nicht doch mit den Grundsätzen einer echten Demokratie unvereinbar wäre oder gar typisches Gedankengut des Nationalsozialismus enthalte, sodaß sie nach §1 R-ÜG aufgehoben wurde.
@@ -18,7 +18,7 @@ Decisions (5 of 5):
 
 ## § 2 R-ÜG
 § 2. Alle übrigen Gesetze und Verordnungen, die nach dem 13. März 1938 für die Republik Österreich oder ihre Teilbereiche erlassen wurden, werden bis zur Neugestaltung der einzelnen Rechtsgebiete als österreichische Rechtsvorschriften in vorläufige Geltung gesetzt.
-Version since 1945-04-10
+Version since 1945-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003339)
 Decisions (8 of 19):
 - [VfGH WV1/2017](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/11/JFT_20171130_17WV00001_00.md) 2017-11-30: Abweisung eines Antrags auf Aufhebung einer Kundmachung der Bundesregierung über die Wiederverlautbarung von Rechtsvorschriften über Verschollenheit und das Verfahren zum Zwecke der Todeserklärung und der Beweisführung des Todes; keine Über … | cites: 2.5.2.2. Durch §2 R-ÜG wurden Gesetze und Verordnungen nach dem 1. Mai 1945 – soweit sie nicht gemäß §1 R-ÜG mit dem Bestand eines freien und unabhängigen Staates Österreich oder mit den Grundsätzen einer echten Demokratie unvereinbar waren – in vorläufige Geltung gesetzt, wenn sie …
 - [VwGH 2002/18/0186](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/01/JWT_2002180186_20060117X00.md) 2006-01-17: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung unbestimmter Begriffe VwRallg3/4 Verwaltungsrecht Internationales Rechtsbeziehungen zum Ausland VwRallg12 | cites: Gemäß § 8 des im Hinblick auf § 2 R-ÜG, StGBl. Nr. 6/1945, im Zeitpunkt dieser Namensfeststellung geltenden Gesetzes über die Änderung von Familiennamen und Vornamen vom 5. Jänner 1938, dRGBl. I, 9 - dieses Gesetz trat mit Inkrafttreten des Namensänderungsgesetzes, BGBl. Nr. 195/1988, (am 1. Juni …
@@ -33,11 +33,11 @@ Decisions (8 of 19):
 ## § 4 R-ÜG
 § 4. (1) Dieses Verfassungsgesetz tritt rückwirkend mit 10. April 1945 in Kraft. Die Kundmachungen gemäß § 1, Abs. (2), können jedoch für die Aufhebung einzelner Rechtsvorschriften auch einen anderen Zeitpunkt bestimmen.
 (2) Der Titel, § 1 Abs. 2 und 4 und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 treten mit 1. Jänner 2004 in Kraft. Zugleich tritt § 3 außer Kraft.
-Version since 2003-11-22 (BGBl. I Nr. 100/2003)
+Version since 2003-11-22 (BGBl. I Nr. 100/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045885)
 
 ## § 5 R-ÜG
 § 5. Mit der Vollziehung dieses Verfassungsgesetzes ist die Bundesregierung betraut.
-Version since 2004-01-01 (BGBl. I Nr. 100/2003)
+Version since 2004-01-01 (BGBl. I Nr. 100/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045886)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

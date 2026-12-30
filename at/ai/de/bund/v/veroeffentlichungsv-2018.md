@@ -6,19 +6,19 @@ Ordinance, first published BGBl. II Nr. 13/2018. [in force today (official)](htt
 **Veröffentlichung der Berichte über die Einräumung von Aktienoptionen**
 § 1. (1) Jeder Emittent von Aktien, die zum amtlichen Handel zugelassen sind, hat den Bericht über die Einräumung von Aktienoptionen gemäß § 95 Abs. 6, § 98 Abs. 3, § 153 Abs. 4, § 159 Abs. 2 Z 3 und Abs. 3 und § 171 Abs. 1 letzter Satz AktG innerhalb der dort genannten Fristen gemäß § 119 Abs. 7 BörseG 2018 zu veröffentlichen. In den Berichten gemäß § 159 Abs. 3 und § 171 Abs. 1 letzter Satz AktG sind Tag und Inhalt des Ermächtigungsbeschlusses der Hauptversammlung anzugeben.
 (2) Die zu veröffentlichenden Angaben sind der Finanzmarktaufsichtsbehörde (FMA) und dem zuständigen Börseunternehmen unverzüglich mitzuteilen.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200207)
 
 ## § 2 VeröffentlichungsV 2018
 **Veröffentlichung des Hauptversammlungsbeschlusses zum Rückerwerb eigener Aktien nach § 65 Abs. 1 Z 4, 6 oder 8 AktG sowie eines allfälligen Ermächtigungsbeschlusses zu ihrer Veräußerung**
 § 2. (1) Jeder Emittent im Sinne des § 1 hat Tag und Inhalt des (Ermächtigungs)Beschlusses der Hauptversammlung zum Rückerwerb eigener Aktien nach § 65 Abs. 1 Z 4, 6 oder 8 AktG unverzüglich gemäß § 119 Abs. 7 BörseG 2018 zu veröffentlichen. Dasselbe gilt für einen allfälligen Ermächtigungsbeschluss der Hauptversammlung zur Veräußerung danach erworbener eigener Aktien.
 (2) Die zu veröffentlichenden Angaben sind der FMA und dem zuständigen Börseunternehmen unverzüglich mitzuteilen.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200208)
 
 ## § 3 VeröffentlichungsV 2018
 **Veröffentlichung des Beschlusses über eine andere Art der Veräußerung eigener Aktien als über die Börse oder durch ein öffentliches Angebot**
 § 3. (1) Jeder Emittent im Sinne des § 1 hat den Beschluss der Hauptversammlung nach § 65 Abs. 1b AktG über eine andere Art der Veräußerung eigener Aktien als über die Börse oder durch ein öffentliches Angebot unverzüglich gemäß § 119 Abs. 7 BörseG 2018 zu veröffentlichen. Dasselbe gilt für den Beschluss der Hauptversammlung, mit dem der Vorstand zu einer solchen anderen Art der Veräußerung eigener Aktien ermächtigt wird, sowie für den diese Ermächtigung ausnützenden Vorstandsbeschluss.
 (2) Die zu veröffentlichenden Angaben sind der FMA und dem zuständigen Börseunternehmen unverzüglich mitzuteilen.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200209)
 
 ## § 4 VeröffentlichungsV 2018
 **Veröffentlichung der geplanten Durchführung eines auf § 65 Abs. 1 Z 4, 6 oder 8 AktG gestützten Rückerwerbsprogramms sowie einer geplanten Wiederveräußerung danach erworbener eigener Aktien**
@@ -27,7 +27,7 @@ Version since 2018-01-19
 (3) Falls der Rückerwerb und/oder die Veräußerung eigener Aktien nur mit Zustimmung des Aufsichtsrats durchgeführt werden darf, entsteht die Veröffentlichungspflicht erst dann, wenn entsprechende Beschlüsse des Vorstands und des Aufsichtsrats vorliegen, es sei denn, dass bereits zu einem früheren Zeitpunkt die überwiegende Wahrscheinlichkeit für die Ausnützung der Hauptversammlungsermächtigung besteht.
 (4) Eine allfällige Rücknahme des Vorstands- oder Aufsichtsratsbeschlusses gemäß Abs. 2 oder 3 ist unverzüglich gemäß § 119 Abs. 7 BörseG 2018 zu veröffentlichen.
 (5) Die zu veröffentlichenden Angaben sind der FMA und dem zuständigen Börseunternehmen unverzüglich mitzuteilen.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200210)
 
 ## § 5 VeröffentlichungsV 2018
 **Veröffentlichung des Rückerwerbsprogramms und/oder der beabsichtigten Veräußerung eigener Aktien**
@@ -44,13 +44,13 @@ Version since 2018-01-19
 - 9. Anzahl und Aufteilung der einzuräumenden oder bereits eingeräumten Aktienoptionen auf Arbeitnehmer, leitende Angestellte und auf die einzelnen Organmitglieder der Gesellschaft oder eines mit ihr verbundenen Unternehmens unter Angabe der jeweils beziehbaren Anzahl an Aktien, falls der Emittent Aktienoptionen in der Frist des § 65 Abs. 1 Z 8 AktG einzuräumen beabsichtigt oder sie bereits eingeräumt hat.
 (3) Die zu veröffentlichenden Angaben sind der FMA und dem zuständigen Börseunternehmen unverzüglich nach deren Festlegung mitzuteilen.
 (4) Beabsichtigt der Emittent, die Veröffentlichungspflichten gemäß §§ 6 und 7 durch die Veröffentlichung von Angaben über eine öffentlich zugängliche Seite im Internet zu erfüllen, so hat er in der Veröffentlichung nach Abs. 1 sowie in der Mitteilung nach Abs. 3 auf diesen Umstand hinzuweisen und die Bezug habende Internet-Adresse in der Veröffentlichung sowie in der Mitteilung anzugeben.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200211)
 
 ## § 6 VeröffentlichungsV 2018
 **Veröffentlichung von Änderungen**
 § 6. (1) Ändert der Emittent seine Entscheidungen betreffend die Angaben in § 5 Abs. 2 Z 3 bis 9, sind die Änderungen unverzüglich zu veröffentlichen. Betrifft die Änderung Aktienoptionen, so ist sowohl das Ausmaß der bisher eingeräumten oder geplanten Aktienoptionen als auch das Ausmaß der weiteren oder neu eingeräumten oder geplanten Aktienoptionen bekannt zu geben. Die Verpflichtung zur Veröffentlichung besteht unabhängig davon, ob die Änderung gesellschaftsrechtlich oder kapitalmarktrechtlich zulässig ist.
 (2) Die zu veröffentlichenden Angaben sind der FMA und dem zuständigen Börseunternehmen unverzüglich mitzuteilen. Der Veröffentlichungspflicht gegenüber dem anlagesuchenden Publikum kann auf einer öffentlich zugänglichen Seite im Internet entsprochen werden; diesfalls ist § 5 Abs. 4 zu beachten.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200212)
 
 ## § 7 VeröffentlichungsV 2018
 **Veröffentlichung der im Rahmen eines Rückerwerbsprogramms und/oder der Veräußerung eigener Aktien durchgeführten Transaktionen**
@@ -63,27 +63,27 @@ Version since 2018-01-19
 Der Emittent hat die zu veröffentlichenden Angaben spätestens einen Börsetag vor der Veröffentlichung der FMA und dem zuständigen Börseunternehmen in standardisierter, elektronisch lesbarer Form mitzuteilen. Die Datenträger oder sonstigen Übermittlungsarten müssen bestimmten, von der FMA im Einvernehmen mit dem zuständigen Börseunternehmen bekannt gegebenen Mindestanforderungen entsprechen. Die Mitteilung an die FMA und das zuständige Börseunternehmen kann auf Kosten und unter der Verantwortung des Emittenten auch durch geeignete Dritte erfolgen. Der Veröffentlichungspflicht gegenüber dem anlagesuchenden Publikum kann auf einer öffentlich zugänglichen Seite im Internet entsprochen werden; diesfalls ist § 5 Abs. 4 zu beachten.
 (3) Zusätzlich hat eine dem Abs. 2 entsprechende Mitteilung und Veröffentlichung zu erfolgen, wenn seit der letzten Veröffentlichung mehr als 0,1% vom Grundkapital, gegliedert nach den vom Rückerwerb und/oder von der Veräußerung betroffenen Aktiengattungen, börslich oder außerbörslich rückerworben und/oder veräußert werden. Diese Mitteilung und Veröffentlichung hat an dem der Überschreitung dieser Grenze folgenden Börsetag zu erfolgen.
 (4) Eine weitere, dem Abs. 2 Z 1 bis 4 entsprechende Mitteilung und Veröffentlichung hat nach Beendigung des Rückerwerbsprogramms und/oder der Veräußerung eigener Aktien zu erfolgen.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200213)
 
 ## § 8 VeröffentlichungsV 2018
 **Einschaltung von Tochterunternehmen oder Dritten**
 § 8. Die Mitteilungs- und Veröffentlichungspflichten nach dieser Verordnung treffen den Emittenten auch für den Fall, dass der Rückerwerb und/oder die Veräußerung durch ein Tochterunternehmen des Emittenten oder durch einen Dritten auf Rechnung des Emittenten oder eines seiner Tochterunternehmen erfolgt (§ 66 Abs. 1 AktG).
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200214)
 
 ## § 9 VeröffentlichungsV 2018
 **Verhältnis zur Ad-hoc-Publizität**
 § 9. Werden Tatsachen, die eine Veröffentlichungspflicht nach § 4 oder § 6 dieser Verordnung auslösen, unter Bezugnahme auf Art. 17 der Verordnung (EU) Nr. 596/2014 über Marktmissbrauch (Marktmissbrauchsverordnung) und zur Aufhebung der Richtlinie 2003/6/EG und der Richtlinien 2003/124/EG, 2003/125/EG und 2004/72/EG, ABl. Nr. L 173 vom 12.06.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 348 vom 21.12.2016 S. 83, gemäß § 119 Abs. 7 BörseG 2018 veröffentlicht, so ersetzt die Ad-hoc-Veröffentlichung eine Veröffentlichung nach § 4 oder § 6 dieser Verordnung.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200215)
 
 ## § 10 VeröffentlichungsV 2018
 **Rückerwerb im Wege eines Übernahmeangebots**
 § 10. Wird der Rückerwerb eigener Aktien im Wege eines Übernahmeangebots nach den Bestimmungen des Übernahmegesetzes durchgeführt, so ersetzen die Veröffentlichungsvorschriften des Übernahmegesetzes die Veröffentlichungsbestimmungen nach den §§ 4 bis 8 dieser Verordnung.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200216)
 
 ## § 11 VeröffentlichungsV 2018
 **Sonstige gesetzliche Mitteilungs- und/oder Veröffentlichungspflichten**
 § 11. Alle sonstigen gesetzlichen Mitteilungs- und/oder Veröffentlichungspflichten bleiben von den in dieser Verordnung geregelten Veröffentlichungspflichten unberührt.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200217)
 
 ## § 12 VeröffentlichungsV 2018
 **Verweise**
@@ -91,17 +91,17 @@ Version since 2018-01-19
 - 1. Börsegesetz 2018 (BörseG 2018), BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2017,
 - 2. Aktiengesetz (AktG), BGBl. Nr. 98/1965, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017,
 - 3. Übernahmegesetz (ÜbG), BGBl. I Nr. 127/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200218)
 
 ## § 13 VeröffentlichungsV 2018
 **Inkrafttreten**
 § 13. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200219)
 
 ## § 14 VeröffentlichungsV 2018
 **Außerkrafttreten**
 § 14. Die Verordnung des Bundesministers für Finanzen über den Inhalt und die Form der Veröffentlichungen im Zusammenhang mit dem Rückerwerb und/oder der Veräußerung eigener Aktien sowie der Einräumung von Aktienoptionen (Veröffentlichungsverordnung 2002 – VeröffentlichungsV 2002), BGBl. II Nr. 112/2002, tritt mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft.
-Version since 2018-01-19
+Version since 2018-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200220)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,12 +9,12 @@ Ordinance, first published BGBl. II Nr. 307/2011. [in force today (official)](ht
 - 2. „EU-Klassen-Verordnung“: Verordnung (EG) Nr. 391/2009 über gemeinsame Vorschriften und Normen für Schiffsüberprüfungs- und -besichtigungsorganisationen, ABl. Nr. L 131 vom 28. Mai 2009, S. 11;
 - 3. „anerkannte Organisation“: Eine gemäß der EU-Klassen-Verordnung anerkannte Organisation, die Schiffsüberprüfungen und -besichtigungen nach den in § 3 Abs. 1 genannten internationalen Übereinkommen vornimmt;
 - 4. „Klassen-Zeugnis“: Ein von einer anerkannten Organisation ausgestelltes Dokument, das die Eignung eines Seeschiffes für einen bestimmten Zweck oder Dienst gemäß dem von der anerkannten Organisation festgelegten und veröffentlichten Vorschriftenwerk feststellt.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131845)
 
 ## § 2 Klassen-Verordnung
 **Bau und Instandhaltung österreichischer Seeschiffe**
 § 2. Österreichische Seeschiffe (§ 2 Z 1 des Seeschifffahrtsgesetzes - SeeSchFG, BGBl. Nr. 174/1981, zuletzt geändert mit BGBl. I Nr. 41/2005), ausgenommen Jachten (§ 2 Z 5 SeeSchFG), müssen so konstruiert, gebaut, ausgerüstet und instandgehalten werden, dass sie hinsichtlich des Schiffskörpers, der Maschinen sowie der elektrischen und der Steuer-, Regel- und Überwachungseinrichtungen dem Vorschriftenwerk einer anerkannten Organisation genügen.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131846)
 
 ## § 3 Klassen-Verordnung
 **Übertragung von Zuständigkeiten**
@@ -30,7 +30,7 @@ durchzuführen, sofern diese anerkannte Organisation über eine örtliche, recht
   - a) der Behörde über das Ergebnis der Besichtigungen und Überprüfungen österreichischer Seeschiffe zu berichten,
   - b) bei der Besichtigung und Überprüfung österreichischer Seeschiffe für die Einhaltung der in den §§ 6 und 7 SSEG genannten Verordnungen und Bewilligungen zu sorgen und
   - c) auf Ersuchen der Behörde Gutachten über die Anwendung des SOLAS-, MARPOL- oder LOAD LINE-Übereinkommens auf österreichischen Seeschiffen zu erstatten.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131847)
 
 ## § 4 Klassen-Verordnung
 **Form und Inhalt der Ermächtigung**
@@ -40,7 +40,7 @@ Version since 2011-09-14
 - 3. Bestimmungen über die regelmäßige Kontrolle der von den anerkannten Organisationen für die Behörde wahrgenommenen Aufgaben durch die Behörde;
 - 4. Bestimmungen über die Möglichkeit stichprobenartiger und eingehender Schiffsüberprüfungen und
 - 5. Bestimmungen über die Weitergabe wesentlicher Angaben über die bei der anerkannten Organisation klassifizierte Flotte sowie über den Klassenwechsel und die Ausklassifizierung von Schiffen.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131848)
 
 ## § 5 Klassen-Verordnung
 **Aussetzen und Widerruf der Ermächtigung**
@@ -48,18 +48,18 @@ Version since 2011-09-14
 (2) Die Behörde hat die anderen Mitgliedstaaten und die Europäische Kommission unter Angabe der Gründe unverzüglich von der Aussetzung bzw. vom Widerruf zu unterrichten.
 (3) Die Aussetzung bzw. der Widerruf ist zu widerrufen, wenn die Europäische Kommission nach Durchführung des in Art. 6 Abs. 2 der Klassen-Richtlinie genannten Regelungsverfahren mitteilt, dass sie die Aussetzung bzw. den Widerruf nicht für gerechtfertigt hält.
 (4) Während der Dauer der Aussetzung oder des Widerrufs der Ermächtigung darf die anerkannte Organisation keine Klassen-Zeugnisse für österreichische Seeschiffe ausstellen.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131849)
 
 ## § 6 Klassen-Verordnung
 **Kontrolle**
 § 6. (1) Die Behörde hat das Recht und die Pflicht, die ermächtigten anerkannten Organisationen jederzeit zu überprüfen, ob diese ihre Verpflichtungen und die ihnen übertragenen Aufgaben ordnungsgemäß erfüllen.
 (2) Die Überprüfungen gemäß Abs. 1 haben mindestens alle zwei Jahre zu erfolgen. Der Bericht über die Überprüfung ist den anderen Mitgliedstaaten und der Europäischen Kommission spätestens am 31. März des auf das Berichtsjahr folgenden Jahres zu übermitteln.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131850)
 
 ## § 7 Klassen-Verordnung
 **Außerkrafttreten bestehender Rechtsvorschriften**
 § 7. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie über Schiffsüberprüfungs- und -besichtigungsorganisationen (Klassen-Verordnung), BGBl. II Nr. 34/2004, außer Kraft.
-Version since 2011-09-14
+Version since 2011-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131851)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

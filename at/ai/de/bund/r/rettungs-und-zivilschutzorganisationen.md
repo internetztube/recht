@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 159/2023. [in force today (official)](h
 ## § 1 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Ziel**
 § 1. Ziel dieses Bundesgesetzes ist es, gesetzlich oder durch Verwaltungsakt anerkannte Rettungsorganisationen sowie deren Dachorganisationen bei deren Investitionen zur Steigerung ihrer Resilienz und Leistungsfähigkeit im Krisen- und Katastrophenfall sowie den Österreichischen Zivilschutzverband – Bundesverband (ÖZSV) bei der Wahrnehmung seiner Aufgaben zu unterstützen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258225)
 
 ## § 2 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Zweckzuschuss**
@@ -20,7 +20,7 @@ Version since 2024-01-01
 | Tirol | 2 259 646 € |
 | Vorarlberg | 641 079 € |
 | Wien | 2 311 261 € |
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258226)
 
 ## § 3 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Abwicklung und Überprüfung des Zweckzuschusses**
@@ -28,7 +28,7 @@ Version since 2024-01-01
 (2) Der Bundesminister für Inneres legt im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Anhörung der Länder und der Dachorganisationen (§ 4 Abs. 3) die näheren Grundsätze über die konkrete Verwendung der Zweckzuschüsse und über die Abwicklung in einer Richtlinie fest.
 (3) Die Länder haben die richtlinienkonforme Verwendung der Zweckzuschüsse durch die bedachten Rettungsorganisationen zu überprüfen und dem Bundesminister für Inneres bis 31. Mai jeden Jahres über die Verwendung im vorangegangenen Kalenderjahr und die Ergebnisse der Überprüfungen zu berichten.
 (4) Zur Kontrolle der Einhaltung der in der Richtlinie gemäß Abs. 2 festgelegten Vorgaben ist der Bundesminister für Inneres ermächtigt, Einschau in die den Ländern vorliegenden Unterlagen zu nehmen. Bei richtlinienwidriger Verwendung des Zweckzuschusses kann dieser durch den Bundesminister für Inneres von den Ländern zurückgefordert werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258227)
 
 ## § 4 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Zuwendungen**
@@ -54,24 +54,24 @@ Diese sind für Investitionen zur Steigerung der Resilienz und Leistungsfähigke
 - 4. die Prüfung der Verwendung der Zuwendungsmittel durch die hiefür zuständigen Stellen des Bundes und den Rechnungshof im Sinne des § 13 Abs. 3 des Rechnungshofgesetzes 1948 (RHG), BGBl. Nr. 144/1948, zu ermöglichen,
 - 5. ihre Ansprüche aus dem Zuwendungsvertrag nicht zu zedieren und
 - 6. die Zuwendung des vorangegangenen Kalenderjahres zurückzuzahlen, sofern die Berichtslegung und Abrechnung nicht fristgerecht oder nicht vollständig erfolgt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258228)
 
 ## § 5 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Evaluierung**
 § 5. Die in diesem Bundesgesetz geregelten Zuschüsse und Zuwendungen sind bis Ende des Jahres 2028 einer Evaluierung zu unterziehen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258229)
 
 ## § 6 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, betraut.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258230)
 
 ## § 7 Rettungs- und Zivilschutzorganisationen-Unterstützungsgesetz
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
 (2) Abweichend zu § 3 Abs. 1 wird der Zuschuss gemäß § 2 im Jahr 2024 vom Bundesminister für Inneres bis 30. Juni an die Länder überwiesen.
 (3) Abweichend zu § 4 Abs. 4 werden die Zuwendungen gemäß § 4 Abs. 1 und 2 im Jahr 2024 vom Bundesminister für Inneres bis 30. Juni an den ÖZSV sowie an die Dachorganisationen überwiesen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258231)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

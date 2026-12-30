@@ -4,6 +4,8 @@ short: "Durchführung des Europäischen Übereinkommens über die Anerkennung un
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 112/2003"
 source_id: "10002701"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002701"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

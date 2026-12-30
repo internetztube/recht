@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der Ausdruck \"und 28\" in Z 2, die Z 3, die Z 4 un
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 29/2002"
 source_id: "20001743"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001743"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

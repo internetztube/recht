@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 36 Murtal Schnellstraße, Abschni
 type: "verordnungen"
 first_published: "BGBl. II Nr. 235/2009"
 source_id: "20006402"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006402"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 260/1998. [in force today (official)](ht
 **Wohl des Klienten**
 § 1. (1) Lebens- und Sozialberater haben sich in all ihren Entscheidungen und Beratungsschritten am Wohle der Klienten zu orientieren. Sie haben ihren Beruf nach bestem Wissen und Gewissen auszuüben und bei der Zusammenarbeit mit anderen Berufsgruppen die Entwicklung der Erkenntnisse der in Betracht kommenden Wissenschaften zu beachten.
 (2) Um eine dem Abs. 1 entsprechende Berufsausübung zu gewährleisten, haben die Lebens- und Sozialberater regelmäßig Fortbildungsveranstaltungen in der Mindestdauer von 16 Stunden jährlich zu besuchen und sich regelmäßig einer Einzel- und Gruppensupervision bei einer Person zu unterziehen, die die Voraussetzungen des § 5 Abs. 3 der Lebens- und SozialberaterInnen-Befähigungsnachweisverordnung, BGBl. II Nr. 221/1998, erfüllt.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090729)
 
 ## § 2 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 **Standesgemäßes Verhalten**
 § 2. Die im § 1 Abs. 1 genannten Gewerbetreibenden haben ihren Beruf gewissenhaft mit der Sorgfalt eines ordentlichen Lebens- und Sozialberaters auszuüben. Sie sind verpflichtet, jedes standeswidrige Verhalten zu unterlassen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090730)
 
 ## § 3 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 § 3. Ein Verhalten ist dann standeswidrig, wenn es geeignet ist, das Ansehen des Berufsstandes zu beeinträchtigen oder Interessen des Berufsstandes zu schädigen. Ein standeswidriges Verhalten liegt insbesondere dann vor, wenn Lebens- und Sozialberater
@@ -19,7 +19,7 @@ Version since 1998-08-12
 - 2. unerlaubte Titel führen oder
 - 3. Bindungen welcher Art auch immer eingehen, die ihre berufliche Unabhängigkeit gefährden könnten oder
 - 4. ihre berufliche Autorität zur Erreichung persönlicher Vorteile oder zur Herstellung eines Abhängigkeitsverhältnisses mißbrauchen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090731)
 
 ## § 4 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 § 4. (1) Lebens- und Sozialberater verhalten sich im Umgang und Geschäftsverkehr mit ihren Klienten insbesondere dann standeswidrig, wenn sie
@@ -30,14 +30,14 @@ Version since 1998-08-12
 - 5. Angebote so formulieren, daß die Klienten sich kein inhaltlich vollständiges und umfassendes Bild von den zu erwartenden Leistungen sowie den dabei anfallenden Kosten machen können oder
 - 6. den persönlichen Leidensdruck von Klienten ausnützen, um sich persönlich zu bereichern.
 (2) Lebens- und Sozialberater haben ihren Klienten bei Vorliegen einer Krankheit oder eines Anzeichens, das das Vorliegen einer Krankheit vermuten läßt, nachweislich den Besuch bei einem Angehörigen eines in Betracht kommenden Gesundheitsberufes zur Abklärung des Krankheitsanzeichens oder zur Heilbehandlung zu empfehlen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090732)
 
 ## § 5 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 § 5. Lebens- und Sozialberater verhalten sich im Umgang und im Geschäftsverkehr mit anderen Berufsangehörigen insbesondere dann standeswidrig, wenn sie
 - 1. Leistungen unentgeltlich oder generell zu Bedingungen anbieten oder erbringen, die den Grundsätzen einer ordnungsgemäßen kaufmännischen Geschäftsführung widersprechen oder
 - 2. andere Berufsangehörige oder deren Leistungen in unsachlicher Weise herabsetzen oder
 - 3. nicht zur Zusammenarbeit mit Kollegen ihrer Berufsgruppe oder mit Angehörigen angrenzender Berufe bereit sind, obwohl dies zur Abklärung einer bestimmten Frage erforderlich wäre.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090733)
 
 ## § 6 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 **Berufsbezeichnungen und Werbung**
@@ -45,19 +45,19 @@ Version since 1998-08-12
 (2) Lebens- und Sozialberater dürfen nur dann einen Zusatz zur Berufsbezeichnung führen, wenn sie durch Ausbildungsmaßnahmen oder berufliche Erfahrungen eine diesem Zusatz entsprechende Qualifikation erworben haben.
 (3) Lebens- und Sozialberater haben sich insbesondere im Umgang und Geschäftsverkehr mit ihren Klienten und in Ankündigungen jeder unsachlichen oder unwahren Information im Zusammenhang mit der Ausübung ihres Berufes zu enthalten.
 (4) Lebens- und Sozialberater dürfen nicht veranlassen oder dazu beitragen, daß Dritte gegen das im Abs. 3 festgelegte Gebot verstoßen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090734)
 
 ## § 7 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 **Betriebsausstattung**
 § 7. (1) Die Betriebsausstattung der Lebens- und Sozialberater hat jenen Anforderungen zu entsprechen, die üblicherweise an Lebens- und Sozialberater gestellt werden und die eine standesgemäße Berufsausübung gewährleisten.
 (2) Lebens- und Sozialberater haben dafür zu sorgen, daß geeignete Räumlichkeiten zur Verfügung stehen, die eine ungestörte und diskrete Beratungstätigkeit ermöglichen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090735)
 
 ## § 8 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 **Sonstige Berufspflichten**
 § 8. (1) Lebens- und Sozialberater sind verpflichtet, ihren Klienten oder deren gesetzlichen Vertretern alle Auskünfte über die Beratung, insbesondere über die voraussichtliche Dauer und die Art der Beratung und die Höhe des pro Beratungsstunde zu bezahlenden Honorars zu erteilen.
 (2) Lebens- und Sozialberater dürfen für die Überweisung von Klienten an einen Dritten keine Vergütung nehmen oder sich zusichern lassen. Sie dürfen weiters für die Zuweisung von Klienten durch einen Dritten keine Vergütung geben oder versprechen.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090736)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

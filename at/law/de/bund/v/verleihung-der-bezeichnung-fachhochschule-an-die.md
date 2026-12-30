@@ -4,6 +4,8 @@ short: "Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustä
 type: "verordnungen"
 first_published: "BGBl. II Nr. 302/1999"
 source_id: "10010141"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010141"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

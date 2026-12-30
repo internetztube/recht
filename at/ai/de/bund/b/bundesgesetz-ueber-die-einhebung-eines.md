@@ -5,7 +5,7 @@ Federal act, first published BGBl. Nr. 13/1952. [in force today (official)](http
 ## § 1 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Wohnbauförderungsbeitrag.**
 § 1. Zur Förderung der Errichtung von Kleinwohnungshäusern ist ein Wohnbauförderungsbeitrag (im folgenden „Beitrag“ genannt) an den Bundes-Wohn- und Siedlungsfonds zu leisten.
-Version since 1952-01-01
+Version since 1952-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145432)
 
 ## § 2 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Beitragspflicht.**
@@ -23,7 +23,7 @@ Version since 1952-01-01
 - f) Dienstnehmer, soweit ihnen als Angehörigen ausländischer diplomatischer Vertretungsbehörden die Vorrechte der Exterritorialität zustehen oder, soweit sie als Angehörige konsularischer Vertretungsbehörden oder auf Grund der Verordnung der Bundesregierung vom 18. Jänner 1955, BGBl. Nr. 40, womit zwischenstaatlichen Organisationen Privilegien und Immunitäten eingeräumt werden, von der Lohnsteuer befreit sind.
 - g) Dienstgeber, soweit ihre Dienstnehmer gemäß lit. f von der Beitragspflicht ausgenommen sind.
 (4) Für Dienstnehmer, die bei einem der im § 5 Abs. 1 genannten Versicherungsträger in der gesetzlichen Krankenversicherung pflichtversichert sind, besteht die Beitragspflicht nach diesem Bundesgesetz nicht, solange für den Dienstnehmer ein Beitrag zur gesetzlichen Krankenversicherung nicht fällig wird.
-Version since 1986-08-01 (BGBl. Nr. 376/1986)
+Version since 1986-08-01 (BGBl. Nr. 376/1986), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145433)
 
 ## § 3 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Beitragshöhe.**
@@ -32,14 +32,14 @@ Version since 1986-08-01 (BGBl. Nr. 376/1986)
 - b) der weder in der Krankenversicherung noch in der Pensionsversicherung pflichtversichert ist, 5 v. T. des Arbeitsverdienstes aus dem Dienstverhältnis, für das der Beitrag zu entrichten ist.
 Der Beitrag darf jedoch keinesfalls 5 v. T. der jeweiligen Höchstbeitragsgrundlage in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955, überschreiten. Von der Beitragsentwicklung ausgenommen sind Personen, die gemäß § 5 Abs. 2 letzter Satz des Allgemeinen Sozialversicherungsgesetz als nicht geringfügig beschäftigt gelten.
 (2) Der Dienstgeber (Auftraggeber) hat, soweit er nicht gemäß § 2 Abs. 3 lit. g von der Beitragspflicht ausgenommen ist, einen gleich hohen Beitrag für jeden von ihm beschäftigten beitragspflichtigen Dienstnehmer (Heimarbeiter) zu leisten.
-Version since 1997-01-01 (BGBl. Nr. 600/1996)
+Version since 1997-01-01 (BGBl. Nr. 600/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145434)
 
 ## § 4 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Einhebung und Abfuhr der Beiträge.**
 § 4. (1) Die Beiträge des Dienstnehmers (Heimarbeiters) sind bei der Zahlung des Entgeltes von diesem einzubehalten. Der Dienstgeber haftet für die Einbehaltung dieser Beiträge.
 (2) Dienstnehmer, die Barlohn nicht unmittelbar vom Dienstgeber erhalten, haben den Beitrag wöchentlich an den Dienstgeber abzuführen.
 (3) Bis zur Abfuhr an die einhebende Stelle ist der vom Dienstgeber einbehaltene oder an ihn abgeführte Beitrag des Dienstnehmers ein dem Dienstgeber anvertrautes Gut. Der Beitrag des Dienstnehmers gilt als im Abzugswege einbehalten, wenn dem Dienstnehmer nur das um seinen Beitrag verkürzte Entgelt ausbezahlt wurde.
-Version since 1952-01-01
+Version since 1952-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145435)
 
 ## § 5 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 § 5. (1) Soweit für die nach diesem Bundesgesetze beitragspflichtigen Dienstnehmer (Heimarbeiter) Beiträge zu einer gesetzlichen Kranken- oder Pensionsversicherung zu leisten sind, sind die Beiträge nach § 3 gemeinsam mit den Beiträgen zur Kranken- oder Pensionsversicherung von dem für die Einhebung zuständigen Träger der gesetzlichen Krankenversicherung einzuheben.
@@ -47,34 +47,34 @@ Version since 1952-01-01
 (3) Für den Wohnbauförderungsbeitrag gelten die Vorschriften der gesetzlichen Krankenversicherung über die Einhebung, Einbringung und Rückzahlung der Krankenversicherungsbeiträge entsprechend, soweit sich nicht aus den Bestimmungen dieses Bundesgesetzes anderes ergibt.
 (4) Die Träger der gesetzlichen Krankenversicherung erhalten für die ihnen durch die Einhebung, Einbringung und Abfuhr der Beiträge erwachsenden Kosten eine Vergütung in der Höhe von 7 v. T. der eingehobenen Beiträge.
 (5) Die Träger der gesetzlichen Krankenversicherung haben die in einem Kalendermonat eingehobenen Beiträge nach Abzug der Vergütung nach Abs. 4 bis zum Zwanzigsten des darauffolgenden Monates an den Bundes-Wohn- und Siedlungsfonds abzuführen. Für verspätet abgeführte Beiträge sind ab dem Fälligkeitstage Verzugszinsen in der Höhe von 2 v. H. über der jeweiligen Rate der Oesterreichischen Nationalbank für den Wechseleskompte zu leisten.
-Version since 1956-07-31 (BGBl. Nr. 164/1956)
+Version since 1956-07-31 (BGBl. Nr. 164/1956), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145436)
 
 ## § 6 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 § 6. (1) Soweit die Wohnbauförderungsbeiträge nicht von einem Versicherungsträger nach § 5 einzuheben sind, haben die beitragspflichtigen Dienstgeber die Beiträge nach § 3 jeweils bis zum Fünfzehnten des der Zahlung des Entgeltes nachfolgenden Monates unmittelbar an den Bundes-Wohn- und Siedlungsfonds abzuführen. Die Bestimmung des § 5 Abs. 5 letzter Satz gilt sinngemäß.
 (2) Gleichzeitig mit der Abfuhr hat der Dienstgeber (Abs. 1) dem Bundes-Wohn- und Siedlungsfonds eine schriftliche Mitteilung zu machen, die den Zeitraum, auf den sich die Beitragsleistung bezieht, die Anzahl der beitragspflichtigen Dienstnehmer sowie die Summe der abgeführten Beiträge zu enthalten hat.
 (3) Gemeindeverbände und Gemeinden, die nicht mehr als zehn in einem öffentlich-rechtlichen Dienstverhältnis stehende Bedienstete beschäftigen, die nicht bei der Krankenversicherungsanstalt der Bundesangestellten krankenversichert sind, haben die gemäß § 3 zu leistenden Beiträge unbeschadet der Bestimmungen des § 4 Abs. 1 halbjährlich im nachhinein, und zwar jeweils bis längstens 15. Juni und 15. Dezember jedes Jahr abzurechnen und an den Bundes-Wohn- und Siedlungsfonds einzuzahlen.
-Version since 1954-08-01 (BGBl. Nr. 155/1954)
+Version since 1954-08-01 (BGBl. Nr. 155/1954), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145437)
 
 ## § 7 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 § 7. Das Bundesministerium für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung sowie bei den in § 6 genannten Dienstgebern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Berechnung, die Einhebung, die Gebarung und die Abfuhr der Wohnbauförderungsbeiträge beziehen.
-Version since 1952-01-01
+Version since 1952-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145438)
 
 ## § 8 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Entscheidung über Beitragspflicht.**
 § 8. Über die Beitragspflicht entscheidet im Streitfalle der Landeshauptmann. Im Verfahren über die Entscheidung der Beitragspflicht sind die Träger der gesetzlichen Kranken- oder Pensionsversicherung; soweit sie für die Einhebung der Beiträge zuständig sind (§ 5 Abs. 1), Partei im Sinne der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes AVG. – 1950, BGBl. Nr. 172.
-Version since 1956-07-31 (BGBl. Nr. 164/1956)
+Version since 1956-07-31 (BGBl. Nr. 164/1956), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145439)
 
 ## § 9 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Steuerliche Bestimmungen.**
 § 9. Der entrichtete Wohnbauförderungsbeitrag bildet bei der Ermittlung der steuerpflichtigen Einkünfte aus nichtselbständiger Arbeit eine Abzugspost. Diese Abzugspost ist beim Steuerabzug vom Arbeitslohn vor Anwendung des Lohnsteuertarifes vom Arbeitslohn abzuziehen.
-Version since 1952-01-01
+Version since 1952-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145440)
 
 ## § 10 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 **Wirksamkeitsbeginn und Vollziehung.**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1952 in Kraft. Der Beitrag ist, soweit er wöchentlich zu leisten ist, erstmals für die Woche zu leisten, in die der 1. Jänner 1952 fällt. § 3 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
 (2) (Verfassungsbestimmung.) Die Vollziehung dieses Bundesgesetzes in seiner jeweiligen Fassung – soweit es die Einhebung eines Wohnbauförderungsbeitrages zum Gegenstand hat – ist auch in den Belangen Bundessache, hinsichtlich deren das Bundes-Verfassungsgesetz etwas anderes bestimmt.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung betraut.
-Version since 1996-11-01 (BGBl. Nr. 600/1996)
+Version since 1996-11-01 (BGBl. Nr. 600/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145441)
 
 ## § 11 Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages
 § 11. (1) Der Wohnbauförderungsbeitrag nach diesem Gesetz ist letztmalig für den Bemessungszeitraum Dezember 2017 zu leisten.
@@ -95,7 +95,7 @@ Version since 1996-11-01 (BGBl. Nr. 600/1996)
 Diese Bestimmung gilt für die Versicherungsanstalt des österreichischen Notariates erst für Beiträge, die nach dem 31. Dezember 2017 bei ihr eingegangen sind.
 (__________________
 Anm. 1: „Gebietskrankenkasse“ ab 1.1.2020 ersetzt durch „Österreichische Gesundheitskasse“, „Versicherungsanstalt öffentlich Bediensteter“ und „Versicherungsanstalt für Eisenbahnen und Bergbau“ ab 1.1.2020 ersetzt durch „Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
-Version since 2017-10-19 (BGBl. I Nr. 144/2017)
+Version since 2017-10-19 (BGBl. I Nr. 144/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197859)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

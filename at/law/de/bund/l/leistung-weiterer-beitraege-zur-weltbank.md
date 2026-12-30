@@ -4,6 +4,8 @@ short: "Leistung weiterer Beiträge zur Weltbank Konsultativgruppe für internat
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 719/1996"
 source_id: "10005013"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005013"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

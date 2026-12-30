@@ -10,7 +10,7 @@ Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den Plan
 Zl. 812.301/43-VI/B/6/97 vom 30. Jänner 1998 genehmigten Einreichprojektes 1997 mit der Änderung Zl. 812.301/35-III/6/00 vom 19. September 2000.
 Die vorgenannten Planunterlagen, Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. 812 301/38-III/6/00 vom 16. Oktober 2000, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Umweltverträglichkeitsprüfung (insbesondere Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, Ergebnis der öffentlichen Erörterung) und der daraus resultierenden Auflagen - soweit sie nicht in die Zuständigkeit der “mitwirkenden” Behörden im Sinne des UVP-G fallen - enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, Abteilung 6, Zimmer 81 im Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Niederösterreichischen Landesregierung, beim Magistrat der Stadt Wien (MA 18 und MA 28) sowie bei den Gemeinden Vösendorf, Hennersdorf, Lanzendorf, Leopoldsdorf und Schwechat zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 2000-11-11
+Version since 2000-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012513)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 452/2004. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drucktechnik-ausbildungsordnung/1.md)
-- [§ 11 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drucktechnik-ausbildungsordnung/2.md)
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drucktechnik-ausbildungsordnung/1.md)
+- [§ 9 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drucktechnik-ausbildungsordnung/2.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

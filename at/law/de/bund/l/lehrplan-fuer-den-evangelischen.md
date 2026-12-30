@@ -4,6 +4,8 @@ short: "Lehrplan für den evangelischen Religionsunterricht an der Oberstufe der
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 279/2016"
 source_id: "20009660"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009660"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 188 Silvretta Straße im Bereich 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 51/2002"
 source_id: "20001776"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001776"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

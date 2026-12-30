@@ -7,13 +7,13 @@ State law, first published LGBl. Nr. 54/2006. [in force today (official)](https:
 **Schutzgebietsgrenzen**
 (1) Teile der freien Landschaft (§ 11 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990) der Gemeinden Bad Sauerbrunn, Baumgarten, Draßburg, Forchtenstein, Loipersbach, Marz, Mattersburg, Pöttelsdorf, Pöttsching, Rohrbach, Schattendorf, Sieggraben, Sigleß, Wiesen und Zemendorf-Stöttera werden zum “Landschaftsschutzgebiet Rosalia - Kogelberg” erklärt.
 (2) Die Grenzen des “Landschaftsschutzgebietes Rosalia - Kogelberg” verlaufen entsprechend der Darstellung der Anlage zu dieser Verordnung. Diese Anlage ist wesentlicher Bestandteil dieser Verordnung.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007211)
 
 ## § 2 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 2**
 **Schutzgegenstand**
 Schutzgegenstand ist die Erhaltung der naturräumlichen Ausstattung des Landschaftsschutzgebietes mit seinen Waldflächen und insbesondere der typischen, vielfältig gegliederten Kulturlandschaft sowie Gewässern samt Begleitvegetation und historischen Denkmälern.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007212)
 
 ## § 3 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 3**
@@ -28,7 +28,7 @@ Durch die Unterschutzstellung soll/sollen
   - 5. die besondere Bedeutung der Region für die Erholung der Bevölkerung oder den Tourismus gewahrt und Landschaftsteile mit Kulturdenkmalen vor Beeinträchtigungen geschützt werden,
 - (3) 1. die natürlichen und naturnahen Waldgesellschaften erhalten und gesichert oder wieder begründet werden;
   - 2. stehenden und fließenden Gewässern, in denen die Leistungsfähigkeit des Naturhaushaltes beeinträchtigt ist, ihre natürliche Funktionsfähigkeit wieder gegeben werden.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007213)
 
 ## § 4 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 4**
@@ -42,7 +42,7 @@ Version since 2006-11-01
 - 5. das Auffüllen naturgegebener Geländemulden;
 - 6. die Umwandlung von Wiesen und Streuobstwiesen in intensive landwirtschaftliche Nutzflächen;
 - 7. die Bestandsumwandlung in Wäldern durch die Verwendung nicht standortgerechter und nicht einheimischer Baumarten.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007214)
 
 ## § 5 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 5**
@@ -52,7 +52,7 @@ Folgende Vorhaben bedürfen einer Bewilligung der Landesregierung:
 - 2. das Aufforsten von Grundstücksflächen, die nicht den Bestimmungen des Forstgesetzes BGBl. Nr. 440/1975, zuletzt geändert durch das Gesetz BGBl. I Nr. 83/2004, unterliegen;
 - 3. die Neuanlage von Christbaumkulturen und Obstplantagen in Spindel- oder Spalierform oder als Niederstammkultur;
 - 4. die Errichtung von Anlagen für Zwecke des Montainbike- und Radcrosssports oder ähnlicher Sportarten abseits bestehender Wege.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007215)
 
 ## § 6 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 6**
@@ -61,42 +61,42 @@ Version since 2006-11-01
 (2) Bewilligungen in Verfahren nach § 5 sind von der Landesregierung zu erteilen, wenn
 - 1. die Voraussetzungen des § 6 Abs. 1 bis 4 Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990 gegeben sind und
 - 2. der Schutzgegenstand (§ 2) sowie der Schutzzweck (§ 3) nicht nachteilig beeinträchtigt wird oder dies nicht zu erwarten ist.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007216)
 
 ## § 7 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 7**
 **Land- und Forstwirtschaft**
 Die zeitgemäße, nachhaltige land- und forstwirtschaftliche Nutzung bleibt von den Bestimmungen des § 4 Abs. 2 Z 2, 3, 4 und 5 unberührt, sofern kein Eingriff vorliegt, der dem Schutzgegenstand (§ 2) oder dem Schutzzweck (§ 3) entgegen steht oder den Naturhaushalt nachteilig beeinträchtigt.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007217)
 
 ## § 8 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 8**
 **Jagd und Fischerei**
 Die rechtmäßige Ausübung der Jagd und Fischerei wird durch diese Verordnung nicht eingeschränkt.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007218)
 
 ## § 9 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 9**
 **Entwicklungs-, Sanierungs- und Pflegekonzept**
 Für das Landschaftsschutzgebiet ist ein Entwicklungs-, Sanierungs- und Pflegekonzept mit einer Zonierung unterschiedlich wertvoller oder durch unterschiedliche Nutzungsansprüche gekennzeichnete Landschaftsteile anzustreben.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007219)
 
 ## § 10 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 10**
 **Naturpark Rosalia - Kogelberg**
 (1) Teile des “Landschaftsschutzgebietes Rosalia - Kogelberg”, nämlich die Gemeinden Bad Sauerbrunn, Baumgarten, Draßburg, Forchtenstein, Loipersbach, Marz, Pöttelsdorf, Pöttsching, Rohrbach, Schattendorf, Sieggraben, Sigleß und Zemendorf-Stöttera werden zum “Naturpark Rosalia - Kogelberg” erklärt.
 (2) Die Grenzen des “Naturparks Rosalia - Kogelberg” verlaufen entsprechend der Darstellung der Anlage zu dieser Verordnung. Diese Anlage ist wesentlicher Bestandteil der Verordnung.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007220)
 
 ## § 11 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **§ 11**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007221)
 
 ## Anl. 1 LANDSCHAFTSSCHUTZGEBIET-ROSALIA-KOGELBERG-UND
 **Anlage**
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007233)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

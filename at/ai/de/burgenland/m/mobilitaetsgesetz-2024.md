@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 70/2024. [in force today (official)](https:
 (2) Ziel dieses Landesgesetzes ist es, die Organisation und Finanzierung des öffentlichen Personennah- und Regionalverkehrs im Burgenland und zu den angrenzenden Ballungsräumen unter Berücksichtigung der unionsrechtlichen und bundesrechtlichen Vorgaben zu regeln.
 (3) Es gelten die Begriffe und Begriffsbestimmungen des ÖPNRV-G 1999. Stadt- und Ortsbusverkehre sind Personennahverkehre, deren Wirkung und Nutzen lokal beschränkt ist. Unter „Bedarfsverkehr“ sind Anrufsammeltaxis und Rufbusse, welche dem Kraftfahrliniengesetz - KflG, BGBl. I Nr. 203/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 203/2023 unterliegen, zu verstehen.
 (4) Dieses Landesgesetz gilt ausschließlich für den Personennah- und Regionalverkehr im Burgenland und den Personennah- und Regionalverkehr, der vom Burgenland in einen angrenzenden Ballungsraum sowie von einem angrenzenden Ballungsraum in das Burgenland führt. Das Landesgesetz gilt für den Kraftlinienverkehr, für Anrufsammeltaxis und für Rufbusse, nicht jedoch für den Schienenpersonenverkehr und für den Gelegenheitsverkehr.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027127)
 
 ## § 2 MOBILITAETSGESETZ-2024
 **§ 2**
@@ -25,7 +25,7 @@ Version since 2024-10-29
 - 5. einem vom für Verkehr zuständigen Mitglied der Landesregierung zu bestimmenden Dienstnehmer des Landes Burgenland, der mit Verkehrsagenden befasst ist,
 - 6. mindestens einem Vertreter bis maximal fünf Vertretern aus dem öffentlichen Personenverkehr oder aus Institutionen mit Schnittstellen zum öffentlichen Personenverkehr, die vom für Verkehr zuständigen Mitglied der Landesregierung entsendet werden.
 (5) Der Lenkungsausschuss tritt zumindest einmal jährlich auf Einladung des Geschäftsführers der Burgenländischen Mobilitätorganisationsgesellschaft mbH zur Beratung über verkehrspolitische Zielsetzungen, der verkehrspolitischen Strategie und der Aktionspläne der jeweiligen Aufgabenträger zusammen. Der Lenkungsausschuss kann für seine Beratung auf Ressourcen der Burgenländischen Mobilitätsorganisationsgesellschaft mbH zurückgreifen.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027128)
 
 ## § 3 MOBILITAETSGESETZ-2024
 **§ 3**
@@ -42,32 +42,32 @@ Version since 2024-10-29
 (4) Das für den Verkehr zuständige Mitglied der Landesregierung hat sicherzustellen, dass mit einer rollierenden Rahmenzielvereinbarung mit dem Geschäftsführer der Burgenländischen Mobilitätsorganisationsgesellschaft mbH für die Dauer von jeweils drei Jahren, die konkreten Maßnahmen zur Umsetzung der Verkehrsstrategie des Landes festgelegt werden.
 (5) Die Landesregierung kann der Burgenländischen Mobilitätsorganisationsgesellschaft mbH mittels Verordnung weitere Aufgabenbereiche im Bereich des öffentlichen Personennah- und Regionalverkehrs im Burgenland übertragen, sofern dies zur Erreichung der Ziele des § 1 dieses Gesetzes förderlich oder nötig ist.
 (6) Gemeinden können Aufgaben der Stadt- und Ortsbusverkehre auf die Burgenländische Mobilitätsorganisationsgesellschaft mbH mit Verordnung übertragen, sofern dies der Förderung der Ziele (§ 1) notwendig oder nützlich ist und sie ihr die hiefür nötigen Mittel gemäß § 4 Abs. 2 bereitstellen. Vor einer derartigen Aufgabenübertragung ist der Burgenländischen Mobilitätsorganisationsgesellschaft mbH eine Gelegenheit zur Stellungnahme zu geben.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027129)
 
 ## § 4 MOBILITAETSGESETZ-2024
 **§ 4**
 **Finanzierung**
 (1) Das Land Burgenland hat der Burgenländischen Mobilitätsorganisationsgesellschaft mbH die zur Erfüllung ihrer Aufgaben erforderlichen Mittel bereitzustellen.
 (2) Gemeinden, die Aufgaben an die Burgenländische Mobilitätsorganisationsgesellschaft mbH übertragen, haben der Burgenländischen Mobilitätsorganisationsgesellschaft mbH die hierfür erforderlichen Mittel bereitzustellen.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027130)
 
 ## § 5 MOBILITAETSGESETZ-2024
 **§ 5**
 **Sprachliche Gleichbehandlung**
 Geschlechtsspezifische Bezeichnungen und Formulierungen in diesem Gesetz beziehen sich immer auf alle Geschlechter. Wenn Funktionen nach diesem Gesetz von Personen anderen Geschlechts ausgeübt werden, so kann die jeweilige Form der Bezeichnung, die für die entsprechende Funktion vorgesehen ist, verwendet werden.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027131)
 
 ## § 6 MOBILITAETSGESETZ-2024
 **§ 6**
 **Verweisnorm**
 Soweit auf das ÖPNRV-G 1999 verwiesen wird, gilt das Bundesgesetz über die Ordnung des öffentlichen Personennah- und Regionalverkehrs (Öffentlicher Personennah- und Regionalverkehrsgesetz 1999 - ÖPNRV-G 1999, BGBl. I Nr. 204/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2015.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027132)
 
 ## § 7 MOBILITAETSGESETZ-2024
 **§ 7**
 **Inkrafttreten**
 Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-10-29
+Version since 2024-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027133)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,13 +8,13 @@ Federal act, first published BGBl. I Nr. 12/2020. [in force today (official)](ht
 **COVID-19-Krisenbewältigungsfonds**
 § 1. (1) Mit diesem Bundesgesetz wird der „COVID-19-Krisenbewältigungsfonds“ (in weiterer Folge „Fonds“) errichtet. Er verfügt über keine eigene Rechtspersönlichkeit und wird beim Bundesminister für Finanzen eingerichtet und von diesem verwaltet.
 (2) Der Fonds verfolgt das Ziel, den Bundesministerien gemäß Art. 77 B-VG die notwendigen finanziellen Mittel zur Verfügung zu stellen, damit diesen auf effizientestem Wege ermöglicht wird, die erforderlichen Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation setzen zu können.
-Version since 2020-03-16
+Version since 2020-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221310)
 NOTE: in force only until 2028-12-31
 
 ## § 2 COVID-19-FondsG
 **Mittel des Fonds**
 § 2 Die Dotierung des Fonds erfolgt im Rahmen des jeweiligen Bundesfinanzrahmengesetzes und Bundesfinanzgesetzes. Die Mittel des Fonds werden aus Kreditoperationen des Bundes aufgebracht.
-Version since 2022-07-29 (BGBl. I Nr. 127/2022)
+Version since 2022-07-29 (BGBl. I Nr. 127/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245646)
 NOTE: in force only until 2028-12-31
 
 ## § 3 COVID-19-FondsG
@@ -36,7 +36,7 @@ NOTE: in force only until 2028-12-31
 - 1. Gemeinden und Gemeindeverbände, die einen Antrag auf Zweckzuschuss gestellt oder erhalten haben;
 - 2. Gemeinden und Gemeindeverbände, deren Antrag abgelehnt oder zur Verbesserung zurückgestellt wurde;
 - 3. Investitionsprojekte (Art. Investitionsvolumen, Projektbeginn), für die Anträge gestellt oder für die ein Zweckzuschuss gewährt wurde.
-Version since 2021-01-01 (BGBl. I Nr. 4/2021)
+Version since 2021-01-01 (BGBl. I Nr. 4/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228837)
 NOTE: in force only until 2026-12-31
 NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279925)
 Decisions (1 of 1):
@@ -51,7 +51,7 @@ Decisions (1 of 1):
 (4) § 3 Abs. 5 und 6 sowie § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2021 treten mit 1. Jänner 2021 in Kraft.
 (5) Die Überschrift zu § 4 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 3 Abs. 4 bis 6 tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 (6) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
-Version since 2026-07-30 (BGBl. I Nr. 62/2026)
+Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279926)
 NOTE: in force only until 2028-12-31
 
 ## § 5 COVID-19-FondsG
@@ -59,7 +59,7 @@ NOTE: in force only until 2028-12-31
 § 5. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 3 Abs. 5 die jeweils zuständige Bundesministerin bzw. der jeweils zuständige Bundesminister;
 - 2. im Übrigen der Bundesminister für Finanzen.
-Version since 2021-01-01 (BGBl. I Nr. 4/2021)
+Version since 2021-01-01 (BGBl. I Nr. 4/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228839)
 NOTE: in force only until 2028-12-31
 
 ---

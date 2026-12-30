@@ -4,6 +4,8 @@ short: "Zugangsvoraussetzungen für das verbundene Handwerk der Glaser, Glasbele
 type: "verordnungen"
 first_published: "BGBl. II Nr. 53/2003"
 source_id: "20002445"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002445"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

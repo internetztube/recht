@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 494/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der konsumentenschutzpolitischen Auswirkungen im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und zur vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146123)
 
 ## § 2 WFA-KV
 **Vereinfachte Abschätzung**
 § 2. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben in Anlage 1 zu prüfen, ob die Wirkungsdimension Konsumentenschutzpolitik voraussichtlich wesentlich betroffen ist. Dafür sind die entsprechenden Wesentlichkeitskriterien der WFA-GV heranzuziehen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146124)
 
 ## § 3 WFA-KV
 **Vertiefende Abschätzung**
@@ -22,12 +22,12 @@ Version since 2013-01-01
 - 3. der Gesundheit oder der Sicherheit von KonsumentInnen in Zusammenhang mit Produkten oder Dienstleistungen
 vorzunehmen.
 (3) Bei der Abschätzung der Auswirkungen ist auf besonders schutzbedürftige Gruppen von KonsumentInnen (zB Kinder, SeniorInnen, Menschen mit Behinderung) Bedacht zu nehmen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146125)
 
 ## § 4 WFA-KV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146126)
 
 ## Anl. 1 WFA-KV
 **Anlage 1 zu § 2**
@@ -37,7 +37,7 @@ Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | 1) Verhältnis der KonsumentInnen zu Unternehmen | Hat die Regelung/das Vorhaben - Auswirkungen auf das Verhältnis zwischen KonsumentInnen und Unternehmen? Wieviele KonsumentInnen werden voraussichtlich direkt und/oder potenziell betroffen sein? - unmittelbare finanzielle Auswirkungen auf KonsumentInnen in ihrem Verhältnis zu Unternehmen? Welches Ausmaß werden diese finanziellen Auswirkungen haben? |
 | 2) Konsumentenschutz-Einrichtungen | Hat die Regelung/das Vorhaben rechtliche oder finanzielle Auswirkungen auf Konsumentenschutz-Einrichtungen einschließlich staatlich anerkannter Schuldenberatung? |
 | 3) Gesundheit und Sicherheit in Zusammenhang mit Produkten oder Dienstleistungen | Hat die Regelung/das Vorhaben Auswirkungen auf die Gesundheit oder die Sicherheit von KonsumentInnen in Zusammenhang mit Produkten oder Dienstleistungen? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146127)
 
 ## Anl. 2 WFA-KV
 **Anlage 2 zu § 3**
@@ -54,7 +54,7 @@ Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
 **3. Gesundheit und Sicherheit**
 | Hat die Regelung/das Vorhaben Auswirkungen auf | Vertiefende Fragen |
 | die Gesundheit und/oder Sicherheit von KonsumentInnen in Zusammenhang mit Produkten oder Dienstleistungen? | Wie wird die Gesundheit und/oder Sicherheit der KonsumentInnen im Zusammenhang mit Produkten oder Dienstleistungen beeinflusst? Wieviele KonsumentInnen sind voraussichtlich betroffen? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146128)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 32/2026. [in force today (official)](htt
 (3) Die gemeinsame Verantwortlichkeit im Sinne des Art. 26 DSGVO besteht so lange, wie die in Abs. 1 genannten Bestimmungen des 6. Abschnitts GTelG 2012 in Geltung stehen.
 (4) Sämtliche Verarbeitungstätigkeiten der gemeinsamen Verantwortlichen haben ausschließlich innerhalb des EU- bzw. des EWR-Raums zu erfolgen. Eine Drittstaatenübermittlung im Sinne des Kapitels V DSGVO ist nicht zulässig.
 (5) Die gemeinsam Verantwortlichen sind befugt, Auftragsverarbeiter zu bestellen, sofern deren Identität sowie der entsprechende Auftragsverarbeitungsvertrag den anderen Verantwortlichen vor Abschluss mitgeteilt wird und sichergestellt ist, dass der Auftragsverarbeiter die gegenständlichen Pflichten erfüllt.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276352)
 
 ## § 2 MH@EU-RVV
 **Pflichten der gemeinsamen Verantwortlichen**
@@ -31,7 +31,7 @@ Version since 2026-02-25
 - 2. kein anderer Grund für ein Nicht-Tätigwerden im Sinne des Art. 12 Abs. 4 DSGVO vorliegt und
 - 3. der von der betroffenen Person beanspruchte Verantwortliche für die Wahrnehmung des geltenden gemachten Rechts nicht zuständig ist.
 (4) Die im Rahmen des 6. Abschnitts GTelG 2012 verarbeiteten Daten sind im Falle des Außerkrafttretens der jeweiligen Bestimmungen unverzüglich zu löschen. Inwiefern der Löschung andere Rechtsgrundlagen entgegenstehen ist vom jeweiligen Verantwortlichen selbst zu bestimmen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276353)
 
 ## § 3 MH@EU-RVV
 **Die Rolle der für das Gesundheitswesen zuständigen Bundesministerin oder des zuständigen Bundesministers**
@@ -44,7 +44,7 @@ Version since 2026-02-25
 - 5. die zentrale Wahrnehmung von Betroffenenrechten gemäß Kapitel III der DSGVO für die gemeinsamen Verantwortlichen im Wege der gemäß § 17 GTelG 2012 eingerichteten ELGA- und eHealth-Supporteinrichtung, sofern dies nicht ausschließlich den Aufgabenbereich eines einzelnen Verantwortlichen betrifft,
 - 6. die Weiterleitung von Anfragen, sofern kein Verantwortlicher seinen Sitz in Österreich hat gemäß § 24n Abs. 3 GTelG 2012 im Wege der Nationalen Kontaktstelle für digitale Gesundheit, sowie
 - 7. die Löschung der gespeicherten Protokolldaten (§ 24j Abs. 3 GTelG 2012).
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276354)
 
 ## § 4 MH@EU-RVV
 **2. Abschnitt**
@@ -54,7 +54,7 @@ Version since 2026-02-25
 - 1. die Einrichtung und den Betrieb der Nationalen Kontaktstelle für digitale Gesundheit gemäß § 24o Abs. 3 iVm § 24j GTelG 2012 für das EU-Rezept,
 - 2. die Weiterleitung von EU-Rezepten an Nationale Kontaktstellen für digitale Gesundheit in anderen MyHealth@EU-Mitgliedstaaten,
 - 3. die Weiterleitung von elektronischen Abgaben elektronischer Verschreibungen gemäß § 7 Abs. 1 Z 3 an Nationale Kontaktstellen für digitale Gesundheit in anderen MyHealth@EU-Mitgliedstaaten.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276355)
 
 ## § 5 MH@EU-RVV
 **1. Unterabschnitt**
@@ -64,7 +64,7 @@ Version since 2026-02-25
 (2) Dem jeweils behandelnden Arzt oder der behandelnden Ärztin obliegen folgende Pflichten:
 - 1. Hinweis auf die von der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister zur Verfügung gestellte Datenschutzinformation gemäß Art. 13 DSGVO und
 - 2. Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich die Inhalte eines e-Rezepts gemäß Abs. 1 betreffen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276356)
 
 ## § 6 MH@EU-RVV
 **Die Rolle der für das Gesundheitswesen zuständigen Bundesministerin oder des zuständigen Bundesministers**
@@ -74,7 +74,7 @@ Version since 2026-02-25
 (2) Der für das Gesundheitswesen zuständige Bundesministerin oder dem zuständigen Bundesminister obliegen folgende Pflichten:
 - 1. Hinweis auf die von der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister zur Verfügung gestellte Datenschutzinformation gemäß Art. 13 DSGVO in geeigneter Form, und
 - 2. Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich die Umwandlung eines e-Rezepts in ein EU-Rezept gemäß Abs. 1 Z 2 betreffen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276357)
 
 ## § 7 MH@EU-RVV
 **2. Unterabschnitt**
@@ -87,7 +87,7 @@ Version since 2026-02-25
 (2) Der jeweils behandelnden Apotheke obliegen folgende Pflichten:
 - 1. Hinweis auf die von der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister zur Verfügung gestellte Datenschutzinformation gemäß Art. 13 DSGVO in geeigneter Form, und
 - 2. Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich die Entgegennahme, Einlösung oder elektronische Abgabe der elektronischen Verschreibung gemäß Abs. 1 betreffen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276358)
 
 ## § 8 MH@EU-RVV
 **Die Rolle der für das Gesundheitswesen zuständige Bundesministerin oder dem zuständigen Bundesminister**
@@ -95,14 +95,14 @@ Version since 2026-02-25
 - 1. die Einrichtung und den Betrieb einer Möglichkeit der geeigneten elektronischen Identifikation der in der jeweils behandelnden Apotheke tätigen, natürlichen Personen gemäß § 24q Abs. 2 GTelG 2012, sowie
 - 2. die Entgegennahme der Meldung von elektronischen Abgaben gemäß § 7 Abs. 1 Z 1 in der Funktion als Nationale Kontaktstelle für digitale Gesundheit gemäß § 4 Z 3.
 (2) Der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister obliegt die Pflicht zur Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich die in Abs. 1 Z 1 genannte Verarbeitungstätigkeit betreffen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276359)
 
 ## § 9 MH@EU-RVV
 **3. Abschnitt**
 **Rollenverteilung für die EU-Patientenkurzakte**
 **Die Rolle der für das Gesundheitswesen zuständigen Bundesministerin oder des zuständigen Bundesministers**
 § 9. Die für das Gesundheitswesen zuständige Bundesministerin oder der zuständige Bundesminister hat die Einrichtung und den Betrieb der Nationalen Kontaktstelle für digitale Gesundheit gemäß § 24s Abs. 2 iVm § 24j GTelG 2012 zu verantworten.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276360)
 
 ## § 10 MH@EU-RVV
 **1. Unterabschnitt**
@@ -112,20 +112,20 @@ Version since 2026-02-25
 (2) Dem jeweils behandelnden Arzt oder der behandelnden Ärztin obliegen folgende Pflichten:
 - 1. Hinweis auf die von der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister zur Verfügung gestellte Datenschutzinformation gemäß Art. 13 DSGVO in geeigneter Form, und
 - 2. Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich Abruf einer EU-Patientenkurzakte gemäß Abs. 1 betreffen.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276361)
 
 ## § 11 MH@EU-RVV
 **Die Rolle der für das Gesundheitswesen zuständigen Bundesministerin oder des zuständigen Bundesministers**
 § 11. (1) Die für das Gesundheitswesen zuständige Bundesministerin oder der zuständige Bundesminister hat den Empfang einer EU-Patientenkurzakte aus einem anderen MyHealth@EU-Mitgliedstaat und die Zurverfügungstellung dieser an den jeweils behandelnden Arzt oder die behandelnde Ärztin in seiner oder ihrer Funktion als Nationale Kontaktstelle für digitale Gesundheit gemäß § 9 zu verantworten.
 (2) Der für das Gesundheitswesen zuständigen Bundesministerin oder dem zuständigen Bundesminister obliegt die Pflicht zur Wahrnehmung der Betroffenenrechte gemäß Kapitel III der DSGVO, sofern diese unmittelbar und ausschließlich die in Abs. 1 genannte Verarbeitungstätigkeit betrifft.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276362)
 
 ## § 12 MH@EU-RVV
 **4. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 12. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276363)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

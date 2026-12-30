@@ -27,15 +27,15 @@ werden in der Anlage festgelegt.
 (7) Erwachsen der Behörde bei Gefahr im Verzug gemäß Art. 55 Abs. 1 der Biozidprodukteverordnung durch die Bewertung eines Wirkstoffes im Rahmen eines Antrages auf Zulassung eines Biozidproduktes in den Fällen des Abs. 1 Z 9 Barauslagen, hat der Antragsteller gemäß § 76 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 161/2013, dafür aufzukommen.
 (8) Erwachsen der Behörde durch die Bearbeitung eines Antrages gemäß Abs. 1 Barauslagen, für die in der Anlage keine Tarifposten vorgesehen sind, hat der Antragsteller gemäß § 76 AVG dafür aufzukommen. Die Abs. 2 bis 7 sind sinngemäß anzuwenden.
 (9) Die jährlichen Gebühren (JG) für zugelassene Biozidprodukte oder Biozidproduktfamilien gemäß Abs. 1 Z 14 sind bis zum 31. März des Folgejahres zu entrichten. Sie werden erstmals fällig nach Ablauf des Kalenderjahrs ihrer Zulassung.
-Version since 2014-11-18
+Version since 2014-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165638)
 
 ## § 2 BP-GebTV 2014
 § 2. Erwachsen der Behörde durch die Übermittlung oder durch die Untersuchung von Proben eines Biozidproduktes im Antragsverfahren gemäß Art. 53 Abs. 4 lit. h Biozidprodukteverordnung Barauslagen, so hat der Antragsteller gemäß § 76 AVG für diese Barauslagen aufzukommen.
-Version since 2014-11-18
+Version since 2014-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165639)
 
 ## § 3 BP-GebTV 2014
 § 3. Wenn die Gebühren nicht ohne weiteres entrichtet werden, sind sie von der Behörde mit Bescheid vorzuschreiben.
-Version since 2014-11-18
+Version since 2014-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165640)
 
 ## § 4 BP-GebTV 2014
 § 4. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
@@ -43,7 +43,7 @@ Version since 2014-11-18
 (3) Für im Zeitpunkt des Inkrafttretens dieser Verordnung anhängige Verfahren, in denen gemäß der Übergangsbestimmung des Art. 91 der Biozidprodukteverordnung die Bewertung ausschließlich nach der Richtlinie 98/8/EG zu erfolgen hat, gelten die Gebührentarife gemäß den in Abs. 2 genannten Rechtsvorschriften.
 (4) Für andere als in Abs. 3 genannte, im Zeitpunkt des Inkrafttretens dieser Verordnung anhängige Verfahren, gelten die Gebührentarife gemäß den in Abs. 2 genannten Rechtsvorschriften nur, wenn zu diesem Zeitpunkt mit der Bewertung bereits begonnen worden ist.
 (5) Biozidprodukte oder Biozidproduktfamilien, die im Zeitpunkt des Inkrafttretens dieser Verordnung zugelassen sind, gelten hinsichtlich der zu entrichtenden Jahresgebühren als im Jahr 2014 erstmals zugelassen. Biozidprodukte, die innerhalb einer festgelegten Rahmenformulierung zugelassen worden sind, gelten hinsichtlich der zu entrichtenden Jahresgebühren als eine Biozidproduktfamilie.
-Version since 2014-11-18
+Version since 2014-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165641)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

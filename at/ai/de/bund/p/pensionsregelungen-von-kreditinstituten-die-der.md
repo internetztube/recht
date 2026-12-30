@@ -8,12 +8,12 @@ Federal act, first published BGBl. I Nr. 46/2014. [in force today (official)](ht
 - 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
 - 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
 - 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163375)
 
 ## § 2 Pensionsregelungen von Kreditinstituten, die der Kontrolle des Rechnungshofs unterliegen
 § 2. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Dieser Artikel tritt mit 1. Jänner 2015 in Kraft.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163376)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

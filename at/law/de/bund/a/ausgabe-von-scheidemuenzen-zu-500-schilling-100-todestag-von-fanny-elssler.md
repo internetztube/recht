@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 500 Schilling „100. Todestag von Fanny E
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 431/1984"
 source_id: "10004420"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004420"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -11,20 +11,20 @@ Federal act, first published BGBl. Nr. 132/1958. [in force today (official)](htt
 - a) auf Wertpapiere, die nach dem Inkrafttreten des Vermögensvertrages bereinigt wurden oder werden,
 - b) auf bereinigte rückgeführte Stücke (§ 5),
 - c) wenn die Anmeldung durch oder für deutsche Personen, ohne Rücksicht auf die Übertragung durch den Staatsvertrag, BGBl. Nr. 152/1955, nicht anerkannt wurde.
-Version since 1994-01-01 (BGBl. Nr. 532/1993)
+Version since 1994-01-01 (BGBl. Nr. 532/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220796)
 
 ## § 2 Vermögensvertragsdurchführungsgesetz
 § 2. (1) In der Anmeldung von Wertpapieren, die nach dem 31. Juli 1956 gemäß § 1 des Wertpapierbereinigungsgesetzes zur Bereinigung aufgerufen wurden oder werden, ist auch dann, wenn nach den Bestimmungen des Wertpapierbereinigungsgesetzes an Stelle des Namens und der Anschrift des Eigentümers die Depotnummer anzugeben ist, der Wohnsitz (Sitz) des Eigentümers sowie seine Staatsangehörigkeit am 8. Mai 1945 und am 27. Juli 1955 anzugeben.
 (2) Sind inländische Kreditinstitute zur Anmeldung verpflichtet (§ 5 Abs. 2 und 3 des Wertpapierbereinigungsgesetzes), so haben sie Wertpapiere, die nach den ihnen bekannten Umständen auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangen sind, lediglich mit dem Hinweis auf den Namen und den Wohnsitz (Sitz) des vermutlichen ehemaligen deutschen Eigentümers (§ 2 des 1. Staatsvertragsdurchführungsgesetzes) anzumelden. Bestehen Zweifel über die Staatsangehörigkeit, so ist darauf in der Anmeldung unter Bekanntgabe der Umstände hinzuweisen.
 (3) Die Anmeldestellen haben der Prüfstelle Anmeldungen gemäß Abs. 2 sowie jene Anmeldungen vorzulegen, die durch deutsche physische oder juristische Personen (§ 2 des 1. Staatsvertragsdurchführungsgesetzes) vorgenommen wurden. Zweifelt die Anmeldestelle, ob diese Voraussetzungen vorliegen, so hat sie darauf unter Bekanntgabe der Umstände bei Vorlage der Anmeldungen hinzuweisen.
 (4) Wertpapiere, die auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangen sind, können auch durch die Finanzprokuratur angemeldet werden. Dem steht eine öffentliche Verwaltung der Wertpapiere nicht entgegen.
-Version since 1994-01-01 (BGBl. Nr. 532/1993)
+Version since 1994-01-01 (BGBl. Nr. 532/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220798)
 
 ## § 3 Vermögensvertragsdurchführungsgesetz
 § 3. (1) Die Prüfstelle hat über die Anmeldungen von Wertpapieren im Bereinigungs- und Nachzüglerverfahren durch oder für deutsche physische Personen ohne Rücksicht auf die Übertragung durch den Staatsvertrag zu entscheiden; im Bescheid ist festzustellen, ob die Person, durch oder für die angemeldet wurde, eine deutsche physische Person ist. Daß die physische Person eine deutsche ist, wird vermutet, wenn der Prüfstelle im Wege der Anmeldestelle die deutsche Staatsangehörigkeit der physischen Person gemäß § 7 Abs. 2 glaubhaft gemacht wurde.
 (2) Wird durch oder für eine deutsche juristische Person angemeldet, so hat die Prüfstelle die Wertpapiere zu Gunsten der Republik Österreich zu bereinigen.
 (3) Bescheide gemäß Abs. 1 und 2 sind dem Anmelder, der Person, für die angemeldet wurde, und, wenn festgestellt wird, daß durch oder für eine deutsche juristische Person angemeldet wurde, auch dem Bundesministerium für Finanzen zuzustellen. Die Bestimmungen des § 16 Abs. 3 und § 20 des Wertpapierbereinigungsgesetzes sind anzuwenden.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005729)
 
 ## § 4 Vermögensvertragsdurchführungsgesetz
 § 4. (1) Die vor dem 8. Mai 1945 in Österreich ausgegebenen Pfandbriefe und Kommunalschuldverschreibungen, die ohne Rücksicht auf die Übertragung durch den Staatsvertrag im Eigentum deutscher physischer Personen stünden, sind von diesen binnen 18 Monaten nach Inkrafttreten dieses Bundesgesetzes bei der Prüfstelle anzumelden. Auf die Anmeldung ist § 2 Abs. 1 sinngemäß anzuwenden.
@@ -33,24 +33,24 @@ Version since 1958-07-08
 (4) Der Prüfstelle steht die den Anmeldestellen gemäß § 28 des Wertpapierbereinigungsgesetzes zustehende Vergütung nach den Bestimmungen für Teilschuldverschreibungen zu.
 (5) Die Oesterreichische Nationalbank hat binnen zwei Monaten nach Inkrafttreten dieses Bundesgesetzes der Prüfstelle die Nummern der Pfandbriefe und Kommunalschuldverschreibungen, die zwischen dem 31. März 1945 und 31. Juli 1953 aus dem Ausland nach Österreich rückgeführt und der Oesterreichischen Nationalbank in Verwahrung gegeben worden sind, schriftlich bekanntzugeben.
 (6) Verluststücke mit Nummernangabe (§ 4 Abs. 1 Z 5 des Wertpapierbereinigungsgesetzes) bedürfen überdies der Kraftloserklärung im gerichtlichen Verfahren, soweit es sich nicht um Stücke gemäß Abs. 5 handelt.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005730)
 
 ## § 5 Vermögensvertragsdurchführungsgesetz
 § 5. (1) Die aus dem Auslande nach Österreich rückgeführten, der Oesterreichischen Nationalbank in Verwahrung gegebenen, von dieser angemeldeten und bereinigten Wertpapiere (§ 4 Abs. 1 Z 2 des Wertpapierbereinigungsgesetzes), die ohne Rücksicht auf die Übertragung durch den Staatsvertrag im Eigentum deutscher physischer Personen stünden, können von diesen binnen einem Jahr nach Inkraftreten (Anm.: richtig: Inkrafttreten) dieses Bundesgesetzes bei der Oesterreichischen Nationalbank angemeldet werden. Auf die Anmeldung sind die Bestimmungen des § 2 Abs. 1 sinngemäß anzuwenden.
 (2) Die Oesterreichische Nationalbank hat die Anmeldungen der Prüfstelle vorzulegen und hiebei anzugeben, ob die angemeldeten Stücke als rückgeführt bereinigt sind.
 (3) Die Prüfstelle entscheidet darüber, ob eine deutsche physische Person angemeldet hat und ob die angemeldeten bereinigten Wertpapiere ohne Rücksicht auf die Übertragung durch den Staatsvertrag im Eigentum der deutschen physischen Person stünden.
 (4) Der Bescheid ist dem Anmelder und, wenn festgestellt wird, daß durch oder für eine deutsche juristische Person angemeldet wurde, auch dem Bundesministerium für Finanzen zuzustellen. Die Bestimmungen des § 16 Abs. 3 und § 20 des Wertpapierbereinigungsgesetzes sind sinngemäß anzuwenden.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005731)
 
 ## § 6 Vermögensvertragsdurchführungsgesetz
 § 6. (1) Nicht erloschene Wertpapiere, die dem österreichischen Auslandstitelbereinigungsgesetz, BGBl. Nr. 22/1954, unterliegen und die ohne Rücksicht auf die Übertragung durch den Staatsvertrag im Eigentum deutscher physischer Personen stünden, können von diesen binnen 18 Monaten nach Inkrafttreten dieses Bundesgesetzes bei der Oesterreichischen Nationalbank angemeldet werden; soweit diese Stücke nicht von dieser verwahrt werden, sind sie bei der Anmeldung vorzulegen.
 (2) Die Bestimmungen des § 2 Abs. 1 und § 5 Abs. 3 bis 4 sind sinngemäß anzuwenden.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005732)
 
 ## § 7 Vermögensvertragsdurchführungsgesetz
 § 7. (1) Nach Inkrafttreten dieses Bundesgesetzes sind die §§ 45 und 46 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956, nicht auf Wertpapiere anzuwenden, die durch oder für deutsche physische Personen, falls sie ihre deutsche Staatsangehörigkeit durch eine von einer Behörde der Bundesrepublik Deutschland oder des Landes Berlin auszustellende öffentliche Urkunde glaubhaft machen, oder durch oder für eine deutsche juristische Person, die den Sitz am 27. Juli 1955 in der Bundesrepublik Deutschland oder im Lande Berlin hatte, angemeldet wurden oder werden.
 (2) Bei Anmeldungen gemäß §§ 1, 2, 4, 5, 6 und 9 durch oder für deutsche physische Personen ist deren deutsche Staatsangehörigkeit (Art. 3 des Vermögensvertrages) durch Vorlage einer von einer Behörde der Bundesrepublik Deutschland oder des Landes Berlin auszustellenden Urkunde glaubhaft zu machen.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005733)
 
 ## § 8 Vermögensvertragsdurchführungsgesetz
 § 8. (1) Soweit auf Grund einer Anmeldung einer in § 7 Abs. 1 bezeichneten juristischen Person Wertpapiere bereinigt wurden, hat die Republik Österreich die mit diesen Anmeldungen verbundenen Beiträge (§ 28 Abs. 2 des Wertpapierbereinigungsgesetzes) im Wege der Anmeldestellen zu vergüten. Die Vergütung ist spätestens binnen sechs Monaten nach Inkrafttreten dieses Bundesgesetzes bei der Anmeldestelle schriftlich zu verlangen.
@@ -61,15 +61,15 @@ wenn ein solches Begehren nicht gestellt wurde, spätestens binnen sechs Monaten
 | Frist für die Stellung dieses Begehrens |
 zu verlangen.
 (3) Wird auf Grund eines rechtzeitigen Verlangens nicht binnen sechs Monaten der Beitrag vergütet, so hat auf schriftliches Verlangen des Antragstellers die Prüfstelle über den Anspruch gemäß Abs. 1 oder 2 zu entscheiden. Der Bescheid ist dem Antragsteller und der Finanzprokuratur zuzustellen. § 16 Abs. 3 und § 20 des Wertpapierbereinigungsgesetzes sind sinngemäß anzuwenden.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005734)
 
 ## § 9 Vermögensvertragsdurchführungsgesetz
 § 9. Deutsche physische Personen, denen Wertpapiere, die im Zeitpunkt der Verstaatlichung gemäß dem Verstaatlichungsgesetz, BGBl. Nr. 168/1946, und dem 2. Verstaatlichungsgesetz, BGBl. Nr. 81/1947, über verstaatlichte Anteilsrechte ausgestellt gewesen sind, gemäß Art. 43 des Vermögensvertrages, übertragen worden sind, haben Ansprüche auf die gesetzlich geregelte Entschädigung, soweit nicht die Bestimmungen des Art. 1 Abs. 2 lit. d des Vermögensvertrages entgegenstehen; auf diese Entschädigungsansprüche sind § 2 Abs. 1 und § 9 des Ersten Verstaatlichungs-Entschädigungsgesetzes, BGBl. Nr. 189/1954, nicht anzuwenden.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005735)
 
 ## § 10 Vermögensvertragsdurchführungsgesetz
 § 10. Das Bundesministerium für Finanzen kann gemäß § 3 des Wertpapierbereinigungsgesetzes die Durchführung der nach dem vorliegenden Bundesgesetz der Prüfstelle obliegenden Aufgaben der Österreichischen Kontrollbank Aktiengesellschaft übertragen.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005736)
 
 ## § 11 Vermögensvertragsdurchführungsgesetz
 § 11. (1) Über Wertpapiere, über die gemäß §§ 1, 3, 4, 5, 6 und 9 entschieden wurde, kann erst nach Maßgabe der nachstehenden Bestimmungen verfügt werden.
@@ -81,7 +81,7 @@ Version since 1958-07-08
 (3) Die Frist des Art. 18 Abs. 1 des Vertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland zur Regelung vermögensrechtlicher Beziehungen beginnt, wenn die Voraussetzung des Abs. 2 nach Inkrafttreten dieses Vertrages eintritt, erst mit dem Eintritt dieser Voraussetzung. Für die in §§ 4 bis 6 bezeichneten Wertpapiere beginnt die Frist des Art. 18 Abs. 1, falls der Anmelder die Entscheidung des Gerichtes nicht beantragt hat, sechs Wochen nach Zustellung des Bescheides der Prüfstelle, andernfalls mit der Zustellung der gerichtlichen Entscheidung.
 (4) Die in Abs. 2 bezeichneten Wertpapiere, die zu Gunsten einer deutschen physischen Person bereinigt worden sind oder deren Anmeldung nach §§ 1 und 4 bis 6 anerkannt worden ist, sind erst nach Ablauf der in Abs. 3 bezeichneten Frist von den verwahrenden inländischen Kreditinstituten auf Verlangen des Bundesministeriums für Finanzen an dieses abzuliefern, wenn innerhalb der in Abs. 3 bezeichneten Frist kein Begehren gemäß Art. 18 des Vertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland zur Regelung vermögensrechtlicher Beziehungen gestellt oder dieses Begehren abgelehnt worden ist. Wertpapiere, die zu Gunsten einer deutschen juristischen Person bereinigt worden sind oder hinsichtlich welcher eine Anmeldung einer deutschen physischen Person gemäß §§ 1, 4 bis 6 nicht anerkannt worden ist, sind, falls die Entscheidung des Gerichtes nicht beantragt wurde, sechs Wochen nach Zustellung des Bescheides der Prüfstelle, andernfalls nach Zustellung der gerichtlichen Entscheidung auf Verlangen des Bundesministeriums für Finanzen an dieses abzuliefern.
 (5) Die Bestimmungen des Abs. 4 gelten sinngemäß für sonstige Inländer, die Wertpapiere verwahren, die auf Grund des Staatsvertrages in das Eigentum der Republik Österreich übergegangen sind.
-Version since 1994-01-01 (BGBl. Nr. 532/1993)
+Version since 1994-01-01 (BGBl. Nr. 532/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220800)
 
 ## § 12 Vermögensvertragsdurchführungsgesetz
 | § 12. Vollzugsklausel. |
@@ -89,7 +89,7 @@ Mit der Vollziehung diese Bundesgesetzes sind betraut:
 - a) sofern § 20 Abs. 1 zweiter Satz des Wertpapierbereinigungsgesetzes anzuwenden ist, das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für Finanzen;
 - b) sofern § 11 Abs. 4, der übrige § 20, die §§ 26, 27 Abs. 2 und § 31 des Wertpapierbereinigungsgesetzes anzuwenden sind, das Bundesministerium für Justiz;
 - c) hinsichtlich der übrigen Bestimmungen das Bundesministerium für Finanzen.
-Version since 1958-07-08
+Version since 1958-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005738)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

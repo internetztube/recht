@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 25 Abs. 1 Z 1 und 3, Abs. 4 und Abs. 12 des Elek
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 88/2011"
 source_id: "20007465"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007465"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

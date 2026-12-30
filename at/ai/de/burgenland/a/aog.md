@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 38/2023. [in force today (official)](https:
 (1) Aufsichtsorgane im Sinne dieses Gesetzes sind Personen, die Überwachungstätigkeiten ausüben.
 (2) Aufsichtsorgane können nur bestellt werden, wenn in Landes- oder Bundesgesetzen die Überwachung durch besondere Organe vorgesehen ist.
 (3) Die Bestimmungen dieses Gesetzes gelten nur insoweit, als nicht andere Landesgesetze und auf deren Grundlage erlassene Verordnungen abweichende Regelungen enthalten.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025675)
 
 ## § 2 Bgld. AOG
 **§ 2**
@@ -20,7 +20,7 @@ Version since 2023-06-01
 (3) Die Bestellung der Aufsichtsorgane erfolgt grundsätzlich unbefristet, sofern sich diese nicht bereits aus den gesetzlichen Bestimmungen über eine Bewirtschaftungsperiode ergibt; eine befristete oder bedingte Bestellung ist ansonsten nur aus wichtigen Gründen zulässig.
 (4) Bei Personen, die in einem anderen Bundesland als Straßenaufsichtsorgane bestellt sind, ist bei einer Bestellung als Straßenaufsichtsorgan nach diesem Gesetz kein Nachweis gemäß §§ 3 und 4 zu erbringen, sofern die persönlichen und fachlichen Bestellungsvoraussetzungen des anderen Bundeslandes im Wesentlichen den Anforderungen nach §§ 3 und 4 entsprechen.
 (5) Die Antragsteller haben keinen Rechtsanspruch auf eine Bestellung als Aufsichtsorgan und keine Parteistellung.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025676)
 
 ## § 3 Bgld. AOG
 **§ 3**
@@ -33,7 +33,7 @@ Version since 2023-06-01
 (2) Als vertrauenswürdig gilt jedenfalls nicht, wer
 - 1. wegen einer vorsätzlich begangenen strafbaren Handlung von einem ordentlichen Gericht zu einer mehr als sechsmonatigen Freiheitsstrafe rechtskräftig verurteilt wurde oder
 - 2. mindestens zweimal wegen Übertretung strafrechtlicher oder verwaltungsrechtlicher Bestimmungen rechtskräftig verurteilt oder bestraft wurde, sofern die Übertretungen mit der Tätigkeit des künftigen Aufsichtsorgans unvereinbar sind.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025677)
 
 ## § 4 Bgld. AOG
 **§ 4**
@@ -43,14 +43,14 @@ Version since 2023-06-01
 - 2. Kenntnis der Befugnisse und Pflichten eines Aufsichtsorgans.
 (2) Die Kenntnisse der Befugnisse und Pflichten im Sinne des Abs. 1 sind der Behörde mittels Befragung oder schriftliche Ausbildungsnachweise nachzuweisen.
 (3) Im 2. Hauptstück sind für die vom Anwendungsbereich des Gesetzes erfassten Aufsichtsorgane spezielle, ihre Tätigkeitsbereiche betreffende, fachliche Voraussetzungen normiert.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025678)
 
 ## § 5 Bgld. AOG
 **§ 5**
 **Angelobung**
 (1) Das bestellte Aufsichtsorgan ist von der jeweiligen Behörde auf die gewissenhafte Erfüllung seiner Aufgaben und Pflichten anzugeloben.
 (2) Bei Personen, die bereits als Aufsichtsorgan angelobt worden sind, genügt die Erinnerung an ihre Angelobung.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025679)
 
 ## § 6 Bgld. AOG
 **§ 6**
@@ -66,7 +66,7 @@ Version since 2023-06-01
 (4) Die bestellten und angelobten Aufsichtsorgane sind verpflichtet, bei Ausübung ihres Dienstes das Dienstabzeichen sichtbar zu tragen und ihren Dienstausweis mit sich zu führen. Der Dienstausweis ist auf Verlangen der oder des Betretenen - bei Gefahr im Verzug erst nach der Beseitigung der Gefahr - vorzuweisen.
 (5) Das Aufsichtsorgan hat der Behörde jede Namensänderung unverzüglich mitzuteilen und gleichzeitig den Dienstausweis zur Änderung vorzulegen. Ebenso ist der Verlust des Dienstausweises oder Dienstabzeichens der Behörde zu melden.
 (6) Das Dienstabzeichen und der Dienstausweis (sofern vorhanden) sind der Behörde zurückzugeben, sobald die Funktion beendet ist. Auf einem allenfalls bestehenden Berechtigungsausweis ist der Vermerk der Bestätigung als Aufsichtsorgan zu löschen.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025680)
 
 ## § 7 Bgld. AOG
 **§ 7**
@@ -81,7 +81,7 @@ Version since 2023-06-01
 - 2. Ausstellung von Organstrafverfügungen gemäß § 50 VStG nach Ermächtigung durch die Verwaltungsstrafbehörde.
 (4) Aufsichtsorgane sind bei Ausübung ihrer Aufsichtstätigkeit an die Weisungen jener Behörden gebunden, für die sie jeweils tätig sind.
 (5) Aufsichtsorgane sind zur Geheimhaltung über alle ihnen ausschließlich im Rahmen ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, soweit und solange deren Geheimhaltung aus den in Art. 22a Abs. 2 B-VG genannten Gründen erforderlich ist.
-Version since 2025-09-01 (LGBl. Nr. 58/2025)
+Version since 2025-09-01 (LGBl. Nr. 58/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028478)
 
 ## § 8 Bgld. AOG
 **§ 8**
@@ -97,7 +97,7 @@ Version since 2025-09-01 (LGBl. Nr. 58/2025)
 - 2. eine der persönlichen Voraussetzungen für die Bestellung wegfällt oder ihr Fehlen nachträglich bekannt wird,
 - 3. das Aufsichtsorgan gröblich oder wiederholt gegen seine Pflichten verstößt oder ein mit der Stellung als Organ der öffentlichen Aufsicht unvereinbares Verhalten gezeigt hat oder fortlaufend seine Aufgaben vernachlässigt hat oder wiederholt an Veranstaltungen zur Weiterbildung oder Information nicht teilnimmt oder
 - 4. eine der Organtätigkeit zugrunde liegende privatrechtliche Vereinbarung des Organs mit einem Dritten aufgelöst wird.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025682)
 
 ## § 9 Bgld. AOG
 **2. Hauptstück**
@@ -109,7 +109,7 @@ Version since 2023-06-01
 (1) Auf Grund dieses Gesetzes können auf Antrag einer Gemeinde Aufsichtsorgane bestellt werden, um die Übertretungen der Gebote und Verbote ortspolizeilicher Verordnungen zu verfolgen.
 (2) Aufsichtsorgane im Sinne des Abs. 1 dürfen nur für den räumlichen Bereich jener Gemeinde bestellt werden, die den Antrag stellt.
 (3) Fachliche Voraussetzung gemäß § 4 Abs. 1 Z 1 ist die Kenntnis der jeweils maßgeblichen ortspolizeilichen Verordnungen jener Gemeinde, in der die Tätigkeit ausgeübt werden soll.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025683)
 
 ## § 10 Bgld. AOG
 **2. Abschnitt**
@@ -121,7 +121,7 @@ Version since 2023-06-01
 (3) Die Straßenaufsichtsorgane haben alle in Ausübung ihres Amtes gemachten Wahrnehmungen, die ein behördliches Tätigwerden erfordern, der zuständigen Straßenpolizeibehörde, bei Gefahr im Verzug der nächsten Sicherheitsdienststelle umgehend zu melden. Auf Verlangen der zuständigen Straßenpolizeibehörde haben Straßenaufsichtsorgane über alle in Ausübung ihres Amtes gemachten Wahrnehmungen, die ihren Aufgabenbereich betreffen, Auskunft zu erteilen.
 (4) Sofern die Straßenaufsichtsorgane nicht unmittelbar auf Grund einer Weisung der zuständigen Behörde iSd Abs. 2 tätig werden, sind sie verpflichtet, der zuständigen Straßenpolizeibehörde und der Landesregierung auf Verlangen den Fall der Durchführung einer Überwachung nach § 96 Abs. 6 erster Satz StVO 1960 unverzüglich mitzuteilen.
 (5) Bei Straßenaufsichtsorganen die als Sondertransportbegleiter eingesetzt werden, kann als weitere Voraussetzung der Nachweis einer gültigen Haftpflichtversicherung verlangt werden.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025684)
 
 ## § 11 Bgld. AOG
 **3. Abschnitt**
@@ -129,7 +129,7 @@ Version since 2023-06-01
 **§ 11**
 **Aufsichtsorgane zur Einhebung der Kurzparkzonengebühr**
 Auf Grund dieses Gesetzes können Aufsichtsorgane zur Einhebung der Kurzparkzonengebühr gemäß dem Bgld. Kurzparkzonengebührengesetz LGBl. Nr. 51/1992, in der Fassung des Gesetzes LGBl. Nr. 7/2018, bestellt werden.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025685)
 
 ## § 12 Bgld. AOG
 **§ 12**
@@ -137,7 +137,7 @@ Version since 2023-06-01
 Bei der Überprüfung der fachlichen Voraussetzungen gemäß § 4, etwa im Rahmen einer mündlichen Befragung, sind nachzuweisen:
 - 1. eingehende Kenntnisse des Bgld. Kurzparkzonengebührengesetzes, LGBl. Nr. 51/1992, in der Fassung des Gesetzes LGBl. Nr. 7/2018, und der in seiner Durchführung erlassenen Verordnungen der Gemeinde, in der das Amt ausgeübt werden soll, und
 - 2. Kenntnisse der StVO 1960 und der in ihrer Durchführung erlassenen Verordnungen sowie des Verwaltungsstrafgesetzes 1991 - VStG, BGBl. Nr. 52/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, soweit die Kenntnis dieser Rechtsvorschriften zur ordnungsgemäßen Erfüllung der Aufgaben eines Aufsichtsorgans erforderlich ist.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025686)
 
 ## § 13 Bgld. AOG
 **4. Abschnitt**
@@ -145,7 +145,7 @@ Version since 2023-06-01
 **§ 13**
 **Eigener Wirkungsbereich der Gemeinde**
 Die in diesem Gesetz geregelten Angelegenheiten der Gemeinde sind solche des eigenen Wirkungsbereiches.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025687)
 
 ## § 14 Bgld. AOG
 **§ 14**
@@ -157,7 +157,7 @@ Behörde im Sinne dieses Gesetzes ist:
   - c) für Aufsichtsorgane zur Einhebung der Kurzparkzonengebühr nach dem 3. Abschnitt;
 - 2. die Landesregierung für die Straßenaufsichtsorgane (§ 10), sofern die Tätigkeit des Organes ihrer Art nach nicht auf einen Bezirk beschränkt ist;
 - 3. der Bürgermeister für die Organe zur Überwachung ortspolizeilicher Verordnungen (§ 9).
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025688)
 
 ## § 15 Bgld. AOG
 **§ 15**
@@ -165,7 +165,7 @@ Version since 2023-06-01
 (1) Soweit es zur Feststellung, ob eine Person alle Voraussetzungen nach diesem Gesetz (§§ 3 und 4) zur Bestellung als Aufsichtsorgan erfüllt, erforderlich ist, darf die zuständige Behörde folgende personenbezogene Daten der nach diesem Gesetz zu bestellenden und bereits bestellten Organe verarbeiten: Name, Adresse, Geburtsdatum, Geburtsort, Nachweise der körperlichen und geistigen Geeignetheit, Strafregisterbescheinigungen, Wirkungsbereich, abgelegte Prüfungen, Teilnahme an verpflichtenden Fortbildungsveranstaltungen, erlangte Kenntnisse und Berechtigungen sowie Datum und Aktenzahl der Bestellung bzw. Bestätigung und der Abberufung.
 (2) Die gemäß §§ 9 und 9a des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, eingeholten Strafregisterauskünfte sind schriftlich dokumentiert zu verarbeiten und nach ihrer Überprüfung von der Behörde unverzüglich zu löschen.
 (3) Folgende personenbezogenen Daten von Organen der Straßenaufsicht sowie von Aufsichtsorganen einer Gemeinde dürfen zum Zweck der Handhabung der Verkehrspolizei an die zuständige Straßenbehörde übermittelt werden: Name, Adresse sowie erlangte Kenntnisse und Berechtigungen.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025689)
 
 ## § 16 Bgld. AOG
 **§ 16**
@@ -178,20 +178,20 @@ Version since 2023-06-01
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 200 Euro zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer es einem Aufsichtsorgan verwehrt oder erschwert dessen Aufgaben durchzuführen oder den Anordnungen des Aufsichtsorgans nicht nachkommt oder diesen zuwiderhandelt.
 (3) Unbefugt oder missbräuchlich geführte oder verwendete Ausweise oder Abzeichen, die der Verwaltungsübertretung nach Abs. 1 zugrunde liegen, sind für verfallen zu erklären.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025690)
 
 ## § 17 Bgld. AOG
 **§ 17**
 **Verweisungen**
 Soweit in diesem Gesetz auf Bestimmungen anderer Landesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025691)
 
 ## § 18 Bgld. AOG
 **§ 18**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (2) § 7 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 58/2025 tritt mit 1. September 2025 in Kraft.
-Version since 2025-09-01 (LGBl. Nr. 58/2025)
+Version since 2025-09-01 (LGBl. Nr. 58/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028479)
 
 ## § 19 Bgld. AOG
 **§ 19**
@@ -200,7 +200,7 @@ Version since 2025-09-01 (LGBl. Nr. 58/2025)
 (2) Ausweise und Abzeichen der Straßenaufsichtsorgane können bis drei Jahre nach Inkrafttreten dieses Gesetzes weiterhin ausgestellt werden und gelten als Dienstausweis und -abzeichen im Sinne dieses Gesetzes.
 (3) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 (4) Bis zur Erlassung von Verordnungen auf Grund dieses Gesetzes mit neuen Mustern für Ausweise und Dienstabzeichen sowie näheren Bestimmungen über die Angelobung, gilt die Verordnung über das Dienstabzeichen und den Dienstausweis nach dem Bgld. Kurzparkzonengebührengesetz, LGBl. Nr. 40/1993 weiter, sofern in diesem Gesetz nicht gesonderte Regelungen getroffen worden sind oder diese Verordnungen den Bestimmungen dieses Gesetzes widersprechen.
-Version since 2023-06-01
+Version since 2023-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025693)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

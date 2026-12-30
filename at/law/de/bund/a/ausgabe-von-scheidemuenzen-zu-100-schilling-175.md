@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 100 Schilling „175. Geburtstag von Johan
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 628/1976"
 source_id: "10004240"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004240"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

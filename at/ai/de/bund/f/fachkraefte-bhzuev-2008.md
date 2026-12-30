@@ -71,7 +71,7 @@ Kalkulanten/innen
 Lohn- und Gehaltsverrechner/innen
 Isolierer/innen
 Kaffee- und andere Nahrungsmittelhersteller/innen
-Version since 2008-12-01 (BGBl. II Nr. 395/2008)
+Version since 2008-12-01 (BGBl. II Nr. 395/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102507)
 Decisions (1 of 1):
 - [VwGH 2012/09/0068](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012090068_20130125X00.md) 2013-01-25: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung unbestimmter Begriffe VwRallg3/4 | cites: Die berufliche Tätigkeit falle unter die in § 1 der Fachkräfte-BHZÜV enthaltene Tätigkeit "Kaffee- und andere Nahrungsmittelhersteller/innen", wogegen sich die belangte Behörde in der Gegenschrift unter Hinweis auf die Berufssystematik NACE wendet. 3) Die Beschwerdeführerin wendet in der Beschwerde ein, die belangte Behörd …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fachkr%C3%A4fte-BHZ%C3%9CV%202008%20%C2%A71)
@@ -80,7 +80,7 @@ Decisions (1 of 1):
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 224/2008 tritt mit 1. Juli 2008 in Kraft.
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 395/2008 tritt mit 1. Dezember 2008 in Kraft.
-Version since 2008-11-19 (BGBl. II Nr. 395/2008)
+Version since 2008-11-19 (BGBl. II Nr. 395/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102508)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

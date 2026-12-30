@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 4.Dezember 2008, G 15/08-12, V
 - 2. das Statut der Treuhand-Revision der Rechtsanwaltskammer Niederösterreich, in der 10. Revisionsfassung vom 17.Februar 2005,
 als gesetzwidrig aufgehoben.
 Die Aufhebungen treten mit 31.Dezember 2009 in Kraft.
-Version since 2009-01-16
+Version since 2009-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103984)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

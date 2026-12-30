@@ -26,7 +26,7 @@ maakt'') im Kampen („Vrijgemaakt'') in Kampen
 Katholische Theologische Hoch- Katholische Theologische Uni-
 schule in Utrecht versität in Utrecht
 (3) Alle übrigen in der Z 8 des im Abs. 1 genannten Notenwechsels angeführten niederländischen Hochschulen haben keine Änderung in ihrem Namen erfahren.
-Version since 1990-09-19
+Version since 1990-09-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122963)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

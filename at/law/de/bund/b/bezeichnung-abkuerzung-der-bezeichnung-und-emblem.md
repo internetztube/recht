@@ -4,6 +4,8 @@ short: "Bezeichnung, Abkürzung der Bezeichnung und Emblem der Europäischen Wel
 type: "kundmachungen"
 first_published: "BGBl. Nr. 8/1977"
 source_id: "10002382"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002382"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

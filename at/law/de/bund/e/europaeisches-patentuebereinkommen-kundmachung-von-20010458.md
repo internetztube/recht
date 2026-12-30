@@ -4,6 +4,8 @@ short: "Europäisches Patentübereinkommen – Kundmachung von Änderungen der A
 type: "verordnungen"
 first_published: "BGBl. Nr. 549/1992"
 source_id: "20010458"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010458"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Vorgang bei der Bewerbung um Notarstellen, bei der Qualifizierung der Be
 type: "verordnungen"
 first_published: "JMVBl. Nr. 36/1887"
 source_id: "10001691"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001691"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

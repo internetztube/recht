@@ -31,7 +31,7 @@ Die Beträge gemäß § 4 Abs. 4, § 9 Abs. 1a, § 10 Abs. 1a, § 11 Abs. 2, § 
 | 25. im § 12 Abs. 10 Z 1 lit. b | statt 4 161,00 Euro | mit 4 273,00 Euro |
 | 26. im § 12 Abs. 10 Z 2 | statt 2 661,00 Euro | mit 2 733,00 Euro |
 | 27. im § 20a | statt 135,00 Euro | mit 139,00 Euro. |
-Version since 2026-10-17
+Version since 2026-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281165)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

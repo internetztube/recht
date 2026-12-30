@@ -6,7 +6,7 @@ Ordinance, first published BGBl. III Nr. 31/2025. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung findet Anwendung auf die gemäß § 49 Tierarzneimittelgesetz – TAMG, BGBl. I Nr. 186/2023, zur Abgabe Berechtigten (im Folgenden: Abgabeberechtigte), die Veterinärarzneispezialitäten durch Fernabsatz abgeben.
 (2) Die Abgabeberechtigten haben bei der Abgabe von Veterinärarzneispezialitäten durch Fernabsatz die Anforderungen des Tierarzneimittelgesetzes und der Apothekenbetriebsordnung 2005 – ABO 2005, BGBl. II Nr. 65/2005, zu erfüllen, soweit in dieser Verordnung nicht Abweichendes bestimmt ist.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268560)
 
 ## § 2 Vet-Fernabsatz-V
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2025-03-01
 - 3. Pharmazeutische Qualitätssicherung: die Gesamtheit aller vorgesehenen Maßnahmen, die getroffen werden, um sicherzustellen, dass Veterinärarzneispezialitäten die für die vorgesehene Verwendung erforderliche Qualität aufweisen;
 - 4. Qualitätsrisikomanagement: ein systematischer Prozess zur Bewertung, Kontrolle, Kommunikation und Überwachung von Risiken, die die Qualität der Veterinärarzneispezialitäten beeinflussen können;
 - 5. Abgabe von Veterinärarzneispezialitäten durch Fernabsatz: die Versendung an die Letztverbraucherin bzw. den Letztverbraucher auf Grund eines Vertrages gemäß Z 1.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268561)
 
 ## § 3 Vet-Fernabsatz-V
 **Allgemeine Anforderungen**
@@ -32,7 +32,7 @@ Version since 2025-03-01
 - 6. die Sendung an die Kundin bzw. den Kunden oder an eine von dieser bzw. diesem der bzw. dem Abgabeberechtigten mitgeteilten Person ausgefolgt wird, wobei diese Mitteilung eine namentlich benannte natürliche Person oder einen benannten Kreis von natürlichen Personen beinhalten kann,
 - 7. die Sendung nur gegen eine Empfangsbestätigung ausgefolgt wird, und
 - 8. die Veterinärarzneispezialität, die der bzw. dem Abgabeberechtigten rückübermittelt wurde, nicht wieder in Verkehr gebracht wird.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268562)
 
 ## § 4 Vet-Fernabsatz-V
 **Pharmazeutische Qualitätssicherung**
@@ -44,7 +44,7 @@ Version since 2025-03-01
 - 4. ein System zur Sendungsverfolgung besteht, und
 - 5. eine Transportversicherung abgeschlossen wird.
 (3) Jede bzw. jeder Abgabeberechtigte, die bzw. der Veterinärarzneispezialitäten durch Fernabsatz abgibt, muss über ein Qualitätsrisikomanagement verfügen. Die Auswirkungen der Ergebnisse aus diesem Prozess, welche die Qualität der Veterinärarzneispezialitäten beeinflussen können, sind zu überwachen. Anschließend sind gegebenenfalls Korrektur- oder Vorbeugemaßnahmen zu ergreifen. Im Rahmen des Qualitätsrisikomanagements müssen entsprechende Aufzeichnungen geführt und in den Betriebsräumen der bzw. des Abgabeberechtigten aufbewahrt werden.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268563)
 
 ## § 5 Vet-Fernabsatz-V
 **Bestellung, pharmazeutische Beratung**
@@ -55,20 +55,20 @@ Version since 2025-03-01
 (5) Unbeschadet der Abs. 3, 4 und 7 hat vor Versendung einer Veterinärarzneispezialität eine Beratung der Kundin bzw. des Kunden durch die bzw. den Abgabeberechtigten zu erfolgen, wenn dies aus Gründen der Sicherheit der Tierarzneimittel notwendig ist oder die Abgabe der Veterinärarzneispezialität eine Beratung erforderlich macht.
 (6) Sofern im Rahmen des Bestellvorgangs eine telefonische Beratung oder eine Beratung der Kundin bzw. des Kunden durch E-Mail erfolgt ist, ist dies zu dokumentieren.
 (7) Die Bestellung ist von der bzw. dem Abgabeberechtigten insbesondere im Hinblick auf die eindeutige Identifizierung der Veterinärarzneispezialität zu prüfen. Bei allfälligen Unklarheiten oder Bedenken ist die Kundin bzw. der Kunde zu kontaktieren; sofern diesbezüglich keine Abklärung möglich ist, ist eine Versendung nicht zulässig.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268564)
 
 ## § 6 Vet-Fernabsatz-V
 **Qualitätskontrolle**
 § 6. (1) Vor Versendung der bestellten Veterinärarzneispezialität hat unter Aufsicht der bzw. des Abgabeberechtigten eine abschließende Kontrolle zu erfolgen, insbesondere ob die Lieferung mit der Bestellung übereinstimmt.
 (2) Die bzw. der Abgabeberechtigte gemäß Abs. 1 hat die Veterinärarzneispezialität zur Versendung freizugeben und dies zu dokumentieren.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268565)
 
 ## § 7 Vet-Fernabsatz-V
 **Transport und Lieferung**
 § 7. (1) Sofern die bzw. der Abgabeberechtigte, die bzw. der Veterinärarzneispezialitäten durch Fernabsatz abgibt, mit dem Transport und der Lieferung der zu versendenden Veterinärarzneispezialität ein Logistikunternehmen beauftragt, hat sie bzw. er sich zu vergewissern, dass dieses im Hinblick auf die zu verrichtende Tätigkeit über die erforderliche Sachkenntnis und Erfahrung sowie über ein System zur Sendungsverfolgung verfügt.
 (2) Über die Beauftragung gemäß Abs. 1 muss ein schriftlicher Vertrag zwischen der bzw. dem versendenden Abgabeberechtigten als Auftraggeberin und dem Logistikunternehmen als Auftragnehmer bestehen, der bei der bzw. dem Abgabeberechtigten im Original oder in Form einer Kopie ständig aufliegen muss und auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen vorzulegen ist. In einem solchen Vertrag müssen die Verantwortlichkeiten jeder Seite klar festgelegt werden.
 (3) Die bzw. der versendende Abgabeberechtigte hat dem beauftragten Logistikunternehmen die für die ordnungsgemäße Beförderung und Lieferung der Sendung notwendigen Informationen zur Verfügung zu stellen.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268566)
 
 ## § 8 Vet-Fernabsatz-V
 **Vorkehrungen für den Transport**
@@ -81,7 +81,7 @@ Version since 2025-03-01
 - 6. sie sicher vor Zugriff durch Unbefugte sind.
 (2) Die Transportverpackung ist zu qualifizieren, der Transportprozess, insbesondere die Transportdauer und Transporttemperatur, ist auf Grundlage des Qualitätsrisikomanagements zu validieren.
 (3) Die Transportverpackung darf keinen Hinweis darauf enthalten, dass es sich bei den versendeten Produkten um Veterinärarzneispezialitäten handelt. Transportverpackungen sind so zu wählen, dass es leicht zu überprüfen ist, ob die Verpackung unberechtigt geöffnet oder sonst beschädigt wurde oder ob eine Entnahme oder Beschädigung des Packungsinhalts erfolgt ist.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268567)
 
 ## § 9 Vet-Fernabsatz-V
 **Unterlagen zur Lieferung**
@@ -94,7 +94,7 @@ Version since 2025-03-01
 - 6. gegebenenfalls Name und Adresse des mit der Beförderung und Lieferung beauftragten Logistikunternehmens, und
 - 7. Hinweis, gegebenenfalls die bzw. den Abgabeberechtigten zur Klärung von Fragen zu konsultieren.
 (2) Die Sendung ist der Kundin bzw. dem Kunden oder gegebenenfalls einer Person gemäß § 3 Abs. 4 Z 6 gegen eine Empfangsbestätigung auszufolgen.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268568)
 
 ## § 10 Vet-Fernabsatz-V
 **Dokumentation**
@@ -109,13 +109,13 @@ Version since 2025-03-01
 - 7. gegebenenfalls Name und Adresse des mit der Beförderung und Lieferung beauftragten Logistikunternehmens.
 (3) Sofern die Aufzeichnungen mit Hilfe der elektronischen Datenverarbeitung geführt werden, müssen die Aufzeichnungen gemäß den Bestimmungen der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Tranksaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 23 vom 29.01.2015 S. 19 (eIDAS-VO) in der jeweils geltenden Fassung, gemäß Art. 3 Z 10 der eIDAS-VO signiert sein. Die mit solchen Systemen gespeicherten Daten müssen während ihrer Aufbewahrungsfrist jederzeit in lesbarer Form verfügbar gemacht werden können und dem Bundesamt für Sicherheit im Gesundheitswesen auf dessen Verlangen vorgelegt werden.
 (4) Alle Aufzeichnungen sind mindestens fünf Jahre ab der letzten datierten Unterschrift aufzubewahren.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268569)
 
 ## § 11 Vet-Fernabsatz-V
 **Verschwiegenheit**
 § 11. (1) Jede bzw. jeder Abgabeberechtigte, die bzw. der Veterinärarzneispezialitäten durch Fernabsatz abgibt, hat Datensicherheitsmaßnahmen gemäß Art. 32 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1 in der jeweils geltenden Fassung, zu ergreifen.
 (2) Alle Personen, die mit dem Fernabsatz von Veterinärarzneispezialitäten oder damit in Zusammenhang stehenden Tätigkeiten betraut sind, haben personenbezogene Daten, die ihnen ausschließlich auf Grund ihrer diesbezüglichen Tätigkeit anvertraut wurden oder zugänglich gemacht worden sind, unbeschadet sonstiger bestehender Verschwiegenheitspflichten, sowohl während als auch nach Ende ihrer Tätigkeit geheim zu halten, soweit kein rechtlich zulässiger Grund für eine Übermittlung der anvertrauten oder zugänglich gewordenen Daten besteht.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268570)
 
 ## § 12 Vet-Fernabsatz-V
 **Überwachung**
@@ -124,17 +124,17 @@ Version since 2025-03-01
 (3) Überprüfungen sind, außer bei Gefahr im Verzug oder wenn Grund zur Annahme besteht, dass die Wirksamkeit der Amtshandlung dadurch beeinträchtigt würde, vorher anzukündigen. Die Überprüfungen sind, außer bei Gefahr im Verzug, während der Betriebszeiten durchzuführen.
 (4) Über jede Überprüfung ist eine Niederschrift gemäß §§ 14f des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, aufzunehmen, deren Inhalt vom Bundesamt für Sicherheit im Gesundheitswesen der bzw. dem Abgabeberechtigten zur Kenntnis zu bringen ist.
 (5) Wird bei der Überprüfung festgestellt, dass den Anforderungen dieser Verordnung nicht entsprochen wird, hat das Bundesamt für Sicherheit im Gesundheitswesen der bzw. dem Abgabeberechtigten nach Einholung deren bzw. dessen Stellungnahme die Behebung der festgestellten Mängel mit Bescheid anzuordnen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, hat das Bundesamt für Sicherheit im Gesundheitswesen Maßnahmen zu verfügen, die die Abgabe von Veterinärarzneispezialitäten durch Fernabsatz hindern oder beschränken.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268571)
 
 ## § 13 Vet-Fernabsatz-V
 **Logo für den Einzelhandel von Veterinärarzneispezialitäten im Fernabsatz**
 § 13. Mit der Durchführungsverordnung (EU) 2021/1904 zur Festlegung der Gestaltung eines gemeinsamen Logos für den Einzelhandel mit Tierarzneimitteln im Fernabsatz, ABl. Nr. L 387 vom 03.11.2021 S. 133, wurde das Muster zur Gestaltung des gemeinsamen Logos im Amtsblatt der Europäischen Union veröffentlicht.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268572)
 
 ## § 14 Vet-Fernabsatz-V
 **Inkrafttreten**
 § 14. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268573)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

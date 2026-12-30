@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 1 Abs. 1 und 2 der Verordnung der Bezirkshauptma
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 377/2022"
 source_id: "20012038"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012038"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Erklärung eines Bundesstraßenplanungsgebietes im Bereich der Gemeinden
 type: "verordnungen"
 first_published: "BGBl. II Nr. 111/2013"
 source_id: "20008393"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008393"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

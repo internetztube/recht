@@ -8,7 +8,7 @@ Federal constitutional act, first published BGBl. Nr. 684/1988. [in force today 
 (2) Niemand darf aus anderen als den in diesem Bundesverfassungsgesetz genannten Gründen oder auf eine andere als die gesetzlich vorgeschriebene Weise festgenommen oder angehalten werden.
 (3) Der Entzug der persönlichen Freiheit darf nur gesetzlich vorgesehen werden, wenn dies nach dem Zweck der Maßnahme notwendig ist; die persönliche Freiheit darf jeweils nur entzogen werden, wenn und soweit dies nicht zum Zweck der Maßnahme außer Verhältnis steht.
 (4) Wer festgenommen oder angehalten wird, ist unter Achtung der Menschenwürde und mit möglichster Schonung der Person zu behandeln und darf nur solchen Beschränkungen unterworfen werden, die dem Zweck der Anhaltung angemessen oder zur Wahrung von Sicherheit und Ordnung am Ort seiner Anhaltung notwendig sind.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012284)
 
 ## Art. 2 Schutz der persönlichen Freiheit
 **Artikel 2**
@@ -24,14 +24,14 @@ Version since 1991-01-01
 - 6. zum Zweck notwendiger Erziehungsmaßnahmen bei einem Minderjährigen;
 - 7. wenn dies notwendig ist, um eine beabsichtigte Ausweisung oder Auslieferung zu sichern.
 (2) Niemand darf allein deshalb festgenommen oder angehalten werden, weil er nicht in der Lage ist, eine vertragliche Verpflichtung zu erfüllen.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012285)
 
 ## Art. 3 Schutz der persönlichen Freiheit
 **Artikel 3**
 (1) Auf Grund einer mit Strafe bedrohten Handlung darf nur ein Gericht auf Freiheitsentzug erkennen.
 (2) Die Verhängung einer Freiheitsstrafe und die Festsetzung von Ersatzfreiheitsstrafen durch Verwaltungsbehörden dürfen jedoch vorgesehen werden, wenn das Ausmaß des angedrohten Freiheitsentzuges je sechs Wochen, soweit die Entscheidung einer unabhängigen Behörde obliegt, je drei Monate nicht übersteigt.
 (3) Wird eine Freiheitsstrafe nicht von einer unabhängigen Behörde verhängt oder eine Ersatzfreiheitsstrafe nicht von ihr festgesetzt, so muß die Anfechtung der Entscheidung bei einer solchen Behörde in vollem Umfang und mit aufschiebender Wirkung gewährleistet sein.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012286)
 
 ## Art. 4 Schutz der persönlichen Freiheit
 **Artikel 4**
@@ -42,24 +42,24 @@ Version since 1991-01-01
 (5) Ein aus dem Grund des Art. 2 Abs. 1 Z 3 Festgenommener ist, wenn der Grund für die Festnahme nicht schon vorher wegfällt, unverzüglich der zuständigen Behörde zu übergeben. Er darf keinesfalls länger als 24 Stunden angehalten werden.
 (6) Jeder Festgenommene ist ehestens, womöglich bei seiner Festnahme, in einer ihm verständlichen Sprache über die Gründe seiner Festnahme und die gegen ihn erhobenen Anschuldigungen zu unterrichten. Den sprachlichen Minderheiten bundesgesetzlich eingeräumte Rechte bleiben unberührt.
 (7) Jeder Festgenommene hat das Recht, daß auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger und ein Rechtsbeistand von der Festnahme verständigt werden.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012287)
 
 ## Art. 5 Schutz der persönlichen Freiheit
 **Artikel 5**
 (1) Wer auf Grund des Verdachtes einer mit gerichtlicher oder finanzbehördlicher Strafe bedrohten Handlung angehalten wird, hat das Recht auf Beendigung des Verfahrens, das wegen der gegen ihn erhobenen Anschuldigung eingeleitet worden ist, innerhalb angemessener Frist oder auf Freilassung während des Verfahrens.
 (2) Wenn gelindere Mittel ausreichen, ist vom Freiheitsentzug abzusehen. Wer wegen einer nicht mit schwerer Strafe bedrohten Handlung angehalten wird, um ihn daran zu hindern, sich dem Verfahren zu entziehen, ist jedenfalls freizulassen, wenn er eine vom Gericht oder von den gesetzlich zur Ausübung richterlicher Funktionen ermächtigten Beamten unter Bedachtnahme auf das Gewicht der ihm zur Last gelegten strafbaren Handlung, seine persönlichen Verhältnisse und das Vermögen des die Sicherheit Leistenden festgesetzte Sicherheit beistellt; zusätzliche gelindere Mittel zur Sicherung des Verfahrens sind zulässig.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012289)
 
 ## Art. 6 Schutz der persönlichen Freiheit
 **Artikel 6**
 (1) Jedermann, der festgenommen oder angehalten wird, hat das Recht auf ein Verfahren, in dem durch ein Gericht oder durch eine andere unabhängige Behörde über die Rechtmäßigkeit des Freiheitsentzuges entschieden und im Falle der Rechtswidrigkeit seine Freilassung angeordnet wird. Die Entscheidung hat binnen einer Woche zu ergehen, es sei denn, die Anhaltung hätte vorher geendet.
 (2) Im Fall einer Anhaltung von unbestimmter Dauer ist deren Notwendigkeit in angemessenen Abständen durch ein Gericht oder durch eine andere unabhängige Behörde zu überprüfen.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012291)
 
 ## Art. 7 Schutz der persönlichen Freiheit
 **Artikel 7**
 Jedermann, der rechtswidrig festgenommen oder angehalten wurde, hat Anspruch auf volle Genugtuung einschließlich des Ersatzes nicht vermögensrechtlichen Schadens.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012292)
 
 ## Art. 8 Schutz der persönlichen Freiheit
 **Artikel 8**
@@ -68,7 +68,7 @@ Version since 1991-01-01
 (3) Die Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, bleibt unberührt.
 (Anm.: Abs. 4 durch Art. 2 § 1 Abs. 3 Z 16, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (5) Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093298)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 195/2006. [in force today (official)](ht
 
 ## § 1 SUBV
 § 1. Das Abwehramt wird mit der Wahrnehmung der Aufgaben des Bundesministers für Landesverteidigung im Zusammenhang mit Sicherheitsunbedenklichkeitsbescheinigungen nach § 12 InfoSiG betraut.
-Version since 2006-06-01
+Version since 2006-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077530)
 
 ## § 2 SUBV
 § 2. Der Pauschalbetrag für die Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung beträgt hinsichtlich der
@@ -14,15 +14,15 @@ Version since 2006-06-01
   - b) „GEHEIM“ klassifiziert wurden, 500 €
   - c) „STRENG GEHEIM“ klassifiziert wurden, 720 €
 pro Person.
-Version since 2006-06-01
+Version since 2006-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077531)
 
 ## § 3 SUBV
 § 3. Diese Verordnung tritt mit 1. Juni 2006 in Kraft.
-Version since 2006-06-01
+Version since 2006-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077532)
 
 ## § 4 SUBV
 § 4. Mit dem Zeitpunkt des In-Kraft-Tretens dieser Verordnung sind sämtliche Anträge auf Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung, die bis zu diesem Zeitpunkt beim Bundesminister für Landesverteidigung gestellt wurden, durch die Dienststelle nach § 1 zu erledigen.
-Version since 2006-06-01
+Version since 2006-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077533)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

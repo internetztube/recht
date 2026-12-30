@@ -4,6 +4,8 @@ short: "Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst un
 type: "verordnungen"
 first_published: "BGBl. II Nr. 86/2017"
 source_id: "20009841"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009841"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

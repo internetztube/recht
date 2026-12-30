@@ -4,6 +4,8 @@ short: "Anerkennung des Zustandekommens von Ehen rassisch oder politisch verfolg
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 14/1954"
 source_id: "20010363"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010363"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

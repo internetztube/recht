@@ -25,7 +25,7 @@ sinngemäß gilt.
   - – die Verrechnung von Verlusten aus anderen Veranlagungszeiträumen vorsieht,
 ist keine Niedrigbesteuerung im Sinne des § 10a Abs. 3 KStG 1988 anzunehmen.
 (5) Ist der Gesamtbetrag der gemäß § 10a Abs. 3 KStG 1988 ermittelten Einkünfte negativ, hat die Beurteilung der Niedrigbesteuerung anhand des nominellen ausländischen Steuersatzes zu erfolgen.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212262)
 
 ## § 2 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **2. Abschnitt**
@@ -34,12 +34,12 @@ Version since 2019-01-26
 § 2. Für die Beurteilung der für die Anwendung der Hinzurechnungsbesteuerung gemäß § 10a Abs. 4 Z 1 KStG 1988 maßgeblichen Drittelgrenze gilt Folgendes:
 - 1. Die Drittelgrenze ist für jedes Wirtschaftsjahr gesondert zu beurteilen.
 - 2. Überschreiten die Passiveinkünfte in einem Wirtschaftsjahr die Drittelgrenze um nicht mehr als 25% oder sind die aktiven Einkünfte negativ, können in die Beurteilung dieses Wirtschaftsjahres auch die beiden vorangegangenen Wirtschaftsjahre mit einbezogen werden. Eine Hinzurechnung unterbleibt, wenn die gesamten Passiveinkünfte des Beurteilungszeitraumes nicht mehr als ein Drittel der gesamten Einkünfte des Beurteilungszeitraumes betragen.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212263)
 
 ## § 3 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **Beherrschung**
 § 3. Eine beherrschte ausländische Körperschaft im Sinne des § 10a Abs. 4 Z 2 KStG 1988 liegt vor, wenn die Summe der vom Steuerpflichtigen und seinen verbundenen Unternehmen unmittelbar gehaltenen Beteiligungen mehr als 50% der Stimmrechte oder des Kapitals oder des Gewinnanspruches an der ausländischen Körperschaft vermittelt.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212264)
 
 ## § 4 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **Substanznachweis**
@@ -53,7 +53,7 @@ Version since 2019-01-26
 - 4. Übt die ausländische Körperschaft mehrere Tätigkeiten aus, besteht die Vermutung, dass die wirtschaftlichen Tätigkeiten wesentlich sind, wenn
   - – Personal, Ausstattung, Vermögenswerte und Räumlichkeiten mindestens zu einem Drittel für diese wirtschaftlichen Tätigkeiten eingesetzt werden und
   - – mindestens ein Drittel der gesamten Einkünfte aus diesen wirtschaftlichen Tätigkeit erzielt werden.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212265)
 
 ## § 5 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **Durchführung der Hinzurechnung**
@@ -61,7 +61,7 @@ Version since 2019-01-26
 - 1. Für das Ausmaß der Hinzurechnung sind die unmittelbare Beteiligung der beherrschenden Körperschaft sowie die aliquoten Beteiligungen, die die beherrschende Körperschaft mittelbar über ihre verbundenen Unternehmen hält, maßgeblich.
 - 2. Bei der Einkünfteermittlung sind positive und negative Passiveinkünfte auszugleichen. Aktiveinkünfte sind hingegen nicht zu berücksichtigen. Übersteigen die negativen Passiveinkünfte die positiven Passiveinkünfte kann der übersteigende Betrag in Folgejahren mit den positiven Passiveinkünften ausgeglichen werden (Wartetaste).
 - 3. Die hinzuzurechnenden Passiveinkünfte sind bei der beherrschenden Körperschaft als Einkünfte aus Gewerbebetrieb zu erfassen.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212266)
 
 ## § 6 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **3. Abschnitt**
@@ -74,7 +74,7 @@ Version since 2019-01-26
   - b) Überschreiten die Passiveinkünfte die Grenze gemäß Z 2, weil die Aktiveinkünfte aufgrund besonderer Umstände (insbesondere Anlaufverluste, Konjunktureinbruch) weniger als die Hälfte der gesamten Einkünfte betragen, können in die Beurteilung auch der Kapital- und Arbeitskräfteeinsatz einbezogen werden. Dabei liegt kein passiver Unternehmensschwerpunkt vor, wenn die beteiligte Körperschaft nachweist, dass Kapital und Arbeitskräfte der niedrigbesteuerten Körperschaft nachhaltig nahezu ausschließlich zur Erzielung von Aktiveinkünften eingesetzt werden.
 - 4. Die Beurteilung des Unternehmensschwerpunktes und der Niedrigbesteuerung erfolgt nach Maßgabe der Verhältnisse jenes Wirtschaftsjahres, in dem die ausgeschütteten Gewinne erwirtschaftet wurden. Umfasst eine Ausschüttung Gewinne mehrerer Wirtschaftsjahre, erfolgt diese Beurteilung und die etwaige Anwendung des Methodenwechsels für jedes Wirtschaftsjahr gesondert. Kann die beteiligte Körperschaft nicht glaubhaft machen, welchen Wirtschaftsjahren die ausgeschütteten Gewinne zuzuordnen sind, gelten die Gewinne früherer Wirtschaftsjahre als zuerst ausgeschüttet.
 - 5. Wird eine internationale Schachtelbeteiligung veräußert, erfolgt die Beurteilung des Unternehmensschwerpunktes und der Niedrigbesteuerung anhand der letzten sieben abgeschlossenen Wirtschaftsjahre vor der Veräußerung. Ein passiver Unternehmensschwerpunkt liegt vor, wenn die gesamten Passiveinkünfte mehr als die Hälfte der gesamten Einkünfte des Beurteilungszeitraumes betragen. Dies gilt nicht, wenn die beteiligte Körperschaft glaubhaft macht, dass der Veräußerungsgewinn überwiegend aus dem aktiven Unternehmensbereich stammt. Ein etwaiger Methodenwechsel ist stets auf den gesamten Veräußerungsgewinn anzuwenden.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212267)
 
 ## § 7 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **4. Abschnitt**
@@ -82,21 +82,21 @@ Version since 2019-01-26
 § 7. Für das Verhältnis zwischen der Hinzurechnungsbesteuerung und dem Methodenwechsel gilt Folgendes:
 - 1. Wurden Passiveinkünfte nachweislich bereits im Rahmen der Hinzurechnungsbesteuerung erfasst, unterbleibt gemäß § 10a Abs. 7 Z 2 KStG 1988 der Methodenwechsel, indem diese von der für den Methodenwechsel maßgeblichen Bemessungsgrundlage abgezogen werden.
 - 2. Die Hinzurechnung von Passiveinkünften eines Wirtschaftsjahres erfolgt auch, wenn diese vor oder mit Ablauf dieses Wirtschaftsjahres ausgeschüttet werden. Dies gilt jedoch nicht, wenn diese Passiveinkünfte auf Grund dieser Ausschüttung bereits dem Methodenwechsel unterlagen.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212268)
 
 ## § 8 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **5. Abschnitt**
 **Inkrafttreten und Anwendungszeitraum**
 § 8. Die Beurteilung gemäß § 2 Z 2 und § 6 dieser Verordnung umfasst auch Wirtschaftsjahre, die vor dem 1. Jänner 2019 begonnen haben. Bei neu gegründeten ausländischen Körperschaften verkürzt sich der Beurteilungszeitraum gemäß § 2 Z 2 und § 6 Z 3 dieser Verordnung auf bereits abgeschlossene Wirtschaftsjahre.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212269)
 
 ## § 9 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 § 9. Die Verordnung ist erstmalig bei der Veranlagung für das Jahr 2019 unter Beachtung des § 26c Z 68 KStG 1988 anzuwenden.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212270)
 
 ## § 10 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 § 10. Die Verordnung des Bundesministers für Finanzen betreffend die steuerliche Entlastung von Erträgen aus der internationalen Schachtelbeteiligung, BGBl. II Nr. 295/2004, tritt mit Ablauf des 31. Dezember 2018 außer Kraft und ist letztmalig anzuwenden auf Erträge aus internationalen Schachtelbeteiligungen, die vor dem 1. Jänner 2019 realisiert wurden.
-Version since 2019-01-26
+Version since 2019-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212271)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

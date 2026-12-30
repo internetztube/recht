@@ -26,7 +26,7 @@ Ordinance, first published BGBl. II Nr. 211/2022. [in force today (official)](ht
   - e) Alkohol (§ 1 Abs. 6 AlkStG 2022);
 - 10. VID-Nr.: Verbrauchsteuer-Identifikationsnummer nach Art. 2 Nr. 12 und 19 Abs. 2 der VO 389/2012;
 - 11. UID-Nr.: Umsatzsteuer-Identifikationsnummer nach Art. 214 Abs. 1 der Richtlinie Nr. 2006/112/EG über das gemeinsame Mehrwertsteuersystem, ABL. L 347 vom 11.12.2006, S. 1 in der Fassung der Richtlinie (EU) 2021/1159 zur Änderung der Richtlinie 2006/112/EG in Bezug auf befristete Befreiungen von Einfuhren und bestimmten Lieferungen als Reaktion auf die COVID-19-Pandemie, ABl. L 250 vom 15.7.2021, S. 1.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244650)
 
 ## § 2 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 **Ausstellung einer Kleinerzeuger-Bescheinigung für Kleinerzeuger im Steuergebiet**
@@ -43,7 +43,7 @@ Der Antragsteller erklärt, dass er rechtlich und wirtschaftlich von anderen Erz
 - 8. Angaben über Nachweise zu Z 6 und Z 7;
 - 9. Anzahl von erforderlichen amtlich beglaubigten Abschriften der beantragten Kleinerzeuger-Bescheinigung.
 (3) Im Fall von Kleinerzeugern ohne Vorjahresproduktion (Neugründungen) ist im Antrag als Jahresausstoß nach Abs. 2 Z 6 eine für das erste Produktionsjahr geschätzte Produktionsmenge anzugeben.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244651)
 
 ## § 3 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 § 3. Die Kleinerzeuger-Bescheinigung wird vom Zollamt Österreich für jene Antragsteller ausgestellt, die
@@ -51,13 +51,13 @@ Version since 2022-01-01
 - 2. sämtliche Voraussetzungen der §§ 1 Abs. 3 Z 8 und 2 Abs. 2 Z 7, soweit jeweils zutreffend, erfüllen,
 - 3. gegen deren steuerliche Zuverlässigkeit keine Bedenken bestehen und
 - 4. für die die amtliche Aufsicht gewährleistet ist.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244652)
 
 ## § 4 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 § 4. (1) Das Zollamt Österreich vergibt für die Kleinerzeuger-Bescheinigung eine eindeutige 14-stellige alphanummerische Seriennummer nach dem Format „JJATxxxxxxxxxx“.
 (2) Die Kleinerzeuger-Bescheinigung wird entsprechend den in Art. 1 der DVO 2021/2266 genannten Formvorschriften vom Zollamt Österreich ausgestellt, mit einer elektronischen Signatur bestätigt und auf dem Postweg oder elektronisch an den Antragsteller übermittelt.
 (3) Die Daten der ausgestellten Kleinerzeuger-Bescheinigung werden vom Zollamt Österreich im nationalen Teil des Systems zum Austausch von Verbrauchsteuerdaten (SEED) erfasst.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244653)
 
 ## § 5 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 **Inanspruchnahme der Steuerermäßigung für Bier von Kleinbrauereien anderer Mitgliedstaaten oder aus Drittländern**
@@ -68,7 +68,7 @@ Version since 2022-01-01
   - c) vereinfachten Begleitdokumenten gemäß der VO 3649/92 mit Texteinträgen nach Art. 3 oder Art. 6 der DVO 2021/2266;
 - 2. für Bier von Kleinbrauereien aus Drittländern mit einer amtlichen Bestätigung über die Gesamtjahreserzeugung und die rechtliche und wirtschaftliche Unabhängigkeit der jeweiligen ausländischen Brauerei.
 (2) Hegt das Zollamt Österreich Zweifel über Angaben in den nach Abs. 1 vorzulegenden Nachweisen, kann es diese im Wege der Verwaltungszusammenarbeit insbesondere nach Art. 8 der VO 389/2012 überprüfen.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244654)
 
 ## § 6 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 **Inanspruchnahme der Steuerermäßigung für Alkohol von Kleinerzeugern anderer Mitgliedstaaten oder aus Drittländern**
@@ -76,14 +76,14 @@ Version since 2022-01-01
 (2) Wurde für Alkohol, der dem ermäßigten Steuersatz nach § 2 Abs. 2 Z 2 AlkStG 2022 unterliegt, nachweislich im Steuergebiet die Alkoholsteuer nach § 2 Abs. 1 AlkStG 2022 entrichtet und kommt eine Geltendmachung der Steuerermäßigung nach Abs. 1 nicht oder nicht mehr in Betracht, wird die Steuerdifferenz auf Antrag desjenigen, der die Alkoholsteuer entrichtet hat, erstattet. Der Antrag auf Erstattung ist nur für volle Kalenderjahre zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des Kalenderjahres, das dem Kalenderjahr folgt, in dem die Steuerschuld entstanden ist, zu stellen.
 (3) Die Inanspruchnahme der Steuerermäßigung nach Abs. 1 oder 2 setzt die Erfüllung der Aufzeichnungspflichten nach §§ 71 Abs. 5, 72 und 77 AlkStG 2022 durch den Steuerschuldner oder den Antragsteller voraus. Zudem hat er das Vorliegen der Voraussetzungen für die Steuerermäßigung dem Zollamt Österreich über Aufforderung in sinngemäßer Anwendung von § 5 Abs. 1 nachzuweisen. § 5 Abs. 2 gilt sinngemäß.
 (4) Soll nach dem Ablauf der siebenjährigen Aufbewahrungsfrist nach § 132 der Bundesabgabenordnung, BGBl. Nr. 194/1961, eine Steuerermäßigung nach Abs. 1 oder 2 in Anspruch genommen werden, kann der Steuerschuldner oder Antragsteller das Vorliegen der Voraussetzungen für die Steuerermäßigung auch auf andere Weise als nach Abs. 3 nachweisen.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244655)
 
 ## § 7 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 **Schlussbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
 (2) Zur Vermeidung von wirtschaftlichen Nachteilen bei der Inanspruchnahme von Steuerermäßigungen in anderen Mitgliedstaaten können Kleinerzeuger-Bescheinigungen auf Antrag bereits für Zeiträume ab 1. Jänner 2022 ausgestellt werden (Art. 7 der DVO 2021/2266).
 (3) §§ 5 und 6 finden auf Bier und Alkohol Anwendung, für die die Steuerschuld nach dem 31. Dezember 2021 entstanden ist oder entsteht. Dabei kann das Zollamt Österreich in berücksichtigungswürdigen Einzelfällen für Zeiträume bis zum Ablauf des Tages der Kundmachung dieser Verordnung Ausnahmen von Nachweispflichten nach § 5 Abs. 1 und § 6 Abs. 3 gewähren.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244656)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

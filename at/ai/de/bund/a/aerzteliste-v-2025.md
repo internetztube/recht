@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 314/2025. [in force today (official)](ht
 ## § 1 Ärzteliste-V 2025
 **Regelungsgegenstand**
 § 1. Diese Verordnung legt nähere Vorschriften über die Führung der Ärzteliste, die Form der Anmeldung zur Eintragung in die Ärzteliste sowie den Inhalt und die Form des Ärztinnen-/Ärzteausweises fest.
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273719)
 
 ## § 2 Ärzteliste-V 2025
 **Gliederung der Ärzteliste**
@@ -16,14 +16,14 @@ Version since 2025-12-20
 - 4. Ärztinnen und Ärzten mit partiellem Berufszugang, sowie
 - 5. Turnusärztinnen und Turnusärzten
 gegliedert zu führen.
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273720)
 
 ## § 3 Ärzteliste-V 2025
 **Formblatt für die Anmeldung zur Eintragung in die Ärzteliste**
 § 3. (1) Die Österreichische Ärztekammer hat für die Anmeldung zur Eintragung in die Ärzteliste sowie für die Unterschriftsleistung gemäß Abs. 2 jeweils ein Formblatt aufzulegen.
 (2) Jede/r Ärztin/Arzt hat bei der Anmeldung zur Eintragung in die Ärzteliste auf dem von der Österreichischen Ärztekammer aufzulegenden Formblatt in entsprechenden Ausfertigungen jeweils ihre oder seine eigenhändige Unterschrift (Vor- und Familienname) zu leisten.
 (3) Die anmeldenden Ärztinnen und Ärzte sind für die Richtigkeit und Vollständigkeit der angegebenen Daten verantwortlich.
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273721)
 
 ## § 4 Ärzteliste-V 2025
 **Ausweise für Ärztinnen und Ärzte**
@@ -39,24 +39,24 @@ zu enthalten. Änderungen der Hologramme auf Grund geänderter Berufsbezeichnung
 - 2. den Hinweis in englischer Sprache, dass die Inhaberin oder der Inhaber dieses Ausweises bei der Österreichischen Ärztekammer registriert ist,
 - 3. das Ersuchen, einen in Verlust geratenen Ärztinnen-/Ärzteausweis an die Österreichische Ärztekammer zu übermitteln und den Hinweis, dass die Postgebühr beim Empfänger eingehoben wird.
 (4) Die Ärztinnen-/Ärzteausweise werden von der Österreichischen Ärztekammer ausgestellt und ausgegeben.
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273722)
 
 ## § 5 Ärzteliste-V 2025
 **Inkrafttreten und Übergangsbestimmung**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Ärztinnen-/Ärzteausweise gemäß § 4 dürfen mit 1. September 2025 ausgestellt und ausgegeben werden.
 (3) Die bis zum Inkrafttreten dieser Verordnung ausgestellten Ärztinnen-/Ärzteausweise behalten ihre Gültigkeit.
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273723)
 
 ## Anl. 1 Ärzteliste-V 2025
 **Anlage 1**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273724)
 
 ## Anl. 2 Ärzteliste-V 2025
 **Anlage 2**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2025-12-20
+Version since 2025-12-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273725)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

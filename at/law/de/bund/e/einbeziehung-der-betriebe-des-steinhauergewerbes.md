@@ -4,6 +4,8 @@ short: "Einbeziehung der Betriebe des Steinhauergewerbes in den Geltungsbereich 
 type: "verordnungen"
 first_published: "BGBl. Nr. 391/1972"
 source_id: "10008274"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008274"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

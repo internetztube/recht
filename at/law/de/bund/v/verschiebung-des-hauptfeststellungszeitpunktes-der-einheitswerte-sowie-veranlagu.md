@@ -4,6 +4,8 @@ short: "Verschiebung des Hauptfeststellungszeitpunktes der Einheitswerte sowie V
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 226/1962"
 source_id: "20010374"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010374"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

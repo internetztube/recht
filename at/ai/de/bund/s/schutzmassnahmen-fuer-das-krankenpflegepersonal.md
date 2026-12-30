@@ -5,22 +5,22 @@ Federal act, first published BGBl. Nr. 473/1992. [in force today (official)](htt
 ## Art. 1 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel I**
 (Anm.: Änderung des Nachtschicht-Schwerarbeitsgesetzes, BGBl. Nr. 354/1981)
-Version since 1992-08-05
+Version since 1992-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106324)
 
 ## Art. 2 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel II**
 (Anm.: Änderung des Urlaubsgesetzes, BGBl. Nr. 390/1976)
-Version since 1992-08-05
+Version since 1992-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106325)
 
 ## Art. 3 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel III**
 (Anm.: Änderung des Arbeitszeitgesetzes, BGBl. Nr. 461/1969)
-Version since 1992-08-05
+Version since 1992-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106326)
 
 ## Art. 4 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel IV**
 (Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)
-Version since 1992-08-05
+Version since 1992-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106327)
 
 ## Art. 5 § 1 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel V**
@@ -28,7 +28,7 @@ Version since 1992-08-05
 § 1 (Anm.: richtig: § 1.) Art. V gilt für Arbeitnehmer, die
 - 1. in Krankenanstalten (Heil- und Pflegeanstalten) im Sinne des § 2 Abs. 1 Z 1 bis 6 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957 in der geltenden Fassung oder in Einrichtungen der stationären Langzeitpflege beschäftigt sind,
 - 2. Nachtschwerarbeit im Sinne des § 2 leisten.
-Version since 2023-01-01 (BGBl. I Nr. 214/2022)
+Version since 2023-01-01 (BGBl. I Nr. 214/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249202)
 
 ## Art. 5 § 2 Schutzmaßnahmen für das Krankenpflegepersonal
 § 2. (1) Nachtschwerarbeit leistet ein Arbeitnehmer, der in der Zeit zwischen 22 und 6 Uhr mindestens 6 Stunden in nachstehenden Einrichtungen beschäftigt ist und während dieser Zeit unmittelbar Betreuungs- und Behandlungsarbeit für Patienten leistet, sofern nicht in diese Arbeitszeit regelmäßig und in erheblichem Ausmaß Arbeitsbereitschaft fällt:
@@ -53,7 +53,7 @@ Version since 2023-01-01 (BGBl. I Nr. 214/2022)
 (3) Arbeitnehmer, für die infolge Fehlens einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesministers für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz in den Geltungsbereich dieses Gesetzes einzubeziehen.
 (4) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zum Bund stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Kunst, Kultur, öffentlicher Dienst und Sport in den Geltungsbereich dieses Gesetzes einzubeziehen.
 (5) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zu einem Land, einem Gemeindeverband oder einer Gemeinde stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Landeshauptmannes in den Geltungsbereich dieses Gesetzes einzubeziehen.
-Version since 2023-01-01 (BGBl. I Nr. 214/2022)
+Version since 2023-01-01 (BGBl. I Nr. 214/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249876)
 
 ## Art. 5 § 3 Schutzmaßnahmen für das Krankenpflegepersonal
 § 3. (1) Für jeden Nachtdienst im Sinne des § 2 gebührt ein Zeitguthaben im Ausmaß von
@@ -61,7 +61,7 @@ Version since 2023-01-01 (BGBl. I Nr. 214/2022)
 - 2. zwei Stunden für Nachtdienste, die nach dem 31.Dezember 1994 geleistet werden.
 Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinteilung zu vereinbaren. Das Zeitguthaben ist jedoch spätestens sechs Monate nach seinem Entstehen zu verbrauchen und darf nicht in Geld abgelöst werden.
 (2) Auf Arbeitnehmer im Sinne der §§ 1 und 2, die in der Pensionsversicherung nach dem ASVG versichert sind, ist Art. IX des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981 in der jeweils geltenden Fassung, anzuwenden.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106330)
 
 ## Art. 5 § 3a Schutzmaßnahmen für das Krankenpflegepersonal
 **Entlastungswoche als Schutzmaßnahme für das Pflegepersonal**
@@ -69,7 +69,7 @@ Version since 1993-01-01
 (2) Arbeitnehmerinnen oder Arbeitnehmern nach Abs. 1 ist ab dem Urlaubsjahr der Arbeitnehmerin bzw. des Arbeitnehmers, in dem sie das 43. Lebensjahr vollenden, eine Entlastungswoche im Ausmaß einer vereinbarten wöchentlichen Normalarbeitszeit, höchstens jedoch 40 Stunden, in jedem Urlaubsjahr der Arbeitnehmerin bzw. des Arbeitnehmers zu gewähren. Diese Entlastungswoche gebührt zusätzlich zu einem allfälligen Anspruch auf Zeitguthaben nach § 3.
 (3) Auf die Entlastungswoche gemäß Abs. 2 sind Ansprüche aus § 10a Urlaubsgesetz, BGBl. Nr. 390/1976, in geltender Fassung nicht anzurechnen. Auf Gesetzen, Verordnungen, Arbeits(Dienst)ordnungen oder sonstige Normen der kollektiven Rechtsgestaltung beruhende Urlaubsansprüche sind anzurechnen, soweit sie über den gesetzlichen Mindestanspruch von 30 Werktagen hinausgehen. Eine Anrechnung erfolgt jedoch nicht, sofern eine nach Inkrafttreten dieses Bundesgesetzes, BGBl. I Nr. 214/2022 beschlossene Norm der kollektiven Rechtsgestaltung diese Anrechnung, wenn auch nur teilweise, ausschließt.
 (4) Der Verbrauch dieser Entlastungswoche ist zwischen Arbeitnehmerinnen oder Arbeitnehmern und Arbeitgeberinnen oder Arbeitgebern zu vereinbaren und in den Arbeitszeitaufzeichnungen auszuweisen. Die Entlastungswoche darf nicht in Geld abgelöst werden.
-Version since 2024-01-01 (BGBl. I Nr. 86/2023)
+Version since 2024-01-01 (BGBl. I Nr. 86/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254218)
 
 ## Art. 5 § 4 Schutzmaßnahmen für das Krankenpflegepersonal
 § 4. (1) ArbeitgeberInnen, die
@@ -77,7 +77,7 @@ Version since 2024-01-01 (BGBl. I Nr. 86/2023)
 - 2. die gemäß § 3a Abs. 2 gebührende Entlastungswoche nicht in den Arbeitszeitaufzeichnungen ausweisen oder in Geld ablösen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
-Version since 2023-01-01 (BGBl. I Nr. 214/2022)
+Version since 2023-01-01 (BGBl. I Nr. 214/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249203)
 
 ## Art. 5 § 5 Schutzmaßnahmen für das Krankenpflegepersonal
 § 5. (1) Art. V tritt mit 1. Jänner 1993 in Kraft.
@@ -89,7 +89,7 @@ Version since 2023-01-01 (BGBl. I Nr. 214/2022)
 - 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
 - 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Kunst, Kultur, öffentlicher Dienst und Sport,
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Wirtschaft.
-Version since 2023-07-21 (BGBl. I Nr. 86/2023)
+Version since 2023-07-21 (BGBl. I Nr. 86/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254219)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

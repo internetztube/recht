@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 63/2023. [in force today (official)](ht
 (2) Die FMA hat bei der Vollziehung dieses Bundesgesetzes und der Verordnung (EU) 2022/858 der europäischen Konvergenz der Aufsichtsinstrumente und Aufsichtsverfahren Rechnung zu tragen. Zu diesem Zweck hat die FMA die Leitlinien, Empfehlungen und andere von der ESMA (European Securities and Markets Authority) beschlossenen Maßnahmen im Anwendungsbereich der Verordnung (EU) 2022/858 anzuwenden. Die FMA kann von diesen Leitlinien und Empfehlungen abweichen, sofern dafür ein berechtigter Grund, insbesondere Widerspruch zu bundesgesetzlichen Vorschriften, vorliegt.
 (3) § 1 Abs. 2 und 4 des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, ist im Rahmen der Aufsicht über Zentralverwahrer gemäß Art. 12 Abs. 3 der Verordnung (EU) 2022/858, die ein DLTAbwicklungssystem gemäß Art. 2 Nr. 7 der Verordnung (EU) 2022/858 oder ein DLTHandels- und Abwicklungssystem gemäß Art. 2 Nr. 10 der Verordnung (EU) 2022/858 betreiben, sinngemäß anzuwenden, wobei die jeweiligen Aufgaben, Rechte und Pflichten gemäß diesem Bundesgesetz und dem ZvVG maßgebend sind und diese sinngemäße Anwendung in Bezug auf ein DLTHandels- und Abwicklungssystem gemäß Art. 2 Nr. 10 der Verordnung (EU) 2022/858 nur im Hinblick auf die von einem DLTAbwicklungssystem gemäß Art. 2 Nr. 7 der Verordnung (EU) 2022/858 zu erbringenden Dienstleistungen gilt.
 (4) § 1 Abs. 2 und 4 des ZvVG ist im Rahmen der Aufsicht über Wertpapierfirmen gemäß Art. 12 Abs. 1 der Verordnung (EU) 2022/858 und Marktbetreiber gemäß Art. 12 Abs. 2 der Verordnung (EU) 2022/858, die ein DLTHandels- und Abwicklungssystem gemäß Art. 2 Nr. 10 der Verordnung (EU) 2022/858 betreiben, sinngemäß anzuwenden, wobei die jeweiligen Aufgaben, Rechte und Pflichten gemäß diesem Bundesgesetz und dem ZvVG maßgebend sind und diese sinngemäße Anwendung in Bezug auf ein DLTHandels- und Abwicklungssystem gemäß Art. 2 Nr. 10 der Verordnung (EU) 2022/858 nur im Hinblick auf die von einem DLTAbwicklungssystem gemäß Art. 2 Nr. 7 der Verordnung (EU) 2022/858 zu erbringenden Dienstleistungen gilt.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253543)
 
 ## § 2 DLT-VVG
 **Aufsicht**
@@ -41,7 +41,7 @@ vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Be
 (10) Die FMA kann mit Behörden aus Drittstaaten zu Zwecken der Erfüllung von Aufgaben, die den Aufgaben der FMA nach diesem Gesetz entsprechen, zusammenarbeiten. Diese Zusammenarbeit umfasst insbesondere auch den Informationsaustausch einschließlich der Übermittlung von Daten gemäß Abs. 9 durch die FMA an Behörden aus Drittstaaten.
 (11) Auf die Zusammenarbeit mit Behörden aus Drittstaaten gemäß Abs. 10 sind hinsichtlich der Wertpapierfirmen gemäß Art. 12 Abs. 1 der Verordnung (EU) 2022/858 und der Marktbetreiber gemäß Art. 12 Abs. 2 der Verordnung (EU) 2022/858 § 90 Abs. 6 und Abs. 7 sowie § 111 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, sinngemäß anzuwenden.
 (12) Auf die Zusammenarbeit mit Behörden aus Drittstaaten gemäß Abs. 10 ist hinsichtlich der Zentralverwahrer gemäß Art. 12 Abs. 3 der Verordnung (EU) 2022/858 § 2 Abs. 9 ZvVG sinngemäß anzuwenden, wobei Zentralbanken aus Drittstaaten auch als Behörden aus Drittstaaten gelten. Die Übermittlung von Daten an Behörden aus Drittstaaten ist in Ergänzung zu den Vorgaben in § 2 Abs. 9 ZvVG nur zulässig, soweit ein begründetes Ersuchen vorliegt und die übermittelten Daten bei diesen Behörden einem dem Berufsgeheimnis gemäß § 14 des Finanzmarktaufsichtsbehördengesetzes –FMABG, BGBl. I Nr. 97/2001, entsprechenden Berufsgeheimnis unterliegen und die Übermittlung von Daten im Einklang mit Kapitel V der Verordnung (EU) 2016/679 steht.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253544)
 
 ## § 3 DLT-VVG
 **Kosten**
@@ -56,33 +56,33 @@ Version since 2023-07-01
 - 1. Zentralverwahrer gemäß Art. 12 Abs. 3 der Verordnung (EU) 2022/858 kostenpflichtig sind und
 - 2. Kosten ihrer Beaufsichtigung nach diesem Bundesgesetz dem gemeinsamen Subrechnungskreis zuzuordnen sind, der gemäß § 11 Abs. 1 ZvVG für die Kosten der Aufsicht über Marktinfrastrukturen zu bilden ist.
 (5) Betreiber von DLTMarktinfrastrukturen haben der FMA alle erforderlichen Auskünfte über die Grundlagen der Kostenbemessung zu erteilen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253545)
 
 ## § 4 DLT-VVG
 **Sprachliche Gleichbehandlung**
 § 4. Die Bezeichnungen natürlicher Personen in diesem Bundesgesetz beziehen sich auf Personen jeglichen Geschlechts.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253546)
 
 ## § 5 DLT-VVG
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253547)
 
 ## § 6 DLT-VVG
 **Verweise**
 § 6. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253548)
 
 ## § 7 DLT-VVG
 **Inkrafttreten**
 § 7. Dieses Bundesgesetz tritt mit 1. Juli 2023 in Kraft.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253549)
 
 ## Art. 1 DLT-VVG
 **Artikel 1**
 **Umsetzungshinweis**
 Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253542)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

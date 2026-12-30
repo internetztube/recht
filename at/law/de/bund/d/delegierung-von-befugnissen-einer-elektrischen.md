@@ -4,6 +4,8 @@ short: "Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH 
 type: "verordnungen"
 first_published: "BGBl. Nr. 373/1983"
 source_id: "10006752"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006752"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlusss
 type: "verordnungen"
 first_published: "BGBl. II Nr. 330/2002"
 source_id: "20002187"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002187"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

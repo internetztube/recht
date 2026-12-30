@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 6/2020. [in force today (official)](https:/
 - 1. die finanzielle Beteiligung des Landes Burgenland oder burgenländischer Gemeinden größer ist als die Summe der Beteiligungen anderer Gebietskörperschaften oder
 - 2. die finanzielle Beteiligung des Landes Burgenland gemeinsam mit burgenländischen Gemeinden größer ist als die Summe der Beteiligungen anderer Gebietskörperschaften.
 (2) Im Falle von Unternehmungen weiterer Stufen im Sinne des Art. 127 Abs. 3 letzter Satz B-VG oder Art. 127a Abs. 3 letzter Satz B-VG ist das Vorliegen dieser Voraussetzungen für jede Stufe gesondert zu beurteilen.
-Version since 2020-02-06
+Version since 2020-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022195)
 
 ## § 2 VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN
 **§ 2**
@@ -23,7 +23,7 @@ Version since 2020-02-06
 Bei Ausgestaltung der Anstellungsverträge sind ferner die jeweils branchenüblichen Vertragsusancen der Privatwirtschaft zu berücksichtigen.
 (3) Anstellungsverträge sind schriftlich abzuschließen, branchenüblich zu gestalten, und dürfen keine Klauseln enthalten, die den in §§ 2 und 3 dieser Verordnung geregelten Grundsätzen widersprechen. Es ist zu vereinbaren, dass zu der schriftlichen Ausfertigung weder mündliche noch schriftliche Nebenabreden bestehen und jede Änderung des Anstellungsvertrages der Schriftform bedarf. Änderungen und Ergänzungen des Vertrags während seiner Laufzeit sowie Vereinbarungen im Zusammenhang mit seiner Beendigung dürfen nicht dazu führen, dass das Anstellungsverhältnis den in den §§ 2 und 3 geregelten Grundsätzen widerspricht.
 (4) Bei der Beurteilung, ob diese Verpflichtungen eingehalten sind, ist nicht das äußere Erscheinungsbild, sondern der wahre wirtschaftliche Gehalt der Vereinbarungen maßgeblich.
-Version since 2020-02-06
+Version since 2020-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022196)
 
 ## § 3 VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN
 **§ 3**
@@ -80,7 +80,7 @@ Es ist eine Konkurrenzklausel zu vereinbaren, die sich an den branchenüblichen 
 Soweit es branchenüblich ist, kann vereinbart werden, dass subsidiär die Bestimmungen des ABGB und des Angestelltengesetzes gelten.
 - 19. Sonstige Regelungen:
 Neben den Vertragselementen gemäß Z 1 und 18 dürfen im Anstellungsvertrag nur Regelungen getroffen werden, soweit dies auf Grund der Besonderheit der betreffenden Unternehmungen und in deren ausschließlichem Interesse erforderlich ist.
-Version since 2026-01-28 (LGBl. Nr. 11/2026)
+Version since 2026-01-28 (LGBl. Nr. 11/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029095)
 
 ## § 4 VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN
 **§ 4**
@@ -99,7 +99,7 @@ Auf Leistungen aus anderen Pensionszusagen gemäß § 2 des Betriebspensionsgese
 (2) Besteht bei der Bestellung eines Mitglieds eines Leitungsorgans mit der Unternehmung bereits eine Vereinbarung, aus der es gegenüber der Unternehmung einen Anspruch auf Abschluss oder Weiterführung einer bestimmten Pensionsregelung hat, haben die für den Vertragsabschluss zuständigen Organe der Unternehmung unter Berücksichtigung des Wohl der Unternehmung darauf hinzuwirken eine Änderung dieser Vereinbarung dahingehend zu erreichen, dass
 - 1. die Vereinbarung unter Wahrung der bis zur Wiederbestellung gegenüber der Unternehmung erworbenen Anwartschaften auf Pensionsleistungen für die Zeit ab der Wiederbestellung den in Abs. 1 angeführten Elementen entspricht und
 - 2. die Summe der Leistungen auf Grund der bis zur Wiederbestellung erworbenen Anwartschaften und der Leistungen gemäß der Pensionsneuregelung nach Z 1 mit dem vor der Wiederbestellung vereinbarten Höchstausmaß an Pensionsleistungen begrenzt ist und die übersteigenden Beträge der Unternehmung gutzubringen sind.
-Version since 2020-02-06
+Version since 2020-02-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022198)
 
 ## § 5 VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN
 **§ 5**
@@ -108,7 +108,7 @@ Version since 2020-02-06
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung betreffend die Vertragsschablonen gemäß dem Burgenländischen Stellenbesetzungsgesetz, LGBl. Nr. 24/1999, außer Kraft.
 (3) § 3 Abs. 1 Z 4 und 6 in der Fassung der Verordnung LGBl. Nr. 59/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 3 in der Fassung der Verordnung LGBl. Nr. 11/2026 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-01-28 (LGBl. Nr. 11/2026)
+Version since 2026-01-28 (LGBl. Nr. 11/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029096)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

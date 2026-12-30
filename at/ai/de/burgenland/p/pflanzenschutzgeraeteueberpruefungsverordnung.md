@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 8/2016. [in force today (official)](https:/
 (2) Diese Verordnung gilt nicht für Pflanzenschutzgeräte, die ausschließlich
 - 1. im Rahmen des Forstschutzes nach dem Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, verwendet werden oder
 - 2. Verkehrsanlagen frei von Bewuchs halten sollen.
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024670)
 
 ## § 2 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 2**
@@ -31,7 +31,7 @@ Version since 2022-05-25 (LGBl. Nr. 33/2022)
 - 2. Geräte und Vorrichtungen zur ausschließlichen Ausbringung von Nützlingen im Sinne des § 12 der Pflanzenschutzmittelverordnung 2011, BGBl. II Nr. 233/2011, in der Fassung der Verordnung BGBl. II Nr. 212/2015.
 (4) Die beruflichen Verwenderinnen und Verwender haben regelmäßig Kalibrierungen und technische Überprüfungen der Pflanzenschutzgeräte durchzuführen.
 (5) Bei Geräten nach Abs. 3 ist sicherzustellen, dass sie regelmäßig gewartet und insbesondere die Zubehörteile regelmäßig gewechselt werden.
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024671)
 
 ## § 3 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 3**
@@ -39,7 +39,7 @@ Version since 2022-05-25 (LGBl. Nr. 33/2022)
 (1) Bis zum 26. November 2016 ist jedes überprüfungspflichtige Pflanzenschutzgerät mindestens einer Überprüfung zu unterziehen.
 (2) Der zeitliche Abstand zwischen den Überprüfungen darf bis zum Ende des Jahres 2019 fünf Jahre und danach drei Jahre nicht überschreiten.
 (3) Ungeachtet der Bestimmungen des Abs. 1 und 2 sind neue überprüfungspflichtige Pflanzenschutzgeräte innerhalb eines Zeitraumes von fünf Jahren ab Kaufdatum zumindest einmal einer Überprüfung zu unterziehen.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017715)
 
 ## § 4 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 4**
@@ -51,7 +51,7 @@ Version since 2016-03-12
 | EN ISO 16122-3 | Land- und Forstmaschinen- Kontrolle von in Gebrauch befindlichen Pflanzenschutzgeräten- Teil 3: Geräte mit vertikalem Gestänge, Sprühgeräte und ähnliche Geräte (ISO 16122-3: 2015) | 12. Juni 2015 |
 | EN ISO 16122-4 | Land- und Forstmaschinen- Kontrolle von in Gebrauch befindlichen Pflanzenschutzgeräten zum Ausbringen von Pflanzenschutzmitteln und flüssigen Düngemitteln- Teil 4: Fest installierte und teilbewegliche Geräte (ISO 16122-4: 2015) | 12. Juni 2015 |
 (2) Für die wiederkehrende Überprüfung der Pflanzenschutzgeräte sind ausschließlich kalibrierte Geräte zu verwenden.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017716)
 
 ## § 5 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 5**
@@ -73,13 +73,13 @@ Version since 2016-03-12
 (6) Ab dem 27. November 2016 dürfen prüfpflichtige Pflanzenschutzgeräte nur verwendet werden, wenn sie mit einer gültigen Prüfplakette versehen sind. Ausgenommen davon sind Neugeräte bis fünf Jahre nach dem Kauf (§ 3 Abs. 3).
 (7) Auf Antrag ist von der ausstellenden autorisierten Werkstätte eine unkenntlich gewordene Prüfplakette kostenpflichtig zu erneuern oder eine Kopie eines Prüfberichts, ergänzt mit der fortlaufenden Nummer der neuen Prüfplakette, auszufolgen. Der Antrag ist bei der Landesregierung einzubringen, wenn die ausstellende Werkstätte nicht mehr über eine entsprechende Autorisierung verfügt.
 (8) Die Kosten der Prüfplakette sind nach dem tatsächlichen Aufwand zu verrechnen.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017717)
 
 ## § 6 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 6**
 **Anerkennung von Bescheinigungen für die wiederkehrende Überprüfung**
 Gültige Bescheinigungen (Prüfplaketten, Prüfberichte) anderer österreichischer Bundesländer oder nach bundesrechtlichen Vorschriften sowie gültige Bescheinigungen eines anderen EU-Mitgliedstaates, eines EWR-Vertragsstaates, der Schweizerischen Eidgenossenschaft oder der Türkei gemäß Art. 8 der Richtlinie 2009/128/EG sind jenen nach dieser Verordnung gleichwertig. Für Bescheinigungen in nicht deutscher Sprache ist eine beglaubigte Übersetzung vorzulegen.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017718)
 
 ## § 7 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 7**
@@ -91,7 +91,7 @@ Version since 2016-03-12
 (5) Ergibt die amtswegige Kontrolle Umstände oder werden Umstände auf andere Art bekannt, die eine Autorisierung ausgeschlossen hätten, hat die Landesregierung unter Setzung einer Frist die Werkstätte aufzufordern, den bescheidmäßigen Zustand herzustellen. Kommt die Inhaberin oder der Inhaber der Werkstätte der Aufforderung nicht nach, ist die Autorisierung zu widerrufen. In diesem Fall sind nicht verbrauchte Prüfplaketten der Landesregierung ohne Kostenrückerstattung zurückzustellen, die Prüfberichte der letzten fünf Jahre sind der Landesregierung zu übermitteln.
 (6) Autorisierte Werkstätten haben bis zum Ablauf des 31. Jänner des jeweils folgenden Jahres über die im abgelaufenen Jahr durchgeführten Überprüfungen einen Bericht darüber zu übermitteln, wie viele Geräte, gegliedert nach Geräteart, überprüft wurden und wie viele davon ein positives Prüfergebnis erreicht haben.
 (7) Die Landesregierung hat eine aktualisierte Liste mit den Namen der autorisierten Werkstätten zu führen und öffentlich bekannt zu machen.
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024672)
 
 ## § 8 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 8**
@@ -100,31 +100,31 @@ Version since 2022-05-25 (LGBl. Nr. 33/2022)
 (2) Geräte, die gemäß Abs. 1 eine Prüfplakette erlangt haben, gelten für einen Zeitraum von fünf Jahren, gerechnet ab dem Datum der Überprüfung nach ÖPUL (Datum des Prüfberichts), als überprüft im Sinne dieser Verordnung. § 3 Abs. 3 gilt sinngemäß.
 (3) Werkstätten, die an einem Standort im Burgenland aufgrund der Kriterien nach ÖPUL zur Überprüfung von Pflanzenschutzgeräten am 31. Dezember 2014 anerkannt waren, gelten im Umfang dieser Anerkennung bis zum Ablauf des 30. Juni 2016 als autorisiert, solange die Voraussetzungen für die Anerkennung nach ÖPUL vorliegen. Der Landesregierung sind binnen zwei Wochen alle Umstände mitzuteilen, die einen Widerruf der Autorisierung, insbesondere eine Änderung in den geeigneten Örtlichkeiten und der verantwortlichen Prüfpersonen oder deren Schulung, bedingen würden. § 7 gilt sinngemäß.
 (4) „ÖPUL“ im Sinne dieser Bestimmung ist das österreichische Agrarumweltprogramm, das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter der GZ BMLFUW-LE.1.1.8/0073-II/8/2007 genehmigt und im Amtsblatt zur Wiener Zeitung Nr. 232 am 30. November 2007 veröffentlicht wurde, in der Fassung der Änderung GZ BMLFUW-LE.1.1.8/0072-II/8/2013, veröffentlicht im Amtsblatt zur Wiener Zeitung Nr. 48 am 8. März 2014.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017720)
 
 ## § 9 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 9**
 **Umsetzungshinweis**
 Durch diese Verordnung wird die Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11, umgesetzt.
-Version since 2016-03-12
+Version since 2016-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017721)
 
 ## § 10 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 10**
 **Informationsverfahren**
 (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2015/0533/A).
 (2) Die Verordnung in der Fassung LGBl. Nr. 33/2022 wurde als technische Vorschrift nach der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2022/0015/A).
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024673)
 
 ## § 11 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **§ 11**
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 1 Abs. 2, § 2 Abs. 2 und 3, § 7 Abs. 1, § 10 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 33/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024674)
 
 ## Anl. 1 PFLANZENSCHUTZGERAETEUEBERPRUEFUNGSVERORDNUNG
 **Anlage 1**
-Version since 2022-05-25 (LGBl. Nr. 33/2022)
+Version since 2022-05-25 (LGBl. Nr. 33/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024675)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

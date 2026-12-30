@@ -13,12 +13,12 @@ Ordinance, first published BGBl. II Nr. 85/2003. [in force today (official)](htt
 - 6. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn der Gewerbeanmelder den vorherigen erfolgreichen Abschluss einer mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannten Ausbildung gemäß Abs. 3 nachweist.
 (2) Die im Abs. 1 Z 2 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
 (3) Ausbildungen im Sinne von Abs. 1 Z 3, 4 und 6 sind die Studienrichtungen Bauingenieurwesen, Wirtschaftsingenieurwesen - Bauwesen, Bergwesen, Markscheidewesen, Technische Chemie, Erdwissenschaften (nur bei erfolgreichem Besuch des Studienzweiges Technische Geologie oder Montangeologie), Erdölwesen, Petroleum Engineering, Kulturtechnik und Wasserwirtschaft oder Forst- und Holzwirtschaft oder fachlich einschlägige Fachhochschul-Studiengänge sowie berufsbildende höhere Schulen, deren Schwerpunkt im Bereich Bautechnik, technische Chemie und Berg- und Hüttenwesen liegt, oder von einer zuständigen Berufs- oder Handelsorganisation anerkannte Ausbildungen mit vergleichbarer Schwerpunktsetzung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102644)
 
 ## § 2 Sprengungsunternehmen-Verordnung
 **Übergangsbestimmung**
 § 2. Zeugnisse über die erfolgreich abgelegte Prüfung gemäß der Verordnung BGBl. Nr. 367/1978 gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1 dieser Verordnung.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039019)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

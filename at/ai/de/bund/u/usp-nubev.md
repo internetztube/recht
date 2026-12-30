@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 34/2016. [in force today (official)](htt
 - 3. die Meldeinfrastruktur und
 - 4. das Vertretungsmanagement des USP
 sowie Sorgfaltspflichten und Immaterialgüterrechte im USP.
-Version since 2016-02-02
+Version since 2016-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179497)
 
 ## § 2 USP-NuBeV
 **Begriffsbestimmungen**
@@ -27,14 +27,14 @@ Version since 2016-02-02
 - 8. Webservice: eine eingebundene Anwendung bei der die Kommunikation über Datenschnittstellen stattfindet. Zugangsdaten für ein Webservice bestehen aus einer Benutzername/Passwort-Kombination und dienen der Authentifizierung und Identifizierung von Teilnehmern gemäß § 5 Abs. 1 USPG bei an das USP eingebundenen Webservices.
 - 9. FinanzOnline-Zugangsdaten: eine Teilnehmeridentifikation (TID), eine Benutzeridentifikation (BENID) und ein persönliches Passwort (PIN) gemäß § 1 Abs. 3 FinanzOnline-Verordnung 2006 (FOnV 2006), BGBl. II Nr. 97/2006, in der jeweils geltenden Fassung.
 - 10. USP-Zugangskennung: eine Teilnehmeridentifikation (TID), eine Benutzeridentifikation (BENID) und ein persönliches Passwort (PIN).
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271674)
 
 ## § 3 USP-NuBeV
 **Abgrenzung**
 § 3. (1) Die über das USP eingebundenen Anwendungen werden von den jeweiligen Teilnehmern gemäß § 5 Abs. 2 USPG eigenverantwortlich bereitgestellt und betrieben. Das USP bietet den Zugang zu Anwendungen und ist selbst keine Anwendung im Sinne dieser Verordnung.
 (2) Eingaben, die in eingebundenen Anwendungen vorgenommen werden, unterliegen den rechtlichen Vorschriften der jeweiligen Anwendungen. Für die Nutzung der Anwendungen gelten die jeweiligen Nutzungsbedingungen.
 (3) Vom Bundeskanzler werden im Internet unter www.usp.gv.at die im USP eingebundenen Anwendungen und die für diese zuständigen Teilnehmer gemäß § 5 Abs. 2 Z 1 und 2 sowie Informationen zu Nutzungs- und Servicezeiten veröffentlicht.
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271675)
 
 ## § 4 USP-NuBeV
 **2. Abschnitt**
@@ -50,7 +50,7 @@ Version since 2025-10-01 (BGBl. II Nr. 199/2025)
 (5) Voraussetzung für eine automationsunterstützte Registrierung gemäß Abs. 2 Z 1 bis 3 ist, dass im Unternehmensregister gemäß § 25 Bundesstatistikgesetz 2000 eingetragene Vertretungsbefugnisse und im Unternehmensregister eingetragene Identitätsmerkmale (§ 2 Z 1 E-GovG) eine automatisierte Verarbeitung zulassen.
 (Anm.: Abs. 6 aufgehoben durch Z 8, BGBl. II Nr. 199/2025)
 (7) Der Teilnehmer gemäß § 5 Abs. 1 USPG hat, wenn die Registrierung nicht durch eine Person mit Einzelvertretungsbefugnis erfolgt, für die satzungsmäßig oder gesetzlich vorgeschriebene interne Willensbildung zum Zwecke der Registrierung im USP und der damit verbundenen Festlegung der USP-Administratorin/des USP-Administrators zu sorgen.
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271676)
 
 ## § 5 USP-NuBeV
 **Verwaltung**
@@ -58,7 +58,7 @@ Version since 2025-10-01 (BGBl. II Nr. 199/2025)
 - 1. das Anlegen, Ändern, Sperren und Löschen und das Erteilen von Berechtigungen von Benutzerinnen/Benutzern und anderer USP-Administratorinnen/USP-Administratoren;
 - 2. die Erstellung und Betreuung von Zugangsdaten für Webservices und deren Berechtigungen.
 (2) Eine USP-Administratorin/Ein USP-Administrator kann anderen USP-Administratorinnen/USP-Administratoren alle oder Teile ihrer/seiner in Abs. 1 genannten Aufgaben übertragen.
-Version since 2016-02-02
+Version since 2016-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179501)
 
 ## § 6 USP-NuBeV
 **Benutzerin/Benutzer**
@@ -72,12 +72,12 @@ Version since 2016-02-02
 - 4. die Beendigung der Teilnahme am USP gemäß § 7.
 (2) Voraussetzung für die Wahrnehmung der Aufgaben gemäß Abs. 1 durch eine Benutzerin/einen Benutzer ist, dass ihre/seine Identität gemäß § 2 Z 2 E-GovG nachgewiesen wurde und damit eine Bindung zwischen ihrem/seinem Benutzerkonto und ihrer/seiner Person vorliegt (Personifizierung). Alternativ kann die Bindung zwischen dem Benutzerkonto und der Person durch die Eingabe eines Freischaltcodes, der zu eigenen Handen gemäß § 21 ZustG an die Benutzerin/den Benutzer gemäß § 2 Z 3 USPG zuzustellen ist, erfolgen.
 (3) Die Benutzerin/Der Benutzer kann sich mit der USP-Zugangskennung oder mit der Funktion EID gemäß § 4 E-GovG anmelden.
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271677)
 
 ## § 7 USP-NuBeV
 **Beendigung der Teilnahme am USP**
 § 7. Der Teilnehmer gemäß § 5 Abs. 1 USPG kann die Teilnahme am USP elektronisch über das USP beenden.
-Version since 2016-02-02
+Version since 2016-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179503)
 
 ## § 8 USP-NuBeV
 **3. Abschnitt**
@@ -86,7 +86,7 @@ Version since 2016-02-02
 § 8. (1) Die Meldeinfrastruktur kann es Teilnehmern gemäß § 5 Abs. 1 USPG technisch ermöglichen, nach Maßgabe der für die jeweilige Anwendung anzuwendenden Rechtsvorschriften Anträge und Mitteilungen an Behörden zu erstellen, (zwischen-)zuspeichern, zwischengespeicherte Entwürfe zu löschen und elektronisch zu übermitteln. Eine elektronische Übermittlung ist nur möglich, wenn die Behörden über die jeweiligen technischen Voraussetzungen verfügen. Vor der elektronischen Übermittlung sind durch den Teilnehmer gemäß § 5 Abs. 1 USPG die Auswahl der Behörde und die Daten zu überprüfen und gegebenenfalls zu aktualisieren.
 (2) Das USP kann automationsunterstützt neue Anträge und Mitteilungen mit jenen Daten vorbefüllen, die durch den Teilnehmer gemäß § 5 Abs. 1 USPG in Anträgen oder Mitteilungen (zwischen-)gespeichert wurden. Die Überprüfungs- und Aktualisierungspflicht der Daten gemäß Abs. 1 gilt sinngemäß.
 (3) Werden durch den Teilnehmer gemäß § 5 Abs. 1 USPG bereits abgesendete Anträge und Mitteilungen in der Meldeinfrastruktur gelöscht, so bewirkt dieser Löschvorgang keine Zurückziehung des jeweiligen Antrages oder der jeweiligen Mitteilung bei der jeweiligen Behörde.
-Version since 2016-02-02
+Version since 2016-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179504)
 
 ## § 9 USP-NuBeV
 **Vertretungsmanagement**
@@ -96,7 +96,7 @@ Version since 2016-02-02
 - 2. den Teilnehmer gemäß § 5 Abs. 1 USPG selbst;
 - 3. einen Teilnehmer gemäß § 5 Abs. 2 USPG, wenn ihm die zuvor von dem Teilnehmer gemäß § 5 Abs. 1 USPG an einen Teilnehmer gemäß § 5 Abs. 1 Z 2 USPG (Parteienvertreter/Parteienvertreterinnen) erteilte Vollmacht vorliegt.
 (3) Die Eintragungen im Vertretungsmanagement des USP gemäß Abs. 2 sind von den Teilnehmern, die die Eintragung vorgenommen haben oder aufgrund der Eintragung tätig sind, aktuell zu halten, insbesondere wenn die zugrunde liegende Vollmacht eingeschränkt, erweitert oder widerrufen wurde.
-Version since 2016-02-02
+Version since 2016-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179505)
 
 ## § 10 USP-NuBeV
 **4. Abschnitt**
@@ -113,13 +113,13 @@ Version since 2016-02-02
 - 5. er sämtliche aus dieser Verordnung entstehenden Rechte und Pflichten allen für ihn eingerichteten USP-Administratorinnen/USP-Administratoren und Benutzerinnen/Benutzern überbindet und für deren Handlungen einsteht und
 - 6. bevor die letzte USP-Administratorin/der letzte USP-Administrator ausscheidet, sofern möglich, eine neue USP-Administratorin/ein neuer USP-Administrator gemäß § 5 Abs. 2 benannt wird. Scheidet die letzte USP-Administratorin/der letzte USP-Administrator aus, ohne dass eine neue/ein neuer bestimmt wurde, muss eine erneute Registrierung gemäß § 4 durchgeführt werden.
 (5) Der Ausschluss eines Teilnehmers gemäß § 5 Abs. 3 USPG kann auf einzelne USP-Administratorinnen/USP-Administratoren und Benutzerinnen/Benutzer eingeschränkt werden und kann auch erfolgen, wenn abträgliche Inhalte gemäß § 11 Abs. 1 hochgeladen werden.
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271678)
 
 ## § 11 USP-NuBeV
 **Immaterialgüterrechte**
 § 11. (1) Im USP können von Benutzerinnen/Benutzern Firmenlogos, Bilder, Texte und dergleichen für die der Teilnehmer gemäß § 5 Abs. 1 USPG ein entsprechendes Nutzungsrecht hat, hochgeladen werden. Durch diese Übermittlung werden keine Rechte an den jeweiligen Produkten, Namen oder den zugehörigen Immaterialgüterrechten übertragen. Dem Ansehen des Bundeskanzleramts abträgliche Inhalte dürfen nicht hochgeladen werden.
 (2) Der Teilnehmer gemäß § 5 Abs. 1 USPG ist alleine dafür verantwortlich, dass nur solche Inhalte in seinem Wirkungsbereich hochgeladen werden, zu deren Verwendung, Verbreitung und Veröffentlichung er berechtigt ist.
-Version since 2025-10-01 (BGBl. II Nr. 199/2025)
+Version since 2025-10-01 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271679)
 
 ## § 12 USP-NuBeV
 **5. Abschnitt**
@@ -127,7 +127,7 @@ Version since 2025-10-01 (BGBl. II Nr. 199/2025)
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 Z 9 und 10, § 3 Abs. 3, § 4 Abs. 1 bis 5, § 6 Abs. 2 und 3, § 10 Abs. 4 Z 4 bis 6 sowie § 11 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 199/2025, treten am 1. Oktober 2025 in Kraft. Gleichzeitig tritt § 4 Abs. 6 außer Kraft.
-Version since 2025-09-09 (BGBl. II Nr. 199/2025)
+Version since 2025-09-09 (BGBl. II Nr. 199/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271680)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung von Bestimmungen zweier Erlässe der Bundesministerin fü
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 130/2022"
 source_id: "20011864"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011864"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

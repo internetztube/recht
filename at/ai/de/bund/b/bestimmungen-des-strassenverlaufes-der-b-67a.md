@@ -8,7 +8,7 @@ Die B 67a Grazer Ring Straße wird von der Kreuzung St. Peter Hauptstraße/Petri
 Puntigamer Straße” umgelegt.
 Gleichzeitig wird der durch diese Umlegung für den Durchzugsverkehr entbehrlich gewordene Straßenteil der Petrifelderstraße von der Kreuzung St. Peter Hauptstraße/Petrifelderstraße bis zur Kreuzung Petrifelderstraße/Emil-Ertl-Straße (grün/gelb ausgewiesen) als Bundesstraße aufgelassen.
 Im Einzelnen ist der Verlauf der umgelegten bzw. aufgelassenen Straßenteile aus den beim Bundesministerium für Verkehr, Innovation und Technologie, beim Amt der Steiermärkischen Landesregierung sowie bei der Stadt Graz aufliegenden Planunterlagen im Maßstab 1:10 000 zu ersehen.
-Version since 2001-08-11
+Version since 2001-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021226)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

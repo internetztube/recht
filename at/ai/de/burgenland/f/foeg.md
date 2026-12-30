@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 9/2024. [in force today (official)](https:/
 - 2. Auswertungen, der im Rahmen der Förderabwicklung verarbeiteten Daten für Zwecke der Mittelverwendungskontrolle, Steuerung und Planung zu erstellen,
 - 3. die Nutzung der gebietskörperschaftenübergreifenden Transparenzdatenbank zu ermöglichen.
 (3) Auf die Gewährung von Förderungen nach den Bestimmungen dieses Gesetzes besteht kein Rechtsanspruch.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026198)
 
 ## § 2 Bgld. FöG
 **§ 2**
@@ -27,7 +27,7 @@ Im Sinne der folgenden Paragraphen bezeichnet:
 - 8. Identifikationsdaten: Vor- und Familienname, Titel, gewählte Anrede, Geburtsdatum, das bereichsspezifische Personenkennzeichen Gesellschaft und Soziales (bPK-GS) sowie die 8-stellige Nummer eines Identitätsdokuments,
 - 9. Wohnsitzdaten: die Adressdaten des Hauptwohnsitzes,
 - 10. Erreichbarkeitsdaten: Adresse, Telefonnummer und E-Mailadresse.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026199)
 
 ## § 3 Bgld. FöG
 **§ 3**
@@ -47,7 +47,7 @@ Version since 2024-02-22
 - 12. die Beendigung der zugesicherten oder bereitgestellten Förderung sowie
 - 13. die Übernahme der Förderung durch Rechtsnachfolger.
 (2) Die Richtlinien sind im Landesamtsblatt für das Burgenland zu veröffentlichen und auf der Website des Amtes der Burgenländischen Landesregierung bereitzustellen.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026200)
 
 ## § 4 Bgld. FöG
 **§ 4**
@@ -56,13 +56,13 @@ Version since 2024-02-22
 - 1. durch den Elektronischen Identitätsnachweis (E-ID) gemäß § 4 Abs. 1 EGovernment-Gesetz - EGovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2022, oder
 - 2. durch Angabe der 8-stelligen Nummer eines Identitätsdokuments (zB Passnummer, Personalausweisnummer) sowie des Geburtsdatums des Förderwerbers. Die Förderstelle ist gemäß § 22 b Abs. 4a Passgesetz 1992, BGBl. I Nr. 839/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021, ermächtigt, die Richtigkeit der Nummer des Identitätsdokuments sowie des Geburtsdatums selbstständig über das Identitätsdokumentenregister - IDR zu überprüfen.
 (2) Werden Förderansuchen nicht im Wege des elektronischen Verkehrs, sondern schriftlich in Papierform eingebracht, ist das Förderansuchen seitens des Förderwerbers eigenhändig zu unterschreiben.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026201)
 
 ## § 5 Bgld. FöG
 **§ 5**
 **Verknüpfungsabfrage**
 Zum Zweck der Vorbereitung und Durchführung der Förderverfahren, insbesondere zur Feststellung oder Überprüfung der Voraussetzungen der Förderwürdigkeit und der Höhe einer Förderleistung, der Sicherstellung einer hohen Datenqualität, der Kontrolle eines rechtmäßigen Förderbezugs sowie allfälliger Rückforderungen, sind die Förderstellen ermächtigt, Daten gemäß § 16 Abs. 1 Bundesgesetz über das polizeiliche Meldewesen (Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023) der förderwerbenden Personen sowie der im gemeinsamen Haushalt lebenden Personen, wie insbesondere Identifikationsdaten und Erreichbarkeitsdaten - nach Maßgabe der technischen Möglichkeiten - automationsunterstützt aus dem Zentralen Melderegister zu erheben und zu verarbeiten, wobei die Abfrage auch eine Verknüpfungsabfrage im Sinne des § 16a Abs. 3 Meldegesetz 1991 nach dem Kriterium des Wohnsitzes umfasst. Die Erhebung von Daten aus dem zentralen Melderegister sowie eine Verknüpfungsabfrage sind nur zulässig und werden nur durchgeführt, sofern dies tatsächlich erforderlich ist.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026202)
 
 ## § 6 Bgld. FöG
 **§ 6**
@@ -87,7 +87,7 @@ Version since 2024-02-22
 - 3. wiederkehrende Leistungen aus der gesetzlichen Sozialversicherung und der Arbeitslosenversicherung und diesen vergleichbaren Leistungen nach bundes- und landesgesetzlichen Vorschriften sowie
 - 4. Bezüge nach bezügerechtlichen Vorschriften.
 (7) Die Förderstelle verarbeitet personenbezogene Daten sowie Identifikationsdaten so lange, als dies für die Zwecke, für die sie erhoben oder verarbeitet wurden, unbedingt erforderlich ist. Eine darüberhinausgehende Aufbewahrung kann sich aus gesetzlichen Verpflichtungen oder gegebenenfalls anhängigen verwaltungsbehördlichen oder gerichtlichen Verfahren ergeben.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026203)
 
 ## § 7 Bgld. FöG
 **§ 7**
@@ -103,31 +103,31 @@ Version since 2024-02-22
 - 2. Erreichbarkeitsdaten,
 - 3. Daten zum jeweiligen Einkommen, einschließlich Daten zum Haushaltseinkommen.
 (4) Für die Verarbeitung der Daten von den in Abs. 2 genannten Personen sind die § 6 Abs. 3 bis Abs. 7 anwendbar.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026204)
 
 ## § 8 Bgld. FöG
 **§ 8**
 **Nutzung der gebietskörperschaftenübergreifenden Transparenzdatenbank**
 Zur Erfüllung des Überprüfungszwecks des § 2 Z 4 Transparenzdatenbankgesetzes 2012 - TDBG 2012, BGBl. I Nr. 99/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2023, sind jene Stellen, die Förderungen nach diesem Gesetz abwickeln, berechtigt, eine personenbezogene Abfrage nach § 32 Abs. 6 TDBG 2012 vorzunehmen, sofern dies für die Gewährung, die Einstellung oder die Rückforderung einer Förderung jeweils erforderlich ist.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026205)
 
 ## § 9 Bgld. FöG
 **§ 9**
 **Einsatz von Auftragsverarbeitern**
 Bei Datenverarbeitungen betreffend Förderungen gemäß § 1 Abs. 1 übt die jeweils örtlich zuständige burgenländische Gemeinde die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Die Gemeinden sind in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Sie sind nicht berechtigt, weitere Auftragsverarbeiter gemäß Art. 4 Z 8 DSGVO in Anspruch zu nehmen.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026206)
 
 ## § 10 Bgld. FöG
 **§ 10**
 **Sprachliche Gleichbehandlung**
 Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt und nicht ausdrücklich anderes bestimmt ist, alle Geschlechter gleichermaßen.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026207)
 
 ## § 11 Bgld. FöG
 **§ 11**
 **Inkrafttreten**
 Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026208)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

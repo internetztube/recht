@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 100 Schilling „1200 Jahre Stift Kremsmü
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 150/1977"
 source_id: "10004259"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004259"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -9,12 +9,12 @@ Ordinance, first published BGBl. II Nr. 51/2024. [in force today (official)](htt
 § 1. (1) Der 2. Abschnitt gilt für Bildschirmarbeitsplätze im Sinne des § 236 Abs. 1 zweiter Satz LAG, ausgenommen die in § 236 Abs. 5 LAG genannten Einrichtungen und Geräte.
 (2) Der 3. Abschnitt gilt für Bildschirmarbeit, das ist die Ausführung von Tätigkeiten wie Datenerfassung, Datentransfer, Dialogverkehr, Textverarbeitung, Bildbearbeitung oder CAD/CAM-Arbeiten an Bildschirmarbeitsplätzen im Sinne des § 236 Abs. 1 zweiter Satz LAG unter Verwendung von Bildschirmgeräten im Sinne des § 236 Abs. 1 LAG.
 (3) Der 4. Abschnitt gilt für die Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern an Bildschirmarbeitsplätzen im Sinne des Abs. 1.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260459)
 
 ## § 2 LF-BS-V
 **Arbeitsmittel**
 § 2. Als Arbeitsmittel im Sinne dieser Verordnung gelten Bildschirmgeräte, Eingabe- und Datenerfassungsvorrichtungen sowie unbedingt erforderliche Zusatzgeräte.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260460)
 
 ## § 3 LF-BS-V
 **2. Abschnitt**
@@ -34,7 +34,7 @@ Version since 2024-06-01
 - 2. Zur Vermeidung von Reflexionen muss die Tastatur eine matte Oberfläche haben.
 - 3. Die Tastenbeschriftung muss sich vom Untergrund deutlich abheben und auch bei leicht wechselnden Arbeitshaltungen ohne Schwierigkeiten lesbar sein.
 - 4. Die Anordnung der Tastatur und die Beschaffenheit der Tasten müssen die Bedienung der Tastatur erleichtern.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260461)
 
 ## § 4 LF-BS-V
 **Arbeitstisch und Arbeitsfläche**
@@ -49,7 +49,7 @@ Version since 2024-06-01
 - 3. Sie müssen so eingerichtet werden, dass unbequeme Kopf- und Augenbewegungen so weit wie möglich eingeschränkt werden.
 (3) Die Fläche vor der Tastatur oder vor dem Tastenfeld der Tastatur muss eine ausreichende Tiefe aufweisen, um den Arbeitnehmerinnen und Arbeitnehmern das Auflegen der Hände zu ermöglichen.
 (4) Der Beinfreiraum unter dem Arbeitstisch und der Arbeitsfläche ist so zu bemessen, dass ein unbehindertes und gefahrloses Erreichen und Bedienen der darauf angeordneten und häufig verwendeten Arbeitsmittel durch Verschieben oder Verdrehen des Arbeitsstuhls, unter Beibehaltung der Sitzposition, gewährleistet ist.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260462)
 
 ## § 5 LF-BS-V
 **Arbeitsstuhl**
@@ -59,31 +59,31 @@ Version since 2024-06-01
 - 3. Die Sitzhöhe muss verstellbar sein.
 - 4. Die Rückenlehne muss den Arbeitnehmerinnen und Arbeitnehmern eine gute Abstützung in verschiedenen Sitzhaltungen ermöglichen und in Höhe und Neigung verstellbar sein.
 (2) Der Arbeitnehmerin bzw. dem Arbeitnehmer ist, wenn dies auf Grund der Körpermaße oder der fehlenden Tischhöhenverstellung erforderlich ist oder auf Wunsch, eine Fußstütze zur Verfügung zu stellen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260463)
 
 ## § 6 LF-BS-V
 **Belichtung und Beleuchtung**
 § 6. (1) Bildschirmarbeitsplätze sind so einzurichten, dass Blendungen und störende Reflexionen auf dem Bildschirm und anderen Arbeitsmitteln durch Lichtquellen auch bei leicht wechselnden Arbeitshaltungen vermieden werden. Bei der Aufstellung des Bildschirms ist darauf zu achten, dass die Blickrichtung annähernd parallel zu Fensterflächen gerichtet ist, wenn dies auf Grund der Raumanordnung möglich ist.
 (2) Lichteintrittsöffnungen, die störende Reflexionen oder zu hohe Kontraste hervorrufen, müssen mit verstellbaren Lichtschutzvorrichtungen ausgestattet sein.
 (3) Die Beleuchtung ist so zu dimensionieren und anzuordnen, dass ausreichende Lichtverhältnisse und ein ausgewogener Kontrast zwischen Bildschirm und Umgebung gewährleistet sind. Dabei sind die Art der Tätigkeit sowie die sehkraftbedingten Bedürfnisse der Arbeitnehmerin bzw. des Arbeitnehmers zu berücksichtigen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260464)
 
 ## § 7 LF-BS-V
 **Strahlung**
 § 7. Alle Strahlungen mit Ausnahme des sichtbaren Teils des elektromagnetischen Spektrums müssen auf Werte verringert werden, die für die Sicherheit und Gesundheit der Arbeitnehmerinnen und Arbeitnehmer unerheblich sind.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260465)
 
 ## § 8 LF-BS-V
 **3. Abschnitt**
 **Bildschirmarbeit**
 **Ermittlung und Beurteilung**
 § 8. Im Rahmen der Ermittlung und Beurteilung von Gefahren im Sinne des § 236 Abs. 6 LAG ist insbesondere festzustellen, ob Bildschirmarbeit im Sinne des § 236 Abs. 8 LAG, bei der Arbeitnehmerinnen und Arbeitnehmer durchschnittlich ununterbrochen mehr als zwei Stunden oder durchschnittlich mehr als drei Stunden ihrer Tagesarbeitszeit ein Bildschirmgerät benutzen, vorliegt.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260466)
 
 ## § 9 LF-BS-V
 **Unterlagen**
 § 9. Alle zur Programmbedienung notwendigen Informationen, wie Handbücher und Tastaturschablonen, müssen, soweit sie für die Erfüllung der Arbeitsaufgabe notwendig sind, für die Arbeitnehmerinnen und Arbeitnehmer leicht erreichbar zur Verfügung stehen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260467)
 
 ## § 10 LF-BS-V
 **Pausen und Tätigkeitswechsel**
@@ -93,7 +93,7 @@ Version since 2024-06-01
 (4) Ein Tätigkeitswechsel im Sinne der Abs. 1 und 3 muss in Tätigkeiten bestehen, die geeignet sind, die durch die Arbeit am Bildschirmgerät auftretenden Belastungen zu verringern.
 (5) Pausen gemäß Abs. 1 sind in die Arbeitszeit einzurechnen.
 (6) Ist aus zwingenden technischen Gründen eine Pausenregelung oder ein Tätigkeitswechsel im Sinne der Abs. 1 und 3 nicht möglich, so ist eine gleichwertige andere Pausenregelung zu treffen oder ein gleichwertiger anderer Tätigkeitswechsel vorzusehen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260468)
 
 ## § 11 LF-BS-V
 **Untersuchungen**
@@ -105,7 +105,7 @@ Version since 2024-06-01
 - 4. Personen, die die Meisterprüfung im Augenoptikerhandwerk (§ 98 Gewerbeordnung 1994, BGBl. Nr. 194/1994, zuletzt geändert durch BGBl. I Nr. 204/2022) erfolgreich abgelegt haben, zwecks Durchführung der Überprüfungen der Sehschärfe.
 (3) Die Kosten für Untersuchungen gemäß Abs. 1 sind von den Arbeitgeberinnen und Arbeitgebern zu tragen.
 (4) Die Arbeitgeberin bzw. der Arbeitgeber hat Arbeitnehmerinnen und Arbeitnehmern weiters eine augenfachärztliche Untersuchung zu ermöglichen, wenn sich diese auf Grund von Untersuchungen gemäß Abs. 1 als erforderlich erweist.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260469)
 
 ## § 12 LF-BS-V
 **Sehhilfen**
@@ -117,14 +117,14 @@ Version since 2024-06-01
 - 1. Einstärkengläser für die Arbeitsdistanz zum Bildschirm,
 - 2. Mehrstärkengläser, entweder hohe Bifokalgläser für die Arbeitsdistanz zum Bildschirm und Beleg oder Trifokal- oder Multifokalgläser mit besonders breitem Korridor für die Arbeitsdistanz zum Bildschirm.
 (3) Die Kosten für Sehhilfen, die ausschließlich durch den notwendigen Schutz bei Bildschirmarbeit unter Beachtung der Abs. 1 und 2 entstehen, sind von den Arbeitgeberinnen und Arbeitgebern zu tragen, sofern nicht die Trägerinnen der Sozialversicherung diese übernehmen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260470)
 
 ## § 13 LF-BS-V
 **4. Abschnitt**
 **Sonstige Pflichten der Arbeitgeberinnen und Arbeitgeber**
 **Unterweisung**
 § 13. Jede Arbeitnehmerin und jeder Arbeitnehmer ist vor Aufnahme ihrer bzw. seiner Tätigkeit am Bildschirmgerät und bei jeder wesentlichen Veränderung der Organisation ihres bzw. seines Arbeitsplatzes im Umgang mit dem Gerät sowie hinsichtlich der ergonomisch richtigen Einstellung und Anordnung der Arbeitsmittel zu unterweisen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260471)
 
 ## § 14 LF-BS-V
 **Information**
@@ -134,13 +134,13 @@ Version since 2024-06-01
 - 3. das Recht auf Zurverfügungstellung einer speziellen Sehhilfe bei Zutreffen der Voraussetzungen des § 236 Abs. 8 Z 4 LAG und
 - 4. den Anspruch auf Pausen und Tätigkeitswechsel gemäß § 10.
 (2) Die Information der einzelnen Arbeitnehmerinnen und Arbeitnehmer kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt oder Belegschaftsorgane errichtet sind und diese im Sinne des Abs. 1 informiert werden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260472)
 
 ## § 15 LF-BS-V
 **Anhörung/Beteiligung**
 § 15. (1) Die an Bildschirmarbeitsplätzen beschäftigten Arbeitnehmerinnen und Arbeitnehmer sind zu den in dieser Verordnung geregelten Fragen anzuhören und an deren Behandlung zu beteiligen.
 (2) Die Anhörung und Beteiligung der einzelnen Arbeitnehmerinnen und Arbeitnehmer kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt oder Belegschaftsorgane errichtet sind und diese im Sinne des Abs. 1 befasst werden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260473)
 
 ## § 16 LF-BS-V
 **5. Abschnitt**
@@ -148,7 +148,7 @@ Version since 2024-06-01
 **Ausnahmen und Abweichungen**
 § 16. (1) Auf Arbeitsvorgänge, die fallweise kurzdauernde Eingaben und Abfragen von Informationen am Bildschirm mit nachfolgendem Tätigkeitswechsel (z. B. Kundenbetreuung oder bei der Lagerhaltung) erfordern, sind die §§ 4 und 5 nicht anzuwenden.
 (2) Mit Ausnahme des Abs. 1 wird gemäß § 431 Abs. 3 LAG festgelegt, dass die Bezirksverwaltungsbehörde keine Ausnahmen von den §§ 3, 4 Abs. 1 und Abs. 3 sowie den Bestimmungen des 3. und 4. Abschnitts dieser Verordnung zulassen darf.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260474)
 
 ## § 18 LF-BS-V
 **Schlussbestimmungen**
@@ -163,7 +163,7 @@ Version since 2024-06-01
 - 7. Tirol: § 1 lit. h und der 4. Abschnitt der Verordnung der Landesregierung vom 23. Oktober 2001 über den Sicherheits- und Gesundheitsschutz bei der Arbeit in der Land- und Forstwirtschaft (Land- und forstwirtschaftliche Sicherheits- und Gesundheitsschutz-Verordnung – LFSG-VO), LGBl. Nr. 96/2001;
 - 8. Vorarlberg: Verordnung der Agrarbezirksbehörde über den Schutz der land- und forstwirtschaftlichen Dienstnehmer bei der Bildschirmarbeit, ABl.Nr. 3/2001;
 - 9. Wien: Verordnung der Wiener Landesregierung über den Schutz der Dienstnehmer in land- und forstwirtschaftlichen Betrieben bei Bildschirmarbeit (Wiener Bildschirmarbeitsverordnung in der Land- und Forstwirtschaft – Wr. BS-V Land- und Forstwirtschaft), LGBl. Nr. 86/2001.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260475)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten u
 type: "verordnungen"
 first_published: "BGBl. II Nr. 249/2001"
 source_id: "20001417"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001417"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

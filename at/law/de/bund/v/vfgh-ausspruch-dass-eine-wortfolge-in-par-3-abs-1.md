@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge in § 3 Abs. 1 des Bundesvergabegese
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 8/2001"
 source_id: "20001067"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001067"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

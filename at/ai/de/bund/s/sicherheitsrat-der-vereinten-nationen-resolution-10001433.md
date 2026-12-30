@@ -63,7 +63,7 @@ TÄTIG WERDEND nach Kapitel VII der Satzung der Vereinten Nationen,
 40. BESCHLIESST, mit der Angelegenheit befaßt zu bleiben.
 ______________
 | *) Kundgemacht in BGBl. Nr. 37/1995 **) Kundgemacht in BGBl. Nr. 584/1992 ***) Kundgemacht in BGBl. Nr. 592/1991 |
-Version since 1996-02-17
+Version since 1996-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015647)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

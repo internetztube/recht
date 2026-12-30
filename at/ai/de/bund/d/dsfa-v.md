@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 278/2018. [in force today (official)](ht
 ## § 1 DSFA-V
 **Geltungsbereich**
 § 1. Die Bestimmungen dieser Verordnung gelten für die Datenschutz-Folgenabschätzung, die gemäß Art. 35 Abs. 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung, im Folgenden: DSGVO), ABl. Nr. L 119 vom 4.5.2016 S. 1, vom Verantwortlichen durchzuführen ist.
-Version since 2018-11-10
+Version since 2018-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209191)
 
 ## § 2 DSFA-V
 **Verarbeitungsvorgänge, für die eine Datenschutz-Folgenabschätzung durchzuführen ist**
@@ -32,22 +32,22 @@ Im Zusammenhang mit Beschäftigungsverhältnissen gilt dies nicht, wenn eine Bet
 - 3. Erfassung von Standortdaten im Sinne des § 92 Abs. 3 Z 6 Telekommunikationsgesetz 2003 (TKG 2003), BGBl. I. Nr. 70/2003, die in einem Kommunikationsnetz oder von einem Kommunikationsdienst verarbeitet werden und die den geografischen Standort der Telekommunikationsendeinrichtung eines Nutzers eines öffentlichen Kommunikationsdienstes angeben,
 - 4. Verarbeitung von Daten schutzbedürftiger betroffener Personen, wie unmündige Minderjährige, Arbeitnehmer, Patienten, psychisch Kranker und Asylwerber, wobei Abs. 2 letzter Satz sinngemäß anzuwenden ist, oder
 - 5. Zusammenführung und/oder Abgleich von Datensätzen aus zwei oder mehreren Verarbeitungen, die zu unterschiedlichen Zwecken und/oder von verschiedenen Verantwortlichen durchgeführt wurden, im Rahmen einer Datenverarbeitung, die über die von einer betroffenen Person üblicherweise zu erwartenden Verarbeitungen hinausgeht, sofern diese für Zwecke erfolgen, für welche nicht alle der zu verarbeitenden Daten direkt bei der betroffenen Person erhoben wurden.
-Version since 2018-11-10
+Version since 2018-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209192)
 
 ## § 3 DSFA-V
 **Personenbezogene Bezeichnungen**
 § 3. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
-Version since 2018-11-10
+Version since 2018-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209193)
 
 ## § 4 DSFA-V
 **Verweisungen**
 § 4. Verweisungen in dieser Verordnung auf andere Bundesgesetze oder auf Verordnungen sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2018-11-10
+Version since 2018-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209194)
 
 ## § 5 DSFA-V
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2018-11-10
+Version since 2018-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209195)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

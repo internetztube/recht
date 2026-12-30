@@ -4,6 +4,8 @@ short: "Ergänzende zivilrechtliche Bestimmungen für die Umwandlung der Tiroler
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 88/2018"
 source_id: "20010522"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010522"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

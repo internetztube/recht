@@ -12,7 +12,7 @@ G 47/90-24, G 48,49/90-24, G 125/90-24, G 170/90-24, G 171, 175/90-24, G 205/90-
 (2) Die Aufhebung des § 94 ASVG tritt mit Ablauf des 31. März 1991 in Kraft.
 (3) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (4) § 94 ASVG in den Fassungen von der 31. Novelle zum ASVG bis zur 48. Novelle zum ASVG ist auch in jener Rechtssache nicht mehr anzuwenden, welche dem Gesetzesprüfungsantrag des Oberlandesgerichtes Linz zu G 284/90 zugrundeliegt.
-Version since 1991-01-12
+Version since 1991-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013406)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

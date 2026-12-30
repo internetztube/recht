@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 53/2013. [in force today (official)](https:
 
 ## Art. 1 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND-0952
 Die Vereinbarung gemäß Art. 15a B-VG über eine Änderung der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in institutionellen Kinderbetreuungseinrichtungen, LGBl. Nr. 47/2013, wird gemäß ihrem Abschnitt II Abs. 3 mit 1. November 2013 gegenüber den Ländern Salzburg und Wien wirksam.
-Version since 2013-11-01
+Version since 2013-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014786)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

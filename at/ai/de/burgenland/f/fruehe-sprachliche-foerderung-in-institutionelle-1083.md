@@ -13,7 +13,7 @@ Die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über 
 - - zwischen dem Bund und dem Land Oberösterreich mit Ablauf des 7. Juli 2015 sowie
 - - zwischen dem Bund und dem Land Salzburg mit Ablauf des 4. Dezember 2015
 außer Kraft getreten.
-Version since 2016-10-12
+Version since 2016-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018241)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

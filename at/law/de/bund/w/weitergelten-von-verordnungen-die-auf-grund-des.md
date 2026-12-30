@@ -4,6 +4,8 @@ short: "Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes
 type: "verordnungen"
 first_published: "BGBl. Nr. 4/1961"
 source_id: "10011348"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011348"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

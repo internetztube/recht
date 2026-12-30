@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 276/2005. [in force today (official)](ht
 Lehrberuf Bildhauerei
 § 1. (1) Der Lehrberuf Bildhauerei ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bildhauer oder Bildhauerin) zu bezeichnen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069172)
 
 ## § 2 Bildhauerei-Ausbildungsordnung
 Berufsprofil
@@ -21,7 +21,7 @@ Berufsprofil
 - 8. Behandeln der Oberflächen,
 - 9. Bildhauerarbeiten reparieren, restaurieren und konservieren,
 - 10. Kundenorientiertes Verhalten und Kundenberatung.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069173)
 
 ## § 3 Bildhauerei-Ausbildungsordnung
 Berufsbild
@@ -130,7 +130,7 @@ ____________________________________________________________________
 Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ? unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ? auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069174)
 
 ## § 4 Bildhauerei-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -139,7 +139,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Holzbearbeitungstechnik, Angewandte Mathematik und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069175)
 
 ## § 5 Bildhauerei-Ausbildungsordnung
 Praktische Prüfung
@@ -155,7 +155,7 @@ Die Durchführung der Aufgabe soll projektartig in der Form durchgeführt werden
 - 1. Genauigkeit und Sauberkeit,
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der Werkzeuge.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069176)
 
 ## § 6 Bildhauerei-Ausbildungsordnung
 Fachgespräch
@@ -163,7 +163,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei können Unterlagen über Maschinen, Geräte, Werkzeuge und Werkstoffe (zB Sicherheitsdaten- und Verarbeitungsblätter) herangezogen werden. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069177)
 
 ## § 7 Bildhauerei-Ausbildungsordnung
 Theoretische Prüfung
@@ -172,7 +172,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069178)
 
 ## § 8 Bildhauerei-Ausbildungsordnung
 Holzbearbeitungstechnik
@@ -186,7 +186,7 @@ Holzbearbeitungstechnik
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je drei Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069179)
 
 ## § 9 Bildhauerei-Ausbildungsordnung
 Angewandte Mathematik
@@ -196,26 +196,26 @@ Angewandte Mathematik
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069180)
 
 ## § 10 Bildhauerei-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung hat das Anfertigen einer Skizze und einer Werkzeichnung zu umfassen.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 120 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 160 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069181)
 
 ## § 11 Bildhauerei-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069182)
 
 ## § 12 Bildhauerei-Ausbildungsordnung
 In-Kraft-Treten
 § 12. Diese Verordnung tritt mit 1. Juli 2005 in Kraft.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069183)
 
 ## § 13 Bildhauerei-Ausbildungsordnung
 Schlussbestimmungen
@@ -223,7 +223,7 @@ Schlussbestimmungen
 (2) Die Prüfungsordnung für den Lehrberuf Holz- und Steinbildhauer, BGBl. Nr. 261/1977, tritt unbeschadet Abs. 3 mit Ablauf des 30. Juni 2006 außer Kraft.
 (3) Lehrlinge, die am 30. Juni 2005 im Lehrberuf Holz- und Steinbildhauer ausgebildet werden, können gemäß den in Abs. 1 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den in Abs. 2 angeführten Prüfungsordnungen antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Holz- und Steinbildhauer gemäß der in Abs. 1 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Bildhauerei voll anzurechnen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069184)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

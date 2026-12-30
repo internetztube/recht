@@ -4,6 +4,8 @@ short: "Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 248/2011"
 source_id: "20007405"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007405"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 273/1975. [in force today (official)](https
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070539)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Durchführung der praktischen Prüfung**
@@ -32,7 +32,7 @@ Maßhaltigkeit und Sauberkeit,
 Winkeligkeit und Ebenheit,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit,
 richtiger Zusammenbau.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070540)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Durchführung der theoretischen Prüfung**
@@ -56,14 +56,14 @@ Grundbegriffe der Ballistik und Waffenlehre.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat die Anfertigung der Fertigungszeichnung eines einfachen einschlägigen Teiles nach Angabe zu umfassen.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 105 Minuten zu beenden.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070541)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend „ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070542)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Zusatzprüfung**
@@ -71,14 +71,14 @@ Version since 1975-06-01
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Werkzeugmacher kann eine Zusatzprüfung im Lehrberuf Büchsenmacher abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
 (4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070543)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Büchsenmacher ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Juni 1975 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 1. Juni 1975 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben, und die bis 31. Dezember 1975 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Jänner 1976 in Kraft.
-Version since 1975-06-01
+Version since 1975-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070544)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

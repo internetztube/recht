@@ -5,13 +5,13 @@ Ordinance, first published BGBl. Nr. 468/1991. [in force today (official)](https
 ## § 1 EPV
 **Zulassung zur Eignungsprüfung**
 § 1. Im Verfahren zur Besetzung von Planstellen nach Abschnitt VII Unterabschnitt B AusG sind die Bewerber und Bewerberinnen einer Eignungsprüfung zu unterziehen, wenn sie die Erfordernisse des § 38 AusG erfüllen.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104991)
 
 ## § 2 EPV
 **Anberaumung der Eignungsprüfung**
 § 2. (1) Ist die Durchführung der Eignungsprüfung nach § 39 Abs. 2 oder 3 AusG einer anderen Dienststelle übertragen worden, so hat die das Aufnahmeverfahren durchführende Dienststelle (sie wird im folgenden als „Aufnahmestelle“ bezeichnet) nach Ablauf der Bewerbungsfrist die Bewerbungsgesuche gesammelt der Dienststelle zu übermitteln, die die Eignungsprüfung durchführt (sie wird im folgenden als „Prüfungsstelle“ bezeichnet).
 (2) Die Prüfungsstelle hat die Eignungsprüfung unverzüglich anzuberaumen. Im Fall des Abs. 1 sollen zwischen dem Tag des Einlangens der Bewerbungen bei der Prüfungsstelle und dem Tag der Eignungsprüfung möglichst nicht mehr als vier Wochen liegen.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104992)
 
 ## § 3 EPV
 **Verständigung der Bewerber und Bewerberinnen**
@@ -22,7 +22,7 @@ zu verständigen. Erfolgt die Verständigung im Postweg, beginnt die Frist mit d
 (2) Aus Gründen der Raschheit, Zweckmäßigkeit und Kostenersparnis kann jedoch der Prüfungstermin
 - 1. bereits in der Ausschreibung bekannt gegeben werden oder
 - 2. ohne Einhaltung der im Abs. 1 genannten Mindestfrist von zwei Wochen festgelegt werden, wenn alle Bewerber und Bewerberinnen zustimmen.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104993)
 
 ## § 4 EPV
 **Arten der Tests**
@@ -30,7 +30,7 @@ Version since 1991-09-01
 - 1. psychologische Eignungsuntersuchungen oder
 - 2. fachliche Eignungsuntersuchungen oder
 - 3. sowohl psychologische als auch fachliche Eignungsuntersuchungen in Betracht.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104994)
 
 ## § 5 EPV
 **Erstellung der Tests**
@@ -44,13 +44,13 @@ Version since 1991-09-01
 - 7. soziale Kompetenzen: Kommunikation, verbales Ausdrucksvermögen, Selbstkontrolle, Fähigkeit zur Arbeit in Gruppen und mit Gruppen, bürgerorientiertes Verhalten, Kontaktbereitschaft,
 - 8. Führungsverhalten: Initiative, Entscheidungsfreudigkeit, Führungsstil, Verantwortungsbereitschaft, Delegieren und Koordinieren, Durchsetzungsvermögen,
 - 9. spezifische, für die Verwendung bedeutsame Personenmerkmale, wie etwa emotionale Stabilität, Art der Aufnahme und der geistigen Verarbeitung von Information (kognitive Stile), persönliche Bewertung der für das Arbeitsergebnis ausschlaggebenden Umstände (Attribution).
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104995)
 
 ## § 6 EPV
 **Testgruppen**
 § 6. (1) Für die einzelnen Verwendungen sind entsprechend dem § 5 unterschiedliche Tests in Form jeweils unterschiedlicher Testbatterien vorzusehen. Alle Verwendungen innerhalb eines Ressorts, für die dieselbe Testbatterie vorgesehen ist, bilden gemeinsam eine Testgruppe.
 (2) Innerhalb einer Testgruppe sind die Tests in mindestens zwei gleichwertigen Parallelformen zu erstellen, sodaß eine Vorhersehbarkeit der zu erfüllenden Aufgaben durch die Bewerber verhindert wird.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104996)
 
 ## § 7 EPV
 **Punktesystem**
@@ -58,13 +58,13 @@ Version since 1991-09-01
 - 1. jeder Bewerber einem ihm entsprechenden Punktewert zugeordnet und
 - 2. eine den Bedürfnissen der öffentlichen Verwaltung angepaßte Verteilung der Bewerber auf diese Punktewerte erwartet
 werden kann.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104997)
 
 ## § 8 EPV
 **Schulung des Testpersonals**
 § 8. (1) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist so zu gestalten, daß auf dem Stand der Erfahrung, des Wissens und des Könnens des Testpersonals aufgebaut wird.
 (2) Wenn es zweckmäßig erscheint, kann das Bundeskanzleramt mit seinem Einverständnis zu Schulungszwecken auch unmittelbar der Durchführung und Auswertung der Tests beigezogen werden.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106746)
 
 ## § 9 EPV
 **Durchführung der Eignungsprüfung**
@@ -72,7 +72,7 @@ Version since 1993-09-01 (BGBl. Nr. 485/1993)
 (2) Die Tests sind erst unmittelbar zu Beginn der Eignungsprüfung nach dem Zufallsprinzip auszuwählen. Darüber hinaus ist sicherzustellen, daß die Öffentlichkeit keine Kenntnis vom Testinhalt und vom Ergebnis des Testverfahrens erlangt.
 (3) Die Tests sind – soweit dies möglich ist – für die Auswertung zu anonymisieren. Insbesondere ist dabei Vorsorge zu treffen, daß sich auf dem einzelnen zu absolvierenden Testprogramm keine personenbezogenen Daten befinden, auf Grund derer eine an der Auswertung beteiligte Person Rückschlüsse auf die Identität des Bewerbers oder der Bewerberin ziehen kann.
 (4) Bei Durchführung der Eignungsprüfung ist auf Behinderungen der Bewerber und Bewerberinnen soweit Rücksicht zu nehmen, als dies mit dem Zweck der Eignungsprüfung vereinbar ist.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106747)
 
 ## § 10 EPV
 **Abwesenheit und Rücktritt von Bewerbern und Bewerberinnen**
@@ -80,13 +80,13 @@ Version since 1993-09-01 (BGBl. Nr. 485/1993)
 (2) Treten Bewerber oder Bewerberinnen von der Eignungsprüfung vor deren Beginn zurück oder erscheinen sie – ohne ihr Nichtverschulden glaubhaft machen zu können – nicht oder derart verspätet zur Eignungsprüfung, daß sie nicht mehr abgehalten werden kann, so hat ihnen die Prüfungsstelle einen einmaligen Ersatztermin anzubieten, wenn dies die Bewerber oder Bewerberinnen noch vor Ablauf des Tages beantragen, an dem die Eignungsprüfung angesetzt war. Stellen die Bewerber oder Bewerberinnen innerhalb dieser Frist den Antrag nicht oder nehmen sie auch den Ersatztermin nicht wahr, ohne daß die Voraussetzungen des Abs. 1 vorliegen, so gelten die betreffenden Bewerbungen als zurückgezogen.
 (3) Treten Bewerber oder Bewerberinnen von der Eignungsprüfung erst zurück, nachdem sie begonnen hat, oder verweigern sie eine Fortsetzung oder Beendigung der Eignungsprüfung, so gilt dies als Nichterreichen der Mindestpunktezahl.
 (4) Für Ersatztermine gemäß Abs. 1 und 2 gilt die Verständigungsfrist des § 3 nicht.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12105000)
 
 ## § 11 EPV
 **Auswertung der Tests**
 § 11. (1) Die Auswertung ist nach wissenschaftlich abgesicherten Methoden durchzuführen. Während des gesamten Auswertungsverfahrens ist die Anonymität der Bewerber und Bewerberinnen gegenüber den an der Auswertung beteiligten Personen zu wahren.
 (2) Die Auswertung der Tests ist – abgesehen von der Teilnahme von Organen der Personalvertretung nach § 42 Abs. 4 AusG und von Bediensteten des Bundeskanzleramtes nach § 8 Abs. 2 – nicht öffentlich.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106748)
 
 ## § 12 EPV
 **Dokumentation**
@@ -100,26 +100,26 @@ Version since 1993-09-01 (BGBl. Nr. 485/1993)
 - 7. allfällige besondere Ereignisse, die Einfluß auf das Ergebnis der Eignungsprüfung haben konnten, und
 - 8. allfällige Feststellungen der in Z 5 angeführten Beobachter, in denen das Vorliegen von Ereignissen im Sinne der Z 7 behauptet wird.
 (2) Die Aufzeichnungen sind durch vier Jahre unter Verschluß aufzubewahren und anschließend zu vernichten.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106749)
 
 ## § 13 EPV
 **Verständigung vom Prüfungsergebnis**
 § 13. (1) Bei Eignungsprüfungen gemäß § 39 Abs. 2 AusG hat die Prüfungsstelle die Prüfungsergebnisse aller Bewerber und Bewerberinnen, die sich im selben Ausschreibungsverfahren beworben haben, umgehend und gesammelt der Aufnahmestelle mitzuteilen. Die Mitteilung hat die im § 12 Abs. 1 Z 1 bis 4 angeführten Daten zu enthalten.
 (2) Liegt das Prüfungsergebnis eines Bewerbers oder einer Bewerberin infolge einer Verzögerung der Eignungsprüfung nach § 10 derart verspätet vor, daß eine Berücksichtigung in der gemeinsamen Mitteilung nicht mehr möglich ist, ist es gesondert nachzumelden.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12105003)
 
 ## § 14 EPV
 **Geltungsbereich des Prüfungsergebnisses**
 § 14. (1) Das Ergebnis der Eignungsprüfung bleibt gemäß § 44 Abs. 4 AusG für alle Bewerbungen um eine Verwendung der selben Testgruppe gültig, die innerhalb von einem Jahr erfolgen.
 (2) Diese Frist beginnt mit dem Tag zu laufen, an dem die Eignungsprüfung stattgefunden hat. Verteilt sich die Eignungsprüfung auf mehrere Tage, dann beginnt diese Frist mit dem Tag zu laufen, an dem der letzte Teil der Eignungsprüfung abgelegt wurde.
 (3) Eine Zulassung zu einer Eignungsprüfung derselben Testgruppe ist erst für Bewerbungen zulässig, die nach Ablauf dieser Frist erfolgen.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12105004)
 
 ## § 15 EPV
 **Datenmaterial für die Entwicklung von Tests und die Erstellung von Normwerten**
 § 15. (1) Die Bewerber und Bewerberinnen haben vor der Bearbeitung der Tests der Eignungsprüfung den in der Anlage angeführten Fragebogen über biographische Daten auszufüllen. Diese Daten sind in anonymisierter Form zu erfassen.
 (2) Diese Daten dürfen gemeinsam mit den anonymisierten Testdaten ausschließlich vom Bundeskanzleramt zur Entwicklung von Tests und zur Erstellung von Normwerten verwendet werden. Ist die Anonymität der Daten nicht gewährleistet, hat das Ausfüllen des Fragebogens zu unterbleiben.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106750)
 
 ## § 16 EPV
 **Automationsunterstützte Datenverarbeitung**
@@ -137,19 +137,19 @@ Version since 1993-09-01 (BGBl. Nr. 485/1993)
 - 6. das Datum des Einlangens des Bewerbungsschreibens bei der in der Ausschreibung angeführten Dienststelle und
 - 7. Angaben über allfällige Umstände, die gemäß § 50 AusG maßgebend sind.
 (4) Die für die wissenschaftliche Neu- und Weiterentwicklung von Eignungstests erforderlichen Daten sind dem Bundeskanzleramt in anonymisierter Form zu übermitteln. Sie dürfen vom Bundeskanzleramt für diese Zwecke verarbeitet werden.
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106751)
 
 ## § 17 EPV
 **Teilnahme von Organen der Personalvertretung**
 § 17. (1) Die Prüfungsstelle hat die nach § 42 Abs. 4 AusG zuständigen Organe der Personalvertretung spätestens zwei Wochen zuvor (Datum des Poststempels) von jedem Prüfungstermin unter Angabe der betroffenen Testgruppen schriftlich zu verständigen. Für Ersatztermine nach § 10 Abs. 1 und 2 gilt diese Verständigungsfrist nicht.
 (2) Aus Gründen der Verwaltungsvereinfachung können die Beteiligten nachweislich auch eine andere Art der Verständigung vereinbaren.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12105007)
 
 ## § 18 EPV
 **Inkrafttreten**
 § 18. (1) Diese Verordnung tritt mit 1. September 1991 in Kraft.
 (2) § 8 Abs. 2, § 9 Abs. 1, § 11 Abs. 2, § 12 Abs. 1 Z 5, § 15 Abs. 1 und 2, § 16 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. Nr. 485/1993 treten mit 1. September 1993 in Kraft.
-Version since 1993-07-22 (BGBl. Nr. 485/1993)
+Version since 1993-07-22 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106752)
 
 ## Anl. 1 EPV
 **Anlage**
@@ -180,7 +180,7 @@ Version since 1993-07-22 (BGBl. Nr. 485/1993)
 | …………………………………………………………………………………………………….. |
 | …………………………………………………………………………………………………….. |
 | * | Dieser Fragebogen ist den dazugehörenden anonymisierten Testdaten anzuheften. |
-Version since 1993-09-01 (BGBl. Nr. 485/1993)
+Version since 1993-09-01 (BGBl. Nr. 485/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106753)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

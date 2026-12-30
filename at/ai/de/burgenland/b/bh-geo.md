@@ -23,14 +23,14 @@ State law, first published LGBl. Nr. 45/2024. [in force today (official)](https:
 - 13. Vorstandsangelegenheiten
 - 14. Zentrale Dienste
 (4) Eine weitere organisatorische Untergliederung der Referate kann nur mit Zustimmung des Landeshauptmannes oder der Landeshauptfrau erfolgen.
-Version since 2026-02-01 (LGBl. Nr. 1/2026)
+Version since 2026-02-01 (LGBl. Nr. 1/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028988)
 
 ## § 1a Bgld. BH-GeO
 **§ 1a**
 **Bezirkshauptmannschaften mit Schwerpunkt**
 (1) Als Bezirkshauptmannschaften mit Schwerpunkt werden jene Bezirkshauptmannschaften bezeichnet, welchen gemäß § 1 Abs. 5 Burgenländisches Bezirkshauptmannschaften-Gesetz, LGBl. Nr. 42/2019, in der Fassung des Gesetzes LGBl. Nr. 33/2024, sprengelübergreifend die Zuständigkeit für bestimmte Angelegenheiten, die in die Zuständigkeit einer anderen Bezirksverwaltungsbehörde fallen, übertragen wurde.
 (2) Sofern es im Hinblick auf den Arbeits- sowie Personalaufwand für die übertragenen Angelegenheiten zweckmäßig erscheint, kann in Bezirkshauptmannschaften mit Schwerpunkt eine von § 1 Abs. 1 abweichende Anzahl an Referaten eingerichtet werden.
-Version since 2026-02-01
+Version since 2026-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029053)
 
 ## § 2 Bgld. BH-GeO
 **§ 2**
@@ -56,7 +56,7 @@ Für das Fachgebiet „Gemeindewesen“ erfolgt keine fixe Zuordnung; diese kann
 - 2. Fachgebiete und Aufgabenbereiche, die den Referaten nach § 2 Abs. 3 zugeordnet sind,
 - 3. eine allfällige weitere organisatorische Untergliederung der Referate gemäß § 1 Abs. 4.
 (5) In Bezirkshauptmannschaften mit Schwerpunkt gemäß § 1a Abs. 1 kann von den Vorgaben der Abs. 2 und 3 abgewichen werden, sofern die Voraussetzungen des § 1a Abs. 2 vorliegen.
-Version since 2026-02-01 (LGBl. Nr. 1/2026)
+Version since 2026-02-01 (LGBl. Nr. 1/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028989)
 
 ## § 3 Bgld. BH-GeO
 **§ 3**
@@ -71,7 +71,7 @@ Für jede Bezirkshauptmannschaft ist ein Organisationshandbuch zu erstellen. Im 
 - 7. sonstige organisatorische Regelungen
 - 8. Befugnisse und Verantwortungsbereiche der Referatsleitung und
 - 9. Erteilung und Entziehung von Berechtigungen gemäß § 5 Abs. 3.
-Version since 2024-07-15
+Version since 2024-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026761)
 
 ## § 4 Bgld. BH-GeO
 **§ 4**
@@ -83,7 +83,7 @@ Version since 2024-07-15
 - 3. die Leiterin oder der Leiter und die Mitglieder.
 Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder des Projektes ist bei Bedarf festzuhalten.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten sinngemäß für die Einrichtung von Stabsorganisationen.
-Version since 2024-07-15
+Version since 2024-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026762)
 
 ## § 5 Bgld. BH-GeO
 **§ 5**
@@ -94,14 +94,14 @@ Version since 2024-07-15
 - 2. Der Einsatz von Instrumenten der Qualitätssicherung (wie zB Kennzahlensysteme, Prozessmanagement, Controlling und geeignete Methoden der Kosten- und Leistungsrechnung) sowie die Einrichtung interner Kontroll- und Risikomanagementsysteme. Hierbei kann sich der Bezirkshauptmann oder die Bezirkshauptfrau einer Bediensteten oder eines Bediensteten bedienen.
 (3) Der Bezirkshauptmann oder die Bezirkshauptfrau hat jede Erteilung oder Entziehung von Berechtigungen im Sinne des § 7 Abs. 3 Burgenländisches Bezirkshauptmannschaften-Gesetz, LGBl. Nr. 42/2019, in der Fassung des Gesetzes LGBl. Nr. 33/2024, schriftlich zu verfügen und im Organisationshandbuch (§ 3) abzulegen.
 (4) Unbeschadet der Überwachung durch sonstige Vorgesetzte obliegt jedem Referatsleiter und jeder Referatsleiterin die Kontrolle der Aufgabenbesorgung unter Bedachtnahme auf die festgelegten Ziele sowie die Überwachung der Einhaltung der allgemeinen Dienstpflichten.
-Version since 2024-07-15
+Version since 2024-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026763)
 
 ## § 6 Bgld. BH-GeO
 **§ 6**
 **Informationspflicht**
 (1) Die Bezirkshauptleute haben ihre jeweiligen vorgesetzten Organe oder Stellen über alle Umstände, die für deren Amtsführung wichtig sein können, in Kenntnis zu setzen. Dies betrifft insbesondere außergewöhnliche Vorfälle und Ereignisse, welche über den Rahmen des üblichen Verwaltungsgeschehens hinausgehen und unter Umständen besondere Maßnahmen erforderlich machen.
 (2) Betrifft eine Angelegenheit auch Zuständigkeitsbereiche anderer Behörden, sind diese mitzubefassen.
-Version since 2024-07-15
+Version since 2024-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026764)
 
 ## § 7 Bgld. BH-GeO
 **§ 7**
@@ -109,7 +109,7 @@ Version since 2024-07-15
 (1) Diese Verordnung tritt mit 15. Juli 2024 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland, mit der eine Geschäftsordnung für die Bezirkshauptmannschaften im Burgenland erlassen wird, LGBl. Nr. 28/2023, außer Kraft.
 (3) § 1 Abs. 1, §§ 1a, 2 Abs. 2, 3 und 5 in der Fassung der Verordnung LGBl. Nr. 1/2026 treten mit 1. Februar 2026 in Kraft.
-Version since 2026-02-01 (LGBl. Nr. 1/2026)
+Version since 2026-02-01 (LGBl. Nr. 1/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028990)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

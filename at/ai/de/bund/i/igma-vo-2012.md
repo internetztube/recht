@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 501/2012. [in force today (official)](ht
 ## § 1 IGMA-VO 2012
 **Regelungsgegenstand**
 § 1. Diese Verordnung bestimmt die Anforderungen, denen intelligente Messgeräte gemäß § 7 Abs. 1 Z 26 GWG 2011 zu entsprechen haben und gemäß § 79 GWG 2011 bei der Ermittlung der Kostenbasis für die Entgeltbestimmung in Ansatz zu bringen sind.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145889)
 
 ## § 2 IGMA-VO 2012
 **Anwendungsbereich**
 § 2. Die Anforderungen gemäß § 3 betreffen jene Messgeräte gemäß § 128 Abs. 1 GWG 2011, mit denen Endverbraucher auszustatten sind, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145890)
 
 ## § 3 IGMA-VO 2012
 **Anforderungen an intelligente Messgeräte**
@@ -26,12 +26,12 @@ Version since 2013-01-01
 - 9. Die intelligenten Messgeräte sowie ihre Kommunikation sind nach Stand der Technik abzusichern und zu verschlüsseln, um Unberechtigten den Zugriff nicht zu ermöglichen. Die Kommunikation ist nach dem Stand der Technik mit einem individuellen gerätespezifischen Schlüssel zu authentisieren und zu verschlüsseln.
 - 10. Die Möglichkeit eines Softwareupdates aus der Ferne ist mit Ausnahme der in Z 6 genannten Messgeräte unter Einhaltung der eichrechtlichen Vorschriften vorzusehen.
 - 11. Die intelligenten Messgeräte haben den maß- und eichgesetzlichen und datenschutzrechtlichen Bestimmungen sowie dem Stand der Technik zu entsprechen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145891)
 
 ## § 4 IGMA-VO 2012
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. Januar 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145892)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

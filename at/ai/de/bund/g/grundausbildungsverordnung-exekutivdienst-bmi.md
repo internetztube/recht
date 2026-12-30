@@ -10,26 +10,26 @@ Ordinance, first published BGBl. II Nr. 153/2017. [in force today (official)](ht
 - 1b. den Exekutivdienst – Objektschutz (Anlage 1b);
 - 2. die Verwendungsgruppe E 2a im Exekutivdienst – Dienstführende Beamte (Anlage 2);
 - 3. die Verwendungsgruppe E 1 im Exekutivdienst – Leitende Beamte (Anlage 3).
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271596)
 
 ## § 2 Grundausbildungsverordnung – Exekutivdienst BMI
 **Ausbildungsziel**
 § 2. Ausbildungsziel der Grundausbildungen ist die inhaltliche und methodische Vermittlung jener Kompetenzen, die erforderlich sind, um den Anforderungen des jeweiligen Aufgabenbereichs professionell und verantwortungsvoll nachzukommen. Der Lehrstoff ist entsprechend dem neuesten Stand der Wissenschaft, den dienstlichen Erfordernissen sowie den aktuellen pädagogisch-didaktischen Grundsätzen zu vermitteln.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193572)
 
 ## § 3 Grundausbildungsverordnung – Exekutivdienst BMI
 **Bereitstellung und Leitung**
 § 3. (1) Die Sicherheitsakademie (SIAK) hat für die in § 1 angeführten Grundausbildungen nach Maßgabe des dienstlichen Bedarfes Grundausbildungslehrgänge bereitzustellen. Die Leitung der Grundausbildungslehrgänge obliegt der SIAK.
 (2) Der Direktor der SIAK hat für jeden Grundausbildungslehrgang einen Lehrgangsleiter mit der unmittelbaren organisatorischen Durchführung sowie der dafür erforderlichen Wahrnehmung der Dienst- und Fachaufsicht zu betrauen.
 (3) Die SIAK hat qualifizierte Lehrkräfte gemäß § 4 Sicherheitsakademie-Bildungsverordnung (SIAK-BV), BGBl. II Nr. 451/2015, in der jeweils geltenden Fassung, heranzuziehen. Die Koordinierung der Lehrkräfte und die notwendige inhaltliche Abstimmung sind vom Lehrgangsleiter sicherzustellen.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193573)
 
 ## § 4 Grundausbildungsverordnung – Exekutivdienst BMI
 **Form und Inhalte**
 § 4. (1) Die Grundausbildungen sind in Form von Grundausbildungslehrgängen zu gestalten. Die Inhalte und die Mindeststundenanzahl der Lehrgegenstände der Grundausbildungslehrgänge für die jeweilige Grundausbildung sind in den Anlagen 1 bis 3 festgelegt.
 (2) Die Lehrgegenstände setzen sich aus Ausbildungsmodulen zusammen. Struktur, Unterrichtszeit und Lernziele der Ausbildungsmodule sind von der SIAK in einem Ausbildungsplan festzulegen. Die in Anlage 3 gekennzeichneten Ausbildungsmodule werden im Rahmen des Bachelor-Fachhochschul-Studiengangs „Polizeiliche Führung“ durchgeführt.
 (3) Soweit dies zweckmäßig ist, können Grundausbildungslehrgänge in berufsbegleitender Form oder in mehreren Ausbildungsabschnitten stattfinden. Teile des Grundausbildungslehrgangs können auch als computerunterstütztes Lernen, wie insbesondere e-learning, Schulung am Arbeitsplatz oder praktische Verwendung gestaltet werden. Eine Schulung am Arbeitsplatz dient dabei der Einführung in die Aufgaben der späteren Verwendung.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193574)
 
 ## § 5 Grundausbildungsverordnung – Exekutivdienst BMI
 **Zuweisung und Zulassung**
@@ -46,7 +46,7 @@ Version since 2017-06-13
 - 6. eine Wiedereingliederungsteilzeit gemäß § 50f BDG 1979
 an der Teilnahme gehindert, so ist der Bedienstete zu dem der Beendigung der in Z 1 bis 6 angeführten Hinderungszeiträume unmittelbar folgenden Grundausbildungslehrgang zuzulassen.
 (6) Die SIAK kann bei Vorliegen der Voraussetzungen des § 11 Abs. 2 letzter Satz SPG auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gegen Kostenersatz (§ 6 SIAK-BV) zulassen.
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271597)
 
 ## § 6 Grundausbildungsverordnung – Exekutivdienst BMI
 **Auswahlprüfung**
@@ -54,17 +54,17 @@ Version since 2025-09-01 (BGBl. II Nr. 189/2025)
 (2) Zur Durchführung der Auswahlprüfung ist vom Direktor der SIAK eine ausreichende Anzahl fachlich geeigneter Bediensteter des BMI zu bestellen.
 (3) Die erfolgreich abgelegte Auswahlprüfung gilt, mit Ausnahme der in § 5 Abs. 5 genannten Fälle, für den unmittelbar folgenden Grundausbildungslehrgang.
 Angehörige anderer Wachkörper
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193576)
 
 ## § 7 Grundausbildungsverordnung – Exekutivdienst BMI
 § 7. Exekutivbedienstete des Justizwachdienstes oder Angehörige von Gemeindewachkörpern, die auf eine Planstelle des Exekutivdienstes im Ressortbereich des BMI ernannt werden, haben an einer mindestens sechsmonatigen Ausbildung teilzunehmen, die ihrer Verwendungsgruppe im Ressortbereich des BMI entspricht, sofern sie nicht bereits eine Grundausbildung gemäß § 1 Z 1, 1a, 2 oder 3 erfolgreich abgeschlossen haben.
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271598)
 
 ## § 8 Grundausbildungsverordnung – Exekutivdienst BMI
 **Ausschließung**
 § 8. (1) Ein Bediensteter ist von der weiteren Grundausbildung auszuschließen, wenn er die persönliche oder fachliche Eignung (§ 5 Abs. 3) nicht mehr aufweist oder nach seinen in der Grundausbildung gezeigten Leistungen angenommen werden muss, dass er das Ausbildungsziel nicht erreichen wird.
 (2) Über die Ausschließung von einer Grundausbildung entscheidet der Lehrgangsleiter im Einvernehmen mit der Dienstbehörde.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193578)
 
 ## § 9 Grundausbildungsverordnung – Exekutivdienst BMI
 **Dienstprüfung**
@@ -72,7 +72,7 @@ Version since 2017-06-13
 (2) Die Bediensteten sind von Amts wegen zur Dienstprüfung zuzuweisen. Voraussetzung für die Zulassung zur Dienstprüfung ist das Erreichen der gemäß § 4 Abs. 2 definierten Lernziele aller Ausbildungsmodule der jeweiligen Grundausbildung. Dazu ist grundsätzlich auch die Anwesenheit von mindestens 75 % in jedem Ausbildungsmodul notwendig. Sollte die notwendige Anwesenheit nicht erreicht werden, hat der Lehrgangsleiter gegebenenfalls geeignete Maßnahmen zu setzen, um das Erreichen des Lernziels nachweislich sicherzustellen.
 (3) Die Dienstprüfung kann mit dem Kalkül „mit Auszeichnung bestanden“, „bestanden“ oder mit „nicht bestanden“ abgelegt werden.
 (4) Eine nicht bestandene Dienstprüfung kann zweimal wiederholt werden. Für die Wiederholungen ist vom Lehrgangsleiter eine angemessene, insgesamt drei Monate nicht übersteigende, Reprobationsfrist festzulegen.
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271599)
 
 ## § 10 Grundausbildungsverordnung – Exekutivdienst BMI
 **Prüfungskommissionen**
@@ -81,22 +81,22 @@ Version since 2025-09-01 (BGBl. II Nr. 189/2025)
 (3) Die Prüfungskommission für Dienstprüfungen für den Exekutivdienst (§ 1 Z 1 bis 1b) ist, neben dem Vorsitzenden, aus dem Zentrumsleiter für die Grundausbildung in der SIAK, den Leitern der Bildungszentren, deren Stellvertretern und weiteren leitenden Beamten der Bildungszentren sowie aus dem Kreis der hauptamtlich für die SIAK tätigen Lehrkräfte (§ 4 Abs. 2 erster Satz SIAK-BV) zu bilden. Von der zuständigen Dienstbehörde kann bei Bedarf ein Vertreter als weiteres Mitglied für die Prüfungskommission vorgeschlagen werden.
 (4) Die Prüfungskommission für Dienstprüfungen für die Verwendungsgruppe E 2a (§ 1 Z 2) ist, neben dem Vorsitzenden, aus dem Zentrumsleiter für die Grundausbildung in der SIAK, den Leitern der Bildungszentren, deren Stellvertretern und weiteren leitenden Beamten der Bildungszentren sowie aus dem Kreis der Bediensteten, die mit einer Lehrtätigkeit für die SIAK betraut sind oder waren (§ 4 Abs. 2 erster und zweiter Satz SIAK-BV), zu bilden. Von der zuständigen Dienstbehörde kann bei Bedarf ein Vertreter als weiteres Mitglied für die Prüfungskommission vorgeschlagen werden.
 (5) Die Prüfungskommission für Dienstprüfungen für die Verwendungsgruppe E 1 (§ 1 Z 3) ist, neben dem Vorsitzenden, aus dem Zentrumsleiter für die Grundausbildung in der SIAK und aus dem Kreis der Bediensteten der Verwendungs- oder Entlohnungsgruppe A1/v1 und der Verwendungsgruppe E 1 zu bilden. Zudem kann von der personalzuständigen Abteilung des BMI ein Vertreter als weiteres Mitglied in die Prüfungskommission vorgeschlagen werden.
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271600)
 
 ## § 11 Grundausbildungsverordnung – Exekutivdienst BMI
 **Prüfungssenat**
 § 11. Die Dienstprüfung ist vor einem Prüfungssenat abzulegen. Prüfungssenate bestehen aus drei Mitgliedern der entsprechenden Prüfungskommission (§ 10). Der Direktor der SIAK, im Falle seiner Verhinderung sein Stellvertreter, bestimmt vor jeder Dienstprüfung den Vorsitzenden des Prüfungssenats und die beiden weiteren Mitglieder.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193581)
 
 ## § 12 Grundausbildungsverordnung – Exekutivdienst BMI
 **Zeugnis**
 § 12. Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Wurde die Dienstprüfung mit dem Kalkül „mit Auszeichnung bestanden“ (§ 9 Abs. 3) abgelegt, ist dieser Umstand im Zeugnis zu vermerken.
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271601)
 
 ## § 13 Grundausbildungsverordnung – Exekutivdienst BMI
 **Sprachliche Gleichbehandlung**
 § 13. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193583)
 
 ## § 14 Grundausbildungsverordnung – Exekutivdienst BMI
 **Schluss- und Übergangsbestimmungen**
@@ -105,42 +105,42 @@ Version since 2017-06-13
 (3) Vor dem Inkrafttreten dieser Verordnung begonnene Grundausbildungslehrgänge können nach den Bestimmungen dieser Verordnung durchgeführt und abgeschlossen werden, wenn deren Anwendung zur Erreichung des Ausbildungsziels für zweckmäßig erachtet wird. Ansonsten sind diese Grundausbildungslehrgänge nach den Vorschriften weiterzuführen und zu beenden, die bei Beginn des Grundausbildungslehrgangs in Kraft waren.
 (4) Der Bundesminister für Inneres hat die Prüfungskommissionen (§ 10) bis spätestens 31. Oktober 2017 zu bestellen. Die bisherigen Prüfungskommissionen sind bis zur Bestellung der neuen Prüfungskommissionen bestellt.
 (5) § 1, § 5 Abs. 5, § 7, § 9 Abs. 1, § 10 Abs. 3 bis 5 und § 12 sowie die Anlagen 1a, 1b und 2 in der Fassung der Verordnung BGBl. II Nr. 189/2025 treten mit 1. September 2025 in Kraft.
-Version since 2025-08-30 (BGBl. II Nr. 189/2025)
+Version since 2025-08-30 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271602)
 
 ## Anl. 1 Grundausbildungsverordnung – Exekutivdienst BMI
 **Anlage 1**
 **GRUNDAUSBILDUNG FÜR DEN EXEKUTIVDIENST**
 **Polizeigrundausbildung**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193585)
 
 ## Anl. 1a Grundausbildungsverordnung – Exekutivdienst BMI
 **Anlage 1a**
 **GRUNDAUSBILDUNG FÜR DEN EXEKUTIVDIENST**
 **Basisausbildung fremden- und grenzpolizeilicher Bereich**
 (Anm.: Anlage 1a als PDF dokumentiert)
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271604)
 
 ## Anl. 1b Grundausbildungsverordnung – Exekutivdienst BMI
 **Anlage 1b**
 **GRUNDAUSBILDUNG FÜR DEN EXEKUTIVDIENST**
 **Objektschutz**
 (Anm.: Anlage 1b als PDF dokumentiert)
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271605)
 
 ## Anl. 2 Grundausbildungsverordnung – Exekutivdienst BMI
 **Anlage 2**
 **GRUNDAUSBILDUNG FÜR DIE VERWENDUNGSGRUPPE E 2a**
 **Dienstführende Beamte**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2025-09-01 (BGBl. II Nr. 189/2025)
+Version since 2025-09-01 (BGBl. II Nr. 189/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271608)
 
 ## Anl. 3 Grundausbildungsverordnung – Exekutivdienst BMI
 **Anlage 3**
 **GRUNDAUSBILDUNG FÜR DIE VERWENDUNGSGRUPPE E 1**
 **Leitende Beamte**
 (Anm.: Anlage 3 als PDF dokumentiert)
-Version since 2017-06-13
+Version since 2017-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193587)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

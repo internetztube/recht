@@ -11,20 +11,20 @@ Federal act, first published BGBl. I Nr. 39/2021. [in force today (official)](ht
 - 4. Dialog der Kulturen und Religionen,
 - 5. Förderung von Bildung, Bildungs- und Sporteinrichtungen sowie von Projekten und Maßnahmen mit und zugunsten der jungen Generation einschließlich Stipendien für Mitglieder der jüdischen Gemeinde für jüdische Bildung,
 - 6. Förderung von Initiativen des gesellschaftlichen Austausches und des sozialen Zusammenhalts.
-Version since 2023-01-01 (BGBl. I Nr. 131/2023)
+Version since 2023-01-01 (BGBl. I Nr. 131/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256601)
 
 ## § 2 ÖJKG
 **Art und Höhe der Auszahlung**
 § 2. (1) Die in § 1 genannte Zuwendung in Höhe von jährlich sieben Millionen Euro ist in vier gleichen Teilbeträgen jeweils zum Ende der Monate März, Juni, September und November vom Bundeskanzleramt an die Israelitische Religionsgesellschaft anzuweisen.
 (2) Die Zuwendung kann nach einer erfolgten Evaluierung und Anhörung der Israelitischen Religionsgesellschaft, erstmals mit 1. Jänner 2027, angepasst werden.
-Version since 2023-01-01 (BGBl. I Nr. 131/2023)
+Version since 2023-01-01 (BGBl. I Nr. 131/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256602)
 
 ## § 3 ÖJKG
 **Berichtslegung und Evaluierung**
 § 3. (1) Bis zum 31. Mai jeden Kalenderjahres ist dem Bundeskanzleramt von der Israelitischen Religionsgesellschaft der zahlenmäßige Nachweis über die zweckgebundene Verwendung der Zuwendung im vorangegangenen Kalenderjahr zu übermitteln und ein Bericht über die zur Erreichung der in § 1 genannten Ziele gesetzten Maßnahmen vorzulegen. Der zahlenmäßige Nachweis hat durch eine von einem unabhängigen Wirtschaftsprüfer oder einer unabhängigen Wirtschaftsprüferin oder einer unabhängigen Wirtschaftsprüfungsgesellschaft unterzeichnete, systematische Belegaufstellung in Höhe der gewährten Zuwendung zu erfolgen und die Bestätigung dieses Wirtschaftsprüfers oder dieser Wirtschaftsprüferin oder dieser Wirtschaftsprüfungsgesellschaft zu enthalten, dass den angeführten Belegen die entsprechenden Zuwendungsmittel tatsächlich zugrunde liegen und diese zweckgebunden verwendet wurden.
 (2) Erfolgt der Nachweis nicht fristgerecht oder nicht vollständig, so kann der Israelitischen Religionsgesellschaft die Nachreichung der ausständigen Nachweise innerhalb einer angemessenen Frist mit der Wirkung aufgetragen werden, dass bei Unterbleiben der Nachreichung die im entsprechenden Berichtszeitraum erfolgte Zuwendung, soweit für deren zweckgebundene Verwendung kein oder kein vollständiger Nachweis erbracht wurde, zurückzuzahlen ist und die Auszahlung der folgenden Teilbeträge bis zum vollständigen Nachweis unterbleibt.
 (3) Die Höhe der Zuwendung gemäß § 1 ist nach drei Jahren ab dem Inkrafttreten dieses Bundesgesetzes einer Evaluierung zu unterziehen. Danach hat alle vier Jahre eine neuerliche Evaluierung zu erfolgen. Eine Anpassung der Zuwendung gemäß § 2 Abs. 1 tritt rückwirkend zum 1. Jänner des Jahres, in dem die Evaluierung zu erfolgen hat, in Kraft.
-Version since 2023-01-01 (BGBl. I Nr. 131/2023)
+Version since 2023-01-01 (BGBl. I Nr. 131/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256603)
 
 ## § 4 ÖJKG
 **Zuwendungsvertrag**
@@ -36,12 +36,12 @@ Version since 2023-01-01 (BGBl. I Nr. 131/2023)
 - 4. die Prüfung der Verwendung der Zuwendungsmittel durch die hiefür zuständigen Stellen des Bundes und den Rechnungshof im Sinne des § 13 Abs. 3 des Rechnungshofgesetzes 1948, BGBl. Nr. 144, zu ermöglichen,
 - 5. ihre Ansprüche aus dem Zuwendungsvertrag nicht zu zedieren und
 - 6. die Zuwendung des vorangegangenen Kalenderjahres gemäß § 3 Abs. 1 zurückzuzahlen, sofern die Berichtslegung und Abrechnung nach Maßgabe des § 3 Abs. 2 nicht fristgerecht oder nicht vollständig erfolgen.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231856)
 
 ## § 5 ÖJKG
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231857)
 
 ## § 6 ÖJKG
 **Inkrafttreten und Übergangsbestimmungen**
@@ -50,7 +50,7 @@ Version since 2020-01-01
 - 1. Der Bund leistet in Abweichung von § 1 der Israelitischen Religionsgesellschaft eine Zuwendung in Höhe von fünf Millionen Euro. Sie ist ohne unnötigen Aufschub vom Bundeskanzleramt an die Israelitische Religionsgesellschaft anzuweisen.
 - 2. § 3 Abs. 1 ist mit der Maßgabe anzuwenden, dass der Nachweis über die zweckgebundene Verwendung der Zuwendung bis 31. Mai 2022 zu übermitteln ist.
 (3) § l, § 2 samt Überschrift und § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
-Version since 2023-11-16 (BGBl. I Nr. 131/2023)
+Version since 2023-11-16 (BGBl. I Nr. 131/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256604)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

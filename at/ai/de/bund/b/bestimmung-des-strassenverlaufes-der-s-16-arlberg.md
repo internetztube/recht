@@ -10,7 +10,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 158,625 und endet bei km 15
 - 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrassen einschließlich der Rampen der Anschlußstelle „Pians“ aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Tiroler Landesregierung sowie bei der Gemeinde Pians aufliegenden Planunterlagen (Plan Nr. 610 im Maßstab 1 : 1 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik vom 24. September 1981, BGBl. Nr. 455, von deren Bau-km 78,00 bis Bau-km 79,10 abgeändert.
-Version since 1990-01-10
+Version since 1990-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151958)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

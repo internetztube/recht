@@ -4,6 +4,8 @@ short: "Elektronische Labormeldungen in das Register anzeigepflichtiger Krankhei
 type: "verordnungen"
 first_published: "BGBl. II Nr. 184/2013"
 source_id: "20008483"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008483"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

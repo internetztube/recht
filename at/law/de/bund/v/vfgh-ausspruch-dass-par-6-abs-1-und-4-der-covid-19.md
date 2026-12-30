@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 Abs. 1 und 4 der COVID-19-Lockerungsverordnung
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 485/2020"
 source_id: "20011331"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011331"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

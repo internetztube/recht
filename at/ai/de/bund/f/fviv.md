@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 247/2023. [in force today (official)](ht
   - a) natürliche Personen aus Staaten, in denen kein elektronisches Identifizierungsmittel im Sinn des Art. 3 Z 2 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG (eIDAS-VO), ABl. Nr. L 257 vom 28.08.2014 S. 73, das die Anforderungen des Art. 6 Abs. 1 eIDAS-VO mit Sicherheitsniveau „hoch“ erfüllt, angeboten wird oder
   - b) gesetzliche Vertreter von nicht natürlichen Personen.
 (3) Das Verfahren zur Online-Identifikation kann auf Deutsch oder Englisch durchgeführt werden. Dem Verfahren zur Online-Identifikation kann auf eigene Kosten ein Dolmetscher oder eine Vertrauensperson beigezogen werden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255332)
 
 ## § 2 FVIV
 **Begriffsbestimmungen**
@@ -19,14 +19,14 @@ Version since 2023-09-01
 - 1. Videosequenz: eine mittels elektronischer Datenverarbeitung gefertigte und gespeicherte Folge von Videobildern, die das Gespräch als audiovisuelle Komponente der Online-Identifikation bezogen auf den Zeitpunkt ihrer Erstellung in einer Qualität wiedergibt, die den jeweiligen Überprüfungs- und Dokumentationszwecken entspricht.
 - 2. Bildschirmkopie: eine mittels elektronischer Datenverarbeitung gefertigte und gespeicherte Grafik, die den Bildschirminhalt als visuelle Komponente der Online-Identifikation bezogen auf den Zeitpunkt ihrer Erstellung in einer Qualität wiedergibt, die den jeweiligen Überprüfungs- und Dokumentationszwecken entspricht.
 - 3. amtlicher Lichtbildausweis: als amtlicher Lichtbildausweis im Sinn dieser Verordnung gelten Reisepässe und Personalausweise im Sinn des § 3 Abs. 1 und § 19 des Passgesetzes 1992, BGBl. Nr. 839/1992, und damit vergleichbare ausländische Dokumente sowie der österreichische Führerschein gemäß § 1 der Führerscheingesetz-Durchführungsverordnung – FSG-DV, BGBl. II Nr. 320/1997.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255333)
 
 ## § 3 FVIV
 **Organisatorische Sicherungsmaßnahmen**
 § 3. (1) Für die Online-Identifikation sind Mitarbeiter des Finanzamtes Österreich einzusetzen, die zuverlässig und für die Durchführung der Online-Identifikation hinreichend geschult sind. Diese Schulung hat zumindest den rechtlichen Rahmen, die technischen Voraussetzungen sowie die praktische Sicherstellung der Überprüfung zu umfassen.
 (2) Es ist sicherzustellen, dass die im Rahmen der Online-Identifikation herangezogenen Anwendungen sowie die übertragenen Daten vor einem unbefugten Zugriff geschützt sind.
 (3) Die Mitarbeiter dürfen die Online-Identifikation nur in einem abgetrennten Raum einer Dienststelle des Finanzamtes Österreich durchführen. Unter besonderen Umständen darf die Online-Identifikation am Wohnsitz des Mitarbeiters in einem abgetrennten, geschlossenen Raum durchgeführt werden (Online-Identifikation im Home-Office). Mitarbeiter im Home-Office haben sich während der gesamten Dauer der Online-Identifikation alleine und ungestört in diesem Raum aufzuhalten.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255334)
 
 ## § 4 FVIV
 **Verfahrensbezogene Sicherungsmaßnahmen**
@@ -50,7 +50,7 @@ Die Videosequenz bzw. die Bildschirmkopien müssen jedenfalls von einer solchen 
 (4) Die Person hat während der laufenden Videoübertragung eine eigens für den Zweck der Online-Identifikation gültige, zentral generierte und an sie per SMS übermittelte Ziffernfolge unmittelbar einzugeben und dem Mitarbeiter elektronisch zurückzusenden oder dem Mitarbeiter mündlich bekannt zu geben. Im Fall von Zurücksetzungen von FinanzOnline-Zugangsdaten ist die SMS ausschließlich an eine der Bundesfinanzverwaltung bereits vor der Online-Identifikation bekannt gegebene Telefonnummer zu übermitteln.
 (5) Die Online-Identifikation von Personen im Bereich der Bundesfinanzverwaltung darf ausschließlich mit dem durch die Bundesfinanzverwaltung zu diesem Zweck bereitgestellten Online-Identifikationssystem durchgeführt werden.
 (6) Die gemäß Abs. 1 angefertigten Videosequenzen bzw. Bildschirmkopien sind längstens 30 Jahre aufzubewahren.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255335)
 
 ## § 5 FVIV
 **Abbruch der Online-Identifikation**
@@ -58,28 +58,28 @@ Version since 2023-09-01
 - 1. eine geeignete Überprüfung der Person oder des amtlichen Lichtbildausweises oder von beiden unter Berücksichtigung der verfahrensbezogenen Sicherungsmaßnahmen (§ 4) nicht möglich ist,
 - 2. bei Vorliegen sonstiger Unstimmigkeiten
 - 3. bei Vorliegen sonstiger Unsicherheiten.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255336)
 
 ## § 6 FVIV
 **Dokumentationspflicht**
 § 6. Die erstmalige Aufnahme einer Person in den Datenbestand der Bundesfinanzverwaltung, die erstmalige Ausgabe und die Zurücksetzung von Zugangsdaten mittels Online-Identifikation sind jeweils so zu dokumentieren, dass zeitnah und lückenlos nachvollzogen werden kann, dass sie mittels Online-Identifikation durchgeführt worden sind.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255337)
 
 ## § 7 FVIV
 **Datenschutz**
 § 7. (1) Der Bundesminister für Finanzen ist der für die Online-Identifikation datenschutzrechtlich Verantwortliche im Sinne des Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung – DSGVO), ABl. Nr. L 119/2016 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74/2021 vom 04.03.2021 S. 35.
 (2) Die Bundesrechenzentrum GmbH ist Auftragsverarbeiter im Sinne des Art. 4 Z 8 DSGVO.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255338)
 
 ## § 8 FVIV
 **Personenbezogene Bezeichnungen**
 § 8. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255339)
 
 ## § 9 FVIV
 **Inkrafttreten**
 § 9. Diese Verordnung tritt mit 1. September 2023 in Kraft.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255340)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

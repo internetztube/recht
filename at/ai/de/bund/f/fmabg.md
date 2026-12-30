@@ -4,9 +4,9 @@ Federal act, first published BGBl. I Nr. 97/2001. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/1.md): Finanzmarktaufsichtsbehörde · Haftung für die Tätigkeit der FMA · Organe · Vorstand
-- [§ 6 to § 13b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/2.md): Aufsichtsrat · Finanzmarktstabilitätsgremium · Risikohinweise und Empfehlungen · Meldungen
-- [§ 14 to § 16a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/3.md): Personal · Überleitung von Bediensteten des Bundesministeriums für Finanzen · Ergänzende Vorgaben betreffend die Unabhängigkeit der FMA · Aufsicht über die FMA · Interne Revision
+- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/1.md): Finanzmarktaufsichtsbehörde · Haftung für die Tätigkeit der FMA · Organe
+- [§ 5 to § 13a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/2.md): Vorstand · Aufsichtsrat · Finanzmarktstabilitätsgremium · Risikohinweise und Empfehlungen
+- [§ 13b to § 16a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/3.md): Meldungen · Personal · Überleitung von Bediensteten des Bundesministeriums für Finanzen · Ergänzende Vorgaben betreffend die Unabhängigkeit der FMA · Aufsicht über die FMA · Interne Revision
 - [§ 17 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/4.md): Finanzplan · Mehrjähriger Finanzplan · Jahresabschluss
 - [§ 19 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/5.md): Kosten der Aufsicht
 - [§ 21 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmabg/6.md): Amtshilfe · Zusammenarbeit mit der Europäischen Aufsichtsbehörde · Einschränkung der Rechtskraft von Bescheiden der FMA · Verfahrensbestimmungen

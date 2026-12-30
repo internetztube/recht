@@ -14,18 +14,18 @@ a) Die Landesgrenze verläuft künftighin ab dem gemeinsamen Grenzpunkt der Grun
 Von diesem Grenzpunkt verläuft die Landesgrenze künftighin in südlicher Richtung entlang der westlichen Grenze der Grundparzellen Nr. 755/2, 754/3, 756/9, 756/3, 756/2, 757/1, 758/3 und 756/6 bis zur Grundparzelle Nr. 757/8, alle KG. Haselreit. Die Landesgrenze verläuft sodann ostwärts entlang der nördlichen Grenze der Grundparzelle Nr. 757/8 und der Wegparzelle Nr. 1973/2 bis zum gemeinsamen Grenzpunkt dieser Wegparzelle mit der Wegparzelle Nr. 1973/4 und den Grundparzellen Nr. 762/1, 762/4, 764/1 und 764/3, alle KG. Haselreit. Anschließend verläuft die Landesgrenze entlang der Grenze der Grundparzelle Nr. 764/1 mit der Grundparzelle Nr. 764/3, der Wegparzelle Nr. 1973/5 und den Grundparzellen Nr. 764/2 und 769, alle KG. Haselreit, bis zum gemeinsamen Grenzpunkt der Grundparzellen Nr. 764/1 und 769, beide KG. Haselreit, mit der Grundparzelle Nr. 35, KG. Oberschwand, und folgt ab diesem Grenzpunkt wiederum dem bisherigen Grenzverlauf bis zum gemeinsamen Grenzpunkt der Grundparzelle Nr. 773, KG. Haselreit, und der Grundparzelle Nr. 31 sowie der Wegparzelle Nr. 547, beide KG. Oberschwand.
 Von diesem Grenzpunkt verläuft die Landesgrenze künftighin in östlicher Richtung entlang der südlichen Grenze der Wegparzelle Nr. 547, KG. Oberschwand, bis zur Wegparzelle Nr. 548, KG. Oberschwand, und anschließend an der westlichen Grenze dieser Wegparzelle in südlicher Richtung bis zum gemeinsamen Grenzpunkt dieser Wegparzelle mit der Grundparzelle Nr. 33, KG. Oberschwand, und der Grundparzelle Nr. 772, KG. Haselreit. Die Landesgrenze folgt sodann wiederum dem bisherigen Grenzverlauf bis zum gemeinsamen Grenzpunkt der letztgenannten Grundparzelle mit der Wegparzelle Nr. 548, KG. Oberschwand, und der Straßenparzelle Nr. 1983, KG. Haselreit.
 b) Von dem in lit. a zuletzt genannten Grenzpunkt verläuft die Landesgrenze künftighin in südlicher Richtung entlang der westlichen Grenze der Straßenparzelle Nr. 1213/3, KG. Brunn, die Bundesstraße Nr. 1 überquerend und folgt sodann der südlichen Grenze dieser Straßenparzelle und der Straßenparzelle Nr. 1209/1, KG. Haberpoint, bis zum gemeinsamen Grenzpunkt dieser Straßenparzelle mit der Grundparzelle Nr. 110 und der Wegparzelle Nr. 1210/1, beide KG. Haberpoint. Die Landesgrenze verläuft anschließend entlang der östlichen Grenze dieser Wegparzelle bis zu deren gemeinsamen Grenzpunkt mit der Grundparzelle Nr. 885, KG. Haberpoint, und der Wegparzelle Nr. 1196, KG. Brunn, und folgt ab diesem Grenzpunkt wiederum dem bisherigen Grenzverlauf.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097054)
 
 ## § 2 Änderung der Landesgrenze Oberösterreich – Salzburg
 § 2. (1) Dieses Bundesgesetz tritt vorbehaltlich der zu seiner Wirksamkeit erforderlichen übereinstimmenden Verfassungsgesetze der Bundesländer Oberösterreich und Salzburg mit 1. September 1967 in Kraft.
 (2) Mit seiner Vollziehung ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097055)
 
 ## Anl. 1 Änderung der Landesgrenze Oberösterreich – Salzburg
 **Anlage**
 **zu § 1 Ziff. 1**
 /Dokumente/Bundesnormen/NOR40097056/hauptdokument.img1is.jpg
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097056)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

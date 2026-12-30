@@ -4,6 +4,8 @@ short: "Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mis
 type: "verordnungen"
 first_published: "BGBl. Nr. 489/1993"
 source_id: "10007315"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007315"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

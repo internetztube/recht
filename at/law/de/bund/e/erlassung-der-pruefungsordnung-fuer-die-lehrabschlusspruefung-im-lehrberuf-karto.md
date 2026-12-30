@@ -4,6 +4,8 @@ short: "Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrber
 type: "verordnungen"
 first_published: "BGBl. Nr. 79/1977"
 source_id: "10006556"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006556"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Gründung und Beteiligung an der Nationalparkgesellschaft Donau-Auen Gmb
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 653/1996"
 source_id: "10011002"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011002"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

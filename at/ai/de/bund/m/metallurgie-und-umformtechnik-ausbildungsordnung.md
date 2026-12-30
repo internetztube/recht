@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 122/2015. [in force today (official)](ht
 **Lehrberuf Metallurgie und Umformtechnik**
 § 1. (1) Der Lehrberuf Metallurgie und Umformtechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Metallurg und Umformtechniker oder Metallurgin und Umformtechnikerin) zu bezeichnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170681)
 
 ## § 2 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -21,7 +21,7 @@ Version since 2015-06-01
 - 8. Warten, Pflegen und einfaches Instandhalten der betriebsspezifischen Maschinen und Anlagen,
 - 9. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Normen, Qualitäts-, Sicherheits- und Umweltstandards,
 - 10. Erfassen von technischen Daten über den Arbeitsablauf und die Arbeitsergebnisse.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170682)
 
 ## § 3 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Berufsbild**
@@ -85,12 +85,12 @@ Version since 2015-06-01
 | 50. | Kenntnis der Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 51. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, zu entsprechen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170683)
 
 ## § 4 Metallurgie und Umformtechnik-Ausbildungsordnung
 § 4. (1) Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 42) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170684)
 
 ## § 5 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -99,7 +99,7 @@ Version since 2015-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170685)
 
 ## § 6 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -107,7 +107,7 @@ Version since 2015-06-01
 § 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170686)
 
 ## § 7 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Fachkunde**
@@ -120,7 +120,7 @@ Version since 2015-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170687)
 
 ## § 8 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -133,14 +133,14 @@ Version since 2015-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170688)
 
 ## § 9 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 9. (1) Die Prüfung hat nach Angabe das Anfertigen einer Fertigungszeichnung eines Werkstückes zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170689)
 
 ## § 10 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -160,7 +160,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgaben sind händisch oder rech
 - 2. bei der produktionstechnischen Aufgabe:
   - a) fachgerechtes Erläutern der einzelnen Arbeitsschritte und des gesamten Vorganges,
   - b) richtige Erklärung der Bedienung und Funktionsweise der Geräte und Anlagen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170690)
 
 ## § 11 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -168,13 +168,13 @@ Version since 2015-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Dabei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170691)
 
 ## § 12 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170692)
 
 ## § 13 Metallurgie und Umformtechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -183,7 +183,7 @@ Version since 2015-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Hüttenwerkschlosser, BGBl. Nr. 602/1974, in der Fassung der Verordnung BGBl. Nr. 352/1992, tritt unbeschadet des Abs. 4 mit Ablauf des 31. Mai 2015 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2015 im Lehrberuf Hüttenwerkschlosser ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Hüttenwerkschlosser gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Metallurgie und Umformtechnik voll anzurechnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170693)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

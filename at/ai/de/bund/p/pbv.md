@@ -16,16 +16,16 @@ Ordinance, first published BGBl. II Nr. 451/2022. [in force today (official)](ht
   - d) Die Entwicklung der Pensionshöhe (d.h. die gesetzliche Pensionsanpassung);
   - e) Die Entwicklung der Arbeitsproduktivität;
 Sämtliche verwendeten Datengrundlagen sind im Bericht offenzulegen.
-Version since 2022-12-14
+Version since 2022-12-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248911)
 
 ## § 2 PBV
 § 2. Die Ergebnisse des Progressionsberichtes eines Jahres sind spätestens im fünftfolgenden Jahr zu evaluieren. Dabei hat unter Berücksichtigung des tatsächlichen Einkommensteueraufkommens eine Ex-post-Prüfung des prognostizierten Einkommensteueraufkommens im Hinblick auf die dafür verwendeten Grundlagen zu erfolgen. Das Ergebnis der Evaluierung ist dem Nationalrat vorzulegen.
-Version since 2025-08-19 (BGBl. II Nr. 184/2025)
+Version since 2025-08-19 (BGBl. II Nr. 184/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271528)
 
 ## § 3 PBV
 § 3. (1) Diese Verordnung ist erstmalig auf den Progressionsbericht für das Kalenderjahr 2024 anzuwenden. § 2 der Verordnung ist auf die Studie des Instituts für Höhere Studien (IHS) und des Österreichischen Instituts für Wirtschaftsforschung (WIFO) vom 31. August 2022 „Schätzung der kalten Progression als Grundlage für Maßnahmen zur Inflationsabgeltung für das Jahr 2023“ entsprechend anzuwenden.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 184/2025 ist auf Progressionsberichte anzuwenden, die Kalenderjahre ab dem Jahr 2023 betreffen.
-Version since 2025-08-19 (BGBl. II Nr. 184/2025)
+Version since 2025-08-19 (BGBl. II Nr. 184/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271529)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 74/2009. [in force today (official)](htt
 
 ## § 1 Verordnung der Nacheichfrist für Balgengaszähler
 § 1. Für die in § 15 Z 9 lit. a des Maß- und Eichgesetzes (MEG), BGBl. Nr. 152/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 72/2017, angeführten Balgengaszähler wird die dort festgelegte Nacheichfrist um jeweils fünf Jahre verlängert, wenn die Richtigkeit der Balgengaszähler vor Ablauf der Gültigkeit der Eichung durch eine Stichprobenprüfung nachgewiesen worden ist.
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227523)
 
 ## § 2 Verordnung der Nacheichfrist für Balgengaszähler
 § 2. (1) Das Verfahren zur Verlängerung der Nacheichfrist von Balgengaszählern ist beim Bundesamt für Eich- und Vermessungswesen (BEV) zu beantragen und wird nach der im Anhang beschriebenen Methode vorgenommen.
@@ -15,28 +15,28 @@ Version since 2020-11-24 (BGBl. II Nr. 498/2020)
 - 4. Zusammenfassung der Ergebnisse (falls zutreffend aufgeteilt nach den verschiedenen Prüfvorgaben gemäß Tabelle 1 oder 2 des Anhangs);
 - 5. Gesamtergebnis betreffend die Einhaltung der Anforderungen gemäß § 1.
 (3) Wird im Antrag keine für die technischen Prüfungen ermächtigte Eichstelle benannt, so hat die technische Prüfung durch das BEV zu erfolgen. Der Antragsteller hat in diesem Fall im Antrag einen geeigneten Prüfstand bekanntzugeben, an dem die technische Prüfung durchgeführt werden soll. Das BEV hat sich von der Eignung des Prüfstandes vor dem Beginn der Prüfungen zu überzeugen.
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227524)
 
 ## § 3 Verordnung der Nacheichfrist für Balgengaszähler
 § 3. (1) Die Stichprobenprüfung erfolgt auf Antrag der für die Balgengaszähler verantwortlichen Stelle. Mehrere Stellen können sich zur Bildung eines Loses von Balgengaszählern zusammenschließen, wenn ein Gesamtverantwortlicher für die Abwicklung des Verfahrens genannt wird.
 (2) Der Antragsteller hat dem Bundesamt für Eich- und Vermessungswesen alle erforderlichen Informationen über die zur Stichprobenprüfung eingereichten Lose auch in elektronischer Form zu übermitteln.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105441)
 
 ## § 4 Verordnung der Nacheichfrist für Balgengaszähler
 § 4. (1) Die Verlängerung der Nacheichfrist erstreckt sich auf alle zu einem Los zusammengefassten Balgengaszähler.
 (2) Die Verlängerung der Nacheichfrist beginnt mit Ablauf des Kalenderjahres, in dem die Stichprobenprüfung durchgeführt wurde und endet unabhängig vom Jahr der Konformitätskennzeichnung oder der letzten Eichung für das gesamte Los nach Ablauf von fünf Jahren.
 (3) Die Verlängerung der Nacheichfrist nach § 1 ist im Amtsblatt für das Eichwesen kundzumachen.
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227525)
 
 ## § 5 Verordnung der Nacheichfrist für Balgengaszähler
 § 5. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81 mit der Notifikationsnummer 2008/377/A notifiziert.
 (2) Die Verordnung BGBl. II Nr. 498/2020 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2020/180/A).
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227526)
 
 ## § 6 Verordnung der Nacheichfrist für Balgengaszähler
 § 6. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1, § 2, § 4 Abs. 2, § 5, § 6 sowie die Punkte 1., 2.2., 3.1., 3.5., 3.6., 5.1., 5.2. lit. b., 5.3. und Punkt 6. des Anhangs in der Fassung der Verordnung BGBl. II Nr. 498/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227527)
 
 ## Anl. 1 Verordnung der Nacheichfrist für Balgengaszähler
 **Anhang**
@@ -104,7 +104,7 @@ Um für Lose bis zu einem Losumfang von 10 000 Geräten eine höhere Annahmewahr
 **) In den Zeilen „zweite Stichprobe“ bezieht sich die Anzahl der fehlerhaften Geräte jeweils auf den kumulativen Stichprobenumfang.
 6. Prüfergebnis
 Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen.
-Version since 2020-11-24 (BGBl. II Nr. 498/2020)
+Version since 2020-11-24 (BGBl. II Nr. 498/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227528)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

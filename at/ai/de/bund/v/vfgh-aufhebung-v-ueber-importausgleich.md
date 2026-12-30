@@ -14,7 +14,7 @@ Land- und Forstwirtschaft vom 11. Juli 1986, Zl. 39.002/15-III/B 9/86 (Amtsblatt
 Art. I ex 02.02 B lit. a und Art. I ex 02.02 C lit. a der Verordnung des Bundesministers für
 Land- und Forstwirtschaft vom 9. Dezember 1986, Zl. 39.002/16-III/B 9/86 (Amtsblatt zur Wr. Zeitung Nr. 289 vom 11. Dezember 1986) als gesetzwidrig aufgehoben.
 (2) Die Aufhebung tritt mit Ablauf des 31. Mai 1991 in Kraft.
-Version since 1991-06-01
+Version since 1991-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013445)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

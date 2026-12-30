@@ -12,7 +12,7 @@ D. Im Bezirk Oberpullendorf.
 - 12. Frankenau: Von der Lutzmannsburger Bezirksstraße (Bahn-Km. 88,850) bis zum Ende der Magazinverladerampe des Bahnhofes Frankenau (Bahn-Km. 89,033), 160 Meter.
 - 13. Lutzmannsburg: Von der Lutzmannsburger Bezirksstraße bis zum Gütermagazin des Bahnhofes Lutzmannsburg, 160 Meter.“
 erklärten Eisenbahnzufahrtsstraßen aufgelassen.
-Version since 1960-08-12
+Version since 1960-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006774)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

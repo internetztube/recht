@@ -4,6 +4,8 @@ short: "Verhältnis der land- und forstwirtschaftlichen Hauptkörperschaften zu 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 259/1924"
 source_id: "10010193"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010193"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

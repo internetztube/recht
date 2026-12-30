@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 2/2023. [in force today (official)](https:/
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 29. November 2022, V 227/2021-10, zu Recht erkannt:
 - 1. § 2 der Verordnung der Burgenländischen Landesregierung vom 22. Dezember 2009 über die Höhe der Entschädigung für die Mitbenützung von Kanälen durch die Landesstraßenverwaltung, LGBl. Nr. 3/2010, wird als gesetzwidrig aufgehoben.
 - 2. Die Aufhebung tritt mit Ablauf des 30. Juni 2023 in Kraft.
-Version since 2023-01-14
+Version since 2023-01-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025282)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

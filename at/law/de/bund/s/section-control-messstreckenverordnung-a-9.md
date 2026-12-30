@@ -4,6 +4,8 @@ short: "Section Control-Messstreckenverordnung A 9 Tunnelkette Inzersdorf – Sc
 type: "verordnungen"
 first_published: "BGBl. II Nr. 239/2024"
 source_id: "20012677"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012677"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

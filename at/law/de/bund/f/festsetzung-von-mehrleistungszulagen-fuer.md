@@ -4,6 +4,8 @@ short: "Festsetzung von Mehrleistungszulagen für Maschinschreibarbeiten (Schrei
 type: "verordnungen"
 first_published: "BGBl. Nr. 604/1973"
 source_id: "10008299"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008299"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

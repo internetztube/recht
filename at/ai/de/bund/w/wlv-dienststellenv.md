@@ -54,17 +54,17 @@ Ordinance, first published BGBl. II Nr. 35/2013. [in force today (official)](htt
 - 7. Sektion 7 – Vorarlberg mit dem Sitz in Bregenz und der örtlichen Zuständigkeit für das Land Vorarlberg;
   - a) Gebietsbauleitung 7.1 – Bregenz mit dem Sitz in Bregenz und der örtlichen Zuständigkeit für die politischen Bezirke Bregenz, Dornbirn und Feldkirch;
   - b) Gebietsbauleitung 7.2 – Bludenz mit dem Sitz in Bludenz und der örtlichen Zuständigkeit für den politischen Bezirk Bludenz.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147169)
 
 ## § 2 WLV-DienststellenV
 **Inkrafttreten**
 § 2. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147170)
 
 ## § 3 WLV-DienststellenV
 **Aufhebung von Rechtsvorschriften**
 § 3. Mit Inkrafttreten dieser Verordnung tritt die Wildbach- und Lawinenverbauung – Dienststellenverordnung, BGBl. Nr. 72/1978, zuletzt geändert durch die Verordnung BGBl. II Nr. 195/2004, außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147171)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

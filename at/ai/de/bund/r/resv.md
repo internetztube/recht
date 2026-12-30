@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 970/1994. [in force today (official)](https
 - 2. Kapitalanlagegesellschaften für Immobilien gemäß § 2 Abs. 1 ImmoInvFG in Verbindung mit § 1 Abs. 1 Z 13a BWG;
 - 3. Betriebliche Vorsorgekassen gemäß § 18 Abs. 1 BMSVG in Verbindung mit § 1 Abs. 1 Z 21 BWG.
 (2) Sonderkreditinstitute gemäß § 1 Abs. 1 haben der Oesterreichischen Nationalbank ihre stillen Reserven und Lasten getrennt und unabhängig von der Höhe zum Stichtag der zuletzt erstellten Bilanz in der Gliederung gemäß der Anlage zu dieser Verordnung innerhalb von sechs Monaten zu melden. Die Meldung an die Oesterreichische Nationalbank hat mittels elektronischer Übermittlung zu erfolgen.
-Version since 2026-07-01 (BGBl. II Nr. 235/2025)
+Version since 2026-07-01 (BGBl. II Nr. 235/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272440)
 
 ## § 2 ResV
 § 2. (1) Als stille Reserven oder Lasten sind zu melden:
@@ -18,11 +18,11 @@ Version since 2026-07-01 (BGBl. II Nr. 235/2025)
 (Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 297/2010)
 (3) Ein Fehlbetrag zwischen dem nach versicherungsmathematischen Grundsätzen errechneten Pensionsrückstellungserfordernis und gebildeter Pensionsrückstellung und eine Unterdeckung der Abfertigungsrückstellung mindern in diesem Ausmaß die stillen Reserven, bis diese Fehlbeträge nachgeholt sind.
 (4) Sind keine stillen Reserven oder Lasten vorhanden, so haben Sonderkreditinstitute gemäß § 1 Abs. 1 dies in der Position III der Anlage zu dieser Verordnung anzumerken.
-Version since 2026-07-01 (BGBl. II Nr. 235/2025)
+Version since 2026-07-01 (BGBl. II Nr. 235/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272441)
 
 ## § 3 ResV
 § 3. Meldungen zu einem Bilanzstichtag vor dem 1. Jänner 1995 sind nach der Reservenmeldungsverordnung, BGBl. Nr. 797/1993, in der Fassung der Kundmachung BGBl. Nr. 917/1993 zu erstatten.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054123)
 
 ## § 3a ResV
 **Verweise und Anknüpfungen**
@@ -31,7 +31,7 @@ Version since 1995-01-01
 - 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der geltenden Fassung anzuwenden;
 - 3. soweit auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der geltenden Fassung anzuwenden;
 - 4. soweit auf Bestimmungen des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, verwiesen wird, ist dieses in der geltenden Fassung anzuwenden.
-Version since 2026-07-01 (BGBl. II Nr. 235/2025)
+Version since 2026-07-01 (BGBl. II Nr. 235/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272443)
 
 ## § 4 ResV
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Reservenmeldungsverordnung, BGBl. Nr. 797/1993, außer Kraft.
@@ -41,7 +41,7 @@ Version since 2026-07-01 (BGBl. II Nr. 235/2025)
 (5) § 1 Abs. 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 469/2006 treten mit 1. Jänner 2008 in Kraft und sind auf Meldungen zu einem ab dem 31. Dezember 2007 endenden Geschäftsjahr anzuwenden.
 (6) § 1, § 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 297/2010 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2010 enden.
 (7) Der Langtitel, § 1, § 2 Abs. 4 und § 3a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 235/2025 treten mit 1. Juli 2026 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2025 enden.
-Version since 2025-10-31 (BGBl. II Nr. 235/2025)
+Version since 2025-10-31 (BGBl. II Nr. 235/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272442)
 
 ## Anl. 1 ResV
 **Anlage zur Reservenmeldungsverordnung**
@@ -69,7 +69,7 @@ Version since 2025-10-31 (BGBl. II Nr. 235/2025)
 | 1) III. Erläuterung zur Meldung stiller Reserven und Lasten |
 | 1. Besondere Umstände im Sinne des § 2 Abs. 1 Z 1 |
 | 2. Angaben gemäß § 2 Abs. 3 |
-Version since 2010-09-16 (BGBl. II Nr. 297/2010)
+Version since 2010-09-16 (BGBl. II Nr. 297/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121886)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

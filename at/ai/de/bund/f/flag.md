@@ -11,16 +11,16 @@ Open the part you need:
 - [§ 6 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/3.md)
 - [§ 8 to § 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/4.md)
 - [§ 11 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/5.md)
-- [§ 15 to § 30a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/6.md): ABSCHNITT Ia
-- [§ 30b to § 30f](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/7.md)
-- [§ 30g to § 30p](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/8.md): Abschnitt Ib
-- [§ 30q to § 38c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/9.md): ABSCHNITT Ic · ABSCHNITT IIa
-- [§ 38j to § 39i](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/10.md): Abschnitt IIc · ABSCHNITT III
-- [§ 39j to § 40b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/11.md)
-- [§ 41 to § 44](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/12.md)
-- [§ 46a to § 50c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/13.md): Abschnitt IIIa · ABSCHNITT IV
-- [§ 50d to § 50z](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/14.md)
-- [§ 51 to § 54](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/15.md)
+- [§ 15 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/6.md)
+- [§ 30a to § 30e](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/7.md): ABSCHNITT Ia
+- [§ 30f to § 30k](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/8.md): Abschnitt Ib
+- [§ 30l to § 31d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/9.md): ABSCHNITT Ic
+- [§ 31e to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/10.md): ABSCHNITT IIa · Abschnitt IIc · ABSCHNITT III
+- [§ 39a to § 39o](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/11.md)
+- [§ 40 to § 44](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/12.md)
+- [§ 46a to § 50b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/13.md): Abschnitt IIIa · ABSCHNITT IV
+- [§ 50c to § 50x](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/14.md)
+- [§ 50y to § 54](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/15.md)
 - [§ 55](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/16.md)
 - [Art. 2 to Art. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flag/17.md): Artikel II · Artikel III
 

@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 101/1997. [in force today (official)](ht
 - 3. gegebenenfalls auch für Arbeitnehmer/innen mit auch durch persönliche Schutzausrüstung eingeschränktem Hör- oder Sehvermögen wirksam ist und
 - 4. so beschaffen ist, daß ihre Mitteilung klar verständlich und eine Verwechslung ausgeschlossen ist.
 (6) Mittel der Sicherheits- und Gesundheitsschutzkennzeichnung müssen ihrer Art entsprechend regelmäßig gereinigt, gewartet, auf ihre tatsächliche Wirksamkeit überprüft sowie bei Bedarf instandgesetzt oder erneuert werden.
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113820)
 
 ## § 1a KennV
 **Arbeitsstoffkennzeichnung – Behälter**
@@ -38,7 +38,7 @@ Version since 1997-07-01
 - 1. eine zumindest jährliche nachweisliche Unterweisung auf Grundlage einer Betriebsanweisung (§ 14 Abs. 5 ASchG) oder
 - 2. eine andere geeignete, von ihnen im Sicherheits- und Gesundheitsschutzdokument festgelegte Maßnahme
 über die möglichen Gefahren, die mit der Einwirkung verbunden sind, und über notwendige Sicherheitsmaßnahmen, informiert und unterwiesen werden.
-Version since 2024-06-01 (BGBl. II Nr. 184/2015)
+Version since 2024-06-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172677)
 
 ## § 1b KennV
 **Arbeitsstoffkennzeichnung – Räume oder Bereiche**
@@ -84,7 +84,7 @@ Version since 2024-06-01 (BGBl. II Nr. 184/2015)
 - 1. Gefahrenpiktogrammen entsprechend der Verordnung (EG) Nr. 1272/2008 (CLP-Verordnung), wenn der gefährliche Arbeitsstoff einer der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist.
 - 2. Warnzeichen nach Anhang 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften i.S.d. § 40 Abs. 1 ASchG aufweist und in Anhang 1.2 ein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist;
 - 3. dem Warnzeichen „Allgemeine Gefahr“ nach Anhang 1.2 dieser Verordnung, wenn der gefährliche Arbeitsstoff keiner der in § 40 Abs. 1 ASchG genannten Gefahrenklassen zuzuordnen ist, aber andere gefährliche Eigenschaften i.S.d. § 40 Abs. 1 ASchG aufweist und in Anhang 1.2 kein den gefährlichen Eigenschaften des Arbeitsstoffes entsprechendes Warnzeichen vorgesehen ist. Das Warnzeichen „Allgemeine Gefahr“ muss durch einen verbalen Hinweis auf die konkreten gefährlichen Eigenschaften des Arbeitsstoffes ergänzt werden.
-Version since 2024-06-01 (BGBl. II Nr. 184/2015)
+Version since 2024-06-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172679)
 
 ## § 2 KennV
 **Verwendung von Schildern und Sicherheitsfarben**
@@ -94,7 +94,7 @@ Version since 2024-06-01 (BGBl. II Nr. 184/2015)
 (2) Abweichend von Abs. 1 können statt Schildern Sicherheitsfarben verwendet werden:
 - 1. zur Kennzeichnung von Bereichen, in denen eine Gefahr des Abstürzens oder des Anstoßens gegen Hindernisse besteht und
 - 2. zur Kennzeichnung und Standorterkennung von Mitteln zur Brandbekämpfung.
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113821)
 
 ## § 3 KennV
 **Anforderungen an verwendete Schilder, Aufkleber und Sicherheitsfarben**
@@ -113,7 +113,7 @@ Version since 1997-07-01
 - 2. phosphoreszierende Farben oder reflektierende Materialien aufweisen, sofern die Belichtung oder Beleuchtung für ihre Wahrnehmbarkeit nicht ausreicht,
 - 3. am Zugang zu dem zu bezeichnenden Bereich oder in unmittelbarer Nähe der zu bezeichnenden Gefahrenquelle oder des zu bezeichnenden Gegenstandes angebracht sind und
 - 4. entfernt werden, wenn ihre Aussage nicht mehr zutrifft.
-Version since 2015-07-01 (BGBl. II Nr. 184/2015)
+Version since 2015-07-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172673)
 
 ## § 4 KennV
 **Verwendung von Leucht-, Schall-, Sprech- und Handzeichen**
@@ -126,7 +126,7 @@ Version since 2015-07-01 (BGBl. II Nr. 184/2015)
 - 1. zur Übermittlung von Hinweisen auf zeitlich begrenzte Gefahren oder
 - 2. zur Übermittlung von Notrufen an Personen zur Ausführung bestimmter sicherheitsrelevanter Handlungen.
 (3) Hand- oder Sprechzeichen sind zur Anleitung von Arbeitnehmer/innen bei zeitlich begrenzten risikoreichen Arbeitsvorgängen zu verwenden.
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113823)
 
 ## § 5 KennV
 **Anforderungen an verwendete Leucht- und Schallzeichen**
@@ -143,7 +143,7 @@ Version since 1997-07-01
 - 4. die, sofern es sich um Evakuierungszeichen handelt, einen nicht unterbrochenen Ton haben und
 - 5. bei denen, sofern die Vorrichtung eine kontinuierliche und eine veränderliche Frequenz aussenden kann, die veränderliche im Gegensatz zur kontinuierlichen Frequenz eine höhere Gefahrenstufe oder eine höhere Dringlichkeit der erforderlichen Aktion anzeigt.
 (3) Vorrichtungen, die eine Energiequelle benötigen, müssen über eine Notversorgung verfügen, es sei denn, daß bei Unterbrechung der Energiezufuhr kein Risiko mehr besteht.
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113824)
 
 ## § 6 KennV
 **Anforderungen an verwendete Sprech- und Handzeichen**
@@ -156,13 +156,13 @@ Version since 1997-07-01
 - 1. den gesamten Ablauf der Arbeitsvorgänge beobachten kann, ohne durch die Arbeitsvorgänge gefährdet zu sein,
 - 2. sich ausschließlich der Steuerung der Arbeitsvorgänge und der Sicherheit der in der Nähe befindlichen Arbeitnehmer/innen widmet und
 - 3. für die Arbeitnehmer/innen leicht erkennbar ist und erforderlichenfalls geeignete Erkennungszeichen trägt.
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113825)
 
 ## § 7 KennV
 **Information und Unterweisung**
 § 7. (1) Arbeitgeber/innen müssen alle betroffenen Arbeitnehmer/innen über die Bedeutung der Sicherheits- und Gesundheitsschutzkennzeichnung und über die damit in Zusammenhang stehenden zu ergreifenden Maßnahmen im Sinne des § 12 ASchG informieren.
 (2) Arbeitgeber/innen müssen alle betroffenen Arbeitnehmer/innen in der Bedeutung von Gefahrenpiktogrammen, Warnzeichen, Leucht- und Schallzeichen sowie Sprech- und Handzeichen und in den damit in Zusammenhang stehenden zu ergreifenden Maßnahmen im Sinne des § 14 ASchG unterweisen.
-Version since 2015-07-01 (BGBl. II Nr. 184/2015)
+Version since 2015-07-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172674)
 Decisions (1 of 1):
 - [OGH 10ObS193/09v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/12/JJT_20091215_OGH0002_010OBS00193_09V0000_000.md) 2009-12-15 [before current version]: 9.) entgegen § 3 Abs 7 ASchG iVm § 7 Abs 2 KennV die Arbeitnehmer Stefan S***** und Christian B*****, welche sich vor dem Arbeitsunfall am 10. 7. 2006 miteinander verständigen mussten, nicht in der Bedeutung von Handzeichen im Sinne Anh 3 der KennV und nicht in den damit im Zusammenhang stehenden zu ergreif …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KennV%20%C2%A77)
@@ -174,13 +174,13 @@ Decisions (1 of 1):
 (3) Im übrigen tritt diese Verordnung mit 1. Juli 1997 in Kraft.
 (4) §§ 1a und 1b jeweils samt Überschrift, die Überschrift zu § 3, § 3 Abs. 1, 1a und 4, § 7 Abs. 2, § 8 Abs. 1 sowie Anhang 1 Punkt 1.2 in der Fassung der Verordnung BGBl. II Nr. 184/2015, treten mit dem ihrer Kundmachung folgenden Tag in Kraft. Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass durch das Inkrafttreten von § 1b dieser Verordnung in dem gemäß § 110 Abs. 8 ASchG als Bundesgesetz geltenden § 65 Abs. 4 der Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. 218/1983, im vorletzten Satz der Satzteil „bei den Zugängen deutlich und dauerhaft gekennzeichnet und“ außer Kraft tritt.
 (5) In § 1a Abs. 1 Z 1 und in § 1b Abs. 3 Z 1 tritt jeweils der zweite Satz mit 1. Juni 2024 außer Kraft.
-Version since 2015-07-01 (BGBl. II Nr. 184/2015)
+Version since 2015-07-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172675)
 
 ## Anl. 1 KennV
 **Anhang 1: SCHILDER**
 (Anm.: Anhang 1 ist als PDF dokumentiert.
 Z 7 der Novelle BGBl. II Nr. 184/2015 konnte nicht eingearbeitet werden und lautet: „In Anhang 1 (Schilder), Punkt 1.2. (Warnzeichen) entfällt das Warnzeichen „Warnung vor schädlichen oder irritierenden Stoffen“ samt Bezeichnung und Fußnote.“)
-Version since 2015-07-01 (BGBl. II Nr. 184/2015)
+Version since 2015-07-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172680)
 
 ## Anl. 2 KennV
 | Anhang 2: SICHERHEITSFARBEN |
@@ -195,12 +195,12 @@ Version since 2015-07-01 (BGBl. II Nr. 184/2015)
 **Muster zur Kennzeichnung von Hindernissen und Gefahrenstellen:**
 Die Streifen (schwarz/gelb oder rot/weiß) sind in einem Neigungswinkel von etwa 45 Grad anzuordnen und müssen in etwa die gleiche Breite aufweisen.
 /Dokumente/Bundesnormen/NOR40172695/image001.png
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172695)
 
 ## Anl. 3 KennV
 **Anhang 3: HANDZEICHEN**
 (Anm.: Anhang 3 ist als PDF dokumentiert)
-Version since 1997-07-01
+Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113830)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

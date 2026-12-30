@@ -9,7 +9,7 @@ G 16/06-8, dem Bundeskanzler zugestellt am 4. Juli 2006, zu Recht erkannt:
 Die Aufhebung tritt mit Ablauf des 30. Juni 2007 in Kraft.
 Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
 - 2. § 148j Abs. 2 erster Satz des Bauern-Sozialversicherungsgesetzes – BSVG, BGBl. Nr. 559/1978, in der Fassung des Abschnitts II der 22. Novelle zum BSVG, BGBl. I Nr. 140/1998, war verfassungswidrig.“
-Version since 2006-07-19
+Version since 2006-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079903)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

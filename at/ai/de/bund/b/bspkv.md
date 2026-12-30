@@ -6,21 +6,21 @@ Ordinance, first published BGBl. II Nr. 355/2009. [in force today (official)](ht
 **Höchstbetrag der von einem Bausparer erlangbaren Bauspardarlehen**
 § 1. (1) Die Summe der von einem Bausparer erlangbaren Bauspardarlehen darf einschließlich noch aushaftender Bauspardarlehen insgesamt 300 000 Euro nicht übersteigen. Der Höchstbetrag gemäß dem ersten Satz erhöht sich zum 1. Jänner eines Jahres nach Maßgabe der Tabelle 1 der Anlage 1, wenn die von der Bundesanstalt Statistik Austria im „Tariflohnindex 2016 insgesamt“ (TLI 2016) veröffentlichte Indexzahl im Zwölfmonatszeitraum bis zum 30. September des Vorjahres gegenüber der für September 2024 veröffentlichten Indexzahl erstmals einen Wert gemäß der Tabelle 1 der Anlage 1 erreicht oder überschreitet. Verminderungen der Indexzahl bleiben unberücksichtigt.
 (2) Ausgenommen von der Beschränkung gemäß Abs. 1 sind Bauspardarlehen aus Großbausparverträgen, Bauspardarlehen bis zu deren Aufteilung auf Wohnungen im Wohnungseigentum sowie Bauspardarlehen für Großbauvorhaben, an denen kein Wohnungseigentum begründet wird.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266314)
 
 ## § 2 BSpkV
 **Großbausparverträge**
 § 2. (1) Großbausparverträge sind Verträge, deren Darlehenssumme 600 000 Euro übersteigt; diese werden zur Finanzierung eines bestimmten Großbauvorhabens abgeschlossen. Eine teilweise oder gänzliche Umwidmung auf andere Großbauvorhaben ist aus berücksichtigungswürdigen Gründen zulässig. Die Betragsgrenze gemäß dem ersten Satz erhöht sich in sinngemäßer Anwendung des § 1 Abs. 1 zweiter und dritter Satz nach Maßgabe der Tabelle 2 der Anlage 1.
 (2) Der Anteil der nicht zugeteilten Großbausparverträge an der gesamten nicht zugeteilten Vertragssumme einer Bausparkasse darf 10 vH nicht übersteigen.
 (3) Der Anteil der innerhalb eines Kalenderjahres abgeschlossenen Großbausparverträge darf, gemessen an der gesamten Vertragssumme der in diesem Jahr von der Bausparkasse abgeschlossenen Bausparverträge, 5 vH nicht übersteigen.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266315)
 
 ## § 3 BSpkV
 **Großbauvorhaben**
 § 3. (1) Großbauvorhaben sind wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993,, wenn diese mindestens vier Wohnungen betreffen, die im rechtlichen oder architektonischen Zusammenhang stehen.
 (2) Betrifft die Finanzierung von Großbauvorhaben Wohnungen im Wohnungseigentum, sind die Bauspardarlehen nach Maßgabe ihrer Beanspruchung auf die Wohnungseigentümer aufzuteilen und den einzelnen Wohnungen zuzuordnen.
 (3) Die Übertragung von Bausparverträgen im Rahmen von Großbauvorhaben ist nur unter den in § 4 Abs. 2 genannten Bedingungen zulässig.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266316)
 
 ## § 4 BSpkV
 **Übertragung von Bausparverträgen**
@@ -33,42 +33,42 @@ Version since 2024-11-30 (BGBl. II Nr. 317/2024)
 (2) Die Übertragung von Bausparverträgen im Rahmen von Großbauvorhaben hat unter folgenden Bedingungen zu erfolgen:
 - 1. der nach Fertigstellung des Großbauvorhabens und Begründung von Wohnungseigentümer auf den Wohnungseigentümer entfallende Anteil des Bausparvertrages muß zum frühestmöglichen Zeitpunkt übergehen,
 - 2. der auf den Wohnungseigentümer übertragene Teil des Bausparvertrages oder der auf die einzelne Wohnung (Miet- oder Genossenschaftswohnung) entfallende Teil der Gesamtvertragssumme darf den in § 2 Abs. 1 festgesetzten Betrag nicht übersteigen; der in § 1 Abs. 1 genannte Darlehenshöchstbetrag ist zu beachten.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111266)
 
 ## § 5 BSpkV
 **Darlehen ohne Besicherung**
 § 5. Darlehen, bei denen gemäß § 10 Abs. 4 Z 2 BSpG eine Besicherung nicht erforderlich erscheint, dürfen einem Bausparer bis insgesamt 45 000 Euro gewährt werden. Der Höchstbetrag gemäß dem ersten Satz erhöht sich in sinngemäßer Anwendung des § 1 Abs. 1 zweiter und dritter Satz nach Maßgabe der Tabelle 3 der Anlage 1.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266317)
 
 ## § 6 BSpkV
 **Zuführung zum Fonds zur bauspartechnischen Absicherung**
 § 6. (1) Die Zuführung zum Fonds erfolgt am Ende eines jeden Geschäftsjahres, wobei zur Ermittlung des in § 8 Abs. 4 BSpG genannten Mehrertrages zunächst die bestehenden Überschüsse oder Unterdeckungen der Bauspareinlagen gegenüber den Bauspardarlehen an den durch die Allgemeinen Bedingungen für das Bauspargeschäft festgelegten Zuteilungsstichtagen heranzuziehen sind. Übersteigt die Summe der Überschüsse die der Unterdeckungen (Differenz), so ist der Mehrertrag nach folgender Formel zu berechnen:
 /Dokumente/Bundesnormen/NOR40266318/hauptdokument.img1is.png
 (2) Der außerkollektive Zinssatz ist aus den Zinserträgen der Veranlagung in Zwischendarlehen (§ 8 Abs. 2 BSpG) und aus der Veranlagung nach § 8 Abs. 3 BSpG zu errechnen. Der kollektive Zinssatz entspricht dem für Bauspardarlehen geltenden Zinssatz.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266318)
 
 ## § 7 BSpkV
 **Einsatz des Fonds zur bauspartechnischen Absicherung**
 § 7. (1) Die Mittel des Fonds sind zur Zinsstützung einzusetzen, wenn die Wartezeit für Bausparverträge ohne Zuführung außerkollektiver Mittel innerhalb von zwölf Monaten um mehr als ein halbes Jahr erhöht werden müsste.
 (2) Soweit es zur Abwehr einer dringenden Gefahr für die Aufrechterhaltung der Zuteilungsfähigkeit geboten ist, können die Mittel des Fonds mit Zustimmung der Finanzmarktaufsichtsbehörde (FMA) auch dann eingesetzt werden, wenn die in Abs. 1 genannten Voraussetzungen nicht vorliegen.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266319)
 
 ## § 8 BSpkV
 **Darlehen an Beteiligungsunternehmen**
 § 8. Darlehen nach § 2 Abs. 1 Z 2 lit. d BSpG dürfen insgesamt bis zu 60 vH der gemäß Teil 2 der Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/1623, ABl. Nr. L 2024/1623 vom 19.06.2024, anrechenbaren Eigenmittel der Bausparkasse gewährt werden; für ein einzelnes Unternehmen beträgt der zulässige Rahmen 15 vH.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266320)
 
 ## § 9 BSpkV
 **Garantien gemäß § 2 Abs. 1 Z 5 BSpG**
 § 9. Garantien gemäß § 2 Abs. 1 Z 5 BSpG sind in die Grenzen für die in § 2 Abs. 1 Z 1 und 2 BSpG genannten Bankgeschäfte einzurechnen.
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266321)
 
 ## § 10 BSpkV
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
 (2) Die Verordnung des Bundesministers für Finanzen zur Durchführung des Bausparkassengesetzes, BGBl. 1993/880 in der Fassung BGBl. II 2001/412 tritt mit Ablauf des 31. Dezember 2009 außer Kraft.
 (3) § 1 Abs. 1, § 2 Abs. 1, § 3 Abs. 1, § 5 bis § 9 sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 317/2024 treten mit 30. November 2024 in Kraft.
-Version since 2024-11-21 (BGBl. II Nr. 317/2024)
+Version since 2024-11-21 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266322)
 
 ## Anl. 1 BSpkV
 **Anlage 1**
@@ -121,7 +121,7 @@ Version since 2024-11-21 (BGBl. II Nr. 317/2024)
 | ab 263,41 | 88 000 |
 | ab 266.41 | 89 000 |
 | ab 269,40 | 90 000 |
-Version since 2024-11-30 (BGBl. II Nr. 317/2024)
+Version since 2024-11-30 (BGBl. II Nr. 317/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266323)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

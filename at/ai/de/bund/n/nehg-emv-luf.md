@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 222/2024. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und Zweck**
 § 1. Diese Verordnung regelt die technische Ausgestaltung und organisatorische Durchführung der Inanspruchnahme der Entlastungsmaßnahme für die Land- und Forstwirtschaft sowie die Festlegung des für die Ermittlung des pauschalierten Ausmaßes der Mehrbelastung anzuwendenden Verbrauchs je Hektar bewirtschafteter Fläche gemäß dem Nationalen Emissionszertifikatehandelsgesetz 2022 (NEHG 2022), BGBl. I Nr. 10/2022.
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264810)
 
 ## § 2 NEHG-EMV-LuF
 **Begriffsbestimmungen**
@@ -21,12 +21,12 @@ Version since 2022-10-01
 - 7. „GAP“ die Gemeinsame Agrarpolitik der Europäischen Union im Sinne des Art. 39 AEUV;
 - 8. „Mehrfachantrag“ den Antrag für flächenbezogene Interventionen im Rahmen des integrierten Verwaltungs- und Kontrollsystems nach Art. 65 der Verordnung (EU) 2021/2116 über die Finanzierung, Verwaltung und Überwachung der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EU) 1306/2013, ABl. Nr. L 435 vom 6.12.2021 S. 187 in der Fassung ABl. Nr. L 1739 vom 29.7.2026 S. 1 (Mehrfachantrag).
 (2) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281716)
 
 ## § 3 NEHG-EMV-LuF
 **Externe Stelle**
 § 3. Als externe Stelle gemäß § 24 Abs. 3 NEHG 2022 wird zur Unterstützung des Vollzugs der Entlastungsmaßnahme gemäß § 25 NEHG 2022 die AMA benannt. Die AMA unterliegt der fachlichen Weisungsbefugnis der zuständigen Behörde (§ 28 NEHG 2022) für die ihr gemäß dem 2. Abschnitt übertragenen Aufgaben. Die AMA leistet der zuständigen Behörde Gewähr für die sachliche und rechnerische Richtigkeit der Vergütungsbeträge und erstattet jährlich Bericht über die Besorgung der übertragenen Aufgaben.
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264812)
 
 ## § 4 NEHG-EMV-LuF
 **2. Abschnitt**
@@ -44,12 +44,12 @@ Version since 2022-10-01
 - 2. kein Ausschlussgrund nach § 6 Abs. 3 vorliegt.
 (5) Abweichend von Abs. 2 war der Antrag für den Vergütungszeitraum 2022 bis zum 31. Dezember 2022 zu stellen. Der Antrag für den Vergütungszeitraum 2022 hatte durch Korrektur des Mehrfachantrages 2022 zu erfolgen.
 (6) Für den Vergütungszeitraum 2026 werden die im Mehrfachantrag 2025 begünstigungsfähigen forstwirtschaftlich genutzten Flächen herangezogen. Im Fall eines Bewirtschafterwechsels werden die vom Vorbewirtschafter im Mehrfachantrag 2025 angegebenen forstwirtschaftlich genutzten Flächen herangezogen. Die Vergütung wird allerdings demjenigen Bewirtschafter gewährt, der den Mehrfachantrag 2026 eingereicht hat.
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281717)
 
 ## § 4a NEHG-EMV-LuF
 **Mehrbelastung für die Vergütungszeiträume 2026 und 2027**
 § 4a. Die Mehrbelastung bezogen auf einen Liter Gasöl gemäß § 25 Abs. 3 NEHG 2022 wird vom Bundesministerium für Finanzen für die Jahre 2026 und 2027 auf Basis des von der AMA ermittelten Gesamtverbrauchs gemäß § 7 und unter Berücksichtigung der budgetären Obergrenzen gemäß § 24 Abs. 2 NEHG 2022 sowie des einzubehaltenden Anteils gemäß § 5 Abs. 5 ermittelt.
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281721)
 
 ## § 5 NEHG-EMV-LuF
 **Verfahren**
@@ -60,7 +60,7 @@ Version since 2026-11-06 (BGBl. II Nr. 321/2026)
 (5) Der AMA ist vor der Auszahlung ein Anteil von bis zu 0,5 % der Gesamtsumme der zu vergütenden Beträge eines Vergütungsjahres, ermittelt nach Abs. 3, vom Bundesminister für Finanzen zur Verfügung zu stellen, um die rechtmäßige Abwicklung der Beschwerden gemäß § 243 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961 in der Fassung BGBl. I Nr. 201/2023, sicherzustellen. Ist ein Kürzungsschlüssel gemäß Abs. 4 anzuwenden, so ist vor der aliquoten Kürzung der Entlastungssummen der Anteil von maximal 0,5 % von der Budgetobergrenze einzubehalten. Sobald über alle Beschwerden eines Vergütungsjahres rechtskräftig entschieden wurde, ist der für jenes Jahr von der AMA einbehaltene, infolge nachträglicher Auszahlungen allenfalls reduzierte Betrag an den Bundesminister für Finanzen ehestmöglich, jedoch spätestens einen Monat nach Erwachsen der Rechtskraft, zu überweisen. Zahlungen an die AMA aus Rückforderungen von zu Unrecht gewährten Förderungen sind zum ehestmöglichen Zeitpunkt von der AMA an das Bundesministerium für Finanzen zu überweisen. Die rückgeforderten Zahlungen gemäß diesem Absatz sowie der vor Aliquotierung einbehaltene, jedoch nicht ausbezahlte Anteil entfalten keine Wirkungen auf eine allfällig gekürzte Entlastungssumme gemäß § 24 Abs. 2 NEHG 2022 und führen zu keiner Erhöhung der Budgetobergrenzen der Folgejahre.
 (6) Die AMA hat über den nach Abs. 1 und 2 errechneten und erforderlichenfalls nach Abs. 4 und 5 gekürzten Vergütungsbetrag, sowie die nach § 4a ermittelte Mehrbelastung einen gemeinsamen Bescheid zu erlassen und den Vergütungsbetrag auf das Konto des Antragstellers nach § 4 Abs. 3 Z 4 zu überweisen. Die zuerkannten Vergütungsbeträge für die Antragsstellungszeiträume 2022, 2023 und 2024 sind gemeinsam in einer Zahlung von der AMA auszuzahlen. Die AMA ist berechtigt, Rückforderungen von Förderungen, die im Rahmen des GAP-Strategieplans gemäß Verordnung (EU) 2021/2115, ABl. Nr. L 435 vom 6.12.2021 S. 187 in der Fassung ABl. Nr. L 1739 vom 29.7.2025 S. 1, gewährt wurden, mit dem errechneten Vergütungsbetrag unter den Voraussetzungen des bürgerlichen Rechts aufzurechnen.
 (7) Bei der Vollziehung dieser Verordnung gilt die AMA als Abgabenbehörde des Bundes und hat die BAO in der Fassung BGBl. I Nr. 201/2023 anzuwenden. Gegen Bescheide der AMA auf Grund dieser Verordnung ist eine Beschwerde gemäß § 243 BAO zulässig.
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281718)
 
 ## § 6 NEHG-EMV-LuF
 **Sonstige Verfahrensvorschriften**
@@ -68,7 +68,7 @@ Version since 2026-11-06 (BGBl. II Nr. 321/2026)
 (2) Ein Vorgehen der AMA nach Abs. 1 steht unter Widerrufsvorbehalt nach § 294 BAO. Die AMA kann auch in weiteren Fällen mit Widerrufsvorbehalt nach § 294 BAO vorgehen, in denen ihr keine Daten zur Überprüfung des Ausmaßes von forstwirtschaftlich genutzten Flächen vorliegen. Nach der Überweisung ist die Überprüfung fortzusetzen. Die AMA kann dazu das für den forstwirtschaftlichen Betrieb zuständige Finanzamt um Überprüfung des Ausmaßes der bewirtschafteten forstwirtschaftlichen Flächen ersuchen. Ergibt die Überprüfung, dass Angaben im Antrag nicht zutreffen, ist die Vergütungssumme entsprechend anzupassen, gegebenenfalls die gesamt gewährte Vergütung zurückzufordern.
 (3) Betriebe, die einer Rückforderungsanordnung aufgrund eines früheren förmlichen Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind, sowie Unternehmen in Schwierigkeiten nach Art. 2 Z 18 der Verordnung (EU) 651/2014 ABl. Nr. L 187 vom 26.6.2014 S. 1, zuletzt geändert durch Verordnung (EU) 2023/1315, ABl. Nr. L 167 vom 30.6.2023 S. 1 (AGVO), können die Vergütung nicht in Anspruch nehmen.
 (4) Betriebe haben im Antrag nach § 4 das Nichtvorliegen der Ausschlussgründe nach Abs. 3 zu bestätigen und auf Anforderung der AMA nachzuweisen. Nachträgliche Änderungen sind der AMA unverzüglich bekannt zu geben. Unternehmen haben Unterlagen betreffend die Inanspruchnahme der Vergütung zehn Jahre aufzubewahren.
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264815)
 
 ## § 7 NEHG-EMV-LuF
 **3. Abschnitt**
@@ -83,23 +83,23 @@ Version since 2022-10-01
 | 4. Einmähdige Wiesen, Kulturweiden | 61 Liter |
 | 5. Almen, Bergmähder, Hutweiden und Streuwiesen, Grünlandbrache | 19 Liter |
 | 6. Forstwirtschaftlich genutzte Flächen | 12 Liter |
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264816)
 
 ## § 8 NEHG-EMV-LuF
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Berichterstattung an die Europäische Kommission**
 § 8. Die gegenständliche Entlastungsmaßnahme ist auf Art. 44 AGVO gestützt und basiert auf Art. 8 Abs. 2 der Richtlinie 2003/96/EG vom 27.10.2003 zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom, ABl. L 283 vom 30.10.2003 S. 51 (Energiebesteuerungsrichtlinie).
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264817)
 
 ## § 9 NEHG-EMV-LuF
 § 9. Erreicht oder übersteigt der Gesamtbetrag der von einem Betrieb nach § 25 Abs. 4 NEHG 2022 in Anspruch genommenen Vergütungen den Höchstbetrag gemäß Art. 9 AGVO, hat die AMA den Bundesminister für Finanzen davon zu verständigen. Der Bundesminister für Finanzen stellt eine Veröffentlichung derartiger Beihilfen nach Art. 9 AGVO sowie die Berichterstattung an die Europäische Kommission nach Art. 11 AGVO sicher.
-Version since 2022-10-01
+Version since 2022-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264818)
 
 ## § 10 NEHG-EMV-LuF
 **Verweise**
 § 10. Soweit in dieser Verordnung auf das NEHG 2022 verwiesen wird, ist dieses in der Fassung BGBl. I Nr. 62/2026 anzuwenden.
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281719)
 
 ## § 11 NEHG-EMV-LuF
 **In- und Außerkrafttreten**
@@ -107,7 +107,7 @@ Version since 2026-11-06 (BGBl. II Nr. 321/2026)
 (2) Die § 2 Abs. 1 Z 2 bis 4, § 2 Abs. 1 Z 7 und Z 8, § 4 Abs. 2, § 4 Abs. 6, § 4a, § 5 Abs. 5 und 6 sowie § 10 in der Fassung der Verordnung BGBl. II Nr. 321/2026 treten mit Ablauf des Tages der Kundmachung gemäß § 34 Abs. 7 NEHG 2022 in Kraft.
 (_____________________
 Anm. 1: vgl. BGBl. I Nr. 137/2024)
-Version since 2026-11-06 (BGBl. II Nr. 321/2026)
+Version since 2026-11-06 (BGBl. II Nr. 321/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281720)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

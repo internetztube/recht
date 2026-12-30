@@ -7,13 +7,13 @@ Ordinance, first published BGBl. II Nr. 136/2001. [in force today (official)](ht
 § 1. (1) Vorbehaltlich des Abs. 2 hat das Bild der Ausfuhrpunze wie nachfolgend abgebildet ein unregelmäßiges Sechseck zu zeigen, das die Verantwortlichkeitspunze umschließt und auch eine Feingehaltszahl enthalten kann.
 /Dokumente/Bundesnormen/NOR40017553/image001.png
 (2) Auf Gegenständen, die nach den Bestimmungen des Übereinkommens betreffend die Prüfung und Bezeichnung von Edelmetallgegenständen, BGBl. Nr. 346/1975, in der Fassung BGBl. III Nr. 33/2000 und BGBl. III Nr. 120/2000, überprüft und punziert werden, kann anstelle der in Abs. 1 vorgesehenen Punze auch die Verantwortlichkeitspunze gemäß § 5 Punzierungsgesetz angebracht werden.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017553)
 
 ## § 2 Punzierungsverordnung
 **Prüfverfahren**
 **Strichprobe auf dem Stein**
 § 2. Die Strichprobe ist ein optisches Vergleichsverfahren. Ihre Aussagekraft ist abhängig vom Feingehaltsbereich, von den Legierungskomponenten, den Lichtverhältnissen, sowie von subjektiven Faktoren, wie der Erfahrung des Prüfenden.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017554)
 
 ## § 3 Punzierungsverordnung
 **a) Goldstrichprobe**
@@ -21,17 +21,17 @@ Version since 2001-04-01
 - 1. ein Probierstein,
 - 2. Goldprüfnadeln und
 - 3. Probesäuren.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017555)
 
 ## § 4 Punzierungsverordnung
 § 4. (1) Als Probierstein gemäß § 3 Z 1 ist ein dunkler oder schwarzer, feinkörniger, harter Kieselschiefer zu verwenden, der eine gleichartige, aderfreie, glatte und geschliffene Oberfläche besitzt. Karbonathältige Probiersteine, die bei Anwendung von Säuren aufbrausen, dürfen nicht verwendet werden.
 (2) Der Probierstein ist sorgfältig rein zu halten. Die Reinigung hat mittels eines feinkörnigen Schleifsteines oder eines Bimssteines in der Weise zu erfolgen, dass nach Befeuchten des Probiersteines mit Wasser die auf ihm befindlichen Probierstriche behutsam und ohne das geringste Ritzen durch Überfahren mit dem Schleif- oder Bimsstein entfernt werden. Der entstandene Schlamm ist sodann abzuspülen, der Stein mit einem geeigneten weichen Lappen, beispielsweise einem Leinwandlappen, trockenzureiben und einige Tropfen eines geeigneten dünnflüssigen Öles, beispielsweise reines Mandelöl, auf dessen Mitte aufzubringen. Das Öl ist mit der flachen Hand auf der Oberfläche des Steines zu verteilen und mit einem Lappen gleichmäßig zu verreiben. Überschüssiges Öl ist auf diese Weise zu entfernen. Der so vorbereitete Prüfstein ist an einem staubfreien Ort aufzubewahren. Auf verstaubten Steinen können keine verlässlichen Proben vorgenommen werden.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017556)
 
 ## § 5 Punzierungsverordnung
 § 5. (1) Als Goldprüfnadeln sind schmale, an Kupfer-, Messing- oder Bronzestreifen angelötete Lamellen oder Stifte aus Goldlegierungen zu verwenden, welche die in § 3 Punzierungsgesetz festgesetzten Feingehaltsgrade und die verschiedenen Legurverhältnisse des Kupfers und Silbers, insbesondere aber Mischungen in jenen Farben, die bei Goldgegenständen am gebräuchlichsten sind, darstellen. Sofern Prüfnadeln für bestimmte Legierungen nicht erhältlich sind, können auch Materialstücke dieser Zusammensetzung verwendet werden. Goldnadeln und diese Materialstücke sind sorgfältig rein zu halten.
 (2) Für die genaue Bestimmung des Feingehaltes eines Goldgegenstandes ist es erforderlich, dass die beiden Striche am Stein möglichst gleichfarbig sind, was nur dadurch erreicht werden kann, dass die mitgestrichene Prüfnadel die möglichst gleiche Legur wie der zu prüfende Gegenstand aufweist.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017557)
 
 ## § 6 Punzierungsverordnung
 § 6. (1) Zur Prüfung von Goldlegierungen sind folgende Probesäuren zu verwenden:
@@ -58,7 +58,7 @@ Medaillensäure (Abs. 4).
 - c) 50 Gewichtsteile destilliertes oder deionisiertes Wasser.
 (5) Bei der Vornahme der Prüfungen ist zu beachten, dass diese Probesäuren am besten bei Zimmertemperatur (etwa 20 ºCelsius) - bei höheren Temperaturen zu rasch, bei niedrigeren zu langsam - wirken. Um die kleinsten Unterschiede im Feingehalt feststellen zu können, darf die Einwirkung der auf den Probestrich aufgetragenen Säure nur langsam erfolgen. Zu schwache Probesäure ist durch Zusatz von Salpetersäure oder Probesäure für Gold mit dem Feingehalt 750 Tausendteile zu verstärken, zu starke durch Beisatz von destilliertem oder deionisiertem Wasser abzuschwächen.
 (6) Der chemische Reinheitsgrad aller zur Strichprobe verwendeten chemischen Reagenzien hat pro analysi zu sein. Die Probesäuren sind in dichten säurefesten Gefäßen, die zweckmäßigerweise eine Vorrichtung zum Auftragen der Säure haben sollten, beispielsweise Fläschchen mit eingeschliffenen gläsernen Tropfstöpseln, aufzubewahren und sorgfältig vor Verdunsten, Verunreinigung und längerer Einwirkung des direkten Sonnenlichtes zu schützen.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017558)
 
 ## § 7 Punzierungsverordnung
 § 7. (1) Bei Vornahme der Strichprobe ist folgendermaßen vorzugehen:
@@ -71,7 +71,7 @@ Version since 2001-04-01
 (2) Es ist von besonderer Wichtigkeit, den richtigen Zeitpunkt zu treffen, in dem die Unterschiede infolge der Säureeinwirkung am deutlichsten hervortreten, und dann die Probesäure von dem Stein sofort zu entfernen. Geschieht dies zu früh, so wird der Unterschied der Einwirkung bei verschiedenen Feingehalten zu wenig deutlich; geschieht es zu spät, so sind die Goldrückstände bereits zu dunkel und ihre Unterschiede treten zur Beurteilung des Feingehaltes daher zu wenig hervor. Je schwächer die Probesäure ist und je langsamer sie einwirkt, desto leichter und genauer kann der Zeitpunkt für ihre Entfernung vom Stein bestimmt werden und desto deutlicher wird ein allfälliger Unterschied zwischen den Strichen des Gegenstandes und der Nadel hervortreten; der Feingehalt kann auf diese Weise bis auf wenige Tausendteile bestimmt werden.
 (3) Auf dem Strich von vorwiegend silberhältigen Goldlegierungen bildet sich durch Einwirkung der chlorhältigen Probesäure ein weißer Niederschlag von Silberchlorid; dieser kann durch Auflösung mit einer 25%igen Ammoniaklösung (Dichte 0,91) und mehrmaligem vorsichtigem Abtupfen mit Saugpapier ohne Störung des Goldrückstandes entfernt werden. Für diese Ammoniaklösung gilt § 6 Abs. 6 sinngemäß.
 (4) Bei der Beurteilung des Feingehaltes ist zu berücksichtigen, dass bei gleichem Feingehalt und gleicher Zusammensetzung die Probestriche des Gegenstandes und der Nadel gleich stark angegriffen werden, weshalb auch die Goldrückstände gleich erscheinen. Ist jedoch der Probestrich mehr angegriffen, daher dessen Goldrückstand dunkler als jener der Striche der Nadel, so ist der Gegenstand geringhältiger, und zwar umso mehr, je deutlicher sich der Unterschied zeigt. Weiters ist in Betracht zu ziehen, dass zwei Goldsorten, die genau denselben Feingehalt besitzen, aber in der Legierung verschieden sind, von der Probesäure, je nachdem ob Silber oder Kupfer als Zusatz überwiegt, langsamer oder schneller angegriffen werden, so dass die gleiche feine Goldlegierung mit mehr Kupfer legiert fälschlich minderhältiger erscheinen wird, als jene, die vorwiegend Silber enthält. Andere Legierungsmetalle als Silber und Kupfer können eine Goldbestimmung durch die Strichprobe unmöglich machen.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017559)
 
 ## § 8 Punzierungsverordnung
 **b) Silberstrichprobe**
@@ -94,7 +94,7 @@ Version since 2001-04-01
 - c) 25 ml konzentrierte Essigsäure (Dichte 1,05).
 (7) Der § 6 Abs. 6 sowie § 7 Abs. 1 und Abs. 2 dritter Satz sind sinngemäß anzuwenden.
 (8) Bei Beurteilung des Feingehaltes ist zu berücksichtigen, dass die Kaliumdichromatlösung mit Silber einen blutroten Niederschlag von Silberchromat erzeugt, der umso dichter, sein Entstehen umso rascher und seine Farbenintensität umso größer ist, je feiner das legierte Silber ist. Die Savoie-Kienberger-Säure hingegen scheidet in einer Redoxreaktion Silber ab und löst die unedlen Metalle auf. Das abgeschiedene Silber bildet einen weißlichen Niederschlag, welcher umso deutlicher ist, je mehr unedle Bestandteile in der Silberlegierung vorhanden sind.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017560)
 
 ## § 9 Punzierungsverordnung
 **Andere Prüfverfahren**
@@ -115,11 +115,11 @@ Version since 2001-04-01
   - b) Volumetrische (potentiometrische) Methode unter Verwendung von Natriumchlorid oder Kaliumchlorid
 (Dokument ISO 13756: 1997)
   - c) Spektrometrische Methoden.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017561)
 
 ## § 10 Punzierungsverordnung
 § 10. Diese Verordnung tritt mit 1. April 2001 in Kraft.
-Version since 2001-04-01
+Version since 2001-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017562)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

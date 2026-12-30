@@ -36,7 +36,7 @@ IN DER ÜBERZEUGUNG, daß es unbedingt notwendig ist, eine friedliche, gerechte 
 - 12. WÜRDIGT die Bemühungen der Mitgliedstaaten, das System der Vereinten Nationen und der humanitären Organisationen um die Bereitstellung humanitärer Hilfe für die Opfer des Konflikts in Liberia und ERKLÄRT in dieser Hinsicht ERNEUT, daß er eine Erhöhung der humanitären Hilfe unterstützt;
 - 13. ERSUCHT den Generalsekretär, so bald wie möglich einen Bericht über die Durchführung dieser Resolution vorzulegen;
 - 14. BESCHLIESST, mit der Angelegenheit befaßt zu bleiben.
-Version since 1993-01-13
+Version since 1993-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014189)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Federal act, first published BGBl. I Nr. 75/2020. [in force today (official)](ht
 - 1. der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung,
 - 2. der Bundesministerin oder des Bundesministers für Digitalisierung und Wirtschaftsstandort sowie
 - 3. der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225040)
 
 ## § 2 FoFinaG
 **FTI-Pakt**
@@ -24,7 +24,7 @@ Version since 2020-07-25
 - 3. die Bundesministerin oder den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
 im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder dem Bundesminister für Finanzen.
 (3) Der von der Bundesregierung beschlossene FTI-Pakt ist zu veröffentlichen.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225041)
 
 ## § 3 FoFinaG
 **Zentrale Forschungs- und Forschungsförderungseinrichtungen**
@@ -44,7 +44,7 @@ Version since 2020-07-25
 - 5. die Österreichische Forschungsförderungsgesellschaft mbH gemäß § 1 des Forschungsförderungsgesellschaftsgesetzes (FFGG), BGBl. I Nr. 73/2004 sowie
 (3) Gemeinsam werden die zentralen Forschungs- und Forschungsförderungseinrichtungen gemäß Abs. 1 und 2 als „zentrale Einrichtungen“ bezeichnet.
 (4) Für die Durchführung und Abwicklung von Forschungsförderung gemäß § 1 Abs. 2 hat sich der Bund der zentralen Forschungsförderungseinrichtungen gemäß Abs. 2 zu bedienen (Kontrahierungszwang).
-Version since 2023-01-01 (BGBl. I Nr. 60/2022)
+Version since 2023-01-01 (BGBl. I Nr. 60/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243364)
 
 ## § 4 FoFinaG
 **Finanzierung**
@@ -55,7 +55,7 @@ Version since 2023-01-01 (BGBl. I Nr. 60/2022)
 zu berücksichtigen. Bestehende gesellschaftsrechtliche und haushaltsrechtliche Steuerungsbefugnisse sowie Aufsichtsrechte bleiben unberührt.
 (2) Die für die zentralen Einrichtungen zur Verfügung stehenden und zuvor im jeweiligen Bundesfinanzrahmengesetz in den Untergliederungen gemäß § 1 Abs. 2 beschlossenen Budgetmittel dürfen innerhalb einer Leistungs- und Finanzierungsperiode (§ 5 Abs. 4) nicht gekürzt werden.
 (3) Das Kürzungsverbot des Abs. 2 gilt auch für sonstige Forschungsfinanzierung in den für Forschung vorgesehenen Untergliederungen gemäß § 1 Abs. 2.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225043)
 
 ## § 5 FoFinaG
 **Leistungs- und Finanzierungsvereinbarungen**
@@ -71,7 +71,7 @@ abzuschließen; hiebei ist § 60 Abs. 5 zweiter Satz des Bundeshaushaltsgesetzes
 (7) Zur Herstellung des Einvernehmens mit der Bundesministerin oder dem Bundesminister für Finanzen gemäß § 60 BHG 2013 sind dieser oder diesem die Entwürfe der Leistungs- und Finanzierungsvereinbarungen bis 1. September des dritten Jahres der laufenden Leistungs- und Finanzierungsperiode vorzulegen.
 (8) Wesentliche Änderungen von Leistungs- oder Finanzierungsvereinbarungen dürfen nur im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen vorgenommen werden. Finanzielle Mehrerfordernisse sind jedenfalls wesentliche Änderungen.
 (9) Bei nicht zeitgerechtem Abschluss einer neuen Leistungs- oder Finanzierungsvereinbarung gelten die Bestimmungen für das letzte Jahr der aktuellen Leistungs- und Finanzierungsperiode bis zum Beschluss der neuen Leistungs- oder Finanzierungsvereinbarung weiter, höchstens jedoch für sechs Monate. Neue Förderungszusagen in diesem Zeitraum bedürfen der Zustimmung der jeweils zuständigen Bundesministerin oder des jeweils zuständigen Bundesministers im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225044)
 
 ## § 6 FoFinaG
 **Mindestinhalte von Leistungsvereinbarungen**
@@ -89,7 +89,7 @@ Version since 2020-07-25
 - 7. Möglichkeiten der Änderung und Auflösung der Leistungsvereinbarung;
 - 8. Indikatoren, anhand derer die Erreichung der Ziele und Wirkungen der Leistungsvereinbarung gemessen werden kann;
 - 9. Regelungen zur Umsetzung der Verpflichtungen gemäß § 8 Abs. 4 und 5.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225045)
 
 ## § 7 FoFinaG
 **Mindestinhalte von Finanzierungsvereinbarungen**
@@ -112,7 +112,7 @@ Version since 2020-07-25
 - 11. Möglichkeiten der Änderung und Auflösung der Finanzierungsvereinbarung;
 - 12. Indikatoren, anhand derer die Erreichung der Ziele und Wirkungen der jeweiligen Finanzierungsvereinbarung gemessen werden kann;
 - 13. Regelungen zur Umsetzung der Verpflichtungen gemäß § 8 Abs. 4 und 5.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225046)
 
 ## § 8 FoFinaG
 **Monitoring und Evaluierung**
@@ -121,13 +121,13 @@ Version since 2020-07-25
 (3) Evaluierungen gemäß § 18 BHG 2013 von Leistungs- und Finanzierungsvereinbarungen (§§ 5 ff) haben jeweils begründete Schlussempfehlungen über die Umsetzung der Inhalte gemäß den §§ 6 und 7 sowie identifizierte Verbesserungspotenziale zu enthalten.
 (4) Die zentralen Einrichtungen (§ 3) sind gegenüber den gemäß § 5 Abs. 1 zuständigen Bundesministerinnen und Bundesministern zur Bereitstellung und Aufbereitung der Daten zur Einhaltung gesetzlicher Vorgaben, insbesondere für haushaltsrechtliche Verpflichtungen im Rahmen der wirkungsorientierten Verwaltung, sowie für die Erstellung von wissenschaftlichen Analysen und Durchführung wissenschaftlicher Evaluierungsmaßnahmen verpflichtet.
 (5) Die zentralen Einrichtungen haben ein geeignetes Monitoringsystem einzurichten.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225047)
 
 ## § 9 FoFinaG
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 3 Abs. 1 Z 1a, 2a und 4, § 10 Abs. 2 Z 2 sowie § 11 Z 1 in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeit tritt § 3 Abs. 1 Z 5 mit Ablauf des 31. Dezember 2022 außer Kraft.
-Version since 2022-04-15
+Version since 2022-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243365)
 
 ## § 10 FoFinaG
 **Übergangs- und Schlussbestimmungen**
@@ -144,7 +144,7 @@ Version since 2022-04-15
   - b. für das erste Jahr die bisherige vertragliche Beziehung zum Bund (Rahmenförderungsvertrag 2019/20, Abwicklungsvertrag 2019/20) zu verlängern und diese für das erste Jahr der dreijährigen Finanzierungsvereinbarung zu berücksichtigen;
 - 6. mit der Österreichische Forschungsförderungsgesellschaft mbH (§ 3 Abs. 2 Z 5) durch die Bundesministerin oder den Bundesminister für Digitalisierung und Wirtschaftsstandort und durch die Bundesministerin oder den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis zum Ablauf des 31. Dezember 2021 jeweils eine Finanzierungsvereinbarung abzuschließen und für das erste Jahr der dreijährigen Finanzierungsvereinbarung jeweils eine Gesamtbeauftragung zu erstellen, die für das erste Jahr der dreijährigen Finanzierungsvereinbarung zu berücksichtigen ist, wobei § 60 Abs. 5 zweiter Satz BHG 2013 anzuwenden ist.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-01-01 (BGBl. I Nr. 60/2022)
+Version since 2023-01-01 (BGBl. I Nr. 60/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243366)
 
 ## § 11 FoFinaG
 **Vollziehung**
@@ -156,7 +156,7 @@ Version since 2023-01-01 (BGBl. I Nr. 60/2022)
 - 5. hinsichtlich des § 4 Abs. 2 und 3 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort, die Bundesministerin oder Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und die Bundesministerin oder der Bundesminister für Finanzen im eigenen Wirkungsbereich,
 - 6. hinsichtlich des § 5 Abs. 7 bis 9 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort und die Bundesministerin oder Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jeweils im eigenen Wirkungsbereich im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen sowie
 - 7. hinsichtlich der übrigen Bestimmungen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort und die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in seinem oder ihrem Wirkungsbereich.
-Version since 2023-01-01 (BGBl. I Nr. 60/2022)
+Version since 2023-01-01 (BGBl. I Nr. 60/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243367)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

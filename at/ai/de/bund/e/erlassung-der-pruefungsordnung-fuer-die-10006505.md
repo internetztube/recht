@@ -13,7 +13,7 @@ Ordinance, first published BGBl. Nr. 214/1976. [in force today (official)](https
 - b) Fachzeichnen.
 Die Prüfung in den Gegenständen a) und b) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1976-06-01
+Version since 1976-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071310)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Schuhmacher
 **Durchführung der praktischen Prüfung**
@@ -32,7 +32,7 @@ Ausputzen mit Hand oder Maschine.
 (7) Für die Bewertung im Gegenstand „Prüfarbeit“ sind folgende Kriterien maßgebend:
 Sauberkeit der Ausführung,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit, fachgerechtes Verhalten bei der Ausführung der Prüfarbeit.
-Version since 1976-06-01
+Version since 1976-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071311)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Schuhmacher
 **Durchführung der theoretischen Prüfung**
@@ -47,14 +47,14 @@ Anatomie des Fußes.
 (6) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
 (7) Die Prüfung im Gegenstand „Fachzeichnen“ hat die Anfertigung der Zeichnung von einem Teilstück eines Schuhes nach Angabe zu umfassen.
 (8) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
-Version since 1976-06-01
+Version since 1976-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071312)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Schuhmacher
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als zwei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1976-06-01
+Version since 1976-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071313)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Schuhmacher
 **Zusatzprüfung**
@@ -62,14 +62,14 @@ Version since 1976-06-01
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Oberteilherrichter kann eine Zusatzprüfung im Lehrberuf Schuhmacher abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
 (4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
-Version since 1982-04-27 (BGBl. Nr. 183/1982)
+Version since 1982-04-27 (BGBl. Nr. 183/1982), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12073391)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Schuhmacher
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Schuhmacher ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Juni 1976 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 1. Juni 1976 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben, und die bis 31. Dezember 1976 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Jänner 1977 in Kraft.
-Version since 1976-06-01
+Version since 1976-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071314)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -19,7 +19,7 @@ Ordinance, first published BGBl. Nr. 507/1979. [in force today (official)](https
 - 11. Entsendung von Angehörigen der Gebietsbauleitung zur Mitwirkung als Sachverständige gemäß § 173 des Forstgesetzes 1975, Beratungstätigkeit;
 - 12. Mitwirkung bei Einsätzen im Falle von Wildbach- und Lawinenkatastrophen;
 - 13. Abwicklung des Geschäftsverkehrs im Rahmen der Durchführung der Aufgaben der Gebietsbauleitung.
-Version since 2026-06-23 (BGBl. II Nr. 148/2026)
+Version since 2026-06-23 (BGBl. II Nr. 148/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278595)
 
 ## § 2 WLV-AufgabenV
 § 2. Der Sektion obliegen innerhalb ihres örtlichen Zuständigkeitsbereiches folgende Aufgaben:
@@ -33,7 +33,7 @@ Version since 2026-06-23 (BGBl. II Nr. 148/2026)
 - 8. Verwaltung der finanziellen Mittel;
 - 9. Mitwirkung bei Einsätzen im Falle von Wildbach- und Lawinenkatastrophen;
 - 10. Abwicklung des Geschäftsverkehrs im Rahmen der Durchführung der Aufgaben der Sektion.
-Version since 1979-12-21
+Version since 1979-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132771)
 
 ## § 3 WLV-AufgabenV
 **II. ABSCHNITT**
@@ -53,7 +53,7 @@ Version since 1979-12-21
 (2) Das Bundesministerium kann sich bei der Erfüllung der Aufgaben gemäß Abs. 1 nachstehender, jeweils einer Sektion im Sinne des § 2 zugeordneter Kompetenzzentren bedienen:
 - 1. Strategischer Fachzentren, insbesondere für die Fachgebiete Geologie, Schnee und Lawinen, Wildbachprozesse, Naturgefahreninformation und Wissensmanagement, Monitoring sowie Schutzwald;
 - 2. Zentraler Dienste, insbesondere für die Fachgebiete digitale Infrastruktur sowie Rechnungswesen und Lohnverrechnung.
-Version since 2026-06-23 (BGBl. II Nr. 148/2026)
+Version since 2026-06-23 (BGBl. II Nr. 148/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278596)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

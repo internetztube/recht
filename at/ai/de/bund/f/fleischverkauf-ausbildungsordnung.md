@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 189/2000. [in force today (official)](ht
 Lehrberuf Fleischverkauf
 § 1. (1) Der Lehrberuf Fleischverkauf ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fleischverkäufer/Fleischverkäuferin) zu bezeichnen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008459)
 
 ## § 2 Fleischverkauf-Ausbildungsordnung
 Berufsprofil
@@ -22,7 +22,7 @@ Berufsprofil
 - 9. Fleisch und Fleischwaren aufschneiden, Platten legen und Garnierungsarbeiten,
 - 10. Kalte und warme Imbisse herstellen,
 - 11. Bei Maßnahmen in der Lebensmittelhygiene mitwirken.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008460)
 
 ## § 3 Fleischverkauf-Ausbildungsordnung
 Berufsbild
@@ -143,7 +143,7 @@ der Gewinnung von Fleisch und der Erzeugung von Fleischwaren
 und aller den Beruf betreffenden Gesetze und Verordnungen
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008461)
 
 ## § 4 Fleischverkauf-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -152,7 +152,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Fachkunde und Angewandte Mathematik.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat die Erreichung des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008462)
 
 ## § 5 Fleischverkauf-Ausbildungsordnung
 Praktische Prüfung
@@ -167,7 +167,7 @@ Prüfarbeit
 - 1. fachgerechtes Ausführen,
 - 2. Maßhaltigkeit und Hygiene,
 - 3. Verwenden der richtigen Werkzeuge, Geräte und Maschinen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008463)
 
 ## § 6 Fleischverkauf-Ausbildungsordnung
 Fachgespräch
@@ -175,7 +175,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter der Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Fragen über Betriebshygiene, Veterinärwesen, Lebensmittelrecht, Berufskrankheiten, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008464)
 
 ## § 7 Fleischverkauf-Ausbildungsordnung
 Theoretische Prüfung
@@ -184,7 +184,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008465)
 
 ## § 8 Fleischverkauf-Ausbildungsordnung
 Fachkunde
@@ -197,7 +197,7 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form erfolgen. In diesem Fall sind aus jedem Bereich vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008466)
 
 ## § 9 Fleischverkauf-Ausbildungsordnung
 Angewandte Mathematik
@@ -209,19 +209,19 @@ Angewandte Mathematik
 (2) Das Verwenden von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008467)
 
 ## § 10 Fleischverkauf-Ausbildungsordnung
 Wiederholungsprüfung
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzulegen, wann innerhalb des Zeitraums von drei bis sechs Monaten nach der nicht bestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als zwei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nicht bestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008468)
 
 ## § 12 Fleischverkauf-Ausbildungsordnung
 Übergangsbestimmungen
 § 12. Die Lehrzeiten, die in einem Fleischerbetrieb im Lehrberuf Einzelhandelskaufmann oder im Lehrberuf Fleischer gemäß den Ausbildungsvorschriften für den Lehrberuf Fleischer, BGBl. Nr. 431/1972, in der Fassung der Verordnung BGBl. Nr. 15/1980 zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Fleischverkauf im vollen Ausmaß anzurechnen.
-Version since 2000-07-01
+Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008470)
 Decisions (1 of 1):
 - [OGH 10ObS402/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2003/01/JJT_20030114_OGH0002_010OBS00402_02V0000_000.md) 2003-01-14: Schließlich bestimme § 12 der Fleischverkauf-Ausbildungsordnung, dass Lehrzeiten, die (ua) in einem Fleischerbetrieb im Lehrberuf Einzelhandelskaufmann zurückgelegt worden seien, auf die Lehrzeit im Lehrberuf Fleischverkauf im vollen Ausmaß anzurechnen seien.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fleischverkauf-Ausbildungsordnung%20%C2%A712)

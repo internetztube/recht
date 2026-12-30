@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 97/2015. [in force today (official)](htt
 ## § 1 kVU-KAV
 **Anwendungsbereich**
 § 1. Diese Verordnung gilt für kleine Versicherungsunternehmen gemäß § 5 Z 3 VAG 2016.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170179)
 
 ## § 2 kVU-KAV
 **Grundsätze der Kapitalanlage**
@@ -14,7 +14,7 @@ Version since 2016-01-01
 (3) Wertpapiere dürfen nur herangezogen werden, wenn der Verwahrer auf jedes Aufrechnungs- und Zurückbehaltungsrecht schriftlich verzichtet hat und die Haftung des Verwahrers oder des Zwischenverwahrers für das Verschulden von Drittverwahrern vertraglich weder beschränkt noch ausgeschlossen ist. Wertpapiere sind bei einem Kredit- oder Finanzinstitut, welches in einem OECD-Mitgliedstaat gemäß § 5 Z 11 VAG 2016 zum Betrieb des Depotgeschäftes berechtigt ist (Verwahrer), zu hinterlegen, wobei sicherzustellen ist, dass die jeweils hinterlegten Wertpapiere beim Verwahrer ein Sondervermögen darstellen, das im Falle eines Konkursverfahrens des Verwahrers eine Sondermasse bildet.
 (4) Vermögenswerte gemäß Abs. 1 dürfen nur dann herangezogen werden, wenn sichergestellt ist, dass Tilgungen und Rücklösungen auf ein Bankkonto, für das die Bank gegenüber dem kleinen Versicherungsunternehmen auf jedes Aufrechnungs- und Zurückbehaltungsrecht schriftlich verzichtet hat, eingehen.
 (5) Vermögenswerte, sofern sie keiner Depotpflicht unterliegen, sind ausreichend sicher zu verwahren.
-Version since 2017-12-07 (BGBl. II Nr. 356/2017)
+Version since 2017-12-07 (BGBl. II Nr. 356/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199418)
 
 ## § 3 kVU-KAV
 **Geeignete Vermögenswerte**
@@ -46,7 +46,7 @@ Nicht für die Kapitalanlage geeignet sind strukturierte Schuldverschreibungen, 
   - b) zur Kostenreduktion;
   - c) zur Ertragssteigerung, wenn der vorhandene Wertpapierbestand zur Erzielung von Zusatzerträgen genutzt wird.
 Zudem haben kleine Versicherungsunternehmen jederzeit in der Lage zu sein, den Zusammenhang zwischen dem derivativen Finanzinstrument und dem betreffenden Vermögenswert in entsprechenden Volumina über die gesamte Halteperiode nachzuweisen.
-Version since 2017-12-07 (BGBl. II Nr. 356/2017)
+Version since 2017-12-07 (BGBl. II Nr. 356/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199419)
 
 ## § 4 kVU-KAV
 **Kapitalanlagegrenzen**
@@ -72,13 +72,13 @@ Version since 2017-12-07 (BGBl. II Nr. 356/2017)
   - d) Darlehen und liegenschaftsgleiche Rechte gemäß § 3 Abs. 1 Z 4 lit. c;
 - 4. bis zu 50% insgesamt: Schuldverschreibungen gemäß § 3 Abs. 1 Z 1 lit. b und Darlehen gemäß § 3 Abs. 1 Z 4 lit. a und b.
 (3) Bei kurzfristigen Überschreitungen der in den Abs. 1 und 2 normierten Kapitalanlagegrenzen durch marktbedingte Wertschwankungen, Schadenszahlungen oder Prämieneinnahmen im Ausmaß von bis zu 10% vom Grenzwert kann von sofortigen Maßnahmen abgesehen werden, sofern zeitnah eine erneute Einhaltung der Kapitalanlagegrenzen erreicht werden kann.
-Version since 2017-12-07 (BGBl. II Nr. 356/2017)
+Version since 2017-12-07 (BGBl. II Nr. 356/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199420)
 
 ## § 5 kVU-KAV
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) § 2 Abs. 3, § 3 Abs. 1 und § 4 in der Fassung der Verordnung BGBl. II Nr. 356/2017 treten mit dem der Kundmachung folgenden Tag in Kraft. Die in § 3 Abs. 1 Z 1 lit. b und § 3 Abs. 1 Z 2 lit. a enthaltenen Verweise auf § 1 Z 2 und § 107 Abs. 5 Z 2 BörseG 2018 sind vor Ablauf des 2. Jänner 2018 jeweils als Verweis auf § 1 Abs. 2 des Börsegesetzes 1989 (BörseG), BGBl. Nr. 555/1989, zu lesen.
-Version since 2017-12-07 (BGBl. II Nr. 356/2017)
+Version since 2017-12-07 (BGBl. II Nr. 356/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199421)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

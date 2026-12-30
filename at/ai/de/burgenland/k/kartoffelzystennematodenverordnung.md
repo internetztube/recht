@@ -9,7 +9,7 @@ Diese Verordnung regelt Maßnahmen gegen die Schadorganismen Globodera pallida (
 - 1. deren Verbreitung festzustellen,
 - 2. ihre Ausbreitung zu verhindern und
 - 3. sie zu bekämpfen.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010485)
 
 ## § 2 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 2**
@@ -25,7 +25,7 @@ Im Sinne dieser Verordnung bezeichnet der Ausdruck
 - 6. Anpflanzen: jede Maßnahme des Ein- oder Anbringens von Pflanzen, um ihr späteres Wachstum oder ihre spätere Fortpflanzung/Vermehrung zu gewährleisten;
 - 7. Pflanzgut: Pflanzen oder Teile von Pflanzen, die zum Anpflanzen bestimmt sind;
 - 8. Pflanzkartoffeln: Knollen oder Teile der Art Solanum tuberosum L. (Kartoffel), die zur Erzeugung von Kartoffeln zum Anpflanzen bestimmt sind.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010486)
 
 ## § 3 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 3**
@@ -50,7 +50,7 @@ anpflanzen oder lagern wollen. Der Pflanzenschutzdienst des Landes hat eine amtl
 (10) Wird bei einer Untersuchung ein Befall mit Kartoffelzystennematoden festgestellt, ist
 - 1. das betroffene Feld vom Pflanzenschutzdienst des Landes im amtlichen Verzeichnis als befallen auszuweisen und der Bezirksverwaltungsbehörde zu melden und
 - 2. von der Bezirksverwaltungsbehörde der Befall mit Bescheid festzustellen.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010487)
 
 ## § 4 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 4**
@@ -61,7 +61,7 @@ Version since 2010-08-11
 (4) Wird bei einer Erhebung der Befall mit Kartoffelzystennematoden festgestellt, ist
 - 1. das betroffene Feld vom Pflanzenschutzdienst des Landes im amtlichen Verzeichnis als befallen auszuweisen und der Bezirksverwaltungsbehörde zu melden und
 - 2. von der Bezirksverwaltungsbehörde der Befall mit Bescheid festzustellen.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010488)
 
 ## § 5 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 5**
@@ -72,7 +72,7 @@ Version since 2010-08-11
 - 1. das betroffene Feld vom Pflanzenschutzdienst des Landes im amtlichen Verzeichnis als befallen auszuweisen und der Bezirksverwaltungsbehörde zu melden und
 - 2. von der Bezirksverwaltungsbehörde der Befall mit Bescheid festzustellen.
 (4) Der Pflanzenschutzdienst des Landes hat einen nach Abs. 3 oder nach § 3 Abs. 10 und § 4 Abs. 4 festgestellten Befall dem Bundesamt für Ernährungssicherheit zur Feststellung einer möglichen Verringerung oder Veränderung der Wirksamkeit einer resistenten Kartoffelsorte zu melden.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010489)
 
 ## § 6 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 6**
@@ -88,7 +88,7 @@ Version since 2010-08-11
 - 4. gegebenenfalls weitere Maßnahmen zur Verhinderung der Verbreitung von Kartoffelzystennematoden
 umfasst.
 (3) Das nach Abs. 2 erarbeitete Programm ist der Landesregierung, der Europäischen Kommission und den anderen EU-Mitgliedstaaten in schriftlicher Form zu übermitteln.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010490)
 
 ## § 7 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 7**
@@ -98,7 +98,7 @@ Version since 2010-08-11
 (3) Zur industriellen Verarbeitung oder Sortierung bestimmte Industrie- und Speisekartoffeln, die erstinstanzlich für kontaminiert erklärt wurden, sind amtlich anerkannten Maßnahmen gemäß Anlage 3 Abschnitt III lit. B zu unterziehen.
 (4) In Anlage 1 Z 2 aufgeführte Pflanzen, die erstinstanzlich für kontaminiert erklärt wurden, dürfen nur angepflanzt werden, wenn sie den amtlich anerkannten Maßnahmen gemäß Anlage 3 Abschnitt III lit. A unterzogen wurden, so dass sie nicht mehr kontaminiert sind.
 (5) Die Kosten der Maßnahmen nach Abs. 2 und 3 sind von der Person zu tragen, in deren Eigentum, Fruchtgenuss oder Pacht sich die betroffenen Pflanzen zum Zeitpunkt der Kontaminationserklärung (Abs. 1) befinden.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010491)
 
 ## § 8 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 8**
@@ -107,26 +107,26 @@ Version since 2010-08-11
 - 1. der Pflanzenschutzdienst des Landes das in § 3 Abs. 9 und 10 und § 4 Abs. 3 genannte amtliche Verzeichnis zu aktualisieren und
 - 2. die Bezirksverwaltungsbehörde die Feststellung des Befalls aufzuheben.
 (2) Die Kosten der Untersuchungen nach Abs. 1 sind von der Person zu tragen, in deren Eigentum, Fruchtgenuss oder Pacht sich die betroffene Grundfläche befindet.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010492)
 
 ## § 9 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 9**
 **Züchtung und Haltung**
 Das Züchten und Halten von Kartoffelzystennematoden sowie das Arbeiten mit diesen Schadorganismen ist verboten.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010493)
 
 ## § 10 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 10**
 **Umsetzungshinweis**
 Durch diese Verordnung wird die Richtlinie 2007/33/EG zur Bekämpfung von Kartoffelnematoden und zur Aufhebung der Richtlinie 69/465/EWG, ABl. Nr. L 156 vom 16.06.2007 S. 12, umgesetzt.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010494)
 
 ## § 11 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 11**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung betreffend den Schutz von Kulturpflanzen gegen Kartoffelnematoden, LGBl. Nr. 29/1997, außer Kraft.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010495)
 
 ## Anl. 1 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **Anlage 1**
@@ -151,7 +151,7 @@ Version since 2010-08-11
     - - Lilium spp. (Lilie),
     - - Narcissus L. (Narzisse),
     - - Tulipa L. (Tulpe).
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010496)
 
 ## Anl. 2 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **Anlage 2**
@@ -178,7 +178,7 @@ Die Ergebnisse anderer amtlicher Untersuchungen, die vor dem 1. Juli 2010 durchg
   - b) im Falle des verringerten Probenvolumens nach Z 3 werden die Proben von den ersten 4 ha unter Zugrundelegung des in dieser Ziffer genannten Probenvolumens genommen; für jeden weiteren Hektar kann das Probenvolumen jedoch weiter bis auf ein Minimum von 200 ml Erde je Hektar verringert werden.
 - 5. Bei den nachfolgenden amtlichen Untersuchungen gemäß § 3 Abs. 1 kann das reduzierte Probenvolumen gemäß den Z 3 und 4 so lange beibehalten werden, bis auf dem betreffenden Feld Kartoffelzystennematoden nachgewiesen werden.
 - 6. In allen Fällen ist ein Mindestvolumen der Bodenprobe von 100 ml Erde je Feld einzuhalten.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010497)
 
 ## Anl. 3 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **Anlage 3**
@@ -196,7 +196,7 @@ Die amtlichen Erhebungen gemäß § 4 Abs. 1 werden auf mindestens 0,5 % der Anb
 - A. Bei den amtlich anerkannten Maßnahmen gemäß § 3 Abs. 6 Z 3, § 6 Abs. 1 Z 3, § 7 Abs. 4 sowie gemäß Anlage 1 Z 2 b handelt es sich um die Entfernung der Erde durch Waschen oder Bürsten, bis die Pflanzen praktisch frei von Erde sind, so dass kein erkennbares Risiko einer Ausbreitung der Kartoffelzystennematoden besteht.
 - B. Bei den amtlich anerkannten Maßnahmen gemäß § 7 Abs. 3 handelt es sich um die Lieferung an einen Verarbeitungs- und Sortierbetrieb mit geeigneten und amtlich anerkannten Abfallbeseitigungsverfahren, bei dem nachweislich kein Risiko einer Ausbreitung der Kartoffelzystennematoden besteht. Ein Abfallbeseitigungsverfahren ist dann geeignet, wenn das Abwaschwasser mindestens eine Stunde lang auf mindestens 70°C erhitzt ist.
 - C. Bei den amtlich anerkannten Maßnahmen gemäß § 8 Abs. 1 handelt es sich um eine erneute amtliche Probenahme von dem Feld, auf dem gemäß § 3 Abs. 10, § 4 Abs. 4 oder § 5 Abs. 4 der Befall mit Kartoffelzystennematoden festgestellt wurde, sowie Tests mit einer der in Anlage 2 genannten Methoden frühestens sechs Jahre nach dem bestätigten Auftreten von Kartoffelzystennematoden oder nach dem letzten Kartoffelanbau. Dieser Zeitraum reduziert sich auf drei Jahre, wenn ein amtliches Bekämpfungsprogramm nach § 6 Abs. 3 vorliegt.
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010498)
 
 ## Anl. 4 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **Anlage 4**
@@ -212,7 +212,7 @@ Der Grad der Anfälligkeit von Kartoffeln für Kartoffelzystennematoden (§ 6 Ab
 | 25,1 - 50 | 3 |
 | 50,1 - 100 | 2 |
 | 100 | 1 |
-Version since 2010-08-11
+Version since 2010-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010499)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

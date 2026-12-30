@@ -11,7 +11,7 @@ Der Geländestreifen gemäß § 3 Abs. 2 leg. cit. für den Verlauf der neu herz
 - 1. Für die Verbindungsstrecke von der West- zur Südbahn von km 1,50 bis 8,75 im Sinne der Kilometrierung links der Bahn 25 m und rechts der Bahn 60 m.
 - 2. Für den Anschluß an die Neubaustrecke Wien St. Pölten von km 10,15 bis km 11,93 beidseits 75 m.
 - 3. Für die Gütergleisverbindung zur Donauländebahn von km 6,50 bis km 7,25 beidseits 40 m.
-Version since 1993-12-04
+Version since 1993-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081701)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

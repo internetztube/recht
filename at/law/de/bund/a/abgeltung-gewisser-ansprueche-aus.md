@@ -4,6 +4,8 @@ short: "Abgeltung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirt
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 319/1963"
 source_id: "10000380"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000380"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

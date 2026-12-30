@@ -11,7 +11,7 @@ Die derzeit zum Gebiete der Gemeinde Gols gehörigen, im bücherlichen Eigentum 
 | Nr. 9578/2 | Weide | „ | 2 Joch | 468 | „ |
 | Nr. 9578/3 | Weingarten | „ | - | 680 | „ |
 Einlagezahl 1160 des Grundbuches Gols, werden dem Gemeindegebiet Podersdorf einverleibt.
-Version since 1935-02-15
+Version since 1935-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006449)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

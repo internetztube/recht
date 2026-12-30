@@ -4,6 +4,8 @@ short: "Festsetzung des Lehrlingseinkommens für kaufmännische Lehrlinge bei Dr
 type: "verordnungen"
 first_published: "BGBl. II Nr. 133/2026"
 source_id: "20013187"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013187"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

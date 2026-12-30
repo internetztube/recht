@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 56/2010. [in force today (official)](https:
 **§1**
 **Anwendungsbereich**
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes2001 (Bgld. BSchG2001).
-Version since 2010-10-30
+Version since 2010-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010674)
 
 ## § 2 Bgld. L-Bau-V 2010
 **§ 2**
@@ -35,7 +35,7 @@ treten,
 - 18. im § 156 Abs. 2 BauV die Wortfolge „oder entsprechend den dem Arbeitgeber von der Behörde vorgeschriebenen Bedingungen und Auflagen sowie den erteilten Aufträgen“ entfällt,
 - 19. im § 159 Abs. 1 BauV an die Stelle der Wortfolge „der mit Bescheid vorgeschriebenen Bedingungen und Auflagen sowie der erteilten Aufträge“ die Wortfolge „der von der Dienstgeberin oder vom Dienstgeber erteilten besonderen Anordnungen und Aufträge“ tritt.
 (2) Verweisungen auf die Bauarbeiterschutzverordnung beziehen sich auf die im Abs. 1 angeführte Fassung.
-Version since 2022-06-30 (LGBl. Nr. 45/2022)
+Version since 2022-06-30 (LGBl. Nr. 45/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024759)
 
 ## § 3 Bgld. L-Bau-V 2010
 **§ 3**
@@ -44,7 +44,7 @@ Version since 2022-06-30 (LGBl. Nr. 45/2022)
 (2) Auf die Anforderungen an die Beschaffenheit elektrischer Anlagen und elektrischer Betriebsmittel in den Dienststellen, auswärtigen Arbeitsstellen und auf Baustellen des Landes, der Gemeinden und der Gemeindeverbände sind die §§ 2 bis 15 der Elektroschutzverordnung 2012 - ESV 2012, BGBl. II Nr. 33/2012, mit der Maßgabe anzuwenden, dass
 - 1. an die Stelle des Wortes „Arbeitgeber/innen“ jeweils das Wort „Dienstgeberinnen oder Dienstgeber“ in der jeweils grammatikalisch richtigen Form und an die Stelle des Wortes „Arbeitnehmer/innen“ jeweils das Wort „Bedienstete“ in der jeweils grammatikalisch richtigen Form treten, und
 - 2. in § 9 Abs. 3 und 4 an die Stelle der Wortfolge „die Behörde“ jeweils die Wortfolge „die Dienstgeberin oder der Dienstgeber“ und an die Stelle des Wortes „vorzuschreiben“ jeweils das Wort „anzuordnen“ treten.
-Version since 2022-06-30 (LGBl. Nr. 45/2022)
+Version since 2022-06-30 (LGBl. Nr. 45/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024760)
 
 ## § 4 Bgld. L-Bau-V 2010
 **§ 4**
@@ -54,14 +54,14 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 - 2. Richtlinie 2009/104/EG über Mindestvorschriften für Sicherheit und Gesundheitsschutz bei Benutzung von Arbeitsmitteln durch Arbeitnehmer bei der Arbeit (Zweite Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 260 vom 03.10.2009 S. 5,
 - 3. Richtlinie 89/656/EWG über Mindestvorschriften für Sicherheit und Gesundheitsschutz bei Benutzung persönlicher Schutzausrüstungen durch Arbeitnehmer bei der Arbeit (Dritte Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 393 vom 30.12.1989 S. 18, in der Fassung der Richtlinie 2019/1832/EU, ABl. Nr. L 279 vom 31.10.2019 S. 35, und
 - 4. Richtlinie 92/57/EWG über die auf zeitlich begrenzte oder ortsveränderliche Baustellen anzuwendenden Mindestvorschriften für die Sicherheit und den Gesundheitsschutz (Achte Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 245 vom 26.08.1992 S. 6, in der Fassung der Richtlinie 2007/30/EG, ABl. Nr. L 165 vom 27.06.2007 S. 21.
-Version since 2022-06-30 (LGBl. Nr. 45/2022)
+Version since 2022-06-30 (LGBl. Nr. 45/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024761)
 
 ## § 5 Bgld. L-Bau-V 2010
 **§ 5**
 **Außerkrafttreten**
 (1) Mit dem Zeitpunkt des Inkrafttretens dieser Verordnung tritt die Burgenländische Landesbauarbeitenschutzverordnung - Bgld. L-Bau-V, LGBl. Nr. 66/2007, außer Kraft.
 (2) § 2 Abs. 1, § 3 Abs. 2 und § 4 Z 3 in der Fassung der Verordnung LGBl. Nr. 45/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-06-30 (LGBl. Nr. 45/2022)
+Version since 2022-06-30 (LGBl. Nr. 45/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024762)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

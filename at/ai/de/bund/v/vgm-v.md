@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 192/2017. [in force today (official)](ht
 ## § 1 VGM-V
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Bestimmung der bestätigten Bruttomasse (§ 1 Z 11 Seeschifffahrts-Erfüllungsgesetz – SSEG, BGBl. Nr. 387/1996, zuletzt geändert durch BGBl. I Nr. 14/2017) von Seefrachtcontainern (§ 1 Z 9 SSEG) auf österreichischem Staatsgebiet.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194994)
 
 ## § 2 VGM-V
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2017-07-20
 - 4. „Ladungsgegenstand“: alle Güter, Waren, Handelsartikel, Flüssigkeiten, Gase, Feststoffe und Gegenstände jeder Art, die aufgrund eines Beförderungsvertrages in Seefrachtcontainern befördert werden;
 - 5. „Beförderungsvertrag“: Vertrag, bei dem eine Reederei gegen Bezahlung von Frachtkosten Güter von einem Ort zu einem anderen befördert und der als Seefrachtbrief, Konnossement oder multimodales Transportdokument abgeschlossen oder nachgewiesen werden kann;
 - 6. „Beförderungspapier“: Dokument, mit dem der Befrachter (§ 1 Z 10 SSEG) die bestätigte Bruttomasse des beladenen Seefrachtcontainers mitteilt und welches Bestandteil der Versandanweisungen an die Reederei sein oder eine getrennte Mitteilung darstellen kann (zB eine Erklärung einschließlich einer Wiegebescheinigung einer Wiegestation).
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194995)
 
 ## § 3 VGM-V
 **Bestimmungsmethoden und Toleranzen**
@@ -27,14 +27,14 @@ Version since 2017-07-20
 (3) Als Toleranz für die Abweichung der Angabe vom ermittelten Wert wird festgelegt:
 - 1. maximal +/– 500 kg für Seefrachtcontainer bis zu einer Gesamtmasse von 10 t,
 - 2. maximal +/– 5% für Seefrachtcontainer ab einer Gesamtmasse größer als 10 t.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194996)
 
 ## § 4 VGM-V
 **Verwiegen der Seefrachtcontainer (Methode 1)**
 § 4. (1) Erfolgt die Verwiegung innerbetrieblich durch den Befrachter, ist eine Waage mit einer Genauigkeit zu verwenden, die mindestens die Anforderungen der Genauigkeitsklasse IIII (IV) gemäß Anlage 1 der Verordnung des Bundesamtes für Eich- und Vermessungswesen über Eichvorschriften für nichtselbsttätige Waagen, Amtsblatt für das Eichwesen Nr. 3/1994, zuletzt geändert mit Nr. 1/2016, erfüllt.
 (2) Das Verwiegen von Seefrachtcontainern, die auf Straßen- oder Schienenfahrzeugen geladen sind, ist zulässig, sofern die jeweiligen Fahrzeuge zuvor auf derselben Waage in ungeladenem Zustand verwogen wurden (Differenzverwiegung). Sind mehrere Seefrachtcontainer auf die Straßen- oder Schienenfahrzeuge geladen, so hat die Differenzverwiegung entsprechend der Anzahl der Seefrachtcontainer zu erfolgen.
 (3) Erfolgt die Verwiegung nicht durch den Befrachter, sondern durch einen von ihm beauftragten Dritten, so darf diese nur mittels einer geeichten Waage erfolgen.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194997)
 
 ## § 5 VGM-V
 **Berechnen der Bruttomasse der Seefrachtcontainer (Methode 2)**
@@ -42,7 +42,7 @@ Version since 2017-07-20
 (2) Für das Verwiegen der Bestandteile der Inhalte ist eine Waage zu verwenden, welche im Hinblick auf die Genauigkeit bei nichtselbsttätigen Waagen die Anforderungen der Genauigkeitsklasse III gemäß Verordnung des Bundesamtes für Eich- und Vermessungswesen über Eichvorschriften für nichtselbsttätige Waagen oder bei selbsttätigen Waagen die Anforderungen der Verordnung des Bundesamtes für Eich- und Vermessungswesen über Eichvorschriften für selbsttätige Waagen, Amtsblatt für das Eichwesen Nr. 3/2006, zuletzt geändert mit Nr. 1/2016, erfüllt.
 (3) Für die Eigenmasse des Seefrachtcontainers ist das auf diesem angeschriebene Eigengewicht maßgeblich. Fehlt diese Angabe, so ist der unbeladene Seefrachtcontainer unter Einhaltung der Anforderung gemäß § 4 Abs. 1 zu verwiegen.
 (4) Das Berechnen der Bruttomasse durch einen vom Befrachter beauftragten Dritten ist nur zulässig, wenn dieser gemäß § 6 zur Berechnung zugelassen und in das gemäß § 7 eingerichtete Verzeichnis eingetragen ist; für ihn gelten ebenfalls die Anforderungen gemäß Abs. 1 bis 3.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194998)
 
 ## § 6 VGM-V
 **Zulassung**
@@ -68,7 +68,7 @@ Version since 2017-07-20
   - b) AEO S (Authorized Economic Operator – S)
   - c) AEO F (Authorized Economic Operator – F)
 (3) Der Inhaber eines der in Abs. 2 genannten Zertifikate hat nach der erstmaligen Zulassung anlässlich der nächsten regulären wiederkehrenden Erneuerung des Zertifikates den Überprüfungsgegenstand auf die für die Ermittlung der bestätigten Bruttomasse gemäß Methode 2 maßgeblichen Prozesse der Massenermittlung auszudehnen.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194999)
 
 ## § 7 VGM-V
 **Verzeichnis**
@@ -86,24 +86,24 @@ Version since 2017-07-20
 - 2. bei Entzug des Zertifikates,
 - 3. bei wiederholten Verstößen gegen die zugelassenen Bestimmungsmethoden (§ 3 Abs. 1),
 - 4. bei wiederholter Bestätigung falscher oder von den Toleranzen (§ 3 Abs. 3) abweichender bestätigter Bruttomassen.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195000)
 
 ## § 8 VGM-V
 **Dokumentation der bestätigten Bruttomasse**
 § 8. (1) Die ordnungsgemäße Bestimmung der bestätigten Bruttomasse ist vom Befrachter durch seine Unterschrift oder die Unterschrift einer von ihm bevollmächtigten Person in einem geeigneten Dokument zu bestätigen.
 (2) Als geeignete Dokumente gelten insbesondere das Beförderungspapier, die Versandanweisung oder ein einheitliches Formular für die Mitteilung an den Reeder oder an den Betreiber der Hafenumschlagsanlage. Aus dem Dokument muss klar hervorgehen, dass es sich um die bestätigte Bruttomasse handelt.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195001)
 
 ## § 9 VGM-V
 **Mitteilung der bestätigten Bruttomasse vor dem Verladen**
 § 9. Der Befrachter hat die Angaben über die bestätigte Bruttomasse dem Reeder rechtzeitig vor dem Verladen mitzuteilen; als rechtzeitig gilt der Zeitpunkt, der vom Reeder bekannt gegeben wird.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195002)
 
 ## § 10 VGM-V
 **Überprüfung der bestätigten Bruttomasse**
 § 10. (1) Werden Seefrachtcontainer im Zulauf zum Seeverkehr in Umschlagstellen auf österreichischem Staatsgebiet abschließend beladen und verschlossen, so sind die Betreiber dieser Umschlagstellen jederzeit berechtigt, zu überprüfen, ob die zugelassenen Bestimmungsmethoden (§ 3 Abs. 1) ordnungsgemäß angewandt wurden und das tatsächliche Gewicht unter Berücksichtigung der Toleranzen (§ 3 Abs. 3) mit der bestätigten Bruttomasse übereinstimmt.
 (2) Ergibt diese Überprüfung Unregelmäßigkeiten, so ist der Umschlag des betreffenden Seefrachtcontainers zu verweigern und der Befrachter zu veranlassen, für eine ordnungsgemäße Bestimmung der bestätigten Bruttomasse des Seefrachtcontainers Sorge zu tragen.
-Version since 2017-07-20
+Version since 2017-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195003)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,7 +12,7 @@ Anschlussstelle Nenzing-Bludesch (von und zur L 87) -
 Anschlussstelle Bludenz-Nüziders (von und zur L 190) - Anschlussstelle Brandnertal (von und zur L 81) - Anschlussstelle Bludenz-Bürs (von und zur L 82) - Anschlussstelle Bludenz-Montafon (von und zur S 16, L 188 und L 190); einschließlich Knoten Bregenz -
 Anschlussstelle Weidach (von und zur L 13) - Anschluss Bregenz mit Anbindung an die L 202.
 Im einzelnen ist der Verlauf der A 14 Rheintal Autobahn aus den beim Bundesministerium für Verkehr, Innovation und Technologie und beim Amt der Vorarlberger Landesregierung aufliegenden Planunterlagen (Übersichtsplan für die A 14 Rheintal Autobahn und Ausschnittspläne für die Anschlussstellen Rankweil und Feldkirch/Nord, Altach sowie Brandnertal) zu ersehen.
-Version since 2004-06-29
+Version since 2004-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053252)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

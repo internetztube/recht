@@ -29,7 +29,7 @@ Ordinance, first published BGBl. II Nr. 444/2013. [in force today (official)](ht
 (4) Die österreichischen Zeichen für den nationalen Beschuss von Handfeuerwaffen haben folgendes Aussehen:
 | Beschussamt Wien | Beschussamt Ferlach |
 | /Dokumente/Bundesnormen/NOR40220462/image010.jpg | /Dokumente/Bundesnormen/NOR40220462/image011.jpg |
-Version since 2019-12-24 (BGBl. II Nr. 434/2019)
+Version since 2019-12-24 (BGBl. II Nr. 434/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220462)
 
 ## § 2 Prüfzeichenverordnung 2013
 **V F**
@@ -90,30 +90,30 @@ Beschussamt Budapest
 - 14. Vereinigte Arabische Emirate:
 Beschussamt Abu Dhabi
 /Dokumente/Bundesnormen/NOR40158887/image025.jpg
-Version since 2013-12-17
+Version since 2013-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158887)
 
 ## § 3 Prüfzeichenverordnung 2013
 § 3. Die im Anhang dargestellten Zeichen der in § 1 Abs. 1 genannten ausländischen Staaten sowie jene des seinerzeitigen Staates Yugoslawien sind den in § 1 Abs. 1 dargestellten Zeichen unter folgenden Maßgaben gleichzuachten:
 - 1. Zeichen auf Handfeuerwaffen: Erprobung erfolgte vor dem 20. Oktober 2014;
 - 2. Typenprüfzeichen auf Packungen für Munition: Erprobung erfolgte vor dem 20. Oktober 2016;
 - 3. Zeichen auf Handfeuerwaffen und Typenprüfzeichen auf Packungen für Munition des Staates Yugoslawien: Erprobung erfolgte vor dem 30. September 1992.
-Version since 2013-12-17
+Version since 2013-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158888)
 
 ## § 4 Prüfzeichenverordnung 2013
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt die Prüfzeichenverordnung 1999, BGBl. II Nr. 387/1999, außer Kraft.
 (2) Der Titel, § 1 Abs. 4, die Bezeichnung des § 4 Abs. 1 und § 5 in der Fassung der Verordnung BGBl. II Nr. 434/2019 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2019-12-24 (BGBl. II Nr. 434/2019)
+Version since 2019-12-24 (BGBl. II Nr. 434/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220463)
 
 ## § 5 Prüfzeichenverordnung 2013
 § 5. (1) Diese Verordnung wurde gemäß Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch Verordnung (EU) Nr. 1025/2012, ABl. Nr. L 316 vom 14.11.2012 S. 12, unter Notifikationsnummer 2013/0304/A notifiziert.
 (2) Die Verordnung BGBl. II Nr. 434/2019 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S.1, notifiziert (Notifikationsnummer: 2019/352/A).
-Version since 2019-12-24 (BGBl. II Nr. 434/2019)
+Version since 2019-12-24 (BGBl. II Nr. 434/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220464)
 
 ## Anl. 1 Prüfzeichenverordnung 2013
 **Anhang**
 **Beschuss- und Typenprüfzeichen für Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen und Typenprüfzeichen für Patronen**
 (Anm.: Der Anhang ist als PDF dokumentiert.)
-Version since 2013-12-17
+Version since 2013-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158891)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Geltendmachung von Ersatzansprüchen gegen den Bund auf Grund des Amtsha
 type: "verordnungen"
 first_published: "BGBl. Nr. 45/1949"
 source_id: "10000226"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000226"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

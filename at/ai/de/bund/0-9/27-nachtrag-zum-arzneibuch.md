@@ -4,15 +4,15 @@ Ordinance, first published BGBl. II Nr. 307/2008. [in force today (official)](ht
 
 ## § 1 27. Nachtrag zum Arzneibuch
 § 1. Die in der Anlage angeführte deutschsprachige Fassung der Monographien Heparin-Calcium und Heparin-Natrium des Europäischen Arzneibuchs, 5. Ausgabe, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.
-Version since 2008-09-03
+Version since 2008-09-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101479)
 
 ## § 2 27. Nachtrag zum Arzneibuch
 § 2. Die entsprechenden bisher im Europäischen Arzneibuch, 5. Ausgabe, Amtliche österreichische Ausgabe, enthaltenen Monographien, die durch die in der Anlage enthaltenen Monographien ersetzt werden, werden außer Kraft gesetzt.
-Version since 2008-09-03
+Version since 2008-09-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101480)
 
 ## § 3 27. Nachtrag zum Arzneibuch
 § 3. Der Nachtrag wird beim Verlag Österreich GmbH verlegt.
-Version since 2008-09-03
+Version since 2008-09-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101481)
 
 ## Anl. 1 27. Nachtrag zum Arzneibuch
 **Anlage**
@@ -99,7 +99,7 @@ Falls die Substanz steril ist, im sterilen, dicht verschlossenen Behältnis mit 
 Die Beschriftung gibt an,
 - – Anzahl der Internationalen Einheiten Heparin je Milligramm Substanz
 - – falls zutreffend, dass die Substanz zur Herstellung von Parenteralia geeignet ist.
-Version since 2008-09-03
+Version since 2008-09-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101482)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

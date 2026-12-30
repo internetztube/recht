@@ -6,11 +6,11 @@ Federal act, first published BGBl. I Nr. 26/2024. [in force today (official)](ht
 § 1. Der Bundesminister für Finanzen wird zur Veräußerung nachstehenden unbeweglichen Bundesvermögens zum Verkaufspreis in Höhe von 47,7 Mio. Euro ermächtigt, wobei eine Veräußerung an die Bundesimmobiliengesellschaft mbH (FN 34897w) zur Erfüllung ihrer gesetzlichen Aufgaben gemäß Bundesimmobiliengesetz (BGBl. I Nr. 141/2000, zuletzt geändert mit BGBl. I Nr. 96/2018) zur Befriedigung des Raumbedarfs des Bundes zu erfolgen hat.
 | Bundesland: | EZ: | Grundstücksnummer(n): | KG: |
 | W | 2700 | .992/2 | 01305 Meidling |
-Version since 2024-04-05
+Version since 2024-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261284)
 
 ## § 2 Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2024-04-05
+Version since 2024-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261285)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

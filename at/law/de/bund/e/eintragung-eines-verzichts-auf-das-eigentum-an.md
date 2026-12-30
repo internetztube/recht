@@ -4,6 +4,8 @@ short: "Eintragung eines Verzichts auf das Eigentum an einem Schiff oder einem S
 type: "kundmachungen"
 first_published: "DJ S 525/1941"
 source_id: "10011247"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011247"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

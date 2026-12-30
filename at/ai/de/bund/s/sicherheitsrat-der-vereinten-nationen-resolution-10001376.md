@@ -24,7 +24,7 @@ FERNER KENNTNIS NEHMEND von dem von Frankreich vorgelegten Bericht des Ausschuss
 - 3. BESCHLIESST, mit der Angelegenheit aktiv befaßt zu bleiben.
 __________________
 *) Kundgemacht in BGBl. Nr. 592/1991
-Version since 1995-01-11
+Version since 1995-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015373)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. September 2011, V 59/09-14
 II. Die Verordnung der Energie-Control Kommission, mit der die Tarife für die Systemnutzung bestimmt werden (Systemnutzungstarife-Verordnung 2010, SNT-VO 2010), verlautbart im Amtsblatt zur Wiener Zeitung Nr. 249 vom 24. Dezember 2009, wird als gesetzwidrig aufgehoben.
 III. Die Verordnung der Energie-Control Kommission, mit der die Tarife für die Systemnutzung bestimmt werden (Systemnutzungstarife-Verordnung 2010, SNT-VO 2010), verlautbart im Amtsblatt zur Wiener Zeitung Nr. 249 vom 24. Dezember 2009, in der Fassung der SNT-VO 2010-Novelle 2011, verlautbart im Amtsblatt zur Wiener Zeitung Nr. 248 vom 23. Dezember 2010, wird als gesetzwidrig aufgehoben; die Aufhebung tritt mit Ablauf des 31. März 2012 in Kraft.
 IV. Die aufgehobenen Verordnungen sind auch in den beim OGH zu den Zahlen 1 Ob 32/11d und 1 Ob 65/11g, beim Landesgericht Linz zu den Zahlen 5 Cg 28/11d und 30 CG 35/11t, beim Landesgericht Wiener Neustadt zu den Zahlen 22 Cg 151/09w, 22 CG 57/11z, 23 Cg 130/09i, 28 Cg 110/09k und 28 Cg 89/09x und beim Handelsgericht Wien zu den Zahlen 30 Cg 206/10m, 46 CG 167/09t, 39 Cg 60/10g, 22 Cg 51/10h, 42 CG 95/10a und 42 CG 143/10k anhängigen Verfahren nicht mehr anzuwenden.“
-Version since 2011-12-24
+Version since 2011-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135043)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

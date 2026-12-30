@@ -9,7 +9,7 @@ Notice, first published BGBl. Nr. 212/1962. [in force today (official)](https://
 - b) nach Maßgabe des § 5 Abs. 4 Z 1 lit. e beziehungsweise Z 2 sonstige Zeiten.
 (2) Für die Anrechnung der von Heimatvertriebenen im Deutschen Reich zurückgelegten Zeiten sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden, wenn solche Zeiten auch einem Beamten mit entsprechend vergleichbarer Berufslaufbahn, der am 27. April 1945 die österreichische Staatsbürgerschaft besessen hat, ohne Leistung eines besonderen Pensionsbeitrages anzurechnen wären.
 (3) Die Bestimmungen der Abs. 1 und 2 finden auch auf Südtiroler und Kanaltaler Anwendung, für die die Vorschriften des Bundesgesetzes vom 15. Juni 1955, BGBl. Nr. 97, betreffend die dienstrechtliche Behandlung von Südtirolern und Kanaltalern im Bereich des öffentlichen Dienstes durch die Republik Österreich, anzuwenden sind.
-Version since 1962-07-25 (BGBl. Nr. 212/1962)
+Version since 1962-07-25 (BGBl. Nr. 212/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104390)
 
 ## Art. 2 Bundesbahn-Ruhegenußvordienstzeitenkundmachung 1956
 **Artikel II.**
@@ -20,7 +20,7 @@ Version since 1962-07-25 (BGBl. Nr. 212/1962)
 - 5. Wurden für nunmehr nach § 2 a und nach Z 1 dieses Artikels anrechenbare Zeiten auf Grund früher erfolgter Anrechnungen bereits besondere Pensionsbeiträge (eine Nachzahlungsgebühr) entrichtet, so sind diese Beiträge binnen sechs Monaten nach der Übermittlung der Mitteilung über die erfolgte neuerliche Anrechnung zurückzuerstatten.
 - 6. Leistungen, die für die im Sinne des § 2 a und Z 1 dieses Artikels angerechneten Zeiten von in- oder ausländischen Trägern der Sozialversicherung oder einer anderen in- oder ausländischen Stelle erbracht werden, sind auf die Ruhe(Versorgungs)bezüge anzurechnen; das gleiche gilt, wenn solche Zeiten bereits bei der Bemessung von Ruhe(Versorgungs)bezügen berücksichtigt wurden.
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 86/2001)
-Version since 2000-10-01 (BGBl. I Nr. 86/2001)
+Version since 2000-10-01 (BGBl. I Nr. 86/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104402)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

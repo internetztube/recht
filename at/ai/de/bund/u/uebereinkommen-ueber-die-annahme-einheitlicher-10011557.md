@@ -6,7 +6,7 @@ Ordinance, first published BGBl. Nr. 457/1983. [in force today (official)](https
 Die Kundmachung der Regelung Nr. 54 über einheitliche Vorschriften für die Genehmigung der Luftreifen für Nutzfahrzeuge und ihre Anhänger, gemäß dem Übereinkommen über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. Nr. 177/1971), hat dadurch zu erfolgen, daß diese Regelung zur Einsicht während der Amtsstunden im Bundesministerium für Verkehr und bei allen Ämtern der Landesregierungen aufliegt. *)
 ___________________
 *) Da die österreichische Mitteilung betreffend die Anwendung der Regelung Nr. 54 am 5. Juli 1983 beim Generalsekretär der Vereinten Nationen eingelangt ist, ist diese Regelung gemäß Art. 1 Abs. 8 des genannten Übereinkommens mit 3. September 1983 für Österreich in Kraft getreten.
-Version since 1983-09-15
+Version since 1983-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149313)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

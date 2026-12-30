@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 77/2000. [in force today (official)](htt
 - 3. die Erfassung von in Österreich zum Zeitpunkt 1. Jänner 2000 vorhandenen Halonbeständen,
 - 4. die Sicherstellung, dass durch die Einrichtung einer nationalen Halonbank aus diesen Beständen Halone für „kritische Verwendungszwecke“ zur Verfügung stehen und
 - 5. die Kontrolle und Reduktion von Emissionen in die Umwelt.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005426)
 
 ## § 2 HalonbankV
 **Begriffsdefinition**
@@ -20,7 +20,7 @@ Version since 2000-03-04
 - 1. das Befüllen und das Nachfüllen von Feuerlöschanlagen oder Halon-Handfeuerlöschern,
 - 2. das Bereithalten der Halone in Feuerlöschanlagen oder Halon-Handfeuerlöschern zum Einsatz als Löschmittel und
 - 3. ihren Einsatz zur unmittelbaren Brandbekämpfung in diesen Anlagen oder Geräten; darunter fallen nur die zur unmittelbaren Brandbekämpfung unbedingt erforderlichen Maßnahmen; nicht als erforderlich gilt insbesondere die Durchführung von Probeflutungen, Dichtheitsmessungen, Übungen oder sonstigen Überprüfungsmaßnahmen.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005427)
 
 ## § 3 HalonbankV
 **Inverkehrsetzen und Verwendung von Halonen**
@@ -31,13 +31,13 @@ Version since 2000-03-04
 - 4. die Übergabe der Halone an die Halonbank gemäß § 4 Abs. 2 und ihre Abgabe aus der Halonbank gemäß § 6 Abs. 1 und 2 für die in den Z 1 und 2 genannten Zwecke in der jeweils erforderlichen Menge.
 (2) Der Verwender hat seinen Bedarf an Halonen gemäß Abs. 1 Z 4 dem Bundesminister für Umwelt, Jugend und Familie nachzuweisen. Jedem Verwender, der Halone aus der Halonbank nachweislich zu einem kritischen Verwendungszweck bezieht, ist vom Bundesminister für Umwelt, Jugend und Familie eine Bescheinigung darüber zu erteilen. In dieser Bescheinigung ist auszuweisen, für welchen kritischen Verwendungszweck, welche Art und welche hiefür erforderlichen Menge an Halonen an den Verwender abgegeben wurden.
 (3) Sofern sich in der Halonbank zur Abgabe gemäß Abs. 1 Z 4 Halone nicht in ausreichender Menge befinden, ist ein Bezug aus einem EWR-Vertragsstaat oder Import zur Deckung des Bedarfs für einen durch Bestätigung des Bundesministers für Umwelt, Jugend und Familie nachgewiesenen kritischen Verwendungszweck zulässig; diesfalls hat der Verwender dem Bundesminister für Umwelt, Jugend und Familie vor dem Bezug oder dem Import die benötigte Menge und die Art der Halone sowie seinen kritischen Verwendungszweck gemäß Abs. 1 Z 1 oder 2 nachzuweisen. Der Bundesminister für Umwelt, Jugend und Familie hat daraufhin dem Verwender und der vom Verwender bekannt zu gebenden Person, die die Halone in den Geltungsbereich dieser Verordnung verbringt, für den nachgewiesenen kritischen Verwendungszweck eine Bestätigung, in der die Art und erforderliche Menge der Halone sowie der kritische Verwendungszweck ausgewiesen ist, zu erteilen.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005428)
 
 ## § 4 HalonbankV
 **Halonbank**
 § 4. (1) Zur Sicherstellung, dass Halone für kritische Verwendungszwecke zur Verfügung stehen, wird beim Bundesminister für Umwelt, Jugend und Familie eine Halonbank (Stoffbank) eingerichtet. Eine Lagerung dieser Halone – abgesehen von der innerbetrieblichen Lagerung, in dem Ausmaß, in dem sie nachweislich für einen eigenen kritischen Verwendungszweck benötigt werden (§ 2 Abs. 12 ChemG 1996) – und ihr Vorrätighalten für kritische Verwendungszwecke ist ausschließlich in dieser Halonbank zulässig (§ 2 Abs. 11 ChemG 1996).
 (2) Wer über Halone verfügt, ist berechtigt, sie gemäß den Bedingungen des § 5 Abs. 1 an die Halonbank zur Lagerung und Zuführung für kritische Verwendungszwecke abzugeben, wenn diese Halone bis zur Umwidmung ihres bisherigen Einsatzzweckes auf den Einsatz für kritische Verwendungszwecke einem zulässigen Zweck gedient haben und der Verfügungsberechtigte dies und die Absicht, seine Halone in die Halonbank für diese Zwecke einzuspeisen, schriftlich oder elektronisch dem Bundesminister für Umwelt, Jugend und Familie unter Angabe der Art und Menge der Halone und des Zeitpunktes der Einspeisung mitteilt. Diesfalls ist eine innerbetriebliche Lagerung der gemeldeten Mengen an Halonen bis zu ihrer Einspeisung in die Halonbank zulässig (§ 2 Abs. 11 ChemG 1996).
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005429)
 
 ## § 5 HalonbankV
 **Einspeisung der Halone in die Halonbank**
@@ -51,7 +51,7 @@ Version since 2000-03-04
 (2) Der Bundesminister für Umwelt, Jugend und Familie hat Erträge gemäß Abs. 1 Z 3 zur Bedeckung der Kosten für eine allfällige Entsorgung von Halonen zu verwenden. Soweit diese Erträge nicht für eine Bedeckung der Entsorgungskosten benötigt werden, sind diese nach Maßgabe der hiefür in Betracht kommenden Rechtsvorschriften der betrieblichen Umweltförderung im Inland zur Verfügung zu stellen.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat im Sinne des Abs. 1 Z 3 lit. b Vorkehrungen bezüglich der Entsorgung der von den Eigentümern eingespeisten Halone zu treffen. Wird eine Entsorgung, insbesondere durch eine Änderung der kritischen Verwendungszwecke gemäß § 2 Abs. 1, erforderlich, so hat der Bundesminister für Umwelt, Jugend und Familie die Entsorgung zu veranlassen und deren Kosten zu tragen.
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat dem Eigentümer über die Art und Menge der von ihm in die Halonbank eingespeisten Halone eine Bestätigung auszustellen.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005430)
 
 ## § 6 HalonbankV
 **Abgabe aus der Halonbank**
@@ -59,7 +59,7 @@ Version since 2000-03-04
 (2) Sofern die nationale Versorgung mit Halonen für kritische Verwendungszwecke aus dem Bestand der Halonbank sichergestellt ist und sich noch Halone in dieser Halonbank befinden, so können diese auch exportiert werden; jedoch ist ein Export von Halonen nur dann zulässig, wenn dieser für kritische Verwendungszwecke erfolgt und die nationalen Rechtsvorschriften des Staates, in den die Halone zu verbringen sind, dem nicht entgegenstehen. Dem Bundesminister für Umwelt, Jugend und Familie ist vom Abnehmer vor dem Export nachzuweisen, für welchen kritischen Verwendungszweck, welche Art und welche Mengen an Halonen benötigt werden. Regelungen hinsichtlich des Exportes von Halonen aus der Europäischen Gemeinschaft, die in einer Verordnung der Europäischen Gemeinschaft, die sich auf Stoffe, die zum Abbau der Ozonschicht führen, enthalten sind, bleiben unberührt.
 (3) Der Bundesminister für Umwelt, Jugend und Familie hat Aufzeichnungen zu führen, in denen getrennt nach der Art der Halone dokumentiert wird, der Name des Eigentümers, die von ihm in die Halonbank eingespeisten Menge an Halonen, das Datum ihres Einganges und ihres Ausganges.
 (4) Der Bundesminister für Umwelt, Jugend und Familie hat dem Eigentümer schriftlich oder elektronisch mitzuteilen, dass die von ihm eingespeisten Halone unter Angabe des Abnehmers, der Menge der Halone und des Abgabedatums abgegeben oder einer Entsorgung zugeführt wurden.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005431)
 
 ## § 7 HalonbankV
 **Meldepflicht**
@@ -71,12 +71,12 @@ Version since 2000-03-04
 - 2. die zwar bisher zulässig innerbetrieblich für einen kritischen Verwendungszweck (§ 4 Abs. 1) gelagert wurden, jedoch diesem Zweck nicht mehr dienen,
 nicht in die Halonbank eingespeist werden, so hat der Eigentümer diese Reduktion seines Halonbestandes bis spätestens vier Wochen danach unter Angabe der Art und Menge der Halone einschließlich des Betriebes, der die Entsorgung vorgenommen hat, schriftlich oder elektronisch dem Bundesminister für Umwelt, Jugend und Familie zu melden.
 (5) Wer Halone, die sich mit 1. Jänner 2000 nicht in Feuerlöschanlagen oder Halon-Handfeuerlöschern befinden, gemäß des Abfallwirtschaftsgesetzes – AWG, BGBl. Nr. 325/1990, einer Entsorgung zugeführt hat, hat dies bis spätestens vier Wochen danach unter Angabe der Art und Menge der Halone einschließlich des Betriebes, der die Entsorgung vorgenommen hat, schriftlich oder elektronisch dem Bundesminister für Umwelt, Jugend und Familie zu melden.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005432)
 
 ## § 8 HalonbankV
 **Verweise**
 § 8. Die in dieser Verordnung enthaltenen Verweise auf Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung.
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005433)
 
 ## Anl. 1 HalonbankV
 **Anhang**
@@ -91,7 +91,7 @@ Version since 2000-03-04
 **Verwendung von Halon 1211**
 - – in an Bord von Luftfahrzeugen verwendeten Handfeuerlöschern und festinstallierten Löschvorrichtungen für Triebwerke;
 - – in Luftfahrzeugen für den Schutz von Mannschafts- und Maschinenräumen, Frachträumen und Trockenbuchten (dry bays).
-Version since 2000-03-04
+Version since 2000-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40005434)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

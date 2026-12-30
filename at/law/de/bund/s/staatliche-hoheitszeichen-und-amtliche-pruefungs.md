@@ -4,6 +4,8 @@ short: "Staatliche Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen des
 type: "kundmachungen"
 first_published: "BGBl. Nr. 121/1976"
 source_id: "10002354"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002354"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

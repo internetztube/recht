@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 48/1992. [in force today (official)](https:
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0398
 **§ 1**
 Der Gemeinde Wulkaprodersdorf wird das Recht zur Führung der Bezeichnung “Marktgemeinde” verliehen.
-Version since 1992-06-15
+Version since 1992-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006203)
 
 ## § 2 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0398
 **§ 2**
 Diese Verordnung tritt mit 15. Juni 1992 in Kraft.
-Version since 1992-06-15
+Version since 1992-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006204)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

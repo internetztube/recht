@@ -7,7 +7,7 @@ Notice, first published BGBl. I Nr. 96/2003. [in force today (official)](https:/
 (2) Die Aufhebung tritt mit Ablauf des 31. Dezember 2004 in Kraft.
 (3) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (4) Mit demselben Erkenntnis hat der Verfassungsgerichtshof auch ausgesprochen, dass die §§ 441b Abs. 1 und 442a ASVG in der Fassung des Bundesgesetzes, mit dem das Allgemeine Sozialversicherungsgesetz geändert wird (58. Novelle zum ASVG), BGBl. I Nr. 99/2001, verfassungswidrig waren.
-Version since 2003-11-08
+Version since 2003-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045972)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

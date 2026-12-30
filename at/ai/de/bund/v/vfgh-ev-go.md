@@ -9,7 +9,7 @@ Notice, first published BGBl. II Nr. 218/2013. [in force today (official)](https
 § 1. (1) Verfahren vor dem Verfassungsgerichtshof können elektronisch durchgeführt werden. Dies betrifft die Elektronische Aktenführung (ELAK) sowie die Einbringung von Schriftsätzen an den Verfassungsgerichtshof einschließlich der Beilagen, die Vorlage von Akten und die Übermittlung von Erledigungen (sowohl im Vorverfahren als auch Ladungen, Erkenntnisse und Beschlüsse).
 (2) Soweit diese Geschäftsordnung keine besonderen Bestimmungen enthält, sind die Geschäftsordnung des Verfassungsgerichtshofs, BGBl. Nr. 202/1946 idF BGBl. Nr. 504/1994 (Geo VfGH) und die für die ordentlichen Gerichte geltenden Vorschriften (§ 46 Geo VfGH) – sinngemäß – anzuwenden.
 (3) Soweit sich die folgenden Bestimmungen auf die elektronische Form von Schriftstücken beziehen, gelten sie für jegliche elektronische Datei, die zum Akteninhalt wird und die Funktion eines Dokumentes erfüllt, wie zB auch Tondokumente, Bilddateien uä.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154111)
 
 ## § 2 VfGH-EV-GO
 **Elektronische Aktenführung**
@@ -20,27 +20,27 @@ Version since 2013-04-08
 (5) Für die Elektronische Aktenführung sind solche technische Komponenten und Verfahren einzusetzen, die jede Veränderung von im Elektronischen Akt erfassten Daten einschließlich des Zeitpunktes ihrer Veränderung sowie die Fälschung und die Verfälschung erfasster Daten zuverlässig erkennbar machen und die unbefugte Verwendung von Daten verlässlich verhindern.
 (6) Abs. 5 gilt hinsichtlich der Veränderung von Daten nicht für interne Entwürfe und sonstige Arbeitsbehelfe des Referenten und seiner Mitarbeiter (Referat). Dokumente sind solange referatsintern, bis sie der Geschäftsstelle zur weiteren Veranlassung übergeben oder für die Beratung des Verfassungsgerichtshofs an die Mitglieder versandt werden.
 (7) Daten im Sinne des Abs. 6 sowie Entwürfe, Protokolle und sonstige interne Dokumente des Verfassungsgerichtshofs sind einem Dienstleister ausschließlich in verschlüsselter Form zu übergeben.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154112)
 
 ## § 3 VfGH-EV-GO
 **Handakten**
 § 3. (1) Von einer elektronisch eingebrachten Eingabe ist erforderlichenfalls ein Ausdruck herzustellen. Für die weitere Erledigung ist, soweit die Genehmigung nicht elektronisch erfolgt, dieser Ausdruck zu verwenden. (Handakt)
 (2) Handakten sind, soweit sie nicht in laufender Bearbeitung stehen, geordnet in der Geschäftsstelle zu verwahren.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154113)
 
 ## § 4 VfGH-EV-GO
 **Aktenbildung und Verzeichnisse**
 § 4. (1) Die Geschäftsstelle hat über elektronisch eingebrachte Eingaben elektronische Akten anzulegen, erforderliche Beilagenverzeichnisse zu erstellen und in sinngemäßer Anwendung der in § 1 Abs. 2 genannten Vorschriften Aktenzeichen zu vergeben. Geschäftsstücke sind mit Ordnungsnummern zu versehen, Schriftsätze, Erledigungen und sonstige Aktenstücke sind in einem Aktenspiegel in ihrer zeitlichen Reihenfolge geordnet zu verzeichnen.
 (2) Nicht elektronisch eingebrachte Schriftsätze und sonstige, für die Beratung des Verfassungsgerichtshofs benötigte, nicht elektronisch vorliegende Aktenstücke sind, wenn vom Referenten nicht anders vorgesehen, von der Geschäftsstelle einzuscannen. Solche Aktenstücke sind mit dem Handakt zu verwahren.
 (3) An die Stelle der nach den in § 1 Abs. 2 genannten Vorschriften erforderlichen Verzeichnisse (Aktenverzeichnisse, Namenverzeichnis, Normenverzeichnis, Verzeichnis der auf Frist liegenden Akten (Kalender)) können elektronische Verfahren treten, die den Verzeichnissen vergleichbare eindeutige und vollständige Suchergebnisse liefern. Die Geschäftsstelle hat die dafür erforderlichen Eintragungen vorzunehmen, soweit sie nicht automatisiert (§ 2 Abs. 4) erstellt werden.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154114)
 
 ## § 5 VfGH-EV-GO
 **Unterfertigung**
 § 5. (1) An die Stelle der handschriftlichen Unterfertigung (§ 62 Geo) tritt die Signierung mittels einer qualifizierten elektronischen Signatur (Art. 3 Z 12 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19).
 (2) Wird nicht im Sinne des Abs. 1 elektronisch signiert, so erfolgt die Genehmigung durch handschriftliche Unterfertigung eines Ausdrucks. Der unterfertigte Ausdruck bildet solange das Original und ist im Handakt zu verwahren, bis eine authentische elektronische Form im Akt angelegt worden ist. Diese wird dadurch erzeugt, dass der unterfertigte Ausdruck zur Gänze eingescannt und signiert wird (Abs. 1).
 (3) Der Referent bestimmt, inwieweit seine Mitarbeiter Verfügungen im Vorverfahren unterfertigen oder im Einzelfall die von ihm erteilte Genehmigung durch eine Unterfertigung mit Hinweis auf diese Genehmigung ersichtlich machen, wobei für solche Unterfertigungen Abs. 1 und 2 gilt.
-Version since 2016-08-23 (BGBl. II Nr. 235/2016)
+Version since 2016-08-23 (BGBl. II Nr. 235/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186526)
 
 ## § 6 VfGH-EV-GO
 **Aktenzugriff**
@@ -49,7 +49,7 @@ Version since 2016-08-23 (BGBl. II Nr. 235/2016)
 (3) Es sind technische Vorkehrungen dafür zu treffen, dass außer vom Präsidenten und seinen Mitarbeitern bzw. der Vizepräsidentin und ihren Mitarbeitern und der Geschäftsstelle Akten jeweils nur von jenen Referenten und deren Mitarbeitern verändert werden können, denen sie zugeteilt sind.
 (4) Es sind technische Vorkehrungen dafür zu treffen, dass Verzeichnisse (§ 4), soweit sie nicht automatisiert (§ 1 Abs. 3) verändert werden, nur von der Geschäftsstelle verändert werden können, der gegenüber die erforderlichen Anordnungen zu treffen sind.
 (5) Der Präsident bestimmt im Einvernehmen mit den ständigen Referenten, welche Statistiken über die Arbeit des Verfassungsgerichtshofs erstellt werden. Statistiken über die Arbeitsabläufe im Referat werden nicht erstellt.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154116)
 
 ## § 7 VfGH-EV-GO
 **Einbringung von Schriftsätzen**
@@ -68,7 +68,7 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (7) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 8 ERV 2021 findet sinngemäß Anwendung.
 (8) Angaben über gestellte Anträge im Rahmen der Formblätter gemäß Abs. 2 ersetzen nicht die Ausführung von Anträgen im Rahmen der Schriftsätze. Bei Widersprüchen zwischen Schriftsätzen und Angaben in den Formblättern ist der Inhalt des Schriftsatzes maßgeblich.
 (9) Die Geschäftsstelle hat die Richtigkeit der automatisch aus den Formblättern und Schriftsätzen gewonnenen Daten, die für Verzeichnisse oder der automatisierten Weiterverwendung dienen (Metadaten), anhand der ihr zur Verfügung stehenden Unterlagen zu überprüfen und erforderlichenfalls richtigzustellen bzw. zu ergänzen.
-Version since 2022-04-07 (BGBl. II Nr. 148/2022)
+Version since 2022-04-07 (BGBl. II Nr. 148/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243576)
 
 ## § 8 VfGH-EV-GO
 **Ausfertigungen**
@@ -77,32 +77,32 @@ Version since 2022-04-07 (BGBl. II Nr. 148/2022)
 (3) Die Übermittlungsstelle hat das Datum (Tag und Uhrzeit), an dem die Daten von Ausfertigungen von Erledigungen und von Kopien von Schriftsätzen und Beilagen in den elektronischen Verfügungsbereich des Empfängers gelangt sind, zu protokollieren und der Bundesrechenzentrum GmbH zur Weiterleitung an den Verfassungsgerichtshof zu übermitteln. Das Datum (Tag und Uhrzeit), an dem die Daten vom Empfänger tatsächlich übernommen wurden, ist ebenfalls zu protokollieren und auf Anfrage dem Verfassungsgerichtshof bekannt zu geben; dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (4) Ausfertigungen von Erledigungen des Verfassungsgerichtshofes sind mit einer elektronischen Signatur zu versehen, die § 19 E-GovG zu entsprechen hat. Sie hat einen Zusatz auf die Gerichtsfunktion zu enthalten und ist auf der Website www.vfgh.gv.at mit den Angaben entsprechend dem vorhergehenden Satz zu veröffentlichen. Diese Gerichtssignatur ist ausschließlich für gerichtliche Erledigungen des Verfassungsgerichtshofs zu verwenden.
 (5) Jede Verwendung der elektronischen Signatur des Verfassungsgerichtshofs ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist aufzubewahren (§ 11).
-Version since 2022-04-07 (BGBl. II Nr. 148/2022)
+Version since 2022-04-07 (BGBl. II Nr. 148/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243577)
 
 ## § 9 VfGH-EV-GO
 **Vorlage elektronischer Akten**
 § 9. (1) § 21 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung BGBl. I Nr. 50/2016, gilt.
 (2) Für Zwecke des elektronischen Aktenverkehrs des Verfassungsgerichtshofs mit Ausnahme der Justizverwaltung mit anderen Behörden im Wege des Elektronischen Aktes ist ausschließlich die Geschäftsstelle des Verfassungsgerichtshofs als Ansprechpartner vorzusehen. Der Präsident bestimmt jeweils im Einvernehmen mit der Vizepräsidentin oder sonstigen mit Aufgaben der Justizverwaltung oder der Leitung des Evidenzbüros betrauten Mitgliedern, inwieweit diese für diese Zwecke im Bereich der elektronischen Aktenführung als Ansprechpartner aufscheinen.
 (3) Werden Akten von einer Behörde teilweise elektronisch entsprechend Abs. 1, teilweise in schriftlicher Form vorgelegt, so ist sowohl der elektronischen als auch der schriftlichen Aktenvorlage ein Verzeichnis anzuschließen, aus dem die Art der Vorlage und die Ordnung der Akten hervorgeht.
-Version since 2016-08-23 (BGBl. II Nr. 235/2016)
+Version since 2016-08-23 (BGBl. II Nr. 235/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186529)
 
 ## § 10 VfGH-EV-GO
 **Akteneinsicht**
 § 10. (1) Der Partei oder ihrem Vertreter ist Einsicht in elektronische Akten mit Terminals zu gewähren, die in den Räumlichkeiten der Geschäftsstelle oder besonders dafür bestimmten Räumlichkeiten des Verfassungsgerichtshofs zur Verfügung gestellt werden. Die Geschäftsstelle hat die erforderliche Unterstützung bei der technischen Bedienung zu leisten. Die Ermöglichung der Akteneinsicht kann auch durch die Aushändigung von Ausdrucken gem. Abs. 2 erfolgen.
 (2) Auf Verlangen ist von der Geschäftsstelle ein Ausdruck vom Akteninhalt herzustellen, aus dem der Zeitpunkt der Erstellung hervorgeht und der mit einer Signatur zu versehen ist, die einer fortgeschrittenen elektronischen Signatur gemäß Art. 3 Z 11 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19, entspricht. Der Ausdruck erfolgt auf Kosten des Verfassungsgerichtshofs, soweit es sich nicht um Akten anderer Behörden (außer im Falle des Abs. 1 letzter Satz) handelt.
 (3) Interne Aktenstücke und von anderen Behörden von der Akteneinsicht ausgenommene Aktenstücke sind im elektronischen Akt so zu führen, dass diese bei einer Einsicht gem. Abs. 1 oder in einem Ausdruck gem. Abs. 2 nicht eingesehen werden können. Interne Aktenstücke sind im Aktenspiegel in einer der Einsicht zugänglichen Weise erst mit der Erledigung zu verzeichnen.
-Version since 2016-08-23 (BGBl. II Nr. 235/2016)
+Version since 2016-08-23 (BGBl. II Nr. 235/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186530)
 
 ## § 11 VfGH-EV-GO
 **Aufbewahrung**
 § 11. Für die Aufbewahrung elektronisch geführter Akten und der dafür angelegten Verzeichnisse sowie der für deren Lesbarkeit einschließlich der Suche gem. § 4 Abs. 3 erforderlichen Daten und Programme gelten die Vorschriften des Bundesarchivgesetzes, BGBl. I Nr. 162/1999.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154121)
 
 ## § 12 VfGH-EV-GO
 **Inkrafttreten**
 § 12. (1) Diese Geschäftsordnung tritt mit 8. April 2013 in Kraft.
 (2) Soweit für die elektronische Durchführung von Verfahren nach den Vorschriften dieser Geschäftsordnung technische Vorkehrungen erforderlich sind, haben diese bis spätestens 31. Dezember 2013 zu erfolgen.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154122)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

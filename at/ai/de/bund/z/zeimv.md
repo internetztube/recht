@@ -8,33 +8,33 @@ Ordinance, first published BGBl. II Nr. 352/2009. [in force today (official)](ht
 (Anm.: Abs. 1a mit Ablauf des 30.9.2014 außer Kraft getreten)
 (2) Zahlungsinstitute und E-Geld-Institute haben die Daten zu der Anlage A1 unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
 (Anm.: Abs. 2a mit Ablauf des 30.9.2014 außer Kraft getreten)
-Version since 2018-09-21 (BGBl. II Nr. 253/2018)
+Version since 2018-09-21 (BGBl. II Nr. 253/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207710)
 
 ## § 2 ZEIMV
 **Ordnungsnormen**
 § 2. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A2 Daten über die Einhaltung der Bestimmungen zum harten Kernkapital gemäß §§ 16 und 17 ZaDiG 2018 und § 11 E-Geldgesetz 2010 zu übermitteln. Diese Meldungen haben sowohl Angaben zur Kontrolle der Einhaltung dieser Ordnungsnormen als auch die für ihre Herleitung maßgeblichen Angaben zu umfassen.
 (2) Zahlungsinstitute und E-Geld-Institute haben die Daten zur Anlage A2 unverzüglich nach Ablauf eines jeden Kalendermonats, spätestens aber bis zum zehnten Bankarbeitstag des Folgemonats zu übermitteln.
-Version since 2018-09-21 (BGBl. II Nr. 253/2018)
+Version since 2018-09-21 (BGBl. II Nr. 253/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207711)
 
 ## § 3 ZEIMV
 **Stammdaten**
 § 3. (1) Zahlungsinstitute und E-Geld-Institute haben entsprechend der Anlage A3 Meldungen über die unternehmensbezogenen Stammdaten zu übermitteln. Mit Ausnahme des Mitarbeiterstandes, dessen Meldung zum Jahresultimo bis spätestens 31. Jänner des Folgejahres zu erfolgen hat, ist jede Veränderung der gemäß diesem Absatz zu übermittelnden Stammdaten unverzüglich zu melden.
 (2) Nach Ablauf eines jeden Kalenderhalbjahres teilt die Oesterreichische Nationalbank jedem Zahlungsinstitut und jedem E-Geld-Institut den aktuellen Stand der bei ihr gespeicherten Stammdaten zu diesem Zahlungsinstitut oder E-Geld-Institut mit. Jedes Zahlungsinstitut und jedes E-Geld-Institut hat die Richtigkeit der gespeicherten Daten bis zum 25. Bankarbeitstag des Folgehalbjahres zu bestätigen.
-Version since 2011-12-30 (BGBl. II Nr. 463/2011)
+Version since 2011-12-30 (BGBl. II Nr. 463/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135181)
 
 ## § 4 ZEIMV
 **Meldetechnische Bestimmungen**
 § 4. Zum Abschluss des Geschäftsjahres haben die Meldungen gemäß Anlage A1 und Anlage A2 sowohl gemäß den Bestimmungen der §§ 1 und 2 als auch auf Basis der vom Wirtschaftsprüfer geprüften Daten zu erfolgen. Die Meldungen auf Basis der vom Wirtschaftsprüfer geprüften Daten haben unverzüglich, spätestens aber innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres, zu erfolgen.
-Version since 2009-11-01
+Version since 2009-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111279)
 
 ## § 5 ZEIMV
 § 5. Sofern in den Anlagen nicht anders angegeben, sind Beträge in Eurocent und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
-Version since 2020-12-31 (BGBl. II Nr. 328/2020)
+Version since 2020-12-31 (BGBl. II Nr. 328/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224926)
 
 ## § 6 ZEIMV
 § 6. (1) Die Meldungen gemäß den §§ 1 bis 4 sind in standardisierter Form mittels elektronischer Übermittlung an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung hat bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
 (2) Eine Übermittlung der Meldungen gemäß den §§ 1 bis 4 an die FMA ist nur auf deren ausdrückliches Verlangen erforderlich.
-Version since 2009-11-01
+Version since 2009-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111281)
 
 ## § 7 ZEIMV
 **Inkrafttreten und Übergangsbestimmungen**
@@ -45,7 +45,7 @@ Version since 2009-11-01
 (5) Die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 393/2016 ist erstmalig auf Meldungen zum Meldestichtag 31. Dezember 2016 anzuwenden.
 (6) Die Anlagen A1, A2 und A3 in der Fassung der Verordnung BGBl. II Nr. 253/2018 sind erstmalig auf Meldungen zum Meldestichtag 1. Oktober 2018 anzuwenden.
 (7) § 5 und die Anlage A1 in der Fassung der Verordnung BGBl. II Nr. 328/2020 treten mit 31. Dezember 2020 in Kraft und sind erstmals auf Meldungen zum Meldestichtag 31. Dezember 2020 anzuwenden.
-Version since 2020-07-22 (BGBl. II Nr. 328/2020)
+Version since 2020-07-22 (BGBl. II Nr. 328/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224927)
 
 ## Anl. 1 ZEIMV
 **Anlage A1**
@@ -150,19 +150,19 @@ Version since 2020-07-22 (BGBl. II Nr. 328/2020)
 **D. Organisatorische Anforderungen, Verschwiegenheits- und Sorgfaltspflichten**
 | Vollständige Einhaltung der organisatorischen Anforderungen, Verschwiegenheits- und Sorgfaltspflichten wurden durch die interne Revision geprüft. |
 | Alle diesbezüglichen Bestimmungen wurden eingehalten. |
-Version since 2020-12-31 (BGBl. II Nr. 328/2020)
+Version since 2020-12-31 (BGBl. II Nr. 328/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224928)
 
 ## Anl. 2 ZEIMV
 **Anlage A2**
 **Ordnungsnormenausweis gemäß § 2 ZEIMV**
 (Anm.: Anlage A2 als PDF dokumentiert.)
-Version since 2018-09-21 (BGBl. II Nr. 253/2018)
+Version since 2018-09-21 (BGBl. II Nr. 253/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207714)
 
 ## Anl. 3 ZEIMV
 **Anlage A3**
 **Stammdaten gemäß § 3 ZEIMV**
 (Anm.: Anlage A3 als PDF dokumentiert.)
-Version since 2018-09-21 (BGBl. II Nr. 253/2018)
+Version since 2018-09-21 (BGBl. II Nr. 253/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207715)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

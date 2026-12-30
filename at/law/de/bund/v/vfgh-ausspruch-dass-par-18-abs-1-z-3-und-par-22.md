@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 18 Abs. 1 Z 3 und § 22 Fremdengesetz 1997 verfa
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 95/2003"
 source_id: "20002989"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002989"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

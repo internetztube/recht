@@ -4,6 +4,8 @@ short: "Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bunde
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 228/2001"
 source_id: "20001381"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001381"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

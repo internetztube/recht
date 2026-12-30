@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Embleme des Abkommens zur Erhaltung der Kleinwale (
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 392/2009"
 source_id: "20006555"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006555"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

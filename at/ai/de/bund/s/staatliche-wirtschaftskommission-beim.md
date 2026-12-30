@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 543/2020. [in force today (official)](ht
 
 ## § 1 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 1. Für Unternehmen und Betriebe, die nicht unter die Angelegenheiten der Anlage zu § 2, Teil 2 J des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2020, fallen, wird beim Bundesministerium für Digitalisierung und Wirtschaftsstandort eine Staatliche Wirtschaftskommission errichtet.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228201)
 
 ## § 2 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 2. (1) Die Staatliche Wirtschaftskommission besteht aus der Bundesministerin für Digitalisierung und Wirtschaftsstandort oder einem von ihr bestellten Vertreter als Vorsitzenden, und aus je vier von der Wirtschaftskammer Österreich und der Bundesarbeitskammer entsandten Mitgliedern, wovon mindestens 50 vH Frauen sind.
@@ -15,7 +15,7 @@ Version since 2020-12-05
 - 4. ein Vertreter des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
 - 5. ein Vertreter des Landeshauptmannes jenes Bundeslandes, in dem der Betrieb gelegen ist, dessen Betriebsrat (Betriebsausschuss) Einspruch erhoben hat. Wurde der Einspruch von einem Zentralbetriebsrat erhoben, so kann den Sitzungen ein Vertreter des Landeshauptmannes jenes Bundeslandes beigezogen werden, in dem das Unternehmen seinen Sitz hat sowie ein Vertreter des Landeshauptmannes jenes Bundeslandes, in dem sich ein Betrieb des Unternehmens befindet.
 (3) Den Sitzungen der Staatlichen Wirtschaftskommission können überdies erforderlichenfalls, insbesondere auf Antrag des Betriebsinhabers oder des Betriebsrates (Zentralbetriebsrates, Betriebsausschusses), Sachverständige oder Auskunftspersonen beigezogen werden.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228202)
 
 ## § 3 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 3. (1) Die Staatliche Wirtschaftskommission ist unmittelbar nach Einlangen des Einspruches durch die Bundesministerin für Digitalisierung und Wirtschaftsstandort oder den von ihr bestellten Vertreter einzuberufen.
@@ -24,18 +24,18 @@ Version since 2020-12-05
 - 2. der Betriebsrat (Zentralbetriebsrat, Betriebsausschuss), der den Einspruch erhoben hat,
 - 3. in den Fällen des § 112 Abs. 1 Z 2 ArbVG auch der Österreichische Gewerkschaftsbund.
 (3) Jeder Einladung ist eine Ausfertigung des Einspruches anzuschließen.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228203)
 
 ## § 4 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 4. (1) Die Staatliche Wirtschaftskommission ist, sofern Abs. 3 nicht anderes vorsieht, verhandlungs- und beschlussfähig, wenn außer dem Vorsitzenden mindestens je zwei der von der Wirtschaftskammer Österreich und der Bundesarbeitskammer entsandten Mitglieder anwesend sind.
 (2) Sind die von der Wirtschaftskammer Österreich und die von der Bundesarbeitskammer entsandten Mitglieder nicht in gleicher Anzahl anwesend, so haben die dem Alter nach jüngsten überzähligen Mitglieder, die von der Wirtschaftskammer Österreich oder der Bundesarbeitskammer entsandt worden sind, kein Stimmrecht.
 (3) Falls trotz nachweislicher Einladung nicht mindestens je zwei der von der Wirtschaftskammer Österreich und der Bundesarbeitskammer entsandten Mitglieder erschienen sind, so ist die Staatliche Wirtschaftskommission auch bei Anwesenheit von nur zwei der von der Wirtschaftskammer Österreich oder der Bundesarbeitskammer entsandten Mitglieder verhandlungs- und beschlussfähig. Abs. 2 findet keine Anwendung.
 (4) Die Beschlüsse der Staatlichen Wirtschaftskommissionen werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228204)
 
 ## § 5 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 5. Alle Personen, die an Sitzungen der Staatlichen Wirtschaftskommission teilgenommen haben, sind unbeschadet anderer Rechtsvorschriften zur Verschwiegenheit über alle ihnen im Verlauf der Sitzungen bekannt gewordenen Geschäfts- und Betriebsgeheimnisse verpflichtet.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228205)
 
 ## § 6 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 6. (1) Die Staatliche Wirtschaftskommission hat dem Betriebsinhaber und dem Betriebsrat (Zentralbetriebsrat, Betriebsausschuss) Gelegenheit zur Stellungnahme zu geben, zwischen ihnen zu vermitteln und zum Zwecke des Interessenausgleichs Vorschläge zur Beilegung der Streitfragen zu erstatten.
@@ -46,25 +46,25 @@ Version since 2020-12-05
 - 2. dem Betriebsrat (Zentralbetriebsrat, Betriebsausschuss), der den Einspruch erhoben hat,
 - 3. in den Fällen des § 112 Abs. 1 Z 2 ArbVG dem Österreichischen Gewerkschaftsbund,
 - 4. den im § 2 Abs. 2 genannten Stellen, falls diese an den Beratungen teilgenommen haben.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228206)
 
 ## § 7 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 7. Die Staatliche Wirtschaftskommission hat sich im Verfahren über den Einspruch von Rücksichten auf Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis leiten zu lassen.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228207)
 
 ## § 8 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 8. (1) Die Mitglieder der Staatlichen Wirtschaftskommission üben ihre Tätigkeit ehrenamtlich aus.
 (2) Die Mitglieder der Staatlichen Wirtschaftskommission sowie die gemäß § 2 Abs. 2 den Sitzungen beigezogenen Personen, die im öffentlichen Dienst stehen, erhalten Reisegebühren nach den für sie geltenden Vorschriften. Die übrigen Mitglieder sowie Sachverständige oder Auskunftspersonen haben Anspruch auf Ersatz der notwendigen Reise- und Aufenthaltskosten sowie auf die Entschädigung für Zeitversäumnis nach den Bestimmungen und Tarifen des Gebührenanspruchsgesetzes – GebAG, BGBl. Nr. 136/1975, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 44/2019.
 (3) Die über den Abs. 2 hinausgehenden Ansprüche der Sachverständigen sind nach der für sie geltenden Gebührenordnung festzusetzen.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228208)
 
 ## § 9 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 9. Sämtliche in dieser Verordnung verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228209)
 
 ## § 10 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 10. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2020-12-05
+Version since 2020-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228210)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

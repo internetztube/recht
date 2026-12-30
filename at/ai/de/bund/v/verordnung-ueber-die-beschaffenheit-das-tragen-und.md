@@ -10,7 +10,7 @@ Ordinance, first published BGBl. Nr. 133/1962. [in force today (official)](https
 (4) Der Talar umhüllt faltenreich den Körper und reicht fast bis zum Knöchel.
 (5) Zum Amtskleid sind zu tragen: ein Straßenanzug oder ein Anzug aus dunklem Stoff, schwarze Straßenschuhe, dunkle Socken oder Strümpfe, eine Krawatte aus schwarzem Stoff und ein weißes Hemd.
 (6) Das Barett besteht aus einem rund geschnittenen und leicht gefalteten Kopfteil von schwarzem Talarstoff mit einem nur am unteren Teil befestigten, oben aber frei abstehenden 8 bis 9 cm hohen steifen Rand, der an beiden Kopfseiten mit einem dreieckigen Einschnitt versehen ist.
-Version since 1962-05-19
+Version since 1962-05-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12094850)
 
 ## § 2 Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 **Ausstattungen des Amtskleides**
@@ -23,22 +23,22 @@ der am oberen Rand mit violettem Samt passepoilierten Barettrand aus schwarzem S
 - 4. für die Hofräte des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt; Barettrand aus violettem Samt;
 - 5. für die Senatspräsidenten und die Vizepräsidenten des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt mit einer 6 cm breiten Verbrämung aus weißem Kaninpelz mit schwarzen Einsätzen; Barettrand aus violettem Samt;
 - 6. für den Präsidenten des Obersten Gerichtshofes: kragenartiger Besatz aus violettem Samt mit einer 12 cm breiten Verbrämung aus weißem Kaninpelz mit schwarzen Einsätzen; der Barettrand aus violettem Samt.
-Version since 2001-10-01 (BGBl. II Nr. 331/2001)
+Version since 2001-10-01 (BGBl. II Nr. 331/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021830)
 
 ## § 3 Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 **Tragen des Amtskleides.**
 § 3. Die Richter haben bei allen Verhandlungen vor dem erkennenden Gericht das Amtskleid zu tragen. Sie haben zur Urteilsverkündung und zur Eidesabnahme das Haupt mit dem Barett zu bedecken.
-Version since 1962-05-19
+Version since 1962-05-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12094852)
 
 ## § 4 Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 **Tragdauer des Amtskleides.**
 § 4. Die Tragdauer des Amtskleides beträgt fünf Jahre. Sie beginnt mit dem Tage der Beistellung des Amtskleides.
-Version since 1962-05-19
+Version since 1962-05-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12094853)
 
 ## § 5 Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 **In-Kraft-Treten**
 § 5. § 2 Z 1, 3, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 331/2001 treten mit 1. Oktober 2001 in Kraft. Amtskleider, die vor dem 1. Oktober 2001 beigestellt worden sind, können weiterverwendet werden.
-Version since 2001-09-01 (BGBl. II Nr. 331/2001)
+Version since 2001-09-01 (BGBl. II Nr. 331/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021831)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

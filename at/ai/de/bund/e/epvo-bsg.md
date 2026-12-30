@@ -5,41 +5,41 @@ Ordinance, first published BGBl. Nr. 481/1995. [in force today (official)](https
 ## § 1 EPVO-BSG
 **Geltungsbereich**
 § 1. Die nachfolgenden Bestimmungen gelten für die Erlangung der fachlichen Eignung für die Ausübung des Binnenschifffahrtsgewerbes auf den in § 74 des Schiffahrtsgesetzes 1990 angeführten Gewässern.
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195299)
 
 ## § 2 EPVO-BSG
 **Prüfung der fachlichen Eignung**
 § 2. (1) Die Prüfung der fachlichen Eignung vor der Prüfungskommission umfaßt die in der Anlage 1 angeführten Sachgebiete der Prüfung, soweit deren Kenntnis nicht durch eine Bescheinigung gemäß §§ 8 oder 9 nachgewiesen wird.
 (2) Die Prüfung ist mündlich und wird in deutscher Sprache abgehalten.
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155761)
 
 ## § 3 EPVO-BSG
 **Zulassung zur Prüfung**
 § 3. (1) Dem Antrag auf Zulassung zur Prüfung, der schriftlich zu erfolgen hat, sind allfällige Anträge auf Ausstellung von Bescheinigungen sowie die hiefür erforderlichen Unterlagen oder bereits ausgestellte Bescheinigungen der Prüfungskommission gemäß §§ 8 oder 9 anzuschließen.
 (2) Anläßlich der Zulassung zur Prüfung sind dem Prüfungswerber Zeit und Ort der Prüfung sowie die Prüfungsgegenstände bekanntzugeben.
 (3) Die Entrichtung der Prüfungsgebühr ist vom Prüfungswerber spätestens bei Antritt der Prüfung nachzuweisen.
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155762)
 
 ## § 4 EPVO-BSG
 **Identitätsnachweis**
 § 4. Der Prüfungswerber hat bei Antritt der Prüfung seine Identität durch einen amtlichen Lichtbildausweis nachzuweisen.
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155763)
 
 ## § 5 EPVO-BSG
 **Prüfungsergebnis und Bescheinigungen**
 § 5. Hat der Prüfungswerber die Prüfung erfolgreich abgeschlossen, so ist ihm auf Grund eines Beschlusses der Prüfungskommission von dieser über die bestandene Prüfung eine Bescheinigung nach dem Muster der Anlage 2 auszustellen.
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155764)
 
 ## § 6 EPVO-BSG
 **Wiederholung**
 § 6. Die Prüfung kann im Falle des Nichtbestehens frühestens nach zwei Monaten wiederholt werden.
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155765)
 
 ## § 7 EPVO-BSG
 **Prüfungsgebühr**
 § 7. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung eine Gebühr in Höhe von 12 vH des zum Zeitpunkt der Prüfung geltenden, im Teil II des Bundesgesetzblatts vom Bundeskanzler kundgemachten besoldungsrechtlichen Referenzbetrags gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 119/2016, aufgerundet auf einen durch fünf teilbaren Eurobetrag, zu entrichten.
 (2) Zur Bezahlung der Entschädigung an die Mitglieder der Prüfungskommission hat der Landeshauptmann neun Zehntel der Prüfungsgebühr auf die Mitglieder der Prüfungskommission zu gleichen Teilen aufzuteilen. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195300)
 
 ## § 8 EPVO-BSG
 **Anrechnung für die Prüfung der fachlichen Eignung**
@@ -87,18 +87,18 @@ zweisemestrigen Speziallehrganges für Transportwirtschaft für Berufstätige ge
 - 2. Verkehrssicherheit.
 ______________
 1) im Europäischen Wirtschaftsraum als „ Fachschule“ bezeichnet
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155767)
 
 ## § 9 EPVO-BSG
 **Eignungsnachweis durch Berufspraxis**
 § 9. Die Prüfungskommission hat auf Antrag des Prüfungswerbers auf Grund des Nachweises einer mindestens dreijährigen, nicht untergeordneten Tätigkeit in einem Schifffahrtsunternehmen mit Sitz in einem EWR-Staat eine Bescheinigung entsprechend dem Muster der Anlage 4 auszustellen.
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195301)
 
 ## § 10 EPVO-BSG
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
 (2) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 199/2017 tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195302)
 
 ## Anl. 1 EPVO-BSG
 **Anlage 1**
@@ -177,24 +177,24 @@ Beförderungspreise und -bedingungen.
   - a) Rechts- und Verwaltungsvorschriften für den Binnenschiffsverkehr,
   - b) Pflichten des Zulassungs- bzw. Fahrzeuginhabers nach Zulassungsrecht und Schifffahrtspolizeirecht,
   - c) Unfallverhütung und bei Unfällen oder anderen Zwischenfällen zu ergreifende Maßnahmen.
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195303)
 
 ## Anl. 2 EPVO-BSG
 **Anlage 2**
 (Anm.: Anlage 2 ist als PDF dokumentiert.
 Die Novellierungsanweisung der Novelle BGBl. II Nr. 199/2017. konnte nicht eingearbeitet werden und lautet: „Die Worte „Schiffahrt“ und „schiffahrt“, auch in allen Wortverbindungen mit Ausnahme der Wortverbindung „Schiffahrtsgesetzes 1990“, werden durch „Schifffahrt“ und „schifffahrt“ ersetzt.“)
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195304)
 
 ## Anl. 3 EPVO-BSG
 **Anlage 3**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 1995-07-26
+Version since 1995-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155772)
 
 ## Anl. 4 EPVO-BSG
 **Anlage 4**
 (Anm.: Anlage 4 ist als PDF dokumentiert.
 Die Novellierungsanweisung der Novelle BGBl. II Nr. 199/2017. konnte nicht eingearbeitet werden und lautet: „Die Worte „Schiffahrt“ und „schiffahrt“, auch in allen Wortverbindungen mit Ausnahme der Wortverbindung „Schiffahrtsgesetzes 1990“, werden durch „Schifffahrt“ und „schifffahrt“ ersetzt.“)
-Version since 2017-07-26 (BGBl. II Nr. 199/2017)
+Version since 2017-07-26 (BGBl. II Nr. 199/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195305)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

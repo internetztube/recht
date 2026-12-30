@@ -4,6 +4,8 @@ short: "Prüfungs- und Gewährzeichen der Republik Guinea betreffend die Überei
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 96/1998"
 source_id: "10003630"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003630"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

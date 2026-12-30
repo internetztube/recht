@@ -9,7 +9,7 @@ in Z 3 von 12,20 S auf 13,40 S und
 in Z 4 von 6,10 S auf 6,70 S.
 Diese Erhöhung wird am 1. November 1988 mietrechtlich wirksam (§16 Abs. 4 dritter Satz MRG).
 Berechtigt eine Wertsicherungsvereinbarung den Vermieter zu einer Erhöhung des Hauptmietzinses (§ 16 Abs. 6 MRG) oder verlangt der Vermieter auf Grund der Indexveränderung einen höheren Erhaltungs- und Verbesserungsbeitrag als bisher (§ 45 Abs. 6 MRG), so hat der Hauptmieter dem Vermieter den erhöhten Hauptmietzins (den erhöhten Erhaltungs- und Verbesserungsbeitrag) von dem auf das Wirksamwerden der Indexveränderung folgenden Zinstermin an (das ist bei gesetzlicher Mietzinsfälligkeit nach § 15 Abs. 3 MRG frühestens der 1. Dezember 1988) zu entrichten, wenn der Vermieter dem Hauptmieter in einem nach dem 1. November 1988 ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, sein darauf gerichtetes Erhöhungsbegehren bekanntgibt.
-Version since 1988-10-15
+Version since 1988-10-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208127)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

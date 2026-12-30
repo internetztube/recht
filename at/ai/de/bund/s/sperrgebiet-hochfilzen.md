@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 127/2002. [in force today (official)](ht
 ## § 1 Sperrgebiet Hochfilzen
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Hochfilzen werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen im Bereich der Gemeinden Leogang, St. Martin bei Lofer, Hochfilzen und St. Ulrich am Pillersee.
 (2) Die Grenzen dieses Sperrgebietes sind in einem Übersichtsplan im Maßstab 1 : 5 000 durch eine rote Linie gekennzeichnet.
-Version since 2002-04-01
+Version since 2002-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029084)
 
 ## § 2 Sperrgebiet Hochfilzen
 § 2. (1) Von der Erklärung zum Sperrgebiet sind die im Übersichtsplan durch eine blaue Linie gekennzeichneten Wander- und Fahrwege ausgenommen.
 (2) Diese Ausnahmen gelten nicht während der Zeiträume solcher militärischer Übungen, die eine Gefährdung dieser Gebiete bewirken oder die zur Erreichung eines Übungszieles eine ausschließlich militärische Nutzung dieser Gebiete erfordern.
-Version since 2002-04-01
+Version since 2002-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029085)
 
 ## § 3 Sperrgebiet Hochfilzen
 § 3. (1) Die Planunterlage nach § 1 ist zur Einsicht aufzulegen
@@ -20,12 +20,12 @@ Version since 2002-04-01
 (2) Die Zeiten militärischer Übungen nach § 2 Abs. 2 sind bekannt zu geben
 - 1. durch Anschlag beim Kommando des Truppenübungsplatzes Hochfilzen und
 - 2. durch geeignete Kennzeichnung in der Natur.
-Version since 2002-04-01
+Version since 2002-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029086)
 
 ## § 4 Sperrgebiet Hochfilzen
 § 4. (1) Diese Verordnung tritt mit 1. April 2002 in Kraft.
 (2) Mit Ablauf des 31. März 2002 tritt die Verordnung des Bundesministers für Landesverteidigung vom 19. September 1973, mit der der Truppenübungsplatz Hochfilzen zum Sperrgebiet erklärt wird, BGBl. Nr. 498/1973, außer Kraft.
-Version since 2002-04-01
+Version since 2002-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029087)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

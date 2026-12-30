@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 239/1988. [in force today (official)](https://
 
 ## Art. 1 Lehrplan – Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 Der in der Anlage wiedergegebene Lehrplan für den Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage an Pflichtschulen, mittleren und höheren Schulen wurde von der Kirche Jesu Christi der Heiligen der Letzten Tage, österreichischer Distrikt, erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in der Fassung der Religionsunterrichtsgesetz-Novelle 1962, BGBl. Nr. 243, bekanntgemacht.
-Version since 1988-05-18
+Version since 1988-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122286)
 
 ## Anl. 1 Lehrplan – Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 **Anlage**
@@ -68,7 +68,7 @@ Die Schüler werden das Neue Testament eingehend studieren, um mit der Mission J
 Die Schüler studieren gründlich die Geschichte der Kirche in ihren wesentlichen Abschnitten unter besonderer Einbeziehung des Buches „Lehre und Bündnisse“. Dabei sollen sie verstehen lernen, wie die Ereignisse der Jahrhunderte dazu beigetragen haben, das Erscheinungsbild der heutigen Kirche zu prägen. Es ist hervorzuheben, in welchem Ausmaß göttliche Offenbarung an dieser Entwicklung beteiligt war. Die Wiederherstellung der Kirche unter besonderer Berücksichtigung der Geschichte des Propheten Joseph Smith. Die Vertreibung der Kirchenmitglieder nach dem Westen der Vereinigten Staaten von Amerika. Ausbreitung und Wachstum der Kirche im 20. Jahrhundert. Die moderne Kirche als wesentlicher Faktor eines fortschrittlichen Gesellschaftskonzeptes für Gegenwart und Zukunft. Die Bedeutung des Priestertums, des Amtes eines Bischofs, eines Apostels, eines Patriarchen und eines Propheten. Seelsorge als Dienst am Nächsten. Das Wirtschaftsprogramm der Kirche. Die jungen Männer bereiten sich darauf vor, zum Amte eines Ältesten ordiniert zu werden. Die Berufung zu lehren und zu predigen. Schulwesen und andere Bildungsaufgaben der Kirche. Der Missionsauftrag. Alle Schüler sollen sich darauf vorbereiten, zwei Jahre ihres Lebens der Missionstätigkeit zu widmen. Die Tempel und ihre Bedeutung. Die Wichtigkeit der Ehe.
 13. Schulstufe:
 In Vertiefung des Lehrstoffes der zwölften Schulstufe werden die Schüler mit dem Themenkreis „Vorbereitung auf eine würdige Eheschließung im Tempel“ befaßt. Im einzelnen wird dabei gelehrt: Die ewige Ehe – der Schlüssel zur Bestimmung des Menschen. Werbung, Verabredung, Freundschaft, Liebe und Ehe. Eine Wahl für die Ewigkeit. Der Zweck des physischen Körpers. Das Gebot der Keuschheit und Reinheit. Wahre Liebe und ihre Trugbilder. Prinzipien einer erfolgreichen und glücklichen Ehe. In der Familie sollen Kinder willkommen sein. Wirtschaftliche und finanzielle Planung als Teil einer funktionierenden Ehe. Eltern und Kinder – gegenseitige Pflichten. Die standesamtliche Trauung erhält durch die Siegelung im Tempel Ewigkeitswert.
-Version since 1988-05-18
+Version since 1988-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122287)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

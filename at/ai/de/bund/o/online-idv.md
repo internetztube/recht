@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 5/2017. [in force today (official)](http
 (2) Die gemäß dieser Verordnung zu setzenden erforderlichen Sicherungsmaßnahmen gelten unbeschadet der weiteren Sorgfaltspflichten zur Prävention von Geldwäscherei oder Terrorismusfinanzierung gemäß dem FM-GwG.
 (3) Die Verpflichteten können unbeschadet der nach dieser Verordnung zu setzenden erforderlichen Sicherungsmaßnahmen weitere Sicherungsmaßnahmen zur Anhebung des Sicherheitsniveaus setzen.
 (4) Die Bestimmungen dieser Verordnung gelten unbeschadet der auf die Online-Identifikation anzuwendenden datenschutzrechtlichen Anforderungen.
-Version since 2017-01-03
+Version since 2017-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189873)
 
 ## § 2 Online-IDV
 **Begriffsbestimmungen**
@@ -19,7 +19,7 @@ Version since 2017-01-03
 - 2. amtlicher Lichtbildausweis: ein amtlicher Lichtbildausweis im Sinne von § 6 Abs. 2 Z 1 FM-GwG, der über optische Sicherheitsmerkmale verfügt, welche im Vergleich zu bewegungsoptisch wirksamen (holographischen) Elementen zumindest gleichwertig sind;
 - 3. Auftragsverarbeiter: ein Auftragsverarbeiter gemäß Art. 4 Nr. 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, auf den die Bestimmungen bezüglich Dritten gemäß dem 4. Abschnitt des FM-GwG anwendbar sind;
 - 4. Biometrische Identifikationsverfahren: Verfahren zur Online-Identifikation, bei denen die gesamte Online-Identifikation oder einzelne Schritte davon ohne Beteiligung eines Mitarbeiters im Rahmen eines automatisierten elektronischen Verfahrens durchgeführt werden.
-Version since 2021-11-03 (BGBl. II Nr. 455/2021)
+Version since 2021-11-03 (BGBl. II Nr. 455/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238713)
 
 ## § 3 Online-IDV
 **2. Teil**
@@ -29,7 +29,7 @@ Version since 2021-11-03 (BGBl. II Nr. 455/2021)
 (2) Der Verpflichtete hat sicherzustellen, dass die im Rahmen der Online-Identifikation herangezogenen Anwendungen sowie die übertragenen Daten zu keinem Konflikt mit anderen Prozessen des Verpflichteten führen, eine Beeinflussung ausgeschlossen ist und die Anwendungen sowie die Daten vor einem unbefugten Zugriff geschützt sind.
 (3) Mitarbeiter des Verpflichteten dürfen die Online-Identifikation nur in einem abgetrennten, mit einer Zugangskontrolle ausgestatteten Raum durchführen.
 (Anm.: Abs. 4 mit Ablauf des 31.12.2023 außer Kraft getreten)
-Version since 2024-01-01 (BGBl. II Nr. 169/2020)
+Version since 2024-01-01 (BGBl. II Nr. 169/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222812)
 
 ## § 4 Online-IDV
 **Verfahrensbezogene Sicherungsmaßnahmen**
@@ -58,7 +58,7 @@ Die Bildschirmkopien haben dabei jedenfalls von einer solchen Qualität zu sein,
 - 3. Abs. 2 Z 2 und 3 ist mit der Maßgabe anzuwenden, dass anstelle der Anfertigung von Bildschirmkopien bei der Überprüfung elektronisch signierter Lichtbildausweise (Z 5) die elektronisch signierten Daten zu speichern sind.
 - 4. Werden die Anforderungen gemäß Abs. 3 und 5 durch ein Biometrisches Identifikationsverfahren erfüllt, hat der Verpflichtete die tatsächliche Teilnahme des potentiellen Kunden oder seiner vertretungsbefugten natürlichen Person an der Online-Identifikation anhand geeigneter Sicherungsmaßnahmen zu überprüfen, die jedenfalls die Überprüfung anhand einer während der Online-Identifikation erstellten Videoaufnahme umfassen (Anwesenheitsprüfung). Die Anwesenheitsprüfung kann von Abs. 3 Z 1 und 2 und Abs. 5 abweichen und kann auch als passive Anwesenheitsprüfung durchgeführt werden.
 - 5. Für Biometrische Identifikationsverfahren dürfen nur Lichtbildausweise, deren Inhalt von der ausstellenden Behörde elektronisch signiert worden ist, verwendet werden. Der Verpflichtete hat dabei die Echtheit der elektronischen Signatur des Lichtbildausweises und die Integrität der elektronisch signierten Daten zu überprüfen und sicherzustellen, dass zur Signatur kein kompromittierter Schlüssel verwendet worden ist. Im Rahmen des Biometrischen Identifikationsverfahrens hat der Verpflichtete auch eine Überprüfung der logischen Konsistenz gemäß Abs. 4 Z 5 vorzunehmen. Abs. 4 Z 1 bis 4 ist auf die Überprüfung der Authentizität des Lichtbildausweises im Rahmen eines Biometrischen Identifikationsverfahrens nicht anwendbar.
-Version since 2021-11-03 (BGBl. II Nr. 455/2021)
+Version since 2021-11-03 (BGBl. II Nr. 455/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238714)
 
 ## § 5 Online-IDV
 **Zwingender Abbruch der Online-Identifikation**
@@ -67,13 +67,13 @@ Version since 2021-11-03 (BGBl. II Nr. 455/2021)
 - 2. bei Vorliegen sonstiger Unstimmigkeiten,
 - 3. bei Vorliegen sonstiger Unsicherheiten.
 (2) Trifft den Verpflichteten die Sorgfaltspflicht gegenüber dem Kunden, dessen Identität und diejenige seiner vertretungsberechtigten natürlichen Person festzustellen und zu überprüfen, bei Vorliegen eines Falles gemäß § 5 Z 4 oder 5 FM-GwG, so ist die Online-Identifikation zu Ende zu führen und zu erwägen, eine Verdachtsmeldung gemäß § 16 FM-GwG an die Geldwäschemeldestelle zu erstatten.
-Version since 2021-11-03 (BGBl. II Nr. 455/2021)
+Version since 2021-11-03 (BGBl. II Nr. 455/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238715)
 
 ## § 6 Online-IDV
 **Ausführung der Online-Identifikation durch Auftragsverarbeiter**
 § 6. (1) Bedient sich ein Verpflichteter für die Ausführung der Online-Identifikation gemäß dieser Verordnung eines Auftragsverarbeiters, hat er dafür Sorge zu tragen, dass der Auftragsverarbeiter Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfanges als auch der Qualität, den Anforderungen in dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Verpflichteten, der auf den Auftragsverarbeiter zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Auftragsverarbeiter ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und namentlich eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren.
 (2) Auslagerungs- und Vertretungsverhältnisse im Sinne von § 15 FM-GwG dürfen weder die Qualität der internen Kontrolle noch die Möglichkeit der FMA zur Prüfung der Einhaltung aller Anforderungen an die Online-Identifikation wesentlich beeinträchtigen.
-Version since 2018-08-01 (BGBl. II Nr. 199/2018)
+Version since 2018-08-01 (BGBl. II Nr. 199/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205751)
 
 ## § 7 Online-IDV
 **3. Teil**
@@ -81,18 +81,18 @@ Version since 2018-08-01 (BGBl. II Nr. 199/2018)
 **Verweise**
 § 7. (1) Soweit auf Bestimmungen des FM-GwG verwiesen wird, ist das Finanzmarkt-Geldwäschegesetz (FM-GwG), BGBl. I Nr. 118/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden.
 (2) Soweit auf Bestimmungen des DSG verwiesen wird, ist das Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2018 anzuwenden.
-Version since 2018-08-01 (BGBl. II Nr. 199/2018)
+Version since 2018-08-01 (BGBl. II Nr. 199/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205752)
 
 ## § 8 Online-IDV
 **Personenbezogene Bezeichnungen**
 § 8. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
-Version since 2017-01-03
+Version since 2017-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189880)
 
 ## § 9 Online-IDV
 **In- und Außerkrafttreten**
 § 9. (1) § 3 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 169/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 (2) § 2 Z 3 und 4, § 4 Abs. 3 Z 2 und Abs. 6 sowie § 5 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 455/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Bis zum 31. Dezember 2022 können Verpflichtete von § 4 Abs. 6 Z 5 in der Fassung der Verordnung BGBl. II Nr. 455/2021 abweichende Biometrische Identifikationsverfahren einsetzen, sofern das Verfahren § 4 Abs. 4 Z 1 bis 5 entspricht.
-Version since 2022-12-22 (BGBl. II Nr. 470/2022)
+Version since 2022-12-22 (BGBl. II Nr. 470/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249224)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "B-KUVG für Dienstnehmer der Präsidentenkonferenz der Landwirtschaftska
 type: "verordnungen"
 first_published: "BGBl. Nr. 615/1975"
 source_id: "10008337"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008337"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

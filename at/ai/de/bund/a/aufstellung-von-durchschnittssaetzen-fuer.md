@@ -35,24 +35,24 @@ Expatriates sind Arbeitnehmer,
 - b) die während der letzten zehn Jahre keinen Wohnsitz im Inland hatten,
 - c) die ihren bisherigen Wohnsitz im Ausland beibehalten und
 - d) für deren Einkünfte Österreich das Besteuerungsrecht zukommt.
-Version since 2015-11-27 (BGBl. II Nr. 382/2015)
+Version since 2015-11-27 (BGBl. II Nr. 382/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176367)
 
 ## § 2 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 2. Bemessungsgrundlage für die Ermittlung der Pauschbeträge sind die Bruttobezüge abzüglich der steuerfreien Bezüge und abzüglich der sonstigen Bezüge, soweit diese nicht wie ein laufender Bezug nach dem Lohnsteuertarif zu versteuern sind (Bruttobezüge gemäß Kennzahl 210 abzüglich der Bezüge gemäß Kennzahlen 215 und 220 des amtlichen Lohnzettelvordruckes L 16). Bei nicht ganzjähriger Tätigkeit sind die sich aus § 1 ergebenden Beträge anteilig zu berücksichtigen; hiebei gelten angefangene Monate als volle Monate. Die Berücksichtigung der Pauschbeträge erfolgt im Veranlagungsverfahren. Im Rahmen der Lohnverrechnung können die Pauschbeträge nur im Wege eines Freibetragsbescheides gemäß § 63 EStG 1988 berücksichtigt werden; ausgenommen davon ist jener nach § 1 Z 11 (Expatriates).
-Version since 2015-08-29 (BGBl. II Nr. 240/2015)
+Version since 2015-08-29 (BGBl. II Nr. 240/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174588)
 
 ## § 3 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 3. Wird eine Tätigkeit teils nichtselbständig, teils selbständig ausgeübt und werden bei der selbständig ausgeübten Tätigkeit Betriebsausgaben geltend gemacht, können Pauschbeträge im Sinne dieser Verordnung nicht in Anspruch genommen werden.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024653)
 
 ## § 4 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 4. (1) Kostenersätze gemäß § 26 EStG 1988 kürzen die jeweiligen Pauschbeträge.
 (2) Bei Expatriates gemäß § 1 Z 11 kürzen Kostenersätze gemäß § 26 Z 4 EStG 1988 nicht den Pauschbetrag.
-Version since 2026-09-12 (BGBl. II Nr. 273/2026)
+Version since 2026-09-12 (BGBl. II Nr. 273/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280682)
 
 ## § 5 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 5. Werden die Pauschbeträge in Anspruch genommen, dann können daneben keine anderen Werbungskosten, ausgenommen jene Werbungskosten, die gemäß § 16 Abs. 3 EStG 1988 nicht auf den Pauschbetrag anzurechnen sind, aus dieser Tätigkeit geltend gemacht werden.
-Version since 2021-12-01 (BGBl. II Nr. 500/2021)
+Version since 2021-12-01 (BGBl. II Nr. 500/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239280)
 
 ## § 6 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 6. (1) Diese Verordnung ist anzuwenden,
@@ -71,7 +71,7 @@ Version since 2021-12-01 (BGBl. II Nr. 500/2021)
 (7) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 273/2026 ist anzuwenden, wenn
 - 1. die Einkommensteuer veranlagt wird, erstmalig bei der Veranlagung 2027,
 - 2. die Einkommensteuer (Lohnsteuer) durch Abzug eingehoben oder durch Veranlagung festgesetzt wird, erstmalig für Lohnzahlungszeiträume, die nach dem 31. Dezember 2026 enden.
-Version since 2026-09-12 (BGBl. II Nr. 273/2026)
+Version since 2026-09-12 (BGBl. II Nr. 273/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280683)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

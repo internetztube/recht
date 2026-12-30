@@ -4,6 +4,8 @@ short: "Betrauung der Elektroaltgeräte Koordinierungsstelle Austria GmbH als Ko
 type: "verordnungen"
 first_published: "BGBl. II Nr. 247/2005"
 source_id: "20004211"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004211"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

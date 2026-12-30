@@ -34,7 +34,7 @@ Ordinance, first published BGBl. II Nr. 51/2016. [in force today (official)](htt
 (3) In der Spalte „zuständige Stelle“ bedeuten:
 - 1. Gemeinde: die örtlich zuständige Gemeinde
 - 2. Gemeinde-BEV: vom Bundesamt für Eich- und Vermessungswesen (BEV) vorgeschlagen, durch die örtlich zuständige Gemeinde festgelegt.
-Version since 2016-02-20
+Version since 2016-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180046)
 
 ## § 2 AdrRegV 2016
 § 2. Für Gebäude sind im Adressregister die im § 9a Abs. 3 VermG festgelegten Angaben einzutragen. Bestandteile dieser Angaben sind die in der nachfolgenden Tabelle festgelegten Inhalte und Merkmale.
@@ -57,7 +57,7 @@ Version since 2016-02-20
 | Z 10 | Vom Adressregister für das Gebäude vergebene Adressnummer | Adressnummer; setzt sich aus Adresscode und Subcode zusammen (ADRNR) | BEV |
 | Adresscode gemäß § 9a Abs. 2 Z 10 VermG (ADRCD) | BEV |
 | Für jedes Gebäude auf einer Adresse wird ein Zähler (Subcode) vergeben (SUBCD). | BEV |
-Version since 2016-02-20
+Version since 2016-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180047)
 
 ## § 3 AdrRegV 2016
 § 3. Enthält eine Adressierung unten angeführte Elemente, so ist sie als rechtlich gültig anzusehen.
@@ -65,11 +65,11 @@ Version since 2016-02-20
 - 2. daneben stehend die Orientierungsnummer oder die Orientierungsnummer abgekürzt (gemäß § 1 Abs. 1 Z 4) und die Adressdaten des Gebäudes oder die Adressdaten des Gebäudes abgekürzt (gemäß § 2 Z 1) zusammengezogen,
 - 3. darunter die Postleitzahl und
 - 4. daneben der Zustellort (jeweils gemäß § 1 Abs. 1 Z 7).
-Version since 2016-02-20
+Version since 2016-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180048)
 
 ## § 4 AdrRegV 2016
 § 4. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Wirtschaft und Arbeit über Inhalt und Struktur der Angaben des Adressregisters und über den Kostenersatz für Abfragen und Auszüge aus dem Adressregister (Adressregisterverordnung – AdrRegV), BGBl. II Nr. 218/2005, in der Fassung BGBl. II Nr. 57/2009 außer Kraft.
-Version since 2016-02-20
+Version since 2016-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180049)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

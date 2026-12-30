@@ -13,7 +13,7 @@ Die neu herzustellende Straßentrasse verläuft von km 56,53 bis km 56,61 über 
 Die neu herzustellende Straßentrasse verläuft von km 2,711 bis km 2,91 über die Kreuzung (Kreisverkehr) mit dem unter Punkt 2 verordneten Abschnitt.
 - 5. Im einzelnen ist der Verlauf der neu herzustellenden Zu- und Abfahrtsstraße sowie der neu herzustellenden Straßentrassen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Niederösterreichischen Landesregierung sowie bei den Gemeinden Korneuburg und Leobendorf aufliegenden Planunterlagen (Plan Nr. A 22/10-91 und Plan Nr. B 208/47-91 jeweils im Maßstab 1 : 2 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1992-06-20
+Version since 1992-06-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153084)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

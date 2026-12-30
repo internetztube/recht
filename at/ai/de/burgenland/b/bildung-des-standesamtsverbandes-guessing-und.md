@@ -34,13 +34,13 @@ Wörterberg
 werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den Standesämtern obliegenden Aufgaben zu einem Gemeindeverband (Standesamtsverband) vereinigt.
 (2) Der Standesamtsverband nach Abs. 1 und der kraft gesetzlicher Anordnung des § 47 Abs. 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. 311, in der Fassung BGBl. I Nr. 114/2014, gebildete Staatsbürgerschaftsverband werden als zusammengeschlossener Standesamts- und Staatsbürgerschaftsverband (§ 5 Abs. 5 des Personenstandsgesetzes 2013) geführt.
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Güssing“ und hat seinen Sitz in Güssing.
-Version since 2019-01-01 (LGBl. Nr. 68/2018)
+Version since 2019-01-01 (LGBl. Nr. 68/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020371)
 
 ## § 2 BILDUNG-DES-STANDESAMTSVERBANDES-GUESSING-UND
 **§ 2**
 (1) Diese Verordnung tritt am 1. Jänner 2016 in Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 68/2018 tritt mit 1. Jänner 2019 in Kraft.
-Version since 2019-01-01 (LGBl. Nr. 68/2018)
+Version since 2019-01-01 (LGBl. Nr. 68/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020372)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

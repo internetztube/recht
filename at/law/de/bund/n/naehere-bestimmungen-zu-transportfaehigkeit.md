@@ -4,6 +4,8 @@ short: "Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätz
 type: "verordnungen"
 first_published: "BGBl. II Nr. 254/2024"
 source_id: "20012692"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012692"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

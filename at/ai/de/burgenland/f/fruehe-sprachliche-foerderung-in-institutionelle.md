@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 40/2015. [in force today (official)](https:
 (2) Bei der Umsetzung der frühen sprachlichen Förderung soll der bundesländerübergreifende Bildungsrahmenplan für elementare Bildungseinrichtungen in Österreich und der Bildungsplan-Anteil zur sprachlichen Förderung in elementaren Bildungseinrichtungen zur Anwendung gelangen.
 (3) Die frühe sprachliche Förderung hat das Ziel, durch eine durchgängige Sprachförderung den Einstieg in die Volksschule im Sinne eines Schnittstellenmanagements zu erleichtern, die Bildungschancen der Kinder für die Phase des Eintritts in die Schule bzw. Schuleingangsphase zu optimieren und in weiterer Folge einen besseren Start in das Bildungs- und Berufsleben zu ermöglichen.
 (4) Die frühe sprachliche Förderung kann gegebenenfalls bei Kindern mit Sprachförderbedarf um die Möglichkeit der Förderung anderer relevanter Entwicklungsbereiche gemäß Art. 2 Z 8 ergänzt werden, um die Gesamtentwicklung der Kinder zu unterstützen.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017271)
 
 ## Art. 2 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 2**
@@ -26,7 +26,7 @@ Für diese Vereinbarung gelten folgende Begriffsbestimmungen:
 - 9. Der „Bildungsrahmenplan“ und der „Bildungsplan-Anteil“ sind der bundesländerübergreifende Bildungsrahmenplan für elementare Bildungseinrichtungen in Österreich und der Bildungsplan-Anteil zur sprachlichen Förderung in elementaren Bildungseinrichtungen (2009) der Ämter der Landesregierungen der österreichischen Bundesländer, des Magistrats der Stadt Wien sowie des damaligen Bundesministeriums für Unterricht, Kunst und Kultur, erarbeitet durch das Charlotte-Bühler-Institut.
 - 10. Die „Wirkungskennzahl“ ist der Zahlenwert, um den sich der Sprachförderbedarf nach den durchgeführten Fördermaßnahmen im Zeitraum eines Kindergartenjahres, gemessen an der Anzahl der Kinder, verringert hat. Maßgeblich sind hierfür die beiden Testzeitpunkte zu Beginn und am Ende der Fördermaßnahmen eines Förderjahres. Hier wird bei demselben Personenkreis getestet, wie viele Kinder mit Sprachförderbedarf nach gezielter früher sprachlicher Förderung weiteren bzw. keinen Förderbedarf mehr aufweisen. Die Basis dieser Auswertung ist die anonymisierte Ergebniserfassung.
 - 11. Das „Vollzeitäquivalent“ ist der Zeitwert, den eine Vollzeit-Arbeitskraft innerhalb eines vergleichbaren Zeitraums erbringt.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017272)
 
 ## Art. 3 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 3**
@@ -44,7 +44,7 @@ Die Erfüllung dieser Verpflichtungen obliegt dem Bundesministerium für Bildung
 - 4. die speziellen Aus-, Fort- und Weiterbildungsmaßnahmen des Bundes an den Pädagogischen Hochschulen sowie vergleichbaren Bildungsstätten an die Kindergartenpädagoginnen und -pädagogen zu empfehlen;
 - 5. die gegebenenfalls erforderliche, die Unterrichtssprache Deutsch unterstützende Förderung des Entwicklungsstandes gemäß Art. 2 Z 8 in den institutionellen Kinderbetreuungseinrichtungen als zusätzliche Maßnahme zum Regelbetrieb gemäß den in der Konzeptvorlage (Art. 5) enthaltenen Kriterien durchzuführen.
 (4) Die Vertragsparteien haben den Bildungsrahmenplan für institutionelle Kinderbetreuungseinrichtungen sowie den Bildungsplan-Anteil gemäß Art. 1 Abs. 2 anzuwenden.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017273)
 
 ## Art. 4 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 4**
@@ -62,7 +62,7 @@ Version since 2015-01-01
 (2) Von den Zweckzuschussmitteln in Abs. 1 können in den Kindergartenjahren 2015/16, 2016/17 und 2017/18 jeweils bis zu 25 Prozent des jedem Bundesland gewährten Zweckzuschusses, wenn nötig, dafür verwendet werden, dass neben der Unterrichtssprache Deutsch auch der Entwicklungsstand gemäß Art. 2 Z 8 gefördert wird.
 (3) Die im Rahmen der speziellen Qualifizierungsmaßnahmen anfallenden Reise- und Vertretungskosten der Kindergartenpädagoginnen und -pädagogen werden nicht aus dem Zweckzuschuss des Bundes getragen.
 (4) Tritt die Vereinbarung für ein Land oder mehrere Länder nicht in Kraft, so erhöht sich für die übrigen Länder ihr Anteil am Zweckzuschuss des Bundes unter Neuberechnung des Verteilungsschlüssels im Sinne des Abs. 1 entsprechend.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017274)
 
 ## Art. 5 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 5**
@@ -76,7 +76,7 @@ Version since 2015-01-01
 Das Konzept hat der Vorlage in Anlage A zu entsprechen.
 (2) Jedes Land hat dem Bundesministerium für Europa, Integration und Äußeres sein Konzept für das Kindergartenjahr 2015/16 mit den Inhalten gemäß Art. 5 Abs. 1 bis zum 30. Juni 2015 vorzulegen.
 (3) Jedes Land hat dem Bundesministerium für Europa, Integration und Äußeres die Konzepte für die Kindergartenjahre 2016/17 und 2017/18 mit den Inhalten gemäß Art. 5 Abs. 1 bis zum 30. April eines jeden Jahres vorzulegen.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017275)
 
 ## Art. 6 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 6**
@@ -96,13 +96,13 @@ In begründeten Ausnahmefällen kann das Bundesministerium für Europa, Integrat
 - 2. im Falle des Abs. 3 Z 2 jener Betrag rückzuerstatten, der den Mitteln der nicht vereinbarungsgemäß umgesetzten Maßnahme entspricht.
 (5) Mehrere Rückerstattungsbeträge können nur insoweit addiert werden, als sie den Gesamtbetrag des Zweckzuschusses nicht überschreiten.
 (6) Zweckzuschussmittel, die mit Ende der Geltungsdauer der Vereinbarung gemäß Art. 12 nicht abgerechnet werden können, sind dem Bund vom jeweiligen Land rückzuerstatten.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017276)
 
 ## Art. 7 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 7**
 **Anpassung von Gesetzen**
 Die zur Durchführung dieser Vereinbarung notwendigen bundes- und landesgesetzlichen Regelungen sind bis längstens 30. November 2015 in Kraft zu setzen.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017277)
 
 ## Art. 8 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 8**
@@ -112,7 +112,7 @@ Version since 2015-01-01
 - 2. Die zweite Rate beträgt die Hälfte des jeweiligen Zweckzuschusses pro Land und wird jeweils im März angewiesen.
 (2) Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen (Art. 6 Abs. 3 bis 4) aufgerechnet werden.
 (3) Die Auszahlung erfolgt durch das Bundesministerium für Europa, Integration und Äußeres.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017278)
 
 ## Art. 9 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 9**
@@ -125,13 +125,13 @@ Version since 2015-01-01
 - 1. der Zweckzuschuss nicht widmungsgemäß verwendet wurde oder
 - 2. die Konzepte sowie Schlussberichte den Vorlagen widersprechen oder die inhaltlichen Mindestangaben nicht enthalten (Art. 5 und Art. 6 Abs. 1).
 Eine nicht widmungsgemäße Verwendung liegt insbesondere vor, wenn keine oder unzureichende Sprachstandsfeststellungen durchgeführt werden (Art. 3 Abs. 3 Z 1 und 2) oder die frühe sprachliche Förderung nicht den „Bildungsstandards zur Sprech- und Sprachkompetenz zu Beginn der Schulpflicht“ entspricht (Art. 3 Abs. 3 Z 3).
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017279)
 
 ## Art. 10 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 10**
 **Übergangsklausel**
 Ausgaben im Sinne des Art. 4 Abs. 1, die im Zeitraum 1. Jänner 2015 bis 31. August 2015 entstehen, können im Rahmen dieser Vereinbarung abgerechnet werden. Diese sind in einem gesonderten Zwischenbericht bis 31. Dezember 2015 abzurechnen.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017280)
 
 ## Art. 11 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 11**
@@ -142,13 +142,13 @@ Version since 2015-01-01
 (2) Langen nach Ablauf jenes Tages, an dem die Bedingungen gemäß Abs. 1 Z 1 und 2 eingetreten sind, Mitteilungen weiterer Länder über die Erfüllung der nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten beim Bundeskanzleramt ein, so tritt die Vereinbarung gegenüber diesen Ländern mit dem Ersten des Folgemonats nach dem Einlangen der jeweiligen Mitteilung in Kraft, Art. 10 jedoch rückwirkend mit 1. Jänner 2015.
 (3) Nach dem 31. August 2015 können die Voraussetzungen für das Inkrafttreten der Vereinbarung nicht mehr erfüllt werden.
 (4) Das Bundeskanzleramt hat dem Bundesministerium für Europa, Integration und Äußeres und den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017281)
 
 ## Art. 12 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 12**
 **Geltungsdauer**
 Diese Vereinbarung gilt für drei Kindergartenjahre gemäß Art. 4 Abs. 1 und läuft bis Ende des Kindergartenjahres 2017/18. Die Vereinbarung tritt zwischen Bund und den einzelnen Ländern nach positiver Entscheidung über den gemäß Art. 6 vorzulegenden Schlussbericht für das Kindergartenjahr 2017/18 durch das Bundesministerium für Europa, Integration und Äußeres außer Kraft.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017282)
 
 ## Art. 13 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Artikel 13**
@@ -156,15 +156,15 @@ Version since 2015-01-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG über die frühe sprachliche Förderung in institutionellen Kinderbetreuungseinrichtungen für die Kindergartenjahre 2015/16 bis 2017/18 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung ist gemäß ihrem Art. 11 Abs. 1 und 2 zwischen dem Bund und den Ländern Kärnten und Salzburg mit 1. Juli 2015, Art. 10 jedoch rückwirkend mit 1. Jänner 2015, gegenüber den Ländern Burgenland, Niederösterreich, Oberösterreich, Steiermark, Tirol, Vorarlberg und Wien mit 1. August 2015, Art. 10 jedoch rückwirkend mit 1. Jänner 2015, in Kraft getreten.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017283)
 
 ## Anl. 1 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Anlage A**
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017285)
 
 ## Anl. 2 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE
 **Anlage B**
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017286)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

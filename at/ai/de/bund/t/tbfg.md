@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 119/2025. [in force today (official)](h
 § 1. (1) Zur Verbesserung und Sicherung der Beschäftigung von Arbeitskräften im Bereich Tourismus wird ein Fonds für Arbeitskräfte im Tourismus mit eigener Rechtspersönlichkeit in Wien eingerichtet. Der Wirkungsbereich des Fonds erstreckt sich auf das gesamte Bundesgebiet.
 (2) Dem Fonds stehen die ihm nach Maßgabe des § 6c des Bundesgesetzes über die Finanzierung der Arbeitsmarktpolitik (Arbeitsmarktpolitik-Finanzierungsgesetz – AMPFG), BGBl. Nr. 315/1994, überwiesenen Mittel zur Erfüllung seiner Aufgaben zur Verfügung.
 (3) Für die Zwecke des Fonds umfasst der im Abs. 1 bezeichnete Bereich den Abschnitt I (Beherbergung und Gastronomie) gemäß der Wirtschaftstätigkeitenklassifikation ÖNACE 2025 sowie jene Arbeitskräfte, die auf Basis eines Kollektivvertrages für den Bereich Tourismus und Gastronomie beschäftigt sind oder im letzten Arbeitsverhältnis beschäftigt waren.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274271)
 
 ## § 2 TBFG
 **Vorstand**
@@ -16,7 +16,7 @@ Version since 2026-01-01
 (3) Der Vorstand hat für die zweckmäßige und sparsame Verwendung der Fondsmittel Sorge zu tragen. Er hat die Leistungen des Fonds unter Bedachtnahme auf die zu Verfügung stehenden Mittel festzulegen sowie für jedes Kalenderjahr einen Jahresvoranschlag, einen Rechnungsabschluss und einen Tätigkeitsbericht über die erbrachten Leistungen zu erstellen.
 (4) Der Rechnungsabschluss ist von einer Wirtschaftskanzlei auf Ordnungsmäßigkeit und Richtigkeit zu überprüfen. Der Tätigkeitsbericht ist durch den Vorstand jährlich an die Bundeministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz und von dieser jährlich dem Nationalrat zu übermitteln.
 (5) Die Mitglieder des Vorstandes üben ihre Tätigkeiten für den Fonds ehrenamtlich aus. Allfällige Reisekosten werden nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, ersetzt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274272)
 
 ## § 3 TBFG
 **Aufgaben**
@@ -36,19 +36,19 @@ Version since 2026-01-01
 (7) Dem Dachverband sind die aus der Datenbereitstellung entstehenden Aufwendungen aus Mitteln des Fonds zu erstatten.
 (8) Der Fonds ist zur Verarbeitung der vom Dachverband gemäß Abs. 5, der vom Arbeitsmarktservice gemäß Abs. 6 sowie der von den Antragstellerinnen und Antragstellern auf Leistungen oder Förderungen des Fonds übermittelten Daten berechtigt. Die Daten sind zehn Jahre aufzubewahren. Die Frist beginnt ab dem Ende des Kalenderjahres der Auszahlung der Förderung oder Leistung. Die Aufbewahrungsfrist verlängert sich um Zeiträume, in denen die Daten zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen weiterhin benötigt werden oder andere gesetzliche Bestimmungen längere Fristen vorsehen.
 (9) Der Fonds hat unter Beachtung der wirtschaftlichen Vertretbarkeit und des Standes der Technik ausreichende Vorkehrungen für die Gewährleistung der Datensicherheit im Sinne der Art. 24, 25 und 32 der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des § 6 DSG zu treffen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274273)
 
 ## § 4 TBFG
 **Abwicklung des Fonds durch Dritte**
 § 4. (1) Der Fonds kann nach Maßgabe des Bundesgesetzes über die Vergabe von Aufträgen (Bundesvergabegesetz 2018 – BVergG 2018), BGBl. I Nr. 65/2018, einen Dienstleister mit der Abwicklung und Bewerbung seiner Leistungen betrauen. Soweit ein Dienstleister betraut wird, vertritt dieser den Fonds im Rahmen des übertragenen Tätigkeitsbereiches nach außen und ist vor dem Beschluss über die Leistungen iSd § 3 Abs. 5 anzuhören. Wesentliche Änderungen hinsichtlich des Aufwandes der Abwicklung berechtigen den Dienstleister, den geschlossenen Vertrag vorzeitig zu beenden, sofern dieser nicht angepasst wird.
 (2) Die einem Dienstleister aus der Abwicklung der übertragenen Tätigkeiten entstehenden Aufwendungen sind aus Mitteln des Fonds zu erstatten. Dabei sind Aufwendungen für vom Dienstleister beauftragte Leistungen nach Anfall pauschaliert zu ersetzen. Für die Erbringung von Leistungen durch den Dienstleister gebührt diesem eine einmalige Vergütung für die Ersteinrichtung sowie eine jährliche vom Vorstand festzulegende Vergütung. Diese Vergütungen unterliegen nicht der Umsatzsteuer.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274274)
 
 ## § 5 TBFG
 **Aufsicht**
 § 5. (1) Die Aufsicht über den Fonds obliegt der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz. Diese erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie die Gebarung des Fonds unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit.
 (2) Der Vorstand ist verpflichtet, der Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz auf Verlangen alle für die Wahrnehmung der Aufsicht erforderlichen Auskünfte zu geben und die erforderlichen Unterlagen zur Verfügung zu stellen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274275)
 
 ## § 6 TBFG
 **Evaluierung und Auflösung des Fonds**
@@ -57,17 +57,17 @@ Version since 2026-01-01
 - 1. kein Fondsvermögen mehr vorhanden ist,
 - 2. das Fondsvermögen zur Erfüllung des Fondszweckes nicht hinreichend ist und eine Zuführung zusätzlicher Mittel des Bundes nicht in Betracht kommt, oder
 - 3. der Zweck des Fonds nicht erreicht wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274276)
 
 ## § 7 TBFG
 **Verhältnis zu anderen Rechtsvorschriften**
 § 7. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274277)
 
 ## § 8 TBFG
 **Inkrafttreten**
 § 8. Dieses Bundesgesetz tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274278)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 27/2024. [in force today (official)](https:
 
 ## § 0 PFLEGEGEBUEHRENVERORDNUNG-2024
 *No text in this corpus, open it in RIS.*
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026437)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

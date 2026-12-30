@@ -4,6 +4,8 @@ short: "Abänderung über die Benützung, Leitung und Abwehr der Gewässer (Wass
 type: "bundesgesetze"
 first_published: "LGVBlSbg. Nr. 28/1920"
 source_id: "10010182"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010182"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

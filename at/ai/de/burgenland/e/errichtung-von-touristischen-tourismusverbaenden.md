@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 22/1995. [in force today (official)](https:
 | Gemeinde | Ortsklasse |
 | Edelstal | IV |
 | Nikitsch | IV |
-Version since 1995-04-12
+Version since 1995-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005745)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

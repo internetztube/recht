@@ -9,11 +9,11 @@ Federal act, first published BGBl. I Nr. 30/2018. [in force today (official)](ht
 (4) Die Verwaltung der Beteiligungsrechte an der Silicon Austria Labs GmbH für den Bund obliegt dem Bundesminister für Verkehr, Innovation und Technologie.
 (5) Die Silicon Austria Labs GmbH hat ihren Sitz in Graz.
 (6) Die Silicon Austria Labs GmbH soll Forschung und Entwicklung auf dem Gebiet der Electronic Based Systems maßgeblich stärken. Durch eine Bündelung und den Ausbau der bestehenden, bisher fragmentierten Forschungs- und Innovationslandschaft soll ein entscheidender Beitrag für die Zukunft der österreichischen Industrie in diesem Basistechnologiefeld geleistet werden. Die Gründung der Gesellschaft mit diesen Anteilseigentümern ist eine notwendige Voraussetzung für die Umsetzung des Regierungsprogramms 2017-2022.
-Version since 2018-05-17
+Version since 2018-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202155)
 
 ## § 2 Beteiligungserwerb an der Si.A. Errichtungs-GmbH und Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2018-05-17
+Version since 2018-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202156)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

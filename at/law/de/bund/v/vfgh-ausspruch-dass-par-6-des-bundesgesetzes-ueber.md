@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 des Bundesgesetzes über die Aufenthaltsberech
 type: "kundmachungen"
 first_published: "BGBl. Nr. 142/1993"
 source_id: "10001252"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001252"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

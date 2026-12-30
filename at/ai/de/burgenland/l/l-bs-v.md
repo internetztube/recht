@@ -20,14 +20,14 @@ State law, first published LGBl. Nr. 57/2004. [in force today (official)](https:
 - 1. durchschnittlich ununterbrochen mehr als zwei Stunden oder
 - 2. durchschnittlich mehr als drei Stunden ihrer
 Tagesarbeitszeit mit Bildschirmarbeit beschäftigt werden.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006479)
 
 ## § 2 L-BS-V
 **§ 2**
 **Bildschirmgerät und Arbeitsmittel**
 (1) Bildschirmgerät im Sinne dieser Verordnung ist eine Baueinheit mit einem Bildschirm zur Darstellung alphanumerischer Zeichen oder zur Grafikdarstellung, ungeachtet des Darstellungsverfahrens (§ 64 Abs. 1 erster Satz Bgld. BSchG 2001).
 (2) Als Arbeitsmittel im Sinne dieser Verordnung gelten Bildschirmgeräte, Eingabe- und Datenerfassungsvorrichtungen sowie unbedingt erforderliche Zusatzgeräte.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006480)
 
 ## § 3 L-BS-V
 **2. Abschnitt**
@@ -48,7 +48,7 @@ Version since 2004-10-06
 - 2. Zur Vermeidung von Reflexionen muss die Tastatur eine matte Oberfläche haben.
 - 3. Die Tastenbeschriftung muss sich vom Untergrund deutlich abheben und auch bei leicht wechselnden Arbeitshaltungen ohne Schwierigkeiten lesbar sein.
 - 4. Die Anordnung der Tastatur und die Beschaffenheit der Tasten müssen die Bedienung der Tastatur erleichtern.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006481)
 
 ## § 4 L-BS-V
 **§ 4**
@@ -64,7 +64,7 @@ Version since 2004-10-06
 - 3. Sie müssen so eingerichtet werden, dass unbequeme Kopf- und Augenbewegungen so weit wie möglich eingeschränkt werden.
 (3) Die Fläche vor der Tastatur oder vor dem Tastenfeld der Tastatur muss ausreichend groß und ausreichend tief sein, um den Bediensteten das Auflegen der Hände und Arme zu ermöglichen.
 (4) Der Beinfreiraum unter dem Arbeitstisch und der Arbeitsfläche ist so zu bemessen, dass ein unbehindertes und gefahrloses Erreichen und Bedienen der darauf angeordneten und häufig verwendeten Arbeitsmittel durch Verschieben oder Verdrehen des Arbeitsstuhls, unter Beibehaltung der Sitzposition, gewährleistet ist.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006482)
 
 ## § 5 L-BS-V
 **§ 5**
@@ -75,7 +75,7 @@ Version since 2004-10-06
 - 3. Die Sitzhöhe muss verstellbar sein.
 - 4. Die Rückenlehne muss den Bediensteten eine gute Abstützung in verschiedenen Sitzhaltungen ermöglichen und in Höhe und Neigung verstellbar sein.
 (2) Den Bediensteten sind Fußstützen zur Verfügung zu stellen, wenn dies auf Grund der Körpermaße oder fehlenden Tischhöhenverstellung erforderlich ist.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006483)
 
 ## § 6 L-BS-V
 **§ 6**
@@ -83,7 +83,7 @@ Version since 2004-10-06
 (1) Bildschirmarbeitsplätze sind so einzurichten, dass Blendungen und störende Reflexionen auf dem Bildschirm und anderen Arbeitsmitteln durch Lichtquellen auch bei leicht wechselnden Arbeitshaltungen vermieden werden. Bei der Aufstellung des Bildschirms ist darauf zu achten, dass die Blickrichtung annähernd parallel zu Fensterflächen gerichtet ist, wenn dies auf Grund der Raumanordnung möglich ist.
 (2) Lichteintrittsöffnungen, die störende Reflexionen oder zu hohe Kontraste hervorrufen, müssen mit verstellbaren Lichtschutzvorrichtungen ausgestattet sein.
 (3) Die Beleuchtung ist so zu dimensionieren und anzuordnen, dass ausreichende Lichtverhältnisse und ein ausgewogener Kontrast zwischen Bildschirm und Umgebung gewährleistet sind. Dabei sind die Art der Tätigkeit sowie die sehkraftbedingten Bedürfnisse der Bediensteten oder des Bediensteten zu berücksichtigen.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006484)
 
 ## § 7 L-BS-V
 **§ 7**
@@ -91,7 +91,7 @@ Version since 2004-10-06
 (1) Dem Lärm, der durch die zum Arbeitsplatz gehörenden Bildschirmgeräte verursacht wird, ist bei der Einrichtung des Arbeitsplatzes Rechnung zu tragen, insbesondere um eine Beeinträchtigung der Konzentration und der Sprachverständlichkeit zu vermeiden.
 (2) Die zum Arbeitsplatz gehörenden Bildschirmgeräte dürfen nicht zu einer Wärmezunahme führen, die auf den Arbeitnehmer störend wirken könnte.
 (3) Alle Strahlungen, die von den zum Arbeitsplatz gehörenden Bildschirmgeräten ausgehen, mit Ausnahme des sichtbaren Teils des elektromagnetischen Spektrums müssen auf Werte verringert werden, die für die Sicherheit und die Gesundheit der Bediensteten unerheblich sind.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006485)
 
 ## § 8 L-BS-V
 **3. Abschnitt**
@@ -101,13 +101,13 @@ Version since 2004-10-06
 Im Rahmen der Ermittlung und Beurteilung von Gefahren im Sinne des § 65 Abs. 1 Bgld. BSchG 2001 ist insbesondere
 festzustellen, ob Bildschirmarbeit im Sinne des § 1 Abs. 4
 vorliegt. Diese Feststellung ist im Sicherheits- und Gesundheitsschutzdokument anzuführen.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006486)
 
 ## § 9 L-BS-V
 **§ 9**
 **Unterlagen**
 Alle zur Programmbedienung notwendigen Informationen, wie Handbücher und Tastaturschablonen müssen, soweit sie für die Erfüllung der Arbeitsaufgabe notwendig sind, für die Bediensteten leicht erreichbar zur Verfügung stehen.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006487)
 
 ## § 10 L-BS-V
 **§ 10**
@@ -119,7 +119,7 @@ Stunden ununterbrochen Bildschirmarbeit geleistet wird.
 (4) Ein Tätigkeitswechsel im Sinne der Abs. 1 und 3 muss in Tätigkeiten bestehen, die geeignet sind, die durch die Arbeit am Bildschirmgerät auftretenden Belastungen zu verringern.
 (5) Pausen gemäß Abs. 1 sind in die Arbeitszeit einzurechnen.
 (6) Ist aus zwingenden technischen Gründen eine Pausenregelung oder ein Tätigkeitswechsel im Sinne der Abs. 1 und 3 nicht möglich, so ist eine gleichwertige andere Pausenregelung zu treffen oder ein gleichwertiger anderer Tätigkeitswechsel vorzusehen.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006488)
 
 ## § 11 L-BS-V
 **§ 11**
@@ -132,7 +132,7 @@ Version since 2004-10-06
 - 4. Personen, die die Meisterprüfung im Augenoptikerhandwerk (§ 98 Abs. 1 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Gesetzes BGBl. I Nr. 109/2003) erfolgreich abgelegt haben, zwecks Durchführung der Überprüfungen der Sehschärfe.
 (3) Der Dienstgeber hat Bediensteten weiters eine augenfachärztliche Untersuchung zu ermöglichen, wenn sich diese aufgrund der Ergebnisse der Untersuchungen gemäß Abs. 1 als erforderlich erweist.
 (4) Die Kosten für die Untersuchungen gemäß Abs. 1 und 3 sind vom Dienstgeber zu tragen, soweit diese nicht von den Trägern der Sozialversicherung übernommen werden.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006489)
 
 ## § 12 L-BS-V
 **§ 12**
@@ -146,13 +146,13 @@ Version since 2004-10-06
 - 2. Mehrstärkengläser, entweder hohe Bifokalgläser für die Arbeitsdistanz zum Bildschirm und Beleg oder Trifokal- oder Multifokalgläser mit besonders breitem Korridor für die Arbeitsdistanz zum Bildschirm.
 (3) Die Anfertigung von Sehhilfen gemäß Abs. 1 und 2 ist durch vom Dienstgeber zu bestimmende Augenoptiker vorzunehmen. Der Dienstgeber kann Augenoptiker auch in der Weise bestimmen, dass er der Wahl der Bediensteten oder des Bediensteten zustimmt.
 (4) Die Kosten für Sehhilfen, die ausschließlich durch den notwendigen Schutz bei Bildschirmarbeit unter Beachtung der Abs. 1 und 2 entstehen, sind vom Dienstgeber zu tragen, sofern diese nicht von den Trägern der Sozialversicherung übernommen werden. Der Dienstgeber kann die Kosten für Sehhilfen auch in pauschalierter Form, unter Zugrundelegung eines Durchschnittswertes für Sehhilfen, bezahlen, wobei eine allfällige private Nutzung der Sehhilfe durch die Bedienstete oder den Bediensteten zu berücksichtigen ist.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006490)
 
 ## § 13 L-BS-V
 **§ 13**
 **Unterweisung**
 Jede Bedienstete und jeder Bediensteter ist vor Aufnahme ihrer bzw. seiner Tätigkeit am Bildschirmgerät und bei jeder wesentlichen Veränderung der Organisation ihres bzw. seines Arbeitsplatzes im Umgang mit dem Gerät sowie hinsichtlich der ergonomisch richtigen Einstellung und Anordnung der Arbeitsmittel zu unterweisen.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006491)
 
 ## § 14 L-BS-V
 **§ 14**
@@ -163,14 +163,14 @@ Version since 2004-10-06
 - 3. das Recht auf Zurverfügungstellung einer speziellen Sehhilfe bei Zutreffen der Voraussetzungen des § 65 Abs. 3 Z 4 Bgld. BSchG 2001 und
 - 4. den Anspruch auf Pausen und Tätigkeitswechsel gemäß § 10.
 (2) Die Information der einzelnen Bediensteten kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt sind und diese im Sinne des Abs. 1 informiert werden oder wenn die Organe der Personalvertretung im Sinne des Abs.1 informiert werden.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006492)
 
 ## § 15 L-BS-V
 **§ 15**
 **Anhörung und Beteiligung**
 (1) Die an Bildschirmarbeitsplätzen beschäftigten Bediensteten sind zu den in dieser Verordnung geregelten Fragen anzuhören und an deren Behandlung zu beteiligen.
 (2) Die Anhörung und Beteiligung der einzelnen Bediensteten kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt sind und diese im Sinne des Abs. 1 befasst werden oder wenn die Organe der Personalvertretung im Sinne des Abs.1 befasst werden.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006493)
 
 ## § 16 L-BS-V
 **5. Abschnitt**
@@ -178,13 +178,13 @@ Version since 2004-10-06
 **§ 16**
 **Ausnahmen**
 Auf Arbeitsvorgänge, die fallweise kurzdauernde Eingaben und Abfragen von Informationen am Bildschirm mit nachfolgendem Tätigkeitswechsel erfordern, sind die §§ 4 und 5 nicht anzuwenden.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006494)
 
 ## § 17 L-BS-V
 **§ 17**
 **Bezugnahme auf Gemeinschaftsrecht**
 Durch diese Verordnung wird die Richtlinie 90/270/EWG des Rates über die Mindestvorschriften bezüglich der Sicherheit und des Gesundheitsschutzes bei der Arbeit an Bildschirmgeräten, ABl. Nr. L156 vom 21. Juni 1990, S. 14, umgesetzt.
-Version since 2004-10-06
+Version since 2004-10-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006495)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

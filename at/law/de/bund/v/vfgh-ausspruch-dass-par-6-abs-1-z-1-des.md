@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 Abs. 1 Z 1 des Bundesvergabegesetzes verfassun
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 200/1999"
 source_id: "20000094"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000094"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

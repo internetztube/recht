@@ -9,7 +9,7 @@ Der Straßenverlauf der B 2 Waldviertler Straße beginnt bei Bestands-km 82,45, 
 Die neu herzustellende Straßentrasse beginnt mit km 0,0 (neu) an der unter Punkt 1 verordneten Kreisverkehrsanlage “Allwangspitz” und bindet bei Bestands-km 0,425/km 0,12 (neu) wieder in den Bestand ein.
 - 3. Im Einzelnen ist der Verlauf der neu herzustellenden Straßentrassen aus den beim Bundesministerium für Verkehr, Innovation und Technologie, beim Amt der Niederösterreichischen Landesregierung sowie bei der Marktgemeinde Göpfritz an der Wild aufliegenden Planunterlagen (Verordnungsplan im Maßstab 1 : 1 000) zu ersehen. - Die Festlegung der Straßenachsen erfolgte auf Grundlage des vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Einreichprojektes 2000. Dieses Einreichprojekt sowie die Beilage zu Zl. 312002/6-III/6/01 vom 15. Oktober 2001, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 2001-11-22
+Version since 2001-11-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024913)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -326,12 +326,12 @@ Mönchmeierhof
 Dreihütten Stuben 1
 Redlschlag
 Stuben
-Version since 1952-04-10
+Version since 1952-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000380)
 
 ## § 2 HEBAMMENSPRENGEL
 **§ 2**
 Alle Hebammen, die bis zum 15. November 1951 eine Niederlassungsbewilligung erhalten haben, haben sich um einen Sprengel zu bewerben. Nur jene Hebammen, die sich nachweislich um einen Sprengel beworben haben, aber zu Sprengelhebammen im Sinne des Landesgesetzes vom 16. 5. 1950, Landesgesetzblatt Nr. 13, nicht bestellt wurden, können ihren Beruf als freipraktizierende Hebammen weiter ausüben.
-Version since 1952-04-10
+Version since 1952-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000381)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

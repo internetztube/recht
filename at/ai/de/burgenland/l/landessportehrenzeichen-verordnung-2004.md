@@ -14,7 +14,7 @@ Die Rückseite weist eine umrandete Inschrift „Land Burgenland“ auf und ist 
 (2) Das Landessportehrenzeichen für Mannschaften ist in Form eines Pokales zu verleihen, wobei dieser folgende Ausführungen aufzuweisen hat:
 - 1. Der Pokal mit Henkel steht auf einem bräunlich marmorierten Sockel, ist versilbert und hat einen Deckel. Er weist eine Höhe von 53 cm für das Landessportehrenzeichen in Bronze, von 57 cm für das Landessportehrenzeichen in Silber und eine Höhe von 62 cm für das Landessportehrenzeichen in Gold auf.
 - 2. Am Deckel ist eine Medaille umgeben von einem stilisierten Lorbeerkranz angebracht. Die Medaille entspricht jener des Abs. 1 Z 1, jedoch ohne die rückseitige Inschrift und besteht aus Metall in Ausführung goldfarbig, versilbert oder bronze. Am Sockel ist ein Schild angebracht, welches im Schriftzug „Land Burgenland“, die Sportart und die Platzierung enthält.
-Version since 2005-02-10
+Version since 2005-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004935)
 
 ## § 2 LANDESSPORTEHRENZEICHEN-VERORDNUNG-2004
 **§ 2**
@@ -31,18 +31,18 @@ Version since 2005-02-10
 - 2. in Silber, wenn sie mindestens 20 Jahre in einer Sportorganisation mit dem Sitz im Burgenland ehrenamtlich tätig waren und sich dabei hervorragende Verdienste um das Sportwesen erworben haben und
 - 3. in Bronze, wenn sie mindestens 10 Jahre in einer Sportorganisation mit dem Sitz im Burgenland ehrenamtlich tätig waren und sich dabei hervorragende Verdienste um das Sportwesen erworben haben.
 (4) Bei außerordentlichen Leistungen und Verdiensten für das Sportwesen im Burgenland, kann von den Zeiterfordernissen einer Funktionärtätigkeit abgesehen werden.
-Version since 2005-02-10
+Version since 2005-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004936)
 
 ## § 3 LANDESSPORTEHRENZEICHEN-VERORDNUNG-2004
 **§ 3**
 Über die Verleihung des Landessportehrenzeichens ist dem Ausgezeichneten eine Urkunde auszustellen, die gleichzeitig mit der Dekoration auszufolgen ist.
 Die Dekoration verbleibt im Eigentum der Beliehenen oder des Beliehenen und der Erbinnen oder Erben.
-Version since 2005-02-10
+Version since 2005-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004937)
 
 ## § 4 LANDESSPORTEHRENZEICHEN-VERORDNUNG-2004
 **§ 4**
 Mit dem Inkrafttreten dieser Verordnung tritt die Bgld. Landessportehrenzeichen - Verordnung 1987, LGBl. Nr. 52 in der Fassung der Verordnung LGBl. Nr. 62/1997, außer Kraft.
-Version since 2005-02-10
+Version since 2005-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004938)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

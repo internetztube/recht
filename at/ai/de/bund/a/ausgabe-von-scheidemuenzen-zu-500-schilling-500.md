@@ -4,11 +4,11 @@ Federal act, first published BGBl. Nr. 185/1982. [in force today (official)](htt
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oesterreich“
 § 1. Anläßlich des Jubiläums 500 Jahre Druck in Oesterreich werden ab dem 7. Mai 1982 Scheidemünzen zu 500 Schilling ausgegeben.
-Version since 1989-01-01 (BGBl. Nr. 597/1988)
+Version since 1989-01-01 (BGBl. Nr. 597/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047769)
 
 ## § 2 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oesterreich“
 § 2. Die Münzen sind aus einer Legierung von 640 Tausendteilen Silber und 360 Tausendteilen Kupfer herzustellen. Ihr Durchmesser hat 38 mm, ihr Rauhgewicht 24 g und ihr Feingewicht 15,36 g Feinsilber zu betragen. Abweichungen dürfen im Feingehalt 5/1000 und im Rauhgewicht 10/1000 nicht übersteigen.
-Version since 1989-01-01 (BGBl. Nr. 597/1988)
+Version since 1989-01-01 (BGBl. Nr. 597/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047770)
 
 ## § 3 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oesterreich“
 § 3. Für die äußere Gestalt der Münze sind die Abbildung und folgende Bestimmungen maßgebend:
@@ -16,7 +16,7 @@ Version since 1989-01-01 (BGBl. Nr. 597/1988)
 (2) Die andere Seite hat in der Mitte die Zahl „500“, darunter das Wort „Schilling“, ferner in kreisförmiger Reihung das Bundeswappen und die Wappen der neun Bundesländer sowie die Umschrift „Republik Österreich“ zu tragen.
 (3) Der Rand der Münze hat in erhabenen Zeichen sechsmal die Zahl „500“ mit dazwischenliegenden Verzierungen aufzuweisen.
 /Dokumente/Bundesnormen/NOR12047771/hauptdokument.img1is.png
-Version since 1989-01-01 (BGBl. Nr. 597/1988)
+Version since 1989-01-01 (BGBl. Nr. 597/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047771)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

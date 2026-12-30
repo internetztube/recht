@@ -4,8 +4,8 @@ Ordinance, first published BGBl. Nr. 415/1987. [in force today (official)](https
 
 Open the part you need:
 
-- [§ 1 to § 17b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bea-geo/1.md): Abschnitt 1 · Senate · Aufgaben des Vorsitzenden des Bundeseinigungsamtes · Angelobung der Mitglieder · Bekanntgabe von Enthebungsgründen · Verfahren · Register · Kataster · Einsichtnahme · Besorgung der laufenden Geschäfte und der Kanzleigeschäfte · Gebührenf …
-- [§ 18 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bea-geo/2.md): Abschnitt 7 · Abschnitt 8 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5
+- [§ 1 to § 17a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bea-geo/1.md): Abschnitt 1 · Senate · Aufgaben des Vorsitzenden des Bundeseinigungsamtes · Angelobung der Mitglieder · Bekanntgabe von Enthebungsgründen · Verfahren · Register · Kataster · Einsichtnahme · Besorgung der laufenden Geschäfte und der Kanzleigeschäfte · Gebührenf …
+- [§ 17b to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bea-geo/2.md): Kundmachung des Heimarbeitstarifes · Abschnitt 7 · Abschnitt 8 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

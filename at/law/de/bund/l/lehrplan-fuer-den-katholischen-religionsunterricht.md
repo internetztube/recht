@@ -4,6 +4,8 @@ short: "Lehrplan für den katholischen Religionsunterricht an allgemein bildende
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 75/2016"
 source_id: "20009503"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009503"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

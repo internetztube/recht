@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 28 Abs. 1 Z 2 lit. c des Ausländerbeschäftigun
 type: "kundmachungen"
 first_published: "BGBl. Nr. 99/1994"
 source_id: "10001330"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001330"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

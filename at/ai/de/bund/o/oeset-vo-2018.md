@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 408/2017. [in force today (official)](ht
 - 1. zu deren Abschluss die Ökostromabwicklungsstelle nach Maßgabe des ÖSG 2012 verpflichtet ist und
 - 2. für die im Zeitraum ab dem Inkrafttreten dieser Verordnung bis 31. Dezember 2019 ein Antrag auf Kontrahierung bei der Ökostromabwicklungsstelle gestellt wurde, sofern mit der Errichtung bzw. Revitalisierung der Anlage zu diesem Zeitpunkt noch nicht begonnen wurde.
 (3) Diese Verordnung gilt sinngemäß auch für neue Verträge über Anlagenerweiterungen. Für Anlagen oder Anlagenteile, für welche bereits einmal ein Vertrag mit der Ökostromabwicklungsstelle abgeschlossen wurde, gelten der Tarif und die Laufzeit gemäß den Konditionen des erstmaligen Vertragsabschlusses.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199834)
 
 ## § 2 ÖSET-VO 2018
 **Begriffsbestimmungen**
@@ -17,19 +17,19 @@ Version since 2018-01-01
 - 1. „feste Biomasse“ forstliche Brennstoffe und halmgutartige Brennstoffe sowie deren Früchte (ÖNORM EN ISO 16559:2014-12);
 - 2. „Strombojen“ Stromerzeugungsanlagen, die in Fließgewässern verankert sind und kinetische Energie von Wasser in elektrische Energie umwandeln, ohne dabei sonstige bauliche Einrichtungen (außer der Verankerung) aufzuweisen;
 - 3. „hocheffiziente Anlagen auf Basis fester Biomasse“ Anlagen, die einen Einspeisetarif gemäß § 9 erhalten und über einen im Anerkennungsbescheid festgestellten Brennstoffnutzungsgrad von mindestens 70% verfügen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199835)
 
 ## § 3 ÖSET-VO 2018
 **Kontrahierungsvoraussetzungen**
 § 3. (1) Bei Anlagen, die zumindest teilweise auf Basis von Geothermie, Biomasse oder von Biogas betrieben werden, ist die Erreichung des Brennstoffnutzungsgrades bzw. gesamtenergetischen Nutzungsgrades bei Antragstellung durch ein Gutachten, ausgestellt von einem Wirtschaftsprüfer, einem Ziviltechniker oder einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen oder einem Ingenieurbüro des einschlägigen Fachgebietes nachzuweisen. Außerdem ist die Erreichung des Brennstoffnutzungsgrades bzw. gesamtenergetischen Nutzungsgrades für jedes abgeschlossene Kalenderjahr bis spätestens 31. März des Folgejahres der Ökostromabwicklungsstelle nachzuweisen, wobei die ersten drei Monate nach Inbetriebnahme nicht einzurechnen sind. Der Nachweis ist insbesondere durch den Einbau eines dem Stand der Technik entsprechenden Wärmemengenzählers sowie durch die messtechnische Erfassung der genutzten Wärmemenge zu erbringen.
 (2) Bei Anlagen, die zumindest teilweise auf Basis von Biogas betrieben werden, sind der Ökostromabwicklungsstelle bei Antragstellung überdies die technischen Parameter der Anlage in Bezug auf die Lager- und Speicherkapazität sowie die Regelbarkeit des Fermentationsprozesses zu übermitteln.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199836)
 
 ## § 4 ÖSET-VO 2018
 **Reihung**
 § 4. (1) Bei Photovoltaikanlagen gemäß § 6 werden Förderanträge, die im Zeitraum vom 9. bis zum 16. Jänner 2018 (§ 6 Abs. 1 Z 1) bzw. im Zeitraum vom 9. bis zum 16. Jänner 2019 (§ 6 Abs. 1 Z 2) bei der Ökostromabwicklungsstelle einlangen, nach Maßgabe der Höhe des bei der Antragstellung angegebenen Eigenversorgungsanteils (§ 15a Abs. 1 Z 9 ÖSG 2012 iVm § 5 Abs. 1 Z 10 ÖSG 2012) gereiht, wobei ein höherer Eigenversorgungsanteil zu einer Vorreihung führt. Bei gleichem Rang entscheidet der Zeitpunkt der Antragstellung.
 (2) Bei Anlagen gemäß § 11 werden nur jene Förderanträge gereiht, die im Zeitraum vom 9. bis zum 16. Jänner 2018 (§ 11 Abs. 1 Z 1 und 2 Z 1) bzw. im Zeitraum vom 9. bis zum 16. Jänner 2019 (§ 11 Abs. 1 Z 2 und 2 Z 2) bei der Ökostromabwicklungsstelle einlangen. Die Reihung der Anträge erfolgt nach dem Zeitpunkt der Antragstellung.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199837)
 
 ## § 5 ÖSET-VO 2018
 **Geltungsdauer der Einspeisetarife**
@@ -37,7 +37,7 @@ Version since 2018-01-01
 - 1. für Anlagen gemäß den §§ 6 bis 8 sowie den §§ 12 und 13 für einen Zeitraum von 13 Jahren und
 - 2. für Anlagen gemäß den §§ 9 bis 11 für einen Zeitraum von 15 Jahren
 ab Kontrahierung mit der Ökostromabwicklungsstelle (Beginn der Abnahme von Ökostrom durch die Ökostromabwicklungsstelle gemäß § 12 ÖSG 2012) und enden spätestens mit Ablauf des 20. Betriebsjahres der Anlage.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199838)
 
 ## § 6 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus Photovoltaikanlagen**
@@ -47,21 +47,21 @@ Version since 2018-01-01
 Als Investitionszuschuss für die Errichtung werden zusätzlich 30% der Errichtungskosten (bezogen auf die Engpassleistung der Anlage), höchstens jedoch ein Betrag in Höhe von 250 Euro/kWpeak gewährt.
 (2) Der erforderliche Nachweis der Investitionskosten erfolgt durch die Vorlage der Rechnungen über die für die Errichtung notwendigen Kosten an die Ökostromabwicklungsstelle längstens sechs Monate nach Inbetriebnahme.
 (3) Die Gewährung eines Netzparitäts-Tarifs gemäß § 14 Abs. 6 ÖSG 2012 ist für Anlagen, die nicht gebäude- und fassadenintegriert oder die größer als 20 kWpeak sind, ausgeschlossen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199839)
 
 ## § 7 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus Windkraftanlagen**
 § 7. Die Tarife für die Abnahme elektrischer Energie aus Windkraftanlagen werden wie folgt festgesetzt:
 - 1. bei Antragstellung im Jahr 2018 8,20 Cent/kWh;
 - 2. bei Antragstellung im Jahr 2019 8,12 Cent/kWh.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199840)
 
 ## § 8 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus Geothermie**
 § 8. Die Tarife für die Abnahme elektrischer Energie aus Geothermie werden wie folgt festgesetzt:
 - 1. bei Antragstellung im Jahr 2018 7,29 Cent/kWh;
 - 2. bei Antragstellung im Jahr 2019 7,22 Cent/kWh.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199841)
 
 ## § 9 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus fester Biomasse und Abfällen mit hohem biogenen Anteil sowie Festsetzung des Wärmepreises**
@@ -107,7 +107,7 @@ Version since 2018-01-01
 - 3. bei Verwendung von Primärenergieträgern gemäß allen anderen fünfstelligen Schlüsselnummern der Tabellen 1 und 2 der Anlage 1 des ÖSG 2012 werden die in Z 1 festgesetzten Tarife um 30% reduziert.
 (4) Bei Kombination der in Abs. 1 bis 3 genannten Einsatzstoffe kommt ein anteiliger Tarif nach den eingesetzten Brennstoffmengen, bezogen auf die Brennstoffwärmeleistung, zur Anwendung.
 (5) Die Tarife gemäß Abs. 2 und 3 gelten unabhängig davon, ob die verwendeten Abfälle mit hohem biogenen Anteil in ihrer ursprünglichen Form eingesetzt werden oder aber durch vorheriges Hacken, Pressen oder andere Behandlungsschritte in ihrer Form und Dichte verändert werden.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199842)
 
 ## § 10 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus flüssiger Biomasse**
@@ -115,7 +115,7 @@ Version since 2018-01-01
 - 1. bei Antragstellung im Jahr 2018 5,45 Cent/kWh;
 - 2. bei Antragstellung im Jahr 2019 5,40 Cent/kWh.
 (2) Für elektrische Energie, die in KWK-Anlagen erzeugt wird, die ausschließlich auf Basis von flüssiger Biomasse betrieben werden und für die in dem gemäß § 1 Abs. 2 Z 2 bestimmten Zeitraum ein Antrag gemäß § 15 ÖSG 2012 auf Abnahme von Ökostrom zu den durch diese Verordnung bestimmten Einspeisetarifen gestellt worden ist, besteht ein Zuschlag von 2 Cent/kWh, sofern diese Anlagen das Effizienzkriterium gemäß § 8 Abs. 2 des KWK-Gesetzes, BGBl. I Nr. 111/2008 in der Fassung BGBl. I Nr. 72/2014, erfüllen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199843)
 
 ## § 11 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus Biogas**
@@ -127,7 +127,7 @@ Version since 2018-01-01
 - 2. bei Antragstellung im Jahr 2019 16,10 Cent/kWh.
 (3) Für elektrische Energie, die in KWK-Anlagen erzeugt wird, die ausschließlich auf Basis von Biogas betrieben werden und für die ein Antrag gemäß § 15 ÖSG 2012 auf Abnahme von Ökostrom zu den durch diese Verordnung bestimmten Einspeisetarifen gestellt worden ist, besteht ein Zuschlag von 2 Cent/kWh, sofern diese Anlagen das Effizienzkriterium gemäß § 8 Abs. 2 des KWK-Gesetzes, BGBl. I Nr. 111/2008 in der Fassung BGBl. I Nr. 72/2014, erfüllen (KWK-Bonus).
 (4) Die Tarife für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen, die Biogas als Energieträger verwenden, werden nach der eingesetzten Biogasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung, festgesetzt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199844)
 
 ## § 12 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus Deponie- und Klärgas**
@@ -139,7 +139,7 @@ Version since 2018-01-01
 - a) bei Antragstellung im Jahr 2018 4,70 Cent/kWh;
 - b) bei Antragstellung im Jahr 2019 4,66 Cent/kWh.
 (2) Die Tarife für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen, die Deponie- und Klärgas als Energieträger verwenden, werden nach der eingesetzten Gasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung, festgesetzt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199845)
 
 ## § 13 ÖSET-VO 2018
 **Einspeisetarife für Ökostrom aus neuen oder revitalisierten Kleinwasserkraftanlagen**
@@ -181,12 +181,12 @@ Version since 2018-01-01
 (4) Die Erhöhung des Regelarbeitsvermögens ist durch das Gutachten eines nicht an der Ausführung der Anlage beteiligten Ziviltechnikers oder Ingenieurbüros des einschlägigen Fachgebietes nachzuweisen.
 (5) Die in Abs. 1 Z 1 lit. g und lit. h sowie Abs. 1 Z 2 lit. g und lit. h festgesetzten Tarife sind nur unter der Bedingung zu gewähren, dass ein Nachweis der Investitionskosten durch die Vorlage der Rechnungen über die für die Errichtung notwendigen Kosten an die Ökostromabwicklungsstelle längstens sechs Monate nach Vertragsabschluss erfolgt.
 (6) Liegt ein in Abs. 1 und 2 genannter Zonentarif unter dem Marktpreis gemäß § 41 ÖSG 2012, so ist statt dem jeweiligen Zonentarif der Marktpreis anzuwenden.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199846)
 
 ## § 14 ÖSET-VO 2018
 **Inkrafttreten**
 § 14. Diese Verordnung tritt mit 1. Jänner 2018 in Kraft; zugleich tritt mit Ablauf des 31. Dezember 2017 die ÖSET-VO 2016, BGBl. II Nr. 459/2015, zuletzt geändert durch die Kundmachung BGBl. II Nr. 397/2016, außer Kraft. Sie ist auf Sachverhalte, die sich bis zum 31. Dezember 2017 ereigneten, weiterhin anwendbar.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199847)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

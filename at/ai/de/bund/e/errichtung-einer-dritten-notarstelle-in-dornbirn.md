@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 456/1981. [in force today (official)](https
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Dornbirn
 Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. Jänner 1982 eine weitere Notarstelle mit dem Amtssitz in Dornbirn errichtet.
-Version since 1981-10-16
+Version since 1981-10-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209446)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

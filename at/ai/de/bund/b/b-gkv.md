@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 393/2002. [in force today (official)](ht
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (2) § 11 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates „§ 95 Abs. 2“ das Zitat „§ 87 Abs. 2“ tritt.
 (3) § 22 Abs. 4 der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates „§ 95 Abs. 2“ das Zitat „§ 87 Abs. 2“ tritt.
-Version since 2021-04-21 (BGBl. II Nr. 177/2021)
+Version since 2021-04-21 (BGBl. II Nr. 177/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233094)
 
 ## § 2 B-GKV
 **Inkrafttretens- und Übergangsbestimmungen**
@@ -30,7 +30,7 @@ Version since 2021-04-21 (BGBl. II Nr. 177/2021)
 (11) Bescheidmäßige Vorschreibungen über Messungen bleiben unberührt.
 (12) § 33 Abs. 5 der Verordnung der Bundesministerin für Arbeit, Familie und Jugend über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2020 – GKV), in der Fassung der Verordnung BGBl. II Nr. 382/2020, gilt sinngemäß auch für die Beschäftigung von Bediensteten in Dienststellen des Bundes.
 (13) § 33 Abs. 6 bis 8 der Verordnung des Bundesministers für Arbeit über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe (Grenzwerteverordnung 2021 – GKV), BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 156/2021, gilt sinngemäß auch für die Beschäftigung von Bediensteten in Dienststellen des Bundes.
-Version since 2021-04-21 (BGBl. II Nr. 177/2021)
+Version since 2021-04-21 (BGBl. II Nr. 177/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233095)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

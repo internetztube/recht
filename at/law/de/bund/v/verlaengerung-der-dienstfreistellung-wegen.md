@@ -4,6 +4,8 @@ short: "Verlängerung der Dienstfreistellung wegen Zugehörigkeit zur COVID-19-R
 type: "verordnungen"
 first_published: "BGBl. II Nr. 136/2021"
 source_id: "20011509"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011509"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

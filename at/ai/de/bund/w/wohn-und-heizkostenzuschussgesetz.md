@@ -10,7 +10,7 @@ Federal act, first published BGBl. I Nr. 14/2023. [in force today (official)](ht
   - a.) Sozial- bzw. Mindestsicherungsbezieher und –bezieherinnen von den daraus finanzierten Wohn- und Heizkostenzuschüssen nicht ausgeschlossen sind und
   - b.) diese Zuschüsse vom Land bei der Bemessung von Leistungen der Sozialhilfe nicht als Einkommen berücksichtigt werden.
 (4) Die Länder können höchstens 5 % ihres jeweiligen Zuschusses für Förderungen von Betreibern und Inhabern von Heimen und Wohngemeinschaften sowie Beratungs- und Betreuungseinrichtungen für betagte und pflegebedürftige Menschen, für Menschen mit Behinderung, für Armutsbetroffene, für Schüler, Studenten, Lehrlinge und jugendliche Arbeitnehmer, von Einrichtungen der Wohnungslosenhilfe, von Frauen- und Gewaltschutzschutzeinrichtungen und von ähnlichen Einrichtungen zur Abfederung gestiegener Wohn- und Heizkosten verwenden, die nach dem Bundesgesetz über allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes, der Länder und Gemeinden verwalteten Abgaben (Bundesabgabenordnung – BAO), BGBl. Nr. 194/1961 in der Fassung BGBl. I Nr. 108/2022, gemeinnützige, mildtätige oder kirchliche Zwecke verfolgen.
-Version since 2023-12-31 (BGBl. I Nr. 168/2023)
+Version since 2023-12-31 (BGBl. I Nr. 168/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257941)
 
 ## § 2 Wohn- und Heizkostenzuschussgesetz
 **Aufteilung der Mittel**
@@ -24,14 +24,14 @@ Version since 2023-12-31 (BGBl. I Nr. 168/2023)
 | Tirol | 8,504% |
 | Vorarlberg | 4,473% |
 | Wien | 21,464% |
-Version since 2023-02-25
+Version since 2023-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251228)
 
 ## § 3 Wohn- und Heizkostenzuschussgesetz
 **Abwicklung und Überprüfung**
 § 3. (1) Der Zuschuss wird vom Bund an die Länder spätestens vierzehn Tage nach Inkrafttreten dieses Bundesgesetzes überwiesen.
 (2) Die Länder haben dem Bundesminister für Finanzen bis 31. Dezember 2024 über die Verwendung des Zweckzuschusses zu berichten.
 (3) Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung des Zweckzuschusses zu überprüfen und diesen bei widmungswidriger Verwendung zurückzufordern.
-Version since 2023-12-31 (BGBl. I Nr. 168/2023)
+Version since 2023-12-31 (BGBl. I Nr. 168/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257942)
 
 ## § 3a Wohn- und Heizkostenzuschussgesetz
 **Datenabfragen**
@@ -40,7 +40,7 @@ Version since 2023-12-31 (BGBl. I Nr. 168/2023)
 - 1. Familien- und Vorname,
 - 2. Geburtsdatum und
 - 3. Adressdaten.
-Version since 2023-02-25
+Version since 2023-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251230)
 
 ## § 4 Wohn- und Heizkostenzuschussgesetz
 **Nichtberücksichtigung und Pfändungsverbot**
@@ -48,7 +48,7 @@ Version since 2023-02-25
 (2) Wohn- und Heizkostenzuschüsse des Landes gemäß § 1 Abs. 2 und Förderungen gemäß § 1 Abs. 4, die aus diesem Zweckzuschuss finanziert werden, sind bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund bundesgesetzlicher Regelungen nicht als Einkommen zu berücksichtigen.
 (3) Wohn- und Heizkostenzuschüsse des Landes gemäß § 1 Abs. 2 dürfen weder gepfändet noch verpfändet werden.
 (4) Wohnkostenzuschüsse des Landes gemäß § 1 Abs. 2, die aus diesem Zweckzuschuss finanziert werden, gelten sinngemäß als Leistung nach § 7 Abs. 5a Sozialhilfe-Grundsatzgesetz, BGBl. I Nr. 41/2019, zuletzt geändert durch BGBl. I Nr. 78/2022.
-Version since 2023-02-25
+Version since 2023-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251231)
 
 ## § 4a Wohn- und Heizkostenzuschussgesetz
 **Weiterer Wohnkostenzuschuss**
@@ -56,22 +56,22 @@ Version since 2023-02-25
 (2) Der Zweckzuschuss ist von den Ländern zusätzlich zu bereits für diesen Zweck vorgesehenen Landesmitteln ab April 2023 für Beihilfen an natürliche Personen zur Bestreitung gestiegener Wohnkosten (Wohnkostenzuschüsse) zu verwenden.
 (3) Der Zuschuss wird vom Bund an die Länder im Juni 2023 überwiesen.
 (4) Die Bestimmungen des § 1 Abs. 3, § 2, § 3 Abs. 2 und 3, § 3a und § 4 sind anzuwenden.
-Version since 2023-04-21 (BGBl. I Nr. 32/2023)
+Version since 2023-04-21 (BGBl. I Nr. 32/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252023)
 
 ## § 4b Wohn- und Heizkostenzuschussgesetz
 **Verwendung nicht verbrauchter Mittel**
 § 4b. Von einem Land nicht für die in den §§ 1 und 4a geregelten Zwecke verwendete Mittel können vom Land auch für sonstige zusätzliche Beihilfen an natürliche Personen im Aufgabenbereich der Länder und Gemeinden für Soziales, Behindertenhilfe, Pflege sowie Wohnbauförderung verwendet werden. § 3 Abs. 2 und 3 gilt auch für derartige Mittelverwendungen.
-Version since 2024-07-23 (BGBl. I Nr. 127/2024)
+Version since 2024-07-23 (BGBl. I Nr. 127/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263104)
 
 ## § 4c Wohn- und Heizkostenzuschussgesetz
 **Verweisungen**
 § 4c. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2024-07-23 (BGBl. I Nr. 127/2024)
+Version since 2024-07-23 (BGBl. I Nr. 127/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263105)
 
 ## § 5 Wohn- und Heizkostenzuschussgesetz
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2023-02-25
+Version since 2023-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251232)
 
 ## § 6 Wohn- und Heizkostenzuschussgesetz
 **Inkrafttreten**
@@ -79,7 +79,7 @@ Version since 2023-02-25
 (2) § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 1 Abs. 2 und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (4) § 4b und § 4c in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-07-23 (BGBl. I Nr. 127/2024)
+Version since 2024-07-23 (BGBl. I Nr. 127/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263103)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

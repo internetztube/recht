@@ -4,6 +4,8 @@ short: "Akademischer Grad â€žMaster of Advanced Studies (Wirtschaftsmanagement)â
 type: "verordnungen"
 first_published: "BGBl. II Nr. 115/2001"
 source_id: "20001236"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001236"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

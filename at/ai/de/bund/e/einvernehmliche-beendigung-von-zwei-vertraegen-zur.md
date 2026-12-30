@@ -7,7 +7,7 @@ Auf Grund einer einvernehmlichen Prüfung des bilateralen Vertragsbestandes zwis
 - 1. das Abkommen zwischen der Österreichischen Bundesregierung und der Regierung der Tschechoslowakischen Sozialistischen Republik über den gegenseitigen Filmverkehr vom 14. September 1960 und
 - 2. das Abkommen zwischen dem Bundesministerium für Land- und Forstwirtschaft der Republik Österreich und dem Föderalen Ministerium für Forst- und Landwirtschaft der CSSR auf dem Gebiete der Landwirtschaft vom 24. März 1987
 durch Notifikationen vom 19. Jänner 2000 bzw. 21. September 2001 für beendet erklärt und sind mit 21. September 2001 außer Kraft getreten.
-Version since 2001-10-17
+Version since 2001-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024268)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

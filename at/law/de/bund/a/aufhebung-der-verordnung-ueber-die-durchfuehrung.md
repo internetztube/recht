@@ -4,6 +4,8 @@ short: "Aufhebung der Verordnung über die Durchführung von Instandsetzungs-, E
 type: "kundmachungen"
 first_published: "BGBl. Nr. 714/1986"
 source_id: "10000840"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000840"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

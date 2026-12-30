@@ -12,7 +12,7 @@ B 171 Tiroler Straße und bindet bei km 0,393 wieder in den Bestand ein.
 - 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßenabschnitte einschließlich der Rampen der Anschlußstelle Pians aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Tiroler Landesregierung sowie bei den Gemeinden Pians, Grins und Strengen aufliegenden Planunterlagen (Plan Nr. 571-14 im Maßstab 1:1 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch den Punkt 1 der gegenständlichen Verordnung werden die Verordnungen des Bundesministers für wirtschaftliche Angelegenheiten BGBl. Nr. 12/1990 und BGBl. Nr. 658/1995 zwischen km 8,238/km 8,319 (linke/rechte Richtungsfahrbahn) und km 10,650/km 10,534 (linke/rechte Richtungsfahrbahn) einschließlich der Rampen der Anschlußstelle Pians abgeändert.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

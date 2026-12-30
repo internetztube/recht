@@ -31,7 +31,7 @@ Ordinance, first published BGBl. II Nr. 177/2009. [in force today (official)](ht
 - 6. Norwegen;
 - 7. die Schweiz;
 - 8. das Vereinigte Königreich Großbritannien und Nordirland.
-Version since 2026-07-09 (BGBl. II Nr. 173/2026)
+Version since 2026-07-09 (BGBl. II Nr. 173/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278992)
 
 ## § 2 HL-V
 § 2. (1) Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
@@ -44,7 +44,7 @@ Version since 2026-07-09 (BGBl. II Nr. 173/2026)
 (8) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 145/2019, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (9) § 1 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 129/2022, tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (10) Die Promulgationsklausel, der Titel und § 1 in der Fassung der Verordnung BGBl. II Nr. 173/2026 treten mit Ablauf des Kundmachungstages in Kraft.
-Version since 2026-07-09 (BGBl. II Nr. 173/2026)
+Version since 2026-07-09 (BGBl. II Nr. 173/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278993)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

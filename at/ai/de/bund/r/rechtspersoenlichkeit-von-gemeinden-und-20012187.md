@@ -8,7 +8,7 @@ Notice, first published BGBl. II Nr. 58/2023. [in force today (official)](https:
 - 3. Die Adresse der Evangelischen Jugend Oberösterreich wurde mit Wirkung vom 05. Dezember 2022 geändert auf: Lehnergutstraße 16, 4060 Leonding.
 - 4. Die Adresse der Evangelischen Jugend Burgenland wurde mit Wirkung vom 06. Dezember 2022 geändert auf: Oberer Kirchberg 64, 7100 Neusiedl am See.
 - 5. Der Name der Evangelischen Pfarrgemeinde A.B. Ramsau bei Schladming wurde mit Wirkung vom 17. Jänner 2023 geändert zu: Evangelische Pfarrgemeinde A.B. Ramsau am Dachstein.
-Version since 2023-03-01
+Version since 2023-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251249)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 49/1996. [in force today (official)](https:
 **§ 1**
 **Gemeindeverbände**
 Zur gemeinsamen Anstellung von Kreisärzten und zur Besorgung der sich aus dem Gemeindesanitätsgesetz 1971 ergebenden, die Kreisärzte betreffenden dienstrechtlichen Maßnahmen werden Gemeindeverbände (Sanitätskreise) nach Maßgabe der einen Bestandteil dieser Verordnung darstellenden Anlage gebildet.
-Version since 1996-01-01
+Version since 1996-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006202)
 
 ## § 2 SANITAETSKREISE
 **§ 2**
 **Sitz**
 Der Sitz der Gemeindeverbände und der Berufssitz der Kreisärzte richtet sich nach den Bestimmungen der Anlage.
-Version since 1996-01-01
+Version since 1996-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006203)
 
 ## § 3 SANITAETSKREISE
 **§ 3**
@@ -24,16 +24,16 @@ Version since 1996-01-01
 (5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 17/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 53/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 93/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-12-03 (LGBl. Nr. 93/2025)
+Version since 2025-12-03 (LGBl. Nr. 93/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028786)
 
 ## Anl. 1 SANITAETSKREISE
 **Anlage 1**
-Version since 2025-12-03 (LGBl. Nr. 93/2025)
+Version since 2025-12-03 (LGBl. Nr. 93/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028787)
 
 ## Anl. 2 SANITAETSKREISE
 **Anlage 2**
 nicht darstellbar.
-Version since 2003-02-04 (LGBl. Nr. 10/2003)
+Version since 2003-02-04 (LGBl. Nr. 10/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003461)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

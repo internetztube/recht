@@ -4,13 +4,13 @@ Ordinance, first published BGBl. II Nr. 59/2018. [in force today (official)](htt
 
 ## § 1 DAC-Verordnung „Rosalia“
 § 1. Der politische Bezirk Mattersburg bildet das Weinbaugebiet Rosalia.
-Version since 2018-04-04
+Version since 2018-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200891)
 
 ## § 1a DAC-Verordnung „Rosalia“
 § 1a. Im Sinne dieser Verordnung bezeichnet der Begriff
 - 1. „Schauetikett“ ein Etikett, das nicht sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671,enthält, und
 - 2. „Hauptetikett“ das Etikett, das sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 enthält.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253613)
 
 ## § 2 DAC-Verordnung „Rosalia“
 § 2. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Rosalia in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein bestimmter Anbaugebiete sowie folgenden Anforderungen entspricht:
@@ -39,24 +39,24 @@ Version since 2023-06-24 (BGBl. II Nr. 191/2023)
 - 7. Die für einen Wein mit der Verkehrsbezeichnung „Rosalia DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Rosalia DAC“ verwendet werden.
 - 8. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Rosalia DAC“ hat im Bundesamt für Weinbau zu erfolgen. Sämtliche Koster der amtlichen Kostkommission müssen vom Regionalen Weinkomitee Burgenland hinsichtlich der Beurteilung des typischen Geschmacksprofils von „Rosalia DAC“ geschult worden sein.
 - 9. Wein mit der Verkehrsbezeichnung „Rosalia DAC“ darf lediglich mit einer staatlichen Prüfnummer für „Rosalia DAC“ transportiert werden. Das Gleiche gilt für sämtliche Verschnittanteile eines Weines mit der Verkehrsbezeichnung „Rosalia DAC“, der durch Verschneiden mehrerer Teilmengen hergestellt wird. Die Prüfnummer ist auf der Rechnung, dem Lieferschein oder sonstigen Geschäftspapieren anzugeben.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253611)
 
 ## § 3 DAC-Verordnung „Rosalia“
 § 3. Weine mit der Verkehrsbezeichnung „Rosalia DAC“ und „Rosalia DAC Rosé“ sind im Weinbaugebiet Rosalia herzustellen und abzufüllen. Eine Herstellung bzw. Abfüllung außerhalb des Gebietes darf nur mit Genehmigung des Regionalen Weinkomitees Burgenland erfolgen. Eine solche Genehmigung kann insbesondere dann erteilt werden, wenn die Weingärten des Herstellers im Gebiet Rosalia gelegen sind und die Herstellung des Weines auf einem Betrieb des Herstellers außerhalb des Gebietes erfolgt oder wenn Flächenverträge zwischen einem Hersteller mit einem Betrieb außerhalb des Gebietes Rosalia und Besitzern von Weingärten im Gebiet Rosalia bestehen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren sind der Herkunftsort, Grundstücksnummern und Flächen anzuführen.
-Version since 2018-04-04
+Version since 2018-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200893)
 
 ## § 4 DAC-Verordnung „Rosalia“
 § 4. Wer beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Verkehrsbezeichnung „Rosalia DAC“ oder „Rosalia DAC Rosé“ zu stellen, hat dies jährlich dem Regionalen Weinkomitee Burgenland schriftlich, per E-Mail oder Fax mitzuteilen.
-Version since 2018-04-04
+Version since 2018-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200894)
 
 ## § 5 DAC-Verordnung „Rosalia“
 § 5. Wein mit der Verkehrsbezeichnung „Rosalia DAC“ und „Rosalia DAC Rosé“ darf nur abgegeben werden, wenn die Flasche mit einer spezifischen Kennzeichnung versehen ist, deren Aussehen und Form das Regionale Weinkomitee Burgenland festlegt und in einer in den Verkehrskreisen verbreiteten Fachpublikation veröffentlicht. Diese Kennzeichnung kann lediglich mit einer entsprechenden schriftlichen Ermächtigung des Regionalen Weinkomitees Burgenland (dazu ist ein Beschluss notwendig) bezogen werden. Dieses Komitee hat die Höhe des Betrags festzusetzen, der von ihm im Rahmen der Ermächtigungserteilung einzuheben ist, und die Veröffentlichung der Höhe des Betrages in einer dafür geeigneten und in den Verkehrskreisen verbreiteten Fachpublikation zu veranlassen. Die Höhe des Betrags hat in Hinblick auf die Marktlage angemessen und sachlich gerechtfertigt zu sein. Die dadurch erworbenen Mittel sind – nach Abzug der Verwaltungskosten – für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Rosalia DAC“ zu verwenden.
-Version since 2018-04-04
+Version since 2018-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200895)
 
 ## § 6 DAC-Verordnung „Rosalia“
 § 6. (1) Diese Verordnung gilt für Wein ab dem Jahrgang 2017. Qualitätswein bis einschließlich des Jahrgangs 2016 darf weiterhin unter Einhaltung der bisherigen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
 (2) § 1a und § 2 Z 2 und 5 in der Fassung der Verordnung BGBl. II Nr. 191/2023, gelten für Wein ab dem Jahrgang 2021. Wein bis einschließlich des Jahrgangs 2020 darf weiterhin unter Einhaltung der bis dahin geltenden Vorschriften in Verkehr gebracht werden. Vor Inkrafttreten dieser Verordnung gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253612)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der 
 type: "verordnungen"
 first_published: "BGBl. Nr. 160/1968"
 source_id: "10002113"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002113"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

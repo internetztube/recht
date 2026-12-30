@@ -17,7 +17,7 @@ Ordinance, first published BGBl. II Nr. 396/2003. [in force today (official)](ht
 - 2. in Bezug auf die Herkunft der finanziellen Mittel für Forschung und Entwicklung in „Öffentlicher Sektor“, „Unternehmenssektor“, „Privater gemeinnütziger Sektor“ und „Ausland“.
 (3) Die Statistik gemäß Abs. 1 Z 1 über das Jahr 2002 ist bis Ende 2004 zu veröffentlichen; in weiterer Folge innerhalb von 18 Monaten nach Ablauf des Jahres, über das die Erhebung erfolgt ist. Zumindest in einer Gliederung nach Durchführungssektoren gemäß § 1 Abs. 2 Z 1 sowie nach Finanzierungssektoren gemäß § 1 Abs. 2 Z 2 hat die Veröffentlichung der Statistikergebnisse unentgeltlich im Internet zu erfolgen. Ergebnisdaten des Unternehmenssektors gemäß § 2 Z 3 und Z 4 sind im Falle der Veröffentlichung nach der ÖNACE unter Wahrung der statistischen Geheimhaltung auf der Ebene der Abteilungen zu veröffentlichen
 (4) Die Jahresrechnungen sind gemäß Abs. 1 Z 2 unter Zugrundelegung der bei der letzten Erhebung der Merkmale gemäß Anlage I und II ermittelten Daten und den gemäß § 3 Z 2 erhobenen Budgetdaten zu erstellen.
-Version since 2008-05-09 (BGBl. II Nr. 150/2008)
+Version since 2008-05-09 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098303)
 
 ## § 2 F&E-Statistik-Verordnung
 **Begriffsbestimmungen**
@@ -31,14 +31,14 @@ Version since 2008-05-09 (BGBl. II Nr. 150/2008)
 - 7. Öffentlicher Sektor: Bund, Länder, Gemeinden, Kammern, Sozialversicherungsträger, Forschungsförderungsfonds, Österreichische Akademie der Wissenschaften, sonstige öffentlich-rechtliche Körperschaften und Stiftungen;
 - 8. Privater gemeinnütziger Sektor: private Organisationen ohne Erwerbscharakter, die als Nichtmarktproduzenten privaten Haushalten dienen. Ihre Hauptmittel stammen aus freiwilligen Geld- oder Sachbeiträgen, die private Haushalte in ihrer Eigenschaft als Konsumenten leisten;
 - 9. Universitäten: Universitäten gemäß Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805, sowie gemäß Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, und Universitäten gemäß Universitätsgesetz 2002, BGBl. I Nr. 120.
-Version since 2009-01-01 (BGBl. II Nr. 150/2008)
+Version since 2009-01-01 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098304)
 
 ## § 3 F&E-Statistik-Verordnung
 **Periodizität, Kontinuität**
 § 3. Es sind zu erheben:
 - 1. die Merkmale gemäß Anlage I und II jedes zweite Kalenderjahr über das jeweils vorangegangene Kalender- oder Wirtschaftsjahr (Berichtsjahr), ab dem Kalenderjahr 2007 oder dem Wirtschaftsjahr, das im Kalenderjahr 2007 endet, jeweils über ungerade Kalenderjahre oder in ungeraden Kalenderjahren endende Wirtschaftsjahre;
 - 2. die Merkmale gemäß § 5 Z 3 jährlich.
-Version since 2008-01-01 (BGBl. II Nr. 150/2008)
+Version since 2008-01-01 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098305)
 
 ## § 4 F&E-Statistik-Verordnung
 **Statistische Einheiten**
@@ -50,7 +50,7 @@ Version since 2008-01-01 (BGBl. II Nr. 150/2008)
 - 5. sonstige Einrichtungen des Bundes, der Länder, Gemeinden, Kammern und der Sozialversicherungsträger, die Forschung und Entwicklung betreiben;
 - 6. Einrichtungen der Österreichischen Akademie der Wissenschaften;
 - 7. sonstige vereinsrechtlich organisierte Einrichtungen, die Forschung und Entwicklung betreiben.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044702)
 
 ## § 5 F&E-Statistik-Verordnung
 **Erhebungsmerkmale**
@@ -58,7 +58,7 @@ Version since 2003-08-30
 - 1. über die Erhebungseinheiten gemäß § 4 Z 1, die regelmäßig FE betreiben, und über sonstige Erhebungseinheiten gemäß § 4 Z 1 mit 100 und mehr Beschäftigten im Jahresdurchschnitt des Berichtsjahres die Merkmale gemäß Anlage I;
 - 2. über die Erhebungseinheiten gemäß § 4 Z 2 bis 7 die Merkmale gemäß Anlage II;
 - 3. die Ausgaben für Forschung und Entwicklung des Bundes auf der Basis des Bundeshaushalts und der einzelnen Bundesländer auf der Basis der Haushalte der Bundesländer.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044703)
 
 ## § 6 F&E-Statistik-Verordnung
 **Art der Erhebungen**
@@ -71,44 +71,44 @@ Version since 2003-08-30
 - 5. alle übrigen Merkmale gemäß § 5 und, soweit im Einzelfall die Erhebung durch Beschaffung von Verwaltungs- und Statistikdaten nicht möglich ist, durch Befragung bei den statistischen Einheiten.
 (3) Nach der erstmaligen Erhebung durch Befragung bei einer statistischen Einheit ist zur Entlastung der Respondenten bei nachfolgenden Befragungen nur mehr die Erhebung der zwischenzeitlich eingetretenen Änderungen in den Erhebungsmerkmalen zulässig.
 (4) Die Bundesanstalt kann je nach Zweckmäßigkeit die Befragung mittels Erhebungsbogen oder mittels telefonischer Interviews oder durch Kombination dieser Erhebungsmethoden durchführen.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044704)
 
 ## § 7 F&E-Statistik-Verordnung
 **Auskunftspflicht**
 § 7. (1) Bei Befragungen gemäß § 6 Abs. 2 Z 5 sowie Abs. 3 besteht Auskunftspflicht gemäß § 9 Bundesstatistikgesetz 2000.
 (2) Der Inhaber oder der verantwortliche Leiter der statistischen Einheit ist zur Auskunftserteilung verpflichtet.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044705)
 
 ## § 8 F&E-Statistik-Verordnung
 **Erhebungsunterlagen**
 § 8. Die Bundesanstalt hat die Erhebungsformulare für die Befragung in einer dem jeweiligen Bereich angepassten Terminologie einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an jene statistischen Einheiten zu sorgen, für die Auskunftspflicht besteht. Die Erhebungsformulare sind zusätzlich auf elektronischem Wege zur Verfügung zu stellen.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044706)
 
 ## § 9 F&E-Statistik-Verordnung
 **Mitwirkungspflicht der Auskunftspflichtigen**
 § 9. (1) Die Auskunftspflichtigen gemäß § 7 haben die Auskünfte vollständig und nach dem besten Wissen zu erteilen. Bei Befragungen mittels Erhebungsformular sind diese innerhalb von sechs Wochen nach deren Zustellung der Bundesanstalt an die im Erhebungsformular angegebene Adresse zu übermitteln.
 (2) Die Bundesanstalt hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Wege erfolgen kann.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044707)
 
 ## § 10 F&E-Statistik-Verordnung
 **Pflichten der Inhaber von Verwaltungsdaten**
 § 10. Das Bundesministerium für Finanzen, der Hauptverband der österreichischen Sozialversicherungsträger haben die Daten gemäß § 6 Abs. 2 Z 2 und 3 und die für Budgeterstellung oder -vollzug des Bundes und der Länder zuständigen Stellen haben die Daten gemäß § 6 Abs. 2 Z 4 auf Verlangen innerhalb von vier Wochen der Bundesanstalt kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044708)
 
 ## § 11 F&E-Statistik-Verordnung
 **Information über Auskunfts- und Mitwirkungspflichten**
 § 11. Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 Bundesstatistikgesetz 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu informieren.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044709)
 
 ## § 12 F&E-Statistik-Verordnung
 **Veröffentlichung im Forschungsstättenkatalog**
 § 12. Die Merkmale gemäß Anlage I Punkt 1.1, 1.2, 1.6 und 1.7 und Anlage II Punkt 1.1, 1.2 und 1.6 bis 1.8 dürfen mit ausdrücklicher Zustimmung des Inhabers oder verantwortlichen Leiters der statistischen Einheit im Österreichischen Forschungsstättenkatalog veröffentlicht werden.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044710)
 
 ## § 13 F&E-Statistik-Verordnung
 **Verwendung der geschlechtsspezifischen Form**
 § 13. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044711)
 
 ## § 14 F&E-Statistik-Verordnung
 **Verweisungen**
@@ -119,12 +119,12 @@ Version since 2003-08-30
 - 4. Bundesgesetz über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
 - 5. Bundesgesetz über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 120/2002;
 - 6. Universitätsgesetz 2002, BGBl. I Nr. 120/2002, in der Stammfassung.
-Version since 2009-01-01 (BGBl. II Nr. 150/2008)
+Version since 2009-01-01 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098306)
 
 ## § 15 F&E-Statistik-Verordnung
 **Inkrafttreten**
 § 15. § 3 Z 1 und Z 4.5 der Anlage I in der Fassung der Verordnung BGBl. II Nr. 150/2008 treten am 1. Jänner 2008 in Kraft; § 2 Z 3 und § 14 Z 3 bis 6 in der Fassung der Verordnung BGBl. II Nr. 150/2008 treten am 1. Jänner 2009 in Kraft.
-Version since 2008-05-09 (BGBl. II Nr. 150/2008)
+Version since 2008-05-09 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098307)
 
 ## Anl. 1 F&E-Statistik-Verordnung
 **Anlage I**
@@ -167,7 +167,7 @@ Version since 2008-05-09 (BGBl. II Nr. 150/2008)
 | 6.5 | Mittel aus dem privaten gemeinnützigen Sektor; |
 | 6.6 | Mittel von internationalen Organisationen; |
 | 6.7 | sonstige Mittel aus dem Ausland. |
-Version since 2008-01-01 (BGBl. II Nr. 150/2008)
+Version since 2008-01-01 (BGBl. II Nr. 150/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098308)
 
 ## Anl. 2 F&E-Statistik-Verordnung
 **Anlage II**
@@ -230,7 +230,7 @@ Version since 2008-01-01 (BGBl. II Nr. 150/2008)
 | 6.1.7 | Ausland. |
 | 6.2 | bei Instituten, Kliniken und sonstigen Einrichtungen von Universitäten zusätzlich: |
 | 6.2.1 | im Berichtsjahr für FE ausgegebene und nicht über die Quästur (Haushaltsführung) verrechnete Mittel (einschließlich der Einnahmen im Rahmen der Teilrechtsfähigkeit), gegliedert nach der Herkunft gemäß 6.1.1 bis 6.1.7 und Verwendung der Mittel der einzelnen finanzierenden Bereiche für Personal-, laufende Sach- und Investitionsausgaben. |
-Version since 2003-08-30
+Version since 2003-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044714)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

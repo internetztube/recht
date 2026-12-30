@@ -4,7 +4,7 @@ Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](h
 
 ## § 1 Abstimmungsspendegesetz 2020
 § 1. Der Bund gewährt aus Anlass der 100. Wiederkehr des Jahrestages der Volksabstimmung, bei der sich die im Abstimmungsgebiet ansässige Wohnbevölkerung für den Verbleib bei der Republik Österreich entschieden hat, in den Jahren 2020 bis 2024 insgesamt vier Millionen Euro zur Förderung der slowenischsprachigen Bevölkerung und zur Unterstützung von Projekten, die dem harmonischen Zusammenleben sowie der kulturellen Vielfalt und der wirtschaftlichen und infrastrukturellen Entwicklung in den Gemeinden dienen.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228695)
 
 ## § 2 Abstimmungsspendegesetz 2020
 § 2. (1) 2 000 000 Euro gebühren im Jahr 2020 den Abstimmungsgemeinden gemäß Anlage 1 im Verhältnis ihrer Bevölkerungszahl gemäß dem Ergebnis der Volkszählung 2011 als Zweckzuschuss. Diese Mittel sind zu verwenden für
@@ -14,11 +14,11 @@ Version since 2020-12-16
 - 4. den digitalen zweisprachigen Auftritt der Gemeinden.
 Die Zuerkennung des anteiligen Zweckzuschusses an die einzelne Gemeinde erfolgt durch das Land Kärnten auf Grundlage der genannten Zwecke.
 (2) 2 000 000 Euro sind gemäß Anlage 2 zu verwenden. Die Abwicklung der Förderungen gemäß Anlage 2 Z 1 bis 5 erfolgt durch das Bundeskanzleramt, jene der Förderungen gemäß Anlage 2 Z 6 durch das Bundesministerium für europäische und internationale Angelegenheiten.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228696)
 
 ## § 3 Abstimmungsspendegesetz 2020
 § 3. Ansuchen um Förderungen gemäß § 2 Abs. 2 sind bis spätestens 31. März 2021 zu stellen. Die Verwendung entsprechend der Zweckwidmung ist dem Bundeskanzleramt bzw. dem Bundesministerium für europäische und internationale Angelegenheiten unter Vorlage der Abrechnungsunterlagen bis spätestens 31. Mai 2025 nachzuweisen. § 11 des Volksgruppengesetzes, BGBl. Nr. 396/1976, in der jeweils geltenden Fassung, ist mit der Maßgabe anzuwenden, dass an die Stelle des zuständigen Volksgruppenbeirates der Beirat gemäß § 4 tritt.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228697)
 
 ## § 4 Abstimmungsspendegesetz 2020
 § 4. (1) Zur Beratung des Bundeskanzlers und des Bundesministers für europäische und internationale Angelegenheiten über die Vergabe der Förderungen gemäß § 2 Abs. 2 wird ein Beirat eingerichtet, dem je ein Mitglied
@@ -29,11 +29,11 @@ Version since 2020-12-16
 - 5. des Bundesministeriums für Finanzen
 angehören. Den Vorsitz führt das Mitglied des Bundeskanzleramtes.
 (2) Der Beirat beschließt mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme der Vorsitzenden bzw. des Vorsitzenden den Ausschlag.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228698)
 
 ## § 5 Abstimmungsspendegesetz 2020
 § 5. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung seiner Zweckzuschüsse bzw. Förderungen zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern. Über die neuerliche Vergabe von Rückzahlungen aus Förderungen entscheidet der Beirat gemäß § 4 Abs. 1.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228699)
 
 ## § 6 Abstimmungsspendegesetz 2020
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist
@@ -41,7 +41,7 @@ Version since 2020-12-16
 - 2. hinsichtlich des § 2 Abs. 2 in Verbindung mit Anlage 2 Z 6 und § 5 bezüglich der von ihm zu vergebenden Förderungen der Bundesminister für europäische und internationale Angelegenheiten,
 - 3. im Übrigen der Bundeskanzler
 betraut.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228700)
 
 ## Anl. 1 Abstimmungsspendegesetz 2020
 **Anlage 1**
@@ -82,7 +82,7 @@ Der Betrag gemäß § 2 Z 1 ist auf folgende Gemeinden, die im ehemaligen Abstim
 - 33. Völkermarkt;
 - 34. Lavamünd, wobei die Ortsteile Achalm, Hart, Lavamünd, Lorenzenberg, Magdalensberg, Pfarrdorf, Plestätten, Rabenstein, Rabensteingreuth, Unterbergen, Witternig, Wunderstätten und Zeil zu berücksichtigen sind;
 - 35. St. Andrä, wobei die Ortsteile Lamm, Pustriz, Schönweg-Pustritz, Streitberg und Tschrietes zu berücksichtigen sind.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228701)
 
 ## Anl. 2 Abstimmungsspendegesetz 2020
 **Anlage 2**
@@ -94,7 +94,7 @@ Der Betrag gemäß § 2 Abs. 2 ist wie folgt auf Förderungswerber aufzuteilen, 
 - 4. Medien-, Kultur- und Verlagsprojekte der slowenischsprachigen Bevölkerung 350 000 Euro;
 - 5. Sanierung und behindertengerechte Adaption der Kulturhäuser 650 000 Euro;
 - 6. Organisationen in der Republik Slowenien, die sich der Kultur der deutschsprachigen Altösterreicherinnen und Altösterreicher in der Republik Slowenien sowie der Vermittlung ihrer Anliegen widmen 30 000 Euro
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228702)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

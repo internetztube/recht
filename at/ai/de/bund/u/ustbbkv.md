@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 369/2013. [in force today (official)](ht
 
 ## § 1 UStBBKV
 § 1. Bei den in § 2 angeführten Umsätzen wird die Umsatzsteuer vom Leistungsempfänger geschuldet, wenn dieser Unternehmer ist. Der leistende Unternehmer haftet für diese Steuer.
-Version since 2013-11-27
+Version since 2013-11-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158518)
 
 ## § 2 UStBBKV
 § 2. Dies gilt für folgende Umsätze:
@@ -17,12 +17,12 @@ Version since 2013-11-27
     - - Die Lieferungen von Metallen, für die die Differenzbesteuerung nach § 24 UStG 1994 angewendet wird.
   - b) Beträgt das in der Rechnung ausgewiesene Entgelt weniger als 5 000 Euro, kann der liefernde Unternehmer auf die Anwendung des § 1 in Verbindung mit § 2 Z 4 lit. a verzichten. Steuerschuldner ist in diesen Fällen der liefernde Unternehmer.
 - 5. Steuerpflichtige Lieferungen von Anlagegold im Sinne des § 24a Abs. 5 und Abs. 6 UStG 1994.
-Version since 2014-06-04 (BGBl. II Nr. 120/2014)
+Version since 2014-06-04 (BGBl. II Nr. 120/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162522)
 
 ## § 3 UStBBKV
 § 3. (1) Die Verordnung ist auf Umsätze anzuwenden, die nach dem 31. Dezember 2013 ausgeführt werden.
 (2) § 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 120/2014 ist auf Umsätze anzuwenden, die nach dem 31. Dezember 2013 ausgeführt werden.
-Version since 2014-06-04 (BGBl. II Nr. 120/2014)
+Version since 2014-06-04 (BGBl. II Nr. 120/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162523)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

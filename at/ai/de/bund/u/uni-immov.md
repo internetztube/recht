@@ -9,12 +9,12 @@ Ordinance, first published BGBl. II Nr. 24/2018. [in force today (official)](htt
 § 1. (1) Diese Verordnung regelt das Verfahren zur Planung und Abwicklung von Immobilienprojekten an Universitäten gemäß § 6 Abs. 1 Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2024, sowie von Immobilienprojekten von Tochtergesellschaften von Universitäten, deren Geschäftsanteile die Universität mittelbar oder unmittelbar zu mindestens 50 vH hält.
 (2) Immobilienprojekte sind zwischen der Bundesministerin oder dem Bundesminister und der betreffenden Universität zu vereinbaren. Unbeschadet davon können Projekte von im Hinblick auf die wirtschaftliche Leistungsfähigkeit der jeweiligen Universität geringer wirtschaftlicher Bedeutung zwischen der Bundesministerin oder dem Bundesminister und der betreffenden Universität pauschal vereinbart werden. Diese Projekte sind jedenfalls von der Universität aus dem laufenden Globalbudget einschließlich der Drittmittel zu bedecken.
 (3) Immobilienprojekte und andere Investitionen gemäß § 55 des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2017, sind von dieser Verordnung ausgenommen.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267572)
 
 ## § 2 Uni-ImmoV
 **Ziel des Verfahrens zur Planung und Abwicklung universitärer Immobilienprojekte**
 § 2. Das Verfahren zur Planung und Abwicklung von Immobilienprojekten soll Planungssicherheit für alle Beteiligten sowie erhöhte Transparenz gewährleisten. Zudem soll das Risiko einer Kostenüberschreitung bei Immobilienprojekten vermieden werden.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200409)
 
 ## § 3 Uni-ImmoV
 **Begriffsbestimmungen**
@@ -34,7 +34,7 @@ Die Erstellung der regionalen Bauleitpläne erfolgt im Rahmen von gemeinsamen Ve
   - a) Immobilienprojekte, die mit den in jener Leistungsvereinbarungsperiode, in der die Planungsfreigabe erfolgt, vorhandenen Mitteln der Universität (Globalbudget, Drittmitteleinnahmen, usw.) realisiert und über die gesamte Nutzungsdauer finanziert und betrieben werden können.
   - b) Zur Gänze drittfinanzierte Immobilienprojekte: Immobilienprojekte, deren Kosten einschließlich laufender Kosten über die gesamte Nutzungsdauer zur Gänze von Dritten bedeckt werden.
 (3) Einvernehmensprojekte sind Immobilienprojekte, die vom Bund gemäß Abs. 2 Z 1 zu finanzieren sind und die Betragsgrenze gemäß Abs. 1 Z 2 durch Mittelverwendungen des Bundes überschreiten. Einvernehmensprojekte sind nach Herstellung des Einvernehmens gemäß § 6 Abs. 1 mit der Bundesministerin oder dem Bundesminister für Finanzen in den gesamtösterreichischen Bauleitplan aufzunehmen. Einvernehmensprojekte sind von der Universität regelmäßig mit der Bundesministerin oder dem Bundesminister abzustimmen. Im Einzelnen sind die §§ 4 bis 10 anzuwenden.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200410)
 
 ## § 4 Uni-ImmoV
 **2. Abschnitt**
@@ -52,7 +52,7 @@ Version since 2018-01-01
 - 2. Plausibilität der Grobkostenschätzung sowie des Nachhaltigkeits- und Finanzierungskonzeptes,
 - 3. Rang im regionalen Bauleitplan sowie
 - 4. budgetäre Bedeckbarkeit.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267573)
 
 ## § 5 Uni-ImmoV
 **Planungsvorbereitung**
@@ -66,7 +66,7 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 - 6. Angaben zu den von der Universität angewandten Entscheidungskriterien.
 Die Unterlagen gemäß Z 1 bis 6 sind der Bundesministerin oder dem Bundesminister vorzulegen (Projektbeschreibung).
 (3) Die Bundesministerin oder der Bundesminister kann im Zusammenhang mit der Prüfung der Planungsvorbereitung die Universität auffordern, weitere erforderliche Unterlagen vorzulegen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200412)
 
 ## § 6 Uni-ImmoV
 **Planungsfreigabe und Aufnahme in den gesamtösterreichischen Bauleitplan**
@@ -75,7 +75,7 @@ Version since 2018-01-01
 (3) Gleichzeitig mit der Aufnahme des Einvernehmensprojektes in den gesamtösterreichischen Bauleitplan erteilt die Bundesministerin oder der Bundesminister die Planungsfreigabe für das Einvernehmensprojekt. Die Planungsfreigabe bezieht sich auf konkrete Projektkennwerte im Sinne eines Kostendeckels und hat eine Regelung über die Risikotragung durch die Universität bzw. den Immobilieninvestor zu enthalten. Die Planungsfreigabe kann auch weitere Vorgaben zur Vermeidung des Risikos der Kostenüberschreitung beinhalten (zB Berichtspflichten, Projektbegleitung, gemeinsamer Steuerungsausschuss, usw.).
 (4) Die Projektbeschreibung und die Planungsfreigabe stellen die grundsätzliche Vereinbarung zwischen Universität und der Bundesministerin oder dem Bundesminister gemäß § 118a Abs. 1 UG hinsichtlich des jeweiligen Einvernehmensprojektes dar.
 (5) Die Planungsfreigabe ist von der Bundesministerin oder dem Bundesminister abschriftlich an alle Universitäten zu übermitteln.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267574)
 
 ## § 7 Uni-ImmoV
 **Planungsphase**
@@ -89,7 +89,7 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 - 7. Entwürfe aller dem Immobilienprojekt zugrunde liegenden Verträge (insbesondere Miet-, Finanzierungs- bzw. Bauträgerverträge).
 Im Rahmen des Vergabeverfahrens gemäß Z 1 kann auch ein Wettbewerb durchgeführt werden. Sofern ein Wettbewerb durchgeführt wird, ist die Bundesministerin oder der Bundesminister einzuladen, eine Vertreterin oder einen Vertreter bzw. im Verhinderungsfall eine Ersatzperson in die Jury zu entsenden. Die Bundesministerin oder der Bundesminister ist entsprechend der Planungsfreigabe regelmäßig zu informieren.
 (2) Nach der Erfüllung aller unter Abs. 1 genannten Vorgaben und Prozessschritte kann die Universität die Bundesministerin oder den Bundesminister um Erteilung der Baufreigabe ersuchen. Gleichzeitig mit dem Ersuchen um Baufreigabe ist der detaillierte Finanzierungsbedarf samt zugrundeliegendem Zahlungsplan bekannt zu geben. Die Einreich- und Ausführungsplanung kann bis zur Erteilung der Baufreigabe weitergeführt werden.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267575)
 
 ## § 8 Uni-ImmoV
 **Baufreigabe**
@@ -101,14 +101,14 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 - 2. 10 vH des originären Bruttoinvestitionsvolumens des jeweiligen Projekts nicht übersteigen und
 - 3. keine wesentlichen Änderungen des Projekts vorliegen.
 Sofern die erneute Beurteilung zu einem positiven Ergebnis führt, kann die Baufreigabe erteilt werden.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267576)
 
 ## § 9 Uni-ImmoV
 **Realisierungsphase**
 § 9. (1) Nach der von der Bundesministerin oder vom Bundesminister erteilten Baufreigabe sind die Verträge gemäß § 7 Abs. 1 Z 7 auf Basis der im Zuge der Planungsphase vorgelegten Entwürfe abzuschließen und an die Bundesministerin oder den Bundesminister zu übermitteln.
 (2) In weiterer Folge ist das Einvernehmensprojekt auf Basis der feststehenden vertraglichen und planerischen Grundlagen entsprechend der Baufreigabe und unter Einhaltung der vergaberechtlichen Anforderungen sowie des Transparenz- und Gleichbehandlungsgrundsatzes zu realisieren. Die Bundesministerin oder der Bundesminister ist regelmäßig zu informieren.
 (3) Die Einhaltung der in der Baufreigabe vorgesehenen Kosten ist vom Immobilieninvestor bzw. von der Universität gemeinsam sicherzustellen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200416)
 
 ## § 10 Uni-ImmoV
 **Betrieb**
@@ -116,7 +116,7 @@ Version since 2018-01-01
 (2) Nach der Fertigstellung des Einvernehmensprojektes hat die Universität der Bundesministerin oder dem Bundesminister die von der Universität geprüfte Abrechnung vorzulegen. Diese Abrechnung kann von der Bundesministerin oder dem Bundesminister auf ihre Richtigkeit überprüft werden. Im Falle von Rückfragen sind der Bundesministerin oder dem Bundesminister von der Universität und vom Immobilieninvestor entsprechende Auskünfte zu erteilen.
 (3) Weiters ist der Bundesministerin oder dem Bundesminister jedenfalls für Neubauten das Ergebnis der Gebäudezertifizierung vorzulegen. Die Gebäudezertifizierung hat auf Basis eines international anerkannten Gebäudezertifizierungssystems der zweiten Generation oder eines vergleichbaren nationalen Bewertungssystems zu erfolgen und zumindest die zweithöchste Kategorie aufzuweisen.
 (4) Die Übertragung der Finanzmittel für die laufenden Kosten in das Globalbudget der Universität erfolgt mit Beginn der nächsten Leistungsvereinbarungsperiode nach Vorlage der gemäß Abs. 2 geprüften Abrechnung.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267577)
 
 ## § 11 Uni-ImmoV
 **3. Abschnitt**
@@ -128,7 +128,7 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 - 4. regelmäßige Abstimmung dieser Projekte durch die jeweilige Universität mit der Bundesministerin oder dem Bundesminister sowie
 - 5. sinngemäße Anwendung der §§ 7 bis 9 sowie § 10 Abs. 2.
 (2) Für zur Gänze drittfinanzierte Immobilienprojekte gemäß § 3 Abs. 2 Z 2 lit. b ist § 4 Abs. 1 sinngemäß anzuwenden. Die Bundesministerin oder der Bundesminister kann mit Rücksicht auf hochschulpolitische Schwerpunktsetzungen sowie auf die Standort- und gesamtösterreichische Hochschulsteuerung die Ausnahme des Immobilienprojekts vom weiteren Geltungsbereich dieser Verordnung genehmigen. Sollte die Ausnahme nicht genehmigt werden, so ist dieses Immobilienprojekt wie ein von der Universität eigenfinanziertes Immobilienprojekt gemäß Abs. 1 weiter zu behandeln.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267578)
 
 ## § 11a Uni-ImmoV
 **Erwerb von Liegenschaften und Baurechten**
@@ -138,7 +138,7 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 - 3. Vorlage des Entwurfs des abzuschließenden Liegenschaftskauf- bzw. Baurechtsvertrages.
 Von der Anwendung der Voraussetzungen der Z 1 bis 3 ist jedoch abzusehen, wenn es sich um ein Immobilienprojekt von geringer wirtschaftlicher Bedeutung (§ 1 Abs. 2) handelt.
 (2) Die Bundesministerin oder der Bundesminister kann nach Prüfung der Angemessenheit, der Berücksichtigung hochschulpolitischer Schwerpunktsetzungen sowie des jeweiligen Bedarfes der Universität die Freigabe zum Erwerb einer Liegenschaft oder Abschluss eines Baurechtsvertrages gemäß Abs. 1 erteilen. Die Freigabe beinhaltet keine Genehmigung für die Realisierung eines allfälligen nachfolgenden Immobilienprojekts.
-Version since 2025-01-01 (BGBl. II Nr. 413/2024)
+Version since 2025-01-01 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267580)
 
 ## § 12 Uni-ImmoV
 **4. Abschnitt**
@@ -149,7 +149,7 @@ Version since 2025-01-01 (BGBl. II Nr. 413/2024)
 (4) Jede Universität hat bis spätestens 28. Februar 2018 einen Entwurf für eine Vereinbarung zwischen dem Bund und der Universität gemäß § 1 Abs. 2 zweiter Satz vorzulegen. Diese Vereinbarung gilt ausschließlich für das Jahr 2018. Ab der Leistungsvereinbarungsperiode 2019 bis 2021 sind diese Vereinbarungen Teil der Leistungsvereinbarung gemäß § 13 UG.
 (5) § 1 Abs. 1 und 2, § 4 Abs. 1 Z 4 bis 6 und Abs. 2 Z 1 und 2, § 6 Abs. 1 und 4, § 7 Abs. 1 Z 6 und Abs. 2, § 8 Abs. 4, § 10 Abs. 3 und 4, § 11 Abs. 1 Z 2 sowie § 11a samt Überschrift treten mit 1. Jänner 2025 in Kraft.
 Von der Anwendung der § 1 Abs. 1 und 2, § 4 Abs. 1 Z 4 bis 6 und Abs. 2 Z 1 und 2, § 6 Abs. 1 und 4, § 7 Abs. 1 Z 6 und Abs. 2, § 8 Abs. 4, § 10 Abs. 3 und 4, § 11 Abs. 1 Z 2 sowie § 11a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 413/2024 sind diejenigen Immobilienprojekte ausgenommen, für die vor dem 1. Jänner 2025 eine Freigabe erteilt wurde sowie diejenigen Immobilienprojekte gemäß § 3 Abs. 2 Z 2, die bis 31. Dezember 2024 dem Bundesminister für Finanzen zur Herstellung des Einvernehmens übermittelt wurden.
-Version since 2024-12-28 (BGBl. II Nr. 413/2024)
+Version since 2024-12-28 (BGBl. II Nr. 413/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267579)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

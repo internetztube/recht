@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 4 Abs. 1 und Abs. 2 der COVID-19-Lockerungsveror
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 146/2021"
 source_id: "20011512"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011512"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

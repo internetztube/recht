@@ -65,71 +65,71 @@ Ordinance, first published BGBl. Nr. 147/1962. [in force today (official)](https
 „OMM“,
   - d) das in der Anlage 10 abgebildete Zeichen;
 (Anm.: Z 11 und 12 aufgehoben durch BGBl. Nr. 474/1981)
-Version since 1981-10-29 (BGBl. Nr. 474/1981)
+Version since 1981-10-29 (BGBl. Nr. 474/1981), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200436)
 
 ## § 2 Zeichen, Registrierungsausschluß – UNO
 § 2. Diese Verordnung tritt drei Monate nach ihrer Kundmachung in Kraft.
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026829)
 
 ## Anl. 1 Zeichen, Registrierungsausschluß – UNO
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12026830/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026830)
 
 ## Anl. 2 Zeichen, Registrierungsausschluß – UNO
 **Anlage 2**
 /Dokumente/Bundesnormen/NOR12026831/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026831)
 
 ## Anl. 3 Zeichen, Registrierungsausschluß – UNO
 **Anlage 3**
 /Dokumente/Bundesnormen/NOR12026832/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026832)
 
 ## Anl. 4 Zeichen, Registrierungsausschluß – UNO
 **Anlage 4**
 /Dokumente/Bundesnormen/NOR12026833/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026833)
 
 ## Anl. 5 Zeichen, Registrierungsausschluß – UNO
 **Anlage 5**
 /Dokumente/Bundesnormen/NOR12026834/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026834)
 
 ## Anl. 6 Zeichen, Registrierungsausschluß – UNO
 **Anlage 6**
 /Dokumente/Bundesnormen/NOR12026835/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026835)
 
 ## Anl. 7 Zeichen, Registrierungsausschluß – UNO
 **Anlage 7**
 /Dokumente/Bundesnormen/NOR12026836/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026836)
 
 ## Anl. 8 Zeichen, Registrierungsausschluß – UNO
 **Anlage 8**
 /Dokumente/Bundesnormen/NOR12026837/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026837)
 
 ## Anl. 9 Zeichen, Registrierungsausschluß – UNO
 **Anlage 9**
 /Dokumente/Bundesnormen/NOR12026838/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026838)
 
 ## Anl. 10 Zeichen, Registrierungsausschluß – UNO
 **Anlage 10**
 /Dokumente/Bundesnormen/NOR12026839/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026839)
 
 ## Anl. 11 Zeichen, Registrierungsausschluß – UNO
 **Anlage 11**
 /Dokumente/Bundesnormen/NOR12026840/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026840)
 
 ## Anl. 12 Zeichen, Registrierungsausschluß – UNO
 **Anlage 12**
 /Dokumente/Bundesnormen/NOR12026841/image001.png
-Version since 1962-09-13
+Version since 1962-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12026841)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

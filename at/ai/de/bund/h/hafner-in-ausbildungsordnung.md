@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 116/2015. [in force today (official)](ht
 **Lehrberuf Hafner/in**
 § 1. (1) Der Lehrberuf Hafner/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Hafner oder Hafnerin) zu bezeichnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170542)
 
 ## § 2 Hafner/in-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2015-06-01
 - 7. Beraten und Betreuen von Kunden und Kundinnen in Energie-, Klima- und Umweltfragen,
 - 8. Anbieten und Durchführen von Instandhaltungs- und Servicearbeiten,
 - 9. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Umwelt- und Qualitätsstandards.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170543)
 
 ## § 3 Hafner/in-Ausbildungsordnung
 **Berufsbild**
@@ -90,7 +90,7 @@ Version since 2015-06-01
 | 56. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 57. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, zu entsprechen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170544)
 
 ## § 4 Hafner/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -99,7 +99,7 @@ Version since 2015-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170545)
 
 ## § 5 Hafner/in-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -107,7 +107,7 @@ Version since 2015-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170546)
 
 ## § 6 Hafner/in-Ausbildungsordnung
 **Fachkunde**
@@ -120,7 +120,7 @@ Version since 2015-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170547)
 
 ## § 7 Hafner/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -133,13 +133,13 @@ Version since 2015-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 120 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170548)
 
 ## § 8 Hafner/in-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer einschlägigen Konstruktionszeichnung nach Vorgaben zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 120 Minuten durchgeführt werden kann. Die Prüfung ist nach 150 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170549)
 
 ## § 9 Hafner/in-Ausbildungsordnung
 **Praktische Prüfung**
@@ -155,7 +155,7 @@ Version since 2015-06-01
 - 4. Fugenbild,
 - 5. lot- und waagrecht,
 - 6. Genauigkeit und Sauberkeit.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170550)
 
 ## § 10 Hafner/in-Ausbildungsordnung
 **Fachgespräch**
@@ -163,18 +163,18 @@ Version since 2015-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Im Fachgespräch soll der/die Prüfungskandidat/in zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Werkzeuge, Demonstrationsobjekte oder Arbeitsbehelfe heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170551)
 
 ## § 11 Hafner/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170552)
 
 ## § 12 Hafner/in-Ausbildungsordnung
 **Doppellehre**
 § 12. Eine Doppellehre ist in der Kombination der Lehrberufe „Hafner/in“ und „Platten- und Fliesenleger/in“ ausgeschlossen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170553)
 
 ## § 13 Hafner/in-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -182,7 +182,7 @@ Version since 2015-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Hafner/in, BGBl. II Nr. 193/2009, tritt unbeschadet des Abs. 3 mit Ablauf des 31. Mai 2015 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2015 im Lehrberuf Hafner/in ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung im Lehrberuf Hafner/in auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Hafner/in gemäß der in Abs. 2 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Hafner/in gemäß dieser Verordnung voll anzurechnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170554)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

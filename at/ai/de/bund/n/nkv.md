@@ -16,7 +16,7 @@ Ordinance, first published BGBl. II Nr. 424/2008. [in force today (official)](ht
   - b) sofern in einem eigens dafür vorgesehenen Gastraum geraucht werden darf, das Symbol gemäß Abb. 3 (rauchende Zigarette auf grünem Hintergrund und durchgestrichene rauchende Zigarette auf rotem Hintergrund); zusätzlich zum Symbol hat die Kennzeichnung den schriftlichen Hinweis „Abgetrennter Raucherraum im Lokal“ aufzuweisen.
 (3) Verfügt das Lokal über mehrere Eingänge, so gilt die Kennzeichnungspflicht für jeden Eingang.
 (4) Als Gastraum im Sinne dieser Verordnung gilt jeder Raum, der der Verabreichung von Speisen oder Getränken an Gäste dient.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102811)
 Decisions (4 of 4):
 - [VwGH Ra 2016/11/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/03/JWT_2016110010_20180328L00.md) 2018-03-28: 12 Es ist jeweils vor Betreten des Lokals (§ 1 NKV) bzw. des einzelnen Gastraums (§ 2 NKV) durch entsprechende Hinweisschilder deutlich zu machen, ob im Lokal/im konkreten Gastraum geraucht werden darf.
 - [VwGH Ro 2014/11/0079](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/10/JWT_2014110079_20141023J00.md) 2014-10-23: … nnerhalb des Gastlokals lediglich zwei sehr schwer zu sehende Nichtraucheraufkleber, sowie außerhalb des Gastlokals lediglich auf dem Türrahmen ganz oben rechts eine Kennzeichnung nach § 13b Abs. 4 und 5 des TabakG iVm. §§ 1 und 2 NKV nicht gut sichtbar angebracht gewesen seien.
@@ -31,7 +31,7 @@ Decisions (4 of 4):
 (3) Darf im Gastraum geraucht werden, so ist dies im Raum durch jenes Symbol zu kennzeichnen, das in Gestaltung und Farbgebung (rauchende Zigarette auf grünem Hintergrund) sowie Mindestgröße der Abb. 1 der Anlage entspricht.
 (4) Die Symbole gemäß Abs. 2 oder 3 sind im Gastraum in ausreichender Zahl so anzubringen, dass sie überall im Raum gut sichtbar sind.
 (5) Jedes Symbol gemäß Abb. 1 der Anlage ist durch den Warnhinweis gemäß § 13b Abs. 4 zweiter Satz des Tabakgesetzes zu ergänzen. Am Eingang zum Gastraum (Abs. 1) ist der Warnhinweis in ausreichender Größe so anzubringen, dass er gut lesbar ist. In den Gasträumen (Abs. 3) ist der Warnhinweis in ausreichender Zahl und Größe so anzubringen, dass er überall im Raum gut sichtbar und gut lesbar ist.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102812)
 Decisions (4 of 4):
 - [VwGH Ra 2016/11/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/03/JWT_2016110010_20180328L00.md) 2018-03-28: 12 Es ist jeweils vor Betreten des Lokals (§ 1 NKV) bzw. des einzelnen Gastraums (§ 2 NKV) durch entsprechende Hinweisschilder deutlich zu machen, ob im Lokal/im konkreten Gastraum geraucht werden darf.
 - [VwGH Ro 2014/11/0079](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/10/JWT_2014110079_20141023J00.md) 2014-10-23: … nnerhalb des Gastlokals lediglich zwei sehr schwer zu sehende Nichtraucheraufkleber, sowie außerhalb des Gastlokals lediglich auf dem Türrahmen ganz oben rechts eine Kennzeichnung nach § 13b Abs. 4 und 5 des TabakG iVm. §§ 1 und 2 NKV nicht gut sichtbar angebracht gewesen seien.
@@ -41,12 +41,12 @@ Decisions (4 of 4):
 
 ## § 3 NKV
 § 3. Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102813)
 
 ## Anl. 1 NKV
 **Anlage**
 (Anm.: Anlage ist als PDF dokumentiert.)
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102814)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

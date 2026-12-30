@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Bau
 type: "verordnungen"
 first_published: "BGBl. II Nr. 191/2002"
 source_id: "20001967"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001967"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

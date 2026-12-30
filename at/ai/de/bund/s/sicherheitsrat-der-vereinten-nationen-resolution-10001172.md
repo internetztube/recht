@@ -29,7 +29,7 @@ davon überzeugt, daß die Durchführung des Friedenssicherungsplans der Vereint
 - 11. beschließt in diesem Rahmen auch, daß das mit Ziffer 6 der Resolution 713 (1991) des Sicherheitsrats verhängte Embargo nicht für Waffen und militärisches Gerät gilt, die ausschließlich zur Verwendung der UNPROFOR bestimmt sind;
 - 12. ersucht alle Staaten, die UNPROFOR in geeigneter Weise zu unterstützen und insbesondere den Transit des Personals und Geräts der Truppe zu gestatten und zu erleichtern;
 - 13. beschließt, bis zur Erzielung einer friedlichen Lösung mit dieser Angelegenheit aktiv befaßt zu bleiben.
-Version since 1992-04-11
+Version since 1992-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013795)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

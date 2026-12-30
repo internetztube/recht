@@ -45,16 +45,16 @@ welches zum allgemeinen oder gewerblichen Transport von Personen bestimmt ist; a
 - 11. Einsatz mechanisch – biologischer Reinigungsverfahren zur weitgehenden Entfernung der im Abwasser enthaltenen Kohlenstoffverbindungen; Anstreben einer weitgehenden Nitrifikation beim Betrieb der Abwasserreinigungsanlage;
 Anpassung des Betriebs der Abwasserreinigungsanlage an Belastungsschwankungen, soweit technisch möglich;
 - 12. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Abwasserreinigung oder deren Entsorgung als Abfall.
-Version since 2006-07-04
+Version since 2006-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079507)
 
 ## § 2 3. AEV für kommunales Abwasser
 § 2. Durch den Parameter Ammonium (Nr. 2 der Anlage A) wird ein gefährlicher Abwasserinhaltsstoff gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst.
-Version since 2006-07-04
+Version since 2006-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079509)
 
 ## § 3 3. AEV für kommunales Abwasser
 § 3. (1) Eine Einleitung gemäß § 1 Abs. 1 ist unter Beachtung von § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Einleitung gemäß § 1 Abs. 1 ergibt sich die höchst zulässige Tagesfracht für einen Parameter Ammonium, TOC (alternativ CSB) und BSB5 durch Multiplikation der in Anlage A als einwohnerwertspezifische Fracht festgelegten Emissionsbegrenzung mit dem im wasserrechtlichen Bewilligungsbescheid festzulegenden Bemessungswert (ausgedrückt in Einwohnerwerten EW) einer Abwasserreinigungsanlage gemäß § 1 Abs. 1. Der Bemessungswert ist bei der wasserrechtlichen Bewilligung einer Einleitung gemäß § 1 Abs. 1 von der Behörde an Hand der Anlage B festzulegen.
-Version since 2006-07-04
+Version since 2006-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079511)
 
 ## § 4 3. AEV für kommunales Abwasser
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -69,12 +69,12 @@ Version since 2006-07-04
 - 2. Wird bei Durchführung der Probenahme gemäß Anlage A Abschnitt V Abs. 2 Z 1 lit. a Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, ein Messwert des Parameters Absetzbare Stoffe (Nr. 1 der Anlage A) ermittelt, der größer ist als die Emissionsbegrenzung, aber nicht größer als deren Zweifaches, so ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei Durchführung der Probenahme gemäß Anlage A Abschnitt V Abs. 2 Z 1 lit. b MVW gilt die Emissionsbegrenzung für den Parameter Nr. 1 der Anlage A als eingehalten, wenn bei 80% der im Messzeitraum durchgeführten Messungen die Messwerte nicht größer sind als die Emissionsbegrenzung und kein Messwert die Emissionsbegrenzung um mehr als 100% überschreitet.
 (4) Probenahme und Analyse für einen Parameter der Anlage A sind gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden Bestimmungen zur Abwassermengenmessung und die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
 (5) Die Mindesthäufigkeiten und die sonstige Durchführung der Überwachung haben den Anforderungen der Anlage D zu entsprechen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214700)
 
 ## § 5 3. AEV für kommunales Abwasser
 § 5. (1) Die Verordnung über die Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Einzelobjekte in Extremlage (3. Emissionsverordnung für kommunales Abwasser BGBl. Nr. 869/1993) tritt mit Inkrafttreten dieser Verordnung außer Kraft.
 (2) § 4 Abs. 3 Z 2, § 4 Abs. 4 und Anlage D in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214701)
 
 ## Anl. 1 3. AEV für kommunales Abwasser
 **Anlage A**
@@ -93,7 +93,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - e) Die Emissionsbegrenzung gilt bei einer Abwassertemperatur größer als 12°C im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - f) Die Festlegung einer Emissionsbegrenzung ist nicht erforderlich; § 4 Abs. 3 Satz 2 AAEV ist nicht anzuwenden.
 - g) Bei der Überwachung kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-Version since 2006-07-04
+Version since 2006-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079515)
 
 ## Anl. 2 3. AEV für kommunales Abwasser
 **Anlage B**
@@ -116,7 +116,7 @@ Als Bemessungswert ist jene in Einwohnerwerten (EW) ausgedrückte Tagesschmutzfr
 Bei Neuerrichtung eines Einzelobjekts in Extremlage ist der Bemessungswert für die Abwasserreinigungsanlage auf der Grundlage der angestrebten maximalen Beherbergungskapazität (erfasst über die Maximalanzahl der Personen, die sich zukünftig ganztägig im Einzelobjekt aufhalten und die Maximalanzahl der zukünftig nächtigenden Personen) und der zu erwartenden maximalen Frequentierung durch Personen, die sich zwecks Benutzung der Sanitäreinrichtungen oder zwecks Konsumation von in der Küche des Einzelobjekts zubereiteten Speisen oder Getränken lediglich zeitweilig im Einzelobjekt aufhalten werden, festzulegen.
 **B 2 Spezifischer Wasserverbrauch (§ 1 Abs. 3 Z 4)**
 Die Ermittlung des spezifischen Wasserverbrauchs eines bestehenden Einzelobjekts hat im Zug der Ermittlung der Frequentierung gemäß Abschnitt B 1.1 zu erfolgen. Täglich zu messen und aufzuzeichnen ist der Gesamttageswasserverbrauch; aus dem Messwert ist unter Verwendung der gemäß Abschnitt B 1.1 Z 4 bis 6 ermittelten Tagesfrequentierung der tägliche spezifische Wasserverbrauch pro Einwohnerwert zu berechnen. Die Aufzeichnungen haben zumindest über den Zeitraum eines Wohn- oder Bewirtschaftungsjahres zu erfolgen. Das Kriterium gemäß § 1 Abs. 3 Z 4 gilt als eingehalten, wenn zu keinem Zeitpunkt des Ermittlungszeitraums das arithmetische Mittel des spezifischen Wasserverbrauchs der vorangegangenen 30 Tage größer ist als 75 Liter pro Einwohnerwert und Tag.
-Version since 2006-07-04
+Version since 2006-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079516)
 
 ## Anl. 4 3. AEV für kommunales Abwasser
 **Anlage D**
@@ -128,7 +128,7 @@ Version since 2006-07-04
 D 2 Erfolgt die Abwassereinleitung gemäß § 1 Abs. 1 in einen Oberflächenwasserkörper, bei dem durch sie für einen Parameter der Anlage A das Risiko des Überschreitens des Grenzwerts nach § 30a Abs. 2 WRG 1959 besteht, so hat die Mindesthäufigkeit der Fremdüberwachung pro Kalenderjahr jedenfalls drei zu betragen.
 D 3 Jede Fremdüberwachung einer Abwassereinleitung gemäß § 1 Abs. 1 ist an einem Zeitpunkt mit hoher Frequentierung des Einzelobjekts in Extremlage bzw. hohem Abwasseranfall durchzuführen. Die Einhaltung dieses Kriteriums ist jeweils an Hand von regelmäßig und im Bewirtschaftungszeitraum durchgehend geführten Aufzeichnungen über den Tageswasserverbrauch (§ 1 Abs. 8 Z 2) sowie über die tägliche Frequentierung des Einzelobjektes in Extremlage (§ 1 Abs. 8 Z 3 lit. a und b) nachvollziehbar zu belegen.
 D 4 Erfolgt die Fremdüberwachung öfter als einmal pro Jahr, so sind die Überwachungszeitpunkte unter Beachtung von Punkt D 3 gleichmäßig über den gesamten Zeitraum der Frequentierung des Einzelobjekts in Extremlage zu verteilen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214702)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

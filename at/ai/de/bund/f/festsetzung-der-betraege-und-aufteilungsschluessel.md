@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 427/2019. [in force today (official)](ht
 ## § 1 Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 **Pauschalbeitrag**
 § 1. Der vorläufige und der endgültige Pauschalbeitrag für das Jahr 2020 sowie die vorläufigen und endgültigen Pauschalbeiträge für die Folgejahre sind nach § 447f Abs. 1 in Verbindung mit Abs. 2 ASVG zu errechnen.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220281)
 
 ## § 2 Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 **Festsetzung der Aufteilungsschlüssel**
@@ -56,17 +56,17 @@ Version since 2020-01-01
 | – davon Bereich gewerbliche Wirtschaft | 7,93478 % |
 | – davon Bereich Bauern | 2,51978 % |
 Der endgültige Aufteilungsschlüssel für das Jahr 2020 sowie die vorläufigen und endgültigen Aufteilungsschlüssel für die Folgejahre sind nach § 447f Abs. 11 ASVG zu errechnen.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220282)
 
 ## § 3 Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 **Anrechnung der Beihilfe nach § 1a GSBG**
 § 3. Die Hälfte der nach § 1a des Gesundheits- und Sozialbereich-Beihilfengesetzes, BGBl. I Nr. 746/1996, an die Sozialversicherungsanstalt der Selbständigen zugewiesenen Beihilfe ist für die Beiträge der Träger der Sozialversicherung nach §§ 447f Abs. 10 ASVG zu widmen, wobei eine Belastung der Sozialversicherungsanstalt der Selbständigen im Rechenkreis der Versicherten nach dem BSVG um 15 Millionen Euro und gleichzeitig eine Entlastung der Österreichischen Gesundheitskasse um diese Summe zu erfolgen hat.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220283)
 
 ## § 4 Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 **Wirksamkeitsbeginn**
 § 4. Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220284)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

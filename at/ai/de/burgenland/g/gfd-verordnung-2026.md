@@ -9,7 +9,7 @@ Diese Verordnung regelt Maßnahmen zur Bekämpfung der Goldgelben Vergilbung der
 - 1. das Auftreten der GFD und der ARZ festzustellen,
 - 2. deren Ausbreitung zu verhindern und
 - 3. beide zu bekämpfen.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029335)
 
 ## § 2 GFD-VERORDNUNG-2026
 **§ 2**
@@ -20,7 +20,7 @@ Version since 2026-05-28
 (4) „Verbreitungsgebiet der ARZ“ ist das gesamte Landesgebiet des Burgenlandes.
 (5) „Befallszone“ ist jenes Gebiet, das im Umkreis von 500 Metern um die Ausbruchstelle von der Behörde festgelegt wird.
 (6) „Sicherheitszone“ ist jenes Gebiet, das im Umkreis von 2 500 Metern um die Befallszone von der Behörde festgelegt wird.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029336)
 
 ## § 3 GFD-VERORDNUNG-2026
 **§ 3**
@@ -30,14 +30,14 @@ Version since 2026-05-28
 (3) Die Landesregierung hat unter Einbeziehung der Ergebnisse der Überwachungsmaßnahmen gemäß Abs. 1 und Untersuchungen gemäß Abs. 2 und § 4 und unter Bedachtnahme auf die im Vorjahr aufgetretenen Fälle der ARZ und der GFD eine jährliche Strategie zu beschließen, mit der die Ziele des § 1 bestmöglich erreicht werden können. Die Erstellung erfolgt unter Einbeziehung der Landwirtschaftskammer Burgenland. Für die Maßnahmen im biologischen Weinbau sind Expertinnen und Experten der biologischen Produktion verpflichtend hinzuzuziehen.
 (4) Bei der Erstellung der Strategie sind die verschiedenen Produktionsverfahren im Weinbau zu berücksichtigen. Die Strategie hat eine Liste der möglichen anwendbaren Pflanzenschutzmittel zu enthalten.
 (5) Die GFD-Landesstrategie ist in geeigneter Weise zu veröffentlichen und den Gemeinden zu übermitteln.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029337)
 
 ## § 4 GFD-VERORDNUNG-2026
 **§ 4**
 **Meldepflichten, Maßnahmen im Verdachtsfall**
 (1) Personen, in deren Eigentum, Fruchtgenuss, Pacht oder sonstiger Verfügungsberechtigung Grundflächen stehen, auf denen Weinreben (Vitis spp.) wachsen, sind verpflichtet, diese Grundflächen auf das Auftreten der GFD laufend zu kontrollieren und jedes Vorkommen sowie Anzeichen, die auf den Befall hinweisen, unverzüglich dem Pflanzenschutzdienst des Landes zu melden. Dieser hat bei Verdacht eines Befalls mit GFD eine Untersuchung durchzuführen.
 (2) Die positiven Ergebnisse der Untersuchungen hat der Pflanzenschutzdienst des Landes an die Behörde zu melden.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029338)
 
 ## § 5 GFD-VERORDNUNG-2026
 **§ 5**
@@ -47,7 +47,7 @@ Version since 2026-05-28
 (3) Die Abgrenzung der Befalls- und Sicherheitszonen hat unter Berücksichtigung der topografischen Gegebenheiten zu erfolgen. Die Befalls- und Sicherheitszonen sind in den Aussendungen des Pflanzenschutzwarndienstes der Landwirtschaftskammer Burgenland zu veröffentlichen.
 (4) Erstreckt sich die Befallszone oder die Sicherheitszone über den örtlichen Wirkungsbereich mehrerer Behörden, haben diese bei der Abgrenzung der Zone einvernehmlich vorzugehen.
 (5) Flächen, auf denen der Befall festgestellt wurde, gelten frühestens zwei Jahre nach der letzten Meldung der GFD als befallsfrei. Die Aufhebung der Befalls- und der Sicherheitszone hat durch die Behörde nach Anhörung des Pflanzenschutzdienstes des Landes zu erfolgen. Die Kundmachungspflicht gemäß Abs. 1 und 2 gilt sinngemäß. Zusätzlich ist die Aufhebung der Befalls- und Sicherheitszonen in den Aussendungen des Pflanzenschutzwarndienstes der Landwirtschaftskammer Burgenland zu veröffentlichen.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029339)
 
 ## § 6 GFD-VERORDNUNG-2026
 **§ 6**
@@ -62,39 +62,39 @@ Version since 2026-05-28
 (8) Bei der Bestimmung der geeigneten Bekämpfungsmaßnahmen sind die verschiedenen Produktionsverfahren im Weinbau sowie die Befallsdynamik und das Auftreten der ARZ und der GFD zu berücksichtigen. Die Bestimmung der Maßnahmen erfolgt von der Behörde (Abs. 3 und 4) oder der Landesregierung (Abs. 5) unter Einbeziehung der Landwirtschaftskammer Burgenland und in Einklang mit der GFD-Landesstrategie (§ 3). Für die Maßnahmen im biologischen Weinbau sind Expertinnen und Experten der biologischen Produktion verpflichtend hinzuzuziehen.
 (9) Die Maßnahmen und die Zeitpunkte oder Zeiträume für den Einsatz der Bekämpfungsmaßnahmen sind den Gemeinden in der jeweiligen Zone oder im Verbreitungsgebiet zu übermitteln. Die Gemeinden haben diese Informationen ortsüblich kundzumachen. Darüber hinaus sind die Maßnahmen und die Zeitpunkte oder Zeiträume für den Einsatz der Bekämpfungsmaßnahmen in den Aussendungen des Pflanzenschutzwarndienstes der Landwirtschaftskammer Burgenland zu veröffentlichen.
 (10) Die gesetzten Bekämpfungsmaßnahmen sind zu dokumentieren. Dabei sind das betroffene Grundstück, der Zeitpunkt, die Aufwandmenge des Pflanzenschutzmittels oder des für die Erhöhung der Widerstandsfähigkeit der Pflanzen verordneten Pflanzenhilfsmittels je Hektar aufzuzeichnen, Nachweise über den Erwerb und Einsatz (insbesondere Rechnungen) drei Jahre aufzubewahren und auf Verlangen der Behörde vorzulegen. Werden Rodungsmaßnahmen gesetzt, ist der Zeitpunkt und der Verbleib der Wirtspflanzen zu dokumentieren und auf Verlangen der Behörde vorzulegen.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029340)
 
 ## § 7 GFD-VERORDNUNG-2026
 **§ 7**
 **Einsatz von Pflanzenschutzmitteln**
 (1) Für den behördlich angeordneten Einsatz von Pflanzenschutzmitteln dürfen nur solche Pflanzenschutzmittel verwendet werden, welche in der GFD-Landesstrategie festgelegt wurden (§ 3 Abs. 4). Die Wahl des Pflanzenschutzmittels obliegt den Verpflichteten (§ 6 Abs. 1).
 (2) Vor dem Einsatz eines bienengefährlichen Insektizids muss blühender Unterwuchs gemäht oder gemulcht werden. Die Behandlungen dürfen nicht während der Blüte der zu behandelnden Rebsorte durchgeführt werden. Die Anwendung hat tunlichst nach Sonnenuntergang oder vor Sonnenaufgang zu erfolgen.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029341)
 
 ## § 8 GFD-VERORDNUNG-2026
 **§ 8**
 **Umsetzungshinweis**
 Durch diese Verordnung wird die Verordnung (EU) 2016/2031 über Maßnahmen zum Schutz vor Pflanzenschädlingen, zur Änderung der Verordnungen (EU) Nr. 228/2013, (EU) Nr. 652/2014 und (EU) Nr. 1143/2014 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinien 69/464/EWG, 74/647/EWG, 93/85/EWG, 98/57/EG, 2000/29/EG, 2006/91/EG und 2007/33/EG des Rates, ABl. L 317 vom 23.11.2016 S. 4, durchgeführt.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029342)
 
 ## § 9 GFD-VERORDNUNG-2026
 **§ 9**
 **Kontrollen**
 Die Landesregierung hat die ordnungsgemäße Durchführung der Maßnahmen stichprobenartig zu kontrollieren. Die Organe der Landesregierung, der Bezirksverwaltungsbehörden sowie des Pflanzenschutzdienstes des Landes dürfen dabei die Grundstücke der Befalls- und Sicherheitszone jederzeit betreten und Proben von den Wirtspflanzen nehmen.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029343)
 
 ## § 10 GFD-VERORDNUNG-2026
 **§ 10**
 **Behörde**
 Behörde im Sinne dieser Verordnung ist, soweit nicht ausdrücklich etwas anderes festgelegt ist, die Bezirksverwaltungsbehörde.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029344)
 
 ## § 11 GFD-VERORDNUNG-2026
 **§ 11**
 **Inkrafttreten**
 (1) Die Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung betreffend Maßnahmen zur Bekämpfung der Goldgelben Vergilbung der Rebe und der Amerikanischen Rebzikade, LGBl. Nr. 50/2016, außer Kraft.
-Version since 2026-05-28
+Version since 2026-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

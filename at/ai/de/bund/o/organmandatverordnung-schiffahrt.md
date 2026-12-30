@@ -196,7 +196,7 @@ Schiffsführung
 - 5.1. Führung eines Kennzeichens nach Erlöschen oder Widerruf der Zulassung (§ 9 Abs. 9) 43
 - 5.2. Führung eines Probekennzeichens nach Fristablauf (§ 10 Abs. 7) 43
 - 5.3. Nichtmitführen der Mindestausrüstung bei CE-gekennzeichneten Sportfahrzeugen (§ 26) 29
-Version since 2002-06-15 (BGBl. II Nr. 225/2002)
+Version since 2002-06-15 (BGBl. II Nr. 225/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40031678)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

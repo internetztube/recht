@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung Bestimmungen der der Salzburger Taxi, Miet- und Gästewag
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 293/2009"
 source_id: "20006461"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006461"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

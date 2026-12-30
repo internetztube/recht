@@ -11,7 +11,7 @@ Federal act, first published BGBl. I Nr. 104/2013. [in force today (official)](h
 - 4. die Erstattung von Gutachten und
 - 5. die Ausübung der Schiedsgerichtsbarkeit.
 (2) Vom Börsehandel umfasst sind landwirtschaftliche Produkte. Als Börsegeschäfte gelten jene Geschäfte, die im Börsesaal während der Börsezeit über solche Produkte geschlossen werden, welche an der Produktenbörse gehandelt werden dürfen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152299)
 
 ## § 2 Produktenbörsegesetz
 **Organe**
@@ -31,18 +31,18 @@ Version since 2013-07-01
 (4) Der Präsident leitet die Produktenbörse und vertritt sie nach außen. Er entscheidet in allen Angelegenheiten, die nicht der Börsekammer oder ihren Ausschüssen vorbehalten sind. Im Verhinderungsfall wird der Präsident durch einen der Vizepräsidenten gemäß ihrer Reihung vertreten.
 (5) Das Präsidium wird von der Börsekammer gewählt. Es besteht aus dem Präsidenten, dem ersten, zweiten und dritten Vizepräsidenten und dem Kassenverwalter und berät den Präsidenten bei seinen Entscheidungen; in außerordentlichen Angelegenheiten hat der Präsident das Präsidium zu konsultieren. Den Beratungen des Präsidiums ist der Präsident des Schiedsrichterkollegiums beizuziehen.
 (6) Die Bürogeschäfte der Produktenbörse werden durch das Sekretariat (Börsesekretär) besorgt. Mit der zusammenfassenden Behandlung der Geschäfte der Produktenbörse kann ein Generalsekretär betraut werden.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152300)
 
 ## § 3 Produktenbörsegesetz
 **Schiedsgerichte**
 § 3. (1) Die Ausübung der Schiedsgerichtsbarkeit erfolgt durch Schiedsgerichte. Die Schiedsgerichtsordnung hat Bestimmungen über die Zusammensetzung der Schiedsgerichte sowie das Verfahren vor den Schiedsgerichten zu enthalten und ist durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Justiz zu erlassen.
 (2) Die Funktion des Schiedsrichters ist ein unbesoldetes Ehrenamt und persönlich auszuüben. Die Funktionsperiode der Schiedsrichter dauert vier Jahre; die mehrmalige Ausübung der Funktion ist zulässig. Die Gesamtheit der Schiedsrichter bildet das Schiedsrichterkollegium. Bei der Bestellung des Schiedsrichterkollegiums ist auf eine fachliche Ausgewogenheit zwischen Sachverständigen aus den landwirtschaftlichen und wirtschaftlichen Bereichen Bedacht zu nehmen. Die näheren Bestimmungen über die Bildung der Schiedsgerichte sind in der Schiedsgerichtsordnung festzulegen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152301)
 
 ## § 4 Produktenbörsegesetz
 **Grundsätze des Börsebetriebs**
 § 4. Die Produktenbörse hat die ihr durch dieses Bundesgesetz übertragenen Aufgaben unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionsfähigen Handel und auf die schutzwürdigen Interessen der Marktteilnehmer zu besorgen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152302)
 
 ## § 5 Produktenbörsegesetz
 **Geschäftsordnung**
@@ -58,7 +58,7 @@ Version since 2013-07-01
 - 8. die Regeln für den Börsehandel,
 - 9. die Gebühren für Tätigkeiten der Produktenbörse und
 - 10. die Bestimmungen über die Kundmachung der zu verlautbarenden Mitteilungen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152303)
 
 ## § 6 Produktenbörsegesetz
 **Börsehandel**
@@ -67,13 +67,13 @@ Version since 2013-07-01
 (3) Die Börsesensale vermitteln für Auftraggeber Käufe und Verkäufe über die dem Börsehandel unterliegenden Geschäfte, einschließlich deren Hilfsgeschäfte, wie Versicherungs-, Fracht-, Speditions- und Leihgeschäfte. Für die vermittelten Geschäfte steht den Börsesensalen eine Maklergebühr zu. Sie sind überdies zu branchenüblicher Gutachtertätigkeit berechtigt.
 (4) Ist es zur Abwendung eines Schadens erforderlich, kann der Börsesensal unverzüglich Maßnahmen zur außergerichtlichen Verwertung von Waren setzen. Zu diesem Zweck ist er auch befugt, öffentliche Versteigerungen von Verkehrsgegenständen abzuhalten, die in seine Vermittlungstätigkeit fallen.
 (5) Die Tätigkeit der Börsesensale wird durch den Börsekommissär überwacht. Die näheren Bestimmungen über die Rechte und Pflichten der Börsesensale und die Ausübung ihrer Tätigkeit sind durch Regulativ der Börsekammer zu erlassen.
-Version since 2017-04-26 (BGBl. I Nr. 58/2017)
+Version since 2017-04-26 (BGBl. I Nr. 58/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192253)
 
 ## § 7 Produktenbörsegesetz
 **Preisnotierung**
 § 7. (1) An der Produktenbörse erfolgen durch den zuständigen Ausschuss der Börsekammer Notierungen der vom Börsehandel umfassten landwirtschaftlichen Produkte auf Grund von Preiserfahrungen aus Geschäftsabschlüssen seit der letzten Notierung an dieser Börse.
 (2) Die Produktenbörse hat unverzüglich für die Kundmachung der gemäß Abs. 1 ermittelten Preise in den Kursblättern zu sorgen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152305)
 
 ## § 8 Produktenbörsegesetz
 **Amtliche Nachrichten**
@@ -82,13 +82,13 @@ Version since 2013-07-01
 - 2. die Usancen für den Geschäftsverkehr,
 - 3. die Kursblätter und die Grundsätze des Preisermittlung und
 - 4. sonstige Kundmachungen aufgrund dieses Bundesgesetzes und den darauf beruhenden Verordnungen sowie aufgrund der Geschäftsordnung.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152306)
 
 ## § 9 Produktenbörsegesetz
 **Aufsicht**
 § 9. (1) Die Produktenbörse unterliegt der Aufsicht des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend, welche durch den Börsekommissär ausgeübt wird. Der Börsekommissär hat die Einhaltung der Bestimmungen dieses Bundesgesetzes zu überwachen.
 (2) Die Handelsaufsicht obliegt dem Präsidenten, der diese Aufgabe einem Mitglied des Präsidiums oder einem Mitglied der Börsekammer übertragen kann.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152307)
 
 ## § 10 Produktenbörsegesetz
 **Börsekommissär**
@@ -96,7 +96,7 @@ Version since 2013-07-01
 (2) Zum Zweck der Ausübung ihrer Aufsichtspflicht sind sie insbesondere berechtigt,
 - 1. an allen Sitzungen der Börsekammer und deren Ausschüsse, des Präsidiums und des Schiedsrichterkollegiums teilzunehmen,
 - 2. jederzeit von den Organen der Produktenbörse und Sensalen alle zur Wahrnehmung ihrer Aufsicht erforderlichen Auskünfte und Einsicht in Aufzeichnungen und Dokumente zu verlangen.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152308)
 
 ## § 11 Produktenbörsegesetz
 **Übergangs- und Schlussbestimmungen**
@@ -107,14 +107,14 @@ Version since 2013-07-01
 (5) Die Geschäftsordnung und die Usancen für den Geschäftsverkehr, die bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Geltung sind, sind bis zur deren Neuerlassung weiter anzuwenden.
 (6) Die derzeit geltende Schiedsgerichtsordnung der Börse für landwirtschaftliche Produkte in Wien, BGBl. II Nr. 347/2009, bleibt durch dieses Bundesgesetz unberührt.
 (7) Die Preisermittlung und -notierung, die die OÖ. Fruchtbörse bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nach den Bestimmungen des Gesetzes vom 4. Jänner 1903, RGBl. Nr. 10/1903, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 555/1989 sowie nach der Verordnung, BGBl. Nr. 362/1924, durchgeführt hat, kann entsprechend dem Statut der OÖ. Fruchtbörse vom 1. August 1964 in der Fassung vom 25. März 1999 weiter ausgeübt werden.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152309)
 
 ## § 12 Produktenbörsegesetz
 **Vollzugsklausel**
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut, und zwar
 - 1. hinsichtlich des § 3 Abs. 2 im Einvernehmen mit dem Bundesminister für Justiz und
 - 2. hinsichtlich der §§ 9 Abs. 1 und 10 Abs. 1 im Einvernehmen mit dem Bundesminister für Wirtschaft, Familie und Jugend.
-Version since 2013-07-01
+Version since 2013-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152310)
 
 ## § 13 Produktenbörsegesetz
 **Inkrafttreten**
@@ -123,7 +123,7 @@ Version since 2013-07-01
 - 1. die Verordnung der Bundesministerien für Land- und Forstwirtschaft, für Finanzen und für Handel und Verkehr betreffend die Berufung von Mitgliedern in die Leitung der landwirtschaftlichen Börsen, BGBl. Nr. 362/1924 und
 - 2. das Gesetz vom 4. Jänner 1903, mit welchem einige abändernde und ergänzende Bestimmungen zu dem Gesetze vom 1. April 1875, R.G.Bl. Nr. 67, betreffend die Organisierung der Börsen, erlassen werden, RGBl. Nr. 10/1903, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 555/1989.
 (3) § 6 samt Überschrift in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2017-04-26 (BGBl. I Nr. 58/2017)
+Version since 2017-04-26 (BGBl. I Nr. 58/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192254)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

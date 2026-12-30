@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 227/2021. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung findet auf Seilbahnen mit Personenbeförderung gemäß den §§ 2 und 120 Abs. 2 des Seilbahngesetzes 2003 (SeilbG 2003), BGBl. I Nr. 103/2003, ausgenommen Schlepplifte und Anlagen gemäß Art. 2. Abs. 2 der Verordnung (EU) 2016/424 über Seilbahnen und zur Aufhebung der Richtlinie 2000/9/EG, ABl. Nr. L 81 vom 31.03.2016 S. 1, Anwendung.
 (2) Diese Verordnung gilt für Bauvorhaben gemäß § 31 SeilbG 2003 und die gemäß § 32 SeilbG 2003 vorzulegenden Bauentwürfe.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234234)
 
 ## § 2 SeilBEV
 **2. Abschnitt**
@@ -18,7 +18,7 @@ Version since 2021-07-01
 (3) Alle Bauentwurfsunterlagen sind in deutscher Sprache zu verfassen.
 (4) Alle Bauentwurfsunterlagen sind projektbezogen zu erstellen. Bei der Bezeichnung der Seilbahnanlage ist der beantragte bzw. genehmigte Bahnname zu verwenden. Bei der Verwendung von Typenplänen oder standardisierten Unterlagen sind die vorgesehenen Ausführungen (zB der mechanischen Einrichtungen, der Streckenbauwerke, der Fahrzeuge, der Überwachungseinrichtungen) anzugeben, zu kennzeichnen oder nicht zutreffende Angaben zu streichen.
 (5) Alle Unterlagen eines Bauentwurfsgleichstückes sind in der Regel in einer Bändermappe zu sammeln.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234235)
 
 ## § 3 SeilBEV
 **Anforderungen an den Umfang**
@@ -26,18 +26,18 @@ Version since 2021-07-01
 (2) Das Bauvorhaben ist eindeutig in seinen Grenzen zu definieren. So sind auf Plänen Änderungen zum Bestand in eindeutiger Weise (zB mittels farblicher Markierung) vorzunehmen. Abweichungen der Bauausführung gegenüber dem genehmigten Bauentwurf sind auf den neu vorzulegenden Unterlagen ebenfalls in eindeutiger Weise hervorzuheben.
 (3) Der Bauentwurf hat all jene Informationen zu enthalten, die für eine Beurteilung aller betroffenen Fachbereiche durch Sachverständige notwendig sind.
 (4) Sofern Detailfestlegungen erst im Zuge einer nachfolgenden Planungsstufe oder während der Bauherstellung erfolgen, ist darzustellen, anhand welcher Kriterien die Detailfestlegungen erfolgen und welche Vorkehrungen zur Einhaltung dieser Kriterien getroffen werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234236)
 
 ## § 4 SeilBEV
 **Formale Anforderungen**
 § 4. Die Bauentwurfsunterlagen sind vom jeweiligen Ersteller sowie der verantwortlichen Person gemäß § 4a SeilbG 2003 firmenmäßig zu unterfertigen. Gegebenenfalls erforderliche Beurkundungen sind vor Einreichung des Bauentwurfes anzubringen (zB Beurkundung über die Richtigkeit der Seil- und Längenschnittsberechnung).
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234237)
 
 ## § 5 SeilBEV
 **Besondere Anforderungen an Gliederung und Inhalt des Bauentwurfs**
 § 5. (1) Die Gliederung und der Inhalt des Bauentwurfes hat den besonderen Anforderungen gemäß der Anlage zu entsprechen.
 (2) Von den in der Anlage festgelegten Darstellungsmaßstäben kann im Einzelfall nur nach Zustimmung der Behörde abgewichen werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234238)
 
 ## § 6 SeilBEV
 **3. Abschnitt**
@@ -49,7 +49,7 @@ Version since 2021-07-01
 - 1. Anführung der Bestimmungen der einschlägigen europäischen Normen, von denen abgewichen werden soll;
 - 2. Beschreibung der Abweichung;
 - 3. Bewertung der Abweichung, aus welcher hervorgehen muss, dass die Abweichung zumindest demselben Sicherheitsstandard entspricht, wie er in der geltenden Bestimmung gefordert ist und somit die wesentlichen Anforderungen gemäß Anhang II der Verordnung (EU) 2016/424 eingehalten werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234239)
 
 ## § 7 SeilBEV
 **Sicherheitsbericht**
@@ -77,7 +77,7 @@ Version since 2021-07-01
   - m) Feststellung, dass das Ergebnis der Sicherheitsanalyse in den entsprechenden Gutachten aufgenommen ist;
   - n) Angabe baulicher und betrieblicher Neuerungen (Innovationen) mit Verweis auf das jeweilige Gutachten;
   - o) Prüfergebnis gemäß der ArbeitnehmerInnenschutzverordnung Verkehr 2017, BGBl. II Nr. 17/2012.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234240)
 
 ## § 8 SeilBEV
 **4. Abschnitt**
@@ -85,14 +85,14 @@ Version since 2021-07-01
 **Formale Anforderungen**
 § 8. (1) Der Sicherheitsbericht ist von einer im Verzeichnis gemäß § 14 Abs. 3 Z 11 SeilbG 2003 eingetragenen Person oder Stelle zu erstellen.
 (2) Der Sicherheitsbericht muss von einer vom antragstellenden Seilbahnunternehmen unabhängigen Person oder Stelle erstellt werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234241)
 
 ## § 9 SeilBEV
 § 9. Antragsberechtigt für die Aufnahme in das Verzeichnis gemäß § 14 Abs. 3 Z 11 SeilbG 2003 von Personen oder Stellen, die berechtigt sind, Sicherheitsberichte zu erstellen, sind:
 - 1. akkreditierte Konformitätsbewertungsstellen im Rahmen des fachlichen Umfanges ihrer Akkreditierung;
 - 2. Ziviltechniker im Rahmen ihrer Befugnisse;
 - 3. Ingenieurbüros (Beratende Ingenieure) im Rahmen ihrer Befugnisse.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234242)
 
 ## § 10 SeilBEV
 **Fachliche Anforderungen**
@@ -100,26 +100,26 @@ Version since 2021-07-01
 - 1. positiver Abschluss einer Reifeprüfung, einer Reife- und Diplomprüfung oder eines Studiums;
 - 2. einschlägige Kenntnisse der zur Erstellung von Sicherheitsberichten maßgeblichen Vorschriften;
 - 3. mindestens zweijährige einschlägige Erfahrungen bei der Projektierung, dem Bau, dem Betrieb oder der wiederkehrenden Überprüfung von Seilbahnen gemäß § 2 Abs. 2 Z 1 und 2 SeilbG 2003.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234243)
 
 ## § 11 SeilBEV
 **Eintragung**
 § 11. (1) Im Rahmen des Ansuchens auf Eintragung als Sicherheitsberichtersteller haben die Antragsteller gemäß § 9 Z 1 und 3 alle natürlichen Personen bekannt zu geben, welche die Voraussetzungen gemäß den §§ 10 und 12 erfüllen und für die Erstellung von Sicherheitsberichten zeichnungsberechtigt sind.
 (2) Die Behörde kann die Vorlage weiterer Unterlagen verlangen, wenn hinsichtlich der Verlässlichkeit oder Eignung Bedenken bestehen.
 (3) Bestehen hinsichtlich der Verlässlichkeit und Eignung keine Bedenken und wurden die in den §§ 10 und 12 genannten Voraussetzungen nachgewiesen, sind die in § 9 genannten Personen oder Stellen in das von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß § 14 Abs. 3 Z 11 SeilbG 2003 geführte Verzeichnis einzutragen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234244)
 
 ## § 12 SeilBEV
 **Haftpflichtversicherung**
 § 12. Der Sicherheitsberichtersteller hat über eine aufrechte Haftpflichtversicherung mit ausreichender Deckung zu verfügen, wobei für Personenschäden pro Schadensfall eine Deckung von zumindest einer Million Euro bestehen muss.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234245)
 
 ## § 13 SeilBEV
 **Meldepflichten und Widerruf**
 § 13. (1) Änderungen der zeichnungsberechtigten Personen gemäß § 11 Abs. 1 sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unverzüglich zu melden.
 (2) Liegen die Voraussetzungen gemäß den §§ 9 oder 12 nicht mehr vor, ist dies der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unverzüglich zu melden.
 (3) Die Eintragung in das Verzeichnis der Sicherheitsberichtersteller ist zu widerrufen, wenn die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie Bedenken hinsichtlich der Verlässlichkeit und Eignung hat oder die Voraussetzungen der §§ 9 oder 12 nicht mehr vorliegen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234246)
 
 ## § 14 SeilBEV
 **5. Abschnitt**
@@ -134,7 +134,7 @@ Version since 2021-07-01
 - 2. Maßnahmen zur Vermeidung von Gefährdungen bzw. Maßnahmen zur Reduzierung der Folgewirkungen auf ein vertretbares Maß;
 - 3. gegebenenfalls Bewertung der Abweichungen von einschlägigen europäischen Normen gemäß § 6 Abs. 3.
 (4) In jedem Gutachten sind für den jeweiligen Fachbereich alle für die Errichtung und zur Führung eines sicheren Betriebes zusätzlich notwendigen Maßnahmen sowie wartungs- und betriebstechnische Erfordernisse anzugeben.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234247)
 
 ## § 15 SeilBEV
 **Besondere Anforderungen an die Gutachten der Fachbereiche Seilbahntechnik und seilbahnspezifische Elektro- und Sicherungstechnik**
@@ -143,7 +143,7 @@ Version since 2021-07-01
 - 2. Beurteilung der Schnittstellen auf Vollständigkeit und Plausibilität (zB Schnittstellen zwischen Teilsystemen wie Fahrzeugen und den mechanischen Einrichtungen der Streckenbauwerke, Schnittstellen zwischen Teilsystemen und der Infrastruktur, Schnittstellen zum Bestand);
 - 3. Angabe jener EU-Konformitätserklärungen, die vor der Betriebsbewilligung noch vorzulegen sind;
 - 4. Angabe baulicher und betrieblicher Neuerungen (Innovationen).
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234248)
 
 ## § 16 SeilBEV
 **6. Abschnitt**
@@ -157,14 +157,14 @@ Version since 2021-07-01
 (2) Sonstige fachlich geeignete Personen oder Stellen dürfen nur im Einzelfall nach Zustimmung durch die Behörde im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie mit der Erstellung von Gutachten beauftragt werden.
 (3) Es dürfen keine Umstände vorliegen, welche die Unbefangenheit oder Fachkunde der Ersteller der Gutachten in Zweifel ziehen.
 (4) Die Ersteller der Gutachten haben über eine aufrechte Haftpflichtversicherung mit ausreichender Deckung zu verfügen, wobei für Personenschäden pro Schadensfall eine Deckung von zumindest einer Million Euro bestehen muss.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234249)
 
 ## § 17 SeilBEV
 **7. Abschnitt**
 **Besondere Anforderungen an die Ersteller der Gutachten für die Fachbereiche Seilbahntechnik und seilbahnspezifische Elektro- und Sicherungstechnik**
 **Verzeichnis**
 § 17. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat ein Verzeichnis über Personen zu führen, die zur Erstellung von Gutachten für die Fachbereiche Seilbahntechnik oder seilbahnspezifische Elektro- und Sicherungstechnik berechtigt sind.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234250)
 
 ## § 18 SeilBEV
 **Anforderungen**
@@ -182,19 +182,19 @@ wobei im Einzelfall auch eine artverwandte einschlägige Ausbildung anerkannt we
 - 3. über eine mindestens dreijährige praktische Erfahrung bei der Projektierung, dem Bau, dem Betrieb oder der wiederkehrenden Überprüfung von Seilbahnen gemäß § 2 Abs. 2 Z 1 und 2 SeilbG 2003 sowie
 - 4. über Kenntnisse der maßgeblichen Vorschriften für den jeweiligen Fachbereich
 verfügen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234251)
 
 ## § 19 SeilBEV
 **Eintragung**
 § 19. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann die Vorlage weiterer Unterlagen verlangen, wenn hinsichtlich der Verlässlichkeit oder Eignung Bedenken bestehen.
 (2) Bestehen hinsichtlich der Verlässlichkeit und Eignung keine Bedenken und werden die im § 18 genannten Voraussetzungen nachgewiesen, hat die Eintragung in das von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß § 17 geführte Verzeichnis zu erfolgen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234252)
 
 ## § 20 SeilBEV
 **Meldepflichten und Widerruf**
 § 20. (1) Liegen die Voraussetzungen gemäß § 16 Abs. 4 oder § 18 nicht mehr vor, ist dies der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unverzüglich zu melden.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Eintragung in das Verzeichnis gemäß § 17 zu widerrufen, wenn sie Bedenken hinsichtlich der Verlässlichkeit und Eignung hat oder die Person oder Stelle die Voraussetzungen gemäß § 16 Abs. 4 oder § 18 nicht mehr erfüllt.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234253)
 
 ## § 21 SeilBEV
 **8. Abschnitt**
@@ -204,32 +204,32 @@ Version since 2021-07-01
 - 2. Nachweis der positiven Absolvierung von Lehrveranstaltungen über Seilbahntechnik/Seilbahnbau an einer Hochschule im Mindestmaß von zwei Semesterwochenstunden oder ECTS-Anrechnungspunkten;
 - 3. mindestens einjährige praktische Erfahrungen bei der Erstellung oder Prüfung von Seil- und Längenschnittsberechnungen.
 (2) Das Erlöschen oder die Aberkennung oder das Ruhen der Befugnis ist unverzüglich der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bekannt zu geben. Die Eintragung in das Verzeichnis gemäß § 14 Abs. 3 Z 11 SeilbG 2003 ist daraufhin zu widerrufen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234254)
 
 ## § 22 SeilBEV
 **9. Abschnitt**
 **Schlussbestimmungen**
 **Sprachliche Gleichbehandlung**
 § 22. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234255)
 
 ## § 23 SeilBEV
 **Übergangsbestimmungen**
 § 23. (1) Diese Verordnung ist auf zum Zeitpunkt des Inkrafttretens anhängige Baugenehmigungsverfahren nicht anzuwenden.
 (2) Die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits in das Verzeichnis gemäß § 14 Abs. 3 Z 11 SeilbG 2003 der zur Erstellung von Sicherheitsberichten berechtigten eingetragenen Personen oder Stellen können über Antrag, unter Entfall der in den §§ 10 und 18 geforderten Nachweise, in die Verzeichnisse gemäß den §§ 8 und 17 eingetragen werden. Ein solcher Antrag kann nur bis zum Ablauf der in § 24 Abs. 2 genannten (dreimonatigen) Frist gestellt werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234256)
 
 ## § 24 SeilBEV
 **In- und Außerkrafttreten**
 § 24. (1) Diese Verordnung tritt am übernächsten Monatsersten nach Ablauf des Tages der Kundmachung in Kraft.
 (2) Drei Monate nach Inkrafttreten dieser Verordnung verlieren Eintragungen im Verzeichnis gemäß § 14 Abs. 3 Z 11 SeilbG 2003 der zur Erstellung von Sicherheitsberichten berechtigten Personen oder Stellen, welche vor Inkrafttreten dieser Verordnung erfolgt sind, ihre Gültigkeit.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234257)
 
 ## Anl. 1 SeilBEV
 **Anlage 1**
 **Besondere Anforderungen an die Gliederung und den Inhalt des Bauentwurfs**
 (Anm.: Anlage 1 als PDF dargestellt)
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234258)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

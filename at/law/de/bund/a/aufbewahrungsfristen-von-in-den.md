@@ -4,6 +4,8 @@ short: "Aufbewahrungsfristen von in den Zentrallehranstalten für Berufstätige 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 334/1997"
 source_id: "10010028"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010028"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

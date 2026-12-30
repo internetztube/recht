@@ -39,17 +39,17 @@ in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage
   - d) Mehrfachverwendung (Kreislaufführung) schwachbelasteter Abwässer, erforderlichenfalls unter Einschaltung von Zwischenreinigungsmaßnahmen; Einsatz wassersparender Verfahren bei Wasch- und Reinigungsvorgängen,
   - e) Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der eingesetzten Roh-, Arbeits- und Hilfsstoffe; Auswahl und bevorzugter Einsatz solcher Stoffe, die selbst keine gefährlichen Eigenschaften gemäß § 33b Abs. 2 und 11 WRG 1959 aufweisen, bei denen möglichst keine gefährlichen Reaktionsprodukte aus den Herstellungsprozessen zu erwarten sind und welche durch bevorzugt biologische Abwasserreinigungsverfahren eliminiert werden können; weitestgehender Verzicht auf den Einsatz von Roh-, Arbeits- und Hilfsstoffen mit halogenorganischen Bestandteilen und Bioziden zur Plattenkonservierung bei Anwendung des Nassverfahrens,
   - f) bei Verwendung von Altholz periodische Überwachung relevanter Metalle (einschließlich Arsen, Chrom, Kupfer, Blei und Zink) mindestens alle sechs Monate.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219179)
 
 ## § 2 AEV Holzwerkstoffe
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Toxizität, Ammonium, AOX, Kohlenwasserstoff-Index und Phenolindex.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219180)
 
 ## § 3 AEV Holzwerkstoffe
 § 3. (1) Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten (§ 6 AAEV) und eingeleiteten Jahresfrachten der Abwasserinhaltsstoffe zu beurteilen.
 (2) Bei einer Einleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A (Tageswert) als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der der wasserrechtlichen Bewilligung zu Grunde liegenden Größe der maximalen Tagesproduktionskapazität (ausgedrückt in Tonnen Holzwerkstoff absolut trocken [atro] pro Tag) einer Anlage gemäß § 1 Abs. 2.
 (3) Bei einer Einleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Jahresfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in den Fußnoten der Anlage A (Jahreswert) festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der tatsächlichen Jahresabwassermenge einer Anlage gemäß § 1 Abs. 2.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219181)
 
 ## § 4 AEV Holzwerkstoffe
 § 4. (1) Tageswerte und Jahreswerte sind einzuhalten. Ein Nachweis über die Einhaltung der Tageswerte für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung zu erbringen. Ein Nachweis über die Einhaltung der Jahreswerte für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung zu erbringen. Sofern für einen Abwasserparameter sowohl ein Tageswert als auch ein Jahreswert vorgesehen ist, sind beide einzuhalten.
@@ -67,7 +67,7 @@ Version since 2019-11-19 (BGBl. II Nr. 331/2019)
 - 2. wöchentliche Messung des Parameters Chemischer Sauerstoffbedarf oder, alternativ dazu, Gesamter org. geb. Kohlenstoff.
 (6) Abweichend von § 7 Abs. 8 Z 1 AAEV gilt für IE-Richtlinien-Anlagen betreffend Niederschlagswasser gemäß § 1 Abs. 2 dritter und vierter Satz nachstehend genannte Mindesthäufigkeit für maßgebliche Abwasserinhaltsstoffe gemäß § 4 Abs. 1 Satz 1 und 2 AAEV im Rahmen der Eigenüberwachung: Messung des Parameters Abfiltrierbare Stoffe alle drei Monate.
 (7) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung durchzuführen.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219182)
 
 ## § 5 AEV Holzwerkstoffe
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2, die nach dem 3. Dezember 1997 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 sowie des Anhangs A zu entsprechen.
@@ -78,13 +78,13 @@ Version since 2019-11-19 (BGBl. II Nr. 331/2019)
 (6) Für bei Inkrafttreten der Verordnung BGBl. II Nr. 331/2019 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 2 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine IE-Richtlinien-Anlage, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine IE-Richtlinien-Anlage, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung), ABl. Nr. L 334 vom 17.12.2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S 25, in Bezug auf die Holzwerkstofferzeugung (ABl. L 306 vom 24.11.2015, S 31) den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine IE-Richtlinien-Anlage, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 24. November 2019 den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219183)
 
 ## § 6 AEV Holzwerkstoffe
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU,
 - 2. Durchführungsbeschluss der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU in Bezug auf die Holzwerkstofferzeugung.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219185)
 
 ## Anl. 1 AEV Holzwerkstoffe
 **Anlage A**
@@ -147,7 +147,7 @@ Version since 2019-11-19 (BGBl. II Nr. 331/2019)
 - o) Für harte Holzfaserplatten (Dichte nicht kleiner als 900 kg/m3), die im Nassverfahren hergestellt werden, gilt eine Emissionsbegrenzung von 2 000 g/t.
 - p) Für IE-Richtlinien-Anlagen gilt zusätzlich zur Emissionsbegrenzung im Tageswert eine Emissionsbegrenzung von 200 mg/l im Jahresmittel.
 - q) Die Emissionsbegrenzung für AOX ist nur vorzuschreiben, wenn halogenorganische Arbeits- oder Hilfsstoffe in der Herstellung von Holzfaserplatten eingesetzt werden; sie ist im Abwasserteilstrom aus der Anwendung derartiger Arbeits- und Hilfsstoffe vor Vermischung mit sonstigem (Ab)Wasser einzuhalten. Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-Version since 2019-11-19 (BGBl. II Nr. 331/2019)
+Version since 2019-11-19 (BGBl. II Nr. 331/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219184)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

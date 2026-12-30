@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 20/2020. [in force today (official)](ht
 ## § 1 INVÜG
 **Gegenstand**
 § 1. Dieses Bundesgesetz regelt das Übergabeverfahren mit Island, Norwegen und dem Vereinigten Königreich Großbritannien und Nordirland (Vereinigten Königreich).
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270744)
 
 ## § 2 INVÜG
 **Auslieferung nach Island, Norwegen und dem Vereinigten Königreich (Übergabe)**
@@ -15,31 +15,31 @@ Version since 2025-11-01 (BGBl. I Nr. 65/2025)
 - 1. die gesuchte Person persönlich und unter Androhung der Folgen ihres ungerechtfertigten Fernbleibens vor das Gericht des Ausstellungsstaats vorgeladen worden ist,
 - 2. die gesuchte Person im Einklang mit Art. 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, auf andere Weise vom Zeitpunkt und Ort der Verhandlung, die zum Abwesenheitsurteil geführt hat, unterrichtet worden ist, oder
 - 3. die ausstellende Justizbehörde unwiderruflich zusichert, dass einem Antrag der gesuchten Person auf Wiederaufnahme des Verfahrens und persönliche Anwesenheit bei der erneuten Verhandlung und Entscheidung im Ausstellungsstaat ohne Anführung weiterer Gründe stattgegeben werden wird.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270745)
 
 ## § 3 INVÜG
 **Durchlieferung nach Island, Norwegen und dem Vereinigten Königreich**
 § 3. Die Durchlieferung einer Person durch das Gebiet der Republik Österreich an Island, Norwegen und das Vereinigte Königreich richtet sich nach §§ 32, 34, 35 und 37 EU-JZG.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270746)
 
 ## § 4 INVÜG
 **Auslieferung aus Island, Norwegen und dem Vereinigten Königreich (Übergabe)**
 § 4. (1) Soll eine Auslieferung (Übergabe) durch Island, Norwegen oder das Vereinigte Königreich erwirkt werden, so sind § 1 Abs. 2 sowie der Erste und Vierte Abschnitt des II. Hauptstücks des EU-JZG nach Maßgabe der folgenden Bestimmungen anzuwenden.
 (2) Der Haftbefehl ist unter Verwendung des Formblatts im Anhang zum Übereinkommen zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen, ABl. Nr. L 292 vom 21.10.2006, S. 2, beziehungsweise des Formblatts in Anhang 43 zum Abkommen über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits, ABl. Nr. L 149 vom 30.4.2021 S. 10, auszufertigen und hat die darin angeführten Angaben zu enthalten.
 (3) Der Haftbefehl ist im Verhältnis zu Island in die isländische oder englische Sprache, im Verhältnis zu Norwegen in die norwegische, schwedische, dänische oder englische Sprache und im Verhältnis zum Vereinigten Königreich in die englische Sprache zu übersetzen.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270747)
 
 ## § 5 INVÜG
 **Erwirkung der Durchlieferung durch Island, Norwegen und das Vereinigte Königreich**
 § 5. Besteht Anlass zur Durchlieferung durch Island, Norwegen oder das Vereinigte Königreich, so ist nach § 36 EU-JZG vorzugehen.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270748)
 
 ## § 6 INVÜG
 **Begriffe und Verweisungen**
 § 6. (1) Soweit in diesem Bundesgesetz auf Bestimmungen des EU-JZG verwiesen wird, gelten diese mit der Maßgabe, dass der Begriff „Mitgliedstaat“ auch Island, Norwegen und das Vereinigte Königreich und der Begriff „Europäischer Haftbefehl“ auch einen Haftbefehl nach dem Übereinkommen zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen beziehungsweise nach dem Abkommen über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich Großbritannien und Nordirland andererseits erfasst.
 (2) In diesem Bundesgesetz enthaltene Verweisungen auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 (3) Bestimmungen über die Auslieferung in anderen Bundesgesetzen beziehen sich auch auf die in diesem Bundesgesetz geregelte Auslieferung (Übergabe) an oder durch Island, Norwegen oder das Vereinigte Königreich.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270749)
 
 ## § 7 INVÜG
 **Inkrafttreten und Schlussbestimmungen**
@@ -51,17 +51,17 @@ Version since 2025-11-01 (BGBl. I Nr. 65/2025)
 (3) Titel und Abkürzung, § 1, § 2 Abs. 1 und 3 samt Überschrift, die §§ 3 bis 5 samt Überschriften, § 6 Abs. 1 und 3, § 7 Abs. 2 und 3 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Im Verhältnis zum Vereinigten Königreich ersetzt dieses Bundesgesetz folgende völkerrechtliche Übereinkommen:
 - 1. das Europäische Auslieferungsübereinkommen vom 13. Dezember 1957, BGBl. Nr. 320/1969, das Zweite Zusatzprotokoll zu diesem Übereinkommen vom 17. März 1978, BGBl. Nr. 297/1983, das Dritte Zusatzprotokoll zu diesem Übereinkommen vom 10. November 2010, BGBl. III Nr. 70/2015 und das Vierte Zusatzprotokoll zu diesem Übereinkommen vom 20. September 2012, BGBl. III Nr. 42/2016, und
 - 2. das Europäische Übereinkommen zur Bekämpfung des Terrorismus vom 4. August 1978, BGBl. Nr. 446/1978, soweit es sich auf die Auslieferung bezieht.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270750)
 
 ## § 8 INVÜG
 **Umsetzung von Unionsrecht**
 § 8. Dieses Bundesgesetz dient der Umsetzung des Übereinkommens zwischen der Europäischen Union und der Republik Island und dem Königreich Norwegen über das Übergabeverfahren zwischen den Mitgliedstaaten der Europäischen Union und Island und Norwegen sowie des Abkommens über Handel und Zusammenarbeit zwischen der Europäischen Union und der Europäischen Atomgemeinschaft einerseits und dem Vereinigten Königreich von Großbritannien und Nordirland andererseits.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270751)
 
 ## § 9 INVÜG
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz und der Bundesminister für Inneres – je nach ihrem Wirkungsbereich – betraut.
-Version since 2020-03-22
+Version since 2020-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221662)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

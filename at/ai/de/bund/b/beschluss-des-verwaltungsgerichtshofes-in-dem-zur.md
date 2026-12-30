@@ -8,7 +8,7 @@ Der Verwaltungsgerichtshof hat am 27. April 2020, der Bundesministerin für EU u
 - II. Zur Beantwortung der in Spruchpunkt I. genannten Rechtsfragen hat der Verwaltungsgerichtshof § 52 Abs. 2 dritter Strafsatz Glücksspielgesetz, BGBl. Nr. 620/1989, idF BGBl. I Nr. 13/2014, sowie § 16 VStG, BGBl. Nr. 52/1991 und § 64 Abs. 2 VStG, BGBl. Nr. 52/1991 idF BGBl. I Nr. 33/2013, anzuwenden.
 - III. Der Verwaltungsgerichthof wird die Rechtsfragen in dem zu Ra 2020/17/0013 protokollierten Revisionsverfahren behandeln.
 - IV. Der Bundeskanzler ist gemäß § 38a Abs. 2 VwGG zur unverzüglichen Kundmachung des Spruches dieses Beschlusses im Bundesgesetzblatt verpflichtet. Auf die mit der Kundmachung eintretenden, in § 38a Abs. 3 VwGG genannten Rechtsfolgen, wird verwiesen.
-Version since 2020-07-01
+Version since 2020-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224236)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

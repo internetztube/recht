@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 449/2006. [in force today (official)](ht
 (4) Soweit die Betrauung eines/einer gemäß Abs. 3 qualifizierten Amtsarztes/Amtsärztin nicht möglich ist, darf für die Kontrolle der Substitutionsbehandlung vorübergehend für die Dauer von längstens sechs Monaten ein/eine noch nicht gemäß Abs. 3 qualifizierter/qualifizierte Amtsarzt/Amtsärztin herangezogen werden, wenn sichergestellt ist, dass
 - 1. die Kontrolltätigkeit einschließlich Vidierung von Substitutions-Dauerverschreibungen während dieser Zeit unter der Supervision eines/einer gemäß Abs. 3 qualifizierten Amtsarztes/Amtsärztin erfolgt, und
 - 2. der/die supervidierte Amtsarzt/Amtsärztin mit der Basisweiterbildung gemäß § 3 Abs. 1 Z 1 (Basismodul) unverzüglich beginnt und zumindest die Hälfte des Basismoduls bis längstens zum Ablauf der sechs Monate nachweislich absolviert.
-Version since 2009-12-24 (BGBl. II Nr. 487/2009)
+Version since 2009-12-24 (BGBl. II Nr. 487/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114119)
 
 ## § 2 Weiterbildungsverordnung Opioid-Substitution
 **Qualifikation zur Durchführung der Substitutionsbehandlung**
@@ -23,7 +23,7 @@ Version since 2009-12-24 (BGBl. II Nr. 487/2009)
 - 4. sich der regelmäßigen vertiefenden Weiterbildung gemäß § 3 Abs. 1 Z 2 (Weiterbildungsmodule) unterziehen.
 (1a) Lediglich zur Weiterbehandlung von bereits auf ein Substitutionsmittel eingestellten Patienten sind jene Ärzte und Ärztinnen qualifiziert, die, ohne sich der Basisweiterbildung gemäß § 3 Abs. 1 Z 1 unterzogen zu haben, die Weiterbildung gemäß § 3 Abs. 1a Z 1 (Basismodul „Weiterbehandlung“) absolviert haben und die Voraussetzungen gemäß Abs. 1 Z 1, 3 und 4 erfüllen. Die Qualifikation zur Weiterbehandlung umfasst die Weiterverschreibung des Substitutionsmittels, auf das der Patient oder die Patientin eingestellt worden ist; Dosisänderungen und Änderungen des Mitgabemodus dürfen innerhalb eines begrenzten, vom indikationstellenden und einstellenden Arzt vorgegebenen Rahmens vorgenommen werden. Weitergehende Dosisänderungen oder Änderungen des Mitgabemodus, insbesondere die Festlegung eines Mitgabemodus gemäß § 23e Abs. 5 der Suchtgiftverordnung, sowie die Umstellung auf ein anderes Substitutionsmittel sind von der Qualifikation zur Weiterbehandlung nicht umfasst.
 (2) Ausgenommen von den Qualifikationserfordernissen gemäß Abs. 1 und 1a sind Ärzte und Ärztinnen, soweit sie die Substitutionsbehandlung ausschließlich zur Überbrückung, insbesondere während des stationären Aufenthaltes einer opioidabhängigen Person in einer Krankenanstalt, durchführen und der stationäre Aufenthalt nicht hauptsächlich der Behandlung der Opioidabhängigkeit dient.
-Version since 2009-12-24 (BGBl. II Nr. 487/2009)
+Version since 2009-12-24 (BGBl. II Nr. 487/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114120)
 
 ## § 3 Weiterbildungsverordnung Opioid-Substitution
 **Weiterbildung**
@@ -34,7 +34,7 @@ Version since 2009-12-24 (BGBl. II Nr. 487/2009)
 - 1. eine Basisweiterbildung (Basismodul „Weiterbehandlung“) im Umfang von zumindest 6 Einheiten, sowie
 - 2. die regelmäßige vertiefende Weiterbildung (vertiefende Weiterbildungsmodule) gemäß Abs. 1 Z 2.
 (2) Der Bundesminister für Gesundheit kann in Fragen der Weiterbildung auf dem Gebiet der Substitutionsbehandlung den Ausschuss für die Qualität und Sicherheit in der Substitutionsbehandlung (§ 23k der Suchtgiftverordnung) befassen.
-Version since 2009-12-24 (BGBl. II Nr. 487/2009)
+Version since 2009-12-24 (BGBl. II Nr. 487/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114121)
 
 ## § 4 Weiterbildungsverordnung Opioid-Substitution
 **Organisation der Weiterbildung**
@@ -45,7 +45,7 @@ Version since 2009-12-24 (BGBl. II Nr. 487/2009)
 (3) Die Österreichische Ärztekammer hat als Lehrbeauftragte Personen heranzuziehen, die hinsichtlich des jeweiligen Weiterbildungsinhalts über die entsprechende Qualifikation und Erfahrung verfügen und deren fachliche Unabhängigkeit sichergestellt ist. Die Qualifikation und Erfahrung kann sich auf eine universitäre Lehrbefugnis, auf einschlägige wissenschaftliche Forschungstätigkeit oder auf mehrjährige einschlägige Berufserfahrung gründen. Zum Nachweis der fachlichen Unabhängigkeit sind der Österreichischen Ärztekammer die Beziehungen zu Interessenvertretungen, zu Auftraggebern, insbesondere der pharmazeutischen Industrie sowie der Medizinprodukteindustrie, einschließlich der Art und Höhe allfälliger Zuwendungen offen zu legen. Lehrbeauftragte haben alle Umstände, die eine sachliche Wahrnehmung ihrer Lehrtätigkeit beeinträchtigen könnten, von sich aus aufzuzeigen.
 (4) Die Ärztekammer jenes Bundeslandes, in deren Wirkungsbereich die betreffende Weiterbildungsveranstaltung besucht wurde, hat die erfolgreiche Absolvierung des Basismoduls sowie der jeweiligen vertiefenden Weiterbildung zu bestätigen.
 (5) Die Österreichische Ärztekammer hat dem Bundesminister für Gesundheit jährlich bis längstens 31. Jänner schriftlich über die Entwicklungen bei der Organisation und Durchführung der Weiterbildung in den Bundesländern im vorangegangenen Kalenderjahr zu berichten. Der Bericht hat jeweils auch die Zahl jener Ärzte/Ärztinnen und Amtsärzte/Amtsärztinnen mit einzuschließen, die im Berichtsjahr die Weiterbildung im Rahmen der Basismodule begonnen, fortgesetzt oder abgeschlossen haben.
-Version since 2018-01-01 (BGBl. II Nr. 293/2017)
+Version since 2018-01-01 (BGBl. II Nr. 293/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198776)
 
 ## § 5 Weiterbildungsverordnung Opioid-Substitution
 **Liste der zur Substitutionsbehandlung qualifizierten Ärzte und Ärztinnen**
@@ -67,21 +67,21 @@ Die Liste ist auf einer vom Bundesministerium für Arbeit, Soziales, Gesundheit 
 (3b) Bezirksverwaltungsbehörden dürfen personenbezogene Daten gemäß Abs. 3 insoweit verarbeiten, als diese für die Erreichung der in dieser Verordnung festgelegten Zwecke erforderlich sind.
 (3c) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs- und Löschungspflichten sowie sonstiger Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, obliegt jeder Bezirksverwaltungsbehörde hinsichtlich jener Daten, die im Zusammenhang mit den von ihr geführten Verfahren oder den von ihr gesetzten Maßnahmen verarbeitet wurden.
 (4) Die Bezirksverwaltungsbehörde hat im In- oder Ausland absolvierte Weiterbildungszeiten nach Anhörung der Österreichischen Ärztekammer unter der Voraussetzung der Gleichwertigkeit auf die für die Basisweiterbildung vorgesehene Dauer anzurechnen. Als gleichwertig gilt eine im In- oder Ausland absolvierte Weiterbildung, wenn sie die umfassende Qualifikation für Indikationstellung und Einstellung (§ 3 Abs. 1) oder die für die Weiterbehandlung (§ 3 Abs. 1a) erforderlichen Kenntnisse vermittelt hat.
-Version since 2019-01-10 (BGBl. II Nr. 11/2019)
+Version since 2019-01-10 (BGBl. II Nr. 11/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211666)
 
 ## § 6 Weiterbildungsverordnung Opioid-Substitution
 **Befristete Eintragung**
 § 6. (1) Die Eintragung in die Liste (§ 5) erfolgt bei Vorliegen der Qualifikationsnachweise für die Dauer von 3 Jahren. Der Tag des Endes der Frist ist in die Liste einzutragen. Personen, die die Qualifikationsnachweise nicht erbringen, ist die Eintragung mit Bescheid zu versagen.
 (2) Der Arzt oder die Ärztin hat die Aufrechterhaltung der Eintragung für weitere drei Jahre längstens 3 Monate vor Ablauf der Eintragungsdauer schriftlich zu beantragen. Wird dem Antrag stattgegeben, so bleibt die Eintragung für weitere drei Jahre aufrecht, andernfalls ist die Eintragung unverzüglich zu streichen. Wird über einen fristgerecht gestellten Antrag erst nach Ablauf der drei Jahre entschieden, so bleibt die Eintragung jedenfalls bis zu diesem Zeitpunkt aufrecht.
 (3) Im Antrag auf Aufrechterhaltung der Eintragung hat der Arzt oder die Ärztin die Absolvierung der vertiefenden Weiterbildung (§ 3 Abs. 1 Z 2, 1a Z 2) mittels Bestätigung der betreffenden Ärztekammer nachzuweisen. Die Bezirksverwaltungsbehörde hat die Eintragung aufrecht zu erhalten, wenn die entsprechende Qualifikation durch den Besuch der vorgeschriebenen vertiefenden Weiterbildung gewährleistet ist und kein sonstiger Grund gegen die Aufrechterhaltung spricht.
-Version since 2011-06-16 (BGBl. II Nr. 179/2011)
+Version since 2011-06-16 (BGBl. II Nr. 179/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129182)
 
 ## § 7 Weiterbildungsverordnung Opioid-Substitution
 **Streichung von der Liste**
 § 7. (1) Die Bezirksverwaltungsbehörde hat nach Anhörung der Österreichischen Ärztekammer mit Bescheid unverzüglich die Streichung von der Liste vorzunehmen, wenn ihr zur Kenntnis gelangt, dass eine Voraussetzung für die Eintragung weggefallen ist oder nicht vorgelegen hat, der Arzt oder die Ärztin ärztlichen Berufspflichten nicht nachkommt oder sonst gröblich oder wiederholt gegen diese Berufspflichten verstoßen hat. Darüber hinaus ist der Arzt oder die Ärztin wegen Ablaufs der Frist von der Liste unverzüglich zu streichen, sofern sich aus § 6 nicht anderes ergibt. Die Österreichische Ärztekammer hat der Bezirksverwaltungsbehörde alle ihr zur Kenntnis gelangenden Umstände, die einer weiteren Eintragung in der Liste entgegenstehen, unverzüglich mitzuteilen.
 (2) Im Fall der Streichung ist die bisherige Eintragung in Evidenz zu halten.
 (3) Die Bezirksverwaltungsbehörde kann nach Anhörung der Österreichischen Ärztekammer anstelle der Streichung die Eintragung unter der Bedingung des Nachweises der erforderlichen Qualifikationsmaßnahmen aufrecht erhalten, wenn sich erweist, dass bei einem Arzt oder einer Ärztin in einzelnen Bereichen die für die Durchführung der Substitutionsbehandlung nach Maßgabe des Standes der ärztlichen Wissenschaft und Erfahrung erforderlichen Kenntnisse nicht vorliegen.
-Version since 2009-12-24 (BGBl. II Nr. 487/2009)
+Version since 2009-12-24 (BGBl. II Nr. 487/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114125)
 
 ## § 7a Weiterbildungsverordnung Opioid-Substitution
 **Wiedereintragung in die Liste**
@@ -94,13 +94,13 @@ Version since 2009-12-24 (BGBl. II Nr. 487/2009)
   - b. Absolvierung eines Praktikums in einer Einrichtung gemäß § 15 SMG im Ausmaß von zumindest acht Stunden.
 (2) Die Ärztekammer jenes Bundeslandes, in deren Wirkungsbereich die betreffende Weiterbildungsveranstaltung besucht wurde, hat die erfolgreiche Erfüllung der in Abs. 1 genannten fachlichen Voraussetzungen zu bestätigen.
 (3) Die Bezirksverwaltungsbehörde hat aufgrund der vorgelegten Qualifikationsnachweise zu entscheiden, ob die Voraussetzungen für eine Wiedereintragung in die Liste gegeben sind. Bei Wiedereintragung in die Liste ist § 5 Abs. 3 anzuwenden.
-Version since 2018-01-01 (BGBl. II Nr. 293/2017)
+Version since 2018-01-01 (BGBl. II Nr. 293/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198779)
 
 ## § 8 Weiterbildungsverordnung Opioid-Substitution
 **Aktualität der Liste**
 § 8. (1) Die Bezirksverwaltungsbehörde hat die Liste gemäß § 5 aktuell zu halten.
 (2) Der Arzt oder die Ärztin hat der Bezirksverwaltungsbehörde unverzüglich jede Änderung von Umständen, die seine/ihre Eintragung in die jeweilige Liste betreffen, mitzuteilen.
-Version since 2007-03-01
+Version since 2007-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40085066)
 
 ## § 9 Weiterbildungsverordnung Opioid-Substitution
 **Übergangs- und In-Kraft-Tretensbestimmungen**
@@ -117,7 +117,7 @@ Version since 2007-03-01
 (11) § 4 Abs. 2a, § 5 Abs. 3 und Abs. 3a (neu) sowie § 7a in der Fassung der Verordnung BGBl. II Nr. 293/2017 treten mit 01. Jänner 2018 in Kraft. § 5 Abs. 3a bis 3c in der Fassung der Verordung BGBl. II Nr. 179/2011 tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
 (12) § 5 Abs. 3, 3a, 3b und 3c treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 11/2019 in Kraft.
 (13) Der Titel tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 216/2020 in Kraft
-Version since 2020-05-19 (BGBl. II Nr. 216/2020)
+Version since 2020-05-19 (BGBl. II Nr. 216/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223379)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

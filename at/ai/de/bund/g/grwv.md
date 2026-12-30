@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 442/2015. [in force today (official)](ht
 ## § 1 GrWV
 **Methoden der Grundstückswertermittlung**
 § 1. Wird der Grundstückswert als Summe des hochgerechneten (anteiligen) dreifachen Bodenwertes gemäß § 53 Abs. 2 erster und zweiter Satz des Bewertungsgesetzes 1955 – BewG. 1955, BGBl. Nr. 148/1955, in der Fassung des Bundesgesetzes, BGBl. I Nr. 34/2015 (Grundwert) und des (anteiligen) Wertes des Gebäudes (Gebäudewert) ermittelt, ist nach § 2 vorzugehen. Wird der Grundstückswert in Höhe eines von einem geeigneten Immobilienpreisspiegel abgeleiteten Wertes ermittelt, ist nach § 3 vorzugehen. Für jede wirtschaftliche Einheit gemäß § 2 BewG. 1955 kann die Ermittlungsmethode frei gewählt werden.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177558)
 Decisions (1 of 1):
 - [VwGH Ro 2022/16/0023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2022160023_20241024J00.md) 2024-10-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: 22 Gemäß § 1 GrWV ist, wenn der Grundstückswert als Summe des hochgerechneten (anteiligen) dreifachen Bodenwertes gemäß § 53 Abs. 2 erster und zweiter Satz BewG 1955 (Grundwert) und des (anteiligen) Wertes des Gebäudes (Gebäudewert) ermittelt wird, nach § 2 GrWV vorzugehen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=GrWV%20%C2%A71)
@@ -56,7 +56,7 @@ Wird nur ein Teil eines Gebäudes saniert und können die Sanierungsmaßnahmen d
   - b) Beträgt die Dauer des Baurechtes im Zeitpunkt des Entstehens der Steuerschuld weniger als 50 Jahre, ist der Grundwert des Baurechtes mit 2% des Grundwertes des unbebauten Grundstückes (Abs. 2) für jedes volle Jahr der restlichen Dauer des Baurechtes anzusetzen. Der Grundwert des belasteten Grundstückes ist die Differenz zwischen dem Grundwert des unbelasteten Grundstückes und dem Grundwert für das Baurecht.
 - 2. Gebäudewert
 Wird das Baurecht an einem bebauten Grundstück eingeräumt, ist der Gebäudewert nach Abs. 3 zu berechnen.
-Version since 2019-10-02 (BGBl. II Nr. 291/2019)
+Version since 2019-10-02 (BGBl. II Nr. 291/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217973)
 Decisions (3 of 3):
 - [VwGH Ro 2022/16/0023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2022160023_20241024J00.md) 2024-10-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Bei der Ermittlung der Grundwerte (§ 2 Abs. 2 GrWV) der Baurechte wurde jeweils der hochgerechnete (anteilige, somit eingeschränkt auf die von den Baurechten umfassten Flächen) dreifache Bodenwert der belasteten Grundstücke im Hinblick auf die (damalige) Restnutzungsdauer der Baurechte gemäß § 56 Abs. 3 Z 1 B …
 - [VwGH Ro 2019/16/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2019160005_20221213J00.md) 2022-12-13: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Nach § 2 Abs. 1 GrWV sei der Grundstückswert - je nachdem, ob es sich um ein unbebautes oder ein bebautes Grundstück handle - entweder nur vom Grundwert oder vom Grund- und Gebäudewert zu berechnen.
@@ -68,7 +68,7 @@ Decisions (3 of 3):
 § 3. (1) Für Erwerbsvorgänge, für die die Steuerschuld vor dem 1. Jänner 2017 entsteht, ist ausschließlich der im Zeitpunkt des Entstehens der Steuerschuld zuletzt veröffentlichte Immobilienpreisspiegel der Wirtschaftskammer Österreich, Fachverband der Immobilien- und Vermögenstreuhänder, heranzuziehen. Dieser Immobilienpreisspiegel darf nur angewendet werden, wenn das Grundstück die dem Immobilienpreisspiegel für die Bewertung eines gleichartigen Grundstückes zugrunde liegenden Annahmen erfüllt. Der Grundstückswert beträgt 71,25% des ermittelten Wertes.
 (2) Für Erwerbsvorgänge, für die die Steuerschuld nach dem 31. Dezember 2016 entsteht, sind ausschließlich die im Zeitpunkt des Entstehens der Steuerschuld zuletzt veröffentlichten Immobiliendurchschnittspreise der Bundesanstalt Statistik Österreich heranzuziehen. Diese Immobiliendurchschnittspreise dürfen nur angewendet werden, wenn das Grundstück mit den für die Bewertung eines gleichartigen Grundstückes zugrunde liegenden Kategorien der Tabellen der Immobiliendurchschnittspreise übereinstimmt. Der Grundstückswert beträgt 71,25% des ermittelten Wertes. Für die Ermittlung des Grundstückswertes eines Baurechtes und des mit einem Baurecht belasteten Grundstückes dürfen die Immobiliendurchschnittspreise nur dann herangezogen werden, wenn das Baurecht an einem unbebauten Grundstück besteht. Dabei ist § 2 Abs. 4 Z 1 lit. a und b sinngemäß anzuwenden. Der Bundesanstalt Statistik Österreich ist für die Erstellung der jährlich zu veröffentlichenden Tabellen der Immobiliendurchschnittspreise vom Bundesminister für Finanzen ein Kostenersatz gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 zu leisten.
 (3) Der Bundesminister für Finanzen hat die Sachgerechtigkeit der Ermittlung des Grundstückswertes gemäß Abs. 2 bis 30. September 2019 zu evaluieren.
-Version since 2019-10-02 (BGBl. II Nr. 291/2019)
+Version since 2019-10-02 (BGBl. II Nr. 291/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217974)
 Decisions (3 of 3):
 - [VwGH Ro 2022/16/0023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2022160023_20241024J00.md) 2024-10-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: 23 Verfahrensgegenständlich ist die Ermittlung des Grundstückswertes - der zum Vermögen der X GmbH gehörenden Grundstücke - nach dem Pauschalwertmodell gemäß § 2 GrWV. Eine Ermittlung nach den Bestimmungen des § 3 GrWV anhand eines geeigneten Immobilienpreisspiegels stand schon angesichts der Beschaffenheit der genannten Grundstücke nicht im Raum.
 - [VwGH Ro 2019/16/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2019160005_20221213J00.md) 2022-12-13: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Letzterer könne entweder nach dem Pauschalwertmodell (§ 2 Grundstückswertverordnung - GrWV) ermittelt, oder von einem geeigneten Immobilienpreisspiegel (§ 3 GrWV) abgeleitet werden.
@@ -82,12 +82,12 @@ Decisions (3 of 3):
 - – eine Abgabenerklärung nach diesem Tag vorgelegt wird (§ 10) oder
 - – eine Selbstberechnung nach diesem Tag erfolgt (§ 11) oder
 - – der Steuerschuldner dies bis zur Rechtskraft des Bescheides gegenüber dem Finanzamt schriftlich erklärt.
-Version since 2019-10-02 (BGBl. II Nr. 291/2019)
+Version since 2019-10-02 (BGBl. II Nr. 291/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217975)
 
 ## Anl. 1 GrWV
 **Anlage zu § 2 Abs. 2 Z 2 dieser Verordnung**
 (Anm.: Anlage ist als PDF dokumentiert)
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177562)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

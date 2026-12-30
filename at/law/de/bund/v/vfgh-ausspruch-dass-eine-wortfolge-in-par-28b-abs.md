@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge in § 28b Abs. 2 des Ausländerbesch
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 155/1998"
 source_id: "10001532"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001532"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 3 Südost Autobahn im Bereich der
 type: "verordnungen"
 first_published: "BGBl. Nr. 670/1989"
 source_id: "10011851"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011851"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

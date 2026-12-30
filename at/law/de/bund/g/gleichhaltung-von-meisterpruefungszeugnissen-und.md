@@ -4,6 +4,8 @@ short: "Gleichhaltung von Meisterprüfungszeugnissen und Befähigungsprüfungsze
 type: "verordnungen"
 first_published: "BGBl. II Nr. 166/2018"
 source_id: "20010251"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010251"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

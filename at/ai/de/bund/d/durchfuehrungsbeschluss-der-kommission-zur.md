@@ -6,7 +6,7 @@ Notice, first published BGBl. II Nr. 163/2022. [in force today (official)](https
 Die Europäische Kommission hat in ihrem Durchführungsbeschluss 2022/418 vom 10. März 2022 zur Freistellung von nicht-kommerziellen Busverkehrsdiensten in österreichischen Regionen im Zuständigkeitsbereich der regionalen Verkehrsverbünde Verkehrsverbund Ost-Region (VOR) und Oberösterreichischer Verkehrsverbund (OÖVV) von der Anwendung der Richtlinie 2014/25/EU des Europäischen Parlaments und des Rates über die Vergabe von Aufträgen durch Auftraggeber im Bereich der Wasser-, Energie- und Verkehrsversorgung sowie der Postdienste und zur Aufhebung der Richtlinie 2004/17/EG, ABl. Nr. L 085 vom 14.3.2022, S. 119, ausgesprochen:
 „Die Richtlinie 2014/25/EU gilt nicht für Verträge, die von Auftraggebern vergeben werden und dafür vorgesehen sind, die Erbringung von nicht-kommerziellen Busverkehrsdiensten im Gebiet der Regionen, die im Zuständigkeitsbereich des Verkehrsverbundes Ost-Region liegen, sowie in der Region, die im Zuständigkeitsbereich des Oberösterreichischen Verkehrsverbunds liegt, zu ermöglichen.
 Dieser Beschluss ist an die Republik Österreich gerichtet.“
-Version since 2022-04-22
+Version since 2022-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243844)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

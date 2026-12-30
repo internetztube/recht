@@ -15,7 +15,7 @@ Ordinance, first published BGBl. II Nr. 146/2001. [in force today (official)](ht
 (2) Bei bestimmungsgemäßer Verwendung von Fahrrädern abseits der Fahrbahn muss die Bremsverzögerung – unbeschadet des Abs. 1 Z 1 – einen Wert erreichen, der einen sicheren Gebrauch des Fahrrades gewährleistet.
 (3) Sofern Scheinwerfer oder Rücklicht mit einem Dynamo betrieben werden, gilt Abs. 4 mit der Maßgabe, dass die dort genannte Wirkung ab einer Geschwindigkeit von 15 km/h erreicht werden muss.
 (4) Fahrräder müssen mit einem hellleuchtenden, mit dem Fahrrad fest verbundenen Scheinwerfer, der die Fahrbahn nach vorne mit weißem oder hellgelbem, ruhendem Licht mit einer Lichtstärke von mindestens 100 cd beleuchtet und mit einem roten Rücklicht mit einer Lichtstärke von mindestens 1 cd ausgerüstet sein. Bei Tageslicht und guter Sicht kann diese Ausrüstung entfallen.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156879)
 
 ## § 2 Fahrradverordnung
 **Mehrspurige Fahrräder**
@@ -23,7 +23,7 @@ Version since 2013-10-10 (BGBl. II Nr. 297/2013)
 - 1. es müssen jeweils zwei Rücklichter und Rückstrahler in gleicher Höhe so angebracht sein, dass sie die seitliche Begrenzung des Fahrrades erkennen lassen;
 - 2. die Bremsen müssen auf alle Räder und innerhalb einer Achse gleichzeitig und gleichmäßig wirken;
 - 3. wenn das Fahrrad für den Transport mehrerer Personen bestimmt ist, muss abweichend von § 1 Abs. 1 Z 7 für jede beförderte Person lediglich ein eigener Sitz vorhanden sein.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156880)
 
 ## § 3 Fahrradverordnung
 **Bestimmungen über das Ziehen von Anhängern**
@@ -32,7 +32,7 @@ Version since 2013-10-10 (BGBl. II Nr. 297/2013)
 - 2. wenn mit dem Anhänger Kinder befördert werden, ist das Fahrrad oder der Anhänger so auszurüsten, dass ein Berühren der Speichen durch beförderte Kinder und ein Einklemmen von Gliedmaßen zwischen Hinterrad und Radabdeckung ausgeschlossen ist;
 - 3. das Fahrrad muss über einen Fahrradständer verfügen.
 (2) Für Rennfahrräder, die zum Ziehen von Anhängern benutzt werden, gelten die Bestimmungen des § 3 Abs. 1 sinngemäß.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156881)
 
 ## § 4 Fahrradverordnung
 **Rennfahrräder**
@@ -42,7 +42,7 @@ Version since 2013-10-10 (BGBl. II Nr. 297/2013)
 - 3. äußerer Felgendurchmesser mindestens 630 mm und
 - 4. äußere Felgenbreite höchstens 23 mm.
 (2) Rennfahrräder dürfen ohne die in § 1 Z 2 bis 6 genannte Ausrüstung in Verkehr gebracht werden. Bei Tageslicht und guter Sicht dürfen Rennfahrräder ohne diese Ausrüstung verwendet werden.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156882)
 
 ## § 5 Fahrradverordnung
 **Fahrradanhänger**
@@ -67,7 +67,7 @@ Bei Anhängern, die breiter als 60 cm sind, sind jeweils zwei Rücklichter sowie
   - a) in deutscher Sprache laut Anhang I oder
   - b) in bildlicher Darstellung, wobei die Inhalte laut Anhang I dargestellt werden müssen,
 in Verkehr gebracht werden.
-Version since 2001-05-01
+Version since 2001-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017680)
 
 ## § 6 Fahrradverordnung
 **Kindersitze**
@@ -82,7 +82,7 @@ Version since 2001-05-01
 - 1. in deutscher Sprache laut Anhang II oder
 - 2. in bildlicher Darstellung, wobei sämtliche Inhalte laut Anhang II dargestellt werden müssen,
 in Verkehr gebracht werden.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156883)
 
 ## § 7 Fahrradverordnung
 **Ladegewicht**
@@ -90,29 +90,29 @@ Version since 2013-10-10 (BGBl. II Nr. 297/2013)
 - 1. bei mehrspurigen Fahrrädern 250 kg,
 - 2. bei durchgehend- und auflaufgebremsten Anhängern 100 kg,
 - 3. bei ungebremsten Anhängern 60 kg.
-Version since 2001-05-01
+Version since 2001-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017682)
 
 ## § 8 Fahrradverordnung
 **Gleichwertigkeitsklausel**
 § 8. Von den in den §§ 1 bis 7 beschriebenen Anforderungen für Fahrräder, Fahrradanhänger und zugehörige Ausrüstungsgegenstände darf dann abgegangen werden, wenn diese in anderen Mitgliedstaaten der Europäischen Union sowie in anderen Vertragsstaaten des Abkommens über den EWR rechtmäßig hergestellt oder in Verkehr gebracht werden dürfen und die Anforderungen dasselbe Niveau für den Schutz der Gesundheit und für die Verkehrssicherheit gewährleisten, wie in dieser Verordnung verlangt.
-Version since 2001-05-01
+Version since 2001-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017683)
 
 ## § 9 Fahrradverordnung
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt mit 1. Mai 2001 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 24. April 1986 über die technischen Merkmale von Rennfahrrädern, BGBl. Nr. 242/1986, außer Kraft.
-Version since 2001-05-01
+Version since 2001-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017684)
 
 ## § 10 Fahrradverordnung
 **Übergangsbestimmungen**
 § 10. (1) Fahrräder, die beim Inkrafttreten dieser Verordnung in Verwendung stehen und den Bestimmungen der Straßenverkehrsordnung 1960 idF der 19. StVO-Novelle, BGBl. Nr. 518/1994, nicht aber dieser Verordnung entsprechen, sind innerhalb von zwei Jahren ab dem Inkrafttreten entsprechend dieser Verordnung nachzurüsten; bis zu diesem Zeitpunkt dürfen sie weiter verwendet werden.
 (2) Fahrradanhänger, die nicht den Bestimmungen dieser Verordnung entsprechen und bezüglich derer vor dem Inkrafttreten dieser Verordnung die Beförderung von Personen durch die Behörde bewilligt wurde, gelten als dieser Verordnung entsprechende Anhänger, sofern der Bewilligungsbescheid während der Beförderung mitgeführt wird.
-Version since 2001-05-01
+Version since 2001-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017685)
 
 ## § 11 Fahrradverordnung
 **Notifizierungen**
 § 11. Die Verordnung in der Fassung des BGBl. II Nr. 297/2013 wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welches das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2013/184/A notifiziert.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156886)
 
 ## Anl. 1 Fahrradverordnung
 **Anhang I**
@@ -120,7 +120,7 @@ Version since 2013-10-10 (BGBl. II Nr. 297/2013)
 Da Kinder in einem Fahrradanhänger bei einem Unfall (Sturz) einem besonderen Risiko ausgesetzt sind, sollten Sie diese niemals unangegurtet transportieren; beachten Sie die Helmpflicht für Kinder unter 12 Jahren.
 Achten Sie darauf, dass die Kinder nicht in die Speichen greifen können, sich nicht hinausbeugen und mit den Beinen nicht mit der Fahrbahn in Kontakt kommen können.
 Hinaushängende Schals und dergleichen können in die Räder gelangen und zur tödlichen Falle werden. Verwenden Sie keinen Schal im Anhänger.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156884)
 
 ## Anl. 2 Fahrradverordnung
 **Anhang II**
@@ -132,7 +132,7 @@ Um zu vermeiden, dass sich das Kind mit den Fingern in die Stahlfedern des Satte
 Transportieren Sie das Kind niemals, ohne den Sicherheitsgurt und den Fußriemen zu befestigen.
 Beachten Sie die Helmpflicht für Kinder.
 Lassen Sie das Kind niemals alleine im Kindersitz. Schon durch eine kleine Bewegung des Kindes kann das Fahrrad umstürzen.
-Version since 2013-10-10 (BGBl. II Nr. 297/2013)
+Version since 2013-10-10 (BGBl. II Nr. 297/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156885)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

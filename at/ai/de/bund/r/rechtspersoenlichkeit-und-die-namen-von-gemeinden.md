@@ -10,7 +10,7 @@ Notice, first published BGBl. Nr. 291/1995. [in force today (official)](https://
 - 5. Die Evangelische Tochtergemeinde A. u. H. B. Felixdorf, zugehörig zur weiterhin bestehenbleibenden Evangelischen Pfarrgemeinde A. u. H. B. Wiener Neustadt, wurde mit Wirkung vom 15. April 1994 aufgelöst. Sie hat damit die Stellung einer Körperschaft des öffentlichen Rechtes verloren.
 - 6. Die Evangelische Pfarrgemeinde A. B. Pörtschach am Wörthersee wurde mit Wirkung vom 16. September 1994 in die Pfarrgemeinden Evangelische Pfarrgemeinde A. B. Pörtschach am Wörthersee und Evangelische Pfarrgemeinde A. B. Velden am Wörthersee geteilt. Diese Pfarrgemeinden genießen gem. § 4 Abs. 1 leg. cit. die Stellung von Körperschaften des öffentlichen Rechtes.
 - 7. Die Evangelische Pfarrgemeinde A. B. Salzburg wurde mit Wirkung vom 29. November 1994 bei gleichzeitiger Auflösung der Evangelischen Tochtergemeinde A. B. Maxglan – Riedenburg – Taxham (Matthäuskirche) geteilt und umbenannt in die Evangelische Pfarrgemeinde A. u. H. B. Salzburg-West und die Evangelische Pfarrgemeinde A. u. H. B. Salzburg Christuskirche. Diese Pfarrgemeinden genießen gem. § 4 Abs. 1 leg. cit. die Stellung von Körperschaften des öffentlichen Rechtes.
-Version since 1995-04-29
+Version since 1995-04-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125882)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

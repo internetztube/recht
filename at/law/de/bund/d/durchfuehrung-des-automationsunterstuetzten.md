@@ -4,6 +4,8 @@ short: "Durchführung des automationsunterstützten Datenverkehrs in Verfahren v
 type: "verordnungen"
 first_published: "BGBl. Nr. 699/1995"
 source_id: "10009990"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009990"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

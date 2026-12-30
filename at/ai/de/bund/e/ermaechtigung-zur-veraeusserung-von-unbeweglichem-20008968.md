@@ -10,7 +10,7 @@ Der Bundesminister für Finanzen wird zur Verwertung nachstehenden beweglichen u
 | OÖ | 294 | alle | 45209 Ufer |
 | W | 336 | alle | 01102 Inzersdorf Stadt |
 | S | 204 | 960/183, 960/184, 960/187, 960/188, 960/189; | 56542 Siezenheim I (in 56546 Wals I) |
-Version since 2016-12-21 (BGBl. I Nr. 109/2016)
+Version since 2016-12-21 (BGBl. I Nr. 109/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188448)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

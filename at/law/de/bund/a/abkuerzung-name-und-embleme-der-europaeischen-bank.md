@@ -4,6 +4,8 @@ short: "Abkürzung, Name und Embleme der Europäischen Bank für Wiederaufbau un
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 387/2013"
 source_id: "20008672"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008672"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

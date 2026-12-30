@@ -14,7 +14,7 @@ Federal act, first published BGBl. Nr. 208/1992. [in force today (official)](htt
 (5) Der Bundesminister für wirtschaftliche Angelegenheiten hat einen beeideten Wirtschaftsprüfer als Gründungsprüfer zu bestellen.
 (6) Die Gründungsvorgänge gemäß Abs. 1 bis 5 sind von allen bundesgesetzlich geregelten Steuern und Abgaben befreit.
 (7) Mit Erwerb der Anteile an der Marchfeldschlösser Revitalisierungs- und Betriebsgesellschaft m.b.H obliegt der Schloß Schönbrunn Kultur- und Betriebsgesellschaft m.b.H zur Gewährleistung des kulturpolitischen Auftrages gemäß § 1 Marchfeldschlösser-Gesetz, BGBl. I Nr. 83/2002 in der geltenden Fassung, auch die Bereitstellung der erforderlichen finanziellen Mittel.
-Version since 2012-04-25 (BGBl. I Nr. 35/2012)
+Version since 2012-04-25 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137907)
 
 ## Art. 1 § 2 Schönbrunner Schloßgesetz
 § 2. (1) Im Gesellschaftsvertrag sind hinsichtlich des Unternehmensgegenstandes neben einem allgemeinem Kontrahierungszwang und ganzjähriger Betriebspflicht insbesondere folgende Aufgaben vorzusehen:
@@ -27,11 +27,11 @@ Version since 2012-04-25 (BGBl. I Nr. 35/2012)
 (2) Unbeschadet der Bestimmungen des Denkmalschutzgesetzes sind im Gesellschaftsvertrag hinsichtlich der Verfügung über von der Republik Österreich eingebrachten beweglichen Sachen von kultureller Bedeutung Zustimmungsrechte der Gesellschafterversammlung vorzusehen.
 (3) Zum Unternehmensgegenstand der Gesellschaft gehört auch die Übernahme von vergleichbaren Aufgaben im Sinne des Abs. 1 Z 2 bis 4 an anderen Kulturdenkmälern des Bundes.
 (4) Zu den Aufgaben der Gesellschaft gehört auch die Wiedererrichtung des Veranstaltungsraumes „Orangerie“, dies in Abstimmung mit den Bundesgärten.
-Version since 1994-02-18 (BGBl. Nr. 117/1994)
+Version since 1994-02-18 (BGBl. Nr. 117/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12082199)
 
 ## Art. 1 § 3 Schönbrunner Schloßgesetz
 § 3. Im Gesellschaftsvertrag sind als beratende Organe der Gesellschaft auch ein kulturhistorisch-touristischer Beirat und ein Förderungsbeirat vorzusehen, deren Mitglieder nach Anhörung durch den Vorstand vom Bundesminister für wirtschaftliche Angelegenheiten zu bestellen sind, wobei als Vorsitzender des kulturhistorischtouristischen Beirats der Präsident des Bundesdenkmalamtes bzw. dessen Vertreter zu bestellen ist. Bei der Bestellung der Mitglieder der Beiräte ist auf deren fachliche Qualifikation insbesondere im Hinblick auf die im § 2 festgelegten Aufgaben Bedacht zu nehmen. Die Bestellung erfolgt auf die Dauer von jeweils drei Jahren, wobei eine Wiederbestellung zulässig ist. Eine vorzeitige Abberufung durch den Bundesminister für wirtschaftliche Angelegenheiten aus wichtigen Gründen, insbesondere bei grober Pflichtverletzung, ist zulässig. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen. Die Mitglieder der Beiräte sind zur Verschwiegenheitspflicht anzugeloben. Ihre Tätigkeit erfolgt ehrenamtlich.
-Version since 1992-04-25
+Version since 1992-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078445)
 
 ## Art. 1 § 4 Schönbrunner Schloßgesetz
 § 4. (1) Die Dienststelle der Bundesgebäudeverwaltung – Schloßhauptmannschaft Schönbrunn ist längstens bis zum Tag der Wirksamkeit des Rechtsgeschäftes gemäß § 1 Abs. 3 Z 1 aufzulösen.
@@ -39,12 +39,12 @@ Version since 1992-04-25
 Durch die Übernahme im Wege der Rechtsnachfolge tritt für die davon betroffenen Bediensteten keine Änderung ihrer Rechte aus dem vorangegangenen Dienstverhältnis ein.
 (3) Die bis zum Tag der Wirksamkeit gemäß Abs. 1 bei der Schloßhauptmannschaft Schönbrunn beschäftigten öffentlich-rechtlichen Bundesbediensteten sind in die Dienststelle der Bundesgebäudeverwaltung – Bundesbaudirektion für Wien, Niederösterreich und Burgenland einzugliedern.
 Sofern zur Gewährleistung der notwendigen Kontinuität im Bereich des Schlosses Schönbrunn ein entsprechender Personalbedarf seitens der Gesellschaft besteht, kann der Bundesminister für wirtschaftliche Angelegenheiten öffentlich-rechtliche Bundesbedienstete, die am Tag vor der Wirksamkeit der Auflösung der Schloßhauptmannschaft Schönbrunn dort beschäftigt waren, über deren Antrag für die Dauer ihres Beschäftigungsverhältnisses bei der Gesellschaft gegen Ersatz der Kosten karenzieren.
-Version since 1992-04-25
+Version since 1992-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078446)
 
 ## Art. 2 Schönbrunner Schloßgesetz
 **Artikel 2**
 (Anm.: Änderung des Bundesfinanzgesetzes 1992, BGBl. Nr. 1/1992)
-Version since 1992-04-25
+Version since 1992-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078447)
 
 ## Art. 3 Schönbrunner Schloßgesetz
 **Artikel 3**
@@ -53,12 +53,12 @@ Mit der Vollziehung dieses Bundesgesetzes ist
 - 2. hinsichtlich des Art. 1 § 1 Abs. 3 Z 4 der Bundesminister für Land- und Forstwirtschaft,
 - 3. hinsichtlich des Art. 1 § 1 Abs. 3 Z 2 und des Art. 2 der Bundesminister für Finanzen,
 - 4. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten betraut.
-Version since 1994-02-18 (BGBl. Nr. 117/1994)
+Version since 1994-02-18 (BGBl. Nr. 117/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12082200)
 
 ## Anl. 1 Schönbrunner Schloßgesetz
 **Anlage**
 /Dokumente/Bundesnormen/NOR12078449/image001.png
-Version since 1992-04-25
+Version since 1992-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078449)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

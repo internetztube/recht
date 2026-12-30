@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 13/2025. [in force today (official)](htt
 ## § 1 Wahltage der Hochschülerinnen- und Hochschülerschaftswahlen 2025
 **Wahltage**
 § 1. Als Wahltage für die Hochschülerinnen- und Hochschülerschaftswahlen 2025 werden Dienstag, 13. Mai 2025, Mittwoch, 14. Mai 2025, und Donnerstag, 15. Mai 2025, festgelegt.
-Version since 2025-02-01
+Version since 2025-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268118)
 
 ## § 2 Wahltage der Hochschülerinnen- und Hochschülerschaftswahlen 2025
 **Fristen und Zeitpunkte**
@@ -30,12 +30,12 @@ Version since 2025-02-01
 | binnen drei Tagen nach Verlautbarung des jeweiligen Wahlergebnisses | letzter Zeitpunkt der Ablehnung der Wahl durch die gewählte Mandatarin oder den gewählten Mandatar (§ 64 Abs. 1 HSWO 2014) |
 | binnen zwei Wochen ab Verlautbarung des jeweiligen Wahlergebnisses | – Möglichkeit des Einspruchs gegen die Wahl der Bundesvertretung (§ 56 Abs. 2 HSG 2014) – Möglichkeit von Einsprüchen gegen die Wahlen der Hochschulvertretungen und der Studienvertretungen (§ 57 Abs. 2 HSG 2014) |
 | 1. Juli 2025 | Beginn der neuen Funktionsperiode (§ 8 Abs. 2, § 15 Abs. 3 und § 26 Abs. 2 HSG 2014) |
-Version since 2025-02-01
+Version since 2025-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268119)
 
 ## § 3 Wahltage der Hochschülerinnen- und Hochschülerschaftswahlen 2025
 **Außerkrafttreten**
 § 3. Mit Verlautbarung der Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung über die Wahltage der Hochschülerinnen- und Hochschülerschaftswahlen 2025, BGBl. II Nr. 13/2025, tritt die Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung über die Wahltage der Hochschülerinnen- und Hochschülerschaftswahlen 2023, BGBl. II Nr. 32/2023, außer Kraft.
-Version since 2025-02-01
+Version since 2025-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268120)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

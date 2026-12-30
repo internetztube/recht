@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 284/2026. [in force today (official)](ht
 ## § 1 ImmoInvF-RHV
 **Verpflichtender Mindestinhalt**
 § 1. Ein Prospekt gemäß § 7 ImmoInvFG hat in seinem allgemeinen Hinweis auf den Charakter der Veranlagung sowie auf die damit verbundenen Risiken den Mindestinhalt gemäß der Anlage gut sichtbar aufzunehmen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280781)
 
 ## § 2 ImmoInvF-RHV
 **Schlussbestimmungen**
@@ -15,7 +15,7 @@ Version since 2026-10-01
 (2) Soweit auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2026 anzuwenden.
 (3) Diese Verordnung tritt mit 1. Oktober 2026 in Kraft. Der kursiv hervorgehobene Mindestinhalt gemäß Z 4 zweiter Satz der Anlage in der Fassung der Stammfassung, der im Prospekt nicht drucktechnisch hervorgehoben werden muss, tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
 (4) Die Risikohinweisverordnung, BGBl. II Nr. 596/2003, tritt mit Ablauf des 30. September 2026 außer Kraft.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280782)
 
 ## Anl. 1 ImmoInvF-RHV
 **Anlage**
@@ -27,7 +27,7 @@ Version since 2026-10-01
 - 5. Für Anteilinhaber, die am 31. Dezember 2026 Anteile an einem Immobilienfonds bei einer Depotbank auf ihren Namen hinterlegt haben, gilt für diese Anteile folgende Übergangsregelung: In den Kalenderjahren 2027 und 2028 können diese Anteile bis zu einem Gesamtbetrag von 20 000 Euro pro Kalenderjahr ohne Einhaltung der zwölfmonatigen Rückgabefrist zurückgegeben werden. In den Kalenderjahren 2029 und 2030 beträgt diese Grenze 10 000 Euro pro Kalenderjahr. Die Betragsgrenzen gelten je Anteilinhaber und Immobilienfonds insgesamt. Sie können auch bei einer Verteilung der Anteile auf mehrere Depots nicht mehrfach in Anspruch genommen werden. Der von der Rückgabe betroffene Anteilsbestand muss auch in diesen Fällen im Zeitpunkt der Rückgabeerklärung mindestens zwölf Monate durchgehend gehalten worden sein. Für den die jeweilige Betragsgrenze übersteigenden Teil ist zusätzlich die zwölfmonatige Rückgabefrist einzuhalten.
 - 6. Darüber hinaus kann die Rückgabe von Anteilscheinen bei Immobilienfonds zusätzlichen Beschränkungen unterliegen. Für Anteilinhaber kann dies bedeuten, dass Auszahlungen verzögert erfolgen, Rückgaben nur eingeschränkt möglich sind oder bestimmte Kosten anfallen. Solche Beschränkungen müssen in den Fondsbestimmungen festgelegt sein. Tritt eine entsprechende Maßnahme in Kraft, werden die Anteilinhaber darüber informiert.
 - 7. In außergewöhnlichen Situationen kann die Rücknahme von Anteilscheinen vorübergehend ausgesetzt werden, beispielsweise, bis Vermögenswerte des Fonds veräußert und die entsprechenden Verkaufserlöse eingegangen sind. Dies kann nach Maßgabe der Fondsbestimmungen bis zu zwei Jahre nach Vorlage des Anteilscheines zur Rücknahme dauern. Während einer vollständigen Aussetzung sind Rückgaben nicht möglich; bei einer Rücknahmebeschränkung sind sie nur im zugelassenen Umfang möglich. Diese Maßnahmen können auch Rückgaben betreffen, die bis zum 31. Dezember 2026 sonst grundsätzlich jederzeit möglich wären. Für die Dauer der Aktivierung eines Liquiditätsmanagement-Instruments gilt die Ausnahme von der zwölfmonatigen Rückgabefrist für Rückgaben innerhalb der in Z 5 genannten Betragsgrenzen nicht. Rückgaben richten sich dann nach den allgemeinen Rückgaberegeln und den Wirkungen des jeweils aktivierten Liquiditätsmanagement-Instruments.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280783)
 NOTE: in force only until 2026-12-31
 NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280785)
 

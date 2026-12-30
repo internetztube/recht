@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass das Statut der Wohlfahrtseinrichtungen der Bundeska
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 544/2003"
 source_id: "20003050"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003050"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

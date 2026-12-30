@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 93/2026. [in force today (official)](htt
 - 4. den Funkanlagen, die in unionsweit harmonisierten Frequenzbereichen betrieben werden dürfen im Sinne des § 5 sowie
 - 5. den Funkanlagen gemäß § 10 Z 9, 13, 40 und 43 der Frequenznutzungsverordnung 2013 (FNV 2013), BGBl. II Nr. 63/2014,
 erteilt.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277244)
 
 ## § 2 GenBV 2026
 **Funksendeanlagen für bestimmte Schnittstellen**
@@ -25,7 +25,7 @@ Version since 2026-04-16
 (3) Funkanlagen im Sinne dieser Bestimmung dürfen ausschließlich für den in der Spalte „Gerätekategorie“ der Tabelle 1 und Tabelle 2 der Anlage angegebenen Zweck betrieben werden.
 (4) Beim Betrieb sind die in den Funkschnittstellenbeschreibungen genannten Betriebsbeschränkungen und Auflagen einzuhalten.
 (5) Vor der erstmaligen Inbetriebnahme der in Tabelle 2 der Anlage angeführten Funkanlagen sowie vor deren erstmaliger Inbetriebnahme nach wesentlichen Änderungen hat eine Anzeige gemäß § 33 des Telekommunikationsgesetzes 2021 (TKG 2021), BGBl. I Nr. 190/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2025, zu erfolgen.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277245)
 
 ## § 3 GenBV 2026
 **Auf Binnenseen betriebene Funkstellen**
@@ -34,7 +34,7 @@ Version since 2026-04-16
 - 2. in dem Staat als zugelassen gelten, in welchem die Basisstationen errichtet und betrieben werden und
 - 3. an Bord von Schiffen errichtet und betrieben werden.
 (2) Funkanlagen im Sinne des Abs. 1 dürfen ausschließlich auf Binnenseen betrieben werden, welche sich nicht zur Gänze auf österreichischem Hoheitsgebiet befinden.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277246)
 
 ## § 4 GenBV 2026
 **Funkanlagen in geschlossenen metallischen Behältern sowie funktechnisch geschirmten Räumen**
@@ -43,19 +43,19 @@ Version since 2026-04-16
 - 2. vor Ablauf des 19. Juli 2009 erstmals in Betrieb genommen wurden und ausschließlich innerhalb von Behältern betrieben werden, die elektromagnetische Ausstrahlungen soweit unterdrücken, dass die Anforderungen der Elektromagnetischen Verträglichkeitsverordnung 1995, BGBl. Nr. 52/1995, in der Fassung der Verordnung BGBl. Nr. 4/1996, erfüllt werden,
 - 3. nach Ablauf des 19. Juli 2009, aber noch vor dem 1. November 2009, erstmals in Betrieb genommen wurden und ausschließlich innerhalb von Behältern betrieben werden, die elektromagnetische Ausstrahlungen soweit unterdrücken, dass die Anforderungen der Elektromagnetischen Verträglichkeitsverordnung 2006, BGBl. II Nr. 529/2006, erfüllt werden, oder
 - 4. innerhalb von funktechnisch geschirmten Räumen betrieben werden, sofern die außerhalb dieser Räume gemessenen Werte unterhalb jener Werte liegen, die in der Empfehlung ECC/REC/74-01 des Electronic Communications Committee der Europäischen Konferenz der Verwaltungen für Post und Telekommunikation (CEPT), festgelegt wurden.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277247)
 
 ## § 5 GenBV 2026
 **Funkanlagen, die in unionsweit harmonisierten Frequenzbereichen betrieben werden dürfen**
 § 5. (1) Funkanlagen im Sinne des § 1 Z 4 sind solche, die in unionsweit harmonisierten Frequenzbereichen betrieben, in der Europäischen Union uneingeschränkt in Betrieb genommen und genutzt werden dürfen und deren funktechnische Eigenschaften durch die Benutzerin oder den Benutzer nicht verändert werden können.
 (2) Der Betrieb von Funkempfangsanlagen, die keine Funksender umfassen, ist ausschließlich zum Empfang von Funkkommunikation gestattet, zu deren Empfang der Betreiber berechtigt ist.
 (3) Die Verbindung, insbesondere zwischen Rundfunkempfangseinrichtungen und einem Kabel-TV-Netz, hat mit geschirmten Anschlusskabeln zu erfolgen, sodass die für Rundfunkempfangseinrichtungen und Kabel-TV-Netze geltenden unionsrechtlichen Normen eingehalten werden.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277248)
 
 ## § 6 GenBV 2026
 **Verweisungen auf andere Rechtsvorschriften**
 § 6. Verweist diese Verordnung auf andere Verordnungen, so sind diese – soweit nicht ausdrücklich anderes angeordnet wird – in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277249)
 
 ## § 7 GenBV 2026
 **Verhaltensvorschriften**
@@ -65,17 +65,17 @@ Version since 2026-04-16
   - 2. Angaben über den Verwendungszweck der Funkanlage;
   - 3. Angaben über die Funktionsweise der Funkanlage.
 (3) Beim Betrieb von generell bewilligten Funkanlagen muss mit Beeinträchtigungen durch andere bewilligte Funkanlagen gerechnet werden.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277250)
 
 ## § 8 GenBV 2026
 **Verlautbarungen**
 § 8. Das Fernmeldebüro hat die FunkschnittstellenBeschreibungen (FSB) der mit dieser Verordnung generell bewilligten Funkanlagen auf seiner Homepage zu veröffentlichen sowie während der Amtsstunden in seinen Räumlichkeiten zur Einsicht bereitzuhalten.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277251)
 
 ## § 9 GenBV 2026
 **In- und Außerkrafttreten**
 § 9. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie, mit der generelle Bewilligungen erteilt werden, BGBl. II Nr. 64/2014, in der Fassung BGBl. II Nr. 61/2023, außer Kraft.
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277252)
 
 ## Anl. 1 GenBV 2026
 **Anlage**
@@ -173,7 +173,7 @@ Version since 2026-04-16
 | FSB-RR088 | Punkt-zu-Punkt Duplex Richtfunkverbindungen | 07.01.2026 |
 | FSB-RU014 | Notfunksender (PLB) | 07.01.2026 |
 | FSB-RU025 | Aircraft Earth Station | 07.01.2026 |
-Version since 2026-04-16
+Version since 2026-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277253)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

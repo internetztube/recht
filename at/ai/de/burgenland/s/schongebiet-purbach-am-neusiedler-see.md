@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 44/2011. [in force today (official)](https:
 **§ 1**
 **Bezeichnung als Grundwasserschongebiet**
 Zum Schutz der in der Stadtgemeinde Purbach am Neusiedler See bestehenden Brunnenanlagen des Wasserleitungsverbandes Nördliches Burgenland sowie zur Sicherung der Grundwasservorkommen zur Trink- und Nutzwasserversorgung im Verbandsbereich wird in der Stadtgemeinde Purbach am Neusiedler See und in der Gemeinde Breitenbrunn am Neusiedler See das in den im § 2 dieser Verordnung bezeichneten Anlagen dargestellte Grundwasserschongebiet, im Folgenden kurz als Schongebiet bezeichnet, bestimmt.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012177)
 
 ## § 2 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 2**
 **Geltungsbereich**
 (1) Das Schongebiet erstreckt sich über Teile der KG Purbach am Neusiedlersee, Stadtgemeinde Purbach am Neusiedler See, und der KG Breitenbrunn, Gemeinde Breitenbrunn am Neusiedler See. In der Anlage 1 dieser Verordnung sind die Außengrenzen des Schongebiets durch eine Übersichtskarte im Maßstab 1 : 25 000 dargestellt. Die parzellenscharfe Abgrenzung des Schongebiets ist im als Anlage 2 bezeichneten Lageplan, bestehend aus dem Detaillageplan Schongebiet Purbach Südwest, dem Detaillageplan Schongebiet Purbach Mitte und dem Detaillageplan Schongebiet Purbach Nordost, dieser Verordnung im Maßstab 1 : 2 500 dargestellt. Die Größe des Schongebiets beträgt 25,645 km2.
 (2) Soweit im räumlichen Geltungsbereich gemäß Abs. 1 strengere Anordnungen gemäß § 34 Abs. 1 WRG 1959 mit Bescheid getroffen wurden oder werden (Brunnenschutzgebiete), gehen diese Anordnungen den Bestimmungen dieser Schongebietsverordnung vor.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012178)
 
 ## § 3 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 3**
@@ -42,7 +42,7 @@ in medienbeständigen und dicht verschließbaren Stahl- oder Kunststoffbehälter
 - 12. die Errichtung oder die wesentliche Abänderung von Anlagen zur Lagerung von Jauche, Gülle oder Festmist sowie die Anlage von Felddüngerlagerstätten;
 - 13. die Erweiterung und Errichtung von Inertabfall- und Bodenaushubdeponien gemäß Deponieverordnung 2008, BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 178/2010;
 - 14. die Errichtung oder wesentliche Änderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 10 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 10 625 Mastgeflügelplätze, 350 Mastschweineplätze oder 112 Sauenplätze vorgesehen hat.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012179)
 
 ## § 4 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 4**
@@ -53,7 +53,7 @@ Im Schongebiet (§ 2) unterliegen folgende Maßnahmen unter Vorlage von Plänen 
 - 3. die Durchführung von Großveranstaltungen außerhalb von Gebäuden jeglicher Art mit mehr als 2 000 zu erwartenden Besuchern oder besonderem Gefährdungspotential, wie zB Motorsportveranstaltungen oder Sandgrubenrennen;
 - 4. die Errichtung von Folienhäusern zum Gemüseanbau;
 - 5. die Errichtung von Folientunnel.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012180)
 
 ## § 5 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 5**
@@ -66,20 +66,20 @@ Im Schongebiet (§ 2) sind nachstehende Maßnahmen unzulässig:
 - 5. die Ausbringung von stickstoffhältigen Auftaumitteln auf Verkehrsflächen, Parkflächen oder sonstigen befestigten Betriebsarealen, sofern die auf den genannten Flächen anfallenden Wässer nicht in einen Vorfluter oder in eine öffentliche Kanalisation eingeleitet werden;
 - 6. die Errichtung oder wesentliche Abänderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 40 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 42 500 Mastgeflügelplätze, 1 400 Mastschweineplätze oder 450 Sauenplätze vorgesehen hat;
 - 7. die Aufbereitung, Lagerung oder Verwendung von radioaktiven Stoffen.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012181)
 
 ## § 6 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 6**
 **Strafbestimmungen**
 Übertretungen der §§ 3, 4 und 5 dieser Verordnung werden gemäß § 137 Abs. 1 Z 15 und Abs. 3 Z 4 WRG 1959 bestraft.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012182)
 
 ## § 7 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 7**
 **Schlussbestimmungen**
 (1) Die Verordnung tritt mit dem der Verlautbarung folgenden Tag in Kraft.
 (2) Die in § 2 Abs. 1 genannten Anlagen 1 und 2 bilden einen wesentlichen Bestandteil dieser Verordnung und werden gemäß § 6 des Bgld. Verlautbarungsgesetzes 1990 verlautbart. Sie sind während der Dauer der Wirksamkeit dieser Verordnung bei den Gemeindeämtern Purbach am Neusiedler See und Breitenbrunn am Neusiedler See, bei der Bezirkshauptmannschaft Eisenstadt-Umgebung sowie bei der für die Vollziehung des WRG 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung sind die Anlagen 1 und 2 auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
-Version since 2011-06-17
+Version since 2011-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012183)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

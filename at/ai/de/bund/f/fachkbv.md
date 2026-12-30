@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 37/2007. [in force today (official)](htt
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Beurteilung der erforderlichen Fachkunde bei der Zulassung von Umweltgutachtern und bei der Aufsicht über Umweltgutachter.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086452)
 
 ## § 2 FachKBV
 **Ziel**
 § 2. Diese Verordnung legt nähere Bestimmungen für die Beurteilung der erforderlichen Fachkunde bei der Zulassung von Umweltgutachtern und der Aufsicht über Umweltgutachter insbesondere hinsichtlich der gemäß §§ 2, 3 iVm § 9 UMG vorzulegenden Dokumentation und Unterlagen, hinsichtlich der gemäß § 4 UMG zu überprüfenden organisatorischen Strukturen und praktischen Fähigkeiten, hinsichtlich der gemäß §§ 4 und 9 UMG vorgesehenen Beurteilung der allgemeinen und sektoriellen Fachkunde im Rahmen von mündlichen Prüfungen sowie der sonstigen Anforderungen für eine Beurteilung der Fachkunde bei der Zulassung und Aufsicht fest.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086453)
 
 ## § 3 FachKBV
 **Office Audit**
@@ -32,7 +32,7 @@ Version since 2007-02-21
 - 8. bei der wiederkehrenden Aufsicht ist zusätzlich die Qualität der Begutachtungen insbesondere anhand der im Überwachungszeitraum durchgeführten Begutachtungsfälle nachzuweisen;
 - 9. bei der wiederkehrenden Aufsicht sind Nachweise bezüglich der Aufrechterhaltung der Qualifikation in den letzten 24 Monaten in Form einer Dokumentation von einschlägigen Tätigkeiten in der Begutachtung und Auditierung sowie von einschlägigen Schulungen vorzulegen.
 (2) Zur Überprüfung und Beurteilung gemäß § 4 UMG gilt für Umwelteinzelgutachter der Abs. 1 Z 2 und 5 bis 9 sinngemäß.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179587)
 
 ## § 4 FachKBV
 **Witness Audit**
@@ -42,12 +42,12 @@ Version since 2016-02-03 (BGBl. II Nr. 35/2016)
 - 3. Überprüfung der Qualität der Begutachtungen insbesondere anhand der hiefür erforderlichen Dokumente und
 - 4. Überprüfung der Einhaltung der umweltrelevanten Rechtsvorschriften.
 (2) Der Zulassungsstelle sind zwei Wochen vor Durchführung der Überwachungsmaßnahme der Auditplan und weitere für die Begutachtung relevante Dokumente vorzulegen.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179588)
 
 ## § 5 FachKBV
 **Aufsicht**
 § 5. Die Ausübung der Tätigkeit der Umweltgutachter unterliegt der Aufsicht der Zulassungsstelle gemäß Art. 23 und Art. 24 EMAS-V.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179589)
 
 ## § 6 FachKBV
 **2. Abschnitt**
@@ -56,12 +56,12 @@ Version since 2016-02-03 (BGBl. II Nr. 35/2016)
 § 6. Der Zulassungsstelle ist ein schriftlicher Antrag auf Zulassung zur Prüfung zu übermitteln. Zur Prüfung
 - a) der grundlegenden Fachkenntnisse gemäß § 4 Abs. 1 Z 3 UMG ist zuzulassen, wer zumindest die Voraussetzungen für die Zulassung als Teammitglied gemäß § 3 Abs. 2 bis 5 UMG erfüllt,
 - b) der sektoriellen Fachkenntnisse ist zuzulassen, wer als Umwelteinzelgutachter oder als Mitglied einer Umweltgutachterorganisation, als leitender Umweltgutachter oder als Teammitglied zugelassen ist. Das diesbezügliche Ansuchen hat Angaben über den beantragten NACE Code bzw. die beantragten NACE Codes (Gruppengliederung) zu enthalten. Die Zulassungsstelle kann Unterlagen zum Nachweis der vorhandenen fachlichen Qualifikation im angesuchten Bereich verlangen.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179590)
 
 ## § 7 FachKBV
 **Prüfungstermin**
 § 7. Auf Grund von Anträgen zur Prüfung sind nach Bedarf Prüfungstermine festzusetzen, jedoch mindestens einmal jährlich. Die Prüfungskandidaten werden von der Zulassungsstelle mindestens zwölf Wochen im Vorhinein vom Prüfungstermin in Kenntnis gesetzt. Der Antrag auf Zulassung zur Prüfung hat mindestens sechs Wochen vor dem festgesetzten Prüfungstermin zu erfolgen.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086458)
 
 ## § 8 FachKBV
 **Prüfungskommission**
@@ -69,7 +69,7 @@ Version since 2007-02-21
 (2) Die Prüfungskommission der sektoriellen Fachkenntnisse setzt sich aus einem/r Vorsitzenden und zumindest aus einem/r weiteren PrüfungskommissärIn zu den in § 9 Abs. 3 angeführten Bereichen zusammen.
 (3) Der/die Vorsitzende der Prüfungskommission wird von der Zulassungsstelle bestellt.
 (4) Die PrüfungskommissärInnen sind aus der gemäß § 4 UMG Abs. 2 zu führenden Sachverständigenliste zu wählen und zu bestellen.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086459)
 
 ## § 9 FachKBV
 **Prüfungsinhalt**
@@ -112,12 +112,12 @@ Version since 2007-02-21
 - 3. Kenntnis und Überblick über umweltbezogene technische Aspekte in dem beantragten Sektor bzw. den beantragten Sektoren;
 - 4. Kenntnis der Begutachtung von Informationen (Umwelterklärung) in dem beantragten Sektor bzw. den beantragten Sektoren und
 - 5. Kenntnisse der einschlägigen branchenspezifischen Referenzdokumente.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179591)
 
 ## § 10 FachKBV
 **Prüfungsverlauf**
 § 10. Die Prüfungen sind mündlich und in deutscher Sprache abzulegen. Die Prüfungen sind öffentlich.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086461)
 
 ## § 11 FachKBV
 **Prüfung der allgemeinen Fachkenntnisse**
@@ -126,23 +126,23 @@ Version since 2007-02-21
 (3) Eine Prüfung gilt als bestanden, wenn sämtliche Teilbereiche mit „bestanden“ beurteilt worden sind. Bei Nichtbestehen einzelner Teilbereiche der Prüfung sind nur diese zu wiederholen.
 (4) Die Ergebnisse der Prüfung sind dem/r Prüfungskandidaten/In von dem/r Vorsitzenden in Anwesenheit der Mitglieder der Prüfungskommission im Anschluss an die Prüfung bekannt zu geben.
 (5) Eine nicht bestandene Prüfung kann zweimal wiederholt werden. Die Wiederholung einer Prüfung kann frühestens einen Monat danach erfolgen.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179592)
 
 ## § 12 FachKBV
 **Zeugnis**
 § 12. (1) Über die bestandene Prüfung ist ein Zeugnis auszustellen, das die Beurteilung des Prüfungsergebnisses zu enthalten hat.
 (2) Das Original des Zeugnisses ist dem Prüfling spätestens zwei Wochen nach der Prüfung auszuhändigen.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086463)
 
 ## § 13 FachKBV
 **Prüfung der sektoriellen Fachkenntnisse**
 § 13. Die Dauer der Prüfung der sektoriellen Fachkenntnisse ist vom beantragten sektoriellen Zulassungsumfang abhängig. Die Dauer der Prüfung der sektoriellen Fachkenntnisse soll mindestens 60 Minuten betragen.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086464)
 
 ## § 14 FachKBV
 **Gebühren**
 § 14. Der Antragsteller hat für die zur Prüfung herangezogenen Mitglieder der Prüfungskommission, sofern es sich dabei um amtliche Sachverständige handelt, Gebühren gemäß der Bundes-Kommissionsgebührenverordnung, BGBl. II Nr. 262/2007, in der Fassung der Verordnung BGBl. II Nr. 403/2013 zu entrichten. Die Gebühren der PrüfungskomissärInnen, die nicht amtliche Sachverständige sind, sind vom Antragsteller zu tragen.
-Version since 2016-02-03 (BGBl. II Nr. 35/2016)
+Version since 2016-02-03 (BGBl. II Nr. 35/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179593)
 
 ## § 15 FachKBV
 **3. Abschnitt**
@@ -150,7 +150,7 @@ Version since 2016-02-03 (BGBl. II Nr. 35/2016)
 **In-Kraft-Treten**
 § 15. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Fachkundebeurteilungsverordnung – FachKBV, BGBl. Nr. 549/1996 außer Kraft.
 (2) Die in dieser Verordnung verwendeten Bezeichnungen sind geschlechtsneutral.
-Version since 2007-02-21
+Version since 2007-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086467)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

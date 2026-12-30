@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass ein Ausdruck im zweiten Satz des § 23 Abs. 2 Güte
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 27/2003"
 source_id: "20002723"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002723"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

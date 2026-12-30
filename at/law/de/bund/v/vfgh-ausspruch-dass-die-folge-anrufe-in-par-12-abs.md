@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Folge „Anrufe,“ in § 12 Abs. 3 des Wertpap
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 39/2008"
 source_id: "20005669"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005669"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

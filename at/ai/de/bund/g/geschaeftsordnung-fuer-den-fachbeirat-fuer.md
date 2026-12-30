@@ -7,36 +7,36 @@ Ordinance, first published BGBl. II Nr. 393/2022. [in force today (official)](ht
 **Allgemeine Vorschriften**
 **Mitglieder**
 § 1. Der Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen (kurz: „Fachbeirat Netzsicherheit“) besteht aus dem Geschäftsführer der RTR-GmbH, Fachbereich Telekommunikation und Post, als Vorsitzenden (§ 45 Abs. 11 Satz 1 TKG 2021) sowie den gemäß § 45 Abs. 9 TKG 2021 von der Bundesregierung bestellten zwölf Mitgliedern.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247705)
 
 ## § 2 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Amtsperiode**
 § 2. Die Mitglieder sind für eine Funktionsperiode von vier Jahren bestellt. Die Funktionsperiode endet durch Zeitablauf, durch eine Enthebung durch die Bundesregierung gemäß § 45 Abs. 9 TKG 2021 oder durch Tod.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247706)
 
 ## § 3 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Unabhängigkeit**
 § 3. Der Vorsitzende und die Mitglieder des Fachbeirats Netzsicherheit sind in ihrer Tätigkeit für den Fachbeirat nach Art. 20 Abs. 2 Z 1 B-VG weisungsfrei.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247707)
 
 ## § 4 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Amtsverschwiegenheit und Transparenz**
 § 4. (1) Der Vorsitzende und die Mitglieder des Fachbeirats Netzsicherheit sind in ihrer Tätigkeit für den Fachbeirat gemäß Art. 20 Abs. 3 B-VG zur Wahrung der Amtsverschwiegenheit verpflichtet.
 (2) Entscheidungen des Fachbeirats Netzsicherheit von grundsätzlicher Bedeutung sind unter Berücksichtigung des Datenschutzes in anonymisierter Form sowie unter Wahrung von Geschäftsgeheimnissen in geeigneter Weise zu veröffentlichen.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247708)
 
 ## § 5 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Befangenheit**
 § 5. (1) Erachtet sich ein Mitglied gemäß § 45 Abs. 10 TKG 2021 oder im Sinne des § 7 des allgemeinen Verwaltungsverfahrensgesetzes 1991 für befangen, hat es dies dem Vorsitzenden unverzüglich mitzuteilen. Erachtet sich der Vorsitzende für befangen, hat er dies jenem Mitglied, das von der Bundesregierung auf Vorschlag des Bundesministers für Finanzen bestellt wurde, unverzüglich mitzuteilen.
 (2) Sofern Gründe vorliegen, die geeignet sind, die Unbefangenheit eines Mitgliedes in Zweifel zu ziehen, entscheidet über das Vorliegen einer Befangenheit der Fachbeirat, wobei dem betroffenen Mitglied kein Stimmrecht zukommt.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247709)
 
 ## § 6 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **2. Abschnitt**
 **Organisation des Fachbeirats**
 **Sitz**
 § 6. Der Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen ist bei der Rundfunk und Telekom Regulierungs-GmbH angesiedelt.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247710)
 
 ## § 7 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Aufgaben**
@@ -45,13 +45,13 @@ Version since 2022-10-22
 - 2. die Erstellung von Gutachten in Verfahren zur Einstufung eines Herstellers von Netzkomponenten (Hardware und Software) als Hochrisikolieferant im Sinne des § 45 Abs. 4 TKG 2021.
 (2) Zur Erfüllung der in Abs. 1 Z 1 genannten Aufgabe hat der Fachbeirat insbesondere die sicherheitstechnologische Entwicklung von Komponenten von Netzen für elektronische Kommunikation oder für Dienstleistungen für solche Netze in- und außerhalb der Europäischen Union laufend zu beobachten. Hierzu kann der Fachbeirat auch Studien in Auftrag geben oder entsprechendes Datenmaterial besorgen. Der Fachbeirat hat über seine Wahrnehmungen dem Bundesminister für Finanzen regelmäßig, jedoch mindestens einmal im Jahr zu berichten („Wahrnehmungsbericht“).
 (3) Für die Erstellung eines Gutachtens gemäß Abs. 1 Z 2 hat der Fachbeirat auch die Einhaltung allgemeiner rechtsstaatlicher Standards in den beobachteten Drittstaaten sowie die technischen und wirtschaftlichen Auswirkungen auf die in Österreich bestehenden Netze für elektronische Kommunikation und deren Betreiber bei seiner Einschätzung zu berücksichtigen.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247711)
 
 ## § 8 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Vorsitz**
 § 8. (1) Der Geschäftsführer der RTR-GmbH führt gemäß § 45 Abs. 11 TKG 2021 den Vorsitz im Fachbeirat Netzsicherheit.
 (2) Im Falle seiner Verhinderung wird der Vorsitzende von jenem Mitglied des Fachbeirates vertreten, das von der Bundesregierung auf Vorschlag des Bundesministers für Finanzen bestellt wurde. Ist auch dieses Mitglied verhindert, übernimmt das an Lebensjahren älteste Mitglied den Vorsitz.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247712)
 
 ## § 9 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Geschäftsführung**
@@ -63,7 +63,7 @@ Version since 2022-10-22
 - 3. die Durchführung des erforderlichen Schriftverkehrs;
 - 4. die Ausfertigung der Beschlüsse, Gutachten und Wahrnehmungsberichte;
 - 5. die Wahrnehmung sonstiger sich aus dieser Geschäftsordnung ergebender Aufgaben.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247713)
 
 ## § 10 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **3. Abschnitt**
@@ -74,7 +74,7 @@ Version since 2022-10-22
 (3) Die Sitzungen sind bei Bedarf anzuberaumen, jedoch mindestens zwei Mal pro Kalenderjahr.
 (4) Auf gemeinsamen Antrag von mindestens drei Mitgliedern des Fachbeirats Netzsicherheit hat der Vorsitzende eine Sitzung anzuberaumen.
 (5) Die Sitzungen des Fachbeirats Netzsicherheit sind nicht öffentlich.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247714)
 
 ## § 11 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Teilnahme an den Sitzungen**
@@ -83,7 +83,7 @@ Version since 2022-10-22
 (3) Der Fachbeirat Netzsicherheit kann beschließen, Auskunftspersonen beizuziehen (§ 45 Abs. 12 TKG 2021) und in seine Sitzungen einzuladen. In diesem Fall sind die Auskunftspersonen und allfällige sonstige Beteiligte so rechtzeitig zur Verhandlung einzuladen, dass ihnen tunlichst eine achttägige Frist zur Vorbereitung zur Verfügung steht.
 (4) Sofern es für die Erfüllung einzelner Aufgaben des Fachbeirates Netzsicherheit zweckmäßig erscheint, kann der Fachbeirat Netzsicherheit mit Beschluss auch Arbeitsausschüsse einrichten. Die Mitglieder dieser Ausschüsse sind aus dem in § 1 genannten Personenkreis zu bestimmen. Jedem Mitglied des Fachbeirates Netzsicherheit steht es frei, an Sitzungen der Arbeitsausschüsse teilzunehmen.
 (5) Die Teilnahme an den Sitzungen ist im Protokoll festgehalten, wobei die Anwesenheitsliste einen Teil des Sitzungsprotokolls bildet und diesem anzufügen ist.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247715)
 
 ## § 12 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Sitzungsführung; Beschlüsse**
@@ -94,14 +94,14 @@ Version since 2022-10-22
 (5) Beratungen und Beschlussfassungen im Umlaufweg oder mittels Telekommunikationsanlagen sind zulässig (§ 45 Abs. 11 TKG 2021).
 (6) Beschlüsse dürfen nur über Angelegenheiten gefasst werden, die auf der Tagesordnung stehen. Angelegenheiten, die nicht auf der Tagesordnung stehen, können in der Sitzung auf die Tagesordnung gesetzt werden, wenn die Mehrheit der anwesenden Mitglieder des Fachbeirats zustimmt.
 (7) Die Behandlung des jeweiligen Punktes der Tagesordnung hat mit dem Vortrag des Vorsitzenden oder des mit der Vorbereitung des Tagesordnungspunktes beauftragten Mitarbeiters der Geschäftsstelle zu beginnen.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247716)
 
 ## § 13 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Protokolle**
 § 13. (1) Über die Sitzungen und Beratungen ist ein Resümeeprotokoll zu führen.
 (2) Jedes Mitglied kann seine Darlegungen in schriftlicher Form vorlegen und anregen, dass diese dem Protokoll angeschlossen werden.
 (3) Das Protokoll ist jedem Mitglied zu übermitteln. Jedes Mitglied kann bis zur Beschlussfassung über das Protokoll Einwendungen erheben. Über die Einwendungen hat der Fachbeirat Netzsicherheit gemäß § 12 zu entscheiden.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247717)
 
 ## § 14 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Aufgaben des Vorsitzenden**
@@ -111,27 +111,27 @@ Version since 2022-10-22
 - 3. die Unterfertigung sämtlicher Beschlüsse, der Gutachten und der Wahrnehmungsberichte gemäß § 45 Abs. 8 TKG 2021;
 - 4. die Unterfertigung der Sitzungsprotokolle;
 - 5. die Vertretung des Fachbeirats Netzsicherheit nach außen.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247718)
 
 ## § 15 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **4. Abschnitt**
 **Kostentragung und Sitzungsgelder**
 § 15. Die Finanzierung der für die Tätigkeiten des Fachbeirats für Sicherheit in elektronischen Kommunikationsnetzen anfallenden Kosten trägt gemäß § 45 Abs. 12 TKG 2021 das Bundesministerium für Finanzen. Die RTR-GmbH hat zum Zweck dieses Kostenersatzes dem Bundesminister für Finanzen jährlich bis zum 30. April des Folgejahres über die angefallenen Kosten zu berichten.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247719)
 
 ## § 16 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 § 16. Die Mitglieder des Fachbeirats für Sicherheit in elektronischen Kommunikationsnetzen haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie ein Sitzungsgeld (§ 45 Abs. 12 TKG 2021). Jedem Mitglied dieses Fachbeirats gebührt an einem Tag für die Teilnahme an Sitzungen ein Sitzungsgeld von 80 Euro für jede angefangene halbe Stunde. Das Sitzungsgeld beträgt jedoch mindestens 320 Euro. Die Sitzungsgelder sind vierteljährlich von der Geschäftsstelle anzuweisen.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247720)
 
 ## § 17 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Schlussbestimmungen**
 § 17. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247721)
 
 ## § 18 Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen Kommunikationsnetzen
 **Inkrafttreten**
 § 18. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-10-22
+Version since 2022-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247722)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

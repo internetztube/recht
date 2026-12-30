@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Punkt 13 Abs. 4 der Krankenordnung der Versicherung
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 364/2000"
 source_id: "20000984"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000984"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

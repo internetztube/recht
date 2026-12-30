@@ -5,25 +5,25 @@ Ordinance, first published BGBl. II Nr. 311/2023. [in force today (official)](ht
 ## § 1 BEV-GA-V 2023
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für Bedienstete im Bundesamt für Eich- und Vermessungswesen, die aufgrund des Vertragsbedienstetengesetzes 1948 oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind oder für die gemäß Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256390)
 
 ## § 2 BEV-GA-V 2023
 **Ziel der Grundausbildung**
 § 2. Das Bundesamt für Eich- und Vermessungswesen bekennt sich zu einer an seinen strategischen Zielen orientierten und individuell auf die jeweilige Verwendung abgestimmten Ausbildung seiner Bediensteten. Ziel der Grundausbildung ist es, den Bediensteten Grund- und Übersichtskenntnisse sowie fachliche, soziale und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, die Besonderheiten des Dienstes im Bundesamt für Eich- und Vermessungswesen und Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256391)
 
 ## § 3 BEV-GA-V 2023
 **Ausbildungsleitung, Lehrbeauftragte und Mentoring**
 § 3. (1) Ausbildungsleiterin oder Ausbildungsleiter ist jene Person, die nach der Geschäftseinteilung des Bundesamtes für Eich- und Vermessungswesen für die Ausbildung zuständig ist.
 (2) Als Vortragende (Lehrbeauftragte) sind entsprechend qualifizierte Bedienstete des Bundesamtes für Eich- und Vermessungswesen bzw. qualifizierte externe Vortragende heranzuziehen.
 (3) Für die Dauer der Grundausbildung wird den Bediensteten von der Ausbildungsleitung unter Mitwirkung der Führungskraft eine geeignete Mentorin oder ein geeigneter Mentor für die Begleitung, Unterstützung und praktische Hilfe zur Seite gestellt. Die Ausübung der Funktion erfolgt freiwillig.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256392)
 
 ## § 4 BEV-GA-V 2023
 **Ausbildungsformen**
 § 4. (1) Die Grundausbildung bzw. Teile davon können in Form von Seminaren, Lehrgängen, Hospitation, Rotationsarbeitsplätzen, Traineeprogrammen, Hausarbeiten, Projektarbeiten, e-learning/mobile Learning, Selbststudium, Schulungen am Arbeitsplatz, praktischer Verwendung oder anderen geeigneten Formen gestaltet werden, welche einer stetigen Evaluierung zu unterziehen sind.
 (2) Der Umfang von Seminaren wird in Unterrichtseinheiten festgelegt. Eine Unterrichtseinheit (UE) erstreckt sich über die Dauer von 50 Minuten.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256393)
 
 ## § 5 BEV-GA-V 2023
 **Aufbau der Grundausbildung**
@@ -32,7 +32,7 @@ Version since 2023-10-20
 - 2. der theoretischen Ausbildung und
 - 3. der praktischen Verwendung (Ausbildungsturnus).
 (2) Die Grundausbildung erfolgt auf Grund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen in den einzelnen Organisationseinheiten teilweise getrennt.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256394)
 
 ## § 6 BEV-GA-V 2023
 **Basisausbildung**
@@ -41,7 +41,7 @@ Version since 2023-10-20
 - 2. die Einschulung in EDV-Anwendungen und
 - 3. Grundlagen in den Bereichen Dienst- und Besoldungsrecht, Dienstethos und sprachlich sensibilisierte Kommunikation.
 (2) Die Basisausbildung hat der theoretischen Ausbildung und dem Ausbildungsturnus grundsätzlich voranzugehen und erfolgt durch die Verwendung am Stammarbeitsplatz. Die Basisausbildung soll möglichst innerhalb von sechs Monaten nach Dienstantritt abgeschlossen sein.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256395)
 
 ## § 7 BEV-GA-V 2023
 **Theoretische Ausbildung**
@@ -71,7 +71,7 @@ Version since 2023-10-20
 | Individuelle Schwerpunktausbildung | 28 |
 | Gesamt | 92 |
 (6) Die einzelnen Module der individuellen Schwerpunktausbildung werden gemäß der in § 2 formulierten Zielsetzung für jede auszubildende Person anhand der Anforderungen des konkreten Arbeitsplatzes im Ausbildungsplan individuell festgelegt. Die Module umfassen vorwiegend Seminare (mit oder ohne Prüfung), welche vom Bundesamt für Eich- und Vermessungswesen, der Verwaltungsakademie des Bundes oder in begründeten Ausnahmefällen einem externen Bildungsanbieter durchgeführt werden.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256396)
 
 ## § 8 BEV-GA-V 2023
 **Praktische Verwendung (Ausbildungsturnus)**
@@ -79,7 +79,7 @@ Version since 2023-10-20
 (2) Der vertiefende Ausbildungsturnus (Fachturnus) stellt einen Schwerpunkt der Grundausbildung für Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1/v1 und A2/v2 dar. Diese sind im Rahmen eines individuellen Rotationsprogramms, das Bestandteil des jeweiligen Ausbildungsplanes ist, nach Maßgabe ihrer Fähigkeiten und Neigungen sowie der Bedürfnisse ihrer Verwendung anderen Organisationseinheiten des Bundesamtes für Eich- und Vermessungswesen oder einer vergleichbaren Einrichtung zur Ausbildung zuzuteilen. Der vertiefende Ausbildungsturnus hat über einen Zeitraum von mindestens einer Woche auf mindestens einem vom Stammarbeitsplatz verschiedenen Arbeitsplatz (Rotationsarbeitsplatz) zu erfolgen. Die Anzahl und Dauer der Rotationsarbeitsplätze richtet sich nach den Erfordernissen des konkreten Arbeitsplatzes.
 (3) Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3/v3 und A4/v4 können abhängig von den Anforderungen an den Arbeitsplatz und nach Maßgabe der organisatorischen Möglichkeiten einem Rotationsarbeitsplatz zugeteilt werden.
 (4) Der vertiefende Ausbildungsturnus kann ganz oder teilweise als Projektarbeit ausgestaltet werden, sofern dies von der Führungskraft befürwortet und von der Ausbildungsleitung genehmigt wird. Die Beurteilung, ob und in welchem Ausmaß die Projektarbeit auf den vertiefenden Ausbildungsturnus angerechnet werden kann, erfolgt durch ein Mitglied der Prüfungskommission.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256397)
 
 ## § 9 BEV-GA-V 2023
 **Ausbildungsplan**
@@ -94,7 +94,7 @@ Version since 2023-10-20
 (4) Bei Wechsel des Arbeitsplatzes oder bei längeren Abwesenheiten vom Dienst (z. B. Karenzurlaub, längerer Krankenstand) ist von der Ausbildungsleitung eine entsprechende Anpassung des Ausbildungsplans vorzunehmen.
 (5) Mit der Kenntnisnahme des Ausbildungsplanes gilt die auszubildende Person als der Grundausbildung zugewiesen.
 (6) Bedienstete, die eine höhere Verwendung anstreben und alle sonstigen Voraussetzungen – außer der Grundausbildung – für die Überstellung in die höhere Verwendungs- oder Entlohnungsgruppe erfüllen, können nach Maßgabe freier Ausbildungskapazitäten auf ihren Wunsch der höherwertigen Grundausbildung zugewiesen werden.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256398)
 
 ## § 10 BEV-GA-V 2023
 **Prüfungsordnung**
@@ -105,7 +105,7 @@ Version since 2023-10-20
 (5) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die zweite Wiederholungsprüfung ist jedenfalls vor einem Prüfungssenat abzuhalten. Die Ausbildungsleitung hat zu gewährleisten, dass jede nicht bestandene Teilprüfung innerhalb von sechs Monaten wiederholt werden kann.
 (6) Absolvierte Module sind durch Vorlage entsprechender Nachweise wie Teilnahme- oder Prüfungsbestätigungen zu belegen.
 (7) Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Teilprüfungen der Dienstprüfung zu bezeichnen und die jeweilige Beurteilung festzuhalten sowie die weiteren Bestandteile des individuellen Ausbildungsplans anzuführen. Das Original des Zeugnisses ist der auszubildenden Person auszuhändigen. Eine Kopie des Zeugnisses ist im Personalakt abzulegen.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256399)
 
 ## § 11 BEV-GA-V 2023
 **Prüfungskommission**
@@ -113,19 +113,19 @@ Version since 2023-10-20
 (2) Die oder der Vorsitzende sowie zwei Stellvertreter und die übrigen Mitglieder der Prüfungskommission sind für die Dauer von fünf Jahren zu bestellen. Bei Ausscheiden oder bei Bedarf an weiteren Mitgliedern kann die Prüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (3) Die Zugehörigkeit zur Prüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes, mit der rechtskräftigen Verhängung einer Disziplinarstrafe oder mit Zurücklegen der Funktion. Sie ruht während der Dauer einer Karenzierung, einer (vorläufigen) Suspendierung oder eines laufenden Disziplinarverfahrens.
 (4) Die Mitglieder der Prüfungskommission sind in Ausübung dieses Amtes selbstständig und unabhängig.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256400)
 
 ## § 12 BEV-GA-V 2023
 **Anrechnung**
 § 12. (1) Auf die Grundausbildung können nach den Grundsätzen des § 30 BDG 1979 Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes, sowie sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Arbeiten angerechnet werden. Die Anrechnungen sind im Ausbildungsplan und im Zeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Ausbildungsleitung zu erfolgen.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256401)
 
 ## § 13 BEV-GA-V 2023
 **Inkrafttreten und Übergangsphase**
 § 13. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft, gleichzeitig tritt die Verordnung der Bundesministerin für Digitalisierung und Wirtschaftsstandort über die Grundausbildung im Bundesamt für Eich- und Vermessungswesen 2018 (BEV-Grundausbildungsverordnung 2018 – BEV-GA-V 2018), BGBl. II Nr. 31/2018, außer Kraft.
 (2) Grundausbildungen, deren Ausbildungspläne vor Inkrafttreten dieser Verordnung genehmigt aber noch nicht abgeschlossen wurden, sind von der Ausbildungsleitung an die in dieser Verordnung festgelegten Vorgaben anzupassen, sofern dies mit den in der Verordnung festgesetzten Zielen vereinbar ist. Bereits absolvierte Ausbildungsmaßnahmen gemäß BEV-GA-V 2018 sind entsprechend der allgemeinen Anrechnungsbestimmungen anzurechnen.
-Version since 2023-10-20
+Version since 2023-10-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256402)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

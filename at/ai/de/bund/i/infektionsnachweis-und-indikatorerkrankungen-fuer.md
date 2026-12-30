@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 35/1994. [in force today (official)](https:
 
 ## § 1 Infektionsnachweis und Indikatorerkrankungen für AIDS
 § 1. AIDS liegt vor, wenn neben einem dem Stand der medizinischen Wissenschaft entsprechenden Labornachweis für das Vorliegen einer HIV-Infektion, bei Fehlen von anderen Ursachen für einen Immundefekt, eine der in § 2 angeführten Krankheiten mit der jeweils in Anlage A genannten Methode definitiv oder mit der jeweils in Anlage B genannten Methode verdachtsweise diagnostiziert wird.
-Version since 1994-01-12
+Version since 1994-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12136963)
 
 ## § 2 Infektionsnachweis und Indikatorerkrankungen für AIDS
 § 2. Indikatorerkrankungen sind:
@@ -38,7 +38,7 @@ Version since 1994-01-12
 - 1. Lymphoide interstitielle Pneumonie und/oder pulmonale lymphoide Hyperplasie (LIP/PLH-Komplex);
 - 2. Multiple oder wiederkehrende, innerhalb einer Periode von zwei Jahren liegende bakterielle Infektionen, in Kombination von mindestens zwei:
 Septikämie, Pneumonie, Meningitis, Knochen- oder Gelenksinfektion oder Abszeß eines inneren Organs oder einer Körperhöhle (ausgeschlossen Otitis media oder oberflächlicher Haut- oder Pilzabszeß) verursacht durch Haemophilus, Streptokokkus (inklusive Pneumokokkus) oder andere pyogene Bakterien.
-Version since 1994-01-12
+Version since 1994-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12136964)
 
 ## Anl. 1 Infektionsnachweis und Indikatorerkrankungen für AIDS
 **Anlage A**
@@ -67,7 +67,7 @@ andere Mykobakteriosen
 Salmonellose
 andere bakterielle Infektionen
 durch Kultur.
-Version since 1994-01-12
+Version since 1994-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12136965)
 
 ## Anl. 2 Infektionsnachweis und Indikatorerkrankungen für AIDS
 **Anlage B**
@@ -96,7 +96,7 @@ Beidseitige retikulonoduläre interstitielle pulmonale Infiltrate, sichtbar im T
 Diagnose einer Lungentuberkulose auf Grund klinischer oder radiologischer Befunde durch den behandelnden Arzt des Patienten.
 **Rezidivierende bakterielle Pneumonie**
 rezidivierende (zwei Rezidive oder mehr in einem Zeitraum von zwölf Monaten), akute (radiologische Evidenz nach negativem Zwischenraum) Lungenentzündung, diagnostiziert sowohl durch radiologischen Nachweis und Kultur oder andere organismusspezifische diagnostische Methode anhand einer klinisch relevanten Probe eines Erregers (nicht Pneumozystis carinii und nicht Mykobakterien), welcher typischerweise Lungenentzündungen verursacht. Fälle ohne Laborbestätigung eines kausalen Erregers für eine der Episoden der Pneumonie werden als Verdachtsdiagnose akzeptiert.
-Version since 1994-01-12
+Version since 1994-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12136966)
 
 ## Anl. 3 Infektionsnachweis und Indikatorerkrankungen für AIDS
 **Anlage C**
@@ -105,7 +105,7 @@ Klinische Zeichen einer kognitiven und/oder motorischen Dysfunktion, die zu eine
 Methoden zum Ausschluß solcher gleichzeitigen Erkrankungen und Störungen können eine Liquoruntersuchung und entweder Gehirnabbildung (Computertomographie oder Kernspintomographie) oder Autopsie beinhalten.
 **Definition des HIV-Auszehrungssyndroms („HIV-Kachexie“, „slim disease“)**
 Starker unfreiwilliger Gewichtsverlust von mehr als 10% des Normalgewichts, zusätzlich entweder chronische Diarrhoe (mindestens 2 ungeformte Stühle pro Tag über einen Zeitraum von mehr als 30 Tagen) oder chronische Schwäche und nachgewiesenes Fieber (länger als 30 Tage, wechselnd oder anhaltend) in Abwesenheit einer gleichzeitigen Erkrankung oder anderen Störung als einer HIV-Infektion als Erklärung für die klinischen Zeichen (zB Krebs, Tuberkulose, Kryptosporidiose oder andere spezifische Enteritiden).
-Version since 1994-01-12
+Version since 1994-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12136967)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

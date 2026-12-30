@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 49/1989. [in force today (official)](https:
 **§ 1**
 (1) Die Grundstücke Nr. 6734 und 6810 in der Ried „Beim Trunk/Dolnji Trink“ in der KG Güttenbach werden zum Teilnatur- und Landschaftsschutzgebiet erklärt.
 (2) Die Grenzen des Schutzgebietes sind in der Anlage festgelegt.
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007035)
 
 ## § 2 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE-0574
 **§ 2**
@@ -22,13 +22,13 @@ Version since 1989-09-15
 - h) standortfremde Tiere und Pflanzen auszusetzen;
 - i) zu zelten, zu lagern sowie Wohnwagen abzustellen;
 - j) störenden Lärm zu erregen.
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007036)
 
 ## § 3 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE-0574
 **§ 3**
 (1) Die bisher übliche land- und forstwirtschaftliche Nutzung ist mit der Einschränkung des § 2 Abs. 2 lit. c erlaubt, jedoch sich unbeschadet der forstrechtlichen Bestimmungen Aufforstungen sowie Schlägerungen von Überhältern und Stämmen von mehr als 25 cm Durchmesser sowie der Kahlschlag von zusammenhängenden Flächen im Ausmaß von mehr als 0,1 ha nur mit Zustimmung der Landesregierung zulässig.
 (2) Die rechtmäßige Ausübung der Jagd wird durch diese Verordnung nicht berührt, die Anlage von Wildäckern, Futter-, Wasser- und Leckstellen, Futtervorratslager und das Aufstellen von Hochständen ist jedoch verboten.
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007037)
 
 ## § 4 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE-0574
 **§ 4**
@@ -37,16 +37,16 @@ Version since 1989-09-15
 - a) den Schutzzweck soweit als möglich zu wahren oder
 - b) sicherzustellen, dass der Eingriff nur zu dem Zweck, den der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
 (3) Die Landesregierung kann im Einvernehmen mit den verfügungsberechtigten Eigentümern bzw. Besitzern von Grundstücken entgegen den Bestimmungen des § 2 Maßnahmen (Pflegemaßnahmen bzw. Maßnahmen zur Erhaltung der geschützten Biotopausstattung als Voraussetzung für möglichst naturnahe Standorts- bzw. Lebensraumverhältnisse von Flora und Fauna) durchführen oder durchführen lassen, soferne diese zur Erhaltung des ökologischen Gleichgewichtes und zur Wahrung oder Verbesserung des Schutzzweckes notwendig sind.
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007038)
 
 ## § 5 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE-0574
 **§ 5**
 Übertretungen der im § 2 enthaltenen Verbote werden gemäß § 29 des Naturschutzgesetzes 1961 i.d.g.F. geahndet.
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007039)
 
 ## Anl. 1 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE-0574
 **Anlage**
-Version since 1989-09-15
+Version since 1989-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007040)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

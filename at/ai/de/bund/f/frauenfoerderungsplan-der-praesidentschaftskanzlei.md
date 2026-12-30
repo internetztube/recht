@@ -13,7 +13,7 @@ Other, first published BGBl. II Nr. 135/2022. [in force today (official)](https:
 - 5. Die Verbesserung der Vereinbarkeit von Beruf und Privatleben für Frauen und Männer.
 - 6. Die Förderung der Inanspruchnahme von Elternkarenzurlaub und Teilzeitbeschäftigung durch Männer durch geeignete Maßnahmen und deren Akzeptanz bei allen Mitarbeiterinnen und Mitarbeitern.
 - 7. Die Anhebung des Frauenanteils in den Verwendungs- und Entlohnungsgruppen, in denen Frauen unterrepräsentiert sind, insbesondere in Leitungsfunktionen.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243332)
 
 ## § 2 Frauenförderungsplan der Präsidentschaftskanzlei
 **Maßnahmen zur Zielerreichung**
@@ -21,29 +21,29 @@ Version since 2022-04-01
 (2) Allen, auch neu eintretenden Mitarbeiterinnen und Mitarbeitern ist das Bundes-Gleichbehandlungsgesetz (B-GlBG), insbesondere der Frauenförderungsplan, in geeigneter Weise zur Kenntnis zu bringen.
 (3) Alle Mitarbeiterinnen und Mitarbeiter sind über die Funktion und die Aufgaben der Gleichbehandlungsbeauftragten zu informieren.
 (4) Allen Mitarbeiterinnen und Mitarbeitern ist die Teilnahme an Informationsveranstaltungen der bzw. des Gleichbehandlungsbeauftragten im Rahmen der dienstlichen Möglichkeiten innerhalb der Dienstzeit zu ermöglichen.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243333)
 
 ## § 3 Frauenförderungsplan der Präsidentschaftskanzlei
 **Beseitigung von Ungleichheiten**
 § 3. Auftretende Unterschiede in den Arbeitsvoraussetzungen für Frauen und Männer sowie strukturelle Rahmenbedingungen, die zur Benachteiligung eines der Geschlechter führen, sind zu beseitigen.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243334)
 
 ## § 4 Frauenförderungsplan der Präsidentschaftskanzlei
 **Frauenförderungsgebot**
 § 4. Die Vorgesetzten haben die zu ergreifenden Maßnahmen zur Frauenförderung und zur Beseitigung bestehender geschlechtsspezifischer Unterschiede mitzutragen und umzusetzen. Die bzw. der Gleichbehandlungsbeauftragte hat in geeigneter Weise dabei mitzuwirken.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243335)
 
 ## § 5 Frauenförderungsplan der Präsidentschaftskanzlei
 **Sprachliche Gleichstellung**
 § 5. An Bedienstete gerichtete Schriftstücke in allgemeinen Personalangelegenheiten haben Personenbezeichnungen in weiblicher und männlicher oder geschlechtsneutraler Form zu enthalten. Für Schriftstücke in individuellen Personalangelegenheiten ist jene Formulierung zu verwenden, die dem jeweiligen Geschlecht entspricht.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243336)
 
 ## § 6 Frauenförderungsplan der Präsidentschaftskanzlei
 **Schutz der Würde am Arbeitsplatz**
 § 6. (1) Die Würde von Mitarbeiterinnen und Mitarbeitern am Arbeitsplatz ist zu schützen. Verhaltensweisen, welche die Würde des Menschen verletzen, insbesondere eine herabwürdigende Äußerung und Vorgangsweise, Mobbing, geschlechtsbezogene und sexuelle Belästigung sind zu unterlassen. Jeder Form von diskriminierendem Vorgehen oder Verhalten gegenüber Mitarbeiterinnen und Mitarbeitern ist umgehend entgegenzutreten.
 (2) Erforderlichenfalls sind geeignete Maßnahmen zur diesbezüglichen Bewusstseinsbildung zu treffen. Insbesondere haben auch die Führungskräfte auf eine vom gegenseitigen Respekt getragene Arbeitsatmosphäre zu achten.
 (3) Mitarbeiterinnen und Mitarbeitern ist die Gelegenheit zu geben, sich über die rechtlichen und sonstigen Möglichkeiten, sich gegen Mobbing, Diskriminierung nach Geschlecht sowie sexuelle Belästigung am Arbeitsplatz zur Wehr zu setzen, umfassend zu informieren (Intranet, Broschüren, Arbeitsmedizin und Arbeitspsychologie etc.). In diesen Fragen hat die Präsidentschaftskanzlei die Bediensteten entsprechend zu unterstützen.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243337)
 
 ## § 7 Frauenförderungsplan der Präsidentschaftskanzlei
 **Ausschreibung**
@@ -51,13 +51,13 @@ Version since 2022-04-01
 (2) Anforderungsprofile für Funktionen müssen so formuliert sein, dass sie insbesondere Frauen weder direkt noch indirekt benachteiligen.
 (3) In Ausschreibungen von Planstellen einer bestimmten Verwendung (Einstufung) oder von bestimmten Funktionen ist dann, wenn der Anteil der Frauen in einer solchen Verwendung oder Funktion unter 50 % liegt, der Hinweis aufzunehmen, dass Bewerbungen von Frauen für diese Planstelle oder Funktion besonders erwünscht sind.
 (4) Liegt der Anteil der Frauen an einer bestimmten Verwendung (Einstufung) oder einer bestimmten Funktion unter 50 %, so ist in die Ausschreibung überdies ein Hinweis darüber aufzunehmen, dass Frauen bei gleicher Eignung in den Fällen der §§ 11b und 11c B-GlBG nach Maßgabe des Frauenförderungsplanes vorrangig aufzunehmen bzw. zu bestellen sind (§ 7 Abs. 3 B-GlBG).
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243338)
 
 ## § 8 Frauenförderungsplan der Präsidentschaftskanzlei
 **Vertretung in Kommissionen**
 § 8. (1) Bei der Zusammensetzung von in den Dienstrechtsvorschriften vorgesehenen Kommissionen, die zur Vorbereitung von Entscheidungen oder zur Entscheidung in Personalangelegenheiten berufen sind, hat von den vom Dienstgeber zu bestellenden Mitgliedern mindestens ein Mitglied weiblich und ein Mitglied männlich zu sein.
 (2) Die bzw. der Gleichbehandlungsbeauftragte ist über jede Neubesetzung in den vorgenannten Kommissionen nachweislich zu informieren.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243339)
 
 ## § 9 Frauenförderungsplan der Präsidentschaftskanzlei
 **Weitere Maßnahmen**
@@ -66,14 +66,14 @@ Version since 2022-04-01
 (3) Die Teilnahme an Bildungsmaßnahmen ist auch Teilzeitbeschäftigten zu ermöglichen. Die dabei geleisteten Stunden sind auf die Dienstverpflichtung anzurechnen.
 (4) Der Dienstgeber hat dafür zur sorgen, dass Personalverantwortliche und alle Bediensteten, die eine Vorgesetztenfunktion ausüben, über das B-GlBG, die damit verbundenen Fragen der Frauenförderung und der Gleichbehandlung sowie über den Frauenförderungsplan der Präsidentschaftskanzlei informiert sind. Führungskräfte sind im Zuge ihrer Ausbildung besonders auf ihre Verpflichtung zur Frauenförderung hinzuweisen.
 (5) Nach Rückkehr von Dienstnehmerinnen aus dem Mutterschutz bzw. von karenzierten Bediensteten an den Arbeitsplatz ist bei der Übertragung der Aufgaben (Arbeitsorganisation) auf die Betreuungspflichten dieser Mitarbeiterinnen und Mitarbeiter besonderes Augenmerk zu richten, insbesondere bei der Diensteinteilung. Gesuche um Verwendungsänderung zur Erleichterung der Vereinbarkeit von Beruf, Familie und Pflege sind zu berücksichtigen, sofern kein wichtiges dienstliches Interesse entgegensteht.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243340)
 
 ## § 10 Frauenförderungsplan der Präsidentschaftskanzlei
 **Laufbahn- und Karriereplanung**
 § 10. (1) Der Dienstgeber hat darauf zu achten, dass eine Familienpause sich nicht nachteilig auf die Laufbahn- und Karriereplanung von Frauen und Männern auswirkt.
 (2) Im Mitarbeiterinnen- bzw. Mitarbeitergespräch soll auch der Bereich Arbeitszeitgestaltung ausdrücklich angesprochen werden.
 (3) Aufgabe der Vorgesetzten ist es, Mitarbeiterinnen zur Übernahme von Führungspositionen und zur Weiterbildung zu motivieren sowie sie durch Übertragung von Aufgaben in Eigenverantwortung zu fördern.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243341)
 
 ## § 11 Frauenförderungsplan der Präsidentschaftskanzlei
 **Maßnahmen zur Förderung der Vereinbarkeit von Beruf und Familie Kinderbetreuungspflichten und/oder Teilzeitbeschäftigung**
@@ -82,17 +82,17 @@ Version since 2022-04-01
 (3) Aufgabe der Vorgesetzten ist es, im Rahmen der Arbeitsplanung einer Organisationseinheit dafür Vorsorge zu treffen, dass die Aufgaben der einzelnen Mitarbeiterinnen und Mitarbeiter in der Regel in der Normalarbeitszeit einschließlich des festgesetzten Überstundenpauschales bzw. des zeitlichen Mehrleistungsanteils zu bewältigen sind. Teilzeitbeschäftigung bzw. herabgesetzte Wochendienstzeit ist angemessen zu berücksichtigen.
 (4) Bei der Festlegung von Besprechungsterminen ist auf die Arbeitszeit von Teilbeschäftigten und Personen mit Kinderbetreuungspflichten im Rahmen der dienstlichen Möglichkeiten Rücksicht zu nehmen. Die Termine sind jedenfalls zeitgerecht den Bediensteten bekannt zu geben.
 (5) Für die Bediensteten darf durch Teilzeitbeschäftigung, herabgesetzte Wochendienstzeit und/oder Betreuungspflichten keine sachlich ungerechtfertigte Benachteiligung entstehen.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243342)
 
 ## § 12 Frauenförderungsplan der Präsidentschaftskanzlei
 **Verweisung auf andere Bundesgesetze**
 § 12. Soweit in dieser Kundmachung auf Bestimmungen von Bundesgesetzen verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243343)
 
 ## § 13 Frauenförderungsplan der Präsidentschaftskanzlei
 **Inkrafttreten**
 § 13. Diese Entschließung tritt mit 1. April 2022 in Kraft.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243344)
 
 ## Anl. 1 Frauenförderungsplan der Präsidentschaftskanzlei
 **Anlage 1**
@@ -118,7 +118,7 @@ Version since 2022-04-01
 | Gesamtsummen | 79 | 44 | 56,00% | 35 | 44,00% |
 | *) inkl. ADV-SV entsprechend der PCP Wertigkeit berücksichtigt |
 Quelle: Präsidentschaftskanzlei
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Verlängerung der Frist zur Firmenanmeldung nach dem Vierten Rückstellu
 type: "verordnungen"
 first_published: "BGBl. Nr. 278/1949"
 source_id: "10000223"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000223"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

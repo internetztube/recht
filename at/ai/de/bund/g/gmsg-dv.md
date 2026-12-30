@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 439/2015. [in force today (official)](ht
 - 5. die Österreichische Bundesfinanzierungsagentur GmbH (OeBFA) im Sinne des Bundesfinanzierungsgesetzes, BGBl. Nr. 763/1992 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017;
 - 6. Pensionskassen im Sinne des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2018, oder des Betriebspensionsgesetzes – BPG, BGBl. Nr. 282/1990 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018;
 - 7. Verwaltungsgesellschaften im Sinne des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2019.
-Version since 2020-01-01 (BGBl. II Nr. 339/2019)
+Version since 2020-01-01 (BGBl. II Nr. 339/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219268)
 
 ## § 2 GMSG-DV
 § 2. Unbeschadet der bereits von § 87 Z 1 bis 6 GMSG erfassten Fälle sind von der Meldepflicht ausgenommen:
@@ -25,12 +25,12 @@ Version since 2020-01-01 (BGBl. II Nr. 339/2019)
 - 8. Treuhandkonten (Anderkonten), deren Treuhänder ein befugter Parteienvertreter (Rechtsanwalt, Notar oder Wirtschaftstreuhänder) ist, sofern es sich um ein Sammelanderkonto handelt, das den standesrechtlichen Bestimmungen, denen der befugte Parteienvertreter unterliegt, entsprechend eingerichtet, geführt und geschlossen wird oder sofern das Konto der Verwahrung von Geldern gemäß § 1 iVm § 104 Notariatsordnung – NO, RGBl. Nr. 75/1871 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2019, dient oder sofern das Konto im Zusammenhang mit einem der in § 87 Z 5 GMSG angeführten Zwecke eingerichtet ist. Davon ausgenommen sind Treuhandkonten, die der Verwaltung von Vermögenswerten dienen;
 - 9. Versicherungen im Rahmen der Zukunftssicherung im Sinne des § 3 Abs. 1 Z 15 lit. a EStG 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018;
 - 10. Versicherungen und Pensionsinvestmentfonds im Rahmen der Zukunftsvorsorge im Sinne der §§ 108g bis 108i EStG 1988 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2018.
-Version since 2020-01-01 (BGBl. II Nr. 339/2019)
+Version since 2020-01-01 (BGBl. II Nr. 339/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219269)
 
 ## § 3 GMSG-DV
 § 3. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) § 1 und § 2, jeweils in der Fassung BGBl. II Nr. 339/2019, treten mit 1.1.2020 in Kraft.
-Version since 2019-11-21 (BGBl. II Nr. 339/2019)
+Version since 2019-11-21 (BGBl. II Nr. 339/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219270)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

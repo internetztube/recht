@@ -30,15 +30,15 @@ sodass ein Anfall von Kondensaten aus der Reinsoleeindampfung von nicht größer
 - 6. Einsatz von betrieblichen Vorsorgemaßnahmen zur rechtzeitigen Erkennung von Betriebsstörungen und zur kurzfristigen Behebung derartiger Betriebsstörungen;
 - 7. Einsatz physikalischer oder physikalisch-chemischer Abwasserreinigungsverfahren (zB Neutralisation, Feststoffabscheidung); Einsatz von Verbrennungsgas zur Abwasserneutralisation;
 - 8. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung als Abfall (Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990).
-Version since 2003-01-31
+Version since 2003-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028096)
 
 ## § 2 AEV Salzherstellung
 § 2. Durch den Parameter Ammonium (Nr. 4 des Anhanges A) werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst.
-Version since 2003-01-31
+Version since 2003-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028097)
 
 ## § 3 AEV Salzherstellung
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes, dessen Emissionsbegrenzung in Anhang A als produktionsspezifische Fracht festgelegt ist, ergibt sich durch Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 2 (ausgedrückt in Tonnen Siedesalz pro Tag).
-Version since 2003-01-31
+Version since 2003-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028098)
 
 ## § 4 AEV Salzherstellung
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter des Anhanges A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -51,13 +51,13 @@ Version since 2003-01-31
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2 oder 4 bis 7 des Anhanges A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter des Anhanges A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215032)
 
 ## § 5 AEV Salzherstellung
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhanges A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhanges A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 4 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 128/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215033)
 
 ## Anl. 1 AEV Salzherstellung
 **Anhang A**
@@ -83,7 +83,7 @@ C Mutterlauge
 - a) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - b) Derzeit kann keine Emissionsbegrenzung festgelegt werden.
 - c) Die Festlegung für den Parameter Chlorid erübrigt eine Festlegung für den Parameter Toxizität.
-Version since 2003-01-31
+Version since 2003-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028101)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

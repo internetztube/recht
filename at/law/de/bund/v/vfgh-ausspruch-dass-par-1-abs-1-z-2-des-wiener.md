@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 1 Abs. 1 Z 2 des Wiener Landesvergabegesetzes ve
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 24/2004"
 source_id: "20003299"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003299"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -24,17 +24,17 @@ Ordinance, first published BGBl. Nr. 892/1995. [in force today (official)](https
 - 7. Einsatz von Misch- oder Pufferbecken zwecks Mengen- und Konzentrationsausgleich.
 - 8. Einsatz physikalischer, physikalisch-chemischer oder chemischer (Siebung, Sedimentation, Filtration, Flotation, Fällung/Flockung), bei Direkteinleitern auch biologischer Abwasserreinigungsverfahren.
 - 9. Einsatz physikalischer oder chemischer Verfahren zur Konditionierung und Entwässerung der festen Rückstände aus der Wasseraufbereitung und Abwasserreinigung.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215082)
 
 ## § 2 AEV Wasseraufbereitung
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter
 Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 8), Kupfer (Nr. 10), Quecksilber (Nr. 12), Zink (Nr. 13), Freies Chlor (Nr. 14) und AOX (Nr. 22) der Anlage A
 gesondert zu begrenzen; die Frist hat fünf Jahre zu betragen.
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139129)
 
 ## § 3 AEV Wasseraufbereitung
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 der AAEV anhand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Stundenfracht eines Abwasserinhaltsstoffes ergibt sich aus der Multiplikation der im Bewilligungsbescheid festzulegenden Größe der maximalen Stundenabwassermenge mit dem Emissionswert.
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139130)
 
 ## § 4 AEV Wasseraufbereitung
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -52,14 +52,14 @@ Version since 1996-12-29
 - b) in jährlichen Intervallen der Wasserrechtsbehörde durch laufende und regelmäßige Aufzeichnungen nachgewiesen wird, daß das arithmetische Mittel des täglichen Wasserdurchflusses jedes Kalendermonates des Berichtsjahres durch die Wasseraufbereitungsanlage nicht größer ist als 5 m3/d und
 - c) der Wasserrechtsbehörde die durch laufende und regelmäßige Aufzeichnungen dokumentierte ständige Beachtung der Maßnahmen nach dem Stand der Technik (§ 1 Abs. 5 Z 1 bis 7) in jährlichen Intervallen nachgewiesen wird.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215083)
 
 ## § 5 AEV Wasseraufbereitung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Für eine Abwassereinleitung gemäß § 4 Abs. 4 gilt der erstmalige Nachweis gemäß § 4 Abs. 4 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (4) § 1 Abs. 5 Z 4, § 4 Abs. 5, Anlage A Pkt. 2 und Pkt. 18, Anlage A Fußnote c), i) und j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215084)
 
 ## Anl. 1 AEV Wasseraufbereitung
 **ANLAGE A**
@@ -145,7 +145,7 @@ Als Rohwasserentnahmemenge gemäß Z 2 oder 3 ist jene Wassermenge maßgebend, d
 - j) Ein Emissionswert von 1 mg/l gilt für Abwasser aus
   - – der Abschlämmung von Flockungs- oder kombinierten Flockungs- und Fällungsanlagen
   - – der Regeneration von Ionentauschern oder Aufbereitungsanlagen mit Membrantechnik (zB Ultrafiltration, Umkehrosmose).
-Version since 2024-02-21 (BGBl. II Nr. 60/2024)
+Version since 2024-02-21 (BGBl. II Nr. 60/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260389)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

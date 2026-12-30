@@ -5,17 +5,17 @@ Federal act, first published BGBl. Nr. 333/1996. [in force today (official)](htt
 ## Art. 1 Soziale Sicherheit (Zusatzvereinbarung)
 Artikel I
 Die dem Bundesgesetz über die Regelung der Beziehungen im Bereich der Sozialen Sicherheit im Verhältnis zur Provinz Quebec, BGBl. Nr. 551/1993, angeschlossene Vereinbarung wird durch die in der Anlage angeschlossene Zusatzvereinbarung geändert. Diese Änderungen treten mit dem im Artikel II der in der Anlage angeschlossenen Zusatzvereinbarung genannten Zeitpunkt in Kraft.
-Version since 1996-07-13
+Version since 1996-07-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112026)
 
 ## Art. 2 Soziale Sicherheit (Zusatzvereinbarung)
 Artikel II
 Der Bundesminister für Arbeit und Soziales hat im Rahmen seines Wirkungsbereiches die geeigneten Maßnahmen zu treffen, die die Sicherstellung der Anwendung der in der Anlage angeschlossenen Zusatzvereinbarung zum Ziel haben, soweit dadurch weder völkerrechtliche noch außenpolitische Fragen berührt werden.
-Version since 1996-07-13
+Version since 1996-07-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112027)
 
 ## Art. 3 Soziale Sicherheit (Zusatzvereinbarung)
 Artikel III
 Die Vollziehung dieses Bundesgesetzes obliegt dem Bundesminister für Arbeit und Soziales.
-Version since 1996-07-13
+Version since 1996-07-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112028)
 
 ## Anl. 1 Soziale Sicherheit (Zusatzvereinbarung)
 **Anlage**
@@ -61,7 +61,7 @@ ZU URKUND DESSEN haben die Bevollmächtigten beider Vertragsparteien diese Zusat
 GESCHEHEN zu ............, am ................. in zwei Urschriften in deutscher und französischer Sprache, wobei beide Texte in gleicher Weise authentisch sind.
 Für die Regierung der Republik Österreich:
 Für die Regierung von Quebec:
-Version since 1996-07-13
+Version since 1996-07-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112029)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

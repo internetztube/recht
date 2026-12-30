@@ -61,7 +61,7 @@ Ausnahmen von diesem Bestimmungen (Erleichterungen) können in berücksichtigung
 Diese Verordnung tritt mit dem ihrer Verlautbarung folgenden Tag in Kraft.
 **E) Strafbestimmungen**
 Uebertretungen dieser Verordnung wurden nach den Bestimmungen des VIII. Abschnittes des eingangs zitierten Tierseuchengesetzes in der jeweils geltenden Fassung geahndet.
-Version since 1958-03-13
+Version since 1958-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000434)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

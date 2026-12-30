@@ -42,15 +42,15 @@ weitestgehender Verzicht auf den Einsatz von Chlor oder chlorabspaltenden Chemik
 - 9. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren für einzelne Teilströme (zB Oxidation/Reduktion, Fällung/Flockung, Emulsionsspaltung, Zementation, Extraktion, Aktivkohlfiltration, Ultrafiltration, Umkehrosmose, Elektrolyse) und für das Gesamtabwasser (zB Neutralisation, Sedimentation, Filtration, Flotation, Fällung/Flockung, Ionentausch); prozessorgestützte Steuerung der Reagenziendosierung und der Leistung der Abwasserbehandlungsanlage durch Online-Überwachung von Temperatur, Trübung, pH- Wert, Leitfähigkeit und Durchfluss;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (Abfallwirtschaftsgesetz 2002 – AWG 2002, BGBl. I Nr. 102/2002);
 - 11. Überwachung der folgenden Parameter mit der angegebenen Mindesthäufigkeit: monatliche Messung der Parameter Abfiltrierbare Stoffe, Aluminium, Chrom-Gesamt, Cobalt, Eisen, Zinn, Sulfat.
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237476)
 
 ## § 2 AEV Edelmetalle und Quecksilber
 § 2. Durch folgende Parameter der Anlage werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG), BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2018, erfasst: Fischeitoxizität, Arsen, Barium, Blei, Cadmium, Chrom-Gesamt, Cobalt, Gold, Kupfer, Nickel, Palladium, Platin, Quecksilber, Rhodium, Selen, Silber, Zink, Zinn, Chlor-Freies Chlor, Ammonium, Cyanid-leicht freisetzbar, Nitrit, Sulfid, AOX und Kohlenwasserstoff-Index.
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237477)
 
 ## § 3 AEV Edelmetalle und Quecksilber
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140464)
 
 ## § 4 AEV Edelmetalle und Quecksilber
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -64,7 +64,7 @@ Version since 1998-11-28
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2 Z 2 bis 4.
 (4) Abweichend von § 7 Abs. 8 Z 1 AAEV gelten für Anlagen gemäß § 33c Abs. 6 Z 1 oder Z 2 WRG 1959 (im Folgenden: IE-Richtlinien-Anlagen) folgende Mindesthäufigkeiten für maßgebliche Abwasserinhaltsstoffe gemäß § 4 Abs. 1 erster und zweiter Satz AAEV im Rahmen der Eigenüberwachung: monatliche Messung der Parameter Arsen, Blei, Cadmium, Kupfer, Nickel, Quecksilber, Silber, Zink.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237479)
 
 ## § 5 AEV Edelmetalle und Quecksilber
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -74,13 +74,13 @@ Version since 2021-08-21 (BGBl. II Nr. 373/2021)
 (5) Für zum Zeitpunkt des Inkrafttretens gemäß Abs. 4 rechtmäßig bestehende Einleitungen gemäß § 1 Abs. 1 gilt Folgendes:
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 oder 2 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschluss (EU) 2016/1032 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU für die Nichteisenmetallindustrie (ABl. L 174 vom 30.6.2016, S 32, in der Fassung der Berichtigungen ABl. L 187 vom 12.7.2016, S 30 und ABl. L 108 vom 27.4.2018), den Emissionsbegrenzungen der Anlage (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 oder 2 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 30. Juni 2020 den Emissionsbegrenzungen der Anlage (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237480)
 
 ## § 6 AEV Edelmetalle und Quecksilber
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung),
 - 2. Durchführungsbeschluss (EU) 2016/1032 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU für die Nichteisenmetallindustrie (ABl. L 174 vom 30.6.2016, S 32, in der Fassung der Berichtigungen ABl. L 187 vom 12.7.2016, S 30 und ABl. L 108 vom 27.4.2018).
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237482)
 
 ## Anl. 1 AEV Edelmetalle und Quecksilber
 **Anlage**
@@ -136,7 +136,7 @@ Version since 2021-08-21 (BGBl. II Nr. 373/2021)
 - j) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - k) Die Festlegung für die Parameter TOC und CSB erübrigt eine Festlegung für den Parameter BSB5. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 - l) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-Version since 2021-08-21 (BGBl. II Nr. 373/2021)
+Version since 2021-08-21 (BGBl. II Nr. 373/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237481)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

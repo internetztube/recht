@@ -6,7 +6,7 @@ Federal act, first published BGBl. Nr. 146/1988. [in force today (official)](htt
 **Aufgaben der Förderung**
 § 1. (1) Im Bewußtsein der wertvollen Leistungen, die die Kunst erbringt und in Anerkennung ihres Beitrages zur Verbesserung der Lebensqualität hat der Bund die Aufgabe, das künstlerische Schaffen in Österreich und seine Vermittlung zu fördern. Für diesen Zweck sind im jeweiligen Bundesfinanzgesetz die entsprechenden Mittel vorzusehen. Weiters ist die Verbesserung der Rahmenbedingungen für die finanzielle und organisatorische Förderung des künstlerischen Schaffens durch Private und der sozialen Lage für Künstler anzustreben.
 (2) Die Förderung hat insbesondere die zeitgenössische Kunst, ihre geistigen Wandlungen und ihre Vielfalt im Geiste von Freiheit und Toleranz zu berücksichtigen. Sie hat danach zu trachten, die Kunst allen Bevölkerungskreisen zugänglich zu machen und die materiellen Voraussetzungen für die Entwicklung des künstlerischen Lebens in Österreich zu verbessern.
-Version since 1988-03-19
+Version since 1988-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122370)
 
 ## § 2 Kunstförderungsgesetz
 **Gegenstand der Förderung**
@@ -18,7 +18,7 @@ Version since 1988-03-19
 (2) Es dürfen nur Leistungen und Vorhaben einer natürlichen oder vom Bund verschiedenen juristischen Person gefördert werden, die von überregionalem Interesse oder geeignet sind, beispielgebend zu wirken, innovatorischen Charakter haben oder im Rahmen eines einheitlichen Förderungsprogramms gefördert werden.
 (3) In die Förderung nach diesem Bundesgesetz sind Bereiche des Kunstlebens nicht einzubeziehen, deren Förderung durch den Bund sondergesetzlich geregelt ist.
 (4) Ein der Bedeutung der zeitgenössischen Kunst angemessener Anteil der Förderungsmittel ist für diesen Bereich des künstlerischen Schaffens und seine Veröffentlichung oder Präsentation zu verwenden.
-Version since 1988-03-19
+Version since 1988-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122371)
 
 ## § 3 Kunstförderungsgesetz
 **Arten der Förderung**
@@ -34,7 +34,7 @@ Version since 1988-03-19
 (2) Sofern Einrichtungen der Bundesschulen gegen jederzeitigen Widerruf für künstlerische Zwecke überlassen werden, darf diese Überlassung unentgeltlich erfolgen.
 (3) Stipendien im Sinne des Abs. 1 Z 5 und Preise im Sinne des Abs. 1 Z 7 sind von der Einkommensteuer befreit. Dies gilt auch für im Grunde und der Höhe nach vergleichbare Leistungen auf Grund von landesgesetzlichen Vorschriften sowie für Stipendien und Preise, die unter vergleichbaren Voraussetzungen von nationalen und internationalen Förderungsinstitutionen vergeben werden.
 (4) Der Bund kann den Ankauf von Kunstwerken durch Landes- und Gemeindegalerien durch Zuschüsse fördern, wenn dies im gesamtösterreichischen Kunstinteresse gelegen ist. § 5 Abs. 1 und 2 ist anzuwenden.
-Version since 2000-12-30 (BGBl. I Nr. 132/2000)
+Version since 2000-12-30 (BGBl. I Nr. 132/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014264)
 
 ## § 4 Kunstförderungsgesetz
 **Allgemeine Voraussetzungen für die Förderung**
@@ -42,45 +42,45 @@ Version since 2000-12-30 (BGBl. I Nr. 132/2000)
 (2) Eine Förderung darf nur erfolgen, wenn das Vorhaben (Projekt) ohne sie nicht oder nicht zur Gänze in Angriff genommen oder durchgeführt werden kann und bei Gewährung der Förderung finanziell gesichert ist. Nach Maßgabe seiner wirtschaftlichen Leistungsfähigkeit hat der Förderungswerber eine finanzielle oder sachliche Eigenleistung zu erbringen. Ist dem Förderungswerber eine Eigenleistung wirtschaftlich nicht zumutbar, kann davon abgesehen werden.
 (3) Das Förderungsansuchen hat Angaben darüber zu enthalten, ob der Förderungswerber für dasselbe Vorhaben bei einem anderen Organ des Bundes oder einem anderen Rechtsträger um Gewährung von Förderungsmitteln angesucht hat oder ansuchen will. Gegebenenfalls sind die gewährten oder in Aussicht gestellten Mittel bei der Bemessung der Höhe der Förderung aus Bundesmitteln zu berücksichtigen. Werden durch eine beabsichtigte Förderungsmaßnahme Interessen (Aufgaben) anderer Gebietskörperschaften berührt, ist eine angemessene Beteiligung dieser Gebietskörperschaften an der Durchführung der Förderungsmaßnahmen unter weitestmöglicher Koordinierung des beiderseitigen Mitteleinsatzes anzustreben. Weiters ist nach Möglichkeit eine Kostenbeteiligung privater Förderer anzustreben und der Förderungswerber diesbezüglich zu beraten und zu unterstützen.
 (4) Dieses Bundesgesetz räumt keinen individuellen Anspruch auf die Gewährung einer Förderung ein.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229410)
 
 ## § 5 Kunstförderungsgesetz
 **Bedingungen für die Förderung**
 § 5. (1) Vor Gewährung einer Förderung gemäß § 3 Abs. 1 Z 1 bis 6 und 8 ist mit dem Förderungswerber ein Vertrag abzuschließen, der alle Auflagen und Bedingungen enthält, die den wirtschaftlichen Einsatz der Bundesmittel sicherstellen. Auflagen und Bedingungen haben der Eigenart des Vorhabens zu entsprechen und sollen eine möglichst rasche und einfache Vergabe der Mittel ermöglichen. Musterverträge sind den Förderungsrichtlinien anzuschließen.
 (2) Im Vertrag kann der Förderungswerber verpfichtet (Anm.: richtig: verpflichtet) werden, den Organen des Bundes die Überprüfung der widmungsgemäßen Verwendung der Förderungsmittel durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten, ihnen die erforderlichen Auskünfte zu erteilen und über die Verwendung der Förderungsmittel innerhalb einer zu vereinbarenden Frist zu berichten. Vom Erfordernis des Berichtes über die Verwendung der Förderungsmittel kann abgesehen werden, wenn dies im Hinblick auf die Höhe der Förderung oder die Art des Vorhabens geboten ist. Die näheren Regelungen sind in den Förderungsrichtlinien zu treffen.
 (3) Eine Förderung durch ein Gelddarlehen darf ganz oder teilweise in eine Geldzuwendung umgewandelt werden, wenn der angestrebte Erfolg des Vorhabens wegen nachfolgend ohne Verschulden des Förderungsempfängers eintretender Ereignisse nur durch eine solche Umwandlung erreicht werden kann.
-Version since 1988-03-19
+Version since 1988-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122374)
 
 ## § 6 Kunstförderungsgesetz
 § 6. Für den Fall, daß der Vertrag aus Gründen, für die der Förderungswerber verantwortlich ist, von diesem in wesentlichen Punkten nicht eingehalten wird, ist in diesem gemäß § 5 abzuschließenden Vertrag zu vereinbaren, daß Geldzuwendungen und Zuschüsse nach § 3 Abs. 1, Z 1, 4, 5 und 8 zurückzuerstatten oder noch nicht zurückgezahlte Darlehen nach Kündigung vorzeitig fällig zu stellen und vom Tage der Auszahlung an mit 3 vH über dem jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr zu verzinsen sind.
-Version since 1988-03-19
+Version since 1988-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122375)
 
 ## § 7 Kunstförderungsgesetz
 **Mittelbare Förderung**
 § 7. (1) Der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ist ermächtigt, mit sachlich in Betracht kommenden Rechtsträgern mit Ausnahme der Gebietskörperschaften Verträge des Inhalts abzuschließen, daß Förderungen aus Bundesmitteln durch diese Rechtsträger im Namen und für Rechnung des Bundes nach Maßgabe dieses Bundesgesetzes verteilt werden können, wenn die Besonderheiten bestimmter Förderungen eine Mitwirkung solcher bevollmächtigter Rechtsträger geboten erscheinen lassen und durch diese Mitwirkung die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit des Einsatzes der Bundesmittel verbessert wird. Nach Möglichkeit sind mit der Durchführung der mittelbaren Förderung Rechtsträger zu beauftragen, die sich an den Kosten des Vorhabens beteiligen.
 (2) Verträge gemäß Abs. 1 sind im jährlichen Kunstbericht darzustellen und zu begründen.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229411)
 
 ## § 8 Kunstförderungsgesetz
 **Förderungsrichtlinien**
 § 8. Der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat die näheren Vorkehrungen, die bei der Gewährung von Förderungen nach diesem Bundesgesetz zu treffen sind, nach Vorberatung mit den Beiräten im Einvernehmen mit dem Bundesminister für Finanzen durch Richtlinien festzulegen.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229412)
 
 ## § 9 Kunstförderungsgesetz
 **Beiräte**
 § 9. (1) Der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport kann zur Vorbereitung und Vorberatung von Förderungsangelegenheiten einzelner Kunstsparten Beiräte oder Jurien einsetzen, in die Fachleute der jeweiligen Sparte zu berufen sind.
 (2) Die Mitglieder der Beiräte und Jurys haben Anspruch auf Ersatz der Reisekosten entsprechend der Reisegebührenvorschrift 1955, BGBl Nr. 133/1955, in der jeweils geltenden Fassung, und Barauslagen sowie auf ein Sitzungsgeld, das vom Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport unter Bedachtnahme auf die Bedeutung und den Umfang der von den Beiräten und Jurys wahrzunehmenden Aufgaben durch Verordnung festzusetzen ist. In der Verordnung kann der Reisekosten- und Barauslagenersatz pauschaliert festgelegt werden.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229413)
 
 ## § 10 Kunstförderungsgesetz
 **Kunstbericht**
 § 10. Der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat dem Nationalrat im Wege der Bundesregierung einen jährlichen Bericht über die Tätigkeit des Bundes auf dem Gebiet der Kunstförderung vorzulegen.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229414)
 
 ## § 11 Kunstförderungsgesetz
 **Freiheit von Stempelgebühren**
 § 11. Die durch dieses Bundesgesetz unmittelbar veranlaßten Schriften sind von den Stempelgebühren befreit.
-Version since 1988-03-19
+Version since 1988-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12122380)
 
 ## § 12 Kunstförderungsgesetz
 **Vollziehung**
@@ -88,12 +88,12 @@ Version since 1988-03-19
 - 1. Hinsichtlich des § 8 der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen,
 - 2. hinsichtlich des § 3 Abs. 3, des § 11 und des § 13 der Bundesminister für Finanzen,
 - 3. im übrigen der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229415)
 
 ## § 13 Kunstförderungsgesetz
 § 13. (1) § 3 Abs. 3 ist auf Zeiträume ab dem 1. Jänner 1991 anzuwenden.
 (2) § 2a in der Fassung BGBl. I Nr. 149/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
-Version since 2020-12-24 (BGBl. I Nr. 149/2020)
+Version since 2020-12-24 (BGBl. I Nr. 149/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229416)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

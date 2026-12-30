@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 132/2021. [in force today (official)](ht
 ## § 1 ForstG-GZPV
 **Ziel**
 § 1. Ziel dieser Verordnung ist, Inhalt, Form und Ausgestaltung der Gefahrenzonenpläne festzulegen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231996)
 
 ## § 2 ForstG-GZPV
 **Zweck der Gefahrenzonenpläne**
@@ -14,7 +14,7 @@ Version since 2021-03-30
 - 2. die Tätigkeit der Angehörigen der Dienststellen als Sachverständige
 sind.
 (2) Zusätzlich zu Abs. 1 sind die Gefahrenzonenpläne so zu erstellen, dass sie als Grundlage für Planungen bezüglich Wildbach- und Lawinengefahren geeignet sind. Dies sind insbesondere Planungen auf den Gebieten der Raumplanung, des Bauwesens und des Katastrophenschutzes im Zusammenhang mit Evakuierungen, Verkehrsbeschränkungen oder sonstigen, der Sicherung vor Wildbach- und Lawinengefahren dienenden Maßnahmen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231997)
 
 ## § 3 ForstG-GZPV
 **Gegenstand der Gefahrenzonenpläne**
@@ -28,12 +28,12 @@ Version since 2021-03-30
 - 1. auf andere als durch Wildbäche und Lawinen verursachte Naturgefahren, wie Steinschlag, Rutschung und Erosion (Hinweisbereiche andere Naturgefahren),
 - 2. auf die Beschaffenheit von Gelände und von Boden, soweit durch diese Beschaffenheit eine Schutzfunktion beeinflusst wird (Hinweisbereiche Gelände und Boden) und
 - 3. auf Flächen, die durch Hochwässer, Muren oder Lawinen niedriger Wahrscheinlichkeit mit einem voraussichtlichen Wiederkehrintervall von 300 Jahren gefährdet sind oder auf Szenarien für die Restgefährdung (Hinweisbereiche Gefährdung niedriger Wahrscheinlichkeit).
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231998)
 
 ## § 4 ForstG-GZPV
 **Räumlicher Planungsbereich**
 § 4. Ein Gefahrenzonenplan hat sich in der Regel auf das Gebiet einer Gemeinde (Plangebiet) und auf die das Plangebiet beeinflussenden Einzugsgebiete gemäß § 99 Abs. 3 und 4 des Forstgesetzes 1975 zu erstrecken. Erfordert es der Zweck nach § 2, kann das Plangebiet auch auf Teile eines Gemeindegebietes beschränkt werden. Der Gefahrenzonenplan hat erforderlichenfalls auch Grundstücke, die nicht Wald im Sinne des § 1a des Forstgesetzes 1975 sind, zu umfassen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231999)
 
 ## § 5 ForstG-GZPV
 **Plangrundlagen**
@@ -43,7 +43,7 @@ Version since 2021-03-30
 - 3. die Lage und den Zustand von Schutzmaßnahmen der Dienststellen.
 (2) Bei den Erhebungen nach Abs. 1 können auch andere Verwaltungsstellen, insbesondere die Bundeswasserbauverwaltung, der Forstdienst beim Amt der Landesregierung oder der Bezirksverwaltungsbehörde sowie der hydrographische Dienst einbezogen werden, soweit Informationen für Planungen nach dieser Verordnung von Bedeutung sind.
 (3) Die Dienststellen haben die erhobenen Plangrundlagen zu bewerten; dies ist im textlichen Teil des Gefahrenzonenplans (§ 6 Abs. 4) zu begründen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232000)
 
 ## § 6 ForstG-GZPV
 **Bestandteile des Gefahrenzonenplans**
@@ -61,7 +61,7 @@ Version since 2021-03-30
 (6) Der Gefahrenzonenkarte ist eine Karte mit der Darstellung der digitalen Katastralmappe zugrunde zu legen. Der Maßstab darf nicht kleiner als 1 : 5 000 sein.
 (7) Die Karte mit der Darstellung von Bereichen mit Gefährdungen niedriger Wahrscheinlichkeit (Restgefährdung) ist auf einer geeigneten Kartengrundlage im Maßstab von 1 : 10 000 zu erstellen.
 (8) Bei der Erstellung der Bestandteile des Gefahrenzonenplans und bei der Quantifizierung der Kriterien für die Abgrenzung der Gefahrenzonen ist auf den jeweiligen Stand der wissenschaftlichen Erkenntnisse und auf Erfahrungen entsprechend Bedacht zu nehmen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232001)
 
 ## § 7 ForstG-GZPV
 **Ausweisung der Gefahrenzonen und Vorbehaltsbereiche**
@@ -72,7 +72,7 @@ Version since 2021-03-30
   - a) für die Durchführung von technischen oder forstlich-biologischen Maßnahmen der Dienststellen sowie für die Aufrechterhaltung der Funktionen dieser Maßnahmen benötigt werden oder
   - b) für die Ablagerung von Sedimenten benötigt werden oder
   - c) zur Sicherung einer Schutzfunktion oder eines Verbauungserfolges einer besonderen Art der Bewirtschaftung bedürfen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232002)
 
 ## § 8 ForstG-GZPV
 **Ausweisung der Hinweisbereiche**
@@ -81,22 +81,22 @@ Version since 2021-03-30
 - 2. violette Hinweisbereiche: Bereiche, deren Schutzfunktion von der Erhaltung der Beschaffenheit von Boden oder Gelände abhängt und
 - 3. Flächen, die durch Hochwässer, Muren oder Lawinen niedriger Wahrscheinlichkeit mit einem Wiederkehrintervall von 300 Jahren gefährdet sind oder Restgefährdungsflächen (§ 3 Abs. 2 Z 3) auf einer gesonderten Karte in weißer Schraffur ohne sichtbare Begrenzungslinie.
 (2) Bezüglich der Steinschlaggefahr können für Gebiete, für die Maßnahmen des forsttechnischen Dienstes zum Schutz vor Steinschlag vorgesehen sind, Bereiche hoher Intensität (braun-rot schraffierte Hinweisbereiche) sowie niedriger Intensität (braun-gelb schraffierte Hinweisbereiche) abgegrenzt werden.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232003)
 
 ## § 9 ForstG-GZPV
 **Revision**
 § 9. Treten Änderungen in den Grundlagen oder in deren Bewertung ein, so haben die Dienststellen den Gefahrenzonenplan diesen geänderten Verhältnissen anzupassen.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232004)
 
 ## § 10 ForstG-GZPV
 **Inkrafttreten**
 § 10. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232005)
 
 ## § 11 ForstG-GZPV
 **Aufhebung von Rechtsvorschriften**
 § 11. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft vom 30. Juli 1976 über die Gefahrenzonenpläne, BGBl. Nr. 436/1976, außer Kraft.
-Version since 2021-03-30
+Version since 2021-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232006)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 489/1993. [in force today (official)](https
 
 ## § 1 Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut
 § 1. Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 3 Abs. 2 für bereits genehmigte gewerbliche Betriebsanlagen, in denen bituminöses Mischgut aufbereitet wird (Aufbereitungsanlagen).
-Version since 1993-08-01
+Version since 1993-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12079381)
 
 ## § 2 Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut
 § 2. (1) Aufbereitungsanlagen dürfen nur betrieben werden, wenn folgende Voraussetzungen gegeben sind:
@@ -14,13 +14,13 @@ Version since 1993-08-01
   - a) gasförmige Brennstoffe oder
   - b) Heizöle der Qualität extra leicht.
 (2) Die Übergabestelle vom Mischer in den Aufzugskübel, der Schrägaufzug sowie die Übergabestelle in die Vorratssilos muß als geschlossene Baueinheit ausgeführt sein. Die in dieser Baueinheit anfallenden bitumenhaltigen Abgase müssen (in der Trockentrommel oder in einer von dieser getrennten Nachverbrennungsanlage) verbrannt oder durch eine den gleichen Schutz vor Luftverunreinigungen sicherstellende andere technische Maßnahme gereinigt werden.
-Version since 1993-08-01
+Version since 1993-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12079382)
 
 ## § 3 Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut
 § 3. (1) Diese Verordnung tritt mit 1. August 1993 in Kraft.
 (2) Die Verordnung gilt für zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits genehmigte Aufbereitungsanlagen mit der Maßgabe, daß der Inhaber einer solchen Aufbereitungsanlage, sofern diese dem § 2 Abs. 2 nicht entspricht, nachweislich bis spätestens zum Ablauf des Jahres 1993 einen Auftrag zur unverzüglichen Durchführung von Anpassungsmaßnahmen im Sinne des § 2 Abs. 2 zu erteilen hat.
 (3) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 378/1976 über die Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut in der Fassung der Verordnung BGBl. Nr. 394/1990 außer Kraft.
-Version since 1993-08-01
+Version since 1993-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12079383)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -33,19 +33,19 @@ Ordinance, first published BGBl. Nr. 1027/1994. [in force today (official)](http
 (12) Zum Linz Stadthafen CCT auf der
 - 1. B 310 Mühlviertler Straße vom Grenzübergang Wullowitz bis Unterweitersdorf, weiter über die A 7 Mühlkreisautobahn bis zur Anschlussstelle Hafenstraße, weiter über die B 129 Hafenstraße, Industriezeile bis Stadthafen Linz;
 - 2. B 310 Mühlviertler Straße vom Grenzübergang Wullowitz bis Unterweitersdorf, weiter über die A 7 Mühlkreisautobahn bis zur Anschlussstelle Hafenstraße, weiter über die B 129 Hafenstraße, Industriezeile, Pummerer Straße, Saxingerstraße.
-Version since 2007-03-29 (BGBl. II Nr. 76/2007)
+Version since 2007-03-29 (BGBl. II Nr. 76/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086971)
 
 ## § 2 Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 § 2. Bei den unter § 1 angeführten Fahrten ist ein vollständig ausgefülltes Dokument (CIM/UIRR Vertrag) mitzuführen, aus dem hervorgeht, daß das Lastkraftfahrzeug anschließend mit der Eisenbahn befördert wird oder bereits befördert wurde.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155688)
 
 ## § 3 Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 § 3. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr vom 2. November 1989, BGBl. Nr. 528/1989, in der Fassung BGBl. Nr. 274/1990 mit der ein Nachtfahrverbot für Lastkraftfahrzeuge auf bestimmten Autobahnen verhängt wurde, außer Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155689)
 
 ## § 4 Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 § 4. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155690)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

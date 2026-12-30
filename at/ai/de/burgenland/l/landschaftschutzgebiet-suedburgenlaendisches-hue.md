@@ -43,7 +43,7 @@ Karrenweg in Richtung Osten bis zur Eisenbahnbrücke über den Tauchenbach;
 Eisenbahnlinie in Richtung Südosten und weiter in Richtung Osten bis zum Ausgangspunkt (Übergang der Bundesstraße B 56 über die Bahnlinie).
 Innerhalb dieses Gebietes sind die Ortsgebiete laut den Anlagen B und N aus dem Landschaftsschutzgebiet ausgenommen.
 (3) Verläuft die Grenze entlang von Weg-, Straßen- oder Bahntrassen, gilt als Grenze des Landschaftsschutzgebietes immer die innere Seite, vom Mittelpunkt des Schutzgebietes aus gesehen.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006968)
 
 ## § 2 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 2**
@@ -58,17 +58,17 @@ Version since 1974-09-13
 - g) auf anderen als hiefür genehmigten Plätzen zu zelten, zu lagern oder Wohnwagen abzustellen;
 - h) Steinbrüche, Kies-, Sand- und Lehmgruben sowie Müll- und Schutthaufen anzulegen, sofern diese den Naturgenuß stören und beeinträchtigen;
 - i) Feldhecken und Bachufergehölze zu beseitigen.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006969)
 
 ## § 3 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 3**
 In dem im § 1 bezeichneten Gebiet bedürfen Bauvorhaben aller Art einer Genehmigung der Landesregierung im Sinne des § 19 Abs. 2 – 5 des Naturschutzgesetzes.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006970)
 
 ## § 4 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 4**
 Die übliche land- und forstwirtschaftliche Nutzung, die rechtmäßige Ausübung der Jagd und Fischerei und der Betrieb behördlich genehmigter Anlagen sowie die Veränderungen, die im Zuge der Herstellung einer behördlich genehmigten Anlage unvermeidlich geworden sind, bleiben unberührt.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006971)
 
 ## § 5 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 5**
@@ -76,75 +76,75 @@ Version since 1974-09-13
 (2) Eine Ausnahmebewilligung nach Abs. 1 ist, soweit dies erforderlich ist, befristet oder unter Auflagen und Bedingungen zu erteilen, um
 - a) den Schutzzweck soweit als möglich zu wahren oder
 - b) sicherzustellen, daß der Eingriff nur zum Zweck, den der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006972)
 
 ## § 6 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 6**
 Übertretungen der in den §§ 2 und 3 enthaltenen Bestimmungen werden gem. § 29 des Naturschutzgesetzes geahndet.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006973)
 
 ## § 7 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 7**
 (1) Unabhängig von einer Bestrafung kann die Landesregierung Personen, die entgegen den Bestimmungen dieser Verordnung oder den auf Grund der Verordnung erlassenen Bescheiden verbotene Eingriffe oder genehmigungspflichtige Eingriffe ohne Genehmigung vorgenommen haben oder die genehmigungspflichtigen Bauten ohne Genehmigung errichtet haben, aufzutragen, binnen einer angemessenen Frist die vorgenommenen Veränderungen, Anlagen oder Bauten zu beseitigen oder den früheren Zustand wiederherzustellen, soweit es die geschützten Interessen erfordern.
 (2) Die bei einem Auftrag gem. Abs. 1 entstehenden Kosten hat der Verpflichtete zu tragen. Der Grundeigentümer hat die zur Erfüllung dieser Verpflichtung erforderlichen Maßnahmen zu dulden.
 (3) Ein Auftrag gemäß Abs. 1 ist nicht mehr zulässig, wenn nach Beendigung der rechtswidrigen Handlung mehr als drei Jahre verstrichen sind.
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006974)
 
 ## Anl. 1 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage A**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006975)
 
 ## Anl. 2 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage B**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013992)
 
 ## Anl. 3 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage C**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013993)
 
 ## Anl. 4 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage D**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013994)
 
 ## Anl. 5 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage E**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013995)
 
 ## Anl. 6 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage F**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013996)
 
 ## Anl. 7 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage G**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013997)
 
 ## Anl. 8 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage H**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013998)
 
 ## Anl. 9 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage I**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013999)
 
 ## Anl. 10 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage J**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014000)
 
 ## Anl. 11 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage K**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014001)
 
 ## Anl. 12 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage L**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014002)
 
 ## Anl. 13 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage M**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014003)
 
 ## Anl. 14 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **Anlage N**
-Version since 1974-09-13
+Version since 1974-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014004)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

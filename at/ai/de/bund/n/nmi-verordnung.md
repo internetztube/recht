@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 193/2023. [in force today (official)](ht
 - 2. die Schaffung eines sicheren und stabilen Umfeldes im Irak,
 - 3. die Aufrechterhaltung der territorialen Integrität des Irak in seinen völkerrechtlich anerkannten Grenzen sowie
 - 4. die Schaffung von irakischen Streitkräften, welche eigenständig befähigt sind, die irakische Souveränität und seine territoriale Integrität zu bewahren, den Terrorismus wirksam zu bekämpfen und das Wiederstarken des Islamischen Staates im Irak zu verhindern.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253659)
 
 ## § 2 NMI-Verordnung
 **Befugnisse und Mittel**
@@ -23,7 +23,7 @@ Version since 2023-06-24
 - 5. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen gegen NMI oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 6. Maßnahmen zum Schutz und zur Sicherung der NMI oder anderer im Rahmen des Einsatzes zu schützender Personen und Sachen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019 betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 5 angewendet werden.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253660)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

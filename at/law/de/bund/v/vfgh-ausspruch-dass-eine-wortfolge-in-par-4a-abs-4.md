@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge in § 4a Abs. 4 des BDG 1979 verfass
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 23/2012"
 source_id: "20007787"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007787"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

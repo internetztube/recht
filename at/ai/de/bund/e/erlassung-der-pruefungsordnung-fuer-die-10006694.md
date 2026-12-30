@@ -13,7 +13,7 @@ Ordinance, first published BGBl. Nr. 229/1981. [in force today (official)](https
 - b) Fachzeichnen.
 Die Prüfung in den Gegenständen a) und b) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072983)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Oberteilherrichter
 **Durchführung der praktischen Prüfung**
@@ -30,7 +30,7 @@ Fertigstellen eines Schaftes.
 (6) Die Dauer der Prüfung im Gegenstand „Fachgespräch“ soll je Prüfling 20 Minuten nicht überschreiten. Eine Verlängerung kann im Einzelfall erfolgen, wenn der Prüfungskommission eine zweifelsfreie Beurteilung des Prüflings sonst nicht möglich erscheint.
 (7) Für die Bewertung im Gegenstand „Prüfarbeit“ sind folgende Kriterien maßgebend:
 Sauberkeit und fachgerechte Ausführung der Prüfarbeit, Verwenden der richtigen Maschinen und Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072984)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Oberteilherrichter
 **Durchführung der theoretischen Prüfung**
@@ -44,26 +44,26 @@ Arbeitsverfahren.
 (6) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
 (7) Die Prüfung im Gegenstand „Fachzeichnen“ hat die Anfertigung der Zeichnung von einem Schuhoberteil nach Angabe zu umfassen.
 (8) Die Aufgabe ist so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072985)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Oberteilherrichter
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als zwei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072986)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Oberteilherrichter
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Schuhmacher oder Orthopädieschuhmacher kann eine Zusatzprüfung im Lehrberuf Oberteilherrichter abgelegt werden. Diese umfaßt den Gegenstand „Fachgespräch“.
 (2) Für die Zusatzprüfung gilt § 2 Abs. 4 bis 6 sinngemäß.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072987)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Oberteilherrichter
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Oberteilherrichter ist im übrigen die Verordnung BGBl. Nr. 170/1974 in der geltenden Fassung anzuwenden.
 (2) Diese Verordnung tritt mit 1. Juni 1981 in Kraft.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072988)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

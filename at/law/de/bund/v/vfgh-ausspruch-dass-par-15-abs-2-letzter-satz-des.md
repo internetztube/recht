@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 15 Abs. 2 letzter Satz des Gelegenheitsverkehrs-
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 164/2002"
 source_id: "20002301"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002301"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

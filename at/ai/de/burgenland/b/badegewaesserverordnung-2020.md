@@ -27,13 +27,13 @@ Zum Zwecke der Überwachung ihrer Qualität und Bewirtschaftung werden folgende 
 | Stausee Rechnitz | 47,31670005 | 16,43939857 |
 | Sonnensee Ritzing | 47,6303025 | 16,47189653 |
 | Steinbrunner See | 47,83841472 | 16,38250653 |
-Version since 2020-08-04
+Version since 2020-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022661)
 
 ## § 2 BADEGEWAESSERVERORDNUNG-2020
 **§ 2**
 **Inkrafttreten, Außerkrafttreten**
 Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Burgenländische Badegewässerverordnung 2010, LGBl. Nr. 32/2010, außer Kraft.
-Version since 2020-08-04
+Version since 2020-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022662)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

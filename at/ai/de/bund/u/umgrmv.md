@@ -5,13 +5,13 @@ Ordinance, first published BGBl. II Nr. 247/2024. [in force today (official)](ht
 ## § 1 UmgrMV
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Form (§ 2) sowie die Struktur und den Inhalt (§ 3) einer Meldung von Einbringungen, Zusammenschlüssen und Realteilungen im Sinne des Umgründungssteuergesetzes, BGBl. Nr. 699/1991, nach Maßgabe von § 13 Abs. 1 UmgrStG an das Finanzamt sowie das Verhältnis zur Anzeige einer Umgründung (§ 4).
-Version since 2024-09-13
+Version since 2024-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265154)
 
 ## § 2 UmgrMV
 **Form der Meldung**
 § 2. (1) Die Meldung einer von dieser Verordnung erfassten Umgründung hat durch einen der an der Umgründung beteiligten Steuerpflichtigen zu erfolgen (meldender Steuerpflichtiger). An der Umgründung beteiligte Steuerpflichtige sind der das Vermögen übertragende Steuerpflichtige und der das Vermögen übernehmende Steuerpflichtige; wird Vermögen von einer Gesellschaft übertragen oder übernommen, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gilt für Zwecke dieser Verordnung die Gesellschaft als an der Umgründung beteiligter Steuerpflichtiger.
 (2) Verfügt der gemäß Abs. 1 festgelegte meldende Steuerpflichtige zum Zeitpunkt der Meldung über eine inländische Steuernummer, hat die Meldung durch Übermittlung des amtlichen elektronischen Formulars im Verfahren FinanzOnline zu erfolgen (elektronische Meldung). Von einer elektronischen Meldung kann nur abgesehen werden, wenn der meldende Steuerpflichtige zum Zeitpunkt der Meldung über keine inländische Steuernummer verfügt; diesfalls hat die Meldung schriftlich unter Verwendung des dafür vorgesehenen amtlichen Vordruckes zu erfolgen.
-Version since 2024-09-13
+Version since 2024-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265155)
 
 ## § 3 UmgrMV
 **Struktur und Inhalt der Meldung**
@@ -46,17 +46,17 @@ Die der Umgründung zu Grunde liegenden Verträge und Bilanzen sowie ein etwaige
   - c) Angaben zur Gewinnermittlungsart der übertragenden Personengesellschaft sowie der Nachfolgeunternehmer hinsichtlich des übertragenen und übernommenen Vermögens;
   - d) Angaben zu im Rahmen der Realteilung übertragenen Grundstücken im Sinne des § 30 Abs. 1 EStG 1988;
   - e) Angaben zur Vornahme von rückwirkenden Maßnahmen (§ 16 Abs. 5 UmgrStG).
-Version since 2024-09-13
+Version since 2024-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265156)
 
 ## § 4 UmgrMV
 **Verhältnis zur Anzeige einer Umgründung**
 § 4. Mit der Meldung nach den Vorgaben dieser Verordnung hat der meldende Steuerpflichtige (§ 2 Abs. 1) auch seine Verpflichtung zur Anzeige dieser Umgründung nach § 43 Abs. 1 UmgrStG erfüllt; die Anzeigeverpflichtung der anderen an der Umgründung beteiligten Steuerpflichtigen kann ebenso im Rahmen der Meldung erfüllt werden.
-Version since 2024-09-13
+Version since 2024-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265157)
 
 ## § 5 UmgrMV
 **Inkrafttreten**
 § 5. Diese Verordnung ist erstmalig auf Umgründungen anzuwenden, die nach dem 30. Juni 2025 beschlossen oder vertraglich unterfertigt werden.
-Version since 2024-09-13
+Version since 2024-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265158)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

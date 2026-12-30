@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 263/2024. [in force today (official)](ht
 Für das Kalenderjahr 2023 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionistinnen und Pensionisten auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:
 | Österreichische Gesundheitskasse | 99,94955 |
 | Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau | 0,05045 |
-Version since 2024-09-27
+Version since 2024-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265486)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 372/2003. [in force today (official)](ht
 Lehrberuf Fitnessbetreuung
 § 1. (1) Der Lehrberuf Fitnessbetreuung ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fitnessbetreuer/Fitnessbetreuerin) zu bezeichnen.
-Version since 2005-06-16 (BGBl. II Nr. 176/2005)
+Version since 2005-06-16 (BGBl. II Nr. 176/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065253)
 
 ## § 2 Fitnessbetreuung-Ausbildungsordnung
 Berufsprofil
@@ -20,7 +20,7 @@ Berufsprofil
 - 7. Kundeneinwendungen und Reklamationen beraten,
 - 8. Bürotätigkeiten (Schriftverkehr, Kundenevidenz, Postverkehr, Ausstellen von Zahlungsbelegen, Mitgliedskarten usw.) durchführen,
 - 9. Kunden über das gesamte Leistungsangebot des Lehrbetriebes informieren und beraten.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044585)
 
 ## § 3 Fitnessbetreuung-Ausbildungsordnung
 Berufsbild
@@ -161,7 +161,7 @@ Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 30. Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044586)
 
 ## § 4 Fitnessbetreuung-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -170,7 +170,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik und Fachkunde.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044587)
 
 ## § 5 Fitnessbetreuung-Ausbildungsordnung
 Praktische Prüfung
@@ -186,7 +186,7 @@ Prüfarbeit
 - 1. Richtigkeit und Sorgfalt der Arbeitsausführung,
 - 2. Anleitung zur Arbeitsausführung unter Verwendung adäquater Kommunikations- und Motivationstechniken,
 - 3. Auswahl und Gestaltung der Trainingsprogramme unter Berücksichtigung der Bedürfnisse und Möglichkeiten der angegebenen Zielgruppe.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044588)
 
 ## § 6 Fitnessbetreuung-Ausbildungsordnung
 Fachgespräch
@@ -194,7 +194,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Schautafeln und nach Möglichkeit Fitnessgeräte und Demonstrationspersonen heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Unfallverhütung, Erste Hilfe und Hygiene sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Es ist jedenfalls nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044589)
 
 ## § 7 Fitnessbetreuung-Ausbildungsordnung
 Theoretische Prüfung
@@ -203,7 +203,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044590)
 
 ## § 8 Fitnessbetreuung-Ausbildungsordnung
 Angewandte Mathematik
@@ -213,7 +213,7 @@ Angewandte Mathematik
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Richtlinien ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 30 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 40 Minuten zu beenden.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044591)
 
 ## § 9 Fitnessbetreuung-Ausbildungsordnung
 Fachkunde
@@ -227,26 +227,26 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044592)
 
 ## § 10 Fitnessbetreuung-Ausbildungsordnung
 Wiederholungsprüfung
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als zwei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044593)
 
 ## § 12 Fitnessbetreuung-Ausbildungsordnung
 In-Kraft-Treten
 § 12. Diese Verordnung tritt mit 1. Juli 2003 in Kraft.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044595)
 
 ## § 13 Fitnessbetreuung-Ausbildungsordnung
 Übergangsbestimmungen
 § 13. (1) Die Fitnessbetreuer-Ausbildungsordnung, BGBl. II Nr. 286/1998, tritt unbeschadet des Abs. 2 mit Ablauf des 30. Juni 2003 außer Kraft.
 (2) Lehrlinge, die am 1. Juli 2003 im Lehrberuf Fitnessbetreuer ausgebildet werden, können bis zum Ablauf der vereinbarten Lehrzeit nach dem Berufsbild der in Abs. 1 angeführten Ausbildungsordnung ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den in der genannten Ausbildungsordnung festgelegten Prüfungsvorschriften antreten.
 (3) Die Lehrzeiten, die im Lehrberuf Fitnessbetreuer entsprechend der in Abs. 1 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Fitnessbetreuung voll anzurechnen.
-Version since 2003-07-01
+Version since 2003-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044596)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

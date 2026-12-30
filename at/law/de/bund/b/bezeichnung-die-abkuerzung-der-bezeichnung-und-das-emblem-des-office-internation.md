@@ -4,6 +4,8 @@ short: "Bezeichnung, die Abkürzung der Bezeichnung und das Emblem des „Office
 type: "kundmachungen"
 first_published: "BGBl. Nr. 125/1989"
 source_id: "10002897"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002897"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -123,7 +123,7 @@ Die Unterscheidungsbuchstaben für die verschiedenen Staaten und Gebiete sind fo
 | Uruguay | U |
 | Vatikan | V |
 | Zanzibar (Protektorat) | E A. |
-Version since 1938-03-03 (BGBl. Nr. 61/1938)
+Version since 1938-03-03 (BGBl. Nr. 61/1938), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252264)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

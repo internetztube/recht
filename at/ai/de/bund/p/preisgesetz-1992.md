@@ -6,8 +6,8 @@ Federal act, first published BGBl. Nr. 145/1992. [in force today (official)](htt
 
 Open the part you need:
 
-- [Art. 1 to Art. 2 § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisgesetz-1992/1.md): Artikel I · Artikel II · Bestimmung von Preisen für Sachgüter und Leistungen · Verpflichtung zur Weitergabe von Abgabensenkungen · Behörden · Preiskommission · Verfahrensbestimmungen
-- [Art. 2 § 11 to Art. 2 § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisgesetz-1992/2.md): Auskunftspflicht · Kostenbeitrag · Verschwiegenheitspflicht · Kundmachung von Verordnungen · Automationsunterstützter Datenverkehr · Strafbestimmungen · Schlußbestimmungen
+- [Art. 1 to Art. 2 § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisgesetz-1992/1.md): Artikel I · Artikel II · Bestimmung von Preisen für Sachgüter und Leistungen · Verpflichtung zur Weitergabe von Abgabensenkungen · Behörden · Preiskommission
+- [Art. 2 § 10 to Art. 2 § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisgesetz-1992/2.md): Verfahrensbestimmungen · Auskunftspflicht · Kostenbeitrag · Verschwiegenheitspflicht · Kundmachung von Verordnungen · Automationsunterstützter Datenverkehr · Strafbestimmungen · Schlußbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -22,7 +22,7 @@ Ausgenommen sind
   - b) Arbeitsverhältnisse, die auf Basis einer Zuweisung durch einen Kostenträger, z. B. AMS, Qualifizierungsmaßnahmen zum Inhalt haben,
   - c) Arbeitsverhältnisse von Klientinnen und Klienten in Betreuung oder Therapie, die einfachen Tätigkeiten nachgehen, unter dauernder Aufsicht stehen und für die eine Organisation öffentliche Fördermittel bezieht. Ein Taschengeld steht dieser Ausnahme nicht entgegen (Jugendwerkstätten, Teestuben und dgl.),
   - d) Praktikantinnen und Praktikanten, Volontärinnen und Volontäre sowie Aushilfskräfte. Praktikantin bzw. Praktikant ist, wer im Rahmen einer schulischen oder universitären Ausbildung aufgrund eines Lehrplanes bzw. einer Studienordnung verpflichtet ist, praktische Tätigkeiten nachzuweisen. Volontärin bzw. Volontär ist, wer sich kurzfristig ausschließlich zu Ausbildungszwecken oder zur persönlichen Berufsorientierung in einer Einrichtung aufhält; ein geringes Entgelt steht einem Volontariat nicht entgegen. Aushilfskraft ist, wer gelegentlich reine Anwesenheitsdienste leistet; ein geringes Entgelt bzw. Aufwandersatz steht der Ausnahme vom Geltungsbereich nicht entgegen.
-Version since 2026-03-01
+Version since 2026-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277297)
 
 ## § 2 Erklärung des Kollektivvertrages des Vorarlberger Sozial- und Gesundheitswesens zur Satzung
 **Inhalt der Satzung**
@@ -39,12 +39,12 @@ beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumenten
 (4) Soweit in § 13 Abs. 6 lit. a auf das Inkrafttreten des Kollektivvertrags mit 1.2.2026 Bezug genommen wird, tritt an Stelle dieses Datums das des Inkrafttretens der Satzung (§ 3). Für Arbeitsverhältnisse, für die diese Satzung erst nach dem 1. März 2026 wirksam wird, gilt die Bestimmung ab dem Wirksamwerden der Satzung.
 (5) Soweit in § 13 Abs. 4 lit. c und § 20 auf das Inkrafttreten des VSG-KV 2019 abgestellt wird, tritt an Stelle dieses Datums das Datum „1. Februar 2019“. Für Arbeitsverhältnisse, für die diese Satzung erst nach dem 1. Februar 2019 wirksam wird, gilt die Bestimmung ab dem Wirksamwerden der Satzung.
 (6) Soweit in § 16 Punkt II auf das Inkrafttreten des Kollektivvertrages Bezug genommen wird, tritt an dessen Stelle das Datum „1. Mai 2006“. Für Arbeitsverhältnisse, für die diese Satzung erst nach dem 1. Mai 2006 wirksam wird, gilt die Bestimmung ab dem Wirksamwerden der Satzung.
-Version since 2026-03-01
+Version since 2026-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277298)
 
 ## § 3 Erklärung des Kollektivvertrages des Vorarlberger Sozial- und Gesundheitswesens zur Satzung
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. März 2026 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2026-03-01
+Version since 2026-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Durchführung des Internationalen Übereinkommens über die Beseitigung 
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. Nr. 390/1973"
 source_id: "10000533"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000533"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

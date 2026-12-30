@@ -4,6 +4,8 @@ short: "Beschluss des Verfassungsgerichtshofes in der Zahl E 4624/2024-11 gem√§√
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 49/2025"
 source_id: "20012858"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012858"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

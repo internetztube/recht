@@ -4,6 +4,8 @@ short: "Genehmigung der Begründung von Vorbelastungen durch die Bundesministeri
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 190/2022"
 source_id: "20012099"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012099"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

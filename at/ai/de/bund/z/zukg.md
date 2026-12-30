@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 60/2000. [in force today (official)](ht
 **Geltungsbereich und Begriffsbestimmungen**
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt den rechtlichen Schutz von Diensteanbietern, die Fernsehsendungen, Radiosendungen oder Dienste der Informationsgesellschaft gegen Entgelt und unter einer Zugangskontrolle bereitstellen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009629)
 
 ## § 2 ZuKG
 **Begriffsbestimmungen**
@@ -23,7 +23,7 @@ Version since 2000-07-12
 - 6. Zugangskontrolle: eine technische Maßnahme oder Vorrichtung, die den Zugang zu einem geschützten Dienst in verständlicher Form von einer vorherigen individuellen Erlaubnis abhängig macht;
 - 7. Zugangskontrollvorrichtung: ein Gerät oder Computerprogramm, das dazu bestimmt oder angepasst ist, den Zugang zu einem geschützten Dienst in verständlicher Form zu ermöglichen;
 - 8. Umgehungsvorrichtung: ein Gerät oder Computerprogramm, das dazu bestimmt oder angepasst ist, den Zugang zu einem geschützten Dienst in verständlicher Form ohne Erlaubnis des Diensteanbieters zu ermöglichen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009630)
 Decisions (1 of 1):
 - [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ndlungen dient (Reindl-Krauskopf in WK² Paragraph 126 c, Rz 20). Ob dieser Sachverhalt im Hinblick auf den Umstand, dass das Fälschen der dort genannten Smart-Karten das Herstellen einer Umgehungsvorrichtung im Sinn des § 2 Z 8 ZuKG darstellt, stattdessen geeignet wäre, den - allerdings gewerbsmäßiges Handeln voraussetzenden - Tatbestand des Vergehens des Eingriffs in das Recht auf Zugangskontrolle nach § 10 ZuKG zu verwirklichen (vgl Reindl, E-Commerce und Strafrecht, 175 f; Engin-Deniz …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A72)
@@ -33,14 +33,14 @@ Decisions (1 of 1):
 **Rechtsschutz**
 **Recht auf Zugangskontrolle**
 § 3. Der Diensteanbieter hat das ausschließliche Recht, den Zugang zu einem von ihm bereitgestellten geschützten Dienst in verständlicher Form von seiner vorherigen individuellen Erlaubnis abhängig zu machen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009631)
 
 ## § 4 ZuKG
 **Unerlaubte Handlungen**
 § 4. (1) Die Herstellung, die Einfuhr, der Vertrieb, der Verkauf, die Vermietung oder Verpachtung und die Innehabung von Umgehungsvorrichtungen sowie deren Installierung, Wartung, Instandsetzung oder Austausch sind, soweit damit gewerbliche Zwecke verfolgt werden, verboten.
 (2) Ebenso sind, soweit damit gewerbliche Zwecke verfolgt werden, die Werbung und andere Maßnahmen zur Förderung des In-Verkehr-Bringens von Umgehungsvorrichtungen, wie etwa das Direktmarketing, das Sponsoring oder die Öffentlichkeitsarbeit, verboten.
 (3) Die Verbote nach den Abs. 1 und 2 erfassen alle im Inland begangenen oder verwirklichten Handlungen unabhängig davon, wo sich der den Verboten zuwider Handelnde niedergelassen hat.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009632)
 Decisions (1 of 1):
 - [OGH 4Ob30/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/05/JJT_20020528_OGH0002_0040OB00030_02V0000_000.md) 2002-05-28: Inwieweit das Vorgehen der Beklagten bei der Beschaffung der Aktualisierungsdaten aus dem Firmenbuch der NI eine unerlaubte Handlung iS des § 4 ZuKG (Herstellung, Vertrieb, Installierung, Innehabung usw von Umgehungsvorrichtungen [iS des § 2 Z 8]) sein sollte, woraus dann erst die zivilrechtlichen Ansprüche nach dem dritten Abschnitt des ZuKG ableitbar sein könnten, wurde von den Klägerinnen im erstinstan …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A74)
@@ -50,7 +50,7 @@ Decisions (1 of 1):
 **Zivilrechtliche Ansprüche**
 **Unterlassung**
 § 5. Ein Diensteanbieter, der durch eine unerlaubte Handlung (§ 4) in seinem Recht auf Zugangskontrolle verletzt worden ist oder dem eine solche Verletzung droht, hat Anspruch auf Unterlassung. Der Inhaber eines Unternehmens kann wegen einer solchen unerlaubten Handlung auch dann auf Unterlassung belangt werden, wenn die Handlung im Betrieb seines Unternehmens von einem Bediensteten oder Beauftragten begangen worden ist oder von einer solchen Person droht.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009633)
 
 ## § 6 ZuKG
 **Beseitigung**
@@ -59,7 +59,7 @@ Version since 2000-07-12
 (3) Statt der Vernichtung oder Unbrauchbarmachung von Umgehungsvorrichtungen kann der Diensteanbieter verlangen, dass ihm diese gegen eine angemessene, die Herstellungskosten nicht übersteigende Entschädigung überlassen werden.
 (4) Der Diensteanbieter hat auch Anspruch darauf, dass die entgegen den Vorschriften dieses Bundesgesetzes verwendeten Werbemittel, wie etwa Plakate, Broschüren oder sonstige Druckwerke, vernichtet werden.
 (5) Der Beseitigungsanspruch richtet sich ungeachtet des Eigentums- oder eines sonstigen Verfügungsrechts gegen denjenigen gewerblich tätigen Rechtsträger, in dessen Gewahrsame die betroffenen Umgehungsvorrichtungen oder Werbemittel stehen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009634)
 
 ## § 7 ZuKG
 **Schadenersatz und Herausgabe des Gewinns**
@@ -68,17 +68,17 @@ Version since 2000-07-12
 (3) Der Diensteanbieter kann anstelle des Ersatzes des Vermögensschadens (Abs. 1) sowie der Herausgabe des Gewinns (Abs. 2) das Doppelte des angemessenen Entgelts für die Inanspruchnahme des geschützten Dienstes begehren.
 (4) Hat ein Bediensteter oder Beauftragter eine unerlaubte Handlung (§ 4) im Betrieb eines Unternehmens begangen, so haftet, unbeschadet einer allfälligen Ersatzpflicht dieser Personen, der Inhaber des Unternehmens für die in Abs. 1 bis 3 genannten Ansprüche, wenn ihm die unerlaubte Handlung bekannt war oder bekannt sein musste.
 (5) Mehrere Personen haften für die in den Abs. 1 bis 3 genannten Ansprüche zur ungeteilten Hand.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009635)
 
 ## § 8 ZuKG
 **Rechnungslegung**
 § 8. Wer nach diesem Bundesgesetz zum Schadenersatz oder zur Herausgabe des Gewinns verpflichtet ist, hat dem Diensteanbieter Rechnung zu legen und auf dessen Verlangen die Richtigkeit der Rechnung durch einen Sachverständigen prüfen zu lassen. Wenn sich dabei ein höherer Betrag als aus der gelegten Rechnung ergibt, sind die Kosten der Prüfung vom Zahlungspflichtigen zu tragen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009636)
 
 ## § 9 ZuKG
 **Einstweilige Verfügungen**
 § 9. Zur Sicherung der Ansprüche auf Unterlassung und Beseitigung können einstweilige Verfügungen auch ohne Vorliegen der Voraussetzungen des § 381 EO erlassen werden.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009637)
 Decisions (2 of 2):
 - [VfGH G55/2017](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/06/JFT_20170630_17G00055_00.md) 2017-06-30: Aufhebung der rückwirkenden Anordnung des Inkrafttretens der Neuregelung über die Pauschalgebühr für den Rekurs gegen einstweilige Verfügungen wegen Verstoßes gegen den aus dem Gleichheitssatz abzuleitenden Vertrauensschutz | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Häl …
 - [VfGH G14/12 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2012/06/JFT_09879370_12G00014_00.md) 2012-06-30: Aufhebung von Bestimmungen des Gerichtsgebührengesetzes betreffend die Verpflichtung zur Entrichtung der vollen Pauschalgebühr im Rechtsmittelverfahren über die Erlassung einstweiliger Verfügungen; gleichheitswidrige Ausgestaltung des Syste … | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Häl …
@@ -93,7 +93,7 @@ Decisions (2 of 2):
 (3) Wer Umgehungsvorrichtungen ausschließlich zum privaten Gebrauch einführt, erwirbt oder sich sonst verschafft, ist nicht als Beteiligter (§ 12 StGB) zu bestrafen.
 (4) Ein Bediensteter oder Beauftragter des Inhabers oder Leiters eines Unternehmens (§ 5) ist nicht zu bestrafen, wenn er eine der in den Abs. 1 und 2 genannten Handlungen auf Anordnung des Dienst- oder Auftraggebers vorgenommen hat und ihm wegen seiner wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme der Tat zu unterlassen.
 (5) Der Täter ist nur auf Verlangen des in seinen Rechten verletzten Diensteanbieters zu verfolgen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009638)
 Decisions (1 of 1):
 - [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ay-TV Piraten-SmartCard - strafrechtliche Würdigung, CR 2002, 152). Diese Frage kann jedoch letztlich dahingestellt bleiben, weil - so man die Tatbestandsmäßigkeit nach § 148a StGB bejaht - die genannte Bestimmung durch § 10 ZuKG verdrängt wird (Scheinkonkurrenz).
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A710)
@@ -104,14 +104,14 @@ Decisions (1 of 1):
 (2) Liegt der objektive Tatbestand einer in § 10 mit Strafe bedrohten Handlung vor, so sind die Umgehungsvorrichtungen auch dann einzuziehen, wenn keine bestimmte Person wegen der mit Strafe bedrohten Handlung verfolgt oder verurteilt werden kann. In einem solchen Fall hat der Privatankläger einen gesonderten Antrag auf Einziehung zu stellen.
 (3) Auf das Verfahren bei der Einziehung sind die §§ 443 bis 446 StPO anzuwenden.
 (4) Die eingezogenen Umgehungsvorrichtungen sind nach Maßgabe des § 6 Abs. 2 erster Satz zu vernichten.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009639)
 
 ## § 12 ZuKG
 **Beschlagnahme**
 § 12. (1) Das Gericht hat auf Antrag des Privatanklägers die betroffenen Umgehungsvorrichtungen zur Sicherung der Einziehung nach § 11 zu beschlagnahmen (§ 98 Abs. 2 und § 143 Abs. 1 StPO).
 (2) Gegen den Beschluss, mit dem über einen Antrag auf Beschlagnahme oder auf deren Aufhebung entschieden wird, steht dem Privatankläger, dem Beschuldigten und den vom Beschluss sonst Betroffenen (§ 444 StPO) die binnen 14 Tagen beim Gerichtshof erster Instanz einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114 StPO).
 (3) Erkennt das Gericht nicht auf Vernichtung oder Unbrauchbarmachung der beschlagnahmten Umgehungsvorrichtungen, so hat der Antragsteller dem von der Beschlagnahme Betroffenen alle dadurch verursachten Vermögensschäden zu ersetzen. Kommt es infolge einer von den Parteien getroffenen Vereinbarung zu keiner Entscheidung über den Antrag auf Vernichtung oder Unbrauchbarmachung, so kann der Betroffene den Ersatzanspruch nur erheben, wenn er sich diesen in der Vereinbarung vorbehalten hat. Der Ersatzanspruch ist im Zivilrechtsweg geltend zu machen.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009640)
 
 ## § 13 ZuKG
 **5. Abschnitt**
@@ -124,29 +124,29 @@ Version since 2000-07-12
 (3) Die Bestimmung des § 10 Abs. 4 über die Straflosigkeit eines im Betrieb eines Unternehmens tätigen Bediensteten oder Beauftragten ist anzuwenden.
 (4) Wer Umgehungsvorrichtungen ausschließlich zum privaten Gebrauch verwendet, ist nicht wegen Anstiftung oder Beihilfe (§ 7 VStG) zu bestrafen.
 (5) Eine Verwaltungsübertretung nach Abs. 1 oder 2 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist. Verwaltungsstrafen sind von der KommAustria zu verhängen.
-Version since 2001-04-01 (BGBl. I Nr. 32/2001)
+Version since 2001-04-01 (BGBl. I Nr. 32/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017350)
 
 ## § 14 ZuKG
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Verweisungen**
 § 14. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009642)
 
 ## § 15 ZuKG
 **Vollzug**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz, hinsichtlich des § 13 jedoch der Bundeskanzler betraut.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009643)
 
 ## § 16 ZuKG
 **Hinweis auf Umsetzung**
 § 16. Mit diesem Bundesgesetz wird die Richtlinie 98/84/EG über den rechtlichen Schutz von zugangskontrollierten Diensten und von Zugangskontrolldiensten, ABl. L 320 vom 28. November 1998, S 54, umgesetzt.
-Version since 2000-07-12
+Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009644)
 
 ## § 17 ZuKG
 **In-Kraft-Treten**
 § 17. Die Bestimmungen des § 13 Abs. 5 und § 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2001 treten mit 1. April 2001 in Kraft.
-Version since 2001-04-01 (BGBl. I Nr. 32/2001)
+Version since 2001-04-01 (BGBl. I Nr. 32/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017351)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Scheidemünzen zu 50 Schilling „450. Todestag Kaiser Maximilians I.“
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 105/1969"
 source_id: "10004064"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004064"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

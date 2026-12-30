@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 174/2008. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnungsverordnung-2008/1.md): Allgemeine Bestimmungen · Bezeichnung der Arzneispezialität · Wirkstoffe · Hilfsstoffe · Darreichungsform und Inhalt · Hinweise zur Anwendung und Art(en) der Anwendung · Vorsichtsmaßnahmen und Warnhinweise für die Verwendung · Verfalldatum · Besondere Lagerung …
-- [§ 38 to § 52](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnungsverordnung-2008/2.md): Bündelpackungen · Sera · Chargenfreigabe · Dentalarzneimittel · Ärztemuster · Europäische Union · Kennzeichnung von Prüfpräparaten · Identifizierungserfordernisse für bestimmte Arzneispezialitäten · Übergangs- und Schlussbestimmungen
+- [§ 1 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnungsverordnung-2008/1.md): Allgemeine Bestimmungen · Bezeichnung der Arzneispezialität · Wirkstoffe · Hilfsstoffe · Darreichungsform und Inhalt · Hinweise zur Anwendung und Art(en) der Anwendung · Vorsichtsmaßnahmen und Warnhinweise für die Verwendung · Verfalldatum · Besondere Lagerung …
+- [§ 32 to § 52](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnungsverordnung-2008/2.md): Registrierte homöopathische Arzneispezialitäten · Radioaktive Arzneispezialitäten · Ausnahmebestimmungen · Bündelpackungen · Sera · Chargenfreigabe · Dentalarzneimittel · Ärztemuster · Europäische Union · Kennzeichnung von Prüfpräparaten · Identifizierungserfo …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

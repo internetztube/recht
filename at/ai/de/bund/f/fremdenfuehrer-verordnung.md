@@ -19,18 +19,18 @@ Ordinance, first published BGBl. II Nr. 46/2003. [in force today (official)](htt
 - 2. Bescheinigung einer Dienststelle des Österreichischen Roten Kreuzes über eine abgeschlossene Ausbildung in erster Hilfe oder
 - 3. Zeugnisse sonstiger einschlägiger Stellen über eine der Ausbildung in erster Hilfe gleichwertige Ausbildung.
 (4) Personen, die die Ausbildung einschließlich der Prüfung gemäß Abs. 1 erfolgreich abgelegt haben, können die Kenntnis weiterer Fremdsprachen durch die erfolgreiche Ablegung einer Ergänzungsprüfung nachweisen.
-Version since 2016-08-13 (BGBl. II Nr. 224/2016)
+Version since 2016-08-13 (BGBl. II Nr. 224/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186210)
 
 ## § 2 Fremdenführer-Verordnung
 **Prüfung zum Nachweis der fachlichen Eignung der bei der Ausübung des Gewerbes der Fremdenführer verwendeten Personen**
 § 2. (1) Die fachliche Eignung von Personen gemäß § 108 Abs. 7 GewO 1994, die bei der Ausübung des Fremdenführergewerbes verwendet werden, ist durch Zeugnisse über die Ausbildung nach § 1 Abs. 1 nachzuweisen.
 (2) Kann der nach Abs. 1 vorgeschriebene Nachweis der fachlichen Eignung nicht erbracht werden, so kann die fachliche Eignung von Personen gemäß § 108 Abs. 7 GewO 1994 auch durch beigebrachte Beweismittel nachgewiesen werden, die die erforderlichen Kenntnisse, Fähigkeiten und Erfahrungen für die Verwendung als fachlich geeigneter Mitarbeiter im Fremdenführergewerbe belegen. Die fachliche Eignung kann auch mit der Beschränkung auf Teiltätigkeiten des Fremdenführergewerbes nachgewiesen werden.
-Version since 2016-08-13 (BGBl. II Nr. 224/2016)
+Version since 2016-08-13 (BGBl. II Nr. 224/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186211)
 
 ## § 3 Fremdenführer-Verordnung
 **Übergangsbestimmung**
 § 3. Zeugnisse über die erfolgreich abgelegte Befähigungs-(Konzessions)Prüfung für das Fremdenführergewerbe, die gemäß den bis zum In-Kraft-Treten dieser Verordnung geltenden Vorschriften erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 dieser Verordnung.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038631)
 
 ## Anl. 1 Fremdenführer-Verordnung
 **Anlage (§ 1)**
@@ -48,7 +48,7 @@ Version since 2003-01-29
 | Rechtskunde | 20 |
 | Erste Hilfe | 15 |
 - 3. Im Rahmen des Lehrganges sind zusätzlich zum theoretischen Unterricht Exkursionen im Gesamtausmaß von 50 Lehrstunden durchzuführen.
-Version since 2016-08-13 (BGBl. II Nr. 224/2016)
+Version since 2016-08-13 (BGBl. II Nr. 224/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

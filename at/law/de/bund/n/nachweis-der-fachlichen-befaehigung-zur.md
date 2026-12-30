@@ -4,6 +4,8 @@ short: "Nachweis der fachlichen Befähigung zur Ausführung von Montage- und War
 type: "verordnungen"
 first_published: "BGBl. Nr. 67/1994"
 source_id: "10007506"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007506"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

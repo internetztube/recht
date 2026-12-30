@@ -6,19 +6,19 @@ Ordinance, first published BGBl. II Nr. 129/2008. [in force today (official)](ht
 **Vereinfachtes Verfahren**
 § 1. (1) Für weitere Anträge (Anträge auf Erweiterung des Zulassungsbereiches) für eine bereits gemäß § 68 Abs. 3 GTG zugelassene Einrichtung gilt abweichend von § 91 GTG ein vereinfachtes Verfahren, in dem eine behördliche Entscheidung nur unter Befassung der Berichterstatter und mit einer Verkürzung der Entscheidungsfrist auf 45 Tage erfolgt.
 (2) Ergibt sich im Laufe der Antragsprüfung, dass nicht alle Vorraussetzungen für die Anwendung des vereinfachten Verfahrens vorliegen, so ist das Standardverfahren gem. § 68 in Verbindung mit § 91 GTG durchzuführen. Dem Antragsteller ist der Wechsel des Verfahrenstyps ohne unnötigen Aufschub schriftlich mitzuteilen.
-Version since 2008-05-01
+Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097637)
 
 ## § 2 Vereinfachungsverordnung
 **Voraussetzungen**
 § 2. Die Anwendung des vereinfachten Verfahrens gemäß § 1 darf nur erfolgen, wenn die beantragten genetischen Analysen in den in der Anlage 1 genannten etablierten Indikationsbereichen erfolgen und nach etablierten Methoden durchgeführt werden, die
 - 1. in der Einrichtung bereits angewendet werden oder
 - 2. die gemäß Anlage 1 mit in der gegenständlichen Einrichtung bereits durchgeführten Methoden vergleichbar sind.
-Version since 2008-05-01
+Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097638)
 
 ## § 3 Vereinfachungsverordnung
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit Beginn des auf ihre Kundmachung folgenden Monats in Kraft.
-Version since 2008-05-01
+Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097639)
 
 ## Anl. 1 Vereinfachungsverordnung
 **Anlage 1**
@@ -65,7 +65,7 @@ Die für die konkreten Untersuchungen beabsichtigten Methoden müssen für die j
 - – Western blot
 **3 Etablierte Indikationsgebiete:**
 Alle fachärztlichen Bereiche gemäß den ärzterechtlichen Vorschriften.
-Version since 2008-05-01
+Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097640)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Teile des § 46 der Richtlinien für die Ausübung 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 72/1992"
 source_id: "10001141"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001141"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

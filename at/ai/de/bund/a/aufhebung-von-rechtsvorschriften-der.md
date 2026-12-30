@@ -13,7 +13,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Dezember 2007, V 56 – 58
   - a. Tagesordnungspunkt 5 des Beschlusses vom 13. Jänner 1996, kundgemacht vom Präsidenten der Notariatskammer für Steiermark durch Rundschreiben vom 24. Jänner 1996,
   - b. Tagesordnungspunkt III. lit. c des Beschlusses vom 26. April 1997, kundgemacht vom Präsidenten der Notariatskammer für Steiermark durch Rundschreiben vom 28. April 1997 und
   - c. Tagesordnungspunkt 3. lit. c des Beschlusses vom 28. März 1998, kundgemacht vom Präsidenten der Notariatskammer für Steiermark durch Rundschreiben vom 9. April 1998.
-Version since 2008-02-26
+Version since 2008-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096862)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

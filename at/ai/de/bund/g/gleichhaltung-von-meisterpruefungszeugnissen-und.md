@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 166/2018. [in force today (official)](ht
 ## § 1 Gleichhaltung von Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 1. (1) Die in der Anlage angeführten Meisterprüfungszeugnisse, die in der Autonomen Provinz Bozen (Südtirol) erworben wurden, sind den in der Anlage angeführten entsprechenden österreichischen Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen hinsichtlich sämtlicher damit verbundener Rechte gleichgehalten.
 (2) Auf Antrag der im Meisterprüfungszeugnis angeführten Person hat die nach dem Arbeitsort oder Wohnort dieser Person zuständige Bezirksverwaltungsbehörde darüber eine Bestätigung auszustellen. Die Ausstellung dieser Bestätigung ist von Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
-Version since 2018-07-06
+Version since 2018-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204646)
 
 ## Anl. 1 Gleichhaltung von Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 **Anlage**
@@ -78,7 +78,7 @@ Version since 2018-07-06
 | 30. | Tischler/Tischlerin | falegname | 30. | Tischler/Tischlerin |
 | 31. | Uhrmacher/Uhrmacherin | orologiaio/orologiaia | 31. | Uhrmacher/Uhrmacherin |
 | 32. | Vergolder/Vergolderin | doratore/doratrice | 32. | Vergolder und Staffierer/ Vergolderin und Staffiererin |
-Version since 2018-07-06
+Version since 2018-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204647)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

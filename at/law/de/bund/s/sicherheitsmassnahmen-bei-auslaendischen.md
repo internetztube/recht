@@ -4,6 +4,8 @@ short: "Sicherheitsmaßnahmen bei ausländischen Luftfahrzeugen und Luftfahrtunt
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 55/2010"
 source_id: "20006831"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006831"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

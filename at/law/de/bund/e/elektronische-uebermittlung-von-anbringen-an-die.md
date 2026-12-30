@@ -4,6 +4,8 @@ short: "Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 158/2020"
 source_id: "20011128"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011128"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

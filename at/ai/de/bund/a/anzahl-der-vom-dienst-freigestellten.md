@@ -10,11 +10,11 @@ Ordinance, first published BGBl. Nr. 379/1976. [in force today (official)](https
 - 5. im Bereich des Zentralausschusses für die Bundeslehrer an allgemeinbildenden höheren Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, bis zu zwei Bedienstete,
 - 6. im Bereich des Zentralausschusses für die Wiener Landeslehrer an allgemeinbildenden Pflichtschulen ein Bediensteter,
 - 7. im Bereich des Zentralausschusses für die Landeslehrer an allgemeinbildenden Pflichtschulen beim Amt der Niederösterreichischen Landesregierung ein Bediensteter.
-Version since 2006-10-31 (BGBl. II Nr. 407/2006)
+Version since 2006-10-31 (BGBl. II Nr. 407/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40083804)
 
 ## § 2 Anzahl der vom Dienst freigestellten Personalvertreter
 § 2. Die Verordnungen der Bundesregierung vom 28. Mai 1968, BGBl. Nr. 200, und vom 18. August 1970, BGBl. Nr. 281, treten mit Inkrafttreten dieser Verordnung außer Kraft.
-Version since 1976-07-30
+Version since 1976-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097944)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

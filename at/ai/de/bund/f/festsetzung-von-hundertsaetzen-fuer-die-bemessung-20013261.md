@@ -35,7 +35,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Chengdu | – | Lissabon | – | Riyadh | – |
 | Chişinău | – | London | 15 | Rom | – |
 | Dakar | 8 | Los Angeles | 19 | Sankt Petersburg | 4 |
-Version since 2026-08-04
+Version since 2026-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280391)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

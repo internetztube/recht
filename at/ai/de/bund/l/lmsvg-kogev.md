@@ -16,7 +16,7 @@ Ordinance, first published BGBl. II Nr. 361/2007. [in force today (official)](ht
 - 4. zusätzlich erforderliche amtliche Kontrollen auf Grund der Wahrnehmung eines Verstoßes nach den §§ 13, 15 oder 17 der Rückstandskontrollverordnung 2006, BGBl. II Nr. 110/2006.
 (2) Gebührenpflichtige Unternehmer gemäß §§ 61 Abs. 1 und 64 Abs. 1 LMSVG sind solche, in deren Betrieben Tätigkeiten gemäß Abs. 1 durchgeführt werden oder deren Betriebe in § 4 genannt sind.
 (3) Diese Verordnung ist nicht auf Notschlachtungen gemäß Anhang III Abschnitt 1 Kapitel VI der Verordnung (EG) Nr. 853/2004 außerhalb der nach § 7 Abs. 4 der Fleischuntersuchungsverordnung 2006 (FlUVO), BGBl. II Nr. 109/2006, festgelegten Schlachttage anzuwenden.
-Version since 2022-10-26 (BGBl. II Nr. 394/2022)
+Version since 2022-10-26 (BGBl. II Nr. 394/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247760)
 
 ## § 2 LMSVG-KoGeV
 **Höhe der Gebühren**
@@ -34,7 +34,7 @@ Version since 2022-10-26 (BGBl. II Nr. 394/2022)
 - 2. Hygienekontrolle nach § 31 Abs. 1 oder § 54 LMSVG: 11,95 €.
 (3) Die Gebühren gemäß Abs. 1 und § 3 Abs. 1 Z 2 lit. b erster Halbsatz erhöhen sich für Tätigkeiten an Samstagen zwischen 05.30 und 22.00 Uhr um 50%, an Werktagen zwischen 22.00 und 05.30 Uhr und Sonn- und Feiertagen um 100%.
 (4) Amtliche Untersucher sind Aufsichtsorgane, die mit der Schlachttier- und Fleischuntersuchung und Hygienekontrollen gemäß § 54 LMSVG betraut sind. Sind gleichzeitig mehrere amtliche Untersucher in Betrieben tätig, so wird zwischen Erstuntersucher, der ein amtlicher Tierarzt sein muss, und weiteren Untersuchern, die auch amtliche Fachassistenten sein können, unterschieden. Diese Unterscheidung gilt nicht für Zerlegungsbetriebe, in welchen Hygienekontrollen gemäß § 54 LMSVG von amtlichen Tierärzten oder amtlichen Fachassistenten oder besonders geschulten Personen gemäß Art. 2 Z 5 der Delegierten Verordnung (EU) 2019/624 mit besonderen Bestimmungen für die Durchführung amtlicher Kontrollen der Fleischerzeugung sowie von Erzeugungs- und Umsetzgebieten für lebende Muscheln gemäß der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates (ABl. Nr. L 131 vom 17. Mai 2019, S. 1) durchgeführt werden dürfen.
-Version since 2022-10-26 (BGBl. II Nr. 394/2022)
+Version since 2022-10-26 (BGBl. II Nr. 394/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247761)
 
 ## § 3 LMSVG-KoGeV
 **Zuschläge für die Entnahme und Untersuchung der Proben**
@@ -61,7 +61,7 @@ LMSVG
 - 2. im Fall des § 11 Abs. 2 FlUVO unbeschadet des Ergebnisses der Untersuchung jedenfalls zu tragen;
 - 3. im Falle von Notschlachtungen außerhalb des Schlachthofes gemäß § 10 Abs. 1 Z 1 FlUVO jedenfalls zu tragen.
 (4) Die eingehobenen Zuschläge nach Abs. 1 Z 1 sind vom Landeshauptmann abzüglich eines Kostenanteils für die Entnahme der Proben von 13 € der Agentur gemäß § 7 des Gesundheits- und Ernährungssicherheitsgesetzes – GESG, BGBl. I Nr. 63/2002, zu überweisen.
-Version since 2017-07-01 (BGBl. II Nr. 119/2017)
+Version since 2017-07-01 (BGBl. II Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193130)
 
 ## § 4 LMSVG-KoGeV
 **Zuschläge für Rückstandskontrollen bei Milch, Eiern und Fischereierzeugnissen**
@@ -71,7 +71,7 @@ Version since 2017-07-01 (BGBl. II Nr. 119/2017)
 - 3. vom Betrieb für Fischereierzeugnisse 5 € je Tonne Primärerzeugnisse.
 (2) Die Einhebung des Zuschlages gemäß Abs. 1 hat gemeinsam mit der Gebühr für Hygienekontrollen nach § 2 Abs. 1 Z 3 zu erfolgen. Dabei sind im Nachhinein auch die Zuschläge für jene Kalenderjahre einzuheben, in denen keine Kontrollen gemäß § 2 Abs. 1 Z 3 stattgefunden haben.
 (3) § 3 Abs. 4 gilt sinngemäß.
-Version since 2017-07-01 (BGBl. II Nr. 119/2017)
+Version since 2017-07-01 (BGBl. II Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193131)
 
 ## § 5 LMSVG-KoGeV
 **Zeiterfassung bei der Schlachttier- und Fleischuntersuchung und den Hygienekontrollen**
@@ -83,13 +83,13 @@ Version since 2017-07-01 (BGBl. II Nr. 119/2017)
 (6) Für die gemäß § 8 FlUVO zu führenden Aufzeichnungen und Meldungen ist die aufgewendete Zeit nach § 2 Abs. 1 Z 1 zu verrechnen, sofern nicht in einem Bescheid gemäß § 7 Abs. 4 FlUVO eine Durchschnittszeit festgelegt wurde.
 (7) Die Dokumentation des Aufsichtsorgans ist dem Betriebsinhaber oder der von ihm beauftragten Person oder demjenigen, der über das zu untersuchende Tier, das Fleisch oder den Betrieb verfügungsberechtigt ist, nachweislich zur Kenntnis zu bringen. Allfällige Einsprüche der betreffenden Person sind den Aufzeichnungen anzuschließen.
 (8) Der Beginn und das Ende der Zeiterfassung haben entweder in fünf Minuten-Schritten oder per Stechuhr zu erfolgen. Die ersten fünf Minuten der angefangenen 1/4 Stunde gemäß § 2 Abs. 1 sind nicht in Rechnung zu stellen. Die Summe der berechneten Zeit darf die Gesamtzeit der Anwesenheit der Aufsichtsorgane im Betrieb nicht überschreiten.
-Version since 2022-10-26 (BGBl. II Nr. 394/2022)
+Version since 2022-10-26 (BGBl. II Nr. 394/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247762)
 
 ## § 6 LMSVG-KoGeV
 **Personenbezogene Bezeichnungen und Verweisungen**
 § 6. (1) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 (2) Soweit in dieser Verordnung auf Bundesgesetze oder andere Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend oder auf unmittelbar anwendbare Rechtsvorschriften der Europäischen Gemeinschaft verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2008-01-01
+Version since 2008-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40092986)
 
 ## § 7 LMSVG-KoGeV
 **Inkrafttreten**
@@ -97,7 +97,7 @@ Version since 2008-01-01
 (2) § 1 Abs. 1 Z 2 und § 2 Abs. 2 Z 1 jeweils in der Fassung der Verordnung BGBl. II Nr. 46/2010 sowie § 1 Abs. 3 treten am 1. Juli 2010 in Kraft.
 (3) „§ 3 Abs. 1 Z 1 lit. a, b und d, § 3 Abs. 1 Z 2 lit. a, § 4 Abs. 1 Z 1 und 2 und § 7 jeweils in der Fassung der Verordnung BGBl. II Nr. 119/2017 treten mit 1. Juli 2017 in Kraft.
 (4) § 1 Abs. 1, § 2 Abs. 1 und 4 sowie § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 394/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-10-26 (BGBl. II Nr. 394/2022)
+Version since 2022-10-26 (BGBl. II Nr. 394/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247763)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,15 +7,15 @@ Ordinance, first published BGBl. II Nr. 318/2002. [in force today (official)](ht
 SB 1: Antrag auf Gewährung von Studienbeihilfe/Studienzuschuss;
 SB 3: Datenblatt von Vater, Mutter, Ehegatte, Ehegattin;
 SB 5: Angaben zu den Personen, für die Unterhalt geleistet wird.
-Version since 2002-09-01
+Version since 2002-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035412)
 
 ## § 2 Formulare nach dem Studienförderungsgesetz 1992
 § 2. Die Verordnungen über Formulare nach dem Studienförderungsgesetz 1992, BGBl. II Nr. 276/1997 und Nr. 371/2001, treten mit Ablauf des 31. August 2002 außer Kraft.
-Version since 2002-09-01
+Version since 2002-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035413)
 
 ## § 3 Formulare nach dem Studienförderungsgesetz 1992
 § 3. Diese Verordnung tritt mit 1. September 2002 in Kraft.
-Version since 2002-09-01
+Version since 2002-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035414)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

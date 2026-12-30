@@ -33,18 +33,18 @@ Ordinance, first published BGBl. II Nr. 6/1999. [in force today (official)](http
 - 6. Einsatz von Misch- und Ausgleichsbecken zur Abpufferung von Abwassermengen- und Schmutzfrachtspitzen, insbesondere bei Anwendung diskontinuierlicher Herstellungsverfahren;
 - 7. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren wie Neutralisation, Sedimentation, Fällung/Flockung, Oxidation, Reduktion, Filtration oder Membrantechnik an Abwasserteilströmen (zB Chromatreduktion, Cyanidoxidation, Cadmiumentfernung) und am Gesamtabwasser bei Direkteinleitern und Indirekteinleitern;
 - 8. Vom Abwasser gesonderte Erfassung und Verwertung der Produktionsrückstände sowie der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143325)
 
 ## § 2 AEV anorganische Pigmente
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
 Barium (Nr. 5), Blei (Nr. 6), Cadmium (Nr. 7), Chrom – Gesamt (Nr. 8), Chrom – VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Molybdän (Nr. 13), Nickel (Nr. 14), Quecksilber (Nr. 15), Selen (Nr. 16), Zink (Nr. 17), Ammonium (Nr. 18), Cyanid leicht freisetzbar (Nr. 20), Cyanid – Gesamt (Nr. 21), Sulfid (Nr. 24) und BTXE (Nr. 27).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143326)
 
 ## § 3 AEV anorganische Pigmente
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 1 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff (ausgenommen Cadmium), dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für anorganische Pigmente (ausgedrückt in Tonnen pro Tag) einer Anlage gemäß § 1 Abs. 2.
 (3) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 Z 1 lit. c ergibt sich die höchstzulässige Tagesfracht für Cadmium durch Multiplikation der produktionsspezifischen Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tageseinsatzkapazität für Cadmium (ausgedrückt in Tonnen Cadmium pro Tag).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143327)
 
 ## § 4 AEV anorganische Pigmente
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -57,14 +57,14 @@ Version since 2000-01-12
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 27 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214724)
 
 ## § 5 AEV anorganische Pigmente
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 4 Abs. 4, Anlage A Pkt. 2, Anlage A Fußnoten a), b) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 (4) Anlage A Fußnote b in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-11-06 (BGBl. II Nr. 236/2025)
+Version since 2025-11-06 (BGBl. II Nr. 236/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272502)
 
 ## Anl. 1 AEV anorganische Pigmente
 **Anlage A**
@@ -169,7 +169,7 @@ Version since 2025-11-06 (BGBl. II Nr. 236/2025)
 - l) Bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. c gilt eine Emissionsbegrenzung von 150 mg/l.
 - m) Die Festlegungen für den Parameter CSB erübrigen Festlegungen für die Parameter TOC und BSB5.
 - n) Vorschreibung nur erforderlich bei Abwasser gemäß § 1 Abs. 2 Z 1 lit. e, wenn bei der Herstellung das Anilinverfahren angewendet wird.
-Version since 2025-11-06 (BGBl. II Nr. 236/2025)
+Version since 2025-11-06 (BGBl. II Nr. 236/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272503)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

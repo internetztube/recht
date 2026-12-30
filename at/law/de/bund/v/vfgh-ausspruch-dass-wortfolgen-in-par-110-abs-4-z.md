@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Wortfolgen in § 110 Abs. 4 Z 1 des Marktordnungsge
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 38/2008"
 source_id: "20005668"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005668"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

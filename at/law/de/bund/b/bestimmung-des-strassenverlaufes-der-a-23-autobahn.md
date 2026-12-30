@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 23 Autobahn Südosttangente Wien 
 type: "verordnungen"
 first_published: "BGBl. Nr. 38/1987"
 source_id: "10011681"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011681"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

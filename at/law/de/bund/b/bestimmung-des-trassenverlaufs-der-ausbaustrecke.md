@@ -4,6 +4,8 @@ short: "Bestimmung des Trassenverlaufs der Ausbaustrecke Unterinntal von Kundl/R
 type: "verordnungen"
 first_published: "BGBl. II Nr. 359/1999"
 source_id: "20000120"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000120"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

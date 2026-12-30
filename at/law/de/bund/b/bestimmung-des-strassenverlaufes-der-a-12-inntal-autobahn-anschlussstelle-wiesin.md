@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlußs
 type: "verordnungen"
 first_published: "BGBl. Nr. 367/1994"
 source_id: "10012393"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012393"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

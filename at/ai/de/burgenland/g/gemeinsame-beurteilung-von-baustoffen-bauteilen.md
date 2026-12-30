@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 3/1997. [in force today (official)](https:/
 **Artikel 1**
 **Gegenstand der Vereinbarung**
 Die Vertragsparteien kommen überein, die am 31. Mai 1979 unterzeichnete und gemäß ihrem Art. 8 am 1. September 1979 in Kraft getretene Vereinbarung über die gemeinsame Beurteilung von Baustoffen, Bauteilen und Bauweisen (Bauarten) einvernehmlich aufzuheben.
-Version since 1997-01-15
+Version since 1997-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006259)
 
 ## Art. 2 GEMEINSAME-BEURTEILUNG-VON-BAUSTOFFEN-BAUTEILEN
 **Artikel 2**
 **Inkrafttreten**
 Diese Vereinbarung tritt einen Monat nach dem Tag in Kraft, an dem beim Depositar - das ist die Verbindungsstelle der Bundesländer beim Amt der Niederösterreichischen Landesregierung - die schriftlichen Mitteilungen aller Vertragsparteien eingelangt sind, daß die nach den landesverfassungsrechtlichen Bestimmungen notwendigen Voraussetzungen für das Inkrafttreten der Vereinbarung erfüllt sind. Gleichzeitig tritt die Vereinbarung über die gemeinsame Beurteilung von Baustoffen, Bauteilen und Bauweisen (Bauarten) außer Kraft.
-Version since 1997-01-15
+Version since 1997-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006260)
 
 ## Art. 3 GEMEINSAME-BEURTEILUNG-VON-BAUSTOFFEN-BAUTEILEN
 **Artikel 3**
@@ -49,7 +49,7 @@ Version since 1997-01-15
 **Häupl**
 Der Burgenländische Landtag hat die Vereinbarung gemäß Art. 15a B-VG über die Aufhebung der Vereinbarung über die gemeinsame Beurteilung von Baustoffen, Bauteilen und Bauweisen (Bauarten) am 10. Oktober 1996 gemäß Art. 83 Abs. 3 L-VG zur Kenntnis genommen.
 Die Vereinbarung tritt gemäß ihrem Art. 2 am 13. Dezember 1996 in Kraft. Gleichzeitig tritt die Vereinbarung über die gemeinsame Beurteilung von Baustoffen, Bauteilen und Bauweisen (Bauarten), verlautbart im LGBl. Nr. 5/1980, außer Kraft.
-Version since 1997-01-15
+Version since 1997-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006261)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bundesgesetz über die personellen Maßnahmen aufgrund der Modernisierun
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 104/2019"
 source_id: "20010790"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010790"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

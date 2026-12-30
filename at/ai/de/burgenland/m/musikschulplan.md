@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 65/1993. [in force today (official)](https:
 - 1. Erteilung von Unterricht in möglichst allen Ausbildungsbereichen (§ 2 Abs. 2 des Bgld. Musikschulförderungsgesetzes, LGBl. Nr. 36/1993);
 - 2. pädagogische Belange, die über den Aufgabenbereichen des örtlichen Musikschulleiters hinausgehen, im politischen Bezirk, in dem die Zentralmusikschule ihren Sitz hat;
 - 3. Besorgung der administrativen Belange des Musikschulwesens im politischen Bezirk, in dem die Zentralmusikschule ihren Sitz hat.
-Version since 1993-07-23
+Version since 1993-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004586)
 
 ## § 2 MUSIKSCHULPLAN
 **§ 2**
@@ -21,7 +21,7 @@ Version since 1993-07-23
 - c) Bezirk Neusiedl am See: Frauenkirchen, Kittsee;
 - d) Bezirk Oberpullendorf: Deutschkreutz;
 - e) Bezirk Oberwart: Großpetersdorf, Oberschützen, Pinkafeld,Rechnitz
-Version since 1993-07-23
+Version since 1993-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004587)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

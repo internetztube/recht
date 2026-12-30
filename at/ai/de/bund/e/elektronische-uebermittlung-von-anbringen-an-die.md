@@ -9,12 +9,12 @@ Ordinance, first published BGBl. II Nr. 158/2020. [in force today (official)](ht
 - 1. Ansuchen um Stundung oder Ratenzahlung;
 - 2. Anregungen auf Abstandnahme von der Festsetzung von Stundungszinsen;
 - 3. Ansuchen um Neuverteilung der Ratenbeträge im Rahmen des COVID-19-Ratenzahlungsmodells.
-Version since 2021-11-22 (BGBl. II Nr. 534/2021)
+Version since 2021-11-22 (BGBl. II Nr. 534/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239937)
 NOTE: in force only until 2029-06-30
 
 ## § 2 Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
 § 2. Wird ein Anbringen gemäß § 1 eingereicht, ist das Original des Anbringens vor Einreichung zu unterschreiben und sieben Jahre zu Beweiszwecken aufzubewahren.
-Version since 2020-03-15
+Version since 2020-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222745)
 NOTE: in force only until 2029-06-30
 
 ## § 3 Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
@@ -23,12 +23,12 @@ NOTE: in force only until 2029-06-30
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 5/2021 tritt mit 1. Jänner 2021 in Kraft.
 (4) § 1 in der Fassung der Verordnung BGBl. II Nr. 129/2021 tritt mit 1. April 2021 in Kraft.
 (5) § 1 in der Fassung der Verordnung BGBl. II Nr. 534/2021 tritt mit 22. November 2021 in Kraft.
-Version since 2021-12-11 (BGBl. II Nr. 534/2021)
+Version since 2021-12-11 (BGBl. II Nr. 534/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239938)
 NOTE: in force only until 2029-06-30
 
 ## § 4 Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
 § 4. Diese Verordnung tritt mit Ablauf des 30. Juni 2029 außer Kraft.
-Version since 2021-12-11 (BGBl. II Nr. 534/2021)
+Version since 2021-12-11 (BGBl. II Nr. 534/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239939)
 NOTE: in force only until 2029-06-30
 
 ---

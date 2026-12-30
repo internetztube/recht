@@ -7,15 +7,15 @@ Federal act, first published BGBl. I Nr. 144/2006. [in force today (official)](h
 - 1. Maßnahmen im Sinne der Zukunftssicherung im Bereich der Beschäftigung, der Wirtschaft, des Sozialwesens und der Jugend,
 - 2. Kultur- und Bildungsprojekte zur Stärkung der Identität und Vielfalt im Burgenland.
 Dieser Zuschuss ist zur Stärkung der Landesmittel für die in Z 1 bis 2 genannten Zwecke bestimmt.
-Version since 2006-08-12
+Version since 2006-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081216)
 
 ## § 2 Gewährung eines Bundeszuschusses an das Bundesland Burgenland
 § 2. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung seines Zweckzuschusses zu überprüfen und diesen bei widmungswidriger Verwendung zurückzufordern.
-Version since 2006-08-12
+Version since 2006-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081217)
 
 ## § 3 Gewährung eines Bundeszuschusses an das Bundesland Burgenland
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2006-08-12
+Version since 2006-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081218)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

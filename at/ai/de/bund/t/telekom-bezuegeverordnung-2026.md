@@ -5,23 +5,23 @@ Ordinance, first published BGBl. II Nr. 211/2026. [in force today (official)](ht
 ## § 1 Telekom-Bezügeverordnung 2026
 § 1. Die in Geldbeträgen ausgedrückten Gehalts-, Dienstzulagen- und Verwendungszulagenansätze der Beamtinnen und Beamten, die gemäß § 17 Abs. 1a PTSG der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesen sind, werden unter Bedachtnahme auf die am 09. Dezember 2025 vereinbarte kollektivvertragliche Gehaltsanpassung wie folgt geregelt:
 Die Gehalts-, Dienstzulagen- und Verwendungszulagenansätze für Beamtinnen und Beamte des Post- und Fernmeldewesens (§§ 103 Abs. 2, 105 Abs. 1 und 4, 106 Abs. 1 und 1a Gehaltsgesetz 1956) werden gemäß Anlage 1, Anlage 2, Anlage 3 und Anlage 4 festgesetzt.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279546)
 
 ## § 2 Telekom-Bezügeverordnung 2026
 § 2. Die Überleitungsbeträge werden gemäß § 170a Abs. 1 Gehaltsgesetz 1956 um € 110,- erhöht.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279547)
 
 ## § 3 Telekom-Bezügeverordnung 2026
 § 3. Für alle vom Referenzbetrag gemäß § 3 Abs. 4 Gehaltsgesetz 1956 abgeleiteten Nebengebühren und Zulagen gilt, dass zur Ermittlung der Beträge weiterhin der am 1.1.2000 gültige Gehaltsansatz der Dienstklasse V, Gehaltsstufe 2 der Beamten der Allgemeinen Verwaltung, das sind € 1.799,75, zugrunde gelegt wird.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279548)
 
 ## § 4 Telekom-Bezügeverordnung 2026
 § 4. Diese Verordnung tritt mit 1. Oktober 2026 in Kraft.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279549)
 
 ## § 5 Telekom-Bezügeverordnung 2026
 § 5. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. II Nr. 373/2024 außer Kraft.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279550)
 
 ## Anl. 1 Telekom-Bezügeverordnung 2026
 **Anlage 1**
@@ -50,7 +50,7 @@ Version since 2026-10-01
 | große AVO (AV) | 3.177,23 | 3.699,58 | 3.818,78 | 4.412,18 | 4.716,68 | 5.367,85 | 5.665,57 | 5.987,74 | 6.756,38 | große AVO (AV) |
 | kleine Daz (DK) | 3.200,00 | 3.755,85 | 3.879,04 | 4.518,20 | 4.860,78 | 5.582,63 | 5.922,51 | 6.289,55 | 6.852,46 | kleine Daz (DK) |
 | große Daz (DZ) | 3.221,43 | 3.812,08 | 3.939,31 | 4.622,89 | 5.004,87 | 5.653,33 | 6.008,16 | 6.388,48 | 7.144,54 | große Daz (DZ) |
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279551)
 
 ## Anl. 2 Telekom-Bezügeverordnung 2026
 **Anlage 2**
@@ -89,7 +89,7 @@ Version since 2026-10-01
 | PT 8 | A | 310,31 |
 | B | 63,75 |
 | C | 27,19 |
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279552)
 
 ## Anl. 3 Telekom-Bezügeverordnung 2026
 **Anlage 3**
@@ -118,7 +118,7 @@ Version since 2026-10-01
 | 17 (5.Jahr) [AV] | 261,60 | 59,40 | 296,70 | 152,00 | 325,90 | 148,30 | 161,20 | 384,30 |
 | 17 (7.Jahr) [DK] | 295,20 | 63,60 | 341,90 | 190,70 | 324,50 | 177,30 | 190,20 | 378,10 |
 | 17 (9.Jahr) [DZ] | 295,20 | 63,60 | 341,90 | 190,70 | 324,50 | 177,30 | 190,20 | 378,10 |
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279553)
 
 ## Anl. 4 Telekom-Bezügeverordnung 2026
 **Anlage 4**
@@ -147,7 +147,7 @@ Version since 2026-10-01
 | 17 (5.Jahr) [AV] | 261,60 | 59,40 | 296,70 | 152,00 | 325,90 | 148,30 | 161,20 | 384,30 |
 | 17 (7.Jahr) [DK] | 278,40 | 61,50 | 319,30 | 171,30 | 325,20 | 170,00 | 182,90 | 379,60 |
 | 17 (9.Jahr) [DZ] | 295,20 | 63,60 | 341,90 | 190,70 | 324,50 | 177,30 | 190,20 | 378,10 |
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279554)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

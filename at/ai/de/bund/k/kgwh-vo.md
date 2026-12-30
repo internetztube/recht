@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 186/2016. [in force today (official)](ht
 ## § 1 KGWH-VO
 **Geltungsbereich**
 § 1. Diese Verordnung regelt das Layout, die Gestaltung und die Form der kombinierten gesundheitsbezogenen Warnhinweise für Rauchtabakerzeugnisse im Sinne des § 5a Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz – TNRSG.
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184963)
 
 ## § 2 KGWH-VO
 **Layout und Form des kombinierten gesundheitsbezogenen Warnhinweises**
@@ -27,7 +27,7 @@ der Oberfläche des kombinierten gesundheitsbezogenen Warnhinweises innerhalb de
 - 2. der textliche Warnhinweis 50 % und
 - 3. die Entwöhnungsinformation 15 %
 der Oberfläche des kombinierten gesundheitsbezogenen Warnhinweises innerhalb des äußeren schwarzen Rahmens einzunehmen.
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184964)
 
 ## § 3 KGWH-VO
 **Gestaltung des kombinierten gesundheitsbezogenen Warnhinweises**
@@ -48,7 +48,7 @@ Version since 2016-07-14
 - 6. der Zeilenabstand 2 pt größer als der Schriftgrad des textlichen Warnhinweises und 1 bis 2 pt größer als der Schriftgrad der Entwöhnungsinformation ist;
 - 7. der textliche Warnhinweis dem Anhang des TNRSG entspricht.
 (7) Herstellerinnen bzw. Hersteller oder Importeurinnen bzw. Importeure anderer Rauchtabakerzeugnisse als Zigaretten, Tabak zum Selbstdrehen und Wasserpfeifentabak können von Abs. 6 Z 5 und 6 insofern abweichen, als sie den Schriftgrad oder den Zeilenabstand des textlichen Warnhinweises und der Entwöhnungsinformation verringern können, wenn dies unvermeidlich ist, sofern alle Elemente des kombinierten gesundheitsbezogenen Warnhinweises vollständig sichtbar bleiben.
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184965)
 
 ## § 4 KGWH-VO
 **Besondere Bestimmungen für Packungen mit Klappdeckel**
@@ -60,12 +60,12 @@ Version since 2016-07-14
   - a) ist das Foto zuoberst im kombinierten gesundheitsbezogenen Warnhinweis zu platzieren und sind der textliche Warnhinweis und die Entwöhnungsinformation darunter anzuordnen und
   - b) haben das Foto mindestens 50 % und der textliche Warnhinweis mindestens 30 % der Fläche des kombinierten gesundheitsbezogenen Warnhinweises einzunehmen; die Entwöhnungsinformation hat mindestens 10 % und höchstens 12 % der Fläche der kombinierten gesundheitsbezogenen Warnhinweise innerhalb des äußeren schwarzen Rahmens einzunehmen.
 (2) Die Herstellerinnen bzw. Hersteller haben zu gewährleisten, dass keines der drei Elemente des kombinierten gesundheitsbezogenen Warnhinweises beim Öffnen der Packung zertrennt wird.
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184966)
 
 ## § 5 KGWH-VO
 **Inverkehrbringen**
 § 5. Herstellerinnen bzw. Hersteller und Importeurinnen bzw. Importeure dürfen Produkte nur dann in Verkehr bringen, wenn sie den Anforderungen der §§ 2 bis 4 entsprechen.
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184967)
 
 ## Anl. 1 KGWH-VO
 **Anlage 1**
@@ -114,7 +114,7 @@ Version since 2016-07-14
 /Dokumente/Bundesnormen/NOR40184968/image040.jpg
 /Dokumente/Bundesnormen/NOR40184968/image041.jpg
 /Dokumente/Bundesnormen/NOR40184968/image042.jpg
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184968)
 
 ## Anl. 2 KGWH-VO
 **Anlage 2**
@@ -163,12 +163,12 @@ Version since 2016-07-14
 /Dokumente/Bundesnormen/NOR40184969/image040.jpg
 /Dokumente/Bundesnormen/NOR40184969/image041.jpg
 /Dokumente/Bundesnormen/NOR40184969/image042.jpg
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184969)
 
 ## Anl. 3 KGWH-VO
 **Anlage 3**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184970)
 
 ## Anl. 4 KGWH-VO
 **Anlage 4**
@@ -217,7 +217,7 @@ Version since 2016-07-14
 /Dokumente/Bundesnormen/NOR40184971/image040.jpg
 /Dokumente/Bundesnormen/NOR40184971/image041.jpg
 /Dokumente/Bundesnormen/NOR40184971/image042.jpg
-Version since 2016-07-14
+Version since 2016-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184971)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

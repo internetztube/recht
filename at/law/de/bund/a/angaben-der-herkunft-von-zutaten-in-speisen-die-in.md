@@ -4,6 +4,8 @@ short: "Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Ge
 type: "verordnungen"
 first_published: "BGBl. II Nr. 65/2023"
 source_id: "20012196"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012196"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

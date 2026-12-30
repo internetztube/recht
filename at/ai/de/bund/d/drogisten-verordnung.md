@@ -13,7 +13,7 @@ Drogist, Pharmazeutisch-kaufmännischer Assistent, Chemielaborant, Chemielaborte
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung oder
   - 3. a) das Zeugnis über den erfolgreichen Abschluss der Studienrichtung Pharmazie und
   - b) den Beleg über eine mindestens einjährige Tätigkeit im Volldienst als vertretungsberechtigter Apotheker in einer öffentlichen Apotheke oder Anstaltsapotheke.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039414)
 Decisions (1 of 1):
 - [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: Die diesbezüglichen Anforderungen sind jedoch sehr heterogen und eine Drogerie kann von allen Personen betrieben werden, die in §1 der Drogisten-Verordnung, BGBl II Nr 130/2003, genannt sind.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Drogisten-Verordnung%20%C2%A71)
@@ -36,16 +36,16 @@ Decisions (1 of 1):
 - 6. durch Zeugnisse über
   - a) die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Drogist oder im Lehrberuf Pharmazeutisch-kaufmännischer Assistent und
   - b) eine mindestens einjährige, nicht im Rahmen eines Lehrverhältnisses zurückgelegte fachliche Tätigkeit.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039415)
 
 ## § 3 Drogisten-Verordnung
 § 3. Als Gifte im Sinne des § 2 gelten Stoffe und Zubereitungen, die nach den Vorschriften des Chemikaliengesetzes, BGBl. Nr. 326/1987, als sehr giftig oder giftig einzustufen sind.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039416)
 
 ## § 4 Drogisten-Verordnung
 **Übergangsbestimmung**
 § 4. Zeugnisse über die erfolgreich abgelegte Befähigungs-(Konzessions)Prüfung für das Gewerbe der Drogisten, die gemäß den bis zum In-Kraft-Treten dieser Verordnung geltenden Vorschriften erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Z 2 dieser Verordnung.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039417)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

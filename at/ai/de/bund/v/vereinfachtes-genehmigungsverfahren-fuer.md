@@ -44,11 +44,11 @@ die nur an Werktagen in der Zeit von 6 Uhr bis 22 Uhr bestimmungsgemäß verwend
 - 25. Anlagen zur Reinigung von Tankeinrichtungen mit höchstens zwei Bearbeitungsplätzen;
 - 26. Anlagen zur Herstellung oder Instandsetzung von Waffen mit höchstens 20 Bearbeitungsplätzen;
 - 27. Anlagen zum Einstellen und Betreuen von höchstens 35 fremden Reittieren;
-Version since 1999-02-01 (BGBl. II Nr. 19/1999)
+Version since 1999-02-01 (BGBl. II Nr. 19/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12091101)
 
 ## § 2 Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 § 2. Diese Verordnung tritt mit 1. November 1994 in Kraft.
-Version since 1994-11-01
+Version since 1994-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083815)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

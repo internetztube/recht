@@ -10,7 +10,7 @@ wenn die Richtigkeit des Zählers vor Ablauf der Gültigkeit der Eichung durch e
 (2) Im Sinne dieser Verordnung gelten folgende Begriffsbestimmungen:
 - 1. Vollständige Zähler sind Messgeräte, deren Teilgeräte, und zwar Durchflusssensor, Temperaturfühlerpaar und Rechenwerk, zu einer kompakten Einheit zusammengebaut sind.
 - 2. Kombinierte Zähler sind Messgeräte, die aus räumlich getrennten, aber funktionell zusammenwirkenden Teilgeräten, und zwar Durchflusssensor, Temperaturfühlerpaar und Rechenwerk, bestehen.
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227535)
 
 ## § 2 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 2. (1) Das Verfahren zur Verlängerung der Nacheichfrist wird vom Bundesamt für Eich- und Vermessungswesen (BEV) nach der im Anhang beschriebenen Methode vorgenommen.
@@ -21,31 +21,31 @@ Version since 2020-11-24 (BGBl. II Nr. 499/2020)
 - 4. Zusammenfassung der Ergebnisse (falls zutreffend aufgeteilt nach den verschiedenen Prüfvorgaben gemäß Tabelle 1 oder 2 des Anhangs);
 - 5. Gesamtergebnis betreffend die Einhaltung der Anforderungen gemäß § 1.
 (3) Wird im Antrag keine für die technischen Prüfungen ermächtigte Eichstelle benannt, so hat die technische Prüfung durch das BEV zu erfolgen. Der Antragsteller hat in diesem Fall im Antrag einen geeigneten Prüfstand bekanntzugeben, an dem die technische Prüfung durchgeführt werden soll. Das BEV hat sich von der Eignung des Prüfstandes vor dem Beginn der Prüfungen zu überzeugen.
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227536)
 
 ## § 3 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 3. Die Stichprobenprüfung erfolgt auf Antrag der für die Zähler verantwortlichen Stelle. Mehrere Stellen können sich zur Bildung eines Loses von Zählern zusammenschließen, wenn ein Gesamtverantwortlicher für die Abwicklung des Verfahrens genannt wird.
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227537)
 
 ## § 4 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 4. (1) Die Verlängerung der Nacheichfrist erstreckt sich auf alle zu einem Los zusammengefassten Zähler.
 (2) Die Verlängerung der Nacheichfrist beginnt mit Ablauf des Kalenderjahres, in dem die Stichprobenprüfung durchgeführt wurde und endet unabhängig vom Jahr der Konformitätsbewertung oder der letzten Eichung für das gesamte Los nach Ablauf von drei oder fünf Jahren.
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227538)
 
 ## § 5 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 5. (1) Der Antragsteller hat dem Bundesamt für Eich- und Vermessungswesen alle erforderlichen Informationen über die zur Stichprobenprüfung eingereichten Lose auch in elektronischer Form zu übermitteln.
 (2) Die Verlängerung der Nacheichfrist nach § 1 ist im Amtsblatt für das Eichwesen kundzumachen.
-Version since 2003-06-01
+Version since 2003-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040979)
 
 ## § 6 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 6. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG ABl. Nr. L 204 vom 21. Juli 1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, notifiziert (Notifikationsnummer 2002/226/A).
 (2) Die Verordnung BGBl. II Nr. 499/2020 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2020/184/A).
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227539)
 
 ## § 7 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 7. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1, § 2, § 3, § 4, § 6 sowie die Überschrift und die Punkte 1., 2.1., 2.2., 2.3., 2.4., 3.1., 3.2., 3.5., 3.6., 3.8., 4., 4.1., 4.2., 5.1., 5.2., 5.3., 5.4. und 6. des Anhangs der Verordnung BGBl. II Nr. 499/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227540)
 
 ## Anl. 1 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 **Anhang**
@@ -119,7 +119,7 @@ ______________
 Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen.
 (______________________
 Anm. 1: Z 8 der Novelle BGBl. II Nr. 499/2020 lautet: „In Punkt … 3.2., 4., … des Anhanges wird das Wort „Gerät“ durch das Wort „Zähler“ in der jeweils richtigen grammtikalischen Schreibweise ersetzt.“ Die Anweisung konnte in diesen Punkten nicht durchgeführt werden.)
-Version since 2020-11-24 (BGBl. II Nr. 499/2020)
+Version since 2020-11-24 (BGBl. II Nr. 499/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227541)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

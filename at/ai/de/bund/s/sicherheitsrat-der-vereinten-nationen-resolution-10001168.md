@@ -26,7 +26,7 @@ KENNTNIS NEHMEND von den Appellen, die der Vorsitzende der Organisation der Isla
 9. FORDERT alle Staaten und internationalen Organisationen AUF, zu den Bemühungen um die humanitäre Hilfeleistung an die Bevölkerung in Somalia beizutragen;
 10. ERSUCHT den Generalsekretär, dem Sicherheitsrat baldmöglichst über diese Angelegenheit Bericht zu erstatten;
 11. BESCHLIESST, bis zur Erzielung einer friedlichen Lösung mit dieser Angelegenheit befaßt zu bleiben.
-Version since 1992-03-14
+Version since 1992-03-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013788)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

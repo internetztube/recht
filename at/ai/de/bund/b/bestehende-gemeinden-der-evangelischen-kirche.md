@@ -562,7 +562,7 @@ Sitz: Feldkirch, Ardetzenbergstr. 4, Vlbg.
 Sitz: Dornbirn, Rosenstr. 8, Vlbg.
 Auf Grund des § 3 Abs. 1 des genannten Bundesgesetzes genießen die bezeichneten Gemeinden die Stellung von Körperschaften des öffentlichen Rechts.
 Die Angaben über Sitz und Anschrift der einzelnen Gemeinden beziehen sich auf den Stichtag 20. Juli 1961 und sind bloß hinweisender Natur.
-Version since 2025-10-25 (BGBl. II Nr. 228/2025)
+Version since 2025-10-25 (BGBl. II Nr. 228/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272346)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

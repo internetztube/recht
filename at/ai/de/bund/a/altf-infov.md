@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 242/2015. [in force today (official)](ht
 
 ## § 1 AltF-InfoV
 § 1. Emittenten haben ihren Informationsverpflichtungen gegenüber Anlegern gemäß § 4 Abs. 1 Z 1 des Alternativfinanzierungsgesetzes – AltFG, BGBl. I Nr. 114/2015, in der Fassung BGBl. I Nr. 48/2018 nachzukommen, indem sie diesen ein Informationsblatt gemäß der Anlage zur Verfügung stellen.
-Version since 2018-10-06 (BGBl. II Nr. 264/2018)
+Version since 2018-10-06 (BGBl. II Nr. 264/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208433)
 
 ## § 2 AltF-InfoV
 § 2. § 1 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 264/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. Jedoch ist auf Angebote, die vor dem Ablauf des Tages der Kundmachung veröffentlicht wurden, bis zum 31.12.2018 weiterhin die Stammfassung dieser Verordnung anzuwenden.
-Version since 2018-10-06 (BGBl. II Nr. 264/2018)
+Version since 2018-10-06 (BGBl. II Nr. 264/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208434)
 
 ## Anl. 1 AltF-InfoV
 **Anlage**
@@ -63,7 +63,7 @@ Gemäß § 4 Abs. 1 Z 2 bis 4 und Abs. 4 AltFG haben Emittenten neben diesem Inf
 - 3. im Zusammenhang mit den angebotenen Wertpapieren oder Veranlagungen erstellte allgemeine Geschäftsbedingungen oder sonstige für den Anleger geltende Vertragsbedingungen;
 - 4. Änderungen gegenüber diesem Informationsblatt sowie Änderungen gegenüber den in den Punkten 1. bis 3. genannten Dokumenten.
 Diese Informationen finden Sie auf: [Link zur Homepage des Emittenten / der Internetplattform]
-Version since 2018-10-06 (BGBl. II Nr. 264/2018)
+Version since 2018-10-06 (BGBl. II Nr. 264/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208435)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

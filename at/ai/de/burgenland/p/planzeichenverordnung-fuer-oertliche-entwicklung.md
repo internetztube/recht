@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 72/2021. [in force today (official)](https:
 **Digitale Entwicklungspläne**
 (1) Die Erstellung und Änderung von Entwicklungsplänen haben in digitaler Form zu erfolgen.
 (2) Die genehmigte Ausfertigung des Entwicklungsplanes ist jener digitale Datensatz, welcher der Gemeinde inklusive der vollständigen Dokumentationsdatei, die auch die Genehmigungsdaten enthält, von der Burgenländischen Landesregierung zusammen mit dem Genehmigungsbescheid elektronisch zugestellt wird. Dies ist der rechtswirksame Entwicklungsplan der Gemeinde. In ihm dürfen keine Veränderungen vorgenommen werden.
-Version since 2021-10-08
+Version since 2021-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023982)
 
 ## § 2 PLANZEICHENVERORDNUNG-FUER-OERTLICHE-ENTWICKLUNG
 **§ 2**
@@ -28,7 +28,7 @@ Die Entwicklung neuer Planzeichen darf nur durch das Amt der Burgenländischen L
 - 6. eine Legende aller verwendeten Planzeichen und Zusätze unter Angabe der zum Zeitpunkt der Ausweisung der Nutzung geltenden Fassung dieser Verordnung.
 (6) Die dem Entwicklungsplan zu Grunde liegenden Daten sind in digitaler Form im Format Geopackage (*.gpkg) oder Shapefile (*.shp) sowie die Plandarstellung im Format PDF/A zu erstellen.
 (7) Die Daten des durch den Gemeinderat beschlossenen Entwicklungsplans sind der Aufsichtsbehörde über ein über vom Land Burgenland bereit gestelltes Onlineformular zur Verfügung zu stellen.
-Version since 2021-10-08
+Version since 2021-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023983)
 
 ## § 3 PLANZEICHENVERORDNUNG-FUER-OERTLICHE-ENTWICKLUNG
 **§ 3**
@@ -37,13 +37,13 @@ Version since 2021-10-08
 - 1. den Gemeindenamen, alle Katastralgemeinden und die Gemeindekennziffer und
 - 2. den Planverfasser samt Unterschrift, Datum, Geschäftszahl sowie einer Bestätigung, dass der in Papierform erstellte Plan mit dem digitalen Plan und den zugrundeliegenden Daten übereinstimmt.
 (2) Die Übermittlung des Textteils kann zusätzlich zu der in § 29 Abs. 7 Burgenländisches Raumplanungsgesetz 2019 geregelten Übermittlungsform mittels eines vom Land Burgenland bereit gestellten Onlineformulars erfolgen.
-Version since 2021-10-08
+Version since 2021-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023984)
 
 ## § 4 PLANZEICHENVERORDNUNG-FUER-OERTLICHE-ENTWICKLUNG
 **§ 4**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-10-08
+Version since 2021-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023985)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 381/2020. [in force today (official)](ht
 ## § 1 LF-GKV
 **Anwendung von Rechtsvorschriften**
 § 1. Auf Arbeitsstätten und auswärtige Arbeitsstellen der Land- und Forstwirtschaft ist die Grenzwerteverordnung 2024, BGBl. II Nr. 253/2001, in der jeweils geltenden Fassung anzuwenden.
-Version since 2024-12-03 (BGBl. II Nr. 330/2024)
+Version since 2024-12-03 (BGBl. II Nr. 330/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266729)
 
 ## § 2 LF-GKV
 **Außerkrafttreten von Rechtsvorschriften**
@@ -19,14 +19,14 @@ Version since 2024-12-03 (BGBl. II Nr. 330/2024)
 - 7. Tirol: § 36 der land- und forstwirtschaftlichen Sicherheits- und Gesundheitsschutz-Verordnung, LGBl. Nr. 96/2001;
 - 8. Vorarlberg: Verordnung über den Schutz der land- und forstwirtschaftlichen Dienstnehmer gegen Gefährdung durch gefährliche Arbeitsstoffe und über Grenzwerte für gefährliche Arbeitsstoffe, LGBl. Nr. 67/2018;
 - 9. Wiener Grenzwerteverordnung in der Land- und Forstwirtschaft, LGBl. Nr. 44/2003.
-Version since 2020-09-03
+Version since 2020-09-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226208)
 
 ## § 3 LF-GKV
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit dem ihrer Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2) Die Änderung des Kurztitels und der Promulgationsklausel sowie die Änderungen des § 1 und des § 3 treten mit 1. Juni 2024 in Kraft.
 (3) Die Änderung des Titels sowie die Änderung des § 1 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2024-12-03 (BGBl. II Nr. 330/2024)
+Version since 2024-12-03 (BGBl. II Nr. 330/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266730)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

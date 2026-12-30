@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 477/2003. [in force today (official)](ht
 § 1. (1) In dieser Verordnung werden zur Vermeidung von Gefahren für das Leben oder die Gesundheit von Menschen und für die Umwelt Verbote und Beschränkungen hinsichtlich der Herstellung, des Inverkehrsetzens und der Verwendung bestimmter Stoffe, Zubereitungen und Fertigwaren, die gefährliche Eigenschaften im Sinne des § 3 Abs. 1 ChemG 1996 aufweisen oder deren Herstellung, Inverkehrsetzen und Verwendung mit Risken verbunden sind, festgelegt.
 (2) Die in den §§ 2 bis 20 festgelegten Verbote und Beschränkungen gelten nicht für die Verwendung von Stoffen, Zubereitungen und Fertigwaren zu Analyse-, Entwicklungs- und Forschungszwecken, sofern deren Einsatz für diese Zwecke zwingend erforderlich ist und Substitute oder andere Verfahren nach dem Stand der Technik nicht verfügbar sind. Die hierfür erforderlichen Mengen dürfen hergestellt und in Verkehr gesetzt werden.
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 1, BGBl. II Nr. 179/2018)
-Version since 2018-07-14 (BGBl. II Nr. 179/2018)
+Version since 2018-07-14 (BGBl. II Nr. 179/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205058)
 
 ## § 2 ChemVerbotsV 2003
 **II. Abschnitt**
@@ -25,13 +25,13 @@ Version since 2018-07-14 (BGBl. II Nr. 179/2018)
 (2) Das Inverkehrsetzen und die Verwendung der in Abs. 1 genannten Fasern sind verboten.
 (3) Das Herstellen, das Inverkehrsetzen und die Verwendung von Stoffen, Zubereitungen und Fertigwaren, denen Fasern im Sinne des Abs. 1 absichtlich zugesetzt werden, sind verboten. Sofern solche asbesthaltigen Stoffe, Zubereitungen und Fertigwaren bereits vor dem 1. Jänner 2004 zulässig installiert oder in Betrieb waren, ist ihre Weiterverwendung, soweit dem nicht andere Rechtsvorschriften entgegenstehen, erlaubt.
 (4) Das Inverkehrsetzen und die Verwendung von gebrauchten asbesthaltigen Stoffen, Zubereitungen und Fertigwaren im Sinne des Abs. 3 sind verboten.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045978)
 
 ## § 8 ChemVerbotsV 2003
 **Pentachlorphenol**
 § 8. (1) Die Herstellung, das Inverkehrsetzen und die Verwendung von Pentachlorphenol (PCP), CAS-Nr. 87-86-5, oder eines seiner Salze oder Ester als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer Konzentration von ≥ 0,1 Masseprozent sind verboten.
 (2) Das Inverkehrsetzen von Fertigwaren, die die in Abs. 1 genannten Stoffe insgesamt in einer Konzentration von mehr als 0,0005 Masseprozent (5 ppm) enthalten, ist verboten. Für die Feststellung des Masseanteiles ist nur der PCP-enthaltende Teil der Fertigware maßgeblich.
-Version since 2003-08-01
+Version since 2003-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045984)
 
 ## § 11d ChemVerbotsV 2003
 **Bleikarbonate und Bleisulfat**
@@ -39,7 +39,7 @@ Version since 2003-08-01
 - 1. Bleikarbonaten (wasserfreies neutrales Karbonat PbCO3 – CAS-Nr. 598-63-0 und Bleihydrokarbonat (2 PbCO3.Pb(OH)2 – CAS-Nr. 1319-46-6) und
 - 2. Bleisulfaten [PbSO4 (1:1) CAS-Nr. 7446-14-2 oder PbXSO4 – CAS-Nr. 15739-80-7]
 als Stoffe oder als Bestandteile von Zubereitungen, die zur Verwendung als Farben – ausgenommen für die originalgetreue Restaurierung und Erhaltung von Kunstwerken sowie von historischen Gebäuden und deren Inneneinrichtungen – bestimmt sind, sind verboten.
-Version since 2007-05-26 (BGBl. II Nr. 114/2007)
+Version since 2007-05-26 (BGBl. II Nr. 114/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087730)
 
 ## § 17c ChemVerbotsV 2003
 **Polyzyklische aromatische Kohlenwasserstoffe (PAK)**
@@ -47,7 +47,7 @@ Version since 2007-05-26 (BGBl. II Nr. 114/2007)
 (2) Polyzyklische aromatische Kohlenwasserstoffe im Sinne des Abs. 1 sind die im Anhang E angeführten Stoffe.
 (3) Wurfscheiben („Tontauben, Wurftauben“) im Sinne des Abs. 1 sind Gegenstände, die als Zielobjekte beim Schießen und bei Schießübungen dienen.
 (4) Unter Verwendung im Sinne des Abs. 1 ist die Bereithaltung und der Einsatz von Wurfscheiben zu verstehen, unabhängig davon, von wem diese vorgenommen werden (z.B. von öffentlichen Einrichtungen oder von privaten Institutionen in oder ohne Ertragsabsicht sowie von natürlichen oder juristischen Personen).
-Version since 2018-07-14 (BGBl. II Nr. 114/2007)
+Version since 2018-07-14 (BGBl. II Nr. 114/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205059)
 
 ## § 21 ChemVerbotsV 2003
 **IV. Abschnitt**
@@ -70,17 +70,17 @@ Version since 2018-07-14 (BGBl. II Nr. 114/2007)
 (12) § 9 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 276/2007 tritt am 30. September 2007 in Kraft.
 (13) § 10 tritt am 30. September 2007 in Kraft.
 (14) § 1 Abs. 3, die §§ 3 bis 7 samt Überschriften, die §§ 8a bis 11c samt Überschriften, die §§ 12 bis 17a samt Überschriften, § 17b, die §§ 18 bis 20 samt Überschriften, § 21 Abs. 7 und 8, § 21a, § 22 samt Überschrift, die §§ 23, 24 und 26 sowie die Anhänge A bis D und F treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 179/2018 außer Kraft.
-Version since 2018-07-14 (BGBl. II Nr. 179/2018)
+Version since 2018-07-14 (BGBl. II Nr. 179/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205060)
 
 ## § 25 ChemVerbotsV 2003
 **Informationsverfahren gemäß der Richtlinie 98/34/EG**
 § 25. Die §§ 17a und 17c der Verordnung BGBl. II Nr. 114/2007 sind unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, mit der das Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften nach der Richtlinie 83/189/EWG, ABl. EG Nr. L 109 vom 26. 04. 1983, zuletzt geändert durch die Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18 und in der Folge durch die Beitrittsakte, ABl. Nr. L 236 vom 23.09.2003 S. 68, kodifiziert wird, der Europäischen Kommission notifiziert worden (Notifikationsnummer 2006/0561/A).
-Version since 2007-05-26 (BGBl. II Nr. 114/2007)
+Version since 2007-05-26 (BGBl. II Nr. 114/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087739)
 
 ## § 27 ChemVerbotsV 2003
 § 27. (1) § 18b tritt mit 3. April 2009 in Kraft.
 (2) Mit der Verordnung BGBl. II Nr. 361/2008 ist die Richtlinie 2007/51/EG zur Änderung der Richtlinie 76/769/EWG hinsichtlich der Beschränkung des Inverkehrbringens bestimmter quecksilberhaltiger Messinstrumente, ABl. Nr. L 257 vom 03.10.2007 S. 13, umgesetzt.
-Version since 2008-10-11 (BGBl. II Nr. 361/2008)
+Version since 2008-10-11 (BGBl. II Nr. 361/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101933)
 
 ## Anl. 5 ChemVerbotsV 2003
 **Anhang E**
@@ -102,7 +102,7 @@ Version since 2008-10-11 (BGBl. II Nr. 361/2008)
 | 14 | Naphthalin | 91-20-3 |
 | 15 | Phenanthren | 85-01-8 |
 | 16 | Pyren | 129-00-0 |
-Version since 2007-05-26 (BGBl. II Nr. 114/2007)
+Version since 2007-05-26 (BGBl. II Nr. 114/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087743)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

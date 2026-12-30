@@ -71,12 +71,12 @@ in den schraffiert dargestellten Zonen der Lagepläne das Kite-Surfen auch vom 1
 | 9 | 782.753 | 308.506 |
 | 10 | 782.789 | 308.471 |
 zu kennzeichnen.
-Version since 2021-06-11 (LGBl. Nr. 35/2021)
+Version since 2021-06-11 (LGBl. Nr. 35/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023642)
 
 ## § 2 KITE-SURFENS-AUF-TEILEN-DES-NEUSIEDLERSEES
 **§ 2**
 Zuwiderhandlungen gegen die Verbote des § 1 werden gemäß § 42 des Schifffahrtsgesetzes als Verwaltungsübertretungen bestraft.
-Version since 2009-07-15
+Version since 2009-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009357)
 
 ## § 3 KITE-SURFENS-AUF-TEILEN-DES-NEUSIEDLERSEES
 **§ 3**
@@ -86,7 +86,7 @@ Version since 2009-07-15
 (4) In der Fassung der Verordnung LGBl. Nr. 35/2021
 - 1. treten § 1 Abs. 3 mit der Anbringung der gelben Bojen und § 1 Abs. 4 mit dem der Kundmachung folgenden Tag in Kraft;
 - 2. werden die Anlage 2 (neu) und die Anlage 4 gemäß § 10 Bgld. Verlautbarungsgesetz 2015 - Bgld. VerlautG 2015, LGBl. Nr. 65/20214, kundgemacht und sind für die Dauer ihrer Wirksamkeit bei der Marktgemeinde Podersdorf am See (Anlage 2 - neu), bei der Marktgemeinde Breitenbrunn am Neusiedler See (Anlage 4), bei der Bezirkshauptmannschaft Neusiedl am See (Anlage 2 - neu), bei der Bezirkshauptmannschaft Eisenstadt-Umgebung (Anlage 4) und bei der für die Vollziehung des Schifffahrtsgesetzes zuständigen Abteilung des Amtes der Burgenländischen Landesregierung (Anlage 2 - neu - und Anlage 4) während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung sind sie auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
-Version since 2021-06-11 (LGBl. Nr. 35/2021)
+Version since 2021-06-11 (LGBl. Nr. 35/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023643)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Federal act, first published BGBl. I Nr. 9/2001. [in force today (official)](htt
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 1999
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 1999 wird die Genehmigung erteilt.
-Version since 2001-02-17
+Version since 2001-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015907)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

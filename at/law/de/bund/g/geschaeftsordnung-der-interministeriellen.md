@@ -4,6 +4,8 @@ short: "Geschäftsordnung der Interministeriellen Arbeitsgruppe für Gleichbehan
 type: "verordnungen"
 first_published: "BGBl. II Nr. 91/1999"
 source_id: "10009148"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009148"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

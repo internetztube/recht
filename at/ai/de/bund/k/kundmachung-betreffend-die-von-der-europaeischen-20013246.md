@@ -10,7 +10,7 @@ Notice, first published BGBl. II Nr. 215/2026. [in force today (official)](https
 | § 117 Z 1: | 432 000 Euro |
 | § 117 Z 2: | 5 404 000 Euro |
 (2) Diese Schwellenwerte sind gemäß der Delegierten Verordnung (EU) 2025/2487 zur Änderung der Richtlinie 2009/81/EG im Hinblick auf die Schwellenwerte für Liefer-, Dienstleistungs- und Bauaufträge, ABl. Nr. L 2025/2487 vom 04.12.2025, ab 1. Jänner 2026 anzuwenden.
-Version since 2026-07-21
+Version since 2026-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 124/2025. [in force today (official)](ht
 ## § 1 LFPD-NebLV
 **Tätigkeit an Lehreinrichtungen oder Versuchsanstalten**
 § 1. Ist eine Vertragslehrperson mit der Erbringung von Nebenleistungen an einer mit land- und forstwirtschaftlichen Lehranstalten des Bundes organisatorisch verbundenen Lehreinrichtung (wie Lehrbetrieb, Lehrforst, Lehrhaushalt, Kellerei) oder Versuchsanstalt betraut, ist die damit verbundene Tätigkeit für jeweils zwei tatsächlich geleistete Stunden dem Ausmaß von 1,1 Wochenstunden der Unterrichtserteilung gleichzuhalten.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270107)
 
 ## § 2 LFPD-NebLV
 **Tätigkeit als Werkstättenleiter oder Werkstättenleiterin**
 § 2. Ist eine Lehrperson mit der Werkstättenleitung betraut, ist die Tätigkeit je Schule im Ausmaß von 1,1 Wochenstunden pro organisatorisch und tatsächlich vorgesehener Lehrwerkstätte der Unterrichtserteilung gleichzuhalten.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270108)
 
 ## § 3 LFPD-NebLV
 **Betreuung von IT-Arbeitsplätzen**
@@ -40,7 +40,7 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (4) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN gebührt, wenn mindestens die Hälfte der Schülerinnen und Schüler sowie der Lehrpersonen eines Schulstandortes mit LMS-Systemen verwaltet werden, eine Gleichhaltung von 1,216 Wochenstunden.
 (5) Die Gleichhaltungen mit der Unterrichtserteilung gemäß Abs. 3, 3a und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 ergebenden Gleichhaltungen.
 (6) Sind an einer Schule mehrere Lehrpersonen mit der pädagogisch-fachlichen Betreuung von IT-Arbeitsplätzen befasst, so sind die Gleichhaltungen auf diese Lehrpersonen unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270109)
 
 ## § 4 LFPD-NebLV
 **Betreuung der Schulbibliothek**
@@ -48,17 +48,17 @@ Version since 2025-07-01
 - 1. als 7,293 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse I (bis 600 Schülerinnen und Schüler, rund 5000 Bände, wöchentliche Öffnungszeit: neun Stunden),
 - 2. als 9,116 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse II (über 600 Schülerinnen und Schüler, rund 7500 Bände, wöchentliche Öffnungszeit: elf Stunden),
 - 3. als 10,94 Wochenstunden die Betreuung einer Schulbibliothek der Größenklasse III (über 1000 Schülerinnen und Schüler, rund 10000 Bände, wöchentliche Öffnungszeit: 13,5 Stunden).
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270110)
 
 ## § 5 LFPD-NebLV
 **Verbot der Mehrfachberücksichtigung**
 § 5. Soweit die Betreuung von Aufgaben durch andere Bedienstete als Vertragsbedienstete im Pädagogischen Dienst oder Lehrpersonen, die nicht dem Abschnitt II des VBG unterliegen, erfolgt, ist eine Gleichhaltung solcher Aufgaben mit der Unterrichtserteilung ausgeschlossen.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270111)
 
 ## § 6 LFPD-NebLV
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit dem der Kundmachung der Verordnung folgenden Tag in Kraft.
-Version since 2025-07-01
+Version since 2025-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270112)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

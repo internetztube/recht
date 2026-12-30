@@ -15,13 +15,13 @@ State law, first published LGBl. Nr. 27/2013. [in force today (official)](https:
   - b) von Leistungsangeboten der Gemeinden durch Länder oder Gemeinden und
   - c) von personenbezogenen Daten durch Gemeinden.
 - 5. Die Parteien kommen überein, dass es dem Bund unbenommen sein soll, die Leistungsangebotsdatenbank und die Transparenzdatenbank schneller umzusetzen und mehr Leistungsangebote zu erfassen, soweit ausschließlich Leistungen im Sinne des Art. 4 Abs. 1 betroffen sind.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014412)
 
 ## Art. 2 TRANSPARENZDATENBANK
 **Artikel 2**
 **Leistungsangebotsdatenbank**
 Die Leistungsangebotsdatenbank dient der Verwendung der Daten über Leistungsangebote aus öffentlichen Mitteln. In die Leistungsangebotsdatenbank sind Angebote von Förderungen und Transferzahlungen aufzunehmen. Der Bund darf Angebote von zusätzlichen Leistungen in die Leistungsangebotsdatenbank aufnehmen. Daten aus der Leistungsangebotsdatenbank werden zum Zweck der Darstellung des Leistungsangebots (Informationszweck) über das Transparenzportal veröffentlicht. Die Daten der Leistungsangebotsdatenbank werden allen leistungsdefinierenden Stellen über eine elektronische Schnittstelle zur Verfügung gestellt. Jede Partei darf die Daten der Leistungsangebotsdatenbank für eigene Zwecke verwenden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014413)
 
 ## Art. 3 TRANSPARENZDATENBANK
 **Artikel 3**
@@ -31,7 +31,7 @@ Version since 2013-04-27
 - 2. von der Europäischen Union oder einer ihrer Einrichtungen oder
 - 3. von einer internationalen Organisation oder einer ihrer Einrichtungen
 stammen. Als öffentliche Mittel gelten auch Mittel, die eine juristische Person des privaten Rechts, eine Personenvereinigung, eine Anstalt, eine öffentlich- oder privatrechtliche Stiftung, ein öffentlich- oder privatrechtlicher Fonds oder ein anderes Zweckvermögen für die Abwicklung einer Leistung verwendet, insoweit diese Mittel zur Finanzierung einer Leistung von einer im ersten Satz genannten Einrichtung zur Verfügung gestellt werden, aus Pflichtbeiträgen stammen oder sonst kraft Gesetzes erhoben werden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014414)
 
 ## Art. 4 TRANSPARENZDATENBANK
 **Artikel 4**
@@ -43,14 +43,14 @@ Version since 2013-04-27
 - 1. Leistungen aufgrund eines Landesgesetzes oder einer Verordnung eines Landesorganes oder eines Beschlusses eines mit Landesgesetz eingerichteten Selbstverwaltungskörpers und
 - 2. Leistungen, die auf einer privatrechtlichen Rechtsgrundlage beruhen und von einem Land oder von einer Einrichtung gewährt werden, die der Kontrolle des Rechnungshofes gemäß § 15 RHG unterliegt.
 (3) Keine Leistungen im Sinne dieser Vereinbarung sind Gemeindeleistungen. Gemeindeleistungen sind Leistungen, die von Gemeinden im eigenen Wirkungsbereich erbracht werden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014415)
 
 ## Art. 5 TRANSPARENZDATENBANK
 **Artikel 5**
 **Leistende Stellen und abfrageberechtigte Stellen**
 (1) Leistende Stelle im Sinne dieser Vereinbarung in Bezug auf eine Leistung ist die inländische Einrichtung, der die Abwicklung dieser Leistung in Bezug auf einen Leistungsempfänger (Art. 6) obliegt. Wirken mehrere Einrichtungen an der Abwicklung einer Leistung mit, gilt die auszahlende Stelle als leistende Stelle. Insoweit die auszahlende Stelle vom Anwendungsbereich des § 38 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, erfasst ist, gilt die im Abwicklungsprozess vorgelagerte Einrichtung als leistende Stelle. Wirken mehrere Einrichtungen an der Abwicklung eines Teiles der Leistung mit, gilt jede Einrichtung im Ausmaß des jeweils abgewickelten Betrages als leistende Stelle.
 (2) Abfrageberechtigte Stelle im Sinne dieser Vereinbarung ist für eine Leistung eine Einrichtung, die an der Abwicklung einer Leistung in Bezug auf einen Leistungsempfänger beteiligt ist und für deren Aufgabe die Verwendung von aus dem Transparenzportal abrufbaren Daten zum Zweck der Gewährung, Einstellung oder Rückforderung einer Leistung erforderlich ist. Eine abfrageberechtigte Stelle liegt nur dann vor, wenn sie im Zuge der Leistungsangebotsermittlung (Art. 9) als solche bezeichnet worden ist oder sich die Berechtigung aus der Leistungskategorisierung (Art. 12 Abs. 2) ergibt. Jede leistende Stelle ist auch abfrageberechtigte Stelle.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014416)
 
 ## Art. 6 TRANSPARENZDATENBANK
 **Artikel 6**
@@ -58,7 +58,7 @@ Version since 2013-04-27
 (1) Leistungsempfänger im Sinne dieser Vereinbarung ist, wer eine Leistung im Sinne des Art. 4 erhalten kann. Als Leistungsempfänger gilt jedenfalls, wer verpflichtet ist, die erhaltenen Mittel zur Erbringung von Leistungen, insbesondere einer Sachleistung zum Nutzen eines Dritten oder der Öffentlichkeit zu verwenden; diese Tatsache ist im Transparenzportal ersichtlich zu machen. Als Leistungsempfänger gilt eine Person auch insoweit, als sie eine Leistung erhalten kann, die einer Personenmehrzahl ohne eigene Rechtspersönlichkeit gewährt worden ist, wenn die Personenmehrzahl ohne eigene Rechtpersönlichkeit nicht im Ergänzungsregister eingetragen worden ist (§ 6 Abs. 4 E-GovG).
 (2) Als Leistungsempfänger gilt nicht, wer verpflichtet ist, die erhaltenen Mittel weiterzugeben, ohne dafür eine angemessene geldwerte Gegenleistung zum eigenen Nutzen zu erhalten.
 (3) Gebietskörperschaften und Gemeindeverbände im Sinne des Art. 116a B-VG sind keine Leistungsempfänger.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014417)
 
 ## Art. 7 TRANSPARENZDATENBANK
 **Artikel 7**
@@ -67,13 +67,13 @@ Version since 2013-04-27
 (2) Vom Vorliegen einer angemessenen geldwerten Gegenleistung ist auszugehen, wenn die Zahlung auf der Grundlage eines fremdüblichen Austauschverhältnisses, wie etwa bei einem Werk-, Dienst-, Kauf- oder Tauschvertrag, erfolgt.
 (3) Nicht als Förderung gelten Zahlungen zum Zweck der Krankenanstaltenfinanzierung.
 (4) Nicht als Förderung gelten Einlagen und Beiträge jeder Art, die von einer Gebietskörperschaft in ihrer Eigenschaft als Gesellschafterin an eine Kapitalgesellschaft geleistet werden, an der diese Gebietskörperschaft alleine oder gemeinsam mit einer anderen Gebietskörperschaft unmittelbar oder mittelbar 100% des Grund- oder Stammkapitals besitzt. Das gilt nicht für Einlagen und Beiträge jeder Art des Bundes.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014418)
 
 ## Art. 8 TRANSPARENZDATENBANK
 **Artikel 8**
 **Transferzahlungen**
 Transferzahlungen im Sinne dieser Vereinbarung sind Zahlungen aus öffentlichen Mitteln an natürliche Personen ohne unmittelbare angemessene geldwerte Gegenleistung.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014419)
 
 ## Art. 9 TRANSPARENZDATENBANK
 **Abschnitt 2**
@@ -90,27 +90,27 @@ Diese Angaben hat die leistungsdefinierende Stelle in der Leistungsangebotsdaten
 (2) Die Ausstattung der leistungsdefinierenden Stellen mit Rechten und Mitteln hat so weit zu gehen, dass die Mitteilungen alle hoheitlichen oder privatrechtlichen Leistungsangebote umfassen können.
 (3) Die Parteien sorgen dafür, dass die jeweils betroffene an der Abwicklung der Leistung beteiligte Stelle die leistungsdefinierende Stelle bei ihrer Aufgabe im angeforderten Ausmaß unterstützt.
 (4) Die Parteien verpflichten sich, im Rahmen der Erstellung und Übermittlung des Leistungsangebots auf die Rechte und Verpflichtungen aller betroffenen Stellen - insbesondere der Selbstverwaltungskörper und der juristischen Personen des privaten Rechts - gebührend Rücksicht zu nehmen.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014420)
 
 ## Art. 10 TRANSPARENZDATENBANK
 **Artikel 10**
 **Betrieb der Leistungsangebotsdatenbank**
 Der Bund hat die Verantwortung für die Einrichtung und den Betrieb der Leistungsangebotsdatenbank. Die BRZ GmbH fungiert als Betreiberin der Leistungsangebotsdatenbank. Sie hat die Leistungsangebotsdatenbank einzurichten und zu betreiben.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014421)
 
 ## Art. 11 TRANSPARENZDATENBANK
 **Artikel 11**
 **Datenklärungsstelle**
 (1) Der Bundesminister für Finanzen hat eine Datenklärungsstelle einzurichten. Die Datenklärungsstelle hat Anfragen und Anbringen zur Anwendung dieser Vereinbarung zu erledigen. Das gilt nicht für bedeutsame Fragestellungen, die Auswirkungen auf mehr als eine Partei haben; mit diesen soll die Datenklärungsstelle den Transparenzdatenbankbeirat befassen.
 (2) Die Datenklärungsstelle hat nach Maßgabe des Art. 12 im Auftrag der Parteien an der Leistungskategorisierung mitzuwirken.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014422)
 
 ## Art. 12 TRANSPARENZDATENBANK
 **Artikel 12**
 **Kategorisierung der Leistungsangebote**
 (1) Die Parteien kommen überein, eine Kategorisierung aller Leistungsangebote auf der Grundlage der Anlage zu § 3 Abs. 1 der E-Government-Bereichsabgrenzungsverordnung, BGBl. II Nr. 289/2004 durchzuführen. Ausgehend von dieser gemeinsamen Grundlage können die leistungsdefinierenden Stellen für die von ihnen in der Leistungsangebotsdatenbank gemäß Art. 9 Abs. 1 zu erfassenden Leistungsangebote zu der Gliederungsebene „Tätigkeitsbereich“ selbständig „Teilbereiche“ für die eigene Kategorisierung ihrer Leistungsangebote festlegen.
 (2) Die Parteien kommen überein, dass die Datenklärungsstelle zusätzlich zur eigenen Kategorisierung der leistungsdefinierenden Stellen gemäß Abs. 1 eine einheitliche Kategorisierung aller Leistungsangebote auf der Grundlage der Anlage zu § 3 Abs. 1 der E-Government-Bereichsabgrenzungsverordnung, BGBl. II Nr. 289/2004 durchführen soll. Dabei soll der Gliederungsebene „Tätigkeitsbereich“ die Unterebene „Teilbereich“ hinzugefügt werden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014423)
 
 ## Art. 13 TRANSPARENZDATENBANK
 **Artikel 13**
@@ -135,7 +135,7 @@ Version since 2013-04-27
 (4) Der Transparenzdatenbankbeirat ist vom Vorsitzenden auf Antrag eines Mitglieds des Transparenzdatenbankbeirates einzuberufen. Zwischen der Einberufung der Sitzung und dem Sitzungstermin soll eine Frist von zwei Wochen liegen. Eine Stimmrechtsübertragung ist möglich. Jede entsendende Stelle hat ihre Kosten selbst zu tragen.
 (5) Den Vorsitz des Transparenzdatenbankbeirates führt der Vertreter des Bundesministers für Finanzen.
 (6) Die Geschäfte des Transparenzdatenbankbeirates führt die Datenklärungsstelle.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014424)
 
 ## Art. 14 TRANSPARENZDATENBANK
 **Abschnitt 3**
@@ -143,7 +143,7 @@ Version since 2013-04-27
 **Artikel 14**
 **Kosten**
 Jede Partei trägt die bei ihr anfallenden Kosten selbst.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014425)
 
 ## Art. 15 TRANSPARENZDATENBANK
 **Artikel 15**
@@ -159,7 +159,7 @@ jeweils entsprechend der Anlage zu § 3 Abs. 1 der E-Government-Bereichsabgrenzu
 (3) Die Länder sehen zum Zweck der einheitlichen Kategorisierung nach Art. 12 vor, dass die Übermittlung von allen anderen Leistungsangeboten im Sinne des Art. 4 Abs. 2 spätestens bis zum 31. Dezember 2013 erfolgt (Art. 9 Abs. 1 letzter Satz).
 (4) Der Bund sieht vor, dass Leistungen im Sinne des Art. 4 Abs. 1 ab dem 1. April 2013 und bis zum Abschluss der Evaluierung im Sinne des Abs. 5, im Fall einer Fortführung der Umsetzung der gebietskörperschaftenübergreifenden Transparenzdatenbank nach Abschluss der Evaluierung jedoch längstens bis zum 31. Dezember 2014 von den abfrageberechtigten Stellen der Länder aus dem Transparenzportal personenbezogen abgefragt werden können, wenn bei Gewährung, Einstellung oder Rückforderung eines bereits erfassten und kategorisierten Leistungsangebotes der Länder sich aus dieser Kategorisierung auf landesgesetzlicher Grundlage die Berechtigung zur Einsicht in die Bundesdaten ergibt.
 (5) Die Parteien kommen überein, dass vom 1. Jänner bis zum 28. Februar 2014 eine gemeinsame Evaluierung durchgeführt werden soll. Die Parteien führen die Evaluierung unter Mitwirkung des Transparenzdatenbankbeirates gemeinsam durch. Ziel der gemeinsamen Evaluierung ist es, die Entscheidung der Parteien über die zu setzenden rechtlichen Maßnahmen zur Errichtung einer gebietskörperschaftenübergreifenden Transparenzdatenbank vorzubereiten.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014426)
 
 ## Art. 16 TRANSPARENZDATENBANK
 **Artikel 16**
@@ -168,20 +168,20 @@ Version since 2013-04-27
 - 1. die nach den jeweiligen Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und beim Bundeskanzleramt die Mitteilungen aller Länder darüber vorliegen, sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind.
 (2) Das Bundeskanzleramt hat den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Tag des Inkrafttretens unverzüglich mitzuteilen.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014427)
 
 ## Art. 17 TRANSPARENZDATENBANK
 **Artikel 17**
 **Abänderung**
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen aller Parteien möglich.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014428)
 
 ## Art. 18 TRANSPARENZDATENBANK
 **Artikel 18**
 **Kündigung**
 (1) Diese Vereinbarung kann von jeder Partei zum 31. Dezember eines jeden Jahres unter Einhaltung einer sechsmonatigen Frist schriftlich gekündigt werden. Die Vereinbarung bleibt für die übrigen Parteien in Kraft.
 (2) Kündigt eine Partei diese Vereinbarung, dürfen die von dieser Partei bis zur Wirksamkeit der Kündigung gemeldeten Daten weiterhin verarbeitet werden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014429)
 
 ## Art. 19 TRANSPARENZDATENBANK
 **Artikel 19**
@@ -189,13 +189,13 @@ Version since 2013-04-27
 (1) Die Parteien erarbeiten und erlassen Rechtsvorschriften zur Durchführung dieser Vereinbarung in abgestimmter Form unter Berücksichtigung der datenschutzrechtlichen Erfordernisse.
 (2) Die Parteien kommen überein, im Rahmen ihrer Kompetenz zur Gesetzgebung und Vollziehung die zur Durchführung dieser Vereinbarung erforderlichenfalls notwendigen Rechtsvorschriften längstens binnen sechs Monaten nach Inkrafttreten dieser Vereinbarung zu erlassen, sofern sie nicht ohnehin bereits in Geltung stehen oder es in der Vereinbarung nicht anders festgelegt wurde.
 (3) Für Zwecke der Durchführung dieser Vereinbarung gelten Leistungen im Rahmen der Privatwirtschaftsverwaltung durch die Gemeinde Wien als durch das Land Wien erbracht, sofern es sich hierbei um Leistungen handelt, die typischerweise durch ein Land erbracht werden.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014430)
 
 ## Art. 20 TRANSPARENZDATENBANK
 **Artikel 20**
 **Erklärungen**
 Alle die Vereinbarung betreffenden Erklärungen sind an das Bundeskanzleramt zu richten, das die übrigen Parteien davon unverzüglich in Kenntnis zu setzen hat.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014431)
 
 ## Art. 21 TRANSPARENZDATENBANK
 **Artikel 21**
@@ -203,7 +203,7 @@ Version since 2013-04-27
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Parteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über eine Transparenzdatenbank am 27. September 2012 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 16 Abs. 1 für den Bund und alle Länder am 27. April 2013 in Kraft.
-Version since 2013-04-27
+Version since 2013-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014432)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

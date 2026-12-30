@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 121/2026. [in force today (official)](ht
 
 ## § 1 Frühjahrs-Fahrverbotskalender A 10 2026
 § 1. Das Fahren mit Lastkraftwagen oder Sattelkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t und von Lastkraftwagen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte beider Fahrzeuge mehr als 7,5 t beträgt, ist auf der A 10 Tauern Autobahn auf der Richtungsfahrbahn Salzburg (Fahrtrichtung Norden) zwischen dem Knoten Villach und dem Knoten Salzburg von Montag, 18. Mai 2026, ab 11 Uhr vormittags bis einschließlich Samstag, 23. Mai 2026, bis 4 Uhr in der Früh verboten.
-Version since 2026-05-16
+Version since 2026-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277822)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Frühjahrs-Fahrverbotskalender A 10 2026
@@ -23,12 +23,12 @@ NOTE: in force only until 2026-12-31
 - 4. Fahrten, die ausschließlich der Beförderung von frischem Obst und Gemüse, frischer Milch und frischen Milcherzeugnissen, frischem Fleisch und frischen Fleischerzeugnissen, frischem Fisch und frischen Fischerzeugnissen, lebenden Fischen, Eiern, frischen Pilzen, frischen Back- und Konditorwaren, frischen Kräutern als Topfpflanzen oder geschnitten, und von genussfertigen Lebensmittelzubereitungen dienen sowie damit verbundene Leerfahrten oder Rückfahrten zur Beförderung von Transporthilfsmitteln und Verpackungen der vorgenannten Gütergruppen; bei der Beförderung ist ein Frachtbrief bzw. eine Ladeliste für die einzelnen Entladestellen mitzuführen und bei Kontrollen vorzuweisen; der Status der Beladung (Menge) hat zu Beginn und während einer Beförderung jederzeit nachvollziehbar zu sein;
 - 5. Fahrten, die ausschließlich der Beförderung von Gütern von oder zu Flughäfen (§ 64 Luftfahrtgesetz) oder Militärflugplätzen dienen, die gemäß § 62 Abs. 3 des Luftfahrtgesetzes für Zwecke der Zivilluftfahrt benützt werden;
 - 6. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
-Version since 2026-05-16
+Version since 2026-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277823)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Frühjahrs-Fahrverbotskalender A 10 2026
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.
-Version since 2026-05-16
+Version since 2026-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277824)
 NOTE: in force only until 2026-12-31
 
 ---

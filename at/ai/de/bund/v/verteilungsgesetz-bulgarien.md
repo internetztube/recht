@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 129/1964. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-bulgarien/1.md): I. Anspruch. · II. Ermittlung des Verlustes. · III. Bundesverteilungskommission. · IV. Verteilung.
-- [§ 26 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-bulgarien/2.md): V. Weitere Bestimmungen. · Anlage
+- [§ 1 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-bulgarien/1.md): I. Anspruch. · II. Ermittlung des Verlustes. · III. Bundesverteilungskommission.
+- [§ 25 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-bulgarien/2.md): IV. Verteilung. · V. Weitere Bestimmungen. · Anlage
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

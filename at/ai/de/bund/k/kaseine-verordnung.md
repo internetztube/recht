@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 106/2016. [in force today (official)](ht
 ## § 1 Kaseine-Verordnung
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Kaseine und Kaseinate und Mischungen davon.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180931)
 
 ## § 2 Kaseine-Verordnung
 **Begriffsbestimmungen**
@@ -13,12 +13,12 @@ Version since 2016-12-22
 - 1. Säure-Nährkasein: ein Milcherzeugnis, das durch Trennen, Waschen und Trocknen des mit Säure ausgefällten Koagulats von Magermilch oder anderen Milcherzeugnissen gewonnen wird.
 - 2. Labnährkasein: ein Milcherzeugnis, das durch Trennen, Waschen und Trocknen des Koagulats von Magermilch oder anderen Milcherzeugnissen gewonnen wird; das Koagulat entsteht durch die Reaktion mit Lab oder anderen milchkoagulierenden Enzymen.
 - 3. Nährkaseinat: ein Milcherzeugnis, das durch die Behandlung von Nährkasein oder von Koagulat von Nährkasein mit neutralisierenden Stoffen und anschließender Trocknung gewonnen wird.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180932)
 
 ## § 3 Kaseine-Verordnung
 **Anforderungen**
 § 3. Milcherzeugnisse gemäß § 2 dürfen nur in Verkehr gebracht werden, wenn sie den Vorschriften dieser Verordnung und den in den Anhängen I und II der Richtlinie (EU) 2015/2203 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Kaseine und Kaseinate für die menschliche Ernährung und zur Aufhebung der Richtlinie 83/417/EWG des Rates, ABl. Nr. L 314 vom 1. Dezember 2015, festgelegten Bestimmungen entsprechen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180933)
 
 ## § 4 Kaseine-Verordnung
 **Kennzeichnung**
@@ -34,14 +34,14 @@ Version since 2016-12-22
 - 6. Das Los der Erzeugnisse oder das Herstellungsdatum.
 (2) Abweichend von Abs. 1 können die Angaben gemäß Abs. 1 Z 2 lit. c und Abs. 1 Z 3, 4 und 5 nur auf dem Begleitpapier vermerkt sein.
 (3) Wird der in Anhang I Abschnitt I lit. a Z 2 und Anhang I Abschnitt II lit. a Z 2 sowie Anhang II lit. a Z 2 der Richtlinie (EU) 2015/2203 festgelegte Mindestmilchproteingehalt in den Milcherzeugnissen gemäß § 2 überschritten, kann dies unbeschadet anderer Bestimmungen des Unionsrechts entsprechend auf den Verpackungen, Behältnissen oder Etiketten der Erzeugnisse angegeben werden.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180934)
 
 ## § 5 Kaseine-Verordnung
 **Schlussbestimmungen**
 § 5. (1) Diese Verordnung tritt mit 22. Dezember 2016 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Nährkaseine und Nährkaseinate, BGBl. Nr. 548/1996, außer Kraft.
 (3) Durch diese Verordnung wird die Richtlinie (EU) 2015/2203 in österreichisches Recht umgesetzt.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180935)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

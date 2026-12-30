@@ -4,6 +4,8 @@ short: "Behandlung von Lebensmitteln und Verzehrprodukten mit ionisierenden Stra
 type: "verordnungen"
 first_published: "BGBl. II Nr. 327/2000"
 source_id: "20000940"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000940"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

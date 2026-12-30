@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 66/1997. [in force today (official)](https:
 Als Wahltag wird der 8. März 1998 festgesetzt.
 Als Stichtag für die Eintragung in die Wählerverzeichnisse wird der 15. Dezember 1997 bestimmt.
 Für die Wahl in die Landwirtschaftskammer besteht Wahlpflicht.
-Version since 1997-12-16
+Version since 1997-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006480)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gem√§√
 type: "verordnungen"
 first_published: "BGBl. II Nr. 105/2025"
 source_id: "20012898"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012898"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

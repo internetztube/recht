@@ -18,7 +18,7 @@ Tunis
 ___________________
 *) Kundgemacht in BGBl. Nr. 254/1965
 **) Kundgemacht in BGBl. Nr. 130/1986
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12061845)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

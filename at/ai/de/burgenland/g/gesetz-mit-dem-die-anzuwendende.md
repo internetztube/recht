@@ -10,7 +10,7 @@ Das Bgld. Musikschulförderungsgesetz, LGBl. Nr. 36/1993, in der Fassung des Ges
 „(2) Die burgenländischen Gemeinden haben im Verhältnis der Volkszahl 20 % der im Abs. 1 genannten Personalkosten zu tragen. Die Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Jahresabrechnung zu erfolgen.“
 2. Der bisherige Wortlaut des § 9 erhält die Absatzbezeichnung „(1)“; dem Abs. 1 wird folgender Abs. 2 angefügt:
 „(2) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 76/2009 tritt mit 1. Jänner 2009 in Kraft.“
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009928)
 
 ## Art. 2 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 2**
@@ -25,14 +25,14 @@ Das Gemeindesanitätsgesetz 1971, LGBl. Nr. 14/1972, zuletzt geändert durch das
 „Für die Berechnung der Volkszahl und den Ausgleich der Jahresabrechnungen gilt § 37 Abs. 1.“
 - 6. Dem § 47 wird folgender Abs. 3 angefügt:
 „(3) Die Änderungen von § 7 Abs. 2, § 9 Abs. 2, § 37 Abs. 1 und § 38 Abs. 2 zweiter, dritter und letzter Satz in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.“
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009929)
 
 ## Art. 3 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 3**
 **Änderung des Burgenländischen Gemeindebezügegesetzes**
 Das Burgenländische Gemeindebezügegesetz - Bgld. GBG, LGBl. Nr. 14/1998, zuletzt geändert durch das Gesetz LGBl. Nr. 17/2008, wird wie folgt geändert:
 Im § 25 wird die Wortfolge „vom Österreichischen Statistischen Zentralamt veröffentlichten Wohnbevölkerung“ durch die Wortfolge „kundgemachte Volkszahl“ ersetzt.
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009930)
 
 ## Art. 4 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 4**
@@ -40,7 +40,7 @@ Version since 2009-12-03
 Das Burgenländische Seniorengesetz 2002, LGBl. Nr. 90, wird wie folgt geändert:
 - 1. Im § 4 Abs. 1 letzter Satz entfällt die Wortfolge „Ordentlichen“.
 - 2. Im § 4 Abs. 2 erster Satz wird die Wortfolge „vom Österreichischen Statistischen Zentralamt“ durch die Wortfolge „von der Bundesanstalt Statistik Österreich“ ersetzt.
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009931)
 
 ## Art. 5 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 5**
@@ -52,7 +52,7 @@ Das Burgenländische Rettungsgesetz 1995, LGBl. Nr. 30/1996, in der Fassung des 
 „(10) Die der Berechnung des Rettungsbeitrags zugrunde liegende Einwohnerzahl bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der am 1. April 2010 fälligen Rate zu erfolgen.“
 3. Dem § 22 wird folgender Abs. 5 angefügt:
 „(5) Die Änderungen von § 9 Abs. 1 und 10 in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.“
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009932)
 
 ## Art. 6 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 6**
@@ -65,14 +65,14 @@ Das Gemeindebedienstetengesetz 1971, LGBl. Nr. 13/1972, zuletzt geändert durch 
 „Diese Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Jahresabrechnung zu erfolgen.“
 - 5. Dem § 47 wird folgender Abs. 3 angefügt:
 „(3) Die Änderungen von § 33 Abs. 2, § 35 Abs. 2 und § 37 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 76/2009 treten mit 1. Jänner 2009 in Kraft.“
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009933)
 
 ## Art. 7 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 7**
 **Änderung des Bgld. Abfallwirtschaftsgesetzes 1993**
 Das Bgld. Abfallwirtschaftsgesetz 1993, LGBl. Nr. 10/1994, zuletzt geändert durch das Gesetz LGBl. Nr. 7/2008, wird wie folgt geändert:
 Im § 44 Abs. 3 letzter Satz entfällt die Wortfolge „vom Österreichischen Zentralamt“.
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009934)
 
 ## Art. 8 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 8**
@@ -82,7 +82,7 @@ Das Burgenländische Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52,
 „(4) Die Gemeindebeiträge werden im Verhältnis der Volkszahl berechnet. Diese Volkszahl (Wohnbevölkerung) bestimmt sich ab dem Jahr 2009 nach dem von der Bundesanstalt Statistik Österreich in der Statistik des Bevölkerungsstands festgestellten Ergebnis zum Stichtag 31. Oktober, das auf der Internet-Homepage der Bundesanstalt Statistik Österreich bis zum November des dem Stichtag nächstfolgenden Kalenderjahres kundgemacht wird, und wirkt mit dem Beginn des dem Stichtag folgenden übernächsten Kalenderjahres, hinsichtlich der ersten Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 jedoch für die Jahre 2009 und 2010. Im Jahr 2009 bestimmt sich die Volkszahl bis zur Kundmachung der Statistik des Bevölkerungsstands zum Stichtag 31. Oktober 2008 nach einer vorläufigen Wohnbevölkerung auf Basis der der Bundesanstalt Statistik Österreich im November 2008 zur Verfügung stehenden Daten. Der Ausgleich für das Jahr 2009 hat bei der auf das Feststehen der endgültigen Volkszahl zum Stichtag 31. Oktober 2008 folgenden Vorschreibung zu erfolgen.“
 2. Dem § 86 wird folgender Abs. 6 angefügt:
 „(6) Die Änderung von § 66 in der Fassung des Gesetzes LGBl. Nr. 76/2009 tritt mit 1. Jänner 2009 in Kraft.“
-Version since 2009-12-03
+Version since 2009-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009935)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

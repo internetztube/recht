@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gem
 type: "verordnungen"
 first_published: "BGBl. Nr. 261/1991"
 source_id: "10012062"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012062"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 116/2000. [in force today (official)](h
 § 1. (1) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Stickereiförderungsgesetz, BGBl. Nr. 222/1956, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 187/1985, außer Kraft, sofern im Abs. 2 nicht anderes bestimmt wird.
 (2) Die Bestimmungen der §§ 2 bis 6 des Stickereiförderungsgesetzes über den Verwaltungsausschuss und den Kontrollausschuss bei der Kammer der gewerblichen Wirtschaft für Vorarlberg bleiben insoweit in Geltung, als diese zur Vollziehung dieses Bundesgesetzes erforderlich sind.
 (3) § 4 der Verordnung des Landeshauptmannes von Vorarlberg über Maßnahmen nach dem Stickereiförderungsgesetz, LGBl. Nr. 27/1987, in der Fassung der Verordnung LGBl. Nr. 56/1997 gilt als Bundesgesetz weiter.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012551)
 
 ## § 2 Stickereiförderungsgesetz - Aufhebung
 **Verwendung der nach dem Stickereiförderungsgesetz eingehobenen Beiträge**
@@ -17,7 +17,7 @@ Version since 2000-12-01
 - 3. zur Befriedigung von Lohn- und Abfertigungsansprüchen der Dienstnehmer des Verwaltungsausschusses und
 - 4. zur Bedeckung des Verwaltungsaufwandes und der mit der Auflösung des Verwaltungsausschusses verbundenen Kosten.
 (2) Über die Verwendung der Mittel gemäß Abs. 1 hat der Verwaltungsausschuss im Rahmen der Privatwirtschaftsverwaltung zu entscheiden.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012552)
 
 ## § 3 Stickereiförderungsgesetz - Aufhebung
 **Gewährung fortlaufender Unterstützungen**
@@ -31,16 +31,16 @@ Version since 2000-12-01
 (5) Die Berechtigung zum Bezug einer fortlaufenden Unterstützung für Stickmaschinen, die später als 18 Monate vor Außerkrafttreten des Stickereiförderungsgesetzes in den Betrieb eingestellt wurden oder für die noch nicht Beiträge in der Mindesthöhe des 25fachen täglichen höchsten Unterstützungsbetrages ohne Abstufung entrichtet wurden, endet mit dem Erreichen der Höhe der für diese Stickmaschinen nach dem Stickereiförderungsgesetz entrichteten Beiträge.
 (6) Der Verwaltungsausschuss hat die Gewährung einer fortlaufenden Unterstützung einzustellen, wenn die Voraussetzungen für ihre Gewährung gemäß Abs. 1 Z 2 oder 3 oder gemäß Abs. 5 nicht mehr vorliegen. Der Verwaltungsausschuss hat fortlaufende Unterstützungen, die nach Wegfall der Voraussetzungen für ihre Gewährung gemäß Abs. 1 Z 2 oder 3 oder gemäß Abs. 5 bezogen wurden, zurückzufordern.
 (7) Fortlaufende Unterstützungen sind durch den Verwaltungsausschuss so lange zu gewähren, bis die im Zeitpunkt des Außerkrafttretens des Stickereiförderungsgesetzes vorhandenen, von den Gewerbetreibenden gemäß den §§ 7 bis 9 des Stickereiförderungsgesetzes entrichteten Beiträge unter Berücksichtigung der Verwendungszwecke gemäß § 2 Abs. 1 aufgebraucht sind. Nach diesem Zeitpunkt ist der Verwaltungsausschuss aufzulösen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012553)
 
 ## § 4 Stickereiförderungsgesetz - Aufhebung
 **Inkrafttreten und Vollziehung**
 § 4. Dieses Bundesgesetz tritt mit Ablauf des der Kundmachung im Bundesgesetzblatt folgenden Monats in Kraft.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012554)
 
 ## § 5 Stickereiförderungsgesetz - Aufhebung
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012555)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

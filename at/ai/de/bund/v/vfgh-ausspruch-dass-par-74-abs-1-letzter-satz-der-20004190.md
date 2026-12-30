@@ -9,7 +9,7 @@ Die Wortfolge “während der gesamten ganzen *1) mit der Ausführung der Gesch�
 Die Aufhebung tritt mit Ablauf des 30. Juni 2005 in Kraft.
 Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.”
 ____________________________________________________________________ *1) laut Berichtigung vom 1.10.04
-Version since 2005-06-24
+Version since 2005-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066043)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

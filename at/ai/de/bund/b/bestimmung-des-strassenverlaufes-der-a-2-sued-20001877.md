@@ -8,7 +8,7 @@ Die neu herzustellenden Rampen des Knotens Vösendorf liegen zwischen km 3,6 und
 Im Einzelnen ist der Verlauf der neu herzustellenden Rampen und Kollektorspuren aus den beim Bundesministerium für Verkehr, Innovation und Technologie, beim Amt der Niederösterreichischen Landesregierung sowie bei den Gemeinden Vösendorf und Wiener Neudorf aufliegenden Planunterlagen (Verordnungsplan, Plan Nr. A 2/27-01 im Maßstab 1 : 2 000) zu ersehen. - Die Festlegung der Straßenachsen erfolgte auf Grundlage des vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Einreichprojektes 2001. Dieses Einreichprojekt sowie die Beilage zu Zl. 312502/8-III/6/02 vom 7. März 2002, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Der in dessen Absatz 2 angeführte Geländestreifen beträgt 15 m beiderseits der Achsen der Rampen bzw. der Kollektorspuren.
 Durch diese Verordnung wird die Verordnung BGBl. II Nr. 352/2000 betreffend den Straßenverlauf der B 301 Wiener Südrand Straße im Bereich des Knotens Vösendorf abgeändert.
-Version since 2002-03-30
+Version since 2002-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029106)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

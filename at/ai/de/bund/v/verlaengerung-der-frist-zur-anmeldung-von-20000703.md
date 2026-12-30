@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 279/1949. [in force today (official)](https
 
 ## Art. 1 Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach dem Ersten, Zweiten und Dritten Rückstellungsgesetz
 Die Frist für die Anmeldung der Rückstellungsansprüche nach dem Ersten, Zweiten und Dritten Rückstellungsgesetz wird bis 31. März 1950 verlängert.
-Version since 1950-01-01
+Version since 1950-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008077)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

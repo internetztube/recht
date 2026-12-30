@@ -4,6 +4,8 @@ short: "Name und abgekürzter Name (jeweils in Englisch, Französisch, Spanisch,
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 94/1998"
 source_id: "10003559"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003559"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

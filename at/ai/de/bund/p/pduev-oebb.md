@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 258/2010. [in force today (official)](ht
 - 5. Rechtsgrundlage der Versetzung oder des Übertritts in den Ruhestand (z.B. §2 Abs.1 Z1 oder Z2 des Bundesbahn-Pensionsgesetzes, BGBl.I Nr.86/2001, oder §131 Dienstordnung iVm §67 der Allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen),
 - 6. Pensionsart (z.B. Ruhebezug, Witwen- oder Witwerversorgungsbezug, Waisenversorgungsbezug),
 - 7. die monatliche Pensionshöhe, aufgegliedert in die jeweiligen Bezugsbestandteile (brutto).
-Version since 2010-08-14
+Version since 2010-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121545)
 
 ## § 2 PDÜV-ÖBB
 **Art der Übermittlung**
@@ -21,7 +21,7 @@ Version since 2010-08-14
   - a) die Daten der neu hinzugekommenen Pensionen des vorangegangenen Kalendervierteljahres,
   - b) die Daten der weggefallenen Pensionen des vorangegangenen Kalendervierteljahres und
 - 2. bis zum 31.Jänner jedes Kalenderjahres die Daten sämtlicher am 31.Dezember des Vorjahres bestehenden Pensionen.
-Version since 2010-08-14
+Version since 2010-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121546)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

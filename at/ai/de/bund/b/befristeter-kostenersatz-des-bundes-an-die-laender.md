@@ -14,17 +14,17 @@ entstehen.
 - 2. bei Unterbringung einer Familie (ab zwei Personen) gesamt 100 EUR.
 (3) Der Kostenersatz nach Abs. 1 Z 2 wird pro Person, die in einer organisierten Unterkunft untergebracht ist, gewährt. Er beträgt für den Zeitraum von 1. Oktober 2022 bis 31. März 2023 pro Person und Tag höchstens 2 EUR.
 (4) Der Kostenersatz nach Abs. 1 Z 3 wird pro unbegleitetem minderjährigen Fremden, der in einer organisierten Unterkunft untergebracht ist, gewährt. Er beträgt für den Zeitraum von 1. Oktober 2022 bis 31. März 2023 pro Person und Tag höchstens 4 EUR.
-Version since 2023-03-24
+Version since 2023-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251747)
 
 ## § 2 Befristeter Kostenersatz des Bundes an die Länder für finanzielle Aufwendungen als Teuerungsausgleich im Rahmen der Grundversorgung
 **Vollziehung**
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
-Version since 2023-03-24
+Version since 2023-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251748)
 
 ## § 3 Befristeter Kostenersatz des Bundes an die Länder für finanzielle Aufwendungen als Teuerungsausgleich im Rahmen der Grundversorgung
 **Zeitlicher Geltungsbereich**
 § 3. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2023-03-24
+Version since 2023-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251749)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

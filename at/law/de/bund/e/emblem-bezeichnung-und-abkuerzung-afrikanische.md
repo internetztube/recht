@@ -4,6 +4,8 @@ short: "Emblem, Bezeichnung und Abkürzung - Afrikanische Organisation für geis
 type: "kundmachungen"
 first_published: "BGBl. Nr. 9/1984"
 source_id: "10002654"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002654"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

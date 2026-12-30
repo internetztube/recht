@@ -53,7 +53,7 @@ Für Schiffe, deren Heimatort an Gewässern liegt, die unter I nicht ausdrückli
 Im übrigen wird das Binnenschiffsregister von dem Amtsgericht geführt, zu dessen Bezirk der Ort gehört, von dem aus, als dem Heimatort, die Schiffahrt mit dem Schiffe betrieben wird. Ist hiernach ein Schiff bei einem Amtsgericht einzutragen, das unter I nicht aufgeführt ist, so können die Oberlandesgerichtspräsidenten eine vorläufige Bestimmung darüber treffen, welchem Amtsgericht die Führung des Registers für das Schiff übertragen wird. Über die getroffenen Maßnahmen ist zu berichten; die endgültige Bestimmung behalte ich mir vor. Läßt die Eintragung des Schiffes keinen Aufschub zu und kann das Amtsgericht, dem die Führung des Registers übertragen werden soll, nicht sofort bestimmt werden, so bewendet es bei der Vorschrift des Satzes 1; auch in diesem Falle ist zu berichten.
 **IV.**
 Alle bisher getroffenen Bestimmungen und die landesrechtlichen Vorschriften über die Zusammenfassung der Binnenschiffsregister treten außer Kraft.
-Version since 1939-08-19
+Version since 1939-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006998)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

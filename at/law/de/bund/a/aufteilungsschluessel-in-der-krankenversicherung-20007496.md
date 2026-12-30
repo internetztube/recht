@@ -4,6 +4,8 @@ short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (
 type: "verordnungen"
 first_published: "BGBl. II Nr. 338/2011"
 source_id: "20007496"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007496"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

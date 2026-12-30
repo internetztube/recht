@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 147/2026. [in force today (official)](ht
 
 ## § 1 Betragsgrenzen (Bund und Länder) nach der Vereinbarung über einen Konsultationsmechanismus für das Jahr 2026
 § 1. Die Betragsgrenze für das Jahr 2026 gemäß Art. 4 Abs. 5 der Vereinbarung über einen Konsultationsmechanismus, BGBl. I Nr. 35/1999, für Vorhaben des Bundes, die in Höhe von 0,1 vT der Ertragsanteile aller Länder und Gemeinden gemäß dem Bundesvoranschlag 2026 festzusetzen ist, beträgt 3 589 890 Euro.
-Version since 2026-06-19
+Version since 2026-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278590)
 
 ## § 2 Betragsgrenzen (Bund und Länder) nach der Vereinbarung über einen Konsultationsmechanismus für das Jahr 2026
 § 2. Die Betragsgrenze für das Jahr 2026 gemäß Art. 4 Abs. 5 der Vereinbarung über einen Konsultationsmechanismus für Vorhaben eines Landes, die mit 0,25 vT der Ertragsanteile aller Gemeinden dieses Landes festzusetzen ist, wie sie sich auf Grund der Abrechnung des Jahres 2025 nach § 14 Abs. 1 des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023, ergeben, beträgt:
@@ -17,7 +17,7 @@ Version since 2026-06-19
 | 7. für das Land Tirol: | 306 740 Euro; |
 | 8. für das Land Vorarlberg: | 166 504 Euro; |
 | 9. für das Land Wien: | 936 568 Euro. |
-Version since 2026-06-19
+Version since 2026-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278591)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

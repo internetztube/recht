@@ -5,13 +5,13 @@ Ordinance, first published BGBl. II Nr. 367/2020. [in force today (official)](ht
 ## § 1 Bedarfsprüfungs-Verordnung
 **Gegenstand**
 § 1. Diese Verordnung regelt die Grundsätze für die Bedarfsprüfung der Versicherungsträger bei Bauvorhaben nach § 432 Abs. 4 Z 1 und 2 ASVG, nach § 26 Abs. 5 Z 1 und 2 SVSG sowie nach § 141 Abs. 4 Z 1 und 2 B-KUVG.
-Version since 2020-08-20
+Version since 2020-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226080)
 
 ## § 2 Bedarfsprüfungs-Verordnung
 **Ablauf der Bedarfsprüfung**
 § 2. (1) Die Versicherungsträger haben die im § 1 genannten Bauvorhaben vor ihrer Beschlussfassung durch den jeweiligen Verwaltungsrat einer Bedarfsprüfung unter Beachtung der folgenden Grundsätze zu unterziehen.
 (2) Vor Einleitung der Bedarfsprüfung haben die Versicherungsträger den Dachverband der Sozialversicherungsträger über die von ihnen geplanten Bauvorhaben nach § 1 zu informieren und einen Koordinierungsprozess mit dem Ziel einzuleiten, mögliche Kooperationen und Synergien mit anderen Versicherungsträgern in Bezug auf das Bauvorhaben zu prüfen. Im Rahmen dieses Koordinierungsprozesses ist dem Dachverband Gelegenheit zur Äußerung zu geben.
-Version since 2020-08-20
+Version since 2020-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226081)
 
 ## § 3 Bedarfsprüfungs-Verordnung
 **Umfang der Bedarfsprüfung**
@@ -28,7 +28,7 @@ Die Kriterien nach den Z 6 und 7 sind jedenfalls auch unter den Aspekten der Ene
 (2) Für Kassenambulatorien und Verwaltungseinrichtungen ist die Bedarfsprüfung vorrangig nach regionalen Gesichtspunkten durchzuführen.
 (3) Die Prüfung des überregionalen Bedarfes hat vorrangig bei Vorhaben zu erfolgen, die eine Einrichtung für stationäre Behandlung (Krankenanstalten, Rehabilitationszentren, Kuranstalten) oder Erholung oder Genesung zum Gegenstand haben.
 (4) Ist mit einem im § 1 genannten Bauvorhaben ein Bauvorhaben verbunden, das nicht unter die Pflicht zur Bedarfsprüfung fällt, so sind diese Bauvorhaben als Gesamtprojekt anzusehen. Die Kostenschätzung ist jedoch getrennt nach bedarfsprüfungspflichtigen und nicht bedarfsprüfungspflichtigen Bauvorhaben darzustellen.
-Version since 2020-08-20
+Version since 2020-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226082)
 
 ## § 4 Bedarfsprüfungs-Verordnung
 **Unterlagen zur Bedarfsprüfung**
@@ -51,12 +51,12 @@ Version since 2020-08-20
 - 1. ausführliche Begründung für die geplante Maßnahme auch unter Darstellung der Erweiterung auf Grund der Vergrößerung des Geschäftsumfanges;
 - 2. Angaben zur Entwicklung des Parteienverkehrs;
 - 3. Entwicklung des Personalstandes in den letzten zehn Kalenderjahren.
-Version since 2020-08-20
+Version since 2020-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226083)
 
 ## § 5 Bedarfsprüfungs-Verordnung
 **Wirksamkeitsbeginn**
 § 5. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft.
-Version since 2020-08-20
+Version since 2020-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226084)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

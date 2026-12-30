@@ -12,7 +12,7 @@ Gemeindestraße Rampe 1 300, Anschluß bei km 0,150 der Zu- und Abfahrtsstraße 
 - 2. Die Rampe 100 der Zu- und Abfahrtsstraßen im Bereich der Anschlußstelle Brunn am Gebirge der A 21 Wiener Außenring Autobahn wird verlegt. Die neu herzustellende Straßentrasse beginnt bei km 0,078 der Rampe 100 und bindet bei km 0,192 wieder in den Bestand ein.
 - 3. Die Rampe 600 der Zu- und Abfahrtsstraßen im Bereich der Anschlußstelle Brunn am Gebirge der A 21 Wiener Außenring Autobahn wird verlegt. Die neu herzustellende Straßentrasse beginnt bei km 0,325 der Rampe 600 und bindet bei km 0,412 wieder in den Bestand ein.
 Im einzelnen sind die Anschlüsse beziehungsweise der Verlauf der neu herzustellenden Straßentrassen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der niederösterreichischen Landesregierung und bei der Gemeinde Brunn am Gebirge aufliegenden Planunterlagen (Verordnungsplan Nr. A 21/07-94 im Maßstab 1 : 2 000) zu ersehen.
-Version since 1994-10-01
+Version since 1994-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155527)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

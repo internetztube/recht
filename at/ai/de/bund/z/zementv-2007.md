@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 60/2007. [in force today (official)](htt
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 9 für bereits genehmigte gewerbliche Betriebsanlagen, in denen Zement oder Zementklinker erzeugt wird (Anlagen zur Zementerzeugung gemäß § 2 Z 1).
 (2) Für Anlagen zur Zementerzeugung, die dem Geltungsbereich der Abfallverbrennungsverordnung – AVV, BGBl. II Nr. 389/2002, unterliegen, gelten nur die §§ 2, 5, 6, 7 Abs. 1 Z 3 und 4, § 8 Abs. 1 Z 3, Abs. 2 und 3 und die §§ 9 bis 11.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086757)
 
 ## § 2 ZementV 2007
 **Begriffsbestimmungen**
@@ -24,7 +24,7 @@ Version since 2007-04-01
 - 3. gefasste Quellen solche Emissionsquellen einer Anlage zur Zementerzeugung, bei denen eine gezielte Erfassung und Ableitung der Abgase möglich ist;
 - 4. diffuse Staubemissionen alle nicht aus gefassten Quellen stammende Staubemissionen einer Anlage zur Zementerzeugung;
 - 5. pulverförmige Materialien Zement, Steinmehl und andere Materialien, die eine vergleichbare Korngrößenverteilung aufweisen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086758)
 
 ## § 3 ZementV 2007
 **Emissionsbegrenzung – Ofenanlage**
@@ -42,17 +42,17 @@ Eine Überschreitung dieses Grenzwertes, die nachweislich durch sulfidhältige E
 - b) die Summe der Elemente Antimon, Arsen, Blei, Chrom, Kobalt, Kupfer, Mangan, Nickel, Vanadium, Zinn und ihrer Verbindungen, angegeben als ∑ Sb, As, Pb, Cr, Co, Cu, Mn, Ni, V, Sn................ 0,5 mg/m³
 - c) Quecksilber und seine Verbindungen, angegeben als Hg 0,05 mg/m³
 Die Emissionsgrenzwerte in Z 3 gelten für die Summe der im festen und gasförmigen Zustand emittierten Stoffe.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086759)
 
 ## § 4 ZementV 2007
 § 4. Die im § 3 festgelegten Emissionsgrenzwerte sind bei kontinuierlichem Betrieb der Ofenanlage in Voll- oder Teillast (Dauerbetrieb) einzuhalten, sie dürfen bei Inbetriebnahme, Abstellung, Brennstoffumstellungen oder Änderungen bei der Zugabe des Rohmaterials oder der Korrekturstoffe überschritten werden, soweit diese Überschreitungen unumgänglich sind. Der Betriebsanlageninhaber hat über die Unumgänglichkeit, die Zeitdauer und die Höhe der jeweiligen Überschreitung sowie über die durchgeführten Kontrollmaßnahmen (wie die Verwendung von kontinuierlich registrierenden Messgeräten oder Zählwerken für die Zeitdauer der Benutzung von Hilfskaminen) schriftliche Aufzeichnungen zu führen und diese mindestens drei Jahre in der Betriebsanlage derart aufzubewahren, dass sie den behördlichen Organen jederzeit zur Einsicht vorgewiesen werden können.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086760)
 
 ## § 5 ZementV 2007
 **Emissionsbegrenzung – Gefasste Quellen (ausgenommen Ofenanlagen)**
 § 5. (1) Gefasste Quellen (einschließlich der Abgase aus Trocknern), ausgenommen die Ofenanlagen gemäß § 2 Z 1 lit. c, sind derart zu betreiben, dass für staubförmige Emissionen ein Emissionsgrenzwert von 20 mg/m³ (bezogen auf 0°C und 1 013 mbar und den jeweils betriebsbedingten Sauerstoffgehalt) im Abgas nicht überschritten wird.
 (2) Filteranlagen gefasster Staubquellen sind nach den Angaben des Herstellers der Filter zu warten und in ordnungsgemäßem Zustand zu halten. Über die vorgenommenen Wartungsarbeiten sind Aufzeichnungen zu führen. Diese Aufzeichnungen sind der Behörde auf Verlangen unverzüglich vorzulegen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086761)
 
 ## § 6 ZementV 2007
 **Mahl-, Brech- und Siebanlagen – Förder- und Füllanlagen – Silos – Verkehrswege**
@@ -61,7 +61,7 @@ Version since 2007-04-01
 (3) Fallstrecken beim Abwerfen von pulverförmigem staubendem Schüttgut im Freien sind zu minimieren. Die Abwurfhöhe muss sich der wechselnden Höhe der Schüttung anpassen.
 (4) Dem Wind ausgesetzte Bereiche von Förderbändern zur Beförderung feinkörniger Materialien sind einzuhausen.
 (5) Verkehrswege für Kraftfahrzeuge sind mit einer Decke aus Asphalt, aus Beton oder aus gleichwertigem Material zu befestigen, in ordnungsgemäßem Zustand zu halten und entsprechend dem Verschmutzungsgrad zu säubern.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086762)
 
 ## § 7 ZementV 2007
 **Emissionsmessungen**
@@ -80,7 +80,7 @@ entsprechend der Z 2 der Anlage zu dieser Verordnung in regelmäßigen, drei Jah
 - 4. Ziviltechniker des einschlägigen Fachgebietes, Technische Büros – Ingenieurbüros des einschlägigen Fachgebietes und chemische Laboratorien,
 - 5. Gewerbetreibende im Rahmen ihrer Befugnisse;
 sofern validierte Analysenmethoden verwendet werden, ein Qualitätssicherungssystem eingerichtet ist und die Analysen nachvollziehbar dokumentiert werden.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086763)
 
 ## § 8 ZementV 2007
 **Messbericht**
@@ -91,29 +91,29 @@ Version since 2007-04-01
 zu enthalten hat.
 (2) Der Messbericht ist mindestens drei Jahre in der Betriebsanlage derart aufzubewahren, dass er den behördlichen Organen jederzeit zur Einsicht vorgewiesen werden kann.
 (3) Der Betriebsanlageninhaber hat der Behörde jährlich innerhalb von drei Monaten nach Ablauf eines Kalenderjahres einen Bericht über die Ergebnisse der im Berichtsjahr gemäß § 7 Abs. 1 durchgeführten Messungen auf elektronischem Weg zu übermitteln. In diesem Bericht ist die Einhaltung der Grenzwerte für die kontinuierlich zu messenden Schadstoffe zu bestätigen bzw. sind Überschreitungen der Grenzwerte der einzelnen Schadstoffe unter Angabe von Überschreitungshöhe, Überschreitungsursache und Dauer der Überschreitungen bekannt zu geben. Dieser Bericht hat auch die Ergebnisse der jeweils durchzuführenden Messungen gemäß § 7 Abs. 1 Z 2 und 3 (Einzelmessungen) zu enthalten.
-Version since 2010-01-30 (BGBl. II Nr. 38/2010)
+Version since 2010-01-30 (BGBl. II Nr. 38/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115447)
 
 ## § 9 ZementV 2007
 **Übergangsbestimmungen**
 § 9. (1) Im Zeitpunkt des In-Kraft-Tretens dieser Verordnung bereits genehmigte Anlagen zur Zementerzeugung, müssen soweit Abs. 2 nicht anderes bestimmt, den Bestimmungen dieser Verordnung spätestens ab dem 1. November 2009 entsprechen.
 (2) Im Zeitpunkt des In-Kraft-Tretens dieser Verordnung bereits genehmigte Anlagen zur Zementerzeugung, die der Z 3.1 der Anlage 3 zur GewO 1994 unterliegen (IPPC-Anlagen), müssen den Bestimmungen dieser Verordnung spätestens ab dem 1. November 2007 entsprechen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086765)
 
 ## § 10 ZementV 2007
 **In-Kraft-Treten**
 § 10. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086766)
 
 ## § 11 ZementV 2007
 **Außer-Kraft-Treten**
 § 11. (1) Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung über die Begrenzung der Emission von luftverunreinigenden Stoffen aus Anlagen zur Zementerzeugung, BGBl. Nr. 63/1993, außer Kraft.
 (2) Auf Betriebsanlagen gemäß § 9 sind die Bestimmungen der Verordnung über die Begrenzung der Emission von luftverunreinigenden Stoffen aus Anlagen zur Zementerzeugung, BGBl. Nr. 63/1993, bis spätestens zu den im § 9 genannten Zeitpunkten weiter anzuwenden.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086767)
 
 ## § 12 ZementV 2007
 **Geschlechtsneutrale Bezeichnung**
 § 12. Die in dieser Verordnung verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086768)
 
 ## Anl. 1 ZementV 2007
 **Anlage**
@@ -135,7 +135,7 @@ Version since 2007-04-01
 - e) Der Emissionsgrenzwert gilt als überschritten, wenn mehr als ein Messwert abzüglich der oberen Fehlergrenze des Messverfahrens den Grenzwert überschreitet.
 **3 Regeln der Technik für Messungen, Geräte und Aufzeichnungen**
 Die Messungen, Geräte und Aufzeichnungen müssen nach den in der Anlage 5 zur Verordnung über die Verbrennung von Abfällen (Abfallverbrennungsverordnung – AVV), BGBl. II Nr. 389/2002, in der jeweils geltenden Fassung, angeführten Methoden durchgeführt werden bzw. den dort genannten einschlägigen technischen Regelwerken entsprechen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086769)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

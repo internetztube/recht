@@ -9,7 +9,7 @@ Im einzelnen ist der Verlauf der neu herzustellenden Rampen aus dem Verordnungsp
 Der vorgenannte Verordnungsplan und die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass
 Zl. BMVIT-312.401/0012-II/ST-ALG/2005, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung im vereinfachten Verfahren und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Niederösterreichischen Landesregierung, beim Magistrat der Stadt Wien (Magistratsabteilung 18, Magistratisches Bezirksamt für den 10. Bezirk) sowie den Gemeinden Leopoldsdorf und Lanzendorf zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2005-04-30
+Version since 2005-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063856)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

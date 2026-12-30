@@ -7,11 +7,11 @@ Ordinance, first published BGBl. II Nr. 165/2026. [in force today (official)](ht
 - 1. die Teilnahme an facheinschlägigen Fortbildungsveranstaltungen,
 - 2. ein facheinschlägiges Selbststudium,
 - 3. facheinschlägige Tätigkeiten als Schriftsteller, Lektor, Vortragender, Prüfungskommissär oder als Mitglied in Fachgremien der Kammer der Steuerberater:innen und Wirtschaftsprüfer:innen (KSW), der Vereinigung österreichischer Revisionsverbände (VOeR), des Instituts Österreichischer Wirtschaftsprüfer:innen (iwp), des Österreichischen Rechnungslegungskomitees (AFRAC) oder vergleichbarer Organisationen.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278948)
 
 ## § 2 APAB-FBV
 § 2. Von der Fortbildungsverpflichtung betroffen sind Abschlussprüfer und jene öffentlich bestellten Wirtschaftsprüfer, zugelassenen Revisoren und Prüfer der Prüfungsstelle des Sparkassen-Prüfungsverbands, die bei einem Abschlussprüfer oder einer Prüfungsgesellschaft angestellt oder in ähnlicher Form tätig sind und an der Durchführung von Abschlussprüfungen und gegebenenfalls an der Durchführung von Prüfungen der Nachhaltigkeitsberichterstattung maßgeblich mitwirken.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278949)
 
 ## § 3 APAB-FBV
 § 3. Die kontinuierliche Fortbildung im Sinne dieser Verordnung umfasst folgende Fachgebiete:
@@ -55,7 +55,7 @@ Version since 2026-07-03
   - b) Nachhaltigkeitsanalyse,
   - c) Due-Diligence-Prozesse mit Blick auf Nachhaltigkeitsaspekte,
   - d) rechtliche Anforderungen an und Standards für die Prüfung der Nachhaltigkeitsberichterstattung nach Art. 26a der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 157 vom 09.06.2006 S.87, in der Fassung der Richtlinie (EU) Nr. 2023/2864, ABl. Nr. L 2864 vom 20.12.2023 S.1.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278950)
 
 ## § 4 APAB-FBV
 § 4. (1) Das zeitliche Ausmaß der kontinuierlichen Fortbildung hat mindestens 120 Stunden innerhalb eines Durchrechnungszeitraumes von drei Jahren zu betragen, jedoch mindestens 30 Stunden pro Kalenderjahr. Von den 120 Stunden sind mindestens 60 Stunden in folgenden Fachgebieten nachzuweisen:
@@ -66,28 +66,28 @@ Version since 2026-07-03
 - 1. facheinschlägige Fortbildungsveranstaltungen gemäß § 1 Z 1 unbegrenzt,
 - 2. facheinschlägiges Selbststudium gemäß § 1 Z 2 im Ausmaß von höchstens 10 Stunden pro Kalenderjahr,
 - 3. facheinschlägige Tätigkeiten gemäß § 1 Z 3 im Ausmaß von höchstens 20 Stunden pro Kalenderjahr.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278951)
 
 ## § 5 APAB-FBV
 § 5. Die Meldung gemäß § 56 Abs. 3 APAG ist bis zum 31. März des folgenden Kalenderjahres ausschließlich elektronisch einzubringen, wobei eine der beiden folgenden Abgabemöglichkeiten zu verwenden ist:
 - 1. Meldungsabgabe über das auf der Website der APAB zur Verfügung gestellte Webformular der APAB zur Fortbildungsmeldung,
 - 2. Erteilung der Zustimmung des Meldepflichtigen im webbasierten Meldesystem der KSW (Mitgliederportal), dass seine Meldung an die KSW über die in einem Kalenderjahr absolvierten Fortbildungsmaßnahmen von der KSW an die APAB weitergeleitet werden darf. Hierbei ist das Stundenausmaß der gemäß dieser Verordnung anrechenbaren Fortbildungsmaßnahmen, insbesondere für die Fachgebiete gemäß § 3 Z 4 und Z 5 (Rechnungslegung und Unternehmensberichterstattung sowie Abschlussprüfung) sowie § 3 Z 6 (Prüfung der Nachhaltigkeitsberichterstattung), im Mitgliederportal der KSW für eine vollständige Übermittlung gesondert anzuführen.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278952)
 
 ## § 6 APAB-FBV
 § 6. Die Meldung gemäß § 5 hat jedenfalls folgende Informationen zu enthalten:
 - 1. Registernummer und Name der meldepflichtigen natürlichen Person,
 - 2. Angabe, ob die meldepflichtige Person im Jahr, für das die Meldung erfolgt, nur bei Abschlussprüfungen maßgeblich mitgewirkt hat oder ob sie auch an der Durchführung von Prüfungen der Nachhaltigkeitsberichterstattung maßgeblich mitgewirkt hat,
 - 3. den Inhalt, das Datum sowie das Stundenausmaß der jeweiligen Fortbildungsmaßnahme. Sofern die Fortbildungsmaßnahme die Fachgebiete im Sinne des § 3 Z 4 und Z 5 (Rechnungslegung und Unternehmensberichterstattung sowie Abschlussprüfung) oder § 3 Z 6 (Prüfung der Nachhaltigkeitsberichterstattung) zum Gegenstand hatte, ist das Stundenausmaß der diese jeweiligen Fachgebiete betreffenden Fortbildung gesondert anzuführen.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278953)
 
 ## § 7 APAB-FBV
 § 7. Eine Fortbildungsmaßnahme kann nur dann als facheinschlägige Fortbildungsveranstaltung im Sinne des § 1 Z 1 angerechnet werden, wenn eine Beschreibung der Fortbildungsveranstaltung (Fortbildungsprogramm) vorliegt und aus dieser der Fortbildungsinhalt, der zeitliche Umfang und die Vortragenden ersichtlich sind. Auf Anfrage sind der APAB geeignete Nachweise über die Teilnahme und die Beschreibung der gemeldeten Fortbildungsveranstaltungen zu übermitteln.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278954)
 
 ## § 8 APAB-FBV
 § 8. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt die APAB-Fortbildungsrichtlinie, BGBl. II Nr. 211/2024, außer Kraft.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278955)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 90/2016. [in force today (official)](htt
 - – die Zuschreibung und
 - – der Buchwertabgang
 des Umgründungs- bzw. Firmenwerts aus dem unternehmensrechtlichen Jahresüberschuss/Jahresfehlbetrag auszuscheiden. Dies gilt sinngemäß, soweit Buchverluste durch den Ansatz des beizulegenden Wertes gemäß § 202 Abs. 1 UGB vermieden worden sind.
-Version since 2016-04-27
+Version since 2016-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180621)
 
 ## § 2 IF-VO
 § 2. (1) Bei Verschmelzungen gemäß Art. I UmgrStG ist die Innenfinanzierung der übertragenden Körperschaft der Innenfinanzierung der übernehmenden Körperschaft hinzuzurechnen. Dies gilt auch bei der Verschmelzung verbundener Körperschaften. Dabei ist eine negative Innenfinanzierung der Körperschaft, an der die Beteiligung besteht, insoweit zu erhöhen, als auf diese unternehmensrechtliche Abschreibungen vorgenommen wurden.
@@ -22,11 +22,11 @@ Version since 2016-04-27
 (5) Sind die Anteile an der einbringenden und der übernehmenden Körperschaft in einer Hand vereinigt, ist die Innenfinanzierung der einbringenden Körperschaft in dem Ausmaß zu vermindern und im gleichen Ausmaß der Innenfinanzierung der übernehmenden Körperschaft zuzuschreiben, in dem sich die Werte der Anteile durch die Einbringung verschieben.
 (6) Bei Abspaltungen gemäß Art. VI UmgrStG ist die Innenfinanzierung der spaltenden Körperschaft in dem Ausmaß zu vermindern und im gleichen Ausmaß der Innenfinanzierung der übernehmenden Körperschaft zuzuschreiben, in dem sich der Wert der spaltenden Körperschaft durch die Spaltung vermindert hat. Davon abweichend ist Abs. 3 sinngemäß auf Abspaltungen anzuwenden, soweit die spaltende Körperschaft an der übernehmenden Körperschaft beteiligt ist und auf die Anteilsgewährung an die Muttergesellschaft der spaltenden Körperschaft verzichtet wird.
 (7) Bei Aufspaltungen gemäß Art. VI UmgrStG ist die Innenfinanzierung der aufspaltenden Körperschaft entsprechend den Wertverhältnissen des übertragenen Vermögens der Innenfinanzierung der übernehmenden Körperschaften zuzuschreiben. § 2 Abs. 1 letzter Satz gilt sinngemäß.
-Version since 2016-04-27
+Version since 2016-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180622)
 
 ## § 3 IF-VO
 § 3. Diese Verordnung ist erstmals für Umgründungen anzuwenden, die nach dem 31. Mai 2015 beschlossen werden. Für Zwecke der erstmaligen Ermittlung der Innenfinanzierung (mittels genauer Berechnung oder vereinfacht gemäß § 124b Z 279 lit. a erster Teilstrich EStG 1988) und deren Fortführung (§ 124b Z 279 lit. c EStG 1988) kann die Verordnung ebenfalls angewendet werden.
-Version since 2016-04-27
+Version since 2016-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180623)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

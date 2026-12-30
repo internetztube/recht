@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 56/2019. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rfg-anforderungs-v/1.md): Regelungsgegenstand · Anwendungsbereich und Schwellenwerte · Mindestfrequenzbereiche und -zeiträume · Mindest-Frequenzgradient · Wirkleistungsreduktion bei Überfrequenz (LFSM-O) · Zulässige Verringerung der maximalen Wirkleistungsabgabe bei abnehmender Frequen …
-- [§ 23 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rfg-anforderungs-v/2.md): Gradient der Wirkleistungsabgabe · Zeiträume zur Erreichung des Sollwerts der Wirkleistungsabgabe sowie Toleranzbereich für den neuen Sollwert · Gruppenfreistellung – Freistellung gemäß Art. 63 der Verordnung (EU) 2016/631 · Inkrafttreten und Befristung
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rfg-anforderungs-v/1.md): Regelungsgegenstand · Anwendungsbereich und Schwellenwerte · Mindestfrequenzbereiche und -zeiträume · Mindest-Frequenzgradient · Wirkleistungsreduktion bei Überfrequenz (LFSM-O) · Zulässige Verringerung der maximalen Wirkleistungsabgabe bei abnehmender Frequen …
+- [§ 20 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rfg-anforderungs-v/2.md): Bedingungen und Merkmale für die Wiedereinschaltung nach einer unbeabsichtigten Trennung · Bedingungen für Stromerzeugungsanlagen mit Schwarzstartfähigkeit · Bedingungen für das Abfangen auf Eigenbedarfsbetrieb · Gradient der Wirkleistungsabgabe · Zeiträume zu …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,7 +12,7 @@ Federal act, first published BGBl. I Nr. 79/2023. [in force today (official)](ht
 (6) Ist nach Abs. 2 bis 5 das einberufende Organ zur Entscheidung berufen, so hat es bei dieser die Interessen der Gesellschaft sowie der Teilnehmer angemessen zu berücksichtigen. Bei der Durchführung einer virtuellen oder hybriden Versammlung hat das einberufende Organ den Teilnehmern den barrierefreien Zugang zu dieser zu gewährleisten.
 (7) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, gelten für die Einberufung und die Durchführung einer virtuellen oder hybriden Versammlung dieselben gesetzlichen oder gesellschaftsvertraglichen Regelungen wie für eine sonstige Versammlung dieser Art.
 (8) Durch dieses Bundesgesetz werden gesetzliche oder gesellschaftsvertragliche Regelungen, nach denen die Durchführung einer Versammlung von Gesellschaftern oder Organmitgliedern ohne physische Anwesenheit der Teilnehmer zulässig ist, nicht berührt.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254484)
 
 ## § 2 VirtGesG
 **Einfache virtuelle Versammlung**
@@ -20,7 +20,7 @@ Version since 2023-07-14
 (2) In der Einberufung der virtuellen Versammlung ist anzugeben, welche organisatorischen und technischen Voraussetzungen für die Teilnahme an der virtuellen Versammlung bestehen.
 (3) Wenn bei einer virtuellen Versammlung Anlass zu Zweifeln an der Identität eines Teilnehmers besteht, so hat die Gesellschaft seine Identität auf geeignete Weise zu überprüfen.
 (4) Die Gesellschaft ist für den Einsatz von technischen Kommunikationsmitteln nur insoweit verantwortlich, als diese ihrer Sphäre zuzurechnen sind.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254485)
 
 ## § 3 VirtGesG
 **Moderierte virtuelle Versammlung**
@@ -29,14 +29,14 @@ Version since 2023-07-14
 (3) Die Gesellschafter haben während der Versammlung jederzeit die Möglichkeit, sich im Weg elektronischer Kommunikation zu Wort zu melden. Wird einem Gesellschafter das Wort erteilt, ist ihm eine Redemöglichkeit im Weg der Videokommunikation zu gewähren.
 (4) Bei allen Abstimmungen können die Gesellschafter ihr Stimmrecht im Weg elektronischer Kommunikation ausüben und auf diese Weise gegebenenfalls auch Widerspruch erheben.
 (5) § 2 Abs. 2 bis 4 gelten sinngemäß.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254486)
 
 ## § 4 VirtGesG
 **Hybride Versammlung**
 § 4. (1) Die Durchführung einer hybriden Versammlung ist nach Maßgabe der folgenden Absätze zulässig.
 (2) Die einzelnen Teilnehmer können zwischen einer physischen und einer virtuellen Teilnahme an der Versammlung entscheiden. Für die virtuelle Teilnahme gelten die Bestimmungen für einfache virtuelle Versammlungen (§ 2) bzw. für moderierte virtuelle Versammlungen (§ 3) sinngemäß.
 (3) Es ist zu gewährleisten, dass physische und virtuelle Teilnehmer gleichwertig behandelt werden.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254487)
 
 ## § 5 VirtGesG
 **Sonderbestimmung für börsenotierte Aktiengesellschaften**
@@ -48,23 +48,23 @@ Version since 2023-07-14
 (6) Die Satzung kann vorsehen oder den Vorstand ermächtigen vorzusehen, dass die Aktionäre ihre Stimmen schon bis zu einem festzusetzenden Zeitpunkt vor der Hauptversammlung auf elektronischem Weg abgeben können. Die betreffenden Aktionäre können ihre Stimmabgabe bis zur Abstimmung in der virtuellen oder hybriden Hauptversammlung widerrufen und allenfalls erneut abstimmen. Im Übrigen gilt § 126 AktG sinngemäß.
 (7) Wurde die ordentliche Hauptversammlung nach diesem Bundesgesetz virtuell durchgeführt, so können Aktionäre, deren Anteile zusammen fünf vom Hundert des Grundkapitals erreichen, bis zum Ende des Geschäftsjahres die Einberufung der nächsten ordentlichen Hauptversammlung in einer Form verlangen, die eine physische Teilnahme der Aktionäre ermöglicht. § 105 Abs. 3 zweiter und dritter Satz sowie Abs. 4 AktG gelten sinngemäß.
 (8) Die Satzungsbestimmung, die eine Durchführung virtueller oder hybrider Versammlungen vorsieht oder die Entscheidung hierüber dem einberufenden Organ überlässt (§ 1 Abs. 2 bis 4), ist auf längstens fünf volle Geschäftsjahre zu befristen.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254488)
 
 ## § 6 VirtGesG
 **Sprachliche Gleichbehandlung**
 § 6. Soweit in diesem Bundesgesetz Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254489)
 
 ## § 7 VirtGesG
 **Vollziehung**
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254490)
 
 ## § 8 VirtGesG
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit 14. Juli 2023 in Kraft.
 (2) Die Bundesministerin für Justiz hat im Jahr 2028 auf der Grundlage der Auswirkungen der Durchführung von virtuellen und hybriden Gesellschafterversammlungen nach diesem Bundesgesetz und der Erfahrungen in anderen vergleichbaren EUMitgliedstaaten die Zweckmäßigkeit der Möglichkeit zur Durchführung solcher Versammlungen zu prüfen und darüber dem Nationalrat zu berichten.
-Version since 2023-07-14
+Version since 2023-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254491)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

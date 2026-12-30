@@ -4,6 +4,8 @@ short: "1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsg
 type: "verordnungen"
 first_published: "BGBl. Nr. 115/1955"
 source_id: "10006227"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006227"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

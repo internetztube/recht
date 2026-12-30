@@ -8,7 +8,7 @@ Die Vereinbarungen zwischen dem Staatssekretär für Verkehr der französischen 
 - 2. Abweichung für Versuchszwecke, gemäß Rn. 2010 des ADR, betreffend die Beförderung von Kalkammonsalpeter mit einem Stickstoffgehalt von weniger als 28 % (BGBl. Nr. 19/1979)
 wurden mit Schreiben des Bundesministeriums für öffentliche Wirtschaft und Verkehr Zl. 151.064/1-I/5-92 vom 10. April 1992 seitens der Republik Österreich widerrufen.
 Die Widerrufe wurden mit Schreiben des Exekutivsekretärs der Wirtschaftskommission in Europa (ECE) vom 25. Juni 1992 mit Wirksamkeit vom 10. April 1992 bestätigt.
-Version since 1992-08-07
+Version since 1992-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153108)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

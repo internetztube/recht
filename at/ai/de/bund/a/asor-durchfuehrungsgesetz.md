@@ -12,7 +12,7 @@ Federal act, first published BGBl. Nr. 521/1987. [in force today (official)](htt
   - b) von und nach dem Gebiet derselben Vertragspartei und gegebenenfalls im Rahmen solcher Verkehrsdienste im Transit sowohl durch das Gebiet einer anderen Vertragspartei als auch durch das Gebiet eines Nichtvertragsstaates, und zwar
 mit Fahrzeugen, die im Gebiet einer Vertragspartei zugelassen sind und die nach ihrer Bauart und Ausrüstung zur Beförderung von Personen bestimmt sind und außer dem Lenkerplatz Plätze für mehr als acht Personen aufweisen (§ 2 Z 7 KFG 1967);
 - 2. auf Leerfahrten im Zusammenhang mit diesen Verkehrsdiensten.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150973)
 
 ## § 2 ASOR-Durchführungsgesetz
 **Begriffsbestimmungen**
@@ -25,7 +25,7 @@ Der Gelegenheitsverkehr umfaßt
 - b) Verkehrsdienste, bei denen zur Hinfahrt im Inland Fahrgäste aufgenommen wurden und bei denen die Rückfahrt eine Leerfahrt ist (Absetzfahrten);
 - c) alle sonstigen Verkehrsdienste, insbesondere solche, bei denen die Hinfahrt eine Leerfahrt ist (Abholfahrten).
 (4) Verkehrsunternehmer im Sinne dieses Bundesgesetzes sind Gewerbetreibende, die zur Ausübung des mit Omnibussen betriebenen Mietwagen-Gewerbes (§ 3 Abs. 1 Z 2 Gelegenheitsverkehrs-Gesetz, BGBl. Nr. 85/1952, in der Fassung BGBl. Nr. 486/1981) berechtigt sind, sowie die Post- und Telegraphenverwaltung und der Kraftwagendienst der Österreichischen Bundesbahnen gemäß § 1 Abs. 2 des Gelegenheitsverkehrs-Gesetzes, BGBl. Nr. 85/1952.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150974)
 
 ## § 3 ASOR-Durchführungsgesetz
 **Abschnitt 2**
@@ -42,7 +42,7 @@ Version since 1988-01-01
 (2) Besetzte Rückfahrten in das Gebiet der Vertragspartei „Europäische Wirtschaftsgemeinschaft“ sind auf das Gebiet des Mitgliedsstaates, in dem das Fahrzeug zugelassen ist, beschränkt.
 (3) Abs. 1 Z 3.2 lit. b gilt nicht gegenüber der Türkei.
 (4) Der in § 2 Abs. 3 lit. c angeführte Gelegenheitsverkehr unterliegt der Genehmigungspflicht, sofern die Bedingungen des Abs. 1 Z 3 nicht erfüllt sind.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150975)
 
 ## § 4 ASOR-Durchführungsgesetz
 **Abschnitt 3**
@@ -50,7 +50,7 @@ Version since 1988-01-01
 § 4. (1) Die erforderliche Kontrolle des durch dieses Bundesgesetz erfaßten grenzüberschreitenden Gelegenheitsverkehrs erfolgt mittels des im Artikel 6 des Übereinkommens vorgeschriebenen Kontrolldokuments, das die bisher verwendeten Kontrolldokumente ersetzt.
 (2) Das Kontrolldokument hat dem Muster in der Anlage zu diesem Bundesgesetz zu entsprechen und wird von den zuständigen Behörden der Vertragsparteien oder von anderen hiezu ermächtigten Stellen ausgegeben.
 (3) Der Bundesminister für öffentliche Wirtschaft und Verkehr ermächtigt den Fachverband der Autobusunternehmungen Österreichs sowie die Generaldirektion für die Post- und Telegraphenverwaltung, soweit deren Omnibusse im Rahmen des grenzüberschreitenden Gelegenheitsverkehrs eingesetzt werden, zur Ausgabe dieses Kontrolldokuments sowie des Musters des Deckblattes des Kontrolldokuments.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150976)
 
 ## § 5 ASOR-Durchführungsgesetz
 § 5. (1) Das an die österreichischen Verkehrsunternehmer auszugebende Kontrolldokument besteht aus abtrennbaren Fahrtenblättern in dreifacher Ausfertigung, die in Fahrtenheften zu je 25 Fahrtenblättern enthalten sind.
@@ -58,7 +58,7 @@ Version since 1988-01-01
 (3) Der Text auf dem Deckblatt des Fahrtenheftes sowie auf den Fahrtenblättern ist in deutscher Sprache zu drucken.
 (4) Außerdem ist ein Muster aus grünem Karton herzustellen, das den Wortlaut des Musters des Deckblattes (Vorder- und Rückseite) des Kontrolldokuments in allen Amtssprachen jeder Vertragspartei enthält. Das Deckblatt dieses Musters hat folgende Aufschrift zu tragen:
 „Wortlaut des Musters des Kontrolldokuments in dänischer, deutscher, englischer, finnischer, französischer, griechischer, italienischer, niederländischer, norwegischer, portugiesischer, schwedischer, spanischer und türkischer Sprache.“
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150977)
 
 ## § 6 ASOR-Durchführungsgesetz
 § 6. (1) Das Fahrtenheft wird auf den Namen des Verkehrsunternehmers ausgestellt; es ist nicht übertragbar.
@@ -68,13 +68,13 @@ Version since 1988-01-01
 (5) Für Verkehrsdienste, bei denen die Hinfahrt eine Leerfahrt ist, kann die Liste der Fahrgäste auf die im Abs. 4 genannte Weise zum Zeitpunkt der Aufnahme der Fahrgäste erstellt werden.
 (6) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann mit den zuständigen Behörden in zwei oder mehreren Vertragsparteien, wenn dies im Interesse guter zwischenstaatlicher Beziehungen gelegen und ein Mißbrauch nicht zu befürchten ist, bilateral oder multilateral auf der Basis der Gegenseitigkeit vereinbaren, auf die Erstellung der Liste der Fahrgäste gemäß Punkt 6 des Fahrtenblattes zu verzichten.
 In diesem Fall ist lediglich die Zahl der Fahrgäste anzugeben.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150978)
 
 ## § 7 ASOR-Durchführungsgesetz
 § 7. (1) Das Fahrtenheft ist bis zum Aufbrauch der Fahrtenblätter gültig.
 (2) Die Originale und die Durchschriften der Fahrtenblätter sind zusammen mit dem Fahrtenheft ein Jahr lang aufzubewahren.
 (3) Die Frist für die Aufbewahrung beginnt für das Original des Fahrtenblattes mit der Beendigung der darin angegebenen Fahrt und für das Fahrtenheft und die Durchschriften der Fahrtenblätter mit der letzten Fahrt, für die das Fahrtenblatt gilt. Die Bestimmungen für die Aufbewahrungsfrist gelten sinngemäß auch für verschriebene oder sonstige unbrauchbar gewordene Fahrtenblätter.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150979)
 
 ## § 8 ASOR-Durchführungsgesetz
 **Abschnitt 4**
@@ -82,19 +82,19 @@ Version since 1988-01-01
 § 8. (1) Die Kontrolle kann auf dem Amtsplatz der Grenzzollstelle sowie im gesamten übrigen Bundesgebiet erfolgen. Die Kontrolle ist im Interesse der Fahrgäste möglichst rasch und ohne unnötige Verzögerungen durchzuführen.
 (2) Das Original des Fahrtenblattes nach § 5 Abs. 1 und das in § 5 Abs. 4 genannte Muster aus grünem Karton sind während der gesamten Dauer der jeweiligen Fahrt im Fahrzeug mitzuführen und den Kontrollberechtigten auf Verlangen vorzuweisen und zur Prüfung auszuhändigen. Die Kontrollberechtigten können auf den Fahrtenblättern Ein- und Ausreisestempel sowie sonstige Vermerke oder Bemerkungen über Beanstandungen anbringen.
 (3) Zur statistischen Erfassung des unter dieses Bundesgesetz fallenden Gelegenheitsverkehrs österreichischer Verkehrsunternehmer haben diese oder deren Lenker bei der Ausreise den Zollorganen der Grenzzollstelle eine Durchschrift des Fahrtenblattes auszuhändigen. Sofern es die technischen Gegebenheiten sowie die Verkehrsverhältnisse erlauben, haben die Organe auch bei der statistischen Erfassung der Verkehrsunternehmer aus den übrigen Mitgliedsstaaten des Übereinkommens auf geeignete Weise mitzuwirken. Das Zollamt Österreich hat die Daten bis spätestens 15. des auf die Abgabe folgenden Monats gesammelt dem Österreichischen Statistischen Zentralamt, dem die weitere Aufbereitung obliegt, zu übersenden.
-Version since 2020-07-01 (BGBl. I Nr. 104/2019)
+Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217636)
 
 ## § 9 ASOR-Durchführungsgesetz
 **Abschnitt 5**
 **Kontrollberechtigte**
 § 9. Kontrollberechtigte sind die Organe des Zollamtes Österreich sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO).
-Version since 2020-07-01 (BGBl. I Nr. 104/2019)
+Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217637)
 
 ## § 10 ASOR-Durchführungsgesetz
 **Abschnitt 6**
 **Nichtanwendung der Bestimmungen über die Liberalisierung und die Verwendung des Kontrolldokuments**
 § 10. Die Bestimmungen der Artikel 5 und 6 des ASOR-Übereinkommens über die Liberalisierung und die Anwendung des Kontrolldokuments und die analogen Bestimmungen dieses Bundesgesetzes (§§ 3 und 4) finden nicht Anwendung, wenn Abkommen oder sonstige Vereinbarungen, die zwischen zwei oder mehr Vertragsparteien bestehen oder geschlossen werden, liberalere Bestimmungen enthalten. Soweit die Europäische Wirtschaftsgemeinschaft betroffen ist, handelt es sich bei den bestehenden Abkommen oder sonstigen Vereinbarungen um solche der Mitgliedsstaaten.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150982)
 
 ## § 11 ASOR-Durchführungsgesetz
 **Abschnitt 7**
@@ -111,12 +111,12 @@ Version since 1988-01-01
   - b) die Liste der Fahrgäste nach § 6 Abs. 5 nicht rechtzeitig oder nicht ordnungsgemäß erstellt;
   - c) im Falle des § 6 Abs. 6, 2. Satz die Zahl der Fahrgäste nicht oder nicht richtig angibt;
   - d) entgegen § 8 Abs. 2 das Original des Fahrtenblattes und das Muster des Deckblattes des Kontrolldokumentes nicht mitführt oder den Kontrollberechtigten nicht zur Prüfung aushändigt.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150983)
 
 ## § 12 ASOR-Durchführungsgesetz
 **Benachrichtigung über Zuwiderhandlungen**
 § 12. Die Kontrollorgane haben Zuwiderhandlungen, die auf dem Gebiet der Republik Österreich von einem Verkehrsunternehmer mit Niederlassung im Gebiet einer anderen Vertragspartei oder dessen Lenker begangen werden, der zuständigen österreichischen Behörde bekanntzugeben. Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die zuständigen Stellen der betreffenden Vertragspartei hievon sowie gegebenenfalls auch über die getroffenen Maßnahmen zu unterrichten.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150984)
 
 ## § 13 ASOR-Durchführungsgesetz
 **Abschnitt 8**
@@ -129,7 +129,7 @@ Version since 1988-01-01
 (2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörde und den Landeshauptmann haben die Organe des Zollamtes Österreich sowie die Organe der Straßenaufsicht (§ 97 Abs. 1 StVO 1960) mitzuwirken. Diese Organe haben
 - 1. die Einhaltung der Vorschriften dieses Bundesgesetzes sowie des ASOR nach Maßgabe dieses Bundesgesetzes auf Straßen mit öffentlichem Verkehr zu überwachen und
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen.
-Version since 2020-07-01 (BGBl. I Nr. 104/2019)
+Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217638)
 
 ## § 14 ASOR-Durchführungsgesetz
 **Abschnitt 9**
@@ -139,12 +139,12 @@ Version since 2020-07-01 (BGBl. I Nr. 104/2019)
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für öffentliche Wirtschaft und Verkehr betraut; er hat bei der Vollziehung der §§ 3 bis 9 und 11 dieses Bundesgesetzes das Einvernehmen mit dem Bundesminister für Inneres und dem Bundesminister für Finanzen zu pflegen.
 (4) § 13 Abs. 1 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (5) § 8 Abs. 1 und 3, § 9 und § 13, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
-Version since 2019-10-30 (BGBl. I Nr. 104/2019)
+Version since 2019-10-30 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217639)
 
 ## Anl. 1 ASOR-Durchführungsgesetz
 **Anlage zu § 4**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12150987)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

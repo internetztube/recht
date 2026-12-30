@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 604/1991. [in force today (official)](https://
 
 ## Art. 1 Umrechnungskurs des ECU im gemeinsamen Versandverfahren
 Der Gegenwert des ECU im Sinne des Artikels 10 Abs. 3 des Übereinkommens über ein gemeinsames Versandverfahren, BGBl. Nr. 632/1987, beträgt für das Kalenderjahr 1992 14,4089 S.
-Version since 1991-11-29
+Version since 1991-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077462)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

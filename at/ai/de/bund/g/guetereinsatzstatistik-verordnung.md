@@ -8,12 +8,12 @@ Ordinance, first published BGBl. II Nr. 349/2003. [in force today (official)](ht
 - 1. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union und
 - 2. der Verordnung (EG) 1099/2008 über die Energiestatistik sowie der Richtline (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung)
 gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entsprechenden Statistiken über den Gütereinsatz im „Produzierenden Bereich“ zu erstellen.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277827)
 
 ## § 2 Gütereinsatzstatistik – Verordnung
 **Periodizität, Kontinuität**
 § 2. Die Erhebungen sowie die Statistiken über den Gütereinsatz im Produzierenden Bereich sind jährlich über das jeweils vorangegangene Kalender- oder Wirtschaftsjahr (Berichtsperiode) durchzuführen.
-Version since 2003-07-30
+Version since 2003-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042537)
 
 ## § 3 Gütereinsatzstatistik – Verordnung
 **Erhebungsmasse, Statistische Einheiten**
@@ -25,7 +25,7 @@ die eine Wirtschaftstätigkeit gemäß den Abschnitten B bis F der nach § 4 Abs
 (3) Einbetriebsunternehmen sind Unternehmen, die nur einen Betrieb (eine fachliche Einheit) und Mehrbetriebsunternehmen sind Unternehmen, die mehrere Betriebe (fachliche Einheiten) führen.
 (Anm.: Abs. 4 aufgehoben durch Z 6, BGBl. II Nr. 317/2023)
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 132/2009)
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277828)
 
 ## § 4 Gütereinsatzstatistik – Verordnung
 **Erhebungsgegenstände und -merkmale**
@@ -43,14 +43,14 @@ gegliedert nach den einzelnen Arten gemäß dem in der Bundesanstalt Statistik �
   - c. nach Produktionsart für nichtenergetische Zwecke und für Endenergieverbrauchszwecke, davon jeweils Menge der Zwischenprodukte zur Herstellung konventioneller Verkehrskraftstoffe und Biokraftstoffe.
 (2) Ist die Erhebung des tatsächlichen Verbrauchs nicht möglich, so ist Menge und Wert der Energieträger, Stoffe, Fabrikate und Produkte gemäß Abs. 1 Z 3 an Hand der Einkaufsrechnungen und deren Lagerbestand am Ende der vorangegangenen und der aktuellen Berichtsperiode zu erheben.
 (3) Ausgenommen von der Erhebung der Merkmale gemäß Abs. 1 Z 3 lit. b sind statistische Einheiten gemäß § 3 Abs. 1, die eine Wirtschaftstätigkeit gemäß den Abteilungen 37 und 39 sowie den Gruppen 38.1 und 38.2 – der ÖNACE 2025 oder eine mit dieser Wirtschaftstätigkeit verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277829)
 
 ## § 5 Gütereinsatzstatistik – Verordnung
 **Erhebungsart**
 § 5. Die Erhebungsmerkmale gemäß § 4 sind auf folgende Arten zu erheben:
 - 1. die Merkmale gemäß § 4 Abs. 1 Z 1 durch Heranziehung der Daten des Registers der statistischen Einheiten gemäß § 25a Bundesstatistikgesetz 2000,
 - 2. alle übrigen Merkmale durch Befragung der statistischen Einheiten.
-Version since 2024-01-01 (BGBl. II Nr. 317/2023)
+Version since 2024-01-01 (BGBl. II Nr. 317/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256669)
 
 ## § 6 Gütereinsatzstatistik – Verordnung
 **Auskunftspflicht**
@@ -67,35 +67,35 @@ Version since 2024-01-01 (BGBl. II Nr. 317/2023)
 (5) Als repräsentativ im Sinne von Abs. 4 gelten statistische Einheiten, wenn diese eine solche Wirtschaftsleistung aufweisen, sodass durch Einbeziehung der statistischen Einheiten in die Auswahl, der Energie- und Gütereinsatz der Wirtschaftszweige, unter Berücksichtigung der europäischen und nationalen Qualitätskriterien, hinreichend abgebildet werden kann.
 (6) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die eine statistische Einheit, über die gemäß Abs. 1 und 2 Auskunftspflicht besteht, im eigenen Namen betreiben.
 (7) Die Bundesanstalt hat bis zum 30. April des der Berichtsperiode folgenden Kalenderjahres jene Wirtschaftszweige unter der Internetadresse www.statistik.at zu veröffentlichen, über deren statistische Einheiten gemäß Abs. 4 und 5 Auskunftspflicht besteht.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277830)
 
 ## § 7 Gütereinsatzstatistik – Verordnung
 **Erhebungsunterlagen**
 § 7. Die Bundesanstalt hat die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an die statistischen Einheiten zu sorgen, für die gemäß § 6 Auskunftspflicht besteht.
-Version since 2024-01-01 (BGBl. II Nr. 317/2023)
+Version since 2024-01-01 (BGBl. II Nr. 317/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256671)
 
 ## § 8 Gütereinsatzstatistik – Verordnung
 **Mitwirkungspflicht der Auskunftspflichtigen**
 § 8. (1) Die Auskunftspflichtigen gemäß § 6 Abs. 6 sind verpflichtet, die von der Bundesanstalt aufgelegten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und bis zum 31. Mai des der Berichtsperiode folgenden Jahres der Bundesanstalt zu übermitteln.
 (2) Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen für eine elektronische Meldung gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Sind die technischen Voraussetzungen für eine elektronische Meldung beim Auskunftspflichtigen nicht vorhanden, so hat der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der Bundesanstalt schriftlich mitzuteilen und die ihm aus diesem Grund übermittelten Erhebungsformulare in Papierform bis zum 31. Mai des dem Berichtsjahr folgenden Jahres der Bundesanstalt postalisch zu übermitteln.
-Version since 2024-01-01 (BGBl. II Nr. 317/2023)
+Version since 2024-01-01 (BGBl. II Nr. 317/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256672)
 
 ## § 9 Gütereinsatzstatistik – Verordnung
 **Information über Auskunftspflichten**
 § 9. Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 Bundesstatistikgesetz 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2003-07-30
+Version since 2003-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042544)
 
 ## § 10 Gütereinsatzstatistik – Verordnung
 **Publikation der Ergebnisse**
 § 10. (1) Die Bundesanstalt hat die Ergebnisse der Gütereinsatzstatistik längstens neun Monate nach dem im § 8 Abs. 1 festgelegten Termin in der Gliederung nach Abteilungen gemäß Anhang zur Verordnung (EG) Nr. 451/2008 (Güteransatz) sowie nach Abteilungen der ÖNACE 2025 (Aktivitätsansatz) der Öffentlichkeit unentgeltlich im Internet zugänglich zu machen.
 (2) Gleichzeitig mit der Veröffentlichung gemäß Abs. 1 sind die Ergebnisse der Gütereinsatzstatistik nach der Gütergliederung gemäß Anhang zur Verordnung (EG) Nr. 451/2008 in der elektronischen Datenbank gemäß § 30 Abs. 2 Bundesstatistikgesetz 2000 detailliert zu veröffentlichen.
 (3) Die Bundesanstalt hat die Berechnung der Ergebnisse der Gütereinsatzstatistik durch Metadaten zu dokumentieren.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277831)
 
 ## § 11 Gütereinsatzstatistik – Verordnung
 **Verwendung der geschlechtsspezifischen Form**
 § 11. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2003-07-30
+Version since 2003-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042546)
 
 ## § 12 Gütereinsatzstatistik – Verordnung
 **Kostenersatz**
@@ -110,7 +110,7 @@ Version since 2003-07-30
 - 2. im Jahr 2027: 10 785 Euro
 - 3. im Jahr 2028: 11 120 Euro
 (3) Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277832)
 
 ## § 13 Gütereinsatzstatistik – Verordnung
 **Verweisungen**
@@ -123,14 +123,14 @@ Version since 2026-05-16 (BGBl. II Nr. 122/2026)
 - 6. Körperschaftsteuergesetz 1988 – KStG 1988, BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2025;
 - 7. Umsatzsteuergesetz 1994 – UStG 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2025;
 - 8. Verordnung des Bundesministers für Arbeit und Wirtschaft über die Konjunkturstatistik im Produzierenden Bereich, BGBl. II Nr. 210/2003, in der Fassung der Verordnung BGBl. II Nr. 362/2024.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277833)
 
 ## § 14 Gütereinsatzstatistik – Verordnung
 **Schluss- und Übergangsbestimmungen**
 § 14. (1) Die §§ 1 bis 4, 6 und 10 in der Fassung der Verordnung BGBl. II Nr. 349/2003 finden auf die Berichtsperioden bis einschließlich dem Kalender- oder Wirtschaftsjahr 2007 Anwendung.
 (2) Der Titel, § 1 Z 1, § 3 Abs. 1 Z 1 und 2, § 3 Abs. 4, § 4 Abs. 1 Z 3 und 4, § 5 Z 1, §§ 6 bis 8 und §§ 12 bis 14 in der Fassung der Verordnung BGBl. II Nr. 317/2023 treten mit 1. Jänner 2024 in Kraft.
 (3) Der Titel, § 1, § 3 Abs. 1 und 2, § 4 Abs. 1 und 3, § 6 Abs. 1, § 10 Abs. 1 sowie §§ 12 und 13 in der Fassung der Verordnung BGBl. II Nr. 122/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-05-16 (BGBl. II Nr. 122/2026)
+Version since 2026-05-16 (BGBl. II Nr. 122/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277834)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

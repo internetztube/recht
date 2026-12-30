@@ -100,7 +100,7 @@ Wurden die Voraussetzungen für eine Pensionierung bereits in einem früheren Ka
 (11) Die Pensionen oder Zuschusspensionen sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen. Dies gilt auch für Funktionäre und Bedienstete der Oesterreichischen Nationalbank sowie ihre Angehörigen und Hinterbliebenen, welche aufgrund der Pensionsordnungen der Dienstbestimmungen I und II der Oesterreichischen Nationalbank am 31. Dezember 2014 bereits einen Anspruch auf Ruhe- und Hinterbliebenenversorgung (Pension oder Zuschusspensionen) haben. Die erstmalige Anpassung einer Pension oder Zuschusspensionen (ausgenommen Leistungen für Hinterbliebene) ist – abweichend vom ersten Satz – erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf die Pension zweitfolgenden Kalenderjahres vorzunehmen.
 (12) Nach dem Ableben eines Anspruchsberechtigten auf eine Pension oder Zuschusspension gebührt kein Sterbequartal.
 (13) Die Absätze 4, 9 und 12 gelten nicht für Funktionäre und Bedienstete der Oesterreichischen Nationalbank, welche noch im Aktivstand und vor dem 30. April 2014 den vom Generalrat der Oesterreichischen Nationalbank am 13. März 2014 beschlossenen Änderungen der Dienstbestimmungen im vollen Umfang einzelvertraglich zugestimmt haben, solange diese Zustimmungserklärung rechtswirksam bleibt.
-Version since 2015-01-01 (BGBl. I Nr. 46/2014)
+Version since 2015-01-01 (BGBl. I Nr. 46/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163065)
 
 ## § 1a Pensionsordnungen der Oesterreichischen Nationalbank
 § 1a. (1) Die ab dem 1. Mai 1998 und vor dem 1. Jänner 2007 in ein Dienstverhältnis zur Oesterreichischen Nationalbank aufgenommenen Funktionäre und Bediensteten, welche auf Grund der Dienstbestimmungen III der Oesterreichischen Nationalbank sowie der demgemäß abgeschlossenen Betriebsvereinbarung in die Pensionskassenlösung der Dienstbestimmungen III aufgenommen sind, haben für die ab 1. Juli 2024 gebührenden monatlichen Bezüge für Bezugsteile über der jeweils geltenden Höchstbeitragsgrundlage nach dem § 45 ASVG einen Pensionsbeitrag in Höhe von 3% ihrer Monatsbezüge und Sonderzahlungen an die Oesterreichische Nationalbank zu leisten. Dieser Pensionsbeitrag beträgt ab 1. Jänner 2025 4% und ab 1. Jänner 2026 5%.
@@ -150,7 +150,7 @@ der maßgeblichen Bezüge gemäß der Betriebsvereinbarung und Abs. 4.
 (8) Die Abs. 2 bis 7 sind mit der Maßgabe anzuwenden, dass hiedurch keine Kürzung der Leistungen der Pensionskasse aus den laufenden Dienstgeberbeiträgen oder Beiträgen der Dienstnehmer oder Dienstnehmerinnen an die Pensionskasse eintritt.
 (Anm.: Abs. 9 tritt mit 1.1.2028 in Kraft)
 (10) Die Bestimmungen der § 1a Abs. 1 und Abs. 3 bis 8 dieses Bundesgesetzes treten mit 1. Jänner 2024 in Kraft. § 1a Abs. 2 tritt mit 1. Juli 2027 und Abs. 9 mit 1. Jänner 2028 in Kraft.
-Version since 2024-01-01 (BGBl. I Nr. 155/2023)
+Version since 2024-01-01 (BGBl. I Nr. 155/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257549)
 NOTE: in force only until 2027-06-30
 NOTE: new version from 2027-07-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257550)
 
@@ -161,13 +161,13 @@ NOTE: new version from 2027-07-01: [future text](https://www.ris.bka.gv.at/Dokum
 - 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
 - 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 (2) Werden Ruhe- und Versorgungsbezüge gemäß § 1 und § 2 Abs. 1 bezogen, sind diese zusammenzurechnen und es gelangen die Hundertsätze der Tabellen in § 1 Abs. 2 zur Anwendung.
-Version since 2015-01-01 (BGBl. I Nr. 46/2014)
+Version since 2015-01-01 (BGBl. I Nr. 46/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163066)
 
 ## § 3 Pensionsordnungen der Oesterreichischen Nationalbank
 § 3. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (3) Der 5. Abschnitt des 6. Hauptstücks des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 tritt mit 1. Jänner 2015 in Kraft.
-Version since 2015-01-01 (BGBl. I Nr. 46/2014)
+Version since 2015-01-01 (BGBl. I Nr. 46/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163067)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

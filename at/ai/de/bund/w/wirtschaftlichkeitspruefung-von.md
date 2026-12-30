@@ -22,12 +22,12 @@ die Summe aus
     - cc) Bau,
   - b) Kosten für Unvorhergesehenes und
   - c) Kosten für Preisgleitung, in Abhängigkeit vom vorgesehenen Errichtungszeitraum.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205547)
 
 ## § 2 Wirtschaftlichkeitsprüfung von Bundesstraßenbauvorhaben
 **Zweck**
 § 2. Der Zweck dieser Verordnung ist die Sicherstellung der Wirtschaftlichkeit von Straßenbauvorhaben und die Regelung einer nachvollziehbaren und effizienten Prüfung im Hinblick auf dieses Kriterium. Dafür wird eine Zuordnung der Aufgaben des Bundesministers für Verkehr, Innovation und Technologie einerseits und der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG), die für den Bund (Bundesstraßenverwaltung) gemäß § 34b des BStG 1971 handelt, andererseits festgelegt.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205548)
 
 ## § 3 Wirtschaftlichkeitsprüfung von Bundesstraßenbauvorhaben
 **Aufgaben des Bundesministers für Verkehr, Innovation und Technologie**
@@ -39,19 +39,19 @@ Version since 2018-07-27
 - e) Überprüfung der Sensitivität der Reihung. Ergibt sich aus der Wirkungsanalyse gemäß lit. c) ein eindeutiges Ergebnis und sind durch eine Anwendung vertiefender Verfahren keine wesentlichen zusätzlichen Informationen für die Entscheidungsfindung zu erwarten, kann die Überprüfung der Sensitivität der Reihung entfallen.
 (2) Bei Bundesstraßenbauvorhaben gemäß § 1 Abs. 1 Z 1 und 2 sowie bei Erhaltungsmaßnahmen gemäß § 1 Abs. 1 Z 3 ist diese Prüfung auf Basis des Vorprojekts beziehungsweise der Variantenuntersuchung durchzuführen. Sofern sich für Neubau- und Ausbaumaßnahmen zwischen Vorprojekt und Einreichprojekt für die Antragstellung gemäß § 4 Abs. 1 BStG 1971 wesentliche Änderungen ergeben, hat der Bundesminister für Verkehr, Innovation und Technologie eine ergänzende Prüfung vorzunehmen. Bei Auflassungen gemäß § 1 Abs. 1 Zi 2 lit. e) ist die Prüfung anhand des Einreichsprojekts durchzuführen.
 (3) Bei der netzweiten Betrachtung von Erhaltungsmaßnahmen gemäß § 1 Abs. 1 Z 4 sind die Substanzentwicklung und die Zustandsentwicklung mit dem Ziel einer sicheren und langfristigen Nutzbarkeit zu prüfen.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205549)
 
 ## § 4 Wirtschaftlichkeitsprüfung von Bundesstraßenbauvorhaben
 **Aufgaben der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft**
 § 4. (1) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat bei der Planung und Umsetzung von Neubau- und Ausbaumaßnahmen gemäß § 1 Abs. 1 Z 1 und Bundesstraßenbauvorhaben gemäß § 1 Abs. 1 Z 2 die Angemessenheit der Kosten unter Berücksichtigung der betriebswirtschaftlichen Anforderungen zu prüfen. Unter Bedachtnahme auf die Rahmenbedingungen von Bundesstraßenbauvorhaben müssen dabei die öffentlichen Interessen mitberücksichtigt werden.
 (2) Bei Erhaltungsmaßnahmen gemäß § 1 Abs. 1 Z 3 und 4 ist die Wirtschaftlichkeit mit dem Ziel der Angemessenheit der Kosten bei Gewährleistung einer sicheren und langfristigen Nutzung unter Berücksichtigung der Streckenverfügbarkeit zu prüfen.
 (3) Diese Prüfungen haben in Anwendung der jeweils aktuellen betriebswirtschaftlichen Erkenntnisse und Erfahrungen im Hinblick auf eine gute und verantwortungsvolle Unternehmensführung zu erfolgen.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205550)
 
 ## § 5 Wirtschaftlichkeitsprüfung von Bundesstraßenbauvorhaben
 **Sprachliche Gleichbehandlung**
 § 5. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205551)
 
 ## § 6 Wirtschaftlichkeitsprüfung von Bundesstraßenbauvorhaben
 **Inkrafttreten und Übergangsbestimmungen**
@@ -59,7 +59,7 @@ Version since 2018-07-27
 - 1. für Vorhaben gemäß § 1 Abs. 1 Z 1, Z 2 lit. e) und Z 3, für die bereits vor dem Inkrafttreten dieser Verordnung ein Trassenfestlegungsverfahren nach § 4 Abs. 1 BStG 1971, ein Auflassungsverfahren nach § 4 Abs. 3 BStG 1971 oder ein Genehmigungsverfahren nach dem Straßentunnel-Sicherheitsgesetz, BGBl. I Nr. 54/2006 in der Fassung BGBl. I Nr. 96/2013 eingeleitet wurde, und
 - 2. für Vorhaben gemäß § 1 Abs. 1 Z 2, lit. a) – d), die bereits vor dem Inkrafttreten dieser Verordnung auf Grundlage der Dienstanweisung zur Erarbeitung und Vorlage von Bundesstraßenprojekten dem Bundesminister für Verkehr, Innovation und Technologie vorgelegt wurden.
 - 3. für Ausbaumaßnahmen sonstiger Art an Bundesstraßen, für die bereits vor dem Inkrafttreten dieser Verordnung ein Verfahren zur Feststellung der Pflicht zur Durchführung einer Umweltverträglichkeitsprüfung (§ 24 Abs. 5 in Verbindung mit § 23a Abs. 2 Z 3 UVP-G 2000) eingeleitet wurde.
-Version since 2018-07-27
+Version since 2018-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205552)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

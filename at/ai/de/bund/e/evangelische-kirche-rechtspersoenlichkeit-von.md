@@ -11,7 +11,7 @@ Notice, first published BGBl. II Nr. 176/2011. [in force today (official)](https
 - 6. Die Evangelische Pfarrgemeinde A. und H.B. Mistelbach wurde mit Wirkung vom 23. Februar 2011 aus der Superintendenz A.B. Wien ausgegliedert und in die Superintendenz A.B. Niederösterreich eingegliedert.
 - 7. Der Sitz der Finnischen Evangelischen Gemeinde A.B. in Österreich, welche mit Wirkung vom 22. Februar 2007 errichtet und unter BGBl. II Nr. 251/2008 kundgemacht wurde, wurde mit Wirkung vom 21. April 2009 geändert: 1180 Wien, Gentzgasse 10.
 - 8. Der EDV-Dienst der Evangelischen Kirche A. und H.B. wurde mit Wirkung vom 12. September 2008 aufgelöst und hat seine Stellung als Körperschaft des öffentlichen Rechts verloren.
-Version since 2025-10-25 (BGBl. II Nr. 228/2025)
+Version since 2025-10-25 (BGBl. II Nr. 228/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272348)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

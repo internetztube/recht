@@ -6,7 +6,7 @@ Ordinance, first published BGBl. Nr. 893/1993. [in force today (official)](https
 § 1. Gegenstand dieser Verordnung sind Gebrauchsgegenstände gemäß § 6 lit. a LMG 1975 (eingeschränkt auf die Verwendung bei Lebensmitteln)
 - 1. aus Keramik, die auch mit Glasuren oder Dekors versehen sein können, und
 - 2. solche, die an den mit Lebensmitteln oder Verzehrprodukten in Berührung kommenden Stellen mit einem Überzug aus Email versehen sind.
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079726)
 
 ## § 2 Keramik-Verordnung
 § 2. (1) Es ist verboten, Gebrauchsgegenstände in Verkehr zu bringen, wenn die in Anlage 1 festgelegten Höchstwerte für Schwermetalle, die auf Lebensmittel übergehen dürfen, überschritten werden. Zur Bestimmung der Schwermetall-Lässigkeit sind die in Anlage 2 festgelegten Untersuchungsmethoden anzuwenden.
@@ -15,7 +15,7 @@ Version since 2006-07-13 (BGBl. II Nr. 259/2006)
 - – mindestens drei andere in bezug auf Form, Abmessung, Dekor und Glasur identische Gegenstände unter den in Anlage 2 vorgesehenen Bedingungen geprüft werden, dabei
 - – die Höchstwerte der Schwermetall-Lässigkeit im arithmetischen Mittel nicht überschritten werden und
 - – bei keinem dieser Gebrauchsgegenstände diese Höchstwerte um mehr als 50% überschritten werden.
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079728)
 
 ## § 3 Keramik-Verordnung
 § 3. (1) Gebrauchsgegenständen, die aus Keramik hergestellt sind und die noch nicht mit Lebensmitteln in Berührung gekommen sind, muss auf allen Vermarktungsstufen, bis einschließlich zum Einzelhandel, eine schriftliche Erklärung beigefügt sein, in welcher bescheinigt wird, dass sie den für sie geltenden Vorschriften entsprechen. Diese Erklärung ist vom Hersteller oder von einem in der Europäischen Gemeinschaft niedergelassenen Vertreiber auszustellen und hat folgende Angaben zu enthalten:
@@ -25,18 +25,18 @@ Version since 2006-07-13 (BGBl. II Nr. 259/2006)
 - 4. Bestätigung, dass der Gebrauchsgegenstand die entsprechenden Bestimmungen dieser Verordnung und der Verordnung (EG) Nr. 1935/2004 vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. Nr. L 338 vom 13. November 2004) erfüllt.
 Die schriftliche Erklärung hat eine leichte Identifizierung der Waren zu ermöglichen, für die sie ausgestellt ist, und wird erneuert, wenn wesentliche Veränderungen bei der Herstellung zu Veränderungen der Blei- und Cadmiumlässigkeit führen.
 (2) Auf Anfrage hat der Hersteller oder derjenige, der die Gebrauchsgegenstände gemäß Abs. 1 in die Europäische Gemeinschaft einführt, der zuständigen Behörde (Landeshauptmann gemäß § 24 LMSVG) eine angemessene Dokumentation zur Verfügung zu stellen, die zeigt, dass diese Gebrauchsgegenstände die Grenzwerte für Blei- und Cadmiumlässigkeit einhalten. Diese Dokumentation muss die Ergebnisse der durchgeführten Analyse, die Testbedingungen sowie Name und Anschrift des Labors, das die Analyse durchgeführt hat, enthalten.
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079729)
 
 ## § 4 Keramik-Verordnung
 § 4. (1) Mit Inkrafttreten dieser Verordnung tritt § 3 lit. a (nur hinsichtlich Email und Glasur) und c der Geschirrverordnung, BGBl. Nr. 258/1960, außer Kraft.
 (2) Gebrauchsgegenstände, die nicht der Verordnung BGBl. II Nr. 259/2006 entsprechen, sondern den bisher geltenden Bestimmungen, dürfen noch bis 19. Mai 2007 hergestellt oder eingeführt und bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079731)
 
 ## § 5 Keramik-Verordnung
 § 5. Durch diese Verordnung werden folgende Richtlinien in österreichisches Recht umgesetzt:
 - - Richtlinie 84/500/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Keramikgegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 277 vom 20. Oktober 1989),
 - - Richtlinie 2005/31/EG der Kommission zur Änderung der Richtlinie 84/500/EWG des Rates hinsichtlich einer Erklärung über die Einhaltung der Vorschriften und hinsichtlich der Leistungskriterien für die Methode zur Analyse von Keramikgegenständen, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 110 vom 30. April 2005).
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079733)
 
 ## Anl. 1 Keramik-Verordnung
 **Anlage 1**
@@ -51,7 +51,7 @@ Version since 2006-07-13 (BGBl. II Nr. 259/2006)
 | – größer als 1 Liter …………………………….... | 3 mg/l | 1 mg/l | 1 mg/l |
 _______________
 *) Bezogen auf das Füllvolumen
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079737)
 
 ## Anl. 2 Keramik-Verordnung
 **Anlage 2**
@@ -105,7 +105,7 @@ Die Probe ist bei einer Temperatur von ca. 40 °C in einer Lösung mit flüssige
 – Vor der Entnahme der Versuchslösung zur Bestimmung der Blei- und/oder Cadmiumkonzentration wird der Inhalt der Probe mittels eines geeigneten Verfahrens homogenisiert, das einen Verlust an Lösung sowie jede Abreibung der Oberfläche des geprüften Gegenstands vermeidet.
 – Bei jeder Messreihe ist das verwendete Reagenz einem vorherigen Leerversuch zu unterziehen.
 – Die Bestimmung der Blei- und/oder Cadmiumkonzentration wird unter geeigneten Bedingungen durchgeführt.
-Version since 2006-07-13 (BGBl. II Nr. 259/2006)
+Version since 2006-07-13 (BGBl. II Nr. 259/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 489/2004. [in force today (official)](ht
 (2) Im Sinne dieser Verordnung sind
 - 1. „ähnliche Einrichtungen“ Einrichtungen, die vergleichbare Darbietungen wie Zirkusse oder Varietés präsentieren, zB solche der Musik und darstellenden Kunst;
 - 2. „Dressur“ die Arbeit mit einem Tier, bei der das Tier auf anerzogene Schlüsselreize mit einem spezifischen Verhalten reagiert.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059927)
 
 ## § 2 TSch-ZirkV
 **Mindestanforderungen an die Haltung**
@@ -21,7 +21,7 @@ Version since 2005-01-01
 (3) Jedem Tier ist eine den Bedürfnissen seiner Art angemessene Innenanlage und, sofern dies in der 1. oder 2. Tierhaltungsverordnung vorgesehen ist, auch eine Außenanlage zur Verfügung zu stellen. Ist eine Außenanlage erforderlich, so ist den Tieren täglich die Möglichkeit zur freien Bewegung in der Außenanlage zu geben.
 (4) Mit allen Tieren, die in Zirkussen, Varietés und ähnlichen Einrichtungen zur Mitwirkung verwendet werden, muss regelmäßig der Art der Darbietung entsprechend gearbeitet werden.
 (5) An den Tagen, an welchen mit den Tieren gearbeitet wird, hat nach Möglichkeit der Aufenthalt in der Außenanlage, soweit dieser in der 1. oder 2. Tierhaltungsverordnung vorgesehen ist, mindestens sechs Stunden, an anderen Tagen mindestens acht Stunden zu betragen.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059928)
 
 ## § 3 TSch-ZirkV
 **Mindestanforderungen an Innen- und Außenanlagen**
@@ -40,25 +40,25 @@ Version since 2005-01-01
 - 5. hinsichtlich der Bodenbeschaffenheit den Bedürfnissen der jeweiligen Tierart entsprechen.
 (3) Die Innen- und Außenanlagen sowie darin befindliche Einrichtungen sind regelmäßig, mindestens jedoch einmal täglich, zu reinigen und zu kontrollieren. Festgestellte Mängel sind unverzüglich zu beheben. Ist dies nicht möglich, sind bis zur Behebung der Mängel andere geeignete Vorkehrungen zum Schutz der Gesundheit und des Wohlbefindens der Tiere zu treffen.
 (4) Die Lichtverhältnisse in Innen- und Außenanlagen müssen den artspezifischen Ansprüchen der Tiere, die sich in den jeweiligen Anlagen aufhalten, entsprechen. Sie müssen routinemäßige Gesundheits- und Hygienekontrollen sowie eine effiziente Reinigung der Anlagen ermöglichen. Das Spektrum einer künstlichen Beleuchtung muss weitestgehend jenem des Sonnenlichtes entsprechen. Die Beleuchtung darf die Tiere keinesfalls blenden oder stören und hat sich am natürlichen Tag-/Nachtrhythmus zu orientieren.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059929)
 
 ## § 4 TSch-ZirkV
 **Gruppenhaltung**
 § 4. (1) Bei der Haltung von Tieren in Gruppen ist dafür zu sorgen, dass eine zu starke Dominierung durch Einzeltiere sowie ständige Konflikte zwischen den Mitgliedern der Gruppe vermieden werden.
 (2) In benachbarten Anlagen dürfen keine Tiere gehalten werden, die aggressiv gegeneinander reagieren.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059930)
 
 ## § 5 TSch-ZirkV
 **Futter und Wasser**
 § 5. (1) Die Tiere sind ihrer Art, Rasse, ihrem Alter, ihrer Größe und Leistung entsprechend in ausreichender Menge und Häufigkeit mit geeignetem Futter zu versorgen. Das Futter muss so beschaffen und zusammengesetzt sein, dass die Tiere ihr arttypisches Aufnahmebedürfnis befriedigen können.
 (2) Frisches sauberes Wasser muss in den Innen- und Außenanlagen für alle Tiere ständig verfügbar sein.
 (3) Für die jeweilige Tierart geeignete Futter- und Wasserbehälter sind so anzubringen, dass sie für alle in der jeweiligen Anlage gehaltenen Tiere erreichbar sind. Es muss gewährleistet sein, dass alle Tiere in einer Anlage gleichzeitig Futter aufnehmen können.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059931)
 
 ## § 6 TSch-ZirkV
 **Betreuung**
 § 6. Die Betreuung der Tiere hat durch eine im Verhältnis zum Tierbestand ausreichend große Anzahl von geeigneten Betreuungspersonen zu erfolgen aus deren Werdegang oder Tätigkeit glaubhaft ist, dass sie die übliche erforderliche Versorgung der gehaltenen Tierarten sicherstellen und vornehmen können.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059932)
 
 ## § 7 TSch-ZirkV
 **Dressur**
@@ -66,24 +66,24 @@ Version since 2005-01-01
 (2) Bei jeder Dressur dürfen dem Tier nur Körperhaltungen und Bewegungsabläufe abverlangt werden, die im Rahmen seiner arttypischen Verhaltensweisen liegen; dabei ist auf Alter, Allgemeinbefinden, Geschlecht, Handlungsbereitschaft und Ausbildungsstand jedes einzelnen Tieres Rücksicht zu nehmen. Auf die soziale Rangstellung der Einzelindividuen bei Dressuren mit soziallebenden Arten ist Bedacht zu nehmen.
 (3) Dressurnummern, bei denen offenes Feuer verwendet wird, sind verboten.
 (4) Die Anwendung von Ausbildungs- und Dressurmitteln, die dem Tier Schmerzen, Leiden oder Schäden zufügen oder es in Angst versetzten, ist verboten.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059933)
 
 ## § 8 TSch-ZirkV
 **Aufzeichnungen**
 § 8. (1) Der Bewilligungsinhaber von Zirkussen, Varietés und ähnliche Einrichtungen gemäß § 23 in Verbindung mit § 27 Abs. 3 TSchG hat zur behördlichen Überprüfung der Haltungsbedingungen Aufzeichnungen über Anzahl, Art, Geschlecht, Gesundheitszustand, Herkunft und Identität der Tiere zu führen. Weiters ist ein Nachweis über den Verbleib der Tiere, insbesondere über Todesfälle und deren Ursachen, zu führen.
 (2) Die Aufzeichnungen und Nachweise gemäß Abs. 1 sind, sofern sie nicht gemäß § 21 TSchG fünf Jahre aufzubewahren sind, mindestens drei Jahre nach der Abgabe oder dem Tod des betreffenden Tieres zur jederzeitigen Einsichtnahme durch Organe der Behörde aufzubewahren.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059934)
 
 ## § 9 TSch-ZirkV
 **Personenbezogene Bezeichnungen**
 § 9. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059935)
 
 ## § 10 TSch-ZirkV
 **In-Kraft-Treten und Übergangsbestimmung**
 § 10. (1) Diese Verordnung tritt zugleich mit dem In-Kraft-Treten des Tierschutzgesetzes in Kraft, jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt.
 (2) Für bestehende Zirkusse, Varietés und ähnliche Einrichtungen, die nicht dieser Verordnung entsprechen, gilt eine Übergangsfrist bis 1. Jänner 2006.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059936)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

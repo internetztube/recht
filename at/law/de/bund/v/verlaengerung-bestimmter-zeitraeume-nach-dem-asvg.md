@@ -4,6 +4,8 @@ short: "Verlängerung bestimmter Zeiträume nach dem ASVG, dem GSVG, dem B-SVG u
 type: "verordnungen"
 first_published: "BGBl. II Nr. 244/2020"
 source_id: "20011184"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011184"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

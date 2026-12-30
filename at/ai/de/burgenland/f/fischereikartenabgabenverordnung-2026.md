@@ -12,21 +12,21 @@ Die Höhe der Fischereikartenabgabe wird mit folgenden Beträgen festgesetzt:
   - a) bei jährlicher Bezahlung 25,30 Euro
   - b) bei dreijähriger Bezahlung 50,70 Euro
 - 2. für die Fischereigastkarte 15,20 Euro
-Version since 2026-01-01 (LGBl. Nr. 80/2026)
+Version since 2026-01-01 (LGBl. Nr. 80/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028757)
 NOTE: in force only until 2026-12-31
 
 ## § 2 FISCHEREIKARTENABGABENVERORDNUNG-2026
 **§ 2**
 **Geltungsbereich**
 Die Fischereikartenabgabe gilt für Fischereikarten des Kalenderjahres 2026, das ist vom 1. Jänner 2026 bis 31. Dezember 2026, bei dreijähriger Bezahlung für den Geltungszeitraum 2026 bis 2028.
-Version since 2026-01-01 (LGBl. Nr. 80/2026)
+Version since 2026-01-01 (LGBl. Nr. 80/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028758)
 NOTE: in force only until 2026-12-31
 
 ## § 3 FISCHEREIKARTENABGABENVERORDNUNG-2026
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
 Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01 (LGBl. Nr. 80/2026)
+Version since 2026-01-01 (LGBl. Nr. 80/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028759)
 NOTE: in force only until 2026-12-31
 
 ---

@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 66/2007. [in force today (official)](htt
 - 2. der Verordnung (EG) Nr.1738/2005 zur Änderung der Verordnung (EG) Nr.1916/2000 in Bezug auf Definition und Übermittlung von Informationen über die Verdienststruktur und
 - 3. der Verordnung (EG) Nr.698/2006 zur Durchführung der Verordnung (EG) Nr.530/1999 hinsichtlich der Qualitätsbewertung der Statistik über die Struktur der Arbeitskosten und der Verdienste
 gemäß dieser Verordnung Erhebungen durchzuführen und die entsprechende Verdienststrukturstatistik zu erstellen.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086806)
 
 ## § 2 Verdienststrukturstatistik-Verordnung 2007
 **Begriffsbestimmungen**
@@ -21,13 +21,13 @@ Version since 2007-03-21
 - 5. Mehrstunden: über die vertraglich (Teilzeit) oder gemäß §68 Abs.4 Z2 bis 6 EStG1988 verkürzte Arbeitszeit hinausgehend geleistete und bezahlte Stunden, die nicht als Überstunden mit Überstundenzuschlag gemäß §10 des Arbeitszeitgesetzes vergütet werden;
 - 6. bPK-SV: Bereichsspezifisches Personenkennzeichen „Sozialversicherung“ gemäß Teil 1 der Anlage zu §3 Abs.1 der EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl.II Nr.289/2004;
 - 7. bPK-AS: Bereichsspezifisches Personenkennzeichen „Amtliche Statistik“ gemäß Teil 1 der Anlage zu §3 Abs.1 E-Gov-BerAbgrV.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127742)
 
 ## § 3 Verdienststrukturstatistik-Verordnung 2007
 **Berichtszeitraum, Periodizität**
 §3. (1) Berichtsjahr für die Merkmale gemäß Anlage Punkt 2.16., 2.17., 2.19. und 2.20. sind das Kalenderjahr 2010 und danach jedes weitere vierte Kalenderjahr.
 (2) Die Merkmale gemäß Anlage Punkt1., 2.1. bis 2.15., 2.18., 2.21. und 2.22. sind über den Oktober des jeweiligen Berichtsjahres (Berichtsmonat) zu erheben.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127743)
 
 ## § 4 Verdienststrukturstatistik-Verordnung 2007
 **Statistische Einheiten, Erhebungsmasse**
@@ -39,7 +39,7 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 - 5. Vereine gemäß §1 des Vereinsgesetzes2002, BGBl.I Nr.66/2002
 mit zehn oder mehr unselbständig Beschäftigten, die zum Stichtag 31.Oktober schwerpunktmäßig eine Tätigkeit gemäß Abteilung 05 bis 82 und 85 bis 96 der nach §4 Abs.5 des Bundesstatistikgesetzes2000, BGBl.I Nr.163/1999, in der Bundesanstalt aufgelegten und unter der Internetadresse „www.statistik.at“ veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig und regelmäßig verrichten.
 (2) Statistische Einheiten sind weiters die unselbständig Beschäftigten bei den statistischen Einheiten gemäß Abs.1.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127744)
 
 ## § 5 Verdienststrukturstatistik-Verordnung 2007
 **Erhebungsmerkmale**
@@ -47,7 +47,7 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 - 1. über die statistischen Einheiten gemäß §4 Abs.1 die Merkmale gemäß Anlage Punkt 1.;
 - 2. über die statistischen Einheiten gemäß §4 Abs.2 die Merkmale gemäß Anlage Punkt 2..
 (2) Soweit den statistischen Einheiten gemäß §4 Abs.1 örtliche Einheiten (Arbeitsstätten) gemäß der Verordnung (EWG) Nr.696/93 angehören, sind überdies jeweils für die Arbeitsstätten die Merkmale gemäß Anlage Z2.21. und 2.22. zu erheben.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127745)
 
 ## § 6 Verdienststrukturstatistik-Verordnung 2007
 **Erhebungsarten**
@@ -58,7 +58,7 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 - 4. die Merkmale gemäß Anlage Punkt 1.4. und 1.5. sowie Punkt 2.6., 2.16. und 2.17. durch Verwendung der vom Bundesministerium für Finanzen nach der Steuerstatistik-Verordnung, BGBl.I Nr.229/2003 übermittelten Daten;
 - 5. die übrigen Merkmale (Anlage Punkt 1.9. bis 1.11., Punkt 2.8. bis 2.15. sowie Punkt 2.20., 2.21. und 2.22.) durch Befragung der statistischen Einheiten gemäß §4 Abs.1.
 (2) Die Erhebung der in Abs.1 Z1 bis 3 angeführten Merkmale ist mit Ausnahme der Merkmale gemäß Anlage Punkt 2.1. bis 2.3. in der Art einer Vollerhebung durchzuführen. Im Übrigen hat die Erhebung in der Art einer Stichprobenerhebung (§7) zu erfolgen.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127746)
 
 ## § 7 Verdienststrukturstatistik-Verordnung 2007
 **Auswahl der Stichprobe**
@@ -67,7 +67,7 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 - 2. sodann die bei diesen statistischen Einheiten unselbständig Beschäftigten (§4 Abs.2) auszuwählen.
 (2) Für die Auswahl der statistischen Einheiten gemäß Abs.1 hat die Bundesanstalt die vom Hauptverband der Sozialversicherungsträger gemäß §8 Abs.1 übermittelten Daten heranzuziehen.
 (3) Die Bundesanstalt hat bei der Auswahl und bei der Festlegung des Umfangs der Stichprobe zu berücksichtigen, dass die in §1 angeführten Verordnungen festgelegten Qualitätserfordernisse, insbesondere die Erfordernisse des Art.10 der Verordnung (EG) Nr.530/1999, gewährleistet sind.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127747)
 
 ## § 8 Verdienststrukturstatistik-Verordnung 2007
 **Durchführung der Erhebung**
@@ -77,12 +77,12 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 (4) Nach Abschluss der Befragung hat die Bundesanstalt die Sozialversicherungsnummern der bei den befragten Unternehmen Beschäftigten durch das bPK-AS zu ersetzen. Die Bundesanstalt hat zu diesem Zweck die Sozialversicherungsnummer der Beschäftigten an den Hauptverband der österreichischen Sozialversicherungsträger zu übermitteln. Dieser hat zu den betreffenden Sozialversicherungsnummern die verschlüsselten bPK-AS rückzuübermitteln. Die Bundesanstalt hat in der Folge unverzüglich die erhaltenen bPK-AS mit den erhobenen Daten der entsprechenden Beschäftigten zu verknüpfen und die Sozialversicherungsnummer zu löschen.
 (5) In weiterer Folge hat die Bundesanstalt die Merkmale gemäß §6 Abs.1 Z3 und 4 der gemäß §7 Abs.2 und 3 in die Stichprobe einbezogenen unselbständig Beschäftigten und deren Dienstgeber unter Verwendung des bPK-AS mit den Befragungsdaten zu verknüpfen.
 (6) Für die Durchführung der Erhebung gemäß Abs.1 und 5 gilt §6 Abs.1 bis 3, 7 und Abs.8 Z2 und 3 des Registerzählungsgesetzes sinngemäß.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127748)
 
 ## § 9 Verdienststrukturstatistik-Verordnung 2007
 **Pflichten der Inhaber von Verwaltungsdaten**
 §9. Der Hauptverband der österreichischen Sozialversicherungsträger hat die Daten gemäß den §§6 und 8 auf Verlangen der Bundesanstalt innerhalb von acht Wochen kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen. Zu den Daten sind die für die Verarbeitung notwendigen Datenbeschreibungen und Merkmalsdefinitionen zur Verfügung zu stellen.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127749)
 
 ## § 10 Verdienststrukturstatistik-Verordnung 2007
 **Mitwirkungspflicht der Auskunftspflichtigen**
@@ -90,23 +90,23 @@ Version since 2011-04-01 (BGBl. II Nr. 99/2011)
 (2) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragenen Personengesellschaften verpflichtet, die im eigenen Namen ein Unternehmen führen, dem eine statistische Einheit zugeordnet ist, die gemäß §7 ausgewählt wurde.
 (3) Die Auskunftspflichtigen gemäß Abs.2 sind verpflichtet, die von der Bundesanstalt aufgelegten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese bis zum 15.Mai des dem Berichtsjahr folgenden Jahres der Bundesanstalt an die in den Erhebungsformularen angegebene Adresse zu übermitteln.
 (4) Hat ein Unternehmer im Inland weder Wohnsitz noch Sitz oder Betriebsstätte, so ist zur Auskunftserteilung der Fiskalvertreter (gemäß §27 Abs.8 des Umsatzsteuergesetzes1994) verpflichtet.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086815)
 
 ## § 11 Verdienststrukturstatistik-Verordnung 2007
 **Informationen über Erhebungszweck, Datenschutz sowie Auskunfts- und Mitwirkungspflichten**
 §11. (1) Die Bundesanstalt Statistik Österreich hat die Auskunftspflichtigen gemäß §10 Abs.2 über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
 (2) Die Bundesanstalt Statistik Österreich hat die gemäß §10 Abs.2 Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß §66 des Bundesstatistikgesetzes2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086816)
 
 ## § 12 Verdienststrukturstatistik-Verordnung 2007
 **Veröffentlichung**
 §12. Die Bundesanstalt Statistik Österreich hat die Hauptergebnisse der Erhebung binnen 15 Monaten nach dem Einsendetermin gemäß §10 Abs.3 in gedruckter Form zu veröffentlichen sowie gleichzeitig der Öffentlichkeit im Internet kostenlos zur Verfügung zu stellen. Der Umfang der gedruckten Veröffentlichung sowie der unentgeltlich verfügbaren Internetversion hat den im Bereich der bevölkerungs- und sozialstatistischen Veröffentlichungen der Bundesanstalt üblichen Standards zu entsprechen und zudem einen ausführlichen Bericht über die Evaluierung der Datenqualität samt der zum Verständnis erforderlichen Begriffs- und Konzepterläuterungen (Metadaten) zu enthalten.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086817)
 
 ## § 13 Verdienststrukturstatistik-Verordnung 2007
 **Verwendung der geschlechtsspezifischen Form**
 §13. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086818)
 
 ## § 14 Verdienststrukturstatistik-Verordnung 2007
 **Verweisungen**
@@ -126,16 +126,16 @@ Version since 2007-03-21
 - 13. Steuerstatistik-Verordnung, BGBl.II Nr.229/2003
 - 14. Umsatzsteuergesetz1994, BGBl. Nr.663/1994, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.111/2010;
 - 15. Bundesstatistikgesetz2000, BGBl.I Nr.163/1999, zuletzt geändert durch das Bundesgesetz BGBl.I Nr.111/2010.
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127750)
 
 ## § 15 Verdienststrukturstatistik-Verordnung 2007
 **Außer-Kraft-Treten**
 §15. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über die Verdienststrukturstatistik im Produzierenden Bereich und in Teilen des Dienstleistungsbereichs (Verdienststrukturstatistik-Verordnung), BGBl.II Nr.197/2004, außer Kraft.
-Version since 2007-03-21
+Version since 2007-03-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086820)
 
 ## § 16 Verdienststrukturstatistik-Verordnung 2007
 §16. §2 Z4 bis 7, §3, §4 Abs.1 Z4 sowie Abs.1 Schlussteil, §5 Abs.2, §6, §7 Abs.1 Z1, §8, §9, §14 sowie die Anlage in der Fassung der Verordnung BGBl.II Nr.99/2011, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2011-03-24 (BGBl. II Nr. 99/2011)
+Version since 2011-03-24 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127752)
 
 ## Anl. 1 Verdienststrukturstatistik-Verordnung 2007
 **Anlage**
@@ -184,7 +184,7 @@ Erhebungsmerkmale gemäß §5
   - 2.20. im Berichtsjahr entstandener Urlaubsanspruch in Wochen
   - 2.21. Gebietseinheit der Arbeitsstätte (Postleitzahl)
   - 2.22. Wirtschaftszweig der Arbeitsstätte (ÖNACE 2-Steller)
-Version since 2011-04-01 (BGBl. II Nr. 99/2011)
+Version since 2011-04-01 (BGBl. II Nr. 99/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127751)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

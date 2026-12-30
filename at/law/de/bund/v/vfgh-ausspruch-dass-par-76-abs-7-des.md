@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 76 Abs. 7 des Abfallwirtschaftsgesetzes 2002 ver
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 181/2004"
 source_id: "20003845"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003845"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

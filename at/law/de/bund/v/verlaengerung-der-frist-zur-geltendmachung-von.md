@@ -4,6 +4,8 @@ short: "Verlängerung der Frist zur Geltendmachung von Ansprüchen nach dem Zwei
 type: "verordnungen"
 first_published: "BGBl. Nr. 237/1951"
 source_id: "20010372"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010372"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

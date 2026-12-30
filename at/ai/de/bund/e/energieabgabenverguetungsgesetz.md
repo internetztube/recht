@@ -18,7 +18,7 @@ Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](htt
   - b) Heizöl leicht, mittel, schwer (Unterpositionen 2710 19 62 bis 2710 19 68 und 2710 20 31 bis 2710 20 39 der Kombinierten Nomenklatur)
   - c) Flüssiggas (Unterpositionen 2711 12, 2711 13, 2711 14, 2711 19 der Kombinierten Nomenklatur).
 (4) Kombinierte Nomenklatur im Sinne dieses Bundesgesetzes ist die Warennomenklatur nach Art. 1 der Verordnung (EWG) Nr. 2658/87 des Rates vom 23. Juli 1987 (ABl. EG Nr. L 256 S. 1) in der jeweils geltenden Fassung.
-Version since 2019-10-30 (BGBl. I Nr. 103/2019)
+Version since 2019-10-30 (BGBl. I Nr. 103/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218256)
 
 ## § 2 Energieabgabenvergütungsgesetz
 § 2. (1) Ein Anspruch auf Vergütung besteht nur für Betriebe, deren Schwerpunkt nachweislich in der Herstellung körperlicher Wirtschaftsgüter besteht und soweit sie nicht die in § 1 Abs. 3 genannten Energieträger oder Wärme (Dampf oder Warmwasser), die aus den in § 1 Abs. 3 genannten Energieträgern erzeugt wurde, liefern.
@@ -34,13 +34,13 @@ Der Vergütungsbetrag wird abzüglich eines allgemeinen Selbstbehaltes von 400 �
 - 3. Betriebe, die für das vorangegangene Kalenderjahr (Wirtschaftsjahr) Anspruch auf Energieabgabenvergütung haben, können für das auf dieses folgende Kalenderjahr (Wirtschaftsjahr) einen Antrag auf Vorausvergütung in der Höhe von 5 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) stellen. Für jedes Kalenderjahr (Wirtschaftsjahr) darf nur ein Antrag auf Vorausvergütung eingebracht werden. Der Antrag auf Vorausvergütung darf frühestens gemeinsam mit dem Antrag auf Energieabgabenvergütung für das vorangegangene Kalenderjahr (Wirtschaftsjahr) eingebracht werden und ist mit Bescheid zu erledigen. Die Entscheidung über den Antrag auf Vorausvergütung setzt das Vorliegen eines Bescheids nach Z 1 für das vorangegangene Kalenderjahr (Wirtschaftsjahr) voraus. Der Betrag der Vorausvergütung wird bei der Vergütung für das gesamte Kalenderjahr (Wirtschaftsjahr) abgezogen.
 (3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozess Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus den in § 1 Abs. 3 genannten Energieträgern erfolgt und die verwendete Menge an den in § 1 Abs. 3 genannten Energieträgern vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
 (4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer des Vergütungsberechtigten zuständigen Finanzamt.
-Version since 2022-04-14 (BGBl. I Nr. 46/2022)
+Version since 2022-04-14 (BGBl. I Nr. 46/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243167)
 
 ## § 3 Energieabgabenvergütungsgesetz
 § 3. Kein Anspruch auf Vergütung besteht:
 - 1. insoweit die in § 1 Abs. 3 genannten Energieträger für die Erzeugung von Wärme, Dampf oder Warmwasser verwendet werden, ausgenommen unmittelbar für einen Produktionsprozess;
 - 2. insoweit Anspruch auf Vergütung der Erdgasabgabe gemäß § 3 Abs. 2 des Erdgasabgabegesetzes, auf Vergütung der Kohleabgabe gemäß § 3 Abs. 2 des Kohleabgabegesetzes oder auf Vergütung der Mineralölsteuer nach dem Mineralölsteuergesetz 1995 besteht oder der Energieträger als Treibstoff verwendet wird.
-Version since 2017-09-16 (BGBl. I Nr. 136/2017)
+Version since 2017-09-16 (BGBl. I Nr. 136/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196817)
 
 ## § 4 Energieabgabenvergütungsgesetz
 § 4. (1) Dieses Bundesgesetz tritt mit dem Inkrafttreten des Erdgasabgabegesetzes und des Elektrizitätsabgabegesetzes in Kraft.
@@ -57,7 +57,7 @@ Neben dem Selbstbehalt gemäß § 2 Abs. 2 wird ein Anteil von 0,00717 €/m3 ve
 (9) § 2 Abs. 2 Z 3 und § 2 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2022, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2022 ist frühestens auf Anträge auf Vorausvergütung für das Kalenderjahr 2022 und abweichende Wirtschaftsjahre, die im Jahr 2022 beginnen oder enden, anwendbar, wobei für Anträge auf Vorausvergütung für die Kalenderjahre 2022 bis 2023 und abweichende Wirtschaftsjahre, die in diesen Kalenderjahren beginnen oder enden, eine Vorausvergütung in der Höhe von bis zu 25 % der Vergütungssumme des vorangegangenen Kalenderjahres (Wirtschaftsjahres) beantragt werden kann. Auf Anträge auf Vorausvergütung, die sich auf vor diesen Zeiträumen gelegene Sachverhalte beziehen, findet § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 weiterhin Anwendung.
 (______________________
 Anm. 1: Der Zeitpunkt der Anwendung von § 1 Abs. 3 Z 2 und § 2 Abs. 2 Z 2 lit. b in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird infolge der Verschiebung der Anwendbarkeit von § 2 Abs. 1 Z 1 Erdgasabgabegesetz verschoben. Die Erdgas betreffenden Regelungen in § 1 Abs. 3 und § 2 Abs. 2 Z 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2017, bleiben vorerst anwendbar, (vgl. BGBl. II Nr. 440/2019).)
-Version since 2022-04-14 (BGBl. I Nr. 46/2022)
+Version since 2022-04-14 (BGBl. I Nr. 46/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243168)
 
 ## Art. 1 Energieabgabenvergütungsgesetz
 **Artikel 1**
@@ -67,7 +67,7 @@ Durch dieses Bundesgesetz werden
 - 1. Art. 30 und 31 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 des Europäischen Parlaments und des Rates und zur Aufhebung der Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates und der Richtlinie 2006/70/EG der Kommission, ABl. Nr. L 141 vom 05.06.2015 S. 73, und
 - 2. Art. 1 der Richtlinie (EU) 2016/2258 zur Änderung der Richtlinie 2011/16/EU bezüglich des Zugangs von Steuerbehörden zu Informationen zur Bekämpfung der Geldwäsche, ABl. Nr. L 342 vom 16.12.2016 S. 1 im Hinblick auf den Zugang der Abgabenbehörden zu den Mechanismen, Verfahren, Dokumenten und Informationen gemäß Art. 30 und 31 der Richtlinie (EU) 2015/849
 umgesetzt.
-Version since 2017-09-16
+Version since 2017-09-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

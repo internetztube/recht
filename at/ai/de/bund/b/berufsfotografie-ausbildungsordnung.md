@@ -5,8 +5,8 @@ Ordinance, first published BGBl. II Nr. 98/2022. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsfotografie-ausbildungsordnung/1.md): Lehrberuf Berufsfotografie · Berufsprofil
-- [§ 3 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsfotografie-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung
-- [§ 6 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsfotografie-ausbildungsordnung/3.md): Grundlagen der Fotografie · Wirtschaftsrechnen · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsfotografie-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung
+- [§ 5 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsfotografie-ausbildungsordnung/3.md): Theoretische Prüfung · Grundlagen der Fotografie · Wirtschaftsrechnen · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

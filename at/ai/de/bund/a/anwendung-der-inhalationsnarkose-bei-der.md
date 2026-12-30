@@ -6,14 +6,14 @@ Ordinance, first published BGBl. II Nr. 438/2023. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Anwendung der Inhalationsnarkose bei der Ferkelkastration durch eine sachkundige Hilfsperson der TGD-Betreuungstierärztin bzw. des TGD-Betreuungstierarztes im Sinn des § 7 Abs. 3 des Tierschutzgesetzes.
 (2) Voraussetzung für die Möglichkeit zur Anwendung der Inhalationsnarkose bei der Ferkelkastration durch eine sachkundige Hilfsperson (§ 4) ist das Vorliegen eines TGD-Teilnahmevertrages im Sinn des § 2 Z 3 der Tiergesundheitsdienst-Verordnung 2009 (TGD-VO 2009), BGBl. II Nr. 434/2009, eines TGD-Betreuungsvertrages im Sinn des § 2 Z 2 der TGD-VO 2009 sowie der Teilnahme am jeweiligen Tiergesundheitsprogramm.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259368)
 
 ## § 2 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeuten:
 - 1. Ferkelkastration: die Kastration von männlichen Ferkeln, die nicht älter als sieben Tage sein dürfen und keine anatomischen Abweichungen (z. B. bei Binnen- und Bruchebern) aufweisen, die einer Kastration entgegenstehen;
 - 2. Narkose: Inhalationsnarkose unter Verwendung eines für die Anwendung am Ferkel zugelassenen Narkosegases.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259369)
 
 ## § 3 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Ablauf der Inhalationsnarkose bei der Ferkelkastration**
@@ -22,7 +22,7 @@ Version since 2024-01-01
 (3) Die Durchführung der Narkose durch eine sachkundige Hilfsperson hat unter Verantwortung der TGD-Betreuungstierärztin bzw. des TGD-Betreuungstierarztes und unter Beachtung der Gebrauchsanleitung des verwendeten Gerätes zu erfolgen. Die korrekte Durchführung der Inhalationsnarkose ist durch die TGD-Betreuungstierärztin bzw. den TGD-Betreuungstierarzt einmal jährlich zu kontrollieren und entsprechend zu dokumentieren. Dies hat durch eine Kastration mit Narkosegas im Beisein der TGD-Betreuungstierärztin bzw. des TGD-Betreuungstierarztes zu erfolgen.
 (4) Vor der Kastration ist von der sachkundigen Hilfsperson die ausreichende Wirksamkeit der Narkose mittels geeigneter Kontrollmaßnahmen (zB durch Prüfung des Zwischenklauenreflexes oder des Afterklauenreflexes) zu überprüfen. Für die Dokumentation der Kontrollmaßnahmen ist die auf der Homepage der Fachstelle für tiergerechte Tierhaltung und Tierschutz (im Folgenden: Fachstelle) veröffentliche Checkliste zu verwenden.
 (5) Die Kastration ist nach dem aktuellen Stand der Wissenschaft durchzuführen und es sind zur Nachsorge geeignete Maßnahmen, die in der Checkliste angeführt sind, zu ergreifen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259370)
 
 ## § 4 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Sachkunde**
@@ -33,7 +33,7 @@ Version since 2024-01-01
 (2) Ausbildungslehrgänge können durch den anerkannten Tiergesundheitsdienst, das Ländliche Fortbildungsinstitut (LFI) und andere Bildungseinrichtungen durchgeführt werden. Die Ausbildungslehrgänge sind von der Fachstelle zu überprüfen. Dazu sind die Unterlagen für die theoretische Ausbildung und die dazugehörigen Prüfungsfragen der Fachstelle vorzulegen. Die Fachstelle veröffentlicht auf ihrer Homepage die für die theoretischen Inhalte anerkannten Ausbildungslehrgänge.
 (3) Auf Antrag können in einem Mitgliedstaat der Europäischen Union oder einem anderen Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum erworbene, vergleichbare Ausbildungen anerkannt werden, wenn diese dem § 5 vergleichbare Anforderungen erfüllen. Die Unterlagen dazu sind der Fachstelle in deutscher oder englischer Sprache vorzulegen.
 (4) Innerhalb von drei Jahren ab Absolvierung der Schulung gemäß § 5 hat die sachkundige Hilfsperson eine Fortbildung von jeweils mindestens zwei Stunden sowohl im Bereich des theoretischen als auch des praktischen Teils im Sinne des § 5 Abs. 2 und 3 zu absolvieren. Die Schulung des praktischen Teils hat am jeweils am Betrieb einzusetzenden Gerät zu erfolgen und ist auch bei jeder maßgeblichen Änderung sowie bei jedem Wechsel des Gerätes im erforderlichen Ausmaß vorzunehmen und nachzuweisen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259371)
 
 ## § 5 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Schulung**
@@ -63,13 +63,13 @@ Version since 2024-01-01
 Der Nachweis über die Erfüllung der praktischen Erfordernisse ist von der Vertreterin bzw. dem Vertreter des Geräteherstellers oder der Vertreiberin bzw. des Vertreibers des Gerätes mit einschlägigem Fachwissen und der TGD-Betreuungstierärztin bzw. dem TGD-Betreuungstierarzt auszustellen.
 (4) Bis zum positiven Abschluss beider Schulungsteile, darf die sachkundige Hilfsperson die Inhalationsnarkose bei der Ferkelkastration nur unter Aufsicht der TGD-Betreuungstierärztin bzw. des TGD-Betreuungstierarztes ausüben.
 (5) Die Teilnahme an der Schulung steht Personen ab 15 Jahren offen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259372)
 
 ## § 6 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Örtliche Gegebenheiten**
 § 6. (1) Der Ort, an dem die Narkose durch die sachkundige Hilfsperson durchgeführt wird, muss trocken, sauber, ausreichend temperiert sowie leicht zu reinigen sein und eine hohe Luftwechselrate aufweisen. Zudem sind Notfallpläne für Störfälle und Notsituationen durch das Narkosegas bzw. durch das Narkosegerät am Durchführungsort anzubringen. Dabei ist auf die jeweiligen negativen Auswirkungen auf den menschlichen sowie den tierischen Organismus Bedacht zu nehmen.
 (2) Das Gerät ist sicher zu verwahren, um in zumutbarer Weise eine unbefugte Verwendung des Gerätes oder Manipulation am Gerät zu verhindern.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259373)
 
 ## § 7 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Anforderungen an das Gerät**
@@ -84,24 +84,24 @@ Version since 2024-01-01
 - 6. es muss ordnungsgemäß entsprechend den Herstellerangaben gewartet sein;
 - 7. die Anzahl der Anwendungen inklusive der jeweiligen Anflutungszeit mit dem eingesetzten Narkosegas und gegebenenfalls Warn- oder Fehlermeldungen des Gerätes und das Datum der jeweiligen Anwendung müssen manipulationssicher aufgezeichnet werden. Die Auswertung muss jederzeit auslesbar und ausdruckbar sein.
 (4) Das Gerät muss jährlich durch eine fachkundige Person des Geräteherstellers oder der Vertreiberin bzw. des Vertreibers auf die Funktionalität überprüft werden. Verdampfer sind einer jährlichen Überprüfung durch eine speziell dafür akkreditierte Prüfstelle zu unterziehen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259374)
 
 ## § 8 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Dokumentation**
 § 8. (1) Von der sachkundigen Hilfsperson sind zusätzlich zu den vom Gerät auslesbaren und ausdruckbaren Geräteauswertungen des § 7 Abs. 3 Z 7 Aufzeichnungen über Komplikationen bei der Narkose zu führen; dies sind insbesondere Wachzustände während der Narkose, Störungen der Atmung, Herz-Kreislauf-Störungen, allergische Reaktionen oder der Tod von Ferkeln während oder unmittelbar nach der Narkose. Die Aufzeichnungen sind mindestens drei Jahre am Betrieb aufzubewahren und bei einer Kontrolle auf Verlangen der zuständigen Behörde vorzulegen. Halbjährlich sind diese auch mit der TGD-Betreuungstierärztin bzw. dem TGD-Betreuungstierarzt zu besprechen und zu dokumentieren.
 (2) Weiters sind die Wartungsprotokolle mindestens drei Jahre am Betrieb aufzubewahren und bei einer Kontrolle auf Verlangen der zuständigen Behörde vorzulegen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259375)
 
 ## § 9 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Sanktionen**
 § 9. (1) Sollte die sachkundige Hilfsperson wiederholt gegen die Bestimmungen dieser Verordnung verstoßen, so hat die TGD-Betreuungstierärztin bzw. der TGD-Betreuungstierarzt die Beiziehung zur Durchführung der Inhalationsnarkose bis zur erfolgreichen neuerlichen Absolvierung der Schulung gemäß § 5 zu unterlassen.
 (2) Die Verstöße gemäß Abs. 1 sind der Geschäftsstelle des Tiergesundheitsdienstes und der örtlich zuständigen Bezirksverwaltungsbehörde zu melden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259376)
 
 ## § 10 Anwendung der Inhalationsnarkose bei der Ferkelkastration
 **Inkrafttreten**
 § 10. Diese Verordnung tritt gleichzeitig mit dem Tierarzneimittelgesetz, frühestens jedoch mit dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259377)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

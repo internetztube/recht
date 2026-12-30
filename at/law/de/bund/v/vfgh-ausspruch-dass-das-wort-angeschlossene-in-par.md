@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass das Wort „angeschlossene\" in § 2 Abs. 1 Z 12 de
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 487/2020"
 source_id: "20011333"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011333"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

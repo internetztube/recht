@@ -19,7 +19,7 @@ Bandar Seri Begawan
 **Brunei Darussalam**
 ______________________
 *) Kundgemacht in BGBl. III Nr. 90/1997
-Version since 2001-04-10
+Version since 2001-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018270)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

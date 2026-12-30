@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 19/2025. [in force today (official)](htt
 ## § 1 Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von abschließenden Prüfungen in den Jahren 2026, 2027 und 2028
 **Regelungsbereich**
 § 1. Diese Verordnung regelt die Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von Reifeprüfungen, Reife- und Diplomprüfungen, Diplomprüfungen, Berufsreifeprüfungen sowie Externistenprüfungen, die einer Reifeprüfung, Reife- und Diplomprüfung oder Diplomprüfung entsprechen, mit Haupttermin in den Schuljahren 2025/26 und 2026/27 sowie die diesen Hauptterminen folgenden Termine (Herbsttermin 2026 und Wintertermin 2027 sowie Herbsttermin 2027 und Wintertermin 2028).
-Version since 2025-02-19
+Version since 2025-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268471)
 NOTE: in force only until 2028-02-02
 
 ## § 2 Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von abschließenden Prüfungen in den Jahren 2026, 2027 und 2028
@@ -35,13 +35,13 @@ NOTE: in force only until 2028-02-02
 | Griechisch | Fr | 21.05.2027 | Mi | 15.09.2027 | Mi | 19.01.2028 |
 | (angewandte) Mathematik | Mo | 10.05.2027 | Di | 21.09.2027 | Do | 13.01.2028 |
 | mündliche Kompensations-prüfung | Di Mi | 01.06.2027 02.06.2027 | Di | 12.10.2027 | Di | 01.02.2028 |
-Version since 2025-02-19
+Version since 2025-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268472)
 NOTE: in force only until 2028-02-02
 
 ## § 3 Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von abschließenden Prüfungen in den Jahren 2026, 2027 und 2028
 **Inkrafttreten; Außerkrafttreten**
 § 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 2. Februar 2028 außer Kraft.
-Version since 2025-02-19
+Version since 2025-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268473)
 NOTE: in force only until 2028-02-02
 
 ---

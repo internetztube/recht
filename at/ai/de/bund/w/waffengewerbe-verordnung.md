@@ -19,7 +19,7 @@ und nichtmilitärischer Munition (einschließlich der Tätigkeit der Büchsenmac
 (4) Die Befähigung für das Gewerbe gemäß Abs. 1, wenn es in der Form eines Industriebetriebes ausgeübt wird, kann auch nachgewiesen werden durch Zeugnisse über
 - 1. den erfolgreichen Abschluss der Studienrichtung Maschinenbau oder Wirtschaftsingenieurwesen - Maschinenbau oder Technische Physik oder Physik oder Technische Chemie oder eines diesen Studienrichtungen entsprechenden Fachhochschul-Studienganges oder über den erfolgreichen Abschluss einer berufsbildenden höheren Schule, deren Ausbildung im Bereich Maschineningenieurwesen bzw. Maschinenbau mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, und
 - 2. die erfolgreich abgelegte Unternehmerprüfung, sofern diese nicht auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 entfällt.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102660)
 
 ## § 2 Waffengewerbe-Verordnung
 **Handel mit nichtmilitärischen Waffen und nichtmilitärischer**
@@ -35,7 +35,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
 (2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
 (3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102661)
 
 ## § 3 Waffengewerbe-Verordnung
 **Vermieten nichtmilitärischer Waffen**
@@ -50,7 +50,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
 (2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
 (3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102662)
 
 ## § 4 Waffengewerbe-Verordnung
 Vermittlung des Kaufes und Verkaufes von nichtmilitärischen Waffen
@@ -66,7 +66,7 @@ und nichtmilitärischer Munition
 - 6. Belege über eine ununterbrochene dreijährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
 (2) Die im Abs. 1 Z 3 und 5 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
 (3) Ausbildungen nach Abs. 1 Z 4 und 6 sind die erfolgreich durch die Lehrabschlussprüfung abgeschlossene Ausbildung im Lehrberuf Büchsenmacher, Waffenmechaniker oder Werkzeugmacher oder Waffen- und Munitionshändler oder eine andere vorher erfolgreich abgeschlossene staatlich oder von einer zuständigen Berufs- oder Handelsinstitution anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102663)
 
 ## § 5 Waffengewerbe-Verordnung
 **Erzeugung, Bearbeitung und Instandsetzung militärischer Waffen und militärischer Munition**
@@ -85,7 +85,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
   - b) eine mindestens einjährige fachliche Tätigkeit oder
   - 2. a) den erfolgreichen Abschluss einer berufsbildenden höheren Schule, oder deren Sonderformen, deren Ausbildung im Bereich Maschineningenieurwesen bzw. Maschinenbau oder Elektrotechnik oder Elektronik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, und
   - b) eine mindestens eineinhalbjährige fachliche Tätigkeit.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039118)
 
 ## § 6 Waffengewerbe-Verordnung
 Handel mit militärischen Waffen und militärischer Munition
@@ -97,7 +97,7 @@ Handel mit militärischen Waffen und militärischer Munition
   - b) eine mindestens einjährige fachliche Tätigkeit oder
   - 2. a) über den erfolgreichen Abschluss einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Maschineningenieurwesen bzw. Maschinenbau oder Elektrotechnik oder Elektronik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, und
   - b) eine mindestens eineinhalbjährige fachliche Tätigkeit.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039119)
 
 ## § 7 Waffengewerbe-Verordnung
 **Vermittlung des Kaufes und Verkaufes von militärischen Waffen und militärischer Munition**
@@ -109,32 +109,32 @@ Version since 2003-01-29
   - b) eine mindestens einjährige fachliche Tätigkeit oder
   - 2. a) den erfolgreichen Abschluss einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Maschineningenieurwesen bzw. Maschinenbau oder Elektrotechnik oder Elektronik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, und
   - b) eine mindestens eineinhalbjährige fachliche Tätigkeit.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039120)
 
 ## § 8 Waffengewerbe-Verordnung
 **Nichtberücksichtigung von Zeugnissen bei zehnjähriger**
 **Nichtbetätigung in einem Waffengewerbe**
 § 8. Zeugnisse über erfolgreich abgelegte Prüfungen entsprechend dieser Verordnung sind nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses sich seit der Prüfung zehn Jahre lang nicht mehr in einem Waffengewerbe betätigt hat.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039121)
 
 ## § 9 Waffengewerbe-Verordnung
 2. Begriffsdefinitionen
 **Nichtmilitärische Waffen**
 § 9. (1) Nichtmilitärische Waffen und nichtmilitärische Munition im Sinne dieses Bundesgesetzes sind Waffen und Munition im Sinne des Waffengesetzes 1996, BGBl. I Nr. 12/1997, soweit es sich dabei nicht um Kriegsmaterial (§ 5 WaffG 1996) handelt.
 (2) Als Erzeugung von Munition im Sinne des § 12 Abs. 1 Z 1 lit. a und Z 2 lit. a gilt auch das Laden von Patronen.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039122)
 
 ## § 10 Waffengewerbe-Verordnung
 **Militärische Waffen**
 § 10. Militärische Waffen und militärische Munition im Sinne dieser Verordnung sind die in der Verordnung der Bundesregierung vom 22. November 1977, BGBl. Nr. 624, betreffend Kriegsmaterial bezeichneten Waffen, Munitions- und Ausrüstungsgegenstände.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039123)
 
 ## § 11 Waffengewerbe-Verordnung
 3. Übergangsbestimmung
 § 11. (1) Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 10 der Waffengewerbe-Befähigungsnachweisverordnung, BGBl. II Nr. 51/1998, sowie Zeugnisse über die erfolgreich abgelegte Meisterprüfung nach den Bestimmungen der Verordnung BGBl. Nr. 578/1981 über die Durchführung der Meisterprüfung für das konzessionierte Gewerbe der Erzeugung, Bearbeitung und Instandsetzung nichtmilitärischer Waffen und nichtmilitärischer Munition (einschließlich der Büchsenmacher) einschließlich der Unternehmerprüfung gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1 dieser Verordnung.
 (2) Zeugnisse über die erfolgreich abgelegte Konzessionsprüfung, die gemäß §§ 10 bis 17 der Verordnung des Bundesministers für Handel, Gewerbe und Industrie über den Befähigungsnachweis für die konzessionierten Waffengewerbe
 (Waffengewerbe-Befähigungsnachweisverordnung), BGBl. Nr. 478/1979, in der Fassung der Verordnung BGBl. Nr. 115/1992 erworben worden sind, sowie jene Zeugnisse, die im Sinne der Ausführungsbestimmungen vom 21. März 1938 zu § 9 Abs. 2 und § 11 zweiter Satz der Verordnung zur Durchführung des Waffengesetzes vom 19. März 1938, RGBl. Nr. 31/1938, Teil I von der Handelskammer ausgestellt wurden, sowie Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 15 der Waffengewerbe-Befähigungsnachweisverordnung, BGBl. II Nr. 51/1998, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung betreffend die übrigen Waffengewerbe gemäß dieser Verordnung.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039124)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

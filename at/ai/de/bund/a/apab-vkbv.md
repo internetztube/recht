@@ -14,11 +14,11 @@ Ordinance, first published BGBl. II Nr. 167/2026. [in force today (official)](ht
 - 8. für die Beantragung auf Zulassung als EU-Abschlussprüfer gemäß § 69 oder Anerkennung als EU-Prüfungsgesellschaft gemäß § 70 APAG 400 Euro
 - 9. für die Beantragung auf Zulassung als Drittstaaten-Abschlussprüfer gemäß § 74, die Registrierung als Drittstaaten-Abschlussprüfer gemäß § 75 oder Registrierung als Drittstaaten-Prüfungsgesellschaft gemäß § 76 APAG 800 Euro
 - 10. für die Beantragung auf Ausnahme von den Anforderungen des Art. 4 Abs. 2 UAbs. 1 der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse, ABl. Nr. L 158 vom 27.05.2014 S.77, in der Fassung der Verordnung (EU) Nr. 2022/2464, ABl. Nr. L 2869 vom 27.05.2014 S.1, gemäß § 271a Abs. 7 des Unternehmensgesetzbuches (UGB), dRGBl. S 219/1897 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2026 400 Euro
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278967)
 
 ## § 2 APAB-VKBV
 § 2. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt die APAB-Verwaltungskostenbeitragsverordnung, BGBl. II Nr. 78/2017, außer Kraft.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278968)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

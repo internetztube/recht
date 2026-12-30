@@ -5,14 +5,14 @@ Ordinance, first published BGBl. II Nr. 175/2023. [in force today (official)](ht
 ## § 1 PD-Schulleitungs-Zulagenverordnung für land- und forstwirtschaftliche Berufs- und Fachschulen
 **Anwendungsbereich**
 § 1. Diese Verordnung ist auf land- und forstwirtschaftliche Berufs- und Fachschulen, die der Aufsicht der Länder unterstehen, und auf Leitungsfunktionen an solchen Schulen für Landesvertragslehrpersonen im Entlohnungsschema Pädagogischer Dienst anzuwenden.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253382)
 
 ## § 2 PD-Schulleitungs-Zulagenverordnung für land- und forstwirtschaftliche Berufs- und Fachschulen
 **Zuweisungskriterien**
 § 2. (1) Die Zuweisung der land- und forstwirtschaftlichen Berufs- und Fachschulen und Leitungsfunktionen zu den Kategorien A bis D erfolgt anhand der Zahl der zur Dienstleistung zugewiesenen Lehrpersonen in Vollbeschäftigungsäquivalenten gemäß § 3 Abs. 1 und allfälliger Zuschläge für die Komplexität gemäß § 3 Abs. 2 bis 4.
 (2) Einem Vollbeschäftigungsäquivalent entspricht eine volle Lehrverpflichtung im Sinne des § 8 Abs. 3 des Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetzes (LLVG), BGBl. Nr. 244/1969, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023. Allfällige dauernde Mehrdienstleistungen und Mitverwendungen sind nicht zu berücksichtigen. Stichtag für die Ermittlung der Vollbeschäftigungsäquivalente ist jeweils der 30. September des laufenden Schuljahres.
 (3) Religionslehrpersonen, die von den gesetzlich anerkannten Kirchen und Religionsgesellschaften bestellt sind, und Lehrpersonen gemäß § 19 Abs. 3 des Privatschulgesetzes, BGBl. Nr. 244/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022, sind unter sinngemäßer Anwendung des Abs. 2 bei der Ermittlung der Zahl der Vollbeschäftigungsäquivalente zu berücksichtigen.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253383)
 
 ## § 3 PD-Schulleitungs-Zulagenverordnung für land- und forstwirtschaftliche Berufs- und Fachschulen
 **Zuweisung der Leitungsfunktionen zu den Kategorien A bis D**
@@ -26,12 +26,12 @@ Version since 2023-06-13
 - 2. die Zahl der der land- und forstwirtschaftlichen Berufs- und Fachschulen gemäß § 2 zur Dienstleistung zugewiesenen Lehrpersonen übersteigt die Zahl der der Schule zugeordneten Vollbeschäftigungsäquivalente um mindestens 25%.
 (3) Land- und forstwirtschaftliche Berufs- und Fachschulen mit angeschlossenem Internat oder Lehrbetrieb sind in die nächst höhere Kategorie einzureihen, land- und forstwirtschaftliche Berufs- und Fachschulen mit angeschlossenem Internat und Lehrbetrieb sind um zwei Kategorien höher einzureihen.
 (4) Die Schulbehörde kann die gemäß § 2 ermittelte und gegebenenfalls gemäß Abs. 2 erhöhte Zahl der Vollbeschäftigungsäquivalente bei besonderen in der Struktur der geleiteten land- und forstwirtschaftlichen Berufs- und Fachschule gelegenen Gründen für die Einreihung in die Kategorie B um ein halbes Vollbeschäftigungsäquivalent erhöhen.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253384)
 
 ## § 4 PD-Schulleitungs-Zulagenverordnung für land- und forstwirtschaftliche Berufs- und Fachschulen
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253385)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

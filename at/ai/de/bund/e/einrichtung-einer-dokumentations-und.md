@@ -6,18 +6,18 @@ Federal act, first published BGBl. I Nr. 150/1998. [in force today (official)](h
 **Zweck des Gesetzes**
 § 1. (1) Zweck dieses Bundesgesetzes ist die Einrichtung einer Stelle, deren Aufgabe es ist, Gefährdungen, die von Sekten oder von sektenähnlichen Aktivitäten ausgehen können, zu dokumentieren und darüber zu informieren.
 (2) Auf gesetzlich anerkannte Kirchen und Religionsgesellschaften und ihre Einrichtungen findet dieses Bundesgesetz keine Anwendung.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12127998)
 
 ## § 2 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Begriffsbestimmung**
 § 2. Dokumentation und Information über Sekten oder sektenähnliche Aktivitäten im Sinne dieses Bundesgesetzes ist die Dokumentation und Information über glaubens- und weltanschauungsbezogene Gemeinschaften oder Aktivitäten, von denen Gefährdungen im Sinne des § 4 Abs. 1 ausgehen können.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12127999)
 
 ## § 3 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Einrichtung der Bundesstelle für Sektenfragen**
 § 3. (1) Zur Wahrnehmung der Aufgabe (§ 4) wird unter der Bezeichnung „Bundesstelle für Sektenfragen“ eine selbständige Anstalt des öffentlichen Rechts mit Inkrafttreten dieses Bundesgesetzes eingerichtet.
 (2) Der Sitz der Bundesstelle für Sektenfragen ist Wien. Die Bundesstelle für Sektenfragen ist berechtigt, ihrer Bezeichnung das Bundeswappen beizusetzen.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128000)
 
 ## § 4 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Aufgabenbereich**
@@ -34,7 +34,7 @@ Version since 1998-09-01
 - 3. Zusammenarbeit und Informationsaustausch mit in- und ausländischen Stellen;
 - 4. Entwicklung, Koordination und Leitung von Forschungsprojekten.
 (4) Die Bundesstelle für Sektenfragen ist weiters berechtigt, Aufgaben im Sinne der Abs. 1 bis 3 und nach Maßgabe des § 5 von Dritten vertraglich zu übernehmen.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128001)
 
 ## § 5 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Datenschutz**
@@ -49,7 +49,7 @@ Version since 1998-09-01
 (5) Eine Übermittlung oder Veröffentlichung der personenbezogenen Daten gemäß Abs. 4 ist nicht zulässig.
 (6) Die Aufbewahrung der verarbeiteten personenbezogenen Daten ist spätestens nach zwei Jahren auf ihre Erforderlichkeit zu prüfen. Personenbezogene Daten, die für die Erfüllung der Aufgaben gemäß § 4 nicht mehr erforderlich sind, sind unverzüglich zu löschen.
 (7) Ein vom Datenschutzrat einzusetzender Arbeitsausschuss ist berechtigt, Einschau in die bei der Bundesstelle für Sektenfragen vorhandenen Unterlagen zu halten.
-Version since 2018-05-25 (BGBl. I Nr. 32/2018)
+Version since 2018-05-25 (BGBl. I Nr. 32/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202081)
 
 ## § 6 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Leitung der Bundesstelle für Sektenfragen**
@@ -65,13 +65,13 @@ Version since 2018-05-25 (BGBl. I Nr. 32/2018)
 - 6. regelmäßige Berichterstattung über die Tätigkeit der Bundesstelle für Sektenfragen an den Bundeskanzler auf dessen Verlangen.
 (5) Der Geschäftsführer ist berechtigt, Angestellte durch Dienstvertrag einzustellen sowie ein Dienstverhältnis durch Kündigung zu beenden. Auf das Dienstverhältnis der Dienstnehmer ist das Angestelltengesetz, BGBl. Nr. 292/1921 in der jeweils geltenden Fassung, anzuwenden.
 (6) Der Bundeskanzler hat die Bestellung zum Geschäftsführer aus wichtigen Gründen, wie grober Pflichtverletzung sowie bei Verzicht oder bei längerfristiger Dienstverhinderung, zu widerrufen.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270908)
 
 ## § 7 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Aufsichtsrecht**
 § 7. (1) Die Bundesstelle für Sektenfragen unterliegt hinsichtlich der Besorgung ihrer Aufgaben (§ 4) der Aufsicht durch den Bundeskanzler. Diese Aufsicht umfaßt die Sorge für die Rechtmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung der ordnungsgemäßen Erfüllung der Aufgaben sowie die Kontrolle der Gebarung der Bundesstelle für Sektenfragen.
 (2) Der Bundeskanzler hat Entscheidungen des Geschäftsführers aufzuheben, wenn diese in Widerspruch zu der geltenden Rechtsordnung stehen, der ordnungsgemäßen Erfüllung der Aufgaben gemäß diesem Bundesgesetz zuwiderlaufen oder wegen der finanziellen Auswirkungen nicht durchführbar sind.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270909)
 
 ## § 8 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Arbeitsprogramm, Finanz- und Personalplan**
@@ -79,41 +79,41 @@ Version since 2025-09-01 (BGBl. I Nr. 50/2025)
 (2) Jene Aufgaben, die gemäß § 4 Abs. 1 bis 3 von der Bundesstelle für Sektenfragen erbracht werden, sind im Arbeitsprogramm sowie im Finanzplan gesondert auszuweisen.
 (3) Der Bund hat die laut Arbeitsprogramm und Finanzplan gemäß Abs. 2 ausgewiesenen und genehmigten Kosten des notwendigen Personal- und Sachaufwandes der Bundesstelle für Sektenfragen nach Maßgabe der jeweils geltenden finanzgesetzlichen Ermächtigung zu tragen.
 (4) Die Bundesstelle für Sektenfragen hat Einnahmen, die aus der Durchführung von Aufgaben für Dritte gemäß § 4 Abs. 4 erzielt werden, im Finanzplan zu berücksichtigen und zur Bestreitung ihrer Ausgaben zu verwenden. Diese Einnahmen mindern die vom Bund gemäß Abs. 3 zu tragenden Kosten.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270910)
 
 ## § 9 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Rechnungsabschluß, Geschäfts- und Tätigkeitsbericht**
 § 9. Die Bundesstelle für Sektenfragen hat für jedes Kalenderjahr einen Rechnungsabschluß in Form der Jahresbilanz und der Gewinn- und Verlustrechnung sowie einen Geschäftsbericht nach den Grundsätzen eines ordentlichen Kaufmannes zu erstellen. Der Geschäftsbericht hat einen umfassenden Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu enthalten. Der Rechnungsabschluß und der Geschäftsbericht sind bis spätestens 30. April des Folgejahres dem Bundeskanzler vorzulegen und bedürfen dessen Genehmigung.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270911)
 
 ## § 10 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Besondere Berichtslegungspflichten**
 § 10. (1) Die Bundesstelle für Sektenfragen hat die von ihr wahrgenommenen Dokumentations- und Informationsfälle in einem zusammengefassten Bericht, der keine personenbezogenen Daten natürlicher Personen enthält, halbjährlich dem Bundeskanzler vorzulegen.
 (2) Der Bundeskanzler hat dem Nationalrat jährlich einen Bericht über die Tätigkeit der Bundesstelle für Sektenfragen zu erstatten.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270912)
 
 ## § 11 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Geheimhaltung**
 § 11. Die Organwalter und die Bediensteten der Bundesstelle für Sektenfragen sind zur Geheimhaltung über alle ihnen ausschließlich aus ihrer Tätigkeit gemäß § 4 Abs. 1 bis 3 bekannt gewordenen Tatsachen verpflichtet, soweit und solange dies aus den in § 6 Abs. 1 des Informationsfreiheitsgesetzes – IFG, BGBl. I Nr. 5/2024, genannten Gründen erforderlich und verhältnismäßig ist. Die Verpflichtung zur Geheimhaltung gilt auch nach dem Ausscheiden aus der Funktion und nach Beendigung des Dienstverhältnisses.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270913)
 
 ## § 12 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Befreiung von Gebühren und Abgaben**
 § 12. Die Bundesstelle für Sektenfragen gilt abgabenrechtlich als Körperschaft öffentlichen Rechts soweit sie in Erfüllung der Aufgaben gemäß § 4 Abs. 1 bis 3 tätig wird. Die dem Aufgabenbereich des § 4 Abs. 1 bis 3 entsprechende Tätigkeit ist abgabenrechtlich kein Betrieb gewerblicher Art.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128009)
 
 ## § 13 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Vollziehung**
 § 13. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut, soweit Abs. 2 nicht anderes bestimmt.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 5 Abs. 7 die Bundesministerin für Justiz, hinsichtlich § 12 der Bundesminister für Finanzen betraut.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270914)
 
 ## § 14 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 5 samt Überschrift, § 10 Abs. 1, § 11 und § 13 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 14 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) Der Titel, § 6 Abs. 1, Abs. 3, Abs. 4 Z 5 und 6 sowie Abs. 6, § 7 Abs. 1 und 2, § 8 Abs. 1, § 9, § 10 Abs. 2, § 11 samt Überschrift und § 13 Abs. 1 und 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, treten mit 1. September 2025 in Kraft.
-Version since 2025-07-25 (BGBl. I Nr. 50/2025)
+Version since 2025-07-25 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270915)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

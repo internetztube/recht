@@ -4,6 +4,8 @@ short: "Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwickl
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 149/1972"
 source_id: "10004112"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004112"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

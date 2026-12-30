@@ -4,6 +4,8 @@ short: "Benennung der Tiroler Übertragungsnetz GmbH als Übertragungsnetzbetrei
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 219/2024"
 source_id: "20012666"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012666"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

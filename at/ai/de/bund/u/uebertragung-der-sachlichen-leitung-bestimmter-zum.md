@@ -34,7 +34,7 @@ Förderungen auf dem Gebiet der Integration einschließlich Stiftungen und Fonds
 (2) Abs. 1 gilt nicht für Aufgaben der Personalverwaltung und der Organisation.
 (3) Abs. 1 gilt nicht für Angelegenheiten, die dem Bundeskanzler durch Bundesverfassungsrecht vorbehalten sind.
 (4) Diese Entschließung tritt mit ihrer Kundmachung in Kraft.
-Version since 2025-04-08
+Version since 2025-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269180)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

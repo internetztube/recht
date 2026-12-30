@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 381/2013. [in force today (official)](ht
 (2) Die Verwaltungskostenrückstellung ist innerhalb einer Pensionskasse für alle Veranlagungs- und Risikogemeinschaften einheitlich zu führen.
 (3) Die auf Grund der Bestimmungen dieser Verordnung erfolgte Festlegung der Führung der Verwaltungskostenrückstellung hat im Geschäftsplan der Pensionskasse (§ 20 PKG) zu erfolgen.
 (4) Wird eine Pensionskassenzusage von mehreren Pensionskassen gemeinsam verwaltet, hat jede daran beteilige Pensionskasse insoweit eine Verwaltungskostenrückstellung zu bilden als sie auch die Pensionsleistung abwickelt.
-Version since 2013-11-29
+Version since 2013-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158623)
 
 ## § 2 VKRStV 2013
 **Berechnung der Verwaltungskostenrückstellung**
@@ -17,7 +17,7 @@ Version since 2013-11-29
 (3) Der Mindeststandard hinsichtlich der verwendeten biometrischen Rechnungsgrundlagen wird mit Generationentafeln in der Ausprägung für Angestellte festgelegt.
 (4) Bei Eintritt einer wesentlichen Änderung der für die Wahl der Rechnungsgrundlagen (§ 20 Abs. 2 Z 3 PKG) maßgeblichen Verhältnisse sind die Pensionskassen verpflichtet, die Rechnungsgrundlagen umgehend anzupassen.
 (5) Unter- oder Überdeckungen, die auf Grund unzutreffender Annahmen in den Rechnungsgrundlagen (§ 20 Abs. 2 Z 3 PKG) entstanden sind, sind binnen längstens zehn Jahren, beginnend mit dem Geschäftsjahr, in dem die Annahmen erstmals zu berichtigen waren, auszugleichen; der Ausgleich hat für die am Ende des jeweiligen Geschäftsjahres noch bestehenden Verpflichtungen jährlich mit mindestens je einem Zehntel des ursprünglichen Betrages zu erfolgen.
-Version since 2022-05-25 (BGBl. II Nr. 195/2022)
+Version since 2022-05-25 (BGBl. II Nr. 195/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244234)
 
 ## § 3 VKRStV 2013
 § 3. (1) Die versicherungsmathematische Berechnung der Verwaltungskostenrückstellung hat auf Basis eines Stückkostensatzes für jeden Anwartschafts- und Leistungsberechtigten zu erfolgen.
@@ -32,19 +32,19 @@ Version since 2022-05-25 (BGBl. II Nr. 195/2022)
 (4) Die Normkosten, die in der Auszahlungsphase für einen Leistungsberechtigten erforderlich sind, werden mit 85 Euro pro Jahr festgesetzt.
 (5) Der Normkostenbetrag gemäß Abs. 4 wird entsprechend dem von der Statistik Österreich verlautbarten Verbraucherpreisindex 1996 – Sondergliederung „Dienstleistungen“ mit dem Wert valorisiert, der sich aus der Veränderung des Wertes für den Monat Juli eines Kalenderjahres gegenüber dem für Jänner 2001 verlautbarten Wert ergibt. Der neue Betrag gilt ab 1. Jänner des Folgejahres.
 (6) Die Pensionskasse kann die Verwaltungskostenrückstellung auch nach einem anderen Verfahren als gemäß Abs. 1 bis 3 führen. In diesem Fall ist jedoch die Angemessenheit der Höhe der Verwaltungskostenrückstellung mindestens alle drei Jahre durch eine Kontrollrechnung gemäß Abs. 1 bis 3 zu überprüfen. Verfahren sowie Kontrollrechnung sind im Geschäftsplan festzulegen.
-Version since 2022-05-25 (BGBl. II Nr. 195/2022)
+Version since 2022-05-25 (BGBl. II Nr. 195/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244235)
 
 ## § 4 VKRStV 2013
 **Ausgleich einer Unter- oder Überdeckung**
 § 4. Entsteht zum ersten Bilanzstichtag nach Inkrafttreten dieser Verordnung aufgrund der Anwendung der Berechnungsmethoden dieser Verordnung auf die Verwaltungskostenrückstellung eine Unter- oder Überdeckung gegenüber der bisher gebildeten Verwaltungskostenrückstellung, so ist diese Unter- oder Überdeckung binnen längstens zehn Jahren auszugleichen; der Ausgleich hat für die am Ende des jeweiligen Geschäftsjahres noch bestehenden Verpflichtungen jährlich mit mindestens je einem Zehntel des ursprünglichen Betrages zu erfolgen.
-Version since 2013-11-29
+Version since 2013-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158626)
 
 ## § 5 VKRStV 2013
 **In- und Außerkrafttreten**
 § 5. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2012 beginnen; zugleich tritt die Verordnung des Bundesministers für Finanzen zur Durchführung des Pensionskassengesetzes (Verwaltungskostenrückstellungsverordnung), BGBl. II Nr. 16/2001, außer Kraft.
 (2) § 2 Abs. 2 zweiter Satz und Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 92/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Juni 2017 enden.
 (3) § 2 Abs. 2 und § 3 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 195/2022 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2022 enden.
-Version since 2022-05-25 (BGBl. II Nr. 195/2022)
+Version since 2022-05-25 (BGBl. II Nr. 195/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244236)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

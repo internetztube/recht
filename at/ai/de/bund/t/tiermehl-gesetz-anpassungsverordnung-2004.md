@@ -27,13 +27,13 @@ Das Tiermehl-Gesetz ist nach Maßgabe der Z 1 bis Z 8 anzuwenden:
 8. Die Überschrift zu § 9 lautet: „Schlussbestimmungen“; § 9 Abs. 2 werden folgende Abs. 3 und 4 angefügt:
 „(3) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Die Bestimmungen des Tiermaterialiengesetzes, BGBl. I Nr. 141/2003, bleiben unberührt.“
-Version since 2004-05-01
+Version since 2004-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054474)
 
 ## Art. 2 Tiermehl-Gesetz-Anpassungsverordnung 2004
 **Artikel 2**
 **In-Kraft-Treten**
 Diese Verordnung tritt mit 1. Mai 2004 in Kraft.
-Version since 2004-05-01
+Version since 2004-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054475)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

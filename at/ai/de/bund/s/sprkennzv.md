@@ -16,7 +16,7 @@ Ordinance, first published BGBl. II Nr. 86/2013. [in force today (official)](htt
 (4) Darüber hinaus sind bei zu kennzeichnenden Schieß- oder Sprengmitteln, die aufgrund ihrer Größe, Form oder Gestaltung auch nicht mit den Informationen gemäß Abs. 1 Z 2, 3 und 5 gekennzeichnet werden können, die Informationen gemäß Abs. 1 auf jeder kleinsten Verpackungseinheit anzubringen. Diese ist zu versiegeln.
 (5) Sprengkapseln oder Booster, die unter die Ausnahmeregelung des Abs. 4 fallen, sind mit den Informationen gemäß Abs. 1 Z 2 und 3 zu kennzeichnen. Sämtliche Informationen gemäß Abs. 1 und die enthaltene Stückzahl sind auf jeder kleinsten Verpackungseinheit anzubringen.
 (6) Zusätzlich zu den in § 2 Z 1 und 3 bis 7 vorgesehenen Formen einer eindeutigen Kennzeichnung kann jeweils auch ein passives inertes Etikett verwendet werden.
-Version since 2016-04-01 (BGBl. II Nr. 431/2015)
+Version since 2016-04-01 (BGBl. II Nr. 431/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178123)
 
 ## § 2 SprKennzV
 **Anbringen der Kennzeichnung**
@@ -28,7 +28,7 @@ Version since 2016-04-01 (BGBl. II Nr. 431/2015)
 - 5. bei Primern, die nicht unter die Ausnahmebestimmung des § 2 Abs. 7 SprG fallen sowie Boostern mit einem Klebeetikett anzubringen oder direkt auf die Primer und Booster aufzudrucken, wobei ein entsprechendes Etikett auch auf jedem Behälter mit Primern oder Boostern anzubringen ist;
 - 6. bei Sprengschnüren mit einem Klebeetikett auf die Rolle anzubringen oder direkt auf die Rolle aufzudrucken, wobei die eindeutige Kennzeichnung entweder alle fünf Meter auf der äußeren Umhüllung oder auf der gepressten inneren Plastikschicht unmittelbar unter der Außenfaser der Sprengschnüre und ein entsprechendes Etikett auch auf jedem Behälter mit Sprengschnüren anzubringen ist; jede Sprengschnur, die unter die Ausnahmeregelung des § 1 Abs. 4 fällt, ist auf der Rolle oder Spule und gegebenenfalls auch zusätzlich auf der kleinsten Verpackungseinheit mit einer eindeutigen Kennzeichnung zu markieren;
 - 7. bei Dosen und Fässern mit Schieß- und Sprengmitteln mit einem Klebeetikett anzubringen oder ist direkt auf die Dose oder das Fass aufzudrucken.
-Version since 2013-04-05
+Version since 2013-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148860)
 
 ## § 2a SprKennzV
 **Anbringen des CE-Kennzeichens**
@@ -36,18 +36,18 @@ Version since 2013-04-05
 (2) Das CE-Kennzeichen ist auf dem Schieß- und Sprengmittel selbst sichtbar, lesbar und dauerhaft anzubringen. Bei zu kennzeichnenden Schieß- und Sprengmitteln, die aufgrund ihrer Größe, Form oder Gestaltung nicht mit dem CE-Kennzeichen versehen werden können, ist dieses auf jeder kleinsten Verpackungseinheit anzubringen. Diese ist zu versiegeln.
 (3) Zeichen oder Aufschriften, die geeignet sind, Dritte über die Bedeutung und die Form des CE-Kennzeichens irrezuführen, dürfen auf dem Schieß- und Sprengmittel selbst oder der Verpackung nicht angebracht werden. Andere Zeichen dürfen auf dem Schieß- und Sprengmittel selbst oder der Verpackung angebracht werden, wenn Sichtbarkeit und Lesbarkeit des CE-Kennzeichens und anderer verpflichtender Angaben nicht beeinträchtigt werden.
 (4) Wenn in der Phase der Fertigungskontrolle nicht die benannte Stelle tätig war, die die EU-Konformitätsbewertung gemäß § 12f SprG vorgenommen hat, so ist hinter dem CE-Kennzeichen die Kennnummer der weiteren benannten Stelle anzubringen.
-Version since 2016-04-01 (BGBl. II Nr. 431/2015)
+Version since 2016-04-01 (BGBl. II Nr. 431/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178125)
 
 ## § 3 SprKennzV
 **Kopien des Originaletiketts**
 § 3. Personen, welche die Kennzeichnungspflicht gemäß § 11 Abs. 1 und 2 SprG trifft, können aufklebbare, ablösbare Kopien des Originaletiketts zur eindeutigen Kennzeichnung durch ihre Kunden an den Schieß- und Sprengmitteln übergeben. Solchermaßen beigegebene Kopien sind deutlich als Kopien des Originaletiketts zu kennzeichnen.
-Version since 2013-04-05
+Version since 2013-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148861)
 
 ## § 4 SprKennzV
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt mit 5. April 2013 in Kraft.
 (2) Die § 1 Abs. 1 Z 1 und 1a sowie § 2a in der Fassung der Verordnung BGBl. II Nr. 431/2015 treten mit 1. April 2016 in Kraft.
-Version since 2015-12-18 (BGBl. II Nr. 431/2015)
+Version since 2015-12-18 (BGBl. II Nr. 431/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178124)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

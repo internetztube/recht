@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 78/2018. [in force today (official)](https:
 **§ 1**
 **Bezeichnung als Grundwasserschongebiet**
 Zum Schutz des Grundwasservorkommens und der bestehenden Brunnenanlagen des Wasserleitungsverbandes Nördliches Burgenland im Bereich Nickelsdorf wird das in den im § 2 dieser Verordnung bezeichneten Anlagen dargestellte Grundwasserschongebiet Horizontalfilterbrunnen Kleylehof, im Folgenden kurz als Schongebiet bezeichnet, bestimmt.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020513)
 
 ## § 2 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 2**
 **Geltungsbereich**
 (1) Das Schongebiet erstreckt sich über Teile der Katastralgemeinde Nickelsdorf. In der Anlage 1 dieser Verordnung sind die Außengrenzen des Schongebietes durch eine Übersichtskarte im Maßstab 1 : 25 000 dargestellt. Die parzellenscharfe Abgrenzung des Schongebietes ist im als Anlage 2 bezeichneten Lageplan dieser Verordnung im Maßstab 1 : 5 000 dargestellt. Die Größe des Schongebietes beträgt 9,965 km2.
 (2) Soweit im räumlichen Geltungsbereich gemäß Abs. 1 strengere Anordnungen gemäß § 34 Abs. 1 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 44/2018, mit Bescheid getroffen wurden oder werden (Brunnenschutzgebiete), gehen diese Anordnungen den Bestimmungen dieser Schongebietsverordnung vor.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020514)
 
 ## § 3 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 3**
@@ -42,7 +42,7 @@ in medienbeständigen und dicht verschließbaren Stahl- oder Kunststoffbehälter
 - 12. die Errichtung oder die wesentliche Abänderung von Anlagen zur Lagerung von Jauche, Gülle oder Festmist sowie die Anlage von Felddüngerlagerstätten;
 - 13. die Erweiterung und Errichtung von Inertabfall- und Bodenaushubdeponien gemäß Deponieverordnung 2008, BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016;
 - 14. die Errichtung oder wesentliche Änderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 10 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 10 625 Mastgeflügelplätze, 350 Mastschweineplätze oder 112 Sauenplätze vorgesehen hat.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020515)
 
 ## § 4 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 4**
@@ -53,7 +53,7 @@ Im Schongebiet (§ 2) unterliegen folgende Maßnahmen unter Vorlage von Plänen 
 - 3. die Durchführung von Großveranstaltungen außerhalb von Gebäuden jeglicher Art mit mehr als 2 000 zu erwartenden Besuchern oder besonderem Gefährdungspotential, wie zB Motorsportveranstaltungen;
 - 4. die Errichtung von Folienhäusern zum Gemüseanbau;
 - 5. die Errichtung von Folientunnel zum Gemüseanbau.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020516)
 
 ## § 5 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 5**
@@ -75,19 +75,19 @@ Im Schongebiet (§ 2) sind nachstehende Maßnahmen unzulässig:
 Die Aufzeichnungen sind mindestens zehn Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen. Aufzeichnungen mit Inhalten, die bereits im Rahmen von freiwilligen Förderungsprogrammen geführt werden, können verwendet werden;
 - 9. die Ausbringung von Abwässern, Klärschlamm, Müllkompost und Senkgrubenräumgut;
 - 10. die Errichtung von Wasser-Wasser-Wärmepumpen, ausgenommen jedoch für Einfamilienhäuser.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020517)
 
 ## § 6 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 6**
 **Gebot**
 Im gesamten Schongebiet hat die Bemessung der bedarfsgerechten Stickstoffdüngung sowohl in zeitlicher als auch in mengenmäßiger Hinsicht unter Anwendung der „Richtlinie für die sachgerechte Düngung im Ackerbau und Grünland“ des Fachbeirats für Bodenfruchtbarkeit und Bodenschutz des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, 7. Auflage, 2017, zu erfolgen.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020518)
 
 ## § 7 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 7**
 **Strafbestimmungen**
 Übertretungen der §§ 3, 4 und 5 dieser Verordnung werden gemäß § 137 Abs. 1 Z 15, Abs. 2 Z 8 und Abs. 3 Z 4 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Gesetzes BGBl. I Nr. 44/2018, bestraft.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020519)
 
 ## § 8 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-KLEYLEHOF-IN
 **§ 8**
@@ -97,7 +97,7 @@ Version since 2018-12-22
 (3) Die in § 2 Abs. 1 genannten Anlagen 1 und 2 bilden einen wesentlichen Bestandteil dieser Verordnung und werden gemäß § 10 des Bgld. Verlautbarungsgesetzes 2015 - Bgld. VerlautG 2015, LGBl. Nr. 65/2014, kundgemacht.
 Sie sind für die Dauer der Wirksamkeit dieser Verordnung beim Gemeindeamt Nickelsdorf, bei der Bezirkshauptmannschaft Neusiedl am See sowie bei der für die Vollziehung des Wasserrechtsgesetzes 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung sind die Anlagen 1 und 2 auch im Internet unter http://e-government.bgld.gv.at /landesrecht abrufbar.
 (4) Die im § 6 angeführte „Richtlinie für die sachgerechte Düngung im Ackerbau und Grünland“ kann beim Bundesamt und Forschungszentrum für Landwirtschaft, Institut für Bodenwirtschaft, 1226 Wien, Spargelfeldstraße 191, bezogen werden. Die Richtlinie wird zusätzlich in der sich aus § 6 dieser Verordnung ergebenden Fassung gemäß § 10 Abs. 5 Bgld. Verlautbarungsgesetz 2015 - Bgld. VerlautG 2015, LGBl Nr. 65/2014, kundgemacht; sie ist während der Dauer der Wirksamkeit dieser Verordnung beim Gemeindeamt Nickelsdorf, bei der Bezirkshauptmannschaft Neusiedl am See und bei der für die Vollziehung des Wasserrechtgesetzes 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020520)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 69/2007. [in force today (official)](htt
 - 1. Staatsprüfung für den höheren Forstdienst und
 - 2. Staatsprüfung für den Försterdienst
 abzuhalten.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086836)
 
 ## § 2 Forstliche Staatsprüfungsverordnung
 **Prüfungszulassung**
@@ -23,7 +23,7 @@ Version since 2007-04-01
 (4) Bei Wiederholung oder Nachholung der Prüfung ist dem Antrag auf Zulassung zur Prüfung das ursprünglich vorgelegte Themenbuch, allenfalls ergänzt hinsichtlich des in Abs. 3 Z 1 genannten Teiles, anzuschließen.
 (5) Über den Antrag auf Zulassung zur Prüfung hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Bescheid abzusprechen (Zulassungsbescheid). Die Zulassung ist zu versagen, wenn die Voraussetzungen des Abs. 1 und 2 nicht vorliegen, wobei sich die Beurteilung des Themenbuches auf das Vorliegen der strukturellen Vorgaben des Abs. 3 zu beschränken hat.
 (6) Die zur Prüfung zugelassenen Prüfungswerber sind spätestens vier Wochen vor dem angesetzten Prüfungstermin unter Angabe von Ort und Beginn der Prüfung zu laden.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086837)
 
 ## § 3 Forstliche Staatsprüfungsverordnung
 **Prüfungskommissionen**
@@ -39,7 +39,7 @@ Version since 2007-04-01
   - a) auf Wunsch des Mitglieds,
   - b) bei grober Pflichtverletzung oder
   - c) bei Vorliegen eines sonstigen wichtigen Grundes.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086838)
 
 ## § 4 Forstliche Staatsprüfungsverordnung
 **Prüfungssenate**
@@ -49,14 +49,14 @@ Version since 2007-04-01
 sein müssen.
 (2) Die Einberufung der Prüfungskommissäre für die jeweilige Prüfung sowie die Leitung des Senats obliegt dem Vorsitzenden.
 (3) Von den jeweils einberufenen forstlichen Prüfungskommissären muss wenigstens einer als leitendes Forstorgan tätig oder tätig gewesen sein. Der andere muss über eine mindestens zehnjährige, nach Ablegung ihrer Staatsprüfung erworbene, einschlägige Berufserfahrung verfügen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086839)
 
 ## § 5 Forstliche Staatsprüfungsverordnung
 **Prüfungsablauf**
 § 5. (1) Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil. Die schriftliche Prüfung hat der mündlichen voranzugehen. Die tägliche Prüfungsdauer darf zehn Stunden je Prüfungskandidat nicht überschreiten.
 (2) Die Prüfung hat die in der Anlage 1 näher umschriebenen Prüfungsinhalte zu umfassen. Bei der Durchführung der Prüfung ist auf den unterschiedlichen Ausbildungsgang der Prüfungswerber (§ 2 Abs. 1 Z 1 und 2, Abs. 3 Z 1) Bedacht zu nehmen.
 (3) Vor Beginn der Prüfung hat der Prüfungswerber dem Vorsitzenden den Nachweis der Identität zu erbringen und den Zulassungsbescheid vorzulegen. Im Fall der positiven Überprüfung dieser Nachweise gilt dies als Prüfungsantritt und der Prüfungswerber als Prüfungskandidat.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086840)
 
 ## § 6 Forstliche Staatsprüfungsverordnung
 **Schriftliche Prüfung**
@@ -69,7 +69,7 @@ Version since 2007-04-01
 (7) Verstößt ein Prüfungskandidat gegen die Bestimmungen des Abs. 4 oder 6, so hat ihn das Aufsichtsorgan zu verwarnen; im Wiederholungsfall hat es die schriftliche Arbeit einzuziehen und diese dem Vorsitzenden auszufolgen. Die eingezogene Arbeit gilt als nicht bestanden.
 (8) Die Prüfungskandidaten sind vor Beginn der schriftlichen Prüfung auf die Folgen der Verwendung unerlaubter Hilfen sowie Arbeitsbehelfe und Hilfsmittel gemäß Abs. 7 ausdrücklich hinzuweisen.
 (9) Jeder Prüfungskandidat hat die schriftliche Arbeit am Ende des ersten Prüfungstages und nach deren Beendigung, jeweils mit seiner Unterschrift versehen, einschließlich des zur Verfügung gestellten besonders gekennzeichneten Papiers abzugeben. Die Arbeit ist dem Prüfungskandidaten bei Fortsetzung der Prüfung am zweiten Prüfungstag wieder auszuhändigen. Mit Ablauf der für die Ausarbeitung der schriftlichen Arbeit festgesetzten Zeit sind auch die bis zu diesem Zeitpunkt noch nicht abgeschlossenen Arbeiten abzugeben.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086841)
 
 ## § 7 Forstliche Staatsprüfungsverordnung
 **Mündliche Prüfung**
@@ -78,7 +78,7 @@ Version since 2007-04-01
 (3) Die Dauer der mündlichen Prüfung soll eine Stunde je Prüfungskandidat nicht überschreiten und kann, wenn die Voraussetzungen für dessen Beurteilung noch nicht gegeben sind, bis zu einer Dauer von eineinhalb Stunden verlängert werden.
 (4) Die Prüfung ist in Form von Einzelprüfungen abzuhalten; es darf vom Prüfungssenat zur selben Zeit nur ein Prüfungskandidat geprüft werden. Die Reihenfolge, in der die Prüfungskandidaten zur mündlichen Prüfung aufgerufen werden, hat der Vorsitzende zu bestimmen.
 (5) Der Prüfungssenat hat vorzusorgen, dass der Prüfungskandidat tunlichst aus dem gesamten Prüfungsstoff befragt wird. Dieser Befragung haben die Präsentation der Projektarbeit und deren fachliche Begründung auf Fragen der Mitglieder des Prüfungssenats voranzugehen.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086842)
 
 ## § 8 Forstliche Staatsprüfungsverordnung
 **Beurteilung**
@@ -89,14 +89,14 @@ Version since 2007-04-01
 (5) Die Gesamtbeurteilung „mit Auszeichnung befähigt“ kann nur mit Stimmeneinhelligkeit der Mitglieder des Prüfungssenates zuerkannt werden.
 (6) Der Vorsitzende hat die Entscheidung des Prüfungssenates in Anwesenheit aller Mitglieder öffentlich bekannt zu geben.
 (7) Wurde der Prüfungskandidat als „nicht befähigt“ erklärt, kann die Prüfung zweimal wiederholt werden.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086843)
 
 ## § 9 Forstliche Staatsprüfungsverordnung
 **Zeugnis**
 § 9. (1) Der Prüfungssenat hat Prüfungskandidaten, die die Prüfung bestanden haben, ein Zeugnis gemäß Anlage 2 oder 3 auszustellen. Das Zeugnis hat den Tag anzuführen, an dem die Prüfung abgeschlossen wurde, sowie die Gesamtbeurteilung der Leistungen des Prüfungskandidaten zu enthalten und muss vom Vorsitzenden und den anderen Mitgliedern des Prüfungssenates unterfertigt sein.
 (2) Der Vorsitzende hat Prüfungskandidaten, die die Prüfung nicht bestanden haben, schriftlich hievon in Kenntnis zu setzen.
 (3) Im Zeugnis über die mit Erfolg abgelegte Wiederholungsprüfung (§ 8 Abs. 7) darf die Tatsache der Wiederholung der Prüfung nicht ersichtlich gemacht werden. Als Prüfungstag ist im Zeugnis der Tag einzutragen, an dem die Wiederholungsprüfung abgeschlossen wurde.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086844)
 
 ## § 10 Forstliche Staatsprüfungsverordnung
 **Rücktritt und Verhinderung**
@@ -105,29 +105,29 @@ Version since 2007-04-01
 (3) Bei Prüfungskandidaten, die nach Abschluss der schriftlichen Prüfung aus schwerwiegenden persönlichen Gründen an der Ablegung oder Fortsetzung der mündlichen Prüfung verhindert sind, ist die schriftliche Prüfung zu bewerten. Die mündliche Prüfung ist spätestens zum übernächsten Prüfungstermin nachzuholen. Anderenfalls sind sie so zu behandeln, als ob sie nicht angetreten wären.
 (4) Abs. 3 gilt sinngemäß für den Fall, dass die Verhinderung bei Nachholung der mündlichen Prüfung eintritt.
 (5) Prüfungskandidaten, die aus persönlichen Gründen nur vorübergehend verhindert sind, ist nach Möglichkeit Gelegenheit zur Fortsetzung der schriftlichen oder mündlichen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086845)
 
 ## § 11 Forstliche Staatsprüfungsverordnung
 **Niederschrift**
 § 11. (1) Über den gesamten Prüfungsvorgang ist eine Niederschrift abzufassen, in der der Verlauf der Prüfung, etwaige besondere Vorkommnisse, eine Übersicht über die von den Mitgliedern des Prüfungssenates den Prüfungskandidaten in den Querschnittsmaterien und forstlichen Geschäftsbereichen erteilte Bewertung und das Endergebnis der Prüfung festzuhalten sind.
 (2) Die Niederschrift ist vom Vorsitzenden zu unterfertigen und sodann von diesem unter Anschluss der Prüfungsarbeiten und sonstiger Geschäftsstücke beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu hinterlegen. Eine Aufbewahrung mittels automationsunterstützter Datenverarbeitung ist zulässig.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086846)
 
 ## § 12 Forstliche Staatsprüfungsverordnung
 **Aufhebung von Rechtsvorschriften**
 § 12. Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Staatsprüfung für den leitenden Forstdienst (Forstliche Staatsprüfungsverordnung), BGBl. II Nr. 202/2003, und die Verordnung des Bundesministers für Land- und Forstwirtschaft vom 6. Feber 1984, mit der die Prüfungstaxen für die Staatsprüfungen von Forstorganen neu festgesetzt werden, BGBl. Nr. 77/1984, treten mit Ablauf des 31. März 2007 außer Kraft.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086847)
 
 ## § 13 Forstliche Staatsprüfungsverordnung
 **Übergangsbestimmungen**
 § 13. (1) Anträge auf Zulassung zur Prüfung oder Zulassungen zur Prüfung nach den bisher geltenden Bestimmungen gelten, sofern die Prüfungen noch nicht begonnen haben, als Anträge bzw. Zulassungen im Sinne dieser Verordnung.
 (2) Für Prüfungskandidaten, die nach § 7 Abs. 7 erster Satz oder nach § 8 Abs. 2 der Forstlichen Staatsprüfungsverordnung, BGBl. II Nr. 202/2003, die Prüfung zu wiederholen oder nachzuholen haben, gelten weiterhin die Bestimmungen der Staatsprüfungsverordnung, BGBl. II Nr. 202/2003.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086848)
 
 ## § 14 Forstliche Staatsprüfungsverordnung
 **In-Kraft-Treten**
 § 14. Diese Verordnung tritt mit 1. April 2007 in Kraft.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086849)
 
 ## Anl. 1 Forstliche Staatsprüfungsverordnung
 **Anlage 1**
@@ -168,17 +168,17 @@ Praxisrelevante Kenntnisse
 Praxisrelevante Kenntnisse
   - a) und entsprechende Fähigkeiten zur Gestaltung (Analyse, Erstellung und Umsetzung von Konzepten) der Ressourcen und infrastrukturellen Leistungen bezüglich Liegenschaften, Bodenressourcen, Wasser, Tourismus, Energie, Vertragsnaturschutz, Dienstleistungen und der Direktvermarktung sowie
   - b) der diesbezüglichen Rechtsbereiche, insbesondere des Forst-, Wasser-, Grundverkehrs-, Vermessungs-, Grundbuchs-, Bau-, Mineralrohstoff-, Abfall-, Gewerbe- und Grunderwerbsteuerrechts.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086850)
 
 ## Anl. 2 Forstliche Staatsprüfungsverordnung
 **Anlage 2**
 (Anm.: Anlage ist als PDF dokumentiert.)
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086851)
 
 ## Anl. 3 Forstliche Staatsprüfungsverordnung
 **Anlage 3**
 (Anm.: Anlage ist als PDF dokumentiert.)
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086852)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

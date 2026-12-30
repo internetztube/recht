@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 99/2010. [in force today (official)](ht
 **Einrichtung und Ziel des Fonds**
 § 1. (1) Beim Nationalrat wird zur Unterstützung und Sicherung der Instandsetzung der jüdischen Friedhöfe Österreichs ein Fonds eingerichtet. Er trägt die Bezeichnung „Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich“.
 (2) Der Fonds besitzt eigene Rechtspersönlichkeit und dient ausschließlich gemeinnützigen Zwecken.
-Version since 2010-12-15
+Version since 2010-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123331)
 
 ## § 2 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Mittel des Fonds**
@@ -15,7 +15,7 @@ Version since 2010-12-15
 (3) Der Fonds ist offen für Drittmittel.
 (4) Zuwendungen an den Fonds können als Betriebsausgaben geltend gemacht werden.
 (5) Die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte sind von bundesgesetzlichen Rechtsgebühren befreit.
-Version since 2024-01-01 (BGBl. I Nr. 157/2023)
+Version since 2024-01-01 (BGBl. I Nr. 157/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257246)
 
 ## § 3 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Leistungen des Fonds**
@@ -24,14 +24,14 @@ Version since 2024-01-01 (BGBl. I Nr. 157/2023)
 (3) Leistungen aus dem Fonds haben die schriftliche Zusage der jeweiligen Standortgemeinde zur Voraussetzung, auf mindestens 20 Jahre für die weitere Instandhaltung des betreffenden Friedhofes Sorge zu tragen.
 (4) Die Leistungen des Fonds erfolgen im Wege der Privatwirtschaftsverwaltung.
 (5) Nähere Vorschriften über Antragsvoraussetzungen, Mindeststandards und Rahmenbedingungen eines Antrages sowie hinsichtlich der Erbringung von Leistungen des Fonds sind in Richtlinien des Fonds zu erlassen.
-Version since 2024-01-01 (BGBl. I Nr. 157/2023)
+Version since 2024-01-01 (BGBl. I Nr. 157/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257247)
 
 ## § 4 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Verwaltung und Organe des Fonds**
 § 4. (1) Organe des Fonds sind das Kuratorium und der Vorstand des Nationalfonds sowie der Beirat gemäß § 5.
 (2) Die Besorgung der administrativen Aufgaben des Fonds und die Vertretung des Fonds nach außen erfolgen gemäß den Grundsätzen des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995 in der jeweils geltenden Fassung.
 (3) Die Mittel des Fonds sind vom Nationalfonds im Rahmen eines eigenen Verrechnungskreises zu verwalten.
-Version since 2024-01-01 (BGBl. I Nr. 157/2023)
+Version since 2024-01-01 (BGBl. I Nr. 157/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257248)
 
 ## § 5 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Beirat**
@@ -45,18 +45,18 @@ Version since 2024-01-01 (BGBl. I Nr. 157/2023)
 (4) Im Rahmen der Beiratssitzungen, die zumindest halbjährlich stattzufinden haben, sind die Mitglieder des Beirates über die Fortschritte bei der Instandsetzung in Kenntnis zu setzen.
 (5) Der Beirat fällt seine Entscheidungen mehrheitlich. Bei Stimmengleichheit entscheidet die Stimme des oder der Vorsitzenden.
 (6) Nähere Regelungen betreffend die Führung der Geschäfte trifft der Beirat in einer Geschäftsordnung.
-Version since 2010-12-15
+Version since 2010-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123335)
 
 ## § 6 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Schlussbestimmungen**
 § 6. (1) Der Fonds wird mit Ende jenes Kalenderjahres, das auf seine 40. Dotierung folgt, abgewickelt.
 (2) Die zu diesem Zeitpunkt allenfalls verbleibenden Finanzmittel werden dem Nationalfonds für Projekte, die der wissenschaftlichen Erforschung des Nationalsozialismus und des Schicksales seiner Opfer dienen, an das nationalsozialistische Unrecht erinnern oder das Andenken der Opfer wahren, zugeleitet.
-Version since 2024-01-01 (BGBl. I Nr. 157/2023)
+Version since 2024-01-01 (BGBl. I Nr. 157/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257249)
 
 ## § 7 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Inkrafttreten**
 § 7. § 2 Abs. 1 erster Satz, § 3 Abs. 2 erster Satz, § 4 Abs. 1 und § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2023 treten mit 1. Jänner 2024 in Kraft.
-Version since 2023-12-23 (BGBl. I Nr. 157/2023)
+Version since 2023-12-23 (BGBl. I Nr. 157/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257250)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

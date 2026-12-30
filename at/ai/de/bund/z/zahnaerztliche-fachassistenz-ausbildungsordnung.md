@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 200/2009. [in force today (official)](ht
 (3) Lehrberechtigter im Sinne dieser Verordnung ist ein Angehöriger des zahnärztlichen Berufs oder Dentistenberufs.“
 (4) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf gemäß der in Abs. 1 genannten Bezeichnung anzuführen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 385/2023)
-Version since 2023-12-16 (BGBl. II Nr. 385/2023)
+Version since 2023-12-16 (BGBl. II Nr. 385/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257722)
 
 ## § 2 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Ausbildungsprofil**
@@ -26,7 +26,7 @@ Version since 2023-12-16 (BGBl. II Nr. 385/2023)
 - 6. Anwenden von Hygienemaßnahmen,
 - 7. Organisieren des täglichen Praxisablaufes und der Terminplanung,
 - 8. Durchführen von administrativen Aufgaben wie Patientenverwaltung, Schriftverkehr und Zahlungsverkehr.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107118)
 
 ## § 3 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Ausbildungsinhalte**
@@ -99,11 +99,11 @@ Version since 2009-07-01
 | 4.2.14 | Mitarbeit bei Kariesindizes und Kariesrisikobestimmungen |
 | 4.2.15 | – | Mitarbeit bei der Erstellung des Parodontalstatus |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist – unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben – auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107119)
 
 ## § 4 Zahnärztliche Fachassistenz-Ausbildungsordnung
 § 4. Dem Lehrling ist vom Lehrberechtigten im Laufe des 1. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung in Erster Hilfe zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt wird oder dort angeboten wird bzw. der Lehrling nicht eine bereits absolvierte Ausbildung in Erster Hilfe nachweisen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107120)
 
 ## § 5 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -113,7 +113,7 @@ Version since 2009-07-01
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Praxisorganisation, Abrechnungswesen und Behandlungsassistenz.
 (5) Der Vorsitzende der Prüfungskommission ist ein Angehöriger des zahnärztlichen Berufes.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107121)
 
 ## § 6 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -122,7 +122,7 @@ Version since 2010-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107122)
 
 ## § 7 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Kaufmännisches Rechnen**
@@ -133,7 +133,7 @@ Version since 2010-07-01
 (2) Das Verwenden von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 75 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107123)
 
 ## § 8 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Fachliche Grundlagen**
@@ -145,7 +145,7 @@ Version since 2010-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je sechs Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 75 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107124)
 
 ## § 9 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Fachkunde**
@@ -158,7 +158,7 @@ Version since 2010-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je sechs Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 75 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107125)
 
 ## § 10 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Praktische Prüfung**
@@ -174,7 +174,7 @@ Version since 2010-07-01
 (4) Der schriftliche Teil ist nach 120 Minuten zu beenden.
 (5) Der mündliche Teil ist vor der gesamten Prüfungskommission abzulegen und hat sich ausgehend von der schriftlichen Arbeit auf die praktische Auswertung von verschiedenen mit dieser Arbeit zusammenhängenden Fragen zu erstrecken. Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (6) Der mündliche Teil soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107126)
 
 ## § 11 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Abrechnungswesen**
@@ -187,7 +187,7 @@ Version since 2010-07-01
 (4) Der schriftliche Teil ist nach 120 Minuten zu beenden.
 (5) Der mündliche Teil ist vor der gesamten Prüfungskommission abzulegen und hat sich ausgehend von der schriftlichen Arbeit auf die praktische Auswertung von verschiedenen mit dieser Arbeit zusammenhängenden Fragen zu erstrecken. Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (6) Der mündliche Teil soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107127)
 
 ## § 12 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Behandlungsassistenz**
@@ -199,14 +199,14 @@ Version since 2010-07-01
 - 5. Arzneimittel, Diagnose- und Therapiegeräte.
 (2) Die Themenstellung hat unter Bedachtnahme auf das Leistungsangebot des Lehrbetriebs dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (3) Die Prüfung soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107128)
 
 ## § 13 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 13. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107129)
 
 ## § 14 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Verhältniszahlen**
@@ -218,14 +218,14 @@ Version since 2010-07-01
 - 5. elf fachlich einschlägig ausgebildete Personen........................................fünf Lehrlinge,
 - 6. für jeweils zehn weitere fachlich einschlägig ausgebildete Personen......je ein weiterer Lehrling.
 Als fachlich einschlägig ausgebildete Personen gelten neben dem Lehrberechtigten jene, die eine fachlich einschlägige Ausbildung im Lehrberuf Zahnärztliche Assistenz oder eine sonstige Berufsausbildung in der zahnärztlichen Assistenz absolviert haben.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40107130)
 
 ## § 15 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Schlussbestimmungen**
 § 15. (1) Die Bestimmungen der §§ 1 bis 4, 14 und 15 betreffend die Ausbildungsordnung für den Lehrberuf Zahnärztliche Fachassistenz treten mit 1. Juli 2009 in Kraft.
 (2) Die Bestimmungen der §§ 5 bis 13 betreffend die Lehrabschlussprüfung für den Lehrberuf Zahnärztliche Fachassistenz treten mit 1. Juli 2010 in Kraft.
 (3) Die §§ 1 und 15 in der Fassung der Verordnung BGBl. II Nr. 385/2023 treten mit dem der Kundmachung folgendem Tag in Kraft.
-Version since 2023-12-16 (BGBl. II Nr. 385/2023)
+Version since 2023-12-16 (BGBl. II Nr. 385/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257726)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

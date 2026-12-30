@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 316/2005. [in force today (official)](ht
 - 1. bei jenen Kommanden, bei denen zehn Ausbildungstage (ABT) durchgeführt werden, monatlich mit 14,61 Euro,
 - 2. bei jenen Kommanden, bei denen fünf Ausbildungstage und ein ABT-Seminar (fünf Tage) bei den Bildungszentren (Außenstellen) durchgeführt werden, monatlich mit 17,51 Euro.
 Ein allfälliger Anspruch auf Reisekostenvergütung bleibt unberührt.
-Version since 2005-10-01
+Version since 2005-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069414)
 
 ## § 2 Bemessung der Pauschalgebühr für Veranstaltungen – Wachkörper Bundespolizei
 § 2. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Bundesministers für Inneres über die Bemessung der Pauschalgebühr für Veranstaltungen zum Zwecke der eigenen Aus- und Fortbildung im Bereich der Bundesgendarmerie, BGBl. II Nr. 300/1998, außer Kraft.
-Version since 2005-10-01
+Version since 2005-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069416)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

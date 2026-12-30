@@ -4,6 +4,8 @@ short: "Arbeitskräfte (jugoslawische) - Beschäftigung in Österr. - Beendigung
 type: "kundmachungen"
 first_published: "BGBl. Nr. 121/1994"
 source_id: "10008898"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008898"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

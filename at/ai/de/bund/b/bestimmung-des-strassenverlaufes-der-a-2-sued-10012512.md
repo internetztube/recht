@@ -11,7 +11,7 @@ Die neu herzustellende Anschlußstelle liegt zwischen Plan-km 296,02 und Plan-km
 Die neu herzustellende Straßentrasse beginnt bei km 61,81 und bindet nach Einbindung der unter Punkt 1 verordneten Zu- und Abfahrtsrampen der Anschlußstelle Klagenfurt/Ost bei km 62,765 wieder in den Bestand ein.
 - 4. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrassen einschließlich der Anschlußstellen Völkermarkt/West, Dolina und Klagenfurt/Ost aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei den Gemeinden Völkermarkt, Grafenstein, Poggersdorf, Magdalensberg und Klagenfurt aufliegenden Planunterlagen im Maßstab 1 : 2 000 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1995-05-13
+Version since 1995-05-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156098)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

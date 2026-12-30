@@ -15,7 +15,7 @@ Voraussetzung ist, daß die Absicht anhand objektiver Umstände (§ 2 Abs. 1 und
 - 3. aus der Bewirtschaftung von Eigenheimen, Eigentumswohnungen und Mietwohngrundstücken mit qualifizierten Nutzungsrechten.
 Die Annahme von Liebhaberei kann in diesen Fällen nach Maßgabe des § 2 Abs. 4 ausgeschlossen sein. Das Vorliegen der Voraussetzungen der Z 1 und 2 ist für jede organisatorisch in sich geschlossene und mit einer gewissen Selbständigkeit ausgestattete Einheit gesondert zu beurteilen.
 (3) Liebhaberei liegt nicht vor, wenn eine Betätigung bei einer einzelnen Einheit im Sinn des Abs. 1 letzter Satz, die im wirtschaftlichen Zusammenhang mit weiteren Einheiten steht, aus Gründen der Gesamtrentabilität, der Marktpräsenz oder der wirtschaftlichen Verflechtung aufrechterhalten wird.
-Version since 2024-03-28 (BGBl. II Nr. 89/2024)
+Version since 2024-03-28 (BGBl. II Nr. 89/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261129)
 
 ## § 2 Liebhabereiverordnung
 § 2. (1) Fallen bei Betätigungen im Sinn des § 1 Abs. 1 Verluste an, so ist das Vorliegen der Absicht, einen Gesamtgewinn oder Gesamtüberschuß der Einnahmen über die Werbungskosten (§ 3) zu erzielen, insbesondere anhand folgender Umstände zu beurteilen:
@@ -28,19 +28,19 @@ Version since 2024-03-28 (BGBl. II Nr. 89/2024)
 (2) Innerhalb der ersten drei Kalenderjahre (Wirtschaftsjahre) ab Beginn einer Betätigung (zB Eröffnung eines Betriebes) im Sinn des § 1 Abs. 1, längstens jedoch innerhalb der ersten fünf Kalenderjahre (Wirtschaftsjahre) ab dem erstmaligen Anfallen von Aufwendungen (Ausgaben) für diese Betätigung liegen jedenfalls Einkünfte vor (Anlaufzeitraum). Dieser Zeitraum wird durch die Übertragung der Grundlagen der Betätigung auf Dritte nicht unterbrochen. Nach Ablauf dieses Zeitraumes ist unter Berücksichtigung der Verhältnisse auch innerhalb dieses Zeitraumes nach dem Gesamtbild der Verhältnisse zu beurteilen, ob weiterhin vom Vorliegen von Einkünften auszugehen ist. Ein Anlaufzeitraum im Sinn des ersten Satzes darf nicht angenommen werden, wenn nach den Umständen des Einzelfalls damit zu rechnen ist, daß die Betätigung vor dem Erzielen eines Gesamtgewinnes (Gesamtüberschusses) beendet wird.
 (3) Abs. 2 gilt nicht für Betätigungen im Zusammenhang mit der entgeltlichen Überlassung von Gebäuden. Das Vorliegen einer Absicht im Sinn des § 1 Abs. 1 ist in diesem Fall nach dem Verhältnis des Zeitraumes, innerhalb dessen ein Gesamtgewinn oder Gesamtüberschuß geplant ist, zu einem absehbaren Zeitraum zu beurteilen. Als absehbarer Zeitraum gilt ein Zeitraum von 30 Jahren ab Beginn der entgeltlichen Überlassung, höchstens 33 Jahren ab dem erstmaligen Anfallen von Aufwendungen (Ausgaben).
 (4) Bei Betätigungen gemäß § 1 Abs. 2 liegt Liebhaberei dann nicht vor, wenn die Art der Bewirtschaftung oder der Tätigkeit in einem absehbaren Zeitraum einen Gesamtgewinn oder Gesamtüberschuß der Einnahmen über die Werbungskosten (§ 3) erwarten läßt. Andernfalls ist das Vorliegen von Liebhaberei ab Beginn dieser Betätigung so lange anzunehmen, als die Art der Bewirtschaftung oder der Tätigkeit nicht im Sinn des vorstehenden Satzes geändert wird. Bei Betätigungen im Sinne des § 1 Abs. 2 Z 3 gilt als absehbarer Zeitraum ein Zeitraum von 25 Jahren ab Beginn der entgeltlichen Überlassung, höchstens 28 Jahren ab dem erstmaligen Anfallen von Aufwendungen (Ausgaben).
-Version since 2024-03-28 (BGBl. II Nr. 89/2024)
+Version since 2024-03-28 (BGBl. II Nr. 89/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261130)
 
 ## § 3 Liebhabereiverordnung
 § 3. (1) Unter Gesamtgewinn ist der Gesamtbetrag der Gewinne zuzüglich steuerfreier Einnahmen abzüglich des Gesamtbetrags der Verluste zu verstehen. Steuerfreie Einnahmen sind nur insoweit anzusetzen, als sie nicht zu einer Kürzung von Aufwendungen (Ausgaben) führen.
 (2) Unter Gesamtüberschuß ist der Gesamtbetrag der Überschüsse der Einnahmen über die Werbungskosten abzüglich des Gesamtbetrags der Verluste zu verstehen.
-Version since 2024-03-28 (BGBl. II Nr. 89/2024)
+Version since 2024-03-28 (BGBl. II Nr. 89/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261131)
 
 ## § 4 Liebhabereiverordnung
 § 4. (1) Die §§ 1 bis 3 sind auch bei Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit anzuwenden.
 (2) Es ist zuerst für die Personenvereinigung (Personengemeinschaft) zu prüfen, ob die gemeinschaftliche Betätigung als Liebhaberei im Sinn des § 1 zu beurteilen ist.
 (3) Zusätzlich ist gesondert zu prüfen, ob jeweils beim einzelnen Gesellschafter (Mitglied) Liebhaberei vorliegt. Dabei sind auch besondere Vergütungen (Einnahmen) und Aufwendungen (Ausgaben) der einzelnen Gesellschafter (Mitglieder) zu berücksichtigen.
 (4) Bei der Prüfung im Sinn des Abs. 3 ist weiters darauf Bedacht zu nehmen, ob nach den Umständen des Einzelfalls damit zu rechnen ist, daß der Gesellschafter (das Mitglied) vor dem Erzielen eines anteiligen Gesamtgewinnes (Gesamtüberschusses) aus der Personenvereinigung (Personengemeinschaft) ausscheidet. In diesem Fall ist auch für den Zeitraum gemäß § 2 Abs. 2 das Vorliegen von Liebhaberei zu prüfen.
-Version since 1993-01-16
+Version since 1993-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052124)
 
 ## § 5 Liebhabereiverordnung
 § 5. Die §§ 1 bis 4 sind nicht anzuwenden auf
@@ -48,19 +48,19 @@ Version since 1993-01-16
 - 2. juristische Personen des privaten Rechts, an denen unmittelbar oder mittelbar ausschließlich Körperschaften des öffentlichen Rechts beteiligt sind, soweit § 2 Abs. 4 dritter Satz KStG 1988 anzuwenden ist,
 - 3. Körperschaften, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 47 BAO dienen, und
 - 4. wirtschaftliche Geschäftsbetriebe im Sinn des § 31 BAO.
-Version since 2024-03-28 (BGBl. II Nr. 89/2024)
+Version since 2024-03-28 (BGBl. II Nr. 89/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261132)
 
 ## § 6 Liebhabereiverordnung
 **Abschnitt II**
 **Umsatzsteuer**
 § 6. Liebhaberei im umsatzsteuerlichen Sinn kann nur bei Betätigungen im Sinne des § 1 Abs. 2, nicht hingegen bei anderen Betätigungen vorliegen.
-Version since 1993-01-16
+Version since 1993-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052126)
 
 ## § 7 Liebhabereiverordnung
 **Abschnitt III**
 **Bundesabgabenordnung**
 § 7. Ergehen Bescheide gemäß § 200 Abs. 1 BAO vorläufig, weil zwar noch ungewiß, aber wahrscheinlich ist, daß Liebhaberei vorliegt, so berührt dies nicht die Verpflichtung zur Führung von Büchern und Aufzeichnungen.
-Version since 1993-01-16
+Version since 1993-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052127)
 
 ## § 8 Liebhabereiverordnung
 **Abschnitt IV**
@@ -70,7 +70,7 @@ Version since 1993-01-16
 (2) Die Verordnung vom 18. Mai 1990, BGBl. Nr. 322/1990, tritt mit 31. Dezember 1992 außer Kraft.
 (3) § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 sind auf entgeltliche Überlassungen anzuwenden, wenn der maßgebliche Zeitraum (absehbare Zeitraum, Kalkulationszeitraum, überschaubare Zeitraum) nicht vor dem 14. November 1997 begonnen hat. Bei Betätigungen im Sinne des § 1 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 358/1997, die bisher als Betätigungen im Sinne des § 1 Abs. 2 in der Fassung vor der Verordnung BGBl. II Nr. 358/1997 zu beurteilen waren, kann der Abgabepflichtige gegenüber jenem Finanzamt, das für die Erhebung der Abgaben vom Einkommen bzw. für die Feststellung der Einkünfte zuständig ist, bis 31. Dezember 1999 schriftlich erklären, daß § 1 Abs. 2 Z 1, 2 und 3 und § 2 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 358/1997 auf alle nicht endgültig rechtskräftig veranlagten Jahre anzuwenden ist.
 (Anm.: (4)) § 2 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 89/2024 ist auf entgeltliche Gebäudeüberlassungen im Sinne des § 2 Abs. 3 anzuwenden, bei denen der absehbare Zeitraum nach dem 31. Dezember 2023 beginnt. § 2 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 89/2024 ist auf Betätigungen im Sinne des § 1 Abs. 2 Z 3 anzuwenden, bei denen der absehbare Zeitraum nach dem 31. Dezember 2023 beginnt.
-Version since 2024-03-28 (BGBl. II Nr. 89/2024)
+Version since 2024-03-28 (BGBl. II Nr. 89/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261133)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

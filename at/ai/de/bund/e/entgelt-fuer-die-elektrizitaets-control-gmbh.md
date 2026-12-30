@@ -7,7 +7,7 @@ Federal act, first published BGBl. II Nr. 453/2001. [in force today (official)](
 - 1. für das Geschäftsjahr 2001 ein Entgelt in Höhe von insgesamt 92,5 Millionen Schilling (6,72 Millionen Euro) und
 - 2. für das Geschäftsjahr 2002 ein Entgelt in Höhe von insgesamt 8,86 Millionen Euro (121,9 Millionen Schilling)
 einzuheben.
-Version since 2002-08-24 (BGBl. I Nr. 148/2002)
+Version since 2002-08-24 (BGBl. I Nr. 148/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036031)
 
 ## § 2 Entgelt für die Elektrizitäts-Control GmbH
 § 2. Von dem in § 1 bestimmten Entgelt entfällt auf
@@ -20,11 +20,11 @@ Version since 2002-08-24 (BGBl. I Nr. 148/2002)
 - 3. die Vorarlberger Kraftwerke AG
   - a) für das Jahr 2001 der Betrag von 4,3 Millionen Schilling;
   - b) für das Jahr 2002 der Betrag von 0,412 Millionen Euro.
-Version since 2002-08-24 (BGBl. I Nr. 148/2002)
+Version since 2002-08-24 (BGBl. I Nr. 148/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036032)
 
 ## § 3 Entgelt für die Elektrizitäts-Control GmbH
 § 3. Die für das Jahr 2002 bestimmten Beträge sind vierteljährlich in gleichen Teilbeträgen einzuheben.
-Version since 2002-08-24 (BGBl. I Nr. 148/2002)
+Version since 2002-08-24 (BGBl. I Nr. 148/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036033)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

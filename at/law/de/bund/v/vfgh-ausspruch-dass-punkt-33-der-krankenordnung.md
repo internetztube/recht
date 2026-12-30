@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Punkt 33 der Krankenordnung der Versicherungsanstal
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 142/1999"
 source_id: "10001566"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001566"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

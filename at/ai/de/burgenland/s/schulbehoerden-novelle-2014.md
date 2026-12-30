@@ -33,7 +33,7 @@ würde.“
 „Bei Berufsschulen ist für die Ermittlung der Schülerinnen- und Schülerzahl die Gesamtzahl der in den beitragspflichtigen Gebietskörperschaften beschäftigten Lehrlingen und wohnhaften berufsschulpflichtigen Personen in Ausbildungsverhältnissen und Personen, die zum Besuch der Berufsschule berechtigt sind, maßgeblich, die im Kalenderjahr die Berufsschule besucht haben.“
 18. Dem § 58 wird folgender Abs. 9 angefügt:
 „(9) § 38 Abs. 9 und § 42 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. September 2013 in Kraft; § 5 Abs. 3, § 11 Abs. 5, § 13 Abs. 1, § 15 Abs. 4, § 17 Abs. 1, § 17b Abs. 4, § 17d Abs. 1, § 19 Abs. 7, § 23 Abs. 3, § 25 Abs. 1, § 38 Abs. 11 bis 14 und § 42 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft und gleichzeitig entfällt § 38 Abs. 14.“
-Version since 2014-07-18
+Version since 2014-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016274)
 
 ## Art. 2 SCHULBEHOERDEN-NOVELLE-2014
 **Artikel II**
@@ -84,7 +84,7 @@ Der Schulleiterin oder dem Schulleiter obliegt hinsichtlich der an der Schule al
 11. Im § 12 Abs. 2 lit. b wird das Wort „Bezirksschulinspektoren“ durch die Wortfolge „Pflichtschulinspektorinnen und Pflichtschulinspektoren für allgemein bildende Pflichtschulen“ ersetzt.
 12. Im § 17 erhält der mit LGBl. Nr. 79/2013 eingefügte Abs. 3 die Absatzbezeichnung „(4)“ und folgender Abs. 5 wird angefügt:
 „(5) § 1 Abs. 2, § 2 Abs. 2, § 3 lit. e und f, §§ 6, 6a, 7, 8 Abs. 1 und 2 sowie § 12 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft; gleichzeitig entfallen §§ 4, 5 und 8 Abs. 3.“
-Version since 2014-07-18
+Version since 2014-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016275)
 
 ## Art. 3 SCHULBEHOERDEN-NOVELLE-2014
 **Artikel III**
@@ -97,7 +97,7 @@ Das Burgenländische Landeslehrer-Dienstrechtsausführungsgesetz, LGBl. Nr. 45/2
 5. Nach § 2 wird folgender § 3 angefügt:
 **„§ 3**
 Die Promulgationsklausel, §§ 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft.“
-Version since 2014-07-18
+Version since 2014-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016276)
 
 ## Art. 4 SCHULBEHOERDEN-NOVELLE-2014
 **Artikel IV**
@@ -120,7 +120,7 @@ Das Burgenländische Schulaufsichtsgesetz, LGBl. Nr. 5/1964, in der Fassung des 
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem Tage seiner Kundmachung im Landesgesetzblatt in Kraft.
 (2) Die Promulgationsklausel, §§ 6, 7, 8, 9 Abs. 1, §§ 10 und 11 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 32/2014 treten mit 1. August 2014 in Kraft; gleichzeitig entfallen die Abschnittsbezeichnungen I, III und IV samt Abschnittsüberschriften und der Abschnitt II.“
-Version since 2014-07-18
+Version since 2014-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016277)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

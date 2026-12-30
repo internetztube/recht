@@ -4,6 +4,8 @@ short: "Bezeichnung, die Abkürzung der Bezeichnung und das Emblem der Europäis
 type: "kundmachungen"
 first_published: "BGBl. Nr. 96/1980"
 source_id: "10002480"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002480"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

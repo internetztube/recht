@@ -5,8 +5,8 @@ Federal act, first published BGBl. I Nr. 37/2007. [in force today (official)](ht
 Open the part you need:
 
 - [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/voeg/1.md): 1. Abschnitt · Entschädigungspflichtiger und berechtigte · 2. Abschnitt · Entschädigung bei Insolvenz oder Liquidation des Versicherungsunternehmens
-- [§ 6 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/voeg/2.md): Entschädigung bei nicht versicherungspflichtigen Fahrzeugen · Entschädigung wegen Einhaltung der Gurten- und Helmpflicht · Entschädigung für Auslandsunfälle (Entschädigungsstelle) · Entschädigung für Auslandsunfälle bei Insolvenz oder Liquidation des Versicher …
-- [§ 16a to Art. 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/voeg/3.md): Erstattung bei Insolvenz oder Liquidation des Versicherungsunternehmens · 6. Abschnitt · Vollziehung · In-Kraft-Treten · Artikel 1 · Artikel X
+- [§ 6 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/voeg/2.md): Entschädigung bei nicht versicherungspflichtigen Fahrzeugen · Entschädigung wegen Einhaltung der Gurten- und Helmpflicht · Entschädigung für Auslandsunfälle (Entschädigungsstelle) · Entschädigung für Auslandsunfälle bei Insolvenz oder Liquidation des Versicher …
+- [§ 16 to Art. 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/voeg/3.md): Erstattung bei Auslandsunfällen · Erstattung bei Insolvenz oder Liquidation des Versicherungsunternehmens · 6. Abschnitt · Vollziehung · In-Kraft-Treten · Artikel 1 · Artikel X
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

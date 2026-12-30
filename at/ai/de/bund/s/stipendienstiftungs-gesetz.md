@@ -7,44 +7,44 @@ Federal act, first published BGBl. I Nr. 146/2005. [in force today (official)](h
 § 1. (1) Mit diesem Bundesgesetz wird eine Stiftung errichtet, deren Ziel die Gewährung von Ausbildungsstipendien ist und die die Bezeichnung „Stipendienstiftung der Republik Österreich“ (in weiterer Folge „Stipendienstiftung“) trägt.
 (2) Die Stipendienstiftung ist eine Einrichtung der Republik Österreich, unterliegt österreichischem Recht, besitzt eigene Rechtspersönlichkeit und dient ausschließlich gemeinnützigen Zwecken. Sie ist berechtigt, alle Geschäfte zu schließen und alle Maßnahmen zu setzen, die der Erfüllung des Stiftungszwecks dienen. Sie hat ihren Sitz in Wien.
 (3) Die Stipendienstiftung gilt mit der Bestellung des ersten Stiftungsrats als errichtet.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071144)
 
 ## § 2 Stipendienstiftungs-Gesetz
 § 2. Aufgabe der Stipendienstiftung ist die Gewährung von Ausbildungsstipendien für alle Bereiche der Aus-, Fort- und Weiterbildung. Neben der fachlichen Ausbildung sollen die Stipendiaten auch eine entsprechende Information über Österreich erhalten und so als „Botschafter der Versöhnung“ in ihren Heimatländern wirken.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071145)
 
 ## § 3 Stipendienstiftungs-Gesetz
 § 3. Die Gewährung von Stipendien erfolgt an Nachkommen von Zwangsarbeitern und an Personen aus jenen Staaten, die besonders unter dem NS-Regime gelitten haben, insbesondere unter der Rekrutierung von Zwangsarbeitern.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071146)
 
 ## § 4 Stipendienstiftungs-Gesetz
 **II. Abschnitt: Mittel der Stipendienstiftung**
 § 4. (1) Zur Durchführung ihrer Aufgaben gemäß § 2 erhält die Stipendienstiftung vom Versöhnungsfonds als Stiftungskapital die entsprechenden Mittel mit Ende der Funktionsdauer des Versöhnungsfonds gemäß den Beschlüssen des Kuratoriums des Versöhnungsfonds. Das Stiftungskapital ist ertragbringend anzulegen.
 (2) Als Fördermittel sind die Erträge aus dem Stiftungskapital an die Begünstigten gemäß § 3 auszuschütten.
 (3) Die Stipendienstiftung kann auch sonstige Zuwendungen erhalten. Diese Mittel können neben den Erträgnissen des Stiftungskapitals an die Begünstigten ausgeschüttet werden.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071147)
 
 ## § 5 Stipendienstiftungs-Gesetz
 **III. Abschnitt: Organe der Stipendienstiftung**
 § 5. Die Organe der Stipendienstiftung sind der Stiftungsvorstand (§ 6) und der Stiftungsrat (§ 9).
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071148)
 
 ## § 6 Stipendienstiftungs-Gesetz
 § 6. (1) Der Stiftungsvorstand besteht aus 3 Mitgliedern.
 (2) Der Stiftungsvorstand wird durch die Bundesministerin für Bildung, Wissenschaft und Kultur nach Anhörung des Stiftungsrates bestellt. § 9 Abs. 2, Abs. 3 Z 2 und 3, Abs. 4 und Abs. 5 gelten sinngemäß.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071149)
 
 ## § 7 Stipendienstiftungs-Gesetz
 § 7. (1) Der Stiftungsvorstand hat die Stipendienstiftung zu verwalten, nach außen zu vertreten und für die Erfüllung des Stiftungszwecks im Sinne der Beschlüsse des Stiftungsrats gemäß § 11 zu sorgen. Der Stiftungsvorstand hat seine Aufgaben mit der Sorgfalt eines ordentlichen Geschäftsleiters zu erfüllen. Die Verwaltung der Stiftung ist nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen.
 (2) Der Stiftungsvorstand beschließt mit der Mehrheit seiner Mitglieder.
 (3) Der Stiftungsvorstand hat eine Geschäftsordnung zu erlassen, die vom Stiftungsrat zu genehmigen und in den Räumlichkeiten der Stiftung zur öffentlichen Einsicht aufzulegen ist.
 (4) Der Stiftungsvorstand hat dem Stiftungsrat einmal jährlich bis zum 30. Juni des Folgejahres über die dem Stiftungszweck entsprechende Mittelverwendung im abgelaufenen Geschäftsjahr schriftlich zu berichten.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071150)
 
 ## § 8 Stipendienstiftungs-Gesetz
 § 8. (1) Die Mitglieder des Stiftungsvorstands haben in der Weise zu zeichnen, dass sie dem Namen der Stiftung ihre Unterschrift beifügen.
 (2) Jeweils 2 Mitglieder des Stiftungsvorstandes sind gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Stiftung befugt. Ist eine Willenserklärung der Stiftung gegenüber abzugeben, so genügt die Abgabe gegenüber einem Mitglied des Stiftungsvorstands. Die Geschäftsordnung hat zu regeln, wer im Falle der Abwesenheit eines Stiftungsvorstands diesen vertritt.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071151)
 
 ## § 9 Stipendienstiftungs-Gesetz
 § 9. (1) Der Stiftungsrat besteht aus sechs Mitgliedern. Als Mitglieder für die Dauer von jeweils fünf Jahren sind zu bestellen:
@@ -64,7 +64,7 @@ Version since 2005-12-19
 - 2. nachträglich hervorkommt, dass eine Bestellungsvoraussetzung nicht gegeben war,
 - 3. dauernde Unfähigkeit zur Ausübung der Funktion eintritt, oder
 - 4. grobe Pflichtverletzung vorliegt.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071152)
 
 ## § 10 Stipendienstiftungs-Gesetz
 § 10. (1) Den Vorsitz im Stiftungsrat führt ein von der Bundesministerin für Bildung, Wissenschaft und Kultur bestelltes und von dieser mit der Vorsitzführung beauftragtes Mitglied des Stiftungsrats.
@@ -75,7 +75,7 @@ Version since 2005-12-19
 (6) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen und wenn kein Mitglied des Stiftungsrats widerspricht, zulässig. Abs. 5 gilt sinngemäß. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich fest zu halten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Stiftungsrats Bericht zu erstatten.
 (7) Über die Sitzungen des Stiftungsrats ist ein Protokoll zu führen, welches den Mitgliedern des Stiftungsrats sowie den in § 9 Abs. 1 genannten Personen zu übermitteln ist. Das Protokoll ist vom Vorsitzführenden zu unterzeichnen.
 (8) Der Stiftungsrat hat sich eine Geschäftsordnung zu geben.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071153)
 
 ## § 11 Stipendienstiftungs-Gesetz
 § 11. (1) Der Stiftungsrat hat
@@ -93,25 +93,25 @@ Version since 2005-12-19
 - 1. die Bestellung des Stiftungsprüfers gemäß § 16 Abs. 2,
 - 2. die Verwendung der Fördermittel gemäß § 3, und
 - 3. die Entlastung der Mitglieder des Stiftungsvorstands im Zusammenhang mit der Genehmigung des Jahresabschlusses gemäß § 16 Abs. 4.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071154)
 
 ## § 12 Stipendienstiftungs-Gesetz
 § 12. (1) Die Tätigkeit der Mitglieder des Stiftungsrates ist ehrenamtlich, die zur Ausübung der Funktion notwendigen Auslagen werden ersetzt.
 (2) Jedes Mitglied des Stiftungsrats und des Stiftungsvorstands haftet der Stipendienstiftung für den aus seiner schuldhaften Pflichtverletzung entstandenen Schaden.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071155)
 
 ## § 13 Stipendienstiftungs-Gesetz
 § 13. Das zur Verwaltung der Stipendienstiftung erforderliche Personal ist vom Bundesministerium für Bildung, Wissenschaft und Kultur zur Verfügung zu stellen. Die Verwaltungskosten sind aus den Erträgen der Stipendienstiftung zu decken.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071156)
 
 ## § 14 Stipendienstiftungs-Gesetz
 § 14. Die Mitglieder des Stiftungsvorstands und Stiftungsrats sowie alle sonst für die Stipendienstiftung tätigen Personen sind über alle ihnen ausschließlich aus ihrer Tätigkeit oder Funktion bekannt gewordenen vertraulichen Tatsachen zur Verschwiegenheit verpflichtet, soweit nicht auf Grund von Auskunftspflichten im Rahmen eines Bundesgesetzes über diese Tatsachen Auskunft zu erteilen ist. Diese Verschwiegenheitspflicht besteht auch nach dem Ausscheiden aus Organfunktionen sowie nach Beendigung der sonstigen Tätigkeit für die Stipendienstiftung weiter.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071157)
 
 ## § 15 Stipendienstiftungs-Gesetz
 **IV. Abschnitt: Berichtspflicht und Gebarungskontrolle**
 § 15. Der Stiftungsvorstand hat eine interne Revision einzurichten. Er kann sich dabei der internen Revision des Bundesministeriums für Bildung, Wissenschaft und Kultur bedienen.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071158)
 
 ## § 16 Stipendienstiftungs-Gesetz
 § 16. (1) Der Stiftungsvorstand hat für das vergangene Geschäftsjahr den Jahresabschluss in Form der Jahresbilanz und der Gewinn- und Verlustrechnung samt Anhang und einen Lagebericht unter Beachtung der Fristen gemäß Abs. 3 aufzustellen. Im Übrigen sind die Bestimmungen des dritten Buches des Handelsgesetzbuches, dRGBl. S 219/1897, auf den Jahresabschluss anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt ist. Im Lagebericht ist auch auf die Erfüllung des Stiftungszwecks einzugehen.
@@ -121,24 +121,24 @@ Version since 2005-12-19
 (5) Das Geschäftsjahr der Stipendienstiftung ist das Kalenderjahr. Das erste Geschäftsjahr der Stipendienstiftung beginnt mit der Errichtung der Stipendienstiftung und endet am 31. Dezember desselben Jahres.
 (6) Der Stiftungsvorstand hat den geprüften und vom Stiftungsrat genehmigten Jahresabschluss und den Lagebericht im Internet zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internetadresse der Stipendienstiftung im Amtsblatt zur Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss und der Lagebericht sind jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 (7) Der Vorsitzende des Stiftungsrates erstattet dem Hauptausschuss des Nationalrates über jedes Geschäftsjahr einen Bericht, der jedenfalls Jahresabschluss und Lagebericht gemäß Abs. 6 enthält.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071159)
 
 ## § 17 Stipendienstiftungs-Gesetz
 **V. Abschnitt: Schlussbestimmungen**
 § 17. Die Stipendienstiftung ist von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit. Dies gilt auch für Anbringen an die Stipendienstiftung. Im Übrigen gilt die Stipendienstiftung abgabenrechtlich als öffentliche Stiftung.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071160)
 
 ## § 18 Stipendienstiftungs-Gesetz
 § 18. Die Stipendienstiftung kann nur durch Bundesgesetz aufgelöst werden.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071161)
 
 ## § 19 Stipendienstiftungs-Gesetz
 § 19. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071162)
 
 ## § 20 Stipendienstiftungs-Gesetz
 § 20. Dieses Bundesgesetz tritt mit Kundmachung in Kraft. Die operative Tätigkeit der Stipendienstiftung beginnt mit Überweisung der Mittel gemäß § 4 Abs.1.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071163)
 
 ## § 21 Stipendienstiftungs-Gesetz
 § 21. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -148,7 +148,7 @@ Version since 2005-12-19
 - 4. hinsichtlich der Bestimmung des § 9 Abs.1 Z 3 der Bundesminister für Verkehr, Innovation und Technologie,
 - 5. hinsichtlich der Bestimmung des § 9 Abs.1 Z 4 die Bundesministerin für Soziale Sicherheit, Generationen und Konsumentenschutz, und
 - 6. hinsichtlich der Bestimmung des § 17 der Bundesminister für Finanzen.
-Version since 2005-12-19
+Version since 2005-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071164)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

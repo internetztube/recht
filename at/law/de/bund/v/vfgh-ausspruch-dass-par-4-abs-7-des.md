@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes v
 type: "kundmachungen"
 first_published: "BGBl. Nr. 374/1996"
 source_id: "10001452"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001452"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

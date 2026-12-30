@@ -4,6 +4,8 @@ short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionisten und Pe
 type: "verordnungen"
 first_published: "BGBl. II Nr. 332/2010"
 source_id: "20006964"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006964"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

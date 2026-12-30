@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 259/2010. [in force today (official)](ht
 ## § 1 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Grundsatz der Arzneimittelanwendung**
 § 1. Die Einbindung des Tierhalters bei der Anwendung von Tierarzneimitteln (Veterinär-Arzneispezialitäten) darf durch den Tierarzt nur nach den §§ 15 Abs. 3, 27 und 28 des Tierärztegesetzes, BGBl. I Nr. 171/2021,, im unbedingt notwendigen Ausmaß und entsprechend den Vorgaben dieser Verordnung erfolgen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268030)
 
 ## § 2 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Freigabe von Veterinär-Arzneispezialitäten zur Abgabe an Tierhalter**
@@ -18,7 +18,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 (2) Die Freigabe der Veterinär-Arzneispezialitäten erfolgt durch Kundmachung in den Amtlichen Veterinärnachrichten (AVN) und ist mit dem ersten Tag des Folgemonats wirksam.
 (3) Die Freigabe wird widerrufen, wenn eine der in Abs. 1 angeführten Voraussetzungen nicht oder nicht mehr gegeben ist. Der Widerruf erfolgt durch Kundmachung in den AVN und ist mit dem ersten Tag des Folgemonats wirksam.
 (4) Ausgenommen vom Erfordernis der Freigabe nach Abs. 1 sind homöopathische Arzneispezialitäten.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121276)
 
 ## § 3 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Abgabe von Veterinär-Arzneispezialitäten an Tierhalter**
@@ -28,12 +28,12 @@ Version since 2010-09-01
 (2) Ebenso dürfen vom Tierarzt homöopathische Veterinärarzneispezialitäten oder homöopathische Arzneispezialitäten, die zur oralen oder äußerlichen Verabreichung bestimmt sind, dem Tierhalter überlassen werden.
 (3) Der Tierarzt darf den Tierhaltern, die keinem gemäß der Tiergesundheitsdienst-Verordnung 2009 (TGD-VO 2009), BGBl. II Nr. 434, anerkannten Tiergesundheitsdienst (TGD) angehören, die in Abs. 1 und 2 genannten Arzneimittel nur in einer für den Therapieerfolg der jeweiligen Behandlung erforderlichen Menge, maximal jedoch den Monatsbedarf, abgeben. Bei äußerlich anzuwendenden Präparaten zur Parasitenbekämpfung kann die Abgabemenge für die Dauer eines Behandlungszyklus festgelegt werden, auch wenn der Monatsbedarf überschritten wird.
 (4) Der Tierarzt hat den Tierhalter über die erforderlichen Lagerbedingungen der abgegebenen Veterinär-Arzneispezialitäten zu informieren.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268031)
 
 ## § 4 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Zwischenprodukte**
 § 4. Zwischenprodukte dürfen nur dann an Tierhalterinnen bzw. Tierhalter abgegeben werden, wenn die Bestimmungen der §§ 72 bis 76 TAMG erfüllt sind.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268032)
 
 ## § 5 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Abgabe von Veterinär-Arzneispezialitäten im Tiergesundheitsdienst**
@@ -50,7 +50,7 @@ Eine Abgabe von mit „TGD-AB“ gekennzeichneten Veterinär-Arzneispezialitäte
 (3) Zusätzlich zu den Erfordernissen nach Abs. 1 und 2 dürfen die dort genannten Veterinär-Arzneispezialitäten nur dann dem TGD-Arzneimittelanwender überlassen werden, wenn der TGD-Arzneimittelanwender die Ausbildungserfordernisse nach § 10 und Anhang 4 der TGD-VO 2009 erfüllt.
 (4) Injektoren zum Trockenstellen für Kühe dürfen vom Tierarzt an den TGD-Arzneimittelanwender abgegeben werden. Dies gilt auch für Injektoren zum Trockenstellen, die gemäß Fachinformation nur zur einmaligen Anwendung vorgesehen sind. Ebenso dürfen vom Tierarzt homöopathische Arzneispezialitäten dem TGD-Arzneimittelanwender überlassen werden.
 (5) Der Tierarzt hat sich von den Möglichkeiten der ordnungsgemäßen Lagerung der abgegebenen Veterinär-Arzneispezialitäten zu überzeugen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268033)
 
 ## § 5a Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Tierarzneimittel zur immunologischen Kastration**
@@ -59,7 +59,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 2. die Abgabe erfolgt nur an einen Tierhalter mit entsprechendem Sachkundenachweis.
 (2) Die Freigabe wird widerrufen, wenn eine der in § 2 Abs. 1 Z 2 bis 5 angeführten Voraussetzungen nicht oder nicht mehr gegeben ist. Der Widerruf erfolgt durch Kundmachung in den AVN und ist mit dem ersten Tag des Folgemonats wirksam.
 (3) Werden vom Betreuungstierarzt Tierarzneimittel zur immunologischen Kastration abgegeben, darf dies jeweils nur in einer Menge geschehen, die zur einmaligen Behandlung der betreffenden Tiere gemäß Fachinformation erforderlich ist.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268034)
 
 ## § 6 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Tierimpfstoffe**
@@ -67,7 +67,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 (2) Die Freigabe für Tierimpfstoffe erfolgt durch Kundmachung in den AVN und ist mit dem ersten Tag des Folgemonats wirksam.
 (3) Die Freigabe wird widerrufen, wenn eine der in § 2 Abs. 1 Z 2 bis 5 angeführten Voraussetzungen nicht oder nicht mehr gegeben ist. Der Widerruf erfolgt durch Kundmachung in den AVN und ist mit dem ersten Tag des Folgemonats wirksam.
 (4) Werden Tierimpfstoffe vom behandelnden Tierarzt zur Anwendung abgegeben, darf dies nur in einer Menge geschehen, die zur Immunisierung der betreffenden Tiere gemäß Fachinformation erforderlich ist, maximal jedoch den Monatsbedarf.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268035)
 
 ## § 7 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Abgabe von Veterinär-Arzneispezialitäten bei Vorliegen eines Therapienotstandes**
@@ -83,22 +83,22 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 3. Die Wartezeit ist vom abgebenden Tierarzt gemäß § 60 TAMG festzulegen.
 - 4. Das Datum des Bezugs ist aufzuzeichnen und Nachweise des Bezugs (Kopie der Rechnung, Lieferschein etc.) sind mindestens sieben Jahre lang aufzubewahren.
 - 5. Wenn die Gebrauchsinformation nicht in deutscher Sprache vorliegt, so ist dem Tierhalter eine entsprechende deutschsprachige Gebrauchsinformation in schriftlicher Form zu übergeben.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268036)
 
 ## § 8 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Personenbezogene Bezeichnungen**
 § 8. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121282)
 
 ## § 9 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Verweisungen**
 § 9. Soweit in dieser Verordnung auf andere Bundesgesetze oder –verordnungen oder auf Bestimmungen in Vorschriften der Europäischen Union (EU) verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121283)
 
 ## § 10 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Übergangsbestimmungen**
 § 10. Veterinär-Arzneispezialitäten, die nach der Veterinär-Arzneispezialitäten-Anwendungsverordnung, BGBl. II Nr. 266/2006, an den Tierhalter abgegeben wurden, dürfen auch dann, wenn ihre Abgabe nach dieser Verordnung nicht mehr zulässig ist, noch bis zum Ablauf des 30. September 2010, Veterinär-Arzneimittelspezialitäten zur Parasitenbekämpfung bis zum Ablauf der Behandlungsperiode, angewendet werden.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121284)
 
 ## § 11 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **In-Kraft-Treten**
@@ -106,7 +106,7 @@ Version since 2010-09-01
 (2) Mit dem Ablauf des 31. August 2010 tritt die Veterinär-Arzneispezialitäten-Anwendungsverordnung, BGBl. II Nr. 266/2006, außer Kraft.
 (3) § 5a in der Fassung des BGBl. II Nr. 137/2017 tritt mit 1.Juli 2017 in Kraft.
 (4) § 1, § 3 Abs. 1 und 2, § 4 samt Überschrift, § 5 Abs. 1, § 5a Abs. 1, § 6 Abs. 1, § 7 Abs. 1 und 2 in der Fassung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268037)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

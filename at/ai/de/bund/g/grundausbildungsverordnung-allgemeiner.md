@@ -11,19 +11,19 @@ Ordinance, first published BGBl. II Nr. 115/2024. [in force today (official)](ht
 - 4. die Verwendungsgruppen A3 und A4 / Entlohnungsgruppen v3 und v4 sowie für die RIVITGruppen 7 und 8 (Anlage 4);
 - 5. die Verwendung gemäß § 12b Abs. 1 Grenzkontrollgesetz (Anlage 5);
 - 6. den polizeiärztlichen Dienst (Anlage 6).
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266334)
 
 ## § 2 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Ausbildungsziel**
 § 2. Ausbildungsziel ist der Erwerb von Grund- und Übersichtskenntnissen sowie fachlicher, sozialer und methodischer Fähigkeiten und Kenntnisse über die Besonderheiten des Dienstes im Innenressort, um den Anforderungen des jeweiligen Aufgabenbereichs professionell und verantwortungsvoll nachzukommen. Der Lehrstoff ist entsprechend dem neuesten Stand der Wissenschaft, den dienstlichen Erfordernissen sowie den aktuellen pädagogisch-didaktischen Grundsätzen zu vermitteln.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261910)
 
 ## § 3 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Bereitstellung und Leitung**
 § 3. (1) Die Sicherheitsakademie (SIAK) hat für die in § 1 Z 1 bis 6 angeführten Grundausbildungen nach Maßgabe des dienstlichen Bedarfs Grundausbildungslehrgänge bereitzustellen. Die Leitung der Grundausbildungslehrgänge obliegt der SIAK.
 (2) Der Direktor der SIAK hat für jeden Grundausbildungslehrgang eine Lehrgangsleitung mit der unmittelbaren organisatorischen Durchführung sowie der dafür erforderlichen Wahrnehmung der Dienst- und Fachaufsicht zu betrauen.
 (3) Die SIAK hat qualifizierte Lehrkräfte gemäß § 4 Sicherheitsakademie-Bildungsverordnung (SIAK-BV), BGBl. II Nr. 451/2015, in der jeweils geltenden Fassung, heranzuziehen. Die Qualifikation umfasst neben fachlichen und pädagogisch-didaktischen Kompetenzen auch entsprechende digitale Kompetenzen, um bei Bedarf teilnehmerinnen- und teilnehmergerechtes Distance-Learning durchführen zu können. Die Koordinierung der Lehrkräfte und die notwendige inhaltliche Abstimmung sind von der Lehrgangsleitung sicherzustellen.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266335)
 
 ## § 4 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Aufbau, Form und Inhalte**
@@ -31,18 +31,18 @@ Version since 2024-12-01 (BGBl. II Nr. 319/2024)
 (2) Die Lehrgänge setzen sich aus Ausbildungsmodulen zusammen. Struktur, Dauer sowie Lehr- und Lernziele der Ausbildungsmodule sind von der SIAK in einem Ausbildungsplan festzulegen. Eine Unterrichtseinheit wird mit der Dauer von 50 Minuten festgelegt.
 (3) Die einzelnen Ausbildungsmodule sind nach den Kalkülen „bestanden“ oder „nicht bestanden“ zu beurteilen oder als „teilgenommen“, „nicht teilgenommen“ oder „angerechnet“ zu werten.
 (4) Soweit zweckmäßig können Teile eines Grundausbildungslehrgangs auch mittels IT-unterstütztem Lehren und Lernen (wie insbesondere in Blended-Learning-Formaten und e-Modulen), als Ausbildung am Arbeitsplatz ebenso wie mittels Hausarbeiten gestaltet werden. Eine Ausbildung am Arbeitsplatz dient der Einführung in die Aufgaben der vorgesehenen Verwendung.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266336)
 
 ## § 5 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Zuweisung**
 § 5. (1) Die Zuweisung zu einem Grundausbildungslehrgang erfolgt durch die zuständige Dienstbehörde nach Maßgabe der im BDG 1979 sowie im VBG 1948 vorgesehenen Voraussetzungen.
 (2) Die SIAK kann bei Vorliegen der Voraussetzungen des § 11 Abs. 2 letzter Satz des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022, auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gegen Kostenersatz (§ 6 Abs. 3 SIAK-BV) zulassen.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261913)
 
 ## § 6 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Widerruf der Zuweisung**
 § 6. Die Zuweisung eines Bediensteten zu einem Grundausbildungslehrgang ist über Anregung der Lehrgangsleitung von der zuständigen Dienstbehörde zu widerrufen, wenn aufgrund bestimmter Tatsachen, insbesondere aufgrund seiner im Grundausbildungslehrgang gezeigten Leistungen oder Verhaltensweisen, angenommen werden kann, dass er das Ausbildungsziel nicht erreichen wird.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261914)
 
 ## § 7 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Dienstprüfung**
@@ -51,33 +51,33 @@ Version since 2024-05-08
 (3) Der Bedienstete hat in jedem Ausbildungsmodul grundsätzlich mindestens 75 % der von der SIAK gemäß § 4 Abs. 2 erster Satz festgelegten Dauer anwesend zu sein, andernfalls ist das betreffende Ausbildungsmodul zu wiederholen. Bei Vorliegen besonders berücksichtigungswürdiger Gründe können von der SIAK Ausnahmen gewährt werden.
 (4) Die Dienstprüfung kann mit dem Kalkül „mit Auszeichnung bestanden“, „bestanden“ und „nicht bestanden“ abgelegt werden.
 (5) Eine nicht bestandene Dienstprüfung kann zweimal wiederholt werden. Für die Wiederholungen ist von der Lehrgangsleitung eine angemessene, sechs Monate nicht übersteigende, Reprobationsfrist festzulegen.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266337)
 
 ## § 8 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Prüfungskommission**
 § 8. (1) Der Bundesminister für Inneres hat auf Vorschlag des Direktors der SIAK für die Durchführung von Dienstprüfungen (§ 7) eine Prüfungskommission für die Dauer von fünf Jahren zu bestellen. Vorsitzender der Prüfungskommission ist der Direktor der SIAK, im Falle seiner Verhinderung der Leiter des Zentrums für Grundausbildung. Die nachträgliche Bestellung zusätzlicher Mitglieder ist zulässig.
 (2) Die Zugehörigkeit zur Prüfungskommission endet mit dem Ausscheiden aus dem aktiven Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, während einer Karenzierung sowie bei einer Außerdienststellung.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261916)
 
 ## § 9 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Prüfungssenate**
 § 9. Prüfungssenate bestehen aus drei Mitgliedern der Prüfungskommission. Der Direktor der SIAK, im Falle seiner Verhinderung der Leiter des Zentrums für Grundausbildung, bestimmt den Vorsitz des Prüfungssenats und die beiden weiteren Mitglieder. Mindestens ein Mitglied des Prüfungssenats hat eine weibliche Bedienstete zu sein.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261917)
 
 ## § 10 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Zeugnis**
 § 10. Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Wurde der Grundausbildungslehrgang mit dem Kalkül „mit Auszeichnung bestanden“ (§ 7 Abs. 4) abgeschlossen, ist dieser Umstand im Zeugnis zu vermerken.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266338)
 
 ## § 11 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anrechnungsbestimmungen**
 § 11. (1) Auf Antrag der oder des Bediensteten können nach den Grundsätzen des § 30 BDG 1979 auch anderweitige Ausbildungen, sonstige Qualifizierungsmaßnahmen, Berufserfahrung oder selbständige Arbeiten nach Anhörung der SIAK angerechnet werden. Anrechenbar sind grundsätzlich nur solche Leistungen, die innerhalb von zehn Jahren vor Beginn des betreffenden Grundausbildungslehrgangs abgeschlossen wurden.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261919)
 
 ## § 12 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Sprachliche Gleichbehandlung**
 § 12. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261920)
 
 ## § 13 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Schluss- und Übergangsbestimmungen**
@@ -86,31 +86,31 @@ Version since 2024-05-08
 (3) Vor dem Inkrafttreten dieser Verordnung begonnene Grundausbildungslehrgänge können nach den Bestimmungen dieser Verordnung durchgeführt und abgeschlossen werden, wenn deren Anwendung zur Erreichung des Ausbildungsziels für zweckmäßig erachtet wird. Ansonsten sind diese Grundausbildungslehrgänge nach den Vorschriften weiterzuführen und zu beenden, die bei Beginn des Grundausbildungslehrgangs in Kraft waren.
 (4) Die im Zeitpunkt des Inkrafttretens dieser Verordnung bestellte Prüfungskommission ist bis zur Bestellung der neuen Prüfungskommission bestellt.
 (5) § 1 Z 4, 5 und 6, § 3 Abs. 1, § 4 Abs. 1, § 7 Abs. 1, § 10 und § 13 Abs. 1 sowie die Anlagen 5 und 6 in der Fassung BGBl. II Nr. 319/2024 treten mit 1. Dezember 2024 in Kraft. Die Abs. 2 bis 4 kommen auch auf die Änderungen durch die Verordnung BGBl. II Nr. 319/2024 zur Anwendung.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266347)
 
 ## Anl. 1 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 1**
 **Grundausbildung für die rechtswissenschaftliche Verwendungsgruppe A1/Entlohnungsgruppe v1**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261922)
 
 ## Anl. 2 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 2**
 **Grundausbildung für die sonstige wissenschaftliche Verwendungsgruppe A1/Entlohnungsgruppe v1 sowie für die RIVIT-Gruppen 1, 2 und 3**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261923)
 
 ## Anl. 3 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 3**
 **Grundausbildung für die Verwendungsgruppe A2/Entlohnungsgruppe v2 sowie für die RIVIT-Gruppen 4, 5 und 6**
 (Anm.: Anlage 3 als PDF dokumentiert)
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261924)
 
 ## Anl. 4 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 4**
 **Grundausbildung für die Verwendungsgruppen A3 und A4/Entlohnungsgruppen v3 und v4 sowie für die RIVIT-Gruppen 7 und 8**
 (Anm.: Anlage 4 als PDF dokumentiert)
-Version since 2024-05-08
+Version since 2024-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261925)
 
 ## Anl. 5 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 5**
@@ -124,7 +124,7 @@ Die Basisausbildung hat einen Mindestumfang von 640 Unterrichtseinheiten (§ 4 A
 Das Berufspraktikum hat einen Mindestumfang von 160 Unterrichtseinheiten. Dabei werden die Auszubildenden kontinuierlich von erfahrenen Kollegen in den Dienstbetrieb eingeführt und vorrangig auf die Wahrnehmung von Agenden an der Grenzkontrolllinie 1 vorbereitet.
 **Dienstprüfung**
 Die Dienstprüfung besteht aus einer mündlichen Gesamtprüfung, im Zuge derer grenzpolizeilich relevante Sachverhalte praxisorientiert, themenübergreifend und kompetenzorientiert behandelt werden sollen.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266340)
 
 ## Anl. 6 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anlage 6**
@@ -132,7 +132,7 @@ Version since 2024-12-01 (BGBl. II Nr. 319/2024)
 Die Grundausbildung hat einen Mindestumfang von 85 Unterrichtseinheiten (§ 4 Abs. 2) und umfasst die Inhalte Behördenorganisation, Polizeiärztliche Tätigkeiten, Verwaltungsrecht, Dienstrecht, Strafrecht und Strafprozessrecht, Verkehrsrecht, Menschenrechte und Grundfreiheiten, Datenschutz sowie Sicherheitspolizeiliche Handlungs- und Einsatzlehre.
 **Dienstprüfung**
 Die Dienstprüfung besteht aus einer schriftlichen Gesamtprüfung, im Zuge derer für die polizeiärztliche Dienstverrichtung relevante Sachverhalte praxisorientiert, themenübergreifend und kompetenzorientiert behandelt werden sollen.
-Version since 2024-12-01 (BGBl. II Nr. 319/2024)
+Version since 2024-12-01 (BGBl. II Nr. 319/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

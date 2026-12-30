@@ -209,7 +209,7 @@ von „31 Euro“ auf „33 Euro“,
 jeweils von „55 Euro“ auf „58 Euro“,
 von „4,92 Euro“ auf „5,20 Euro“ und
 von „62 Euro“ auf „66 Euro“.
-Version since 2026-08-01
+Version since 2026-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280398)
 NOTE: in force only until 2026-12-31
 NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280400)
 
@@ -217,7 +217,7 @@ NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokum
 **Artikel II**
 (1) Diese Verordnung tritt mit Ausnahme des in Abs. 2 angeführten Gebührenbetrags mit 1. August 2026 in Kraft. Sie ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich derer der Anspruch auf die Gebühr nach dem 31. Juli 2026 begründet wird.
 (2) Z 18 lit. b tritt mit 1. Jänner 2027 in Kraft und ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2026 begründet wird.
-Version since 2026-08-01
+Version since 2026-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280399)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

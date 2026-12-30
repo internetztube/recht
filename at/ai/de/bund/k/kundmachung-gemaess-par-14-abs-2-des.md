@@ -19,7 +19,7 @@ Entsprechend der durch § 14 Abs. 2 des Bundesgesetzes über die Finanzierung po
 Die Änderung der Beträge wird mit 1. April 2018 wirksam.
 ____________________
 (Anm.: siehe dazu aber § 14 Parteiengesetz 2012, BGBl. I Nr. 56/2012 idF BGBl. I Nr. 25/2018)
-Version since 2018-03-30
+Version since 2018-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200816)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

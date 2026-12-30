@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 355/2004. [in force today (official)](ht
 - 5. Kondome,
 - 6. Blutdruckmessgeräte,
 - 7. Probenbehältnisse inklusive zugehöriger Produkte zur Probenentnahme für die Bestimmung von SARS-CoV-2 mittels Mundspül- bzw. Gurgellösungen oder anderer Materialien zur Speichelprobengewinnung, die dazu bestimmt sind, vom Laien zur Entnahme von Proben verwendet und anschließend von Dritten untersucht zu werden.
-Version since 2021-10-31 (BGBl. II Nr. 453/2021)
+Version since 2021-10-31 (BGBl. II Nr. 453/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238703)
 
 ## § 2 Freie Medizinprodukteverordnung
 § 2. (1) Der Handel mit den im Folgenden aufgezählten Medizinprodukten zur Eigenanwendung darf auch von Drogisten unbeschadet deren Rechte gemäß § 104 GewO, sowie unbeschadet der Rechte sonstiger gesetzlich zum Verkauf von Medizinprodukten Berechtigter ausgeübt werden:
@@ -30,11 +30,11 @@ Version since 2021-10-31 (BGBl. II Nr. 453/2021)
 - 6. Kanülen, Lancetten, Spritzen,
 - 7. Magnetfeldtherapiegeräte zur Eigenanwendung.
 (2) Drogisten haben die unter Abs. 1 Z 4 bis Z 7 genannten Produkte derart zu verwahren, dass eine Abgabe ausschließlich im Rahmen eines Beratungsgespräches mit einer Person, die die persönliche und fachliche Eignung besitzt, erfolgen kann.
-Version since 2004-09-11
+Version since 2004-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055650)
 
 ## § 3 Freie Medizinprodukteverordnung
 § 3. Der Titel und § 1 Z 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 453/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2021-10-31 (BGBl. II Nr. 453/2021)
+Version since 2021-10-31 (BGBl. II Nr. 453/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238705)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

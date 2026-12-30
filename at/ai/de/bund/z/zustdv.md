@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 233/2005. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung trifft Regelungen über die für die ordnungsgemäße Erbringung der Zustellleistung erforderliche technische und organisatorische Leistungsfähigkeit sowie die rechtliche, insbesondere datenschutzrechtliche Verlässlichkeit der Zustelldienste (§ 30 Abs. 1 des Zustellgesetzes – ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018).
 (2) Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219509)
 
 ## § 2 ZustDV
 **Antrag auf Zulassung**
 § 2. Der Antrag auf Zulassung als elektronischer Zustelldienst ist beim Bundesministerium für Digitalisierung und Wirtschaftsstandort einzubringen. Er hat die Angaben und Unterlagen nach § 3 und die allgemeinen Geschäftsbedingungen des Antragstellers zu enthalten.
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219510)
 
 ## § 3 ZustDV
 **Zulassungsvoraussetzungen**
@@ -41,24 +41,24 @@ verurteilt worden ist und die Verurteilung weder getilgt ist noch der Beschränk
   - b) im Rahmen des Insolvenzverfahrens das Gericht den Zahlungsplan des Schuldners bestätigt hat und der Zahlungsplan erfüllt worden ist oder nach Durchführung eines Abschöpfungsverfahrens die Restschuldbefreiung erteilt wurde und unwiderrufen geblieben ist.
 Einer Verurteilung im Sinne der Z 2 lit. c bis e ist eine Verurteilung durch ein ausländisches Gericht gleichzuhalten, der eine auch nach § 63 DSG, §§ 126a bis 126c StGB oder § 10 ZuKG strafbare Tat zu Grunde liegt. Eine Verurteilung durch ein ausländisches Gericht ist nur dann gemäß Z 2 zu berücksichtigen, wenn sie bei Anwendung des Strafregistergesetzes 1968 und des Tilgungsgesetzes 1972 weder getilgt wäre noch der Beschränkung der Auskunft aus dem Strafregister unterläge und wenn die in § 2 Abs. 3 des Strafregistergesetzes 1968 angeführten Voraussetzungen erfüllt sind.
 (3) Ist der Antragsteller eine juristische Person oder eine eingetragene Personengesellschaft, gelten Abs. 1 Z 11 und Abs. 2 sinngemäß für die zur Vertretung nach außen berufenen Personen.
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219511)
 
 ## § 4 ZustDV
 **Veröffentlichungen im Internet**
 § 4. Die Bundesministerin für Digitalisierung und Wirtschaftsstandort hat im Internet die in der Anlage zu dieser Verordnung genannten technischen Spezifikationen gemäß § 3 Abs. 1 Z 7 zu veröffentlichen.
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219512)
 
 ## § 5 ZustDV
 **Hinweis auf die Notifikation**
 § 5. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, der Kommission der Europäischen Gemeinschaften notifiziert (Notifikationsnummer 2004/552/A).
 (2) Die Verordnung BGBl. II Nr. 354/2008 wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG in der Fassung der Richtlinie 98/48/EG der Kommission der Europäischen Gemeinschaften notifiziert (Notifikationsnummer 2008/183/A).
 (3) Die Verordnung BGBl. II Nr. 375/2019 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2019/368/A).
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219513)
 
 ## § 6 ZustDV
 **Inkrafttreten**
 § 6. § 1 Abs. 1, § 3 Abs. 1 Z 1, 2, 3, 6, 8, 10 und 11, § 3 Abs. 2 und 3, § 4 und § 5 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 354/2008 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
-Version since 2008-10-04 (BGBl. II Nr. 354/2008)
+Version since 2008-10-04 (BGBl. II Nr. 354/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101853)
 
 ## Anl. 1 ZustDV
 **Anlage**
@@ -66,7 +66,7 @@ Technische Spezifikationen gemäß § 3 Abs. 1 Z 7 sind
 - 1. die Spezifikationen der elektronischen Zustellung für die gemäß § 29 Abs. 1 ZustG nach dem jeweiligen Stand der Technik zu erbringenden Leistungen eines Zustelldienstes,
 (Anm.: Z 2 aufgehoben durch Z 14, BGBl. II Nr. 375/2019)
 - 3. dem jeweiligen Stand der Technik entsprechende Algorithmen, Schlüssellängen und Parameter für serverseitig authentifizierte Verbindungen mit starker Verschlüsselung.
-Version since 2019-12-04 (BGBl. II Nr. 375/2019)
+Version since 2019-12-04 (BGBl. II Nr. 375/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219514)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

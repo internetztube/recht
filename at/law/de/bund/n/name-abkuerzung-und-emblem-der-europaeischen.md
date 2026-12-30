@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem der Europäischen Behörde für Lebensmittel
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 67/2009"
 source_id: "20006228"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006228"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

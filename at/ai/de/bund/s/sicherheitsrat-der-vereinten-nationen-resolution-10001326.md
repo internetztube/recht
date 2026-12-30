@@ -50,7 +50,7 @@ steht;
 17. BESCHLIESST, mit der Angelegenheit befaßt zu bleiben.
 ______________________
 *) Kundgemacht in BGBl. Nr. 221/1992
-Version since 1994-01-06
+Version since 1994-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014892)
 
 ## Anl. 1 Sicherheitsrat der Vereinten Nationen - Resolution 883 (1993)
 **Anlage**
@@ -75,7 +75,7 @@ Verzeichnis der Gegenstände, auf die in Ziffer 5 dieser Resolution Bezug genomm
 Platinhaltige Katalysatoren,
 molybdänhaltige Katalysatoren.
 - V. Ersatzteile für die in Punkt I bis IV genannten Gegenstände.
-Version since 1994-01-06
+Version since 1994-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014893)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

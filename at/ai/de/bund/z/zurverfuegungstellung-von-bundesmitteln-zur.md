@@ -16,7 +16,7 @@ Federal act, first published BGBl. Nr. 100/1961. [in force today (official)](htt
 An dem auf die Errichtung des Fonds folgenden Werktag 30 Millionen Schilling;
 vom 1. Juni 1961 bis einschließlich 1. September 1962 am 1. eines jeden dritten Monates je 20 Millionen Schilling;
 am 1. Dezember 1962 der sich ergebende restliche Schillingbetrag.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025372)
 
 ## § 2 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 2. (1) Der zu errichtende Fonds ist von allen bundesrechtlich geregelten Abgaben befreit.
@@ -24,26 +24,26 @@ Version since 1961-04-22
 (3) Zuwendungen, die aus diesem Fonds gewährt werden, bilden bei den Empfängern keine steuerpflichtigen Einnahmen; die Zuwendungen sind auf eine gemäß dem Kriegs- und Verfolgungsachschädengesetz, BGBl. Nr. 127/1958, gebührende Entschädigung nicht anzurechnen.
 (4) Die durch die Errichtung des Fonds unmittelbar veranlaßten Schriften sind von den Stempel- und Rechtsgebühren und von den Bundesverwaltungsabgaben befreit.
 (5) Hinsichtlich seines Schriftverkehrs mit öffentlichen Behörden und Ämtern ist der Fonds von der Entrichtung der Stempelgebühren und von den Bundesverwaltungsabgaben befreit.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025373)
 
 ## § 3 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 3. (1) Alle Dienststellen des Bundes, bei denen sich Akten über den behaupteten Verfolgungstatbestand befinden, sind zur Erteilung derjenigen Auskünfte an den Fonds verpflichtet, deren dieser zur Beurteilung der Frage bedarf, ob ein Vermögensverlust im Sinne der Statuten des Fonds vorliegt.
 (2) Die Dienststellen des Bundes können dieser Verpflichtung auch durch Einsichtgewährung in Akten, Register und sonstige Geschäftsbehelfe entsprechen.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025374)
 
 ## § 4 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 4. (1) Die Mitglieder (Ersatzmitglieder) des Kuratoriums des Fonds sowie der Vorsitzende werden von der Bundesregierung bestellt und abberufen. Ihre Namen werden im „Amtsblatt zur Wiener Zeitung“ veröffentlicht.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025375)
 
 ## § 5 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 5. (1) Der Fonds ist nach vorheriger Zustimmung der Bundesregierung vom Bundesministerium für Finanzen aufzulösen, sobald seine Mittel aufgezehrt sind.
 (2) Die Auflösung des Fonds ist im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
 (3) Das gesamte Aktenmaterial des Fonds ist nach dessen Auflösung vom Staatsarchiv zu verwahren. Für Art und Dauer der Verwahrung gelten die bestehenden Bundesvorschriften.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025376)
 
 ## § 6 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, bezüglich der Bestellung und Abberufung der Mitglieder des Kuratoriums sowie bezüglich der Bundesverwaltungsabgaben die Bundesregierung betraut.
-Version since 1961-04-22
+Version since 1961-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025377)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 154/1998. [in force today (official)](ht
 ## § 1 Bootbauer-Ausbildungsordnung
 Lehrberuf im Bootbau
 § 1. Im Bootbau ist der Lehrberuf Bootbauer mit einer dreijährigen Lehrzeit eingerichtet.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090425)
 
 ## § 2 Bootbauer-Ausbildungsordnung
 Berufsprofil
@@ -18,7 +18,7 @@ Berufsprofil
 - 6. Herstellen von Bootkörpern aus Holz und Kunststoff,
 - 7. Ausfertigen eines Bootes,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090426)
 
 ## § 3 Bootbauer-Ausbildungsordnung
 Berufsbild
@@ -132,7 +132,7 @@ Vorschriften zum Schutz des Lebens und der Gesundheit
 43. Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 Vorschriften
 --------------------------------------------------------------------
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090427)
 
 ## § 4 Bootbauer-Ausbildungsordnung
 Lehrabschlußprüfung
@@ -141,7 +141,7 @@ Gliederung
 (2) Die praktische Prüfung umfaßt die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfaßt die Gegenstände Fachkunde, Fachrechnen und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule für den Lehrberuf Bootbauer oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090428)
 
 ## § 5 Bootbauer-Ausbildungsordnung
 Praktische Prüfung
@@ -162,7 +162,7 @@ Prüfarbeit
 - 3. Ebenflächigkeit,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen,
 - 5. richtiger Einsatz von Materialien.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090429)
 
 ## § 6 Bootbauer-Ausbildungsordnung
 Fachgespräch
@@ -170,7 +170,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Fragen über einschlägige Schutzmaßnahmen und Unfallverhütung sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs (Gesprächsvorgabe durch Schilderung von Situationen bzw. Problemen) zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090430)
 
 ## § 7 Bootbauer-Ausbildungsordnung
 Theoretische Prüfung
@@ -179,7 +179,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anläßlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090431)
 
 ## § 8 Bootbauer-Ausbildungsordnung
 Fachkunde
@@ -192,7 +192,7 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090432)
 
 ## § 9 Bootbauer-Ausbildungsordnung
 Fachrechnen
@@ -203,21 +203,21 @@ Fachrechnen
 (2) Das Verwenden von Rechenbehelfen, Formeln, Tabellen und Richtlinien ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 75 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090433)
 
 ## § 10 Bootbauer-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung hat die Anfertigung einer Skizze nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 75 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090434)
 
 ## § 11 Bootbauer-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlußprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend'' bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraums von drei bis sechs Monaten nach der nicht bestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nicht bestandenen Lehrabschlußprüfung abgelegt werden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090435)
 
 ## § 13 Bootbauer-Ausbildungsordnung
 Übergangsbestimmungen
@@ -225,12 +225,12 @@ Version since 1998-07-01
 (2) Die Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Bootbauer, BGBl. Nr. 255/1977, in der Fassung der Verordnung BGBl. Nr. 389/1990 tritt mit Ablauf des 30. Juni 1998 außer Kraft.
 (3) Lehrlinge, die bei Inkrafttreten der vorliegenden Verordnung im Lehrberuf Bootbauer ausgebildet werden, sind nach der vorliegenden Ausbildungsordnung weiter auszubilden.
 (4) Lehrlinge, die vor dem 1. Juli 1998 zur Lehrabschlußprüfung im Lehrberuf Bootbauer angetreten sind und diese nicht bestanden haben, können bis zum Ablauf des 31. Dezember 1998 zur Wiederholungsprüfung entsprechend der in Abs. 2 angeführten Prüfungsordnung antreten.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090437)
 
 ## § 14 Bootbauer-Ausbildungsordnung
 Schlußbestimmung
 § 14. Diese Verordnung tritt mit 1. Juli 1998 in Kraft.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090438)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

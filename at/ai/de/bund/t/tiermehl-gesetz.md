@@ -5,13 +5,13 @@ Federal act, first published BGBl. I Nr. 143/2000. [in force today (official)](h
 ## § 1 Tiermehl-Gesetz
 **Zielbestimmung**
 § 1. In Umsetzung der Entscheidung des Rates vom 4. Dezember 2000 über Schutzmaßnahmen in Bezug auf die transmissiblen spongiformen Enzephalopathien und die Verfütterung von tierischem Protein ist als Vorsichtsmaßnahme die Verwendung von tierischem Protein in Futtermitteln vorübergehend zu verbieten.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014570)
 
 ## § 2 Tiermehl-Gesetz
 **Begriffsbestimmungen**
 § 2. (1) Verarbeitete tierische Proteine: Tiermehl, Fleisch- und Knochenmehl, Fleischmehl, Knochenmehl, Blutmehl, getrocknetes Plasma und andere Blutprodukte, hydrolysierte Proteine, Hufmehl, Hornmehl, Mehl aus Geflügelabfällen, Federmehl, Trockengrieben, Fischmehl, Dicalciumphosphat, Gelatine und andere vergleichbare Produkte, einschließlich Mischungen dieser Produkte sowie Futtermittel, Futtermittelzusatzstoffe und Vormischungen, die derartige Produkte enthalten. Tierische Fette gelten im Sinne dieses Bundesgesetzes als verarbeitete tierische Proteine.
 (2) Unter dem Begriff „Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden“ ist frei lebendes Wild eingeschlossen.
-Version since 2001-03-07 (BGBl. I Nr. 22/2001)
+Version since 2001-03-07 (BGBl. I Nr. 22/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016912)
 
 ## § 3 Tiermehl-Gesetz
 **Verbot der Verfütterung von verarbeiteten tierischen Proteinen**
@@ -22,7 +22,7 @@ Version since 2001-03-07 (BGBl. I Nr. 22/2001)
 - 3. Dicalciumphosphaten und hydrolysierten Proteinen in der Ernährung für andere Tiere als Wiederkäuer gemäß den Bedingungen, die in der Entscheidung der Kommission 2001/9/EG (ABl. Nr. L 2 vom 5. Jänner 2001, S 32 in der Fassung ABl. Nr. L 58 vom 28. Februar 2001, S 43) festgelegt sind,
 - 4. Milch und Milchprodukten an Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden,
 - 5. zum menschlichen Verzehr geeignetem tierischem Fett in der Ernährung für andere Tiere als Wiederkäuer und als Bestandteil von Zusatzstoffzubereitungen.
-Version since 2001-07-11 (BGBl. I Nr. 74/2001)
+Version since 2001-07-11 (BGBl. I Nr. 74/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019341)
 
 ## § 4 Tiermehl-Gesetz
 **Herstellung und In-Verkehr-Bringen von verarbeiteten tierischen Proteinen**
@@ -32,19 +32,19 @@ Version since 2001-07-11 (BGBl. I Nr. 74/2001)
 enthalten und für Tiere bestimmt sind, die nicht zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden, dürfen nur in Produktionsanlagen hergestellt werden, die ausschließlich Futtermittel für diese Tiere erzeugen.
 (4) Der Verwendungszweck von verarbeiteten tierischen Proteinen ist beim Inverkehrbringen, beim Handel, bei der Einfuhr aus Drittländern und bei der Ausfuhr in Drittländer zu deklarieren.
 (5) Nicht deklarierte verarbeitete tierische Proteine gelten als vom Verbot des Abs. 1 erfasst.
-Version since 2001-07-11 (BGBl. I Nr. 74/2001)
+Version since 2001-07-11 (BGBl. I Nr. 74/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019342)
 
 ## § 5 Tiermehl-Gesetz
 **Sicherstellung verarbeiteter tierischer Proteine**
 § 5. Alle verarbeiteten tierischen Proteine, die zur Verfütterung an Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet werden, bestimmt sind und sich bereits
 - 1. auf dem Markt einschließlich aller Vertriebswege sowie
 - 2. in den landwirtschaftlichen Betrieben befinden, sind zu entfernen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014574)
 
 ## § 6 Tiermehl-Gesetz
 **Behandlung tierischer Abfälle**
 § 6. Die Vorschriften der Tierkörperbeseitigungs-Hygieneverordnung in der jeweils geltenden Fassung sind bei der Behandlung tierischer Abfälle einzuhalten. Verarbeitete tierische Proteine im Sinne der §§ 3 und 4 sind in einer dafür genehmigten thermischen Behandlungsanlage zu entsorgen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014575)
 
 ## § 7 Tiermehl-Gesetz
 **Verordnungsermächtigung**
@@ -52,7 +52,7 @@ Version since 2001-01-01
 - 1. zur Umsetzung von Rechtsvorschriften der Europäischen Gemeinschaft erforderlich ist oder
 - 2. nach dem Stand von Wissenschaft und Technik im Interesse der menschlichen oder tierischen Gesundheit geboten erscheint,
 Ergänzungen zu und Abweichungen von Bestimmungen dieses Bundesgesetzes sowie andere Begleitmaßnahmen festzusetzen.
-Version since 2001-03-07 (BGBl. I Nr. 22/2001)
+Version since 2001-03-07 (BGBl. I Nr. 22/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016921)
 
 ## § 8 Tiermehl-Gesetz
 **Strafbestimmungen**
@@ -62,13 +62,13 @@ Version since 2001-03-07 (BGBl. I Nr. 22/2001)
 - 3. entgegen § 4 Abs. 3 herstellt,
 - 4. entgegen einer auf diesem Bundesgesetz beruhenden Verordnung in Verkehr bringt, handelt, aus Drittländern einführt, in Drittländer ausführt, herstellt, verfüttert oder verwendet,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Falle der Z 1 mit einer Geldstrafe bis zu 4 360 € und im Falle der Z 2, 3 und 4 mit einer Geldstrafe bis zu 7 270 € zu bestrafen. Der Versuch ist strafbar.
-Version since 2002-01-01 (BGBl. I Nr. 74/2001)
+Version since 2002-01-01 (BGBl. I Nr. 74/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019343)
 
 ## § 9 Tiermehl-Gesetz
 **Zeitlicher Geltungsbereich**
 § 9. (1) Dieses Bundesgesetz tritt am 1. Jänner 2001 in Kraft.
 (2) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2001 tritt am 1. Jänner 2002 in Kraft.
-Version since 2001-07-11 (BGBl. I Nr. 74/2001)
+Version since 2001-07-11 (BGBl. I Nr. 74/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019344)
 
 ## § 10 Tiermehl-Gesetz
 **Vollzugsklausel**
@@ -77,7 +77,7 @@ Version since 2001-07-11 (BGBl. I Nr. 74/2001)
 - 2. der Einfuhr, Ausfuhr und der Verbringung im Binnenmarkt nach § 4 und § 7 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach den futtermittelrechtlichen Regelungen, der Bundesminister für soziale Sicherheit und Generationen nach den tierseuchenrechtlichen Regelungen und der Bundesminister für Finanzen nach den zollrechtlichen Regelungen,
 - 3. der Erlassung von Verordnungen gemäß § 7 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen,
 - 4. ansonsten der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach den futtermittelrechtlichen Regelungen.
-Version since 2001-03-07 (BGBl. I Nr. 22/2001)
+Version since 2001-03-07 (BGBl. I Nr. 22/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016923)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

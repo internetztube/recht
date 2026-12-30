@@ -5,13 +5,13 @@ Federal act, first published BGBl. I Nr. 43/2019. [in force today (official)](ht
 ## § 1 Biomasseförderung-Grundsatzgesetz
 **Zweck**
 § 1. Dieses Bundesgesetz zielt auf die Förderung von Ökostromanlagen auf Basis fester Biomasse und auf Basis von Abfall mit hohem biogenen Anteil ab.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214778)
 
 ## § 2 Biomasseförderung-Grundsatzgesetz
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes bezeichnet der Ausdruck „feste Biomasse“ forstliche Brennstoffe und halmgutartige Brennstoffe sowie deren Früchte.
 (2) Im Übrigen gelten für dieses Bundesgesetz die Definitionen des Ökostromgesetzes 2012 (ÖSG 2012) und des Elektrizitätswirtschafts- und -organisationsgesetzes 2010 (ElWOG 2010).
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214779)
 
 ## § 3 Biomasseförderung-Grundsatzgesetz
 **Anwendungsbereich**
@@ -19,13 +19,13 @@ Version since 2019-05-29
 (2) Vom Anwendungsbereich dieses Bundesgesetzes sind jene Anlagen ausgenommen, die
 - 1. zum Zeitpunkt der Abnahme gemäß § 4 über einen aufrechten Vertrag nach dem Ökostromgesetz, BGBl. I Nr. 149/2002, oder nach dem ÖSG 2012 verfügen oder
 - 2. gemäß § 12 Abs. 2 oder § 17 Abs. 2 ÖSG 2012 von der Kontrahierungspflicht ausgenommen sind, mit der Maßgabe, dass das Konzept über die Rohstoffversorgung (§ 17 Abs. 2 Z 4 ÖSG 2012) für die Dauer der Vergütung gemäß § 5 Abs. 3 vorliegen muss.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214780)
 
 ## § 4 Biomasseförderung-Grundsatzgesetz
 **Abnahmepflicht der Verteilernetzbetreiber**
 § 4. (1) Die Verteilernetzbetreiber im Konzessionsgebiet eines Bundeslandes sind verpflichtet, mit den Betreibern von Ökostromanlagen gemäß § 3 Verträge über die Abnahme von Ökostrom abzuschließen. Die betroffenen Verteilernetzbetreiber haben die den Ökostromanlagen gemäß § 3 zugewiesenen Zählpunkte einer besonderen Bilanzgruppe („Biomassebilanzgruppe“) zuzuordnen. Eine solche Bilanzgruppe kann gemeinsam von mehreren Verteilernetzbetreibern zur Zuordnung genützt werden. Die betroffenen Verteilernetzbetreiber können sich zur Erfüllung ihrer Aufgaben auch Dritter bedienen oder Dritten die Rechte und Pflichten nach diesem Bundesgesetz übertragen.
 (2) Der gemäß Abs. 1 abgenommene Ökostrom ist von den Bilanzgruppenverantwortlichen einer gemäß Abs. 1 eingerichteten Biomassebilanzgruppe nach Maßgabe der gemäß § 5 festgelegten Tarife zu vergüten.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214781)
 
 ## § 5 Biomasseförderung-Grundsatzgesetz
 **Vergütung**
@@ -36,14 +36,14 @@ Version since 2019-05-29
 (4) Die Vergütung ist als Tarif auf die von der Ökostromanlage erzeugten und in das öffentliche Netz abgegebenen Strommengen zu gewähren.
 (5) Die Landesgesetzgebung regelt, in welcher Form die Höhe des Tarifs zu bestimmen ist. Bei der Festlegung der Höhe des Tarifs sind die Regelungen für Nachfolgetarife gemäß §§ 17 Abs. 4, 19 Abs. 2 und 20 ÖSG 2012 sinngemäß anzuwenden und Sachverständigengutachten gemäß § 18 Abs. 6 ÖSG 2012 zu berücksichtigen.
 (6) Unbenommen des Abs. 5 werden bei der Einspeisung elektrischer Energie aus Ökostromanlagen, die unter Verwendung von Primärenergieträgern gemäß allen fünfstelligen Schlüsselnummern der Tabellen 1 und 2 der Anlage 1 des ÖSG 2012, die mit SN 171 beginnen, betrieben werden, die Tarife um 10 % reduziert.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214782)
 
 ## § 6 Biomasseförderung-Grundsatzgesetz
 **Aufbringung der Mittel und Aufwandersatz**
 § 6. (1) Die für die Vergütung gemäß § 5 benötigten Mittel können von den im jeweiligen Bundesland an das öffentliche Netz angeschlossenen Endverbrauchern durch einen Zuschlag zum Netznutzungs- und Netzverlustentgelt proportional zum Ökostromförderbeitrag gemäß § 48 ÖSG 2012 eingehoben werden. Dabei können Personen, die gemäß § 3 Fernsprechentgeltzuschussgesetz BGBl. I Nr. 142/2000 in der Fassung BGBl. I Nr. 81/2016, zum anspruchsberechtigten Personenkreis gehören, jeweils für ihren Hauptwohnsitz, von der Pflicht zur Entrichtung des Zuschlags befreit werden.
 (2) Zuschläge im Sinne des Abs. 1 sind von allen Netzbetreibern im Konzessionsgebiet des jeweiligen Bundeslandes einzuheben und von den Netzbetreibern monatlich an die Bilanzgruppenverantwortlichen einer gemäß § 4 Abs. 1 eingerichteten Biomassebilanzgruppe abzuführen. Die in § 48 Abs. 3, 4 und 5 ÖSG 2012 angeführten Vorgaben sind sinngemäß anzuwenden.
 (3) Den Netzbetreibern sind gegebenenfalls jene angemessenen Aufwendungen zu ersetzen, die diesen durch die Erfüllung der Aufgaben nach diesem Bundesgesetz entstehen.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214783)
 
 ## § 7 Biomasseförderung-Grundsatzgesetz
 **Schlussbestimmungen**
@@ -51,7 +51,7 @@ Version since 2019-05-29
 (2) Sofern in diesem Bundesgesetz auf das ÖSG 2012 und das ElWOG 2010 verwiesen wird, beziehen sich diese Verweise auf das ÖSG 2012, BGBl. I Nr. 75/2011, und das ElWOG 2010, BGBl. I Nr. 110/2010, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017.
 (3) Die Ausführungsgesetze der Länder sind innerhalb von sechs Monaten nach dem auf die Kundmachung des vorliegenden Bundesgesetzes folgenden Tag zu erlassen.
 (4) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 BVG ist die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
-Version since 2019-05-29
+Version since 2019-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214784)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

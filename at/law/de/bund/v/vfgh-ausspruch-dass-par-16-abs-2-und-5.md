@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 16 Abs. 2 und 5 Niederlassungs- und Aufenthaltsg
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 21/2016"
 source_id: "20009513"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009513"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

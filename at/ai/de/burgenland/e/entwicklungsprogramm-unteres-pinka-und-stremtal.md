@@ -8,26 +8,26 @@ State law, first published LGBl. Nr. 22/1977. [in force today (official)](https:
 **§ 1**
 **Planungsraum**
 Der Planungsraum „Unteres Pinka- und Stremtal“ umfasst die Gebiete der Gemeinden Hannersdorf, Kohfidisch und Deutsch Schützen-Eisenberg (politischer Bezirk Oberwart) sowie die Gemeinden Bildein, Eberau, Heiligenbrunn, Moschendorf und Strem (politischer Bezirk Güssing).
-Version since 2000-04-19 (LGBl. Nr. 32/2000)
+Version since 2000-04-19 (LGBl. Nr. 32/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40000534)
 
 ## § 2 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 2**
 **Wirkungen des Entwicklungsprogrammes**
 (1) Die Flächenwidmungspläne und Bebauungspläne der im § 1 genannten Gemeinden haben diesem Entwicklungsprogramm zu entsprechen.
 (2) Unbeschadet gesetzlicher Bestimmungen dürfen Maßnahmen des Landes als Träger von Privatrechten diesem Entwicklungsprogramm nicht widersprechen.
-Version since 1977-07-12
+Version since 1977-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002230)
 
 ## § 3 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **Abschnitt II**
 **Zielsetzungen**
 **§ 3**
 (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025878)
 
 ## § 4 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 4**
 (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025879)
 
 ## § 5 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 5**
@@ -40,22 +40,22 @@ Version since 2023-10-18 (LGBl. Nr. 68/2023)
 - d) Intensivierung des Weinbaues mit vorzugsweiser Direktvermarktung und unter Ausnutzung der Möglichkeiten des Fremdenverkehrs;
 - e) Aufforstung ungünstig zu bewirtschaftender Grundstücke, Qualitätsverbesserung bei den Holzarten und funktionsgerechte Forstaufschließungen.
 (3) Innerhalb der Weinbaufluren soll der Neuauspflanzung von Weinreben der Vorrang eingeräumt werden.
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025880)
 
 ## § 6 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 6**
 (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025881)
 
 ## § 7 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 7**
 (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025882)
 
 ## § 8 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 8**
 (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025883)
 
 ## § 9 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **Abschnitt III**
@@ -63,7 +63,7 @@ Version since 2023-10-18 (LGBl. Nr. 68/2023)
 **§ 9**
 **Allgemeines**
 Zur Verwirklichung der im Abschnitt II genannten Zielsetzungen werden die in den §§ 10 bis 13 enthaltenen Grundsätze für die durch die örtliche Raumplanung vorzusehenden Flächenwidmungen festgesetzt.
-Version since 1977-07-12
+Version since 1977-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002237)
 
 ## § 10 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 10**
@@ -78,19 +78,19 @@ Version since 1977-07-12
 - d) Die Widmung ist mit dem Einzugsbereich öffentlicher Verkehrsmittel tunlichst abzustimmen.
 - e) (Anm.: entfallen mit LGBl. Nr. 68/2023)
 (5) (Anm.: entfallen mit LGBl. Nr. 68/2023)
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025884)
 
 ## § 11 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 11**
 **Bauland Weinberggebieten**
 Die Widmung von Bauland in Weinberggebieten hat nur als Dorfgebiet (§ 33 Abs. 3 Z 2 Bgld. RPG 2019) bzw. als Baugebiete für Erholungs- oder Tourismuseinrichtungen (§ 33 Abs. 3 Z 7 lit. a bis c Bgld. RPG 2019) zu erfolgen.
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025885)
 
 ## § 12 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 12**
 **Verkehrsflächen**
 Für Weinberggebiete sind die erforderlichen Erschließungsstraßen und Sammelparkplätze vorzusehen.
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025886)
 
 ## § 13 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **§ 13**
@@ -108,7 +108,7 @@ Neubauten von Kellergebäuden dürfen nur bei Notwendigkeit im Zusammenhang mit 
 (6) Für die Beurteilung, ob im Sinne der Abs. 2 und 3 ein landwirtschaftlicher Betrieb ausgeübt wird, ist es nicht maßgeblich, ob der Betrieb auf die Erzielung eines Gewinnes oder eine kostendeckende Wirtschaftsführung ausgerichtet ist. Voraussetzung ist aber, dass die Bewirtschaftung von im Eigentum des Bauwerbers stehenden Weingartenflächen im ortsüblichen Ausmaß gegeben ist.
 (7) Die Gemeinden haben innerhalb von 12 Monaten ab Inkrafttreten dieser Verordnung die Grundsätze der Bebauung für die in ihrem Ortsgebiet befindlichen Zonen gemäß Abs. 2, 3 und 4 festzulegen.
 (8) Die Zonen nach Abs. 2, 3, 4 und 5 sind im Flächenwidmungsplan als Grünfläche mit Sondernutzung mit den Buchstaben „G-Ke“ (Kellerzone), „G-So“ (Sonderzone), „G-Wp“ (Weinproduktionszone) oder „G-Fr “ (Freihaltezone) zu kennzeichnen.
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025887)
 
 ## § 14 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **Abschnitt IV**
@@ -118,7 +118,7 @@ Version since 2023-10-18 (LGBl. Nr. 68/2023)
 (2) Diese Verordnung tritt mit dem der Verlautbarung nachfolgenden Monatsersten in Kraft.
 (3) § 13 Abs. 3 und Anlage A in der Fassung der Verordnung LGBl. Nr. 51/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 5 Abs. 2 und 3, § 10 Abs. 4, §§ 11, 12 und 13 Abs. 8 in der Fassung der Verordnung LGBl. Nr. 68/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 3, 4 und 5 Abs. 1, 2 lit. a und c, §§ 6, 7, 8, 10 Abs. 3, 4 lit. a und e sowie Abs. 5.
-Version since 2023-10-18 (LGBl. Nr. 68/2023)
+Version since 2023-10-18 (LGBl. Nr. 68/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025888)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

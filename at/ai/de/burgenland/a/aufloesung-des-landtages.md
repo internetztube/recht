@@ -4,11 +4,11 @@ State law, first published LGBl. Nr. 43/1991. [in force today (official)](https:
 
 ## § 1 AUFLOESUNG-DES-LANDTAGES
 § 1. Der Landtag ist aufgelöst.
-Version since 1991-04-24
+Version since 1991-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003946)
 
 ## § 2 AUFLOESUNG-DES-LANDTAGES
 § 2. Das Gesetz tritt mit dem Tage der Kundmachung im Landesgesetzblatt in Kraft.
-Version since 1991-04-24
+Version since 1991-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003947)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,7 +14,7 @@ Die Europäische Kommission hat die Titel und Bezugsdaten der harmonisierten Nor
 Diese Normen können über das Österreichische Normungsinstitut (Heinestraße 38, A-1020 Wien, Telefon: (+43 1) 213 00-0, Telefax: (+43 1) 213 00-818, E-Mail: sales@on-norm.at, Internet: http://www.on-norm.at) bezogen werden.
 Gemäß Anlage 1 der VerpackVO 1996 hat diese Bekanntmachung die Verbindlichkeit der Normen zur Folge.
 Diese Bekanntmachung ersetzt die vorangegangene Bekanntmachung im BGBl. II Nr. 327/2001.
-Version since 2007-03-09
+Version since 2007-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086707)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ im Folgenden Dienstkraftwagen genannt.
 - 1. jene Obersten Organe, denen gemäß § 9 des Bundesbezügegesetzes (BBezG), BGBl. I Nr. 64/1997, ein Dienstwagen gebührt,
 - 2. die Präsidentin oder den Präsidenten des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes und des Obersten Gerichtshofes, sowie
 - 3. das Bundesheer.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146154)
 
 ## § 2 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Allgemeines**
@@ -21,7 +21,7 @@ Version since 2013-01-01
 (2) Die haushaltsleitenden Organe haben sicher zu stellen, dass die Verfügung über die Benützung von Dienstkraftwagen hierfür zuständigen Stellen übertragen wird (verfügungsberechtigte Stellen). Diese Stellen haben Aufzeichnungen zu führen, die alle die Dienstkraftwagen betreffenden Daten in technischer, finanzieller und benützungsmäßiger Hinsicht enthalten, wobei, sofern möglich und zweckmäßig, elektronische Systeme zu verwenden sind.
 (3) Die haushaltsleitenden Organe können für ihren jeweiligen Wirkungsbereich auf Grundlage der Bestimmungen dieser Verordnung Richtlinien erlassen. Sie haben die Einhaltung der Bestimmungen dieser Verordnung und gegebenenfalls erlassener Richtlinien zu überwachen.
 (4) Hinsichtlich des Abschlusses von Versicherungen von Dienstkraftwagen gilt die gemäß § 70 Abs. 5 BHG 2013 zu erlassende Verordnung der Bundesministerin für Finanzen oder des Bundesministers für Finanzen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146155)
 
 ## § 3 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Dienstfahrten**
@@ -30,7 +30,7 @@ Version since 2013-01-01
 (3) Nach Dienstschluss und an dienstfreien Tagen ist der Einsatz von Dienstkraftwagen mit berufsmäßig bestellten Lenkern auf ein Mindestmaß einzuschränken und notwendige Beförderungsmöglichkeiten für Dienstfahrten auf andere geeignete Weise sicherzustellen.
 (4) Die Beistellung der Dienstkraftwagen hat nach Maßgabe der Dringlichkeit und Wichtigkeit der einzelnen Dienstfahrten, sonst in der Reihenfolge ihrer Anmeldung zu erfolgen. Bei der Beistellung der Dienstkraftwagen ist auch darauf zu achten, dass Fahrten mehrerer Bediensteter, die das gleiche Fahrziel oder die gleiche Fahrtrichtung haben, wenn möglich gemeinsam ausgeführt werden.
 (5) Die ausschließliche Zuweisung eines Dienstkraftwagens für die Dienstfahrten einer oder eines Bediensteten ist unzulässig. In jenen Fällen, in denen das zuständige haushaltsleitende Organ Bediensteten die vorzugsweise Benützung eines bestimmten Dienstkraftwagens einräumt, müssen diese Dienstkraftwagen im Bedarfsfall für Dienstfahrten anderen Bediensteten zur Verfügung gestellt werden. Für sonstige Fahrten (nicht Dienstfahrten und nicht im Dienstinteresse liegende Fahrten) mit vorzugsweise zugewiesenen Dienstkraftwagen gelten die Bestimmungen des § 5.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146156)
 
 ## § 4 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Im Dienstinteresse liegende Fahrten**
@@ -38,7 +38,7 @@ Version since 2013-01-01
 - 1. Fahrten, die im Interesse der Dienstbehörde liegen und eine Ressourcenersparnis darstellen oder
 - 2. Fahrten in besonderen Notsituationen, in denen die Benützung eines öffentlichen Verkehrsmittels oder eines Taxis nicht möglich oder nicht zumutbar ist.
 (2) Standzeiten während der Inanspruchnahme von Dienstkraftwagen sind zwecks effizienter Ausnützung der Dienstkraftwagen für Dienstfahrten (§ 3) möglichst zu vermeiden. Für Fahrten gemäß Abs. 1 Z 1 gilt § 3 Abs. 1, 2. Halbsatz sowie Abs. 2, 3 und 4 sinngemäß.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146157)
 
 ## § 5 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Sonstige Fahrten**
@@ -49,18 +49,18 @@ Version since 2013-01-01
 (3) Standzeiten während der Inanspruchnahme von Dienstkraftwagen sind zwecks effizienter Ausnützung der Dienstkraftwagen für Dienstfahrten (§ 3) zu vermeiden. Die Benützung von Dienstkraftwagen für Fahrten gemäß Abs. 1 durch Familienangehörige von Bediensteten allein ist verboten.
 (4) Für sonstige Fahrten gemäß Abs. 1 mit Dienstkraftwagen hat die Wagenbenützerin oder der Wagenbenützer eine Benützungsvergütung in der Höhe der gemäß § 10 Abs. 3 Z 2 der Reisegebührenvorschrift 1955 (RGV), BGBl. Nr. 133/1955, festgesetzten besonderen Entschädigung zu zahlen. Für die Benützung von Omnibussen ist die doppelte Benützungsvergütung zu leisten. Die Benützungsvergütung ist für die gesamte Wegstrecke (einschließlich Leerfahrten) zu leisten, die durch die Inanspruchnahme des Dienstkraftwagens für eine derartige Fahrt von diesem gefahren worden ist. Die Benützungsvergütung ist im einzelnen Fall unabhängig von der Anzahl der Wagenbenützer zu leisten.
 (5) Die für sonstige Fahrten gemäß Abs. 1 mit Dienstkraftwagen zu zahlenden Benützungsvergütungen sind im Bundeshaushalt bei den Konten 813 „Nebenerlöse“ der einzelnen Voranschlagsstellen zu verrechnen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146158)
 
 ## § 6 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Abstellen von Dienstkraftwagen**
 § 6. Dienstkraftwagen sind entweder im vorgeschriebenen oder in Ausnahmefällen in dem von der haushaltsführenden Stelle genehmigten Bereich gesichert und versperrt abzustellen. Ausnahmen sind nur dann zulässig, wenn dadurch eine unverhältnismäßig hohe Anzahl von Leerkilometern vermieden werden kann oder die Heimfahrt der Kraftwagenlenkerin oder des Kraftwagenlenkers mit einem öffentlichen Verkehrsmittel nicht mehr angetreten werden kann.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146159)
 
 ## § 7 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Lenkung von Dienstkraftwagen**
 § 7. (1) Die haushaltsleitenden Organe haben sicherzustellen, dass nur geeignete Bedienstete zur Lenkung eines Dienstkraftwagens ermächtigt werden. Die Festlegung der Art und Weise, wie diese Eignung festgestellt wird, insbesondere durch Vorlage eines gültigen Führerscheines, Praxisnachweises, Eignungstests oder einer Fahrzuverlässigkeitsprüfung, bleibt den jeweiligen haushaltsleitenden Organen überlassen.
 (2) Die Lenkerin oder der Lenker muss mit der Handhabung des Dienstkraftwagens und dessen technischen Einrichtungen vertraut sein. Sie oder er hat die Betriebsanleitung genau einzuhalten.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146160)
 
 ## § 8 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Fahrtaufträge, Fahrtenbücher und Tankkartensysteme**
@@ -68,7 +68,7 @@ Version since 2013-01-01
 (2) Das zuständige haushaltsleitende Organ hat zu entscheiden, ob auch für bediensteteneigene Kraftfahrzeuge, für die eine Pauschalvergütung gezahlt wird, ein Fahrtenbuch zu führen ist.
 (3) Die verfügungsberechtigte Stelle (§ 2 Abs. 2) hat sich von der Einhaltung der Bestimmungen der Abs. 1 und 2 an Hand der Fahrtenbücher zu überzeugen.
 (4) Die haushaltsführenden Stellen haben gemäß den Bestimmungen des BB-GmbH-Gesetzes die aus Verträgen der Bundesbeschaffung GmbH zur Verfügung gestellten Tankkartensysteme zu verwenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146161)
 
 ## § 9 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Anschaffung, Ausstattung, periodische Überprüfung und Veräußerung von Dienstkraftwagen**
@@ -77,30 +77,30 @@ Version since 2013-01-01
 (3) Dienstkraftwagen sind grundsätzlich einer Begutachtung gemäß § 57a KFG 1967 zu unterziehen. Hiervon ausgenommen sind Dienstkraftwagen im Bereich des Bundesministeriums für Landesverteidigung und Sport und der Bundespolizei, sofern die Kraftfahrzeuge von diesen Dienststellen durch hinreichend geeignetes Personal überprüft werden. § 57a KFG 1967 gilt sinngemäß.
 (4) Die Führung von Wunschkennzeichen gemäß § 48a KFG 1967 ist nicht zulässig.
 (5) Die Veräußerung von Dienstkraftwagen unterliegt der Verordnung der Bundesministerin oder des Bundesministers für Finanzen über die bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen, BGBl. II Nr. 26/2011. Hinsichtlich der Feststellung, ob die Durchführung von Reparaturen wirtschaftlich vertretbar und zweckmäßig ist, gilt Abs. 1 letzter Satz sinngemäß.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146162)
 
 ## § 10 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Anmietung von Kraftfahrzeugen**
 § 10. (1) Bei der Anmietung von Dienstkraftwagen sind die Bestimmungen der aufgrund der § 16 Abs. 2, § 58 Abs. 1 und 2, § 60 Abs. 6, § 61 Abs. 2, § 69 Abs. 4 und § 71 Abs. 1 Z 3 lit. b BHG 2013 von der Bundesministerin für Finanzen oder vom Bundesminister für Finanzen zu erlassenden Verordnung (Vorhabensverordnung) zu beachten.
 (2) Die Miete bediensteteneigener Kraftfahrzeuge ist unzulässig.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146163)
 
 ## § 11 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Motorräder**
 § 11. Die Bestimmungen der §§ 2 bis 10 gelten sinngemäß für die Benützung von ein- und mehrspurigen Motorrädern.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146164)
 
 ## § 12 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft. Gleichzeitig treten die Richtlinien für die Anschaffung, Verwendung und den Einsatz von Kraftfahrzeugen des Bundes vom 29. Jänner 2003 (GZ 01 1103/03-II/1/03) außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146165)
 
 ## Anl. 1 Anschaffung, Verwendung und Einsatz von Kraftfahrzeugen des Bundes
 **Anlage**
 **Fahrtenbuch für Kraftfahrzeuge**
 | Datum | Fahrt | von – über | Ankunfts- | Kilometerstand | Kilometer | Zweck der | Unterschrift des | Kraftstoff getankt | Anmer |
 | Abfahrts-zeit | –nach | zeit | Beginn | Ende | Fahrt | Fahrtberechtigten | Bei km | Liter | kung |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146166)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

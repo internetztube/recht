@@ -4,6 +4,8 @@ short: "Name, Embleme und Abkürzungen des Entwicklungsprogramms der Vereinten N
 type: "verordnungen"
 first_published: "BGBl. II Nr. 11/2013"
 source_id: "20008192"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008192"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

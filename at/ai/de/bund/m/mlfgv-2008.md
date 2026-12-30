@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 379/2008. [in force today (official)](ht
 - 1. Militärluftfahrzeuge, die das Kennzeichen eines österreichischen Militärluftfahrzeuges tragen, einschließlich der nicht nur für die Eigenrettung bestimmten Fallschirme,
 - 2. militärisches Luftfahrtgerät, einschließlich der nur für die Eigenrettung bestimmten Fallschirme (Rettungsschirme) und
 - 3. Militärluftfahrzeuge, die über Z 1 hinaus im Dienste des Bundesheeres verwendet werden.
-Version since 2026-01-01 (BGBl. II Nr. 281/2025)
+Version since 2026-01-01 (BGBl. II Nr. 281/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273188)
 
 ## § 2 MLFGV 2008
 **2. Abschnitt**
@@ -21,7 +21,7 @@ Version since 2026-01-01 (BGBl. II Nr. 281/2025)
 - 2. der Dienstbezeichnung als Eintragungszeichen.
 (2) Hinsichtlich des Hoheitszeichens ist § 1 der Verordnung des Bundesministers für Landesverteidigung über das militärische Hoheitszeichen, BGBl. II Nr. 308/2005, mit der Maßgabe anzuwenden, dass der Durchmesser dieses Zeichens mindestens 30 cm und bei Fallschirmen mindestens 5 cm zu betragen hat. Sofern die Anbringung konstruktionsbedingt im definierten Mindestdurchmesser nicht erfolgen kann, ist die Größe des militärischen Hoheitszeichens entsprechend anzupassen.
 (3) Militärluftfahrzeuge sind unter der Dienstbezeichnung im Militärluftfahrzeugregister einzutragen, das im Vollziehungsbereich des Bundesministers für Landesverteidigung zu führen ist. Die Dienstbezeichnung hat grundsätzlich aus mehreren lateinischen Buchstaben oder mehreren arabischen Ziffern oder einer Kombination aus diesen zu bestehen, bei Fallschirmen jedoch aus einer zweckmäßigen Kombination aus der Typenbezeichnung und der Serialnummer.
-Version since 2026-01-01 (BGBl. II Nr. 281/2025)
+Version since 2026-01-01 (BGBl. II Nr. 281/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273189)
 
 ## § 3 MLFGV 2008
 **Anbringung**
@@ -29,7 +29,7 @@ Version since 2026-01-01 (BGBl. II Nr. 281/2025)
 - 1. an jenen Stellen, die aus der Luft und vom Boden aus erkennbar sind und durch Bauteile nicht verdeckt werden und
 - 2. bei Fallschirmen auf der oberen Klappe der äußeren Verpackung.
 Ist in den Fällen der Z 2 ein derartiges Anbringen nicht möglich, so ist das Militärluftfahrzeugkennzeichen so anzubringen, dass die Erkennbarkeit nicht beeinträchtigt wird.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102254)
 
 ## § 4 MLFGV 2008
 **Lichter**
@@ -37,7 +37,7 @@ Version since 2008-11-01
 (2) Ist eine Anbringung von Lichtern nach Abs. 1 auf Grund der Bauart des Militärluftfahrzeuges nicht oder nur teilweise möglich, so sind diese derart anzubringen, dass den Bestimmungen nach Abs. 1 weitgehend entsprochen und ihre Erkennbarkeit nicht beeinträchtigt wird.
 (3) Während eines Einsatzes nach § 2 Abs. 1 lit. a und b des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, darf von den Bestimmungen des Abs. 1 und 2 insoweit abgewichen werden, als dies zu Erfüllung des Einsatzzweckes unerlässlich ist.
 (4) Auf Fallschirme ist Abs. 1 bis 3 nicht anzuwenden.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102255)
 
 ## § 5 MLFGV 2008
 **3. Abschnitt**
@@ -49,7 +49,7 @@ Version since 2008-11-01
 (4) Über die Fälle des Abs. 3 hinaus darf ein Militärluftfahrzeug erst dann im Fluge verwendet werden, wenn ein festgestellter Mangel, der die Lufttüchtigkeit beeinträchtigen könnte, auf Grund der erforderlichen Materialerhaltungsmaßnahmen behoben wurde.
 (5) Abweichend von Abs. 1 darf eine Lufttüchtigkeitsbescheinigung oder ein Fallschirmprüfschein nach Maßgabe der Sicherheit der Luftfahrt und militärischer Erfordernisse, insbesondere zur Durchführung erforderlicher Materialerhaltungsmaßnahmen, mit Bedingungen, Befristungen und Auflagen verbunden werden.
 (6) Für die nähere Durchführung der notwendigen Betriebs- und Materialerhaltungsmaßnahmen sind unter Berücksichtigung der jeweiligen Militärluftfahrzeugsarten, der entsprechenden Baumuster und der jeweiligen Verwendungsarten nach Maßgabe der folgenden Bestimmungen im Vollziehungsbereich des Bundesministers für Landesverteidigung art- und verwendungsspezifische Verfahren festzulegen, die dem jeweils geltenden Stand der Technik Rechnung zu tragen haben.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102256)
 
 ## § 6 MLFGV 2008
 **Überprüfungen**
@@ -58,7 +58,7 @@ Version since 2008-11-01
 - 2. periodische oder anlassbezogene Nachprüfungen zum Nachweis der Aufrechterhaltung der Lufttüchtigkeit.
 (2) Über Prüfungen nach Abs. 1 sind jeweils Prüfberichte zu erstellen, die jedenfalls die in der Luftfahrt geltenden Anforderungen an Dokumente zu erfüllen haben. Anlässlich der Erstellung der Prüfberichte können Tatsachenfeststellungen, die bei anderer Gelegenheit oder von einer anderen in- oder ausländischen Luftfahrtbehörde oder von einer von diesen anerkannten Stelle erhoben wurden, herangezogen und nach Maßgabe militärischer Erfordernisse entsprechend berücksichtigt werden.
 (3) Für die Durchführung der Prüfungen nach Abs. 1 ist § 5 Abs. 6 über die Festlegung näherer Bestimmungen anzuwenden.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102257)
 
 ## § 7 MLFGV 2008
 **Musterprüfungen**
@@ -75,7 +75,7 @@ Version since 2008-11-01
 (5) Nach positivem Abschluss der Musterprüfung ist die Lufttüchtigkeit des Baumusters festzustellen. Im Falle einer Änderung des festgestellten Musterzustandes, durch den die Lufttüchtigkeit beeinflusst wird, ist eine ergänzende Musterprüfung durchzuführen.
 (6) Die Anerkennung in- oder ausländischer behördlicher Musterprüfungen ist zulässig, sofern diese nach nationalen oder internationalen anerkannten Vorschriften durchgeführt wurden, die erforderlichen Bauurkunden und Musterprüfberichte vorliegen und der Sicherheit der Luftfahrt und den jeweiligen militärischen Erfordernissen entsprechen. Eine solche Anerkennung gilt als Feststellung nach Abs. 5. Sie kann aus Gründen der Sicherheit der Luftfahrt oder auf Grund militärischer Erfordernisse mit Bedingungen oder Auflagen verbunden werden.
 (7) Eine Musterprüfung entfällt, wenn das Militärluftfahrzeug nachweislich einem bereits mustergeprüften Ursprungsmuster nachgebaut wurde. In diesem Fall ist für die Festlegung der anzuwendenden Bauvorschriften das Datum der Musterprüfung des Grundmusters ausschlaggebend. Abs. 6 letzter Satz über Bedingungen oder Auflagen ist anzuwenden.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102258)
 
 ## § 8 MLFGV 2008
 **Stückprüfungen**
@@ -92,7 +92,7 @@ und
 (3) Vor der Durchführung allenfalls erforderlicher Flugtests ist festzustellen, dass die zu prüfende Stückausführung den Bauurkunden entspricht.
 (4) Die Anerkennung in- oder ausländischer Stückprüfungen ist zulässig, sofern die Musterprüfung vom entsprechenden Baumuster nach § 7 Abs. 6 anerkannt wurde, die Stückprüfungen nach nationalen oder internationalen anerkannten Vorschriften durchgeführt wurden sowie die erforderlichen stückbezogenen Herstellungsunterlagen und Stückprüfberichte vorliegen. § 7 Abs. 6 letzter Satz über Bedingungen oder Auflagen ist anzuwenden.
 (5) Nach positivem Abschluss der Stückprüfung eines Militärluftfahrzeuges ist für dieses eine Lufttüchtigkeitsbescheinigung oder ein Fallschirmprüfschein auszustellen.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102259)
 
 ## § 9 MLFGV 2008
 **Nachprüfungen**
@@ -103,7 +103,7 @@ Version since 2008-11-01
 - 3. einen Befundbericht und erforderlichenfalls eine Beanstandungsliste, in der alle festgestellten und behobenen oder zur Behebung vorgetragenen Mängel verzeichnet sind.
 (3) Die Anerkennung von Nachprüfungen in- oder ausländischer Prüfstellen ist zulässig, sofern die Nachprüfung nach international anerkannten Verfahren durchgeführt wurde und die erforderlichen Prüfberichte vorliegen. § 7 Abs. 6 letzter Satz über Bedingungen oder Auflagen ist anzuwenden.
 (4) Nach positivem Abschluss der Nachprüfung eines Militärluftfahrzeuges ist der Weiterbestand der Lufttüchtigkeit im Prüfbericht zu bestätigen und in der Lufttüchtigkeitsbescheinigung oder im Fallschirmprüfschein zu vermerken.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102260)
 
 ## § 10 MLFGV 2008
 **4. Abschnitt**
@@ -114,7 +114,7 @@ Version since 2008-11-01
 - 2. Militärisches Luftfahrtgerät darf nur selbständig im Fluge oder am Boden verwendet oder in ein Militärluftfahrzeug eingebaut werden, wenn und solange dessen Betriebstüchtigkeit nach Maßgabe der für dieses Gerät ausgestellten Betriebstüchtigkeitsbescheinigung gegeben ist.
 - 3. Die Betriebstüchtigkeitsbescheinigung kann nach Maßgabe der Sicherheit der Luftfahrt und militärischer Erfordernisse erforderlichenfalls durch andere geeignete Bescheinigungen ersetzt werden.
 - 4. Die Feststellung des Weiterbestandes der Betriebstüchtigkeit von militärischem Luftfahrtgerät hat vor seinem Einbau in ein Militärluftfahrzeug oder seiner Verwendung zu erfolgen.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102261)
 
 ## § 11 MLFGV 2008
 **5. Abschnitt**
@@ -130,7 +130,7 @@ Version since 2008-11-01
 Als Dokumente nach Z 6 gelten insbesondere Muster-, Stück- und Nachprüfberichte sowie Anerkennungen nach § 7 Abs. 6, § 8 Abs. 4 und § 9 Abs. 3.
 (2) Für jeden Fallschirm ist ein Fallschirmprüfschein auszustellen. Abs. 1 über die notwendigen Inhalte einer Bescheinigung ist anzuwenden.
 (3) Für jedes militärische Luftfahrtgerät ist eine Betriebstüchtigkeitsbescheinigung auszustellen, sofern nicht § 10 Z 3 anzuwenden ist. Für Betriebstüchtigkeitsbescheinigungen ist Abs. 1 über die notwendigen Inhalte einer Bescheinigung mit der Maßgabe anzuwenden, dass an die Stelle der Lufttüchtigkeit die Betriebstüchtigkeit tritt.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102262)
 
 ## § 12 MLFGV 2008
 **6. Abschnitt**
@@ -145,27 +145,27 @@ Bei der Anordnung von Erprobungsflügen sind das zu erprobende Militärluftfahrz
 (3) Erprobungs- und Prüfflüge gelten nicht als Verwendung nach § 5 Abs. 1. Nach Maßgabe der Sicherheit der Luftfahrt und militärischer Erfordernisse können für die Durchführung solcher Flüge zeitlich begrenzte oder auf den jeweiligen Erprobungs- oder Prüfzweck eingeschränkte Lufttüchtigkeitsbescheinigungen oder Fallschirmprüfscheine oder Betriebstüchtigkeitsbescheinigungen ausgestellt werden.
 (4) Bei Erprobungs- und Prüfflügen sind die zur Sicherheit der Luftfahrt erforderlichen Bedingungen, Befristungen und Auflagen festzulegen.
 (5) Für Erprobungs- und Prüfflüge können das Hoheitszeichen und eine von § 2 Abs. 3 abweichende Dienstbezeichnung angebracht werden.
-Version since 2008-11-01
+Version since 2008-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102263)
 
 ## § 13 MLFGV 2008
 **7. Abschnitt**
 **Luftfahrzeuge im Dienste des Bundesheeres**
 § 13. Militärluftfahrzeuge nach § 1 Z 3, die eine inländische zivile oder eine ausländische zivile oder militärische Kennzeichnung führen, können hinsichtlich der Bestimmungen in den Abschnitten 2. bis 6. nach Maßgabe der Sicherheit der Luftfahrt, insbesondere unter Bedachtnahme auf die Lufttüchtigkeitserfordernisse, ganz oder zum Teil ausgenommen werden.
-Version since 2026-01-01 (BGBl. II Nr. 281/2025)
+Version since 2026-01-01 (BGBl. II Nr. 281/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273192)
 
 ## § 14 MLFGV 2008
 **8. Abschnitt**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
 § 14. Die vor Inkrafttreten dieser Verordnung ausgestellten Lufttüchtigkeits- und Betriebstüchtigkeitsbescheinigungen sowie Fallschirmprüfscheine gelten unabhängig von einem darauf vermerkten Gültigkeitsdatum als nach dieser Verordnung ausgestellt.
-Version since 2026-01-01 (BGBl. II Nr. 281/2025)
+Version since 2026-01-01 (BGBl. II Nr. 281/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273190)
 
 ## § 15 MLFGV 2008
 **In- und Außerkrafttreten**
 § 15. (1) Diese Verordnung tritt mit 1. November 2008 in Kraft.
 (2) Mit Ablauf des 31. Oktober 2008 tritt die Militärluftfahrzeug-Kennzeichen-Verordnung, BGBl. Nr. 93/1984, außer Kraft.
 (3) § 1, § 2 Abs. 2, der 7. Abschnitt sowie die neuen Paragrafenbezeichnungen des § 14 und § 15, jeweils in der Fassung der Verordnung BGBl. II Nr. 281/2025, treten mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01 (BGBl. II Nr. 281/2025)
+Version since 2026-01-01 (BGBl. II Nr. 281/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273191)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

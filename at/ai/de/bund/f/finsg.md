@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 117/2003. [in force today (official)](h
 ## § 1 FinSG
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt die Bestellung und Verwertung von Finanzsicherheiten zwischen bestimmten Finanzmarktteilnehmern.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046918)
 
 ## § 2 FinSG
 § 2. (1) Dieses Bundesgesetz ist anzuwenden, wenn sowohl der Sicherungsgeber als auch der Sicherungsnehmer einer der folgenden Kategorien angehören:
@@ -21,7 +21,7 @@ Version since 2003-12-01
 - 4. zentrale Vertragsparteien, Verrechnungsstellen und Clearingstellen im Sinne des Art. 2 lit. c, d und e der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen, ABl. Nr. L 166 vom 11. Juni 1998, S 45, und mit diesen vergleichbare, von der genannten Richtlinie nicht erfasste Einrichtungen, die nach dem Recht eines Mitgliedstaats der Europäischen Gemeinschaften einer Aufsicht unterliegen und für Terminkontrakt-, Options- und Derivatemärkte fungieren;
 - 5. juristische Personen, die als Treuhänder oder Vertreter für eine oder mehrere Personen tätig sind, insbesondere für Anleihegläubiger, Inhaber sonstiger verbriefter Forderungen oder für einen Finanzmarktteilnehmer im Sinne der Z 1 bis 4.
 (2) Dieses Bundesgesetz ist auch auf Verträge über die Bestellung und Verwertung von Finanzsicherheiten anzuwenden, an denen auf der einen Seite eine juristische Person, ein Einzelunternehmer oder eine Personengesellschaft und auf der anderen Seite ein Finanzmarktteilnehmer im Sinne des Abs. 1 beteiligt sind.
-Version since 2016-01-01 (BGBl. I Nr. 34/2015)
+Version since 2016-01-01 (BGBl. I Nr. 34/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168742)
 
 ## § 3 FinSG
 **Begriffsbestimmungen**
@@ -47,13 +47,13 @@ Version since 2016-01-01 (BGBl. I Nr. 34/2015)
 - 15. Kreditforderungen: Geldforderungen aus einer Vereinbarung, auf Grund derer ein Kreditinstitut im Sinne von Art. 4 Abs. 1 Nummer 1 der Verordnung (EU) Nr. 575/2013, einschließlich der in Art. 2 Abs. 3 der Richtlinie 2013/36/EU bezeichneten Institute, einen Kredit gewährt, mit Ausnahme von Forderungen, bei denen der Schuldner ein Verbraucher im Sinne von § 1 Abs. 1 Z 2 und Abs. 3 KSchG oder ein Kleinstunternehmen oder kleines Unternehmen im Sinne von Art. 1 und Art. 2 Abs. 2 und 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20. Mai 2003, S 36, ist, sofern es sich bei dem Sicherungsnehmer oder dem Sicherungsgeber dieser Kreditforderungen nicht um ein Institut gemäß § 2 Abs. 1 Z 2 handelt;
 - 16. Bestellung: die Lieferung einer Finanzsicherheit an den Sicherungsnehmer oder seinen Vertreter, die Gutschrift im Wege des Effektengiros und jede sonstige Verschaffung des Besitzes oder der Kontrolle an der Finanzsicherheit (sofern der Sicherungsnehmer den Besitz oder die Kontrolle nicht bereits innehat), auch wenn der Sicherungsgeber Anspruch auf Rückübertragung bestellter Sicherheiten im Tausch gegen andere Sicherheiten oder Anspruch auf Rückübertragung überschüssiger Sicherheiten hat oder im Falle von Kreditforderungen bis auf Weiteres die Erträge aus diesen Forderungen einziehen kann.
 (2) Der Schriftlichkeit im Sinne dieses Bundesgesetzes stehen die elektronische Aufzeichnung sowie jede andere Art der Aufzeichnung mittels eines dauerhaften Datenträgers gleich.
-Version since 2014-01-01 (BGBl. I Nr. 184/2013)
+Version since 2014-01-01 (BGBl. I Nr. 184/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155661)
 
 ## § 4 FinSG
 **Schriftlicher Nachweis und Übertragungsart**
 § 4. (1) Die Bestellung von Finanzsicherheiten muss schriftlich nachweisbar sein. Der Nachweis der Bestellung muss die Identifizierung der betreffenden Finanzsicherheit ermöglichen. Dabei genügt es auch, wenn im Effektengiro übertragene Wertpapiere dem maßgeblichen Konto gutgeschrieben wurden oder ein entsprechendes Guthaben in solchen Wertpapieren besteht oder wenn eine Barsicherheit einem bezeichneten Konto gutgeschrieben worden ist oder ein entsprechendes Barguthaben besteht. Bei Kreditforderungen ist die Aufnahme in eine Liste von Kreditforderungen, die dem Sicherungsnehmer in schriftlicher oder rechtlich gleichwertiger Form übermittelt wird, ausreichend, um die Forderung zu identifizieren und ihre Bestellung als Finanzsicherheit zwischen den Parteien nachzuweisen.
 (2) An im Effektengiro übertragbaren Wertpapieren können das Eigentum und andere dingliche Rechte auch durch die Eintragung im Register oder die Buchung auf dem Depotkonto übertragen werden.
-Version since 2011-06-30 (BGBl. I Nr. 90/2010)
+Version since 2011-06-30 (BGBl. I Nr. 90/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122568)
 
 ## § 5 FinSG
 **Verwertung der Sicherheit**
@@ -62,12 +62,12 @@ Version since 2011-06-30 (BGBl. I Nr. 90/2010)
 - 2. Barsicherheiten gegen die maßgeblichen Verbindlichkeiten aufrechnet oder an Zahlungs statt verwendet;
 - 3. Kreditforderungen veräußert oder einzieht und anschließend ihren Wert mit den maßgeblichen Verbindlichkeiten verrechnet oder an Zahlungs statt verwendet.
 (2) Eine Aneignung ist jedoch nur zulässig, wenn die Parteien die Befugnis zur Aneignung bei der Bestellung des Sicherungsrechts vereinbart haben und die Sicherungsvereinbarung eine Bewertung der Finanzinstrumente und Kreditforderungen ermöglicht.
-Version since 2011-06-30 (BGBl. I Nr. 90/2010)
+Version since 2011-06-30 (BGBl. I Nr. 90/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122569)
 
 ## § 6 FinSG
 § 6. (1) Eine Finanzsicherheit kann vorbehaltlich der Sicherungsvereinbarung auf die in § 5 beschriebene Art und Weise ohne vorherige Androhung, ohne gerichtliche Bewilligung oder Zustimmung zu den Verwertungsbedingungen, ohne Versteigerung sowie ohne Wartefrist verwertet werden.
 (2) Eine Finanzsicherheit kann auf Grund einer entsprechenden Vereinbarung auch dann verwertet werden, wenn über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren, ein Sanierungsverfahren oder eine Sanierungsmaßnahme eröffnet bzw. eingeleitet worden ist oder noch andauert.
-Version since 2010-11-18 (BGBl. I Nr. 90/2010)
+Version since 2010-11-18 (BGBl. I Nr. 90/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122570)
 
 ## § 7 FinSG
 **Verfügungsrecht**
@@ -77,13 +77,13 @@ Version since 2010-11-18 (BGBl. I Nr. 90/2010)
 (4) Die vereinbarten Rechte des Sicherungsnehmers an einer von ihm nach Abs. 2 erster Satz beschafften Sicherheit werden nicht dadurch unwirksam, dass er bestimmungsgemäß über die Finanzsicherheit verfügt.
 (5) Tritt ein Verwertungs- oder Beendigungsfall ein, bevor der Sicherungsnehmer seine in Abs. 2 erster Satz beschriebene Verpflichtung erfüllt hat, so kann diese Verpflichtung in die Aufrechnung infolge Beendigung einbezogen werden.
 (6) Abs. 1 bis 5 gelten nicht für Kreditforderungen.
-Version since 2011-06-30 (BGBl. I Nr. 90/2010)
+Version since 2011-06-30 (BGBl. I Nr. 90/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122571)
 
 ## § 8 FinSG
 **Anerkennung der Vollrechtsübertragung**
 § 8. (1) Eine Finanzsicherheit kann auf Grund einer entsprechenden Vereinbarung auch in Form der Vollrechtsübertragung wirksam bestellt werden.
 (2) Tritt bei einer Vollrechtsübertragung ein Verwertungs- oder Beendigungsfall ein, bevor der Sicherungsnehmer seine vereinbarte Verpflichtung zur Rückübereignung einer Sicherheit der selben Art erfüllt hat, so kann diese Verpflichtung in die Aufrechnung infolge Beendigung einbezogen werden.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046925)
 
 ## § 9 FinSG
 **Aufrechnung infolge Beendigung**
@@ -91,18 +91,18 @@ Version since 2003-12-01
 - 1. über das Vermögen des Sicherungsgebers oder des Sicherungsnehmers ein Konkurs- oder Liquidationsverfahren, ein Sanierungsverfahren oder eine Sanierungsmaßnahme eröffnet bzw. eingeleitet worden ist oder noch andauert und
 - 2. die der Aufrechnung infolge Beendigung unterliegenden Rechte abgetreten oder gerichtlich oder sonst gepfändet worden sind oder darüber anderweitig verfügt worden ist.
 (2) Sofern die Parteien nicht etwas anderes vereinbaren, kann die Aufrechnung infolge Beendigung ohne vorherige Androhung, ohne gerichtliche Bewilligung oder Zustimmung, ohne Versteigerung und ohne Wartefrist vorgenommen werden.
-Version since 2010-11-18 (BGBl. I Nr. 90/2010)
+Version since 2010-11-18 (BGBl. I Nr. 90/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122572)
 
 ## § 10 FinSG
 **Be- und Verwertungsgrundsätze**
 § 10. Der Sicherungsnehmer hat bei der Ausübung der ihm durch dieses Bundesgesetz eingeräumten Befugnisse die Bewertung oder Verwertung von Finanzsicherheiten und die Ermittlung der Höhe der maßgeblichen Verbindlichkeiten nach den Grundsätzen des redlichen Geschäftsverkehrs und nach Maßgabe der zwischen den Parteien abgeschlossenen Vereinbarung vorzunehmen. Er hat dabei insbesondere auf den Schätz-, Markt- oder Kurswert der Finanzsicherheiten Bedacht zu nehmen. Einen Überschuss hat er dem Sicherungsgeber herauszugeben oder zu seinen Gunsten in Rechnung zu stellen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046927)
 
 ## § 11 FinSG
 **Verhältnis zu anderen Vorschriften**
 § 11. (1) Die Bestimmungen dieses Bundesgesetzes über die Bestellung und Verwertung von Finanzsicherheiten gehen anderen Vorschriften über die Bestellung und Verwertung von Pfand- und Sicherungsrechten vor.
 (2) Gesetzliche Bestimmungen über die Anfechtbarkeit oder Nichtigkeit von Rechtsgeschäften werden durch dieses Bundesgesetz nicht berührt.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046928)
 
 ## § 12 FinSG
 **Schlussbestimmungen**
@@ -110,23 +110,23 @@ Version since 2003-12-01
 (2) §§ 2 bis 5, 7 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2010 treten mit 30. Juni 2011 in Kraft.
 (3) § 2 Abs. 1 Z 2 und Z 3 lit. a und c, § 3 Abs. 1 Z 15 und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 2 Abs. 1 Z 3 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
-Version since 2015-02-21 (BGBl. I Nr. 34/2015)
+Version since 2015-02-21 (BGBl. I Nr. 34/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168743)
 
 ## § 13 FinSG
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046930)
 
 ## § 14 FinSG
 § 14. (1) Mit diesem Bundesgesetz wird die Richtlinie 2002/47/EG über Finanzsicherheiten, ABl. Nr. L 168 vom 27. Juni 2002, S 43, in der Fassung der Richtlinie 2009/44/EG zur Änderung der Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und abrechnungssystemen und der Richtlinie 2002/47/EG über Finanzsicherheiten im Hinblick auf verbundene Systeme und Kreditforderungen, ABl. Nr. L 146 vom 10. Juni 2009, S 37, umgesetzt.
 (2) Soweit in diesem Bundesgesetz auf andere Richtlinien oder Verordnungen verwiesen wird, beziehen sich die Verweise auf die jeweils am 1. Jänner 2014 geltende Fassung dieser Richtlinien oder Verordnungen.
-Version since 2014-01-01 (BGBl. I Nr. 184/2013)
+Version since 2014-01-01 (BGBl. I Nr. 184/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155663)
 
 ## Art. 1 FinSG
 **Artikel 1**
 **Umsetzung von Richtlinien der Europäischen Union**
 **(Anm.: aus BGBl. I Nr. 34/2015, zu § 2, BGBl. I Nr. 117/2003)**
 Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und der Rückversicherungstätigkeit (Solvabilität II) (Neufassung), (ABl. Nr. L 335 vom 17.12.2009 S. 1), zuletzt geändert durch die Richtlinie 2014/51/EU ABl. Nr. L 153 vom 22.05.2014 S. 1.
-Version since 2015-02-21
+Version since 2015-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168744)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

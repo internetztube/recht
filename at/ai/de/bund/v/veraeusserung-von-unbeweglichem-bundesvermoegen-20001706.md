@@ -9,19 +9,19 @@ Federal act, first published BGBl. I Nr. 158/2001. [in force today (official)](h
 - 2. den Geschäftsanteil des Bundes an der Kärntner Flughafenbetriebsgesellschaft m.b.H. im Nominale von 702 030 € (9 660 143,41 S) und die im Eigentum des Bundes stehenden Liegenschaften gemäß Anlage B an das Land Kärnten um einen Preis von 5 087 098,39 € (70 000 000 S) sowie gegen Übertragung der Aktienanteile des Landes Kärnten an der Österreichischen Autobahnen- und Schnellstraßen Aktiengesellschaft im Nominale von 13 081 110,15 € (180 000 000 S) an den Bund sowie
 - 3. den Geschäftsanteil des Bundes an der Flughafen Graz Betriebsgesellschaft m.b.H. im Nominale von 6 358 872,99 € (87 500 000 S) an das Land Steiermark um einen Preis von 2 180 185,03 € (30 000 000 S) und gegen Übertragung der Aktienanteile des Landes Steiermark an der Österreichischen Autobahnen- und Schnellstraßen Aktiengesellschaft im Nominale von 16 642 079,02 € (229 000 000 S) an den Bund
 zu veräußern.
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026093)
 
 ## § 2 Veräußerung von unbeweglichem Bundesvermögen
 § 2. Die gemäß § 1 Z 1 bis 3 dem Bund übertragenen Anteile an der Österreichischen Autobahnen- und Schnellstraßen Aktiengesellschaft gehen entsprechend den Bestimmungen des Umgründungssteuergesetzes, BGBl. Nr. 699/1991, in der geltenden Fassung in das Eigentum der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft über.
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026094)
 
 ## § 3 Veräußerung von unbeweglichem Bundesvermögen
 § 3. Die Vorgänge auf Grund dieses Bundesgesetzes sind von allen bundesgesetzlichen Gebühren und Abgaben befreit.
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026095)
 
 ## § 4 Veräußerung von unbeweglichem Bundesvermögen
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich der Liegenschaftstransaktionen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit, hinsichtlich der Übertragung der Aktienanteile an der Österreichischen Autobahnen- und Schnellstraßen Aktiengesellschaft an den Bund im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie betraut.
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026096)
 
 ## Anl. 1 Veräußerung von unbeweglichem Bundesvermögen
 **Anlage A**
@@ -107,7 +107,7 @@ Version since 2001-12-29
 | 56556 | Wals II | 413 | 1783 |
 | 56556 | Wals II | 413 | 1784 |
 | 56556 | Wals II | 413 | 1790 |
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026097)
 
 ## Anl. 2 Veräußerung von unbeweglichem Bundesvermögen
 **Anlage B**
@@ -141,7 +141,7 @@ Version since 2001-12-29
 | 72198 | Weizenegg | 533 | 781/3 |
 ____________________
 *1) Derzeit militärische Nutzung auf Teilen der Liegenschaften vertraglich sicherzustellen
-Version since 2001-12-29
+Version since 2001-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026098)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

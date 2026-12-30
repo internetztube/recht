@@ -30,14 +30,14 @@ State law, first published LGBl. Nr. 31/2007. [in force today (official)](https:
 (5) Die von der Antragstellerin oder vom Antragsteller für Anträge auf Nachprüfung der Ausschreibung zu entrichtende Pauschalgebühr beträgt 25 % der jeweils gemäß Abs. 1 festgesetzten Gebühr.
 (6) Hat eine Antragstellerin oder ein Antragsteller zum selben Vergabeverfahren bereits einen Antrag auf Nachprüfung der Ausschreibung eingebracht, so bemisst sich die für jeden weiteren Antrag auf Nachprüfung der Ausschreibungs zu entrichtende Gebühr gemäß Abs. 3 nach der gemäß Abs. 5 reduzierten Gebühr.
 (7) Die Gebührensätze gemäß Abs. 2 bis 7 sind auf ganze Eurobeträge ab- oder aufzurunden.
-Version since 2018-10-01 (LGBl. Nr. 47/2018)
+Version since 2018-10-01 (LGBl. Nr. 47/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020224)
 
 ## § 2 Bgld. VPG-VO
 **§ 2**
 **Entrichtungsarten**
 (1) Die Gebühr ist durch Einzahlung mittels Erlagschein zu entrichten. Nach Maßgabe der beim Landesverwaltungsgericht bestehenden Möglichkeiten kann die Bezahlung auch durch Barzahlung, mittels Bankomatkarte oder Kreditkarte sowie auf elektronischem Weg erfolgen.
 (2) Die über die Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind durch das Landesverwaltungsgericht nach Maßgabe der vorhandenen technischorganisatorischen Voraussetzungen festzulegen und entsprechend bekannt zu geben.
-Version since 2018-10-01 (LGBl. Nr. 47/2018)
+Version since 2018-10-01 (LGBl. Nr. 47/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020225)
 
 ## § 3 Bgld. VPG-VO
 **§ 3**
@@ -47,7 +47,7 @@ Version since 2018-10-01 (LGBl. Nr. 47/2018)
 (3) § 1 Abs. 1 und Abs. 5 bis 7 in der Fassung der Verordnung LGBl. Nr. 44/2010 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 62/2011 tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
 (5) § 1 Abs. 1, 5 und 6 und § 2 Abs. 1 und 2 in der Fassung der Verordnung LGBl. Nr. 47/2018 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
-Version since 2018-10-01 (LGBl. Nr. 47/2018)
+Version since 2018-10-01 (LGBl. Nr. 47/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020226)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

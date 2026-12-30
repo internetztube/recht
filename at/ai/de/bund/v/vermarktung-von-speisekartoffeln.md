@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 244/2014. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen dieser Verordnung gelten für Speisekartoffeln (Erdäpfel) und Speisefrühkartoffeln (Heurige Erdäpfel) der Art „Solanum tuberosum L.“ der Unterposition 0701 90 der Kombinierten Nomenklatur der Verordnung (EWG) Nr. 2658/87 über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 07.09.1987 S. 1.
 (2) Diese Verordnung gilt auch für Kartoffeln, die vom Erzeuger an Lagerungsstellen oder Sortierungs- und Verpackungsstellen eines Handelsbetriebes oder einer Absatzeinrichtung der Erzeuger abgegeben werden, jedoch lediglich hinsichtlich der Sortenechtheit (§ 10 Abs. 1 Z 2 lit. b) und Sortenreinheit (§ 9 Abs. 1).
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164893)
 
 ## § 2 Vermarktung von Speisekartoffeln
 **Begriffsbestimmungen**
@@ -18,7 +18,7 @@ Version since 2014-09-30
 (3) Speisefrühkartoffeln (Heurige Erdäpfel) sind Kartoffeln der neuen Ernte, die vor dem 10. August des jeweiligen Erntejahres erstmalig in Verkehr gebracht werden.
 (4) Sofern eine Bestimmung sowohl auf Speisekartoffeln als auch auf Speisefrühkartoffeln anzuwenden ist, werden diese im Folgenden kurz Kartoffeln genannt.
 (5) Kleinpackstücke sind Verpackungseinheiten, die zur Abgabe an den Verbraucher bestimmt sind.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164894)
 
 ## § 3 Vermarktung von Speisekartoffeln
 **Mindesteigenschaften**
@@ -33,7 +33,7 @@ Version since 2014-09-30
 - 8. frei von deutlich ergrünten Knollen und
 - 9. frei von mißgestalteten Knollen (wie beispielsweise Zwiewuchs und Kindelbildung).
 (2) Speisekartoffeln, die ab dem 1. Oktober des Erntejahres erstmalig in Verkehr gebracht werden, müssen grundsätzlich schalenfest sein.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164895)
 
 ## § 4 Vermarktung von Speisekartoffeln
 **Klasseneinteilung**
@@ -51,17 +51,17 @@ Version since 2014-09-30
   - c) Keime mit einer Länge von höchstens 5 mm und
   - d) geringfügige Einbußen der Festigkeit.
 (4) Kartoffeln, die in keine der in Abs. 1 angeführten Klassen eingestuft werden können, dürfen nur zum Zwecke der Verwertung in Verarbeitungsbetrieben in Verkehr gebracht werden.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164896)
 
 ## § 5 Vermarktung von Speisekartoffeln
 **Rechnungen, Lieferscheine oder sonstige Transportbegleitpapiere**
 § 5. In Rechnungen, Lieferscheinen oder sonstigen Transportbegleitpapieren, ausgenommen in solchen Papieren des Einzelhandels, sind die Klassen, unter denen Kartoffeln jeweils geliefert, verkauft oder sonst in Verkehr gebracht worden sind, als auch deren Ursprung anzugeben.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164897)
 
 ## § 6 Vermarktung von Speisekartoffeln
 **Werbung**
 § 6. Kartoffeln dürfen in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, nicht ohne Angabe der gemäß § 4 vorgesehenen Klasse beworben werden, sofern dabei Preise angegeben werden, die sich unmittelbar oder mittelbar auf eine Gewichtseinheit beziehen.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164898)
 
 ## § 7 Vermarktung von Speisekartoffeln
 **Mindestgrößen**
@@ -78,7 +78,7 @@ Version since 2014-09-30
 - a) langovale bis lange Sorten 20 bis 30 mm
 - b) runde bis ovale Sorten 20 bis 38 mm
 (4) Die Einteilung der Kartoffelsorten nach der äußeren Form in „langovale bis lange Sorten” und „runde bis ovale Sorten” richtet sich nach der Beschreibenden Sortenliste des öffentlichen Teils der Sortenliste gemäß § 65 Abs. 3 des Saatgutgesetzes 1997.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164899)
 
 ## § 8 Vermarktung von Speisekartoffeln
 **Toleranzen**
@@ -91,7 +91,7 @@ Version since 2014-09-30
 Innerhalb einer Größensortierung der „Klasse I“ darf der Anteil an abweichenden Knollen 4%, innerhalb jener der „Klasse II“ 6% nicht übersteigen.
 - 3. Sortentoleranzen:
 Der Anteil an Knollen fremder Sorten darf 2% nicht übersteigen.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164900)
 
 ## § 9 Vermarktung von Speisekartoffeln
 **Aufmachung und Verpackung**
@@ -100,7 +100,7 @@ Version since 2014-09-30
 (3) Packstücke bis einschließlich 5 kg dürfen jedoch Mischungen von Kartoffeln zweier unterschiedlicher Sorten enthalten, sofern diese deutlich unterscheidbar sind.
 (4) Das Verpackungsmaterial muss neuwertig und sauber sein.
 (5) Die Packstücke müssen frei von fremden Bestandteilen wie Erde, Sand oder losen Keimen sein.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164901)
 
 ## § 10 Vermarktung von Speisekartoffeln
 **Kennzeichnung der Verpackung**
@@ -118,7 +118,7 @@ Klasse.
 (3) Sind Kleinpackstücke im Sinne des § 2 Abs. 5 ordnungsgemäß gekennzeichnet, kann auf die Kennzeichnung des Transportgebindes verzichtet werden.
 (4) Die Abgabe von Kartoffeln an den Verbraucher im Sinne des § 5 Abs. 2 VNG ohne Verpackung und Kennzeichnung ist gestattet.
 (5) Bei der Lieferung vom Erzeuger an Lagerungsstellen oder Sortierungs- und Verpackungsstellen eines Handelsbetriebes oder einer Absatzeinrichtung der Erzeuger genügt die Angabe der Sorte in den Begleitpapieren.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164902)
 
 ## § 11 Vermarktung von Speisekartoffeln
 **Kontrolle**
@@ -129,12 +129,12 @@ Version since 2014-09-30
 (5) Der zu überprüfenden Partie sind mindestens 40 Knollen zu entnehmen. Diese Partie ist gemäß § 15 Abs. 2 VNG in zwei gleichartige Probenteile zu teilen, wobei ein Probenteil der AGES zur amtlichen Untersuchung und Begutachtung zu übermitteln und der andere Probenteil der Partei zu Beweiszwecken zurückzulassen ist.
 (6) Die AGES hat die Sortenprüfung anhand der Elektrophorese durchzuführen und das Ergebnis jener Kontrollstelle mitzuteilen, welche die Probe zur Untersuchung übermittelt hat.
 (7) Wurden anlässlich der Ein- oder Ausfuhrkontrolle Proben entnommen, so ist vor jeder weiteren Veranlassung das Ergebnis der amtlichen Untersuchung abzuwarten.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164903)
 
 ## § 12 Vermarktung von Speisekartoffeln
 **Mitteilungs- und Berichtspflicht**
 § 12. Die Kontrollstellen gemäß § 11 VNG haben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich sowie auf Aufforderung die Ergebnisse der Kontrollen zu übermitteln.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164904)
 
 ## § 13 Vermarktung von Speisekartoffeln
 **Strafbestimmungen**
@@ -153,7 +153,7 @@ Version since 2014-09-30
 - 12. entgegen § 10 Abs. 1 Packstücke mit nicht deutlich les- und sichtbaren oder verwischbaren Angaben in Verkehr bringt,
 - 13. entgegen § 10 Abs. 1 Packstücke ohne Angaben oder mit unvollständigen oder unwahren Angaben in Verkehr bringt,
 - 14. im Falle loser Darbietung im Einzelhandel gemäß § 10 Abs. 2 keine, unvollständige oder unwahre Angaben macht.
-Version since 2014-09-30
+Version since 2014-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164905)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

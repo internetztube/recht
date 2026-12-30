@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 6/2026. [in force today (official)](htt
 ## § 1 DriBeG
 **Umsetzung von Unionsrecht**
 § 1. Mit diesem Bundesgesetz werden die Art. 40a, 40c und 40d der Richtlinie (EU) 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.6.2013 S. 19, in der Fassung der Richtlinie (EU) 2022/2464, ABl. Nr. L 322 vom 16.12.2022 S. 15 (im Folgenden: Bilanz-Richtlinie), in österreichisches Recht umgesetzt.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276286)
 
 ## § 2 DriBeG
 **Anwendungsbereich**
@@ -25,7 +25,7 @@ wenn diese Zweigniederlassung im vorangegangenen Geschäftsjahr Umsatzerlöse er
 - 1. auf alle Gesellschaften im Sinne des Abs. 1 Z 1, ungeachtet der Tatsache, ob ihr oberstes Mutterunternehmen die Voraussetzungen des Abs. 2 erfüllt;
 - 2. auf alle inländischen Zweigniederlassungen eines Rechtsträgers, der die Voraussetzungen nach Abs. 2 Z 1 erfüllt.
 (4) Die Umsatzerlöse sind für die Bestimmung der Anwendbarkeit des Abs. 1 Z 2 und des Abs. 2 Z 2 nach den Rechnungslegungsgrundsätzen zu berechnen, auf deren Grundlage die Abschlüsse des obersten Mutterunternehmens bzw. des Rechtsträgers aufgestellt werden.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276287)
 
 ## § 3 DriBeG
 **Begriffsbestimmungen**
@@ -34,7 +34,7 @@ Version since 2026-02-19
 - 2. „Konzernabschluss“ der vom Mutterunternehmen erstellte Abschluss, in dem die Vermögens-, Finanz- und Ertragslage der einbezogenen Unternehmen so dargestellt werden, als ob diese Unternehmen ein einziges Unternehmen wären (§ 250 Abs. 3 erster Satz UGB);
 - 3. „unverbundenes Unternehmen“ ein Unternehmen, das nicht zu einer Gruppe (§ 189a Z 8 UGB) gehört;
 - 4. „Vertreter“ bei einer Kapitalgesellschaft die gesetzlichen Vertreter, bei einer eingetragenen Personengesellschaft im Sinne des § 189 Abs. 1 Z 2 UGB die gesetzlichen Vertreter des unbeschränkt haftenden Gesellschafters, und bei einer Zweigniederlassung die gemäß § 107 Abs. 2 des GmbH-Gesetzes – GmbHG, RGBl. Nr. 58/1906, bzw. § 254 Abs. 2 des Aktiengesetzes – AktG, BGBl. Nr. 98/1965, bestellten Vertreter.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276288)
 
 ## § 4 DriBeG
 **Berichtspflichten für Tochtergesellschaften**
@@ -55,13 +55,13 @@ Version since 2026-02-19
 (2) Der nach Abs. 1 einzureichende Nachhaltigkeitsbericht ist nach den von der Europäischen Kommission im Einklang mit Art. 40b der Bilanz-Richtlinie erlassenen delegierten Rechtsakten (Standards für die Nachhaltigkeitsberichterstattung für Drittlandunternehmen) zu erstellen. Alternativ kann der Nachhaltigkeitsbericht auch nach den von der Europäischen Kommission im Einklang mit Art. 29b der Bilanz-Richtlinie erlassenen delegierten Rechtsakten (Standards für die Nachhaltigkeitsberichterstattung) oder in einer Weise erstellt werden, die diesen Standards gleichwertig ist. Die Gleichwertigkeit muss in einem gemäß Art. 23 Abs. 4 Unterabsatz 3 der Richtlinie 2004/109/EG zur Harmonisierung der Transparenzanforderungen in Bezug auf Informationen über Emittenten, deren Wertpapiere zum Handel auf einem geregelten Markt zugelassen sind, und zur Änderung der Richtlinie 2001/34/EG, ABl. Nr. L 390 vom 31.12.2004 S. 38, erlassenen Durchführungsrechtsakt festgestellt sein.
 (3) Stehen den Vertretern der Tochtergesellschaft die Informationen, die für die Erstellung des Nachhaltigkeitsberichts erforderlich sind, nicht zur Verfügung, müssen sie das Drittlandunternehmen auffordern, ihnen diese Informationen zu liefern. Wenn das Drittlandunternehmen nicht alle erforderlichen Angaben zur Verfügung stellt, müssen die Vertreter der Tochtergesellschaft einen Nachhaltigkeitsbericht mit allen Angaben, über die sie verfügen, aufstellen und gemeinsam mit einer Erklärung, dass das oberste Drittlandunternehmen die erforderlichen Angaben nicht zur Verfügung gestellt hat, auf die in § 8 beschriebene Weise beim Firmenbuchgericht einreichen.
 (4) Die Vertreter der Tochtergesellschaft haben gemeinsam mit dem Nachhaltigkeitsbericht ein Prüfungsurteil einzureichen, das von einer oder mehreren Personen oder Gesellschaften abgegeben wurde, die nach dem einzelstaatlichen Recht, das für das Drittlandunternehmen oder für einen Mitgliedstaat der EU oder einen Vertragsstaat des EWR gilt, zur Abgabe eines Prüfungsurteils zur Nachhaltigkeitsberichterstattung befugt ist bzw. sind. Falls das Drittlandunternehmen das Prüfungsurteil nicht zur Verfügung stellt, haben die Vertreter des Tochterunternehmens eine Erklärung abzugeben, aus der hervorgeht, dass das Drittlandunternehmen das erforderliche Prüfungsurteil nicht bereitgestellt hat.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276289)
 
 ## § 5 DriBeG
 **Berichtspflichten für Zweigniederlassungen**
 § 5. (1) Die Vertreter einer Zweigniederlassung müssen einen Nachhaltigkeitsbericht auf die in § 8 beschriebene Weise beim Firmenbuchgericht einreichen, der die in § 4 Abs. 1 angeführten Informationen auf Gruppenebene oder – falls das Drittlandunternehmen kein Teil einer Gruppe ist – auf Einzelebene des Drittlandunternehmens enthält.
 (2) § 4 Abs. 2 bis 4 ist auch auf Vertreter von Zweigniederlassungen anzuwenden.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276290)
 
 ## § 6 DriBeG
 **Bekanntgabe von Umsatzerlösen und anderen Informationen**
@@ -70,19 +70,19 @@ Version since 2026-02-19
 - 1. ob das Drittlandunternehmen über eine Tochtergesellschaft im Sinne des § 2 Abs. 1 Z 1 verfügt;
 - 2. falls Z 1 nicht zutrifft: ob die Voraussetzungen des § 2 Abs. 2 Z 2 vorliegen, wobei die in der Europäischen Union erzielten Umsatzerlöse zu beziffern sind;
 - 3. falls Z 2 zutrifft: ob die Zweigniederlassung im vorangegangenen Geschäftsjahr Umsatzerlöse von mehr als 40 Millionen Euro erzielt hat.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276291)
 
 ## § 7 DriBeG
 **Bericht an die Europäische Kommission**
 § 7. Auf Verlangen haben die Firmenbuchgerichte jährlich bis zum 31. März des Folgejahres der Bundesministerin für Justiz über jene Tochterunternehmen und Zweigniederlassungen von Drittlandunternehmen zu berichten, die die Einreichpflichten nach diesem Bundesgesetz erfüllt haben. Diese Berichtspflicht kann je nach technischen Möglichkeiten über eine Abfrage aus der Firmenbuchdatenbank erfüllt werden. Die Bundesministerin für Justiz kann der Europäischen Kommission jährlich jene Tochterunternehmen und Zweigniederlassungen melden, die die Berichtspflichten erfüllt haben, wobei Berichte nach § 4 Abs. 3 zweiter Satz (auch in Verbindung mit § 5 Abs. 2) gesondert anzuführen sind.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276292)
 
 ## § 8 DriBeG
 **Einreichung und Abfrage**
 § 8. (1) Die Vertreter der Tochtergesellschaft oder der Zweigniederlassung haben den Nachhaltigkeitsbericht mit dem Prüfungsurteil nach § 4 Abs. 4 bis spätestens 12 Monate nach Ende des Geschäftsjahres, für das der Bericht erstellt wurde, beim Firmenbuchgericht am Sitz der Gesellschaft oder der Zweigniederlassung elektronisch einzureichen.
 (2) Die Unterlagen nach Abs. 1 sind grundsätzlich in deutscher Sprache einzureichen; der Bericht eines Unternehmens nach § 4 Abs. 1 oder § 5 Abs. 1 kann samt Prüfungsurteil auch in englischer Sprache eingereicht werden. Die Bundesministerin für Justiz kann durch Verordnung nähere Vorgaben über die Form der Einreichung festlegen.
 (3) Die Unterlagen nach Abs. 1 sind in die Urkundensammlung des Firmenbuchs aufzunehmen und gemäß § 34 des Firmenbuchgesetzes – FBG, BGBl. Nr. 10/1991, gebührenfrei öffentlich zugänglich zu machen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276293)
 
 ## § 9 DriBeG
 **Strafbestimmung**
@@ -90,18 +90,18 @@ Version since 2026-02-19
 (2) Das Firmenbuchgericht des Sitzes der Gesellschaft oder Zweigniederlassung hat die Vertreter einer Gesellschaft und einer Zweigniederlassung, die eine Bekanntgabe nach § 6 vorsätzlich oder grob fahrlässig nicht oder unrichtig abgeben, mit einer Ordnungsstrafe zu bestrafen. Der Strafrahmen reicht bei einer Zweigniederlassung bis 20 000 Euro, bei einer großen (§ 221 Abs. 3 UGB) Gesellschaft bis 50 000 Euro, und bei einem Unternehmen von öffentlichem Interesse (§ 189a Z 1 UGB) bis 100 000 Euro.
 (3) Die Strafbarkeit verjährt fünf Jahre nach dem Zeitpunkt, zu dem gegenüber dem Gericht die Einreichung spätestens hätte vorgenommen oder eine Bekanntgabe hätte abgegeben werden müssen. Die Verjährung wird durch die Einleitung eines Strafverfahrens gegen den mutmaßlichen Verletzer unterbrochen. Mit jeder Unterbrechung beginnt die Frist neu zu laufen; sie endet jedoch jedenfalls zehn Jahre nach Beendigung der Rechtsverletzung. Die Dauer des Gerichtsverfahrens wird in die Frist nicht eingerechnet.
 (4) Den bestraften Personen sind auch allenfalls angefallene Verfahrenskosten, die vorläufig aus Amtsgeldern getragen wurden, zur Zahlung aufzutragen. Gesellschaften mit Sitz im Inland haften für die über ihre Vertreter nach Abs. 1 verhängten Geldstrafen und allfällige Verfahrenskosten zur ungeteilten Hand.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276294)
 
 ## § 10 DriBeG
 **Vollziehung**
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276295)
 
 ## § 11 DriBeG
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Geschäftsjahre anzuwenden, die am oder nach dem 1. Jänner 2028 beginnen.
 (2) Verstöße gegen die vollständige und richtige Einreichung der in § 8 Abs. 1 genannten Unterlagen können in den ersten drei Geschäftsjahren der Anwendbarkeit dieses Bundesgesetzes nur dann mit Zwangsstrafen nach § 9 Abs. 1 geahndet werden, wenn die Vertreter einer rechtskräftigen Aufforderung des Gerichts, eine Angabe richtigzustellen oder nachzureichen, nicht nachkommen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276296)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

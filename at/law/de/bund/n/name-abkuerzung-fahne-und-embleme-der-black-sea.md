@@ -4,6 +4,8 @@ short: "Name, Abkürzung, Fahne und Embleme der ,,Black Sea Trade and Developmen
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 341/2005"
 source_id: "20004355"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004355"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

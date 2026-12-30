@@ -20,18 +20,18 @@ Ordinance, first published BGBl. Nr. 171/1974. [in force today (official)](https
 - 14. (Anm.: Anlage 14 zum Lehrberuf Steinbildhauer aufgehoben durch V BGBl. Nr. 291/1979)
 - 15. für den Lehrberuf Terrazzomacher in der Anlage 15 (Anm.: durch V BGBl. II Nr. 265/1997 per 30. Juni 1998 aufgehoben);
 - 16. für den Lehrberuf Vergolder und Staffierer in der Anlage 16 (Anm.: durch V BGBl. Nr. 31/1996 per 30. Juni 1996 aufgehoben).
-Version since 1980-01-01 (BGBl. Nr. 15/1980)
+Version since 1980-01-01 (BGBl. Nr. 15/1980), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072654)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung treten die mit der Verordnung BGBl. Nr. 116/1972 erlassenen Ausbildungsvorschriften für den Lehrberuf Fernmeldemonteur (Anlage 5 dieser Verordnung) mit der Maßgabe außer Kraft, daß sie bis zum 31. März 1976 auf Personen weiterhin anzuwenden sind, deren Ausbildung im Lehrberuf Fernmeldemonteur vor dem 1. September 1973 begonnen hat.
 (2) Diese Verordnung tritt mit 1. April 1974 in Kraft.
-Version since 1974-04-01
+Version since 1974-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069570)
 
 ## Art. 4 Ausbildungsvorschriften für Lehrberufe
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 334/1985, zu BGBl. Nr. 171/1974)**
 Die Bestimmungen der Artikel I bis III (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 334/1985 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1985-09-01
+Version since 1985-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161929)
 
 ## Art. 5 Ausbildungsvorschriften für Lehrberufe
 **Artikel V**
@@ -39,19 +39,19 @@ Version since 1985-09-01
 - 1. (Anm.: Inkrafttretensdatum der Verordnung BGBl. Nr. 171/1974)
 - 2. Die Bestimmungen der Artikel I, II und III Z 1 (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 334/1985 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Juli 1984 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 30. Juni 1985 geltenden Bestimmungen über Berufsbilder Anwendung.
 - 3. (Anm.: betrifft Art. III Z 2 der Verordnung BGBl. Nr. 334/1985)
-Version since 1985-09-01
+Version since 1985-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161930)
 
 ## Art. 15 Ausbildungsvorschriften für Lehrberufe
 **Artikel XV**
 **(Anm.: aus BGBl. Nr. 15/1980, zu BGBl. Nr. 171/1974)**
 Die Bestimmungen der Artikel I bis XIV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 15/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1980-01-01
+Version since 1980-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161864)
 
 ## Art. 17 Ausbildungsvorschriften für Lehrberufe
 **Artikel XVII**
 **(Anm.: aus BGBl. Nr. 291/1979, zu BGBl. Nr. 171/1974)**
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161840)
 
 ## Anl. 10 Ausbildungsvorschriften für Lehrberufe
 **Anlage 10**
@@ -105,7 +105,7 @@ Version since 1979-07-01
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064621)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

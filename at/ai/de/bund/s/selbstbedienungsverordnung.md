@@ -26,12 +26,12 @@ Ordinance, first published BGBl. II Nr. 251/2015. [in force today (official)](ht
 oder
 - 8. „Reproduktionstoxizität“ der Kategorie 1A oder 1B mit dem Piktogramm GHS08 (Symbol „Gesundheitsgefahr“) und dem Gefahrenhinweis
 - - „Kann die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen“ (H360).
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174709)
 
 ## § 2 Selbstbedienungsverordnung
 **Abgabe in Bedienung – Hinweise für den Letztverbraucher**
 § 2. Bei der Abgabe von durch diese Verordnung erfassten Stoffen und Gemischen in Bedienung an private Letztverbraucher ist der Empfänger jedenfalls ausdrücklich auf die gefährlichen Eigenschaften des betreffenden Stoffes oder des betreffenden Gemisches und die entsprechenden Vorsichtsmaßnahmen hinzuweisen. Diese Hinweise müssen in ihrem Umfang zumindest den in der Kennzeichnung enthaltenen Angaben entsprechen.
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174710)
 
 ## § 3 Selbstbedienungsverordnung
 **Abgabe in Selbstbedienung**
@@ -49,7 +49,7 @@ Version since 2015-09-11
 oder
 - 5. „Aspirationsgefahr“ der Kategorie 1 mit dem Piktogramm GHS08 (Symbol „Gesundheitsgefahr“) und dem Gefahrenhinweis
 - - „Kann bei Verschlucken und Eindringen in die Atemwege tödlich sein“ (H304).
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174711)
 
 ## § 4 Selbstbedienungsverordnung
 **Besondere Sicherheitsvorkehrungen für die Abgabe in Selbstbedienung**
@@ -57,18 +57,18 @@ Version since 2015-09-11
 (2) Verkaufsflächen, auf denen Stoffe und Gemische gemäß § 3 angeboten werden, müssen eine Mindestentfernung von 1 m zu Verkaufsflächen aufweisen, auf denen Lebensmittel, Nahrungsergänzungsmittel, Futtermittel, Spielzeug sowie für Säuglinge, Kleinkinder und Kinder bestimmte Erzeugnisse (zB Schnuller, Sauger, Babyflaschen, Malfarben, Knetmassen, Buntstifte, Bilderbücher) zum Verkauf angeboten werden.
 (3) Abweichend von Abs. 1 und 2 ist der Verkauf von Stoffen und Gemischen gemäß § 3 auch in einem gesonderten, ausschließlich für Produkte mit gefährlichen Eigenschaften eingerichteten Verkaufsraum zulässig, sofern gewährleistet ist, dass dieser Raum mit einem entsprechenden Hinweis gemäß Abs. 1 gekennzeichnet ist und nicht von den Kunden direkt von außerhalb des Geschäftslokals betreten werden kann.
 (4) Die in Abs. 2 angegebene Mindestentfernung gilt nicht für die Abgabe in Selbstbedienung in kleineren Betriebsstätten, in denen zum Verkauf jedenfalls nicht mehr als ein Raum mit einer Fläche von höchstens 20 Quadratmetern zur Verfügung steht.
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174712)
 
 ## § 5 Selbstbedienungsverordnung
 **Schlussbestimmungen**
 § 5. Durch diese Verordnung werden die Vorschriften auf Grund anderer österreichischer und EU-rechtlicher Bestimmungen, insbesondere die sich aus anderen gefährlichen Eigenschaften der Stoffe und Gemische ergebenden Vorschriften des Chemikalienrechts, sowie kraftfahrrechtliche, gewerberechtliche, arbeitnehmerschutzrechtliche oder lebensmittelrechtliche Vorschriften nicht berührt.
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174713)
 
 ## § 6 Selbstbedienungsverordnung
 § 6. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Bundesministers für Gesundheit und Konsumentenschutz und des Bundesministers für Umwelt über die Anwendung giftrechtlicher Bestimmung auf bestimmte gefährliche Stoffe und Zubereitungen, BGBl. Nr. 232/1995 (Selbstbedienungsverordnung) außer Kraft, sofern nicht in Abs. 3 anderes bestimmt ist.
 (3) Für Stoffe und Gemische, die zulässig gemäß Art. 61 Abs. 4 der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1 noch nach dem 1.6.2015 mit einer Einstufung und Kennzeichnung gemäß der Richtlinie 67/548/EWG zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. Nr. L 196 vom 16.8.1967 S. 1 und der Richtlinie 1999/45/EG zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. Nr. L 200 vom 30.7.1999 S. 1 abgegeben werden dürfen, und auf die die Bestimmungen der Selbstbedienungsverordnung BGBl. Nr. 232/1995 anzuwenden waren, gelten diese Regelungen noch bis 1.6.2017 weiter.
-Version since 2015-09-11
+Version since 2015-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174714)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

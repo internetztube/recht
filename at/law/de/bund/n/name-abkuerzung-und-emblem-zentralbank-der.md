@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem - Zentralbank der Westafrikanischen Staaten 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 334/2008"
 source_id: "20006000"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006000"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 134/2017. [in force today (official)](ht
 **Lehrberuf Reifen- und Vulkanisationstechnik**
 § 1. (1) Der Lehrberuf Reifen- und Vulkanisationstechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Reifen- und Vulkanisationstechniker oder Reifen- und Vulkanisationstechnikerin) zu bezeichnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193261)
 
 ## § 2 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2017-06-01
 - 7. Bestimmen der Reparaturfähigkeit und Reparieren von Erzeugnissen aus Gummi und Kunststoffen wie zB von Förderbändern oder Gummibelägen,
 - 8. Beraten von Kunden (zB im Hinblick auf Reifenauswahl) sowie Führen von Gesprächen unter Beachtung der fachgerechten Ausdrucksweise,
 - 9. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193262)
 
 ## § 3 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Berufsbild**
@@ -87,7 +87,7 @@ Version since 2017-06-01
 | 52. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 53. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 54. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193263)
 
 ## § 4 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -96,7 +96,7 @@ Version since 2017-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193264)
 
 ## § 5 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -104,7 +104,7 @@ Version since 2017-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist.
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193265)
 
 ## § 6 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Fachkunde**
@@ -116,7 +116,7 @@ Version since 2017-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193266)
 
 ## § 7 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -129,14 +129,14 @@ Version since 2017-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193267)
 
 ## § 8 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer einschlägigen Werkzeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193268)
 
 ## § 9 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -160,7 +160,7 @@ Version since 2017-06-01
 - 2. Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit,
 - 3. funktionsgerechte Ausführung,
 - 4. ordnungsgemäße Dokumentation.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193269)
 
 ## § 10 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -168,13 +168,13 @@ Version since 2017-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen, Unfallverhütung und umweltrelevante Maßnahmen sind einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193270)
 
 ## § 11 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193271)
 
 ## § 12 Reifen- und Vulkanisationstechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -182,7 +182,7 @@ Version since 2017-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Vulkanisierung, BGBl. Nr. 343/1999 (Anm.: richtig: BGBl. II Nr. 343/1999), in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2017 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2017 im Lehrberuf Vulkanisierung ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Vulkanisierung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Reifen- und Vulkanisationstechnik voll anzurechnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193272)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Feststellung des in den einzelnen Gebieten Österreichs bestehenden aner
 type: "verordnungen"
 first_published: "BGBl. Nr. 200/1959"
 source_id: "10001980"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001980"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

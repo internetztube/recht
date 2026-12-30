@@ -10,31 +10,31 @@ Ordinance, first published BGBl. II Nr. 358/2024. [in force today (official)](ht
 - 1. die Festlegung von Richtwerten und Kriterien für die Beurteilung des Vorliegens erheblicher Kontaminationen oder erheblicher Risiken bei Altablagerungen und Altstandorten,
 - 2. die Festlegung von Kriterien für die Risikoabschätzung und
 - 3. die Festlegung von Zielwerten (Sanierungszielwerte oder Kontrollwerte) für Altlastenmaßnahmen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266880)
 
 ## § 2 ALBV
 **Probenahme- und Analysemethoden**
 § 2. Die Probenahme und die Untersuchung von Bodenluft-, Feststoff- und Grundwasserproben haben nach dem Stand der Technik zu erfolgen. Insbesondere können die in Anhang 1 genannten Methoden angewendet werden.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266881)
 
 ## § 3 ALBV
 **2. Abschnitt**
 **Beurteilung von Altablagerungen und Altstandorten**
 **Beurteilung erheblicher Kontaminationen**
 § 3. Eine Altablagerung oder ein Altstandort ist erheblich kontaminiert, wenn die Richtwerte der jeweilig anzuwendenden Tabellen A oder der Tabelle B im Anhang 2 überschritten werden.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266882)
 
 ## § 4 ALBV
 **Beurteilung erheblicher Risiken und Risikoabschätzung**
 § 4. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Beurteilung erheblicher Risiken gemäß § 14 Abs. 7 und 8 sowie der Risikoabschätzung gemäß § 16 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2024, insbesondere die Ausbreitung der Schadstoffe, die Auswirkungen auf Böden und Gewässer, insbesondere auf deren Nutzung, und die Möglichkeiten der Aufnahme von Schadstoffen durch Menschen zu berücksichtigen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266883)
 
 ## § 5 ALBV
 **Ausbreitung der Schadstoffe**
 § 5. (1) Bei der Beurteilung der Ausbreitung der Schadstoffe sind die Ausbreitung erstickend wirkender oder brennbarer Gasgemische und die Ausbreitung von Schadstoffen in einem Gewässer maßgeblich.
 (2) Die Ausbreitung erstickend wirkender oder brennbarer Gasgemische umfasst die Wahrscheinlichkeit einer Ausbreitung, die Zusammensetzung der Gasgemische und die mögliche Reichweite.
 (3) Für die Ausbreitung der Schadstoffe im Grundwasser sind die Schadstofffrachten im Sickerwasser und im unmittelbaren Grundwasserabstrom der kontaminierten Bereiche zu beurteilen sowie die Ausdehnung der Verunreinigungen im Grundwasser („Schadstofffahne“) und die zukünftige Entwicklung abzuschätzen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266884)
 
 ## § 6 ALBV
 **Auswirkungen auf Böden und Gewässer, insbesondere auf deren Nutzung**
@@ -44,7 +44,7 @@ Version since 2025-01-01
 (4) Das von erstickend wirkenden oder brennbaren Gasgemischen ausgehende Risiko entsprechend § 5 Abs. 2 ist unter Berücksichtigung der an dem Standort und in der Umgebung vorhandenen ober- und unterirdischen Bauwerke und deren Nutzungsform abzuschätzen.
 (5) Das Risiko möglicher Wirkungen von Schadstoffen auf die Gesundheit von Menschen entsprechend § 7 ist für die möglichen Ausbreitungs- oder Aufnahmepfade abzuschätzen.
 (6) Ausgehend von der Beurteilung der vorhandenen Kontaminationen sind die Risiken einer zukünftig erhöhten Mobilisierung von Schadstoffen und einer größeren Ausbreitung abzuschätzen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266885)
 
 ## § 7 ALBV
 **Möglichkeiten der Aufnahme von Schadstoffen durch Menschen**
@@ -52,31 +52,31 @@ Version since 2025-01-01
 - 1. relevante Aktivitäten von Menschen,
 - 2. mögliche Aufnahmepfade für Schadstoffe und
 - 3. Art der Aufnahme (oral, inhalativ, dermal).
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266886)
 
 ## § 8 ALBV
 **3. Abschnitt**
 **Zielwerte für Altlastenmaßnahmen**
 **Dekontamination**
 § 8. Eine Altlast ist dekontaminiert, wenn nach Durchführung von Sanierungsmaßnahmen die Richtwerte der jeweiligen Tabellen A für die Intensität von Kontaminationen sowie der Tabellen B, C und D im Anhang 2 im Bereich der Altlast und der Umgebung unterschritten werden und kein erhebliches Risiko für Mensch oder Umwelt besteht.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266887)
 
 ## § 9 ALBV
 **Sicherung**
 § 9. Eine Altlast ist gesichert, wenn nach Durchführung von Sanierungsmaßnahmen die Richtwerte der Tabellen B, C und D im Anhang 2 in der Umgebung der Altlast unterschritten werden und kein erhebliches Risiko für Mensch oder Umwelt besteht.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266888)
 
 ## § 10 ALBV
 **Beobachtung**
 § 10. Bei einer Altlast ist nachgewiesen, dass es zu keiner nachteiligen Veränderung des Umweltzustandes in der Umgebung der Altlast kommt, wenn die Richtwerte der Tabellen B, C und D im Anhang 2 nicht überschritten werden und sich für die Konzentrationen relevanter Schadstoffe in der Umgebung der Altlast kein signifikant anhaltend steigender Trend ergibt.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266889)
 
 ## § 11 ALBV
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 11. Diese Verordnung tritt mit 1. Jänner 2025 in Kraft.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266890)
 
 ## Anl. 1 ALBV
 **Anhang 1**
@@ -85,7 +85,7 @@ Version since 2025-01-01
 - – ÖNORM S 2090 „Bodenluft-Untersuchungen“, ausgegeben am 1. Jänner 2006
 - – ÖNORM S 2091 „Altlasten – Feststoff-Probenahme – Entnahme von Feststoffproben von Altablagerungen und Altstandorten“, ausgegeben am 1. Mai 2006
 - – ÖNORM S 2092 „Altlasten – Grundwasser-Probenahme“, ausgegeben am 1. Juli 2008
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266891)
 
 ## Anl. 2 ALBV
 **Anhang 2**
@@ -206,7 +206,7 @@ Eine Altablagerung oder ein Altstandort ist erheblich kontaminiert, wenn der Ric
 | Schadstoff | Einheit | Richtwert |
 | Kohlendioxid | Vol.-% | 10 |
 | Methan | Vol.-% | 2,5 |
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266892)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

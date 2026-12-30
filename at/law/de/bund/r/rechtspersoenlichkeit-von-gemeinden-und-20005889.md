@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 251/2008"
 source_id: "20005889"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005889"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

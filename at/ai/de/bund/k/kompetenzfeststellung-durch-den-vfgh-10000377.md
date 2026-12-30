@@ -7,7 +7,7 @@ Notice, first published BGBl. Nr. 231/1963. [in force today (official)](https://
 - a) des Zeichens des Roten Kreuzes auf weißem Grund, der Worte „Rotes Kreuz“ oder „Genfer Kreuz“, des Zeichens des Roten Halbmondes auf weißem Grund, des Zeichens des Roten Löwen mit roter Sonne auf weißem Grund und der Worte „Roter Halbmond“ oder „Roter Löwe mit roter Sonne“ und
 - b) der ihnen ähnlichen Zeichen und Bezeichnungen
 ist gemäß Art. 10 Abs. 1 Z 15 B.-VG. in der Fassung von 1929 Bundessache in Gesetzgebung und Vollziehung“
-Version since 1963-09-14
+Version since 1963-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006267)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

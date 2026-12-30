@@ -6,17 +6,17 @@ Ordinance, first published BGBl. II Nr. 172/2025. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung der Bediensteten des Verfassungsgerichtshofes, die auf Grund gesetzlicher Bestimmungen oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren, oder für die gemäß dem Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
 (2) Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271337)
 
 ## § 2 VfGH-Grundausbildungsverordnung
 **Ziele der Grundausbildung**
 § 2. Mit der Grundausbildung sollen den Bediensteten Grund- und Übersichtskenntnisse sowie soziale und technische Fähigkeiten und Fertigkeiten vermittelt werden, die für den vorgesehenen Aufgabenbereich erforderlich und geeignet sind, die Qualität der Aufgabenerfüllung zu steigern.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271338)
 
 ## § 3 VfGH-Grundausbildungsverordnung
 **Organisation der Grundausbildung**
 § 3. Die Personalabteilung des Verfassungsgerichtshofes hat die Ausbildung zu organisieren, die dienstrechtlich erforderlichen Maßnahmen dem Präsidenten des Verfassungsgerichtshofes vorzuschlagen und die Bediensteten in Fragen der Grundausbildung zu beraten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271339)
 
 ## § 4 VfGH-Grundausbildungsverordnung
 **Aufbau der Grundausbildung**
@@ -28,7 +28,7 @@ Version since 2026-01-01
 - 2. Entlohnungs-/Verwendungsgruppe v2/A 2;
 - 3. Entlohnungs-/Verwendungsgruppe v3/A 3;
 - 4. Entlohnungs-/Verwendungsgruppe v4/A 4 und A 5.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271340)
 
 ## § 5 VfGH-Grundausbildungsverordnung
 **Theoretische Ausbildung**
@@ -47,7 +47,7 @@ Für alle Entlohnungs-/Verwendungsgruppen beträgt das maximale Ausbildungsausma
 (6) Die Inhalte und die Anzahl der Mindeststunden der theoretischen Ausbildung in den jeweiligen Fächern sind in der Anlage geregelt. Diese angeführten Mindeststunden umfassen auch Zeiten des Selbststudiums sowie der Prüfungsvorbereitung.
 (7) Kann eine Tätigkeit im Einzelfall nicht sachgerecht den festgelegten Fächern zugeordnet werden, so hat der Präsident des Verfassungsgerichtshofes eine auf den konkreten Verwendungszweck abgestimmte individuelle theoretische Ausbildung festzulegen.
 (8) Die einzelnen Ausbildungsmodule werden von der Personalabteilung laufend auf ihre Sinnhaftigkeit, Zweckmäßigkeit und Effizienz hin überprüft. Die Ergebnisse dieser Überprüfung sind bei späteren Zuweisungen zur Grundausbildung zu berücksichtigen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271341)
 
 ## § 6 VfGH-Grundausbildungsverordnung
 **Praktische Verwendung**
@@ -56,7 +56,7 @@ Version since 2026-01-01
 (3) Die Bediensteten der Entlohnungs-/Verwendungsgruppen v1/A 1 sollen nach Möglichkeit bei einer Einrichtung der allgemeinen staatlichen Verwaltung oder bei einem ausgegliederten Rechtsträger Dienst versehen. Eine Vereinbarung zwischen dem Verfassungsgerichtshof und der in Frage kommenden Einrichtung wird im Einzelfall getroffen werden.
 (4) Die Tätigkeit während der praktischen Verwendung ist verpflichtend und gilt als Dienst.
 (5) Die Anerkennung anderweitiger Ausbildungen oder sonstiger Qualifizierungsmaßnahmen, Berufserfahrungen und selbständiger Arbeiten erfolgt nach den Grundsätzen des § 30 BDG 1979.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271342)
 
 ## § 7 VfGH-Grundausbildungsverordnung
 **Ausbildungsplan**
@@ -67,7 +67,7 @@ Version since 2026-01-01
 - 3. der Arbeitsplatz bzw. ein allfälliger Rotationsarbeitsplatz einschließlich des Beginn- und des Endzeitpunkts;
 - 4. das Thema der Hausarbeit.
 (3) Die Teilnahme an Lehrveranstaltungen im Rahmen der Grundausbildung gilt als Dienst.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271343)
 
 ## § 8 VfGH-Grundausbildungsverordnung
 **Dienstprüfung**
@@ -82,7 +82,7 @@ Version since 2026-01-01
 (9) Der Vorsitzende des Prüfungssenats hat über die bestandene Dienstprüfung ein Prüfungszeugnis auszustellen. Im Prüfungszeugnis sind der Entfall einer Teilprüfung (Abs. 5), die Anrechnung des erfolgreichen Besuchs eines außerhalb des Verfassungsgerichtshofes organisierten Ausbildungsmoduls (Abs. 6) samt Prüfungserfolg sowie die Anerkennung anderweitiger Ausbildungen, sonstiger Qualifizierungsmaßnahmen, Berufserfahrungen und selbständiger Arbeiten (§ 6 Abs. 5) anzuführen. Wurde ein Ausbildungsmodul mit ausgezeichnetem Erfolg abgeschlossen, ist dies im Prüfungszeugnis zu vermerken.
 (10) Bei Nichtbestehen einer Teilprüfung kann diese zweimal wiederholt werden. Die Reprobationsfrist beträgt jeweils mindestens fünf Wochen. Die zweite Wiederholungsprüfung ist vor dem Prüfungssenat abzulegen. Der Einzelprüfer darf dem Prüfungssenat nicht angehören. Die Voraussetzungen für die zweite Wiederholungsprüfung gelten sinngemäß auch für das abschließende Fachgespräch vor dem Prüfungssenat.
 (11) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271344)
 
 ## § 9 VfGH-Grundausbildungsverordnung
 **Dienstprüfungskommission**
@@ -93,14 +93,14 @@ Version since 2026-01-01
 (5) Scheidet ein Mitglied der Dienstprüfungskommission aus dem Amt, bestellt der Präsident des Verfassungsgerichtshofes für den Rest der Funktionsperiode nach Abs. 3 ein neues Mitglied.
 (6) Der Prüfungssenat besteht aus dem Vorsitzenden der Dienstprüfungskommission und zwei Mitgliedern. Die Zusammensetzung des Prüfungssenats bestimmt der Vorsitzende; sie ist dem Kandidaten mindestens vier Wochen vor dem Prüfungstermin bekannt zu geben.
 (7) Die Mitglieder der Dienstprüfungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271345)
 
 ## § 10 VfGH-Grundausbildungsverordnung
 **Inkrafttreten und Übergangsbestimmungen**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2026 in Kraft. Die VfGH-Grundausbildungsverordnung, BGBl. II Nr. 626/2003, tritt gleichzeitig außer Kraft.
 (2) Bedienstete, für die zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits ein Ausbildungsplan erstellt wurde, können ihre Grundausbildung auch weiterhin nach den Bestimmungen der VfGH-Grundausbildungsverordnung, BGBl. II Nr. 626/2003, absolvieren, wenn sie eine diesbezügliche nicht widerrufbare Erklärung innerhalb von drei Monaten nach Inkrafttreten dieser Verordnung abgeben.
 (3) Die Funktionsdauer und die Zusammensetzung der zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Dienstprüfungskommission und der Prüfungssenate bleiben unberührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271346)
 
 ## Anl. 1 VfGH-Grundausbildungsverordnung
 **Anlage**
@@ -148,7 +148,7 @@ Version since 2026-01-01
 | Haushaltsrecht des Bundes | 12 |
 | Dienst- und Besoldungsrecht | 12 |
 | Summe | 108 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271347)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -11,7 +11,7 @@ Ordinance, first published BGBl. Nr. 42/1994. [in force today (official)](https:
 (3) Für eine Abänderung des Akkreditierungsbescheides auf Antrag des Berechtigten (§ 11 Abs. 4 erster Satz AkkG) sind an Verwaltungsgebühren zu entrichten:
 - 1. als Grundgebühr für die Abänderung oder Ergänzung einer Meßgröße 726 Euro
 - 2. zusätzlich zur Gebühr nach Z 1 für jede weitere von der Abänderung betroffene sowie neue Meßgröße 290 Euro
-Version since 2002-01-01 (BGBl. II Nr. 490/2001)
+Version since 2002-01-01 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025185)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

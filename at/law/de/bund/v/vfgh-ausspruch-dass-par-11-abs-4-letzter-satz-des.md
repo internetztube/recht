@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 11 Abs. 4 letzter Satz des Asylgerichtshofgesetz
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 22/2014"
 source_id: "20008815"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008815"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

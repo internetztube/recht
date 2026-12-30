@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 442/2016. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung für die Verwendungsgruppe M BUO. Diese ist Bestandteil der Unteroffiziersausbildung.
 (2) Die an der Unteroffiziersausbildung teilnehmenden Personen gelten unbeschadet ihres militärischen Dienstgrades als Unteroffiziersanwärterinnen und Unteroffiziersanwärter nach dieser Verordnung.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189638)
 
 ## § 2 Grundausbildungsverordnung BMLV – M BUO 2017
 **Ziele**
@@ -15,7 +15,7 @@ Version since 2017-01-01
 - 2. des allgemein infanteristischen Fachwissens und
 - 3. des erforderlichen Grundlagenwissens im rechtlichen Bereich, im Bereich der Fremdsprache Englisch sowie der wesentlichen pädagogischen Grundsätze
 einschließlich der praktischen Vermittlung der entsprechenden Führungsfähigkeit in den in Frage kommenden Bereichen nach Z 1 und 2.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189639)
 
 ## § 3 Grundausbildungsverordnung BMLV – M BUO 2017
 **Aufbau der Grundausbildung und Ausbildungsformen**
@@ -30,7 +30,7 @@ Version since 2017-01-01
 - 2. die für die weitere Unteroffiziersausbildung erforderlichen Voraussetzungen für die jeweils in Betracht kommenden Waffengattung oder Fachrichtung erbringen.
 Zum Lehrgang Kaderanwärterausbildung 3 sind nur jene Unteroffiziersanwärterinnen und Unteroffiziersanwärter zuzuweisen, die den Lehrgang Kaderanwärterausbildung 1 erfolgreich abgeschlossen und den Lehrgang Kaderanwärterausbildung 2 absolviert haben.
 (6) Die Vermittlung einzelner Ausbildungsinhalte ist auch in Form von selbstständigen Lehrveranstaltungen oder einer Fernausbildung oder einer praktischen Verwendung oder einem Selbststudium zulässig.
-Version since 2026-07-01 (BGBl. II Nr. 140/2026)
+Version since 2026-07-01 (BGBl. II Nr. 140/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278537)
 
 ## § 4 Grundausbildungsverordnung BMLV – M BUO 2017
 **Prüfungsordnung für die Dienstprüfung**
@@ -66,7 +66,7 @@ Das Anforderungsniveau der Prüfungsfächer ergibt sich aus den Lehrinhalten der
 - 2. zu den Teilprüfungen nach Abs. 1 sowie Abs. 3 Z 8 und 9, wenn die dafür vorgesehene Ausbildung durch die betreffenden Unteroffiziersanwärterinnen und Unteroffiziersanwärter in einem solchen Ausmaß absolviert wurde, dass die Erreichung der in Frage kommenden Ausbildungsziele erwartbar ist oder ein Nachweis über die Absolvierung einer gleichzuhaltenden Ausbildung erbracht wurde.
 (8) Nicht bestandene Prüfungen können zweimal wiederholt werden. Die Wiederholungsprüfungen sind jeweils innerhalb von drei Monaten zu ermöglichen. Eine zweite Wiederholungsprüfung ist jedenfalls vor einem Prüfungssenat abzulegen.
 (9) In der Waffengattung Jagdkommandotruppe entfallen die Prüfungsfächer nach Abs. 3 Z 4 und 6 bis 9.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189641)
 
 ## § 5 Grundausbildungsverordnung BMLV – M BUO 2017
 **Prüfungsorgane für die Dienstprüfung**
@@ -75,7 +75,7 @@ Version since 2017-01-01
 - 2. der jeweils erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppen M BO 1 oder M BO 2 oder M BUO oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen jeweils für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsdauer um weitere Mitglieder zu ergänzen.
 (3) Der Prüfungssenat hat aus drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189642)
 
 ## § 6 Grundausbildungsverordnung BMLV – M BUO 2017
 **Anrechnung**
@@ -99,7 +99,7 @@ Version since 2017-01-01
 - 7. der Ersten Diplomprüfung des Studiums „Instrumental-Gesangspädagogik“ oder eines Instrumentalstudiums an einer Musikuniversität oder an einem Konservatorium hinsichtlich der Fachrichtung Musikdienst.
 (5) Erfolgreich abgelegte Teilprüfungen nach der Grundausbildungsverordnung für die Verwendungsgruppe M BUO 2 2012, BGBl. II Nr. 374/2011, gelten als erfolgreicher Abschluss der entsprechenden Teilprüfungen nach dieser Verordnung. Dies gilt nicht für die Teilprüfung Waffen-, Geräte- und Fachausbildung nach § 4 Abs. 1 Z 1 hinsichtlich der Fachrichtungen Technischer Dienst und Verpflegswesen.
 (6) Der gültige Nachweis über die Kenntnisse der Fremdsprache Englisch im Zuge einer Zuordnungsprüfung nach der jeweils geltenden Prüfungsordnung für Sprachprüfungen im Österreichischen Bundesheer mit der Zuordnung zur Englischausbildung von höher als 1B gilt als erfolgreich abgelegte Teilprüfung des Prüfungsfaches Englisch nach § 4 Abs. 3 Z 7.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189643)
 
 ## § 7 Grundausbildungsverordnung BMLV – M BUO 2017
 **In- und Außerkrafttreten**
@@ -110,7 +110,7 @@ Version since 2017-01-01
 (3) Der Titel, die Promulgationsklausel und die Anlage 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 73/2019, treten mit 1. April 2019 in Kraft.
 (4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 232/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Mit Ablauf des 30. Juni 2026 tritt § 3 Abs. 4 außer Kraft.
-Version since 2026-06-17 (BGBl. II Nr. 140/2026)
+Version since 2026-06-17 (BGBl. II Nr. 140/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278538)
 
 ## Anl. 1 Grundausbildungsverordnung BMLV – M BUO 2017
 **Anlage 1**
@@ -140,7 +140,7 @@ Version since 2026-06-17 (BGBl. II Nr. 140/2026)
 | Jagdkommandotruppe | Anrechnung nach § 6 Abs. 2 Z 3 | Jagdkommando |
 | Militärpilot | Anrechnung nach § 6 Abs. 2 Z 4 | Flieger- und Fliegerabwehr-truppenschule |
 | Ordnungstruppe | 750 | 276 | Kommando Militärpolizei |
-Version since 2021-05-26 (BGBl. II Nr. 232/2021)
+Version since 2021-05-26 (BGBl. II Nr. 232/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234332)
 
 ## Anl. 2 Grundausbildungsverordnung BMLV – M BUO 2017
 **Anlage 2**
@@ -151,7 +151,7 @@ Version since 2021-05-26 (BGBl. II Nr. 232/2021)
 | Führen und Aufgaben im Einsatz/ Organisationselement | 33 bis 1 123 (je nach Waffengattung oder Fachrichtung nach Anlage 1) | Kommandantenfunktionen: Waffengattungsspezifische Grundlagen des Führungsverfahrens und der Befehlsgebung, waffengattungsspezifische Gefechts- und Einsatztechniken, Führung des Organisationselementes der Waffengattung in den Einsatzarten und in den allgemeinen Aufgaben im Einsatz Fachfunktionen: Kenntnis der fachspezifischen Grundlagen einschließlich Aufbau- und Ablauforganisation des Fachbereiches im Österreichischen Bundesheer, fachspezifische Arbeitstechniken, Führung des Organisationselementes der Waffengattung in den Einsatzarten und in den allgemeinen Aufgaben im Einsatz |
 | Körperausbildung * | 4 je Ausbildungswoche | Erhaltung der körperlichen Leistungsfähigkeit |
 * Kein Prüfungsfach
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189646)
 
 ## Anl. 3 Grundausbildungsverordnung BMLV – M BUO 2017
 **Anlage 3**
@@ -171,7 +171,7 @@ Version since 2017-01-01
 | Berufsethische Bildung *,** | 20 | Gewissen und Verantwortung im militärischen Einsatz, ethische, moralische und sittliche Anforderungen an den Unteroffizier im Krieg und im Frieden, Interkulturalität |
 * Kein Prüfungsfach
 ** Kein Ausbildungs- und Prüfungsfach für die Waffengattung Jagdkommandotruppe
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189647)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 25 Abs. 1 und 2 des Ärztegesetzes 1984 verfassu
 type: "kundmachungen"
 first_published: "BGBl. Nr. 939/1993"
 source_id: "10001283"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001283"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

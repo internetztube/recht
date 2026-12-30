@@ -50,16 +50,16 @@ Ordinance, first published BGBl. II Nr. 216/2000. [in force today (official)](ht
 - 8. Abpuffern von hydraulischen Belastungsstößen und Schmutzfrachtspitzen durch Mengenausgleich;
 - 9. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren oder deren Kombinationen (zB Sedimentation, Neutralisation, Flotation, Fällung/Flockung, Strippung, Adsorption/Absorption, Extraktion, Oxidation/Reduktion, Membrantechnik) für Abwasserteilströme oder für das Gesamtabwasser bei Direkt- und Indirekteinleitern; bei Direkteinleitern Einsatz biologischer Abwasserreinigungsverfahren zur Entfernung der Kohlenstoffverbindungen und Nitrifikation sowie zur Entfernung der Stickstoff- und Phosphorverbindungen;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder Verarbeitung sowie von Rückständen aus der Abwasserreinigung oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009257)
 
 ## § 2 AEV Schmier- und Gießereimittel
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Barium (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 8), Chrom-Gesamt (Nr. 9), Kupfer (Nr. 10), Molybdän (Nr. 11), Nickel (Nr. 12), Zink (Nr. 13), Zinn (Nr. 14), Ammonium (Nr. 15), Sulfid (Nr. 19), AOX (Nr. 23), Kohlenwasserstoff-Index (Nr. 25), Phenolindex (Nr. 26) und BTXE (Nr. 27).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215019)
 
 ## § 3 AEV Schmier- und Gießereimittel
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009259)
 
 ## § 4 AEV Schmier- und Gießereimittel
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -72,13 +72,13 @@ Version since 2001-07-18
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 27 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215020)
 
 ## § 5 AEV Schmier- und Gießereimittel
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt. 18 und Pkt. 25 und Anlage A Fußnote b), e), und f) bis i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215021)
 
 ## Anl. 1 AEV Schmier- und Gießereimittel
 **Anlage A**
@@ -129,7 +129,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - g) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 125 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 80%, maximal aber 50 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - h) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 375 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 80%, maximal aber 150 mg/l, zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage.
 - i) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215022)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

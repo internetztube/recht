@@ -6,7 +6,7 @@ Other, first published BGBl. II Nr. 185/2026. [in force today (official)](https:
 **I. Abschnitt**
 **Volksanwaltschaft**
 § 1. Die Aufgaben der Volksanwaltschaft sind von den einzelnen Mitgliedern der Volksanwaltschaft selbstständig wahrzunehmen, soweit nicht die Geschäftsordnung der Volksanwaltschaft eine kollegiale Beschlussfassung vorsieht.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279167)
 
 ## § 2 GeV der VA 2026
 § 2. Dem Vorsitzenden obliegen:
@@ -16,7 +16,7 @@ Version since 2026-07-11
 - – Entscheidungen über Befangenheitsanzeigen gemäß § 5 des Volksanwaltschaftsgesetzes 1982;
 - – Einberufung und Leitung der kollegialen Sitzungen der Volksanwaltschaft;
 - – Aufgaben der Volksanwaltschaft, soweit diese nicht durch die §§ 3 bis 5 der Geschäftsverteilung erfasst sind.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279168)
 
 ## § 3 GeV der VA 2026
 § 3. Dem Volksanwalt Dr. Christoph Luisser obliegen:
@@ -38,7 +38,7 @@ Version since 2026-07-11
 - – Angelegenheiten der Wissenschaft, Forschung und Kunst.
 (3) Die Aufgaben der Volksanwaltschaft gemäß § 11 Abs. 1 und Abs. 1a des Volksanwaltschaftsgesetzes 1982, soweit sie den Wirkungsbereich der Bundesministerien gemäß Absatz 1 und Angelegenheiten der Verwaltung der Länder gemäß Absatz 2 betreffen.
 (4) Die Aufgaben der Volksanwaltschaft, die ihrem sachlichen Inhalt nach in die Zuständigkeit des Bundesverwaltungsgerichts oder eines Landesverwaltungsgerichts fallen, wenn die Rechtssache den Wirkungsbereich eines Bundesministeriums gemäß Absatz 1 oder eine Angelegenheit der Verwaltung der Länder gemäß Absatz 2 betrifft.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279169)
 
 ## § 4 GeV der VA 2026
 § 4. Der Volksanwältin Gabriela Schwarz obliegen:
@@ -56,7 +56,7 @@ Version since 2026-07-11
 (3) Die Aufgaben der Volksanwaltschaft gemäß § 11 Abs. 1 des Volksanwaltschaftsgesetzes 1982, soweit sie den Wirkungsbereich der Bundesministerien gemäß Absatz 1 und Angelegenheiten der Verwaltung der Länder gemäß Absatz 2 betreffen.
 (4) Die Aufgaben der Volksanwaltschaft, die ihrem sachlichen Inhalt nach in die Zuständigkeit des Bundesverwaltungsgerichts oder eines Landesverwaltungsgerichts fallen, wenn die Rechtssache den Wirkungsbereich eines Bundesministeriums gemäß Absatz 1 oder eine Angelegenheit der Verwaltung der Länder gemäß Absatz 2 betrifft.
 (5) Die Aufgaben der Volksanwaltschaft, die ihrem sachlichen Inhalt nach in die Zuständigkeit des Bundesfinanzgerichts fallen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279170)
 
 ## § 5 GeV der VA 2026
 § 5. Dem Volksanwalt Mag. Bernhard Achitz obliegen:
@@ -72,17 +72,17 @@ Version since 2026-07-11
 - – Mindestsicherung, Behindertenhilfe, Grundversorgung und Jugendwohlfahrt.
 (3) Die Aufgaben der Volksanwaltschaft gemäß § 11 Abs. 1 des Volksanwaltschaftsgesetzes 1982, soweit sie den Wirkungsbereich der Bundesministerien gemäß Absatz 1 und Angelegenheiten der Verwaltung der Länder gemäß Absatz 2 betreffen.
 (4) Die Aufgaben der Volksanwaltschaft, die ihrem sachlichen Inhalt nach in die Zuständigkeit des Bundesverwaltungsgerichts oder eines Landesverwaltungsgerichts fallen, wenn die Rechtssache den Wirkungsbereich eines Bundesministeriums gemäß Absatz 1 oder eine Angelegenheit der Verwaltung der Länder gemäß Absatz 2 betrifft.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279171)
 
 ## § 6 GeV der VA 2026
 § 6. In begründeten Fällen kann eine Aufgabe der Volksanwaltschaft auf Antrag des für die Behandlung nach dieser Geschäftsverteilung zuständigen Mitglieds der Volksanwaltschaft einem anderen Mitglied der Volksanwaltschaft durch kollegiale Beschlussfassung zugewiesen werden. Diese Beschlussfassung erfordert Einstimmigkeit der Mitglieder der Volksanwaltschaft. Von der Änderung der Zuständigkeit ist der Beschwerdeführerin/dem Beschwerdeführer schriftlich Mitteilung zu machen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279172)
 
 ## § 7 GeV der VA 2026
 **II. Abschnitt**
 **Kommissionen der Volksanwaltschaft**
 § 7. Zur Besorgung der Aufgaben gemäß § 11 Abs. 1 und Abs. 1a des Volksanwaltschaftsgesetzes 1982 sind sieben Kommissionen, eine bundesweit tätige Kommission für den Straf- und Maßnahmenvollzug und sechs Regionalkommissionen, eingesetzt.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279173)
 
 ## § 8 GeV der VA 2026
 § 8. (1) Die Zuständigkeit der bundesweit tätigen Kommission umfasst die Kontrolle von Justizanstalten, Sonderanstalten und forensischen Abteilungen in Krankenanstalten sowie Einrichtungen nach § 179a StVG bzw. zur Unterbrechung der Unterbringung nach § 166 StVG und die Aufgaben nach § 11 Abs. 1a des Volksanwaltschaftsgesetzes 1982 (GEAS-Monitoring).
@@ -94,7 +94,7 @@ Kommission 4: im Sprengel des Oberlandesgerichtes Wien die Wiener Gemeindebezirk
 Kommission 5: im Sprengel des Oberlandesgerichtes Wien die Wiener Gemeindebezirke 1, 2, 20 bis 22 und die politischen Bezirke Gänserndorf, Gmünd, Hollabrunn, Horn, Korneuburg, Krems, Mistelbach, Tulln, Waidhofen a.d. Thaya und Zwettl;
 Kommission 6: im Sprengel des Oberlandesgerichtes Wien das Burgenland und die politischen Bezirke Amstetten, Baden, Bruck a.d. Leitha, Lilienfeld, Melk, Mödling, Neunkirchen, Scheibbs, St. Pölten, Waidhofen a.d. Ybbs und Wiener Neustadt.
 (3) Die Kommissionen oder einzelne von ihnen bestimmte Mitglieder (Kommissionsdelegation) führen Besuche und Überprüfungen für die Volksanwaltschaft durch. Die Bildung überregionaler Kommissionsdelegationen ist zulässig.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279174)
 
 ## § 9 GeV der VA 2026
 **III. Abschnitt**
@@ -105,27 +105,27 @@ Version since 2026-07-11
 - 3. Einberufung und Leitung der Sitzungen des Menschenrechtsbeirates;
 - 4. Koordination des Menschenrechtsbeirates mit der Volksanwaltschaft und ihren Kommissionen;
 - 5. Vertretung des Menschenrechtsbeirates nach außen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279175)
 
 ## § 10 GeV der VA 2026
 § 10. Die Beratungstätigkeit des Menschenrechtsbeirates gemäß Art. 148h Abs. 3 B-VG ist diesem als Kollegium übertragen. Sie bedarf nach den Bestimmungen der Geschäftsordnung der Volksanwaltschaft kollegialer Beschlussfassung.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279176)
 
 ## § 11 GeV der VA 2026
 § 11. Allen Mitgliedern bzw. Ersatzmitgliedern des Menschenrechtsbeirates obliegt die Teilnahme an den Sitzungen des Beirates (§ 32 Geschäftsordnung der Volksanwaltschaft). Auf Einladung der/des Vorsitzenden und nach Maßgabe ihrer jeweiligen Fachexpertise obliegt ihnen auch die Teilnahme an Arbeitsgruppen und Vorbereitungssitzungen des Beirates.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279177)
 
 ## § 12 GeV der VA 2026
 § 12. Den Vertreterinnen und Vertretern der Bundesministerien sowie der Länder im Beirat (§ 15 Volksanwaltschaftsgesetz 1982) obliegt insbesondere die vorbereitende Mitwirkung an jenen Aufgaben des Beirates, die nach ihrem Inhalt in den gesetzmäßigen Wirkungsbereich der von ihnen vertretenen Ministerien oder Länder fallen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279178)
 
 ## § 13 GeV der VA 2026
 § 13. Den von den Nichtregierungsorganisationen in den Beirat entsandten Mitgliedern (§ 15 Volksanwaltschaftsgesetz 1982) obliegt insbesondere die vorbereitende Mitwirkung an jenen Aufgaben des Beirates, die nach ihrem Inhalt in den Wirkungsbereich der Organisationen fallen, die sie vorgeschlagen haben.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279179)
 
 ## § 14 GeV der VA 2026
 § 14. Diese Geschäftsverteilung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279180)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

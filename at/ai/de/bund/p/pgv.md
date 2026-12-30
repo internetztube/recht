@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 378/1997. [in force today (official)](ht
 
 ## § 1 PGV
 § 1. Als Untergrenze jener Menge, die, bezogen auf die Reinsubstanz des Wirkstoffes geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge), wird für die einzelnen psychotropen Stoffe, unter Bedachtnahme auch auf deren Eignung, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung jeweils angeführte Menge festgesetzt.
-Version since 2010-11-11 (BGBl. II Nr. 346/2010)
+Version since 2010-11-11 (BGBl. II Nr. 346/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122600)
 
 ## § 2 PGV
 § 2. Sofern hinsichtlich der im Anhang angeführten psychotropen Stoffe das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen psychotropen Stoffes.
-Version since 1998-01-01
+Version since 1998-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140551)
 
 ## § 3 PGV
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
@@ -16,7 +16,7 @@ Version since 1998-01-01
 (3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 210/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 7/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (5) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 320/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2026-11-06 (BGBl. II Nr. 320/2026)
+Version since 2026-11-06 (BGBl. II Nr. 320/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281714)
 
 ## Anl. 1 PGV
 **Anhang**
@@ -99,7 +99,7 @@ Version since 2026-11-06 (BGBl. II Nr. 320/2026)
 | Triazolam | 0,5 |
 | Vinylbital | 60,0 |
 | Zolpidem | 4,0 |
-Version since 2026-11-06 (BGBl. II Nr. 320/2026)
+Version since 2026-11-06 (BGBl. II Nr. 320/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281715)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

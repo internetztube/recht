@@ -31,7 +31,7 @@ Ordinance, first published BGBl. II Nr. 80/2015. [in force today (official)](htt
 - 3. für Lieferverkehr an Werktagen von Montag bis Freitag zwischen 6 und 19 Uhr, und
 - 4. für Lieferverkehr an Werktagen am Samstag zwischen 6 und 18 Uhr.
 Für die in Abs. 1 Z 8 bis 10 genannten Arten von Betriebsanlagen sind Z 1 und 2 nicht anzuwenden. Für die in Abs. 1 Z 11 und 12 genannten Arten von Betriebsanlagen sind Z 1 bis 4 nicht anzuwenden. Für die in Abs. 1 Z 13 genannten Arten von Betriebsanlagen sind Z 1 bis 4 mit der Maßgabe nicht anzuwenden, dass stattdessen die in Generalgenehmigungsbescheiden festgelegten Betriebs- und Lieferzeitenregelungen einzuhalten sind.
-Version since 2018-07-07 (BGBl. II Nr. 172/2018)
+Version since 2018-07-07 (BGBl. II Nr. 172/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204703)
 
 ## § 2 2. Genehmigungsfreistellungsverordnung
 § 2. Diese Verordnung gilt nicht für Betriebsanlagen,
@@ -41,12 +41,12 @@ Version since 2018-07-07 (BGBl. II Nr. 172/2018)
 - 4. die als Lager gemäß § 1 Abs. 1 Z 3 betrieben werden und in denen Stoffe und Gemische gelagert werden, die als gefährliche Stoffe oder Gemische einer Kennzeichnungspflicht unterliegen, sofern nicht in anderen Rechtsvorschriften Lagermengen oder spezielle Aufbewahrungsformen für derartige Stoffe und Gemische festgelegt sind, oder
 - 5. bei welchen im Zusammenhang mit der betrieblichen Tätigkeit musiziert oder, zB mit einem Tonbandgerät, Musik wiedergegeben wird (nicht unter dieses Musizieren bzw. Wiedergeben von Musik fällt bloße Hintergrundmusik, die leiser als der übliche Gesprächston der Kunden ist), oder
 - 6. deren Lagerungen den in der Anlage 3 (IPPC-Anlagen) oder der Anlage 5 (Stoffliste zum Abschnitt 8a) der Gewerbeordnung 1994 beschriebenen Definitionen entsprechen.
-Version since 2018-07-07 (BGBl. II Nr. 172/2018)
+Version since 2018-07-07 (BGBl. II Nr. 172/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204704)
 
 ## § 3 2. Genehmigungsfreistellungsverordnung
 § 3. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 1 Z 1, 5 und 7 bis 13 und § 1 Abs. 2 Schlussteil in der Fassung der Verordnung BGBl. II Nr. 172/2018 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft, gleichzeitig tritt § 2 Z 1 außer Kraft.
-Version since 2018-07-07 (BGBl. II Nr. 172/2018)
+Version since 2018-07-07 (BGBl. II Nr. 172/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204705)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

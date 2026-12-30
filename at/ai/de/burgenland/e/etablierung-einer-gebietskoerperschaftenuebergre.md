@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 49/2024. [in force today (official)](https:
 **Artikel 1**
 **Zielsetzungen**
 Ziel dieser Vereinbarung ist es, durch die rechtliche Etablierung, die Weiterentwicklung und die Nutzung einer gebietskörperschaftenübergreifenden Transparenzdatenbank (Transparenzportal) ein höchstmögliches Maß an Transparenz und effizientem Mitteleinsatz im Bereich von Förderungen aus öffentlichen Mitteln des Bundes und der Länder zu gewährleisten.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026821)
 
 ## Art. 2 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 2**
@@ -16,7 +16,7 @@ Version since 2024-08-28
 - 1. gemeinsam eine einheitliche Struktur zur homogenen Erfassung von Leistungsangeboten in der Transparenzdatenbank gebietskörperschaftenübergreifend zu erarbeiten,
 - 2. bei Erlassung oder Änderung eines Förderungsprogrammes eine Abfrage der Leistungsangebote im Transparenzportal gemäß § 1 Abs. 1 des Transparenzdatenbankgesetzes 2012 vorzunehmen sowie
 - 3. vor Gewährung einer Förderung eine personenbezogene Abfrage gemäß § 32 Abs. 5 und 6 des Transparenzdatenbankgesetzes 2012 vorzunehmen.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026822)
 
 ## Art. 3 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 3**
@@ -38,21 +38,21 @@ erfasst, übermittelt bzw. durchgeführt werden.
 - 2. leistende Stellen im Sinne des § 16 des Transparenzdatenbankgesetzes 2012, je Leistungsangebot festzulegen, diese mit den erforderlichen Rechten auszustatten und sicherzustellen, dass die leistenden Stellen die Transparenzdatenbank mit Mitteilungen befüllen,
 - 3. abfrageberechtigte Stellen im Sinne des § 17 des Transparenzdatenbankgesetzes 2012 je Leistungsangebot festzulegen, diese mit den erforderlichen Rechten auszustatten und sicherzustellen, dass die abfrageberechtigten Stellen Abfragen aus der Transparenzdatenbank nach Art. 2 Abs. 2 Z 3 durchführen sowie
 - 4. sicherzustellen, dass organisatorische Vorgaben des Transparenzdatenbankgesetzes 2012, die die Erzielung einer vollständigen und einheitlichen Datenbasis zum Ziel haben, umgesetzt werden.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026823)
 
 ## Art. 4 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 4**
 **Transparenzdatenbank – Koordinierungsausschuss**
 (1) Die Vertragsparteien verpflichten sich, vor Inangriffnahme einer Maßnahme zur gebietskörperschaftenübergreifenden Weiterentwicklung der Transparenzdatenbank einen Koordinierungsausschuss einzuberufen. Für die Einberufung ist jene Vertragspartei zuständig, die die Umsetzung dieser Maßnahme plant.
 (2) Der Koordinierungsausschuss setzt sich aus Vertretern des Bundes und der Länder zusammen. Den Vorsitz des Koordinierungsausschusses und deren Geschäfte führt das Bundesministerium für Finanzen.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026824)
 
 ## Art. 5 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 5**
 **Umsetzung von Weiterentwicklungen der Transparenzdatenbank**
 (1) Jene Vertragspartei, die beabsichtigt, eine Maßnahme nach Art. 4 Abs. 1 in Angriff zu nehmen, hat den anderen Vertragsparteien die Zielsetzungen, die mit der in Verhandlung stehenden Maßnahme erreicht werden sollen, im Koordinierungsausschuss schlüssig und nachvollziehbar darzulegen.
 (2) Für den Fall, dass alle oder einzelne Vertragsparteien übereinkommen, eine Maßnahme nach Art. 4 Abs. 1 umzusetzen, wird von den die Maßnahme befürwortenden Vertragsparteien gegebenenfalls eine Änderung der gegenständlichen Vereinbarung oder eine neue Vereinbarung nach Art. 15a B-VG vorbereitet und den zuständigen Organen vorgelegt.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026825)
 
 ## Art. 6 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 6**
@@ -61,13 +61,13 @@ Version since 2024-08-28
 (2) Die Vertragsparteien bilden zu diesem Zweck für jeden Themenbereich eine fachliche Arbeitsgruppe, die sich aus Vertretern des Bundes und der Länder zusammensetzt.
 (3) Die fachlichen Arbeitsgruppen tagen beginnend ab Jänner 2025 und werden zumindest einmal im Halbjahr vom Bundesministerium für Finanzen einberufen. Zwischen Einberufung einer Sitzung und deren Termin hat eine Frist von vier Wochen zu liegen.
 (4) Den Vorsitz der Arbeitsgruppe und deren Geschäfte führt das Bundesministerium für Finanzen und das im Rahmen der Landeshauptleutekonferenz jeweils vorsitzführende Bundesland.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026826)
 
 ## Art. 7 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 7**
 **Kosten**
 Für die Umsetzung dieser Vereinbarung trägt jede Partei die bei ihr anfallenden Kosten selbst.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026827)
 
 ## Art. 8 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 8**
@@ -77,7 +77,7 @@ Version since 2024-08-28
 - 2. beim Bundeskanzleramt die Mitteilungen sämtlicher Länder über die Erfüllung der nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten eingelangt sind.
 (2) Das Bundeskanzleramt hat den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
 (3) Mit Inkrafttreten dieser Vereinbarung tritt die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über eine Transparenzdatenbank, BGBl. I Nr. 73/2013, außer Kraft.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026828)
 
 ## Art. 9 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 9**
@@ -87,7 +87,7 @@ Die Vertragsparteien verpflichten sich,
 - 2. sicherzustellen, dass personenbezogene Daten zu Leistungen im Sinne des Art. 3 Abs. 2 Z 1 dieser Vereinbarung spätestens innerhalb von 18 Monaten ab Inkrafttreten dieser Vereinbarung in die Transparenzdatenbank übermittelt werden,
 - 3. sicherzustellen, dass personenbezogene Daten zu Leistungen im Sinne des Art. 3 Abs. 2 Z 2 und Z 3 dieser Vereinbarung spätestens innerhalb von 18 Monaten ab Inkrafttreten dieser Vereinbarung in die Transparenzdatenbank übermittelt werden, sowie
 - 4. sicherzustellen, dass personenbezogene Daten zu Leistungen im Sinne des Art. 3 Abs. 2 Z 4 dieser Vereinbarung spätestens innerhalb von 24 Monaten ab Inkrafttreten dieser Vereinbarung in die Transparenzdatenbank übermittelt werden.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026829)
 
 ## Art. 10 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 10**
@@ -96,7 +96,7 @@ Version since 2024-08-28
 (2) Eine Abänderung dieser Vereinbarung ist schriftlich im Einvernehmen aller Vertragsparteien möglich.
 (3) Diese Vereinbarung kann von jeder Vertragspartei unter Einhaltung einer Kündigungsfrist von sechs Monaten durch schriftliche Mitteilung an die übrigen Vertragsparteien mit Wirkung zum 31. Dezember eines jeden Jahres gekündigt werden. Die Vereinbarung bleibt für die übrigen Vertragsparteien in Kraft.
 (4) Kündigt eine Vertragspartei diese Vereinbarung, dürfen die von dieser Vertragspartei gemeldeten Daten weiterhin verarbeitet werden.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026830)
 
 ## Art. 11 ETABLIERUNG-EINER-GEBIETSKOERPERSCHAFTENUEBERGRE
 **Artikel 11**
@@ -104,7 +104,7 @@ Version since 2024-08-28
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundesministerium für Finanzen hinterlegt. Dieses hat allen Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG über die Etablierung einer gebietskörperschaftenübergreifenden Transparenzdatenbank am 23. Mai 2024 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 8 Abs. 2 für den Bund und alle Länder mit 28. August 2024 in Kraft.
-Version since 2024-08-28
+Version since 2024-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026831)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

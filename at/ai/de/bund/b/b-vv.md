@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 254/1998. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Unternehmungen mit eigener Rechtspersönlichkeit, die der Kontrolle des Rechnungshofes unterliegen und bei denen die finanzielle Beteiligung des Bundes gleich oder größer als die Summe der Beteiligungen anderer Gebietskörperschaften ist, haben beim Abschluß von Anstellungsverträgen im Zusammenhang mit der Bestellung oder Wiederbestellung von Mitgliedern eines Leitungsorganes entsprechend dieser Verordnung vorzugehen. Dies gilt auch für Tochterunternehmungen dieser Unternehmungen, bei denen diese Voraussetzungen vorliegen.
 (2) Auf Unternehmungen mit eigener Rechtspersönlichkeit, die der Kontrolle des Rechnungshofes unterliegen, jedoch nicht vom § 6 des Stellenbesetzungsgesetzes erfaßt sind, findet diese Verordnung keine Anwendung.
-Version since 1998-08-01
+Version since 1998-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090628)
 
 ## § 2 B-VV
 **Vertragsschablonen**
@@ -60,7 +60,7 @@ Es ist eine Konkurrenzklausel zu vereinbaren, die sich an den branchenüblichen 
 Soweit es branchenüblich ist, kann vereinbart werden, daß subsidiär die Bestimmungen des ABGB und des Angestelltengesetzes gelten.
 - 19. Sonstige Regelungen:
 Neben den Vertragselementen gemäß Z 1 bis 18 dürfen im Anstellungsvertrag nur Regelungen getroffen werden, soweit dies auf Grund der Besonderheit des betreffenden Unternehmens und in dessen ausschließlichem Interesse erforderlich ist.Ein allenfalls für die Unternehmung geltender Corporate Governance Kodex ist zu überbinden.
-Version since 2011-02-24 (BGBl. II Nr. 66/2011)
+Version since 2011-02-24 (BGBl. II Nr. 66/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127479)
 
 ## § 3 B-VV
 **Pensionsregelung**
@@ -78,13 +78,13 @@ Auf Leistungen aus anderen Pensionszusagen gemäß § 2 des Betriebspensionsgese
 (2) Besteht bei der Bestellung eines Mitgliedes eines Leitungsorganes mit dem Unternehmen bereits eine Vereinbarung, aus der es gegenüber dem Unternehmen einen Anspruch auf Abschluß oder Weiterführung einer bestimmten Pensionsregelung hat, haben die für den Vertragsabschluß zuständigen Organe des Unternehmens unter Berücksichtigung des Wohls des Unternehmens darauf hinzuwirken, eine Änderung dieser Vereinbarung dahingehend zu erreichen, daß
 - 1. sie unter Wahrung der bis zur Wiederbestellung gegenüber dem Unternehmen erworbenen Anwartschaften auf Pensionsleistungen für die Zeit ab der Wiederbestellung den in Abs. 1 angeführten Elementen entspricht und
 - 2. die Summe der Leistungen auf Grund der bis zur Wiederbestellung erworbenen Anwartschaften und der Leistungen auf Grund der Pensionsneuregelung gemäß Z 1 mit dem vor der Wiederbestellung vereinbarten Höchstmaß an Pensionsleistungen begrenzt ist und die übersteigenden Beträge dem Unternehmen gutzubringen sind.
-Version since 1998-08-01
+Version since 1998-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090630)
 
 ## § 4 B-VV
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft
 (2) Der Titel, § 2 Abs. 1, § 2 Abs. 3 Z 14 lit. c und Z 19 in der Fassung BGBl. II Nr. 66/2011 treten nach Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
-Version since 2011-02-24 (BGBl. II Nr. 66/2011)
+Version since 2011-02-24 (BGBl. II Nr. 66/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127480)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

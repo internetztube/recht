@@ -6,11 +6,11 @@ Federal act, first published BGBl. I Nr. 135/2015. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/1.md): 1. Abschnitt · Begriffsbestimmungen · Unwirksame Vereinbarungen · Unentgeltlichkeit von Informationen · 2. Abschnitt · Werbung · Allgemeine Informationen
-- [§ 8 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/2.md): Vorvertragliche Informationspflichten · Prüfung der Kreditwürdigkeit des Verbrauchers · Vorvertragliche Informationen zur Kreditwürdigkeitsprüfung · Zugang zu Datenbanken · Verbindliche Angebote · Rücktrittsrecht
-- [§ 14 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/3.md): Standards für Beratungsdienstleistungen · Wohlverhaltensregeln in Bezug auf die Vergabe von Verbraucherkrediten · Tilgungsplan · Änderung des Sollzinssatzes; Kontomitteilung · Informationen zur Änderung der Bedingungen des Kreditvertrags · Kündigungsrecht und  …
-- [§ 24 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/4.md): Fremdwährungskredite · Benannte Vertreter · 3. Abschnitt · 4. Abschnitt · 5. Abschnitt · 6. Abschnitt · Strafbestimmungen · Inkrafttretens- und Übergangsbestimmung · Vollziehung
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/5.md): ANHANG I
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/1.md): 1. Abschnitt · Begriffsbestimmungen · Unwirksame Vereinbarungen · Unentgeltlichkeit von Informationen · 2. Abschnitt · Werbung
+- [§ 7 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/2.md): Allgemeine Informationen · Vorvertragliche Informationspflichten · Prüfung der Kreditwürdigkeit des Verbrauchers · Vorvertragliche Informationen zur Kreditwürdigkeitsprüfung
+- [§ 11 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/3.md): Zugang zu Datenbanken · Verbindliche Angebote · Rücktrittsrecht · Standards für Beratungsdienstleistungen · Wohlverhaltensregeln in Bezug auf die Vergabe von Verbraucherkrediten · Tilgungsplan · Änderung des Sollzinssatzes; Kontomitteilung · Informationen zur  …
+- [§ 20 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/4.md): Vorzeitige Rückzahlung · Forderungsabtretung · Kreditverträge mit variablem Zinssatz · Kopplungs- und Bündelungsgeschäfte · Fremdwährungskredite · Benannte Vertreter · 3. Abschnitt · 4. Abschnitt · 5. Abschnitt · 6. Abschnitt
+- [§ 30 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/5.md): Strafbestimmungen · Inkrafttretens- und Übergangsbestimmung · Vollziehung · ANHANG I
 - [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/6.md): ANHANG II
 - [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hikrg/7.md): Abschnitt „5. Häufigkeit und Anzahl der Ratenzahlungen“
 

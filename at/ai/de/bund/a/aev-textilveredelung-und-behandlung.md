@@ -51,16 +51,16 @@ für die Herstellung von Druckschablonen und -zylindern;
 - 10. Einsatz von Pufferbecken oder anderen gleichwertigen Maßnahmen zur Abminderung von Abwassermengen- und Schmutzfrachtspitzen;
 - 11. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren für einzelne Teilströme (zB Oxidation/Reduktion, Fällung/Flockung, Emulsionsspaltung, Extraktion, Membrantechnik, Elektrolyse) und für das Gesamtabwasser (zB Neutralisation, Sedimentation, Filtration, Fällung/Flockung, Ionentausch) beim Direkt- und Indirekteinleiter; beim Direkteinleiter auch biologische Abwasserwasserreinigung mit Entfernung der Kohlenstoffverbindungen, Nitrifikation sowie Entfernung der Stickstoff- und Phosphorverbindungen;
 - 12. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion oder bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215059)
 
 ## § 2 AEV Textilveredelung und -behandlung
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Blei (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Zinn (Nr. 15), Gesamtchlor (Nr. 16), Ammonium (Nr. 17), Sulfid (Nr. 21), AOX (Nr. 26), Kohlenwasserstoff-Index (Nr. 27), Phenolindex (Nr. 28) und BTXE (Nr. 30).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215060)
 
 ## § 3 AEV Textilveredelung und -behandlung
 § 3. Eine Einleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
-Version since 2004-05-27
+Version since 2004-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041353)
 
 ## § 4 AEV Textilveredelung und -behandlung
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -82,13 +82,13 @@ Version since 2004-05-27
 geführt werden, diese Aufzeichnungen zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährlichen Intervallen auf der Grundlage dieser Aufzeichnungen ein Bericht betreffend die Einhaltung der Festlegungen der Z 1 und 2 der Wasserrechtsbehörde vorgelegt wird.
 Bei Durchführung der Überwachung nach den Bestimmungen der Z 1 bis 3 ist eine Überwachung mittels Abwasserprobenahme und -analyse nicht erforderlich.
 (5) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215061)
 
 ## § 5 AEV Textilveredelung und -behandlung
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1, die nach dem 25. September 1992 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Textilveredelungs- und -behandlungsbetrieben, BGBl. Nr. 612/ 1992, sowie Abschnitt IX der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 1 Abs. 1 Z 1, § 1 Abs. 5 Z 7 und Z 8, § 2, § 4 Abs. 5, Anhang A Pkt. 2.2, Pkt. 27, Anhang A Fußnote c), m) und n) und Anhang B Pkt. 27 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215062)
 
 ## Anl. 1 AEV Textilveredelung und -behandlung
 **Anhang A**
@@ -185,7 +185,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
   - 2. 1,0 mg/l bei Abwasser aus dem Färben oder Bedrucken von Textilien (§ 1 Abs. 2 Z 3 oder 4),
   - 3. 2,5 mg/l bei Abwasser aus der Chlorierenden Behandlung (§ 1 Abs. 2 Z 6); wird eine derartige Behandlung zeitlich begrenzt durchgeführt, gilt die Festlegung nur für diesen Zeitraum (temporärer Teilstrom).
 - r) Eine Einleitung gemäß § 1 Abs. 1 darf keine Störungen des Betriebes der öffentliche Abwasserreinigungsanlage (zB durch Bildung von Schaum- oder Schwimmschlammdecken, Beeinträchtigung der biologischen Abbauvorgänge) verursachen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215063)
 
 ## Anl. 2 AEV Textilveredelung und -behandlung
 **Anhang B**
@@ -216,7 +216,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 | 30. | BTXE | 1,0 mg/l |
 - a) Bei Abwasser aus dem Färben (§ 1 Abs. 2 Z 3) 5,0 mg/l.
 - b) Bei Abwasser aus dem Bedrucken (§ 1 Abs. 2 Z 4) oder dem Ausrüsten (§ 1 Abs. 2 Z 5) 80 mg/l.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215064)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -30,7 +30,7 @@ Ordinance, first published BGBl. II Nr. 38/2017. [in force today (official)](htt
 | Stellvertreterin oder Stellvertreter der Leiterin oder des Leiters einer Justizanstalt | Major (ab einer Exekutivdienstzeit von 20 Jahren Oberstleutnant) |
 | Bereichsleiterin oder Bereichsleiter einer Justizanstalt | Major (ab einer Exekutivdienstzeit von 25 Jahren Oberstleutnant) |
 | Departmentleiterin oder Departmentleiter einer Justizanstalt | Hauptmann (ab einer Exekutivdienstzeit von 25 Jahren Major) |
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191107)
 
 ## § 2 Dienstgradeverordnung-BMJ
 **Dienstgrade in den Verwendungsgruppen E 2a, E 2b, E 2c und W 2**
@@ -56,13 +56,13 @@ Version since 2017-01-31
 | Aspirant | Asp |
 (2) Justizwachkommandantinnen und Justizwachkommandanten in Justizanstalten führen in Abweichung von Abs. 1 Z 1 den Dienstgrad der nächsthöheren Funktionsgruppe.
 (3) Die Abs. 1 und 2 sind auf Wachebeamtinnen und Wachebeamte der Verwendungsgruppe W 2 mit der Maßgabe anzuwenden, dass für sie die Bestimmungen für Exekutivbedienstete der Verwendungsgruppen E 2a und E 2b gelten.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191108)
 
 ## § 3 Dienstgradeverordnung-BMJ
 **Dienstgrade bei der Verwendung im Ausland**
 § 3. (1) Die im Ausland verwendeten Beamtinnen und Beamten des Exekutivdienstes in der Verwendungsgruppe E 1 im Justizressort können ermächtigt werden, für die Dauer dieser Verwendung den Dienstgrad Oberstleutnant zu führen, sofern dies nach der internationalen Übung für die Ausübung ihrer Funktion notwendig ist und sie nicht bereits aufgrund anderer Bestimmungen dieser Verordnung den gleichen oder einen höheren Dienstgrad führen.
 (2) Den Beamtinnen und Beamten des Exekutivdienstes der Verwendungsgruppe E 1 im Justizressort, die gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSEBVG), BGBl. I Nr. 38/1997, in der jeweils geltenden Fassung entsendet werden, kann für die Dauer dieser Verwendung die Berechtigung erteilt werden, einen höheren Dienstgrad bis Generalmajor zu führen, der für die Ausübung einer Funktion innerhalb der Organisationsstruktur einer internationalen Mission notwendig ist, sofern sie nicht bereits auf Grund anderer Bestimmungen dieser Verordnung den gleichen oder einen höheren Dienstgrad führen. Die Berechtigung zum Führen des Dienstgrades Generalmajor wird nur für die Ausübung der Funktion der Leiterin oder des Leiters einer internationalen Mission erteilt und nur insoweit diese Funktion diesen Dienstgrad erfordert. Den Kontingentskommandantinnen und Kontingentskommandanten kann die Berechtigung zum Führen jenes Dienstgrades erteilt werden, der gegenüber dem Dienstgrad der Stellvertreterin oder des Stellvertreters der Kontingentskommandantin oder des Kontingentskommandanten der nächsthöhere ist.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191109)
 
 ## § 4 Dienstgradeverordnung-BMJ
 § 4. Wird eine Beamtin oder ein Beamter des Exekutivdienstes in den Verwendungsgruppen E 2a, E 2b, E 2c oder W 2 im Justizressort gemäß § 1 KSEBVG in der jeweils geltenden Fassung entsendet, so gilt Folgendes:
@@ -70,49 +70,49 @@ Version since 2017-01-31
   - a) in der Verwendungsgruppe E 2a die Verwendungsbezeichnung Abteilungsinspektor und
   - b) in der Verwendungsgruppe E 2b die Verwendungsbezeichnung Revierinspektor.
 - 2. Abweichend von Z 1 kann der Bundesminister für Justiz auf Grund einer besonderen Verwendung der Beamtin oder des Beamten im Rahmen der Entsendung eine höhere Verwendungsbezeichnung zuerkennen.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191110)
 
 ## § 5 Dienstgradeverordnung-BMJ
 § 5. Soweit in dienst- oder besoldungsrechtlichen Vorschriften Rechtsfolgen an die Innehabung bestimmter Dienstgrade geknüpft werden, ist bei den in den §§ 3 und 4 angeführten Beamtinnen und Beamten des Exekutivdienstes von jenem Dienstgrad auszugehen, der ihnen auf Grund ihrer dienstrechtlichen Stellung im Inland gebührt hätte.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191111)
 
 ## § 6 Dienstgradeverordnung-BMJ
 **Allgemeine Bestimmungen**
 § 6. Beamtinnen des Exekutivdienstes führen die Dienstgrade, soweit dies sprachlich möglich ist, in der weiblichen Form (§ 63 Abs. 2 BDG 1979).
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191112)
 
 ## § 7 Dienstgradeverordnung-BMJ
 § 7. (1) Der Dienstgrad als Verwendungsbezeichnung setzt eine Ernennung oder unbefristete Betrauung voraus. Vorübergehende Verwendungen, wie beispielsweise jene auf Projektarbeitsplätzen, lassen – mit Ausnahme von Verwendungen im Ausland im Sinne der §§ 3 und 4 – den Dienstgrad unberührt.
 (2) Der Dienstgrad ergibt sich anhand der Verwendungsgruppe, der Funktionsgruppe und der tatsächlich im Exekutivdienst zurückgelegten Gesamtdienstzeit oder in den Fällen des § 1 Abs. 2, des § 2 Abs. 2 und des § 4 Z 1 aufgrund der Funktion unmittelbar aus dieser Verordnung. Für das Führen eines höheren Dienstgrades während einer Verwendung im Ausland gemäß § 3 ist eine gesonderte Ermächtigung oder Berechtigung erforderlich.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191113)
 
 ## § 8 Dienstgradeverordnung-BMJ
 § 8. Wird einer Beamtin oder einem Beamten des Exekutivdienstes im Justizressort ein Arbeitsplatz mit einem niedrigeren Dienstgrad als dem bisherigen zugewiesen, ist der bisherige höhere Dienstgrad weiter zu führen, es sei denn, dass die Beamtin oder der Beamte die Gründe für die Änderung selbst zu vertreten hat. Sind die Gründe selbst zu vertreten, kann die Führung des bisherigen Dienstgrades gestattetet werden, wenn der bisherige Dienstgrad in einem angemessenen Verhältnis zum nunmehr zugewiesenen Arbeitsplatz steht, an der Weiterführung ein Zusammenhang mit dem Dienst bestehendes berechtigtes Interesse der Beamtin oder des Beamten gegeben ist und keine dienstlichen Interessen einer Weiterführung entgegenstehen.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191114)
 
 ## § 9 Dienstgradeverordnung-BMJ
 § 9. (1) Anlässlich der Versetzung oder des Übertritts in den Ruhestand kann den Beamtinnen und Beamten des Exekutivdienstes im Justizressort anstelle ihres Dienstgrades der für ihre Verwendungsgruppe vorgesehene nächsthöhere Dienstgrad verliehen werden, ohne dass daran Rechtsfolgen in dienst- oder besoldungsrechtlicher Hinsicht geknüpft sind.
 (2) Die Exekutivbeamtinnen und Exekutivbeamten des Ruhestandes sind berechtigt, den Dienstgrad zu führen, zu dessen Führung sie – unter Berücksichtigung einer allfälligen Verleihung des nächsthöheren Dienstgrades gemäß Abs. 1 – im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand berechtigt waren. Sie haben dabei dem Dienstgrad den Zusatz „im Ruhestand“ („i.R.“) hinzuzufügen.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191115)
 
 ## § 10 Dienstgradeverordnung-BMJ
 § 10. Durch sämtliche in dieser Verordnung vorgesehenen Regelungen über das Führen von Dienstgraden ergeben sich keine Änderungen in besoldungsrechtlicher Hinsicht oder in Bezug auf die Bewertung und Zuordnung von Arbeitsplätzen (§ 143 BDG 1979).
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191116)
 
 ## § 11 Dienstgradeverordnung-BMJ
 § 11. Die in der jeweils geltenden Fassung der Vollzugsordnung geregelte Meldepflicht gegenüber Vorgesetzten bleibt von den Regelungen dieser Verordnung unberührt.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191117)
 
 ## § 12 Dienstgradeverordnung-BMJ
 **Inkrafttreten und Übergangsbestimmungen**
 § 12. (1) War eine Beamtin oder ein Beamter zum Zeitpunkt des Inkrafttretens dieser Verordnung aufgrund früherer Vorschriften – insbesondere aufgrund der in § 13 Abs. 2 angeführten Verordnung – zum Führen eines höheren Dienstgrads oder Amtstitels berechtigt, als sich dies nach dieser Verordnung ergibt, führt die Beamtin oder der Beamte diesen höheren Dienstgrad oder Amtstitel solange weiter, bis nach den Bestimmungen dieser Verordnung ein höherer Dienstgrad als Verwendungsbezeichnung vorgesehen ist. Dies gilt jedoch nicht im Fall einer Versetzung oder Verwendungsänderung, welche die Beamtin oder der Beamte selbst zu vertreten hat.
 (2) Abweichend von Abs. 1 führt die Beamtin oder der Beamte in Fällen des Führens eines höheren Dienstgrades während einer Entsendung gemäß § 1 KSEBVG in der jeweils geltenden Fassung oder einer sonstigen Verwendung im Ausland den höheren Dienstgrad nur solange weiter, wie dies gemäß jener Regelung, auf deren Grundlage sie oder er zum Führen des höheren Dienstgrades ermächtigt, berechtigt oder verpflichtet wurde, vorgesehen war.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191118)
 
 ## § 13 Dienstgradeverordnung-BMJ
 § 13. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Die Verordnung des Bundesministers für Justiz über das Führen von Dienstgraden als Verwendungsbezeichnungen im Justizressort, BGBl. II Nr. 171/2015, tritt mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft.
-Version since 2017-01-31
+Version since 2017-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191119)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

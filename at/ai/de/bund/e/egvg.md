@@ -18,7 +18,7 @@ Federal act, first published BGBl. I Nr. 87/2008. [in force today (official)](ht
 - 4. in den Angelegenheiten der Durchführung der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zum Europäischen Parlament, der Wahl des Bürgermeisters durch die zur Wahl des Gemeinderates Berechtigten und von Wahlen der Organe der gesetzlichen beruflichen Vertretungen, in den Angelegenheiten der Durchführung von Volksbegehren, Volksabstimmungen und Volksbefragungen auf Grund der Bundesverfassung oder einer Landesverfassung und von Europäischen Bürgerinitiativen sowie in den Angelegenheiten der unmittelbaren Mitwirkung der zum Gemeinderat Wahlberechtigten an der Besorgung der Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde mit Ausnahme des in allen diesen Angelegenheiten durchzuführenden Strafverfahrens;
 - 5. in den Angelegenheiten des Disziplinarrechts;
 - 6. auf die Durchführung von Prüfungen, die der Beurteilung der Kenntnisse von Personen auf bestimmten Sachgebieten dienen, soweit es sich nicht um die Zulassung zur Prüfung handelt.
-Version since 2014-01-01 (BGBl. I Nr. 33/2013)
+Version since 2014-01-01 (BGBl. I Nr. 33/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148193)
 Decisions (8 of 25):
 - [VwGH Ra 2025/11/0003](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/10/JWT_2025110003_20251022L00.md) 2025-10-22: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2
 - [VwGH Ra 2024/03/0071](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2024030071_20241203L00.md) 2024-12-03: Rechtsgrundsätze Fristen VwRallg6/5 Sachverhalt Sachverhaltsfeststellung Beweislast Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht
@@ -35,7 +35,7 @@ Decisions (8 of 25):
 (1) Wo in diesem Bundesgesetz, im AVG oder im VStG von Behörden gesprochen wird, sind darunter die Verwaltungsbehörden zu verstehen, für deren Verfahren diese Bundesgesetze gemäß Art. I Abs. 2 Z 1 bzw. Z 2 gelten.
 (2) Verwaltungsvorschriften im Sinne der Verwaltungsverfahrensgesetze sind alle die verschiedenen Gebiete der Verwaltung regelnden, von den im Abs. 1 bezeichneten Behörden zu vollziehenden Gesetze – dieses Bundesgesetz inbegriffen –, Verordnungen, Staatsverträge und unmittelbar geltenden Vorschriften des Unionsrechts.
 (3) Verwaltungsübertretungen im Sinne des VStG sind die von den in Art. I Abs. 2 Z 2 genannten Behörden zu ahndenden Übertretungen.
-Version since 2014-01-01 (BGBl. I Nr. 33/2013)
+Version since 2014-01-01 (BGBl. I Nr. 33/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148195)
 Decisions (8 of 232):
 - [VwGH Ra 2024/03/0045](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/01/JWT_2024030045_20260128L00.md) 2026-01-28: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2
 - [VwGH Ra 2025/04/0230](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/01/JWT_2025040230_20260113L00.md) 2026-01-13: Handlungsfähigkeit Prozeßfähigkeit Rechtsfähigkeit Parteifähigkeit
@@ -61,7 +61,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, 
 (4) Ist ein gerichtliches Strafverfahren wegen einer Tat nach Abs. 1 Z 4 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der Behörde mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
 (5) Die Zeit von der Erstattung der Strafanzeige wegen einer Tat nach Abs. 1 Z 4 bis zum Einlangen der Mitteilung gemäß Abs. 4 bei der Behörde ist in die Verjährungsfrist (§ 31 Abs. 1 VStG) nicht einzurechnen.
 (6) Die Behörden haben rechtskräftige Straferkenntnisse nach Abs. 1 Z 4 den Sicherheitsbehörden für Zwecke der Sicherheitspolizei zu übermitteln, soweit diese deren Inhalt zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen.
-Version since 2024-01-01 (BGBl. I Nr. 177/2023)
+Version since 2024-01-01 (BGBl. I Nr. 177/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258126)
 Decisions (8 of 16):
 - [OGH 4Ob66/26y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/05/JJT_20260519_OGH0002_0040OB00066_26Y0000_000.md) 2026-05-19: Ein Verstoß (auch) gegen die WinkelschreibereiV (oder Art 3 Abs 1 EGVG oder § 57 Abs 2 RAO) sei nicht erforderlich, um Rechtsbruch iSd § 1 UWG bejahen zu können.
 - [VwGH Ra 2025/11/0065](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/04/JWT_2025110065_20260428L00.md) 2026-04-28: Auslegung unbestimmter Begriffe VwRallg3/4
@@ -76,7 +76,7 @@ Decisions (8 of 16):
 ## Art. 4 EGVG
 **Artikel IV**
 Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099731)
 Decisions (2 of 2):
 - [VwGH 93/01/0044](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1993/09/JWT_1993010044_19930909X00.md) 1993-09-09 [before current version]: Inhalt der Berufungsentscheidung Anwendungsbereich des AVG §66 Abs4 Justizverwaltung Oberster Gerichtshof Akteneinsicht Gerichtsbarkeit
 - [VwGH 92/10/0389](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1993/02/JWT_1992100389_19930222X00.md) 1993-02-22 [before current version]: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2
@@ -99,7 +99,7 @@ Decisions (2 of 2):
 - 3. Ordnen sie die Anwendung eines Verwaltungsverfahrensgesetzes mit Ausnahme bestimmter ausdrücklich genannter Bestimmungen dieses Verwaltungsverfahrensgesetzes an, bleiben sie unberührt.
 (8) Art. III Abs. 1 Z 2, Abs. 4 (neu) und Abs. 5 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. Gleichzeitig tritt Art. III Abs. 4 außer Kraft.
 (9) Art. III Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 tritt mit 1. Jänner 2024 in Kraft.
-Version since 2023-12-31 (BGBl. I Nr. 177/2023)
+Version since 2023-12-31 (BGBl. I Nr. 177/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258127)
 Decisions (8 of 9):
 - [VwGH Ra 2018/13/0062](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/03/JWT_2018130062_20210324L00.md) 2021-03-24 [before current version]: Anspruch auf bescheidmäßige Erledigung und auf Zustellung, Recht der Behörde zur Bescheiderlassung konstitutive Bescheide Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Aus …
 - [VwGH 2007/05/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/02/JWT_2007050005_20090226X00.md) 2009-02-26 [before current version]: Mangel der Berechtigung zur Erhebung der Beschwerde mangelnde subjektive Rechtsverletzung Grundsätzliches zur Parteistellung vor dem VwGH Allgemein | cites: Gemäß § 82 StPO sei es der Beurteilung der Gerichte überlassen, ob es zulässig scheine, der Partei oder ihrem ausgewiesenen Vertreter Einsicht in strafgerichtliche Akten zu bewilligen. § 17 AVG iVm Art. 5 EGVG sei nicht anwendbar, da die StPO besondere Vorschriften enthalte.

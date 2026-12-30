@@ -4,6 +4,8 @@ short: "Beendigung der pragmatischen Weiteranwendung des Abkommens zwischen dem 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 125/1994"
 source_id: "10004893"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004893"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -32,13 +32,13 @@ Ordinance, first published BGBl. II Nr. 80/2017. [in force today (official)](htt
 | 24. Waidhofen an der Ybbs | Allhartsberg, Biberbach, Ertl, Hollenstein an der Ybbs, Kematen an der Ybbs, Opponitz, Sankt Georgen am Reith, Seitenstetten, Sonntagberg, Waidhofen an der Ybbs, Ybbsitz. |
 | 25. Wiener Neustadt | Bad Erlach, Bad Fischau-Brunn, Bad Schönau, Bromberg, Ebenfurth, Eggendorf, Felixdorf, Gutenstein, Hochneukirchen-Gschaidt, Hochwolkersdorf, Hohe Wand, Hollenthon, Katzelsdorf, Kirchschlag in der Buckligen Welt, Krumbach, Lanzenkirchen, Lichtenegg, Lichtenwörth, Markt Piesting, Matzendorf-Hölles, Miesenbach, Muggendorf, Pernitz, Rohr im Gebirge, Schwarzenbach, Sollenau, Theresienfeld, Waidmannsfeld, Waldegg, Walpersbach, Weikersdorf am Steinfelde, Wiesmath, Wiener Neustadt, Winzendorf-Muthmannsdorf, Wöllersdorf-Steinabrückl, Zillingdorf. |
 | 26. Zwettl | Allentsteig, Altmelon, Arbesbach, Bad Traunstein, Bärnkopf, Echsenbach, Göpfritz an der Wild, Grafenschlag, Groß-Gerungs, Großgöttfritz, Gutenbrunn, Kirchschlag, Kottes-Purk, Langschlag, Martinsberg, Ottenschlag, Pölla, Rappottenstein, Sallingberg, Schönbach, Schwarzenau, Schweiggers, Waldhausen, Zwettl-Niederösterreich. |
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191664)
 
 ## § 2 Bezirksgerichte-Verordnung Niederösterreich 2017
 **Inkrafttreten**
 § 2. (1) Diese Verordnung tritt mit 1. September 2017 in Kraft.
 (2) Die Verordnung der Bundesregierung über die Sprengel der Bezirksgerichte in Niederösterreich (Bezirksgerichte-Verordnung Niederösterreich 2016), BGBl. II Nr. 147/2016, tritt mit Ablauf des 31. August 2017 außer Kraft.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191665)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für
 type: "verordnungen"
 first_published: "RVBl. S 2/1944"
 source_id: "10008108"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008108"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

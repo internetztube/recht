@@ -9,7 +9,7 @@ Im einzelnen ist der Verlauf der neu herzustellenden Rampen sowie der verlegten 
 Der vorgenannte Verordnungsplan und die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass
 Zl. BMVIT-314.525/0004-II/ST-ALG/2005, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung im vereinfachten Verfahren und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Oberösterreichischen Landesregierung sowie bei der Gemeinde Weißkirchen an der Traun zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2005-11-08
+Version since 2005-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40070913)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

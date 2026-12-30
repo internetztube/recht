@@ -4,6 +4,8 @@ short: "Festsetzung von Hundertsätzen für die Bemessung von für im Ausland ve
 type: "verordnungen"
 first_published: "BGBl. II Nr. 343/2022"
 source_id: "20012011"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012011"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

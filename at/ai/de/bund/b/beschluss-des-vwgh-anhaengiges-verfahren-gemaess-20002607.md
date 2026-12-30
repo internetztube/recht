@@ -8,7 +8,7 @@ Der Verwaltungsgerichtshof hat am 30. Jänner 2003, dem Bundeskanzler zugestellt
 2. Zur Beantwortung der in Z 1 genannten Rechtsfrage hat der Verwaltungsgerichtshof folgende Rechtsvorschriften anzuwenden:
 § 2 Abs. 1 des Energieabgabenvergütungsgesetzes in den Fassungen dieser Bestimmung durch die Bundesgesetze BGBl. Nr. 201/1996 und BGBl. Nr. 797/1996; Art. 88 (ex-Art. 93) EG-Vertrag sowie die Verordnung (EG) Nr. 659/1999 des Rates vom 22. März 1999 über besondere Vorschriften für die Anwendung von Art. 93 des EG-Vertrags, insbesondere deren Kapitel II.
 3. Der Verwaltungsgerichtshof wird die in Z 1 genannte Rechtsfrage in den zu den Zlen. 2003/17/0001, 0004, 0025, 0053 anhängigen Beschwerdeverfahren beantworten.
-Version since 2003-03-08
+Version since 2003-03-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

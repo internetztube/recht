@@ -9,7 +9,7 @@ Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](h
 (3) Auf Grundlage der gemäß Abs. 2 übermittelten Berechnung legen der Bund und die Wirtschaftskammern den geschätzten Jahresbetrag sowie dem Bedarf entsprechende Akontozahlungen (Zahlungsplan) fest und schließen im Rahmen der Privatwirtschaftsverwaltung des Bundes gemäß Art. 17 BVG einen bezugnehmenden Abwicklungsvertrag. Der Abwicklungsvertrag kann darüber hinaus weitere Vereinbarungen hinsichtlich der konkreten Umsetzung dieses Bundesgesetzes regeln.
 (4) Stellt sich während des laufenden Jahres heraus, dass die dem Zahlungsplan zugrundeliegenden Mittel zur Bedeckung des Einnahmenentfalls nicht ausreichen oder im vereinbarten Ausmaß nicht benötigt werden, kann der Abwicklungsvertrag einvernehmlich abgeändert werden.
 (5) Die Wirtschaftskammern haben die gemäß Abs. 3 und 4 bereitgestellten Mittel bis zum 30. Juni des Folgejahres abzurechnen (Jahresabrechnung) und die die nicht zweckentsprechend verbrauchten Mittel an den Bund binnen vier Wochen nach Abnahme und Genehmigung der Jahresabrechnung durch den Bund zurückzuzahlen. Eine allfällige Unterdeckung ist bei der Berechnung des nächstfolgenden Zahlungsplans zu berücksichtigen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258128)
 
 ## § 2 Meister- und Befähigungsprüfungs-Finanzierungsgesetz
 **Rückerstattung der im zweiten Halbjahr 2023 entrichteten Prüfungsgebühren**
@@ -17,22 +17,22 @@ Version since 2024-01-01
 (2) Der Antrag ist bis spätestens Ende 2024 bei der Meisterprüfungsstelle, vor der die jeweilige Prüfung abgelegt wurde, zu stellen. Die Rückerstattung gebührt nicht, wenn der Antragsteller oder die Antragstellerin zum jeweiligen Prüfungstermin unentschuldigt oder ohne wichtigen Grund nicht erschienen ist.
 (3) Der Bundesminister für Arbeit und Wirtschaft kann für die Organisation der Abwicklung, insbesondere hinsichtlich der Form der Antragstellung und der Vorlage allfälliger Nachweise, Richtlinien an die Meisterprüfungsstellen erlassen, die auf der Website des Bundesministeriums für Arbeit und Wirtschaft zu veröffentlichen sind.
 (4) Die für die Rückerstattung der Prüfungsgebühren gemäß Abs. 1 und 2 benötigten Mittel sind in den Zahlungsplan gemäß § 1 Abs. 3 für das Jahr 2024 aufzunehmen und werden den Wirtschaftskammern vom Bund gemäß dem in § 1 geregelten Verfahren zur Verfügung gestellt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258129)
 
 ## § 3 Meister- und Befähigungsprüfungs-Finanzierungsgesetz
 **Abwicklungsorganisation**
 § 3. Die Wirtschaftskammern können sich zur Vorbereitung und Durchführung der Maßnahmen gemäß den §§ 1 und 2 einer eigenen Gesellschaft oder sonstiger geeigneter Einrichtungen als Dienstleister und Auftragsverarbeiter bedienen. Dadurch dürfen schutzwürdige Interessen Dritter gemäß § 1 Abs. 1 des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, nicht verletzt werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258130)
 
 ## § 4 Meister- und Befähigungsprüfungs-Finanzierungsgesetz
 **Vollziehung**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Wirtschaft betraut.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258131)
 
 ## § 5 Meister- und Befähigungsprüfungs-Finanzierungsgesetz
 **Inkrafttreten**
 § 5. Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258132)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

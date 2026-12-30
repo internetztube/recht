@@ -37,7 +37,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Chisinau | – | Lima | – | Rabat | – |
 | Confignon | 23 | Lissabon | 5 | Riga | 12 |
 | Dakar | 20 | London | Rio de Janeiro | 5 |
-Version since 2009-06-09
+Version since 2009-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105798)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

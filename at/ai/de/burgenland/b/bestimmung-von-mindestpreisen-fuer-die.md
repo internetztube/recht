@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 56/2002. [in force today (official)](https:
 **Allgemeines**
 (1) Diese Verordnung gilt für die Abnahme von elektrischer Energie durch im Burgenland tätige Verteilernetzbetreiber aus anerkannten Ökoanlagen (§ 46 Abs. 1 Burgenländisches Elektrizitätswesengesetzes 2001 - ElWG 2001, LGBl. Nr. 41/2001) und aus Kraft-Wärme-Kopplungsanlagen (§ 40 Abs. 6 ElWG 2001), soweit die Verteilernetzbetreiber diese elektrische Energie gemäß § 40 ElWG 2001 zu Mindestpreisen abzunehmen haben.
 (2) Die in dieser Verordnung bestimmten Preise sind Mindest- und Nettopreise. Die Umsatzsteuer gemäß Umsatzsteuergesetz, BGBl. Nr. 663/1994, ist somit nicht eingerechnet. In Prozentsätzen angegebene Mindestpreise sind auf zwei Stellen hinter dem Komma zu runden.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002738)
 
 ## § 2 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 2**
@@ -16,7 +16,7 @@ Version since 2002-06-01
 Im Sinne dieser Verordnung ist
 - 1. „Jahresdurchschnittsleistung” jene Leistung, die sich aus der Teilung der in einem Kalenderjahr ins Verteilernetz eingespeisten Gesamtenergiemenge durch die Jahresstundenanzahl ergibt;
 - 2. „Jahresstundenanzahl” jene Anzahl an Stunden, die sich ab der erstmaligen Netzeinspeisung im Kalenderjahr bis zum Jahresende ergibt.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002739)
 
 ## § 3 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 3**
@@ -63,13 +63,13 @@ Sommermonate (April bis einschließlich September) Cent 7,93
 (8) Für die Abnahme elektrischer Energie aus konventionellen Kraft-Wärme-Kopplungen hat der Preis je kWh mindestens 5,09 Cent zu betragen.
 (9) Soweit eine für die Errichtung oder den Betrieb einer Ökostromanlage gewährte Förderung zum rechnerischen Ausgleich der Differenz zwischen den vor dem Inkrafttreten dieser Verordnung geltenden Mindestpreisen und den entsprechenden Mindestpreisen nach Abs. 1 bis 8 noch nicht verbraucht ist, ist der verbleibende Förderteilbetrag kapitalisiert vom jeweiligen Mindestpreis (Abs. 1 bis 8) abzuziehen. Bei der Ermittlung des Abzugsbetrages sind ein Jahreszinssatz von 6 Prozent, eine Nutzungsdauer von 15 Jahren und eine sachgerecht prognostizierte Jahreseinspeisemenge anzuwenden. Der so je kWh ermittelte Betrag zuzüglich 0,5 Cent ergibt den jeweiligen anzuwendenden Mindestpreis. Förderungen für Forschungsvorhaben sind angemessen zu berücksichtigen.
 (10) Bei der Nutzung verschiedener Energieträger nach Abs. 1 ist der Mindestpreis nach dem Anteil der Brennstoffwärmeleistung der Energieträger an der Netto-Stromerzeugung auf der Grundlage des Anerkennungsbescheides (§ 46 ElWG 2001) zu gewichten.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002740)
 
 ## § 4 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 4**
 **Messpreis**
 Verteilerunternehmer, welche elektrische Energie aus Ökoanlagen mit einer Engpassleistung von mehr als 10 kVA abnehmen, dürfen einen Messpreis verrechnen. Der Messpreis ist das Entgelt für die Bereitstellung der Mess-, Steuer- und Datenübertragungseinrichtung. Die Höhe des Messpreises für diese Einrichtungen richtet sich nach dem im jeweiligen Versorgungsgebiet vom beziehenden Elektrizitätsunternehmen festgesetzten Messpreis.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002741)
 
 ## § 5 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 5**
@@ -77,14 +77,14 @@ Version since 2002-06-01
 Die Festsetzung der Mindestpreise erfolgt nach Bekanntgabe der erhaltenen Förderungen und Förderstellen, der prognostizierten Gesamteinspeisemenge (gegebenenfalls nach Förderansuchen) sowie sonstiger erforderlicher Daten durch den Erzeuger und nach Errechnung allfälliger Abzugsbeträge.
 Die eingesetzten Primärenergieträger sind schriftlich lückenlos zu dokumentieren und binnen eines Monats nach Ablauf des Kalenderjahres der Behörde nachzuweisen. Zur Feststellung des maßgeblichen Sachverhaltes kann die Behörde die erforderlichen Gutachten auf Kosten des einspeisenden Anlagenbetreibers in Auftrag geben.
 Der übernehmende Verteilernetzbetreiber hat nach Ablauf des Kalenderjahres eine Kontrollrechnung vorzunehmen und allfällige Abweichungen durch entsprechende Vorschreibungen oder Gutschriften auszugleichen.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002742)
 
 ## § 6 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 6**
 **Schlussbestimmungen**
 (1) Diese Verordnung tritt mit dem der Kundmachung im Amtsblatt der Wiener Zeitung folgenden Monatsersten in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Landeshauptmannes von Burgenland vom 23. August 1999 betreffend die Regelung der Strompreise für die Lieferung elektrischer Energie an Elektrizitätsversorgungsunternehmen (Bgld. Einspeisepreisverordnung), LGBl. Nr. 49/1999, außer Kraft.
-Version since 2002-06-01
+Version since 2002-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002743)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

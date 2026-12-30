@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 25/2001. [in force today (official)](https:
 ## § 1 AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDES-DER-0094
 § 1
 Der mit Verordnung der Burgenländischen Landesregierung vom 25. Juli 2000 über die Errichtung eines örtlichen Tourismusverbandes, LGBl. Nr. 58, errichtete örtliche Tourismusverband der Gemeinde Hirm wird aufgelöst.
-Version since 2001-08-01
+Version since 2001-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001311)
 
 ## § 2 AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDES-DER-0094
 **§ 2**
 Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 25. Juli 2000, LGBl. Nr. 58/2000, außer Kraft.
-Version since 2001-08-01
+Version since 2001-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001312)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

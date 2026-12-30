@@ -11,7 +11,7 @@ Verordnung vom 29. Oktober 1990, Zl. 39.001/06-III/B7c/90, ABl. vom 31. Oktober 
   - bb) § 1, ZTNr. 0207 42 A1
   - cc) § 1, ZTNr. 0207 42 A2
 Verordnung vom 16. Oktober 1994, Zl. 63.601/04-VI/A3b/94, ABl. vom 30. Oktober 1994, Nr. 251
-Version since 1996-08-31
+Version since 1996-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015946)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

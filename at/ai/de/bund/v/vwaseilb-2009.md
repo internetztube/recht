@@ -11,12 +11,12 @@ Ordinance, first published BGBl. II Nr. 55/2009. [in force today (official)](htt
 - 2. Seilbahnen gemäß § 2 Seilbahngesetz 2003, die vor dem 3. Mai 2004 in einem anderen Mitgliedstaat der Europäischen Union in Betrieb gestanden sind
 und die auf einem in Österreich befindlichen neuen Standort wieder aufgestellt werden.
 (2) Diese Verordnung ist nicht auf das mehrmalige Wiederaufstellen von Seilbahnen anzuwenden, ausgenommen Schlepplifte.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104342)
 
 ## § 2 VWaSeilb 2009
 **Begriffsbestimmungen**
 § 2. Das Wiederaufstellen beinhaltet die Demontage, den Transport und die Montage an einem neuen Standort, wobei der überwiegende Teil einer bestehenden Seilbahn, mit Ausnahme der Infrastruktur, weiter verwendet wird. Als Wiederaufstellen gilt nicht die Zusammensetzung einer Seilbahn aus gebrauchten Baugruppen mehrerer Seilbahnen. Im Zuge der Wiederaufstellung können einzelne Bauteile und/oder Baugruppen der bestehenden Seilbahn auch in nicht identischer oder nicht ähnlicher Bauart ersetzt werden.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104343)
 
 ## § 3 VWaSeilb 2009
 § 3. (1) Ein identisches Ersatzteil ist ein Bauteil, das gegenüber dem zu ersetzenden Teil keine Abweichung aufweist.
@@ -25,7 +25,7 @@ Version since 2009-02-27
 - 2. das dieselben Funktionsmerkmale, charakteristischen Baumerkmale und zumindest gleichwertige Leistungsmerkmale wie das zu ersetzende Bauteil aufweist,
 - 3. dessen Abweichungen vom zu ersetzenden Bauteil (beispielsweise im Hinblick auf Werkstoff, Fertigungsverfahren, Prüfmethode, Betriebs- und Wartungsanleitung) keine nachteiligen Rückwirkungen auf andere Bauteile der Seilbahn haben und
 - 4. dessen Einsatz bewährt ist (keine Innovation).
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104344)
 
 ## § 4 VWaSeilb 2009
 **Allgemeine Voraussetzungen**
@@ -35,19 +35,19 @@ Version since 2009-02-27
 (4) Bauteile, bei denen es unmittelbar vor Inkrafttreten des Seilbahngesetzes 2003 Stand der Technik war, dass sie vor ihrer Erstverwendung einer zerstörungsfreien Prüfung im fertig bearbeiteten Zustand unterzogen werden, sind vor ihrer Weiterverwendung im Zuge der Wiederaufstellung einer gleichwertigen zerstörungsfreien Prüfung zu unterziehen. Diese Prüfung ist bei einer eventuellen Zwischenlagerung am Ende dieser vorzunehmen. Ausgenommen davon sind Zylinder bei hydraulischen Abspannungen, wenn die bei der Erstprüfung erstellten Prüfzeugnisse vorgelegt werden und der Umfang der zerstörungsfreien Prüfung dem Stand der Technik unmittelbar vor Inkrafttreten des Seilbahngesetzes 2003 entspricht.
 Die Prüfung ist von akkreditierten Stellen oder von dazu befugten Prüfern der Hersteller, denen die Verantwortung für die Montage der Seilbahn zukommt und die auch neue Bauteile gleichwertig prüfen, vorzunehmen.
 (5) Bei Wiederverwendung von Seilen sind die im Abschnitt 8 der ÖNORM EN 12927-7:2004 angegebenen Anforderungen einzuhalten. Die Seilarbeiten sind von einem im Seilbahnbau tätigen Hersteller oder einem anderen im Seilbahnbau tätigen Unternehmen durchzuführen oder zu beaufsichtigen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104345)
 
 ## § 5 VWaSeilb 2009
 **2. Abschnitt**
 **Verfahren**
 **Konzession, Genehmigung**
 § 5. Die Konzession gemäß § 21 Seilbahngesetz 2003 wird für eine wieder aufzustellende Seilbahn in der Regel für 20 Jahre verliehen. Genehmigungen gemäß § 110 Seilbahngesetz 2003 werden für wieder aufzustellende nicht öffentliche Seilbahnen unbefristet erteilt.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104346)
 
 ## § 6 VWaSeilb 2009
 **Baugenehmigung und Bauentwurf**
 § 6. Dem Antrag um Erteilung der Baugenehmigung für den Bau der wieder aufzustellenden Seilbahn an einem neuen Standort ist ein Bauentwurf gemäß Seilbahngesetz 2003 anzuschließen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104347)
 
 ## § 7 VWaSeilb 2009
 § 7. (1) Der Bauentwurf hat die Unterlagen für die Montage der Seilbahn und die gemäß § 4 Abs. 1, 3 und 5 verlangten Unterlagen, die zur Beurteilung der Weiterverwendbarkeit der Bauteile notwendig sind, zu enthalten.
@@ -62,7 +62,7 @@ Version since 2009-02-27
 - 2. 100% der ursprünglich an der Seilbahn vorhandenen Betriebslasten.
 Wird projektgemäß für die weiter verwendeten Bauteile am neuen Aufstellungsort keines der beiden Kriterien eingehalten, so ist die Zulässigkeit der Weiterverwendung unter Vorlage geeigneter Dokumentationen (z. B. Materialzertifikate, neue Berechnungen, Versuchsergebnisse, neue Nutzungsdauer, neue Inspektions- und Instandhaltungsanweisungen) nachzuweisen.
 (7) In einem gesonderten Anhang sind dem Bauentwurf über die weiter verwendeten Bauteile Detailunterlagen wie Konstruktionspläne, Festigkeitsberechnungen, Werkstoffnachweise sowie die darauf Bezug nehmenden Prüfberichte, zweifach, gekennzeichnet und durchgehend nummeriert, anzuschließen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104348)
 
 ## § 8 VWaSeilb 2009
 **Betriebsbewilligung**
@@ -76,48 +76,48 @@ Version since 2009-02-27
 - 4. die Prüfzeugnisse über die Ergebnisse der zerstörungsfreien Prüfungen von weiter verwendeten Bauteilen und von Bauteilen, die keinem Konformitätsbewertungsverfahren unterzogen worden sind,
 - 5. die gemäß § 7 Abs. 6 geforderte geeignete Dokumentation und
 - 6. eine Bestätigung der sach- und fachgerechten Ausführung über die Montage durch den gem. § 4 Abs. 2 für das Wiederaufstellen oder durch den gem. § 14 für die Montage Verantwortlichen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104349)
 
 ## § 9 VWaSeilb 2009
 **3. Abschnitt**
 **Sicherheitsanalyse, Sicherheitsbericht**
 § 9. Zur Umsetzung des Abschnittes 6 Seilbahngesetz 2003 sind die Sicherheitsanalysen und der Sicherheitsbericht unter Beachtung jenes Standes der Technik zu erstellen, der gemäß §§ 58 Abs. 1a und 60 Abs. 3 Seilbahngesetz 2003 bei Umbauten anzuwenden ist.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104350)
 
 ## § 10 VWaSeilb 2009
 § 10. Bei Umlaufseilbahnen, deren Fahrzeuge von einem Förderseil getragen und bewegt werden, ist die Einhaltung der grundlegenden Anforderung Punkt 4.1 der Richtlinie 2000/9/EG nach Gewährleistung der Auflagesicherheit des Förderseils durch ein Gutachten eines dazu befugten Ziviltechnikers, eines facheinschlägigen Institutes einer Technischen Universität oder eines Universitätsprofessors mit aufrechter facheinschlägiger Lehrbefugnis über die Lagesicherheit des Förderseiles unter Berücksichtigung der dynamischen Einflüsse nachzuweisen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104351)
 
 ## § 11 VWaSeilb 2009
 § 11. Im Sicherheitsbericht ist anzugeben, ob die als Anhang zum Bauentwurf angeschlossenen Detailunterlagen der weiter verwendeten Bauteile vollständig sind und ob diese Bauteile bei widmungsgemäßer Verwendung geeignet sind, den vorgesehenen Belastungen zu entsprechen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104352)
 
 ## § 12 VWaSeilb 2009
 **4. Abschnitt**
 **Besondere Bestimmungen für Schlepplifte**
 § 12. Die Bewertung und die Berichtverfassung gemäß § 4 Abs. 3 über den Zustand aller weiter verwendeten Bauteile kann auch von einer Person gemäß § 20 Seilbahngesetz 2003 in seinem seilbahnspezifischen Fachgebiet (Maschinenbautechnik, Bautechnik, Elektrotechnik) erfolgen.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104353)
 
 ## § 13 VWaSeilb 2009
 § 13. (1) Die Beaufsichtigung der Demontage, des Transports und die eventuelle Zwischenlagerung des Schleppliftes kann abweichend von § 4 Abs. 2 von einer Person gemäß § 20 Seilbahngesetz 2003 oder von einem verantwortlichen Betriebsleiter, der diese Funktion bei einer Seilbahn gemäß § 2 Abs. 1 und 2 Seilbahngesetz 2003 ausübt, erfolgen.
 (2) Der Bericht gemäß § 8 Abs. 4 Z 2 kann auch von der die Beaufsichtigung gemäß Abs. 1 innehabenden Person erstellt werden.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104354)
 
 ## § 14 VWaSeilb 2009
 § 14. Die Montage kann, abweichend von § 4 Abs. 2, auch von fachkundigem Personal eines Seilbahnunternehmens unter Aufsicht einer Person gemäß § 20 Seilbahngesetz 2003 oder unter Aufsicht eines verantwortlichen Betriebsleiters, der diese Funktion bei einer Seilbahn gemäß § 2 Abs. 1 und 2 Seilbahngesetz 2003 ausübt, erfolgen.
 Davon unberührt bleibt die Berichtspflicht des im Seilbahnbau tätigen Herstellers oder Unternehmens über die Ergebnisse der Erprobung gemäß § 8 Abs. 4 Z 1.
 Der Bericht gemäß § 8 Abs. 4 Z 3 kann auch von einem verantwortlichen Betriebsleiter, der diese Funktion bei einer Seilbahn gemäß § 2 Abs. 1 und 2 Seilbahngesetz 2003 ausübt, erstellt werden.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104355)
 
 ## § 15 VWaSeilb 2009
 § 15. Bei Wellen von Seilscheiben, die durch Seilzug auf Umlaufbiegung beansprucht werden, hat deren Prüfung wie bei der Erstinbetriebnahme zu erfolgen. Weiter verwendete Wellen von Seilscheiben, die in weniger als zehn Saisonen in Betrieb gestanden sind, müssen zu deren Prüfung nicht ausgebaut werden.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104356)
 
 ## § 16 VWaSeilb 2009
 **5. Abschnitt**
 **Personenbezogene Bezeichnung**
 § 16. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-Version since 2009-02-27
+Version since 2009-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104357)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

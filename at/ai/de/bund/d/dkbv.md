@@ -6,7 +6,7 @@ Ordinance, first published BGBl. Nr. 735/1993. [in force today (official)](https
 **Geltungsbereich und Definition**
 § 1. (1) Die Bestimmungen dieser Verordnung regeln die Bedienung und Beaufsichtigung von Dampfkesseln und Wärmekraftmaschinen, welche nicht dem Antrieb von Schienenfahrzeugen, von Kraftfahrzeugen, von Wasserfahrzeugen oder von Luftfahrzeugen dienen.
 (2) Die Brennstoffwärmeleistung (BWL) eines Dampfkessels ergibt sich aus der mit dem Brennstoff zugeführten durchschnittlichen stündlichen Wärmemenge, die zum Erreichen der auslegungsmäßig vorgesehenen Kesselleistung im Dauerbetrieb (Nennlast) erforderlich ist.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154421)
 
 ## § 2 DKBV
 **Praktische Verwendung**
@@ -20,13 +20,13 @@ Version since 1993-10-30
 (5) Die Einschulung gemäß Abs. 2 ist für Betriebswärter gemäß Abs. 4 unabhängig von ihrer Dauer unter der Leitung eines einschulenden Betriebswärters oder von Personen möglich, die ihre Befähigung zur Einschulung auf andere Weise als durch ein Betriebswärterzeugnis nachgewiesen haben. Als solche Personen können jene angesehen werden, deren Befähigung durch eine von der Hersteller-, Montage- oder Instandsetzungsfirma des Dampfkessels oder der Wärmekraftmaschine ausgestellte Bestätigung nachgewiesen ist. Die Einschulung muß jener des Abs. 4 gleichwertig sein. Die in Abs. 2 Z 1 bis 3 angeführten Tätigkeiten sind in ausreichendem Umfang durchzuführen. Vom Einschulenden ist eine detaillierte schriftliche Aufstellung über die Durchführung und Erfüllung dieser vorgegebenen Mindestanforderungen zu erstellen. Diese Dokumentation und die Bestätigung über die praktische Verwendung ist dem Prüfungskommissär vorzulegen. Der Prüfungskommissär bewertet die vorgelegten Unterlagen und entscheidet danach über die Zulassung zur Prüfung. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem Einschulenden zu bestätigen.
 (6) Für Betriebswärter von Dampfkesseln, deren BWL 50 MW übersteigt, beträgt die erforderliche Dauer der praktischen Verwendung vier Monate. Die praktische Verwendung ist unter Aufsicht eines Betriebswärters mit einschlägiger Befugnis durchzuführen. Die praktische Verwendung im Sinne des Abs. 2 ist vom Betreiber der Anlage und dem einschulenden Betriebswärter zu bestätigen.
 (7) Die abschließenden Bestätigungen gemäß Abs. 4, 5 oder 6 haben dem in Anlage 1 dargestellten Vordruck zu entsprechen.
-Version since 1996-06-12 (BGBl. Nr. 258/1996)
+Version since 1996-06-12 (BGBl. Nr. 258/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156906)
 
 ## § 3 DKBV
 **Theoretische Ausbildung**
 § 3. (1) Die theoretische Ausbildung gemäß § 3 Abs. 3 DKBG ist unbeschadet der Bestimmungen des § 12 in Fachkursen zu erwerben, welche den im § 5 angeführten jeweils zutreffenden Prüfungsstoff vermitteln. Die erfolgreiche Absolvierung des Fachkurses ist vom Betriebswärterkandidaten dem Prüfungskommissär (§ 7 DKBG) nachzuweisen.
 (2) Wird ein Fachkurs erst nach der Prüfung (§ 5) erfolgreich absolviert, ist die Einschränkung gemäß § 10 Abs. 3 DKBG auf die zu wartende Anlage vom zuständigen Prüfungskommissär (§ 7 Abs. 2 DKBG) sodann durch einen entsprechenden Vermerk im Zeugnis (§ 6) aufzuheben oder ein neues Zeugnis auszustellen. § 6 Abs. 3 gilt sinngemäß.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154423)
 
 ## § 4 DKBV
 **Zulassung zur Betriebswärterprüfung**
@@ -35,7 +35,7 @@ Version since 1993-10-30
 (3) Der Prüfungswerber ist zur Betriebswärterprüfung zuzulassen, wenn seine praktische Verwendung den Anforderungen des § 2 genügt und seine theoretische Ausbildung dem § 3 entspricht. Die Prüfung ist innerhalb der nächsten zwei Monate ab dem Zulassungsdatum von einem Prüfungskommissär abzunehmen.
 (4) Wenn der Prüfungswerber die Prüfung nicht bestanden hat, so ist die Wiederholung erst nach Ablauf von mindestens drei Monaten möglich. Besteht der Prüfungswerber auch die zweite Prüfung nicht, so darf er zu einer weiteren Wiederholung der Prüfung nicht vor Ablauf von sechs weiteren Monaten zugelassen werden. Prüfungswiederholungen sind stets bei demjenigen Prüfungskommissär oder dessen Nachfolger, der die erste Prüfung abgenommen hat, durchzuführen. Eine mehr als zweimalige Wiederholung ist nicht zulässig.
 (5) Personen, denen das Betriebswärterzeugnis rechtskräftig entzogen worden ist, sind nicht nochmals zur Prüfung zuzulassen.
-Version since 1996-06-12 (BGBl. Nr. 258/1996)
+Version since 1996-06-12 (BGBl. Nr. 258/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156907)
 
 ## § 5 DKBV
 **Prüfung**
@@ -70,7 +70,7 @@ Version since 1996-06-12 (BGBl. Nr. 258/1996)
 - 3. Emissionen und
 - 4. An- und Abfahren von und zum elektrischen Netz.
 (5) Der praktische Teil der Prüfung besteht aus einer Verwendungsprobe im Sinne des § 2 Abs. 2.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154425)
 
 ## § 6 DKBV
 **Zeugnis**
@@ -78,7 +78,7 @@ Version since 1993-10-30
 (2) Zweitausfertigungen von Befähigungszeugnissen dürfen nur ausgestellt werden, wenn das Original in Verlust geraten oder beschädigt ist. Die Ausstellung einer Zweitausfertigung eines Befähigungszeugnisses ist beim zuständigen Landeshauptmann unter Angabe des Ortes und des Datums der Prüfung sowie des Namens des Prüfungskommissärs, bei dem die Prüfung abgelegt wurde, zu beantragen.
 (3) Von jedem ausgestellten Befähigungszeugnis hat der Prüfungskommissär dem zuständigen Landeshauptmann eine Kopie zwecks Aufbewahrung zu übergeben. Der Aufbewahrungszeitraum erstreckt sich bis zum Lebensende des Betriebswärters.
 (4) Der Prüfungskommissär hat über die vorgenommenen Prüfungen laufend Aufzeichnungen zu führen und diese dem Landeshauptmann zur Aufbewahrung zu übergeben.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154426)
 
 ## § 7 DKBV
 **Prüfungskommissäre**
@@ -90,19 +90,19 @@ dem Landeshauptmann nachgewiesen haben, von diesem bestellt werden.
 (2) Die Bestellung der Prüfungskommissäre kann auch befristet ausgesprochen werden und auf eine oder mehrere Betriebswärtergattungen eingeschränkt werden.
 (3) Mit dem Übertritt in den dauernden Ruhestand des jeweiligen Prüfungskommissärs verliert jede Bestellung ihre Gültigkeit.
 (4) Im Falle grober Vergehen kann die Abbestellung von Prüfungskommissären durch den Landeshauptmann bescheidmäßig erfolgen.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154427)
 
 ## § 8 DKBV
 **Prüfungsgebühr**
 § 8. (1) Die Prüfungsgebühr ist vom Prüfungswerber vor Beginn der Prüfung zu entrichten. Sie beträgt 5 vH des jeweiligen Gehalts eines Bundesbediensteten der Dienstklasse V, Gehaltsstufe 2. Die sich gemäß der vorstehenden Regelung ergebende Prüfungsgebühr ist auf jeweils durch 50 teilbare Schillingbeträge abzurunden.
 (2) Bei nichtbestandener Prüfung besteht kein Anspruch auf Rückerstattung der Prüfungsgebühr.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154428)
 
 ## § 9 DKBV
 **Hilfspersonen**
 § 9. (1) Hilfspersonen gemäß § 5 Abs. 1 DKBG sind fachlich befähigt, im Sinne des § 3 Abs. 2 DKBG Dampfkessel und Wärmekraftmaschinen zu bedienen und zu beaufsichtigen, wenn sie eine zutreffende praktische Verwendung gemäß § 2 Abs. 3 oder 4 absolviert haben und vom Betriebswärter an den zu bedienenden Dampfkesseln und Wärmekraftmaschinen mit den Aufgaben und Pflichten nachweislich vertraut gemacht worden sind.
 (2) Hilfspersonen zur Bedienung und Beaufsichtigung von Dampfkesseln gemäß § 2 Abs. 5 müssen eine entsprechende Dampfkesselwärterbefugnis nachweisen.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154429)
 
 ## § 10 DKBV
 **Ausübung des Betriebswärterdienstes**
@@ -113,14 +113,14 @@ Version since 1993-10-30
 - 2. Die Temperatur des Kühlwassers sowie des Schmieröles ist mit Temperaturbegrenzer zu begrenzen. Öldruck und Kühlwasser sind mittels Druckbegrenzer abzusichern. Im Falle eines Unter- bzw. Überschreitens der eingestellten Toleranzwerte hat eine automatische Abschaltung der Maschine zu erfolgen.
 - 3. Bei Ausfall der Steuerspannung muß die Wärmekraftmaschine selbsttätig abschalten.
 - 4. Alle Regel- und Begrenzungseinrichtungen müssen betriebssicher und zuverlässig wirken.
-Version since 1996-06-12 (BGBl. Nr. 258/1996)
+Version since 1996-06-12 (BGBl. Nr. 258/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156908)
 
 ## § 11 DKBV
 **Warte**
 § 11. (1) Die Bedienung und Beaufsichtigung der Dampfkessel und Wärmekraftmaschinen von einer Warte aus gilt als ständige Anwesenheit des Betriebswärters beim Dampfkessel oder bei der Wärmekraftmaschine.
 (2) In der Warte müssen verläßliche, gut ablesbare Anzeigen für alle für den sicheren Betrieb erforderlichen Betriebsparameter der Dampfkessel oder Wärmekraftmaschinen vorhanden sein. Gegebenenfalls können diese Anzeigen durch akustische Warnvorrichtungen ergänzt werden. Für Dampfkessel sind diese Anforderungen jedenfalls erfüllt, wenn die Bestimmungen der ABV, Anlage 2, eingehalten werden.
 (3) Die Bedienung und Beaufsichtigung von Dampfkesseln und Wärmekraftmaschinen von Warten aus darf nur solchen Betriebswärtern übertragen werden, die nachweislich eine entsprechende vom Betreiber zu veranlassende zusätzliche Ausbildung darüber erhalten haben und die mit den besonderen Betriebsverhältnissen nachweislich vertraut gemacht worden sind.
-Version since 1996-06-12 (BGBl. Nr. 258/1996)
+Version since 1996-06-12 (BGBl. Nr. 258/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156909)
 
 ## § 12 DKBV
 **Erleichterungen**
@@ -133,15 +133,15 @@ gelten folgende Bestimmungen:
   - b) die Ablegung der Prüfung (§ 5) ist nicht erforderlich.
 (2) Die in Abs. 1 angeführten Dampfkessel und Wärmekraftmaschinen dürfen ohne ständige Beaufsichtigung betrieben werden.
 (3) Personen zur Bedienung und Beaufsichtigung von in Abs. 1 Z 1 und 2 angeführten Dampfkesseln und Wärmekraftmaschinen unterliegen nicht der Aufsicht der Behörde gemäß § 8 DKBG.
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154432)
 
 ## Anl. 1 DKBV
 /Dokumente/Bundesnormen/NOR12156910/hauptdokument.img1is.png
-Version since 1996-06-12 (BGBl. Nr. 258/1996)
+Version since 1996-06-12 (BGBl. Nr. 258/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156910)
 
 ## Anl. 2 DKBV
 /Dokumente/Bundesnormen/NOR12154434/hauptdokument.img1is.png
-Version since 1993-10-30
+Version since 1993-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154434)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

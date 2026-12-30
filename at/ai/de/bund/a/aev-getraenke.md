@@ -64,15 +64,15 @@ sodass nicht mehr als 0,5 m³ Abwasser pro 100 Liter Erzeugnis (Tätigkeiten gem
 Es können andere Techniken eingesetzt werden, die ein mindestens gleichwertiges Umweltschutzniveau gewährleisten.
 (5) Sofern im Einzelfall nicht aufgrund der Zusammensetzung aller eingesetzten (ab)wasserrelevanten Roh-, Arbeits- und Hilfsstoffe und der (Ab)Wasser verursachenden Herstellungs-, Verarbeitungs-, Verwertungs- oder sonstigen Prozesse ausgeschlossen werden kann, dass der jeweilige Parameter entstehen oder im (Ab)Wasser auftreten kann, ist die Messung folgender Parameter als BVT-Beobachtungsparameter (§ 3 Z 7 Emissionsregisterverordnung 2017 – EmRegV-OW 2017, in der Fassung der Verordnung BGBl. II Nr. 389/2021) für IE-Richtlinien-Anlagen mit der genannten Mindesthäufigkeit gemäß § 33 Abs. 3 WRG 1959 vorzuschreiben:
 monatliche Messung des Parameters Chlorid.
-Version since 2025-11-06 (BGBl. II Nr. 236/2025)
+Version since 2025-11-06 (BGBl. II Nr. 236/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272487)
 
 ## § 2 AEV Getränke
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Kupfer, Zink, Chlor-Gesamtchlor, Ammonium, Sulfid und adsorbierbare organisch gebundene Halogene (AOX).
-Version since 2024-06-19
+Version since 2024-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262647)
 
 ## § 3 AEV Getränke
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV anhand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2024-06-19
+Version since 2024-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262648)
 
 ## § 4 AEV Getränke
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -91,7 +91,7 @@ Version since 2024-06-19
 - 3. in der Direkteinleitung monatliche Messung des Parameters Biochemischer Sauerstoffbedarf (BSB5).
 Wenn der Nachweis erbracht wird, dass die Emissionswerte eine ausreichende Stabilität aufweisen, kann die Mindestmesshäufigkeit gem. Z 2 und 3 im Einzelfall auf mindestens 3 Mal pro Woche reduziert werden. Eine ausreichende Stabilität ist gegeben, wenn mindestens 80 % der Messwerte eines Jahres (Mindestanzahl 52 Messungen) die Hälfte des jeweils im Bescheid auferlegten Grenzwertes unterschreiten und die Schwankung um den Mittelwert aller Messungen im Jahr maximal 10 % der in der Verordnung festgelegten Emissionsbegrenzung beträgt.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2024-06-19
+Version since 2024-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262649)
 
 ## § 5 AEV Getränke
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten die Verordnung über die Begrenzung von Abwasseremissionen aus Brauereien und Mälzereien, BGBl. Nr. 1074/1994, die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Alkohol für Trinkzwecke und von alkoholischen Getränken, BGBl. Nr. 1076/1994 und die Verordnung über die Begrenzung von Abwasseremissionen aus der Herstellung von Erfrischungsgetränken und der Getränkeabfüllung, BGBl. Nr. 1077/1994, außer Kraft.
@@ -101,13 +101,13 @@ Version since 2024-06-19
   - a) Wenn für die Einleitung noch nie eine erstmalige generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, hat die Einleitung innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen;
   - b) Wenn für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, besteht keine Anpassungspflicht.
 (3) § 1 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 236/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-11-06 (BGBl. II Nr. 236/2025)
+Version since 2025-11-06 (BGBl. II Nr. 236/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272488)
 
 ## § 6 AEV Getränke
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25,
 - 2. Durchführungsbeschluss (EU) 2019/2031 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie für die Nahrungsmittel-, Getränke- und Milchindustrie.
-Version since 2024-06-19
+Version since 2024-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262651)
 
 ## Anl. 1 AEV Getränke
 **Anlage A**
@@ -153,7 +153,7 @@ Version since 2024-06-19
 - n) Für die Überwachung der Abwasserbeschaffenheit kann entweder Parameter TOC oder der Parameter CSB eingesetzt werden; der gleichzeitige Einsatz von TOC und CSB in der Überwachung ist nicht erforderlich.
 - o) Für Abwasser aus dem Herstellen oder Abfüllen von Wein oder Obstwein gilt eine Emissionsbegrenzung von 25 mg/L TOC.
 - p) Für Abwasser aus dem Herstellen oder Abfüllen von Wein oder Obstwein gilt eine Emissionsbegrenzung von 75 mg/L CSB.
-Version since 2024-06-19
+Version since 2024-06-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262652)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

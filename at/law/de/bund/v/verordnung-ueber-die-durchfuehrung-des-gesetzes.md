@@ -4,6 +4,8 @@ short: "Verordnung über die Durchführung des Gesetzes, betreffend das Baurecht
 type: "verordnungen"
 first_published: "RGBl. Nr. 114/1912"
 source_id: "10001733"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001733"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

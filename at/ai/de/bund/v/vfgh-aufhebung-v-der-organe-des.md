@@ -9,7 +9,7 @@ G 147/90-11, G 195/90-7, G 116-121/91-4, V 213,214/90-11, dem Bundesminister fü
 - 2. die „Kundmachung des Milchwirtschaftsfonds über die Beschränkung der Übernahmspflicht für Rohmilch auf hartkäsetaugliche Milch hinsichtlich des Einzugsgebietes der Sennereigenossenschaft Fügen und Umgebung, reg. Gen.m.b.H., Fügen im Zillertal, Tirol'', kundgemacht in der Österreichischen Milchwirtschaft, Beilage 7 (zu Heft 15) vom 7. August 1975, Punkt 26,
 als gesetzwidrig aufgehoben.
 (2) Die Aufhebung tritt mit Ablauf des 29. Februar 1992 in Kraft.
-Version since 1991-04-24
+Version since 1991-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013467)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

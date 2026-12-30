@@ -24,15 +24,15 @@ Herstellen von Hautleim, Gelatine oder Knochenleim aus tierischen Nebenprodukten
 - 10. Bei Indirekteinleitern Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Sedimentation, Leichtstoffabscheidung, Neutralisation, Flotation).
 - 11. Bei Direkteinleitern Einsatz physikalisch-chemischer (Z 10) und biologischer Abwasserreinigungsverfahren mit Kohlenstoffentfernung, Nitrifikation sowie Stickstoff- und Phosphorentfernung.
 - 12. Vom Abwasser gesonderte Entsorgung von festen Produktionsrückständen sowie von Rückständen aus der Abwasserreinigung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139135)
 
 ## § 2 AEV Hautleim
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für den Parameter Ammonium (Nr. 5) der Anlage A sowie für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff gemäß Anlage B der AAEV gesondert zu begrenzen; die Frist hat zehn Jahre zu betragen.
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139136)
 
 ## § 3 AEV Hautleim
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV anhand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139137)
 
 ## § 4 AEV Hautleim
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -46,18 +46,18 @@ Version since 1996-12-29
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 oder 6 oder Nr. 8 bis 12 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214925)
 
 ## § 5 AEV Hautleim
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (1a) Eine am 29. Dezember 1996 rechtmäßig bestehende Abwassereinleitung in ein Gewässer gemäß § 1 Abs. 1 über 4 000 EW60 hat bis zum 31. Dezember 2000 den Emissionsbegrenzungen gemäß Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 4 Abs. 4, Anlage A Pkt. 2 und Anlage A Fußnote e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214926)
 
 ## § 6 AEV Hautleim
 § 6. Durch diese Verordnung wird die Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, umgesetzt.
-Version since 2000-12-15 (BGBl. II Nr. 395/2000)
+Version since 2000-12-15 (BGBl. II Nr. 395/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013221)
 
 ## Anl. 1 AEV Hautleim
 **ANLAGE A**
@@ -104,7 +104,7 @@ Version since 2000-12-15 (BGBl. II Nr. 395/2000)
 - e) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - f) Summe von organisch gebundenem Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - g) Liegt der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 150 kg BSB5 zugrunde, so ist die der Abwasserreinigungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff eines Tages.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214927)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

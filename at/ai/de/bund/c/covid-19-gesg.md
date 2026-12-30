@@ -4,7 +4,7 @@ Federal act, first published BGBl. I Nr. 16/2020. [in force today (official)](ht
 
 ## § 3 COVID-19-GesG
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
-Version since 2020-03-22
+Version since 2020-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221472)
 
 ## § 4 COVID-19-GesG
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -17,7 +17,7 @@ Version since 2020-03-22
 (8) § 2 Abs. 3a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 246/2021 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. § 4 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 246/2021 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (9) § 2 Abs. 3a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2022 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. § 4 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2022 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (10) § 2 Abs. 3a und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2022 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. § 4 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2022 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-Version since 2022-12-31 (BGBl. I Nr. 224/2022)
+Version since 2022-12-31 (BGBl. I Nr. 224/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249085)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

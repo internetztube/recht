@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 295/2017. [in force today (official)](ht
 - 3. Angehörige der Operationstechnischen Assistenz gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
 die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 (2) Ausgenommen sind Personen, die eine vorübergehende Erbringung von Dienstleistungen in Österreich in einem in Abs. 1 angeführten Gesundheitsberuf nach den berufsrechtlichen Vorschriften gemeldet haben.
-Version since 2022-07-01 (BGBl. II Nr. 233/2022)
+Version since 2022-07-01 (BGBl. II Nr. 233/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244889)
 
 ## § 2 GBR-BAV
 **Form**
@@ -21,7 +21,7 @@ Version since 2022-07-01 (BGBl. II Nr. 233/2022)
 - 2. Guillochenraster
 - 3. Mikroschrift auf der Rückseite
 (4) Der Berufsausweis darf nur von einem vom/von der für Angelegenheiten des Gesundheitswesens zuständigen Bundesminister/in bestimmten Dienstleister hergestellt werden.
-Version since 2021-07-01 (BGBl. II Nr. 251/2021)
+Version since 2021-07-01 (BGBl. II Nr. 251/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234894)
 
 ## § 3 GBR-BAV
 **Inhalt**
@@ -48,7 +48,7 @@ Version since 2021-07-01 (BGBl. II Nr. 251/2021)
   - h) die Webadresse des Gesundheitsberuferegisters
   - i) den QR-Code
   - j) Elemente des EU-Emblems
-Version since 2021-07-01 (BGBl. II Nr. 251/2021)
+Version since 2021-07-01 (BGBl. II Nr. 251/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234895)
 
 ## § 4 GBR-BAV
 **Berufsbezeichnung**
@@ -66,12 +66,12 @@ Version since 2021-07-01 (BGBl. II Nr. 251/2021)
 - 11. „Diplomierte Operationstechnische Assistentin“/„Diplomierter Operationstechnischer Assistent“
 (2) Für jeden Gesundheitsberuf, mit dem ein/e Berufsangehörige/r im Gesundheitsberuferegister eingetragen ist, ist ein Berufsausweis mit der jeweiligen Berufsbezeichnung auszustellen.
 (3) Im Falle einer partiellen Anerkennung ist der Berufsbezeichnung gemäß Abs. 1 der Klammerausdruck „(partiell)“ nachzustellen.
-Version since 2022-07-01 (BGBl. II Nr. 233/2022)
+Version since 2022-07-01 (BGBl. II Nr. 233/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244890)
 
 ## § 5 GBR-BAV
 **Funktion des Berufsausweises**
 § 5. Der Berufsausweis dient ausschließlich dem Nachweis der Berufsberechtigung. Dies ist am Berufsausweis zu vermerken.
-Version since 2018-07-01
+Version since 2018-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198790)
 
 ## § 6 GBR-BAV
 **Inkrafttreten**
@@ -80,7 +80,7 @@ Version since 2018-07-01
 - 1. § 2 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 251/2021 in Kraft sowie
 - 2. § 3 Z 1 lit. d außer Kraft.
 (3) § 1 Abs. 1 und § 4 Abs. 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 233/2022 treten mit 1. Juli 2022 in Kraft.
-Version since 2022-06-21 (BGBl. II Nr. 233/2022)
+Version since 2022-06-21 (BGBl. II Nr. 233/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244891)
 
 ## § 7 GBR-BAV
 **Außerkrafttreten**
@@ -88,7 +88,7 @@ Version since 2022-06-21 (BGBl. II Nr. 233/2022)
 - 1. die Berufsausweisverordnung für die gehobenen medizinisch-technischen Dienste – MTD-AusweisV, BGBl. II Nr. 343/2006, und
 - 2. die Gesundheits- und Krankenpflege-Ausweisverordnung – GuK-AusweisV 2006, BGBl. II Nr. 454/2006,
 außer Kraft.
-Version since 2018-07-01
+Version since 2018-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198792)
 
 ## Anl. 1 GBR-BAV
 **Anlage**
@@ -97,7 +97,7 @@ Größe des Ausweises: 5,4 cm mal 8,5 cm
 /Dokumente/Bundesnormen/NOR40234898/image001.png
 **Musterabbildung der Rückseite:**
 /Dokumente/Bundesnormen/NOR40234898/image002.png
-Version since 2021-07-01 (BGBl. II Nr. 251/2021)
+Version since 2021-07-01 (BGBl. II Nr. 251/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234898)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

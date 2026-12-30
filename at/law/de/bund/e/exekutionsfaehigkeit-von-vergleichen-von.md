@@ -4,6 +4,8 @@ short: "Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 150/1869"
 source_id: "10001675"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001675"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

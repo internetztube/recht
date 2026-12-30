@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 159/2018. [in force today (official)](ht
 **Lehrberuf Steinmetz/Steinmetzin**
 § 1. (1) Der Lehrberuf Steinmetz/Steinmetzin ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Steinmetz oder Steinmetzin) zu bezeichnen.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204722)
 
 ## § 2 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2018-06-01
 - 7. Gestalten, Herstellen und Versetzen von Denkmalen,
 - 8. Durchführen von Qualitätskontrollen an Werkstücken,
 - 9. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204723)
 
 ## § 3 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Berufsbild**
@@ -92,12 +92,12 @@ Version since 2018-06-01
 | 57. | Kenntnis der einschlägigen Sicherheitsvorschriften insbesondere über den Brandschutz sowie der sonstigen in Betracht kommenden Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 58. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 59. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204724)
 
 ## § 4 Steinmetz/Steinmetzin-Ausbildungsordnung
 § 4. (1) Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 48) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204725)
 
 ## § 5 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -106,7 +106,7 @@ Version since 2018-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204726)
 
 ## § 6 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -114,7 +114,7 @@ Version since 2019-01-01
 § 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204727)
 
 ## § 7 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Bautechnik**
@@ -127,7 +127,7 @@ Version since 2019-01-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204728)
 
 ## § 8 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -138,14 +138,14 @@ Version since 2019-01-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204729)
 
 ## § 9 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Fachzeichnen**
 § 9. (1) Die Prüfung hat die Anfertigung einer Werkzeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 90 Minuten zu beenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204730)
 
 ## § 10 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Praktische Prüfung**
@@ -158,7 +158,7 @@ Version since 2019-01-01
 - 1. Fachgerechte Ausführung,
 - 2. Sauberkeit und Exaktheit der Ausführung,
 - 3. Verwendung von richtigen Werkzeugen, Geräten und Maschinen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204731)
 
 ## § 11 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Fachgespräch**
@@ -166,13 +166,13 @@ Version since 2019-01-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204732)
 
 ## § 12 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204733)
 
 ## § 13 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -182,7 +182,7 @@ Version since 2019-01-01
 (4) Die Bestimmungen der §§ 5 bis 12 betreffend die Lehrabschlussprüfung für den Lehrberuf Steinmetz/in, BGBl. II Nr. 189/2010, treten unbeschadet Abs. 5 mit 31. Dezember 2018 außer Kraft.
 (4a) Die Steinmetz/in-Ausbildungsordnung, BGBl. II Nr. 189/2010, in der Fassung der Verordnung BGBl. II Nr. 159/2018, tritt, soweit sie nicht bereits gemäß Abs. 3 oder 4 außer Kraft getreten ist, unbeschadet des Abs. 5 mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 42/2020 außer Kraft.
 (5) Lehrlinge, die am 31. Mai 2018 im Lehrberuf Steinmetz/in ausgebildet werden, können gemäß der in Abs. 3 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 4 enthaltenen Prüfungsvorschriften antreten.
-Version since 2020-02-29 (BGBl. II Nr. 42/2020)
+Version since 2020-02-29 (BGBl. II Nr. 42/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221082)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

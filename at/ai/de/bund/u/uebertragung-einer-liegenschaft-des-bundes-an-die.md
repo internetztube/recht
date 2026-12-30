@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 300/2005. [in force today (official)](ht
 ## § 1 Übertragung einer Liegenschaft des Bundes an die Gesellschaft Spanische Hofreitschule – Bundesgestüt Piber
 **Liegenschaftsübertragung**
 § 1. Die Liegenschaft Einlagezahl 54 der Katastralgemeinde 63330 Kohlschwarz geht mit allen in dieser Einlagezahl verzeichneten Grundstücksnummern in das Eigentum der Gesellschaft Spanische Hofreitschule – Bundesgestüt Piber über.
-Version since 2005-09-15
+Version since 2005-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069324)
 
 ## § 2 Übertragung einer Liegenschaft des Bundes an die Gesellschaft Spanische Hofreitschule – Bundesgestüt Piber
 **Eigentümerbezeichnung**
 § 2. Die Eigentümerbezeichnung ist von den Gerichten von Amts wegen auf „Spanische Hofreitschule – Bundesgestüt Piber“ zu berichtigen.
-Version since 2005-09-15
+Version since 2005-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069325)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

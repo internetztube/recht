@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Ans
 type: "verordnungen"
 first_published: "BGBl. II Nr. 289/2001"
 source_id: "20001473"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001473"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

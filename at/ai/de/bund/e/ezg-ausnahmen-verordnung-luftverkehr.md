@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 380/2013. [in force today (official)](ht
 - 2. noch überseeische Gebiete oder Schutzgebiete von EWR-Staaten,
 - 3. noch Länder, die mit der Europäischen Union einen Beitrittsvertrag unterzeichnet haben,
 sind.
-Version since 2013-11-28
+Version since 2013-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158643)
 
 ## § 2 EZG-Ausnahmen-Verordnung Luftverkehr
 **Zeitlich befristete Ausnahmen**
@@ -21,7 +21,7 @@ Version since 2013-11-28
     - aa) nicht erhalten hat oder
     - bb) zwar erhalten, aber bis zum 27. Mai 2013 im Unionsregister zur Löschung zurückgegeben hat,
 so sind § 52 Abs. 1 Z 2 und § 53 EZG 2011 nicht anzuwenden.
-Version since 2013-11-28
+Version since 2013-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158644)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

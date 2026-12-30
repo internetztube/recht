@@ -14,13 +14,13 @@ Der Landespolizeidirektion wird im Gebiete der Landeshauptstadt Freistadt Eisens
 - 6. die Bewilligung sportlicher Veranstaltungen (§ 64 StVO 1960),
 - 7. die Entgegennahme der Anzeigen von Umzügen (§ 86 StVO 1960),
 - 8. die Sicherung des Schulweges (§§ 29a und 97a StVO 1960), sofern sich nicht die Zuständigkeit der Gemeinde (§ 94d StVO 1960) ergibt.
-Version since 2023-12-28 (LGBl. Nr. 103/2023)
+Version since 2023-12-28 (LGBl. Nr. 103/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026088)
 
 ## § 2 UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN-0951
 **§ 2**
 **Verweisung**
 Soweit auf die Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr 159/1960, verwiesen wird, ist diese in der Fassung des Gesetzes BGBl. I Nr. 90/2023, anzuwenden.
-Version since 2023-12-28 (LGBl. Nr. 103/2023)
+Version since 2023-12-28 (LGBl. Nr. 103/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026089)
 
 ## § 3 UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN-0951
 **§ 3**
@@ -28,7 +28,7 @@ Version since 2023-12-28 (LGBl. Nr. 103/2023)
 (1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz, mit dem der Landespolizeidirektion die Besorgung von Angelegenheiten der Straßenpolizei übertragen wird, LGBl. Nr. 37/1970, in der Fassung des Gesetzes LGBl. Nr. 24/2013, außer Kraft.
 (3) § 1 Z 2 und § 2 in der Fassung des Gesetzes LGBl. Nr. 103/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-12-28 (LGBl. Nr. 103/2023)
+Version since 2023-12-28 (LGBl. Nr. 103/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

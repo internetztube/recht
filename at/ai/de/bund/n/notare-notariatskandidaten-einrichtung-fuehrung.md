@@ -16,7 +16,7 @@ Ordinance, first published BGBl. Nr. 47/1928. [in force today (official)](https:
 - 10. Tag der vorgenommenen Amtsuntersuchungen.
 - 11. Ordnungsstrafen, Disziplinarstrafen (Verhängung, Löschung); gerichtliche Strafen.
 (2) Ein besonderer Vormerk ist über die jedem Notar erteilten Urlaube zu führen. Aus diesem Vormerk muß der Beginn des Urlaubes, seine Dauer und der bestellte Substitut zu entnehmen sein.
-Version since 1928-02-23
+Version since 1928-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12023649)
 
 ## § 3 Notare, Notariatskandidaten - Einrichtung, Führung der Verzeichnisse
 § 3. Das Verzeichnis der Notariatskandidaten hat zu enthalten:
@@ -30,12 +30,12 @@ Version since 1928-02-23
 - 8. Gutachten über Fähigkeit und Verwendung.
 - 9. Ordnungsstrafen, Disziplinarstrafen (Verhängung, Löschung); gerichtliche Strafen.
 - 10. Tag der Ernennung zum Notar.
-Version since 1928-02-23
+Version since 1928-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12023650)
 
 ## § 4 Notare, Notariatskandidaten - Einrichtung, Führung der Verzeichnisse
 § 4. (1) Die Eintragungen sowie die Änderungen von Eintragungen sind ohne Verzug vorzunehmen, sobald die Voraussetzungen hiefür gegeben sind. Liegt einer Eintragung ein Erlaß zugrunde, so ist er mit Datum und Zahl anzuführen.
 (2) Die Notariatskammer kann beschließen, daß in die Verzeichnisse nach den §§ 2 und 3 auch andere als die dort angeführten Umstände einzutragen sind.
-Version since 1928-02-23
+Version since 1928-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12023651)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

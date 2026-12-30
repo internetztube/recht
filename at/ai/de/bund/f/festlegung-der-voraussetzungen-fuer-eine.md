@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 218/2024. [in force today (official)](ht
 ## § 1 Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 **Anwendungsbereich**
 § 1. Diese Verordnung legt die Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, sowie deren Entziehung fest.
-Version since 2024-08-08
+Version since 2024-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264778)
 
 ## § 2 Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 **Fachliche Voraussetzungen**
@@ -28,7 +28,7 @@ Version since 2024-08-08
 - 2. ein Diplom der Österreichischen Ärztekammer für Psychosomatische Medizin vorweisen.
 (3) Die Ausübung einer notärztlichen Tätigkeit gemäß § 40 Abs. 5 ÄrzteG ist einer selbständigen Berufsausübung gemäß Abs. 2 Z 1 lit. a gleichzuhalten.
 (4) Die Fortbildung gemäß Abs. 2 Z 1 lit. b ist in Abständen von fünf Jahren zu absolvieren. Dies ist dem Landeshauptmann auf Aufforderung mittels Bestätigung der Österreichischen Ärztekammer nachzuweisen.
-Version since 2024-08-08
+Version since 2024-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264779)
 
 ## § 3 Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 **Entziehung der Ermächtigung**
@@ -37,12 +37,12 @@ Version since 2024-08-08
 - 2. die Fortbildung gemäß § 2 Abs. 4 trotz Aufforderung nicht nachgewiesen wird oder
 - 3. das Tätigwerden ohne Vorliegen berücksichtigungswürdiger Gründe wiederholt verweigert wird oder sonstige im Zusammenhang mit der Durchführung und Bescheinigung gemäß § 8 Abs. 1 UbG stehende Verhaltensweisen gesetzt werden, die geeignet sind, das Ansehen der in Österreich tätigen Ärzteschaft zu schädigen oder
 - 4. der Inhaber der Ermächtigung dies beantragt.
-Version since 2024-08-08
+Version since 2024-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264780)
 
 ## § 4 Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-08-08
+Version since 2024-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264781)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

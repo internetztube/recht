@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung von Bestimmungen des Erlasses „Verhaltensnormen für So
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 86/2026"
 source_id: "20013146"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013146"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

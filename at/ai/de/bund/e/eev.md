@@ -7,12 +7,12 @@ Federal act, first published BGBl. II Nr. 292/2007. [in force today (official)](
 **Emissionserklärung**
 **Sachlicher Geltungsbereich**
 § 1. Diese Verordnung regelt hinsichtlich der Emissionserklärung Inhalt, Umfang, Form, Abgabeadresse und Zeitpunkt der elektronischen Abgabe.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153235)
 
 ## § 2 EEV
 **Begriffsbestimmungen**
 § 2. Berichtseinheiten sind Anlagen oder Teile davon, für die im Genehmigungsbescheid Emissionsgrenzwerte vorgeschrieben sind.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153236)
 
 ## § 3 EEV
 **Elektronische Datenerfassung**
@@ -21,53 +21,53 @@ Version since 2013-07-12 (BGBl. I Nr. 127/2013)
 (3) Emissionserklärungen sind nach 20 Jahren aus der Online-Datenbank zu löschen.
 (4) Die Behörde kann im Einzelfall für die Emissionserklärung zusätzlich zu den Inhalten gemäß Anlage 1 weitere Inhalte vorschreiben oder verlangen, wenn dies zur Überprüfung auf Vollständigkeit und Plausibilität gemäß § 17 Abs. 4 EG-K erforderlich ist. Diese weiteren Inhalte sind als Dateianhänge der Emissionserklärung anzuschließen.
 (5) Die Übermittlung der Emissionserklärung an das Umweltbundesamt gemäß § 17 Abs. 4 EG-K hat unter Verwendung der Online-Datenbank zu erfolgen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153237)
 
 ## § 4 EEV
 **Registrierung und Stammdatenerfassung**
 § 4. (1) Betreiber von Anlagen, die eine Emissionserklärung abzugeben haben, haben sich mit den Stammdaten gemäß Anlage 1 Abschnitt A unter „edm.gv.at“ zu registrieren.
 (2) Hierbei sind Angaben zu allen relevanten Anlagen und den zugehörigen Linien (Teile) einer Anlage in das Register einzutragen. Die im Register enthaltenen Referenztabellen (zB für Anlagentypen) sind zu verwenden.
 (3) Die Berichtseinheiten, für welche Emissionserklärungen abzugeben sind, sind mit BE_EEV zu kennzeichnen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153238)
 
 ## § 5 EEV
 **Erklärungszeitraum**
 § 5. Ab 1. Jänner 2007 hat die Emissionserklärung den Zeitraum eines Kalenderjahres (1. Jänner bis 31. Dezember) zu umfassen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153239)
 
 ## § 6 EEV
 **Abgabetermin**
 § 6. Die Übermittlung der Emissionserklärung muss spätestens bis zu dem dem Erklärungszeitraum folgenden 30. April auf elektronischem Weg erfolgen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153240)
 
 ## § 7 EEV
 **2. Teil**
 **Anlagenbuch und Befunde**
 **Sachlicher Geltungsbereich**
 § 7. Diese Verordnung regelt hinsichtlich des Anlagenbuches (§ 17 Abs. 2 EG-K) und der Befunde (§§ 13 Abs. 2 und 15 Abs. 6 EG-K) deren Inhalt und Form sowie die schriftliche Bestätigung der Sachverständigen gemäß § 14 Abs. 1 EG-K. Die Bestimmungen über das Anlagenbuch und die Befunde gelten für Anlagen gemäß § 13 Abs. 1 EG-K.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153241)
 
 ## § 8 EEV
 **Anlagenbuch**
 § 8. Für Inhalt und Form des Anlagenbuches ist die Anlage 2 maßgeblich. Der Betreiber ist verpflichtet, das Anlagenbuch auf dem aktuellen Stand zu halten. Der Sachverständige hat im Rahmen der jährlichen Überprüfung das Anlagenbuch zu kontrollieren und die Aktualisierung durch den Betreiber zu bestätigen. Das Anlagenbuch ist bei der Anlage aufzubewahren und dem Sachverständigen im Rahmen der Überwachung der Anlage sowie den zuständigen Behörden auf Anfrage zur Verfügung zu stellen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153242)
 
 ## § 9 EEV
 **Befunde**
 § 9. (1) Inhalt und Form der von den Sachverständigen auszustellenden Befunde gemäß § 13 Abs. 2 EG-K über die durchgeführten Überprüfungen haben der Anlage 3 zu entsprechen. Der Sachverständige hat Änderungen zu berücksichtigen und in den Befunden zu dokumentieren.
 (2) Inhalt und Form der von den Sachverständigen auszustellenden Befunde gemäß § 15 Abs. 6 EG-K über die durchgeführten Emissionsmessungen für Anlagen mit einer Brennstoffwärmeleistung von 50 MW oder mehr haben der ÖNORM M 9413 (Anlage 5) zu entsprechen. Inhalt und Form der von den Sachverständigen auszustellenden Befunde gemäß § 15 Abs. 6 EG-K über die durchgeführten Emissionsmessungen für Anlagen mit einer Brennstoffwärmeleistung kleiner als 50 MW haben der Anlage 4 oder der ÖNORM M 9413 (Anlage 5) zu entsprechen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153243)
 
 ## § 10 EEV
 **Übergangsbestimmungen**
 § 10. Die bestehenden Anlagenbücher dürfen bis zu einer wesentlichen Änderung im Sinne des § 2 Z 8 EG-K weiter verwendet werden, sind jedoch gegebenenfalls bezüglich Maßnahmen nach dem integrierten Konzept oder auf Grund des Immissionsschutzgesetzes-Luft (IG-L), BGBl. I Nr. 115/1997 idgF, gemäß den Z 9 und 10 der Anlage 2 zu ergänzen.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153244)
 
 ## § 11 EEV
 **3. Teil**
 **Außer-Kraft-Treten**
 § 11. Mit dem In-Kraft-Treten dieser Verordnung treten § 27 und die Anlagen 1 bis 4 der Luftreinhalteverordnung für Kesselanlagen – LRV-K 1989, BGBl. Nr. 19/1989, zuletzt geändert durch die Verordnung BGBl. II Nr. 55/2005, außer Kraft.
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153245)
 
 ## Anl. 1 EEV
 **Anlage 1**
@@ -132,27 +132,27 @@ Name, Organisation, Funktion, Adresse
 Dateiname und Bezeichnung
 __________________________________
 1) Wird aus dem Stammdatenregister automatisiert in die Emissionserklärung übernommen.
-Version since 2017-04-01 (BGBl. I Nr. 120/2016)
+Version since 2017-04-01 (BGBl. I Nr. 120/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190992)
 
 ## Anl. 2 EEV
 **Anlage 2**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153247)
 
 ## Anl. 3 EEV
 **Anlage 3**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153248)
 
 ## Anl. 4 EEV
 **Anlage 4**
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153249)
 
 ## Anl. 5 EEV
 **Anlage 5**
 (Anm.: Anlage 5ist als PDF dokumentiert.)
-Version since 2013-07-12 (BGBl. I Nr. 127/2013)
+Version since 2013-07-12 (BGBl. I Nr. 127/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153250)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

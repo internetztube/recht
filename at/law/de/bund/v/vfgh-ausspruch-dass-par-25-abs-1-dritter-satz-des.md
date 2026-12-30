@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 25 Abs. 1 dritter Satz des Arbeitslosenversicher
 type: "kundmachungen"
 first_published: "BGBl. Nr. 529/1995"
 source_id: "10001394"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001394"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

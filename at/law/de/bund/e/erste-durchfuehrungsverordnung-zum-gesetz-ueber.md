@@ -4,6 +4,8 @@ short: "Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung de
 type: "verordnungen"
 first_published: "dRGBl. I S 177/1935"
 source_id: "10010217"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010217"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

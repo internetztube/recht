@@ -29,13 +29,13 @@ F. Für Meteorologie (Bioklimatologie):
 GeoSphere Austria, 1190 Wien, Hohe Warte 38
 G. Für geologische Beurteilungen:
 GeoSphere Austria, 1190 Wien, Hohe Warte 38
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028764)
 
 ## § 2 DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSEN-ZUGELAS
 **§ 2**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Verordnung, mit der die für die Durchführung von Heilvorkommen-Analysen zugelassenen Institute, Laboratorien und Untersuchungsanstalten bestimmt werden, LGBl. Nr. 33/2011, außer Kraft.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028765)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

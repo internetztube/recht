@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 85/1996. [in force today (official)](https:
 
 ## § 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-P
 In der Gemeinde Pama wird ein örtlicher Tourismusverband errichtet.
-Version since 1996-12-24
+Version since 1996-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006218)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

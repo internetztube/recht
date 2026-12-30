@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 78/2008. [in force today (official)](https:
 
 ## Art. 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-R
 In der Gemeinde Ritzing wird ein örtlicher Tourismusverband errichtet.
-Version since 2008-09-11
+Version since 2008-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008824)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

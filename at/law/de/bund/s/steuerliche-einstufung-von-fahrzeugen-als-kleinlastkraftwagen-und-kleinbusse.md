@@ -4,6 +4,8 @@ short: "Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinb
 type: "verordnungen"
 first_published: "BGBl. II Nr. 193/2002"
 source_id: "20001969"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001969"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

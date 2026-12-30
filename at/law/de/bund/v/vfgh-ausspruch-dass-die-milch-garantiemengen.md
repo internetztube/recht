@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Milch-Garantiemengen-Verordnung, BGBl. Nr. 225/
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 37/2008"
 source_id: "20005651"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005651"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

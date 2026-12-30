@@ -7,11 +7,11 @@ Federal act, first published BGBl. I Nr. 100/2004. [in force today (official)](h
 - 1. aus den im Eigentum der Republik Österreich stehenden Liegenschaften gemäß Anlage A im Ausmaß von ca. 280 Hektar um 6 540 555,08 €; sowie
 - 2. aus den im Eigentum der Republik Österreich stehenden Liegenschaften gemäß Anlage B jeweils mindestens zum gemeinen Wert
 zu veräußern.
-Version since 2004-08-05
+Version since 2004-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055247)
 
 ## § 2 Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit betraut.
-Version since 2004-08-05
+Version since 2004-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055248)
 
 ## Anl. 1 Veräußerung von unbeweglichem Bundesvermögen
 **Anlage A**
@@ -278,7 +278,7 @@ Version since 2004-08-05
 | 63248 | Lebern | 1589 | 47/5 |
 | 63248 | Lebern | 444 | 60/2 |
 | 63248 | Lebern | 444 | 61/2 |
-Version since 2004-08-05
+Version since 2004-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055249)
 
 ## Anl. 2 Veräußerung von unbeweglichem Bundesvermögen
 **Anlage B**
@@ -322,7 +322,7 @@ Version since 2004-08-05
 | 63286 | Thalerhof | 358 | 117/1 |
 | 63286 | Thalerhof | 400 | 14/3 |
 | 63286 | Thalerhof | 400 | 14/4 |
-Version since 2004-08-05
+Version since 2004-08-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055250)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

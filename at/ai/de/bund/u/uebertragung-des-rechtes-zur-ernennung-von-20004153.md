@@ -16,11 +16,11 @@ Ordinance, first published BGBl. II Nr. 202/2005. [in force today (official)](ht
 | C | die Dienstklassen III und IV |
 - 4. für Wachebeamte in den Verwendungsgruppen
 | W2 | die Dienstklassen III und IV. |
-Version since 2016-09-01 (BGBl. II Nr. 232/2016)
+Version since 2016-09-01 (BGBl. II Nr. 232/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186487)
 
 ## § 3 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 § 3. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen gelten für weibliche und männliche Bedienstete gleichermaßen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065640)
 
 ## § 4 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 § 4. (1) Diese Verordnung tritt mit 1. Juli 2005 in Kraft.
@@ -30,7 +30,7 @@ Version since 2005-07-01
 (5) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 215/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 232/2016 tritt mit 1. September 2016 in Kraft.
 (7) § 1 tritt mit Ablauf des 31. Dezember 2018 außer Kraft.
-Version since 2019-01-25 (BGBl. II Nr. 20/2019)
+Version since 2019-01-25 (BGBl. II Nr. 20/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212261)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

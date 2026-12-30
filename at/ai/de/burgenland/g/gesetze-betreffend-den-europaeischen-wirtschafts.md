@@ -17,7 +17,7 @@ Mit dem Inkrafttreten des “Abkommens über den Europäischen Wirtschaftsraum�
 - 11. Gesetz vom 23. November 1992, mit dem das Burgenländische Elektrizitätsgesetz zur Anpassung an das EWR-Abkommen geändert wird, LGBl. Nr. 19/1993
 - 12. Gesetz vom 23. November 1992 mit dem das Burgenländische Landwirtschaftliche Schulgesetz zur Anpassung an das Abkommen über den Europäischen Wirtschaftsraum geändert wird, LGBl. Nr. 19/1993
 - 13. Gesetz vom 22. April 1993, mit dem das Bgld. Jagdgesetz 1988 zur Anpassung an das Abkommen über den Europäischen Wirtschaftsraum geändert wird, LGBl. Nr. 59/1993
-Version since 1994-02-08
+Version since 1994-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005022)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

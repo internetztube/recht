@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 99/1994. [in force today (official)](https://w
 
 ## Art. 1 VfGH-Ausspruch, dass § 28 Abs. 1 Z 2 lit. c des Ausländerbeschäftigungsgesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 30. November 1993, G 132/93-6, dem Bundeskanzler zugestellt am 17. Jänner 1994, ausgesprochen, daß § 28 Abs. 1 Z 2 lit. c des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. Nr. 231/1988 verfassungswidrig war.
-Version since 1994-02-11
+Version since 1994-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014900)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

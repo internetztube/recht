@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 500 Schilling „300 Jahre Barockstift St.
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 366/1986"
 source_id: "10004474"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004474"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

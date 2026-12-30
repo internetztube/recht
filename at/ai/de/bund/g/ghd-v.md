@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 245/2017. [in force today (official)](ht
 **Gegenstand und Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Überwachung des Handels mit Energiegroßhandelsprodukten auf nationaler Ebene in Übereinstimmung mit Art. 7 Abs. 2 der Verordnung (EU) Nr. 1227/2011 über die Integrität und Transparenz des Energiegroßhandelsmarkts, ABl. Nr. L 326 vom 08.12.2011 S. 1, und legt die Meldepflichtigen, die Häufigkeit, den Umfang und das Format der Meldepflichten fest, die die Regulierungsbehörde zur Erfüllung ihrer durch § 24 Abs. 1 Z 4 E-ControlG übertragenen Aufgaben benötigt.
 (2) Diese Verordnung bestimmt jene Daten über Transaktionen von Strom- bzw. Erdgashändlern im Energiegroßhandel, welche für eine Dauer von fünf Jahren aufzubewahren und der E-Control, der Bundeswettbewerbsbehörde sowie der Europäischen Kommission zur Erfüllung ihrer Aufgaben bei Bedarf jederzeit zur Verfügung zu stellen sind. Zusätzlich wird die Form, in der diese bei Bedarf zu übermitteln sind, bestimmt.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197013)
 
 ## § 2 GHD-V
 **Begriffsbestimmungen**
@@ -18,7 +18,7 @@ Version since 2017-10-01
 - 3. „Unique Market Participant Code“ einen der bei der Registrierung bei der Regulierungsbehörde nach Art. 9 der Verordnung (EU) Nr. 1227/2011 verwendeten Kennzahlen zur eindeutigen Identifizierung des Marktteilnehmers
 (2) Im Übrigen gelten die Begriffsbestimmungen des ElWOG 2010 und des GWG 2011.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197014)
 
 ## § 3 GHD-V
 **Meldepflichten**
@@ -28,7 +28,7 @@ Version since 2017-10-01
 (4) Der Betreiber des Virtuellen Handelspunktes hat am jeweils folgenden Gastag die finalen Allokationsdaten bestehend aus der Summe der Käufe und Verkäufe sowie die daraus resultierende Nettoposition für alle am virtuellen Handelspunkt tätigen Bilanzgruppenverantwortlichen an die E-Control zu melden.
 (5) Die erforderlichen Daten sind verschlüsselt unter Verwendung der von der Regulierungsbehörde vorgegebenen Formate und Übermittlungswege zu übermitteln.
 (6) Die Meldepflichtigen haben sich bei der Übermittlung durch den bei der Registrierung gemäß Art. 9 der Verordnung (EU) Nr. 1227/2011 erhaltenen ACER Registrierungscode oder einen durch den Meldepflichtigen übermittelten Unique Market Participant Code zu identifizieren.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197015)
 
 ## § 4 GHD-V
 **Aufbewahrungspflichten**
@@ -43,7 +43,7 @@ Version since 2017-10-01
 - 8. Transaktionsmenge einschließlich Art der Mengenangabe;
 - 9. Vertragsdauer;
 - 10. Lieferort.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197016)
 
 ## § 5 GHD-V
 **Übermittlungspflichten**
@@ -51,14 +51,14 @@ Version since 2017-10-01
 (2) Eine Übermittlung dieser verlangten Transaktionsdaten kann im Auftrag des Übermittlungspflichtigen auch durch eine Strom- oder Gasbörse, über deren Systeme die Geschäfte abgewickelt wurden, oder einen geeigneten Dritten erfolgen.
 (3) Alle Daten sind in elektronischer Form in der jeweils gesetzten, angemessenen Frist zu übermitteln oder direkt auf einer eingerichteten elektronischen Eingabeplattform einzugeben.
 (4) Die Übermittlungsfrist, die Formate sowie die Eingabeplattform werden in dem ausdrücklichen schriftlichen Verlangen auf Übermittlung der Transaktionsdaten bestimmt. Informationen über anzuwendende Formate bzw. Eingabeplattformen können auch im Internet zur Verfügung gestellt werden.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197017)
 
 ## § 6 GHD-V
 **Inkrafttreten und Außerkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 2017 in Kraft.
 (2) Die Verordnung des Vorstands der E-Control über die Pflicht zur Aufbewahrung und Übermittlung von Transaktionsdaten im Energiegroßhandel durch Strom- und Gashändler (Energiegroßhandels-Transaktionsdaten-Aufbewahrungsverordnung – ETA-VO), BGBl. II Nr. 337/2012, sowie die Verordnung des Vorstands der E-Control über die Meldepflichten zur Durchführung der Überwachung des Handels mit Energiegroßhandelsprodukten auf nationaler Ebene
 (Energiegroßhandelsdatenverordnung – EGHD-VO), BGBl. II Nr. 13/2015, treten mit Ablauf des 30. September 2017 außer Kraft.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197018)
 
 ## Anl. 1 GHD-V
 **Anlage 1**
@@ -219,7 +219,7 @@ D. Informationen über die Ausschreibungen und deren Ergebnisse
 | 20. | Einheit von 19 | Euro/MW und Stunde der Vorhaltung oder Euro/MW. |
 | 21. | Teilnehmer | Anzahl der Anbieter, die an der Ausschreibung teilnehmen. |
 | 22. | Teilnehmer mit Zuschlag | Anzahl der Anbieter mit bezuschlagten Angeboten. |
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197019)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

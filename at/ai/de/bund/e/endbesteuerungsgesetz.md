@@ -25,18 +25,18 @@ Es können bundesgesetzliche Ausnahmen von der Abgeltungswirkung vorgesehen werd
 (3) Es ist bundesgesetzlich vorzusehen, daß für natürliche Personen bei Kapitalerträgen im Sinne des Abs. 1 Z 1 lit. a bis f die Einkommensteuer, soweit die Kapitalerträge nach dem 31. Dezember 1993 zugeflossen sind, auch dann mit dem Kapitalertragsteuerabzug oder mit einem im Wege der kuponauszahlenden Stelle geleisteten Betrag in Höhe der Kapitalertragsteuer (Abs. 1 vorletzter Satz) abgegolten sind, wenn sie zu den Betriebseinnahmen gehören.
 (4) Die Kapitalertragsteuer für Kapitalerträge im Sinne des Abs. 1 darf nicht weniger als 20% und nicht mehr als 27,5% betragen.
 (5) Es ist bundesgesetzlich vorzusehen, daß die einbehaltene Kapitalertragsteuer insoweit erstattet wird, als sich aus der Anwendung des für die Einkommensteuer (Körperschaftsteuer) jeweils geltenden Steuertarifs auf das Einkommen eine niedrigere Steuer ergäbe. Dabei ist das Ausmaß der Steuererstattung bei einem unterhaltsberechtigten Steuerpflichtigen um die steuerliche Abgeltung der Unterhaltsverpflichtungen zu kürzen. Ferner ist bundesgesetzlich vorzusehen, daß bei der Erstattung der für 1993 einbehaltenen Kapitalertragsteuer der für 1994 geltende Einkommensteuertarif anzuwenden ist.
-Version since 2015-08-14 (BGBl. I Nr. 103/2015)
+Version since 2015-08-14 (BGBl. I Nr. 103/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172776)
 
 ## § 2 Endbesteuerungsgesetz
 § 2. (1) Es ist bundesgesetzlich vorzusehen, daß für Kapitalerträge und Vermögen, für die eine Abgeltung der Steuern (§ 1 Abs. 2) eintritt, bei der Ermittlung des Einkommens (§ 2 Abs. 2 des Einkommensteuergesetzes 1988, § 7 Abs. 2 des Körperschaftsteuergesetzes 1988), des Einkommens für Zwecke der Erstattung (§ 1 Abs. 5), des Gesamtvermögens (§ 76 des Bewertungsgesetzes 1955) und des Erwerbes von Todes wegen (§ 20 des Erbschafts- und Schenkungssteuergesetzes 1955) Werbungskosten, Schulden und Lasten nicht berücksichtigt werden.
 (2) Es ist bundesgesetzlich vorzusehen, daß für Kapitalerträge, die zu den Betriebseinnahmen gehören und für die eine Abgeltung der Einkommensteuer eintritt (§ 1 Abs. 3), bei der Ermittlung des Einkommens (§ 2 Abs. 2 des Einkommensteuergesetzes 1988) Betriebsausgaben nicht berücksichtigt werden.
-Version since 2015-08-14 (BGBl. I Nr. 103/2015)
+Version since 2015-08-14 (BGBl. I Nr. 103/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172777)
 
 ## § 3 Endbesteuerungsgesetz
 § 3. Von den Maßnahmen im Sinne der §§ 1 und 2 bleiben unberührt:
 - 1. Die Besteuerung von Einkünften und Vermögen, die nicht dieser Kapitalertragsteuer unterliegen.
 - 2. Die Besteuerung von Erwerben von Todes wegen von Vermögen, aus dem keine Kapitalerträge im Sinne des § 1 fließen, sowie von Schenkungen unter Lebenden.
-Version since 1993-01-13
+Version since 1993-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12051973)
 
 ## § 4 Endbesteuerungsgesetz
 **ABSCHNITT II**
@@ -48,7 +48,7 @@ Version since 1993-01-13
 (5) Für die Jahre vor 1994 sind Einkünfte und Vermögen im Sinne des § 1 Abs. 1 Z 1 lit. c bis f weder bei der Festsetzung der Einkommensteuer (Körperschaftsteuer) und Vermögensteuer noch finanzstrafrechtlich zu berücksichtigen (Steueramnestie). Die Steueramnestie ist ausgeschlossen, wenn der Steuerpflichtige bis zum 31. Dezember 1993 davon Kenntnis hatte, daß die Einkünfte für das maßgebliche Kalenderjahr oder die Vermögen für den maßgeblichen Zeitpunkt Gegenstand abgabenrechtlicher oder finanzstrafrechtlicher Ermittlungen sind oder daß sie den Abgabenbehörden bekannt waren.
 (6) Unter die Steueramnestie im Sinne des Abs. 5 fallen nicht Kapitalerträge der Jahre 1991 bis 1993, soweit sie aus Vermögen stammen, deren Kapitalerträge in den Jahren 1990 bis 1992 entweder schon steuerlich erfaßt wurden, oder wenn der Steuerpflichtige bis zum 31. Dezember 1993 davon Kenntnis hatte, daß diese Kapitalerträge den Abgabenbehörden bekannt waren. Diese Vermögen sind bei der Vermögensteuer hinsichtlich der Zeitpunkte 1. Jänner 1991, 1. Jänner 1992 und 1. Jänner 1993 von der Steueramnestie ausgenommen.
 (7) Die für die Zeit vor dem 1. Jänner 1994 einzubehaltende Kapitalertragsteuer bleibt von der Steueramnestie gemäß Abs. 5 und 6 unberührt und hat auf die Anwendbarkeit der Abs. 5 und 6 keinen Einfluß.
-Version since 1993-12-01 (BGBl. Nr. 818/1993)
+Version since 1993-12-01 (BGBl. Nr. 818/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052849)
 
 ## § 5 Endbesteuerungsgesetz
 § 5. (1) Wird der Offenlegungspflicht für die Einkommensteuer (Körperschaftsteuer) und Vermögensteuer für das Kalenderjahr 1993 hinsichtlich von
@@ -58,7 +58,7 @@ Version since 1993-12-01 (BGBl. Nr. 818/1993)
 - 2. sonstigem Vermögen (§ 69 des Bewertungsgesetzes 1955), aus dem Kapitalerträge im Sinne der Z 1 fließen,
 entsprochen, so tritt für solche Einkünfte und Vermögen die Wirkung der Steueramnestie im Sinne des § 4 ein.
 (2) Wird der Offenlegungspflicht für die Einkommensteuer (Körperschaftsteuer) für das Kalenderjahr 1994 hinsichtlich von Einkünften aus Kapitalvermögen, und zwar von Kapitalerträgen aus Ausschüttungen ausländischer Kapitalgesellschaften oder Erwerbs- und Wirtschaftsgenossenschaften auf Gesellschafts- und Genossenschaftsanteile entsprochen, so tritt für solche Einkünfte und Kapitalvermögen die Wirkung der Steueramnestie im Sinne des § 4 Abs. 5 ein.
-Version since 1993-12-01 (BGBl. Nr. 818/1993)
+Version since 1993-12-01 (BGBl. Nr. 818/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052850)
 
 ## § 6 Endbesteuerungsgesetz
 **ABSCHNITT III**
@@ -68,7 +68,7 @@ Version since 1993-12-01 (BGBl. Nr. 818/1993)
 - 2. Die Z 1 gilt nicht für die von diesen Kapitalerträgen nach den für 1992 geltenden gesetzlichen Vorschriften einzubehaltende Kapitalertragsteuer.
 - 3. Es entsteht hinsichtlich von Einkünften im Sinne des § 5 Z 1 bei der Einkommensteuer (Körperschaftsteuer) keine Steuerschuld. Dies gilt jedoch nicht, wenn die Amnestiewirkungen nach § 5 ausgeschlossen sind.
 (2) Soweit nach Abs. 1 keine Steuerschuld entsteht, sind die Kapitalerträge weder beim Gesamtbetrag der Einkünfte noch beim Einkommen (§ 2 Abs. 2 des Einkommensteuergesetzes 1988, § 7 Abs. 2 des Körperschaftsteuergesetzes 1988) zu berücksichtigen. Dies gilt nur bei Berechnung der Einkommensteuer (Körperschaftsteuer) des Steuerpflichtigen. Die Vorschriften über eine Anrechnung der Kapitalertragsteuer bleiben unberührt.
-Version since 1993-12-01 (BGBl. Nr. 818/1993)
+Version since 1993-12-01 (BGBl. Nr. 818/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052851)
 
 ## § 7 Endbesteuerungsgesetz
 **ABSCHNITT IV**
@@ -76,13 +76,13 @@ Version since 1993-12-01 (BGBl. Nr. 818/1993)
 § 7. Liegen die Voraussetzungen des § 4 Abs. 1 und 2 oder des § 5 vor, so darf ein Strafverfahren nach dem Devisengesetz in der geltenden Fassung nicht eingeleitet werden, wenn
 - 1. sich die strafbare Handlung auf Kapitalvermögen im Sinne des § 4 Abs. 1 und 2 oder des § 5 bezieht, und
 - 2. der dem Devisengesetz entsprechende Zustand bis zum 31. Dezember 1993 hergestellt oder das Vermögen bis zu diesem Zeitpunkt ins Inland rückgeführt wird.
-Version since 1993-01-13
+Version since 1993-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12051977)
 
 ## § 8 Endbesteuerungsgesetz
 **ABSCHNITT V**
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist der Bundesminister für Finanzen, hinsichtlich der §§ 4 und 5 im Einvernehmen mit dem Bundesminister für Justiz, betraut.
-Version since 1993-12-01 (BGBl. Nr. 818/1993)
+Version since 1993-12-01 (BGBl. Nr. 818/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12052852)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

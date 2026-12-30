@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 26/2001. [in force today (official)](ht
 **Ziel des Gesetzes**
 § 1. (1) Ziel dieses Bundesgesetzes ist es sicherzustellen, dass die Verbraucherinnen und Verbraucher Informationen und Wartungsinformationen über den Kraftstoffverbrauch und die CO2-Emissionen von neuen Personenkraftwagen und Nutzfahrzeugen, die in Österreich zum Kauf oder Leasing angeboten werden, erhalten und so ihre Entscheidung in voller Sachkenntnis treffen können.
 (2) Es sollen den Fahrzeugnutzerinnen und Fahrzeugnutzern sachdienliche, in sich widerspruchsfreie und verständliche Informationen darüber, welche Kraftfahrzeuge mit welchen einzelnen in Verkehr gebrachten Kraftstoffen betankt bzw. an Ladepunkten aufgeladen werden können, bereitgestellt werden.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193962)
 
 ## § 2 Pkw-VIG
 **Begriffsbestimmung**
@@ -41,20 +41,20 @@ gegebenenfalls der Variante und Version eines Personenkraftwagens;
 - 21. „Tankstelle“ ist eine Tankanlage zur Abgabe von Kraftstoff – mit Ausnahme von LNG – über eine ortsfeste oder mobile Vorrichtung;
 - 22. „LNG-Tankstelle“ ist eine Tankanlage für die Abgabe von LNG, die aus einer ortsfesten oder mobilen Anlage, einer Offshore-Anlage oder einem anderen System besteht;
 - 23. „Landseitige Stromversorgung“ ist die mittels einer Standardschnittstelle von Land aus erbrachte Stromversorgung von Seeschiffen oder Binnenschiffen am Liegeplatz.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193963)
 
 ## § 3 Pkw-VIG
 **Ausstellung bzw. Vorstellung von neuen Personenkraftwagen**
 § 3. (1) Lieferanten und Händler dürfen ab dem Inkrafttreten dieses Bundesgesetzes nur nach Maßgabe dieses Bundesgesetzes neue Personenkraftwagen an einem Verkaufsort zum Kauf oder zum Leasing anbieten oder in der Öffentlichkeit vorstellen.
 (2) Die Verwendung von anderen, den Bestimmungen dieses Bundesgesetzes nicht entsprechenden Zeichen, Symbolen oder Angaben zum Kraftstoffverbrauch und zu den CO2-Emissionen in den Hinweisen, Leitfäden, Aushängen oder Werbeschriften sowie – materialien, ist nicht zulässig, außer wenn diese bei potenziellen Abnehmern neuer Personenkraftwagen zu keinen Verwechslungen führen können.
-Version since 2001-03-31
+Version since 2001-03-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017105)
 
 ## § 4 Pkw-VIG
 **Hinweis auf den Kraftstoffverbrauch und die CO2-Emissionen**
 § 4. (1) Der Händler hat einen den Anforderungen einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung entsprechenden Hinweis auf den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionen zu erstellen und an jedem neuen Personenkraftwagenmodell oder in dessen unmittelbarer Umgebung zuordenbar und deutlich sichtbar anzubringen.
 (2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des in Abs. 1 angeführten Hinweises notwendigen Daten sowie ein Formblatt entsprechend den Anforderungen einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zur Verfügung zu stellen.
 (3) Ein Muster des in Abs. 2 genannten Formblattes ist beim Bundesgremium des Fahrzeughandels, Wiedner Hauptstraße 63, Postfach 440, A-1045 Wien, erhältlich.
-Version since 2006-05-12 (BGBl. I Nr. 34/2006)
+Version since 2006-05-12 (BGBl. I Nr. 34/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075969)
 
 ## § 5 Pkw-VIG
 **Leitfaden über den Kraftstoffverbrauch und die CO2-Emissionen**
@@ -62,13 +62,13 @@ Version since 2006-05-12 (BGBl. I Nr. 34/2006)
 (2) Das Bundesgremium des Fahrzeughandels hat sicherzustellen, dass der Leitfaden nach Abs. 1 mindestens einmal jährlich überarbeitet wird. Der Zeitpunkt des Erscheinens der nächstfolgenden Auflage ist jeweils im Leitfaden zu vermerken.
 (3) Das Bundesgremium des Fahrzeughandels hat den Leitfaden vor Drucklegung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Genehmigung zu übermitteln. Erfolgt keine Stellungnahme innerhalb von drei Wochen nach Übermittlung, gilt der Leitfaden als genehmigt.
 (4) Der Händler hat jeweils den aktuellen Leitfaden – spätestens ein Monat nach seiner Verfügbarkeit – jedem Kauf- oder Leasinginteressierten auf Anfrage kostenlos am Verkaufsort zur Verfügung zu stellen.
-Version since 2006-05-12 (BGBl. I Nr. 34/2006)
+Version since 2006-05-12 (BGBl. I Nr. 34/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075970)
 
 ## § 6 Pkw-VIG
 **Aushang und Anzeige**
 § 6. (1) Der Händler hat zu jeder Fabrikmarke eines Kraftwagens einen Aushang oder eine Anzeige deutlich sichtbar anzubringen. Aushang und Anzeige sind nach den Vorgaben einer gemäß § 11 dieses Bundesgesetzes erlassenen Verordnung zu gestalten und zu aktualisieren. Aushang und Anzeige haben eine Liste der offiziellen Kraftstoffverbrauchswerte und der offiziellen spezifischen CO2-Emissionswerte aller neuen Personenkraftwagenmodelle des aktuellen Modelljahrganges, die an diesem Verkaufsort ausgestellt oder an diesem Verkaufsort oder über diesen Verkaufsort zum Verkauf oder Leasing angeboten werden, zu enthalten.
 (2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zeitgerecht die für die Erstellung des Aushanges oder der Anzeige notwendigen Daten zur Verfügung zu stellen oder einen den Vorschriften entsprechenden Aushang höchstens zum Selbstkostenpreis zur Verfügung zu stellen.
-Version since 2006-05-12 (BGBl. I Nr. 34/2006)
+Version since 2006-05-12 (BGBl. I Nr. 34/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075971)
 
 ## § 7 Pkw-VIG
 **Werbeschriften**
@@ -76,7 +76,7 @@ Version since 2006-05-12 (BGBl. I Nr. 34/2006)
 (2) Der Lieferant hat dem Händler, dem er neue Personenkraftwagen liefert, zur Erstellung eigener Werbeschriften auf Wunsch die Informationen gemäß Abs. 1 zur Verfügung zu stellen.
 (3) Jeder für die Erstellung und Verwendung von Werbeschriften Verantwortliche hat sicherzustellen, dass in diesen die Angaben entsprechend einer gemäß § 11 dieses Bundesgesetzes erlassen Verordnung enthalten sind.
 (4) Werbeschriften, die bereits vor dem Inkrafttreten dieses Bundesgesetzes erstellt wurden und die die offiziellen Kraftstoffverbrauchswerte und die offiziellen spezifischen CO2-Emissionswerte der betreffenden Modelle nicht enthalten, dürfen noch bis spätestens sechs Monate nach dem Inkrafttreten dieses Bundesgesetzes weiter verwendet werden.
-Version since 2006-05-12 (BGBl. I Nr. 34/2006)
+Version since 2006-05-12 (BGBl. I Nr. 34/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075972)
 
 ## § 8 Pkw-VIG
 **Informationspflicht des Lieferanten**
@@ -85,7 +85,7 @@ Version since 2006-05-12 (BGBl. I Nr. 34/2006)
 - 2. Die Gruppierung von Varianten oder Versionen einer Fabrikmarke zu Modellen neuer Personenkraftwagen.
 (2) Die Bezeichnungen von Modellen neuer Personenkraftwagen gemäß Abs. 1 sind so zu wählen, dass man daraus auf die Unterschiede zwischen einzelnen Modellen schließen kann. Unter einem bestimmten Modell sind keine Varianten oder Versionen zusammenzufassen, die mit unterschiedlichen Kraftstofftypen im Sinne der Eintragung der Antriebsart/Kraftstoff im kraftfahrrechtlichen Datenblatt des Kraftfahrzeuges betrieben werden.
 (3) Zu jeder Variante oder Version eines Modells sind der Kraftstofftyp, der offizielle Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionen anzugeben.
-Version since 2001-03-31
+Version since 2001-03-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017110)
 
 ## § 9 Pkw-VIG
 **Nutzerinformationen**
@@ -94,13 +94,13 @@ Version since 2001-03-31
 - 1. an den entsprechenden Kraftstoffpumpen und ihren Zapfventilen an allen Tankstellen ab dem Zeitpunkt, zu dem die Kraftstoffe in Verkehr gebracht werden;
 - 2. an allen Kraftstoffeinfüllstutzen von Kraftfahrzeugen, für die der betreffende Kraftstoff empfohlen und geeignet ist, oder in unmittelbarer Nähe der Einfüllstutzen sowie in Kraftfahrzeughandbüchern.
 (3) Wenn die Kennzeichnungsvorschriften der jeweiligen Normen der europäischen Normungsorganisationen aktualisiert, Durchführungsrechtsakte in Bezug auf die Kennzeichnung erlassen oder bei Bedarf neue Normen der europäischen Normungsorganisationen für alternative Kraftstoffe entwickelt werden, gelten die jeweiligen Kennzeichnungsvorschriften nach Ablauf von 24 Monaten nach ihrer Annahme für alle Tankstellen und Ladepunkte und für alle Kraftfahrzeuge, die im Hoheitsgebiet der EU-Mitgliedstaaten zugelassen sind, sowie deren dazugehörigen Kraftfahrzeughandbüchern.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193964)
 
 ## § 10 Pkw-VIG
 **Strafbestimmung**
 § 10.(1) Wer dem § 3 Abs. 2, § 4 Abs. 1 und 2, § 5 Abs. 4, § 6, § 7, § 8 oder § 9 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 300 Euro bis zu 2 180 Euro, im Wiederholungsfall bis zu 4 360 Euro, zu bestrafen.“
 (2) „Besteht der begründete Verdacht, dass den Vorschriften dieses Bundesgesetzes oder darauf erlassener Verordnungen nicht entsprochen wird, hat die Bezirksverwaltungsbehörde dem Verfügungsberechtigten die Verdachtsmomente mitzuteilen und ihn aufzufordern, innerhalb einer angemessenen Frist den rechtmäßigen Zustand herzustellen oder den mitgeteilten Verdachtsmomenten entgegenzutreten. Trifft der Verfügungsberechtigte, gegebenenfalls mit Ablauf der gesetzten Frist, keine entsprechenden Maßnahmen und bleiben die Verdachtsmomente aufrecht, so kann die Bezirksverwaltungsbehörde, sofern dies unter Bedachtnahme auf die Schutzziele dieses Bundesgesetzes erforderlich ist, die Herstellung des rechtmäßigen Zustandes anordnen. Soweit es zur Vollziehung dieses Gesetzes erforderlich ist, sind die Behörde sowie die von dieser Behörde herangezogenen Sachverständigen berechtigt, die Betriebsräumlichkeiten zu betreten und Kontrollen vorzunehmen.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193965)
 
 ## § 11 Pkw-VIG
 **Verordnungsermächtigung**
@@ -111,12 +111,12 @@ Version since 2017-08-01 (BGBl. I Nr. 119/2017)
 - 4. zu den Anforderungen an die Angaben über den offiziellen Kraftstoffverbrauch und die offiziellen spezifischen CO2-Emissionen in den Werbeschriften im Sinne des § 7 sowie
 - 5. zur Bereitstellung von Nutzerinformationen im Sinne des § 9
 erlassen.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193966)
 
 ## § 12 Pkw-VIG
 **Vollziehung**
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-Version since 2006-05-12 (BGBl. I Nr. 34/2006)
+Version since 2006-05-12 (BGBl. I Nr. 34/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075974)
 
 ## § 13 Pkw-VIG
 **Umsetzung von Rechtsakten der europäischen Gemeinschaft**
@@ -124,13 +124,13 @@ Version since 2006-05-12 (BGBl. I Nr. 34/2006)
 - 1. Richtlinie 1999/94/EG des Europäischen Parlamentes und des Rates vom 13.12.1999 über die Bereitstellung von Verbraucherinformationen über den Kraftstoffverbrauch und CO2-Emissionen beim Marketing für neue Personenkraftwagen, ABl. Nr. L 12 vom 18.01.2000 S. 16,
 - 2. Richtlinie 2003/73/EG der Kommission vom 24.07.2003 zur Änderung des Anhangs III der Richtlinie 1999/94/EG, ABl. Nr. L 186 vom 25.07.2003 S. 34 und
 - 3. Richtlinie 2014/94/EU über den Aufbau der Infrastruktur für alternative Kraftstoffe, ABl. Nr. L 307 vom 28.10.2014 S. 1.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193967)
 
 ## § 14 Pkw-VIG
 **In-Kraft-Treten**
 § 14. (1) § 4 Abs. 1 und 2, § 5 Abs. 1, die Überschrift des § 6 und § 6 Abs. 1 und Abs. 2, § 7 Abs. 1 und 3, § 11, § 12 sowie § 13 samt Überschrift in der Fassung der Pkw-VIG-Novelle 2005, BGBl. I Nr. 34/2006, treten mit In-Kraft-Treten einer Verordnung gemäß § 11 dieses Bundesgesetzes in Kraft; gleichzeitig treten die Anhänge I bis IV außer Kraft.
 (2) Die §§ 1 und 2, die §§ 9 und 10 samt Überschriften, § 11 Z 3 bis 5 und der Schlussteil sowie § 13 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2017, treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2017-08-01 (BGBl. I Nr. 119/2017)
+Version since 2017-08-01 (BGBl. I Nr. 119/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193968)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

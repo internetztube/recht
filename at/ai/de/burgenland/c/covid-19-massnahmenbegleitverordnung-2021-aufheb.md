@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 40/2022. [in force today (official)](https:
 **§ 1**
 **Aufhebung**
 Die Verordnung des Landeshauptmannes von Burgenland vom 16. November 2021 über begleitende Maßnahmen zur Verhinderung der Verbreitung von COVID-19 (Burgenländische COVID-19-Maßnahmenbegleitverordnung 2021), LGBl. Nr. 75/2021, wird aufgehoben.
-Version since 2022-06-01
+Version since 2022-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024698)
 
 ## § 2 COVID-19-MASSNAHMENBEGLEITVERORDNUNG-2021-AUFHEB
 **§ 2**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-06-01
+Version since 2022-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024699)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

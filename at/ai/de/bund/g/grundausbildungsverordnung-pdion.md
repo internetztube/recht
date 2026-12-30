@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 305/2020. [in force today (official)](ht
 ## § 1 Grundausbildungsverordnung-PDion
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für die Bediensteten der Parlamentsdirektion, die auf Grund des VBG oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren, oder für die gemäß dem BDG 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224448)
 
 ## § 2 Grundausbildungsverordnung-PDion
 **Ziele der Grundausbildung**
@@ -15,19 +15,19 @@ Version since 2020-08-01
 - 1. die Sicherstellung eines hohen Standards der Qualifikation der Bediensteten; dabei werden gezielt die Ebenen der fachlichen und methodischen sowie der persönlichen Qualifikation angesprochen;
 - 2. die Berücksichtigung bestehender Qualifikationen (Ausbildung, berufliche Vorerfahrung) bei der individuellen Ausbildung der Bediensteten;
 - 3. die Vermittlung umfassender Kenntnisse über die Funktionsweise des österreichischen Parlamentarismus sowie seiner Vernetzungen mit den innerstaatlichen Institutionen und den Institutionen der Europäischen Union.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224449)
 
 ## § 3 Grundausbildungsverordnung-PDion
 **Organisation der Grundausbildung**
 § 3. Die für Angelegenheiten der Grundausbildung zuständige Organisationseinheit der Parlamentsdirektion hat die Grundausbildung zu organisieren, die dienstrechtlich erforderlichen Maßnahmen einzuleiten und die Bediensteten in Fragen der Grundausbildung zu beraten.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224450)
 
 ## § 4 Grundausbildungsverordnung-PDion
 **Aufbau der Grundausbildung**
 § 4. Die Grundausbildung besteht aus
 - 1. einer theoretischen Ausbildung (§ 5) und
 - 2. einer praktischen Verwendung (§ 6).
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224451)
 
 ## § 5 Grundausbildungsverordnung-PDion
 **Theoretische Ausbildung**
@@ -49,7 +49,7 @@ Version since 2020-08-01
 - 4. Bedienstete anderer Dienststellen können nach Maßgabe freier Plätze gegen anteiligen Kostenersatz teilnehmen.
 (5) Die Inhalte und die Mindeststunden der theoretischen Ausbildung in den jeweiligen Ausbildungsmodulen sind in der Anlage geregelt.
 (6) Die Teilnahme an Ausbildungsmodulen im Rahmen der Grundausbildung gilt als Dienst.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224452)
 
 ## § 6 Grundausbildungsverordnung-PDion
 **Praktische Verwendung**
@@ -62,7 +62,7 @@ Version since 2020-08-01
 zu absolvieren. Zudem haben sie eine Projektarbeit zu verfassen, deren Thema von der für Angelegenheiten der Grundausbildung zuständigen Organisationseinheit der Parlamentsdirektion unter Einbeziehung des oder der jeweiligen Dienstvorgesetzten festgelegt wird. Die Projektarbeit ist dem oder der Vorsitzenden des Prüfungssenats vorzulegen und wird im die modulare Grundausbildung abschließenden Fachgespräch mit dem oder der Bediensteten diskutiert und anschließend vom Prüfungssenat beurteilt.
 (3) Bedienstete der Verwendungs-/Entlohnungsgruppen A3, A4, A5, v3 und v4 haben eine interne Rotationsausbildung in der Dauer von mindestens einem Monat zu absolvieren. Bedienstete, die im Assistenzbereich tätig sind, sollen diese Rotationsausbildung nach Möglichkeit in der Kanzlei des Nationalrates absolvieren.
 (4) Die interne Rotationsausbildung und ein allfälliges externes Praktikum sowie deren konkrete Dauer sind im Ausbildungsplan (§ 7 Abs. 3) festzulegen. Die Dauer der internen Rotationsausbildung und eines allfälligen externen Praktikums ist auf die Dauer der praktischen Verwendung gemäß Abs. 1 anzurechnen.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224453)
 
 ## § 7 Grundausbildungsverordnung-PDion
 **Ausbildungsplan**
@@ -70,7 +70,7 @@ Version since 2020-08-01
 (2) In die Erstellung des Ausbildungsplans sind der oder die Dienstvorgesetzte und der oder die Bedienstete einzubeziehen. Die individuellen Bedürfnisse des oder der Bediensteten sind dabei zu berücksichtigen.
 (3) In den Ausbildungsplan sind alle Ausbildungsmodule aufzunehmen, die von dem oder der Bediensteten zu absolvieren sind. Gleichzeitig sind die Dauer und die allfällige Reihenfolge der Absolvierung der einzelnen Ausbildungsmodule festzulegen.
 (4) Der Ausbildungsplan ist so zu gestalten, dass der Abschluss der Grundausbildung innerhalb der Ausbildungsphase gemäß § 138 BDG 1979 oder § 66 VBG möglich ist.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224454)
 
 ## § 8 Grundausbildungsverordnung-PDion
 **Dienstprüfungskommission**
@@ -84,7 +84,7 @@ Version since 2020-08-01
 - 2. die mit seiner Funktion verbundenen Pflichten grob verletzt oder dauernd vernachlässigt hat.
 (7) Im Bedarfsfall ist die Dienstprüfungskommission durch Neubestellung von Kommissionsmitgliedern für den Rest ihrer Funktionsdauer zu ergänzen.
 (8) Der Prüfungssenat besteht aus dem oder der Vorsitzenden der Dienstprüfungskommission oder einem Stellvertreter oder einer Stellvertreterin als Vorsitzendem oder Vorsitzender und zwei weiteren Mitgliedern. Die Zusammensetzung des Prüfungssenats bestimmt der oder die Vorsitzende der Dienstprüfungskommission; sie ist dem oder der Bediensteten vor dem Prüfungstermin bekannt zu geben.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224455)
 
 ## § 9 Grundausbildungsverordnung-PDion
 **Dienstprüfung**
@@ -97,13 +97,13 @@ Version since 2020-08-01
 - 1. wenn der Prüfungserfolg in einem Ausbildungsmodul als ausgezeichnet zu bewerten ist;
 - 2. für welche Dauer der oder die Bedienstete eine interne Rotationsausbildung und ein allfälliges externes Praktikum gemäß § 6 absolviert hat.
 (7) Nach bestandener Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2020-12-15 (BGBl. II Nr. 562/2020)
+Version since 2020-12-15 (BGBl. II Nr. 562/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228376)
 
 ## § 10 Grundausbildungsverordnung-PDion
 **Anrechnung**
 § 10. (1) Auf die Grundausbildung können anderweitige Ausbildungen oder sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbständige Arbeiten angerechnet werden, soweit sie mit entsprechenden Teilen der Grundausbildung gleichwertig sind und dies im Hinblick auf die Ziele der Grundausbildung zweckmäßig ist. Auch die gänzliche Anrechnung der Grundausbildung ist zulässig. Ein Rechtsanspruch auf Anrechnung besteht nicht.
 (2) Anrechnungen sind im Prüfungszeugnis festzuhalten.
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224457)
 
 ## § 11 Grundausbildungsverordnung-PDion
 **Inkrafttreten und Übergangsbestimmungen**
@@ -111,7 +111,7 @@ Version since 2020-08-01
 (2) Für Bedienstete, deren Ausbildungspläne vor dem Inkrafttreten dieser Verordnung erstellt wurden, gilt Folgendes:
 - 1. Bis zum Ablauf des 30. Juni 2021 kann die Grundausbildung aufgrund des ursprünglichen Ausbildungsplans abgeschlossen werden. Dabei gelten die bis zum Inkrafttreten dieser Verordnung gültigen Bestimmungen.
 - 2. Ab 1. Juli 2021 sind die ursprünglichen Ausbildungspläne entsprechend den Bestimmungen dieser Verordnung anzupassen. Bereits erfolgreich absolvierte Ausbildungsmodule sind gemäß § 10 anzurechnen.
-Version since 2020-12-15 (BGBl. II Nr. 562/2020)
+Version since 2020-12-15 (BGBl. II Nr. 562/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228377)
 
 ## Anl. 1 Grundausbildungsverordnung-PDion
 **Anlage**
@@ -181,7 +181,7 @@ Die Bediensteten haben die theoretische Ausbildung in folgendem Mindeststundenau
 | Das österreichische Parlament und die EU | 10 |
 | Ausschuss- und Plenarbetrieb in der Praxis | 16 |
 | Spezialisierungsmodul | 56 |
-Version since 2020-08-01
+Version since 2020-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224459)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

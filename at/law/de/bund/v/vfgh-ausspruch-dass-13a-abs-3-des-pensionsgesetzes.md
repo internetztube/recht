@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass 13a Abs. 3 des Pensionsgesetzes 1965 und § 5a des 
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 10/2000"
 source_id: "20000368"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000368"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

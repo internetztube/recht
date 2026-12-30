@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 19. Juni 2006, G 145/05-12 und
 - a) die „Einheitlichen Grundsätze gemäß § 340a ASVG über die EDV-Abrechnung der Vertragsärzte“, Amtliche Verlautbarung der österreichischen Sozialversicherung im Internet Nr. 148/2002, in der Fassung der ersten Änderung, Amtliche Verlautbarung der österreichischen Sozialversicherung im Internet, Nr. 31/2004, sowie
 - b) die Organisationsbeschreibung „Datenaustausch mit Vertragspartnern (DVP), Version 2.0.1“.
 Die Aufhebungen treten mit Ablauf des 30. Juni 2007 in Kraft.“
-Version since 2006-08-09
+Version since 2006-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081271)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

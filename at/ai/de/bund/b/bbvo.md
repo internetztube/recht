@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 378/2000. [in force today (official)](ht
 § 1. (1) Der Geltungsbereich dieser Bedarfsberechnungs- und Budgetantragsverordnung erstreckt sich auf die Universitäten gemäß UOG 1993 und die Universitäten der Künste gemäß KUOG.
 (2) Für die Universitäten gemäß UOG 1993 und die Universitäten der Künste gemäß KUOG wird in weiterer Folge im Text dieser Verordnung der Begriff „Universitäten“ verwendet.
 (3) Die Bestimmungen für die Dienstleistungseinrichtungen sind auch auf die Gemäldegalerie der Akademie der bildenden Künste Wien anzuwenden.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012792)
 
 ## § 2 BBVO
 **1. HAUPTSTÜCK**
@@ -22,7 +22,7 @@ Version since 2000-12-01
 - 1. die aufgabenbezogene Ermittlung des Ressourcenbedarfs der Institute für die Forschung und die Entwicklung und Erschließung der Künste mit Hilfe von Erfahrungswerten;
 - 2. die lehrangebotsbezogene Berechnung des Ressourcenbedarfs von Instituten für die Lehre;
 - 3. die aufgabenbezogene Ermittlung des Ressourcenbedarfs von Dienstleistungseinrichtungen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012793)
 
 ## § 3 BBVO
 **2. Abschnitt**
@@ -37,7 +37,7 @@ Version since 2000-12-01
 - 7. Antrag an die Bundesministerin oder den Bundesminister auf einen Neubau für Dienstleistungseinrichtungen;
 - 8. Antrag an die Bundesministerin oder den Bundesminister auf einen Neubau für Institute.
 (2) Sofern eine Maßnahme gemäß Abs. 1 Z 1, 2, 3, 7 und 8 nicht auf einen Antrag einer Universität zurückzuführen ist, kann die Bundesministerin oder der Bundesminister eine Bedarfsberechnung bei der betreffenden Universität einholen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012794)
 
 ## § 4 BBVO
 **3. Abschnitt**
@@ -48,7 +48,7 @@ Version since 2000-12-01
 - 2. Auswirkungen von Arbeitsberichten und Leistungsbegutachtungen gemäß § 18 UOG 1993 oder § 19 KUOG;
 - 3. Kapazitätswirksame Änderungen der Studierendenzahlen.
 (3) In den Fällen des Abs. 1 und 2 kann die Bundesministerin oder der Bundesminister in Ausübung ihres oder seines Aufsichtsrechts gemäß § 8 Abs. 2 UOG 1993 oder § 9 Abs. 2 KUOG Bedarfsberechnungen von den betroffenen Universitätsorganen anfordern.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012795)
 
 ## § 5 BBVO
 **4. Abschnitt**
@@ -68,7 +68,7 @@ Version since 2000-12-01
 (5) Werden im Zuge von Neubauten oder Raumanmietungen Räume umgewidmet, ist im Falle einer Nachnutzung der freiwerdenden Räume der entsprechende Bedarf durch die nachnutzende Organisationseinheit mittels Bedarfsberechnung zu begründen. Werden die freiwerdenden Räume aufgelassen, sind die jeweiligen Einsparungen im Rahmen des Bedarfsberechnungsverfahrens zu berücksichtigen.
 (6) Das Ergebnis der Bedarfsberechnung ist als Überkapazität oder Unterkapazität auszuweisen.
 (7) Führt eine Bedarfsberechnung zu einem Projekt im Sinne des § 10, ist diese dem diesbezüglichen Projektantrag beizulegen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012796)
 
 ## § 6 BBVO
 **2. HAUPTSTÜCK**
@@ -76,13 +76,13 @@ Version since 2000-12-01
 **1. Abschnitt**
 **GLIEDERUNG DES BUDGETANTRAGES**
 § 6. Der Budgetantrag jeder Universität ist ein Gesamtantrag und nicht nach Fakultäten, Instituten und Dienstleistungseinrichtungen getrennt auszuweisen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012797)
 
 ## § 7 BBVO
 § 7. Der Budgetantrag der Universität gliedert sich in
 - 1. ein laufendes Budget und
 - 2. ein variables Budget.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012798)
 
 ## § 8 BBVO
 § 8. (1) Das laufende Budget dient der Finanzierung des bestehenden Leistungsangebotes der Universitätsinstitute und Dienstleistungseinrichtungen. Es unterteilt sich in ein
@@ -91,7 +91,7 @@ Version since 2000-12-01
 (2) Für die Ermittlung des Grundbudgets gilt folgendes:
 - 1. Bei den Personalausgaben und Aufwendungen sind die Zuweisungen des dem Planungsjahr vorangehenden Jahres abzüglich der als einmalig ausgewiesenen Zuweisungsbeträge anzugeben. Änderungen, die sich aus gesetzlichen Vorschriften ergeben, sind Gegenstand der Budgetzuweisungen der Bundesministerin oder des Bundesministers gemäß § 17 Abs. 4 UOG 1993 oder § 18 Abs. 4 KUOG.
 - 2. Bei den Anlagen ist der Betrag für den Bedarf an Ersatzinvestitionen für technisch nicht mehr einsetzbare, aber zur Fortführung des bestehenden Leistungsangebotes benötigte Anlagengüter anzugeben, soweit sie nicht unter den Begriff eines Projektes nach § 10 fallen. Bei Ratenkäufen ist der für das Planungsjahr anfallende Ratenbetrag zu bemessen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012799)
 
 ## § 9 BBVO
 § 9. (1) Das variable Budget ergibt sich aus folgenden Teilen und dient der Änderung des laufenden Budgets:
@@ -100,7 +100,7 @@ Version since 2000-12-01
 - 3. Mehrbedarf;
 - 4. Minderbedarf.
 (2) Bei mehrjährigen Projekten ist nur der in den Budgetplänen jeweils ausgewiesene Teilbetrag für das Planungsjahr anzugeben.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012800)
 
 ## § 10 BBVO
 **2. Abschnitt**
@@ -132,27 +132,27 @@ Version since 2000-12-01
 - 6. Berufungsprojekte.
 (10) Soweit eine Maßnahme nicht zu einem in den Abs. 7 bis 9 genannten Fällen gezählt werden kann, ist diese als „Sonstiges Projekt“ auszuweisen.
 (11) Mehrjährige Projekte, die auf Grund von Entscheidungen der dafür zuständigen Verwaltungsorgane oder auf Grund von Gesetzen und Verordnungen zu realisieren sind, sind von der Bundesministerin oder dem Bundesminister in die Entwicklungsplanung aufzunehmen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012801)
 
 ## § 11 BBVO
 § 11. (1) Das oberste Kollegialorgan hat im Budgetantrag jedes Projekt gesondert auszuweisen sowie eine Prioritätenreihung vorzunehmen. Im Rahmen dieser Prioritätenliste sind nur jene Projekte zu reihen, die nicht bereits in Form eines Projektes in Realisierung oder eines Projektes auf Grund einer gesetzlichen Bestimmung Bestandteil der Entwicklungsplanung der Bundesministerin oder des Bundesministers sind.
 (2) Wird ein Projekt im Budgetantrag ausgewiesen, für das keine Bedarfsberechnung möglich ist, hat der Budgetantrag jedenfalls eine Ausgabenschätzung zu enthalten, die insbesondere alle finanziellen Folgewirkungen umfasst.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012802)
 
 ## § 12 BBVO
 § 12. Der Mehrbedarf umfasst sämtliche zusätzlichen Ressourcen, die nicht unter den Begriff eines Projektes nach § 10 fallen.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012803)
 
 ## § 13 BBVO
 § 13. (1) Der Minderbedarf umfasst sämtliche einzusparenden Ressourcen, die nicht unter den Begriff eines Projektes nach § 10 fallen.
 (2) Freiwerdende Ressourcen auf Grund eines Minderbedarfs können zur Abdeckung eines nachgewiesenen Mehrbedarfs verwendet werden und müssen in diesem Falle nicht im Budgetantrag ausgewiesen werden.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012804)
 
 ## § 14 BBVO
 **3. Abschnitt**
 **BUDGETANTRAGSVERFAHREN**
 § 14. Der Budgetantrag gliedert sich in Ausgaben für Personal, Anlagen und Aufwendungen sowie in erfolgs- und bestandswirksame Einnahmen (Voranschlagsansätze). Für die inhaltliche Abgrenzung der einzelnen Voranschlagsansätze untereinander gelten die Bestimmungen des Bundeshaushaltsrechts.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012805)
 
 ## § 15 BBVO
 § 15. (1) Dem Budgetantrag der Universität sind folgende Unterlagen anzuschließen:
@@ -166,18 +166,18 @@ Version since 2000-12-01
 - 8. Antrag zum Fahrzeugplan.
 (2) Projektbeschreibungen dienen der Begründung eines Projektes. Für sämtliche Projekte sind die Ressourcen einschließlich der Planstellen darzustellen, bei allen Ausbau- und Investitionsprojekten, Rückbau- und Desinvestitionsprojekten sind dem Budgetantrag Realisierungs- und Budgetpläne anzuschließen. In den Realisierungsplänen ist die Verwirklichung des Bedarfs und der Einsparungen an Ressourcen auf die Kalenderjahre aufzuteilen. In den Budgetplänen sind die in den Realisierungsplänen dargestellten Ressourcen ebenfalls nach Kalenderjahren getrennt und unter Berücksichtigung der einzelnen Voranschlagsansätze betragsmäßig darzustellen.
 (3) Der Antrag zum Stellenplan ist analog dem Budgetantrag in einen laufenden Teil und in einen variablen Teil zu gliedern.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012806)
 
 ## § 16 BBVO
 § 16. Der Budgetantrag ist der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur bis 5. März des dem Planungsjahr vorangehenden Jahres vorzulegen. Gleichzeitig ist dem Universitätenkuratorium eine Abschrift zu übermitteln.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012807)
 
 ## § 17 BBVO
 **4. Abschnitt**
 **INKRAFTTRETEN**
 § 17. (1) Diese Verordnung tritt mit 1. Dezember 2000 in Kraft.
 (2) Die Verordnung des Bundesministers für Wissenschaft, Verkehr und Kunst betreffend das Verfahren für Bedarfsberechnungen und die Erstellung des Budgetantrages an Universitäten (Bedarfsberechnungs- und Budgetantragsverordnung), BGBl. Nr. 736/1996, tritt mit Ablauf des 30. November 2000 außer Kraft.
-Version since 2000-12-01
+Version since 2000-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012808)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

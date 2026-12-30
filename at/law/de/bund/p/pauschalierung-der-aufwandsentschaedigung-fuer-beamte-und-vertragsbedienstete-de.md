@@ -4,6 +4,8 @@ short: "Pauschalierung der Aufwandsentschädigung für Beamte und Vertragsbedien
 type: "verordnungen"
 first_published: "BGBl. Nr. 478/1978"
 source_id: "10008429"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008429"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

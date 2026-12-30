@@ -14,12 +14,12 @@ Die Höhe der Kosten des diagnostischen Verfahrens (Blutuntersuchung) wird wie f
 | Wird die Untersuchung bzw. Blutentnahme in mehreren Geflügelbeständen in einer Ortschaft in einem Zuge durchgeführt, ist die Wegentschädigung auf die Besitzer anteilsmäßig aufzuteilen. |
 | 5. | Die Kosten für die Testflüssigkeit sind in den angeführten Gebühren inbegriffen. |
 | 6. | Für die Ausstellung der tierärztlichen Bescheinigung (Anlage A der Verordnung des Bundesministeriums für Land- und Forstwirtschaft vom 15. 12. 1949, BGBl. Nr. 40/1950) für jeden Betrieb 1,67 Euro. |
-Version since 2002-01-01 (LGBl. Nr. 49/2001)
+Version since 2002-01-01 (LGBl. Nr. 49/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001706)
 
 ## § 2 HOEHE-DER-GEBUEHREN-FUER-DAS
 **§ 2**
 Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 14. 12. 1973, LGBl. Nr. 65, außer Kraft.
-Version since 1979-04-19
+Version since 1979-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002310)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

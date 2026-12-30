@@ -20,7 +20,7 @@ Federal act, first published BGBl. I Nr. 103/2014. [in force today (official)](h
 - 13. der Gruppierung Kaukasus-Emirat;
 - 14. der Gruppierung Revolutionäre Volksbefreiungspartei/-front (DHKPC);
 - 15. von Gruppierungen, die Teil- oder Nachfolgeorganisationen der in Z 1 bis 14 genannten Gruppierungen oder diesen zuzurechnen sind.
-Version since 2021-07-28 (BGBl. I Nr. 162/2021)
+Version since 2021-07-28 (BGBl. I Nr. 162/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235975)
 Decisions (1 of 1):
 - [VfGH E3120/2021](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2022/03/JFT_20220308_21E03120_00.md) 2022-03-08: Verletzung im Recht auf Versammlungsfreiheit durch Untersagung einer Versammlung in Wien zum Thema "Kundgebung für Frieden und Demokratie in Kurdistan" auf Grund der Ankündigung, die nach dem Symbole-Gesetz verbotene Fahne der PKK (Kurdisch … | cites: … nschenrechte postulierten Erfordernissen hat der Gesetzgeber insofern Rechnung getragen, als er in den Ausnahmefällen zum Verwendungsverbot in §2 Abs3 Symbole-Gesetz darauf abstellt, ob das Ideengut einer Gruppierung in §1 Symbole-Gesetz gutgeheißen oder propagiert wird.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Symbole-Gesetz%20%C2%A71)
@@ -36,7 +36,7 @@ Decisions (1 of 1):
 - 4. Ausstellungen, bei denen Ausstellungsstücke, die unter Abs. 1 fallen, keinen wesentlichen Bestandteil der Ausstellung darstellen,
 wenn nicht das Ideengut einer in § 1 genannten Gruppierung gutgeheißen oder propagiert wird.
 (4) Auf sonstige Ausstellungen finden die Verbote des Abs. 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden Gruppierung richten.
-Version since 2021-07-28 (BGBl. I Nr. 162/2021)
+Version since 2021-07-28 (BGBl. I Nr. 162/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235976)
 Decisions (2 of 2):
 - [VwGH Ra 2025/01/0053](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/03/JWT_2025010053_20250310L00.md) 2025-03-10: Er habe - was am 20. Dezember 2020 festgestellt worden sei - in einem sozialen Netzwerkesystem, nämlich auf der Plattform „Facebook“, vorsätzlich Symbole, die aufgrund der gemäß § 2 Abs. 2 Symbole-Gesetz, BGBl. I Nr. 103/2014 idF BGBl. I Nr. 2/2019 (Symbole-G), erlassenen Symbole-Bezeichnungsverordnung, BGBl. II Nr. 23/2015 idF BGBl. II Nr. 58/2019 (Symbole-BezeichnungsV), verboten seien, in der Öffentlichkeit unter Zuhilfenahme elektronischer Kommunikationsm …
 - [VwGH Ra 2023/01/0115](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023010115_20240404L00.md) 2024-04-04: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologische … | cites: Er habe - was am 20. Dezember 2020 um 15:00 Uhr festgestellt worden sei - in einem sozialen Netzwerkesystem, nämlich auf der Plattform „Facebook“, vorsätzlich Symbole, die aufgrund der gemäß § 2 Abs. 2 Symbole-Gesetz (Symbole-G), BGBl. I Nr. 103/2014 idF BGBl. I Nr. 2/2019, erlassenen Symbole-Bezeichnungsverordnung (Symbole-BezeichnungsV), BGBl. II Nr. 23/2015 idF BGBl. II Nr. 58/2019, verboten seien, in der Öffentlichkeit unter Zuhilfenahme elektronischer Kommunikationsm …
@@ -48,7 +48,7 @@ Decisions (2 of 2):
 (2) Symbole, die den Gegenstand einer strafbaren Handlung im Sinne des § 2 bilden, sind, soweit dies nach der Beschaffenheit der Symbole oder des damit untrennbar verbundenen Gegenstandes möglich ist, für verfallen zu erklären.
 (3) Der Versuch ist strafbar.
 (4) Die Behörden haben rechtskräftige Straferkenntnisse nach Abs. 1 den Sicherheitsbehörden für Zwecke der Sicherheitspolizei zu übermitteln, soweit diese deren Inhalt zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen.
-Version since 2024-01-01 (BGBl. I Nr. 177/2023)
+Version since 2024-01-01 (BGBl. I Nr. 177/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258100)
 Decisions (5 of 5):
 - [VwGH Ra 2025/01/0053](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/03/JWT_2025010053_20250310L00.md) 2025-03-10: Deswegen wurde der Revisionswerber gemäß § 3 Abs. 1 Symbole-Gesetz mit einer Geldstrafe von € 400,00 sowie einer Ersatzfreiheitsstrafe von vier Tagen belegt und es wurde ihm die Leistung eines Beitrags zu den Kosten des Beschwerdeverfahrens vorgeschrieben.
 - [OGH 8ObA39/24d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/09/JJT_20240926_OGH0002_008OBA00039_24D0000_000.md) 2024-09-26: Das Erstgericht bejahte den Entlassungsgrund des § 82 Abs 1 lit d Fall 3 GewO 1859 (iVm § 3 Abs 1 Symbole-Gesetz idF BGBl I 2014/103 und Punkt 20 des Anhangs zur Verordnung BGBl II 2019/58). [2] …
@@ -60,7 +60,7 @@ Decisions (5 of 5):
 ## § 4 Symbole-Gesetz
 **Vollziehung**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 2 Abs. 2 erster Satz die Bundesregierung betraut.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167169)
 
 ## § 5 Symbole-Gesetz
 **Inkrafttreten**
@@ -69,7 +69,7 @@ Version since 2015-01-01
 (3) § 1 und § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2019 treten mit 1. März 2019 in Kraft.
 (4) § 1 Z 7 und Z 10 bis 15 und § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 3 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 tritt mit 1. Jänner 2024 in Kraft.
-Version since 2023-12-31 (BGBl. I Nr. 177/2023)
+Version since 2023-12-31 (BGBl. I Nr. 177/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258101)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

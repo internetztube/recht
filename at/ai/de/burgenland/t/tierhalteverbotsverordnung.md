@@ -56,12 +56,12 @@ Folgende Wildtierarten sind wegen der von ihnen ausgehenden Gefahren für die k�
     - hh) Einsiedlerspinnen (Loxosceles spp.), alle Arten;
     - ii) Dornfinger (Cheiracanthium spp.), alle Arten;
     - jj) Wolfsspinnen (Scaptocosa spp. und Hogna spp.), alle Arten.
-Version since 2019-10-01
+Version since 2019-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021216)
 
 ## § 2 TIERHALTEVERBOTSVERORDNUNG
 **§ 2**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2019-10-01
+Version since 2019-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021217)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

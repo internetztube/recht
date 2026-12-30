@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 188/2019. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/backtechnologie-ausbildungsordnung/1.md): Lehrberuf Backtechnologie · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde und Bäckereitechnologie · Angewandte Mathematik · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung
-- [§ 11 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/backtechnologie-ausbildungsordnung/2.md): Evaluierung · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/backtechnologie-ausbildungsordnung/1.md): Lehrberuf Backtechnologie · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde und Bäckereitechnologie · Angewandte Mathematik · Praktische Prüfung · Fachgespräch
+- [§ 10 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/backtechnologie-ausbildungsordnung/2.md): Wiederholungsprüfung · Evaluierung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

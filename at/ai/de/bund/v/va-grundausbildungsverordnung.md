@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 182/2023. [in force today (official)](ht
 ## § 1 VA-Grundausbildungsverordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für alle Bediensteten der Volksanwaltschaft, die auf Grund des VBG 1948 oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren, oder für die gemäß BDG 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253427)
 
 ## § 2 VA-Grundausbildungsverordnung
 **Ziele der Grundausbildung**
@@ -14,19 +14,19 @@ Version since 2023-07-01
 - 1. Sicherstellung eines hohen Standards der Qualifikation der Mitarbeiterinnen und Mitarbeiter; dabei werden gezielt die Ebenen der persönlichen und methodischen sowie der fachlichen Qualifikation angesprochen,
 - 2. Berücksichtigung bestehender Qualifikationen (Ausbildung, berufliche Vorerfahrung) bei der individuellen Ausbildung der Mitarbeiterinnen und Mitarbeiter,
 - 3. Vermittlung umfassender Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253428)
 
 ## § 3 VA-Grundausbildungsverordnung
 **Organisation der Grundausbildung**
 § 3. Der bzw. die Vorsitzende der Volksanwaltschaft hat eine Person aus dem Kreis der Geschäftsbereichsleitungen mit der Leitung der Ausbildung (Ausbildungsleitung) und Weiterbildung zu betrauen. Die Ausbildungsleitung hat die Aus- und Weiterbildung zu organisieren, die dienstrechtlich erforderlichen Maßnahmen einzuleiten sowie die Bediensteten in Fragen der Grundausbildung zu beraten.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253429)
 
 ## § 4 VA-Grundausbildungsverordnung
 **Ausbildungseinheiten und Vortragende**
 § 4. (1) Die Grundausbildung setzt sich aus internen und externen Ausbildungsmodulen zusammen.
 (2) Die Ausbildungsmodule nutzen alle zeitgemäßen und zweckmäßigen Formen der Vermittlung von Wissen und zur Steigerung der Qualifikation (beispielsweise Seminar, Einzelunterricht, e-learning-System, Training und praktische Verwendung am Arbeitsplatz, Projektarbeit, Hausarbeit, Selbststudium).
 (3) Als Vortragende in den einzelnen Modulen sind nach Möglichkeit entsprechend qualifizierte Bedienstete der Volksanwaltschaft für die internen Module heranzuziehen. Die Vortragenden sind von dem bzw. der Vorsitzenden der Volksanwaltschaft über Vorschlag der Ausbildungsleitung zu bestellen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253430)
 
 ## § 5 VA-Grundausbildungsverordnung
 **Erstorientierung**
@@ -34,7 +34,7 @@ Version since 2023-07-01
 - 1. die Unterweisung durch die jeweils Vorgesetzen sowie die Zurverfügungstellung geeigneter Unterlagen,
 - 2. die Einschulung in die IT-Anwendungen der Volksanwaltschaft und
 - 3. Informationen und Unterlagen zu den Bereichen Dienst- und Besoldungsrecht, Dienstethos und sprachlich sensibilisierte Kommunikation.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253431)
 
 ## § 6 VA-Grundausbildungsverordnung
 **Ausbildungsplan und Ausbildungsgang**
@@ -47,7 +47,7 @@ Version since 2023-07-01
 - 3. Angehörige der Verwendungs- bzw. Entlohnungsgruppen A3, A4, A5 sowie v3 und v4.
 (5) Die Zuordnung zu den Ausbildungsmodulen gemäß Abs. 4 gilt auch für Bedienstete vergleichbarer Besoldungs-, Verwendungs- und Entlohnungsgruppen.
 (6) Die Teilnahme an Lehrveranstaltungen im Rahmen der Grundausbildung gilt als Dienst.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253432)
 
 ## § 7 VA-Grundausbildungsverordnung
 **Zulassung zur Grundausbildung**
@@ -57,7 +57,7 @@ Version since 2023-07-01
 | 2. A3 bzw. v3 sowie A4 bzw. v4/2 und v4/3 | 6 Monate, |
 | 3. A5 bzw. v4/1: | 3 Monate. |
 (3) Bei beruflicher Vorerfahrung neu eingetretener Mitarbeiterinnen und Mitarbeiter kann von der Zulassungsvoraussetzung gemäß Absatz 2 abgesehen werden.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253433)
 
 ## § 8 VA-Grundausbildungsverordnung
 **Inhalte der Ausbildungseinheiten**
@@ -110,7 +110,7 @@ Version since 2023-07-01
 | Bürgerfreundliches Verhalten, Kommunikation und verständliche Sprache | 16 |
 | Summe Unterrichtseinheiten | 146 |
 (4) Die Ausbildungsinhalte gelten auch für Bedienstete vergleichbarer Besoldungs-, Verwendungs- und Entlohnungsgruppen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253434)
 
 ## § 9 VA-Grundausbildungsverordnung
 **Dienstprüfungskommission**
@@ -120,7 +120,7 @@ Version since 2023-07-01
 (4) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand der Volksanwaltschaft. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, eines Karenzurlaubes, der Dienstzuteilung zu einer anderen Dienststelle des Bundes bzw. bei einer Außerdienststellung.
 (5) Bei Ausscheiden und bei Bedarf von Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (6) Die Mitglieder der Dienstprüfungskommission sind in Ausübung dieses Amtes selbstständig und unabhängig.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253435)
 
 ## § 10 VA-Grundausbildungsverordnung
 **Prüfungsordnung**
@@ -131,18 +131,18 @@ Version since 2023-07-01
 (5) Über die bestandene Dienstprüfung ist vom Dienstprüfungskommissionsvorsitz ein Zeugnis auszustellen. Ist der Prüfungserfolg in einem Ausbildungsmodul als ausgezeichnet zu bewerten, so ist das im Prüfungszeugnis zu vermerken.
 (6) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt längstens einen Monat. Die erste Wiederholung hat im Beisein eines zweiten Mitgliedes der Dienstprüfungskommission, die zweite Wiederholung vor einem Prüfungssenat unter dem Vorsitz des Vorsitzenden bzw. der Vorsitzenden der Dienstprüfungskommission stattzufinden.
 (7) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253436)
 
 ## § 11 VA-Grundausbildungsverordnung
 **Anrechnungsbestimmungen**
 § 11. Aus Gründen der Zweckmäßigkeit können auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden. Der erfolgreiche Besuch solcher Ausbildungsmodule ist vom Dienstprüfungskommissionsvorsitz auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 bzw. § 67 VBG 1948 anzurechnen. Anrechnungen sowie der Prüfungserfolg sind im Zeugnis festzuhalten.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253437)
 
 ## § 12 VA-Grundausbildungsverordnung
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 12. (1) Die Grundausbildungsverordnung der Volksanwaltschaft tritt mit 1. Juli 2023 in Kraft. Die vor dem 1. Juli 2023 geltenden Bestimmungen zur Grundausbildung für die Volksanwaltschaft treten mit demselben Tag außer Kraft.
 (2) Die Inhalte von Grundausbildungen, welche vor dem 1. Juli 2023 begonnen wurden, sind nach den Bestimmungen des § 11 auf die Grundausbildung anzurechnen. Die Grundausbildung ist nach den ab dem 1. Juli 2023 gültigen Bestimmungen abzuschließen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253438)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

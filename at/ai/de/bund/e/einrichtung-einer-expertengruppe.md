@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 324/2004. [in force today (official)](ht
 **Einrichtung einer Expertengruppe**
 § 1. (1) Zur fachlichen Beratung in Fragen der Tierseuchenbekämpfung wird beim Bundesministerium für Gesundheit und Frauen eine Kommission eingerichtet, die den Namen „Expertengruppe-Tierseuchenbekämpfung“ (im folgenden Expertengruppe) führt. Sie hat im Rahmen ihres Wirkungsbereiches den Bundesminister hinsichtlich der Planung von Maßnahmen zur Bekämpfung von Tierseuchen zu beraten sowie im Falle eines Tierseuchenausbruches auch bei der Durchführung dieser Maßnahmen zu unterstützen.
 (2) Das Bundesministerium für Gesundheit und Frauen hat die Geschäftsführung und die Verwaltungsangelegenheiten der Expertengruppe zu besorgen.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054724)
 
 ## § 2 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Wirkungsbereich**
@@ -16,7 +16,7 @@ Version since 2004-09-01
 - 3. die Festlegung der Eckpunkte zur Erstellung der Krisenpläne der Landeshauptmänner für Tierseuchen nach Z 2;
 - 4. die Mitarbeit an und Überwachung von Tierseuchen-Übungen insbesondere Simulations- und Echtzeit-Übungen;
 - 5. im Falle eines Seuchenausbruches die Entsendung einer „task-force“-Gruppe zur Beratung des nationalen und der lokalen Krisenzentren.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054725)
 
 ## § 3 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Zusammensetzung, Bestellung und Abberufung der Mitglieder**
@@ -31,7 +31,7 @@ Weiters ist jedes Bundesland berechtigt einen/eine Tierseuchenexperten/-in als M
 (3) Der/die Vorsitzende und die Mitglieder und Ersatzmitglieder gemäß Abs. 1 Z 4 sind vom Bundesminister für Gesundheit und Frauen zu bestellen und abzuberufen. Die Mitglieder und Ersatzmitglieder gemäß Abs. 1 Z 2 bis Z 3 sowie die Experten/innen der Länder sind von den jeweils entsendungs- oder nennungsberechtigten Stellen bekanntzugeben und vom Bundesminister für Gesundheit und Frauen im Einvernehmen mit diesen Stellen zu bestellen und abzuberufen.
 (4) Über Vorschlag der Expertengruppe kann der Bundesminister für Gesundheit und Frauen auch andere Sachverständige oder Auskunftspersonen auf Grund ihrer fachlichen Qualifikation zur Mitwirkung an den Arbeiten der Expertengruppe heranziehen. Eine solche Heranziehung kann für den Einzelfall oder für die Dauer von höchstens zwei Jahren erfolgen. Eine Wiederbestellung ist zulässig.
 (5) Die Expertengruppe kann die Behandlung von Angelegenheiten gemäß § 2 Z 1 bis Z 4 Unterausschüssen übertragen.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054726)
 
 ## § 4 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Sitzungen und Beschlüsse**
@@ -43,30 +43,30 @@ Version since 2004-09-01
 (6) Die Tagesordnung wird vom/von der Vorsitzenden unter Bedachtnahme auf von Mitgliedern beantragte Tagesordnungspunkte festgelegt.
 (7) Während einer Sitzung ist eine Ergänzung der Tagesordnung nur mit Drei-Viertel-Mehrheit der anwesenden stimmberechtigten Mitglieder zulässig.
 (8) Die Sitzungen der Expertengruppe sind nicht öffentlich.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054727)
 
 ## § 5 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Task-force**
 § 5. (1) Die Expertengruppe hat zumindest für die in § 16 Z 1, Z 9 und Z 13 des Tierseuchengesetzes, RGBl. Nr. 177/1909, zuletzt geändert durch BGBl. I Nr. 71/2003, genannten Tierseuchen ständige Unterausschüsse („task-force“-Gruppen) mit mindestens drei und höchstens fünf Mitgliedern einzurichten. Für die Leitung jeder „task-force“-Gruppe wird von der Expertengruppe ein Mitglied derselben bestellt. Die weiteren Mitglieder der „task-force“-Gruppe werden auf Vorschlag der Leitung bestellt und müssen nicht der Expertengruppe angehören, sondern können gemäß § 3 Abs. 4 zugezogen werden. Es ist darauf zu achten, dass in den „task-force“-Gruppen die für die Aufgabenerfüllung erforderlichen Experten/-innen vertreten sind.
 (2) Die „task-force“-Gruppen haben über Ersuchen des Bundesministers für Gesundheit und Frauen oder des/der Vorsitzenden der Expertengruppe im Falle des Seuchenausbruches sowohl dem nationalen Krisenzentrum als auch den lokalen Veterinärbehörden zur Beratung und Unterstützung zur Verfügung zu stehen.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054728)
 
 ## § 6 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Pflichten der Mitglieder**
 § 6. (1) Die Mitglieder der Expertengruppe und die gemäß § 3 Abs. 4 zugezogenen Sachverständigen und Auskunftspersonen sind verpflichtet, über alle ihnen ausschließlich im Rahmen ihrer Tätigkeit in der Expertengruppe oder der „task-force“-Gruppe bekannt gewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
 (2) Die Mitglieder der Expertengruppe und der „task-force“-Gruppen sind, soweit sie nicht beamtete Vertreter sind, vom/von der Vorsitzenden des Beirats zur gewissenhaften Erfüllung ihrer Obliegenheiten zu verpflichten.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054729)
 
 ## § 7 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Kostenersatz**
 § 7. (1) Die Tätigkeit als Mitglied der Expertengruppe sowie als Mitglied von „task-force“-Gruppen gemäß § 5 ist ehrenamtlich.
 (2) Den Mitgliedern, den Ersatzmitgliedern – wenn diese in Vertretung eines Mitglieds an einer Sitzung teilnehmen – sowie beigezogenen Experten gebührt der Ersatz der anlässlich der Sitzung aufgewendeten Kosten durch den Bund in der Höhe der Gebührenstufe 3 der Reisegebührenvorschrift des Bundes. Ebenso den Mitgliedern der „task-force“-Gruppen in Ausübung ihrer Tätigkeit.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054730)
 
 ## § 8 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **In-Kraft-Treten**
 § 8. Diese Verordnung tritt mit 1. September 2004 in Kraft.
-Version since 2004-09-01
+Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054731)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

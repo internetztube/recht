@@ -23,7 +23,7 @@ festgesetzt:
 | Betriebskrankenkasse Kindberg | 0,12025 |
 | Betriebskrankenkasse Kapfenberg | 0,56445 |
 | Versicherungsanstalt des österreichischen Bergbaues | 0,06150 |
-Version since 2004-11-20
+Version since 2004-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058320)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

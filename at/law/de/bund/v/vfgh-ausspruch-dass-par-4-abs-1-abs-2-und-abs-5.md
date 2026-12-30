@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 4 Abs. 1, Abs. 2 und Abs. 5 der Verordnung des L
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 104/2021"
 source_id: "20011491"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011491"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

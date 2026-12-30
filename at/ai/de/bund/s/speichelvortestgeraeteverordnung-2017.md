@@ -13,13 +13,13 @@ Hersteller: Dräger Safety AG und Co.KGaA
 Hersteller: Securetec Detektions-Systeme AG
 - 4. Bezeichnung: Speicheltest; Rapid STAT, Cube Reader
 Hersteller: Mavand Solutions GmbH
-Version since 2019-02-27 (BGBl. II Nr. 53/2019)
+Version since 2019-02-27 (BGBl. II Nr. 53/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213308)
 
 ## § 2 Speichelvortestgeräteverordnung 2017
 **Organe der Straßenaufsicht**
 § 2. (1) Die Behörde darf zur Überprüfung des Speichels auf das Vorliegen von Suchtgiftspuren nur hiefür besonders geschulte Organe der Straßenaufsicht ermächtigen.
 (2) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, diese Urkunde auf Verlangen jener Person, deren Speichel überprüft werden soll, bei der Amtshandlung vorzuweisen.
-Version since 2017-03-09
+Version since 2017-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191490)
 
 ## § 3 Speichelvortestgeräteverordnung 2017
 **Schulung**
@@ -27,17 +27,17 @@ Version since 2017-03-09
 - 1. auf die Feststellung der gesetzlichen Voraussetzungen für die Vornahme der Überprüfung des Speichels gemäß § 5 Abs. 9a StVO und auf die Bedeutung des Ergebnisses dieser Überprüfung für den Betroffenen und
 - 2. auf die Wirkungsweise, die Handhabung und die zweckmäßige Anwendung der Vortestgeräte
 zu erstrecken.
-Version since 2017-03-09
+Version since 2017-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191491)
 
 ## § 4 Speichelvortestgeräteverordnung 2017
 **Überprüfung**
 § 4. Die Überprüfung des Speichels auf das Vorliegen von Suchtgiftspuren ist am Ort der Amtshandlung unter größtmöglicher Schonung des Ansehens des Probanden vorzunehmen.
-Version since 2017-03-09
+Version since 2017-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191492)
 
 ## § 5 Speichelvortestgeräteverordnung 2017
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2017-03-09
+Version since 2017-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191493)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

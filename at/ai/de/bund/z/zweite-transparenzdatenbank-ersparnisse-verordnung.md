@@ -22,11 +22,11 @@ Ordinance, first published BGBl. II Nr. 135/2021. [in force today (official)](ht
 - 16. die Zurechnung von Verlusten ausländischer Gruppenmitglieder im Rahmen der Gruppenbesteuerung gemäß § 9 Abs. 6 Z 6 Körperschaftsteuergesetz 1988 (KStG 1988), BGBl. Nr. 401, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2020;
 - 17. der Freibetrag für begünstigte Zwecke gemäß § 23 KStG 1988 und
 - 18. die Begünstigung für Sanierungsgewinne gemäß § 23a KStG 1988.
-Version since 2021-04-01
+Version since 2021-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232082)
 
 ## § 2 Zweite Transparenzdatenbank-Ersparnisse-Verordnung 2020
 § 2. Diese Verordnung tritt mit 1. April 2021 in Kraft. Gleichzeitig tritt die Transparenzdatenbank-Ersparnisse-Verordnung 2020, BGBl. II Nr. 1/2020, außer Kraft.
-Version since 2021-04-01
+Version since 2021-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232083)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

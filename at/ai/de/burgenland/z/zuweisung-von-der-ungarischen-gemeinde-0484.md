@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 40/1923. [in force today (official)](https:
 
 ## Art. 1 ZUWEISUNG-VON-DER-UNGARISCHEN-GEMEINDE-0484
 Die Landesregierung weist auf Grund der ihr im § 2 des Gesetzes vom 20. März 1923, LGBl. Nr. 22 gegebenen Ermächtigung im Einvernehmen mit den Gerichts-, Finanz- und Vermessungsbehörden und nach Einvernehmung der in Betracht kommenden Gemeinden und der beteiligten Grundbesitzer die im Zuge der Grenzregelung von den ungarischen Gemeinde Siegersdorf abgetrennten Grundflächen der Gemeinde Kloster-Marienberg zu.
-Version since 1923-07-18
+Version since 1923-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006452)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

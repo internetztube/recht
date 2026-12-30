@@ -4,6 +4,8 @@ short: "Fahrverbindungen im Zuge eines Betriebes an der A 4 Ost Autobahn im Bere
 type: "verordnungen"
 first_published: "BGBl. II Nr. 22/2000"
 source_id: "20000358"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000358"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

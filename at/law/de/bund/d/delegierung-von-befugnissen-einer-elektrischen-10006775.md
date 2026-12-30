@@ -4,6 +4,8 @@ short: "Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH 
 type: "verordnungen"
 first_published: "BGBl. Nr. 313/1984"
 source_id: "10006775"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006775"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

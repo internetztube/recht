@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 38 Böhmerwald Straße im Bereich
 type: "verordnungen"
 first_published: "BGBl. II Nr. 74/2002"
 source_id: "20001811"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001811"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

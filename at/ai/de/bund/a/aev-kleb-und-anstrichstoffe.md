@@ -46,16 +46,16 @@ Ordinance, first published BGBl. II Nr. 5/1999. [in force today (official)](http
 - 7. Einsatz von Misch- und Ausgleichsbecken zur Abpufferung von Abwassermengen- und Schmutzfrachtspitzen, insbesondere bei Anwendung diskontinuierlicher Herstellungsverfahren;
 - 8. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Neutralisation, Sedimentation, Siebung, Fällung/Flockung, Filtration, Oxidation/Reduktion, Flotation, Adsorption uä.) an Abwasserteilströmen und am Gesamtabwasser; bei Direkteinleitern Einsatz biologischer Abwasserreinigungsverfahren am Gesamtabwasser;
 - 9. vom Abwasser gesonderte Erfassung und Verwertung von Produktionsrückständen sowie von Rückständen aus der Abwasserreinigung oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143318)
 
 ## § 2 AEV Kleb- und Anstrichstoffe
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
 Toxizität (Nr. 2), Antimon (Nr. 6), Arsen (Nr. 7), Blei (Nr. 8), Cadmium (Nr. 9), Chrom – Gesamt (Nr. 10), Chrom – VI (Nr. 11), Cobalt (Nr. 12), Kupfer (Nr. 13), Nickel (Nr. 14), Quecksilber (Nr. 15), Zink (Nr. 16), Zinn (Nr. 17), Ammonium (Nr. 18), Nitrit (Nr. 21), AOX (Nr. 27), Kohlenwasserstoff-Index (Nr. 29), POX (Nr. 30), Phenolindex (Nr. 31) und BTXE (Nr. 33).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214970)
 
 ## § 3 AEV Kleb- und Anstrichstoffe
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143320)
 
 ## § 4 AEV Kleb- und Anstrichstoffe
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -68,13 +68,13 @@ Version since 2000-01-12
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 33 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem (bei Ammonium deren 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214971)
 
 ## § 5 AEV Kleb- und Anstrichstoffe
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4, Pkt. 29 und Pkt. 23, Anlage A Fußnote a), f) und g) bis j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214972)
 
 ## Anl. 1 AEV Kleb- und Anstrichstoffe
 **Anlage A**
@@ -174,7 +174,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - h) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig.
 - i) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 0,2 mg/l zulässig.
 - j) Im Abwasser aus der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln (§ 1 Abs. 3 Z 2 und 3) ist eine Emissionsbegrenzung von 2 mg/l zulässig, wenn kein Benzol bestimmbar ist. Diese Anforderung gilt als eingehalten, wenn Benzol als Roh-, Arbeits- oder Hilfsstoff bei der Herstellung von Druckfarben, Anstrichstoffen oder Holzschutzmitteln nicht eingesetzt wird.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214973)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

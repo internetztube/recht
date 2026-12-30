@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 450/1999. [in force today (official)](ht
 
 ## § 1 NotifV
 § 1. Für die Übermittlung und Notifikation eines Entwurfes einer technischen Vorschrift gemäß § 2 Abs. 1 bis 3 des NotifG 1999 ist das Formblatt gemäß Anhang 1 zu verwenden. Dieses ist gemäß den beigelegten Erläuterungen in den einzelnen Punkten auszufüllen.
-Version since 1999-12-04
+Version since 1999-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002165)
 
 ## § 2 NotifV
 § 2. Diese Verordnung dient der Umsetzung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. Juli 1998, S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18.
-Version since 1999-12-04
+Version since 1999-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002166)
 
 ## Anl. 1 NotifV
 **Anhang 1**
@@ -115,7 +115,7 @@ SPS-Aspekt
     - i) □ Der Entwurf ist keine gesundheitspolizeiliche oder pflanzenschutzrechtliche Maßnahme im Sinne von Anhang A des SPS-Übereinkommens.
     - ii) □ Der Inhalt des Entwurfes ist im Prinzip derselbe wie der einer internationalen Norm, Richtlinie oder Empfehlung.
     - iii) □Der Entwurf hat keine erheblichen Auswirkungen auf den internationalen Handel.
-Version since 2003-11-01 (BGBl. II Nr. 509/2003)
+Version since 2003-11-01 (BGBl. II Nr. 509/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045668)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

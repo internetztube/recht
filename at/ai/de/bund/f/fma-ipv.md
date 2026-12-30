@@ -54,12 +54,12 @@ oder
 - 3. wenn eine Anzeigepflicht gemäß § 73 Abs. 1 Z 18 BWG erfüllt werden soll, soweit die Anzeigepflicht ein bedeutendes beaufsichtigtes Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 trifft.
 (___________
 Anm. 1: Z 16 BGBl. II Nr. 181/2026 lautet: „In § 1 Abs. 1 Z 16 wird nach der Wortfolge „in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021“ durch die Wortfolge „, in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026“ eingefügt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
-Version since 2026-08-01 (BGBl. II Nr. 181/2026)
+Version since 2026-08-01 (BGBl. II Nr. 181/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279111)
 
 ## § 2 FMA-IPV
 **Incoming-Plattform**
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
-Version since 2013-01-01 (BGBl. II Nr. 384/2012)
+Version since 2013-01-01 (BGBl. II Nr. 384/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143778)
 
 ## § 3 FMA-IPV
 **In-Kraft-Treten**
@@ -82,7 +82,7 @@ Version since 2013-01-01 (BGBl. II Nr. 384/2012)
 (17) § 1 Abs. 1 Z 18 in der Fassung der Verordnung BGBl. II Nr. 342/2024 tritt mit 17. Jänner 2025 in Kraft.
 (18) § 1 Abs. 1 Z 3 und Z 18 bis 21a sowie Abs. 2 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 206/2025 tritt mit 1. November 2025 in Kraft.
 (19) § 1 Abs. 1 Z 1 bis 3, 5 bis 9, 10 bis 13, 15, 16, 17a, 18, 21a bis 22a in der Fassung der Verordnung BGBl. II Nr. 181/2026 tritt mit 1. August 2026 in Kraft. § 1 Abs. 1 Z 17 in der Fassung der Verordnung BGBl. II Nr. 206/2025 tritt mit Ablauf des 31. Juli 2026 außer Kraft.
-Version since 2026-07-11 (BGBl. II Nr. 181/2026)
+Version since 2026-07-11 (BGBl. II Nr. 181/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279112)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

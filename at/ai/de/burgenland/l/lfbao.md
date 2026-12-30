@@ -27,14 +27,14 @@ nichtbestandenen Facharbeiterprüfung oder Wiederholung einer Berufsschulklasse;
 (5) Der Ausschuß ist beschlußfähig, wenn der Vorsitzende (Stellvertreter) und wenigstens je zwei Mitglieder (Ersatzmitglieder) aus der Gruppe der Dienstgeber wie aus der Gruppe der Dienstnehmer anwesend sind. Stimmberechtigt ist außer dem Vorsitzenden stets nur die gleiche Anzahl von Vertretern der Dienstgeber und der Dienstnehmer. Sind die Mitglieder einer Gruppe in Überzahl, so haben in dieser Gruppe die dem Alter nach jüngsten Mitglieder, soweit sie überzählig sind, kein Stimmrecht. Der Ausschuß beschließt mit einfacher Stimmenmehrheit; der Vorsitzende stimmt mit.
 (6) Der Ausschuß beschließt eine Geschäftsordnung, die die näheren Bestimmungen über die Geschäftsführung enthält. Die Geschäftsordnung bedarf der Genehmigung der Landesregierung. Die Genehmigung ist zu versagen, wenn die Anwendung der Bestimmungen der Geschäftsordnung einen gesetzwidrigen Erfolg herbeiführte.
 (7) Die land- und forstwirtschaftliche Lehrlings- und Fachausbildungsstelle darf zwecks bundesweiter Koordinierung Mitglied der land- und forstwirtschaftlichen Bundes-Lehrlingsstelle sein.
-Version since 2007-06-26 (LGBl. Nr. 42/2007)
+Version since 2007-06-26 (LGBl. Nr. 42/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007891)
 
 ## § 23 LFBAO
 **§ 23**
 **Rechtsmittel und Aufsicht**
 (1) Die Landesregierung ist gegenüber der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle auch sachlich in Betracht kommende Oberbehörde im Sinne des Allgemeinen Verwaltungsverfahrensgesetzes 1991.
 (2) Verordnungen der land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstelle bedürfen der Zustimmung der Landesregierung. Die Zustimmung ist zu versagen, wenn eine solche Verordnung gesetzwidrig ist. Die Verordnungen sind unter Hinweis auf die erfolgte Zustimmung im Landesamtsblatt für das Burgenland kundzumachen. Sie werden, wenn in der Verordnung nichts anderes bestimmt ist, rechtswirksam nach Ablauf des Tages, an dem das Stück des Landesamtsblattes, das die Verordnung enthält, herausgegeben und versendet wird.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015894)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

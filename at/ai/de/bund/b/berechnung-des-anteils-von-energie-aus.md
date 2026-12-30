@@ -5,18 +5,18 @@ Ordinance, first published BGBl. II Nr. 431/2023. [in force today (official)](ht
 ## § 1 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Gegenstand**
 § 1. Gegenstand der Verordnung ist die Berechnung des Anteils von Energie aus erneuerbaren Quellen am Bruttoendenergieverbrauch gemäß der Methodik und den Begriffsbestimmungen der Verordnung (EG) Nr. 1099/2008 über die Energiestatistik, ABl. Nr. L 304 vom 14.11.2008 S. 1, zuletzt geändert durch die Verordnung (EU) 2022/132, ABl. Nr. L 20 vom 31.01.2022 S. 208.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259336)
 
 ## § 2 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Zuständigkeit**
 § 2. (1) Die Bundesanstalt „Statistik Österreich“ (Bundesanstalt) hat eine jährliche Berechnung des Anteils von Energie aus erneuerbaren Quellen am Bruttoendenergieverbrauch durchzuführen.
 (2) Die Berechnung nach dieser Verordnung erfolgt durch die Bundesanstalt basierend auf den Vorgaben für die Meldeverpflichtung gemäß Anhang B der Verordnung (EG) Nr. 1099/2008.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259337)
 
 ## § 3 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Umsetzung von Unionsrecht**
 § 3. Diese Verordnung dient der Umsetzung der Richtlinie (EU) 2018/2001 zur Förderung der Nutzung von Energie aus erneuerbaren Quellen (Neufassung), ABl. Nr. L 328 vom 21.12.2018 S. 82, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/759, ABl. Nr. L 139 vom 18.5.2022 S. 1, im Hinblick auf die Berechnung des Anteils von Energie aus erneuerbaren Quellen.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259338)
 
 ## § 4 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Begriffsbestimmungen**
@@ -26,7 +26,7 @@ Version since 2023-12-29
 - 3. „Biokraftstoffe“ flüssige Kraftstoffe für den Verkehr, die aus Biomasse hergestellt werden;
 - 4. „Nahrungs- und Futtermittelpflanzen“ Kulturpflanzen mit hohem Stärkegehalt, Zuckerpflanzen oder Ölpflanzen, die als Hauptkulturen auf landwirtschaftlichen Flächen produziert werden, ausgenommen Reststoffe, Abfälle und lignozellulosehaltiges Material, und Zwischenfrüchte wie Zweitfrüchte und Deckpflanzen, es sei denn, die Verwendung solcher Zwischenfrüchte führt zu einer zusätzlichen Nachfrage nach Land.
 (2) Im Übrigen gelten die Begriffsbestimmungen des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 233/2022.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259339)
 
 ## § 5 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Allgemeine Bestimmungen zur Berechnung**
@@ -39,20 +39,20 @@ Version since 2023-12-29
 (4) Biokraftstoffe, flüssige Biobrennstoffe und Biomasse-Brennstoffe, die aus landwirtschaftlichen Ausgangsstoffen gewonnen werden und die den Nachhaltigkeitsanforderungen und den Kriterien für Treibhausgaseinsparungen gemäß der Nachhaltige landwirtschaftliche Ausgangsstoffe-Verordnung, BGBl. II Nr. 124/2018, in der jeweils geltenden Fassung, nicht entsprechen und Biokraftstoffe, die den Nachhaltigkeitsanforderungen und den Kriterien für Treibhausgaseinsparungen gemäß der Kraftstoffverordnung 2012, BGBl. II Nr. 398/2012, in der jeweils geltenden Fassung, nicht entsprechen, werden bei der Berechnung gemäß Abs. 1 Z 1, 2 und 3 nicht berücksichtigt. Ebenfalls nicht berücksichtigt werden Biokraftstoffe, flüssige Biobrennstoffe und Biomasse-Brennstoffe, die aus forstwirtschaftlicher Biomasse gewonnen werden und die den Nachhaltigkeitsanforderungen und den Kriterien für Treibhausgaseinsparungen gemäß der Nachhaltige forstwirtschaftliche Biomasse-Verordnung, BGBl. II Nr. 85/2023, in der jeweils geltenden Fassung, nicht entsprechen. Flüssige Biobrennstoffe und Biomasse-Brennstoffe, welche die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen gemäß der Biomasseenergie-Nachhaltigkeitsverordnung, BGBl. II Nr. 86/2023, in der jeweils geltenden Fassung, nicht entsprechen, werden nicht berücksichtigt. Anlagen zur Produktion von Elektrizität, Wärme und Kälte oder Kraftstoffen auf Basis fester Biomasse-Brennstoffe mit einer Gesamtfeuerungswärmeleistung von 20 MW und mehr werden nur dann für die Berechnung gemäß Abs. 1 Z 1, 2 und 3 herangezogen, wenn diese die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen gemäß der Biomasseenergie-Nachhaltigkeitsverordnung, BGBl. II Nr. 86/2023, in der jeweils geltenden Fassung, der Nachhaltige landwirtschaftliche Ausgangsstoffe-Verordnung, BGBl. II Nr. 124/2018, in der jeweils geltenden Fassung, und der Nachhaltige forstwirtschaftliche Biomasse-Verordnung, BGBl. II Nr. 85/2023, in der jeweils geltenden Fassung, erfüllen. Anlagen zur Produktion von Elektrizität, Wärme und Kälte oder Kraftstoffen auf Basis von Biogas mit einer Gesamtfeuerungswärmeleistung von 2 MW und mehr werden nur dann für die Berechnung gemäß Abs. 1 Z 1, 2 und 3 herangezogen, wenn diese die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen gemäß der Biomasseenergie-Nachhaltigkeitsverordnung, BGBl. II Nr. 86/2023, in der jeweils geltenden Fassung, erfüllen.
 (5) Bei der Berechnung des Bruttoendenergieverbrauchs gemäß Abs. 1 Z 1, 2 und 3 darf der Anteil von aus Nahrungs- und Futtermittelpflanzen gewonnenen Biokraftstoffen, flüssigen Biobrennstoffen sowie im Verkehrssektor verbrauchten Biomasse-Brennstoffen höchstens einen Prozentpunkt höher sein als ihr Anteil am Endenergieverbrauch von Energie im Bereich des Straßen- und Schienenverkehrs im Jahr 2020, wobei der Anteil am Endenergieverbrauch im Bereich des Straßen- und Schienenverkehrs mit höchstens 7 % berücksichtigt werden darf.
 (6) Aus Nahrungs- und Futtermittelpflanzen gewonnene Biokraftstoffe, flüssige Biobrennstoffe oder Biomasse-Brennstoffe mit einem hohen Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, dürfen bei der Berechnung gemäß Abs. 1 Z 1, 2 und 3 nicht berücksichtigt werden. Zur Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, ist Art. 3 der Delegierten Verordnung (EU) 2019/807 zur Ergänzung der Richtlinie (EU) 2018/2001 im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 133 vom 21.05.2019 S. 1, anzuwenden.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259340)
 
 ## § 6 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Bruttoendenergieverbrauch von Elektrizität aus erneuerbaren Quellen**
 § 6. (1) Für die Zwecke des § 5 Abs. 1 Z 1 wird der Bruttoendenergieverbrauch von Elektrizität aus erneuerbaren Quellen als die aus erneuerbaren Quellen erzeugte Elektrizität berechnet, einschließlich der für die Eigenversorgung im Bereich erneuerbarer Elektrizität und durch Erneuerbare-Energie-Gemeinschaften gemäß § 16c des Elektrizitätswirtschafts- und -organsisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023, erzeugte Elektrizität, jedoch unter Ausschluss der Elektrizitätserzeugung in Pumpspeicherkraftwerken durch zuvor hochgepumptes Wasser.
 (2) Bei Hybridanlagen, die sowohl Brennstoffe aus erneuerbaren als auch aus nicht erneuerbaren Quellen nutzen, wird nur der aus erneuerbaren Quellen erzeugte Elektrizitätsanteil berücksichtigt. Hiefür wird der Anteil der einzelnen Quellen auf der Grundlage ihres Energiegehalts berechnet. Mit Wasserkraft und Windkraft erzeugte Elektrizität wird gemäß den Normalisierungsregeln in Anhang II der Richtlinie (EU) 2018/2001 berücksichtigt.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259341)
 
 ## § 7 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Bruttoendenergieverbrauch aus erneuerbaren Quellen im Wärme- und Kältesektor**
 § 7. (1) Für die Zwecke des § 5 Abs. 1 Z 2 wird der Bruttoendenergieverbrauch aus erneuerbaren Quellen im Wärme- und Kältesektor als die Menge an Fernwärme und Fernkälte berechnet, die aus erneuerbaren Quellen produziert wird, zuzüglich des Verbrauchs anderer Energie aus erneuerbaren Quellen in der Industrie, in Haushalten, im Dienstleistungssektor und in der Land-, Forst- und Fischereiwirtschaft zu Heizungs-, Kühlungs- und Prozesszwecken. Bei Hybridanlagen, die Brennstoffe sowohl aus erneuerbaren als auch aus nicht erneuerbaren Quellen nutzen, wird nur der aus erneuerbaren Quellen erzeugte Wärme- und Kälteanteil berücksichtigt. Hiefür wird der Anteil der einzelnen Quellen auf der Grundlage ihres Energiegehalts berechnet.
 (2) Umgebungsenergie und geothermische Energie, die mit Wärmepumpen und Fernkältesystemen für die Wärme- und Kälteversorgung verwendet wird, wird für die Zwecke des § 5 Abs. 1 Z 2 berücksichtigt, sofern der Endenergieoutput den für den Betrieb der Wärmepumpen erforderlichen Primärenergieinput deutlich überschreitet. Die Menge der mit Wärmepumpen für die Wärmeversorgung genutzten Energie, die im Sinne dieser Verordnung als Energie aus erneuerbaren Quellen betrachtet werden kann, berechnet sich nach der im Anhang VII Teil A vorgesehenen Methode der Richtlinie (EU) 2018/2001, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/759, und trägt dem Energieverbrauch in allen Endverbrauchssektoren Rechnung. Die Menge an Kälte, die im Sinne dieser Verordnung als Energie aus erneuerbaren Quellen betrachtet werden kann, berechnet sich nach der im Anhang VII Teil B vorgesehenen Methode der Richtlinie (EU) 2018/2001, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/759.
 (3) Thermische Energie, die durch passive Energiesysteme erzeugt wird, bei denen ein niedrigerer Energieverbrauch auf passive Weise durch die Baukonstruktion oder durch aus Energie aus nicht erneuerbaren Quellen erzeugte Wärme erreicht wird, wird für die Zwecke des § 5 Abs. 1 Z 2 nicht berücksichtigt.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259342)
 
 ## § 8 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Endenergieverbrauch von Energie aus erneuerbaren Quellen im Verkehrssektor**
@@ -67,22 +67,22 @@ Version since 2023-12-29
 - 8. Für die Zwecke der Berechnung gemäß Z 1 werden die für den Luft- und Seeverkehr bereitgestellten Kraftstoffe mit den 1,2-fachen ihres Energiegehalts veranschlagt, es sei denn, die Kraftstoffe wurden aus Nahrungs- und Futtermittelpflanzen gewonnen.
 - 9. Die Treibhausgaseinsparungen durch die Nutzung flüssiger oder gasförmiger erneuerbarer Kraftstoffe für den Verkehr nicht biogenen Ursprungs müssen mindestens 70 % betragen, um in der Berechnung des § 5 Abs. 1 Z 3 berücksichtigt werden zu können.
 - 10. Für die Zwecke der Berechnung gemäß Z 1 wird der Anteil von Biokraftstoffen und Biogas für den Verkehr, die aus den im Anhang XIII der Kraftstoffverordnung 2012, BGBl. II Nr. 398/2012, in der jeweils geltenden Fassung, angeführten Rohstoffen hergestellt werden, mit dem Doppelten ihres Energiegehalts veranschlagt.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259343)
 
 ## § 9 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Kontinuität, Periodizität, Referenzzeitraum**
 § 9. Die Berechnung des Anteils von Energie aus erneuerbaren Quellen gemäß dieser Verordnung ist einmal jährlich bis zum 15. Dezember des jeweiligen Kalenderjahres über das vorangegangene Kalenderjahr, einschließlich des Berichtsjahrs 2022 zu erstellen.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259344)
 
 ## § 10 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Kostenersatz**
 § 10. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat der Bundesanstalt einen jährlichen Kostenersatz, erstmals im Jahr 2023, in Höhe von 3 692 Euro für die Berechnung dieser Verordnung zu leisten. Dieser Betrag unterliegt im Jahr 2024 einer Valorisierung von 5 % und ab dem Jahr 2025 einer Valorisierung von 3 %. Im Jahr 2027 sind die Kosten für die Durchführung der Berechnung des Anteils von Energie aus erneuerbaren Quellen am Bruttoendenergieverbrauch nach dieser Verordnung einer Evaluierung zu unterziehen.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259345)
 
 ## § 11 Berechnung des Anteils von Energie aus erneuerbaren Quellen 2023
 **Inkrafttreten**
 § 11. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-12-29
+Version since 2023-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259346)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

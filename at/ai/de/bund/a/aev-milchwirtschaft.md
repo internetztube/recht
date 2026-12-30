@@ -42,15 +42,15 @@ sodass ein spezifischer Abwasseranfall von nicht größer als 3 m3 bei Produkten
   - d) durchschnittliche Konzentrations- und Frachtwerte von an der Messstelle jeweils relevanten Schadstoffen/Parametern und deren Schwankungsbreite wie zB Chemischer Sauerstoffbedarf (CSB) oder Gesamter organisch gebundener Kohlenstoff (TOC), Stickstoff-Komponenten, Phosphor, Chlorid;
   - e) Informationen über die zur Erfassung der vorgenannten Informationen implementierte Überwachungsstrategie.
 Es können andere Techniken eingesetzt werden, die ein mindestens gleichwertiges Umweltschutzniveau gewährleisten.
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251970)
 
 ## § 2 AEV Milchwirtschaft
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst: Chlor-Gesamtchlor, Ammonium und Adsorbierbare organisch gebundene Halogene (AOX).
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251971)
 
 ## § 3 AEV Milchwirtschaft
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2000-01-12
+Version since 2000-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143127)
 
 ## § 4 AEV Milchwirtschaft
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -69,7 +69,7 @@ Version since 2000-01-12
 - 3. tägliche Messung entweder des Parameters Chemischer Sauerstoffbedarf (CSB) oder Gesamter organisch gebundener Kohlenstoff (TOC).
 Wenn der Nachweis erbracht wird, dass die Emissionswerte eine ausreichende Stabilität aufweisen, kann die Mindestmesshäufigkeit gem. Z 2 und 3 im Einzelfall auf mindestens 3 Mal pro Woche reduziert werden. Eine ausreichende Stabilität ist gegeben, wenn mindestens 80 % der Messwerte eines Jahres (Mindestanzahl 52 Messungen) die Hälfte des jeweils im Bescheid auferlegten Grenzwertes unterschreiten und die Schwankung um den Mittelwert aller Messungen im Jahr maximal 10 % der in der Verordnung festgelegten Emissionsbegrenzung beträgt.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251972)
 
 ## § 5 AEV Milchwirtschaft
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1, die nach dem 13. April 1991 erstmals wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A zu entsprechen.
@@ -81,13 +81,13 @@ Version since 2023-04-04 (BGBl. II Nr. 87/2023)
 - 2. Für Einleitungen aller anderen Anlagen gilt:
   - a) Wenn für die Einleitung noch nie eine erstmalige generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, hat die Einleitung innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen;
   - b) Wenn für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c WRG 1959 ausgelöst wurde, besteht keine Anpassungspflicht.
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251973)
 
 ## § 6 AEV Milchwirtschaft
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17.12.2010 S. 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19.06.2012 S. 25,
 - 2. Durchführungsbeschluss (EU) 2019/2031 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der IE-Richtlinie für die Nahrungsmittel-, Getränke- und Milchindustrie.
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251975)
 
 ## Anl. 1 AEV Milchwirtschaft
 **Anlage A**
@@ -123,7 +123,7 @@ Version since 2023-04-04 (BGBl. II Nr. 87/2023)
 - k) Für IE-Richtlinien Anlagen gilt zusätzlich zur Fußnote j) und nach Maßgabe der Fußnote g) eine Emissionsbegrenzung von 20 mg/L.
 - l) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter TOC oder mit dem Parameter CSB durchgeführt werden; der gleichzeitige Einsatz von TOC und CSB in der Überwachung ist nicht erforderlich.
 - m) Die Überwachung der Abwasserbeschaffenheit kann entweder mit dem Parameter Direkt abscheidbare lipophile Leichtstoffe oder mit dem Parameter Schwerflüchtige lipophile Stoffe durchgeführt werden; der gleichzeitige Einsatz von Direkt abscheidbare lipophile Leichtstoffe und Schwerflüchtige lipophile Stoffe in der Überwachung ist nicht erforderlich. Bei der Vorschreibung des Parameters Schwerflüchtige lipophile Stoffe gilt eine Emissionsbegrenzung von 20 mg/L für die Einleitung in ein Fließgewässer oder 200 mg/L für die Einleitung in eine öffentliche Kanalisation.
-Version since 2023-04-04 (BGBl. II Nr. 87/2023)
+Version since 2023-04-04 (BGBl. II Nr. 87/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251974)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

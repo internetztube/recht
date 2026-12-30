@@ -13,7 +13,7 @@ Federal act, first published BGBl. Nr. 742/1996. [in force today (official)](htt
 - 2. § 1 Abs. 2, § 3, § 4 und § 27 Abs. 2 und 3 gelten sowohl für die Österreichische Postsparkasse Aktiengesellschaft als auch für die Österreichische Postsparkasse,
 - 3. die übrigen Bestimmungen des Postsparkassengesetzes 1969 gelten für die Österreichische Postsparkasse.
 (6) Die Österreichische Postsparkasse Aktiengesellschaft bedarf keiner Konzession nach § 4 Bankwesengesetz, soweit die Österreichische Postsparkasse bisher auf Grund bundesgesetzlicher Vorschriften zur Durchführung von Bankgeschäften berechtigt war.
-Version since 1996-12-21
+Version since 1996-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12055525)
 
 ## Art. 1 § 2 Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft
 **Personalrechtliche Bestimmungen**
@@ -21,7 +21,7 @@ Version since 1996-12-21
 (2) Die nach den Bestimmungen des Bundes-Personalvertretungsgesetzes beim Österreichischen Postsparkassenamt gewählten Mitglieder des Dienststellenausschusses werden mit Inkrafttreten dieses Bundesgesetzes Mitglieder des Betriebsrates im Sinne des Arbeitsverfassungsgesetzes im Betrieb der Österreichischen Postsparkasse. Die Tätigkeitsdauer dieses Betriebsrates endet mit 30. November 1999.
 (3) Auf Dienstverhältnisse zur Österreichischen Postsparkasse, die nach dem 1. Jänner 1997 eingegangen werden, ist das Vertragsbedienstetengesetz 1948 nicht anzuwenden.
 (4) Von der Österreichischen Postsparkasse ist an den Bund als Ersatz des Pensionsaufwandes für die ehemals dem Personalstand des Österreichischen Postsparkassenamtes angehörenden Bundesbeamten, ihre Hinterbliebenen und Angehörigen ein Betrag in Höhe der in ihrer Bilanz zum 31. Dezember 1996 ausgewiesenen Rückstellungen für Pensionen innerhalb von zwei Wochen nach Genehmigung des Jahresabschlusses durch den Verwaltungsrat zu entrichten. Auf diesen Betrag sind innerhalb von drei Monaten nach dem Tage des Inkrafttretens von Art. I dieses Bundesgesetzes Vorauszahlungen in Höhe von 3,5 Milliarden Schilling zu entrichten.
-Version since 1996-12-21
+Version since 1996-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12055526)
 
 ## Art. 1 § 3 Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft
 **Abwicklung der Österreichischen Postsparkasse**
@@ -29,7 +29,7 @@ Version since 1996-12-21
 (2) Die Aktien der Österreichische Postsparkasse Aktiengesellschaft sind von der Österreichischen Postsparkasse nach Durchführung der Einbringung unentgeltlich auf Rechnung des Bundes in das Eigentum der Post und Telekom-Beteiligungsverwaltungsgesellschaft zum Zwecke der Neustrukturierung der Kooperation im Postwesen zu übertragen. Mit dieser Übertragung der Aktien ist die Abwicklung der Österreichischen Postsparkasse beendet und vom Vorstand der Schluß der Abwicklung zum Firmenbuch anzumelden.
 (3) Die Post und Telekombeteiligungsverwaltungsgesellschaft ist zur Veräußerung der Aktien der Österreichische Postparkasse Aktiengesellschaft ermächtigt.
 (4) Zwischen der Post und Telekom-Beteiligungsverwaltungsgesellschaft und der Österreichische Postsparkasse Aktiengesellschaft besteht weder ein Konzernverhältnis im Sinne des § 15 des Aktiengesetzes noch ist die Österreichische Postsparkasse Aktiengesellschaft ein abhängiges Unternehmen der Post und Telekom-Beteiligungsverwaltungsgesellschaft.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007599)
 
 ## Art. 1 § 4 Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft
 **Abgabenrechtliche und Schlußbestimmungen**
@@ -40,7 +40,7 @@ Version since 2000-05-17 (BGBl. I Nr. 25/2000)
 - 2. hinsichtlich des § 4 Abs. 1, soweit es sich um Gerichtsgebühren handelt, der Bundesminister für Justiz;
 - 3. hinsichtlich des § 2 Abs. 1 und 2 der Bundesminister für Arbeit und Soziales;
 - 4. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
-Version since 1996-12-21
+Version since 1996-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12055528)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

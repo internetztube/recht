@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Bundesminister für Verkehr der Bundesrepublik Deu
 Das Bundesministerium für öffentliche Wirtschaft und Verkehr hat am 21. März 1996 diesem Widerruf zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 357/1995
-Version since 1996-05-22
+Version since 1996-05-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156897)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

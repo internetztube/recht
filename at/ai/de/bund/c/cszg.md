@@ -7,12 +7,12 @@ Federal act, first published BGBl. I Nr. 78/2024. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Anwendungsbereich und Durchführung von Rechtsakten der EU**
 § 1. Dieses Bundesgesetz regelt Aspekte der Durchführung der Verordnung (EU) 2019/881 über die ENISA (Agentur der Europäischen Union für Cybersicherheit) und über die Zertifizierung der Cyber- und digitale Sicherheit von Informations- und Kommunikationstechnik und zur Aufhebung der Verordnung (EU) Nr. 526/2013 (Rechtsakt zur Cybersicherheit), ABl. Nr. L 151 vom 17.04.2019 S. 15.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263053)
 
 ## § 2 CSZG
 **Begriffsbestimmungen**
 § 2. Für die in diesem Bundesgesetz verwendeten Begriffe gelten die Begriffsbestimmungen in Art. 2 der Verordnung (EU) 2019/881, wie insbesondere zu den Begriffen europäisches Cybersicherheitszertifikat, europäisches Schema für die Cybersicherheitszertifizierung, IKTProdukt, IKTDienst, IKTProzess, Vertrauenswürdigkeitsstufe und Selbstbewertung der Konformität.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263054)
 
 ## § 3 CSZG
 **2. Abschnitt**
@@ -22,7 +22,7 @@ Version since 2024-07-06
 (2) Für die Ausübung von Tätigkeiten der nationalen Behörde für die Cybersicherheitszertifizierung im Zusammenhang mit der Ausstellung von Zertifikaten nach Art. 56 Abs. 5 Buchstabe a und Abs. 6 der Verordnung (EU) 2019/881 hat der Bundeskanzler sicherzustellen, dass diese Tätigkeiten von den Aufsichtstätigkeiten nach Art. 58 der Verordnung (EU) 2019/881 streng getrennt sind und die Tätigkeiten unabhängig voneinander durchgeführt werden.
 (3) Der Bundeskanzler hat eine gemäß Art. 56 Abs. 8 der Verordnung (EU) 2019/881 erfolgte Mitteilung über eine festgestellte Sicherheitslücke oder Unregelmäßigkeit hinsichtlich der Sicherheit von zertifizierten IKTProdukten, -Diensten oder -Prozessen unverzüglich im Rahmen des gemäß § 7 Abs. 1 des Netz- und Informationssystemsicherheitsgesetzes (NISG), BGBl. I Nr. 111/2018, eingerichteten Inneren Kreises der Operativen Koordinierungsstruktur (IKDOK) zum Zwecke der Erörterung und Aktualisierung des Lagebildes zu melden.
 (4) Die Zuständigkeiten anderer Marktüberwachungsbehörden bleiben von diesem Bundesgesetz unberührt.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263055)
 
 ## § 4 CSZG
 **3. Abschnitt**
@@ -37,7 +37,7 @@ Version since 2024-07-06
   - d) IKTProdukte, Dienste und Prozesse zu besichtigen und in Betrieb nehmen zu lassen sowie, unbeschadet von Z 2, vor Ort zu prüfen oder prüfen zu lassen. Der Bundeskanzler kann erforderlichenfalls sachkundige Personen und Einrichtungen beiziehen.
 - 2. im Zuge der Ausübung der Befugnis nach Art. 58 Abs. 8 Buchstabe d der Verordnung (EU) 2019/881 ist die Nachschau, außer bei Gefahr im Verzug, während der üblichen Geschäfts- oder Betriebsstunden und unter Beiziehung eines informierten Betriebsangehörigen vorzunehmen. Bei der Nachschau ist darauf Bedacht zu nehmen, dass jede nicht unbedingt erforderliche Störung oder Behinderung des Betriebes vermieden wird. Der Bundeskanzler kann erforderlichenfalls sachkundige Personen und Einrichtungen beiziehen.
 - 3. nach Maßgabe von Art. 58 Abs. 8 Buchstabe e und f der Verordnung (EU) 2019/881 europäische Cybersicherheitszertifikate, die von den nationalen Behörden für die Cybersicherheitszertifizierung oder nach Art. 56 Abs. 6 der Verordnung (EU) 2019/881 von den Konformitätsbewertungsstellen ausgestellt wurden, zu widerrufen sowie EUKonformitätserklärungen im Sinne der Verordnung (EU) 2019/881 für ungültig zu erklären, sofern diese Zertifikate oder EUKonformitätserklärungen den Anforderungen der Verordnung (EU) 2019/881 oder eines europäischen Schemas für die Cybersicherheitszertifizierung nicht genügen und einer Anordnung nach Z 1 lit. b nicht nachgekommen wurde.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263056)
 
 ## § 5 CSZG
 **Datenverarbeitung**
@@ -48,14 +48,14 @@ Version since 2024-07-06
 - 3. Daten von Personen sowie technische Daten, die mit einer gemäß § 3 Abs. 3 erfolgten Mitteilung über eine festgestellte Sicherheitslücke oder Unregelmäßigkeit in Zusammenhang stehen.
 (3) Jede Abfrage, Übermittlung und Änderung personenbezogener Daten ist zu protokollieren. Die Protokollaufzeichnungen sind drei Jahre aufzubewahren und danach zu löschen.
 (4) Personenbezogene Daten sind unverzüglich zu löschen, sofern sie zur Wahrnehmung der festgelegten Befugnisse und Aufgaben nicht mehr erforderlich sind, spätestens aber sieben Jahre nach rechtskräftiger Entscheidung eines Verfahrens.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263057)
 
 ## § 6 CSZG
 **4. Abschnitt**
 **Cybersicherheitszertifizierung für die Vertrauenswürdigkeitsstufe „hoch“**
 **Allgemeine Ermächtigung zur Ausstellung von europäischen Cybersicherheitszertifikaten**
 § 6. Der Bundeskanzler kann nach Maßgabe von Art. 56 Abs. 6 Buchstabe b der Verordnung (EU) 2019/881 die Aufgabe der Ausstellung von europäischen Cybersicherheitszertifikaten, für die im Rahmen eines europäischen Schemas für die Cybersicherheitszertifizierung die Vertrauenswürdigkeitsstufe „hoch“ erforderlich ist, allgemein einer Konformitätsbewertungsstelle übertragen.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263058)
 
 ## § 7 CSZG
 **5. Abschnitt**
@@ -81,30 +81,30 @@ innehaben.
 (5) Juristische Personen oder eingetragene Personengesellschaften können wegen Verwaltungsübertretungen gemäß Abs. 1 auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 4 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person oder der eingetragenen Personengesellschaft tätige Person ermöglicht hat, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt.
 (6) Von der Bestrafung eines Verantwortlichen gemäß § 9 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52/1991, kann abgesehen werden, wenn für denselben Verstoß bereits eine Verwaltungsstrafe gegen die juristische Person verhängt wird.
 (7) Gegen Behörden und sonstige Stellen der öffentlichen Verwaltung, unabhängig davon, ob sie hoheitlich oder im Rahmen der Privatwirtschaftsverwaltung eingerichtet oder tätig sind, können keine Geldstrafen verhängt werden.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263059)
 
 ## § 8 CSZG
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Personenbezogene Bezeichnungen**
 § 8. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263060)
 
 ## § 9 CSZG
 **Verweisungen**
 § 9. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263061)
 
 ## § 10 CSZG
 **Vollziehung**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 (2) Die Mitarbeiter des Vereins „Zentrum für sichere Informationstechnologie – Austria (ASIT)“ stehen dem Bundeskanzler als Amtssachverständige zur Verfügung.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263062)
 
 ## § 11 CSZG
 **Inkrafttreten**
 § 11. Dieses Bundesgesetz tritt mit xx. xxx 2024 in Kraft.
-Version since 2024-07-06
+Version since 2024-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263063)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

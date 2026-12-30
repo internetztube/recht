@@ -4,6 +4,8 @@ short: "Freiheit der Bank für Internationalen Zahlungsausgleich in Basel von Zw
 type: "bundesgesetze"
 first_published: "BGBl. II Nr. 129/1934"
 source_id: "10000179"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000179"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

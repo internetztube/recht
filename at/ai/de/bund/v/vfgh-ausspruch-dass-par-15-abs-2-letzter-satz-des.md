@@ -4,7 +4,7 @@ Notice, first published BGBl. I Nr. 164/2002. [in force today (official)](https:
 
 ## Art. 1 VfGH-Ausspruch, dass § 15 Abs. 2 letzter Satz des Gelegenheitsverkehrs-Gesetzes 1996 verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 1. Oktober 2002, G 143/02-7, G 232/02-7, dem Bundeskanzler zugestellt am 14. November 2002, ausgesprochen, dass die Bestimmung des § 15 Abs. 2 letzter Satz des Gelegenheitsverkehrsgesetzes 1996 in der Fassung BGBl. I Nr. 135/1999 verfassungswidrig war.
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037110)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

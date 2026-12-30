@@ -28,7 +28,7 @@ __________________
 4) Für Geschwindigkeiten V über 120 km/h ist der Tabellenwert um den halben Zuschlag Z aus 3) zu erhöhen, siehe Anlage 2.
 5) VKM ...... Verbrennungskraftmotor
 6) Bis 31. Dezember 1996 gelten um 10 dB (A) höhere Grenzwerte; bis 31. Dezember 2001 gelten um 5 dB (A) höhere Grenzwerte.
-Version since 1993-06-26
+Version since 1993-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154050)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

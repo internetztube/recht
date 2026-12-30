@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge im § 131a Abs. 1 erster Satz des GS
 type: "kundmachungen"
 first_published: "BGBl. Nr. 572/1995"
 source_id: "10001397"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001397"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

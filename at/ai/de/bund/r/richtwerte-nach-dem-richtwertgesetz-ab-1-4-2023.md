@@ -103,7 +103,7 @@ Die der Ermittlung des Richtwerts zu Grunde gelegten Kostenanteile betragen, aus
   - c) abzuziehende Baukostenanteile 38,56 vH des Richtwerts;
   - d) abzuziehende Kosten für die Errichtung von Aufzugsanlagen und gemeinsamen Wärmeversorgungsanlagen 11,49 vH des Richtwerts.
 Die Änderung der Richtwerte wird am 1. April 2023 mietrechtlich wirksam.
-Version since 2023-03-31
+Version since 2023-03-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251861)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

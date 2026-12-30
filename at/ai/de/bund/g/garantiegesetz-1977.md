@@ -19,21 +19,21 @@ dienen,
 - 2. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien.
 - 3. Grundsätze der Festlegung von Garantieentgelten.
 (4) Die Garantie der Gesellschaft ist auf Grund der vom Bund übernommenen Verpflichtung der Haftung öffentlich-rechtlicher Körperschaften gleichzuhalten.
-Version since 2024-08-01 (BGBl. I Nr. 86/2024)
+Version since 2024-08-01 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263793)
 
 ## § 1b Garantiegesetz 1977
 § 1b. Zur Förderung der Finanzierung von Investitionen von besonderem gesamtwirtschaftlichen Interesse ist die Gesellschaft unter Beachtung der verfahrensmäßigen und inhaltlichen Vorschriften des europäischen Beihilfenkontrollrechtes ermächtigt, nach Maßgabe der ihr vom Bund zur Verfügung gestellten Mittel Annuitäten-, Zinsen- und Kreditkostenzuschüsse oder sonstige Zuschüsse an Unternehmungen mit Sitz oder Betriebsstätte im Inland zu gewähren, wenn
 - 1. auf Grund der von der Gesellschaft zu beurteilenden Vorschauen nach angemessener Anlaufzeit eine nachhaltige Verbesserung der Ertragslage der Unternehmung erwartet werden kann und
 - 2. sich die Finanzierung auf inländische industrielle Produktions- oder Forschungsunternehmungen erstreckt.
-Version since 2007-06-01 (BGBl. I Nr. 36/2007)
+Version since 2007-06-01 (BGBl. I Nr. 36/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088318)
 
 ## § 3 Garantiegesetz 1977
 § 3. Die Gesellschaft hat für ihre Garantieübernahme ein Entgelt festzusetzen.
-Version since 2004-07-01 (BGBl. I Nr. 68/2004)
+Version since 2004-07-01 (BGBl. I Nr. 68/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053110)
 
 ## § 4 Garantiegesetz 1977
 § 4. Der Bundesminister für Finanzen darf Verpflichtungen gemäß § 1 Abs. 1, § 11 Abs. 1 und § 14 Abs. 1 insgesamt nur bis zu einem jeweils ausstehenden Gesamtbetrag von 2 Milliarden Euro an Kapital zuzüglich Zinsen und Kosten übernehmen.
-Version since 2023-12-23 (BGBl. I Nr. 152/2023)
+Version since 2023-12-23 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257427)
 
 ## § 5 Garantiegesetz 1977
 § 5. (1) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
@@ -41,7 +41,7 @@ Version since 2023-12-23 (BGBl. I Nr. 152/2023)
 (3) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Angaben der Gesellschaft auf Plausibilität zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Gesellschaft binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Gesellschaft die Garantie nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
 (4) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 2 und 3 erforderlich ist. Weiters sind der Beauftragte und sein Stellvertreter von der Gesellschaft zu den Sitzungen des Aufsichtsrates sowie zu den Ausschüssen des Aufsichtsrates rechtzeitig einzuladen. Auf seinen Antrag ist dem Beauftragten (Stellvertreter) jederzeit das Wort zu erteilen. Alle Niederschriften über die Sitzungen sind dem Beauftragten und dessen Stellvertreter zu übersenden.
 (5) Abs. 3 und 4 finden hinsichtlich § 1b sinngemäß Anwendung.
-Version since 2002-10-01 (BGBl. I Nr. 130/2002)
+Version since 2002-10-01 (BGBl. I Nr. 130/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034492)
 
 ## § 6 Garantiegesetz 1977
 § 6. (1) Der Bundesminister für Finanzen ist ermächtigt, der Gesellschaft die Ausgaben für Zinsen, Kosten und Tilgungen von Anleihen, Darlehen und sonstigen Krediten zu refundieren, welche die Gesellschaft im Gesamtausmaß bis zu 360 000 000 Euro mit Haftung des Bundes gemäß Abs. 2 aufnimmt.
@@ -52,24 +52,24 @@ Version since 2002-10-01 (BGBl. I Nr. 130/2002)
 - c) die Laufzeit der Kreditoperation dreißig Jahre nicht übersteigt;
 - d) die prozentuelle Gesamtbelastung bei Kreditoperationen in inländischer Währung unter Berücksichtigung eventueller Währungstauschverträge unter Zugrundelegung der im § 79 Abs. 2 Bundeshaushaltsgesetz 2013 (BHG 2013), BGBl. I Nr. 139/2009 in der jeweils geltenden Fassung, umschriebenen finanzmathematischen Formel das im § 79 Abs. 1 Z 2 BHG 2013 in der jeweils geltenden Fassung bestimmte Höchstausmaß einen Bankarbeitstag vor Festlegung der Konditionen nicht überschreitet.
 (Anm. Abs. 4 aufgehoben durch BGBl. I Nr. 79/1998)
-Version since 2021-12-31 (BGBl. I Nr. 228/2021)
+Version since 2021-12-31 (BGBl. I Nr. 228/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241323)
 
 ## § 7 Garantiegesetz 1977
 § 7. Das Entgelt für die Übernahme von Verpflichtungen des Bundes gemäß §§ 1 und 11 sowie der Haftung des Bundes gemäß § 6 ist unter Anwendung der EUbeihilfenrechtlichen Vorschriften zu bemessen.
-Version since 2011-01-01 (BGBl. I Nr. 111/2010)
+Version since 2011-01-01 (BGBl. I Nr. 111/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124176)
 
 ## § 8 Garantiegesetz 1977
 § 8. Der Bundesminister für Finanzen wird ermächtigt, der Gesellschaft für die im § 1b Abs. 1 genannten Zwecke Zuschüsse zu gewähren. Die Höhe der entsprechenden Mittel wird durch Gesetz festgelegt.
-Version since 1996-08-01 (BGBl. Nr. 424/1996)
+Version since 1996-08-01 (BGBl. Nr. 424/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12055250)
 
 ## § 9 Garantiegesetz 1977
 § 9. Dieses Bundesgesetz tritt mit 1. Juli 1977 in Kraft.
-Version since 1998-07-01 (BGBl. I Nr. 89/1998)
+Version since 1998-07-01 (BGBl. I Nr. 89/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12057106)
 
 ## § 10 Garantiegesetz 1977
 **Abschnitt II – Ost-West-Fonds**
 § 10. Unter der Bezeichnung „Ost-West-Fonds“ wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
-Version since 2002-10-01 (BGBl. I Nr. 130/2002)
+Version since 2002-10-01 (BGBl. I Nr. 130/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034496)
 
 ## § 11 Garantiegesetz 1977
 § 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
@@ -82,12 +82,12 @@ Version since 2002-10-01 (BGBl. I Nr. 130/2002)
 - 2. Festlegung des Kreises der begünstigten Unternehmen mit Sitz im Inland;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien;
 - 4. Grundsätze der Festlegung von Garantieentgelten.
-Version since 2023-12-23 (BGBl. I Nr. 152/2023)
+Version since 2023-12-23 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257428)
 
 ## § 13 Garantiegesetz 1977
 **Abschnitt III – Kapitalgarantien**
 § 13. Für fondsgebundene und kapitalmarktbezogene Garantien (Kapitalgarantien) der Gesellschaft, welche keine Beihilfeelemente im Sinne des Europäischen Beihilfekontrollrechts enthalten, wird zum Zwecke der Verbesserung der Aufbringung von Eigenkapital und Fremdkapital über die Kapitalmärkte ein weiterer Garantierahmen (§ 14) geschaffen. Für die Übernahme der Verpflichtungen durch den Bund hat die Gesellschaft ein angemessenes Entgelt zu leisten.
-Version since 1998-07-01 (BGBl. I Nr. 89/1998)
+Version since 1998-07-01 (BGBl. I Nr. 89/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12057107)
 
 ## § 14 Garantiegesetz 1977
 § 14. (1) Der Bundesminister für Finanzen ist zur Verbesserung der Kapitalaufbringung für Finanzierungen gemäß Abs. 2 ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus kapitalmarktbezogenen und fondsgebundenen Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Kapitalgarantien genannt) Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
@@ -100,16 +100,16 @@ Version since 1998-07-01 (BGBl. I Nr. 89/1998)
 - 2. Kriterien für die finanzierenden Unternehmen oder Finanzanleger;
 - 3. Ausmaß und Ausgestaltung der von der Gesellschaft zu übernehmenden Garantien und gegebenenfalls zu vereinbarenden Gegenleistungen;
 - 4. Grundsätze der Festlegung von Garantie- und Bearbeitungsentgelten.
-Version since 2007-06-01 (BGBl. I Nr. 36/2007)
+Version since 2007-06-01 (BGBl. I Nr. 36/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088322)
 
 ## § 14a Garantiegesetz 1977
 § 14a. Der Bundesminister für Finanzen hat vor Erlassung der Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 die mit der Eigentümervertretung der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung betrauten Bundesminister gemäß § 1 Abs. 8 Austria Wirtschaftsservice-Gesetz, BGBl. I Nr. 130/2002 in der jeweils geltenden Fassung, anzuhören. Die Richtlinien gemäß § 1 Abs. 3, § 11 Abs. 4 und § 14 Abs. 3 sind auf der Homepage des Bundesministeriums für Finanzen kundzumachen. Die Gesellschaft hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
-Version since 2021-07-01 (BGBl. I Nr. 111/2021)
+Version since 2021-07-01 (BGBl. I Nr. 111/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235243)
 
 ## § 15 Garantiegesetz 1977
 **Abschnitt IV – Schlussbestimmungen**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, betraut.
-Version since 2007-06-30 (BGBl. I Nr. 36/2007)
+Version since 2007-06-30 (BGBl. I Nr. 36/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088324)
 
 ## § 16 Garantiegesetz 1977
 § 16. (1) § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft. Die Änderungen im Gesetzestitel und in § 1 Abs. 1, § 1 Abs. 2, § 1b Abs. 2, § 2, § 3, § 5, § 6 Abs. 1 und Abs. 3 lit. a und lit. b, § 7, § 7a, § 10, § 11 Abs. 1 und 2, § 12, § 14 Abs. 1 und 2 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
@@ -123,13 +123,13 @@ Version since 2007-06-30 (BGBl. I Nr. 36/2007)
 - 1. die Verordnung des Bundesministers für Finanzen zur Bestellung eines weiteren Beauftragten gemäß Garantiegesetz 1977 und KMUFörderungsgesetz (COVID19-BeauftragtenV), BGBl. II Nr. 153/2020;
 - 2. die Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Ergreifung von finanziellen Maßnahmen, die zur Erhaltung der Zahlungsfähigkeit und zur Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind, BGBl. II Nr. 154/2020;
 - 3. die Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des ABBAG-Gesetzes betreffend Richtlinien über die Ergreifung von finanziellen Maßnahmen, die zur Erhaltung der Zahlungsfähigkeit und zur Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV2 und den dadurch verursachten wirtschaftlichen Auswirkungen geboten sind (COVID19-SchadloshaltungsauszahlungsV), BGBl. II Nr. 400/2021.
-Version since 2024-07-19 (BGBl. I Nr. 86/2024)
+Version since 2024-07-19 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263794)
 
 ## Art. 3 Garantiegesetz 1977
 **Artikel III**
 (Anm.: Abs. 1 Inkrafttretensdatum der Novelle BGBl. Nr. 338/1981.)
 (2) Mit Ablauf des 31. Juli 1981 erlischt die dem Bundesminister für Finanzen im § 1 des Garantiegesetzes 1977 eingeräumte Ermächtigung zur Übernahme von Entschädigungsbürgschaften. Die bis 31. Juli 1981 übernommenen oder zugesagten Entschädigungsbürgschaften sind ab Inkrafttreten dieses Bundesgesetzes nach dessen Vorschriften zu behandeln und auf den Haftungsrahmen gemäß § 1 Abs. 2 anzurechnen.
-Version since 1981-08-01
+Version since 1981-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160529)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

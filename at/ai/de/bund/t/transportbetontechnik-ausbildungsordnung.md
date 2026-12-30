@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 195/2009. [in force today (official)](ht
 **Lehrberuf Transportbetontechnik**
 § 1. (1) Der Lehrberuf Transportbetontechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Transportbetontechniker, Transportbetontechnikerin) zu bezeichnen.
-Version since 2013-12-06 (BGBl. II Nr. 413/2013)
+Version since 2013-12-06 (BGBl. II Nr. 413/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158735)
 
 ## § 2 Transportbetontechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -18,7 +18,7 @@ Version since 2013-12-06 (BGBl. II Nr. 413/2013)
 - 5. Entnehmen von Proben und Durchführen von qualitätssichernden Untersuchungen,
 - 6. Einrichten, Überwachen und Bedienen von Wiederaufbereitungsanlagen von Restbeton und -mörtel auch unter Verwendung rechnergestützter Systeme,
 - 7. Erstellen und Nachbearbeiten von Versand- und Lieferbegleitpapieren.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106418)
 
 ## § 3 Transportbetontechnik-Ausbildungsordnung
 **Berufsbild**
@@ -75,12 +75,12 @@ Version since 2009-07-01
 | 49. | Kenntnis über die Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 50. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist – unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben – auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106419)
 
 ## § 4 Transportbetontechnik-Ausbildungsordnung
 § 4. (1) Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 31) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106420)
 
 ## § 5 Transportbetontechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -89,7 +89,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Werkstoffkunde, Technologie und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106421)
 
 ## § 6 Transportbetontechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -98,7 +98,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106422)
 
 ## § 7 Transportbetontechnik-Ausbildungsordnung
 **Werkstoffkunde**
@@ -111,7 +111,7 @@ Version since 2009-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich mindestens vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106423)
 
 ## § 8 Transportbetontechnik-Ausbildungsordnung
 **Technologie**
@@ -124,7 +124,7 @@ Version since 2009-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich mindestens vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106424)
 
 ## § 9 Transportbetontechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -136,7 +136,7 @@ Version since 2009-07-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106425)
 
 ## § 10 Transportbetontechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -149,7 +149,7 @@ Version since 2009-07-01
 Teil des Arbeitsauftrages sind jedenfalls Arbeitsplanung, Maßnahmen zur Sicherheit und zum Gesundheitsschutz bei der Arbeit, allfällig erforderliche Maßnahmen zum Umweltschutz und zur Qualitätskontrolle. Die einzelnen Schritte bei der Erledigung des Arbeitsauftrages sind zu dokumentieren.
 (3) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis eine Prüfarbeit zu stellen, die in der Regel in sechs Stunden durchgeführt werden kann.
 (4) Die Prüfarbeit ist nach sieben Stunden zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106426)
 
 ## § 11 Transportbetontechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -157,25 +157,25 @@ Version since 2009-07-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei können Prüfstücke, Materialproben, Demonstrationsobjekte, Apparate, Geräte, Werkzeuge oder Schautafeln herangezogen werden. Fragen über die fachgerechte Entsorgung sowie über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106427)
 
 ## § 12 Transportbetontechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106428)
 
 ## § 13 Transportbetontechnik-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 13. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Betonfertigungstechnik kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes im Lehrberuf Transportbetontechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Prüfarbeit im Umfang des § 10 Abs. 2. lit. b. Für die Zusatzprüfung gelten die §§ 10 und 12 sinngemäß.
 (2) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Maurer/Maurerin oder Schalungsbau kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes im Lehrberuf Transportbetontechnik abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit im Umfang des § 10 Abs. 2. lit. Z 2 und 3 sowie Fachgespräch. Für die Zusatzprüfung gelten die §§ 10, 11 und 12 sinngemäß.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106429)
 
 ## § 14 Transportbetontechnik-Ausbildungsordnung
 **Inkrafttreten**
 § 14. Diese Verordnung tritt mit 1. Juli 2009 in Kraft.
-Version since 2013-12-06 (BGBl. II Nr. 413/2013)
+Version since 2013-12-06 (BGBl. II Nr. 413/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158737)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

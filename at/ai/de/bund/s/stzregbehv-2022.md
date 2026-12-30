@@ -9,25 +9,25 @@ Ordinance, first published BGBl. II Nr. 240/2022. [in force today (official)](ht
 § 1. (1) Bei der Verwendung des E-ID im elektronischen Verkehr gemäß § 10 Abs. 1 E-GovG hat die Stammzahlenregisterbehörde das oder die bPK aus dem Bereich oder den Bereichen zu errechnen, das oder die sich aus der Registrierung gemäß § 10 Abs. 1 zweiter Satz E-GovG iVm § 2 der EGovernment-Bereichsabgrenzungsverordnung (EGov-BerAbgrV), BGBl. II Nr. 289/2004, ergibt oder ergeben, und in die Personenbindung, die gemäß § 4 Abs. 5 E-GovG zu erstellen ist, einzufügen.
 (2) Bei der Verwendung des E-ID im elektronischen Verkehr gemäß § 14 Abs. 1 E-GovG hat die Stammzahlenregisterbehörde das bPK unter Verwendung der als Bereichskennung zur Verfügung gestellten Stammzahl oder bPK des Verantwortlichen des privaten Bereichs zu errechnen und in die Personenbindung, die gemäß § 14 Abs. 3 E-GovG zu erstellen ist, einzufügen.
 (3) Bei der Verwendung des E-ID im elektronischen Verkehr gemäß § 14a Abs. 1 E-GovG hat die Stammzahlenregisterbehörde das bPK unter Verwendung des staatenspezifischen oder organisationsspezifischen Kennzeichens zu errechnen und in die Personenbindung, die gemäß § 14a Abs. 2 E-GovG zu erstellen ist, einzufügen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245057)
 
 ## § 2 StZRegBehV 2022
 **Verwendung der Personenbindung**
 § 2. Die Personenbindung gemäß § 4 Abs. 2 E-GovG darf nur mittels der von der Stammzahlenregisterbehörde bezeichneten technischen E-ID-Schnittstelle an Datenverarbeitungen weitergegeben werden. Die Beschreibung dieser Schnittstelle ist von der Stammzahlenregisterbehörde im Internet zu veröffentlichen und unentgeltlich zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245058)
 
 ## § 3 StZRegBehV 2022
 **Nachweis weiterer Merkmale**
 § 3. (1) Für das Einfügen weiterer Merkmale in die Personenbindung aus für die Stammzahlenregisterbehörde zugänglichen Registern von Verantwortlichen des öffentlichen oder privaten Bereichs gemäß den §§ 4 Abs. 5, 14 Abs. 3 und § 14a Abs. 2 E-GovG, hat die Stammzahlenregisterbehörde eine Schnittstelle zur Verfügung zu stellen.
 (2) Sofern personenbezogene Daten aus elektronischen Registern eines Verantwortlichen des öffentlichen oder privaten Bereichs gemäß § 18 Abs. 1 erster Satz E-GovG übermittelt werden, sind diese Übermittlungen aus dem E-ID-System zu protokollieren. Dabei sind nur die Kategorien der Merkmale zu protokollieren und nicht deren Inhalte.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245059)
 
 ## § 4 StZRegBehV 2022
 **Vereinfachter Nachweis von Merkmalen**
 § 4. (1) Die Speicherung von Merkmalen zum E-ID zum Zweck deren vereinfachten Nachweises gemäß § 4 Abs. 6 E-GovG ist nur auf Grund einer Anforderung des E-ID-Inhabers bei der Stammzahlenregisterbehörde unter Verwendung dessen E-ID zulässig. Diese Anforderung ist zu protokollieren.
 (2) Nach Maßgabe der technischen Möglichkeiten kann der E-ID-Inhaber die nach Abs. 1 gespeicherten Merkmale einem Dritten ohne Erstellung einer Personenbindung in einer der Verwendung des E-ID sicherheitstechnisch gleichwertigen Weise übermitteln.
 (3) Die Stammzahlenregisterbehörde kann für Zwecke des Abs. 1 und 2 eine technische Plattform und die notwendigen Schnittstellen zur Verfügung stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245060)
 
 ## § 5 StZRegBehV 2022
 **2. Abschnitt**
@@ -41,7 +41,7 @@ Version since 2022-06-24
 - 3. auf Grund von personenbezogenen Daten, die gemäß § 1 Z 4 ERegV 2022 im ERnP eingetragen wurden,
 errechnet, ist auf Anforderung des Verantwortlichen ein Zusatzmerkmal „Identität bestätigt“ anzuschließen. Fordert der Verantwortliche die errechneten bPK unter Angabe seines öffentlichen kryptographischen Schlüssels verschlüsselt an, hat die Stammzahlenregisterbehörde zusätzlich zur Errechnung die Verschlüsselung vorzunehmen und die verschlüsselten bPK dem Verantwortlichen zur Verfügung zu stellen.
 (4) Für eine Anforderung gemäß Abs. 1 hat die Stammzahlenregisterbehörde eine Schnittstelle und die notwendigen Informationen für deren Nutzung zur Verfügung zu stellen, oder eine andere zweckmäßigere Vorgehensweise, insbesondere für die Ausstattung einer gesamten Datenverarbeitung mit bPK, vorzusehen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245061)
 
 ## § 6 StZRegBehV 2022
 **bPK aus einem Bereich, in dem der Verantwortliche des öffentlichen Bereichs nicht zur Vollziehung berufen ist**
@@ -54,7 +54,7 @@ Sind die bekanntgegebenen Daten nicht ausreichend, um die betroffene Person eind
 (3) Jede Anforderung gemäß Abs. 1 ist von der Stammzahlenregisterbehörde zu protokollieren.
 (4) Die Stammzahlenregisterbehörde hat das errechnete bPK dem Verantwortlichen verschlüsselt gemäß § 13 Abs. 2 EGovG zur Verfügung zu stellen.
 (5) Eine Anforderung gemäß Abs. 1 kann auch gemeinsam mit einer Anforderung gemäß § 5 Abs. 1 oder 3 erfolgen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245062)
 
 ## § 7 StZRegBehV 2022
 **bPK für die Verwendung im privaten Bereich**
@@ -66,14 +66,14 @@ Das Ersuchen ist von der Stammzahlenregisterbehörde zu protokollieren.
 (3) Die Stammzahlenregisterbehörde hat die errechneten bPK dem Verantwortlichen zur Verfügung zu stellen.
 (4) Für ein Ersuchen gemäß Abs. 1 hat die Stammzahlenregisterbehörde eine Schnittstelle und die notwendigen Informationen für deren Nutzung zur Verfügung zu stellen, oder eine andere zweckmäßigere Vorgehensweise, insbesondere für die Ausstattung einer gesamten Datenverarbeitung mit bPK, vorzusehen.
 (5) Fordert ein Verantwortlicher des privaten Bereichs gemäß § 15 Abs. 1 letzter Satz E-GovG verschlüsselte bPK bei der Stammzahlenregisterbehörde an, sind die gemäß Abs. 1 bis 4 errechneten bPK nur verschlüsselt zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245063)
 
 ## § 8 StZRegBehV 2022
 **3. Abschnitt**
 **Registrierung eines E-ID**
 **Abfrage des ERnP**
 § 8. Für Zwecke der Registrierung eines E-ID gemäß § 4a E-GovG kann die Stammzahlenregisterbehörde den Registrierungsbehörden eine Liste von bestehenden Eintragungen aus dem ERnP, auf die die übermittelten Daten zutreffen, unter Angabe sämtlicher Eintragungsdaten gemäß § 2 Z 1 ERegV 2022 übermitteln. Dies ist ausschließlich für den Zweck der eindeutigen Zuordnung der betroffenen Person zu einem bestehenden Eintrag durchzuführen und nur zulässig, wenn die vom Verantwortlichen übermittelten Daten auf höchstens drei Personen zutreffen. Die Daten sind unverzüglich zu löschen, wenn diese für den genannten Zwecke nicht mehr erforderlich sind.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245064)
 
 ## § 9 StZRegBehV 2022
 **4. Abschnitt**
@@ -86,7 +86,7 @@ Version since 2022-06-24
 (5) In den Fällen des § 5 Abs. 2 und 3 E-GovG hat die Vertreterin oder der Vertreter der Stammzahlenregisterbehörde die Daten der oder des Vertretenen zu übermitteln, die gemäß § 16 Abs. 1 MeldeG notwendig sind, um eine eindeutige Zuordnung zu einem Eintrag im ZMR oder im ERnP zu erzielen. Die Stammzahlenregisterbehörde hat dazu eine Schnittstelle zur Verfügung zu stellen.
 (6) Wenn die Speicherung nach § 5 Abs. 1 dritter Satz E-GovG fehlgeschlagen ist, hat die Stammzahlenregisterbehörde alle im Zuge dieses Vorgangs angefallenen und bei ihr noch vorhandenen Daten unverzüglich zu löschen.
 (7) Die Stammzahlenregisterbehörde hat für Ersuchen gemäß Abs. 1 und 3 geeignete Schnittstellen zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245065)
 Decisions (1 of 1):
 - [VwGH Ro 2022/03/0041](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/09/JWT_2022030041_20220920J00.md) 2022-09-20: 3 Rechtlich führte die Behörde aus, die Eintragung gesetzlicher Vollmachten sei in § 9 Abs. 2 StZRegBehV grundsätzlich vorgesehen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StZRegBehV%202022%20%C2%A79)
@@ -95,7 +95,7 @@ Decisions (1 of 1):
 **Löschung der gespeicherten Daten über das Bestehen einer Vertretungsbefugnis**
 § 10. (1) Die Löschung der gespeicherten Daten über das Bestehen einer Vertretungsbefugnis für die Vertretung von natürlichen Personen gemäß § 5 Abs. 1 dritter Satz EGovG kann von der Vertretenen, dem Vertretenen, der Vertreterin oder dem Vertreter bei der Stammzahlenregisterbehörde veranlasst werden.
 (2) Für Ersuchen gemäß Abs. 1 hat die Stammzahlenregisterbehörde ein Webformular und, sofern erforderlich, eine technische Schnittstelle zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245066)
 
 ## § 11 StZRegBehV 2022
 **5. Abschnitt**
@@ -105,7 +105,7 @@ Version since 2022-06-24
 - 1. über die von ihnen oder für sie gespeicherten Daten über das Bestehen von Vertretungsbefugnissen für die Vertretung von natürlichen Personen sowie
 - 2. über die Protokolldaten der Datenübermittlung aus dem E-ID-System gemäß § 18 Abs. 1 E-GovG
 zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245067)
 
 ## § 12 StZRegBehV 2022
 **6. Abschnitt**
@@ -116,14 +116,14 @@ Version since 2022-06-24
 - 2. die Errechnung der Stammzahl und die Errechnung von bPK für den öffentlichen und privaten Bereich,
 - 3. die Erstellung der Personenbindung für die Verwendung des E-ID bei Datenverarbeitungen des öffentlichen oder privaten Bereichs oder bei Datenverarbeitungen im Ausland sowie
 - 4. die Einfügung des Bestehens einer Vertretungsbefugnis in die Personenbindung.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245068)
 
 ## § 13 StZRegBehV 2022
 **Inkrafttreten; Außerkrafttreten**
 § 13. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und ist mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 E-GovG im Bundesgesetzblatt kundgemachten Zeitpunkt anwendbar (Anm. 1). Mit Anwendbarkeit dieser Verordnung tritt die Stammzahlenregisterbehördenverordnung 2009 außer Kraft. Für Zwecke des Pilotbetriebes gemäß § 25 Abs. 2 E-GovG ist die Verordnung bereits ab Inkrafttreten anwendbar.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245069)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,22 +7,22 @@ Ordinance, first published BGBl. II Nr. 299/2008. [in force today (official)](ht
 § 1. Diese Verordnung dient der Vollziehung der Rechtsakte des Rates der Europäischen Union und der Europäischen Kommission im Rahmen
 - 1. des Art. 31 Abs. 1 lit. e der Verordnung (EG) Nr. 1234/2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO), ABl. Nr. L 299 vom 16.11.2007 S.1 und
 - 2. der Verordnung (EG) Nr. 414/2008 mit Durchführungsvorschriften zur Verordnung (EG) Nr. 1255/1999 des Rates betreffend die Gewährung einer gemeinschaftlichen Beihilfe für die private Lagerhaltung bestimmter Käsesorten im Lagerhaltungsjahr 2008/09, ABl. Nr. L 125 vom 9.5.2008 S.17.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101425)
 
 ## § 2 Käselagerhaltungsbeihilfenverordnung 2008
 **Zuständigkeit**
 § 2. Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist die Marktordnungs- und Interventionsstelle „Agrarmarkt Austria“ (AMA) zuständig.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101426)
 
 ## § 3 Käselagerhaltungsbeihilfenverordnung 2008
 **Form der Verträge**
 § 3. Die nach den in § 1 genannten Rechtsakten abzuschließenden Lagerverträge haben dem von der AMA aufgelegten Muster zu entsprechen.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101427)
 
 ## § 4 Käselagerhaltungsbeihilfenverordnung 2008
 **Gewährung der Beihilfe**
 § 4. Anträge auf Gewährung der Beihilfe sind bei der AMA durch den/die Vertragsnehmer/in entsprechend dem von der AMA aufgelegten Muster einzubringen.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101428)
 
 ## § 5 Käselagerhaltungsbeihilfenverordnung 2008
 **Qualität**
@@ -30,7 +30,7 @@ Version since 2008-08-28
 - 1. der F.i.T.-Gehalt hat der Deklaration zu entsprechen und
 - 2. die sensorische Prüfung hat zu ergeben, dass die Vertragsware der I. Güteklasse nach AMA-Gütebewertungsschema entspricht.
 (2) Die Eigenschaft gemäß Abs. 1 Z 1 ist nach den in Anhang I der Verordnung (EG) Nr. 273/2008 mit Durchführungsbestimmungen zu der Verordnung (EG) Nr. 1255/1999 des Rates hinsichtlich der Methoden für die Analyse und Qualitätsbewertung von Milch und Milcherzeugnissen, ABl. Nr. L 88 vom 29.3.2008 S. 1, genannten Methoden zu bestimmen.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101429)
 
 ## § 6 Käselagerhaltungsbeihilfenverordnung 2008
 **Aufzeichnungs-, Anzeige- und Aufbewahrungspflichten**
@@ -40,7 +40,7 @@ Version since 2008-08-28
 - 3. jede Veränderung hinsichtlich der Voraussetzungen für die Gewährung der Beihilfe der AMA unverzüglich mitzuteilen,
 - 4. der AMA nach dem von der AMA aufgelegten Muster den Zugang und Abgang oder den sonstigen Verbleib sowie den Bestand an Käse, der Gegenstand eines Lagervertrages ist, spätestens am 7. Tag eines jeden Monats für den vorangegangenen Monat zu melden,
 - 5. die in den Z 1 und 2 genannten Unterlagen und die darauf Bezug nehmenden geschäftlichen Belege vier Jahre lang vom Ende des Kalenderjahres, auf das sie sich beziehen, mit der Sorgfalt eines ordentlichen Kaufmanns aufzubewahren, soweit nicht längere Aufbewahrungsfristen nach anderen Vorschriften bestehen.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101430)
 
 ## § 7 Käselagerhaltungsbeihilfenverordnung 2008
 **Duldungs- und Mitwirkungspflichten**
@@ -49,12 +49,12 @@ Version since 2008-08-28
 (3) Bei der Prüfung hat eine geeignete und informierte Auskunftsperson anwesend zu sein, Auskünfte zu erteilen und die erforderliche Unterstützung zu leisten.
 (4) Die Prüforgane können die zeitweilige Überlassung von Aufzeichnungen und Unterlagen verlangen und haben in diesem Fall deren Aushändigung zu bestätigen.
 (5) Im Fall automationsunterstützter Buchführung sind auf Verlangen der Prüforgane und auf Kosten des Betroffenen Ausdrucke mit den erforderlichen Angaben zu erstellen.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101431)
 
 ## § 8 Käselagerhaltungsbeihilfenverordnung 2008
 **Kosten**
 § 8. Soweit bei Kontrollen auf Grund von in § 1 genannten Rechtsakten durch die AMA Proben entnommen oder Warenuntersuchungen veranlasst werden, so hat der Vertragsnehmer die entstandenen Kosten für die Verpackung und die Beförderung der Proben sowie für die Warenuntersuchungen zu erstatten.
-Version since 2008-08-28
+Version since 2008-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101432)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Auszahlung des Angehörigenbonus durch den zuständigen Entscheidungstr�
 type: "verordnungen"
 first_published: "BGBl. II Nr. 335/2023"
 source_id: "20012402"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012402"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 203/2024. [in force today (official)](ht
 ## § 1 Grundausbildungsverordnung des Rechnungshofes
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für alle Bediensteten des Rechnungshofes, die aufgrund des Vertragsbedienstetengesetzes 1948 oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren, oder für die gemäß BDG 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263795)
 
 ## § 2 Grundausbildungsverordnung des Rechnungshofes
 **Ziele der Grundausbildung**
@@ -14,17 +14,17 @@ Version since 2024-07-17
 - 2. die Unterstützung der Entwicklung der Mitarbeiterinnen und Mitarbeiter und Förderung ihrer persönlichen Arbeitszufriedenheit,
 - 3. die Sicherstellung eines hohen Standards der Qualifikation der Mitarbeiterinnen und Mitarbeiter; dabei werden gezielt die Ebenen der persönlichen und methodischen sowie der fachlichen Qualifikation angesprochen sowie
 - 4. die Berücksichtigung bestehender Qualifikationen (Ausbildung, berufliche Vorerfahrung) bei der individuellen Ausbildung der Mitarbeiterinnen und Mitarbeiter.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263796)
 
 ## § 3 Grundausbildungsverordnung des Rechnungshofes
 **Zuständigkeit für die Grundausbildung**
 § 3. Die für Aufgaben der Personalentwicklung zuständige Abteilung des Rechnungshofes hat die Ausbildung zu organisieren, die dienstrechtlich erforderlichen Maßnahmen einzuleiten sowie die Bediensteten in Fragen der Grundausbildung zu beraten.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263797)
 
 ## § 4 Grundausbildungsverordnung des Rechnungshofes
 **Ausbildungsformen**
 § 4. Die Grundausbildung kann (bzw. Teile davon können) in Form von Lehrgängen, Seminaren, Einzelunterricht, e-learning, Training und praktischer Verwendung am Arbeitsplatz, Projektarbeit, Hausarbeit oder Selbststudium gestaltet werden.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263798)
 
 ## § 5 Grundausbildungsverordnung des Rechnungshofes
 **Aufbau der Grundausbildung**
@@ -38,7 +38,7 @@ Version since 2024-07-17
 - 3. Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4.
 (3) Die Zuordnung zu den Ausbildungsmodulen gemäß Abs. 2 gilt auch für Bedienstete vergleichbarer Besoldungs-, Verwendungs- und Entlohnungsgruppen.
 (4) Das auf die einzelnen Ausbildungsmodule entfallende Stundenausmaß wird in Arbeitstagen, Unterrichtseinheiten oder ECTS-Anrechnungspunkten ausgedrückt. Eine Unterrichtseinheit erstreckt sich über die Dauer von 50 Minuten. Ein ECTS-Anrechnungspunkt entspricht einem durchschnittlichen Arbeitsaufwand von 25 Stunden.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263799)
 
 ## § 6 Grundausbildungsverordnung des Rechnungshofes
 **Einführungsphase**
@@ -48,7 +48,7 @@ Version since 2024-07-17
 - 3. die Teilnahme an der Einführungsveranstaltung (z. B. in Form von „Welcome Days“) sowie
 - 4. die Absolvierung des E-Learning-Moduls zum Datenschutz.
 (2) Jede neue Mitarbeiterin und jeder neue Mitarbeiter hat zum nächstmöglichen Termin nach Dienstantritt die im Rahmen der Einführungsphase vorgesehenen IT-Schulungen zu absolvieren sowie die Einführungsveranstaltung des Rechnungshofes zu besuchen. Im Rahmen der Einführungsveranstaltung erfolgt insbesondere die Vorstellung der einzelnen Organisationseinheiten sowie der Aufgaben des Rechnungshofes.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263800)
 
 ## § 7 Grundausbildungsverordnung des Rechnungshofes
 **Theoretische Ausbildung**
@@ -93,7 +93,7 @@ Der Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt
 (5) Die theoretische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4 setzt sich zusammen aus:
 - 1. der Teilnahme am Modul Grundzüge des Haushalts- und Vergaberechts in der Praxis (im Ausmaß von 8 Unterrichtseinheiten) am Rechnungshof sowie
 - 2. der Teilnahme am Modul Dienst- und Besoldungsrecht (im Ausmaß von 16 Unterrichtseinheiten) am Rechnungshof.
-Version since 2026-10-29 (BGBl. II Nr. 311/2026)
+Version since 2026-10-29 (BGBl. II Nr. 311/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281585)
 
 ## § 8 Grundausbildungsverordnung des Rechnungshofes
 **Praktische Ausbildung**
@@ -109,14 +109,14 @@ Version since 2026-10-29 (BGBl. II Nr. 311/2026)
 (3) Die Praxistage dienen dem abteilungsübergreifenden Wissenstransfer, dem interdisziplinären Kompetenzaufbau und dem ganzheitlichen Organisations- und Prozessverständnis.
 (4) Unter einer Gastprüfung gemäß Abs. 1 Z 2 lit. b ist die Mitwirkung an einer Gebarungsüberprüfung zu verstehen. Sie ist in einer anderen als der eigenen Organisationseinheit zu absolvieren. Nach budgetärer Maßgabe kann sie auch in einer anderen Institution der öffentlichen Finanzkontrolle absolviert werden.
 (5) Die praktische Ausbildung für Mitarbeiterinnen und Mitarbeiter der Verwendungs- bzw. Entlohnungsgruppen A4 und A5 bzw. v4 erfolgt im Rahmen der praktischen Verwendung am Stammarbeitsplatz in der Probezeit.
-Version since 2026-10-29 (BGBl. II Nr. 311/2026)
+Version since 2026-10-29 (BGBl. II Nr. 311/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281586)
 
 ## § 9 Grundausbildungsverordnung des Rechnungshofes
 **Ausbildungsplan**
 § 9. (1) Die für Aufgaben der Personalentwicklung zuständige Abteilung des Rechnungshofes hat für jede Auszubildende und jeden Auszubildenden einen Ausbildungsplan für die Grundausbildung zu erstellen.
 (2) In den Ausbildungsplan sind die Bestandteile der Grundausbildung aufzunehmen, die von den Bediensteten zu absolvieren sind. Gleichzeitig ist festzulegen, in welcher Weise Prüfungen abzulegen sind bzw. ob eine Prüfung gemäß § 10 Abs. 2 entfällt.
 (3) Die Teilnahme an Lehrveranstaltungen im Rahmen der Grundausbildung gilt als Dienst und ist vorrangig zu den anderen dienstlichen Tätigkeiten zu absolvieren.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263803)
 
 ## § 10 Grundausbildungsverordnung des Rechnungshofes
 **Prüfungsordnung**
@@ -126,7 +126,7 @@ Version since 2024-07-17
 (4) Über die bestandene Dienstprüfung ist von der Vorsitzenden bzw. vom Vorsitzenden der Dienstprüfungskommission ein Zeugnis auszustellen. Ist der Prüfungserfolg in einem Ausbildungsmodul als ausgezeichnet zu bewerten, so ist dies im Prüfungszeugnis zu vermerken.
 (5) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt einen Monat. Die erste Wiederholung hat unter Mitwirkung eines zweiten Mitgliedes der Dienstprüfungskommission, die zweite Wiederholung vor einem Prüfungssenat unter dem Vorsitz der Vorsitzenden bzw. des Vorsitzenden der Dienstprüfungskommission stattzufinden.
 (6) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263804)
 
 ## § 11 Grundausbildungsverordnung des Rechnungshofes
 **Dienstprüfungskommission**
@@ -136,12 +136,12 @@ Version since 2024-07-17
 (4) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Rechnungshofes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, eines Karenzurlaubes, der Dienstzuteilung zu einer anderen Dienststelle des Bundes bzw. bei einer Außerdienststellung.
 (5) Bei Ausscheiden von Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (6) Die Mitglieder der Dienstprüfungskommission sind in Ausübung dieses Amtes selbstständig und unabhängig.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263805)
 
 ## § 12 Grundausbildungsverordnung des Rechnungshofes
 **Anrechnungsbestimmungen**
 § 12. Aus Gründen der Zweckmäßigkeit können auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsmodule in Anspruch genommen werden. Der erfolgreiche Besuch solcher Ausbildungsmodule kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Anrechnungen sowie der Prüfungserfolg sind im Zeugnis festzuhalten.
-Version since 2024-07-17
+Version since 2024-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263806)
 
 ## § 13 Grundausbildungsverordnung des Rechnungshofes
 **In-Kraft-Treten und Übergangsbestimmungen**
@@ -151,7 +151,7 @@ Version since 2024-07-17
 (4) Bedienstete des Rechnungshofes, die zum Zeitpunkt des In-Kraft-Tretens nach Abs. 3 den Universitätslehrgang Public Auditing gemäß der Verordnung über einen Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 27. Stück, Nr. 127 vom 5. April 2017, geändert durch Verordnung Mitteilungsblatt der Wirtschaftsuniversität Wien, 34. Stück, Nr. 206 vom 17. Mai 2023, aufgenommen haben, sind berechtigt, diesen Universitätslehrgang in der am 30. September 2025 geltenden Fassung bis Ende des Sommersemester 2027 abzuschließen. Wird das Studium nicht fristgerecht abgeschlossen, sind die Bediensteten für das weitere Studium dem Studienplan für den Universitätslehrgang Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 17. Stück, Nr. 101 vom 29. Jänner 2025 zu unterstellen.
 (5) Bedienstete des Rechnungshofes sind nach Zustimmung der Dienstbehörde berechtigt, sich während der Zulassungsfristen der zuständigen Universität freiwillig dem Studienplan des Universitätslehrganges Public Auditing, Mitteilungsblatt der Wirtschaftsuniversität Wien, 17. Stück, Nr. 101 vom 29. Jänner 2025 zu unterstellen.
 (6) § 7 Abs. 4 sowie § 8 in der Fassung der Verordnung BGBl. II Nr. 311/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Praxistage, welche aufgrund des § 8 Abs. 1 Z 2 lit. a bzw. Abs. 4 Z 2 in der Fassung der Verordnung BGBl. II Nr. 203/2024 absolviert wurden, werden als Praxistage gemäß § 8 Abs. 1 oder § 8 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 311/2026 angerechnet.
-Version since 2026-10-29 (BGBl. II Nr. 311/2026)
+Version since 2026-10-29 (BGBl. II Nr. 311/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281587)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

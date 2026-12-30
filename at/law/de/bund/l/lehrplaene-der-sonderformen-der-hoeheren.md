@@ -4,6 +4,8 @@ short: "Lehrpläne der Sonderformen der Höheren technischen und gewerblichen Le
 type: "verordnungen"
 first_published: "BGBl. II Nr. 368/2022"
 source_id: "20012030"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012030"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

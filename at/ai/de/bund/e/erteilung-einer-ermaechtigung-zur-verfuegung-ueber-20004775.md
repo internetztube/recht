@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 72/2006. [in force today (official)](ht
 ## § 1 Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zur nachstehenden Verfügung über bewegliches Bundesvermögen ermächtigt:
 Unentgeltliche Übereignung von acht Flugzeugen des Typs Saab Draken samt Zubehör und Ersatzteilen im Wert von insgesamt 108 175 € an die Firma Saab-Scania.
-Version since 2006-06-10
+Version since 2006-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40078054)
 
 ## § 2 Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen
 § 2. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen.
@@ -32,11 +32,11 @@ Version since 2006-06-10
 | K | 36 | alle | 72127 Klagenfurt 5. Bezirk |
 | T | 2050 | alle | 83008 Kufstein |
 | T | 2071 | alle | 81007 Hall |
-Version since 2016-12-21 (BGBl. I Nr. 109/2016)
+Version since 2016-12-21 (BGBl. I Nr. 109/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188442)
 
 ## § 3 Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2006-06-10
+Version since 2006-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40078056)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

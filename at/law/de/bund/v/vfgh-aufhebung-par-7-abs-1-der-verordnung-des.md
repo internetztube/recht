@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung § 7 Abs. 1 der Verordnung des Landeshauptmannes von Tiro
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 409/2003"
 source_id: "20002906"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002906"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

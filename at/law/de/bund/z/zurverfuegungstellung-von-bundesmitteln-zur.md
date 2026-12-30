@@ -4,6 +4,8 @@ short: "Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abge
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 100/1961"
 source_id: "20001664"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001664"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

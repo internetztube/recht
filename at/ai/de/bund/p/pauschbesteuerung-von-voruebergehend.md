@@ -13,12 +13,12 @@ Ordinance, first published BGBl. Nr. 594/1988. [in force today (official)](https
   - e) wenn der Taglohn 22 Euro, aber nicht 28 Euro, oder der Wochenlohn 88 Euro, aber nicht 110 Euro übersteigt, 4% des vollen Betrages der Bezüge,
   - f) wenn der Taglohn 19 Euro, aber nicht 22 Euro, oder der Wochenlohn 73 Euro, aber nicht 88 Euro übersteigt, 3% des vollen Betrages der Bezüge,
   - g) wenn der Taglohn 19 Euro oder der Wochenlohn 73 Euro nicht übersteigt, 2% des vollen Betrages der Bezüge.
-Version since 2001-12-01 (BGBl. II Nr. 416/2001)
+Version since 2001-12-01 (BGBl. II Nr. 416/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025022)
 
 ## § 2 Pauschbesteuerung von vorübergehend beschäftigten Arbeitnehmern
 § 2. (1) Diese Verordnung ist für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 1988 enden.
 (2) § 1 Z 2 lit. a bis g, jeweils in der Fassung der Verordnung BGBl. II Nr. 416/2001, sind erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden.
-Version since 2001-12-01 (BGBl. II Nr. 416/2001)
+Version since 2001-12-01 (BGBl. II Nr. 416/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025023)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

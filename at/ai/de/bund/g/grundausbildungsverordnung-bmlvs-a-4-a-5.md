@@ -9,14 +9,14 @@ Ordinance, first published BGBl. II Nr. 223/2007. [in force today (official)](ht
 - 2. den technischen Dienst und
 - 3. die sonstigen Verwendungen,
 die Grundausbildung für die Verwendungsgruppe A 5 und die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105746)
 
 ## § 2 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Ziele**
 § 2. Die Grundausbildung hat jene Kenntnisse und Fertigkeiten zu vermitteln, die zur Aufgabenerfüllung auf einem Arbeitsplatz der Verwendungsgruppe A 4 und A 5 im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport erforderlich sind. Die erforderlichen Kenntnisse werden erreicht durch
 - 1. Vermittlung des erforderlichen Grundlagenwissens im Bereich des Verfassungsrechtes und der Behördenorganisation, des Rechtes der Europäischen Union, des Verwaltungsverfahrensrechtes, und des Dienst- und Besoldungsrechtes der Bundesbediensteten und
 - 2. Erwerb des erforderlichen Grundlagen- und Spezialwissens in dem für den jeweiligen Bereich nach § 1 typischen Aufgabenfeld.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105747)
 
 ## § 3 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Aufbau der Grundausbildung und Ausbildungsformen**
@@ -29,14 +29,14 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 - 1. für die Verwendungsgruppe A 4 in den Verwendungen Verwaltungsdienst und sonstige Verwendungen die in der Anlage 2 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Basismodul A 4“) und
 - 2. für die Verwendungsgruppe A 4 in der Verwendung technischer Dienst und für die Verwendungsgruppe A 5 die in der Anlage 3 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Basismodul A 4 – Technischer Dienst“, „Basismodul A 5“).
 (4) Das Fachmodul dient der Vermittlung und Vertiefung des für den technischen Dienst erforderlichen Fachwissens und hat die in der Anlage 4 enthaltenen Ausbildungsfächer (Lehr- und Stundenplan „Fachmodul A 4 – Technischer Dienst“) zu umfassen.
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090947)
 
 ## § 4 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Ablauf der Grundausbildung (Prüfungsplan)**
 § 4. (1) Im Rahmen der Grundausbildung sind, sofern nicht ausdrücklich anderes bestimmt ist, alle Ausbildungsabschnitte (Module) zu absolvieren. Diese können in beliebiger Reihenfolge absolviert werden.
 (2) Die einzelnen Lehrgänge sind dem dienstlichen Bedarf entsprechend abzuhalten. Als Vortragende sind entsprechend qualifizierte Bedienstete nach Möglichkeit aus dem Ressortbereich des Bundesministeriums für Landesverteidigung und Sport heranzuziehen. Die Vermittlung der Ausbildungsinhalte ist auch zulässig in Form von Seminaren oder e-learning-Systemen oder Traineeprogrammen oder praktischen Verwendungen oder Selbststudien oder anderen geeigneten Formen.
 (3) Nach positiver Absolvierung aller Module ist die Grundausbildung abgeschlossen. Die erforderlichen Kenntnisse der Lehrinhalte sind jedenfalls durch die positive Beurteilung der in der jeweiligen Prüfungsordnung angeführten Prüfungsfächer nachzuweisen. Über die Lehrinhalte des Einführungsmoduls sind keine Prüfungen abzulegen. In diesem Fall ist die erfolgreiche Teilnahme zu bestätigen.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105748)
 
 ## § 5 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Prüfungsordnung für die Verwendungsgruppe A 4 für den Verwaltungsdienst und die sonstigen Verwendungen**
@@ -46,7 +46,7 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 3 ergibt sich aus den Lehrinhalten der Anlage 2.
 (2) Die Dienstprüfung ist in den Prüfungsfächern nach Abs. 1 Z 1 bis 3 mündlich als Gesamtprüfung abzulegen.
 (3) Die Wiederholungsprüfungen sind jeweils innerhalb von drei Monaten zu ermöglichen.
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090949)
 
 ## § 6 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Prüfungsordnung für die Verwendungsgruppe A 4 für den technischen Dienst**
@@ -60,7 +60,7 @@ Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 2 ergibt sich aus den L
 - 2. nach Abs. 1 Z 3 schriftlich und mündlich
 jeweils als Gesamtprüfung abzulegen. Im Prüfungsfach nach Abs. 1 Z 3 ist der schriftliche Prüfungsteil als Klausurarbeit jedenfalls vor dem mündlichen Prüfungsteil abzulegen. Der mündliche Prüfungsteil gibt den Ausschlag.
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090950)
 
 ## § 7 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Prüfungsordnung für die Verwendungsgruppe A 5**
@@ -70,7 +70,7 @@ Version since 2007-09-01
 Das Anforderungsniveau der Prüfungsfächer nach Z 1 bis 2 ergibt sich aus den Lehrinhalten der Anlage 3.
 (2) Die Dienstprüfung ist in den Prüfungsfächern nach Abs. 1 Z 1 und 2 mündlich als Gesamtprüfung abzulegen.
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090951)
 
 ## § 8 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Prüfungsorgane**
@@ -79,7 +79,7 @@ Version since 2007-09-01
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamtinnen und Beamten der Verwendungsgruppe A 1 oder A 2 oder A 3 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen in ihrem Fach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsperiode um weitere Mitglieder zu ergänzen.
 (3) Der Prüfungssenat hat aus mindestens drei Mitgliedern der Prüfungskommission zu bestehen. Vortragende sind vorzugsweise zu berücksichtigen. Bei Stimmengleichheit entscheidet die Stimme der Senatsvorsitzenden oder des Senatsvorsitzenden.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105750)
 
 ## § 9 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Facharbeiter-Aufstiegsausbildung**
@@ -92,7 +92,7 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 - 2. nach Abs. 2 Z 2 schriftlich oder praktisch und mündlich. Im Prüfungsfach nach Abs. 2 Z 2 ist der schriftliche oder praktische Prüfungsteil jedenfalls vor dem
 mündlichen Prüfungsteil abzulegen. Der mündliche Prüfungsteil gibt den Ausschlag.
 (3) § 5 Abs. 3 betreffend das Wiederholen von Prüfungen ist anzuwenden.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105751)
 
 ## § 10 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Anrechnung auf die Grundausbildung**
@@ -103,7 +103,7 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 - 3. der Lehre zur Verwaltungsassistentin oder zum Verwaltungsassistenten oder zur Informations-, Bibliotheks- und Archivassistentin oder zum Informations-, Bibliotheks- und Archivassistenten, jeweils im Ressortbereich des Bundesministeriums für Landesverteidigung und Sport.
 (3) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in allen Verwendungen gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des Verwaltungsdienstes und der sonstigen Verwendungen.
 (4) Der erfolgreiche Abschluss der Grundausbildung für die Verwendungsgruppe M BUO 2 (Unteroffiziersausbildung) in der Verwendung Technischer Dienst gilt jedenfalls als erfolgreicher Abschluss der Grundausbildung für die Verwendungsgruppe A 4 hinsichtlich des technischen Dienstes.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105752)
 
 ## § 11 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Übergangsbestimmungen**
@@ -113,7 +113,7 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 gilt als erfolgreicher Abschluss der Grundausbildung nach dieser Verordnung.
 (2) Auf Grundausbildungen für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung im Ressortbereich des Bundesministeriums für Landesverteidigung, die bis zum Ablauf des 31. August 2007 begonnen wurden, ist die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003, anzuwenden.
 (3) Auf Personen, die die Truppenoffiziersausbildung vor dem 1. Jänner 2008 begonnen haben, ist § 10 Abs. 2 in der bis zum Ablauf des 31. Mai 2009 geltenden Fassung anzuwenden.
-Version since 2009-06-01 (BGBl. II Nr. 161/2009)
+Version since 2009-06-01 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105753)
 
 ## § 12 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Schlussbestimmungen**
@@ -121,7 +121,7 @@ Version since 2009-06-01 (BGBl. II Nr. 161/2009)
 (1a) Die Promulgationsklausel und § 10, jeweils in der Fassung der Verordnung BGBl. II Nr. 467/2008, treten mit 1. Jänner 2009 in Kraft
 (1b) Der Titel, die Promulgationsklausel, § 1, § 2, § 4 Abs. 2, § 8 Abs. 1, § 9 Abs. 1, § 10 Abs. 1 und 2 sowie § 11 Abs. 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 161/2009, treten mit 1. Juni 2009 in Kraft.
 (2) Mit Ablauf des 31. August 2007 tritt die Verordnung des Bundesministers für Landesverteidigung über die Grundausbildung für die Verwendungsgruppe A 4 und A 5 sowie über die Facharbeiter-Aufstiegsausbildung, BGBl. II Nr. 522/2003, außer Kraft.
-Version since 2009-05-27 (BGBl. II Nr. 161/2009)
+Version since 2009-05-27 (BGBl. II Nr. 161/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105754)
 
 ## Anl. 1 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Anlage 1**
@@ -132,7 +132,7 @@ Version since 2009-05-27 (BGBl. II Nr. 161/2009)
 | Grundlagen der Informations- und Kommunikationstechnologie (IKT) | 12 | Einweisung in - die Informationstechnologiesysteme und –verfahren des Ressorts, - das Fernmeldesystem des Ressorts, - die Büroorganisation, - die IKT-Sicherheit, - den IKT-Datenschutz |
 | Einführung in das Dienst- und Besoldungsrecht der Bundesbediensteten | 8 | Der Öffentliche Dienst als Arbeitgeber, praxisorientierte Darstellung wesentlicher Rechte und Pflichten im Dienstverhältnis unter besonderer Berücksichtigung der ressortinternen Vorschriften, Überblick über das Besoldungsrecht im Öffentlichen Dienst |
 | Einführung in die Organisation und in die Aufgaben des Bundesheeres | 16 | Grundlagen der Organisation des Ressorts; Einsatz- und Friedensgliederung einschließlich der militärischen Dienstgrade und der Ausbildung zum Offizier und Unteroffizier; Grundlagen der Kommunikation und Führung; Überblick über die Aufgaben des Bundesheeres im In- und Ausland; |
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090957)
 
 ## Anl. 2 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Anlage 2**
@@ -144,7 +144,7 @@ Version since 2007-09-01
 | Verwaltungs-verfahrensrecht | 13 | Grundlagen des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen, des Allgemeinen Verwaltungsverfahrensgesetzes und des Zustellgesetzes |
 | Zusätzliches Ausbildungsfach | Richtstunden- anzahl | Lehrinhalte – Schwerpunkte |
 | Grundsätze der Führung und der Kommunikation sowie der Organisationslehre | 8 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „Gender Mainstreaming“, Lerntraining |
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090958)
 
 ## Anl. 3 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Anlage 3**
@@ -156,7 +156,7 @@ Version since 2007-09-01
 | Grundlagen des Dienst- und Besoldungsrechtes der Bundesbediensteten | 20 | Grundlagen des Dienst- und Besoldungsrechtes der Bundesbediensteten, des Pensions- und Sozialversicherungsrechtes und des Personalvertretungsrechtes |
 | Zusätzliches Ausbildungsfach | Richtstunden- anzahl | Lehrinhalte – Schwerpunkte |
 | Grundsätze der Führung und der Kommunikation sowie der Organisationslehre | 8 | Wahrnehmung, Körpersprache und Kommunikation, Teamentwicklung und Führungsstile, Grundlagen der Argumentation, Grundsätze der Organisationsformen, „Gender Mainstreaming“, Lerntraining |
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090959)
 
 ## Anl. 4 Grundausbildungsverordnung BMLVS – A 4/A 5
 **Anlage 4**
@@ -164,7 +164,7 @@ Version since 2007-09-01
 **„Fachmodul A 4 – Technischer Dienst“**
 | Ausbildungs- und Prüfungsfach | Richtstunden- anzahl | Lehrinhalte – Schwerpunkte |
 | Versorgung und Materialerhaltung | 82 | Materialerhaltungselemente aller Ebenen des Österreichischen Bundesheeres, Materialerhaltungskonzepte und Materialerhaltungsstrukturen, versorgungsmäßige Abläufe im Rahmen der Materialerhaltung, facheinschlägige rechtliche Bestimmungen, Grundlagen der Sicherheitstechnik, technischer Umweltschutz, militärischer Schriftverkehr sowie für die Materialerhaltung relevante taktische Zeichen, Pläne und Skizzen |
-Version since 2007-09-01
+Version since 2007-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090960)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

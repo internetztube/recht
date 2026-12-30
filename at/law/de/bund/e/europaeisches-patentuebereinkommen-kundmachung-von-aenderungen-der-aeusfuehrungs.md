@@ -4,6 +4,8 @@ short: "Europäisches Patentübereinkommen – Kundmachung von Änderungen der �
 type: "verordnungen"
 first_published: "BGBl. Nr. 486/1991"
 source_id: "20010456"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010456"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

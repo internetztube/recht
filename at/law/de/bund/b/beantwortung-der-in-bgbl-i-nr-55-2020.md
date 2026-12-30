@@ -4,6 +4,8 @@ short: "Beantwortung der in BGBl. I Nr. 55/2020 kundgemachten Rechtsfragen gemä
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 105/2022"
 source_id: "20011847"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011847"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

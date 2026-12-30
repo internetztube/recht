@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 202/2023. [in force today (official)](h
 ## § 1 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 **Zweckzuschüsse**
 § 1. Der Bund gewährt der Gemeinde Graz für die Finanzierung von Straßenbahnausbauvorhaben in den Jahren 2023 bis 2027 Zweckzuschüsse in Höhe von insgesamt bis zu 38,165 Millionen Euro.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258738)
 NOTE: in force only until 2030-12-31
 
 ## § 2 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -20,7 +20,7 @@ NOTE: in force only until 2030-12-31
 Eine detaillierte Beschreibung des Vorhabens ergibt sich aus den Anlagen 1, 2 und 3.
 (3) Das Vorhaben setzt unmittelbar auf den bereits mit Ende 2021 fertiggestellten Straßenbahnausbauvorhaben „Straßenbahn Reininghaus“ und „Straßenbahnanbindung Smart City“ auf und bildet die zukünftige Basis für weitere Ausbauvorhaben.
 (4) Die Projektabwicklung (Detailplanung, Projektprüfung, Ausschreibung, Baudurchführung und Bauüberwachung) für das Vorhaben erfolgt durch die Projektträger Gemeinde Graz und Holding Graz – Kommunale Dienstleistungen GmbH, FN 54309t.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258739)
 NOTE: in force only until 2030-12-31
 
 ## § 3 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -30,7 +30,7 @@ NOTE: in force only until 2030-12-31
 | Summe Investitionen (in Mio. Euro) | 3,798 | 21,936 | 22,904 | 23,086 | 4,504 | 0,102 | 76,330 |
 (2) Die Gesamtkosten nach Abs. 1 beruhen auf der Preisbasis Jänner 2022. Sie enthalten einen Risikozuschlag und sind mit 2,5% pro Jahr auf das Projektende vorausvalorisiert.
 (3) Unter vorausvalorisierten Kosten im Sinn des Abs. 2 sind die voraussichtlich zu erwartenden Kosten des Vorhabens in Abhängigkeit vom geplanten Fortschritt der Ausführung des Vorhabens sowie den prognostizierten Indexsteigerungen zu verstehen. Diese stellen daher Prognosekosten dar und sind mit Schätzungenauigkeiten behaftet.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258740)
 NOTE: in force only until 2030-12-31
 
 ## § 4 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -83,7 +83,7 @@ Gesamtsumme der drei Teilvorhaben
 (4) Bis zur Vorlage der Schlussrechnung ist der Bund berechtigt, seine Akontierungszahlungen auf 90% der von der Gemeinde Graz angeforderten Akontierungsrate zu beschränken.
 (5) Bei Vorlage der Schlussrechnung hat die Gemeinde Graz die Höhe der Kosten des Vorhabens nachzuweisen. Der noch offene Zuschuss des Bundes ist vom Bund spätestens vor Ablauf des auf die Vorlage der Schlussrechnung folgenden Haushaltsjahres an die Gemeinde Graz zu leisten.
 (6) Bedarfsgemäße Unter- oder Überzahlungen während eines oder mehrerer Jahre sind in begründeten Fällen möglich. Die für das Vorhaben gemäß Abs. 1 gewährte Zweckzuschuss darf jedoch nicht überschritten werden. Werden die veranschlagten Kosten des Vorhabens unterschritten, verringert sich der Zuschuss aliquot. Eine Erhöhung der Kosten des Vorhabens hat keine Erhöhung des Zuschusses des Bundes zur Folge.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258741)
 NOTE: in force only until 2030-12-31
 
 ## § 5 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -101,7 +101,7 @@ NOTE: in force only until 2030-12-31
 (7) Der Controllingausschuss kann zu den Sitzungen auch Auskunftspersonen beiziehen.
 (8) Die Gemeinde Graz hat dafür zu sorgen, dass dem Controllingausschuss mindestens einmal jährlich in Form einer zusammenfassenden Präsentation über den Planungs- und Baufortschritt (Begründungen für allfällige Plan-/Istabweichungen bei der jährlichen Umsetzung und aktuelle Fertigstellungsprognose) sowie über die finanzielle Gesamtsituation (insbesondere aktuelle Gesamtkostenprognose) berichtet wird.
 (9) Darüber hinaus hat die Gemeinde Graz dafür zu sorgen, dass der Bund laufend informiert wird und vier Mal pro Jahr einen schriftlichen Bericht über den Planungs- und Baufortschritt sowie über die finanzielle Gesamtsituation erhält.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258742)
 NOTE: in force only until 2030-12-31
 
 ## § 6 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -109,7 +109,7 @@ NOTE: in force only until 2030-12-31
 § 6. (1) Verrechenbar sind Ausgaben gemäß der Kostenschätzung in Anlage 3, die erstmalig getätigt werden und in einem sachlichen, örtlichen und zeitlichen Zusammenhang mit dem Vorhaben stehen.
 (2) Nicht verrechenbar sind jedoch Ausgaben der Gemeinde Graz für den laufenden Betrieb sowie für die Erhaltung einschließlich Reinvestition und Instandhaltung.
 (3) Die Gemeinde Graz hat dem Bund bis spätestens 30. Juni 2028 eine Schlussabrechnung des Vorhabens vorzulegen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258743)
 NOTE: in force only until 2030-12-31
 
 ## § 7 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
@@ -117,37 +117,37 @@ NOTE: in force only until 2030-12-31
 § 7. (1) Der Bund behält sich das Recht vor, die Einhaltung der vorstehenden Bedingungen, insbesondere die widmungsgemäße Verwendung der gewährten Bundesmittel, selbst zu überprüfen oder durch einen zu benennenden Dritten überprüfen zu lassen.
 (2) Die Gemeinde Graz verpflichtet sich dafür Sorge zu tragen, dass etwaige aus der Verwirklichung des Vorhabens erzielbare Einnahmen, wie etwa Erlöse aus der späteren Veräußerung von für das Vorhaben nicht mehr benötigten Grundstücken, entsprechend der Finanzierungsteilung refundiert werden.
 (3) Zuschüsse auf Basis von Ausgaben, die den Kriterien für die Verrechenbarkeit gemäß § 6 nicht entsprechen, sind an den Bund zu refundieren.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258744)
 NOTE: in force only until 2030-12-31
 
 ## § 8 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258745)
 NOTE: in force only until 2030-12-31
 
 ## § 9 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 **In- und Außerkrafttreten**
 § 9. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2030 außer Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258746)
 NOTE: in force only until 2030-12-31
 
 ## Anl. 1 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 Anlage 1: Planskizze des Vorhabens
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258747)
 NOTE: in force only until 2030-12-31
 
 ## Anl. 2 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 Anlage 2: Detaillierte Beschreibung einschließlich der Darstellung des Nutzens des Vorhabens
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258748)
 NOTE: in force only until 2030-12-31
 
 ## Anl. 3 Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 Anlage 3: Detaillierte Auflistung der Maßnahmen sowie Kostenschätzung des Vorhabens
 (Anm.: Anlage 3 als PDF dokumentiert)
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258749)
 NOTE: in force only until 2030-12-31
 
 ---

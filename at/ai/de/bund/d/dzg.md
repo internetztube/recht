@@ -5,12 +5,12 @@ Federal act, first published BGBl. I Nr. 33/2025. [in force today (official)](ht
 ## § 1 DZG
 **Gegenstand**
 § 1. Dieses Bundesgesetz regelt die Durchführung der sich aus der Verordnung (EU) 2022/868 vom 30. Mai 2022 über europäische Daten-Governance und zur Änderung der Verordnung (EU) 2018/1724 (Daten-Governance-Rechtsakt bzw. Data Governance Act), ABl. Nr. L 152 vom 03.06.2022 S. 1, (im Folgenden: DGA), ergebenden Verpflichtungen.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270987)
 
 ## § 2 DZG
 **Begriffsbestimmungen**
 § 2. Die Begriffsbestimmungen des DGA gelten auch für dieses Bundesgesetz.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270988)
 
 ## § 3 DZG
 **Zuständige Behörde**
@@ -20,7 +20,7 @@ Version since 2025-07-24
 (4) Die zuständige Behörde hat ihr bekannt gewordene Geschäftsgeheimnisse zu wahren.
 (5) Die Qualifizierung einer Tatsache als Geschäftsgeheimnis obliegt der zuständigen Behörde, die dabei auch eine Abwägung der Interessen des Berechtigten an der Geheimhaltung einerseits und den Interessen Dritter an deren Offenlegung andererseits vorzunehmen hat. Ihre Interessenabwägung legt die zuständige Behörde den Parteien offen.
 (6) Hegt die zuständige Behörde berechtigte Zweifel an der Schutzwürdigkeit der Geheimhaltung einer Tatsache, hat sie dies dem Berechtigen innerhalb angemessener Frist mitzuteilen und ihn aufzufordern, sein wirtschaftliches Interesse an der Geheimhaltung glaubhaft zu machen.(7) Der Bundeskanzler hat die Bundesrechenzentrum GmbH mit der Errichtung, dem Betrieb, der Umsetzung und Weiterentwicklung eines gemäß Art. 17 DGA zu führenden öffentlichen nationalen Registers der anerkannten datenaltruistischen Organisationen zu beauftragen. Die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 des Bundesgesetzes über die Bundesrechenzentrum GmbH (BRZ GmbH) BGBl. Nr. 757/1996 zu erbringen.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270989)
 
 ## § 4 DZG
 **Zentrale Informationsstelle**
@@ -38,7 +38,7 @@ Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 Abs. 4
 - 2. Informationen über die Qualität der Datenbestände gemäß der jährlich durchzuführenden Prüfung und
 - 3. Vorschläge zur Verbesserung des österreichischen Datenökosystems.
 (6) Der Bundeskanzler ist ermächtigt, durch Verordnung nähere Bestimmungen über die Zusammenarbeit zwischen der zentralen Informationsstelle und der Bundesanstalt Statistik Österreich sowie zur ordnungsgemäßen Erfüllung der Aufgaben gemäß Art. 8 Abs. 2 DGA zu treffen.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270990)
 
 ## § 5 DZG
 **Zuständige Stellen**
@@ -49,7 +49,7 @@ Version since 2025-07-24
 (5) Zuständige Stellen haben technische Vorkehrungen zu treffen, die den Erhalt von automationsunterstützt weitergeleiteten Anträgen sicherstellen, die über data.gv.at eingebracht werden.
 (_________
 Anm. 1: vgl. BGBl. II Nr. 186/2025)
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270991)
 
 ## § 6 DZG
 **Datenschutz und Behördenkooperation**
@@ -57,7 +57,7 @@ Version since 2025-07-24
 (2) Bei Anträgen auf Weiterverwendung von Daten gemäß § 4 Abs. 4 sowie der Registrierung von Datenvermittlungsdiensten gemäß Art. 11 DGA und der Registrierung von datenaltruistischen Organisationen gemäß Art. 23 DGA ist es zulässig den Vor- und Familiennamen, die Anschrift, die E-Mail-Adresse und sonstige Daten der Antragsteller, die zur Abwicklung des Antragmanagements notwendig sind, zu verarbeiten. Die Verarbeitung und Speicherung erfolgen ausschließlich zum Zweck der Bearbeitung und Abwicklung der Anträge.
 (3) Personenbezogene Daten sind unverzüglich zu löschen, sofern sie zur Wahrnehmung der festgelegten Befugnisse und Aufgaben nicht mehr erforderlich sind. Soweit möglich, sind personenbezogene Daten, die nicht gelöscht werden, zu anonymisieren.
 (4) Die zentrale Informationsstelle (§ 4) unterstützt im Rahmen ihres Wirkungsbereichs die zuständigen Stellen bei der Erfüllung der sich aus dem DGA ergebenden Aufgaben.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270992)
 
 ## § 7 DZG
 **Strafbestimmungen**
@@ -80,14 +80,14 @@ begeht eine Verwaltungsübertretung und ist gemäß § 8 zu bestrafen.
 (5) Eine Verwaltungsübertretung gemäß Abs. 1 bis 3 liegt nicht vor, wenn die Tat nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist.
 (6) In einem Verwaltungsstrafverfahren, in dem Strafen gemäß Abs. 1 bis 3 zu verhängen sind, hat die zuständige Behörde (§ 3) Parteistellung. Sie ist berechtigt, die Einhaltung von Rechtsvorschriften, die dem Schutz der Einhaltung der von ihr wahrzunehmenden öffentlichen Interessen dienen, geltend zu machen.
 (7) Im Straferkenntnis können die Gegenstände, mit denen die strafbare Handlung begangen wurde, nach Maßgabe des § 17 VStG für verfallen erklärt werden.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270993)
 
 ## § 8 DZG
 **Geldstrafe**
 § 8. (1) Wer eine der in § 7 Abs. 2 Z 1 oder Abs. 3 Z 2, 3 oder 5 genannten Verwaltungsübertretungen begeht, ist mit Geldstrafe bis zu EUR 10 000 zu bestrafen.
 (2) Wer eine der in § 7 Abs. 2 Z 2 oder Abs. 3 Z 1 genannten Verwaltungsübertretungen begeht, ist mit Geldstrafe bis zu EUR 20 000 zu bestrafen.
 (3) Wer eine der in § 7 Abs. 1 Z 1 oder 2 oder Abs. 3 Z 4 genannten Verwaltungsübertretungen begeht, ist mit Geldstrafe bis zu EUR 100 000 zu bestrafen.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270994)
 
 ## § 9 DZG
 **Strafbarkeit von juristischen Personen**
@@ -98,18 +98,18 @@ Version since 2025-07-24
 innehaben, gegen die in § 7 Abs. 1 bis 3 angeführten Verbote und Verpflichtungen verstoßen haben.
 (2) Juristische Personen können wegen der in § 7 Abs. 1 bis 3 genannten Verstöße auch dann verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 und 2 beträgt bei Pflichtverletzungen gemäß § 7 Abs. 2 Z 1 oder Abs. 3 Z 2, 3 oder 5 bis zu EUR 10 000, bei Pflichtverletzungen gemäß § 7 Abs. 2 Z 2 oder Abs. 3 Z 1 bis zu EUR 20 000 und bei Pflichtverletzungen gemäß § 7 Abs. 1 Z 1 oder 2 oder Abs. 3 Z 4 bis zu EUR 100 000.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270995)
 
 ## § 10 DZG
 **Gebühren**
 § 10. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften und Amtshandlungen sind von den Stempel- und Rechtsgebühren und den Verwaltungsabgaben des Bundes befreit.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270996)
 
 ## § 11 DZG
 **Verweisungen und Bezeichnungen**
 § 11. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten für alle Geschlechter gleichermaßen.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270997)
 
 ## § 12 DZG
 **Vollziehung**
@@ -117,12 +117,12 @@ Version since 2025-07-24
 - 1. hinsichtlich des § 5 Abs. 2 der Bundeskanzler im Einvernehmen mit den allfällig sonst zuständigen Bundesministerinnen oder Bundesministern,
 - 2. hinsichtlich des § 10 der Bundesminister für Finanzen,
 - 3. hinsichtlich der übrigen Bestimmungen der Bundeskanzler.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270998)
 
 ## § 13 DZG
 **Inkrafttreten**
 § 13. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2025-07-24
+Version since 2025-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270999)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 4 Abs. 2 des Erdöl-Bevorratungs- und Meldegeset
 type: "kundmachungen"
 first_published: "BGBl. Nr. 90/1990"
 source_id: "10001049"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001049"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

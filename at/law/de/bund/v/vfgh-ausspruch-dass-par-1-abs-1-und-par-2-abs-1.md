@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 1 Abs. 1 und § 2 Abs. 1 der Verordnung des Land
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 115/2021"
 source_id: "20011496"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011496"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Erkenntnis des Verfassungsgerichtshofes in den zu den Zahlen E 945/2016,
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 91/2016"
 source_id: "20009670"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009670"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

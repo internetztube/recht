@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 98/2015. [in force today (official)](htt
 ## § 1 kV-KAV
 **Anwendungsbereich**
 § 1. Diese Verordnung gilt für kleine Versicherungsvereine gemäß § 5 Z 4 VAG 2016.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170185)
 
 ## § 2 kV-KAV
 **Grundsätze der Kapitalanlage**
@@ -14,7 +14,7 @@ Version since 2016-01-01
 (3) Wertpapiere dürfen nur herangezogen werden, wenn der Verwahrer auf jedes Aufrechnungs- und Zurückbehaltungsrecht schriftlich verzichtet hat und die Haftung des Verwahrers oder des Zwischenverwahrers für das Verschulden von Drittverwahrern vertraglich weder beschränkt noch ausgeschlossen ist. Wertpapiere sind bei einem Kredit- oder Finanzinstitut, welches in einem OECD-Mitgliedstaat zum Betrieb des Depotgeschäftes berechtigt ist (Verwahrer), zu hinterlegen, wobei sicherzustellen ist, dass die jeweils hinterlegten Wertpapiere beim Verwahrer ein Sondervermögen darstellen, das im Falle eines Konkursverfahrens des Verwahrers eine Sondermasse bildet.
 (4) Vermögenswerte gemäß Abs. 1 dürfen nur dann herangezogen werden, wenn sichergestellt ist, dass Tilgungen und Rücklösungen auf ein Bankkonto, für das die Bank gegenüber dem kleinen Versicherungsverein auf jedes Aufrechnungs- und Zurückbehaltungsrecht schriftlich verzichtet hat, eingehen.
 (5) Vermögenswerte, sofern sie keiner Depotpflicht unterliegen, sind ausreichend sicher zu verwahren.
-Version since 2017-12-07 (BGBl. II Nr. 355/2017)
+Version since 2017-12-07 (BGBl. II Nr. 355/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199414)
 
 ## § 3 kV-KAV
 **Geeignete Vermögenswerte**
@@ -40,7 +40,7 @@ Nicht für die Kapitalanlage geeignet sind strukturierte Schuldverschreibungen, 
   - a) Guthaben bei zum Bankgeschäft in einem OECD-Mitgliedstaat berechtigten Kreditinstituten („Bankguthaben“);
   - b) Kassenbestände.
 (2) Abs. 1 Z 1 lit. b und c sowie Z 2 bis 5 gelten nicht für kleine Versicherungsvereine, die ausschließlich den Betrieb der Tierversicherung zum Gegenstand haben.
-Version since 2017-12-07 (BGBl. II Nr. 355/2017)
+Version since 2017-12-07 (BGBl. II Nr. 355/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199415)
 
 ## § 4 kV-KAV
 **Kapitalanlagegrenzen**
@@ -71,13 +71,13 @@ Version since 2017-12-07 (BGBl. II Nr. 355/2017)
 - 3. ab 30 000 Euro bis zu jeweils 60%: Bankguthaben gemäß § 3 Abs. 1 Z 6 lit. a.
 (4) Abweichend von Abs. 1 bis 3 erhöhen sich die dort normierten Kapitalanlagegrenzen im Ausmaß von jeweils 15% in Bezug auf die jeweilige Einzel- bzw. Gesamtgrenze, wenn die Eigenmittel eines kleinen Versicherungsvereines das gemäß den §§ 1 bis 3 der kleine Versicherungsvereine Eigenmittelerfordernisverordnung (kV-EEV), BGBl. II Nr. 94/2015, ermittelte Eigenmittelerfordernis um mindestens 30% übersteigen.
 (5) Wenn die Eigenmittel nicht den in Abs. 4 festgelegten Schwellenwert erreichen, kann bei kurzfristigen Überschreitungen der in den Abs. 1 bis 3 normierten Kapitalanlagegrenzen durch marktbedingte Wertschwankungen, Schadenszahlungen oder Prämieneinnahmen im Ausmaß von bis zu 10% von sofortigen Maßnahmen abgesehen werden, sofern zeitnah eine erneute Einhaltung der Kapitalanlagegrenzen erreicht werden kann.
-Version since 2017-12-07 (BGBl. II Nr. 355/2017)
+Version since 2017-12-07 (BGBl. II Nr. 355/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199416)
 
 ## § 5 kV-KAV
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) § 2 Abs. 3, § 3 und § 4 in der Fassung der Verordnung BGBl. II Nr. 355/2017 treten mit dem der Kundmachung folgenden Tag in Kraft. Die in § 3 Abs. 1 Z 1 lit. b und § 3 Abs. 1 Z 2 lit. a enthaltenen Verweise auf § 1 Z 2 und § 107 Abs. 5 Z 2 BörseG 2018 sind vor Ablauf des 2. Jänner 2018 jeweils als Verweis auf § 1 Abs. 2 des Börsegesetzes 1989 (BörseG), BGBl. Nr. 555/1989, zu lesen.
-Version since 2017-12-07 (BGBl. II Nr. 355/2017)
+Version since 2017-12-07 (BGBl. II Nr. 355/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199417)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

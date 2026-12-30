@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge im § 1 der Verordnung der Bundesreg
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 175/2006"
 source_id: "20004714"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004714"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

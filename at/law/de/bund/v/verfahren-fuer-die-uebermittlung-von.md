@@ -4,6 +4,8 @@ short: "Verfahren für die Übermittlung von Bekanntmachungen und Mitteilungen a
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 36/2006"
 source_id: "20004568"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004568"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

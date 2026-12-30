@@ -19,7 +19,7 @@ Ordinance, first published BGBl. II Nr. 375/2022. [in force today (official)](ht
   - c) natürliche oder juristische Personen, Organisationen oder Einrichtungen, die im Namen oder auf Anweisung einer der unter lit. a oder b genannten Personen, Organisationen oder Einrichtungen handeln;
   - d) Unternehmer, die unter lit. a bis c fallende erforderliche und nicht-erforderliche Subunternehmer sowie Lieferanten bei der Vertragsabwicklung einsetzen bzw. einsetzen wollen, deren Anteil mehr als 10% des Auftragswerts beträgt;
   - e) Unternehmer, die sich zum Nachweis der erforderlichen Leistungsfähigkeit oder Befugnis auf die Kapazitäten von Personen, Organisationen oder Einrichtungen gemäß lit. a bis c stützen oder stützen möchten, deren Anteil mehr als 10% des Auftragswerts beträgt.
-Version since 2022-10-09
+Version since 2022-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247455)
 
 ## § 2 Genehmigungen im Zusammenhang mit Sanktionsmaßnahmen in Angelegenheiten des öffentlichen Auftragswesens
 **Genehmigungen**
@@ -31,12 +31,12 @@ Version since 2022-10-09
 - 3. die Tätigkeit der diplomatischen und konsularischen Vertretungen der Republik Österreich in Russland, die nach dem Völkerrecht Immunität genießen, oder
 - 4. den Kauf, die Einfuhr oder die Beförderung von Erdgas und Erdöl, einschließlich raffinierter Erdölerzeugnisse, sowie von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus oder durch Russland in die Union – soweit nicht nach Art. 3m oder 3n der Verordnung (EU) Nr. 833/2014 verboten.
 (4) Die Genehmigungen gemäß Abs. 1 und 2 sind ausschließlich Genehmigungen gemäß Art. 5k Abs. 2 der Verordnung (EU) Nr. 833/2014. Andere bestehende Verbote oder allenfalls erforderliche Genehmigungen im Zusammenhang mit dem Abschluss, der Fortsetzung der Erfüllung oder der Durchführung von Aufträgen oder Konzessionsverträgen bleiben dadurch unberührt.
-Version since 2024-01-01 (BGBl. II Nr. 363/2023)
+Version since 2024-01-01 (BGBl. II Nr. 363/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257414)
 
 ## § 3 Genehmigungen im Zusammenhang mit Sanktionsmaßnahmen in Angelegenheiten des öffentlichen Auftragswesens
 **Dokumentationspflicht**
 § 3. Auftraggeber sind verpflichtet, im Vergabevermerk gemäß den §§ 147 und 309 BVergG 2018 oder § 112 BVergGVS 2012 bzw. in der Dokumentation gemäß § 27 BVergGKonz 2018 die Inanspruchnahme einer Genehmigung gemäß § 2 Abs. 1 oder 2 zu dokumentieren.
-Version since 2022-10-09
+Version since 2022-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247457)
 
 ## § 4 Genehmigungen im Zusammenhang mit Sanktionsmaßnahmen in Angelegenheiten des öffentlichen Auftragswesens
 **Meldepflicht**
@@ -44,14 +44,14 @@ Version since 2022-10-09
 - 1. nach Bekanntgabe der Vergabe eines Auftrages oder eines Konzessionsvertrages, für die sie eine Genehmigung gemäß § 2 Abs. 1 in Anspruch genommen haben, dies, oder
 - 2. die Fortsetzung der Erfüllung von Aufträgen oder Konzessionsverträgen, für die sie eine Genehmigung gemäß § 2 Abs. 2 in Anspruch genommen haben,
 unter Verweis auf die Bekanntgabe und den gemäß § 2 Abs. 3 in Anspruch genommenen Tatbestand schriftlich anzuzeigen.
-Version since 2022-10-09
+Version since 2022-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247458)
 
 ## § 5 Genehmigungen im Zusammenhang mit Sanktionsmaßnahmen in Angelegenheiten des öffentlichen Auftragswesens
 **In- und Außerkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 3 und § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 363/2023 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Für Aufträge und Konzessionsverträge, die vor diesem Zeitpunkt abgeschlossen wurden und sich auf § 2 Abs. 3 Z 3 gestützt haben, bleibt die Genehmigung aufrecht.
 (3) § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 284/2025 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2025-12-11 (BGBl. II Nr. 284/2025)
+Version since 2025-12-11 (BGBl. II Nr. 284/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273199)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

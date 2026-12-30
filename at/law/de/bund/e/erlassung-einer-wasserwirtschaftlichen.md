@@ -4,6 +4,8 @@ short: "Erlassung einer wasserwirtschaftlichen Rahmenverfügung zum Schutze der 
 type: "verordnungen"
 first_published: "BGBl. Nr. 78/1984"
 source_id: "10010450"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010450"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

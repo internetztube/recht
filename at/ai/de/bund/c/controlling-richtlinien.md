@@ -6,19 +6,19 @@ Notice, first published BGBl. II Nr. 319/2002. [in force today (official)](https
 **Ziele**
 § 1. (1) Zur Unterstützung von Steuerung und Kontrolle von Rechtsträgern gemäß § 15b Abs. 1 BHG-Novelle 2002 sowie sonstiger Rechtsträger, für die ein Beteiligungs- und Finanzcontrolling gesetzlich normiert ist, ist ein Beteiligungscontrolling durch den die Anteilsrechte des Bundes verwaltenden bzw. durch den für die Aufsicht zuständigen Bundesminister sowie ein Finanzcontrolling durch den Bundesminister für Finanzen durchzuführen. Das Beteiligungscontrolling umfasst auch das Risikocontrolling.
 (2) Dadurch soll die ökonomische Führung dieser Rechtsträger aus der Sicht des Eigentümers Bund unterstützt werden.
-Version since 2011-07-01 (BGBl. II Nr. 209/2011)
+Version since 2011-07-01 (BGBl. II Nr. 209/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129685)
 
 ## § 2 Controlling-Richtlinien
 **Begriffsbestimmungen**
 § 2. (1) Das Beteiligungscontrolling umfasst die betriebswirtschaftliche Berichterstattung über monetäre und nicht-monetäre Kennzahlen auf Basis von Soll-Ist-Vergleichen.
 (2) Das Finanzcontrolling beinhaltet die Zahlungen des Bundes an die jeweiligen Unternehmungen und die Einnahmen des Bundes von den Unternehmungen sowie allfällige Darlehens- und Haftungsstände des Bundes.
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035171)
 
 ## § 3 Controlling-Richtlinien
 **Organisation und Durchführung**
 § 3. (1) In den Bundesministerien, die mit der Verwaltung der Anteilsrechte oder mit der Aufsicht von Gesellschaften gemäß § 1 Abs. 1 betraut sind, ist ein Beteiligungscontrolling durchzuführen. Aufgabe des Beteiligungscontrolling ist es, bei diesen Gesellschaften für die Einführung und Durchführung einer Controlling-Berichterstattung zu sorgen, in der eingetretene wirtschaftliche Entwicklungen auf Grund von Ist-Daten im Vergleich zur Planung zeitnah aufgezeigt sowie Vorschauen über die zukünftige Entwicklung plausibel und nachvollziehbar dargestellt werden. Dadurch soll es den zuständigen Bundesministerien ermöglicht werden, eine Beurteilung hinsichtlich Inhalt und Realitätsbezug vorzunehmen, um gegebenenfalls steuernd eingreifen zu können.
 (2) Im Bundesministerium für Finanzen ist für die in Abs. 1 genannten Gesellschaften ein Finanzcontrolling durchzuführen. Aufgabe des Finanzcontrolling ist es, die Entwicklung der aus haushaltsrechtlicher Sicht relevanten Zahlungsströme zwischen Bund und diesen Gesellschaften darzustellen.
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035172)
 
 ## § 4 Controlling-Richtlinien
 **Planungs-, Informations- und Berichterstattungssystem**
@@ -33,26 +33,26 @@ Version since 2002-08-21
 (5a) Die Informations- und Berichtspflichten der Gesellschaften im Bereich Risikocontrolling betreffen Angaben gemäß dem Berichtsmuster in Anlage 4, in der auch die wichtigsten verwendeten Begriffe erläutert werden.
 (6) Jede Gesellschaft ist sowohl hinsichtlich des Unternehmensals auch des Finanzberichtes zur quartalsweisen Berichterstattung an das sachlich zuständige Bundesministerium sowie das Bundesministerium für Finanzen verpflichtet. Die Berichte sind entsprechend dem jährlich im Vorhinein vom Bundesministerium für Finanzen festgelegten Berichtsterminkalender zu erstatten und auf Verlangen zusätzlich zu erläutern.
 (7) Die Quartalsberichte sind vom sachlich zuständigen Bundesministerium und vom Bundesministerium für Finanzen auf Vollständigkeit und Plausibilität zu überprüfen; gegebenenfalls sind ergänzende Unterlagen und Erläuterungen anzufordern.
-Version since 2011-07-01 (BGBl. II Nr. 209/2011)
+Version since 2011-07-01 (BGBl. II Nr. 209/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129686)
 
 ## § 5 Controlling-Richtlinien
 **In-Kraft-Treten**
 § 5. Diese Richtlinien treten hinsichtlich der Rechtsträger gemäß § 15b Abs. 1 BHG-Novelle 2002 mit sofortiger Wirkung, hinsichtlich der übrigen Rechtsträger, für die ein Beteiligungs- und Finanzcontrolling gesetzlich normiert ist, mit 1. Jänner 2003 in Kraft.
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035174)
 
 ## Anl. 1 Controlling-Richtlinien
 **Anlage 1**
 **X. QUARTALSBERICHT 200x DER MUSTER-GESELLSCHAFT (IN TAUSEND €)**
 **UNTERNEHMENSKENNZAHLEN**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035175)
 
 ## Anl. 2 Controlling-Richtlinien
 **Anlage 2**
 **X. QUARTALSBERICHT 200x DER MUSTER-GESELLSCHAFT (IN TAUSEND €)**
 **FINANZKENNZAHLEN**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035176)
 
 ## Anl. 3 Controlling-Richtlinien
 **Erläuterungen der wichtigsten Begriffe und Kennzahlen**
@@ -188,7 +188,7 @@ Ausweis der vom Bund gegenüber der Gesellschaft übernommenen Haftungen oder so
 Haftungen bzw. Eventualverbindlichkeiten, wie zB aus Bezugsansprüchen von ehemaligen Bediensteten des Bundes, die infolge der Ausgliederung Arbeitnehmer der Gesellschaft wurden, sind dem Grunde nach anzugeben, solange eine Quantifizierung nicht erfolgt.
 **Haftungen der Gesellschaft zum Stichtag**
 Über Haftungen und Eventualverbindlichkeiten mit/ohne Quantifizierung, welche die Gesellschaft gegen über Dritten übernommen hat, ist von der Gesellschaft laufend zu berichten.
-Version since 2002-08-21
+Version since 2002-08-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035347)
 
 ## Anl. 4 Controlling-Richtlinien
 **Anlage 4**
@@ -200,7 +200,7 @@ Version since 2002-08-21
 | Ist Vorjahr | Ist zum Berichtszeitpunkt | Zielwert Folgejahr |
 | nicht vermeidbare Risiken |
 | bestandsgefährdende nicht vermeidbare Risiken |
-Version since 2011-07-01 (BGBl. II Nr. 209/2011)
+Version since 2011-07-01 (BGBl. II Nr. 209/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129687)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

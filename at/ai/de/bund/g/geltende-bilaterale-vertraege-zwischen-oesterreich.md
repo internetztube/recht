@@ -13,7 +13,7 @@ Auf Grund einer einvernehmlichen Prüfung des bilateralen Vertragsbestandes zwis
 - 7. Übereinkommen zwischen den zuständigen Behörden der Republik Österreich und der Union der Sozialistischen Sowjetrepubliken betreffend Sichtvermerke für Journalisten und deren Familienangehörige vom 1. März 1976 (BGBl. Nr. 178/1976)
 - 8. Abkommen zwischen der Republik Österreich und der Union der Sozialistischen Sowjetrepubliken betreffend die Erteilung von mehrmaligen Sichtvermerken für Mitarbeiter von Botschaften, konsularischen Vertretungen und deren Familienangehörige vom 12. September 1977 bzw. 10. März 1978 (BGBl. Nr. 227/1978)
 - 9. Übereinkommen zwischen der Österreichischen Bundesregierung und der Regierung der Union der Sozialistischen Sowjetrepubliken über die vereinfachte Regelung der Ein- und Ausreise sowie des vorübergehenden Aufenthaltes der Besatzungsmitglieder von Flugzeugen österreichischer und sowjetischer Fluggesellschaften vom 4. bzw. 12. April 1990 (BGBl. Nr. 307/1990).
-Version since 1996-06-29
+Version since 1996-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038289)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

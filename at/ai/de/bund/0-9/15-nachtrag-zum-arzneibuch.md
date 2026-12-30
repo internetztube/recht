@@ -4,15 +4,15 @@ Ordinance, first published BGBl. II Nr. 78/2005. [in force today (official)](htt
 
 ## § 1 15. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des achten Nachtrages zum Europäischen Arzneibuch, vierte Ausgabe 2002, Nachtrag 4.08, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.
-Version since 2005-03-19
+Version since 2005-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063204)
 
 ## § 2 15. Nachtrag zum Arzneibuch
 § 2. Die Monographien und Texte des Europäischen Arzneibuches, vierte Ausgabe 2002, sowie die Monographien und Texte des Österreichischen Arzneibuches, die jeweils durch Vorschriften des achten Nachtrages zum Europäischen Arzneibuch, vierte Ausgabe 2002, Nachtrag 4.08, ersetzt werden, werden außer Kraft gesetzt.
-Version since 2005-03-19
+Version since 2005-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063205)
 
 ## § 3 15. Nachtrag zum Arzneibuch
 § 3. Der Nachtrag 4.08 wird beim Verlag Österreich GmbH verlegt.
-Version since 2005-03-19
+Version since 2005-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063206)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

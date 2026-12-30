@@ -57,7 +57,7 @@ Stegersbach
 **Bezirk Jennersdorf**
 Heiligenkreuz i.L.
 Jennersdorf
-Version since 1979-01-01
+Version since 1979-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002247)
 
 ## § 2 FREMDENVERKEHRSGEMEINDEN
 **§ 2**
@@ -66,7 +66,7 @@ Version since 1979-01-01
 - a) die Verordnung der Burgenländischen Landesregierung vom 6. Oktober 1971, LGBl. Nr. 35, in der Fassung der Verordnung LGBl. Nr. 55/73
 - b) die Verordnung der Burgenländischen Landesregierung vom 13. Dezember 1972, LGBl. Nr. 46, sowie
 - c) die Verordnung der Burgenländischen Landesregierung vom 12. Juli 1978, LGBl. Nr. 32.
-Version since 1979-01-01
+Version since 1979-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002248)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 303 Weinviertler Straße – Ansc
 type: "verordnungen"
 first_published: "BGBl. II Nr. 411/2001"
 source_id: "20001651"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001651"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

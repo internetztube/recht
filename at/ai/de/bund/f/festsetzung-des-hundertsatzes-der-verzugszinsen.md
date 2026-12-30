@@ -4,12 +4,12 @@ Ordinance, first published BGBl. Nr. 612/1982. [in force today (official)](https
 
 ## § 1 Festsetzung des Hundertsatzes der Verzugszinsen
 § 1. Der Hundertsatz der Verzugszinsen gemäß § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes wird mit 10,5 vH festgesetzt.
-Version since 1982-12-29
+Version since 1982-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007063)
 
 ## § 2 Festsetzung des Hundertsatzes der Verzugszinsen
 § 2. (1) Die Verordnung ist mit Beginn des Beitragszeitraumes Jänner 1983 anzuwenden.
 (2) Mit Ablauf des Beitragszeitraumes Dezember 1982 wird die Verordnung des Bundesministers für soziale Verwaltung vom 22. März 1982, BGBl. Nr. 159, aufgehoben.
-Version since 1982-12-29
+Version since 1982-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007064)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

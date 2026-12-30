@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 358/2018. [in force today (official)](ht
 
 ## § 1 OrgStVfgV-Inneres
 § 1. In der Anlage werden die Verwaltungsübertretungen nach dem Anti-Gesichtsverhüllungsgesetz (AGesVG), BGBl. I Nr. 68/2017, dem Fremdenpolizeigesetz (FPG), BGBl. I Nr. 100/2005, zuletzt geändert durch BGBl. I Nr. 56/2018, dem Grenzkontrollgesetz (GrekoG), BGBl. Nr. 435/1996, zuletzt geändert durch BGBl. I Nr. 32/2018, dem Grundversorgungsgesetz-Bund 2005 (GVG-B 2005), BGBl. Nr. 405/1991, zuletzt geändert durch BGBl. I Nr. 56/2018, dem Meldegesetz 1991 (MeldeG), BGBl. Nr. 9/1992, zuletzt geändert durch BGBl. I Nr. 56/2018, dem Passgesetz 1992, BGBl. Nr. 839/1992, zuletzt geändert durch BGBl. I Nr. 32/2018, dem Pyrotechnikgesetz 2010 (PyroTG 2010), BGBl. I Nr. 131/2009, zuletzt geändert durch BGBl. I Nr. 32/2018, und dem Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, zuletzt geändert durch BGBl. I Nr. 56/2018 bestimmt, für die mit Organstrafverfügung Geldstrafen eingehoben werden dürfen, und die einzuhebenden Beträge festgesetzt.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210370)
 
 ## § 2 OrgStVfgV-Inneres
 § 2. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210371)
 
 ## Anl. 1 OrgStVfgV-Inneres
 **Anlage**
@@ -73,7 +73,7 @@ Für Verwaltungsübertretungen nach dem Sicherheitspolizeigesetz werden folgende
 - 9. § 84 Abs. 1 Z 4 50,00 Euro
 - 10. § 84 Abs. 1 Z 5 80,00 Euro
 - 11. § 84 Abs. 1 Z 6 50,00 Euro
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210372)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

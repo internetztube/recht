@@ -62,7 +62,7 @@ Erzeugnis aus Kakaoerzeugnissen, Zuckerarten und Mehl oder Weizen-, Reis- oder M
 Erzeugnis in mundgerechter Größe
   - – aus gefüllter Schokolade oder
   - – aus einer einzigen Schokoladenart oder aus zusammengesetzten Schichten oder einer Mischung von Schokolade gemäß den Begriffsbestimmungen der Ziffern 3, 4, 5 oder 6 und anderen Lebensmitteln, sofern der Schokoladeanteil mindestens 25% des Gesamtgewichts des Erzeugnisses entspricht.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048914)
 
 ## § 2 Schokoladeverordnung
 **Zusatz von pflanzlichen Fetten**
@@ -81,11 +81,11 @@ Version since 2003-12-31
 (3) Kokosnussöl darf nur in Schokolade, die für die Herstellung von Eiscreme und ähnlichen gefrorenen Erzeugnissen verwendet wird, verwendet werden.
 ___________
 1) P (Palmitinsäure), O (Ölsäure), St (Stearinsäure)
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048915)
 
 ## § 3 Schokoladeverordnung
 § 3. Der Anteil der pflanzlichen Fette gemäß § 2 darf nach Abzug des Gesamtgewichts der anderen gemäß § 4 gegebenenfalls verwendeten Lebensmittel höchstens 5% des Enderzeugnisses betragen, wobei der Mindestgehalt an Kakaobutter oder Gesamtkakaotrockenmasse nicht verringert werden darf.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048916)
 
 ## § 4 Schokoladeverordnung
 **Zusatz von Lebensmitteln**
@@ -93,18 +93,18 @@ Version since 2003-12-31
 (2) Der Zusatz von tierischen Fetten und ihren Zubereitungen, die nicht ausschließlich aus Milch gewonnen werden, ist verboten.
 (3) Der Zusatz von Mehl und körner- oder pulverförmiger Stärke ist nur dann zulässig, wenn dies mit den Bestimmungen über „Chocolate a la taza“ und „Chocolate familiar a la taza“ übereinstimmt.
 (4) Den Erzeugnissen „Kakaopulver, Kakao“, „Schokolade“, „Milchschokolade“, „Haushaltsmilchschokolade“, „Weiße Schokolade“, „Chocolate a la taza“ und „Chocolate familiar a la taza“ dürfen nur Aromen zugesetzt werden, mit denen der Geschmack von Schokolade oder von Milchfett nicht nachgeahmt wird.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048917)
 
 ## § 5 Schokoladeverordnung
 **Berechnung der Prozentsätze**
 § 5. (1) Die Mindestgehalte der Schokoladeerzeugnisse „Schokolade“, „Milchschokolade“, „Haushaltsmilchschokolade“, „Weiße Schokolade“, „Chocolate a la taza“ und „Chocolate familiar a la taza“ werden nach Abzug des Gewichts der Zutaten gemäß § 4 berechnet. Im Falle der Schokoladeerzeugnisse „Gefüllte Schokolade, Schokolade mit ...füllung“ und „Schokoladebonbon bzw. Praline“ werden die Mindestgehalte nach Abzug des Gewichts der Zutaten gemäß § 4 sowie des Gewichts der Füllung berechnet.
 (2) Bei den Schokoladeerzeugnissen „Gefüllte Schokolade, Schokolade mit ...füllung“ und „Schokoladebonbon bzw. Praline“ wird der Schokoladeanteil in Bezug auf das Gesamtgewicht des Enderzeugnisses einschließlich Füllung berechnet.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048918)
 
 ## § 6 Schokoladeverordnung
 **Zuckerarten**
 § 6. Die Zuckerarten im Sinne dieser Verordnung sind nicht auf die Zuckerarten beschränkt, die in der Verordnung BGBl. II Nr. 472/2003 geregelt sind.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048919)
 
 ## § 7 Schokoladeverordnung
 **Kennzeichnungsbestimmungen**
@@ -114,43 +114,43 @@ Version since 2003-12-31
 - 3. in mindestens genauso großer Schrift,
 - 4. in Fettdruck und
 - 5. in der Nähe der Sachbezeichnung zu erscheinen. Unabhängig davon kann die Sachbezeichnung auch an anderer Stelle erscheinen.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048920)
 
 ## § 8 Schokoladeverordnung
 § 8. Unbeschadet der Bestimmungen der Lebensmittelkennzeichnungsverordnung 1993 – LMKV, BGBl. Nr. 72, in der jeweils geltenden Fassung sind die in § 1 vorgesehenen Bezeichnungen den dort definierten Kakao- und Schokoladeerzeugnissen vorbehalten und als Sachbezeichnungen zu verwenden.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048921)
 
 ## § 9 Schokoladeverordnung
 § 9. Werden „Schokolade“, „Milchschokolade“, „Haushaltsmilchschokolade“, „Weiße Schokolade“, „Gefüllte Schokolade, Schokolade mit ...füllung“ und „Schokoladebonbons bzw. Pralinen“ als Mischung verkauft, so können die Sachbezeichnungen durch die Bezeichnungen „Schokolademischung/Schokoladebonbon- bzw. Pralinenmischung“ bzw. „Mischung von gefüllter Schokolade/Mischung gefüllter Schokoladebonbons bzw. Pralinen“ oder eine ähnliche Bezeichnung ersetzt werden. In diesem Fall ist eine einzige Zutatenliste für alle Erzeugnisse der Mischung zulässig.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048922)
 
 ## § 10 Schokoladeverordnung
 § 10. Bei den Erzeugnissen „Schokoladenpulver“, „Trinkschokoladenpulver, gezuckerter Kakao, gezuckertes Kakaopulver“, „Schokolade“, „Milchschokolade“, „Haushaltsmilchschokolade“, „Chocolate a la taza“ und „Chocolate familiar a la taza“ ist der Gesamtgehalt an Kakaotrockenmasse mit „Kakao: ...% mindestens“ anzugeben.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048923)
 
 ## § 11 Schokoladeverordnung
 § 11. Bei den Erzeugnissen „fettarmes oder mageres Kakaopulver, fettarmer oder magerer Kakao, stark entöltes Kakaopulver, stark entölter Kakao“ und „fettarmes oder mageres oder stark entöltes Trinkschokoladenpulver, fettarmer oder magerer oder stark entölter gezuckerter Kakao, fettarmes oder mageres oder stark entöltes gezuckertes Kakaopulver“ ist der Gehalt an Kakaobutter anzugeben.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048924)
 
 ## § 12 Schokoladeverordnung
 § 12. Die Sachbezeichnungen „Schokolade“, „Milchschokolade“ und „Schokoladenkuvertüre“ dürfen durch Informationen über die Qualitätsmerkmale oder durch Beschreibungen der Qualitätsmerkmale ergänzt werden, sofern folgende Voraussetzungen erfüllt werden:
 - – „Schokolade“: mindestens 43% Gesamtkakaotrockenmasse, einschließlich mindestens 26% Kakaobutter;
 - – „Milchschokolade“: mindestens 30% Gesamtkakaotrockenmasse und mindestens 18% Milchtrockenmasse (einschließlich mindestens 4,5% Milchfett) aus teilweise oder vollständig dehydratisierter Vollmilch, teil- oder vollentrahmter Milch, Obers/Sahne, teilweise oder vollständig dehydratisiertem(r) Obers/Sahne, Butter oder Milchfett;
 - – „Schokoladenkuvertüre“: mindestens 16% fettfreie Kakaotrockenmasse.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048925)
 
 ## § 13 Schokoladeverordnung
 **Schlussbestimmungen**
 § 13. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über Kakao- und Schokoladeerzeugnisse, BGBl. Nr. 689/1994, außer Kraft.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048926)
 
 ## § 14 Schokoladeverordnung
 § 14. Kakao- und Schokoladeerzeugnisse, die dieser Verordnung nicht entsprechen, aber vor dem In-Kraft-Treten dieser Verordnung entsprechend den Bestimmungen der Verordnung über Kakao- und Schokoladeerzeugnisse, BGBl. Nr. 689/1994, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048927)
 
 ## § 15 Schokoladeverordnung
 § 15. Durch diese Verordnung wird die Richtlinie 2000/36/EG des Europäischen Parlaments und des Rates vom 23. Juni 2000 über Kakao- und Schokoladeerzeugnisse für die menschliche Ernährung, ABl. Nr. L 197 vom 3. August 2000, in österreichisches Recht umgesetzt.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048928)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

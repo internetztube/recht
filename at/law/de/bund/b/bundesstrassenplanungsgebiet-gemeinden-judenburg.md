@@ -4,6 +4,8 @@ short: "Bundesstraßenplanungsgebiet - Gemeinden Judenburg, Pöls, St. Peter, St
 type: "verordnungen"
 first_published: "BGBl. II Nr. 61/2005"
 source_id: "20003954"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003954"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

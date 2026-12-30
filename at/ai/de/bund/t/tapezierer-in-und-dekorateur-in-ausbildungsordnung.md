@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 143/2011. [in force today (official)](ht
 **Lehrberuf Tapezierer/in und Dekorateur/in**
 § 1. (1) Der Lehrberuf Tapezierer/in und Dekorateur/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlusszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Tapezierer und Dekorateur oder Tapeziererin und Dekorateurin) zu bezeichnen.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128383)
 
 ## § 2 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2011-06-01
 - 6. Anfertigen und Montieren von Licht-, Sicht- und Sonnenschutzanlagen wie zB durch Bespannen von Sonnenschutzanlagen,
 - 7. Aufbauen von klassischen und modernen Polstermöbeln sowie Reparieren von Polstermöbeln,
 - 8. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheits- und Umweltschutzvorschriften sowie von Normen und Qualitätsstandards.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128384)
 
 ## § 3 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Berufsbild**
@@ -71,7 +71,7 @@ Version since 2011-06-01
 | 44. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 45. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ( unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ( auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128385)
 
 ## § 4 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -80,7 +80,7 @@ Version since 2011-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128386)
 
 ## § 5 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -89,7 +89,7 @@ Version since 2011-06-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128387)
 
 ## § 6 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Fachkunde**
@@ -100,7 +100,7 @@ Version since 2011-06-01
 (2) Die Prüfung kann auch mit elektronischen Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128388)
 
 ## § 7 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -113,14 +113,14 @@ Version since 2011-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128389)
 
 ## § 8 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat die Anfertigung einer Skizze einer Dekoration in Darstellung und Zuschnitt nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128390)
 
 ## § 9 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Praktische Prüfung**
@@ -135,7 +135,7 @@ Version since 2011-06-01
 - 2. Maßhaltigkeit und Sauberkeit,
 - 3. fachgerechte Ausführung,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128391)
 
 ## § 10 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Fachgespräch**
@@ -143,18 +143,18 @@ Version since 2011-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten festzustellen. Der Prüfungskandidat hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten zu entsprechen. Hierbei sind einschlägige Schautafeln, Materialien, Werkzeuge und Demonstrationsobjekte heranzuziehen wobei vom Kandidaten ein nach klassischer Methode selbst aufgebauter Hocker (Schnürung, Fassonaufbau mit Fasermaterial, Durchnähstiche und Garnierung) mitzubringen ist. Für Prüfungskandidaten mit außerordentlicher Zulassung ist ein entsprechendes Demonstrationsobjekt von der Lehrlingsstelle zur Verfügung zu stellen. Fragen über Schutzmaßnahmen und Unfallverhütung sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten nicht möglich ist.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128392)
 
 ## § 11 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2011-06-01
+Version since 2011-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128393)
 
 ## § 12 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Polsterer oder im Lehrberuf Polsterer/Polsterin kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Tapezierer/in und Dekorateur/in abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit gemäß § 9 Abs. 1 Z 2 und Fachgespräch. Für diese Zusatzprüfung gelten die §§ 9, 10 und 11 sinngemäß.
-Version since 2018-06-01 (BGBl. II Nr. 150/2018)
+Version since 2018-06-01 (BGBl. II Nr. 150/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204601)
 
 ## § 13 Tapezierer/in und Dekorateur/in-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -163,7 +163,7 @@ Version since 2018-06-01 (BGBl. II Nr. 150/2018)
 (3) Lehrlinge, die am 31. Mai 2011 im Lehrberuf Tapezierer und Dekorateur ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund den in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Tapezierer und Dekorateur zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Tapezierer/in und Dekorateur/in gemäß dieser Verordnung zur Gänze anzurechnen.
 (5) § 12 in der Fassung der Verordnung BGBl. II Nr. 150/2018 tritt mit 1. Juni 2018 in Kraft.
-Version since 2018-07-06 (BGBl. II Nr. 150/2018)
+Version since 2018-07-06 (BGBl. II Nr. 150/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204602)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

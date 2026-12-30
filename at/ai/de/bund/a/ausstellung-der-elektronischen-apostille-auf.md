@@ -20,11 +20,11 @@ Ordinance, first published BGBl. II Nr. 99/2018. [in force today (official)](htt
 - – Zeugnisse und Dokumente der Wirtschaftskammern Österreichs
 - – Zeugnisse und Dokumente anerkannter öffentlicher Bildungseinrichtungen
 - – Zeugnisse und Bestätigungen der Österreichischen Ärztekammer, der Österreichischen Zahnärztekammer, der Österreichischen Apothekerkammer sowie des Österreichischen Hebammengremiums
-Version since 2018-05-10
+Version since 2018-05-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201910)
 
 ## § 2 Ausstellung der elektronischen Apostille auf bestimmten elektronischen Urkunden
 § 2. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
-Version since 2018-05-10
+Version since 2018-05-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201911)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

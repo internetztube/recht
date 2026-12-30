@@ -22,7 +22,7 @@ An die Türkische Botschaft
 ______________
 *) Kundgemacht in BGBl. Nr. 194/1955
 **) Kundgemacht in BGBl. Nr. 175/1958
-Version since 1990-02-01
+Version since 1990-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12062551)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

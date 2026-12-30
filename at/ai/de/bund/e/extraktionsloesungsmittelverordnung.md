@@ -4,11 +4,11 @@ Ordinance, first published BGBl. Nr. 642/1995. [in force today (official)](https
 
 ## § 1 Extraktionslösungsmittelverordnung
 § 1. Diese Verordnung gilt für Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln oder deren Zutaten verwendet werden; für Extraktionslösungsmittel zur Herstellung von Zusatzstoffen, Vitaminen oder sonstigen Nährzusatzstoffen jedoch nur dann, wenn diese ausdrücklich in den Anlagen angeführt sind.
-Version since 2011-10-29 (BGBl. II Nr. 345/2011)
+Version since 2011-10-29 (BGBl. II Nr. 345/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132451)
 
 ## § 2 Extraktionslösungsmittelverordnung
 § 2. Gemäß dieser Verordnung sind „Extraktionslösungsmittel“ Lösungsmittel, die in einem Extraktionsverfahren bei der Bearbeitung von Rohstoffen, Lebensmitteln oder deren Bestandteilen oder Zutaten verwendet und aus dem Enderzeugnis vollständig oder bis auf technisch unvermeidbare Rückstände oder Rückstandsderivate wieder entfernt werden.
-Version since 2011-10-29 (BGBl. II Nr. 345/2011)
+Version since 2011-10-29 (BGBl. II Nr. 345/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132452)
 
 ## § 3 Extraktionslösungsmittelverordnung
 § 3. (1) Als Extraktionslösungsmittel dürfen ausschließlich folgende verwendet werden:
@@ -20,7 +20,7 @@ zur allgemeinen Verwendung unter Einhaltung der nach redlichem Herstellerbrauch 
 - 3. die in Anlage 3 genannten Stoffe für die Herstellung von Aromen aus natürlichen Aromaträgern. Die Restgehalte an Rückständen im verzehrfertigen, aromatisierten Lebensmittel oder Verzehrprodukt dürfen die in dieser Anlage genannten Werte nicht überschreiten.
 (2) Jedes der in den Anlagen 1 bis 3 angeführten Extraktionslösungsmittel darf im Kilogramm nicht mehr als 1 mg Arsen, 1 mg Blei und keine toxikologisch bedenklichen Mengen anderer Stoffe enthalten. In einem Kilogramm Ethylmethylketon darf der Gehalt an n-Hexan 50 mg nicht überschreiten.
 (3) Extraktionslösungsmittel haben den in Anlage 4 genannten spezifischen Reinheitskriterien zu entsprechen.
-Version since 2025-02-16 (BGBl. II Nr. 374/2024)
+Version since 2025-02-16 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267282)
 
 ## § 4 Extraktionslösungsmittelverordnung
 § 4. (1) Zur Verwendung als Extraktionslösungsmittel bestimmte Stoffe der Anlagen 1 bis 3 sind auf der Verpackung, dem Behältnis oder auf einem damit verbundenen Etikett leicht verständlich, an gut sichtbarer Stelle, deutlich lesbar und dauerhaft mit folgenden Angaben zu kennzeichnen:
@@ -31,7 +31,7 @@ Version since 2025-02-16 (BGBl. II Nr. 374/2024)
 - 5. das Los (Charge);
 - 6. erforderlichenfalls Anweisungen für die Aufbewahrung und Verwendung.
 (2) Abweichend davon dürfen die in Abs. 1 Z 2, 4, 5 und 6 genannten Angaben auch nur in den die Ware begleitenden Geschäftspapieren aufscheinen.
-Version since 1996-01-01
+Version since 1996-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12138890)
 
 ## § 5 Extraktionslösungsmittelverordnung
 § 5. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -39,12 +39,12 @@ Version since 1996-01-01
 - – Richtlinie 2010/59/EG vom 26. August 2010 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 225 vom 27. 8. 2010, S. 10,
 - – Richtlinie (EU) 2016/1855 zur Änderung der Richtlinie 2009/32/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln und Lebensmittelzutaten verwendet werden, ABl. Nr. L 284 vom 20.10.2016, S.19,
 - – Richtlinie (EU) 2023/175 zur Änderung der Richtlinie 2009/32/EG in Bezug auf 2Methyloxolan, ABl. Nr. L 25 vom 27.1.2023 S. 67.
-Version since 2025-02-16 (BGBl. II Nr. 374/2024)
+Version since 2025-02-16 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267283)
 
 ## § 6 Extraktionslösungsmittelverordnung
 **Inkrafttreten**
 § 6. § 3 Abs. 3 und § 5 sowie die Anlagen 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 374/2024 treten mit 16. Februar 2025 in Kraft.
-Version since 2024-12-17 (BGBl. II Nr. 374/2024)
+Version since 2024-12-17 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267286)
 
 ## Anl. 1 Extraktionslösungsmittelverordnung
 **Anlage 1**
@@ -58,7 +58,7 @@ Aceton *)
 Distickstoffmonoxid
 _________________
 *) Aceton darf nicht bei der Raffinierung von Oliventresteröl verwendet werden.
-Version since 1998-12-31 (BGBl. II Nr. 465/1998)
+Version since 1998-12-31 (BGBl. II Nr. 465/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12142990)
 
 ## Anl. 2 Extraktionslösungsmittelverordnung
 **Anlage 2**
@@ -84,7 +84,7 @@ _____________________________
 2) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
 3) „Gelatine“ bedeutet ein natürliches, lösliches Protein, gelierend oder nichtgelierend, das durch die teilweise Hydrolyse von Kollagen aus Knochen, Häuten und Fellen, Sehnen und Bändern von Tieren gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 gewonnen wird.
 4)„Kollagen“ bedeutet ein Erzeugnis auf Eiweißbasis aus tierischen Knochen, Häuten, Fellen und Sehnen, das gemäß den Vorschriften der Verordnung (EG) Nr. 853/2004 hergestellt worden ist.
-Version since 2025-02-16 (BGBl. II Nr. 374/2024)
+Version since 2025-02-16 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267284)
 
 ## Anl. 3 Extraktionslösungsmittelverordnung
 **Anlage 3**
@@ -105,7 +105,7 @@ Version since 2025-02-16 (BGBl. II Nr. 374/2024)
 | Propan-2-ol | 1 mg/kg |
 ___________
 *) Die gleichzeitige Verwendung von Hexan und Ethylmethylketon ist unzulässig.
-Version since 2025-02-16 (BGBl. II Nr. 374/2024)
+Version since 2025-02-16 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267285)
 
 ## Anl. 4 Extraktionslösungsmittelverordnung
 **Anlage 4**
@@ -117,7 +117,7 @@ Version since 2025-02-16 (BGBl. II Nr. 374/2024)
 | Furan | Höchstens 50 mg/kg (in der Trockenmasse) |
 | 2-Methylfuran | Höchstens 500 mg/kg (in der Trockenmasse) |
 | Ethanol | Höchstens 450 mg/kg (in der Trockenmasse)“ |
-Version since 2025-02-16 (BGBl. II Nr. 374/2024)
+Version since 2025-02-16 (BGBl. II Nr. 374/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267287)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

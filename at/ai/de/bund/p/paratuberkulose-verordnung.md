@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 48/2006. [in force today (official)](htt
 ## § 1 Paratuberkulose – Verordnung
 **Anwendungsbereich**
 § 1. Die Verordnung ist auf alle landwirtschaftlichen Betriebe, die Rinder, Schafe, Ziegen oder in Gattern gehaltene Wildwiederkäuer (Farmwild gemäß Verordnung (EG) Nr. 853/2004) halten, anzuwenden.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074893)
 
 ## § 2 Paratuberkulose – Verordnung
 **Anzeigepflicht bei klinischem Verdacht**
 § 2. Tiere, welche klinische Anzeichen einer Infektion mit Paratuberkulose, hervorgerufen durch Mycobacterium avium subspecies paratuberculosis (MAP), gemäß Anhang A zeigen, sind vom Tierhalter, jeder vom Tierhalter mit der Obhut und Aufsicht über die Tiere betrauten Person, vom zugezogenen Tierarzt, von der mit der Untersuchung von Proben betrauten Untersuchungsstelle und von jeder Person, der zufolge ihres Berufes die Erkennung von Anzeichen des Verdachtes auf Paratuberkulose zuzumuten ist, der Bezirksverwaltungsbehörde unverzüglich und auf kürzestem Wege anzuzeigen. Bei Zuziehung eines Tierarztes ist nur dieser zur Anzeige verpflichtet.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074894)
 
 ## § 3 Paratuberkulose – Verordnung
 **Überwachungsprogramm**
@@ -18,20 +18,20 @@ Version since 2006-04-03
 (2) Wird bei einem Tier im Rahmen der Schlachttieruntersuchung deutliche Abmagerung festgestellt und besteht der Verdacht, dass diese Abmagerung auf eine Krankheit zurückzuführen ist (Verdachtsfall), ist das Tier gesondert zu schlachten und es ist eine bakteriologische Fleischuntersuchung vorzunehmen. Dabei sind zusätzlich Leberlymphknoten, Darmlymphknoten, insbesondere der Ileocaecallymphknoten sowie Darmteile, insbesondere des distalen Jejunum und Ileum samt Probenbegleitschein für die bakteriologische Fleischuntersuchung unter Angabe des Verdachtes auf Paratuberkulose für die labordiagnostische Untersuchung an eine gemäß § 6 Abs. 5 genannte Untersuchungsstelle zu senden. Der Landeshauptmann sowie die Bezirksverwaltungsbehörde sind über das Untersuchungsergebnis von der Untersuchungsstelle zu informieren. Bei labordiagnostischem Nachweis von MAP ist eine Betriebskontrolle des Herkunfts- und gegebenenfalls des Ursprungsbetriebes zur Auffindung allfälliger weiterer klinischer Verdachtsfälle durchzuführen.
 (3) Alle gefallenen und nicht zum Zwecke der Schlachtung getöteten Rinder ab einem Alter von zwei Jahren sowie alle gefallenen und nicht zum Zwecke der Schlachtung getöteten Schafe, Ziegen und Farmwild ab einem Alter von zwölf Monaten, welche pathologisch-anatomische Veränderungen zeigen, die den Verdacht auf Paratuberkulose nahe legen, sind einer labordiagnostischen Untersuchung von Leberlymphknoten, Darmlymphknoten, insbesondere der Ileocaecallymphknoten sowie Darmteilen, insbesondere des distalen Jejunum und Ileum zu unterziehen. Bei labordiagnostischem Nachweis von MAP ist eine Betriebskontrolle des Herkunfts- und gegebenenfalls des Ursprungsbetriebes zur Auffindung allfälliger weiterer klinischer Verdachtsfälle durchzuführen.
 (4) Es ist verboten, Tiere gegen Paratuberkulose zu impfen.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074895)
 
 ## § 4 Paratuberkulose – Verordnung
 **Behördliche Kontrolle bei Verdacht**
 § 4. (1) Wurde ein Verdacht auf klinische Paratuberkulose angezeigt, so hat die Bezirksverwaltungsbehörde unverzüglich die nötigen Erhebungen und Untersuchungen zu veranlassen.
 (2) Werden im Zuge der amtlichen Betriebskontrolle bei einem oder mehreren Tieren klinische Anzeichen von Paratuberkulose festgestellt (Verdachtsfall), ist bei klinisch verdächtigen Tieren eine entsprechende Laboruntersuchung von Blut und Kot an einer gemäß § 6 Abs. 5 genannten Untersuchungsstelle einzuleiten und der Verdacht auf das Vorliegen von Paratuberkulose ist bei der Bezirksverwaltungsbehörde anzuzeigen.
 (3) Bei labordiagnostischem Nachweis von MAP sind gegebenenfalls auch im Ursprungsbetrieb Betriebskontrollen zur Auffindung allfälliger weiterer klinischer Verdachtsfälle durchzuführen. Bei Feststellung klinisch verdächtiger Tiere ist gemäß Abs. 2 vorzugehen.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074896)
 
 ## § 5 Paratuberkulose – Verordnung
 **Sperre verdächtiger Tiere**
 § 5. (1) Klinisch verdächtige Tiere sind bis zum Vorliegen des endgültigen Laborergebnisses, im Falle eines positiven Laborergebnisses bis zu deren Tötung, so aufzustallen, dass ein direkter Kontakt mit anderen Tieren verhindert wird. Verdächtige Tiere dürfen bis zur Abklärung des Verdachts nicht in Verkehr gebracht werden.
 (2) Die Milch klinisch verdächtiger Tiere darf weder verfüttert noch in Verkehr gebracht werden und ist entsprechend der Verordnung (EG) Nr. 1774/2002 mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte (ABl. Nr. L 273 vom 10. 10. 2002 S. 1) zu entsorgen.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074897)
 
 ## § 6 Paratuberkulose – Verordnung
 **Feststellung von klinisch oder pathologisch-anatomisch positiven Fällen**
@@ -53,14 +53,14 @@ Version since 2006-04-03
 - 12. Ist bei MAP-fraglichen Tieren das Ergebnis der zweiten blutserologischen Untersuchung auf MAP erneut fraglich und die Kotuntersuchung auf MAP mittels PCR negativ, gilt das Tier als MAP-positiv.
 - 13. Ist bei MAP-fraglichen Tieren das Ergebnis der zweiten blutserologischen Untersuchung auf MAP negativ und die Kotuntersuchung auf MAP mittels PCR positiv, gilt das Tier als MAP-positiv.
 (5) Die Laboruntersuchungen im Rahmen des Untersuchungsprogrammes zur Bekämpfung der klinischen Paratuberkulose bei Wiederkäuern sind am Institut für veterinärmedizinische Untersuchungen Linz der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH, zugleich Nationales Referenzlabor für Paratuberkulose, durchzuführen.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074898)
 
 ## § 7 Paratuberkulose – Verordnung
 **Vorgehen bei positiven Fällen**
 § 7. (1) Wird bei einem Tier der klinische Verdacht auf Paratuberkulose durch eine Laboruntersuchung gemäß Anhang B bestätigt, ist das Tier über Anordnung der Bezirksverwaltungsbehörde binnen drei Werktagen der tierschutzgerechten Tötung zuzuführen.
 (2) Nach Entfernung von auszumerzenden Tieren aus einem Betrieb sind Reinigungs-, Desinfektions-, Hygiene- und Managementmaßnahmen von der örtlich zuständigen Bezirksverwaltungsbehörde unter Berücksichtigung der epidemiologischen Gegebenheiten sowie des Anhangs C mittels Bescheid anzuordnen.
 (3) Wird gemäß § 3 Abs. 2 bei der Schlachttier- und Fleischuntersuchung Paratuberkulose festgestellt, so ist das gesamte Fleisch des Tieres gemäß § 20 Abs. 2 Z 5 der Fleischuntersuchungsverordnung, BGBl. Nr. 395/1994, zuletzt geändert durch BGBl. II Nr. 236/2004, untauglich zu erklären.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074899)
 
 ## § 8 Paratuberkulose – Verordnung
 **Entschädigungen und finanzielle Bestimmungen**
@@ -70,17 +70,17 @@ Version since 2006-04-03
 - 2. die Feststellung bei verendeten Tieren gemäß § 3 Abs. 3 erfolgt, oder
 - 3. die §§ 2, 5 oder 7 Abs. 1 und 2 dieser Verordnung nicht eingehalten wurden.
 (3) Die Kosten für die Entnahme, Einsendung und Untersuchung von Proben sind gemäß § 7 Abs. 2 TGG vom Bund zu tragen.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074900)
 
 ## § 9 Paratuberkulose – Verordnung
 **Personenbezogene Bezeichnungen**
 § 9. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074901)
 
 ## § 10 Paratuberkulose – Verordnung
 **In-Kraft-Treten**
 § 10. Diese Verordnung tritt am 3. April 2006 in Kraft.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074902)
 
 ## Anl. 1 Paratuberkulose – Verordnung
 **ANHANG A**
@@ -112,7 +112,7 @@ Ein klinischer Verdacht auf Paratuberkulose bei Rindern liegt vor und ist anzuze
 - – pathologisch-anatomisch veränderte Darmteile insbesondere hirnwindungsartige Falten der Darmschleimhaut beim Rind (nicht bei Schafen, Ziegen und Farmwild)
 - – Ascites
 - – Kehlgangsödem
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074903)
 
 ## Anl. 2 Paratuberkulose – Verordnung
 **ANHANG B**
@@ -120,7 +120,7 @@ Version since 2006-04-03
 Kot, Leberlymphknoten, Darmlymphknoten bzw. Darmteile:
 Polymerase-Kettenreaktion (PCR) zum Nachweis MAP spezifischer Nucleinsäuren entsprechend der Methodenvorgabe durch das nationale Referenzlabor für Paratuberkulose.
 Blut: Serologischer Nachweis MAP spezifischer Antikörper mittels Enzyme Linked Immunoassay (ELISA) entsprechend der Methodenvorgabe durch das nationale Referenzlabor für Paratuberkulose.
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074904)
 
 ## Anl. 3 Paratuberkulose – Verordnung
 **ANHANG C**
@@ -172,7 +172,7 @@ Dieser Anhang gibt Beispiele für Hygienemaßnahmen zur Bekämpfung der Ausbreit
 - – keine Nutzung von Gemeinschaftsgeräten
 - – Transportfahrzeuge nach jeder Verwendung reinigen und desinfizieren
 - – Quarantänestall
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074905)
 
 ## Anl. 4 Paratuberkulose – Verordnung
 **ANHANG D**
@@ -203,7 +203,7 @@ Version since 2006-04-03
 | Mufflon |
 | weibliches Zuchttier | 135,-- |
 | Widder | 675,-- |
-Version since 2006-04-03
+Version since 2006-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074906)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

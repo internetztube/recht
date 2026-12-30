@@ -4,6 +4,8 @@ short: "Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen de
 type: "kundmachungen"
 first_published: "BGBl. Nr. 207/1950"
 source_id: "20010352"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010352"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

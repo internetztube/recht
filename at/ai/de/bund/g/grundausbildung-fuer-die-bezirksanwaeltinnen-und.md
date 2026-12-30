@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 354/2011. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-bezirksanwaeltinnen-und/1.md): 1. Abschnitt · Ziele und Grundsätze der Grundausbildung · Nutzung anderer Ausbildungsangebote und Anrechnungen · Organisation und Leitung der Grundausbildung · Zulassung zur Grundausbildung · Teilnahme am Ausbildungslehrgang · 2. Abschnitt · Theoretische Ausbi …
-- [§ 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-bezirksanwaeltinnen-und/2.md): Schluss- und Übergangsbestimmungen
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-bezirksanwaeltinnen-und/1.md): 1. Abschnitt · Ziele und Grundsätze der Grundausbildung · Nutzung anderer Ausbildungsangebote und Anrechnungen · Organisation und Leitung der Grundausbildung · Zulassung zur Grundausbildung · Teilnahme am Ausbildungslehrgang · 2. Abschnitt · Theoretische Ausbi …
+- [§ 19 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-bezirksanwaeltinnen-und/2.md): Sprachliche Gleichbehandlung · Verweisungen · Schluss- und Übergangsbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

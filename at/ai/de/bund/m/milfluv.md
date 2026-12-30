@@ -29,13 +29,13 @@ Ordinance, first published BGBl. II Nr. 368/2001. [in force today (official)](ht
 - 14. Zwischenbericht: ein Bericht, der innerhalb von zehn Tagen ab Einleitung der Untersuchung oder nach Änderung des Erkenntnisstandes über den Stand der Erhebungen und den Schwerpunkt der weiteren Maßnahmen in Bezug auf die Durchführung der Untersuchung zu erstellen ist.
 - 15. Flugunfalluntersuchungsbericht: ein Bericht, der grundsätzlich innerhalb von zwölf Monaten ab Einleitung der Untersuchung über den Flugunfall oder Flugvorfall zu erstellen ist. Er hat die Ergebnisse der durchgeführten Untersuchungen sowie eine Analyse des Flugunfalles oder Flugvorfalles und Empfehlungen zur Vermeidung von künftigen Flugunfällen und Flugvorfällen zu enthalten.
 - 16. Empfehlung: ein Vorschlag zur Vermeidung von Flugunfällen und Flugvorfällen, der auf Grundlage der Ergebnisse des Flugunfalluntersuchungsberichtes erstattet wird.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024457)
 
 ## § 2 MilFlUV
 **Zweck der Untersuchung**
 § 2. (1) Zweck der Flugunfalluntersuchung ist die Feststellung der Ursachen eines Flugunfalles oder eines Flugvorfalls, die Erstellung eines Gutachtens darüber und die Abgabe von Empfehlungen zur Vermeidung künftiger Unfälle.
 (2) Die Untersuchung dient nicht der Feststellung des Verschuldens oder der Haftung.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024458)
 
 ## § 3 MilFlUV
 **Zusammensetzung und Bestellung der Flugunfalluntersuchungskommission**
@@ -43,13 +43,13 @@ Version since 2001-11-01
 (2) Der Leiter und die Untersuchungsorgane sind für jeden Flugunfall oder Flugvorfall vom Bundesminister für Landesverteidigung aus einer Liste von geeigneten Personen auszuwählen und im Anlassfall gesondert zu bestellen. Die Unbefangenheit dieser Personen muss außer Zweifel stehen.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie kann in die Flugunfalluntersuchungskommission einen Ressortvertreter entsenden, wenn bei einem Flugunfall eines in- und ausländischen Militärluftfahrzeuges die Interessen der Zivilluftfahrt berührt werden.
 (4) Für den Fall, dass sich im Bundesgebiet beim Betrieb eines ausländischen Militärluftfahrzeuges ein Flugunfall oder ein Flugvorfall ereignet, kann der Bundesminister für Landesverteidigung militärische Fachorgane des betroffenen Staates der Untersuchung zum Zwecke der Anhörung beiziehen.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024459)
 
 ## § 4 MilFlUV
 **Aufgaben der Flugunfalluntersuchungskommission**
 § 4. (1) Die Flugunfalluntersuchungskommission hat die Vorgeschichte, den Verlauf und die Auswirkungen eines Flugunfalles oder eines Flugvorfalls in- und ausländischer Militärluftfahrzeuge, die sich auf österreichischem Hoheitsgebiet ereignet haben und die zur Tötung oder schweren Verletzung von Personen, oder zur erheblichen Beschädigung des Luftfahrzeuges geführt haben, zu erheben. Sie hat alle beitragenden Faktoren zu sammeln und zu erfassen, die Ursachen zu definieren und ein Gutachten darüber abzugeben. Die dabei gewonnenen Erkenntnisse sind von der Flugunfalluntersuchungskommission in Empfehlungen zur Vermeidung von künftigen Flugunfällen und Flugvorfällen umzusetzen.
 (2) Die Untersuchungsorgane haben ohne Verzug tätig zu werden. Bei Untersuchungsorganen, die dem Bundesministerium für Landesverteidigung angehören, hat die Bearbeitung eines Flugunfalles oder Flugvorfalles gegenüber allen anderen dienstlichen Aufgaben Priorität.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024460)
 
 ## § 5 MilFlUV
 **Untersuchungsbefugnisse**
@@ -61,18 +61,18 @@ Version since 2001-11-01
 - 6. die Befragung von Beteiligten, Zeugen, Sachverständigen sowie von anderen für den Untersuchungszweck wichtigen Personen und die Einholung schriftlicher Äußerungen.
 (2) Soweit zur Erreichung des Untersuchungszweckes behördliche Ermittlungen wie insbesondere Obduktionen oder Sicherstellungen erforderlich erscheinen, sind diese vom Leiter der Flugunfalluntersuchungskommission unter Bedachtnahme darauf anzuordnen, dass hiedurch die Beweisaufnahmen im Zuge von Gerichtsverfahren nicht behindert werden.
 (3) Eine über die Sicherung von Spuren hinausgehende Untersuchung ausländischer Militärluftfahrzeuge bedarf der vorherigen Zustimmung des Staates, der Halter des ausländischen Militärluftfahrzeuges ist.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024461)
 
 ## § 6 MilFlUV
 **Erstbericht**
 § 6. (1) Der Leiter der Flugunfalluntersuchungskommission hat dem Bundesminister für Landesverteidigung innerhalb von 24 Stunden ab Einleitung der Untersuchung einen kurzen Bericht über die im Frühstadium der Untersuchung festgestellten Tatsachen vorzulegen.
 (2) Der Erstbericht hat allgemeine Angaben über den Ort des Flugunfalles oder Flugvorfalls und über die Besatzung sowie sonstige Beteiligte zu enthalten. Weiters sind der aktuelle Stand der Ermittlungen und gegebenenfalls der wahrscheinliche Unfallhergang kurz darzustellen.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024462)
 
 ## § 7 MilFlUV
 **Zwischenbericht**
 § 7. Der Leiter der Flugunfalluntersuchungskommission hat dem Bundesminister für Landesverteidigung innerhalb von zehn Tagen ab Einleitung der Untersuchung oder nach Änderung des Erkenntnisstandes über den Stand der Erhebungen einen Bericht über den bisherigen Verlauf der Untersuchung und den Schwerpunkt der beabsichtigten Maßnahmen vorzulegen. Der Zwischenbericht hat jedenfalls allgemeine Angaben über den Ort des Flugunfalles oder Flugvorfalles, über die Besatzung sowie sonstige Beteiligte und über den Unfallhergang zu enthalten.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024463)
 
 ## § 8 MilFlUV
 **Untersuchungsbericht**
@@ -83,17 +83,17 @@ Version since 2001-11-01
 - 3. die Auswertung aller Ergebnisse und die Feststellung der Ursachen oder der wahrscheinlichen Ursache des Flugunfalles oder Flugvorfalls und
 - 4. allfällige Beeinträchtigungen der Untersuchungen und deren Gründe.
 (3) Die Erstellung des Untersuchungsberichtes erfolgt grundsätzlich im Einvernehmen aller Untersuchungsorgane. Ein Untersuchungsorgan, das abweichende Ansichten zu den Untersuchungsergebnissen vertritt, kann einen Minderheitsbericht erstellen. Der Minderheitsbericht ist dem Untersuchungsbericht beizulegen. Der Untersuchungsbericht ist von allen mitwirkenden Untersuchungsorganen, die keinen Minderheitsbericht erstellt haben, zu unterfertigen und vom Leiter der Flugunfalluntersuchungskommission dem Bundesminister für Landesverteidigung vorzulegen.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024464)
 
 ## § 9 MilFlUV
 **Sprachliche Gleichbehandlung**
 § 9. Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024465)
 
 ## § 10 MilFlUV
 **Schlussbestimmungen**
 § 10. Diese Verordnung tritt mit 1. November 2001 in Kraft.
-Version since 2001-11-01
+Version since 2001-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024466)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

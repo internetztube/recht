@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 258/1987. [in force today (official)](https
 
 ## Art. 1 Errichtung einer Notarstelle in St. Gilgen
 Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. Jänner 1988 eine weitere Notarstelle mit dem Amtssitz in St. Gilgen errichtet.
-Version since 1987-06-26
+Version since 1987-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034179)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

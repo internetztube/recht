@@ -11,7 +11,7 @@ Notice, first published BGBl. II Nr. 375/2014. [in force today (official)](https
 - 6. Der Name der Evangelischen Pfarrgemeinde A. und H.B. Innsbruck-Ost wurde mit Wirkung vom 13. Jänner 2013 geändert in : Evangelische Pfarrgemeinde A. und H.B. Innsbruck-Auferstehungskirche.
 - 7. Der Name der Evangelischen Pfarrgemeinde A. und H.B. Salzburg-West wurde mit Wirkung vom 17. September 2014 geändert in : Evangelische Pfarrgemeinde A.u.H.B. Salzburg Matthäuskirche.
 - 8. Der Name der Evangelischen Pfarrgemeinde A. und H.B. Salzburg-Süd wurde mit Wirkung vom 1. Dezember 2014 geändert in : Evangelische Pfarrgemeinde A.u.H.B. Salzburg Auferstehungskirche.
-Version since 2025-10-25 (BGBl. II Nr. 228/2025)
+Version since 2025-10-25 (BGBl. II Nr. 228/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272350)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

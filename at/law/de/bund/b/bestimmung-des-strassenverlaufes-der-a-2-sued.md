@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstel
 type: "verordnungen"
 first_published: "BGBl. Nr. 13/1987"
 source_id: "10011679"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011679"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

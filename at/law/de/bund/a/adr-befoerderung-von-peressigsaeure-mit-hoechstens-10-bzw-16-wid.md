@@ -4,6 +4,8 @@ short: "ADR - Beförderung von Peressigsäure mit höchstens 10% bzw. 16% - Wid.
 type: "kundmachungen"
 first_published: "BGBl. Nr. 432/1993"
 source_id: "10012269"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012269"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 5 der Verordnung des Bundesministers für Sozial
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 281/2022"
 source_id: "20011964"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011964"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

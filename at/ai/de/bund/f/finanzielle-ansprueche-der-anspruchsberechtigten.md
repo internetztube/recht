@@ -80,13 +80,13 @@ Ordinance, first published BGBl. II Nr. 220/2026. [in force today (official)](ht
 - 14. Leistungen nach dem 6. Hauptstück:
 | a) Pauschalentschädigung .................................................... | 1 690,73 € |
 | b) Höchstsatz der Entschädigung und der Fortzahlung der Bezüge ................................................................................ | 12 680,46 € |
-Version since 2026-07-24
+Version since 2026-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280188)
 NOTE: in force only until 2027-07-31
 
 ## § 2 Finanzielle Ansprüche der Anspruchsberechtigten
 § 2. (1) Die finanziellen Ansprüche gebühren ab 1. Juli 2026.
 (2) Diese Verordnung tritt mit Ablauf des 31. Juli 2027 außer Kraft.
-Version since 2026-07-24
+Version since 2026-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280189)
 NOTE: in force only until 2027-07-31
 
 ---

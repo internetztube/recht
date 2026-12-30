@@ -9,7 +9,7 @@ Der Straßenverlauf der A 7 Mühlkreis Autobahn einschließlich der Anschlussste
 - 3. Die neu herzustellende Direktrampe im Knoten Hummelhof beginnt bei AB-km 6,4 und bindet in die Abfahrtsrampe zur Anschlussstelle Unionstraße ein.
 - 4. Im Einzelnen ist der Verlauf der neu herzustellenden Straßentrasse, der Zu- und Abfahrtsrampen sowie der Direktrampe aus den beim Bundesministerium für Verkehr, Innovation und Technologie, beim Amt der Oberösterreichischen Landesregierung sowie beim Magistrat der Stadt Linz aufliegenden Planunterlagen (Verordnungsplan, Plan Nr. 9920-190 im Maßstab 1 : 2 500) zu ersehen. - Die Festlegung der Straßenachsen erfolgte auf Grundlage des vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Einreichprojektes 2002. Dieses Einreichprojekt sowie die Beilage zu Zl. 314507/18-III/6/02 vom 24. Juli 2002, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Der in dessen Absatz 2 angeführte Geländestreifen beträgt 15 m beiderseits der Achsen der Hauptfahrbahn, der Rampen und der Direktrampe.
-Version since 2002-08-24
+Version since 2002-08-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035780)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

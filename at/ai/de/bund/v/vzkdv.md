@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 60/2018. [in force today (official)](htt
 ## § 1 VZKDV
 **Zweck**
 § 1. Mit der Verordnung wird die Liste der repräsentativsten mit einem Konto verbundenen Dienste im Sinne des § 2 Z 27 des Verbraucherzahlungskontogesetzes – VZKG, BGBl. I Nr. 35/2016, festgelegt. Damit wird Art. 3 Abs. 5 der Richtlinie 2014/92/EU über die Vergleichbarkeit von Zahlungskontoentgelten, den Wechsel von Zahlungskonten und den Zugang zu Zahlungskonten mit grundlegenden Funktionen, ABl. Nr. L 257 vom 28.08.2014 S. 214, umgesetzt.
-Version since 2018-04-30
+Version since 2018-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200940)
 
 ## § 2 VZKDV
 **Begriffsbestimmungen**
@@ -16,17 +16,17 @@ Version since 2018-04-30
 - 4. „Transaktion“ und „Zahlungstransaktion“ die Ausführung eines in § 2 Z 12 VZKG bezeichneten Zahlungsauftrages, der durch ein in § 2 Z 9 VZKG bezeichnetes Zahlungsinstrument erteilt werden kann;
 - 5. „Geldüberweisung“ eine in § 2 Z 20 VZKG bezeichnete Überweisung;
 - 6. „Lastschrift“ einen in § 2 Z 19 VZKG bezeichneten Zahlungsdienst.
-Version since 2018-04-30
+Version since 2018-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200941)
 
 ## § 3 VZKDV
 **Repräsentativste mit einem Zahlungskonto verbundene Dienste**
 § 3. Die repräsentativsten mit einem Zahlungskonto verbundenen Dienste ergeben sich aus der in der Anlage enthaltenen Liste.
-Version since 2018-04-30
+Version since 2018-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200942)
 
 ## § 4 VZKDV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 30. April 2018 in Kraft.
-Version since 2018-04-30
+Version since 2018-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200943)
 
 ## Anl. 1 VZKDV
 **Anlage zu § 3**
@@ -48,7 +48,7 @@ Version since 2018-04-30
 | Überziehungen und damit verbundene Dienste |
 | 12 | Eingeräumte Kontoüberziehung | Der Kontoanbieter und der Kunde vereinbaren im Voraus, dass der Kunde sein Konto belasten kann, auch wenn kein Geld mehr auf dem Konto ist. In der Vereinbarung wird festgelegt, in welcher Höhe maximal das Konto in diesem Fall noch belastet werden kann und ob dem Kunden Entgelte und Zinsen berechnet werden. |
 | 13 | Überschreitung des Überziehungsrahmens | Der Kunde überschreitet mit einer Zahlungstransaktion unter Duldung durch den Kontoanbieter sein Guthaben und im Fall einer eingeräumten Kontoüberziehung die vereinbarte maximale Belastungsgrenze. |
-Version since 2018-04-30
+Version since 2018-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200944)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

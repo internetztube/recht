@@ -16,7 +16,7 @@ Federal act, first published BGBl. II Nr. 121/2006. [in force today (official)](
   - b) der Vorgang einem der Ausnahmetatbestände des § 47 WaffG oder der §§ 8 oder 8a der Ersten Waffengesetz-Durchführungsverordnung, BGBl. II Nr. 164/1997, in der jeweils geltenden Fassung, unterliegt.
 (4) Die Befreiungsbestimmungen des Abs. 2 gelten nicht, sofern die Ausfuhr oder Durchfuhr gemäß Abs. 1 in ein Land erfolgt, gegen das auf Grund von unmittelbar anwendbarem Recht der Europäischen Gemeinschaft gemäß § 1 Z 15 lit. b AußHG 2005 ein Waffenembargo besteht, oder sofern die Ausfuhr oder Durchfuhr nach Armenien, Aserbaidschan oder Ruanda erfolgt.
 (5) Keiner Bewilligung bedürfen die Ausfuhr und die Durchfuhr unbrauchbarer Waffen, wobei sich bei Schusswaffen die Eigenschaft der Unbrauchbarkeit jeweils auch auf Lauf, Trommel, Verschluss und andere diesen entsprechende Teile von Schusswaffen alleine beziehen muss. Eine Waffe oder Teile davon sind unbrauchbar, wenn sie nicht verwendungsfähig sind und die Herstellung der Verwendungsfähigkeit nur mit einem Aufwand bewerkstelligt werden kann, der dem einer Neukonstruktion gleich kommt.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128356)
 Decisions (1 of 1):
 - [VwGH 2009/04/0097](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/07/JWT_2009040097_20090701X00.md) 2009-07-01 [before current version]
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Au%C3%9FHV%202005%20%C2%A71)
@@ -31,7 +31,7 @@ Decisions (1 of 1):
 - 2. Name und Anschrift des vorgesehenen Abnehmers,
 - 3. Name und Anschrift des vorgesehenen Endverwenders, sofern dieser bekannt ist, und
 - 4. im Fall von Abs. 1 Z 1 die Angabe der Umstände, die zu der dort genannten Annahme führen, und im Fall von Abs. 1 Z 2 den bekannten Verwendungszweck.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128357)
 
 ## § 3 AußHV 2005
 **Globalmeldung gemäß § 9 Abs. 2 AußHG 2005**
@@ -44,12 +44,12 @@ Eine Kopie des Vertrags oder der Verträge, die die Grundlage für die Verbringu
 - 1. die Gesamtmenge der verbrachten Güter für jede in der Anlage genannte Güterkategorie,
 - 2. Name und Adresse der betroffenen Abnehmer und
 - 3. Name und Adresse der betroffenen Endverwender.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128358)
 
 ## § 4 AußHV 2005
 **Bestandteile gemäß § 9 Abs. 10 AußHG 2005**
 § 4. Bestandteile im Sinne von § 9 Abs. 9 Z 2 AußHG 2005, die nicht der Meldepflicht gemäß § 9 Abs. 1 AußHG 2005 oder der Bewilligungspflicht gemäß § 9 Abs. 6 AußHG 2005 unterliegen, sind all jene Güter der Anlage zu dieser Verordnung, die nicht zu einer selbständigen militärischen Verwendung geeignet sind.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128359)
 
 ## § 5 AußHV 2005
 **Meldepflichten auf Grund der Chemiewaffenkonvention gemäß § 15 Abs. 5 AußHG 2005**
@@ -69,13 +69,13 @@ Version since 2011-04-29 (BGBl. I Nr. 26/2011)
 (4) Bei Chemikalien im Sinne von § 15 Abs. 1 Z 3 und 4 AußHG 2005 sind neben den Daten gemäß Abs. 2 für jede einzelne meldepflichtige Chemikalie anzugeben:
 - 1. die genaue chemische Bezeichnung und die CAS-Nummer und
 - 2. bei der Vorausmeldung die voraussichtliche, bei der Jahresabschlussmeldung die tatsächliche Größenordnung der Jahresproduktion in den Kategorien 30 bis 200 t, 200 bis 1 000 t, 1 000 bis 10 000 t oder über 10 000 t.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128360)
 
 ## § 6 AußHV 2005
 **Ausnahmen von Verboten, Bewilligungs- und Meldepflichten bei Mischungen gemäß § 16 Abs. 2 AußHG 2005**
 § 6. (1) Die in § 16 Abs. 1 AußHG 2005 genannten Verbote, Bewilligungs- oder Meldepflichten für alle oder einzelne Vorgänge oder Tätigkeiten bei Mischungen, die Chemikalien der Listen 2 oder 3 des Anhangs zum AußHG 2005 enthalten, gelten nicht, wenn der Anteil der von der jeweiligen Beschränkung erfassten Chemikalie der Listen 2 oder 3 des Anhangs zum AußHG 2005 unter einem Gewichtsprozentsatz von 30% der Mischung liegt.
 (2) Die in Abs. 1 genannten Befreiungen gelten nicht für Mischungen, die Chemikalien der Liste 1 des Anhangs zum AußHG 2005 enthalten.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128361)
 
 ## § 7 AußHV 2005
 **Befreiungsbestimmung gemäß § 20 AußHG 2005**
@@ -84,7 +84,7 @@ Version since 2011-04-29 (BGBl. I Nr. 26/2011)
 - 1. die Einfuhr von Waren gemäß Artikel 185 der Verordnung (EWG) Nr. 2913/92 zur Festlegung des Zollkodex der Gemeinschaften, ABl. EG Nr. L 302 vom 19.10.1992 S. 1, in der jeweils geltenden Fassung, und
 - 2. die Einfuhr von Waren, die nach Titel I und III der Verordnung (EWG) Nr. 918/83 über das gemeinschaftliche System der Zollbefreiungen, ABl. EG Nr. L 105 vom 23.04.1983 S. 1, in der jeweils geltenden Fassung, abgabenfrei eingeführt werden können, und
 - 3. die Einfuhr von Mustern und Proben von Waren der Kapitel 25 bis 97 der Kombinierten Nomenklatur, wenn die Muster oder Proben als solche besonders gekennzeichnet oder entwertet sind.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128362)
 
 ## § 8 AußHV 2005
 **Allgemeine Ausfuhrbewilligungen gemäß § 30 Abs. 1 AußHG 2005**
@@ -93,19 +93,19 @@ Version since 2011-04-29 (BGBl. I Nr. 26/2011)
 - 1. der Ausführer vom Bundesminister für Wirtschaft und Arbeit unterrichtet worden ist, dass die betreffenden Güter ganz oder teilweise für eine der Verwendungen im Sinne von Art. 4 Abs. 1 oder 3 der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, bestimmt sind oder bestimmt sein können, oder
 - 2. dem Ausführer bekannt ist, dass die Güter für einen dieser Verwendungszwecke bestimmt sind, oder
 - 3. die Ausfuhr in ein Land erfolgt, das von § 1 Abs. 4 erfasst ist.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128363)
 
 ## § 9 AußHV 2005
 **Anforderungen gemäß § 30 Abs. 2 AußHG 2005**
 § 9. (1) Dem Bundesminister für Wirtschaft und Arbeit ist spätestens innerhalb von 30 Tagen nach der ersten Ausfuhr im Rahmen einer Allgemeinen Ausfuhrgenehmigung auf Grund der Verordnung (EG) Nr. 1334/2000, in der jeweils geltenden Fassung, oder im Rahmen einer allgemeinen Ausfuhrbewilligung gemäß § 8 Abs. 1 die Inanspruchnahme dieser Genehmigung oder Bewilligung zu melden.
 (2) Die Inanspruchnahme einer Genehmigung oder Bewilligung nach Abs. 1 ist in der für die Ausfuhr erforderlichen Zollanmeldung unter Anwendung der hierfür geltenden zollrechtlichen Vorschriften festzuhalten.
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128364)
 
 ## Anl. 1 AußHV 2005
 **Anlage**
 **Liste der gemäß § 4 Abs. 2 AußHG 2005 bewilligungspflichtigen Güter**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 2011-04-29 (BGBl. I Nr. 26/2011)
+Version since 2011-04-29 (BGBl. I Nr. 26/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128365)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

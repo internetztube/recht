@@ -7,7 +7,7 @@ Notice, first published BGBl. Nr. 378/1978. [in force today (official)](https://
 Evangelischen Pfarrgemeinde A. u. H. B. Bludenz mit dem Sitz in 6700 Bludenz, Oberfeldweg 13, kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 28. Oktober 1977 Rechtspersönlichkeit des öffentlichen Rechts zu.
 - 2. Der
 Evangelischen Tochtergemeinde A. B. Wien-Leopoldau mit dem Sitz in 1210 Wien, 21., Kainachgasse 39, kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 22. Feber 1978 Rechtspersönlichkeit des öffentlichen Rechts zu.
-Version since 1978-08-09
+Version since 1978-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007159)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

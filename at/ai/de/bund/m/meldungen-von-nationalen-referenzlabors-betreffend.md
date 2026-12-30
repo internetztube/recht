@@ -43,7 +43,7 @@ Ordinance, first published BGBl. II Nr. 486/2012. [in force today (official)](ht
 - 9. Wohnort (Bundesland, Ort mit Postleitzahl, zuständige Bezirksverwaltungsbehörde),
 - 10. Erstisolat (Ja/Nein), und
 - 11. laboreigene ID des/der Isolats/Probe des Referenzlabors.
-Version since 2012-12-22
+Version since 2012-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146036)
 
 ## § 2 Meldungen von nationalen Referenzlabors betreffend Zoonosen
 § 2. Die monatliche Aufstellung sämtlicher Befunde von Erkrankungen an Zoonoseerregern gemäß § 26a Abs. 3 des Epidemiegesetzes 1950, BGBl. Nr. 186, in der jeweils geltenden Fassung, hat pro Isolat insbesondere nachstehende Informationen zu enthalten:
@@ -59,13 +59,13 @@ Version since 2012-12-22
 - 10. Erstisolat (Ja/Nein),
 - 11. laboreigene ID des/der Isolats/Probe des Referenzlabors.
 Die Aufstellung hat gelistet nach jeweils zuständiger Bezirksverwaltungsbehörde zu erfolgen.
-Version since 2012-12-22
+Version since 2012-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146037)
 
 ## § 3 Meldungen von nationalen Referenzlabors betreffend Zoonosen
 § 3. (1) Die Meldungen gemäß § 1 Abs. 2 sind über die vom Bundesministerium für Gesundheit bereitgestellte Datenschnittstelle in das Register der anzeigepflichtigen Krankheiten (§ 4 Epidemigesetz 1950) zu übermitteln.
 (2) Die Meldungen nach § 1 Abs. 3 und 4 sind in Form einer Tabelle elektronisch zu übermitteln.
 (3) Die monatlichen Aufstellungen gemäß § 2 sind elektronisch zu übermitteln.
-Version since 2012-12-22
+Version since 2012-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146038)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

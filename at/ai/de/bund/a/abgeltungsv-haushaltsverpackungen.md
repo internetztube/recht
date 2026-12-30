@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 275/2015. [in force today (official)](ht
 ## § 1 AbgeltungsV Haushaltsverpackungen
 **Ziel**
 § 1. Ziel dieser Verordnung ist die Umsetzung einer erweiterten Herstellerverantwortung für Haushaltsverpackungen durch die Festlegung von Gesamterfassungsquoten für die Verpflichteten gemäß § 13g Abs. 1 AWG 2002. Die Gesamterfassungsquoten sollen für alle Sammelkategorien in den nächsten Jahren stufenweise auf hohem Niveau angeglichen werden.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174865)
 
 ## § 2 AbgeltungsV Haushaltsverpackungen
 **Begriffsbestimmungen**
@@ -19,7 +19,7 @@ Version since 2016-01-01
 | Schicht 1 | Wien |
 | Schicht 2 | Bregenz, Dornbirn, Eisenstadt, Graz, Innsbruck, Klagenfurt, Klosterneuburg, Krems, Linz, Stadt Salzburg, Sankt Pölten, Steyr, Villach, Wels und Wiener Neustadt |
 | Schicht 3 | Alle nicht in Schicht 1 und 2 genannten österreichischen Gemeinden |
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174866)
 
 ## § 3 AbgeltungsV Haushaltsverpackungen
 **Bezugsgrößen**
@@ -31,7 +31,7 @@ Version since 2016-01-01
 | Leichtverpackungen: | 101 280 |
 (2) Die in Abs. 1 festgelegten Massen der in Österreich gemeinsam mit gemischten Siedlungsabfällen erfassten Verpackungen teilen sich gemäß Anhang 1 auf die Bundesländer auf.
 (3) Die Bezugsgrößen gemäß Abs. 1 und 2 gelten nach 2018 weiter, sofern nicht durch eine Novelle dieser Verordnung Bezugsgrößen für die nachfolgenden Kalenderjahre festgelegt werden.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174867)
 
 ## § 4 AbgeltungsV Haushaltsverpackungen
 **Gesamterfassungsquote**
@@ -42,28 +42,28 @@ Version since 2016-01-01
 - 4. Leichtverpackungen: 112 %
 (2) Die Anteile gemäß Abs. 1 gelten nach 2018 weiter, sofern nicht durch eine Novelle dieser Verordnung Anteile für die nachfolgenden Kalenderjahre festgelegt werden.
 (3) Die Anteile gemäß Abs. 1 sind entsprechend anzupassen, wenn sich im Verhältnis zur Marktinputmasse die gesamte Masse an Haushaltsverpackungen je Sammelkategorie, für die eine Teilnahme bei einem Sammel- und Verwertungssystem für Haushaltsverpackungen erfolgt ist, um mehr als 10% ändert.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174868)
 
 ## § 5 AbgeltungsV Haushaltsverpackungen
 **Berechnungsmodell**
 § 5. Für die Berechnung der jeweils abzugeltenden Massen an Verpackungen, die gemeinsam mit gemischten Siedlungsabfällen erfasst werden, ist das Berechnungsmodell gemäß Anhang 2 heranzuziehen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174869)
 
 ## § 6 AbgeltungsV Haushaltsverpackungen
 **Abgeltung**
 § 6. (1) Die Sammel- und Verwertungssysteme für Haushaltsverpackungen haben die angemessenen Kosten für die Erfassung und Behandlung der gemäß dieser Verordnung errechneten Abgeltungsmassen entsprechend ihrem Marktanteil je Sammelkategorie den Betreibern der Sammlung der gemischten Siedlungsabfälle abzugelten und entsprechende Bestimmungen in den Verträgen gemäß § 29b Abs. 2 AWG 2002 aufzunehmen.
 (2) Für die Berechnung der abzugeltenden Massen sind jedenfalls die Grundsätze des Anhangs 2 einzuhalten. Sofern in einem Bundesland in allen Regionen alle erforderlichen abfallwirtschaftlichen Daten vorliegen, ist das Berechnungsmodell gemäß Anhang 2 anzuwenden.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174870)
 
 ## § 7 AbgeltungsV Haushaltsverpackungen
 **Notifikation**
 § 7. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, notifiziert (Notifikationsnummer: 2014/522/A).
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174871)
 
 ## § 8 AbgeltungsV Haushaltsverpackungen
 **Inkrafttreten**
 § 8. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174872)
 
 ## Anl. 1 AbgeltungsV Haushaltsverpackungen
 **Anhang 1**
@@ -78,7 +78,7 @@ Version since 2016-01-01
 | Tirol | 2 547 | 2 891 | 1 466 | 6 520 |
 | Vorarlberg | 701 | 596 | 450 | 1 658 |
 | Wien | 24 166 | 17 298 | 9 011 | 42 440 |
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174873)
 
 ## Anl. 2 AbgeltungsV Haushaltsverpackungen
 **Anhang 2**
@@ -132,7 +132,7 @@ erhAQ = AQ + UMBL1 / Summe APBL2-9
 Diese erhöhte Abgeltungsquote ist bei der Berechnung der erhöhten Abgeltungsmasse dieser Bundesländer (erhAMBL2-9) jeweils heranzuziehen.
 erhAMBLn = APBLn x erhAQ
 Unterschreiten mehrere Bundesländer die jeweilige Basismasse, so sind die jeweiligen Unterschreitungsmassen zu addieren und den Berechnungen für die restlichen Bundesländer zugrunde zu legen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174875)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

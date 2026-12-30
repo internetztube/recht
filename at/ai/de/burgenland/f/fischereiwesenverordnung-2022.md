@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 6/2022. [in force today (official)](https:/
 (1) Die Versteigerungsbedingungen sind gemäß § 9 Abs. 2 Burgenländisches Fischereigesetz 2022 - Bgld. FischG 2022, LGBl. Nr. 1/2022, im Landesamtsblatt für das Burgenland kundzumachen. Dazu ist das Muster der Anlage 1 zu verwenden.
 (2) Für die Verpachtung von Fischereirevieren ist das Muster für den Fischereipachtvertrag der Anlage 2 zu verwenden.
 (3) Das Fischereikonzept gemäß § 10 Abs. 3 Bgld. FischG 2022 hat insbesondere Angaben über den geplanten Besatz, über die waidgerechte Ausübung der Fischerei, über geplante Fortbildungsveranstaltungen oder über Nachwuchsarbeit zu berücksichtigen. Es hat dabei die Ziele des § 1 Bgld. FischG 2022 zu verfolgen.
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024472)
 
 ## § 2 FISCHEREIWESENVERORDNUNG-2022
 **§ 2**
@@ -21,7 +21,7 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 - 5. Fischereigebiet V.: Rechnitzbach, Pinka mit Nebenflüssen
 - 6. Fischereigebiet VI.: Strem mit Nebenflüssen, Reinersdorferbach
 - 7. Fischereigebiet VII.: Lafnitz mit Zuflüssen, Raab mit Zuflüssen, Klausenbach mit Lendavabach
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024473)
 
 ## § 3 FISCHEREIWESENVERORDNUNG-2022
 **§ 3**
@@ -33,7 +33,7 @@ Version since 2022-02-02
 (3) Bis durch die Behörde die Ausstellung der Jahresfischereikarte gemäß Abs. 2 Z 1 erfolgt, ist als Nachweis für die Jahresfischereikarte und der Bestätigung als Fischereischutzorgan das Muster der Anlage 5a zu verwenden.
 (4) Als Fischereigastkarte im Sinne des § 27 Bgld. FischG 2022 ist das Muster der Anlage 6 zu verwenden.
 (5) Die Bestätigung als Fischereischutzorgan ist auf der Jahresfischereikarte gemäß Abs. 2 Z 1 digital zu vermerken.
-Version since 2023-02-15 (LGBl. Nr. 13/2023)
+Version since 2023-02-15 (LGBl. Nr. 13/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025357)
 
 ## § 4 FISCHEREIWESENVERORDNUNG-2022
 **§ 4**
@@ -114,7 +114,7 @@ Version since 2023-02-15 (LGBl. Nr. 13/2023)
 | 70. | Abgeplattete Teichmuschel | ganzjährig | - |
 | 71. | Große Teichmuschel | ganzjährig | - |
 (2) Im Neusiedlersee ist jeder Fischfang mit Stell- und Zugnetzen vom 16. Februar bis 31. Mai untersagt. In diesem Gewässer wird die Schonzeit für Hechte für die Zeit vom 1. Februar bis 31. März und für Karpfen für die Zeit vom 1. bis 31. Mai festgesetzt. Ablaichende Fische dürfen auch außerhalb der Schonzeit nur für Zwecke der Laichentnahme und für wissenschaftliche Untersuchungen gefangen werden.
-Version since 2024-12-18 (LGBl. Nr. 94/2024)
+Version since 2024-12-18 (LGBl. Nr. 94/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027445)
 
 ## § 5 FISCHEREIWESENVERORDNUNG-2022
 **§ 5**
@@ -122,31 +122,31 @@ Version since 2024-12-18 (LGBl. Nr. 94/2024)
 (1) Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die 2. Fischereiverordnung, LGBl. Nr. 9/1953, in der Fassung der Verordnung LGBl. Nr. 26/1973, außer Kraft.
 (2) § 3 sowie die Anlagen 5 und 5a in der Fassung der Verordnung LGBl. Nr. 13/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt Anlage 3.
 (3) § 4 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-12-18 (LGBl. Nr. 94/2024)
+Version since 2024-12-18 (LGBl. Nr. 94/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027446)
 
 ## Anl. 1 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 1**
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024478)
 
 ## Anl. 2 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 2**
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024479)
 
 ## Anl. 3 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 3**
-Version since 2023-02-15 (LGBl. Nr. 13/2023)
+Version since 2023-02-15 (LGBl. Nr. 13/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025361)
 
 ## Anl. 4 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 4**
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024481)
 
 ## Anl. 5 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 5**
-Version since 2023-02-15 (LGBl. Nr. 13/2023)
+Version since 2023-02-15 (LGBl. Nr. 13/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025359)
 
 ## Anl. 6 FISCHEREIWESENVERORDNUNG-2022
 **Anlage 6**
-Version since 2022-02-02
+Version since 2022-02-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024483)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

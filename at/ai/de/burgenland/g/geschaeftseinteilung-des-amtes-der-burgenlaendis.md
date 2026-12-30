@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 35/2016. [in force today (official)](https:
 ## § 1 GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS
 **§ 1**
 Die Geschäftseinteilung des Amtes der Burgenländischen Landesregierung wird in der Anlage festgesetzt.
-Version since 2016-07-01
+Version since 2016-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017959)
 
 ## § 2 GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS
 **§ 2**
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
-Version since 2016-07-01
+Version since 2016-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017960)
 
 ## § 3 GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS
 **§ 3**
@@ -29,11 +29,11 @@ Version since 2016-07-01
 (13) Die Anlage in der Fassung der Verordnung LGBl. Nr. 46/2024 tritt mit 1. September 2024 in Kraft.
 (14) Die Anlage in der Fassung der Verordnung LGBl. Nr. 54/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (15) Die Anlage in der Fassung der Verordnung LGBl. Nr. 90/2025 tritt mit 1. Jänner 2026 in Kraft.
-Version since 2025-11-26 (LGBl. Nr. 90/2025)
+Version since 2025-11-26 (LGBl. Nr. 90/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028777)
 
 ## Anl. 1 GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS
 **Anlage**
-Version since 2026-01-01 (LGBl. Nr. 90/2025)
+Version since 2026-01-01 (LGBl. Nr. 90/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028778)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

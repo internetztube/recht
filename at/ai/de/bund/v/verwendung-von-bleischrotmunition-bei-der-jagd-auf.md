@@ -5,23 +5,23 @@ Ordinance, first published BGBl. II Nr. 331/2011. [in force today (official)](ht
 ## § 1 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Ziel**
 § 1. Ziel dieser Verordnung ist die Reduktion des Eintrages von Blei in die Umwelt durch ein Verbot von Bleischrotmunition bei der Jagd auf Wasservögel.
-Version since 2012-07-01
+Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132197)
 
 ## § 2 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Verbot**
 § 2. (1) Die Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel ist verboten.
 (2) Wasservögel gemäß Abs. 1 sind die in der Anlage angeführten Vögel.
-Version since 2012-07-01
+Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132198)
 
 ## § 3 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 1. Juli 2012 in Kraft.
-Version since 2012-07-01
+Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132199)
 
 ## § 4 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Informationsverfahren**
 § 4. Diese Verordnung ist unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, mit der das Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften nach der Richtlinie 83/189/EWG, ABl. EG Nr. L 109 vom 26. April 1983, in der Fassung der Richtlinien 88/182/EWG und 94/10/EWG kodifiziert wird, der Europäischen Kommission notifiziert worden (Notifikationsnummer 2010/800/A).
-Version since 2012-07-01
+Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132200)
 
 ## Anl. 1 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Anlage gemäß § 2 Abs. 2**
@@ -55,7 +55,7 @@ Version since 2012-07-01
 | Gallinago gallinago | Bekassine (Sumpfschnepfe) | Scolopacidae |
 **Rallen**
 | Fulica atra | Bläßhuhn | Meleagrididae |
-Version since 2012-07-01
+Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132201)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

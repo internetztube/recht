@@ -15,31 +15,31 @@ Ordinance, first published BGBl. II Nr. 451/2015. [in force today (official)](ht
 (3) Im Übrigen ist die Sicherheitsakademie nach Maßgabe der vorhandenen Mittel berechtigt, für die Bediensteten des Bundesministeriums für Inneres jedwede Art von Bildungsangeboten zu erstellen, anzubieten und durchzuführen.
 (4) Zum Zweck der Entwicklung und Durchführung von Aus- und Fortbildungen der Bediensteten des Bundesministeriums für Inneres in der Form akademischer Studiengänge obliegt der Sicherheitsakademie die Kooperation mit Universitäten, Hochschulen und Fachhochschulen.
 (5) Darüber hinaus ist die Sicherheitsakademie nach Maßgabe der vorhandenen Mittel auch berechtigt, Bildungsangebote für Personen zu erstellen, die nicht Bedienstete des Bundesministeriums für Inneres sind, und diese gegen Kostenersatz im Sinne des § 6 anzubieten sowie durchzuführen, soweit dies im Zusammenhang mit der Erfüllung der Aufgaben der Sicherheitsakademie steht.
-Version since 2020-09-17 (BGBl. II Nr. 402/2020)
+Version since 2020-09-17 (BGBl. II Nr. 402/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226531)
 
 ## § 2 SIAK-BV
 **Grundausbildung**
 § 2. Die Grundausbildung ist jene dienstliche Ausbildung, die zur Erfüllung der Ernennungs- oder Definitivstellungserfordernisse führen soll. Sie hat den Bediensteten die Grund- und Übersichtskenntnisse sowie fachliche, soziale und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, zu vermitteln.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177699)
 
 ## § 3 SIAK-BV
 **Aus- und Fortbildung von Führungskräften**
 § 3. (1) Führungskräfte sind jene Personen, die auf Grund ihrer Stellung befugt sind, maßgebliche Entscheidungen hinsichtlich der Planung, Organisation, Kontrolle und Durchführung gesetzter Ziele zu treffen.
 (2) Zur Aus- und Fortbildung von Führungskräften sind Führungskräfte des Bundesministeriums für Inneres sowie jene Bediensteten, die für eine Verwendung als Führungskraft in Betracht kommen, zuzulassen. Die Zulassung erfolgt nach Befassung der Sicherheitsakademie durch die oberste Dienstbehörde.
 (3) Übersteigt die Anzahl der Bewerber die von der Sicherheitsakademie festgelegte Teilnehmerzahl, so ist jenen Bewerbern der Vorzug zu geben, die bereits eine Führungsposition innehaben; weiters ist bei der Auswahl auf Aspekte der Frauenförderung sowie auf die Bedeutung der derzeitigen oder künftigen Verwendung als Führungskraft Bedacht zu nehmen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177700)
 
 ## § 4 SIAK-BV
 **Lehrkräfte an der Sicherheitsakademie**
 § 4. (1) Zur Lehrtätigkeit können haupt- und nebenamtliche Lehrkräfte sowie Gastlehrkräfte herangezogen werden.
 (2) Hauptamtliche Lehrkräfte sind an der Sicherheitsakademie lehrende Bedienstete des Bundesministeriums für Inneres, zu deren arbeitsplatzbezogenen Aufgaben überwiegend die Unterrichtstätigkeit an der Sicherheitsakademie zählt. Nebenamtliche Lehrkräfte sind an der Sicherheitsakademie lehrende Bedienstete des Bundesministeriums für Inneres, zu deren arbeitsplatzbezogenen Aufgaben nicht überwiegend die Unterrichtstätigkeit an der Sicherheitsakademie zählt. Alle übrigen an der Sicherheitsakademie lehrenden Personen sind Gastlehrkräfte.
 (3) Als hauptamtliche Lehrkräfte sind Personen heranzuziehen, die für die Durchführung der Lehrtätigkeit persönlich und fachlich geeignet sind; insbesondere ist bei der Auswahl auf pädagogische Fähigkeiten zur Vermittlung der Bildungsinhalte Bedacht zu nehmen. Fachlich geeignet sind Personen, die auf Grund ihrer Bildung oder bisherigen beruflichen Tätigkeit über besondere Kenntnisse für die von ihnen zu besorgende Lehrtätigkeit an der Sicherheitsakademie verfügen. Bedienstete der Verwendungsgruppen E 2a und E 2b, die als hauptamtliche Lehrkräfte herangezogen werden, sollen grundsätzlich mindestens drei Jahre sicherheitspolizeilichen Exekutivdienst versehen haben; Ausnahmen sind in sachlich begründeten Fällen möglich.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177701)
 
 ## § 5 SIAK-BV
 **Aus- und Fortbildung von hauptamtlichen Lehrkräften**
 § 5. Die Sicherheitsakademie sorgt für die pädagogische und fachliche Aus- und Fortbildung der hauptamtlichen Lehrkräfte. Bei der Auswahl der Teilnehmer ist auf den individuellen Fortbildungsbedarf, auf Aspekte der Frauenförderung sowie auf den Zeitpunkt der letzten Teilnahme des Bewerbers an einer identen oder ähnlichen Veranstaltung Bedacht zu nehmen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177702)
 
 ## § 6 SIAK-BV
 **Kostenersatz**
@@ -51,12 +51,12 @@ Version since 2016-01-01
 (4) Der Kostenersatz bei Bildungsangeboten für Dritte ist von der Sicherheitsakademie unter Zugrundelegung des gemeinen Wertes (§ 305 ABGB) festzusetzen.
 (5) Im Kostenersatz nach Abs. 2 sind Reise-, Unterkunfts- und Verpflegungskosten nicht inkludiert.
 (6) Der Kostenersatz nach Abs. 2 erhöht sich in dem Maße, als es sich aus der Veränderung des durch die Statistik Austria verlautbarten Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl ergibt. Die Neuberechnung erfolgt nach Veröffentlichung der Indexzahl für ein Kalenderjahr. Die so berechneten Beträge sind auf volle Eurobeträge auf- oder abzurunden, wobei Beträge bis einschließlich 50 Cent abgerundet und Beträge über 50 Cent aufgerundet werden. Die neuen Beträge gelten ab dem der Verlautbarung durch die Bundesanstalt Statistik Österreich folgenden Monatsersten.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177703)
 
 ## § 7 SIAK-BV
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177704)
 
 ## § 8 SIAK-BV
 **Inkrafttreten**
@@ -64,7 +64,7 @@ Version since 2016-01-01
 (2) Gleichzeitig tritt Art. 1 der Verordnung des Bundesministers für Inneres, mit der die Verordnung über den Zugang zu Bildungsangeboten der Sicherheitsakademie – (Sicherheitsakademie-Bildungsverordnung – SIAK-BV) erlassen und die Sicherheitsgebühren-Verordnung geändert wird, BGBl. II Nr. 224/2004, außer Kraft.
 (3) § 1 Abs. 2 und § 8 in der Fassung der Verordnung BGBl. II Nr. 231/2016 treten mit 1. September 2016 in Kraft.
 (4) § 1 Abs. 2 Z 3 in der Fassung der Verordnung BGBl. II Nr. 402/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2020-09-17 (BGBl. II Nr. 402/2020)
+Version since 2020-09-17 (BGBl. II Nr. 402/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226532)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

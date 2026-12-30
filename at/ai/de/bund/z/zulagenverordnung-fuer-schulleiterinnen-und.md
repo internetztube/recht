@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 174/2023. [in force today (official)](ht
 ## § 1 Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land- und forstwirtschaftlichen Bundeslehranstalten und an der Forstfachschule Traunkirchen des Bundes
 **Anwendungsbereich**
 § 1. Diese Verordnung ist auf die Leitungsfunktionen an höheren land- und forstwirtschaftlichen Bundeslehranstalten (im Folgenden: Bundeslehranstalten) und an der Forstfachschule Traunkirchen des Bundes (im Folgenden: Forstfachschule Traunkirchen) für Bundeslehrpersonen und Bundesvertragslehrpersonen anzuwenden.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253365)
 
 ## § 2 Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land- und forstwirtschaftlichen Bundeslehranstalten und an der Forstfachschule Traunkirchen des Bundes
 **Zuweisungskriterien**
 § 2. Die Zuweisung der Bundeslehranstalten und der Forstfachschule Traunkirchen zu den Dienstzulagengruppen erfolgt anhand der Bedeutung und des Umfangs der Bundeslehranstalt und der Forstfachschule Traunkirchen (§ 3 Abs. 1) unter Berücksichtigung der weiteren Bestimmungen gemäß § 3 Abs. 2.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253366)
 
 ## § 3 Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land- und forstwirtschaftlichen Bundeslehranstalten und an der Forstfachschule Traunkirchen des Bundes
 **Zuweisung der Bundeslehranstalten und der Forstfachschule Traunkirchen zu den Dienstzulagengruppen I bis V**
@@ -26,17 +26,17 @@ Version since 2023-06-13
 - 1. An jenen Schulen, denen ein Schülerheim unter der Leitung der Schulleiterin oder des Schulleiters angegliedert ist, sind auch die Gruppen des Schülerheimes als Klassen zu zählen.
 - 2. Die für den praktischen Unterricht in Verwendung stehenden organisationsmäßig vorgesehenen Werkstätten, Laboratorien und gleichgearteten Einrichtungen (zB Lehrküchen, Lehrhaushalt, Lehrgarten) sind als Klassen zu zählen.
 - 3. Ein landwirtschaftlicher Lehrbetrieb als eine in sich geschlossene Wirtschaftseinheit oder ein Lehr- und Versuchsforst bei einer Mindestgröße von 500 ha oder eine Forschungsanstalt unter der ganzjährigen Leitung und Verantwortung der Schulleiterin oder des Schulleiters einer Bundeslehranstalt entspricht 20 Klassen.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253367)
 
 ## § 4 Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land- und forstwirtschaftlichen Bundeslehranstalten und an der Forstfachschule Traunkirchen des Bundes
 **Erhöhung der Dienstzulage**
 § 4. Die Dienstzulage der Schulleiterinnen und Schulleiter an Bundeslehranstalten mit mindestens dreißig anrechenbaren Klassen wird gemäß § 57 Abs. 6 GehG um 15 vH erhöht.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253368)
 
 ## § 5 Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land- und forstwirtschaftlichen Bundeslehranstalten und an der Forstfachschule Traunkirchen des Bundes
 **Inkrafttreten; Außerkrafttreten**
 § 5. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft zur Durchführung des § 57 Gehaltsgesetzes 1956, BGBl. II Nr. 399/1998, außer Kraft.
-Version since 2023-06-13
+Version since 2023-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253369)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

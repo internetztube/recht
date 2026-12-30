@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung ver
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 140/2005"
 source_id: "20004380"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004380"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

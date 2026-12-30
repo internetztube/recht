@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit und die Namen von Gemeinden und Einrichtungen der 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 421/1999"
 source_id: "20000214"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000214"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,7 +8,7 @@ Bei den Strecken A und B werden zwei Fahrerlaubnisse zur Ein- und Ausfahrt für 
 Im einzelnen sind diese Bereiche aus den bei der Gemeinde St. Andrä aufliegenden Lageplänen zu ersehen.
 Diese Verordnung wird durch Schiffahrtszeichen kundgemacht, und zwar 1. der gesamte Schiffahrtsverbotsbereich durch die Schiffahrtszeichen F (erstes Beispiel) der Anlage 2 der Seen- und Fluß-Verkehrsordnung, BGBl. Nr. 163/1979 i.d.F. BGBl. Nr. 6/1984, mit den Zusatzzeichen nach § 17 Abs. 4 des Schiffahrtspolizeigesetzes, BGBl. Nr. 65/1976 i.d.F. BGBl. Nr. 103/1979 und BGBl. Nr. 386/1983, mit der Aufschrift “Vom 1. Mai bis 30 September” und 2. das Gebiet der Fahrerlaubnis für Segelbretter (Windsurfer) durch die Schiffahrtszeichen E. 9. der Anlage 2 der Seen- und Fluß-Verkehrsordnung.
 Übertretungen dieser Verordnung werden gemäß § 36 des Schiffahrtspolizeigesetzes als Verwaltungsübertretung bestraft.
-Version since 1984-06-28
+Version since 1984-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002798)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

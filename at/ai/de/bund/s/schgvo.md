@@ -19,12 +19,12 @@ Für die Aufnahme eines schiedsgerichtlichen Vergleiches außerhalb einer Verhan
 - 3. Barauslagenersatz
 Außer den Gebühren nach Z 1 und 2 sind dem Schiedsgericht die von ihm bestrittenen Barauslagen (Portospesen, Übersetzungsgebühren, Sachverständigengebühren usw.) zu ersetzen.
 Für die Portospesen werden Pauschbeträge festgesetzt, die zusammen mit der Klagegebühr zu erlegen sind und bei einer im Inland befindlichen geklagten Partei 20 Euro, bei einer im Ausland befindlichen geklagten Partei 40 Euro betragen; für jede weitere geklagte Partei ist der vorgenannte Betrag um je 50 vH zu erhöhen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211365)
 
 ## § 2 SchGVO
 § 2. (1) Diese Verordnung tritt am 1. Jänner 2019 in Kraft.
 (2) Die Schiedsgerichtsgebührenverordnung – SchGVO, BGBl. II Nr. 462/2003, tritt am 31. Dezember 2018 außer Kraft.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211366)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Federal act, first published BGBl. I Nr. 87/2010. [in force today (official)](ht
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 2009
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 2009 wird die Genehmigung erteilt.
-Version since 2010-11-04
+Version since 2010-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122411)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

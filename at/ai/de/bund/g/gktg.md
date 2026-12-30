@@ -5,8 +5,8 @@ Federal act, first published BGBl. Nr. 108/1971. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 12a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gktg/1.md): I. Abschnitt · Gegenstand der tarifmäßigen Gebühr · Grundlage der Gebührenbemessung · Zahlungspflicht · Erhöhung der tarifmäßigen Gebühr · Ermäßigung der Gebühr · Entfall der Gebühr · Nicht vollendete Amtshandlungen · Anspruch nach dem Notariatstarifgesetz und …
-- [§ 13 to Art. 17 § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gktg/2.md): Durchführung des Verlassenschaftsverfahrens · Todesfallaufnahme · Sperre oder Versiegelung · Übernahmeprotokoll, Amtsbestätigung und Europäisches Nachlasszeugnis · Sonstige Amtshandlungen im Verlassenschaftsverfahren · Unterbleiben der Abhandlung, Überlassung  …
-- [Art. 96](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gktg/3.md): Artikel 96
+- [§ 13 to Art. 12 § 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gktg/2.md): Durchführung des Verlassenschaftsverfahrens · Todesfallaufnahme · Sperre oder Versiegelung · Übernahmeprotokoll, Amtsbestätigung und Europäisches Nachlasszeugnis · Sonstige Amtshandlungen im Verlassenschaftsverfahren · Unterbleiben der Abhandlung, Überlassung  …
+- [Art. 16 to Art. 96](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gktg/3.md): Artikel XVI · (Anm.: aus BGBl. I Nr. 111/2007, zu den §§ 3, 4, 8, 9, 12, 13, 14, 16 bis 22, BGBl. Nr. 108/1971) · Artikel 96
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

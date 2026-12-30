@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 49/1990. [in force today (official)](https:
 **§ 1**
 (1) Das im Eigentum des Landes Burgenland und der Republik Österreich stehende Gebiet zwischen der Lafnitz und dem Stögerbach in der KG Wolfau wird zum Vollnaturschutzgebiet erklärt.
 (2) Die Grenzen des Schutzgebietes sind in der Anlage festgelegt.
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003856)
 
 ## § 2 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **§ 2**
@@ -22,13 +22,13 @@ Version since 1990-07-27
 - h) Lärm zu erregen, der geeignet sein kann, Tiere zu beunruhigen;
 - i) das Gebiet mit Kraftfahrzeugen aller Art außerhalb der für diese Fahrzeuge vorgesehenen Wege und Parkplätze zu befahren und derartige Fahrzeuge abzustellen; das Abstellen von Wohnwagen ist nur auf der Parkfläche und nur kurzfristig gestattet;
 - j) das Gebiet außerhalb der markierten Wege zu begehen oder mit Fahrrädern zu befahren.
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003857)
 
 ## § 3 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **§ 3**
 (1) Die land- und forstwirtschaftliche Nutzung ist nur im Einvernehmen mit der Landesregierung und nach Maßgabe eines Managementplanes (§ 4) erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd und Fischerei sowie die notwendige Instandhaltung und Wartung behördlich genehmigter Anlagen wird durch diese Verordnung nicht berührt; die Anlage von Wildäckern, Futter-, Wasser- und Leckstellen, Futtervorratslager und das Aufstellen von Hochständen ist jedoch nur mit Zustimmung der Landesregierung erlaubt.
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003858)
 
 ## § 4 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **§ 4**
@@ -37,16 +37,16 @@ Version since 1990-07-27
 - a) den Schutzzweck soweit als möglich zu wahren oder
 - b) sicherzustellen, daß der Eingriff nur zu dem Zweck, den der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
 (3) Die Landesregierung kann im Einvernehmen mit den verfügungsberechtigten Eigentümern oder Besitzern von Grundstücken entgegen den Bestimmungen des § 2 Maßnahmen (Pflegemaßnahmen bzw. Maßnahmen zur Erhaltung der geschützten Biotopausstattung als Voraussetzung für möglichst naturnahe Standorts- bzw. Lebensraumverhältnisse von Flora und Fauna und deren Lebensgemeinschaften) durchführen oder durchführen lassen, soferne diese zur Erhaltung des ökologischen Gleichgewichtes und zur Wahrung oder Verbesserung des Schutzzweckes notwendig sind.
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003859)
 
 ## § 5 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **§ 5**
 Übertretungen der im § 2 enthaltenen Verbote werden gemäß § 29 des Naturschutzgesetzes 1961 i.d.g.F. geahndet.
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003860)
 
 ## Anl. 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **Anlage**
-Version since 1990-07-27
+Version since 1990-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007007)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

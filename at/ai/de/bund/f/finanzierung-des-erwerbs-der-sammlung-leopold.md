@@ -12,21 +12,21 @@ dies alles unter der Voraussetzung, daß sichergestellt wird, daß
 - b) gemäß Z 1 eingegangene Verpflichtungen um die Hälfte jenes Betrages gemindert werden, der durch andere Spender als die Oesterreichische Nationalbank der zu errichtenden gemeinnützigen Privatstiftung für den Erwerb der Sammlung Leopold zugewendet wird,
 - c) Entscheidungen, in deren Durchführung Verbindlichkeiten der Privatstiftung entstehen sollen oder mit welchen über Vermögenswerte der Privatstiftung verfügt wird, gegen den Willen der vom Bundesminister für Finanzen entsandten Mitglieder des Stiftungsvorstandes ausgeschlossen sind,
 - d) bei Auflösung der Privatstiftung ihr gesamtes Vermögen in das Eigentum des Bundes übergeht, der jedoch in diesem Fall verpflichtet ist, die Sammlung zu erhalten und in ihren wesentlichen Teilen als „Leopold Museum“ andauernd auszustellen.
-Version since 2002-01-01 (BGBl. I Nr. 14/2002)
+Version since 2002-01-01 (BGBl. I Nr. 14/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027269)
 
 ## § 2 Finanzierung des Erwerbs der „Sammlung Leopold“
 § 2. Die Oesterreichische Nationalbank wird ermächtigt, im Sinne von § 69 Abs. 3 letzter Halbsatz des Nationalbankgesetzes, BGBl. Nr. 50/1984, in der Fassung BGBl. Nr. 697/1991 Zuwendungen zur Finanzierung des Erwerbes der Sammlung Leopold durch eine zu errichtende gemeinnützige Privatstiftung bis zur Höhe von 79 940 118 € (zuzüglich einer allfälligen angemessenen Wertsicherung, jedoch ohne Verzinsung) zu leisten, und zwar 54 504 626 € im Jahre 1994 und 25 435 491 € in den Jahren 2001 bis 2007.
-Version since 2002-01-01 (BGBl. I Nr. 14/2002)
+Version since 2002-01-01 (BGBl. I Nr. 14/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027270)
 
 ## § 3 Finanzierung des Erwerbs der „Sammlung Leopold“
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
 - 1. § 1 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen
 - 2. § 2 der Bundesminister für Finanzen betraut.
-Version since 2002-01-01 (BGBl. I Nr. 14/2002)
+Version since 2002-01-01 (BGBl. I Nr. 14/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027271)
 
 ## § 4 Finanzierung des Erwerbs der „Sammlung Leopold“
 § 4. § 1, § 2 und § 3 in der Fassung BGBl. I Nr. 14/2002 treten mit 1. Jänner 2002 in Kraft.
-Version since 2002-01-09 (BGBl. I Nr. 14/2002)
+Version since 2002-01-09 (BGBl. I Nr. 14/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027272)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

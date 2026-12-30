@@ -4,6 +4,8 @@ short: "Verlegung des Amtssitzes der Notarstelle Mattsee nach der Landeshauptsta
 type: "verordnungen"
 first_published: "BGBl. Nr. 310/1967"
 source_id: "20002193"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002193"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

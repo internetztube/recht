@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 395/2022. [in force today (official)](ht
 ## § 1 Ammoniakreduktionsverordnung
 **Ziel und Anwendungsbereich**
 § 1. Diese Verordnung normiert Maßnahmen für den Sektor Landwirtschaft zur Erreichung der Emissionsreduktionsverpflichtungen für Ammoniak gemäß Anlage 1 des EmissionsgesetzesLuft 2018 (EGL 2018), BGBl. I Nr. 75/2018.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247764)
 
 ## § 2 Ammoniakreduktionsverordnung
 **Begriffsbestimmungen**
@@ -28,20 +28,20 @@ Version since 2023-01-01
 - 16. feste Abdeckung: Abdeckung mit Betondecke, Holzkonstruktion oder Zeltdach;
 - 17. flexible künstliche Abdeckung: Abdeckung mit Schwimmkörpern aus Kunststoff (ausgenommen Kunststoffkugeln) oder mit (teil-)schwimmenden Folien aus Kunststoff;
 - 18. Schwimmdecke: natürliche Abdeckung mit einer Mindeststärke von 20 cm, die sich entweder auf natürliche Weise dauerhaft stabil ausbildet oder durch Einstreuung von Strohhäcksel oder vergleichbaren pflanzlichen Materialien künstlich induziert und ganzjährig dauerhaft stabil erhalten wird.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262797)
 
 ## § 3 Ammoniakreduktionsverordnung
 **Einarbeitung von Düngemitteln auf landwirtschaftlichen Nutzflächen ohne Bodenbedeckung**
 § 3. (1) Auf landwirtschaftlichen Nutzflächen ohne Bodenbedeckung sind Gülle, Jauche, Gärrest und nicht entwässerter Klärschlamm sowie Geflügelmist einschließlich Hühnertrockenkot unverzüglich, jedoch spätestens innerhalb von vier Stunden nach dem Zeitpunkt der Ausbringung einzuarbeiten. Ab dem 1. Jänner 2026 gilt die Verpflichtung zur unverzüglichen Einarbeitung für den gesamten ausgebrachten Festmist. Die Einarbeitungsfrist beginnt mit der Beendigung des Ausbringungsvorgangs auf einem Schlag.
 (2) Die Einarbeitungsfrist gemäß Abs. 1 darf nur überschritten werden, wenn sie wegen der Nichtbefahrbarkeit des Bodens infolge nicht vorhersehbarer Witterungsereignisse, die nach der Ausbringung eingetreten sind, nicht eingehalten werden kann. Die Einarbeitung von nicht eingewaschenen oder verbliebenen Düngemitteln hat unverzüglich zu erfolgen, nachdem die Befahrbarkeit des Bodens wieder gegeben ist.
 (3) Abweichend von Abs. 1 gilt bis einschließlich 31. Dezember 2027 für landwirtschaftliche Betriebe, die insgesamt weniger als fünf Hektar landwirtschaftliche Nutzflächen ohne Bodenbedeckung auf mindestens zwei Schlägen bewirtschaften, eine Einarbeitungsfrist von acht Stunden nach dem Zeitpunkt der Ausbringung.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262798)
 
 ## § 4 Ammoniakreduktionsverordnung
 **Harnstoffdünger**
 § 4. (1) Harnstoff als Düngemittel für Böden darf nur noch aufgebracht werden, soweit ihm ein Ureasehemmstoff zugegeben ist oder er unverzüglich, jedoch spätestens innerhalb von vier Stunden nach dem Zeitpunkt der Ausbringung, eingearbeitet wird. Die Einarbeitungsfrist beginnt mit der Beendigung des Ausbringungsvorgangs auf einem Schlag. § 3 Abs. 2 gilt sinngemäß.
 (2) Abweichend von Abs. 1 darf unstabilisierter Harnstoffdünger im Pflanzenbestand nach der Saat (Kopfdüngung) noch bis einschließlich 30. Juni 2023 ohne Verpflichtung zur Einarbeitung aufgebracht werden.
-Version since 2023-01-28 (BGBl. II Nr. 24/2023)
+Version since 2023-01-28 (BGBl. II Nr. 24/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250738)
 
 ## § 5 Ammoniakreduktionsverordnung
 **Neue Anlagen oder Behälter zur Lagerung von flüssigem Wirtschaftsdünger und flüssigem Gärrest**
@@ -49,14 +49,14 @@ Version since 2023-01-28 (BGBl. II Nr. 24/2023)
 (2) Die Abdeckungen müssen ausreichend widerstandsfähig gegen äußere Einwirkungen sein, die sich aus dem bestimmungsgemäßen Gebrauch ergeben (insbesondere atmosphärische und mechanische Einwirkungen). Durch Vorrichtungen und Manipulation, ausgenommen das Aufmixen vor der Ausbringung, darf die ständige Wirksamkeit der Abdeckung nicht eingeschränkt werden.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten nicht für Anlagen, die einem für sie in einem Gesetz oder einer Verordnung festgelegten Stand der Luftreinhaltetechnik entsprechen oder die eine gesetzliche Verpflichtung zur wiederkehrenden Anpassung an den Stand der Technik einhalten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 172/2024)
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262799)
 
 ## § 5a Ammoniakreduktionsverordnung
 **Bestehende Anlagen oder Behälter zur Lagerung von flüssigem Wirtschaftsdünger und flüssigem Gärrest**
 § 5a. (1) Bestehende Anlagen oder Behälter zur Lagerung von flüssigem Wirtschaftsdünger und flüssigem Gärrest ab einem gesamtbetrieblichen Fassungsvermögen von 240 m3 sind spätestens ab dem 1. Jänner 2028, sofern sie nicht mit einer festen Abdeckung ausgestattet oder nachgerüstet wurden, zumindest mit einer vollflächigen flexiblen künstlichen Abdeckung im Sinne des § 2 Z 17 auszustatten.
 (2) Von der Abdeckungsverpflichtung gemäß Abs. 1 sind bereits bestehende Anlagen und Behälter zur Lagerung von flüssigem Wirtschaftsdünger und flüssigem Gärrest ausgenommen, die über eine dauerhaft stabile Schwimmdecke im Sinne des § 2 Z 18 verfügen. Die Schwimmdecke darf höchstens zwei Mal pro Jahr einem Manipulationsvorgang (insbesondere Aufrühren, Homogenisieren) unterzogen werden, bei dem sie zumindest teilweise beseitigt oder beeinträchtigt wird. Künstlich induzierte Schwimmdecken (Auflagen aus Strohhäcksel oder vergleichbaren pflanzlichen Materialien) sind nach jedem Manipulationsvorgang umgehend vollständig wiederherzustellen.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten nicht für leerstehende Anlagen oder Behälter im Bestand, für die keine weitere Nutzung zur Lagerung von flüssigem Wirtschaftsdünger oder flüssigem Gärrest mehr vorgesehen ist.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262803)
 
 ## § 6 Ammoniakreduktionsverordnung
 **Betriebsbezogene Aufzeichnungsverpflichtungen**
@@ -73,7 +73,7 @@ Die Aufzeichnungen können für vergleichbare Schläge zusammengefasst werden.
 - 3. Zeitpunkt der Aufbringung oder Wiederherstellung der künstlich induzierten Schwimmdecke und das verwendete Material (Strohhäcksel oder vergleichbare pflanzliche Materialien).
 (3) Die Aufzeichnungen sind jeweils zeitnah, spätestens innerhalb von 14 Tagen nach dem Zeitpunkt der Ausbringung gemäß § 3 oder § 4 oder des Manipulationsvorgangs der Schwimmdecke zu führen.
 (4) Die Aufzeichnungen sind sieben Jahre ab Ablauf des Kalenderjahres aufzubewahren und auf Verlangen der Behörde vorzulegen.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262800)
 
 ## § 7 Ammoniakreduktionsverordnung
 **Überprüfung der Verordnung**
@@ -84,29 +84,29 @@ Version since 2024-07-03 (BGBl. II Nr. 172/2024)
 - 1. die Prüfung der Anordnung der bodennahen Ausbringung von flüssigem Wirtschaftsdünger;
 - 2. ein Verbot des Einsatzes von Harnstoff als Düngemittel;
 - 3. die Erforderlichkeit des Entfalls der Regelung gemäß § 3 Abs. 3.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262801)
 
 ## § 8 Ammoniakreduktionsverordnung
 **Behörde**
 § 8. Verstöße gegen die in dieser Verordnung normierten Ge- und Verbote sind von der gemäß Verwaltungsstrafgesetz 1991, BGBl. Nr. 52/1991, örtlich zuständigen Bezirksverwaltungsbehörde zu ahnden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247771)
 
 ## § 9 Ammoniakreduktionsverordnung
 **Geschlechtsneutrale Bezeichnung**
 § 9. Die in dieser Verordnung verwendeten Funktions und Personenbezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247772)
 
 ## § 10 Ammoniakreduktionsverordnung
 **Verweisung auf andere Rechtsnormen**
 § 10. Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen oder Verordnungen des Bundes verwiesen wird und nicht anderes angegeben ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247773)
 
 ## § 11 Ammoniakreduktionsverordnung
 **Inkrafttreten; Außerkrafttreten**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
 (2) § 4 in der Fassung der Verordnung BGBl. II Nr. 24/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 2 Z 6 und 16 bis 18, § 3 Abs. 1 und 3, die Überschrift zu § 5, § 5 Abs. 1, § 5a samt Überschrift, § 6 und § 7 Abs. 1 und 4 Z 3 in der Fassung der Verordnung BGBl. II Nr. 172/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 5 Abs. 4 außer Kraft.
-Version since 2024-07-03 (BGBl. II Nr. 172/2024)
+Version since 2024-07-03 (BGBl. II Nr. 172/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262802)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

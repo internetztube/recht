@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der Erlass betreffend die Durchführung der Fremden
 type: "kundmachungen"
 first_published: "BGBl. Nr. 136/1994"
 source_id: "10001331"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001331"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -96,7 +96,7 @@ _____________________________________________________________________
 7) S/22366.
 8) S/22409.
 9) S/22366.
-Version since 1991-04-27
+Version since 1991-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013396)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 3 und § 4 Abs. 4 der Verordnung des Landeshaupt
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 100/2021"
 source_id: "20011490"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011490"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

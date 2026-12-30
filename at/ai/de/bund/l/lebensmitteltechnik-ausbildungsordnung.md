@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 103/2008. [in force today (official)](ht
 **Lehrberuf Lebensmitteltechnik**
 § 1. (1) Der Lehrberuf Lebensmitteltechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Lebensmitteltechniker oder Lebensmitteltechnikerin) zu bezeichnen.
-Version since 2013-12-06 (BGBl. II Nr. 413/2013)
+Version since 2013-12-06 (BGBl. II Nr. 413/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158738)
 
 ## § 2 Lebensmitteltechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2013-12-06 (BGBl. II Nr. 413/2013)
 - 6. Durchführen von berufsspezifischen Berechnungen,
 - 7. Erfassen und Dokumentieren von technischen Daten über den Arbeitsablauf und die Arbeitsergebnisse,
 - 8. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Hygienevorschriften, Normen und Umweltstandards.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097279)
 
 ## § 3 Lebensmitteltechnik-Ausbildungsordnung
 **Berufsbild**
@@ -77,7 +77,7 @@ Version since 2008-04-01
 | 50. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
 | 51. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ? unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ? auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097280)
 
 ## § 4 Lebensmitteltechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -86,7 +86,7 @@ Version since 2008-04-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Technologie, Fachkunde und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Kandidat die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097281)
 
 ## § 5 Lebensmitteltechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -95,7 +95,7 @@ Version since 2008-04-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097282)
 
 ## § 6 Lebensmitteltechnik-Ausbildungsordnung
 **Technologie**
@@ -107,7 +107,7 @@ Version since 2008-04-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097283)
 
 ## § 7 Lebensmitteltechnik-Ausbildungsordnung
 **Fachkunde**
@@ -119,7 +119,7 @@ Version since 2008-04-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097284)
 
 ## § 8 Lebensmitteltechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -132,7 +132,7 @@ Version since 2008-04-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097285)
 
 ## § 9 Lebensmitteltechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -146,7 +146,7 @@ Version since 2008-04-01
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der Geräte, Apparate und Anlagen,
 - 4. fachgerechtes Anwenden von Hygienemaßnahmen, Umweltschutzmaßnahmen und Arbeitsschutzmaßnahmen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097286)
 
 ## § 10 Lebensmitteltechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -154,19 +154,19 @@ Version since 2008-04-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei können Materialproben, Werkzeuge und sonstige Demonstrationsobjekte herangezogen werden. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097287)
 
 ## § 11 Lebensmitteltechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097288)
 
 ## § 12 Lebensmitteltechnik-Ausbildungsordnung
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit 1. April 2008 in Kraft.
-Version since 2013-12-06 (BGBl. II Nr. 413/2013)
+Version since 2013-12-06 (BGBl. II Nr. 413/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

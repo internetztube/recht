@@ -4,12 +4,12 @@ Ordinance, first published BGBl. II Nr. 437/2016. [in force today (official)](ht
 
 ## § 1 BGVO
 § 1. Gemeinnützige Bauvereinigungen haben die Bilanz gemäß Anlage A, die Gewinn- und Verlustrechnung gemäß Anlage B zu erstellen.
-Version since 2016-12-30
+Version since 2016-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189455)
 
 ## § 2 BGVO
 § 2. (1) Diese Verordnung tritt mit 30. Dezember 2016 in Kraft; sie ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (2) Die Verordnung BGBl. II Nr. 157/1997 tritt mit Ablauf des 29. Dezember 2016 außer Kraft und ist letztmalig auf Geschäftsjahre anzuwenden, die vor dem 1. Jänner 2016 beginnen.
-Version since 2016-12-30
+Version since 2016-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189456)
 
 ## Anl. 1 BGVO
 **Anlage A**
@@ -108,7 +108,7 @@ Version since 2016-12-30
 **Unter dem Bilanzstrich**
 Haftungsverhältnisse gemäß § 199 UGB;
 Sonstige finanzielle Verpflichtungen gemäß § 237 Abs. 1 Z 2 UGB;
-Version since 2016-12-30
+Version since 2016-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189457)
 
 ## Anl. 2 BGVO
 **Anlage B**
@@ -168,7 +168,7 @@ Version since 2016-12-30
 - 27. Zuweisung zu Gewinnrücklagen;
 - 28. Gewinnvortrag / Verlustvortrag aus dem Vorjahr;
 - 29. Bilanzgewinn (Bilanzverlust).
-Version since 2016-12-30
+Version since 2016-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189459)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

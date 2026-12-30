@@ -4,7 +4,7 @@ Federal act, first published BGBl. Nr. 415/1990. [in force today (official)](htt
 
 ## § 1 Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft
 § 1. Der Bundesminister für Finanzen wird ermächtigt, den Aktienanteil des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft im Nominale von 5 Millionen Schilling an die Stadt Wien um 5 Millionen Schilling zu veräußern.
-Version since 1990-07-14
+Version since 1990-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12050916)
 
 ## § 2 Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft
 § 2. Der Bundesminister für Finanzen wird ermächtigt, den ideellen Anteil von einem Drittel an den folgenden im Eigentum der Donauhochwasserschutzkonkurrenz stehenden Grundflächen um 1 Schilling in das Eigentum der Stadt Wien zu übertragen:
@@ -13,11 +13,11 @@ Version since 1990-07-14
 - b) Die Grundfläche, welche von der wasserseitigen Kante des Treppelweges am linken Ufer der Neuen Donau, den Anlagen der
 A 22 Donauufer Autobahn, der stromabwärtigen Kante des Tragwerkes der Brigittenauer Brücke (einschließlich Rampen) und der nach Südwesten verlängerten Achse des nordwestlichen Tunnelmundes des Lärmschutztunnels Kaisermühlen der A 22, Richtungsfahrbahn Praterbrücke, begrenzt wird.
 - c) Die Grundfläche, welche von der wasserseitigen Kante des Treppelweges am rechten Ufer der Neuen Donau, der stromabwärtigen Kante des Tragwerkes der Brigittenauer Brücke, der landseitigen Begrenzung des Treppelweges am linken Ufer des Donaustromes und der nach Südwesten verlängerten Achse des nordwestlichen Tunnelmundes des Lärmschutztunnels Kaisermühlen der A 22, Richtungsfahrbahn Praterbrücke, begrenzt wird.
-Version since 1990-07-14
+Version since 1990-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12050917)
 
 ## § 3 Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut.
-Version since 1990-07-14
+Version since 1990-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12050918)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

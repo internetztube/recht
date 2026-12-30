@@ -4,6 +4,8 @@ short: "Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleich
 type: "verordnungen"
 first_published: "BGBl. II Nr. 257/2009"
 source_id: "20006417"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006417"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,7 +8,7 @@ Das Komitee für das Erbe der Welt aufgrund des Übereinkommens zum Schutz des K
 - – Great Spa Towns of Europe gemäß Beschluss 44 COM 8B.16 zu Nr. 1613 (44. Sitzung des Komitees vom 16. bis 31. Juli 2021);
 - – Grenzen des Römischen Reiches – Donaulimes (Westlicher Abschnitt) gemäß Beschluss 44 COM 8B.24 zu Nr. 1608rev (44. Sitzung des Komitees vom 16. bis 31. Juli 2021);
 - – Alte Buchenwälder und Buchenurwälder der Karpaten und anderer Regionen Europas – Erweiterung der Teilkomponente Dürrenstein um das Gebiet Lassingtal gemäß Beschluss 45 COM 8B.56 zu Nr. 1133quinquies (45. Sitzung des Komitees vom 10. bis 25. September 2023).
-Version since 2024-01-06
+Version since 2024-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259703)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

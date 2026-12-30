@@ -4,6 +4,8 @@ short: "Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen des Königreic
 type: "kundmachungen"
 first_published: "BGBl. Nr. 342/1986"
 source_id: "10002731"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002731"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

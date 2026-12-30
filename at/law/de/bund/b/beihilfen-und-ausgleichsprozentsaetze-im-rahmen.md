@@ -4,6 +4,8 @@ short: "Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und So
 type: "verordnungen"
 first_published: "BGBl. II Nr. 56/1997"
 source_id: "10005069"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005069"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

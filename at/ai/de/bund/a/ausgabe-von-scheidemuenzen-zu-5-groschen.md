@@ -7,7 +7,7 @@ Das 5-Groschen-Stück wird aus Zink geprägt und hat ein Stückgewicht von 2'5 g
 /Dokumente/Bundesnormen/NOR12042212/hauptdokument.img1is.png
 Die Münzen zu 5 Groschen werden bei allen Bundes- und den übrigen öffentlichen Kassen bis zum Betrag von 2 S zu ihrem Nennwert in Zahlung genommen. Ferner werden sie von den Bundeskassen nach Maßgabe der jeweils vorhandenen Kassenbestände in gesetzliche Zahlungsmittel umgewandelt; bei den Kassen der Oesterreichischen Nationalbank werden die Scheidemünzen ohne Begrenzung in Zahlung und in Verwechslung gegen Banknoten angenommen.
 Im Privatverkehr sind Scheidemünzen zu 5 Groschen bis zum Gesamtbetrag von 1 S zum Nennwert in Zahlung zu nehmen.
-Version since 1989-01-01 (BGBl. Nr. 597/1988)
+Version since 1989-01-01 (BGBl. Nr. 597/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12042212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

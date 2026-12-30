@@ -36,7 +36,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Chisinau | – | Lemberg | – | Pretoria | – | Wilna | 4 |
 | Confignon | 25 | Lima | – | Prishtina | – | Zürich | 28 |
 | Dakar | 19 | Lissabon | 6 | Rabat | – |
-Version since 2009-03-10
+Version since 2009-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104387)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

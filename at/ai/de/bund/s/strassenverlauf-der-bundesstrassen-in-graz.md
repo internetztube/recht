@@ -54,7 +54,7 @@ Liebenauer Hauptstraße/Puntigamer Straße/B 67a Liebenauer
 Hauptstraße - Gemeindegrenze Graz/Gössendorf.
 Die in eckiger Klammer stehenden Zahlen bezeichnen die noch nicht gebauten Straßenteile, wobei jeweils die Nummer der Bundesstraße nach dem Bundesstraßengesetz 1971 mit einer Ordnungszahl für diesen Straßenzug angegeben ist.
 Im einzelnen ist der Verlauf der Bundesstraßen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Steiermärkischen Landesregierung sowie beim Magistrat der Stadt Graz aufliegenden Planunterlagen im Maßstab 1 : 15 000 zu ersehen.
-Version since 1993-10-14
+Version since 1993-10-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154416)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

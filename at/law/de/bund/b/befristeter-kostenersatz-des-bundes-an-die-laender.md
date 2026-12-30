@@ -4,6 +4,8 @@ short: "Befristeter Kostenersatz des Bundes an die Länder für finanzielle Aufw
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 28/2023"
 source_id: "20012207"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012207"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

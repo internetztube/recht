@@ -44,16 +44,16 @@ Ordinance, first published BGBl. II Nr. 309/2005. [in force today (official)](ht
 | Sprachmittler | Dolmetsch mit Diplom | Major |
 | Dolmetsch ohne Diplom | Hauptmann |
 (2) Die Zuordnung nach Abs. 1 gilt nicht für Soldaten, die zwar einen Dienst nach Abs. 1 ausüben, aber auf Grund ihrer wehrrechtlichen Stellung im Inland einen höheren als den der betreffenden Funktion zugeordneten Dienstgrad führen.
-Version since 2005-10-01
+Version since 2005-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069396)
 
 ## § 2 Dienstgrade im Auslandseinsatzpräsenzdienst
 § 2. Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2005-10-01
+Version since 2005-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069397)
 
 ## § 3 Dienstgrade im Auslandseinsatzpräsenzdienst
 § 3. (1) Diese Verordnung tritt mit 1. Oktober 2005 in Kraft.
 (2) Mit Ablauf des 30. September 2005 tritt die Verordnung des Bundesministers für Landesverteidigung über die besoldungsrechtliche Zuordnung von Dienstgraden im Auslandseinsatz, BGBl. II Nr. 507/2003, außer Kraft.
-Version since 2005-10-01
+Version since 2005-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069399)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

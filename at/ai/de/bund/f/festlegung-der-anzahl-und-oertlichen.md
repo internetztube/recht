@@ -13,11 +13,11 @@ Ordinance, first published BGBl. II Nr. 236/2015. [in force today (official)](ht
 - 7. Geschäftsstelle Salzburg für den Sprengel des Landesgerichtes Salzburg,
 - 8. Geschäftsstelle St. Pölten für die Sprengel der Landesgerichte Korneuburg, Krems und St. Pölten,
 - 9. Geschäftsstelle Wien für die Sprengel des Handelsgerichtes Wien und des Landesgerichtes für Zivilrechtssachen Wien.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174574)
 
 ## § 2 Festlegung der Anzahl und örtlichen Zuständigkeit der Geschäftsstellen
 § 2. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174575)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

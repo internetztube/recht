@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem - Übereinkommen der Vereinten Nationen zur 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 183/2007"
 source_id: "20005407"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005407"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

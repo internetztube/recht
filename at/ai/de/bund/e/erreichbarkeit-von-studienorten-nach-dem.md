@@ -10,14 +10,14 @@ Ordinance, first published BGBl. II Nr. 103/2017. [in force today (official)](ht
 - 1. über einen gültigen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159, oder
 - 2. über einen Behindertenpass, in dem die Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder wegen Blindheit eingetragen ist (§ 42 Abs. 1 des Bundesbehindertengesetzes, BGBl Nr. 283/1990), verfügt.
 (4) Die Bestimmungen dieser Verordnung gelten auch für die Beurteilung der Zumutbarkeit der täglichen Hin- und Rückfahrt zwischen dem Wohnsitz des Studierenden und dem Studienort gemäß § 26 Abs. 3 Z 2 des Studienförderungsgesetzes 1992 – StudFG, BGBl. Nr. 305/1992. Dabei tritt an die Stelle des Elternwohnsitzes der Wohnsitz des Studierenden.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192293)
 
 ## § 2 Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 **Wegzeit**
 § 2. Die Wegzeit umfasst
 - 1. die Gehzeit zwischen dem Elternwohnsitz und der nächstgelegenen Haltestelle des günstigsten öffentlichen Verkehrsmittels, wobei ein Fußweg von mehr als 2.000 m nicht zumutbar ist, und
 - 2. die Fahrzeit (einschließlich allfälliger Umstiegszeiten) mit dem günstigsten öffentlichen Verkehrsmittel zwischen der zum Elternwohnsitz nächstgelegenen Haltestelle und der nach Anlage 1 maßgeblichen Haltestelle am Studienort. Sind Studienorte nicht in der Anlage 1 genannt, ist der (Haupt-) Bahnhof oder eine zentrale Haltestelle des öffentlichen Verkehrs heranzuziehen.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192294)
 
 ## § 3 Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 **Berechnung der Wegzeit**
@@ -25,12 +25,12 @@ Version since 2017-09-01
 (2) Die Berechnung der Wegzeit erfolgt für alle Anträge eines Studienjahres auf der Grundlage der am 1. Oktober eines jeden Jahres bestehenden Verkehrsverbindungen, wie sie laut der am 31. August eines jeden Jahres erfolgenden Abfrage des öffentlichen Verkehrsinformationssystems bestehen. Fällt der 1. Oktober auf einen Samstag oder Sonntag, gilt der darauf folgende Werktag als Stichtag für die Verbindungsdaten.
 (3) Die Berechnung der Wegzeit erfolgt nur bei erstmaliger Antragstellung von Amts wegen. Eine Neuberechnung der Wegzeit ist von Amts wegen nur bei Änderung des Wohnortes des Studierenden oder bei einer Änderung des Studienortes vorzunehmen.
 (4) Für die Berechnung der Fahrzeit vom Elternwohnort zum Studienort sind die Verkehrsverbindungen zwischen 7:00 Uhr und 9:00 Uhr, für die Fahrt vom Studienort zum Elternwohnort die Verkehrsverbindungen zwischen 17:00 Uhr und 19:00 Uhr heranzuziehen.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192295)
 
 ## § 4 Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt mit 1. September 2017 in Kraft.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192296)
 
 ## Anl. 1 Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 **Anlage 1**
@@ -80,7 +80,7 @@ Für die Berechnung der Wegzeit gemäß § 2 der Verordnung des Bundesministers 
 | Wien | Hauptbahnhof |
 | Wiener Neustadt | Hauptbahnhof |
 | Wieselburg | Bahnhof |
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192297)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Errichtung der Diözese von Wien und Österreich der Russischen Orthodox
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 54/2012"
 source_id: "20007721"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007721"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

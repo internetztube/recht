@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 14 Rheintal Autobahn – Anschlus
 type: "verordnungen"
 first_published: "BGBl. II Nr. 238/2002"
 source_id: "20002057"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002057"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

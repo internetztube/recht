@@ -4,21 +4,21 @@ Ordinance, first published BGBl. II Nr. 281/2018. [in force today (official)](ht
 
 ## § 1 Institute zur Chargenprüfung
 § 1. Als zuständiges Institut für die Chargenprüfung von Arzneispezialitäten gemäß § 26 des Arzneimittelgesetzes wird das behördliche Arzneimittelkontrolllabor, Official Medicines Control Laboratory (OMCL), des Bundesamts für Sicherheit im Gesundheitswesen benannt.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268122)
 
 ## § 2 Institute zur Chargenprüfung
 § 2. Stellt eines der in der Anlage 1 genannten Institute gemäß den für Chargenfreigaben innerhalb des Europäischen Wirtschaftsraumes einzuhaltenden Regelungen fest, dass die Charge einer Arzneispezialität der bei deren Zulassung in Österreich genehmigten Spezifikation und dem Stand der Wissenschaften entspricht, so ist die diesbezügliche Stellungnahme der Äußerung des Instituts gemäß § 1 gleichzuhalten.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268123)
 
 ## § 3 Institute zur Chargenprüfung
 § 3. Erfolgte die Begutachtung einer Arzneispezialität durch ein Institut gemäß der Anlage 1, hat der Zulassungsinhaber die Stellungnahme dieses Instituts dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich zur Kenntnis zu bringen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268124)
 
 ## § 4 Institute zur Chargenprüfung
 § 4. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung betreffend Institute zur Chargenprüfung, BGBl. II Nr. 349/2006, außer Kraft.
 (3) §§ 1 bis 3 und die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 2 Abs. 2, § 3 Abs. 2 und die Anlage 2 außer Kraft.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268125)
 
 ## Anl. 1 Institute zur Chargenprüfung
 **Anlage 1**
@@ -204,7 +204,7 @@ H – 1372 BUDAPEST V
 Zypern:
 Pharmaceutical Services-MoH
 CY – 1475 LEFKOSIA
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268126)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

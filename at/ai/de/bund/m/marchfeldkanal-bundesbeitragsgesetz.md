@@ -7,12 +7,12 @@ Federal act, first published BGBl. I Nr. 87/2003. [in force today (official)](ht
 § 1. (1) Die in § 2 des Marchfeldkanalgesetzes, BGBl. Nr. 507/1985, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2002, angeführten Aufgaben der „Errichtungsgesellschaft Marchfeldkanal“ – im Folgenden Errichtungsgesellschaft genannt – sind bis auf die Errichtung von drei Wasserzuleitungen auf die Hochterrasse erfüllt. Die Errichtungsgesellschaft wird mit In-Kraft-Treten dieses Bundesgesetzes aufgelöst.
 (2) Die Rechte und die Verpflichtungen – einschließlich jener aus privatrechtlichen Bindungen – der Errichtungsgesellschaft gehen auf die „Betriebsgesellschaft Marchfeldkanal“, § 1 NÖ Marchfeldkanalgesetz, LGBl. 6961-1 – im Folgenden Betriebsgesellschaft genannt –, in Form einer Gesamtrechtsnachfolge über. Die Errichtungsgesellschaft hat ohne Verzug die zur Übertragung notwendigen Urkunden zu errichten und Erklärungen abzugeben. Danach ist die Löschung der Errichtungsgesellschaft Marchfeldkanal im Firmenbuch zu veranlassen.
 (3) Der Übergang der Rechte und Verpflichtungen – einschließlich jener aus privatrechtlichen Bindungen – sowie die Löschung im Firmenbuch gemäß Abs. 2 wirken auf den Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes zurück.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044495)
 
 ## § 2 Marchfeldkanal-Bundesbeitragsgesetz
 **Abgabenbefreiungen**
 § 2. Die Übertragung von Liegenschaften und Vermögen von der Errichtungsgesellschaft auf die Betriebsgesellschaft ist von den bundesgesetzlichen Gebühren – einschließlich Gerichtsgebühren – und Abgaben, ausgenommen von der Umsatzsteuer, befreit.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044496)
 
 ## § 3 Marchfeldkanal-Bundesbeitragsgesetz
 **Bundesbeitrag Marchfeldkanal**
@@ -23,7 +23,7 @@ Version since 2002-01-01
 - 2. zu 30 vH durch ein Darlehen des Umwelt- und Wasserwirtschaftsfonds (§ 1 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987);
 - 3. zu 15 vH durch Zuwendungen gemäß § 3 Z 4 lit. a des Katastrophenfondsgesetzes 1996, BGBl. Nr. 201/1996;
 - 4. zu 10 vH durch Zuwendungen der für diese Zwecke gemäß dem jeweiligen Voranschlag des Landes Niederösterreich verfügbaren Ausgabenbeträge.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044497)
 
 ## § 4 Marchfeldkanal-Bundesbeitragsgesetz
 **Beitragsverpflichtung zum Betrieb und zur Erhaltung des Marchfeldkanalsystems**
@@ -35,18 +35,18 @@ Version since 2002-01-01
 - 4. den Gemeinden, durch die der Marchfeldkanal, der Rußbach, der Obersiebenbrunner Kanal und der Stempfelbach führt, für die Erhaltung und Pflege von im Zug des Marchfeldkanalsystems hergestellten naturnahen Flächen sowie für die Erhaltung von im Zug des Marchfeldkanalsystems ausschließlich auf Antrag der Gemeinden neu hinzugekommenen Brücken.
 (3) Die Betriebsgesellschaft kann für die Benutzung der von ihr verwalteten Oberflächengewässer des Marchfeldkanalsystems, insbesondere für die Direktentnahme von Wasser aus diesen Gewässern, nach Maßgabe der von ihr zu beschließenden Geschäftsbedingungen ein Entgelt verlangen. Im Falle der Konkurrenz dieser privatrechtlichen Entgeltsverpflichtung mit einer öffentlich-rechtlichen Beitragsverpflichtung nach Abs. 1 und 2 entfällt letztere.
 (4) Die Bundesländer Niederösterreich und Wien sind ermächtigt, im Weg der Landesgesetzgebung nähere Bestimmungen zu den vorstehenden Absätzen, insbesondere bezüglich der Abgrenzung des Gebietes und der Entnahmemengen, bezüglich der Bemessungsgrundlage und der Beitragshöhe sowie bezüglich der Entrichtung und der Einbringung im Verwaltungsweg zu erlassen.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044498)
 
 ## § 5 Marchfeldkanal-Bundesbeitragsgesetz
 **Wasserberechtigter**
 § 5. Die Betriebsgesellschaft tritt statt der Errichtungsgesellschaft als Wasserberechtigter in die von dieser erwirkten Wasserrechte ein; § 22 Wasserrechtsgesetz 1959, BGBl. Nr. 215, findet keine Anwendung.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044499)
 
 ## § 6 Marchfeldkanal-Bundesbeitragsgesetz
 **In-Kraft-Treten, Außer-Kraft-Treten**
 § 6. (1) Dieses Bundesgesetz tritt mit In-Kraft-Treten der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und dem Land Niederösterreich, mit dem der Syndikatsvertrag zwischen der Republik Österreich (Bund) und dem Land Niederösterreich betreffend die Errichtung und den Betrieb eines Marchfeldkanalsystems geändert und ergänzt wird, vom 12. Juni. 2003, BGBl. I Nr. 86/2003, rückwirkend mit 1. Jänner 2002 in Kraft.
 (2) Mit In-Kraft-Treten dieses Bundesgesetzes tritt das Marchfeldkanalgesetz mit Ausnahme dessen § 3 Abs. 1 und 2, der mit 31. Dezember 2003 außer Kraft tritt, außer Kraft.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044500)
 
 ## § 7 Marchfeldkanal-Bundesbeitragsgesetz
 **Vollziehung**
@@ -56,7 +56,7 @@ Version since 2002-01-01
 - 3. hinsichtlich des § 3 Abs. 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen,
 - 4. hinsichtlich der §§ 4 und 5 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
 - 5. im Übrigen der Bundesminister für Verkehr, Innovation und Technologie.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044501)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

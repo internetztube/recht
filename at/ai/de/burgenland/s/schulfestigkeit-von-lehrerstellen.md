@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 57/1990. [in force today (official)](https:
 | Hauptschule | Eisenstadt | 16 Stellen |
 | Sonderschule | Eisenstadt | 3 Stellen |
 | Polytechnischer Lehrgang | Lehrgang Eisenstadt | 2 Stellen |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003818)
 
 ## § 2 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 2**
@@ -37,14 +37,14 @@ Version since 1990-08-17
 | Purbach | 6 Stellen |
 | Siegendorf | 4 Stellen |
 | Landessondersschule | Wimpassing a.d.L. | 1 Stelle |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003819)
 
 ## § 3 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 3**
 **Bezirk Freistadt Rust**
 | Volksschule | Rust | 1 Stelle + 1 Stelle (SS-Klasse) |
 | Hauptschule | Rust | 12 Stellen + 1 Stelle (Polyt.Lehrgang) |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003820)
 
 ## § 4 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 4**
@@ -71,7 +71,7 @@ Version since 1990-08-17
 | Stegersbach | 2 Stellen |
 | Polytechnischer Lehrgang | Güssing | 2 Stellen |
 | Polytechnischer Lehrgang | Stegersbach | 2 Stellen |
-Version since 2010-01-06 (LGBl. Nr. 2/2010)
+Version since 2010-01-06 (LGBl. Nr. 2/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009871)
 
 ## § 5 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 5**
@@ -88,7 +88,7 @@ Version since 2010-01-06 (LGBl. Nr. 2/2010)
 | Sonderschule | Jennersdorf | 2 Stellen |
 | Sonderschule | Rudersdorf | 1 Stelle |
 | Polyteschnischer Lehrgang | Jennersdorf | 2 Stellen |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009866)
 
 ## § 6 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 6**
@@ -113,7 +113,7 @@ Version since 1990-08-17
 | Schattendorf | 7 Stellen |
 | Sonderschule | Mattersburg | 3 Stellen |
 | Polytechnischer Lehrgang | Mattersburg | 3 Stellen |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009867)
 
 ## § 7 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 7**
@@ -152,7 +152,7 @@ Version since 1990-08-17
 | Sonderschule | Neusiedl am See | 1 Stelle |
 | Polytechnischer Lehrgang | Neusiedl am See | 2 Stellen |
 | Polytechnischer Lehrgang | Frauenkirchen | 1 Stelle |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009868)
 
 ## § 8 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 8**
@@ -177,7 +177,7 @@ Version since 1990-08-17
 | Oberpullendorf | 8 Stellen |
 | Stoob | 7 Stellen |
 | Polytechnischer Lehrgang | Oberpullendorf | 1 Stelle |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009869)
 
 ## § 9 SCHULFESTIGKEIT-VON-LEHRERSTELLEN
 **§ 9**
@@ -216,7 +216,7 @@ Version since 1990-08-17
 | Stadtschlaining | 6 Stellen |
 | Sonderschule | Oberwart | 2 Stellen |
 | Polytechnischer Lehrgang | Oberwart | 2 Stellen |
-Version since 1990-08-17
+Version since 1990-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009870)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

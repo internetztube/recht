@@ -4,6 +4,8 @@ short: "Ermächtigung zur Übernahme von Garantien der COVID-19 Finanzierungsage
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 87/2024"
 source_id: "20012652"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012652"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

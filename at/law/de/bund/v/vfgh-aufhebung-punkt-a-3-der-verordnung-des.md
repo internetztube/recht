@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung Punkt A) 3. der Verordnung des Bundesministers für Verke
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 164/2022"
 source_id: "20011891"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011891"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

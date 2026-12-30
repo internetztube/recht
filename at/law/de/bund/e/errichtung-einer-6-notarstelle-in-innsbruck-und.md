@@ -4,6 +4,8 @@ short: "Errichtung einer 6. Notarstelle in Innsbruck und einer 2. Notarstelle in
 type: "verordnungen"
 first_published: "BGBl. Nr. 276/1963"
 source_id: "20010390"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010390"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

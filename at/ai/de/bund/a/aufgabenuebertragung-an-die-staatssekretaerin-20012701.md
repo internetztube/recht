@@ -13,7 +13,7 @@ Nicht umfasst ist die Zuständigkeit für Angelegenheiten der so genannten Sekte
 - 2. Angelegenheiten des Zivildienstes
 - 3. Angelegenheiten der Digitalisierung einschließlich der staatlichen Verwaltung für das Service und die Interaktion mit Bürgern und Unternehmen.
 Allgemeine Digitalisierungsstrategie. Angelegenheiten des EGovernments. Koordination und zusammenfassende Behandlung in Angelegenheiten der Informationstechnologien. Allgemeine Angelegenheiten einschließlich der Koordination, der Planung und des Einsatzes der automationsunterstützten Datenverarbeitung sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit und des ressortübergreifenden Wirkungscontrollings sowie der Verwaltungsreform und des Datenschutzes. Koordination in Angelegenheiten der elektronischen Informationsübermittlung. Bereitstellung eines ressortübergreifenden elektronischen Bürgerinformationssystems. Bereitstellung des Rechtsinformationssystems und des E -Rechts.
-Version since 2024-10-08
+Version since 2024-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265703)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

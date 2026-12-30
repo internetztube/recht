@@ -10,7 +10,7 @@ Notice, first published BGBl. Nr. 107/1987. [in force today (official)](https://
 - 4. den Beschluß der Hauptversammlung der Bundeskammer der Tierärzte Österreichs vom 29. März 1980, mit dem die Fondsumlagen ab 1. Juli 1980 in der Höhe wie im Beschluß vom 31. März 1979 (Z 3) festgesetzt wurden (kundgemacht in dem an alle Tierärzte ergangenen Rundschreiben der Bundeskammer der Tierärzte Österreichs vom Mai 1980)
 als gesetzwidrig aufgehoben.
 (2) Die Aufhebung tritt mit Ablauf des 30. November 1987 in Kraft.
-Version since 1987-12-01
+Version since 1987-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12011944)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

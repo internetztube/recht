@@ -6,8 +6,8 @@ Federal act, first published BGBl. Nr. 432/1995. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus/1.md)
-- [§ 4 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus/2.md)
+- [§ 1 to § 2f](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus/1.md)
+- [§ 3 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus/2.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

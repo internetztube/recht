@@ -12,7 +12,7 @@ zu bewerten.
 (2) Wildschäden an zum forstlichen Bewuchs gehörenden, aber forstwirtschaftlich nicht zur Nutzung bestimmten Sträuchern oder Bäumen, sind nicht zu bewerten.
 (3) Bei der Ermittlung von Wildschäden im Wald ist zunächst festzustellen, ob Verbiss-, Schäl- oder Fegeschäden vorliegen.
 (4) Fege- und Schälschäden im Wald an Pflanzen mit einer Wuchshöhe von bis einschließlich 3 m sind nach den Regelungen der §§ 9 und 10, solche an Pflanzen mit einer Wuchshöhe von größer als 3 m sind nach den Regelungen der §§ 7 und 8 zu erheben und bewerten.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019564)
 
 ## § 2 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 2**
@@ -22,14 +22,14 @@ Version since 2017-11-15
 - 2. in allen übrigen Fällen, insbesondere bei land- und forstwirtschaftlicher Umsatzsteuerpauschalierung, als Bestandteil des Entgeltes mitzuberücksichtigen.
 (2) Grundsätzlich sind bei der Bewertung von Wildschäden nach dieser Verordnung jene Arbeitskosten zu unterstellen, die bei Einsatz ortsüblicher familienfremder Arbeitskräfte anfallen.
 (3) Bei Verbiss- und Schälschäden hat die oder der Geschädigte den Schaden unter Angabe der Katastralgemeinde und der Grundstücksnummer sowie das geschätzte Ausmaß der geschädigten Fläche planlich der oder dem Jagdausübungsberechtigten mitzuteilen.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019565)
 
 ## § 3 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 3**
 **Verbissschäden**
 (1) Verbissschäden sind die durch das Abäsen des für das Höhenwachstum maßgeblichen Leittriebes an Pflanzen des forstlichen Bewuchses verursachten Schäden. Als Abäsen des Leittriebes gilt bereits das Abäsen seiner Leitknospe.
 (2) Die Abgeltung eines Wildschadens wegen Verbiss kann auf derselben Schadensfläche nur einmal innerhalb von zwölf Monaten geltend gemacht werden. Bei überlappenden Schadensflächen sind jene Flächenanteile, auf welchen Verbissschäden innerhalb der letzten zwölf Monate nach diesen Bestimmungen bereits bewertet wurden, in Abzug zu bringen.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019566)
 
 ## § 4 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 4**
@@ -49,7 +49,7 @@ Version since 2017-11-15
   - b) Sind mehr als fünf Pflanzen der Zielbaumart in der Probefläche vorhanden: alle jene Pflanzen dieser Baumart, die mindestens zwei Drittel der Oberhöhe der jeweiligen Zielbaumart bezogen auf die Probefläche erreicht haben. Sind das weniger als fünf Pflanzen dieser Baumart, sind die höchsten fünf Pflanzen je Zielbaumart in der Probefläche zu erheben.
 Als Oberhöhe je Zielbaumart gilt die mittlere Höhe der drei höchsten Pflanzen dieser Baumart bezogen auf die Probefläche.
 - 4. Der ortsübliche Marktpreis in Euro je Forstpflanze getrennt nach den einzelnen Zielbaumarten der Schadenserhebung. Bei der Angabe von Nettopreisen mehrerer Größensortimente für die jeweilige Baumart ist als der für die weitere Schadensbewertung maßgebliche Pflanzenpreis der arithmetisch gemittelte Wert aller wurzelnackten Sortimente mit Ausnahme von Sortimenten mit einer Größe von mehr als 120 cm heran zu ziehen (Referenzwert).
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019567)
 
 ## § 5 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 5**
@@ -69,7 +69,7 @@ Version since 2017-11-15
 (6) Ist die Soll-Anzahl der unverbissenen Pflanzen je Zielbaumart und Hektar größer oder gleich groß wie die Gesamtanzahl der erhobenen Pflanzen dieser Baumart je Hektar, ergibt sich der Schadensbetrag je Hektar für diese Baumart durch Multiplikation des Grundschadenswertes mit der Anzahl der erhobenen verbissenen Pflanzen je Hektar.
 (7) Der Schadensbetrag für die gesamte Schadensfläche ergibt sich aus der Summe der Schadensbeträge der Zielbaumarten je Hektar mal dem Flächenausmaß der Schadensfläche in Hektar.
 (8) Der Schaden ist mit 0 zu bewerten, wenn mindestens 100% der Soll-Werte gemäß Abs. 1 unverbissen geblieben sind. Bei Mischbeständen ist dabei von den Anteilen der jeweiligen Zielbaumarten gemäß dem erstrebten Verjüngungsziel nach § 4 Abs. 8 Z 2 auszugehen.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019568)
 
 ## § 6 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 6**
@@ -87,7 +87,7 @@ Version since 2017-11-15
 (6) Das verbissbedingte Ausbleiben der Verjüngung außerhalb des Zaunes ist mittels Stichprobenerhebungen nachzuweisen. Für die Durchführung dieser Stichprobenerhebungen gelten die Bestimmungen des § 4 Abs. 3 bis 8.
 (7) Der Schadensbetrag in Euro je Hektar Schadensfläche ist die Summe des 300-fachen Referenzwertes für die Baumart Fichte und des 500-fachen Referenzwertes für die Baumart Buche gemäß § 4.
 (8) Der Schadensbetrag in Euro je Schadensfläche ergibt sich durch die Multiplikation des Schadensbetrages in Euro je Hektar mit dem Ausmaß der Schadensfläche in Hektar.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019569)
 
 ## § 7 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 7**
@@ -97,7 +97,7 @@ Version since 2017-11-15
 (3) Bei Schadensflächen über 5 000 m² kann eine Stichprobenaufnahme erfolgen.
 (4) Bei der Stichprobenaufnahme betragen das Mindestausmaß je Probefläche 100 m² und die Mindestanzahl der Probeflächen vier je Hektar. Für jede Schadensfläche, die kleiner als ein Hektar ist, sind mindestens acht Probeflächen einzulegen. Die Mittelpunkte oder die Eckpunkte der Probeflächen sind dauerhaft zu kennzeichnen.
 (5) Bei sehr ungleichmäßiger Schadensverteilung auf der Schadensfläche sind Teilflächen mit annähernd gleichartigem Schadbild auszuscheiden.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019570)
 
 ## § 8 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 8**
@@ -135,14 +135,14 @@ zu berücksichtigen.
 (8) Weisen 30% oder mehr der Stämme des Endbestandes einen Schädigungsgrad „stark“ auf, ist wegen Bestandsschädigung dem nach Abs. 7 ermittelten Schadenswert ein Zuschlag von 40% hinzuzuzählen.
 (9) Weisen 50% des Bewuchses einer 10-jährigen Altersklasse des Gesamtbetriebes Schälschäden auf, und wird der Anteil des unbeschädigten Bewuchses durch den Wildschaden noch weiter vermindert, ist wegen betriebswirtschaftlicher Schädigung dem nach Abs. 7 ermittelten Schadenswert ein Zuschlag von 60% hinzuzuzählen.
 (10) Treten neue Schälschäden auf bereits geschälten Stämmen des Endbestandes auf, ist der neue Schaden dann zu bewerten, wenn der alte Schaden einen geringeren Schälgrad als den Schälgrad „stark“ aufweist. Bei der Bestimmung des Schälgrades eines bereits geschälten Stammes ist der alte Schaden mit zu berücksichtigen. Bei der Bewertung des neuen Schadens ist der Tabellenwert des alten Schadens in Abzug zu bringen.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019571)
 
 ## § 9 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 9**
 **Fegeschäden**
 (1) Fegeschäden sind die durch Abschlagen oder Abreiben der Rinde mit dem Geweih und durch Bloßlegen des Holzes oder Bastes an Stämmen des forstlichen Bewuchses verursachten Schäden. Einem Fegeschaden ist das beim Fegen bewirkte Herausziehen von Pflanzen des forstlichen Bewuchses gleichzuhalten.
 (2) Fegeschäden sind durch eine Vollaufnahme zu erheben.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019572)
 
 ## § 10 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 10**
@@ -154,7 +154,7 @@ Version since 2017-11-15
 - 1. kleiner oder gleich 70 cm mit dem Faktor 2;
 - 2. von mehr als 70 cm bis einschließlich 130 cm mit dem Faktor 4;
 - 3. von mehr als 130 cm mit dem Faktor 6.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019573)
 
 ## § 11 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 11**
@@ -170,7 +170,7 @@ zu bewerten.
 - 2. Wert des verlorenen Aufwandes und Verzinsung des Kostenwertes ab dem Zeitraum des jeweiligen Aufwandes bis zum Zeitpunkt der Leistung des Wildschadenersatzes
 zu bewerten.
 (5) Bei der Bewertung von Wildschäden an Christbaumkulturen und Forstgärten sind solche Schäden nur dann zu ersetzen, wenn erwiesen ist, dass die Besitzerin oder der Besitzer vergeblich solche Vorkehrungen getroffen hat, durch die solche Anpflanzungen bei ordentlicher Wirtschaftsführung geschützt zu werden pflegen (§ 109 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017).
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019574)
 
 ## § 12 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 12**
@@ -180,20 +180,20 @@ Version since 2017-11-15
 - 1. für Mühewaltung pro Stunde 75 Euro,
 - 2. für Zeitversäumnis pro Stunde 19 Euro.
 (3) Als Amtskosten gemäß § 114 Abs. 2 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, gelten die den Bezirksverwaltungsbehörden in einem Verfahren über Schadenersatzansprüche erwachsenen Kosten gemäß Abs. 1 sowie allfällige Barauslagen einschließlich der gemäß § 114 Abs. 3 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, vorschussweise ausbezahlten Kosten des Schlichtungsverfahrens.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019575)
 
 ## § 13 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 13**
 **Formulare**
 Für die Geltendmachung des Wildschadens gemäß § 112 Abs. 1 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, ist das Formular in der Anlage 11 zu verwenden und für die Niederschrift des Schlichtungsorgans gemäß § 112 Abs. 5 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, ist das Formular in der Anlage 12 zu verwenden.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019576)
 
 ## § 14 WILDSCHADENSERMITTLUNGSVERORDNUNG
 **§ 14**
 **Inkrafttreten; Außerkrafttreten**
 (1) Diese Verordnung und die Anlagen 1 bis 12 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 99 bis 106 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 36/2017, treten mit dem der Kundmachung folgenden Tag außer Kraft.
-Version since 2017-11-15
+Version since 2017-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019577)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

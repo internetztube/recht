@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 156/2025. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Mit dieser Verordnung wird für jene Frequenzbereiche, die gemäß § 11 Abs. 4 TKG 2021 im Frequenznutzungsplan der Frequenznutzungsverordnung 2013, BGBl. II Nr. 63/2014, idF BGBl. II Nr. 61/2023 oder gemäß § 14 Abs. 1 TKG 2021 in der Verordnung zur zahlenmäßigen Beschränkung für Frequenzzuteilungen durch die Regulierungsbehörde, BGBl. II Nr. 138/2023, als zahlenmäßig beschränkt festgelegt wurden und für eine Zuteilung durch die Regulierungsbehörde zur Verfügung stehen, die Entscheidung getroffen, ob die Zuteilung im Rahmen eines wettbewerbsorientierten oder eines vergleichenden Auswahlverfahrens erfolgt.
 (2) Die Rechte und Pflichten betreffend jene Frequenzbereiche, für die keine Festlegung gemäß § 11 Abs. 4 TKG 2021 oder § 14 Abs. 1 TKG 2021 getroffen wurde und die nicht für eine Zuteilung durch die Regulierungsbehörde zur Verfügung stehen, sind nicht Gegenstand dieser Verordnung.
-Version since 2025-07-10
+Version since 2025-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270403)
 
 ## § 2 Auswahl-V 2025
 **Festlegung des Auswahlverfahrens**
@@ -14,12 +14,12 @@ Version since 2025-07-10
 1. 2300 MHz – 2360 MHz im ungepaarten TDD-Bereich;
 2. 2570 MHz – 2620 MHz im ungepaarten TDD-Bereich;
 3. 2500 MHz – 2570 MHz (Uplink) und 2620 – 2690 MHz (Downlink) im gepaarten FDD-Bereich.
-Version since 2025-07-10
+Version since 2025-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270404)
 
 ## § 3 Auswahl-V 2025
 **Hinweis für das Normerzeugungsverfahren**
 § 3. Diese Verordnung sowie die Frage, ob die Kriterien und Ziele des § 15 Abs. 2 und 3 TKG 2021 besser mit einem wettbewerbsorientierten oder vergleichenden Auswahlverfahren erfüllt werden, wurden gemäß § 206 TKG 2021 öffentlich konsultiert.
-Version since 2025-07-10
+Version since 2025-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270405)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,7 +14,7 @@ State law, first published LGBl. Nr. 76/2017. [in force today (official)](https:
 - 3. Weinbau und Kellerwirtschaft
 - 4. Pferdewirtschaft
 - 5. Landwirtschaft mit Schwerpunkt Ökowirtschaft
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019708)
 
 ## § 2 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 2**
@@ -24,7 +24,7 @@ Version since 2017-09-04
 (3) Das Unterrichtsausmaß in der Grundausbildung beträgt mindestens 2 400 Unterrichtsstunden, wobei in der ersten Schulstufe mindestens 1 300 Unterrichtsstunden vorzusehen sind.
 (4) Die Absolvierung der Pflichtpraxis ist Voraussetzung für den Schulabschluss.
 (5) Die Unterrichtsdauer des Betriebsleiterlehrganges beträgt in der dreijährigen Landwirtschaftlichen Fachschule acht Monate, in der vierjährigen Landwirtschaftlichen Fachschule sechs Monate (jeweils mindestens 1 000 Unterrichtsstunden), wobei dieser Lehrgang jeweils am ersten Montag im November zu beginnen hat.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019709)
 
 ## § 3 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 3**
@@ -40,14 +40,14 @@ Version since 2017-09-04
 - 1. Veranstaltungen der Schule nach vorheriger Einberufung zu besuchen,
 - 2. regelmäßige und detaillierte schriftliche Aufzeichnungen über seine Tätigkeit zu führen und den Beauftragten der Schule oder der Schulleitung mündlich über ihre / seine Tätigkeiten zu berichten.
 (6) Die Schülerin oder der Schüler hat die Absolvierung der Pflichtpraxis durch die Vorlage von Bestätigungen zu belegen.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019710)
 
 ## § 4 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 4**
 **Aufteilung der Unterrichtszeit**
 (1) Der Unterricht an allen Landwirtschaftlichen Fachschulen wird aus wirtschaftlichen und organisatorischen Gründen unter Wahrung der im Lehrplan vorgesehenen Gesamtwochenstundenzahl auf fünf Tage in der Woche zusammengezogen.
 (2) Die Schulleiterin oder der Schulleiter hat die durch den Lehrplan bestimmte wöchentliche Gesamtstundenzahl möglichst gleichmäßig auf die einzelnen Unterrichtstage der Woche aufzuteilen und die festgesetzten Unterrichtzeiten den Schülerinnen und Schülern, Erziehungsberechtigten und der Betriebsführerin oder dem Betriebsführer des Ausbildungsbetriebes rechtzeitig in geeigneter Weise bekanntzugeben.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019711)
 
 ## § 5 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 5**
@@ -56,7 +56,7 @@ Version since 2017-09-04
 (2) Jene Unterrichtsgegenstände oder Teile von Unterrichtsgegenständen (Lehrstoffkapitel), die in der jeweiligen Stundentafel des Lehrplanes als Kursform gekennzeichnet sind, sind als zusammengezogener Unterricht zeitlich geschlossen in Kursform zu unterrichten. Dieser Unterricht kann auch außerhalb der Unterrichtsräume der Schule stattfinden.
 (3) Ist innerhalb einer Klasse die alternative Führung zweier Fachrichtungen vorgesehen, so ist die lehrplanmäßig erforderliche Teilung des Unterrichtes in den Pflichtgegenständen und Wahlpflichtgegenständen in der ersten Schulstufe von einer Mindestteilnehmerzahl von sechs Schülerinnen oder Schülern je Fachrichtung abhängig zu machen. Wird diese Zahl nicht erreicht oder in weiterer Folge unterschritten, ist für die Führung bzw. Weiterführung die Zustimmung der Schulbehörde einzuholen.
 (4) Förderunterricht kann in Landwirtschaftlichen Fachschulen in den fachtheoretischen Gegenständen sowie in Deutsch und Mathematik und Fachrechnen erteilt werden. Die Stundenanzahl von 20 pro Semester darf nicht unterschritten werden, wobei die Aufteilung auf die Unterrichtsgegenstände sich den jeweiligen Gegebenheiten anzupassen hat. Förderungsbedürftige Schülerinnen und Schüler sind solche, deren Leistungen merklich bis weit unter dem Klassendurchschnitt liegen. Sie sind von der das Fach unterrichtenden Lehrkraft gemeinsam mit der Klassenvorständin oder dem Klassenvorstand unter Vorsitz der Schulleiterin oder des Schulleiters auf geeignete Art festzustellen. Wenn eine andere Lehrkraft als der in der Klasse mit dem Unterrichtsgegenstand betraute Lehrkraft den Förderunterricht erteilt, ist im Interesse einer zielführenden Förderungstätigkeit auf enge Zusammenarbeit zwischen den Lehrkräften größter Wert zu legen.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019712)
 
 ## § 6 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 6**
@@ -74,7 +74,7 @@ Version since 2017-09-04
 - 4. die durch die Veranstaltung erwachsenden Kosten dem Grundsatz der Sparsamkeit und Angemessenheit entsprechen;
 - 5. die körperliche Sicherheit, die Sittlichkeit der Schülerinnen und Schüler und der ordnungsgemäße Ablauf der Veranstaltung nicht gefährdet ist sowie
 - 6. für die Veranstaltung die finanzielle Bedeckung gegeben ist.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019713)
 
 ## § 7 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **2. Abschnitt**
@@ -82,13 +82,13 @@ Version since 2017-09-04
 **§ 7**
 **Bildungsziel der Landwirtschaftlichen Fachschule**
 Die Landwirtschaftliche Fachschule hat die Aufgabe, die Schülerinnen und Schüler auf die selbständige Führung eines landwirtschaftlichen Betriebes und auf die Ausübung einer sonstigen verantwortlichen Tätigkeit in der Landwirtschaft oder einem ihrer Sondergebiete durch Vermittlung von Fachkenntnissen und Fertigkeiten vorzubereiten und die Allgemeinbildung zu erweitern und zu vertiefen.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019714)
 
 ## § 8 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 8**
 **Gliederung nach Unterrichtsgegenständen und Lehrstoffabschnitten**
 Der Lehrstoff ist nach Unterrichtsgegenständen zu gliedern. Der Lehrstoff in den Unterrichtsgegenständen gliedert sich in Lehrstoffabschnitte (Lehrstoffkapitel). Innerhalb des Lehrstoffes eines Unterrichtsgegenstandes kommt es, unbeschadet des notwendigen sachlogischen Aufbaues, nicht auf eine lückenlose Aneinanderreihung der behandelten Teilgebiete an, sondern auf die Gesamtheit des Lehrstoffangebotes.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019715)
 
 ## § 9 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 9**
@@ -96,19 +96,19 @@ Version since 2017-09-04
 (1) Innerhalb des vom Lehrplan gezogenen Rahmens obliegen die Auswahl und die zeitliche Verteilung des Lehrstoffes und die Entscheidung für ein bestimmtes Lehrverfahren den Lehrkräften.
 (2) Um die Unterrichtsarbeit der Fachlehrkraft einer Schule und eine sinnvolle Weiterführung des Unterrichtes während des Unterrichtsjahres zu ermöglichen, hat in jeder Schule für jeden Unterrichtsgegenstand und jede Schulstufe eine Lehrstoffverteilung aufzuliegen. Diese ist grundsätzlich jeder Lehrkraft einer Schule zugänglich zu machen.
 (3) Die Lehrstoffverteilung umfasst die Lehrstoffeinheiten, die zu erreichenden Kompetenzen und Lernziele sowie die Angabe der erforderlichen Unterrichtsmittel.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019716)
 
 ## § 10 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 10**
 **Lehrfächerzuteilung**
 Bei der Lehrfächerzuteilung ist darauf zu achten, dass nach Möglichkeit dieselbe Fachlehrkraft den Unterricht aufsteigend durch alle Schulstufen führt.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019717)
 
 ## § 11 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 11**
 **Stundentafeln und Lehrpläne**
 Für den Unterricht in den Landwirtschaftlichen Fachschulen sind die in den Anlagen 1 bis 5 dieser Verordnung enthaltenen Stundentafeln und Lehrpläne maßgeblich.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019718)
 
 ## § 12 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 12**
@@ -116,7 +116,7 @@ Version since 2017-09-04
 (1) Die Landwirtschaftlichen Fachschulen sind berechtigt, innerhalb eines im Lehrplan festgelegten Rahmens schulautonome Lehrplanbestimmungen zu erlassen. Dieser Rahmen ist derart zu setzen, dass einerseits die auf Grund des allgemeinen Bildungszieles der Landwirtschaftlichen Fachschulen zwingend erforderlichen Lehrplaninhalte nicht gemindert werden und andererseits den Schulen ein ausreichender Freiraum zur Verwirklichung bestimmter ausbildungsmäßiger Schwerpunkte verbleibt.
 (2) Schulautonome Lehrplanbestimmungen haben den Ausbildungserfordernissen an der betreffenden Schule, die sich insbesondere auf Grund der Herkunft der Schülerinnen oder der Schüler oder auf Grund der regionalen Entwicklungsmöglichkeiten der Land- und Forstwirtschaft ergeben, Rechnung zu tragen. Des Weiteren ist auf das allgemeinbildende, das fachliche, das soziale und das personale Ausbildungsziel dieses Lehrplanes, die damit verbundenen gewerblichen sowie land- und forstwirtschaftlichen Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens Bedacht zu nehmen.
 (3) Schulautonome Lehrplanbestimmungen sind nur im Rahmen des von der Schulbehörde zur Verfügung gestellten Kontingents an Lehrerinnen- und Lehrer-Wochenstunden sowie der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule möglich.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019719)
 
 ## § 13 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 13**
@@ -127,7 +127,7 @@ Version since 2017-09-04
 (4) Im Betriebsleiterlehrgang sind Wahlpflichtmodule verpflichtend bzw. ab der zweiten Schulstufe optional anzubieten. Diese sind hinsichtlich Bezeichnung, Inhalt und Stundenausmaß von der Schule zu gestalten. Wahlpflichtmodule können auch von Schülerinnen und Schülern einer anderen Landwirtschaftlichen Fachschule des Bundeslandes Burgenland besucht werden.
 (5) Freigegenstände und unverbindliche Übungen können von der Schule schulautonom angeboten werden.
 (6) Wird durch die Anwendung der vorstehenden Bestimmungen das Wochenstundenausmaß bestehender Pflichtgegenstände verändert, sind die Lehrpläne der jeweiligen Unterrichtsgegenstände schulautonom zu adaptieren.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019720)
 
 ## § 14 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 14**
@@ -135,7 +135,7 @@ Version since 2017-09-04
 (1) Der Schulgemeinschaftsausschuss (§ 65 Burgenländisches Landwirtschaftliches Schulgesetz) hat schulautonome Lehrplanbestimmungen zeitgerecht zu beschließen.
 (2) Die Schulleiterin oder der Schulleiter hat die beschlossenen schulautonomen Lehrplanbestimmungen nach deren Beschlussfassung der Schulbehörde zur Genehmigung vorzulegen. Die Schulbehörde hat die Genehmigung zu verweigern, wenn die in §§ 12 und 13 angeführten Voraussetzungen nicht vorliegen oder berechtigte Interessen der Schülerinnen und Schüler beeinträchtigt werden.
 (3) Von der Schulbehörde genehmigte schulautonome Lehrplanbestimmungen sind von der Schulleiterin oder dem Schulleiter in geeigneter Weise in der Schule kundzumachen.
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019721)
 
 ## § 15 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **§ 15**
@@ -143,27 +143,27 @@ Version since 2017-09-04
 (1) Diese Verordnung tritt mit Beginn des Schuljahres 2017/2018 in Kraft. Gleichzeitig tritt die Verordnung, mit der Bestimmungen über die Organisation sowie Lehrpläne für die Landwirtschaftlichen Berufs- und Fachschulen erlassen werden, LGBl. Nr. 60/1990, in der Fassung des Gesetzes LGBl. Nr. 69/2007, außer Kraft.
 (2) Die im Schuljahr 2017/2018 geführten zweiten, dritten und vierten Klassen der Landwirtschaftlichen Fachschulen können nach den bisher geltenden Lehrplanbestimmungen zu Ende geführt werden.
 (3) Die Anlagen 1, 4 und 5 in der Fassung der Verordnung LGBl. Nr. 76/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-11-24 (LGBl. Nr. 76/2021)
+Version since 2021-11-24 (LGBl. Nr. 76/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024100)
 
 ## Anl. 1 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **Anlage 1**
-Version since 2021-11-24 (LGBl. Nr. 76/2021)
+Version since 2021-11-24 (LGBl. Nr. 76/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024101)
 
 ## Anl. 2 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **Anlage 2**
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019725)
 
 ## Anl. 3 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **Anlage 3**
-Version since 2017-09-04
+Version since 2017-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019726)
 
 ## Anl. 4 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **Anlage 4**
-Version since 2021-11-24 (LGBl. Nr. 76/2021)
+Version since 2021-11-24 (LGBl. Nr. 76/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024102)
 
 ## Anl. 5 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **Anlage 5**
-Version since 2021-11-24 (LGBl. Nr. 76/2021)
+Version since 2021-11-24 (LGBl. Nr. 76/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024103)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

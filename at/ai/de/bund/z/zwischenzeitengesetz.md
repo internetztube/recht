@@ -14,15 +14,15 @@ Federal act, first published BGBl. Nr. 295/1969. [in force today (official)](htt
 angerechnet.
 (4) Die nach Abs. 1 und Abs. 2 für die Vorrückung in höhere Bezüge anrechenbaren Zeiten sind – soweit es sich nicht um nach § 4 von der Anrechnung ausgeschlossene Zeiten handelt – als ruhegenußfähige Zeiten anzurechnen.
 (5) Abs. 2 findet sinngemäß für die Anrechnung von Zeiten Anwendung, die bei sonstigen inländischen Gebietskörperschaften oder im Lehrdienst an inländischen Privatschulen mit Öffentlichkeitsrecht zurückgelegt wurden, wenn in der weiteren Folge der Bundesbeamte des Ruhestandes mindestens zwei Jahre in Vollbeschäftigung beim Bund in Verwendung stand.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095818)
 
 ## § 2 Zwischenzeitengesetz
 § 2. Einem Berufsoffizier des Ruhestandes, der dem im § 10 Abs. 2 des Beamten-Überleitungsgesetzes umschriebenen Personenkreis angehört oder der nach § 4 Abs. 2 oder § 8 Abs. 2 des Beamten-Überleitungsgesetzes in den Ruhestand versetzt wurde und der unter die Bestimmungen des Artikels 12 Ziffer 3 des Staatsvertrages, BGBl. Nr. 152/1955, fällt oder gemäß § 49 Abs. 2 zweiter Satz des Wehrgesetzes, BGBl. Nr. 181/1955, vom Wiedereintritt in das Bundesheer ausgeschlossen war und nach dem 27. April 1945 nicht wieder in den Dienststand aufgenommen wurde, ist die Zeit vom 28. April 1945 bis zum 31. Dezember 1949 nach Maßgabe der Bestimmungen des § 1 Abs. 3 für die Vorrückung in höhere Bezüge zur Gänze anzurechnen. Diese Zeit ist auch als ruhegenußfähige Zeit anzurechnen.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095819)
 
 ## § 3 Zwischenzeitengesetz
 § 3. Bei der Anwendung des § 1 Abs. 1 und Abs. 2 sind die vom Bundesbeamten seit dem 28. April 1945 bei der Austria Tabakwerke AG. zurückgelegten Zeiten beim Bund verbrachten Zeiten gleichzusetzen.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095820)
 
 ## § 4 Zwischenzeitengesetz
 § 4. (1) Von der Anrechnung sind ausgeschlossen:
@@ -33,7 +33,7 @@ Version since 1970-01-01
 - e) Zeiten, die im Zustand der Ämterunfähigkeit verbracht wurden.
 (2) Die Bestimmungen der §§ 1 und 2 finden keine Anwendung für Zeiten, die nach dem Zeitpunkt liegen, in dem der Beamte infolge Erreichens der Altersgrenze von Gesetzes wegen in den dauernden Ruhestand getreten wäre.
 (3) Die Anrechnung als ruhegenußfähige Zeit nach § 1 Abs. 4 bleibt so weit ohne Wirkung, als dadurch die volle Ruhegenußbemessungsgrundlage überschritten werden würde.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095821)
 
 ## § 5 Zwischenzeitengesetz
 **Artikel II**
@@ -48,7 +48,7 @@ ist nach Maßgabe der Bestimmungen der Abs. 2 bis 4 eine Zulage zum Ruhegenuß z
 - d) Beamten, bei denen unter Zugrundelegung der am 13. März 1938 in Geltung gestandenen dienst- und besoldungsrechtlichen Bestimmungen im Hinblick auf ihre bis dahin zurückgelegte dienstliche Laufbahn eine Beförderung bis zum 27. April 1945 nicht zu erwarten war.
 (3) Die Zulage gemäß Abs. 1 beträgt 8 v. H. der Ruhegenußbemessungsgrundlage und bildet einen Bestandteil des Ruhebezuges.
 (4) Würde durch die Gewährung der Zulage gemäß Abs. 1 die Summe aus Ruhegenuß und Zulage höher sein als der Ruhegenuß, der unter Zugrundelegung des entsprechenden ruhegenußfähigen Monatsbezuges nach Abs. 2 den Ausschluß vom Anspruch auf die Zulage bewirkt, so ist die Zulage um den diese Summe übersteigenden Teil zu kürzen.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095822)
 
 ## § 6 Zwischenzeitengesetz
 **Artikel III**
@@ -56,26 +56,26 @@ Version since 1970-01-01
 (2) Die Anrechnung von Zeiten und die Gewährung einer Zulage wird, sofern sich aus § 11 Abs. 2 nichts anderes ergibt, wirksam
 - a) mit dem Tag des Inkrafttretens dieses Bundesgesetzes, wenn der Antrag spätestens bis 31. Dezember 1971 gestellt wird,
 - b) mit dem auf die Einbringung des Antrages folgenden Monatsersten, wenn der Antrag später gestellt wird.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095823)
 
 ## § 7 Zwischenzeitengesetz
 § 7. (1) Die Bestimmungen dieses Bundesgesetzes gelten sinngemäß auch für versorgungsberechtigte Hinterbliebene der in den §§ 1 und 2 genannten Bundesbeamten.
 (2) Den versorgungsberechtigten Hinterbliebenen eines Beamten, der Anspruch auf eine Zulage nach § 5 gehabt hat, gebührt eine Zulage zum Versorgungsgenuß. Diese Zulage stellt einen Bestandteil des Versorgungsbezuges dar. Sie beträgt für die Witwe 50 v. H., für eine Halbwaise 10 v. H. und für eine Vollwaise 25 v. H. der nach § 5 in Betracht kommenden Zulage zum Ruhegenuß.
 (3) Den versorgungsberechtigten Hinterbliebenen eines Beamten, der vor dem Inkrafttreten dieses Bundesgesetzes gestorben ist, ist auf Antrag die Zulage zum Versorgungsgenuß im Sinne des Abs. 2 zu gewähren. Die Bestimmungen des § 6 gelten sinngemäß.
 (4) Stirbt der Bundesbeamte, ehe über seinen Antrag entschieden wurde, so ist das Verfahren auf Begehren seiner versorgungsberechtigten Hinterbliebenen so weiterzuführen, als ob sie den Antrag gestellt hätten. Ist der Bundesbeamte vor dem Ablauf der im § 6 Abs. 1 genannten Frist gestorben, ohne einen Antrag gestellt zu haben, so sind seine Hinterbliebenen bis zum Ablauf dieser Frist antragsberechtigt. Die Bestimmungen des § 6 Abs. 2 gelten sinngemäß.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095824)
 
 ## § 8 Zwischenzeitengesetz
 § 8. (1) Soweit der Bund für die gemäß §§ 1 und 2 als ruhegenußfähig angerechneten Zeiten keinen Überweisungsbetrag erhält, hat der Bundesbeamte einen besonderen Pensionsbeitrag zu leisten. Stirbt der Bundesbeamte, so geht diese Verpflichtung auf seine versorgungsberechtigten Hinterbliebenen über. Die Bemessungsgrundlage des besonderen Pensionsbeitrages bildet der ruhegenußfähige Monatsbezug, der unmittelbar vor Inkrafttreten dieses Bundesgesetzes der besoldungsrechtlichen Stellung des Bundesbeamten entspricht oder der Ermittlung des Ruhegenusses zugrunde gelegt wurde. Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der angerechneten Zeiten 5 v. H. der Bemessungsgrundlage.
 (2) Der besondere Pensionsbeitrag ist nach dem Eintritt der Rechtskraft des Bemessungsbescheides durch Abzug vom Monatsbezug, Ruhebezug, Versorgungsbezug, Versorgungsgeld, Unterhaltsbezug, von der Abfertigung, Ablöse oder Abfindung hereinzubringen. Bei der Hereinbringung durch Abzug von den monatlich wiederkehrenden Leistungen dürfen nicht mehr als 60 Monatsraten bewilligt werden. Bei der Festsetzung der Monatsraten ist auf die wirtschaftlichen Verhältnisse des Verpflichteten billige Rücksicht zu nehmen. Der besondere Pensionsbeitrag kann auch auf einmal entrichtet werden.
 (3) Von mehreren Hinterbliebenen, zu deren Gunsten Zeiten angerechnet worden sind, ist der aushaftende besondere Pensionsbeitrag nach dem Verhältnis ihrer durch die Anrechnung erhöhten Versorgungsgenüsse, Versorgungsgelder oder Unterhaltsbeiträge aufzuteilen.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095825)
 
 ## § 9 Zwischenzeitengesetz
 **Artikel IV**
 § 9. (1) Die Bestimmungen der Artikel I bis III finden sinngemäß auf Personen Anwendung, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind. Das gleiche gilt für die versorgungsberechtigten Hinterbliebenen nach solchen Personen.
 (2) Die Bestimmungen der Artikel I und III finden sinngemäß auf Personen Anwendung, die in einem Dienstverhältnis stehen, auf das die Bestimmungen des Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr. 245/1962, oder des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr. 176/1966, anzuwenden sind. Das gleiche gilt für die versorgungsberechtigten Hinterbliebenen nach solchen Personen.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095826)
 
 ## § 10 Zwischenzeitengesetz
 **Artikel V**
@@ -90,7 +90,7 @@ Version since 1970-01-01
 (7) Die Bestimmung des § 309 des Allgemeinen Sozialversicherungsgesetzes findet sinngemäß Anwendung.
 (8) Ist ein Überweisungsbetrag zu leisten, so hat der leistungszuständige Träger der Pensionsversicherung dem Versicherten für jeden nach dem 27. April 1945 im Ruhestand erworbenen und vom Dienstgeber nicht nach diesem Bundesgesetz angerechneten Beitragsmonat 137 S, soweit aber eine Teilanrechnung stattgefunden hat, nur den im Überweisungsbetrag nicht berücksichtigten Teilbetrag zu erstatten; das gleiche gilt, wenn ein Überweisungsbetrag nur deshalb nicht zu leisten ist, weil Abs. 4 Anwendung findet.
 (9) Mit der Zahlung des Überweisungsbetrages und der allfälligen Erstattung gemäß Abs. 8 erlöschen alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die der Überweisungsbetrag oder die Erstattung geleistet wurden.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095827)
 
 ## § 11 Zwischenzeitengesetz
 **Artikel VI**
@@ -100,12 +100,12 @@ Version since 1970-01-01
 | 1894 bis 1899 | vom 1. Jänner 1971 an, |
 | 1900 bis 1906 | vom 1. Jänner 1972 an, |
 bei Bediensteten späterer Geburtsjahrgänge von dem der Vollendung des 65. Lebensjahres folgenden Monatsersten an. Das gleiche gilt für versorgungsberechtigte Hinterbliebene dieser Bediensteten. Den wegen Dienstunfähigkeit in den Ruhestand versetzten Bediensteten und deren Hinterbliebenen sowie den Hinterbliebenen der Bediensteten, die im Dienststand verstorben sind, gebührt die Zulage vom 1. Jänner 1970 an.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095828)
 
 ## § 12 Zwischenzeitengesetz
 **Artikel VII**
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, jedes Bundesministerium insoweit betraut, als es oberste Dienstbehörde ist.
-Version since 1970-01-01
+Version since 1970-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095829)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

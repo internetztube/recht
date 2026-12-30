@@ -4,6 +4,8 @@ short: "Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach
 type: "verordnungen"
 first_published: "BGBl. Nr. 72/1950"
 source_id: "20000704"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000704"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 115/2000. [in force today (official)](https
 
 ## Art. 1 Studienpläne der Lehrveranstaltung Katholische Religionspädagogik
 Die in den Anlagen A, B und C wiedergegebenen Studienpläne für die Lehrveranstaltung Katholische Religionspädagogik und für die zusätzliche Lehrveranstaltung Katholische Religionspädagogik an den Pädagogischen Akademien sowie für die Lehrveranstaltung Katholische Religionspädagogik an Berufspädagogischen Akademien wurden von der Katholischen Kirche erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006901)
 
 ## Anl. 1 Studienpläne der Lehrveranstaltung Katholische Religionspädagogik
 **Anlage A**
@@ -68,7 +68,7 @@ Thematische Akzente des religionspädagogischen Studiums zur Lehrerausbildung f�
 Die religiöse Entwicklung in der Vorpubertät und Pubertät; Hilfen zur Konfliktbewältigung in Elternhaus, Schule, Beruf und Freizeit; Probleme der Sexualität und Partnersuche und der Vorbereitung auf die Elternrolle; der Beitrag christlicher Erziehung zur Individuation und Sozialisation; Identitätsfindung und Glaube; christliche Soziallehre und Arbeitswelt.
 Thematische Akzente des religionspädagogischen Studiums zur Lehrerausbildung für Sonderschulen:
 Spezielle Probleme der religiösen Erziehung beim behinderten Kind; der Einfluss der Behinderung auf Glaubensfindung, Gewissensreifung, Selbstfindung und Sozialintegration des Kindes in Familie, Schule, Kirche und Gesellschaft; das behinderte Kind in der Sicht des christlichen Welt- und Menschenbildes; die Wirkungsgeschichte des therapeutischen Handelns Jesu.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006902)
 
 ## Anl. 2 Studienpläne der Lehrveranstaltung Katholische Religionspädagogik
 **Anlage B**
@@ -93,7 +93,7 @@ Es ist in das Konzept des röm.-kath. Religionsunterrichts in Österreich auf Gr
 - – Einführung in das Berufsfeld des Religionslehrers (Berufsethos, Elternarbeit, religiöse Übungen und Veranstaltungen, kirchliche Aktivitäten uam.)
 Schulpraktische Ausbildung:
 Der Studierende hat Lehrbesuche, Lehrübungen und Lehrbesprechungen im Gesamtausmaß von vier Semesterwochenstunden zu absolvieren. Nach Möglichkeit sollen darüber hinaus auch im Rahmen der Blockpraktika Lehrübungen im Religionsunterricht absolviert werden.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006903)
 
 ## Anl. 3 Studienpläne der Lehrveranstaltung Katholische Religionspädagogik
 **Anlage C**
@@ -127,7 +127,7 @@ C. Pastorale Konsequenzen:
 Entsprechend der Verschiedenartigkeit der Studiengänge ist der Lehrstoff auszuwählen bzw. auf die einzelnen Studienjahre zu verteilen (Konzentration oder Ausweitung des Lehrstoffes).
 Als didaktische Prinzipien sollen vor allem das Prinzip der Korrelation, das Prinzip des Dialogischen und des Exemplarischen beachtet werden. Auf Berufs- und Schulpraxisnähe ist Bedacht zu nehmen.
 Eine besondere Bedeutung kommt der Kooperation mit den anderen Humanwissenschaften zu, nicht zuletzt im Hinblick auf die fachübergreifende Fragestellung bei der Diplomprüfung.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006904)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

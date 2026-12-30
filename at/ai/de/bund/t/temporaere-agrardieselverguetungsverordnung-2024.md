@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 378/2024. [in force today (official)](ht
 - 4. Antragstellungszeitraum: der Zeitraum, in dem für den betreffenden Vergütungszeitraum der Mehrfachantrag gemäß § 34 GAP-Strategieplan-Anwendungsverordnung, BGBI. II Nr. 403/2022, zuletzt geändert durch die Verordnung BGBI. II Nr. 81/2024, zu stellen ist;
 - 5. AMA: Agrarmarkt Austria nach § 2 des Bundesgesetzes über die Errichtung der Marktordnungsstelle „Agrarmarkt Austria“ (AMA-Gesetz 1992), BGBl. Nr. 376/1992.
 (4) Bei der Vollziehung dieser Verordnung gilt die AMA als Abgabenbehörde des Bundes und hat die Bundesabgabenordnung, BGBl. Nr. 194/1961 (BAO) anzuwenden. Gegen Bescheide der AMA auf Grund dieser Verordnung ist eine Beschwerde an das Bundesfinanzgericht zulässig.
-Version since 2024-12-19
+Version since 2024-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267318)
 
 ## § 2 Temporäre Agrardieselvergütungsverordnung 2024
 **Verfahren**
@@ -30,7 +30,7 @@ Version since 2024-12-19
 - 5. zu vergütender Betrag (nach Abs. 2 bis 4 errechnet und erforderlichenfalls nach Abs. 5 gekürzt).
 (7) Das Zollamt Österreich überweist die nach Abs. 6 Z 5 bekannt gegebenen Beträge auf die Konten der Vergütungsberechtigten nach Abs. 6 Z 3. Nach erfolgter Überweisung hat das Zollamt Österreich der AMA die Höhe der überwiesenen Beträge je Vergütungsberechtigtem in geeigneter Form mitzuteilen.
 (8) Beträge unter 20 Euro je Betrieb werden nicht ausbezahlt. Die auf der Grundlage der nach Abs. 6 erstellten und übermittelten Daten ergehenden Bescheide der AMA enthalten den Hinweis, dass die Auszahlung der Vergütungsbeträge durch das Zollamt Österreich erfolgt.
-Version since 2024-12-19
+Version since 2024-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267319)
 
 ## § 3 Temporäre Agrardieselvergütungsverordnung 2024
 **Vergütungssätze**
@@ -45,7 +45,7 @@ Version since 2024-12-19
 - 1. 85 Liter bei Anbau von Hackfrüchten, Feldgemüse, Gemüse im Freiland, Gartenbaukulturen, Blumen und Zierpflanzen im Freiland sowie Erdbeeren;
 - 2. 63 Liter bei Feldfutterbau.
 (3) Der Verbrauch für den Vergütungszeitraum I ist gemäß Abs. 1 und 2 zu ermitteln, wobei für die Vergütung auf die Hälfte des ermittelten Betrags abzustellen ist.
-Version since 2024-12-19
+Version since 2024-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267320)
 
 ## § 4 Temporäre Agrardieselvergütungsverordnung 2024
 **Sonstige Verfahrensvorschriften**
@@ -54,13 +54,13 @@ Version since 2024-12-19
 (3) Land- und forstwirtschaftliche Betriebe, die einer Rückforderungsanordnung aufgrund eines früheren förmlichen Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind, sowie Unternehmen in Schwierigkeiten nach Art. 2 Z 18 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.6.2014 S. 1, zuletzt geändert durch Verordnung (EU) Nr. 2023/1315, ABl. Nr. L 167 vom 30.6.2023 S. 1 (AGVO), können die Vergütung nicht in Anspruch nehmen.
 (4) Land- und forstwirtschaftliche Betriebe haben das Nichtvorliegen der Ausschlussgründe nach Abs. 3 auf Anforderung der AMA nachzuweisen. Nachträgliche Änderungen sind der AMA unverzüglich bekannt zu geben. Unternehmen haben Unterlagen betreffend die Inanspruchnahme der Vergütung zehn Jahre aufzubewahren.
 (5) Erreicht oder übersteigt der Gesamtbetrag der von einem land- und forstwirtschaftlichen Betrieb nach § 7 MinStG 2022 in Anspruch genommenen Vergütungen die jeweils zutreffenden Schwellenwerte gemäß Art. 9 Abs. 1 lit. c der AGVO, hat die AMA den Bundesminister für Finanzen davon zu verständigen. Der Bundesminister für Finanzen stellt eine Veröffentlichung derartiger Steuervergünstigungen nach Art. 9 der AGVO sowie die Berichterstattung an die Europäische Kommission nach Art. 11 der AGVO sicher.
-Version since 2024-12-19
+Version since 2024-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267321)
 
 ## § 5 Temporäre Agrardieselvergütungsverordnung 2024
 **Schlussbestimmungen**
 § 5. (1) Die Verordnung ist vorbehaltlich der Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen ab 1. Juli 2023 anzuwenden.
 (2) Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2024-12-19
+Version since 2024-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267322)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

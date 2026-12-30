@@ -4,6 +4,8 @@ short: "Verleihung der Bezeichnung „Fachhochschule“ an die „Gesellschaft z
 type: "verordnungen"
 first_published: "BGBl. II Nr. 26/2004"
 source_id: "20003170"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003170"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

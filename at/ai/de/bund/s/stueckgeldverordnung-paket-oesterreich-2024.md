@@ -10,11 +10,11 @@ das sind 0,00422 % des Gehaltes der Gehaltsstufe 2 der Dienstklasse V (Gehaltsan
   - für jedes Paket mit erfolglosem Zustellversuch
     - gemäß den Bestimmungen der AGB 0,07 EUR,
 das sind 0,00211 % des Gehaltes der Gehaltsstufe 2 der Dienstklasse V (Gehaltsansatz V/2 Österreichische Post AG)
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266285)
 
 ## § 2 Stückgeldverordnung Paket Österreich 2024
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2025 in Kraft und ersetzt die Verordnung BGBl. II Nr. 221/2012 vom 28. Juni 2012.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266286)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 der COVID-19-Lockerungsverordnung (COVID-19-Ma
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 488/2020"
 source_id: "20011332"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011332"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

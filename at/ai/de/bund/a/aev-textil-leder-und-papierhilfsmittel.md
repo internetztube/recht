@@ -41,17 +41,17 @@ Ordinance, first published BGBl. II Nr. 215/2000. [in force today (official)](ht
 - 7. Einsatz von Misch- und Ausgleichsbecken zur Abpufferung von Abwassermengen- und Schmutzfrachtspitzen, insbesonders bei Anwendung diskontinuierlicher Herstellungsverfahren;
 - 8. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Neutralisation, Sedimentation, Siebung, Fällung/Flockung, Filtration, Oxidation/Reduktion, Flotation, Adsorption und Ähnliche) an Abwasserteilströmen und am Gesamtabwasser; bei Direkteinleitern Einsatz biologischer Abwasserreinigungsverfahren am Gesamtabwasser;
 - 9. vom Abwasser gesonderte Erfassung und Verwertung von Produktionsrückständen sowie von Rückständen aus der Abwasserreinigung oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009214)
 
 ## § 2 AEV Textil-, Leder- und Papierhilfsmittel
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Antimon (Nr. 6), Chrom – Gesamt (Nr. 7), Kupfer (Nr. 8), Zink (Nr. 9), Zinn (Nr. 10), Ammonium (Nr. 11), Sulfid (Nr. 16), AOX (Nr. 20), Kohlenwasserstoff-Index (Nr. 22), POX (Nr. 23), Phenolindex (Nr. 24) und BTXE (Nr. 26).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215055)
 
 ## § 3 AEV Textil-, Leder- und Papierhilfsmittel
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 3 Z 3 aus der Herstellung von Papierleimungsmitteln ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Papierleimungsmittel (ausgedrückt in Tonnen pro Tag).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009216)
 
 ## § 4 AEV Textil-, Leder- und Papierhilfsmittel
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -64,13 +64,13 @@ Version since 2001-07-18
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 26 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215056)
 
 ## § 5 AEV Textil-, Leder- und Papierhilfsmittel
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.4 und Pkt. 22, Anlage A Fußnote a), f), h) und j) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215057)
 
 ## Anl. 1 AEV Textil-, Leder- und Papierhilfsmittel
 **Anlage A**
@@ -166,7 +166,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - m) Bei einer Abwassereinleitung aus der Herstellung von Papierleimungsmitteln (§ 1 Abs. 3 Z 3) ist an Stelle der Emissionsbegrenzung für die Konzentration eine Emissionsbegrenzung von 0,3 kg/t einzuhalten; diese Emissionsbegrenzung für die produktionsspezifische Fracht bezieht sich auf die Tonne installierte Produktionskapazität für Papierleimungsmittel.
 - n) Summe der anionischen, kationischen und nichtionischen Tenside. Die Überwachung der Abwasserbeschaffenheit ist mit jenen Tensiden durchzuführen, die in den Tätigkeiten des § 1 Abs. 3 verwendet werden.
 - o) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigung des Betriebes der öffentlichen Kanalisations- oder Abwasserreinigungsanlage hervorrufen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215058)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

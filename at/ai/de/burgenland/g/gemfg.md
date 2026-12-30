@@ -10,19 +10,19 @@ State law, first published LGBl. Nr. 101/2024. [in force today (official)](https
 (3) Der Fonds führt die Bezeichnung „Burgenländischer Gemeindefonds“, besitzt Rechtspersönlichkeit und hat seinen Sitz und Gerichtsstand in Eisenstadt.
 (4) Die in diesem Gesetz für Gemeinden getroffenen Bestimmungen gelten auch für Gemeindeverbände gemäß Abs. 2.
 (5) Geschäftsjahr des Fonds ist das Kalenderjahr. Das erste Geschäftsjahr beginnt mit dem Inkrafttreten dieses Gesetzes und endet mit Ablauf des 31. Dezember des betreffenden Jahres.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027555)
 
 ## § 2 Bgld. GemfG
 **§ 2**
 **Organe des Fonds**
 Organe des Fonds sind die Geschäftsführung, der Aufsichtsrat und zwei Rechnungsprüferinnen und Rechnungsprüfer.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027556)
 
 ## § 3 Bgld. GemfG
 **§ 3**
 **Geschäftsführung**
 Die Geschäftsführung des Fonds wird vom Aufsichtsrat bestellt. Der Fonds wird von der Geschäftsführung vertreten. Die Geschäftsführung führt alle Geschäfte des Fonds und kann sich dazu der Landesholding Burgenland GmbH oder einer ihrer verbundenen Gesellschaften bedienen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027557)
 
 ## § 4 Bgld. GemfG
 **§ 4**
@@ -35,7 +35,7 @@ Version since 2025-01-01
 - 1. die Beschlussfassung über die Vermögensgebarung sowie die Genehmigung des Voranschlags für das folgende Kalenderjahr und des Rechnungsabschlusses des vergangenen Kalenderjahrs sowie
 - 2. die Genehmigung von durch die Geschäftsführung abzuschließenden Vereinbarungen mit Gemeinden gemäß § 7.
 (3) Der Aufsichtsrat fasst seine Beschlüsse in nicht öffentlicher Sitzung mit einfacher Mehrheit und ist beschlussfähig, wenn mehr als die Hälfte seiner Mitglieder anwesend ist. Der Aufsichtsrat kann sich eine Geschäftsordnung geben. Der Aufsichtsrat ist von der oder dem Vorsitzenden nach Bedarf zu Sitzungen einzuberufen.
-Version since 2025-10-24 (LGBl. Nr. 78/2025)
+Version since 2025-10-24 (LGBl. Nr. 78/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028626)
 
 ## § 5 Bgld. GemfG
 **§ 5**
@@ -43,7 +43,7 @@ Version since 2025-10-24 (LGBl. Nr. 78/2025)
 (1) Die Rechnungsprüferinnen und Rechnungsprüfer des Fonds werden von der Landesholding Burgenland GmbH namhaft gemacht und haben über eine betriebswirtschaftliche Ausbildung zu verfügen.
 (2) Die Rechnungsprüferinnen und Rechnungsprüfer haben die Gebarung des Fonds laufend, mindestens jedoch einmal zum Jahresabschluss, zu prüfen. Die erforderliche Einsichtnahme in alle Unterlagen ist ihnen jederzeit zu gestatten.
 (3) Die Rechnungsprüferinnen und Rechnungsprüfer haben der Geschäftsführung einen Bericht über das Ergebnis der Rechnungsprüfung vorzulegen. Die Prüfung des Jahresabschlusses hat derart zu erfolgen, dass der Bericht bis spätestens 30. Juni des auf das geprüfte Geschäftsjahr folgenden Jahres vom Aufsichtsrat zur Kenntnis genommen wird.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027559)
 
 ## § 6 Bgld. GemfG
 **§ 6**
@@ -54,7 +54,7 @@ Version since 2025-01-01
 - 2. je eine Vertreterin oder ein Vertreter des Burgenländischen Gemeindebundes, des Österreichischen Städtebundes der Landesgruppe Burgenland und des Sozialdemokratischen Gemeindevertreterverbandes Burgenland.
 (3) Die Mitglieder des Beirates sind von der Landesregierung, im Falle des Abs. 2 Z 2 auf Vorschlag der darin genannten Vertretungen, zu bestellen.
 (4) Bei Bedarf können vom Beirat weitere Expertinnen und Experten sowie Auskunftspersonen beigezogen werden.
-Version since 2025-10-24 (LGBl. Nr. 78/2025)
+Version since 2025-10-24 (LGBl. Nr. 78/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028627)
 
 ## § 7 Bgld. GemfG
 **§ 7**
@@ -62,7 +62,7 @@ Version since 2025-10-24 (LGBl. Nr. 78/2025)
 (1) Der Fonds kann zur Erreichung der Ziele gemäß § 1 Abs. 1 mit Gemeinden Vereinbarungen abschließen. Das Anbot zum Abschluss einer Vereinbarung hat von der Gemeinde auszugehen. Auf den Abschluss solcher Vereinbarungen besteht kein Rechtsanspruch.
 (2) Der Abschluss einer Vereinbarung gemäß Abs. 1 mit einer Gemeinde setzt voraus, dass die Sicherstellung der ordnungsgemäßen Besorgung der Aufgaben und die Erreichung einer dauernden wirtschaftlichen Leistungsfähigkeit der Gemeinde gefährdet ist. Die Gemeinde hat vor Abschluss der Vereinbarung ein Haushaltskonsolidierungskonzept zu erstellen, das Maßnahmen zur langfristigen Sicherstellung der Liquidität und Stabilität der Gemeindegebarung zu umfassen hat. Im Haushaltskonsolidierungskonzept ist der nächstmögliche Zeitpunkt festzulegen, bis zu dem das Gleichgewicht des Haushaltes der Gemeinde wiederhergestellt ist. Das Haushaltskonsolidierungskonzept kann auch die Annahme einer Vereinbarung mit dem Fonds gemäß Abs. 1 umfassen.
 (3) Die Landesregierung hat in der gemäß § 80 Abs. 1 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der Fassung des Landesverfassungsgesetzes LGBl. Nr. 18/2022, erlassenen Verordnung (Burgenländische Gemeindehaushaltsordnung 2020 - GHO 2020) die Voraussetzungen für die Erstellung eines Haushaltskonsolidierungskonzepts festzulegen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027561)
 
 ## § 8 Bgld. GemfG
 **§ 8**
@@ -79,7 +79,7 @@ Version since 2025-01-01
 (3) Unabhängig von den Maßnahmen gemäß Abs. 1 und 2 können die Vereinbarungen jedenfalls folgende Regelungen beinhalten:
 - 1. Bestimmungen, dass bei Erreichung der Ziele gemäß § 1 Abs. 1 nach Möglichkeit die übertragenen und im Fonds verbliebenen, von der Gemeinde eingebrachten Rechte und Pflichten auf diese vollständig oder teilweise rückübertragen werden und
 - 2. Bestimmungen hinsichtlich der Kündigungsmöglichkeiten der Vereinbarung.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027562)
 
 ## § 9 Bgld. GemfG
 **§ 9**
@@ -88,21 +88,21 @@ Version since 2025-01-01
 - 1. Erlöse aus der Bewirtschaftung des fondseigenen Vermögens, insbesondere durch Vermietung und Veräußerung von Liegenschaften und Gebäuden und
 - 2. Mittel des Landes Burgenland.
 (2) Das Land Burgenland dotiert den Fonds einmalig mit einem Betrag in Höhe von bis zu fünf Millionen Euro. Die Zuzählung der Mittel erfolgt bedarfsorientiert nach Maßgabe der abzuschließenden Vereinbarungen gemäß § 7.
-Version since 2025-10-24 (LGBl. Nr. 78/2025)
+Version since 2025-10-24 (LGBl. Nr. 78/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028628)
 
 ## § 10 Bgld. GemfG
 **§ 10**
 **Aufsicht**
 (1) Die Landesregierung hat das Recht, die Gebarung des Fonds auf ihre Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit sowie die ziffernmäßige Richtigkeit und Übereinstimmung mit den bestehenden Vorschriften zu überprüfen.
 (2) Der Fonds hat der Landesregierung jederzeit auf Verlangen alle zur Ausübung der Gebarungskontrolle erforderlichen Auskünfte zu erteilen, Bücher, Belege und sonstige Behelfe vorzulegen und die Einschau zu ermöglichen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027564)
 
 ## § 11 Bgld. GemfG
 **§ 11**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2025 in Kraft.
 (2) § 4 Abs. 1 und 2, § 6 Abs. 1 und § 9 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 78/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-10-24 (LGBl. Nr. 78/2025)
+Version since 2025-10-24 (LGBl. Nr. 78/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028629)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

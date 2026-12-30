@@ -5,30 +5,30 @@ Ordinance, first published BGBl. II Nr. 316/1997. [in force today (official)](ht
 ## § 1 Kühlgeräte-Energieeffizienzverordnung
 **Zweck**
 § 1. Durch diese Verordnung wird die Richtlinie 96/57/EG des Europäischen Parlamentes und des Rates vom 3. September 1996 über Anforderungen im Hinblick auf die Energieeffizienz von elektrischen Haushaltskühl- und -gefriergeräten und entsprechenden Kombinationen, ABl. Nr. L 236/36 vom 18. September 1996, in österreichisches Recht umgesetzt.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157909)
 
 ## § 2 Kühlgeräte-Energieeffizienzverordnung
 **Geltungsbereich**
 § 2. Diese Verordnung gilt für neue netzbetriebene Haushaltskühl-, -tiefkühl- und -gefriergeräte sowie deren Kombinationen gemäß Anhang I, nachstehend „Kühl- und Gefriergeräte“ genannt. Geräte, die auch mit anderen Energiequellen, insbesondere Akkumulatoren, betrieben werden können, sowie Haushaltskühl- und -gefriergeräte, die nach dem Absorptionsprinzip arbeiten, und Geräte, die nach besonderen Spezifikationen hergestellt werden, sind vom Anwendungsbereich der Verordnung ausgenommen.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157910)
 
 ## § 3 Kühlgeräte-Energieeffizienzverordnung
 **Zulässige Geräte**
 § 3. (1) Kühl- und Gefriergeräte, die unter diese Verordnung fallen, dürfen nur dann in Verkehr gebracht werden, wenn der Energieverbrauch des betreffenden Gerätes den maximal zulässigen Wert seiner Kategorie, berechnet nach den in Anhang I angegebenen Verfahren, nicht überschreitet und die Geräte mit der CE-Kennzeichnung nach § 5 versehen sind.
 (2) Bei Kühl- und Gefriergeräten, die mit der CE-Kennzeichnung nach § 5 versehen sind, ist davon auszugehen, daß sie den Anforderungen des Abs. 1 entsprechen.
 (3) Der Hersteller eines von dieser Verordnung erfaßten Kühl- und Gefriergeräts, sein im EWR ansässiger Bevollmächtigter oder die für das erstmalige Inverkehrbringen im EWR verantwortliche Person muß dafür sorgen, daß jedes in Verkehr gebrachte Gerät den Anforderungen nach Abs. 1 entspricht.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157911)
 
 ## § 4 Kühlgeräte-Energieeffizienzverordnung
 **Konformitätsbewertung**
 § 4. Die auf Kühl- und Gefriergeräte anzuwendenden Verfahren der Konformitätsbewertung und die Pflichten hinsichtlich der Durchführung der Konformitätsbewertung und der Anbringung der CE-Kennzeichnung sind in Anhang II festgelegt.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157912)
 
 ## § 5 Kühlgeräte-Energieeffizienzverordnung
 **CE-Kennzeichnung**
 § 5. (1) Die CE-Kennzeichnung ist nach Anhang III auszuführen. Sie ist deutlich sichtbar, leserlich und dauerhaft auf den Kühl- und Gefriergeräten sowie gegebenenfalls auf der Verpackung anzubringen.
 (2) Es ist verboten, auf den Kühl- und Gefriergeräten Kennzeichnungen anzubringen, durch die Dritte hinsichtlich der Bedeutung und des Schriftbildes der CE-Kennzeichnung irregeführt werden könnten. Jede andere Kennzeichnung darf auf den Geräten, ihrer Verpackung, in der Gebrauchsanleitung oder sonstigen in Unterlagen angebracht werden, wenn sie Sichtbarkeit und Lesbarkeit der CE-Kennzeichnung nicht beeinträchtigt.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157913)
 
 ## § 6 Kühlgeräte-Energieeffizienzverordnung
 **Verpflichtung zur Herstellung des gesetzmäßigen Zustandes, Untersagung**
@@ -36,17 +36,17 @@ Version since 1997-10-29
 - 1. wenn der Hersteller, sein Bevollmächtigter oder der für das Inverkehrbringen des Gerätes im EWR Verantwortliche in Österreich ansässig ist, diesem durch Bescheid und unter Setzung einer angemessenen Frist aufzutragen, das Produkt mit den Vorschriften in Einklang zu bringen und den Verstoß unter den im Bescheid festgelegten Auflagen zu beenden;
 - 2. wenn der Hersteller, sein Bevollmächtigter oder der für das Inverkehrbringen des Gerätes im EWR Verantwortliche nicht in Österreich ansässig ist, derjenige, der für das Inverkehrbringen in Österreich verantwortlich ist, auf die Folgen des Fortbestehens der Vorschriftswidrigkeit (Abs. 2) über eine zugleich mitgeteilte angemessene Frist hinaus ausdrücklich aufmerksam zu machen.
 (2) Falls die Gesetzwidrigkeit über die gemäß Abs. 1 festgesetzte Frist hinaus weiterbesteht, hat die Behörde alle notwendigen Maßnahmen gemäß § 9 ETG 1992 zu ergreifen, um das Inverkehrbringen des betreffenden Produkts einzuschränken oder zu untersagen sowie sicherzustellen, daß es vom Markt genommen wird.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157914)
 
 ## § 7 Kühlgeräte-Energieeffizienzverordnung
 **Schutzklausel**
 § 7. Jede behördliche Maßnahme nach § 6 Abs. 2 ist zusammen mit ihrer Begründung vom Bundesminister für wirtschaftliche Angelegenheiten unverzüglich der Europäischen Kommission mitzuteilen.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157915)
 
 ## § 8 Kühlgeräte-Energieeffizienzverordnung
 **Übergangsbestimmung**
 § 8. Geräte, die dieser Verordnung nicht entsprechen, dürfen noch bis zum 3. September 1999 in Verkehr gebracht werden.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157916)
 
 ## Anl. 2 Kühlgeräte-Energieeffizienzverordnung
 **Anhang II (§ 4)**
@@ -65,12 +65,12 @@ Sind weder der Hersteller noch sein Bevollmächtigter im EWR ansässig, so fäll
 - 5. Hersteller von Kühl- und Gefriergeräten müssen den Energieverbrauch jedes Gerätetyps im Sinne dieser Verordnung entsprechend den in der ÖNORM EN 153: 1. Oktober 1995, ident mit der Europäischen Norm EN 153 (Anhang IV), festgelegten Verfahren feststellen und für die Konformität jedes Geräts mit den Anforderungen des § 3 sorgen.
 - 6. Der Hersteller oder sein Bevollmächtigter hat zusammen mit den technischen Unterlagen eine Kopie der Konformitätserklärung aufzubewahren.
 - 7. Der Hersteller hat alle erforderlichen Maßnahmen zu treffen, damit das Fertigungsverfahren die Übereinstimmung der Kühl- und Gefriergeräte mit den in Z 2 genannten technischen Unterlagen und mit den für sie geltenden Anforderungen der Verordnung gewährleistet.
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157918)
 
 ## Anl. 4 Kühlgeräte-Energieeffizienzverordnung
 **Anhang IV (Anhang I, Anhang II Z 5)**
 (Anm.: ÖNORM EN 153 ist als PDF dokumentiert.)
-Version since 1997-10-29
+Version since 1997-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157920)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

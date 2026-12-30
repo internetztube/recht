@@ -4,6 +4,8 @@ short: "Übereinkommen über die Annahme einheitlicher Bedingungen für die Gene
 type: "verordnungen"
 first_published: "BGBl. Nr. 267/1990"
 source_id: "10011945"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011945"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

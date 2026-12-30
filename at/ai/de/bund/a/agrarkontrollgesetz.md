@@ -5,13 +5,13 @@ Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](h
 ## § 1 Agrarkontrollgesetz
 **Ziel des Gesetzes und Aufgabenwahrnehmung**
 § 1. Zur Sicherstellung einer effizienten Kontrolle unter Nutzung von Synergieeffekten sind zur Bündelung der Kontrolle die gemäß der Kraftstoffverordnung 2012 durchzuführenden Kontrollaufgaben für den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von der Agrarmarkt Austria (AMA) wahrzunehmen.
-Version since 2013-06-21 (BGBl. I Nr. 104/2013)
+Version since 2013-06-21 (BGBl. I Nr. 104/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151962)
 
 ## § 2 Agrarkontrollgesetz
 **Gründung einer Gesellschaft**
 § 2. (1) Die AMA wird ermächtigt, für die Durchführung ihrer Aufgaben eine Kapitalgesellschaft in der Rechtsform einer Gesellschaft mit beschränkter Haftung (im Folgenden als Gesellschaft bezeichnet) zu errichten.
 (2) Die Gesellschaft kann, soweit es im Allgemeininteresse gelegen ist und es die Erfüllung ihrer Aufgaben zulässt, für Dritte, insbesondere für die Bundesländer, gegen ein zumindest kostendeckendes Entgelt einschlägige Leistungen erbringen.
-Version since 2011-06-30
+Version since 2011-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124470)
 
 ## § 3 Agrarkontrollgesetz
 **Sonstige Bestimmungen**
@@ -25,12 +25,12 @@ Version since 2011-06-30
 (8) Die Tätigkeiten der Gesellschaft auf Grund dieses Bundesgesetzes unterliegen nicht den Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194.
 (9) Zur Beratung der Gesellschaft ist ein Beirat einzurichten, dem jedenfalls je ein Vertreter der AMA und der Bundesarbeitskammer anzugehören hat.
 (10) Dieses Bundesgesetz tritt sechs Monate nach Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2011-06-30
+Version since 2011-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124471)
 
 ## § 4 Agrarkontrollgesetz
 **Vollzugsklausel**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-Version since 2011-06-30
+Version since 2011-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124472)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

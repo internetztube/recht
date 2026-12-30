@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 292/2015. [in force today (official)](ht
 ## § 1 LV-GBV
 **Anwendungsbereich**
 § 1. Diese Verordnung gilt für gewinnberechtigte Lebensversicherungsverträge des direkten Geschäftes, für die eine gesonderte Abteilung des Deckungsstocks gemäß § 300 Abs. 1 Z 1 (klassische Lebensversicherung), Z 2 (betriebliche Kollektivversicherung) oder Z 5 (kapitalanlageorientierte Lebensversicherung) VAG 2016 eingerichtet ist.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175021)
 
 ## § 2 LV-GBV
 **Begriffsbestimmungen**
@@ -19,12 +19,12 @@ Version since 2016-01-01
 - 3. Schlussgewinne: Gewinne, die direkt oder aus der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 144 Abs. 3 Posten D.V. VAG 2016) festgelegt werden und die nur dem Grunde nach, nicht aber der Höhe nach einen Anspruch des Versicherungsnehmers aus der Gewinnbeteiligung begründen.
 - 4. Schlussgewinnfonds: Schlussgewinne, die in der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 144 Abs. 3 Posten D.V. VAG 2016) ausgewiesen werden und auch die sonstigen Anforderungen des § 5 erfüllen.
 - 5. Freie Gewinne: Gewinne, die als freier Teil der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 144 Abs. 3 Posten D.V. VAG 2016) geführt werden, für die noch keine Festlegung oder Erklärung erfolgt ist.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175022)
 
 ## § 3 LV-GBV
 **Mindestgewinnbeteiligung**
 § 3. Die Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) zuzüglich allfälliger Direktgutschriften haben in jedem Geschäftsjahr mindestens 85% der Mindestbemessungsgrundlage gemäß § 4 zu betragen.
-Version since 2021-09-01 (BGBl. II Nr. 355/2021)
+Version since 2021-09-01 (BGBl. II Nr. 355/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237198)
 
 ## § 4 LV-GBV
 **Mindestbemessungsgrundlage**
@@ -62,7 +62,7 @@ A = Max( 0 ; B / 0,85 - C), wobei gilt:
 - B: Aufwendungen für die Dotierung der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 146 Abs. 4 Posten III.8. VAG 2016) inklusive allfälliger Direktgutschriften;
 - C: Summe der Posten gemäß Abs. 1 Z 1 bis 16; für einen Bilanzstichtag vor dem 31. Dezember 2021 ist der Teil der Summe mit den Posten gemäß Abs. 1 Z 1 bis 14, sofern er negativ ist, mit Null anzusetzen.
 Der ungekürzte anrechnungsfähige Betrag A aus einem früheren Geschäftsjahr ist dann für jeden folgenden Bilanzstichtag um 10% des ursprünglichen Wertes zu kürzen. Ferner sind alle bereits erfolgten Anrechnungen aus diesem Geschäftsjahr abzuziehen. Die gekürzten anrechnungsfähigen Beträge sind in ihrer zeitlichen Reihenfolge, mit dem ältesten beginnend, anzuwenden.
-Version since 2021-09-01 (BGBl. II Nr. 355/2021)
+Version since 2021-09-01 (BGBl. II Nr. 355/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237199)
 
 ## § 5 LV-GBV
 **Schlussgewinnfonds**
@@ -71,7 +71,7 @@ Version since 2021-09-01 (BGBl. II Nr. 355/2021)
 (3) Eine Auflösung des Schlussgewinnfonds ist höchstens in Höhe des individuell zugeordneten Anteils und nur gegen eine individuelle laufende Gewinnbeteiligung des Vertrages, bei Vertragsende oder im Falle eines Notstands gemäß § 92 Abs. 5 VAG 2016 zulässig.
 (4) Für Verträge, bei denen Schlussgewinne als Schlussgewinnfonds geführt werden, dürfen die jährlich festgelegten Beträge für den Schlussgewinnfonds die erklärten laufenden Gewinne nicht übersteigen.
 (5) Sofern vertraglich nicht anders vereinbart, ist der Schlussgewinnfonds bei Rückkauf in die Ermittlung des Rückkaufswertes mit einzubeziehen, wobei ein Rückkaufsabschlag maximal im selben Verhältnis wie bei der Deckungsrückstellung zur Anwendung kommen darf.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175025)
 
 ## § 6 LV-GBV
 **Gewinnbeteiligung**
@@ -79,7 +79,7 @@ Version since 2016-01-01
 (2) Die Gewinne sind verursachungsgerecht und angemessen unter Berücksichtigung von Abrechnungsverbänden auf die gewinnberechtigten Lebensversicherungsverträge durch Erklärung oder Festlegung aufzuteilen. Sachlich begründete Differenzierungen der Höhe der Gewinnbeteiligung sind zulässig; solche Differenzierungen sind jedenfalls dann erforderlich, wenn das Unterlassen einer Differenzierung zu einer systematischen und einseitigen Belastung von Teilbeständen mit den Risiken anderer Teilbestände führen würde. Eine Differenzierung ist insbesondere im Hinblick auf unterschiedliche Garantien und Optionen zulässig.
 (3) Erklärte, aber noch nicht zugeteilte laufende Gewinne sind binnen zwei Jahren ab dem Bilanzstichtag, auf den sich die Erklärung bezieht, der individuellen Deckungsrückstellung zuzuteilen. Festgelegte Schlussgewinne, sofern sie in der Rückstellung für erfolgsabhängige Prämienrückerstattung bzw. Gewinnbeteiligung der Versicherungsnehmer (§ 144. Abs. 3 Posten D. V. VAG 2016) geführt werden, sind dem Schlussgewinnfonds spätestens zum nächsten Bilanzstichtag zuzuweisen.
 (4) Soweit aus versicherungstechnischer Sicht zu erwarten ist, dass Schlussgewinne das Zweifache der letzten laufenden Gewinnzuteilung nicht übersteigen, kann die Bildung eines Schlussgewinnfonds oder einer zusätzlichen Rückstellung in der Deckungsrückstellung unterbleiben.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175026)
 
 ## § 7 LV-GBV
 **Inkrafttreten und Übergangsbestimmungen**
@@ -87,7 +87,7 @@ Version since 2016-01-01
 (2) Soweit Aufwendungen zur Bildung der Rückstellung nach § 3 der Höchstzinssatzverordnung, BGBl. Nr. 70/1995, in der Fassung der Verordnung BGBl. II Nr. 354/2012, als Abzugsposten berücksichtigt wurden, sind dementsprechend Erträge aus der Auflösung einer solchen Rückstellung als Hinzurechnungsposten zur Bemessungsgrundlage im Sinne des § 92 Abs. 4 VAG 2016 zu berücksichtigen. Die Auflösung hat binnen zehn Jahren zu erfolgen, wobei jährlich zumindest 10 % der zum 31. Dezember 2012 gebildeten Rückstellung aufzulösen sind.
 (3) § 4 Abs. 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 322/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 4 Z 2 gilt nicht für die zum 31. Dezember 2015 bilanzierten latenten Steuern, die bei der Ermittlung der Bemessungsgrundlage gemäß § 3 GBVVU berücksichtigt wurden. Diese latenten Steuern sind spätestens zum Zeitpunkt der Auflösung bei der Ermittlung der Mindestbemessungsgrundlage gemäß § 4 zu berücksichtigen.
 (4) § 3 sowie § 4 Abs. 1 Z 16 und 17, Abs. 2, 3 und 6 in der Fassung der Verordnung BGBl. II Nr. 355/2021 treten mit 1. September 2021 in Kraft und sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2020 beginnen. § 3 Abs. 2 tritt mit Ablauf des 31. August 2021 außer Kraft.
-Version since 2021-08-06 (BGBl. II Nr. 355/2021)
+Version since 2021-08-06 (BGBl. II Nr. 355/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237200)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

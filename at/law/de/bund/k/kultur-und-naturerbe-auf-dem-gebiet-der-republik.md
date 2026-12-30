@@ -4,6 +4,8 @@ short: "Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in di
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 105/2012"
 source_id: "20007927"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007927"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

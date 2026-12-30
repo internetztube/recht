@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 208/2022. [in force today (official)](ht
 - 3. der Schutz der Umwelt,
 - 4. der Schutz von Lagerstätten und
 - 5. der Schutz der Oberfläche sowie die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244603)
 
 ## § 2 OB-V
 **Sachlicher Geltungsbereich**
@@ -20,12 +20,12 @@ Version since 2022-06-02
 - 3. für das obertägige Aufbereiten (§ 1 Z 3 MinroG) von mineralischen Rohstoffen, soweit es durch die Bergbauberechtigte bzw. den Bergbauberechtigten in betrieblichem Zusammenhang mit in Z 1 oder 2 genannten Tätigkeiten erfolgt.
 (2) Auf Tätigkeiten, die der Bohrlochbergbau-Verordnung, BGBl. II Nr. 367/2005, in der jeweils geltenden Fassung, unterliegen, ist diese Verordnung nicht anzuwenden.
 (3) Bestimmungen zum Schutz der Arbeitnehmerinnen und Arbeitnehmer sind nicht Gegenstand dieser Verordnung und bleiben unberührt.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244604)
 
 ## § 3 OB-V
 **Persönlicher Geltungsbereich**
 § 3. § 9 Abs. 1 muss von jeder Person eingehalten werden. Im Übrigen richten sich die Bestimmungen dieser Verordnung sowohl an Bergbauberechtigte als auch an Fremdunternehmerinnen und Fremdunternehmer im Sinne des § 1 Z 21 MinroG. §§ 10 und 17 gelten nicht für Fremdunternehmerinnen und Fremdunternehmer.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244605)
 
 ## § 4 OB-V
 **Verkehrswege**
@@ -49,7 +49,7 @@ Version since 2022-06-02
 - 2. für die in § 9 Abs. 3 genannten Personen, die zu Fuß unterwegs sind, Warnkleidung und ausreichende Beleuchtungsmittel bereitgestellt werden.
 (9) Die auf Verkehrswegen anfallenden nicht verunreinigten Niederschlagswässer sind in Oberflächengewässer abzuleiten oder zu versickern. Verunreinigte Niederschlagswässer sind so zu sammeln, zu behandeln und in Oberflächengewässer abzuleiten, dass keine über das zumutbare Maß hinausgehende Beeinträchtigung von Gewässern zu befürchten ist.
 (10) Zur Reduktion von diffusen Staubemissionen sind geeignete Maßnahmen (wie beispielsweise organisatorische Maßnahmen, Befeuchtung, Reinigung, Einsatz von Kehrmaschinen oder Reifenwaschanlagen) vorzusehen.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244606)
 
 ## § 5 OB-V
 **Tagbauplanung**
@@ -59,7 +59,7 @@ Version since 2022-06-02
 (4) Zur Reduktion von diffusen Staubemissionen beim Aufbereiten sind geeignete Maßnahmen (wie beispielsweise Befeuchtung, Verwendung von Abwurfschläuchen oder Geringhaltung der dem Wind ausgesetzten Flächen) vorzusehen.
 (5) Zum Lärmschutz sind geeignete Maßnahmen (wie beispielsweise Kulissenabbau, Schallschutzwälle oder Einsatz lärmarmer Maschinen und Geräte) vorzusehen.
 (6) Zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit sind geeignete Maßnahmen (wie eine naturschonende und landschaftsgerechte Gestaltung) vorzusehen (§ 159 MinroG).
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244607)
 
 ## § 6 OB-V
 **Tagbaugeometrie**
@@ -67,13 +67,13 @@ Version since 2022-06-02
 (2) Der Tagbau muss, wenn dies die Standsicherheit oder die Höhe der sich in Verhieb befindlichen Tagbauböschungen und Bruchwände erfordert, durch das Einziehen von Etagen oder Bermen untergliedert werden. Dabei muss die Tagbaugeometrie so gewählt werden, dass die Standsicherheit sichergestellt ist. Die Orientierung und Neigung von Bruchwänden, Etagen und Böschungen muss insbesondere in Abhängigkeit von den geologischen, geotechnischen und gebirgsmechanischen Gegebenheiten sowie der hydrologischen Situation festgelegt werden.
 (3) Die Höhe der sich in Verhieb befindlichen Tagbauböschungen und Bruchwände muss so bemessen werden, dass ein gefahrloses Beräumen von losem oder lautem Gestein durch den Einsatz von Bergbauzubehör möglich ist.
 (4) Die Höhe einer sich im Hochschnitt in Verhieb befindlichen Tagbauböschung im Lockergestein darf die maximale Reich- oder Einstechhöhe des eingesetzten selbstfahrenden Bergbauzubehörs nur dann um höchstens einen Meter überschreiten, wenn sichergestellt ist, dass sich kein Überhang bilden kann.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244608)
 
 ## § 7 OB-V
 **Abraum, Endböschung**
 § 7. (1) Es muss für eine entsprechende Abraumgewältigung gesorgt werden, um Gefährdungen für Personen und fremde nicht zur Benützung überlassene Sachen durch abgehendes Gestein und abgehende Felsmassen zu vermeiden und eine Verunreinigung des Wertminerals durch Abraum hintanzuhalten. Für die Ausgestaltung von Böschungen und Etagen im Abraum gelten die §§ 5 und 6.
 (2) Endböschungen müssen so bemessen, angelegt und gesichert werden, dass unter Berücksichtigung einer möglichst vollständigen Nutzung der Lagerstätte Personen und fremde nicht zur Benützung überlassene Sachen insbesondere nicht durch herabfallendes Gestein und größere Gesteinsmassen gefährdet werden sowie die Nachsorge und die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit (§ 159 MinroG) möglich sind.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244609)
 
 ## § 8 OB-V
 **Besondere Vorfälle und Ereignisse**
@@ -81,7 +81,7 @@ Version since 2022-06-02
 - 1. Es ist dafür zu sorgen, dass fremde Personen diesen Bereich weder betreten noch befahren.
 - 2. Der betroffene Bereich muss durch organisatorische oder technische Maßnahmen, beispielsweise durch Dämme, Wälle oder Freisteine, solange abgesperrt und das Betretungs- und Befahrungsverbot durch Hinweistafeln ersichtlich gemacht werden, bis die Gefahrenquelle durch Absichern, Beräumen, vorgezogenes Gewinnen, Vorschütten etc. beseitigt ist.
 - 3. Der Bereich gemäß Z 1 darf erst wieder nach Abschluss der diesbezüglich durchgeführten Arbeiten und nach Freigabe durch die Betriebsleiterin bzw. den Betriebsleiter oder eine Betriebsaufseherin bzw. einen Betriebsaufseher betreten oder befahren werden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244610)
 
 ## § 9 OB-V
 **Betretungsverbot**
@@ -94,43 +94,43 @@ durch Personen, die nicht mit der Gewinnung oder der Aufbereitung (Z 1) oder dem
 - 1. mit Zustimmung der Bergbauberechtigten oder des Bergbauberechtigten oder
 - 2. auf Grund von Gesetzen, Verordnungen oder verwaltungsbehördlichen oder gerichtlichen Entscheidungen
 betreten.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244611)
 
 ## § 10 OB-V
 **Hinweistafeln**
 § 10. Die Hinweistafeln gemäß § 9 Abs. 2 müssen den Namen der Bergbauberechtigten oder des Bergbauberechtigten sowie eine Kontakt-Telefonnummer enthalten.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244612)
 
 ## § 11 OB-V
 **Einfriedung**
 § 11. Sofern es die Sicherheit von Personen oder fremden Sachen erfordert, müssen die in § 9 Abs. 1 genannten Bereiche und Anlagen oder Teile davon in geeigneter Weise, etwa durch Zäune, Wälle, Seilsperren oder Hecken, eingefriedet werden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244613)
 
 ## § 12 OB-V
 **Sicherheitsstreifen**
 § 12. Zu der Bergbauberechtigten oder dem Bergbauberechtigten nicht zur Benützung überlassenen fremden Grundstücken oder Grundstücksteilen muss ein unverritzter Sicherheitsstreifen in einer angemessenen Breite, zumindest jedoch von drei Metern, verbleiben, der für Begleitmaßnahmen (wie Einfriedungen) genutzt werden kann. Ein solcher Sicherheitsstreifen muss auch zu den in § 149 Abs. 4 MinroG genannten Bereichen und Anlagen eingehalten werden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244614)
 
 ## § 13 OB-V
 **Befahrungen**
 § 13. Es muss für eine wiederkehrende Befahrung der in § 9 Abs. 1 genannten Bereiche und Anlagen durch die Betriebsleiterin bzw. den Betriebsleiter oder eine Betriebsaufseherin bzw. einen Betriebsaufseher oder durch eine verantwortliche Person der Fremdunternehmerin bzw. des Fremdunternehmers gesorgt werden. Die Befahrungsintervalle richten sich nach der Eigenart des Bergbaues, wie beispielsweise den Abbauverfahren, den Tagbauparametern und den topographischen Gegebenheiten.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244615)
 
 ## § 14 OB-V
 **Brandschutz**
 § 14. (1) Es müssen technische und organisatorische Maßnahmen getroffen werden, um Brände zu verhüten, zu erkennen, zu bekämpfen und deren Ausbreitung zu verhindern.
 (2) Löschhilfen müssen jederzeit gebrauchsfähig sein. Feuerlöscher müssen mindestens alle zwei Jahre auf den ordnungsgemäßen Zustand geprüft werden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244616)
 
 ## § 15 OB-V
 **Prüfung von Bergbauzubehör**
 § 15. Werden in § 8 der Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000, in der Fassung der Verordnung BGBl. II Nr. 21/2010, genannte Maschinen, Apparate, Werkzeuge, Fahrzeuge und dergleichen als Bergbauzubehör eingesetzt, müssen diese in sinngemäßer Anwendung der §§ 8 und 9 AM-VO einer wiederkehrenden Prüfung und einer Prüfung nach außergewöhnlichen Ereignissen unterzogen werden, sofern nicht die §§ 8 und 9 AM-VO ohnehin unmittelbar Anwendung finden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244617)
 
 ## § 16 OB-V
 **Lagerung und Abfüllung brennbarer Flüssigkeiten**
 § 16. Bei der Lagerung und Abfüllung brennbarer Flüssigkeiten müssen die Bestimmungen der Verordnung über brennbare Flüssigkeiten, BGBl. Nr. 240/1991, in der Fassung der Verordnung BGBl. II Nr. 351/2005, mit der Maßgabe angewendet werden, dass zuständige Behörde die in § 18 genannte Behörde ist.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244618)
 
 ## § 17 OB-V
 **Fahrbuch**
@@ -140,18 +140,18 @@ Version since 2022-06-02
 (2) Das Fahrbuch kann automationsunterstützt geführt werden. Die gespeicherten Daten müssen der Behörde auf Verlangen übermittelt werden.
 (3) Das Fahrbuch muss an einer den zuständigen verantwortlichen Personen zugänglichen Stelle aufbewahrt werden. Wird es automationsunterstützt geführt, müssen die zuständigen verantwortlichen Personen Zugriff auf die gespeicherten Daten haben.
 (4) Die Ergebnisse der durchgeführten Befahrungen müssen sieben Jahre, längstens jedoch bis zur Auflassung des Bergbaugebietes aufbewahrt werden. Die übrigen Teile des Fahrbuchs müssen bis zur Auflassung des Bergbaugebietes aufbewahrt werden.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244619)
 
 ## § 18 OB-V
 **Behörde**
 § 18. Behörde im Sinn dieser Verordnung ist die gemäß §§ 170 und 171 MinroG zuständige Behörde.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244620)
 
 ## § 19 OB-V
 **Ausnahmebestimmungen**
 § 19. (1) Die Behörde kann über begründetes Ansuchen der Bergbauberechtigten oder des Bergbauberechtigten Ausnahmen von der Einhaltung von Bestimmungen dieser Verordnung mit Bescheid, erforderlichenfalls unter Auflagen, Bedingungen und Befristungen, bewilligen, wenn im gegebenen Fall die Gefährdung für die in § 1 genannten Schutzgüter, die durch die betreffende Vorschrift verhütet werden soll, nicht besteht oder die Sicherheit durch andere Maßnahmen gewährleistet ist.
 (2) Einem Ansuchen um Ausnahmebewilligung nach Abs. 1 sind alle Beschreibungen und Behelfe, die für die Beurteilung der begehrten Ausnahme maßgebend sind, anzuschließen.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244621)
 
 ## § 20 OB-V
 **Übergangsbestimmungen**
@@ -160,7 +160,7 @@ Version since 2022-06-02
 (3) Hinweistafeln gemäß § 9 Abs. 2 müssen erst ein Jahr nach Inkrafttreten der Verordnung § 10 entsprechen.
 (4) § 12 gilt nicht für jene Abbaubereiche von Tagbauen, für die bei Inkrafttreten dieser Verordnung ein Gewinnungsbetriebsplan genehmigt ist oder als genehmigt gilt.
 (5) Bestehende Fahrbücher müssen erst ein Jahr nach Inkrafttreten der Verordnung § 17 entsprechen.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244622)
 
 ## § 21 OB-V
 **Feststellung gemäß § 195 Abs. 2 MinroG**
@@ -168,12 +168,12 @@ Version since 2022-06-02
 - 1. die §§ 1, 8, 9, 13, 14, 48 bis 52, 88, 89, 94, 185, 192, 193, 291 bis 302, 307, 308, 328, 329, 333, 334, 338 bis 344 und 347 bis 356 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert durch die Verordnung BGBl. II Nr. 416/2010, für die unter diese Verordnung fallenden Tätigkeiten und
 - 2. die §§ 2, 6, 7, 10, 15, 17, 19 bis 26, 90 bis 93, 113, 287 und 289 der Allgemeinen Bergpolizeiverordnung zur Gänze,
 soweit sie nicht bereits als Belange des Arbeitnehmerschutzes betreffende Bestimmungen außer Kraft getreten sind, außer Kraft treten.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244623)
 
 ## § 22 OB-V
 **Inkrafttreten**
 § 22. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-06-02
+Version since 2022-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244624)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

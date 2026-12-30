@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Gemeinden der Evangelischen Kirche in Österre
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 61/2024"
 source_id: "20012529"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012529"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

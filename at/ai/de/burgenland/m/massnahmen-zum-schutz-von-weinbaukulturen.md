@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 46/2023. [in force today (official)](https:
 **§ 1**
 **Geltungsbereich**
 Durch diese Verordnung werden abweichende Bestimmungen von Art. 5 der Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, für den Star (Sturnus vulgaris) in Entsprechung des Art. 9 der Richtlinie 2009/147/EG erlassen.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025735)
 
 ## § 2 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 2**
@@ -16,7 +16,7 @@ Andau, Apetlon, Bruckneudorf- Kaisersteinbruch, Deutschkreutz, Donnerskirchen, E
 (2) Es dürfen nur selektiv einzelne Stare abgeschossen werden, soweit dies zum wirksamen Fernhalten des gesamten Schwarmes von den Weinbaukulturen erforderlich ist.
 (3) Der Abschuss mit anderen Waffen als Jagdwaffen, insbesondere Sprengstoffen und halbautomatischen oder automatischen Waffen, deren Magazin mehr als zwei Patronen aufnehmen kann, ist nicht zulässig.
 (4) Die Maßnahmen sind zeitlich von der Morgendämmerung bis zur Abenddämmerung begrenzt.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025736)
 
 ## § 3 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 3**
@@ -29,27 +29,27 @@ Version since 2023-06-24
 (3) Die Beauftragung darf nur unter folgenden Voraussetzungen erfolgen:
 - 1. der Reifegrad der Weintrauben hat einen für den Star nutzbaren Status erreicht und
 - 2. andere Maßnahmen zeitigen keine ausreichende Wirkung, um erhebliche Schäden an den Weinbaukulturen abzuwenden.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025737)
 
 ## § 4 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 4**
 **Vollziehung**
 Die zur Durchführung von Maßnahmen gemäß § 2 beauftragten Personen haben über die Abschusszahlen Aufzeichnungen zu führen.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025738)
 
 ## § 5 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 5**
 **Kontrolle**
 (1) Die beauftragten Personen haben der Gemeinde am Ende des angeordneten Abschusszeitraumes die Abschusszahlen zu melden.
 (2) Die Gemeinde hat eine Zusammenfassung der in ihrem Bereich von den beauftragten Personen erstatteten Meldungen in eine Liste, die die Nennung der übrigen durchgeführten Vergrämungsmaßnahmen, das Meldedatum, den Meldezeitraum, die Anzahl der gemeldeten Abschüsse und die Namen der Meldepflichtigen enthält, einzutragen und diese Zusammenfassung in den Jahren 2023 und 2024 bis 31. Dezember des jeweiligen Jahres an die Landesregierung zu übermitteln.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025739)
 
 ## § 6 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 6**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit der Maßnahmen zum Schutz von Weinbaukulturen vor Schädigungen durch Stare angeordnet werden, LGBl. Nr. 40/2021, außer Kraft.
-Version since 2023-06-24
+Version since 2023-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025740)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

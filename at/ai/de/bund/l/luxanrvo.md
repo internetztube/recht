@@ -21,7 +21,7 @@ Ordinance, first published BGBl. Nr. 589/1986. [in force today (official)](https
 | Sciences economiques | Sozial- und wirtschaftswissenschaftliche Studienrichtungen |
 | Studienversuch Angewandte Betriebswirtschaft Studienversuch Angewandte Informatik |
 (2) Der Vorsitzende der zuständigen österreichischen Studienkommission hat die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1 mit Bescheid festzustellen.
-Version since 1990-08-15 (BGBl. Nr. 528/1990)
+Version since 1990-08-15 (BGBl. Nr. 528/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121802)
 
 ## § 2 LuxAnrVO
 § 2. (1) Luxemburgischen Studierenden der Section des etudes medicales (ME) werden die in Luxemburg absolvierten „Cours Universitaires“ auf die vorgeschriebene Dauer eines ordentlichen Studiums der österreichischen Studienrichtung Medizin voll angerechnet. Die an den „Cours Universitaires“ abgelegten Lehrveranstaltungen werden für den ersten Studienabschnitt folgendermaßen angerechnet und die an den „Cours Universitaires“ abgelegten Prüfungen für das erste Rigorosum folgendermaßen anerkannt, wenn der erfolgreiche Abschluß durch das „Certificat“ der luxemburgischen „Cours Universitaires“ nachgewiesen wird:
@@ -32,11 +32,11 @@ Version since 1990-08-15 (BGBl. Nr. 528/1990)
 - e) Histologie und Embryologie: Anrechnung der Vorlesungen Histologie I und Embryologie sowie der Histologieübungen I.
 Die übrigen Lehrveranstaltungen aus dem Prüfungsfach Anatomie und dem Prüfungsfach Histologie und Embryologie müssen nachgeholt werden. Die Lehrveranstaltungen aus den Prüfungsfächern Biochemie für Mediziner und Medizinische Physiologie müssen zur Gänze nachgeholt werden. Die Teilprüfungen des ersten Rigorosums aus den Prüfungsfächern Anatomie, Histologie und Embryologie, Biochemie für Mediziner sowie Medizinische Physiologie müssen abgelegt werden.
 (2) Der Vorsitzende der zuständigen österreichischen Studienkommission hat die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1, insbesondere den Umfang der im Abs. 1 lit. d und e genannten Lehrveranstaltungen, mit Bescheid festzustellen.
-Version since 1986-11-01
+Version since 1986-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121803)
 
 ## § 3 LuxAnrVO
 § 3. Hinsichtlich solcher Studien, die nicht in den §§ 1 oder 2 zugeordnet sind, richtet sich eine Anrechnung von Studien und Anerkennung von Prüfungen nach § 21 des Allgemeinen Hochschul-Studiengesetzes in der jeweils geltenden Fassung.
-Version since 1990-08-15 (BGBl. Nr. 528/1990)
+Version since 1990-08-15 (BGBl. Nr. 528/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121804)
 
 ## § 4 LuxAnrVO
 **II. ABSCHNITT**
@@ -65,11 +65,11 @@ Version since 1990-08-15 (BGBl. Nr. 528/1990)
 - a) die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 1 festzustellen;
 - b) die Art und den Umfang der gemäß Abs. 2 zu besuchenden Lehrveranstaltungen sowie eine angemessene Frist für die Ablegung der entsprechenden Teilprüfungen (Prüfungsteile) festzulegen; diese Frist hat spätestens mit dem Antreten zum zweiten Teil der zweiten Diplomprüfung zu enden;
 - c) die Anrechnung sowie das Ausmaß der Anerkennung gemäß Abs. 3 festzustellen.
-Version since 1990-08-15 (BGBl. Nr. 528/1990)
+Version since 1990-08-15 (BGBl. Nr. 528/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121805)
 
 ## § 5 LuxAnrVO
 § 5. Hinsichtlich solcher Studien, die nicht im § 4 Abs. 1 zugeordnet sind, richtet sich eine Anrechnung von Studien beziehungsweise Anerkennung von Prüfungen nach § 21 des Allgemeinen Hochschul-Studiengesetzes in der jeweils geltenden Fassung.
-Version since 1990-08-15 (BGBl. Nr. 528/1990)
+Version since 1990-08-15 (BGBl. Nr. 528/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121806)
 
 ## § 6 LuxAnrVO
 **III. ABSCHNITT**
@@ -77,7 +77,7 @@ Version since 1990-08-15 (BGBl. Nr. 528/1990)
 § 6. (1) Diese Verordnung tritt mit 1. November 1986 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Wissenschaft und Forschung über die Anrechnung von Studien und die Anerkennung von Prüfungen der in Luxemburg absolvierten „Cours Universitaires“ auf die vorgeschriebene Dauer eines ordentlichen Studiums an österreichischen wissenschaftlichen Hochschulen, BGBl. Nr. 226/1974, außer Kraft, soweit im Abs. 3 nichts anderes bestimmt wird.
 (3) Für luxemburgische Studierende, die spätestens für das Wintersemester 1986/87 immatrikuliert haben, gelten die für sie jeweils günstigeren Bestimmungen der im Abs. 2 angeführten Verordnung beziehungsweise dieser Verordnung.
-Version since 1986-11-01
+Version since 1986-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12121807)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,19 +13,19 @@ Ordinance, first published BGBl. Nr. 179/1976. [in force today (official)](https
 (8) Soll die Zulässigkeit der allgemeinen Benützung von Forststraßen oder sonstigen Wegen im Wald durch Radfahrer gekennzeichnet werden, so gilt die Zustimmung dazu auch durch Anbringung einer Tafel gemäß Abbildung 5 der Anlage als erteilt. Abs. 7 zweiter Satz gilt sinngemäß. Der Umfang der zulässigen Benützung ist auf einer Zusatztafel in weißer Farbe mit schwarzer Aufschrift ersichtlich zu machen. Soweit es zur eindeutigen Kennzeichnung des Verlaufs der von der Zustimmung erfaßten Strecke (Radroute) erforderlich ist, sind in deren Verlauf gelbe Hinweispfeile mit einer Mindestlänge von 35 cm und einer Mindestbreite von 8 cm anzubringen.
 (9) Soll die Unzulässigkeit des Befahrens einer Forststraße gekennzeichnet werden, so erfüllt die Verwendung einer Tafel mit einem Mindestdurchmesser von 40 cm (Abbildung 4 der Anlage) das Erfordernis der Erkennbarkeit einer Sperre im Sinne des § 174 Abs. 4 lit. b des Gesetzes.
 (10) In Fällen einer Gefahr durch Waldarbeit ist durch eine Zusatztafel, die die Worte „Gefahr durch Waldarbeit“ zu enthalten hat, darauf hinzuweisen.
-Version since 1997-03-13 (BGBl. II Nr. 67/1997)
+Version since 1997-03-13 (BGBl. II Nr. 67/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12141614)
 
 ## § 2 Forstliche Kennzeichnungsverordnung
 § 2. (1) Unbeschadet sonstiger Möglichkeiten des Anbringens sind in den Fällen des § 1 Abs. 2 bis 5 die Tafeln jedenfalls an jenen Stellen anzubringen, wo öffentliche Straßen und Wege, markierte Wege und Forststraßen in die zu kennzeichnende Fläche führen.
 (2) Die Tafeln sind, bei Forststraßen und sonstigen Wegen nach Möglichkeit senkrecht zu deren Trassenverlauf, gut sichtbar in einer Höhe über dem Boden von nicht weniger als 0,60 m und nicht mehr als 2,20 m anzubringen. Es ist vorzusorgen, daß sie durch Gras, Äste oder Unterwuchs nicht verdeckt werden und Wind oder sonstigen Witterungseinflüssen möglichst standzuhalten vermögen.
-Version since 1976-04-30
+Version since 1976-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132532)
 
 ## Anl. 1 Forstliche Kennzeichnungsverordnung
 **ANLAGE**
 /Dokumente/Bundesnormen/NOR12141615/image001.png
 /Dokumente/Bundesnormen/NOR12141615/image002.png
 /Dokumente/Bundesnormen/NOR12141615/image003.png
-Version since 1997-03-13 (BGBl. II Nr. 67/1997)
+Version since 1997-03-13 (BGBl. II Nr. 67/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12141615)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

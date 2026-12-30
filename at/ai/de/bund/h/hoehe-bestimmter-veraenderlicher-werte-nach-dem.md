@@ -15,7 +15,7 @@ Für das Kalenderjahr 2026 wurden ermittelt:
   - b) in § 94 Abs. 4 Z 1 PG 1965 mit 892,47 Euro;
 - 4. der Divisor in § 94 Abs. 4 Z 1 PG 1965 mit 38 254.
 Der Referenzbetrag nach § 3 Abs. 4 Gehaltsgesetz 1956, BGBl. Nr. 54/1956, wird bis zum Ablauf des 30. Juni 2026 mit 3 409,83 Euro und ab dem 1. Juli 2026 mit 3 522,35 Euro kundgemacht.
-Version since 2026-01-06
+Version since 2026-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275162)
 NOTE: in force only until 2026-12-31
 
 ---

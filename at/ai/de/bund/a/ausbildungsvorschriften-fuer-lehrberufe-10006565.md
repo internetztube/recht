@@ -6,23 +6,23 @@ Ordinance, first published BGBl. Nr. 253/1977. [in force today (official)](https
 § 1. Für die nachstehend genannten Lehrberufe werden die in den jeweils angeführten Anlagen enthaltenen Ausbildungsvorschriften festgelegt:
 - 1. für den Lehrberuf Gold-, Silber- und Perlensticker in der Anlage 1;
 - 2. für den Lehrberuf Maschinsticker in der Anlage 2 (Anm.: durch V BGBl. II Nr. 128/2015 per 31. Mai 2015 aufgehoben).
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071655)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Diese Verordnung tritt mit 1. Juni 1977 in Kraft.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071656)
 
 ## Art. 5 Ausbildungsvorschriften für Lehrberufe
 **Artikel V**
 **(Anm.: aus BGBl. Nr. 161/1984, zu BGBl. Nr. 253/1977)**
 Die Bestimmungen der Artikel I bis IV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 161/1984 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind, soweit sie das Berufsbild betreffen, auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1984-04-28
+Version since 1984-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091826)
 
 ## Art. 6 Ausbildungsvorschriften für Lehrberufe
 **Artikel VI**
 **(Anm.: aus BGBl. Nr. 161/1984, zu BGBl. Nr. 253/1977)**
 Die Bestimmungen der Artikel I bis IV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 161/1984 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind, soweit sie das Berufsbild betreffen, auf Lehrlinge, deren Ausbildung vor dem 1. Jänner 1983 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 31. März 1984 geltenden Bestimmungen über Berufsbilder Anwendung.
-Version since 1984-04-28
+Version since 1984-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161924)
 
 ## Anl. 1 Ausbildungsvorschriften für Lehrberufe
 **Anlage 1**
@@ -54,7 +54,7 @@ Berufsbild
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064637)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

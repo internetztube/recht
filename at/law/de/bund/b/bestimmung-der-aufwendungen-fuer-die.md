@@ -4,6 +4,8 @@ short: "Bestimmung der Aufwendungen für die Ausgleichsenergie der Ökostromabwi
 type: "verordnungen"
 first_published: "BGBl. II Nr. 378/2006"
 source_id: "20005019"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005019"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

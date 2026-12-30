@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 391/2000. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für „Kaffee-Extrakt“, „löslichen Kaffee-Extrakt“, „löslichen Kaffee“, „Instant-Kaffee“, „Zichorien-Extrakt“, „lösliche Zichorie“ und „Instant-Zichorie“.
 (2) Diese Verordnung gilt nicht für „Cafe torrefacto soluble“.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013214)
 
 ## § 2 Kaffee- und Zichorienextrakte
 **Definition**
@@ -17,7 +17,7 @@ Version since 2000-12-15
 | c) flüssiger Kaffee-Extrakt: | 15 bis 55 Gewichtsprozent |
 (3) Kaffee-Extrakt in fester Form oder in Pastenform darf keine anderen als die durch Extraktion aus Kaffee gewonnenen Bestandteile enthalten.
 (4) Flüssiger Kaffee-Extrakt darf gebrannte oder ungebrannte Zuckerarten bis zu höchstens 12 Gewichtsprozent enthalten.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013215)
 
 ## § 3 Kaffee- und Zichorienextrakte
 § 3. (1) „Zichorien-Extrakt“, „lösliche Zichorie“ und „Instant-Zichorie“ sind konzentrierte Erzeugnisse, die durch Extraktion aus gerösteter Zichorie gewonnen werden, wobei lediglich Wasser als Extraktionsmittel Verwendung findet und alle Verfahren der Hydrolyse durch Zusatz von Säuren oder Laugen ausgeschlossen sind. Zichorie sind die für die Zubereitung von Getränken verwendeten Wurzeln von Cichorium intybus L., die zum Trocknen und Rösten einwandfrei gereinigt sind und nicht für die Produktion der Zichorie Witloof verwendet werden.
@@ -27,7 +27,7 @@ Version since 2000-12-15
 | c) flüssiger Zichorien-Extrakt: | 25 bis 55 Gewichtsprozent |
 (3) Bei Zichorien-Extrakt in fester Form oder in Pastenform darf der Gehalt an nicht aus Zichorie stammenden Stoffen höchstens 1 Gewichtsprozent betragen.
 (4) Flüssiger Zichorien-Extrakt darf gebrannte oder ungebrannte Zuckerarten bis zu höchstens 35 Gewichtsprozent enthalten.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013216)
 
 ## § 4 Kaffee- und Zichorienextrakte
 **Kennzeichnungsbestimmungen**
@@ -41,20 +41,20 @@ beträgt.
 (2) Bei „Kaffee-Extrakt“, „löslichem Kaffee-Extrakt“, „löslichem Kaffee“ und „Instant-Kaffee“, deren Gehalt an wasserfreiem Koffein höchstens 0,3 Gewichtsprozent der aus dem Kaffee stammenden Trockenmasse entspricht, ist der Hinweis „entkoffeiniert“ anzugeben. Dieser Hinweis ist im selben Sichtfeld wie die Sachbezeichnung anzubringen.
 (3) Bei „flüssigem Kaffee-Extrakt“ und „flüssigem Zichorien-Extrakt“ ist der Hinweis „mit ...“, „mit ... haltbar gemacht“, „mit ... zusatz“ oder „mit ... geröstet“, wobei jeweils die verwendete(n) Zuckerart(en) einzufügen ist (sind), anzugeben. Diese Hinweise sind im selben Sichtfeld wie die Sachbezeichnung anzubringen.
 (4) Bei „Kaffee-Extrakt in Pastenform“ und „flüssigem Kaffee-Extrakt“ ist der aus dem Kaffee stammende Mindestgehalt an Trockenmasse in Gewichtsprozent des Enderzeugnisses, bei „Zichorien-Extrakt in Pastenform“ und „flüssigem Zichorien-Extrakt“ der aus Zichorie stammende Mindestgehalt an Trockenmasse in Gewichtsprozent des Enderzeugnisses anzugeben.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013217)
 
 ## § 5 Kaffee- und Zichorienextrakte
 **Schlussbestimmungen**
 § 5. Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Kaffee-Extrakte und Zichorien-Extrakte (Kaffee-Extrakteverordnung), BGBl. Nr. 530/1995, außer Kraft.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013218)
 
 ## § 6 Kaffee- und Zichorienextrakte
 § 6. Kaffee- und Zichorienextrakte, die nicht dieser Verordnung jedoch den bisher geltenden Bestimmungen entsprechen, dürfen bis zum 13. September 2001 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013219)
 
 ## § 7 Kaffee- und Zichorienextrakte
 § 7. Durch diese Verordnung wird die Richtlinie 1999/4/EG des Europäischen Parlaments und des Rates vom 22. Februar 1999 über Kaffee- und Zichorienextrakte, ABl. Nr. L 66 vom 13. März 1999, in österreichisches Recht umgesetzt.
-Version since 2000-12-15
+Version since 2000-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013220)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

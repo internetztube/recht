@@ -4,6 +4,8 @@ short: "Neues Emblem für die Organisation des Vertrages über das umfassende Ve
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 333/2005"
 source_id: "20004347"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004347"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 424/2023. [in force today (official)](ht
 
 ## § 1 VersSt-IPV 2023
 § 1. Diese Verordnung regelt die Informationspflichten von Versicherern gemäß § 7 Abs. 3 Versicherungssteuergesetz 1953, BGBl. Nr. 133/1953 in der Fassung BGBl. I Nr. 110/2023, sofern Versicherungssteuerpflicht im Inland besteht und der Versicherer von seiner Befugnis zur Selbstberechnung der Versicherungssteuer keinen Gebrauch macht.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258502)
 
 ## § 2 VersSt-IPV 2023
 **Informationspflichten gegenüber dem Versicherungsnehmer**
@@ -25,7 +25,7 @@ Version since 2024-01-01
 - 3. unverzüglich ab jenem Zeitpunkt, ab dem der Versicherer von seiner Befugnis zur Selbstberechnung keinen Gebrauch mehr macht oder
 - 4. wenn Z 1 bis 3 nicht zur Anwendung kommen, binnen 3 Monaten ab erstmaligem Entstehen der Steuerpflicht im Inland
 zu informieren.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258503)
 
 ## § 3 VersSt-IPV 2023
 **Informationspflichten gegenüber dem Finanzamt Österreich**
@@ -47,12 +47,12 @@ folgenden Jahres über
 zu informieren.
 (2) Zur Übermittlung der Informationen durch den Versicherer an das Finanzamt Österreich hat dieser den amtlichen Vordruck (Vers6) zu verwenden, der vollständig auszufüllen und zu unterschreiben ist. Darin hat der Versicherer zu bestätigen, dass er von der Befugnis zur Selbstberechnung der Versicherungssteuer keinen Gebrauch macht. Die Übermittlung hat postalisch oder elektronisch zu erfolgen.
 (3) Wird der amtliche Vordruck gemäß Abs. 2 elektronisch übermittelt, ist das Original des amtlichen Vordruckes sieben Jahre zu Beweiszwecken aufzubewahren.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258504)
 
 ## § 4 VersSt-IPV 2023
 **Inkrafttretensbestimmung**
 § 4. Diese Verordnung tritt mit 1. Jänner 2024 in Kraft und ist auf bestehende Versicherungsverhältnisse, soweit Zahlungen von Versicherungsentgelten nach dem 31. Dezember 2023 fällig werden, sowie auf neu begründete Versicherungsverhältnisse anzuwenden. Davon abweichend gilt die Informationsverpflichtung an das Finanzamt Österreich für jene Versicherungsverhältnisse, die ab dem 1. Jänner 2024 begründet werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258505)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

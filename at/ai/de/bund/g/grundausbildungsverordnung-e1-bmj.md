@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 310/2026. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt für das Justizressort die Grundausbildung für den Exekutivdienst der Verwendungsgruppe E 1.
 (2) Jeder Grundausbildungslehrgang besteht aus theoretischen Inhalten und einer praktischen Ausbildung. Die theoretischen Inhalte werden im Rahmen des Studiengangs „Recht, Wirtschaft, Gesellschaft im digitalen Wandel“ mit dem Schwerpunkt „Sicherheit und Strafvollzug“ der Universität Graz vermittelt. Das Curriculum dieses Studiengangs in der jeweils geltenden Fassung bildet einen integralen Bestandteil dieser Verordnung.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281524)
 
 ## § 2 Grundausbildungsverordnung E1-BMJ
 **Ziele und Grundsätze der Grundausbildung**
@@ -20,13 +20,13 @@ Version since 2026-11-01
 - 6. Erfassung und Anwendung der betriebswirtschaftlichen Grundsätze im Rahmen der öffentlichen Verwaltungsführung sowie Nutzung des Einsatzes von Informationstechniken und Softwareapplikationen der Justiz im Sinne eines Controllingprozesses.
 - 7. Erstellung und Präsentation einer Abschlussarbeit nach wissenschaftlichen Kriterien.
 (3) Die Grundausbildung zielt inhaltlich wie auch methodisch sowohl auf die Vermittlung von Fach- und Sachwissen als auch auf den Erwerb von Methoden- und Handlungswissen sowie auf den Auf- und Ausbau von Kompetenzen ab. Dabei werden unter besonderer Berücksichtigung wissenschaftlicher Erkenntnisse und Methoden bzw. Techniken jene Kenntnisse, Fähigkeiten und Kompetenzen vermittelt und entwickelt, welche für eine hochkompetente und professionelle Erfüllung der Anforderungen im (künftigen) Aufgabengebiet vonnöten sind.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281525)
 
 ## § 3 Grundausbildungsverordnung E1-BMJ
 **Organisation und Leitung der Grundausbildung**
 § 3. (1) Für die in § 1 angeführte Grundausbildung hat die Bundesministerin für Justiz nach Maßgabe der planstellen- und eignungsmäßigen Voraussetzungen sowie entsprechend dem Ausbildungsbedarf Grundausbildungslehrgänge durchzuführen.
 (2) Die Leitung der Grundausbildungslehrgänge obliegt dem Bundesministerium für Justiz. Dieses kann sich hinsichtlich der unmittelbaren organisatorischen Durchführung sowie der allenfalls erforderlichen Wahrnehmung der unmittelbaren Dienst- und Fachaufsicht der zentralen Bildungseinrichtung des Straf- und Maßnahmenvollzugs (Strafvollzugsakademie) bedienen. Mit der Leitung jedes Grundausbildungslehrgangs ist eine fachlich, didaktisch und pädagogisch geeignete Person zu betrauen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281526)
 
 ## § 4 Grundausbildungsverordnung E1-BMJ
 **Zulassung zur Grundausbildung**
@@ -39,7 +39,7 @@ Version since 2026-11-01
 an der Teilnahme an diesem gehindert, so ist die oder der Bedienstete zu dem der Beendigung der in Z 1 bis Z 4 angeführten Hinderungszeiträume unmittelbar folgenden Grundausbildungslehrgang neuerlich zuzulassen.
 (3) Die für die Zulassung zur Grundausbildung für die Verwendungsgruppe E 1 gemäß Z 8.16 lit. b der Anlage 1 zum BDG 1979 erforderliche praktische Verwendung muss in einer Justizanstalt oder einer anderen Organisationseinheit des Strafvollzugs absolviert worden sein. In begründeten Ausnahmefällen kann vom Bundesministerium für Justiz auch eine andere Verwendung anerkannt werden, wenn dies im Hinblick auf die Gewinnung von spezifisch qualifiziertem Fachpersonal erforderlich ist.
 (4) Nach Maßgabe der wirtschaftlichen, räumlichen und kapazitätsmäßigen Voraussetzungen kann das Bundesministerium für Justiz auch die Teilnahme von Bediensteten anderer Gebietskörperschaften an Grundausbildungslehrgängen gemäß § 1 zulassen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281527)
 
 ## § 5 Grundausbildungsverordnung E1-BMJ
 **Auswahlverfahren**
@@ -53,7 +53,7 @@ Version since 2026-11-01
 - 2. nach der längeren tatsächlichen Dienstzeit
 zu reihen.
 (5) Der bestandene Auswahltest gilt jeweils nur für den betreffenden Lehrgang.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281528)
 
 ## § 6 Grundausbildungsverordnung E1-BMJ
 **Gestaltung der Grundausbildung**
@@ -61,7 +61,7 @@ Version since 2026-11-01
 (2) Der Ablauf der Grundausbildung ist so organisiert, dass studienfreie Zeiten der Schulung am Arbeitsplatz (Praktikum) und der Einführung in Aufgabenbereiche möglicher späterer Verwendungen dienen.
 (3) Die Inhalte des Studiengangs ergeben sich aus Anlage 1.
 (4) Während der Absolvierung der Grundausbildung hat keine dienstliche Heranziehung zur regulären oder unterstützenden Dienstverrichtung in der Stammanstalt zu erfolgen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281529)
 
 ## § 7 Grundausbildungsverordnung E1-BMJ
 **Ausbildungsplan und praktische Ausbildung**
@@ -69,23 +69,23 @@ Version since 2026-11-01
 (2) Praktische Ausbildungszeiten werden in dafür vorgesehenen Ausbildungsanstalten und, soweit dies zweckdienlich und möglich ist, im Rahmen von Zuteilungen an das Bundesministerium für Justiz absolviert. Tunlichst sollte jede und jeder Auszubildende sämtliche Formen des Vollzugs kennenlernen und möglichst alle Typen von Justizanstalten (Strafvollzugsanstalten, gerichtliche Gefangenenhäuser sowie forensisch-therapeutische Zentren) durchlaufen. Als praktische Ausbildungszeiten gelten all jene Zeiten der Grundausbildung, die nicht der theoretischen Ausbildung gewidmet sind.
 (3) Nach Ende jeder Zuteilung gibt die Anstaltsleiterin oder der Anstaltsleiter der jeweiligen Ausbildungsstelle einen detaillierten Bericht ab, in dem sie oder er das Erreichen der definierten Ausbildungsziele beschreibt und an Hand des vom Bundesministerium für Justiz festgelegten Ausbildungsplans eine Beurteilung der oder des Auszubildenden vornimmt.
 (4) Zu Beginn und am Ende jeder Ausbildungsstation ist zwischen der Leiterin oder dem Leiter der betreffenden Dienststelle oder einer bzw. einem von ihr oder ihm dazu beauftragten Bediensteten und der oder dem Auszubildenden ein Ausbildungsgespräch zu führen (Ausbildungsreflexion).
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281530)
 
 ## § 8 Grundausbildungsverordnung E1-BMJ
 **Beurteilung des Ausbildungserfolgs**
 § 8. (1) Die Beurteilung der oder des Auszubildenden im Rahmen der Teilnahme an den Modulen des Studiengangs erfolgt durch die Lehrkräfte vor Ort und den im Curriculum vorgegebenen Modus.
 (2) Spätestens nach Absolvierung der Hälfte der Ausbildungsdauer hat das Bundesministerium für Justiz eine Konferenz einzuberufen, an der neben den Vertreterinnen und Vertretern der Dienstbehörde (Leitung, Leitung Personal, Leitung Exekutive) die Lehrgangsleitung und eine Vertreterin oder ein Vertreter der zentralen Bildungseinrichtung des Straf- und Maßnahmenvollzugs teilzunehmen haben (Zwischenkonferenz). In dieser Konferenz ist auf Grundlage des Berichts der Lehrgangsleitung über die einzelnen Ausbildungsleistungen darüber zu beraten, ob die oder der Auszubildende die Ausbildung fortsetzen kann oder von der weiteren Teilnahme an der Grundausbildung ausgeschlossen werden soll. Im Rahmen der Beratung soll nach Möglichkeit die Leiterin oder der Leiter des Studiengangs eingebunden werden. Die betroffenen Dienststellenleiterinnen und -leiter können gehört werden.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281531)
 
 ## § 9 Grundausbildungsverordnung E1-BMJ
 **Ausschluss von der Grundausbildung**
 § 9. Das Bundesministerium für Justiz hat eine Auszubildende oder einen Auszubildenden von der weiteren Grundausbildung auszuschließen, wenn sie oder er die persönliche oder fachliche Eignung nicht mehr aufweist oder nach ihren oder seinen in der Ausbildung gezeigten Leistungen (§ 8) angenommen werden muss, dass sie oder er das Ausbildungsziel nicht erreichen wird.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281532)
 
 ## § 10 Grundausbildungsverordnung E1-BMJ
 **Abschlussarbeit**
 § 10. Die Auszubildenden haben eine Bachelorarbeit nach den Vorgaben der Universität Graz zu verfassen. Nach Möglichkeit und in Abstimmung mit Studien- und Lehrgangsleitung ist ein Thema zu wählen, das eine wesentliche Bedeutung für die Straf- und Maßnahmenvollzugsverwaltung darstellt bzw. einen entwickelnden Beitrag zu leisten verspricht.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281533)
 
 ## § 11 Grundausbildungsverordnung E1-BMJ
 **Dienstprüfung**
@@ -97,7 +97,7 @@ Version since 2026-11-01
 - 1. Die Teilnehmerinnen und Teilnehmer haben ihre Abschlussarbeit vor dem Dienstprüfungssenat zu präsentieren (Fachgespräch), wobei das Thema der Abschlussarbeit einen Schwerpunkt der mündlichen Dienstprüfung bildet;
 - 2. Es hat eine prüfungssituative Auseinandersetzung mit den im Curriculum des Studiengangs ersichtlichen Inhalten der Module F.3 und G.3 sowie mit der Abschlussarbeit zu erfolgen, wobei sowohl angrenzende Themenbereiche als auch die Prüfungsgegenstände der mündlichen Dienstprüfung (Anlage 2) zu berücksichtigen sind.
 (4) Eine nicht bestandene Prüfung kann zweimal wiederholt werden. Die jeweilige Reprobationsfrist ist mit mindestens vier Wochen und höchstens drei Monaten festzusetzen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281534)
 
 ## § 12 Grundausbildungsverordnung E1-BMJ
 **Prüfungskommission und Prüfungssenat**
@@ -107,25 +107,25 @@ Version since 2026-11-01
 (4) Die Mitglieder der Prüfungskommission sollen tunlichst langjährige praktische Erfahrung in Fragen des Strafvollzugs sowie der Aus- und Fortbildung im Strafvollzug aufweisen.
 (5) Ein Prüfungssenat besteht jeweils aus drei Mitgliedern. Die oder der Vorsitzende der Prüfungskommission, im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertretung, bestimmt vor jeder Dienstprüfung aus dem Kreis der Mitglieder der Prüfungskommission die Vorsitzende oder den Vorsitzenden und die zwei weiteren Mitglieder des Prüfungssenats. Als Vorsitzende von Prüfungssenaten sollen tunlichst die Leiterin oder der Leiter der Obersten Vollzugsverwaltung bzw. ihre oder seine Stellvertretung, leitende Bedienstete der Obersten Vollzugsverwaltung, die Lehrgangsleitung des Studiengangs, Leiterinnen und Leiter von Justizanstalten, Vertreterinnen und Vertreter der zentralen Bildungseinrichtung für den Straf- und Maßnahmenvollzug sowie Bedienstete des Bundesministeriums für Justiz herangezogen werden. Zumindest ein Mitglied des jeweiligen Prüfungssenats ist tunlichst aus dem Kreis der von der Straf- und Maßnahmenvollzugsverwaltung entsendeten Vortragenden des betreffenden Ausbildungslehrgangs zu bestimmen.
 (6) Das Ruhen und das Ende der Mitgliedschaft zur Prüfungskommission richtet sich nach § 29 Abs. 3 und 4 BDG 1979.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281535)
 
 ## § 13 Grundausbildungsverordnung E1-BMJ
 **Zeugnis**
 § 13. (1) Über die bestandene Dienstprüfung ist von der oder dem Vorsitzenden des jeweiligen Prüfungssenats ein Zeugnis auszustellen.
 (2) Im Zeugnis sind die Fächergruppen der Dienstprüfung zu bezeichnen. Dazu ist, gesondert für jede Fächergruppe, die jeweilige Beurteilung festzuhalten. Hat die Mehrheit der Senatsmitglieder festgestellt, dass der Prüfungserfolg in bestimmten Fächergruppen als „ausgezeichnet“ zu bewerten ist, so sind der Angabe des Prüfungserfolgs die Worte „mit Auszeichnung aus…“ anzufügen.
 (3) Das Original des Zeugnisses ist der oder dem Bediensteten auszuhändigen. Eine Ablichtung des Zeugnisses ist im Personalakt abzulegen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281536)
 
 ## § 14 Grundausbildungsverordnung E1-BMJ
 **Ausbildungscontrolling und Qualitätssicherung**
 § 14. (1) Das Bundesministerium für Justiz hat die tatsächlich erfolgte Grundausbildung unter Berücksichtigung der im Studiengang geltenden Qualitätskriterien jeweils nach Ende eines Lehrgangs durch einen externen Bildungsträger auf ihre Wirksamkeit hin zu überprüfen. Ergebnisse solcher Überprüfungen sowie allfällig ergriffene Maßnahmen sind zu dokumentieren.
 (2) Das Ausbildungscontrolling umfasst auch die Evaluierung der Tätigkeit der Ausbildungsleiterinnen und -leiter sowie der Lehrbeauftragten in fachlicher und didaktischer Hinsicht. Als geeignete Maßnahmen hiefür kommen neben der Evaluierung mittels Fragebogen beispielsweise die Dokumentation der Ausbildungsschritte in Betracht.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281537)
 
 ## § 15 Grundausbildungsverordnung E1-BMJ
 **Ressortwechsel**
 § 15. Bedienstete der Verwendungsgruppe E 1 des Bundesministeriums für Inneres, die auf eine Planstelle des Exekutivdienstes im Bereich des Bundesministeriums für Justiz ernannt werden sollen, haben eine mindestens sechsmonatige interne Ausbildung zu absolvieren. Diese Ausbildung kann bei Bediensteten unterbleiben, die die Grundausbildung gemäß § 1 erfolgreich abgeschlossen haben. Nähere Festlegungen im Sinne dieser Bestimmung werden vom Bundesministerium für Justiz getroffen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281538)
 
 ## § 16 Grundausbildungsverordnung E1-BMJ
 **Schluss- und Übergangsbestimmungen**
@@ -134,14 +134,14 @@ Version since 2026-11-01
 (3) Eine auf Grund der Bestimmungen der in Abs. 2 zitierten Verordnung erfolgreich abgeschlossene Grundausbildung gilt als Grundausbildung im Sinne dieser Verordnung. Zum Teil oder zur Gänze absolvierte Praxiszeiten auf Grund der Regelung gemäß Abs. 2 sind auf die praktische Verwendung nach den Bestimmungen dieser Verordnung anzurechnen.
 (4) Vor dem Inkrafttreten dieser Verordnung begonnene Grundausbildungen können nach den Bestimmungen dieser Verordnung durchgeführt werden, wenn deren Anwendung zur Erreichung des Ausbildungsziels für zweckmäßig erachtet wird; sonst sind diese Grundausbildungen nach den bisher geltenden Vorschriften weiterzuführen und zu beenden.
 (5) Verweisungen in dieser Verordnung auf andere Rechtsvorschriften des Bundes sind, soweit nichts anderes bestimmt ist, als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281539)
 
 ## Anl. 1 Grundausbildungsverordnung E1-BMJ
 **Anlage 1**
 **Grundausbildungsverordnung E1-BMJ – GrV-E1-BMJ**
 **Curriculum des Bachelorstudiengangs Recht, Wirtschaft, Gesellschaft im digitalen Wandel**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281540)
 
 ## Anl. 2 Grundausbildungsverordnung E1-BMJ
 **Anlage 2**
@@ -154,7 +154,7 @@ Die mündliche Dienstprüfung umfasst folgende Gegenstände, die den einzelnen F
 | Sicherheits- und Risikomanagement Gender- und Diversitätsmanagement Spezifische Behandlungs- und Betreuungsformen |
 | Fächergruppe III: Führungsmanagement und Compliance |
 | Führungs- und Projektmanagement Kommunikation und Konfliktmanagement Ethik, Compliance, Öffentlichkeitsarbeit |
-Version since 2026-11-01
+Version since 2026-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281541)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

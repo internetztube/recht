@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 235/2010. [in force today (official)](ht
 § 1. Zweck dieser Verordnung ist
 - 1. die nähere Festlegung der Durchführung von Prüfungen und Zertifizierungen für Personen, die bestimmte in der Verordnung (EU) Nr. 517/2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, ABl. Nr. L 150 vom 20.05.2014 S. 195, in Verbindung mit der Durchführungsverordnung (EU) 2015/2066 zur Festlegung – gemäß der Verordnung (EU) Nr. 517/2014 – der Mindestanforderungen und der Bedingungen für die gegenseitige Anerkennung im Hinblick auf die Zertifizierung von natürlichen Personen, die fluorierte Treibhausgase enthaltende elektrische Schaltanlagen installieren, warten, instand halten, reparieren oder stilllegen oder fluorierte Treibhausgase aus ortsfesten elektrischen Schaltanlagen zurückgewinnen, ABl. Nr. L 301 vom 18.11.2015 S. 22, festgelegte Tätigkeiten an elektrischen Schaltanlagen ausüben, und
 - 2. die Zuordnung von Aufgaben der Prüfung und Zertifizierung zur Prüfstelle und Zertifizierungsstelle und zu bestimmten in diesem Bereich tätigen Unternehmen, die vom Bundesminister für Nachhaltigkeit und Tourismus gemäß § 4 Abs. 5 des Fluorierte Treibhausgase-Gesetzes 2009 als Prüf- oder Zertifizierungsstellen zur Durchführung von Prüfungen oder Zertifizierungen ermächtigt sind.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201102)
 
 ## § 2 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Hochspannungsschaltanlagen
 **Prüfstellen**
@@ -22,7 +22,7 @@ Diese Aufzeichnungen sind vom Prüfer zu unterfertigen und mindestens fünf Jahr
 (5) Falls die Prüfstelle zu der Ansicht gelangt, dass die Voraussetzungen nicht nachgewiesen sind, hat sie dies mit Bescheid gemäß § 4 Abs. 3 des Fluorierte Treibhausgase-Gesetzes 2009 mit einer Begründung festzustellen. In der Rechtsmittelbelehrung des Bescheides ist anzugeben, binnen welcher Frist die Berufung einzubringen ist und der Landeshauptmann zu bezeichnen, der für die Berufung zuständig ist.
 ________________________
 (Anm. 1: Art. 3 Z 4 der Novelle BGBl. II Nr. 69/2018 lautet:“In § 2 Abs. 2 zweiter Satz wird das Wort „Anhang“ durch die Wortfolge „Anhang I der Durchführungsverordnung (EU) 2015/2066“ ersetzt.“ Das zu ersetzende Wort befindet sich in § 2 Abs. 2 dritter Satz.)
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201103)
 
 ## § 3 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Hochspannungsschaltanlagen
 **Zertifizierungsstellen für Personen**
@@ -39,7 +39,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 - 2. das Zertifizierungsdatum
 - 3. die Zertifizierungsnummer und
 - 4. den Namen und Sitz des Unternehmens, in dem die zertifizierte Person tätig ist.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201104)
 
 ## § 4 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Hochspannungsschaltanlagen
 **Schlussbestimmungen und Inkrafttreten**
@@ -48,7 +48,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 (3) Die in der Verordnung gewählten Personenbezeichnungen sind als geschlechtsneutral zu verstehen.
 (4) Der Titel, § 1, § 2 Abs. 1 erster Satz sowie Abs. 2 zweiter und dritter Satz, § 3 Abs. 1 bis 3 und § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 69/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt der Anhang außer Kraft.
 (5) Mit dieser Verordnung in der Fassung der Novelle BGBl. II Nr. 69/2018 sind die nach der Verordnung (EU) Nr. 517/2014 in Verbindung mit der Durchführungsverordnung (EU) 2015/2066 verlangten Maßnahmen erlassen.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201105)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

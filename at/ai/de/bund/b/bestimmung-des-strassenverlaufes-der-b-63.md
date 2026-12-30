@@ -9,7 +9,7 @@ Im Einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den beim
 Die Festlegung der Straßenachse erfolgte auf Grundlage des vom Bundesministerium für wirtschaftliche Angelegenheiten (nunmehr Verkehr, Innovation und Technologie) mit Erlass
 Zl. 813 063/24-VI/B/5/99 vom 17. Dezember 1999 genehmigten Einreichprojektes. Dieses Einreichprojekt sowie die Beilage zu Zl. 813 063/9-III/6/00 vom 29. November 2000, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 2001-01-17
+Version since 2001-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015360)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

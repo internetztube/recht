@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 2 Abs. 2 der Rechtsanwaltsordnung verfassungswid
 type: "kundmachungen"
 first_published: "BGBl. Nr. 207/1992"
 source_id: "10001176"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001176"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

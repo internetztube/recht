@@ -9,17 +9,17 @@ Ordinance, first published BGBl. II Nr. 108/2018. [in force today (official)](ht
 - 1. gemäß § 18 Abs. 2 und § 50c Abs. 1 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2013, der Vorabkontrolle unterlagen und vor Ablauf des 24. Mai 2018 im Datenverarbeitungsregister registriert wurden, oder
 - 2. gemäß § 17 Abs. 2 Z 6 DSG 2000 nicht meldepflichtig waren,
 von der Datenschutz-Folgenabschätzung ausgenommen, sofern diese Datenanwendungen mit Ablauf des 24. Mai 2018 den Vorgaben der DSGVO entsprechen und ab dem Inkrafttreten dieser Verordnung keine wesentlichen Änderungen vorgenommen werden.
-Version since 2018-05-25
+Version since 2018-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202575)
 
 ## § 2 DSFA-AV
 **Personenbezogene Bezeichnungen**
 § 2. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2018-05-25
+Version since 2018-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202576)
 
 ## § 3 DSFA-AV
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 25. Mai 2018 in Kraft.
-Version since 2018-05-25
+Version since 2018-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202577)
 
 ## Anl. 1 DSFA-AV
 **Anlage**
@@ -133,7 +133,7 @@ Datenverarbeitung zur Abhaltung von Veranstaltungen im öffentlichen und private
 **DSFA-A22 Preise und Ehrungen**
 **Zweck der Datenverarbeitung:**
 Datenverarbeitung zur Verleihung von Preisen und Ehrenzeichen oder ähnlicher Auszeichnungen, einschließlich der damit verbundenen Vorprüfungen.
-Version since 2018-05-25
+Version since 2018-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202578)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

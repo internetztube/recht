@@ -4,11 +4,11 @@ Federal act, first published BGBl. I Nr. 28/2005. [in force today (official)](ht
 
 ## § 1 Asiatischer Entwicklungsfonds - Beitrag
 § 1. Der Bund beteiligt sich am Asiatischen Entwicklungsfonds und am Technische Hilfe Sonderfonds der Asiatischen Entwicklungsbank mit einem Betrag in Höhe von 24 026 995,00 EUR.
-Version since 2005-05-26
+Version since 2005-05-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063926)
 
 ## § 2 Asiatischer Entwicklungsfonds - Beitrag
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2005-05-26
+Version since 2005-05-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063927)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

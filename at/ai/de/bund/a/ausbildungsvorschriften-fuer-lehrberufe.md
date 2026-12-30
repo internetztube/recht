@@ -6,11 +6,11 @@ Ordinance, first published BGBl. Nr. 68/1977. [in force today (official)](https:
 § 1. Für die nachstehend genannten Lehrberufe werden die in den jeweils angeführten Anlagen enthaltenen Ausbildungsvorschriften festgelegt:
 - 1. für den Lehrberuf Handschuhmacher in der Anlage 1;
 - 2. für den Lehrberuf Messerschmied in der Anlage 2 (Anm.: aufgehoben mit Ablauf des 31.5.2011 durch BGBl. II Nr. 148/2011).
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071545)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Diese Verordnung tritt mit 1. März 1977 in Kraft.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071546)
 
 ## Anl. 1 Ausbildungsvorschriften für Lehrberufe
 **Anlage 1**
@@ -63,7 +63,7 @@ Version since 1977-03-01
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064634)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

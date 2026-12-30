@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 44/1981. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 24b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksabstimmungsgesetz/1.md): I. Allgemeine Bestimmungen · § 2 · § 2a · II. Einleitungsverfahren · § 4 · § 5 · § 6 · III. Vorbereitung der Volksabstimmung · § 8 · § 9 · § 10 · § 11 · § 12 · IV. Abstimmungsverfahren · § 14 · § 14a · § 15 · § 16 · V. Feststellung des Stimmenergebnisses · § 1 …
-- [§ 25 to Anl. 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksabstimmungsgesetz/2.md): § 25 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5 · Anlage 6 · Anlage 7
+- [§ 1 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksabstimmungsgesetz/1.md): I. Allgemeine Bestimmungen · § 2 · § 2a · II. Einleitungsverfahren · § 4 · § 5 · § 6 · III. Vorbereitung der Volksabstimmung · § 8 · § 9 · § 10 · § 11 · § 12 · IV. Abstimmungsverfahren · § 14 · § 14a · § 15 · § 16 · V. Feststellung des Stimmenergebnisses · § 1 …
+- [§ 22 to Anl. 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksabstimmungsgesetz/2.md): § 22 · VI. Schlußbestimmungen · § 24 · § 24a · § 24b · § 25 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5 · Anlage 6 · Anlage 7
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

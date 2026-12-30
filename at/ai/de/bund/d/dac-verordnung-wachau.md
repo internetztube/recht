@@ -13,14 +13,14 @@ Ordinance, first published BGBl. II Nr. 200/2020. [in force today (official)](ht
 - 7. Die Bezeichnung „Wachau“ ist auf dem Hauptetikett (Etikett mit sämtlichen verpflichtenden Angaben) in Verbindung mit dem Zusatz „DAC“ oder „Districtus Austriae Controllatus“ anzugeben.
 - 8. Die Angabe der Weinbauregion und des Weinbaugebietes „Niederösterreich“ sind unzulässig. Die Angabe von für Qualitätswein zulässigen Bezeichnungen gemäß § 1 der Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, sowie die Angabe „rosé“ sind zulässig.
 - 9. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Wachau DAC“ wird das Regionale Weinkomitee Wachau ermächtigt, Beiträge zur Deckung der Kosten dieser Maßnahmen einzuheben. Die Beiträge fallen für diejenige Menge an Wein an, für die im der Einhebung vorangegangenen Jahr eine staatliche Prüfnummer für Wachau DAC erlangt wurde.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253625)
 
 ## § 2 DAC-Verordnung „Wachau“
 § 2. (1) Wein mit der Verkehrsbezeichnung „Wachau DAC“ ohne Angabe einer Gemeinde oder Ried (Gebietswein) muss aus einer oder einem Verschnitt der nachfolgenden Rebsorten gewonnen werden: „Grüner Veltliner“, „Riesling“, „Weißer Burgunder“, „Grauer Burgunder“, „Chardonnay“, „Neuburger“, „Muskateller“, „Sauvignon blanc“, „Traminer“, „Frühroter Veltliner“, „Müller-Thurgau“, „Muskat Ottonel“, „Roter Veltliner“, „Gemischter Satz“, „Blauer Burgunder“, „St. Laurent“ und „Zweigelt“.
 (2) Ein darüberhinausgehender bezeichnungsunschädlicher Verschnitt mit anderen Qualitätswein-rebsorten (15%) ist zu tolerieren.
 (3) Die Sorten „Müller-Thurgau“ und „Frühroter Veltliner“ dürfen zwar zur Erzeugung verwendet, nicht jedoch am Etikett angegeben werden.
 (4) Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223095)
 
 ## § 3 DAC-Verordnung „Wachau“
 § 3. (1) Wein mit der Verkehrsbezeichnung „Wachau DAC“ und der Angabe einer Gemeinde (Ortswein) muss aus den Qualitätsweinrebsorten „Grüner Veltliner“, „Riesling“, „Weißer Burgunder“, „Grauer Burgunder“, „Chardonnay“, „Neuburger“, „Muskateller“, „Sauvignon blanc“ oder „Traminer“ bereitet worden sein. Ein darüber hinaus gehender bezeichnungsunschädlicher Verschnitt mit anderen Qualitätsweinrebsorten (15%) ist zu tolerieren.
@@ -28,7 +28,7 @@ Version since 2020-05-06
 (3) Die Angabe einer Gemeinde darf ausschließlich in Verbindung mit der Verkehrsbezeichnung Wachau DAC erfolgen; insbesondere verboten sind Gemeindeangaben bei Weinen aus Wachauer Trauben, die als Qualitätswein Niederösterreich in Verkehr gesetzt werden.
 (4) Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
 (5) Der Wein darf keinen oder nur einen kaum merkbaren Holzton aufweisen.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223096)
 
 ## § 4 DAC-Verordnung „Wachau“
 § 4. (1) Wein mit der Verkehrsbezeichnung „Wachau DAC“ und der Angabe einer Ried (Riedenwein) muss aus den Qualitätsweinrebsorten „Grüner Veltliner“ oder „Riesling“ bereitet worden sein. Ein darüber hinaus gehender bezeichnungsunschädlicher Verschnitt mit anderen Qualitätsweinrebsorten (15%) ist zu tolerieren.
@@ -38,12 +38,12 @@ Version since 2020-05-06
 (5) Die Gemeinde, der Ortsteil oder die Katastralgemeinde, in der die Ried liegt, ist am Hauptetikett in Verbindung mit dem Riednamen anzugeben. Zulässig für diese Ortsbezeichnung sind jene unter § 3 (2) genannten, mit Ausnahme von Großlagen (Spitzer Graben).
 (6) Die Angabe von Marken oder Phantasiebezeichnungen, die nur von einem Einzelbetrieb genützt werden können, ist nicht gestattet.
 (7) Der Wein darf keinen oder einen nur kaum merkbaren Holzton aufweisen.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223097)
 
 ## § 5 DAC-Verordnung „Wachau“
 § 5. (1) Weine mit der Bezeichnung „Wachau“ dürfen bis einschließlich des Jahrgangs 2019 weiterhin unter Einhaltung der bis zum Inkrafttreten dieser Verordnung geltenden bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
 (2) § 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 191/2023 gilt für Wein mit der Verkehrsbezeichnung „Wachau DAC“, welcher ab dem Inkrafttreten des von der Europäischen Kommission erlassenen Durchführungsrechtsaktes zur Genehmigung der am 13. August 2020 bei der Europäischen Kommission eingereichten Änderung der Produktspezifikation der geschützten Ursprungsbezeichnung Wachau in Verkehr gesetzt wird.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253626)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

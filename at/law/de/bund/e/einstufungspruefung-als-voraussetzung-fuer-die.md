@@ -4,6 +4,8 @@ short: "Einstufungsprüfung als Voraussetzung für die Aufnahme in die Schule un
 type: "verordnungen"
 first_published: "BGBl. Nr. 347/1976"
 source_id: "10009419"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009419"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

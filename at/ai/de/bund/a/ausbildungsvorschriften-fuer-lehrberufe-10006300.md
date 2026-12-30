@@ -13,29 +13,29 @@ Ordinance, first published BGBl. Nr. 299/1972. [in force today (official)](https
 - 9. für den Lehrberuf Platten- und Fliesenleger in der Anlage 9 (Anm.: Anlage 9 zum Lehrberuf Platten- und Fliesenleger aufgehoben durch V BGBl. II Nr. 198/2009);
 - 10. für den Lehrberuf Porzellanmaler in der Anlage 10 (Anm.: Anlage 10 zum Lehrberuf Porzellanmaler aufgehoben durch V BGBl. II Nr. 191/2009;
 Z 11 aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 42/2020)
-Version since 2020-02-29 (BGBl. II Nr. 42/2020)
+Version since 2020-02-29 (BGBl. II Nr. 42/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221008)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Diese Verordnung tritt am 15. August 1972 in Kraft.
-Version since 1972-08-15
+Version since 1972-08-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069488)
 
 ## Art. 5 Ausbildungsvorschriften für Lehrberufe
 Artikel V
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 299/1972)
 Die Bestimmungen der Artikel I bis IV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 161/1984 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild oder die Verhältniszahlen eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1984-04-28
+Version since 1984-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091825)
 
 ## Art. 6 Ausbildungsvorschriften für Lehrberufe
 **Artikel VI**
 **(Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 299/1972)**
 Die Bestimmungen der Artikel II bis IV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 161/1984 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild oder die Verhältniszahlen eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Jänner 1983 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 31. März 1984 geltenden Bestimmungen über Berufsbilder Anwendung.
-Version since 1984-04-28
+Version since 1984-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161831)
 
 ## Art. 15 Ausbildungsvorschriften für Lehrberufe
 Artikel XV
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 299/1972)
 Die Bestimmungen der Artikel I bis XIV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 15/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1980-01-01
+Version since 1980-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161856)
 
 ## Anl. 7 Ausbildungsvorschriften für Lehrberufe
 Anlage 7
@@ -89,7 +89,7 @@ Vorschriften
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065342)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

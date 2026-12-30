@@ -14,13 +14,13 @@ Ordinance, first published BGBl. Nr. 30/1995. [in force today (official)](https:
 - 2. die Tagesordnung und
 - 3. die Unterlagen zum Beratungsgegenstand.
 (4) Das Zentral-Arbeitsinspektorat und die im Arbeitnehmerschutzbeirat vertretenen Institutionen können zu Sitzungen des Arbeitnehmerschutzbeirates Sachverständige beiziehen. Institutionen haben Sachverständige, die sie zu einer Sitzung beiziehen, dem Zentral-Arbeitsinspektorat vor dem Sitzungstermin, nach Möglichkeit bis eine Woche vor dem Sitzungstermin, bekanntzugeben.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110241)
 
 ## § 2 Geschäftsordnung des Arbeitnehmerschutzbeirates
 **Vorsitz**
 § 2. (1) Den Vorsitz im Arbeitnehmerschutzbeirat führt der Zentral-Arbeitsinspektor/die Zentral-Arbeitsinspektorin, bei Verhinderung dessen/deren Vertretung.
 (2) Der/Die Vorsitzende hat in den Sitzungen für eine rasche Erledigung der Tagesordnung zu sorgen und vom Beratungsgegenstand abweichende Ausführungen zu verhindern.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110242)
 
 ## § 3 Geschäftsordnung des Arbeitnehmerschutzbeirates
 **Ergebnisprotokoll**
@@ -31,7 +31,7 @@ Version since 1995-01-01
 - 4. eine Zusammenfassung der von den einzelnen Institutionen zum Beratungsgegenstand vertretenen Standpunkte.
 (2) Das Ergebnisprotokoll ist vom/von der Vorsitzenden zu unterschreiben. Eine Ausfertigung des Ergebnisprotokolls ist an die Institutionen, die zu der Sitzung eingeladen wurden, zu versenden.
 (3) Sind auf Grund des Beratungsgegenstandes mehrere Sitzungen des Arbeitnehmerschutzbeirates notwendig, ist zusätzlich ein zusammenfassender Bericht über die Ergebnisse der Sitzungen, der auch allenfalls abweichende Standpunkte der einzelnen Institutionen zu enthalten hat, anzufertigen. Der Bericht ist dem Bundesminister für Arbeit und Soziales sowie den Institutionen, die zu den Sitzungen eingeladen wurden, zu übermitteln.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110243)
 
 ## § 4 Geschäftsordnung des Arbeitnehmerschutzbeirates
 **Fachausschüsse**
@@ -48,18 +48,18 @@ Version since 1995-01-01
 (5) Die Teilnehmer/innen an Fachausschüssen wählen aus ihrem Kreis eine/n Vorsitzenden und dessen/deren Vertretung mit einfacher Stimmenmehrheit. Bei Stimmengleichheit entscheidet das Los. Der/Die Vorsitzende hat in den Sitzungen für eine rasche Erledigung der Tagesordnung zu sorgen und vom Beratungsgegenstand abweichende Ausführungen zu verhindern.
 (6) Über jede Sitzung der Fachausschüsse ist ein Ergebnisprotokoll anzufertigen. Für das Ergebnisprotokoll gilt § 3 Abs. 1 und 2.
 (7) Fachausschüsse haben über das Ergebnis ihrer Beratungen einen Bericht für den Arbeitnehmerschutzbeirat zu erstellen. Der Bericht hat auch allenfalls abweichende Standpunkte der einzelnen Institutionen zu enthalten.
-Version since 2012-07-01 (BGBl. II Nr. 215/2012)
+Version since 2012-07-01 (BGBl. II Nr. 215/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140562)
 
 ## § 5 Geschäftsordnung des Arbeitnehmerschutzbeirates
 **Geheimhaltung**
 § 5. Teilnehmer/innen an Sitzungen des Arbeitnehmerschutzbeirates und der Fachausschüsse sind zur Verschwiegenheit über Inhalt und Ergebnis der Beratungen verpflichtet. Davon ausgenommen ist die Berichterstattung an die entsendende oder beiziehende Institution.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110245)
 
 ## § 6 Geschäftsordnung des Arbeitnehmerschutzbeirates
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
 (2) § 4 Abs. 1 in der Fassung BGBl. II Nr. 215/2012 tritt mit 1. Juli 2012 in Kraft.
-Version since 2012-06-26 (BGBl. II Nr. 215/2012)
+Version since 2012-06-26 (BGBl. II Nr. 215/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140563)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

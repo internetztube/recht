@@ -7,12 +7,12 @@ State law, first published LGBl. Nr. 64/1991. [in force today (official)](https:
 Die Besorgung der nachstehenden Angelegenheiten des I. Teiles des Gemeindebedienstetengesetzes 1971, die nach diesem Teil des Gesetzes den Gemeinden und den durch dieses Gesetz gebildeten Gemeindeverbänden zukommen, wird für den aufgrund des Gemeindebedienstetengesetzes 1971 gebildeten Gemeindeverband Neustift bei Güssing der Landesregierung übertragen:
 - 1) Die Durchführung der Ruhestandsversetzungen der Gemeindebeamten;
 - 2) die Vollziehung der pensionsrechtlichen Vorschriften in bezug auf die Gemeindebeamten des Dienst- und Ruhestandes und ihrer Hinterbliebenen und Angehörigen einschließlich der Auszahlung der Ruhe- und Versorgungsbezüge.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006605)
 
 ## § 2 UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0512
 **§ 2**
 Diese Verordnung tritt am 1. September 1991 in Kraft.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006606)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

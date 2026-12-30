@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 213/2024. [in force today (official)](ht
 § 1. (1) Der Abzugsverpflichtete gemäß § 95 Abs. 2 EStG 1988 hat dem Empfänger der Kapitalerträge auf dessen Verlangen eine oder mehrere Steuerbescheinigungen (Steuerreportings) gemäß § 96 Abs. 5 EStG 1988 für abgeschlossene Kalenderjahre auszustellen. Diese Verpflichtung gilt nicht für Schuldner von Einkünften gemäß § 27 Abs. 2 Z 1 EStG 1988; diese Einkünfte sind im Steuerreporting der depotführenden bzw. auszahlenden Stellen zu berücksichtigen.
 (2) Ein Steuerreporting gemäß dieser Verordnung ist nur für gemäß § 1 Abs. 2 EStG 1988 unbeschränkt steuerpflichtige natürliche Personen auszustellen.
 (3) Das Steuerreporting ist bis zum 31. März des Folgejahres bereitzustellen. Auf Verlangen des Steuerpflichtigen hat eine Ausstellung für die vergangenen fünf Kalenderjahre zu erfolgen. Nachträgliche Korrekturen sind auf den Steuerreportings der folgenden drei Kalenderjahre zu vermerken.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264557)
 
 ## § 2 SteuerreportingVO
 **Inhalt**
@@ -21,7 +21,7 @@ Version since 2025-01-01
 - 2. Für Einkünfte aus Depots, die gemäß den Angaben des Depotinhabers betrieblichen Zwecken dienen oder treuhändig gehalten werden und daher gemäß § 93 Abs. 6 Z 4 lit. a und b EStG 1988 nicht in den Verlustausgleich durch die depotführende Stelle miteinzubeziehen sind.
 (3) Ein gesondertes Steuerreporting kann abweichend von Abs. 1 Z 3 für Einkünfte aus Geldeinlagen und nicht verbrieften sonstigen Geldforderungen bei Kreditinstituten ausgestellt werden. Für Einkünfte aus Gemeinschafts- bzw. Treuhandkonten sowie Einkünfte aus betrieblich deklarierten Konten gilt Abs. 2 sinngemäß.
 (4) Werden mehrere Steuerreportings für eine natürliche Person ausgestellt, ist dieser Umstand samt Gesamtanzahl der Steuerreportings für das Kalenderjahr stets auf jedem Steuerreporting zu vermerken.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264558)
 
 ## § 3 SteuerreportingVO
 **Berücksichtigung ausländischer Quellensteuern**
@@ -32,7 +32,7 @@ Version since 2025-01-01
 - 2. Die Verrechnung darf derart vorgenommen werden, dass die Anrechnung ausländischer Quellensteuern möglichst erhalten bleibt. Dies gilt auch bei Durchführung des automatischen Verlustausgleichs gemäß § 93 Abs. 6 EStG 1988.
 - 3. Bei Einkünften aus § 186 InvFG 2011 oder § 40 ImmoInvFG unterliegenden Gebilden, sind die ausländischen Quellensteuern auf die Besteuerung der jeweiligen gesamten Ausschüttung bzw. des jeweiligen gesamten ausschüttungsgleichen Ertrags zu beziehen. Dem Steuerpflichtigen ist auf Verlangen eine gesonderte Aufstellung aller einzelnen Transaktionen von Ausschüttungen und ausschüttungsgleichen Erträgen aus § 186 InvFG 2011 oder § 40 ImmoInvFG unterliegenden Gebilden samt der darauf entfallenden anrechenbaren Quellensteuer und Kapitalertragsteuer zur Verfügung zu stellen.
 - 4. Der Steuerpflichtige kann im Rahmen der Veranlagung im Zuge der Verrechnung von positiven Einkünften die in einem Steuerreporting insgesamt als angerechnet ausgewiesenen ausländischen Quellensteuern auch aliquot im Verhältnis der verrechneten positiven Einkünfte kürzen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264559)
 
 ## § 4 SteuerreportingVO
 **Investmentfonds**
@@ -48,12 +48,12 @@ Version since 2025-01-01
 Die Begriffe Meldefonds, Nichtmeldefonds, Ausschüttungsmeldung und Jahresmeldung entsprechen jenen des § 1 Abs. 3 FMV 2015. Der Begriff ertragsteuerliche Behandlung entspricht jenem des § 1 Abs. 2 in Verbindung mit § 5 Abs. 1 FMV 2015.
 (2) Kapitalertragsteuer aus inländischen Dividenden, die bereits durch den Schuldner der Kapitalerträge einbehalten und abgeführt wurde, kann im Rahmen des Verlustausgleichs nur insoweit angerechnet werden, als pro Anteil der Quotient aus der Summe der insgesamt abgeführten Kapitalertragsteuer und der Anzahl der Anleger im Zuflusszeitpunkt der Einkünfte nicht überschritten wird.
 (3) Ergibt die Korrektur einer fehlerhaften oder nicht vorgenommenen Ausschüttungsmeldung im Rahmen der Jahresmeldung einen negativen Wert der ausschüttungsgleichen Erträge, ist eine darauf entfallende Kapitalertragsteuer gemäß § 4 Abs. 2 FMV 2015 durch den Abzugsverpflichteten nicht auszuzahlen. Im Rahmen der Veranlagung können die unter Punkt 16.2 der steuerlichen Behandlung der jeweiligen Jahresmeldung ausgewiesenen negativen ausschüttungsgleichen Erträge nur insoweit berücksichtigt werden, als der Steuerpflichtige den Anteilschein im Zeitpunkt der tatsächlichen, dem negativen Wert zugrundeliegenden, nicht gemeldeten Ausschüttungen gehalten hat und ihm diese Ausschüttungen auch tatsächlich zugeflossen ist. Eine Erstattung der Kapitalertragsteuer ist somit maximal in Höhe der bereits im Zuge der Ausschüttung gezahlten KESt zulässig.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264560)
 
 ## § 5 SteuerreportingVO
 **Inkrafttreten**
 § 5. Diese Verordnung tritt am 1. Jänner 2025 in Kraft und ist erstmalig auf Steuerreportings anzuwenden, die für das Kalenderjahr 2025 zu erstellen sind.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264561)
 
 ## Anl. 1 SteuerreportingVO
 **Anlage 1**
@@ -108,7 +108,7 @@ Version since 2025-01-01
 | Höhe der insgesamt abgeführten Kapitalertragsteuer (vor Verlustausgleich): |
 | Höhe der insgesamt im Rahmen des Verlustausgleichs erstatteten Kapitalertragsteuer: |
 | Zeitraum, der im Steuerreporting abgebildet wird: |
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264562)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

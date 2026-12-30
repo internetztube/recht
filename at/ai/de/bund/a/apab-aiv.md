@@ -17,11 +17,11 @@ Ordinance, first published BGBl. II Nr. 164/2026. [in force today (official)](ht
 - 11. Angaben zur Teilnahme an Netzwerken gemäß § 271b UGB oder zur gemeinsamen Berufsausübung gemäß § 271 Abs. 3 UGB.
 (2) Bei einer freiwilligen Qualitätssicherungsprüfung gemäß § 2 Z 11 APAG sind die Informationen des Abs. 1 Z 1 bis 11 bereitzustellen, wobei an die Stelle der Abschlussprüfungen gemäß § 2 Z 1 APAG sowie gegebenenfalls Prüfungen der Nachhaltigkeitsberichterstattung gemäß § 2 Z 2 APAG, Angaben zu den nicht dem APAG unterliegenden Jahresabschluss- und Konzernabschlussprüfungen sowie Prüfungen der Nachhaltigkeitsberichterstattung und der konsolidierten Nachhaltigkeitsberichterstattung treten.
 (3) Die Informationen gemäß Abs. 1 Z 1 bis 11 sind den potenziellen Qualitätssicherungsprüfern ausschließlich anhand des von der Abschlussprüferaufsichtsbehörde (APAB) über deren Website zur Verfügung gestellten Formulars bereitzustellen. Sofern für die Bereitstellung der Informationen gemäß dieser Verordnung ein Webformular seitens der APAB zur Verfügung gestellt wird, so ist dieses zu verwenden.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278945)
 
 ## § 2 APAB-AIV
 § 2. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt die APAB-Angebotsinformationsverordnung, BGBl. II Nr. 396/2017, außer Kraft.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278946)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

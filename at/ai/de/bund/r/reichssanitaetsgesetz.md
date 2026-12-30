@@ -5,7 +5,7 @@ Federal act, first published RGBl. Nr. 68/1870. [in force today (official)](http
 ## § 1 Reichssanitätsgesetz
 §. 1. Die Oberaufsicht über das gesammte Sanitätswesen und die oberste Leitung der Medicinalangelegenheiten steht der Staatsverwaltung zu.
 Die unmittelbare Wirksamkeit derselben umfaßt alle jene Geschäfte, welche ihr vermöge besonderer Wichtigkeit für den allgemeinen Gesundheitszustand zur Besorgung ausdrücklich vorbehalten werden.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128797)
 
 ## § 2 Reichssanitätsgesetz
 §. 2. Der Staatsverwaltung obliegt insbesondere:
@@ -16,7 +16,7 @@ Version since 1870-06-26
 - e) die Regelung und Ueberwachung des gesammten Apothekerwesens;
 - f) die Anordnung und Vornahme der sanitätspolizeilichen Obductionen;
 - g) die Ueberwachung der Todtenbeschau und der Handhabung der Gesetze über das Begräbnißwesen, in Betreff der Begräbnißplätze, der Ausgrabung und Ueberführung von Leichen, dann die Ueberwachung der Aasplätze und Wasenmeistereien;
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128798)
 
 ## § 3 Reichssanitätsgesetz
 §. 3. Die dem selbständigen Wirkungskreise der Gemeinden durch die Gemeindegesetze zugewiesene Gesundheitspolizei umfaßt insbesondere:
@@ -26,7 +26,7 @@ Version since 1870-06-26
 - d) die Errichtung, Instandhaltung und Ueberwachung der Leichenkammern und Begräbnißplätze;
 - e) die sanitätspolizeiliche Ueberwachung der Viehmärkte und Viehtriebe;
 - f) die Errichtung und Instandhaltung der Aasplätze.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128799)
 
 ## § 4 Reichssanitätsgesetz
 §. 4. Im übertragenen Wirkungskreise obliegt der Gemeinde:
@@ -38,11 +38,11 @@ Version since 1870-06-26
 - f) die unmittelbare Ueberwachung der Aasplätze und Wasenmeistereien;
 - g) die periodische Erstattung von Sanitätsberichten an die politische Behörde.
 Der Gesetzgebung bleibt vorbehalten, noch andere Gegenstände des Sanitätswesens zu bestimmen, welche die Gemeinden im übertragenen Wirkungskreise zu besorgen haben.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128800)
 
 ## § 5 Reichssanitätsgesetz
 §. 5. Der Landesgesetzgebung bleibt vorbehalten, zu bestimmen, auf welche Weise jede Gemeinde für sich oder in Gemeinschaft mit anderen Gemeinden jene Einrichtungen zu treffen hat, welche nach der Lage und Ausdehnung des Gebietes, sowie nach der Zahl und Beschäftigung der Einwohner zur Handhabung der Gesundheitspolizei nothwendig sind.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128801)
 
 ## § 6 Reichssanitätsgesetz
 §. 6. Die Handhabung des staatlichen Wirkungskreises in Sanitätsangelegenheiten obliegt den politischen Behörden. Dieselben haben hierbei in der Regel nach vorläufiger Vernehmung von Sachverständigen vorzugehen.
@@ -52,13 +52,13 @@ Zu diesem Ende bestehen bei den politischen Behörden:
 - c) die Landessanitätsräthe, die Landessanitätsreferenten und die Landesthierärzte bei den politischen Landesbehörden;
 - d) der oberste Sanitätsrath mit dem Referenten für Sanitätsangelegenheiten im Ministerium des Innern.
 Andere Sanitätspersonen sind im öffentlichen Sanitätsdienste nach Bedarf und von Fall zu Fall zu berufen.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128802)
 
 ## § 7 Reichssanitätsgesetz
 §. 7. Die landesfürstlichen Bezirksärzte sind ständige Sanitätsorgane der betreffenden Bezirkshauptmannschaften.
 Die Amtsbezirke der landesfürstlichen Bezirksärzte, sowie die Amtssitze derselben, werden nach Einvernehmung der Landesausschüsse im Verordnungswege festgesetzt.
 Jeder landesfürstliche Bezirksarzt ist dem Bezirkshauptmanne seines Amtssitzes unmittelbar untergeordnet, und hat auch den dienstlichen Aufforderungen der übrigen Bezirkshauptleute seines Amtsbezirkes Folge zu leisten.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128803)
 
 ## § 8 Reichssanitätsgesetz
 §. 8. Dem landesfürstlichen Bezirksarzte sind in seinem Amtsbezirke folgende Geschäfte zugewiesen:
@@ -67,23 +67,23 @@ Version since 1870-06-26
 Besteht ein eigener landesfürstlicher Bezirksthierarzt, so hat derselbe die sein Fach betreffenden Geschäfte zu besorgen.
 - c) Er hat seinen Bezirk periodisch und außerdem so oft dies erforderlich ist, von Fall zu Fall zu bereisen.
 - d) Die landesfürstlichen Bezirksärzte sind als solche auch verpflichtet, sich gegen Bezug der normalmäßigen Gebühren als Gerichtsärzte verwenden zu lassen.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128804)
 
 ## § 9 Reichssanitätsgesetz
 § 9. Am Sitze jeder politischen Landesbehörde wird ein Landessanitätsrath eingesetzt und werden die Stellen eines Landessanitätsreferenten, sowie eines Landesthierarztes systemisirt. Außerdem wird nach Bedarf ein ärztliches Hilfspersonale zugewiesen.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128805)
 
 ## § 10 Reichssanitätsgesetz
 § 10. Der Landessanitätsrath ist das berathende und begutachtende Organ für die dem Landeschef obliegenden Sanitätsangelegenheiten des Landes; er ist insbesondere bei allen Gegenständen, welche das Sanitätswesen des Landes im Allgemeinen betreffen oder – wenn gleich specieller oder localer Natur – doch von besonderer sanitärer Wichtigkeit sind, dann bei Besetzung von Stellen des öffentlichen Sanitätsdienstes im Lande zu vernehmen; er ist verpflichtet, das gesammelte statistische Materiale zu prüfen, dasselbe alljährlich in einem Landessanitätsberichte zusammen zu fassen und über Aufforderung oder aus eigener Initiative Anträge auf Verbesserung der sanitären Verhältnisse und auf die Durchführung der bezüglichen Maßnahmen zu stellen.
 Die Sitzungsprotokolle sind in der amtlichen Zeitung zu publiciren, insoferne nicht öffentliche, dienstliche oder Privatrücksichten dadurch verletzt werden.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128806)
 
 ## § 11 Reichssanitätsgesetz
 § 11. Der Landessanitätsrath ist dem Landeschef untergeordnet und verkehrt durch seinen Vorsitzenden nur mit diesem oder mit seinem Stellvertreter.
 Derselbe besteht aus dem Landessanitätsreferenten, aus drei bis sechs ordentlichen Mitgliedern, welche von der Regierung ernannt werden und das gesammte Sanitätswesen zu vertreten haben, sowie aus außerordentlichen Mitgliedern, welche den Berathungen von Fall zu Fall über Anordnung oder mit Genehmigung des Landeschefs beigezogen werden.
 Außerdem kann der Landesausschuß zwei ordentliche Mitglieder in den Landessanitätsrath entsenden.
 Die Zahl der ordentlichen Mitglieder, sowie die Art ihrer Ernennung wird für jedes Verwaltungsgebiet im Verordnungswege bestimmt.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128807)
 
 ## § 12 Reichssanitätsgesetz
 § 12. Die Amtsdauer der ordentlichen Mitglieder währt drei Jahre. Die Ausscheidenden können wieder ernannt werden.
@@ -91,14 +91,14 @@ Der Landessanitätsrath wählt den Vorsitzenden und dessen Stellvertreter aus se
 Die Geschäftsführung des Landessanitätsrathes wird durch eine besondere Instruction geregelt.
 Das Amt eines Mitgliedes des Landessanitätsrathes ist ein Ehrenamt und wird in der Regel unentgeltlich geführt. Jedoch sind für größere Arbeiten Remunerationen zu ertheilen.
 Die ordentlichen Mitglieder haben das Recht, während ihrer Amtsthätigkeit den Titel „k. k. Sanitätsrath“ zu führen.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128808)
 
 ## § 13 Reichssanitätsgesetz
 §. 13. Der Landeschef verwendet den Landessanitätsreferenten:
   - a) zur Ueberwachung der Handhabung der Sanitätsgesetze und Verordnungen durch die dazu berufenen Organe, dann des gesammten Sanitätspersonals des Landes, der bezüglichen Gremien und der öffentlichen Sanitätsorgane insbesondere, endlich aller Sanitätsanstalten mit Einschluß der Bäder und Gesundbrunnen;
   - b) zu bestimmten periodischen und von Fall zu Fall erforderlichen Bereisungen;
   - c) zur Bearbeitung der in das Gebiet des Sanitätswesens einschlagenden Geschäftsstücke der Landesbehörde und zur Mitwirkung bei den bezüglichen Commissionen.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128809)
 
 ## § 14 Reichssanitätsgesetz
 § 14. Der Landesthierarzt wird durch den Landeschef insbesondere zu nachstehenden Geschäften verwendet:
@@ -106,13 +106,13 @@ Version since 1870-06-26
 - b) zu bestimmten periodischen und von Fall zu Fall erforderlichen Bereisungen;
 - c) zur Bearbeitung der veterinärpolizeilichen Geschäftsstücke der Landesbehörde und zur Mitwirkung bei dießbezüglichen Commissionen; auch führt er
 - d) das Referat über thierärztliche Angelegenheiten im Landessanitätsrathe.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128810)
 
 ## § 21 Reichssanitätsgesetz
 §. 21. Der Minister des Innern ist mit dem Vollzuge dieses Gesetzes beauftragt.
 **Personal- und Besoldungsschema**
 (Anm.: Tabelle (Querformat) nicht darstellbar, es wird daher auf die gedruckte Form des RGBl. Nr. 68/1870 verwiesen.)
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128817)
 
 ## Anl. 1 Reichssanitätsgesetz
 Anhang.
@@ -124,7 +124,7 @@ Die Landessanitätsreferenten, mit Ausnahme jener in Wien und Triest, erhalten d
 Die in Wien und Triest bei der Statthalterei angestellten Aerzte und Thierärzte erhalten das Quartiergeld in vierteljährigen Raten.
 Für Amtsreisen der landesfürstlichen Bezirksärzte und landesfürstlichen Bezirksthierärzte, zu welchen jedoch Reisen aus Anlaß von Epidemien und Epizootien nicht zu rechnen sind, wird ein Pauschale bestimmt.
 Hinsichtlich der Gebühren der übrigen landesfürstlichen Aerzte und Thierärzte bei Dienstreisen und Commissionen, sie mögen aus dem Staatsschatze, aus einem öffentlichen Fonde oder von Privatparteien zu bestreiten sein, dann hinsichtlich der Dienstreisen der landesfürstlichen Bezirksärzte und Bezirksthierärzte bei Epidemien und Epizootien, sowie hinsichtlich der Remunerationen und Aushilfen für alle landesfürstlichen Sanitätsorgane finden die bei den politischen Behörden geltenden Vorschriften Anwendung.
-Version since 1870-06-26
+Version since 1870-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 255/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272925)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
@@ -26,7 +26,7 @@ NOTE: in force only until 2026-12-31
 (2) Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten im Sinne des § 4 Abs. 1 Z 1 lit. a bis d des Hausbesorgergesetzes erforderlichen Materialien wird eine Vergütung in Form eines Zuschlages zu dem Entgelt gemäß Abs. 1 Z 1 und 2 im Ausmaß von 15% festgesetzt. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
 (3) Wer in der vorgeschriebenen Sperrzeit die Dienste der Hausbesorgerin bzw. des Hausbesorgers oder der bestellten Vertreterin bzw. des bestellten Vertreters zum Öffnen des Tores in Anspruch nimmt, hat an die Hausbesorgerin bzw. den Hausbesorger (Vertreterin bzw. Vertreter) für das Öffnen des Tores vor Mitternacht 6,23 €, nach Mitternacht 7,27 €, zu entrichten.
 (4) Die sich aus Abs. 1 und 2 ergebende Summe ist kaufmännisch auf Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272926)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
@@ -48,19 +48,19 @@ NOTE: in force only until 2026-12-31
 (5) Dem Entgelt nach Abs. 1 bis 4 wird der Zuschlag gemäß § 2 Abs. 2 dann hinzugerechnet, wenn es sich um Reinigungsarbeiten handelt.
 (6) Für die Betreuung einer Waschmaschine samt allfälligen Zusatzgeräten gebührt ein monatliches Entgelt von 32,54 €. Bei Inkasso gebührt ein Zuschlag 8,07 € pro Waschmaschine.
 (7) Wird eine Anwesenheitspflicht der Hausbesorgerin bzw. des Hausbesorgers vereinbart, welche über die Bestimmungen des § 4 Abs. 1, 3 und 4 des Hausbesorgergesetzes hinausgeht, so gebührt hiefür ein Stundenlohn von 9,01 €, der sich an Sonn- und Feiertagen auf 18,02 € erhöht.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272927)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
 **Reinigung von Müllschachträumen**
 § 4. Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Müllabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter § 3 Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272928)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
 **Gehsteigreinigung**
 § 5. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung für die Reinigung von Gehsteigen sowie für die Bestreuung bei Glatteis.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272929)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
@@ -68,19 +68,19 @@ NOTE: in force only until 2026-12-31
 § 6. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272930)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
 **Begünstigungsklausel**
 § 7. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272931)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
 **Geltungstermin**
 § 8. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 2/2024/XXVI/99/2, BGBl. II Nr. 347/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272932)
 NOTE: in force only until 2026-12-31
 
 ---

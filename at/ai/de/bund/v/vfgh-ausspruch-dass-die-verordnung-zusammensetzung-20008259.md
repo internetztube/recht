@@ -7,7 +7,7 @@ Der Verfassungsgerichtshof hat mit dem Erkenntnis vom 12. Dezember 2012, V 42-45
 - 1. Die Verordnung “Zusammensetzung der Senate und Geschäftsverteilung, gültig ab 08.08.2005“ der Disziplinarkommission beim Bundesministerium für Inneres, sowie
 - 2. die Überschrift und der erste Absatz der „Zusammensetzung der Senate und Geschäftsverteilung für das Jahr 2006“ der Disziplinarkommission beim Bundesministerium für Inneres
 waren gesetzwidrig.
-Version since 2013-02-16
+Version since 2013-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148164)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

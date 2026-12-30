@@ -4,8 +4,9 @@ Federal act, first published BGBl. I Nr. 68/1997. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpg/1.md): Allgemeine Bestimmungen · Inhalt und Umfang der Berufsreifeprüfung · Zulassung zur Berufsreifeprüfung · Prüfungskommission · Durchführung der Prüfung · Beurteilung und Wiederholung der Teilprüfungen · Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung
-- [§ 8a to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpg/2.md): Durchführung der Prüfungen an Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung · Anerkennung von Prüfungen · Gesamtbeurteilung der Berufsreifeprüfung · Zeugnis · Verfahrensvorschriften · Abgeltung für die Prüfungstätigkeit · Geltung und Wirksamkeit ander …
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpg/1.md): Allgemeine Bestimmungen · Inhalt und Umfang der Berufsreifeprüfung · Zulassung zur Berufsreifeprüfung · Prüfungskommission · Durchführung der Prüfung · Beurteilung und Wiederholung der Teilprüfungen
+- [§ 8 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpg/2.md): Lehrgänge zur Vorbereitung auf die Berufsreifeprüfung · Durchführung der Prüfungen an Lehrgängen zur Vorbereitung auf die Berufsreifeprüfung · Anerkennung von Prüfungen · Gesamtbeurteilung der Berufsreifeprüfung · Zeugnis · Verfahrensvorschriften · Abgeltung f …
+- [Anl. 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpg/3.md): Anlage 2
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

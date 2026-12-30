@@ -10,7 +10,7 @@ G 76/89-12, G 77/89-12, G 231/89-12, G 232/89-13, dem Bundeskanzler zugestellt a
 - 2. die Wortfolge „1. Verträge über die Lagerung von Pflichtvorräten an Erdöl und Erdölprodukten mit einem mit Bundeshaftung ausgestatteten behördlich genehmigten Lagerhalter abzuschließen (Lagervertragspflicht) sowie“ in Art. II § 2 Abs. 1 des Erdöl-Bevorratungs- und Meldegesetzes 1982, BGBl. Nr. 546, in der Fassung der Bundesgesetze BGBl. Nr. 266/1984, 652/1987 und 339/1988 sowie Art. II § 3 Abs. 1 desselben Gesetzes als verfassungswidrig aufgehoben.
 (2) Die Aufhebung tritt mit Ablauf des 15. Dezember 1990 in Kraft.
 (3) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
-Version since 1990-02-10
+Version since 1990-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013093)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

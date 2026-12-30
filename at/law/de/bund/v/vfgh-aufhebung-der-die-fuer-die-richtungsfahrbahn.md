@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung der die für die Richtungsfahrbahn Bregenz geltenden Wort
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 215/2025"
 source_id: "20012979"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012979"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Science (Solar Architecture)“, Universi
 type: "verordnungen"
 first_published: "BGBl. II Nr. 134/2003"
 source_id: "20002564"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002564"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

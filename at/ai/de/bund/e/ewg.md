@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 8/2024. [in force today (official)](htt
 ## § 1 EWG
 **Kompetenzgrundlage**
 § 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in jenen Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesen Belangen nach dem BVG zuständige Gesetzgebung bleibt insoweit zuständig für Vorschriften, die mit jenen nach diesem Bundesgesetz nicht in Widerspruch stehen.
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260597)
 
 ## § 2 EWG
 **Begriffsbestimmungen**
@@ -33,7 +33,7 @@ Version since 2024-02-29
   - b) für das nach anderen Kriterien auf normativer Basis (Gesetz, Verordnung oder Bescheid) bestimmt ist, welche Liegenschaften umfasst sind,
 und die auf der jeweiligen Liegenschaft befindlichen Gebäude technisch möglich und zu wirtschaftlich zumutbaren Kosten an qualitätsgesicherte Fernwärme angeschlossenen werden können.
 (2) Verweist dieses Bundesgesetz auf andere Bundesgesetze, so sind diese – soweit nicht ausdrücklich anderes angeordnet wird – in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260598)
 Decisions (1 of 1):
 - [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … chwerdeführerin vor, daß ihr die im dritten Abschnitt des Energieförderungsgesetzes 1979 für Gasversorgungsunternehmen vorgesehenen Steuerbegünstigungen zustünden, weil sie ein Energieversorgungsunternehmen im Sinne des § 2 Abs. 2 EWG 1935 sei.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A72)
@@ -45,17 +45,17 @@ Decisions (1 of 1):
 - a) .für die gemäß den bis dahin geltenden bundes- oder landesrechtlichen Regelungen keine Zulassung erforderlich und das Rechtsgeschäft über den Erwerb der Anlage vor dem Inkrafttreten dieser Bestimmung abgeschlossen war;
 - b) .für die vor dem Inkrafttreten dieser Bestimmung eine Zulassung beantragt wurde; anhängige Verfahren sind nach den bisher geltenden Bestimmungen zu beenden.
 (3) Abs. 1 gilt nicht für Anlagen, die mit erneuerbarem Gas aus eigenen Erzeugungsanlagen betrieben und über eine direkte Leitung von der Erzeugungsanlage beliefert werden.
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260599)
 
 ## § 4 EWG
 **Vollziehung**
 § 4. Die Bestimmungen dieses Bundesgesetzes sind von den, gemäß den einschlägigen bundes- oder landesgesetzlichen Vorschriften zuständigen Behörden zu vollziehen.
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260600)
 
 ## § 5 EWG
 **Notifikation**
 § 5. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: xxx).
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260601)
 Decisions (1 of 1):
 - [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: Dem steht jedoch die Bestimmung des § 5 Abs. 1 EWG 1935 entgegen, wonach Unternehmen, die NICHT Energieversorgungsunternehmen sind, aber dennoch die Versorgung anderer mit Energie aufnehmen, hiezu der Genehmigung des Bundesministers für Handel, Gewerbe und Industrie bedürfen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A75)
@@ -64,7 +64,7 @@ Decisions (1 of 1):
 **Inkrafttreten**
 § 6. (1) (Verfassungsbestimmung) § 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. Zugleich treten die Bestimmungen des Ölkesseleinbauverbotsgesetzes (ÖKEVG 2019), BGBl. I Nr. 6/2020, außer Kraft; dieses ist auf bis zu diesem Zeitpunkt anhängige Verfahren weiterhin anzuwenden.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-02-29
+Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260602)
 Decisions (1 of 1):
 - [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … Begünstigungen sei das Bestehen der allgemeinen Anschluß- und Versorgungspflicht für ein bestimmtes Gebiet und die öffentliche Bekanntgabe der allgemeinen Bedingungen für Gaslieferungen und der allgemeinen Tarifpreise (§ 6 Abs. 1 EWG 1935). Beide Voraussetzungen seien nicht erfüllt.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A76)

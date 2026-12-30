@@ -4,13 +4,13 @@ Notice, first published BGBl. II Nr. 300/2016. [in force today (official)](https
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Kollegs für Sozialpädagogik
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Kollegs für Sozialpädagogik wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten hinsichtlich der 1. Semester mit Wirksamkeit vom 1. September 2016, hinsichtlich der 2. Semester mit Wirksamkeit vom 1. Februar 2017 und hinsichtlich der weiteren Semester jeweils mit Wirksamkeit vom 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der Bekanntmachung BGBl. Nr. 701/1993.
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187317)
 
 ## § 2 Lehrplan für den katholischen Religionsunterricht an Kollegs für Sozialpädagogik
 § 2. In Anlage II (Lehrplan des Kollegs für Sozialpädagogik [einschließlich Kolleg für Berufstätige]) zur Verordnung des Bundesministers für Unterricht und Kunst über die Lehrpläne für die Bildungsanstalt für Sozialpädagogik, BGBl. Nr. 355/1985, zuletzt geändert durch die Verordnung BGBl II Nr. 204/2016, lautet in Abschnitt V (Lehrpläne für den Religionsunterricht) die lit. a (Katholischer Religionsunterricht):
   - „a) Katholischer Religionsunterricht:
 Siehe die Bekanntmachung BGBl. II Nr. 300/2016 in der geltenden Fassung.“
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187318)
 
 ## Anl. 1 Lehrplan für den katholischen Religionsunterricht an Kollegs für Sozialpädagogik
 **Anlage**
@@ -104,7 +104,7 @@ Die Schülerinnen und Schüler können die säkulare Bilder- und Medienwelt auch
 Die Schülerinnen und Schüler können Sakramente als Zeichen der Nähe Gottes deuten und in der religionspädagogischen Arbeit erschließen.
 - – Sakramentenverständnis
 - – Theologie und Feier der Sakramente
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187319)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

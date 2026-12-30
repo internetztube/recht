@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge im § 19 Z 2 des BDG 1979 sowie eine
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 26/1997"
 source_id: "10001498"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001498"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

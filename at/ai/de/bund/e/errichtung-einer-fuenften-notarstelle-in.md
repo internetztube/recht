@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 439/1987. [in force today (official)](https
 
 ## Art. 1 Errichtung einer fünften Notarstelle in Klagenfurt
 Im Sprengel des Landesgerichtes Klagenfurt wird mit Wirksamkeit vom 1. Jänner 1988 eine weitere Notarstelle mit dem Amtssitz in Klagenfurt errichtet.
-Version since 1987-09-11
+Version since 1987-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034181)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

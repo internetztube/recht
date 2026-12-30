@@ -31,12 +31,12 @@ Ordinance, first published BGBl. II Nr. 116/2022. [in force today (official)](ht
 - 10. Zeugnisse über
   - a) die erfolgreiche Absolvierung des Lehrganges (Ausbildungscurriculums) für Lebens- und Sozialberatung (Psychosoziale Beratung) gemäß Anlage 1, wobei Berufserfahrungen auf Basis von Lernergebnissen (über Validierung) angerechnet werden und
   - b) die erfolgreich abgelegte Befähigungsprüfung.
-Version since 2022-09-21
+Version since 2022-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243003)
 
 ## § 2 Lebens- und Sozialberatungs-Verordnung
 **Einzel- und Gruppenselbsterfahrung**
 § 2. Die Einzel- und Gruppenselbsterfahrung muss den Erfordernissen einer beratungsspezifischen Ausbildung im Sinne des Moduls XII der Anlage 1, Psychosoziale Einzel- und Gruppenselbsterfahrung, des Lehrganges (Ausbildungscurriculums) für Lebens- und Sozialberatung (Psychosoziale Beratung) entsprechen und bei einer ausbildungsberechtigten Person absolviert werden.
-Version since 2022-09-21
+Version since 2022-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243004)
 
 ## § 3 Lebens- und Sozialberatungs-Verordnung
 **Ausbildungsberechtigte Personen**
@@ -65,7 +65,7 @@ Version since 2022-09-21
 - 2. tatsächliche Berufsausübung der Lebens- und Sozialberatung (Psychosoziale Beratung) für mindestens fünf Jahre und
 - 3. zusätzlich Supervisionsfortbildung im Ausmaß von mindestens 100 Zeitstunden.
 (9) Für die Leitung der Einzel- und Gruppensupervision gemäß Anlage 1 Modul XIII kann weiters ein Gesundheitspsychologe oder eine Gesundheitspsychologin, ein Klinischer Psychologe oder eine Klinische Psychologin, ein Psychotherapeut oder eine Psychotherapeutin oder ein Arzt oder eine Ärztin mit „Diplom der Österreichischen Ärztekammer Psychotherapeutische Medizin“ bzw. ein Facharzt oder eine Fachärztin für Psychiatrie und Psychotherapeutische Medizin mit Berufsberechtigung herangezogen werden, sofern dieser Beruf bereits mindestens fünf Jahre ausgeübt wurde und zusätzlich eine Supervisionsfortbildung im Ausmaß von mindestens 300 Zeitstunden vorliegt.
-Version since 2022-09-21
+Version since 2022-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243005)
 
 ## § 5 Lebens- und Sozialberatungs-Verordnung
 **Inkrafttreten und Übergangsbestimmungen**
@@ -74,7 +74,7 @@ Version since 2022-09-21
 (3) Personen, die spätestens zwei Jahre nach Inkrafttreten dieser Verordnung mit der Ausbildung an einem nach den bisherigen Vorschriften eingerichteten Lehrgang für Lebens- und Sozialberatung begonnen haben, können den Befähigungsnachweis weiterhin nach der in Abs. 2 genannten Verordnung erbringen.
 (4) Personen, die spätestens zum Zeitpunkt des Inkrafttretens dieser Verordnung mit einer Ausbildung gemäß § 1 Z 2 lit. a der in Abs. 2 genannten Verordnung begonnen haben, können den Befähigungsnachweis weiterhin nach der in Abs. 2 genannten Verordnung erbringen.
 (5) § 4 samt Überschrift der Verordnung BGBl. II Nr. 116/2022 tritt gleichzeitig mit dem Inkrafttreten des Meister- und Befähigungsprüfungs-Finanzierungsgesetzes außer Kraft.
-Version since 2023-12-28 (BGBl. II Nr. 418/2023)
+Version since 2023-12-28 (BGBl. II Nr. 418/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258518)
 
 ## Anl. 1 Lebens- und Sozialberatungs-Verordnung
 **Anlage 1**
@@ -119,7 +119,7 @@ Version since 2023-12-28 (BGBl. II Nr. 418/2023)
 - 1. Der Lehrgang (Ausbildungscurriculum) für Lebens- und Sozialberatung (Psychosoziale Beratung) hat insgesamt mindestens 4500 Zeitstunden (180 ECTS) in sechs Semestern zu umfassen.
 - 2. Die Zeitstunden (ECTS) umfassen den erforderlichen Workload (das sind digitaler und analoger Präsenzunterricht, Vor- und Nachbearbeitung, Selbststudium und Prüfungsvorbereitung).
 - 3. Modul XII lit. a) bis d): Diese Bereiche umfassen das bewusste Auseinandersetzen mit der eigenen Lebensgeschichte (Biographiearbeit) während der 6 Semester durch Arbeitsaufträge, je Semester mindestens ein Auftrag.
-Version since 2022-09-21
+Version since 2022-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243008)
 
 ## Anl. 2 Lebens- und Sozialberatungs-Verordnung
 **Anlage 2**
@@ -131,7 +131,7 @@ Version since 2022-09-21
 | Z 6 lit. a: Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege | Modul I (125/5/35), Modul III lit.c (125/5/40), Modul IV (875/35/240), Modul VII (125/5/35), Modul IX (125/5/35), Modul X (250/10/86), Modul XII lit.c, d und e (225/9/37,5), Modul XIII lit. b, c und e (375/15/250) |
 | Z 7 lit. a: einschlägige Studienrichtungen oder Fachhochschul-studiengänge | Modul I (125/5/35), Modul III (500/20/122), Modul IV (875/35/240), Modul V (125/5/35), Modul VI (125/5/35), Modul VII (125/5/35), Modul IX (125/5/35), Modul X (250/10/86), Modul XII (625/25/187,5), Modul XIII (875/35/580) |
 | Z 8 lit. a: psychotherapeutisches Propädeutikum | Modul III lit. c (125/5/40), Modul IV lit. b, c, f und g (500/20/140), Modul IX (125/5/35), Modul X (250/10/86), Modul XII lit. e (37,5/1,5/37,5), Modul XIII lit. b, c und e (375/15/250) |
-Version since 2022-09-21
+Version since 2022-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243009)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

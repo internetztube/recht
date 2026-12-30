@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 282/2010. [in force today (official)](ht
 
 ## § 1 Antragsformular zur Neufestsetzung des Vorrückungsstichtages
 §1. Für die Antragstellung auf Neufestsetzung des Vorrückungsstichtages und der daraus resultierenden besoldungsrechtlichen Stellung aufgrund der §§8, 12 und 113 Abs.10 des Gehaltsgesetzes 1956, BGBl. Nr.54, oder der §§19, 26 und 82 Abs.10 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, wird das in der Anlage enthaltene und einen Bestandteil dieser Verordnung bildende Formular festgesetzt.
-Version since 2010-09-02
+Version since 2010-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121541)
 
 ## § 2 Antragsformular zur Neufestsetzung des Vorrückungsstichtages
 §2. Anpassungen des Formulars, die sich aus besonderen Erfordernissen automationsunterstützter Handhabung oder aus sonstigen technischen Erfordernissen ergeben, sind zulässig.
-Version since 2010-09-02
+Version since 2010-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121542)
 
 ## Anl. 1 Antragsformular zur Neufestsetzung des Vorrückungsstichtages
 **Anlage**
@@ -36,7 +36,7 @@ Falls Sie Ihren seinerzeitigen Antrag zurückziehen oder widerrufen wollen, kreu
 _____________________________
 * siehe Informationsblatt
 Formular zu §113 Abs.12 GehG/§ 82 Abs.12 VBG
-Version since 2010-09-02
+Version since 2010-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121544)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

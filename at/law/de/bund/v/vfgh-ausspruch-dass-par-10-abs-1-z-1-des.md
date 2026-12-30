@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 10 Abs. 1 Z 1 des Wirtschaftliche Eigentümer Re
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 62/2025"
 source_id: "20012991"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012991"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

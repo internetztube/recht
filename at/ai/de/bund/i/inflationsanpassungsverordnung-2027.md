@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 260/2026. [in force today (official)](ht
 
 ## § 1 Inflationsanpassungsverordnung 2027
 § 1. Mit dieser Verordnung werden die im Ausmaß von zwei Dritteln der positiven Inflationsrate angepassten Beträge gemäß § 33 Abs. 1a EStG 1988 für das Jahr 2027 kundgemacht.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280615)
 
 ## § 2 Inflationsanpassungsverordnung 2027
 § 2. Die nach § 33a Abs. 3 EStG 1988 ermittelte Inflationsrate beträgt 3,4%, weshalb die für das Kalenderjahr 2026 geltenden Beträge für das Kalenderjahr 2027 um 2,2666% periodisch anzuheben und auf volle Euro aufzurunden sind.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280616)
 
 ## § 3 Inflationsanpassungsverordnung 2027
 § 3.
@@ -57,11 +57,11 @@ Version since 2026-09-01
 | § 77 Abs. 4 letzter Satz EStG 1988 | 2 547 |
 | § 99 Abs. 2 Z 2 EStG 1988 | 2 519 |
 | § 102 Abs. 3 EStG 1988 | 11 329 |
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280617)
 
 ## § 4 Inflationsanpassungsverordnung 2027
 § 4. Diese Verordnung tritt mit Kundmachung der Änderungen der in § 3 genannten Bestimmungen im Einkommensteuergesetz 1988, BGBl. Nr. 400/1988, im Bundesgesetzblatt außer Kraft.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280618)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

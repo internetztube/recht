@@ -4,6 +4,8 @@ short: "Festsetzung der Journaldienstzulage für die Tierärzte im Tierspital de
 type: "verordnungen"
 first_published: "BGBl. Nr. 188/1975"
 source_id: "10008348"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008348"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

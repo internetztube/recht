@@ -18,7 +18,7 @@ die Versorgung der Bevölkerung mit Nahrungsmitteln bestmöglich zu sichern und 
 - 6. die Erreichung einer marktgerechten Produktivität der Landwirtschaft und die Verbesserung ihrer Wettbewerbsfähigkeit, etwa in Form einer gezielten Absatzwerbung;
 - 7. die Ausstattung des ländlichen Raumes mit der erforderlichen Infrastruktur;
 - 8. die Landwirtschaft in die Lage versetzen, von öffentlichen Förderungen möglichst unabhängig zu werden; dies soll insbesondere durch Bildungs-, Beratungs- und Forschungseinrichtungen erreicht werden.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003075)
 
 ## § 2 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 2**
@@ -35,7 +35,7 @@ Version since 1988-01-01
 - 1. die in den Richtlinien (§ 4) festgelegten Voraussetzungen erfüllt sind;
 - 2. die zu fördernden Maßnahmen mit anderen Rechtsvorschriften vereinbar sind.
 (5) Bedürfen die zu fördernden Maßnahmen einer behördlichen Bewilligung, so ist die Förderung erst nach Eintritt der Rechtskraft dieser Bewilligung zu gewähren.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003076)
 
 ## § 3 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 3**
@@ -45,7 +45,7 @@ Die Förderung kann erfolgen durch
 - 2. nicht rückzahlbare Geldzuschüsse;
 - 3. Dienst- und Sachleistungen;
 - 4. Beratung, Schulung und Forschung.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003077)
 
 ## § 4 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 4**
@@ -60,7 +60,7 @@ Version since 1988-01-01
 Förderungsmitteln;
 - 7. die Verpflichtung zur Rückerstattung von nicht widmungsgemäß verwendeten Förderungsmitteln.
 (2) Vor der Erlassung der Richtlinien hat die Landesregierung den Landwirtschaftsförderungsbeirat zu hören.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003078)
 
 ## § 5 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 5**
@@ -68,14 +68,14 @@ Version since 1988-01-01
 (1) Für Maßnahmen, die auf die im § 3 vorgesehene Weise gefördert werden sollen, hat die Landesregierung getrennt nach den einzelnen Förderungssparten nach Tunlichkeit Arbeitsprogramme zu erstellen.
 (2) Die Arbeitsprogramme haben die zu fördernden Maßnahmen, das Ausmaß sowie die Art der Förderung zu enthalten, wobei auf die jeweiligen Markterfordernisse Bedacht zu nehmen ist.
 (3) Vor der endgültigen Erstellung der Arbeitsprogramme hat die Landesregierung den Landwirtschaftsförderungsbeirat anzuhören.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003079)
 
 ## § 6 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 6**
 **Mitwirkung der Landwirtschaftskammer**
 (1) Die Landesregierung kann durch Verordnung die Burgenländische Landwirtschaftskammer mit der Durchführung von einzelnen Förderungsmaßnahmen nach diesem Gesetz betrauen, sofern die hiefür notwendigen Mittel vom Landtag bereitgestellt wurden. Vor der Erlassung dieser Verordnung ist die Landwirtschaftskammer zu hören.
 (2) Die in diesem Gesetz für die Landesregierung festgelegten Bestimmungen bei der Gewährung von Förderungen gelten im Falle einer Übertragung nach Abs. 1 in gleicher Weise für die Burgenländische Landwirtschaftskammer.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003080)
 
 ## § 7 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **II. Abschnitt**
@@ -85,7 +85,7 @@ Version since 1988-01-01
 (1) Beim Amt der Landesregierung ist ein Landwirtschaftsförderungsbeirat - im folgenden kurz Beirat genannt - einzurichten.
 (2) Dem Beirat obliegt die Beratung der Landesregierung in den Angelegenheiten der Förderung der Land- und Forstwirtschaft, die von grundsätzlicher Bedeutung sind, jedenfalls aber die Beratung vor der Erlassung von Richtlinien (§ 4), die Begutachtung der Arbeitsprogramme (§ 5 Abs. 1) und die Beratung des Berichtes über die Land- und Forstwirtschaft (§ 11).
 (3) Die Mitgliedschaft zum Beirat ist ein Ehrenamt.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003081)
 
 ## § 8 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 8**
@@ -95,7 +95,7 @@ Version since 1988-01-01
 (3) Die Landesregierung hat die in der Landesregierung vertretenen Parteien einzuladen, innerhalb einer angemessenen Frist, die nicht kürzer als einen Monat sein darf, eine ihrem Stärkeverhältnis in der Landesregierung entsprechende Anzahl von Mitgliedern vorzuschlagen. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amt, so hat die in Betracht kommende Partei binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
 (4) Auf schriftlichen Antrag der im Abs. 1 genannten Parteien sind auf ihren Vorschlag bestellte Mitglieder (Ersatzmitglieder) vor Ablauf der Amtszeit des Beirates von der Landesregierung abzuberufen und an deren Stelle die neu vorgeschlagenen Mitglieder (Ersatzmitglieder) zu bestellen. Abs. 3 gilt sinngemäß.
 (5) Für jedes Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen, welches das Mitglied oder ein anderes von der gleichen Partei vorgeschlagenes Mitglied bei dessen Verhinderung oder Befangenheit zu vertreten hat.
-Version since 2015-07-28 (LGBl. Nr. 38/2015)
+Version since 2015-07-28 (LGBl. Nr. 38/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017256)
 
 ## § 9 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 9**
@@ -106,14 +106,14 @@ Version since 2015-07-28 (LGBl. Nr. 38/2015)
 (4) In dringenden Fällen ist, sofern sich kein Mitglied des Beirates dagegen ausspricht, die Beschlußfassung des Beirates in der Form zulässig, daß ein vom Amt der Landesregierung formulierter Beschlußantrag des Beirates in der Form zulässig, daß ein vom Amt der Landesregierung formulierter Beschlußantrag den Mitgliedern des Beirates zur Abgabe ihres Votums übermittelt wird.
 (5) Bei Fragen von grundsätzlicher Bedeutung kann der Beirat beschließen, zu den Sitzungen Sachverständige mit beratender Stimme beizuziehen.
 (6) Der Beirat hat in Durchführung der Abs. 1 bis 5 eine Geschäftsordnung zu beschließen, die der Genehmigung der Landesregierung bedarf. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnung dem Gesetz entspricht.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003083)
 
 ## § 10 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 10**
 **Anfragerecht**
 (1) Jedes Mitglied des Beirates hat das Recht, an das nach der Referatseinteilung der Landesregierung zuständige Mitglied der Landesregierung Anfragen über Angelegenheiten der Förderung, insbesondere auch über einzelne Begehren auf Förderung zu stellen.
 (2) Das befragte Mitglied der Landesregierung ist verpflichtet, die Fragen innerhalb von 6 Wochen schriftlich zu beantworten.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003084)
 
 ## § 11 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **III. Abschnitt**
@@ -122,7 +122,7 @@ Version since 1988-01-01
 **Erstellung**
 (1) Die Landesregierung hat dem Landtag jährlich bis längstens 31. Dezember einen Bericht über die wirtschaftliche und soziale Lage der Land- und Forstwirtschaft im Burgenland zu erstatten. Dieser Bericht hat jedenfalls eine Zusammenfassung und einen Überblick über die im Vorjahr auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen zu enthalten. Insbesondere hat aus diesem Bericht hervorzugehen, inwieweit die Zielsetzungen (§ 1) erreicht und die Arbeitsprogramme (§ 5) erfüllt wurden.
 (2) Der Bericht ist dem Landwirtschaftsförderungsbeirat bis längstens 1. Dezember zur Beratung vorzulegen.
-Version since 2015-07-28 (LGBl. Nr. 38/2015)
+Version since 2015-07-28 (LGBl. Nr. 38/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017257)
 
 ## § 12 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **IV. Abschnitt**
@@ -132,14 +132,14 @@ Version since 2015-07-28 (LGBl. Nr. 38/2015)
 (1) Die im Landtag vertretenen Parteien haben Vorschläge (§ 8 Abs. 3) erstmals innerhalb von drei Monaten nach Inkrafttreten dieses Gesetzes zu erstatten.
 (2) Die konstituierende Sitzung des Landwirtschaftsförderungsbeirates ist innerhalb von sechs Monaten nach dem Inkrafttreten dieses Gesetzes vom Vorsitzenden einzuberufen.
 (3) Der erste Bericht über die wirtschaftliche und soziale Lage der Landwirtschaft ist für das dem Inkrafttreten dieses Gesetzes folgende Kalenderjahr zu erstatten.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003086)
 
 ## § 13 LANDWIRTSCHAFTSFOERDERUNGSGESETZ
 **§ 13**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt am 1. Jänner 1988 in Kraft.
 (2) § 8 Abs. 1 und 3 sowie § 11 in der Fassung des Gesetzes LGBl. Nr. 38/2015 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2015-07-28 (LGBl. Nr. 38/2015)
+Version since 2015-07-28 (LGBl. Nr. 38/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017258)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

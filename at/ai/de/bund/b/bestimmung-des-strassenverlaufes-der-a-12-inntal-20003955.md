@@ -9,7 +9,7 @@ Im einzelnen ist der Verlauf der Trasse aus dem Verordnungsplan (Plannummer 0202
 Zl. 318.512/48-III/A/2/02 vom 5. August 2002 genehmigten Einreichprojektes 2001.
 Der vorgenannte Verordnungsplan, die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. 318.512/0021-II/ST-ALG/2004, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung und die daraus resultierenden Maßnahmen enthalten, und die ergänzenden Gutachten liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Tiroler Landesregierung und beim Magistrat der Stadt Innsbruck zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2005-03-17
+Version since 2005-03-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40063065)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

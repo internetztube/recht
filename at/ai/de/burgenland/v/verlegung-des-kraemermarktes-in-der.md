@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 9/1963. [in force today (official)](https:/
 ## § 1 VERLEGUNG-DES-KRAEMERMARKTES-IN-DER
 Der Gemeinderat der Gemeinde Strebersdorf hat am 20. 9. 1958 beschlossen, den am 1. Montag nach Kreuzerhöhung fallenden Krämermarkt der Gemeinde auf den 1. Montag im September vorzulegen.
 Dieser Gemeinderatsbeschluß wird hiemit im Grunde des § 70 der Gewerbeordnung genehmigt.
-Version since 1963-07-03
+Version since 1963-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000761)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

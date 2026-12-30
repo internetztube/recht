@@ -8,7 +8,7 @@ Notice, first published BGBl. II Nr. 61/2024. [in force today (official)](https:
 - 3. Der Name der Evangelischen Tochtergemeinde A.B. Grieskirchen wurde mit Wirkung vom 19. April 2023 geändert auf: Evangelische Tochtergemeinde A.B. Grieskirchen-Gallspach.
 - 4. Der Name der Evangelischen Pfarrgemeinde A.u.H.B. Klagenfurt wurde mit Wirkung vom 12. Mai 2023 geändert auf: Evangelische Pfarrgemeinde A.u.H.B. Klagenfurt-Johanneskirche.
 - 5. Der Name der Evangelischen Pfarrgemeinde A.B. Villach wurde mit Wirkung vom 7. September 2023 geändert auf: Evangelische Pfarrgemeinde A.B. Villach-Stadtpark.
-Version since 2024-02-22
+Version since 2024-02-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260420)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

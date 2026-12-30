@@ -23,37 +23,37 @@ Ordinance, first published BGBl. II Nr. 273/2017. [in force today (official)](ht
 - 17. Die Verwendung der Zusatzbezeichnung „Reserve“ ist unter folgenden Bedingungen zulässig:
   - a) die Bezeichnung „Reserve“ ist auf dem Etikett in unmittelbarem Zusammenhang mit „Traisental“ und in Schriftzeichen anzugeben, die gleich groß oder kleiner sind als die für die Angabe „Traisental“ verwendeten und
   - b) die Bezeichnung „Traisental Reserve“ ist auf dem Schauetikett anzuführen; allenfalls auch ohne den Zusatz „DAC“.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253620)
 
 ## § 1a DAC-Verordnung „Traisental“
 § 1a. Im Sinne dieser Verordnung bezeichnet der Begriff
 - 1. „Schauetikett“ ein Etikett, das nicht sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671,enthält, und
 - 2. „Hauptetikett“ das Etikett, das sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 enthält.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253621)
 
 ## § 2 DAC-Verordnung „Traisental“
 § 2. Wein mit der Verkehrsbezeichnung „Traisental DAC“ ist im Weinbaugebiet Traisental herzustellen und abzufüllen. Die Herstellung und Abfüllung außerhalb des Gebietes darf nur nach Meldung an das Regionale Weinkomitee Traisental erfolgen. Wein mit der Verkehrsbezeichnung „Traisental DAC“ darf ausschließlich mit einer Banderole in Verkehr gesetzt werden. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren muss die Herkunft Traisental ersichtlich sein.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198108)
 
 ## § 3 DAC-Verordnung „Traisental“
 § 3. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Traisental DAC“ zu erlangen, hat dies dem Regionalen Weinkomitee Traisental schriftlich, per E-Mail oder Fax mitzuteilen.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198109)
 
 ## § 4 DAC-Verordnung „Traisental“
 § 4. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198110)
 
 ## § 5 DAC-Verordnung „Traisental“
 § 5. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Traisental DAC“ wird das Regionale Weinkomitee Traisental ermächtigt, Beiträge einzuheben. Die Art und Höhe der Beiträge ist vom Regionalen Weinkomitee Traisental festzusetzen.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198111)
 
 ## § 6 DAC-Verordnung „Traisental“
 § 6. Traisental DAC bis einschließlich des Jahrgangs 2016 darf weiterhin unter Einhaltung der bisherigen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198112)
 
 ## § 7 DAC-Verordnung „Traisental“
 § 7. Die DAC-Verordnung „Traisental“, BGBl. II Nr. 323/2010, wird aufgehoben.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198113)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -177,13 +177,13 @@ Für die nachstehend angeführten Gemeinden des Burgenlandes werden die Ortsklas
 | Zemendorf-Stöttera | IV |
 | Zillingtal | IV |
 | Zurndorf | III |
-Version since 2026-03-10
+Version since 2026-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029195)
 
 ## § 2 EINTEILUNG-DER-GEMEINDEN-IN-ORTSKLASSEN
 **§ 2**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über die Einteilung der Gemeinden in Ortsklassen, LGBl. Nr. 81/2020, außer Kraft.
-Version since 2026-03-10
+Version since 2026-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029196)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

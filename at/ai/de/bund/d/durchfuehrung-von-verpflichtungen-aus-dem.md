@@ -5,14 +5,14 @@ Federal act, first published BGBl. I Nr. 36/2019. [in force today (official)](ht
 ## § 1 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Gegenstand**
 § 1. Dieses Bundesgesetz regelt die Durchführung von Verpflichtungen aus dem Protokoll von Nagoya über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile zum Übereinkommen über die biologische Vielfalt, BGBl. III Nr. 135/2018, sowie die Durchführung der Verordnung (EU) Nr. 511/2014 über Maßnahmen für die Nutzer zur Einhaltung der Vorschriften des Protokolls von Nagoya über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Aufteilung der sich aus ihrer Nutzung ergebenden Vorteile in der Union, ABl. Nr. L 150 vom 20.05.2014 S. 59, in der Fassung der Berichtigung ABl. Nr. L 144 vom 07.06.2017 S. 38.
-Version since 2019-05-23
+Version since 2019-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214553)
 
 ## § 2 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Zuständige Behörde**
 § 2. (1) Zuständige Behörde gemäß Art. 13 Abs. 2 des Protokolls von Nagoya sowie gemäß Art. 6 Abs. 1 der Verordnung (EU) Nr. 511/2014 ist für jene Angelegenheiten, die in Gesetzgebung und Vollziehung Bundessache sind, die Bundesministerin für Nachhaltigkeit und Tourismus. Die Bundesministerin für Nachhaltigkeit und Tourismus kann sich in Erfüllung ihrer Aufgaben des Umweltbundesamtes bedienen.
 (2) Die Bundesministerin für Nachhaltigkeit und Tourismus kann mit Verordnung nähere Regelungen zur Durchführung von Art. 7, 9 und 13 der Verordnung (EU) Nr. 511/2014 erlassen.
 (3) Nutzer im Sinne der Verordnung (EU) Nr. 511/2014 haben der zuständigen Behörde auf Verlangen alle Auskünfte, die zur Durchführung der Verordnung (EU) Nr. 511/2014, von Durchführungsrechtsakten oder einer Verordnung gemäß Abs. 2 erforderlich sind, zu erteilen.
-Version since 2019-05-23
+Version since 2019-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214554)
 
 ## § 3 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Strafen**
@@ -25,17 +25,17 @@ Version since 2019-05-23
 begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 50 000 Euro zu bestrafen.
 (2) Zuständige Behörde zur Durchführung eines Strafverfahrens gemäß Abs. 1 ist die Bezirksverwaltungsbehörde (Strafbehörde).
 (3) Erlangt die Bundesministerin für Nachhaltigkeit und Tourismus in Erfüllung ihrer Aufgaben als zuständige Behörde von einem Sachverhalt Kenntnis, der den Tatbestand einer Verwaltungsübertretung gemäß Abs. 1 erfüllt oder erfüllen könnte, so hat sie die Strafbehörde davon umgehend in Kenntnis zu setzen.
-Version since 2019-05-23
+Version since 2019-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214555)
 
 ## § 4 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Vollziehung**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Nachhaltigkeit und Tourismus betraut.
-Version since 2019-05-23
+Version since 2019-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214556)
 
 ## § 5 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Inkrafttreten**
 § 5. Dieses Bundesgesetz tritt am Tag nach der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2019-05-23
+Version since 2019-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214557)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

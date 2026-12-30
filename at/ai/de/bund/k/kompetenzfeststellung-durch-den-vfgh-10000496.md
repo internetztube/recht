@@ -10,7 +10,7 @@ gemäß Art. 10 Abs. 1 Z 16 B-VG hinsichtlich des Dienstrechtes der in einem öf
 gemäß Art. 10 Abs. 1 Z 6 B-VG hinsichtlich des Dienstrechtes der in einem privatrechtlichen Dienstverhältnis zu einem anderen Dienstgeber stehenden Kindergärtnerinnen;
 b) bei den Ländern:
 gemäß Art. 15 Abs. 1 B-VG hinsichtlich des Dienstrechtes der in einem öffentlich-rechtlichen Dienstverhältnis zu einem Land, einer Gemeinde oder einem Gemeindeverband stehenden Kindergärtnerinnen.“
-Version since 1971-05-28
+Version since 1971-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12007279)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

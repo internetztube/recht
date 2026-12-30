@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 194/1990. [in force today (official)](https
 (2) Die Ausgleichskonzentration ist nach einem der Anlage entsprechenden Verfahren oder einem gleichwertigen, dem Stand von Wissenschaft und Technik entsprechenden Verfahren zu messen. Abgeleitete Prüfmethoden sind zulässig, wenn sie dem Stand von Wissenschaft und Technik entsprechen und hinreichend gesicherte Korrelationswerte zur Ausgleichskonzentration in einem Prüfraum verfügbar sind.
 (3) Möbel, Wandverkleidungen und dergleichen dürfen nicht in Verkehr gesetzt werden, wenn sie Holzwerkstoffe enthalten, die nicht den Anforderungen des Abs. 1 entsprechen.
 (4) Wasch-, Reinigungs- und Pflegemittel mit einem Masseanteil von mehr als 0,2 vH Formaldehyd dürfen nicht in Verkehr gesetzt werden. Dies gilt nicht für Zubereitungen, die ausschließlich zur Verwendung als Desinfektionsmittel bestimmt sind, sowie für Industriereiniger, das sind Zubereitungen, die ausschließlich für besondere Reinigungsvorgänge im gewerblich-industriellen Bereich, nicht jedoch in Büro- oder Aufenthaltsräumen verwendet werden.
-Version since 1990-05-01
+Version since 1990-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135137)
 
 ## § 2 Formaldehydverordnung
 **Kennzeichnung formaldehydhaltiger Stoffe, Zubereitungen und Fertigwaren**
@@ -19,17 +19,17 @@ Version since 1990-05-01
 **„Enthält Formaldehyd.**
 Es wird empfohlen, das Kleidungsstück zur besseren Hautverträglichkeit vor dem ersten Tragen zu waschen.“
 (2) Die Kennzeichnung hat deutlich sicht- und lesbar, in einer Mindestschriftgröße von 1,8 mm zu erfolgen.
-Version since 1990-05-01
+Version since 1990-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135138)
 
 ## § 3 Formaldehydverordnung
 **Übergangsbestimmung**
 § 3. Stoffe, Zubereitungen und Fertigwaren, die den Vorschriften dieser Verordnung nicht entsprechen und vor ihrem Inkrafttreten hergestellt worden sind, dürfen noch bis 30. Juni 1991 abgegeben werden.
-Version since 1990-05-01
+Version since 1990-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135139)
 
 ## § 4 Formaldehydverordnung
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem auf seine Kundmachung folgenden Monatsersten in Kraft.
-Version since 1990-05-01
+Version since 1990-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135140)
 
 ## Anl. 1 Formaldehydverordnung
 **Anlage zu § 1 Abs. 2**
@@ -43,7 +43,7 @@ Prüfraumdaten/Prüfbedingungen:
 Bei Beladung mit beschichteten Platten ist darauf zu achten, daß das Verhältnis zwischen beschichteter und unbeschichteter Oberfläche (Seiten- oder Schnittflächen) den realen Gegebenheiten in einem Wohn- oder Arbeitsraum mit Möbeln aus Spanplatten entspricht.
 Analysemethode:
 Die Ausgleichskonzentration, die sich in der Regel spätestens nach zehn Tagen einstellt, wird nach der Acetyl-Aceton-Reaktion photometrisch oder nach einem dieser Methode zumindest gleichwertigen Verfahren ermittelt.
-Version since 1990-05-01
+Version since 1990-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135141)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

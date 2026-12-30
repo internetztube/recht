@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 311/2017. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Schiffsausrüstung, die auf österreichischem Hoheitsgebiet hergestellt oder in Verkehr gebracht wird und mit der Seeschiffe ausgestattet werden, die unter den Geltungsbereich der internationalen Übereinkommen (§ 2 Z 2) fallen und die Flagge eines Mitgliedstaates der Europäischen Union führen.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198888)
 
 ## § 2 SchiffAV-See
 **Begriffsbestimmungen**
@@ -38,7 +38,7 @@ Version since 2017-11-14
 - 12. „Händler“: jede natürliche oder juristische Person in der Lieferkette, die Schiffsausrüstung auf dem Markt bereitstellt, mit Ausnahme des Herstellers oder des Importeurs;
 - 13. „Wirtschaftsakteure“: Hersteller, Bevollmächtigte, Importeure und Händler;
 - 14. „Produkt“: ein Gegenstand der Schiffsausrüstung.
-Version since 2022-06-15 (BGBl. II Nr. 226/2022)
+Version since 2022-06-15 (BGBl. II Nr. 226/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244804)
 
 ## § 3 SchiffAV-See
 **2. Abschnitt**
@@ -51,19 +51,19 @@ Version since 2022-06-15 (BGBl. II Nr. 226/2022)
 - 1. von einer durch den Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie notifizierten Konformitätsbewertungsstelle oder
 - 2. von einer notifizierten Konformitätsbewertungsstelle eines anderen Mitgliedstaates der Europäischen Union.
 (3) Wird von einer dafür notifizierten Konformitätsbewertungsstelle festgestellt, dass die Schiffsausrüstung den Anforderungen dieser Verordnung entspricht, wird von der Konformitätsbewertungsstelle eine Konformitätsbescheinigung ausgestellt.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198890)
 
 ## § 4 SchiffAV-See
 **EU-Konformitätserklärung**
 § 4. Auf Grundlage der gemäß § 3 Abs. 3 ausgestellten Konformitätsbescheinigung ist vom Hersteller eine EU-Konformitätserklärung nach dem Muster des Anhanges III des Beschlusses Nr. 768/2008/EG über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 82, auszustellen und die Schiffsausrüstung mit dem Steuerrad-Kennzeichen (§ 5) zu versehen.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198891)
 
 ## § 5 SchiffAV-See
 **Steuerrad-Kennzeichen**
 § 5. (1) Das Steuerrad-Kennzeichen hat dem Muster und den näheren Spezifikationen des Anhanges I der Richtlinie 2014/90/EU zu entsprechen. Im Übrigen gelten die in Art. 30 Abs. 1 und 3 bis 6 der Verordnung (EG) Nr. 765/2008 festgelegten allgemeinen Grundsätze, wobei jede Bezugnahme auf die CE-Kennzeichnung als Bezugnahme auf das Steuerrad-Kennzeichen gilt.
 (2) Das Steuerrad-Kennzeichen ist am Ende der Produktionsphase gut sichtbar, leserlich und dauerhaft auf dem Produkt oder seiner Datenplakette anzubringen und gegebenenfalls in seine Software zu integrieren oder, falls dies nicht möglich ist, auf der Verpackung oder in den dem Produkt beigefügten Unterlagen oder, soweit zweckdienlich und erforderlich, auf Verpackung und Unterlagen anzubringen.
 (3) Nach dem Steuerrad-Kennzeichen sind die Kennnummer der notifizierten Konformitätsbewertungsstelle, wenn diese bei der Produktionskontrolle mitwirkt, sowie das Jahr anzugeben, in dem das Steuerrad-Kennzeichen angebracht wurde. Die Kennnummer ist entweder von der notifizierten Konformitätsbewertungsstelle selbst oder nach ihren Anweisungen durch den Hersteller oder den Bevollmächtigten des Herstellers anzubringen.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198892)
 
 ## § 6 SchiffAV-See
 **Pflichten des Herstellers**
@@ -74,7 +74,7 @@ Version since 2017-11-14
 (5) Der Hersteller hat dem Produkt Anleitungen und alle erforderlichen Informationen für die sichere Installation an Bord und die sichere Verwendung des Produkts, auch hinsichtlich eventueller Beschränkungen der Verwendung, beizulegen, die für den Benutzer leicht verständlich sind, sowie alle anderen aufgrund der internationalen Instrumente vorgeschriebenen Unterlagen.
 (6) Ist der Hersteller der Auffassung oder hat er Grund zur Annahme, dass ein Produkt, auf dem er das Steuerrad-Kennzeichen angebracht hat, nicht den geltenden Anforderungen hinsichtlich Entwurf, Bau und Leistung sowie Prüfnormen entspricht, hat er unverzüglich die erforderlichen Korrekturmaßnahmen zu ergreifen, um die Konformität dieses Produkts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen. Sind mit dem Produkt Gefahren verbunden, hat er außerdem unverzüglich die Behörde zu unterrichten und dabei ausführliche Angaben zu machen, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen.
 (7) Auf begründetes Verlangen der Behörde hat der Hersteller dieser umgehend alle Informationen und Unterlagen auszuhändigen, die für den Nachweis der Konformität des Produkts erforderlich sind, und dieser Behörde für Marktüberwachungsmaßnahmen Produktmuster bereitzustellen oder Zugang zu den Mustern zu gewähren. Er hat mit der Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren zu kooperieren, die mit Produkten verbunden sind, die er in Verkehr gebracht hat.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198893)
 
 ## § 7 SchiffAV-See
 **Bevollmächtigte**
@@ -83,14 +83,14 @@ Version since 2017-11-14
 - 1. die Bereithaltung der EU-Konformitätserklärung und der technischen Unterlagen für mindestens zehn Jahre nach Anbringung des Steuerrad-Kennzeichens, wobei die Bereithaltungsdauer in keinem Fall kürzer sein darf als die erwartete Lebensdauer der betreffenden Schiffsausrüstung;
 - 2. die Aushändigung aller erforderlichen Informationen und Unterlagen zum Nachweis der Konformität eines Produkts auf begründetes Verlangen der Behörde;
 - 3. die Kooperation mit der Behörde bei allen Maßnahmen zur Abwendung der Gefahren, die mit Produkten verbunden sind, die zu seinem Aufgabenbereich gehören.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198894)
 
 ## § 8 SchiffAV-See
 **2. Unterabschnitt**
 **Inverkehrbringen von Schiffsausrüstung**
 **Inverkehrbringen von Schiffsausrüstung**
 § 8. Schiffsausrüstung darf nur in Verkehr gebracht werden, wenn sie den Anforderungen dieser Verordnung entspricht und mit dem Steuerrad-Kennzeichen versehen ist.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198895)
 
 ## § 9 SchiffAV-See
 **Wirtschaftsakteure**
@@ -98,19 +98,19 @@ Version since 2017-11-14
 (2) Importeure und Händler von Schiffsausrüstung haben der Behörde auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des Produkts erforderlich sind, auszuhändigen. Sie haben mit der Behörde auf deren Verlangen bei allen Maßnahmen zur Abwendung von Gefahren zu kooperieren, die mit Produkten verbunden sind, die sie in Verkehr gebracht haben.
 (3) Importeure und Händler gelten als Hersteller nach dieser Verordnung und unterliegen den Pflichten gemäß § 6, wenn sie Schiffsausrüstung unter ihrem eigenen Namen oder ihrer eigenen Handelsmarke in Verkehr bringen oder ein Seeschiff ausrüsten, welches die Flagge eines Mitgliedstaates der Europäischen Union führt, oder bereits auf dem Markt befindliche Schiffsausrüstung so verändern, dass die Konformität mit den geltenden Anforderungen beeinträchtigt werden kann.
 (4) Wirtschaftsakteure haben der Behörde während eines Zeitraums von mindestens zehn Jahren nach Anbringung des Steuerrad-Kennzeichens, wobei der Zeitraum keinesfalls kürzer sein darf als die erwartete Lebensdauer der betreffenden Schiffsausrüstung, auf Verlangen alle Wirtschaftsakteure anzugeben, von denen sie ein Produkt bezogen oder an die sie ein Produkt abgegeben haben.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198896)
 
 ## § 10 SchiffAV-See
 **3. Abschnitt**
 **Marktüberwachung**
 **Marktüberwachung**
 § 10. Für die Marktüberwachung gelten die Vorschriften der Verordnung (EG) Nr. 765/2008, Kapitel III.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198897)
 
 ## § 11 SchiffAV-See
 **Schutzklauselverfahren**
 § 11. Ergibt ein gemäß Art. 27 der Richtlinie 2014/90/EU durchgeführtes Schutzklauselverfahren, dass eine im Zuge der Marktüberwachung getroffene Maßnahme nicht gerechtfertigt war, ist die Maßnahme zurückzunehmen.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198898)
 
 ## § 12 SchiffAV-See
 **Formale Nichtkonformität**
@@ -126,7 +126,7 @@ Version since 2017-11-14
 - 2. Rücknahme
 - 3. Rückruf
 - 4. Mitteilung in Medien
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198899)
 
 ## § 13 SchiffAV-See
 **4. Abschnitt**
@@ -138,7 +138,7 @@ Version since 2017-11-14
 (4) Die spezifischen Verfahrensvorschriften für die Notifizierung ergeben sich aus Anhang IV der Richtlinie 2014/90/EU.
 (5) Notifizierte Konformitätsbewertungsstellen haben sich zumindest alle zwei Jahre einer Überprüfung zu unterziehen. Deren Ergebnis ist der Behörde mitzuteilen, die gegebenenfalls Maßnahmen gemäß § 15 ergreift. Die Europäische Kommission ist berechtigt, an einer solchen Überprüfung als Beobachter teilzunehmen.
 (6) Die Aufgaben einer Konformitätsbewertungsstelle dürfen nur von notifizierten Stellen wahrgenommen werden und nur sofern, als innerhalb von zwei Wochen nach der Veröffentlichung der Notifizierung im europäischen elektronischen Notifizierungsinstrument „NANDO (New Approach Notified and Designated Organisations)“ keine Einwände der Europäischen Kommission oder anderer EU-Mitgliedstaaten erfolgt sind.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198900)
 
 ## § 14 SchiffAV-See
 **Pflichten der notifizierten Konformitätsbewertungsstellen**
@@ -150,12 +150,12 @@ Version since 2017-11-14
 - 3. jedes Auskunftsersuchen über Konformitätsbewertungstätigkeiten, das sie von den Marktüberwachungsbehörden erhalten haben,
 - 4. auf Verlangen, welchen Konformitätsbewertungstätigkeiten sie im Rahmen ihrer Notifizierung nachgegangen sind und welche anderen Tätigkeiten, einschließlich grenzüberschreitender Tätigkeiten und Vergabe von Unteraufträgen, sie ausgeführt haben.
 (4) Die Konformitätsbewertungsstellen übermitteln der Europäischen Kommission und den Mitgliedstaaten der Europäischen Union auf Verlangen einschlägige Informationen über negative und positive Ergebnisse von Konformitätsbewertungen. Die Konformitätsbewertungsstellen übermitteln allen anderen Konformitätsbewertungsstellen, die Konformitätsbewertungen für dieselben Produkte erstellen, Informationen über negative und auf Verlangen auch über positive Ergebnisse von Konformitätsbewertungen.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198901)
 
 ## § 15 SchiffAV-See
 **Entzug, Aussetzung und Einschränkung der Notifizierung**
 § 15. Falls eine notifizierte Konformitätsbewertungsstelle ihren Verpflichtungen nicht mehr nachkommt oder eine Notifizierungsvoraussetzung wegfällt, kann die Behörde unter Berücksichtigung des Ausmaßes der Pflichtverletzung die Notifizierung mittels Bescheid einschränken, aussetzen oder widerrufen; dies gilt auch für Änderungen im Umfang der Akkreditierung.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198902)
 
 ## § 16 SchiffAV-See
 **Zweigunternehmen und Subunternehmen**
@@ -163,7 +163,7 @@ Version since 2017-11-14
 (2) Die Konformitätsbewertungsstelle trägt die volle Verantwortung für die Arbeiten, die von einem Zweig- oder einem Subunternehmen ausgeführt werden, unabhängig davon, wo dieses niedergelassen ist.
 (3) Arbeiten dürfen nur mit Zustimmung des Kunden an ein Zweig- oder ein Subunternehmen vergeben werden.
 (4) Die Konformitätsbewertungsstellen halten die einschlägigen Unterlagen über die Bewertung der Qualifikation des Zweig- oder des Subunternehmens und die ausgeführten Arbeiten für die Behörde bereit.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198903)
 
 ## § 17 SchiffAV-See
 **5. Abschnitt**
@@ -172,17 +172,17 @@ Version since 2017-11-14
 § 17. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2014/90/EU über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates, ABl. Nr. L 257 vom 28.8.2014 S 146,
 - 2. Delegierte Richtlinie (EU) 2021/1206 zur Änderung des Anhangs III der Richtlinie 2014/90/EU über Schiffsausrüstung hinsichtlich der geltenden Norm für die von den Konformitätsbewertungsstellen für Schiffsausrüstung eingesetzten Labors, ABl. Nr. L 261 vom 22.7.2021 S 145.
-Version since 2022-06-15 (BGBl. II Nr. 226/2022)
+Version since 2022-06-15 (BGBl. II Nr. 226/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244805)
 
 ## § 18 SchiffAV-See
 **Aufhebung von Rechtsvorschriften**
 § 18. Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Schiffsausrüstung für Seeschiffe (Schiffsausrüstungsverordnung), BGBl. II Nr. 139/1999, vorbehaltlich der Bestimmung des § 19 außer Kraft.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198905)
 
 ## § 19 SchiffAV-See
 **Übergangsvorschrift**
 § 19. Für Schiffsausrüstung, für die noch kein Durchführungsrechtsakt der Europäischen Kommission gemäß Art. 35 Abs. 2 der Richtlinie 2014/90/EU erlassen wurde, gelten die Anhänge A.1 und A.2 der Richtlinie 96/98/EG über Schiffsausrüstung, ABl. Nr. L 46 vom 17.02.1997 S. 25, in der Fassung der Richtlinie (EU) 2015/559 zur Änderung der Richtlinie 96/98/EG über Schiffsausrüstung, ABl. Nr. L 95 vom 10.04.2015 S. 1, weiter.
-Version since 2017-11-14
+Version since 2017-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198906)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

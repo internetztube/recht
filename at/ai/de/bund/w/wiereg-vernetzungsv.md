@@ -27,17 +27,17 @@ Ordinance, first published BGBl. II Nr. 82/2022. [in force today (official)](htt
   - c) Stammregister;
   - d) Stammzahl.
 Besteht für einen wirtschaftlichen Eigentümer eine Einschränkung der Einsicht gemäß § 10a WiEReG, so werden die Daten gemäß Abs. 2 Z 2 in einem Auszug, der über das System zur Vernetzung der Register der wirtschaftlichen Eigentümer abgerufen wird, nicht angezeigt.
-Version since 2022-03-01
+Version since 2022-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242661)
 
 ## § 2 WiEReG-VernetzungsV
 **Behördliche Einsicht**
 § 2. Wenn zuständige Behörden und zentrale Meldestellen eines Mitgliedstaats Daten gemäß § 1 abrufen, dann ist der Schlussteil des § 1 Abs. 2 nicht anzuwenden und es werden zusätzlich die Wohnsitze der wirtschaftlichen Eigentümer übermittelt. Bei Vorliegen einer Auskunftssperre gemäß dem Bundesgesetz über das polizeiliche Meldewesen (Meldegesetz 1991 – MeldeG), BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021, wird anstelle des Wohnsitzes nur die Angabe, dass sich der Wohnsitz im Inland befindet, übermittelt.
-Version since 2022-03-01
+Version since 2022-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242662)
 
 ## § 3 WiEReG-VernetzungsV
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 1. März 2022 in Kraft.
-Version since 2022-03-01
+Version since 2022-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242663)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

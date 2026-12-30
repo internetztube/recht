@@ -16,7 +16,7 @@ gemäß dieser Verordnung Daten für Zwecke gemäß Abs. 2 zu erheben.
 - 1. den Preisindex für selbst genutztes Wohneigentum,
 - 2. den Immobilienpreisindex und
 - 3. Berechnungen von nichtfinanziellen Vermögensbilanzen über Grund und Boden gemäß ESVG 2010.
-Version since 2024-10-01 (BGBl. II Nr. 266/2024)
+Version since 2024-10-01 (BGBl. II Nr. 266/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265575)
 
 ## § 2 Erstellung von Häuser- und Wohnungspreisindizes
 **Begriffsbestimmungen**
@@ -25,12 +25,12 @@ Version since 2024-10-01 (BGBl. II Nr. 266/2024)
 - 2. Immobilienpreisindex: Index, mit dem die Entwicklung der tatsächlichen Transaktionspreise des vom Sektor „private Haushalte“ nach ESVG 2010 gekauften Wohnraums gemessen wird;
 - 3. Häuser: Gebäude, die nach ihrer Art und Größe geeignet sind, ausschließlich der Befriedigung individueller Wohnbedürfnisse von Menschen zu dienen;
 - 4. Wohnungen: Baulich abgeschlossene, nach der Verkehrsauffassung selbständige Teile eines Gebäudes, die nach ihrer Art und Größe geeignet sind, der Befriedigung individueller Wohnbedürfnisse von Menschen zu dienen.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215497)
 
 ## § 3 Erstellung von Häuser- und Wohnungspreisindizes
 **Periodizität, Kontinuität**
 § 3. Die Erhebungen sind quartalsweise über das jeweils vorangegangene Quartal (Berichtsperiode) durchzuführen.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215498)
 
 ## § 4 Erstellung von Häuser- und Wohnungspreisindizes
 **Erhebungsmasse, Statistische Einheiten**
@@ -38,7 +38,7 @@ Version since 2019-07-02
 - 1. Grundstücke, für die in den Berichtsperioden entgeltliche Markttransaktionen stattfinden;
 - 2. Häuser und Wohnungen, die in den Berichtsperioden entgeltlich an private Haushalte transferiert werden;
 - 3. Unternehmen gemäß Artikel 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, die eine Tätigkeit gemäß Unterklasse C 16. 23-1, Unterklasse F 41.00-0 und Unterklasse G 47.52-0 des Anhanges zur Verordnung (EG) Nr. 1893/2006 zur Aufstellung der statistischen Systematik der Wirtschaftszweige NACE Revision 2 und zur Änderung der Verordnung (EWG) Nr. 3037/90 des Rates sowie einiger Verordnungen der EG über bestimmte Bereiche der Statistik regelmäßig sowie in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils ausüben und im Rahmen dieser Tätigkeiten an private Haushalte Waren verkaufen oder Dienstleistungen erbringen.
-Version since 2025-10-30 (BGBl. II Nr. 233/2025)
+Version since 2025-10-30 (BGBl. II Nr. 233/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272376)
 
 ## § 5 Erstellung von Häuser- und Wohnungspreisindizes
 **Erhebungsmerkmale**
@@ -62,7 +62,7 @@ Version since 2025-10-30 (BGBl. II Nr. 233/2025)
   - f) Information, ob Keller, Lager, PKW-Abstellplatz, Terrasse, Balkon, Garten bei einer Wohnung vorhanden ist und in welchem Geschoß sich eine Wohnung befindet;
   - g) Bauperiode, Anzahl der Wohneinheiten, Anzahl der Geschoße, Gebäudeeigentümertyp, Energiekennzahlen;
 - 3. über die Statistischen Einheiten gemäß § 4 Z 3 der Verkaufspreis von Fertigteilhäusern.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215500)
 
 ## § 6 Erstellung von Häuser- und Wohnungspreisindizes
 **Art der Erhebung**
@@ -71,38 +71,38 @@ Version since 2019-07-02
 - 2. die Merkmale gemäß § 5 Z 1 lit. g bis i, § 5 Z 2 lit. a bis f sowie jene Merkmale, die nicht aus Verwaltungsdaten gemäß Z 1 erhoben werden können, durch Heranziehung der Daten aus dem Grundbuch einschließlich der Urkundensammlung (Allgemeines Grundbuchsgesetz 1955 – GBG. 1955);
 - 3. die Merkmale gemäß § 5 Z 2 lit. g sowie jene Merkmale, die nicht aus Verwaltungsdaten gemäß Z 1 und 2 erhoben werden können, durch Heranziehung der Daten aus dem zentralen Gebäude- und Wohnungsregister der Bundesanstalt (GWR-Gesetz);
 - 4. das Merkmal gemäß § 5 Z 3 durch Befragung der Unternehmen gemäß § 4 Z 3 auf Basis einer repräsentativen Stichprobenauswahl.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215501)
 
 ## § 7 Erstellung von Häuser- und Wohnungspreisindizes
 **Auswahl der Erhebungseinheiten für die Erhebung gemäß § 6 Z 4; Stichprobe**
 § 7. (1) Die Bundesanstalt hat jene Erhebungseinheiten für die Erhebung gemäß § 6 Z 4 auszuwählen, die als repräsentativ gelten (Prinzip der repräsentativen Auswahl).
 (2) Als repräsentativ gelten Erhebungseinheiten, wenn sie branchenspezifisch eine solche Umsatzbedeutung aufweisen, dass sie, erforderlichenfalls ergänzt durch mittels schichtspezifischer Zufallsstichprobe ausgewählter Erhebungseinheiten, aller Voraussicht nach die Preisentwicklung der repräsentierten Branche ausreichend zuverlässig abbilden.
 (3) Die Bundesanstalt hat die Erhebungseinheiten auf Grundlage der Daten des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 auszuwählen.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215502)
 
 ## § 8 Erstellung von Häuser- und Wohnungspreisindizes
 **Auskunftserteilung**
 § 8. (1) Die Bundesanstalt hat das Merkmal gemäß § 5 Z 3 innerhalb von 60 Kalendertagen nach Ablauf des vorangegangenen Quartals elektronisch und in begründeten Fällen schriftlich einzuholen.
 (2) Die Auskunftserteilung gemäß § 6 Z 4 über die von der Bundesanstalt gemäß § 7 ausgewählten statistischen Einheiten durch die natürlichen Personen, juristischen Personen oder Personengesellschaften, die die betreffenden statistischen Einheiten im eigenen Namen betreiben, erfolgt auf freiwilliger Basis.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215503)
 
 ## § 9 Erstellung von Häuser- und Wohnungspreisindizes
 **Erhebungsunterlagen**
 § 9. Die Bundesanstalt hat für eine kostenlose elektronische Zustellung der Erhebungsformulare gemäß § 6 Z 4 an die Auskunftsgebenden zu sorgen.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215504)
 
 ## § 10 Erstellung von Häuser- und Wohnungspreisindizes
 **Pflichten der Inhaber von Verwaltungsdaten**
 § 10. (1) Der Bundesminister für Finanzen hat die Daten gemäß § 5 Z 1 lit. a bis f innerhalb von 60 Kalendertagen nach Ablauf des vorangegangenen Quartals an die Bundesanstalt kostenlos über eine elektronische Schnittstelle in einem elektronisch weiter verarbeitbaren Format zu übermitteln.
 (2) Der Bundesminister für Justiz hat den kostenlosen Zugang der Bundesanstalt zu den Daten gemäß § 5 Z 1 und 2 lit. a bis f zu gewähren.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215505)
 
 ## § 11 Erstellung von Häuser- und Wohnungspreisindizes
 **Verwendung von Preisindexmesszahlen**
 § 11. Die Bundesanstalt hat zur Berechnung des Preisindex für selbst genutztes Wohneigentum zusätzlich zu den gemäß § 5 zu erhebenden Daten folgende Messzahlen heranzuziehen:
 - 1. die gemäß der Verordnung über die Erstellung von Indizes der Preisentwicklung in der Wirtschaft erstellten Messzahlen über relevante Positionen des Baupreisindex für den Hochbau über den Wohnhaus- und Siedlungsbau und
 - 2. die gemäß der Verordnung über die Erstellung von Verbraucherpreisindizes erstellten Messzahlen der Viersteller-Ebene 04.3.1, 04.3.2 und 12.5.2 der COICOP-Klassifikation gemäß Anhang I der Verordnung (EU) 2016/792 über harmonisierte Verbraucherpreisindizes und den Häuserpreisindex sowie zur Aufhebung der Verordnung (EG) Nr. 2494/95 des Rates.
-Version since 2024-10-01 (BGBl. II Nr. 266/2024)
+Version since 2024-10-01 (BGBl. II Nr. 266/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265577)
 
 ## § 12 Erstellung von Häuser- und Wohnungspreisindizes
 **Veröffentlichung**
@@ -110,7 +110,7 @@ Version since 2024-10-01 (BGBl. II Nr. 266/2024)
 - 1. Jahresdurchschnitte auf Indexbasis 2010;
 - 2. Quartalsweise Indizes auf Indexbasis 2010.
 (2) In den von der Bundesanstalt veröffentlichten Indizes sind Revisionen zu kennzeichnen.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215507)
 
 ## § 13 Erstellung von Häuser- und Wohnungspreisindizes
 Kostenersatz
@@ -122,12 +122,12 @@ Kostenersatz
 | 2027 | 131 627 Euro | 131 627 Euro |
 | 2028 | 136 234 Euro | 136 234 Euro |
 (2) Im Jahr 2028 sind die Kosten für die Bundesanstalt für die Erstellung des Preisindex für selbst genutztes Wohneigentum und den Immobilienpreisindex und für die damit zusammenhängenden Erhebungen nach dieser Verordnung einer Evaluierung zu unterziehen und durch den Bundesminister für Arbeit und Wirtschaft und den Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler für die Erhebungsjahre ab 2029 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000 offen zu legen.
-Version since 2024-10-01 (BGBl. II Nr. 266/2024)
+Version since 2024-10-01 (BGBl. II Nr. 266/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265578)
 
 ## § 14 Erstellung von Häuser- und Wohnungspreisindizes
 **Verwendung der geschlechtsspezifischen Form**
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2019-07-02
+Version since 2019-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215509)
 
 ## § 15 Erstellung von Häuser- und Wohnungspreisindizes
 **Verweisungen**
@@ -145,13 +145,13 @@ Version since 2019-07-02
 - 11. Allgemeines Grundbuchsgesetz 1955 (GBG. 1955), BGBl. Nr. 39/1955, in der Fassung BGBl. I Nr. 81/2020;
 - 12. Verordnung über die Erstellung von Indizes der Preisentwicklung in der Wirtschaft, BGBl. II Nr. 147/2007, in der Fassung BGBl. II Nr. 67/2022;
 - 13. Verordnung über die Erstellung von Verbraucherpreisindizes, BGBl. II Nr. 351/2003, in der Fassung BGBl. II Nr. 84/2024.
-Version since 2025-10-30 (BGBl. II Nr. 233/2025)
+Version since 2025-10-30 (BGBl. II Nr. 233/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272377)
 
 ## § 16 Erstellung von Häuser- und Wohnungspreisindizes
 **Inkrafttreten**
 § 16. (1) § 1 Abs. 1, § 4 Z 3, § 11, § 13 samt Überschrift, § 15 und § 16 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 266/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Der Titel, § 4 Z 3 und § 15 Z 4 in der Fassung der Verordnung BGBl. II Nr. 233/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-10-30 (BGBl. II Nr. 233/2025)
+Version since 2025-10-30 (BGBl. II Nr. 233/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272378)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

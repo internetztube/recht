@@ -4,8 +4,8 @@ Ordinance, first published BGBl. Nr. 371/1974. [in force today (official)](https
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung/1.md): 1. ABSCHNITT · 2. ABSCHNITT · Formen der Leistungsfeststellung · Mitarbeit der Schüler im Unterricht · Mündliche Prüfungen · Mündliche Übungen · Schularbeiten · Schriftliche Überprüfungen · Praktische Leistungsfeststellungen
-- [§ 10 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung/2.md): Graphische Leistungsfeststellungen · 3. ABSCHNITT · Äußere Form der Arbeit als Bestandteil der Leistung · Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung und Sport sowie Musikerziehung von bes …
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung/1.md): 1. ABSCHNITT · 2. ABSCHNITT · Formen der Leistungsfeststellung · Mitarbeit der Schüler im Unterricht · Mündliche Prüfungen · Mündliche Übungen · Schularbeiten · Schriftliche Überprüfungen
+- [§ 9 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung/2.md): Praktische Leistungsfeststellungen · Graphische Leistungsfeststellungen · 3. ABSCHNITT · Äußere Form der Arbeit als Bestandteil der Leistung · Schularten, für deren Aufgabe Bildnerische Erziehung, Werkerziehung (Technisches Werken, Textiles Werken), Bewegung u …
 - [§ 21 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung/3.md): Durchführung von Feststellungs- und Nachtragsprüfungen · Durchführung von Wiederholungsprüfungen · Durchführung von Semesterprüfungen · 5a. Abschnitt · 6. ABSCHNITT
 
 ---

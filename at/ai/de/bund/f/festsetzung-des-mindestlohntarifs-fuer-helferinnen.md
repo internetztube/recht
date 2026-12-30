@@ -16,7 +16,7 @@ Privatkindergärten, kinderkrippen, horte (Privatkindertagesheime) und kindergru
 - 3. Persönlich:
 Alle Arbeitnehmerinnen und Arbeitnehmer dieser Privatkindergärten, kinderkrippen und horte (Privatkindertagesheime), die über keine pädagogische Ausbildung im Sinne des § 2 Abs. 1, 2, 5 oder 6 oder § 4 Abs. 1 des Mindestlohntarifes für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen (M 21/2025/XXII/96/1) verfügen, und als Helferinnen und Helfer, Assistentinnen und Assistenten oder Kinderbetreuerinnen und Kinderbetreuer sowie
 Hilfskräfte, die z. B. in der Reinigung der oben genannten Einrichtungen oder in privaten Kindergruppen beschäftigt werden
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273714)
 
 ## § 2 Festsetzung des Mindestlohntarifs für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und -horten (Privatkindertagesheimen)
 **Inhalt**
@@ -41,7 +41,7 @@ Version since 2026-01-01
 (3) Helferinnen und Helfer in Sonder- und Inklusivkindergärten bzw. Helferinnen und Helfer, die überwiegend in Sonder- und Inklusivkindergartengruppen bzw. in Sonder- und Inklusivinderkrippen eingesetzt sind, erhalten eine Erschwerniszulage von 82,40 € im Monat.
 (4) Helferinnen und Helfer erhalten während Umbauarbeiten im laufenden Betrieb für einen erhöhten Arbeitsaufwand (der nicht die Grob- und Grundreinigung inkludiert) eine Schmutzzulage von 7,95 € pro Stunde für tatsächlich geleistete Reinigungsarbeiten.
 (5) Arbeitnehmerinnen und Arbeitnehmer, welche diesem Mindestlohntarif unterliegen und stundenweise im leitenden Kinderdienst eingesetzt werden, erhalten bei einer Vertretungsdauer von mindestens einer Stunde pro angefangener Stunde einen Zuschlag von 4,47 €.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273715)
 
 ## § 3 Festsetzung des Mindestlohntarifs für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und -horten (Privatkindertagesheimen)
 **Allgemeine Bestimmungen**
@@ -53,12 +53,12 @@ Version since 2026-01-01
 (6) Überstundenarbeit liegt vor, wenn die Voraussetzungen des § 6 Arbeitszeitgesetz, BGBl. Nr. 461/1969, in der jeweils geltenden Fassung, zutreffen. Die Überstundenentlohnung besteht aus dem Grundstundenlohn und einem Zuschlag von 50%. Der Grundstundenlohn zur Berechnung der Überstundenentlohnung beträgt 1:160 (ein Einhundertsechzigstel) des Bruttogehaltes/-lohnes. Für Arbeiten am 24. und 31. Dezember gebührt ein Zuschlag von 100%.
 (7) Als Berufsjahre für die Gehalts-/Lohntafel gelten die Zeiten, in welchen die jeweilige Tätigkeit (Kinderbetreuung bzw. Tätigkeit als Hilfskraft im Sinne des Mindestlohntarifes) ausgeübt wurde, unabhängig davon, ob die Berufsjahre im Inland oder Ausland zurückgelegt wurden. Karenzen nach Mutterschutzgesetz oder Väterkarenzgesetz, die aus Anlass der Geburt eines Kindes nach Beginn des Arbeitsverhältnisses in Anspruch genommen werden, sind im Ausmaß von höchstens 22 Monaten für die Einstufung in die Gehalts-/Lohntafel anzurechnen, soweit nicht gesetzlich eine weitergehende Anrechnung vorgesehen ist.
 (8) Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273716)
 
 ## § 4 Festsetzung des Mindestlohntarifs für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und -horten (Privatkindertagesheimen)
 **Wirksamkeitsbeginn**
 § 4. Dieser Mindestlohntarif tritt mit 1. Jänner 2026 in Kraft. Er ändert den Mindestlohntarif vom 3. Dezember 2024, M 22/2024/XXII/96/2, BGBl. II Nr. 354/2024.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273717)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

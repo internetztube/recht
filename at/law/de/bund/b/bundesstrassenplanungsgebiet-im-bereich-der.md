@@ -4,6 +4,8 @@ short: "Bundesstraßenplanungsgebiet im Bereich der Gemeinden Wien, Aderklaa, Gr
 type: "verordnungen"
 first_published: "BGBl. II Nr. 245/2012"
 source_id: "20007918"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007918"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

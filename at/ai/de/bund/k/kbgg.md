@@ -11,13 +11,13 @@ Open the part you need:
 - [§ 5b to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/3.md): Partnerschaftsbonus · Härtefälleverlängerung · Gleichzeitiger Bezug · Ruhen
 - [§ 7 to § 8a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/4.md): Eltern-Kind-Pass-Untersuchungen · Gesamtbetrag der maßgeblichen Einkünfte · Einschleifregelung
 - [§ 8b to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/5.md): Individueller Grenzbetrag · Abschnitt 3 · Höhe Beihilfe · Alleinstehende · Ehegatten
-- [§ 13 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/6.md): Nicht Alleinstehende · Dauer · Erklärung · Informationspflicht · Datenübermittlung · Abschnitt 5
-- [§ 24a to § 24c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/7.md): Höhe · Anspruchsdauer · Eltern-Kind-Pass-Untersuchungen
-- [§ 24d to § 26](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/8.md): Sonderleistungen · Anzuwendende Bestimmungen · Abschnitt 5a · Verfahren · Geltendmachung und Prüfung des Anspruches
-- [§ 26a to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/9.md): Wahl der Leistungsart · Entscheidung · Abschnitt 6 · Abschnitt 7 · Berichtigung
-- [§ 31 to § 36](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/10.md): Rückforderung · Mitwirkungspflichten · Abschnitt 8 · Besondere Umstände · Abschnitt 10
-- [§ 37 to § 43](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/11.md): Datenübermittlung · Weitere Datenverarbeitung · Datenlöschung · Abschnitt 11 · Verrechnung · Abschnitt 12 · Unterhaltsanspruch · Pfändungsverbot und Steuerbefreiung
-- [§ 44 to § 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/12.md): Gebührenfreiheit · Verwaltungsstrafbestimmung · Sprachliche Gleichbehandlung · Verweisungen · Vollzug · In-Kraft-Treten
+- [§ 13 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/6.md): Nicht Alleinstehende · Dauer · Erklärung · Informationspflicht · Datenübermittlung
+- [§ 24 to § 24b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/7.md): Abschnitt 5 · Höhe · Anspruchsdauer
+- [§ 24c to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/8.md): Eltern-Kind-Pass-Untersuchungen · Sonderleistungen · Anzuwendende Bestimmungen · Abschnitt 5a
+- [§ 25a to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/9.md): Verfahren · Geltendmachung und Prüfung des Anspruches · Wahl der Leistungsart · Entscheidung · Abschnitt 6 · Abschnitt 7
+- [§ 30 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/10.md): Berichtigung · Rückforderung · Mitwirkungspflichten
+- [§ 33 to § 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/11.md): Abschnitt 8 · Besondere Umstände · Abschnitt 10 · Datenübermittlung · Weitere Datenverarbeitung · Datenlöschung · Abschnitt 11 · Verrechnung · Abschnitt 12
+- [§ 42 to § 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/12.md): Unterhaltsanspruch · Pfändungsverbot und Steuerbefreiung · Gebührenfreiheit · Verwaltungsstrafbestimmung · Sprachliche Gleichbehandlung · Verweisungen · Vollzug · In-Kraft-Treten
 - [§ 50 to § 51](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbgg/13.md)
 
 ---

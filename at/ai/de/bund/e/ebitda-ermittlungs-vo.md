@@ -12,15 +12,15 @@ Ordinance, first published BGBl. II Nr. 390/2021. [in force today (official)](ht
   - a) Zuschreibungen des Anlagevermögens im Sinne von § 6 Z 1 und Z 2 lit. a sowie Z 13 EStG 1988 sowie
   - b) steuerpflichtige Zinserträge des jeweiligen Wirtschaftsjahres.
 - 3. Erhöhungen gemäß Z 1 und Verminderungen gemäß Z 2 sind nur insoweit vorzunehmen, als sich diese nach den Vorschriften des EStG 1988 und des KStG 1988 bei der Ermittlung des Gesamtbetrages der Einkünfte vor Anwendung des § 12a KStG 1988 in diesem Wirtschaftsjahr steuerlich auswirken.
-Version since 2021-09-11
+Version since 2021-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237931)
 
 ## § 2 EBITDA-Ermittlungs-VO
 § 2. Bei der Ermittlung des Gruppen-EBITDA eines Veranlagungszeitraumes gemäß § 12a Abs. 7 Z 1 lit. b KStG 1988 gilt § 1 sinngemäß. Weiters sind die in den Gesamtbeträgen der Einkünfte enthaltenen Firmenwertabschreibungsfünfzehntel gemäß § 9 Abs. 7 KStG 1988 erhöhend, nachzuerfassende Fünfzehntelbeträge gemäß § 9 Abs. 7 letzter Teilstrich KStG 1988 vermindernd zu berücksichtigen.
-Version since 2021-09-11
+Version since 2021-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237932)
 
 ## § 3 EBITDA-Ermittlungs-VO
 § 3. Diese Verordnung ist erstmalig für Wirtschaftsjahre anzuwenden, die nach dem 31. Dezember 2020 beginnen. Zuschreibungen gemäß § 1 Z 2 lit. a sowie nachzuerfassende Fünfzehntelbeträge gemäß § 2 sind nur dann vermindernd zu berücksichtigen, wenn die vorangegangenen Abschreibungen (§ 1 Z 1 lit. b, § 2) Wirtschaftsjahren zuzuordnen sind, die nach dem 31. Dezember 2020 beginnen.
-Version since 2021-09-11
+Version since 2021-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237933)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

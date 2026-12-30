@@ -4,6 +4,8 @@ short: "Verbundenes Handwerk der Kraftfahrzeugtechnik und der Karosseriebauer ei
 type: "verordnungen"
 first_published: "BGBl. II Nr. 64/2003"
 source_id: "20002468"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002468"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -36,16 +36,16 @@ Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern der e
 - 8. bei Abwassereinleitung in eine öffentliche Kanalisation Einsatz physikalisch-chemischer Abwasserreinigungsverfahren einschließlich bevorzugt biologischer Abwasserdesodorierungsverfahren (Siebung, Sedimentation, Neutralisation, Flotation, Strippung, Belüftung);
 - 9. bei Abwassereinleitung in ein Fließgewässer Einsatz physikalisch-chemischer Abwasserreinigungsverfahren (Z 8) und Einsatz biologischer Abwasserreinigungsverfahren mit Entfernung der Kohlenstoffverbindungen und Nitrifikation sowie mit Entfernung der Stickstoff- und Phosphorverbindungen;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von bei der Abwasserreinigung anfallenden Schlämmen oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140490)
 
 ## § 2 AEV Massentierhaltung
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
 Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 7), Freies Chlor (Nr. 8), Ammonium (Nr. 9), Nitrit (Nr. 11), Sulfid (Nr. 13) und AOX (Nr. 17).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140491)
 
 ## § 3 AEV Massentierhaltung
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140492)
 
 ## § 4 AEV Massentierhaltung
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -59,13 +59,13 @@ Version since 1998-11-28
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3, 5 bis 9, 11 oder 13 bis 17 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert, Ges. geb. Stickstoff und Gesamt-Phosphor gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214931)
 
 ## § 5 AEV Massentierhaltung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 4 Abs. 4, Anlage A Pkt. 2.4 und Anlage A Fußnote h) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214932)
 
 ## Anl. 1 AEV Massentierhaltung
 **Anlage A**
@@ -136,7 +136,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - k) Bei TOC-Zulaufkonzentrationen der Tagesmischproben von größer als 300 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - l) Bei CSB-Zulaufkonzentrationen der Tagesmischproben von größer als 900 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 90% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - m) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214933)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

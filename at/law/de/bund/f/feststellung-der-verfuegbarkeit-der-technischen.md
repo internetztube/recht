@@ -4,6 +4,8 @@ short: "Feststellung der Verfügbarkeit der technischen Mittel für den Einbehal
 type: "verordnungen"
 first_published: "BGBl. II Nr. 295/2011"
 source_id: "20007448"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007448"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

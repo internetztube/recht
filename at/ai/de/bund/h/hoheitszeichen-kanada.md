@@ -8,7 +8,7 @@ Dieses Hoheitszeichen besteht
 - 1. aus dem Wort „ookpik“, dargestellt in jeder beliebigen Schriftart;
 - 2. aus einem in jeder beliebigen Farbe wiedergegebenen Bildzeichen, dessen Darstellung im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt;
 - 3. aus der Kombination des Wortes „ookpik“ mit dem unter Z 2 genannten Bildzeichen.
-Version since 1965-07-03
+Version since 1965-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027245)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

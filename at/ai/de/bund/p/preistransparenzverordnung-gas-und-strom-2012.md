@@ -6,13 +6,13 @@ Ordinance, first published BGBl. II Nr. 140/2012. [in force today (official)](ht
 **1. Abschnitt**
 **Mitteilungspflicht**
 § 1. Die Mitteilung der Gas- und Strompreise, die von den Gas- und Elektrizitätsunternehmen den industriellen und gewerblichen Endverbrauchern in Rechnung gestellt werden, sowie der zugehörigen sonstigen Angaben durch den Bundesminister für Wirtschaft, Familie und Jugend an das Statistische Amt der Europäischen Gemeinschaften (EUROSTAT) gemäß § 2 Abs. 1 erster Satz des Preistransparenzgesetzes, BGBl. Nr. 761/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2011, sowie die Erhebung, Verarbeitung und Übermittlung der Daten hat nach Maßgabe der folgenden Bestimmungen zu erfolgen.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138676)
 
 ## § 2 Preistransparenzverordnung – Gas und Strom 2012
 **2. Abschnitt**
 **Gaspreise**
 § 2. Gas im Sinne dieser Verordnung ist Erdgas.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138677)
 
 ## § 3 Preistransparenzverordnung – Gas und Strom 2012
 § 3. (1) Als Endverbraucher gelten alle industriellen Verbraucher und gewerblichen Verbraucher im Inland, die Gas über Rohrleitungen für den Eigenverbrauch beziehen, soweit Abs. 2 nichts anderes bestimmt.
@@ -20,7 +20,7 @@ Version since 2012-04-26
 - 1. Endverbraucher, die Gas zur Stromerzeugung in Kraftwerken oder Kraft-Wärme-Kopplungsanlagen einsetzen;
 - 2. Endverbraucher, die Gas für nichtenergetische Zwecke (zB chemische Industrie) einsetzen;
 - 3. Endverbraucher von Gas mit einem Verbrauch von über 4 000 000 GJ pro Kalenderjahr.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138678)
 
 ## § 4 Preistransparenzverordnung – Gas und Strom 2012
 § 4. Die Gaspreise sind für folgende Gruppen von Endverbrauchern zu erfassen:
@@ -31,7 +31,7 @@ Version since 2012-04-26
 | Gruppe I3 | 10 000 | 100 000 |
 | Gruppe I4 | 100 000 | 1 000 000 |
 | Gruppe I5 | 1 000 000 | ≤ 4 000 000 |
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138679)
 
 ## § 5 Preistransparenzverordnung – Gas und Strom 2012
 § 5. (1) Die Grundlage für die Mitteilungen und sonstigen Angaben im Sinne des § 1 bilden jene Preise, die den Endverbrauchern für das Gas verrechnet werden, das sie über Rohrleitungen für den Eigenverbrauch beziehen. Die Preise sind in Euro pro Gigajoule anzugeben. Die verwendete Energieeinheit wird anhand des Brennwertes (oberer Heizwert) bestimmt.
@@ -44,11 +44,11 @@ Version since 2012-04-26
 - 1. Die Preise sind als gewichtete Durchschnittspreise anzugeben, wobei die Marktanteile der erfassten Gasunternehmen als Gewichtungsfaktoren zu verwenden sind. Wenn keine gewichteten Werte berechnet werden können, sind arithmetische Durchschnittspreise anzugeben.
 - 2. Die Marktanteile ergeben sich aus der Gasmenge, die den industriellen und gewerblichen Endverbrauchern von den Gasunternehmen in Rechnung gestellt wird. Falls möglich, sind die Marktanteile für jede Verbrauchergruppe getrennt zu berechnen.
 - 3. Um die Vertraulichkeit zu wahren, sind die die Preise betreffenden Daten von der gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragten Stelle nur dann mitzuteilen, wenn österreichweit mindestens drei Endverbraucher in den im § 4 vorgesehenen einzelnen Kategorien vorhanden sind.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138680)
 
 ## § 6 Preistransparenzverordnung – Gas und Strom 2012
 § 6. Erdgasunternehmen, die Gas an Endverbraucher verkaufen, haben jeweils zum 1. Jänner und zum 1. Juli eines jeden Jahres die den Endverbrauchern gem. § 3 Abs. 1 während der sechs vorherigen Monate gelieferten Mengen und die daraus erzielten Erlöse entsprechend den in den §§ 3 bis 5 festgelegten Vorgaben zu erfassen und diese Daten der gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragten Stelle jeweils zum folgenden 31. Jänner bzw. 31. Juli zu übermitteln. Die erste Mitteilung von Preisdaten an das EUROSTAT betrifft den Stand zum 1. Jänner 2008.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138681)
 
 ## § 7 Preistransparenzverordnung – Gas und Strom 2012
 § 7. (1) Mit der Preismeldung mit Stand 1. Jänner sind auch Angaben zu den wichtigsten durchschnittlichen Merkmalen und Faktoren, welche die für jede Verbrauchergruppe gemeldeten Preise beeinflussen, zu übermitteln. Zu diesen Angaben zählen
@@ -66,21 +66,21 @@ Version since 2012-04-26
 - 4. andere Steuern, Abgaben oder sonstige staatlich verursachte Belastungen im Energiesektor: darunter fallen insbesondere Abgaben zur Erfüllung gemeinwirtschaftlicher Verpflichtungen oder Gebühren zur Finanzierung von Energieregulierungsbehörden;
 - 5. andere Steuern oder Abgaben, die nicht mit dem Energiesektor verknüpft sind: darunter fallen insbesondere nationale, lokale oder regionale Steuern auf den Energieverbrauch sowie Steuern auf die Gasverteilung;
 (4) Einkommensteuern, Grundsteuern, Verbrauchssteuern auf Ölerzeugnisse, Straßenbenutzungsgebühren, Steuern auf Telekommunikations- und Funkgenehmigungen, Werbung, Lizenzgebühren, Abfallsteuern werden nicht erfasst.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138682)
 
 ## § 8 Preistransparenzverordnung – Gas und Strom 2012
 § 8. Alle zwei Jahre sind zusammen mit der Preismeldung mit Stand 1. Jänner auch Informationen über das angewandte Aufbereitungssystem zu übermitteln. Sie umfassen insbesondere eine Beschreibung der Erhebung und ihres Erfassungsbereichs (Anzahl der erfassten Gasversorgungsunternehmen, der gesamte damit repräsentierte Marktanteil etc.), die zur Berechnung der gewichteten Durchschnittspreise angewandten Kriterien sowie den Verbrauch der einzelnen Verbrauchergruppen. Die erste Mitteilung zum Aufbereitungssystem betrifft den Stand zum 1. Jänner 2008.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138683)
 
 ## § 9 Preistransparenzverordnung – Gas und Strom 2012
 § 9. Hegen der Bundesminister für Wirtschaft, Familie und Jugend oder die gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragte Stelle Zweifel an der Richtigkeit oder Vollständigkeit der Daten oder stellt EUROSTAT bei den mitgeteilten Daten statistisch bedeutsame Auffälligkeiten oder Unstimmigkeiten fest, so haben die meldepflichtigen Unternehmen auf Verlangen weitere, zur Erfüllung der Verpflichtungen gemäß § 2 Abs. 1 des Preistransparenzgesetzes notwendige Daten, Mitteilungen oder Angaben unverzüglich nachzureichen. Der Bundesminister für Wirtschaft, Familie und Jugend hat diese Informationen, Daten, Mitteilungen oder Angaben unverzüglich an EUROSTAT zu übermitteln.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138684)
 
 ## § 10 Preistransparenzverordnung – Gas und Strom 2012
 **3. Abschnitt**
 **Strompreise**
 § 10. Als Endverbraucher gelten alle industriellen Verbraucher und gewerblichen Verbraucher im Inland, die Strom aus dem öffentlichen Netz für den Eigenverbrauch beziehen.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138685)
 
 ## § 11 Preistransparenzverordnung – Gas und Strom 2012
 § 11. Die Strompreise sind für folgende Gruppen von Endverbrauchern zu erfassen:
@@ -92,7 +92,7 @@ Version since 2012-04-26
 | Gruppe ID | 2 000 | 20 000 |
 | Gruppe IE | 20 000 | 70 000 |
 | Gruppe IF | 70 000 | ≤ 150 000 |
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138686)
 
 ## § 12 Preistransparenzverordnung – Gas und Strom 2012
 § 12. (1) Die Grundlage für die Mitteilungen und sonstigen Angaben im Sinne des § 1 bilden jene Preise, die den Endverbrauchern für den Strom verrechnet werden, den sie aus dem öffentlichen Netz für den Eigenverbrauch beziehen. Die Preise sind in Euro pro kWh anzugeben.
@@ -105,11 +105,11 @@ Version since 2012-04-26
 - 1. Die Preise sind als gewichtete Durchschnittspreise anzugeben, wobei die Marktanteile der erfassten Elektrizitätsunternehmen als Gewichtungsfaktoren zu verwenden sind. Wenn keine gewichteten Werte berechnet werden können, sind arithmetische Durchschnittspreise anzugeben.
 - 2. Die Marktanteile ergeben sich aus der Strommenge, die den industriellen Endverbrauchern gewerblichen Verbrauchern von den Elektrizitätsunternehmen in Rechnung gestellt wird. Falls möglich, sind die Marktanteile für jede Verbrauchergruppe getrennt zu berechnen.
 - 3. Um die Vertraulichkeit zu wahren, sind die die Preise betreffenden Daten von der gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragten Stelle nur dann mitzuteilen, wenn österreichweit mindestens drei Endverbraucher in den im § 11 vorgesehenen einzelnen Kategorien vorhanden sind.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138687)
 
 ## § 13 Preistransparenzverordnung – Gas und Strom 2012
 § 13. Elektrizitätsunternehmen, die Strom an Endverbraucher gemäß § 10 verkaufen, haben jeweils zum 1. Jänner und 1. Juli eines jeden Jahres die den Endverbrauchern während der sechs vorherigen Monate gelieferten Mengen und die daraus erzielten Erlöse entsprechend den in den §§ 10 bis 12 festgelegten Vorgaben zu erfassen und diese Daten der gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragten Stelle jeweils zum folgenden 31. Jänner bzw. 31. Juli zu übermitteln. Die erste Mitteilung von Preisdaten an das EUROSTAT betrifft den Stand zum 1. Jänner 2008.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138688)
 
 ## § 14 Preistransparenzverordnung – Gas und Strom 2012
 § 14. (1) Mit der Preismeldung mit Stand 1. Jänner sind auch Angaben zu den wichtigsten durchschnittlichen Merkmalen und Faktoren, welche die für jede Verbrauchergruppe gemeldeten Preise beeinflussen, zu übermitteln. Zu diesen Angaben zählen
@@ -129,7 +129,7 @@ Version since 2012-04-26
 - 6. andere Steuern, Abgaben oder sonstige staatlich verursachte Belastungen im Energiesektor: darunter fallen insbesondere Abgaben zur Erfüllung gemeinwirtschaftlicher Verpflichtungen oder Gebühren zur Finanzierung von Energieregulierungsbehörden;
 - 7. andere Steuern oder Abgaben, die nicht mit dem Energiesektor verknüpft sind: darunter fallen insbesondere nationale, lokale oder regionale Steuern auf den Energieverbrauch oder Steuern auf die Stromverteilung.
 (4) Einkommensteuern, Grundsteuern, Verbrauchssteuern auf Ölerzeugnisse und Kraftstoffe für andere Zwecke als zur Stromerzeugung, Straßenbenutzungsgebühren, Steuern auf Telekommunikations- und Funkgenehmigungen, Werbung, Lizenzgebühren und Abfallsteuern werden nicht erfasst.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138689)
 
 ## § 15 Preistransparenzverordnung – Gas und Strom 2012
 § 15. (1) Mit der Preismeldung mit Stand 1. Jänner ist auch eine Aufschlüsselung der Strompreise in ihre Hauptkomponenten zu übermitteln. Dabei ist zu beachten, dass der Gesamtstrompreis pro Verbrauchergruppe als Summe der „Netzpreise“, der „Preise für Energie und Versorgung“ (dh. von der Erzeugung bis zur Vermarktung mit Ausnahme des Stromnetzes) sowie aller Steuern, Abgaben und sonstigen staatlich verursachten Belastungen zu betrachten ist.
@@ -141,21 +141,21 @@ Version since 2012-04-26
   - a) „Netzpreise“ umfassen folgende Kosten: Übertragungs- und Verteilungstarife, Übertragungs- und Verteilungsverluste, Netzkosten, Kundendienstkosten, Systembetreuungskosten und Zählermieten;
   - b) „Preise für Energie und Versorgung“ umfassen folgende Kosten: Erzeugung, Speicherung, Ausgleichsenergie, Kosten der gelieferten Energie, Kundendienstleistungen, Kundendienstverwaltung, Ablesekosten und sonstige Versorgungskosten;
   - c) „sonstige spezifische Kosten“ umfassen folgende Kosten: Kosten, bei denen es sich nicht um Netzkosten, Kosten für Energie und Versorgung oder um Steuern handelt. Solche Kosten sind, falls vorhanden, getrennt anzugeben.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138690)
 
 ## § 16 Preistransparenzverordnung – Gas und Strom 2012
 § 16. Alle zwei Jahre sind zusammen mit der Preismeldung mit Stand 1. Jänner auch Informationen über das angewandte Aufbereitungssystem zu übermitteln. Sie umfassen insbesondere eine Beschreibung der Erhebung und ihres Erfassungsbereichs (Anzahl der erfassten Elektrizitätsunternehmen, ihr jeweiliger gesamter Marktanteil etc.), die zur Berechnung der gewichteten Durchschnittspreise angewandten Kriterien sowie den Verbrauch der einzelnen Verbrauchergruppen. Die erste Mitteilung zum Aufbereitungssystem betrifft den Stand zum 1. Jänner 2008.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138691)
 
 ## § 17 Preistransparenzverordnung – Gas und Strom 2012
 § 17. Hegen der Bundesminister für Wirtschaft, Familie und Jugend oder gemäß § 2 Abs. 2 des Preistransparenzgesetzes beauftragten Stelle an der Richtigkeit, Vollständigkeit oder Übereinstimmung mit den vorstehenden Bestimmungen Zweifel oder stellt EUROSTAT bei den mitgeteilten Daten statistisch bedeutsame Auffälligkeiten oder Unstimmigkeiten fest, so haben die meldepflichtigen Unternehmen auf Verlangen weitere, zur Erfüllung der Verpflichtungen gemäß § 2 Abs. 1 des Preistransparenzgesetzes notwendigen Daten, Mitteilungen oder Angaben unverzüglich nachzureichen. Der Bundesminister für Wirtschaft, Familie und Jugend hat diese Informationen, Daten, Mitteilungen oder Angaben unverzüglich an EUROSTAT zu übermitteln.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138692)
 
 ## § 18 Preistransparenzverordnung – Gas und Strom 2012
 **4. Abschnitt**
 **Inkrafttreten; Außerkrafttreten**
 § 18. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten betreffend Mitteilung und Meldung der Gas- und Strompreise der Gas- und Elektrizitätsversorgungsunternehmen der industriellen Endverbraucher und zugehöriger sonstiger Angaben nach dem Preistransparenzgesetz, BGBl. Nr. 231/1995, außer Kraft.
-Version since 2012-04-26
+Version since 2012-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138693)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

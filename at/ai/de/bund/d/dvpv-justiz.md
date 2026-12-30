@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 471/2008. [in force today (official)](ht
 - 3. die Präsidentinnen und Präsidenten der Oberlandesgerichte (die Präsidentin oder der Präsident des Oberlandesgerichts Wien überdies für die Bundeskartellanwältin oder den Bundeskartellanwalt und die ihr oder ihm zugeordneten Mitarbeiterinnen und Mitarbeiter sowie für die Aufsichtsbehörde für Verwertungsgesellschaften),
 - 4. die Oberstaatsanwaltschaften (die Oberstaatsanwaltschaft Wien überdies für die Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption).
 - 5. die Präsidentin oder der Präsident des Bundesverwaltungsgerichts.
-Version since 2018-02-27 (BGBl. II Nr. 29/2018)
+Version since 2018-02-27 (BGBl. II Nr. 29/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200437)
 
 ## § 2 DVPV-Justiz
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2009 in Kraft.
@@ -19,7 +19,7 @@ Version since 2018-02-27 (BGBl. II Nr. 29/2018)
 (5) § 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 195/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 1 in der Fassung der Verordnung BGBl. II Nr. 275/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 1 in der Fassung der Verordnung BGBl. II Nr. 29/2018 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2018-02-27 (BGBl. II Nr. 29/2018)
+Version since 2018-02-27 (BGBl. II Nr. 29/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200438)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 218/2019. [in force today (official)](ht
 § 1. Diese Verordnung gilt für Studien und Studierende an
 - 1. den Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002, und
 - 2. den Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 9 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006.
-Version since 2019-07-01
+Version since 2019-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216316)
 
 ## § 2 StubeiV
 **Einhebung des Studienbeitrages**
@@ -18,7 +18,7 @@ Version since 2019-07-01
 (2) Studierende, die zu mehreren Studien, auch an mehreren Universitäten und bzw. oder Pädagogischen Hochschulen, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten. Dies gilt auch für Studierende, die zu einem gemeinsam eingerichteten Studium zugelassen sind, wobei die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung erfolgt. Die ordnungsgemäße Einzahlung des vorgeschriebenen Studienbeitrages und des Studierendenbeitrages samt allfälliger Sonderbeiträge bewirkt an jener Universität oder Pädagogischen Hochschule, auf deren Studienbeitragskonto eingezahlt wurde, die Meldung der Fortsetzung für jedes Studium der oder des betreffenden Studierenden, sofern nicht die Fortsetzungsmeldung studienrechtlich unzulässig ist. Ausgenommen sind Universitätslehrgänge, Hochschullehrgänge gemäß § 39 Abs. 4 HG und Vorbereitungslehrgänge. Eine vor Beginn des jeweiligen Semesters vorgenommene Fortsetzungsmeldung erlangt mit dem jeweiligen Beginn des Semesters Gültigkeit. Die Fortsetzungsmeldung an einer anderen Universität oder Pädagogischen Hochschule hat die oder der Studierende jedenfalls gesondert vorzunehmen, sofern es sich nicht um ein gemeinsam eingerichtetes Studium handelt.
 (3) Die Einhebung des Studierendenbeitrages und eines allfälligen Sonderbeitrages gemäß § 38 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, hat gemeinsam mit der Einhebung eines allfälligen Studienbeitrages durch die Rektorin oder den Rektor zu erfolgen. Die Weiterleitung der bis zu diesem Zeitpunkt eingelangten Studierendenbeiträge einschließlich allfälliger Sonderbeiträge an die Österreichische Hochschülerinnen- und Hochschülerschaft hat gemäß § 38 Abs. 4 HSG 2014 spätestens am 31. Jänner, am 30. April, am 31. August und am 30. November eines jeden Jahres zu erfolgen. Hierbei sind die Anzahl der Studierenden und ein genauer und eindeutiger Verwendungszweck, der eine Zuordnung der eingelangten Studierendenbeiträge einschließlich allfälliger Sonderbeiträge zum jeweiligen Semester ermöglicht, anzugeben.
 (4) Der Studienbeitrag ist für jedes Semester im Voraus bis spätestens zum Ablauf des letzten Tages des an der zulassenden Universität oder Pädagogischen Hochschule geltenden Zeitraumes zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Universität oder Pädagogischen Hochschule. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten und bzw. oder Pädagogischen Hochschulen gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten und bzw. oder Pädagogischen Hochschulen zugelassen sind, ist unter den beteiligten Universitäten und Pädagogischen Hochschulen gemäß einer abzuschließenden Vereinbarung aufzuteilen.
-Version since 2022-10-01 (BGBl. II Nr. 301/2022)
+Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246753)
 
 ## § 3 StubeiV
 **Ermittlung der beitragsfreien Zeit**
@@ -36,7 +36,7 @@ Version since 2022-10-01 (BGBl. II Nr. 301/2022)
 - 5. für Erweiterungsstudien gemäß den §§ 54a UG und 38b HG unter Bezugnahme auf die erste und zweite Kennzahl.
 (3) Bei Diplomstudien ist ein Semester dem nächstfolgenden Studienabschnitt zuzuordnen, wenn die den bisherigen Studienabschnitt abschließende Prüfung im Wintersemester spätestens am 31. Oktober und im Sommersemester spätestens am 31. März abgelegt wurde. Bei Diplomstudien für das Lehramt beginnt ein neuer Studienabschnitt erst dann, wenn in beiden Unterrichtsfächern der vorherige Abschnitt abgeschlossen wurde.
 (4) Die Zahl der bisher zurückgelegten Semester eines Studiums ist bei einem Wechsel der zulassenden Universität oder Pädagogischen Hochschule nicht zu berücksichtigen. Dies gilt nicht für einen Wechsel der zulassenden Bildungseinrichtung bei einem gemeinsam eingerichteten Studium.
-Version since 2022-10-01 (BGBl. II Nr. 301/2022)
+Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246754)
 Decisions (1 of 1):
 - [VwGH 2013/10/0252](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/10/JWT_2013100252_20141008X00.md) 2014-10-08 [before current version]: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: Abzüglich des der Beschwerdeführerin nach § 3 StubeiV rückerstatteten Betrages bestehe daher (für das Sommersemester 2013) eine Studienbeitragspflicht in der Höhe von EUR 363,36. 2. Dem angefochtenen Bescheid liegt die Auffassung zu Grunde, die Beschwerdeführerin falle - mangels Mittelpunktes ihrer Lebensint …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StubeiV%20%C2%A73)
@@ -64,22 +64,22 @@ Decisions (1 of 1):
 (6) Die Nachweise für den Erlass des Studienbeitrages sind mindestens drei Jahre aufzubewahren.
 (7) Wenn die Nachweise für den Erlass nicht fristgerecht erbracht werden können, kann ein Antrag auf Rückerstattung des Studienbeitrages für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester bis 30. September gestellt werden. Ein Antrag auf Rückerstattung kann nur an jener Universität oder Pädagogischen Hochschule gestellt werden, an welcher zuvor der Studienbeitrag entrichtet wurde.
 (8) Gemäß § 92 Abs. 5 UG und § 71 Abs. 5 HG ist Studierenden, die auf Grund eines unvorhergesehenen und unabwendbaren Eintritts eines Beurlaubungsgrundes während des Semesters beurlaubt wurden, auf Antrag ein bereits bezahlter Studienbeitrag rückzuerstatten, sofern der Zeitraum der Beurlaubung mehr als die Hälfte des betreffenden Semesters umfasst, wobei die lehrveranstaltungsfreie Zeit nicht zu berücksichtigen ist. Für eine solche Rückerstattung hat daher eine Beurlaubung im Wintersemester bis spätestens 30. November und im Sommersemester bis spätestens 30. April zu erfolgen. Ein solcher Antrag auf Rückerstattung des Studienbeitrages ist für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester ist bis 30. September zu stellen.
-Version since 2022-10-01 (BGBl. II Nr. 301/2022)
+Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246755)
 
 ## § 4a StubeiV
 **Erlass und Rückerstattung des Studienbeitrags für ukrainische Staatsangehörige**
 § 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Wintersemester 2024/25, das Sommersemester 2025, das Wintersemester 2025/2026 und das Sommersemester 2026 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen. (Anm. 1)
 (_______
 Anm. 1: Z 1 der Novelle, BGBl. II Nr. 307/2026 lautet: „Im § 4a entfällt die Wort-, Zahlen- und Zeichenfolge „das Wintersemester 2024/2025,“. [...]“. Diese Novellierungsanordnung konnte nicht durchgeführt werden.)
-Version since 2026-10-23 (BGBl. II Nr. 307/2026)
+Version since 2026-10-23 (BGBl. II Nr. 307/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281337)
 
 ## § 4b StubeiV
 § 4b. Studierenden mit ukrainischer Staatsangehörigkeit an Universitäten gemäß § 1 Z 1 ist der Studienbeitrag für das Wintersemester 2026/2027 zu erlassen bzw. rückzuerstatten.
-Version since 2026-10-23 (BGBl. II Nr. 307/2026)
+Version since 2026-10-23 (BGBl. II Nr. 307/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281338)
 
 ## § 4c StubeiV
 § 4c. Studierenden mit ukrainischer Staatsangehörigkeit an Pädagogischen Hochschulen gemäß § 1 Z 2 ist der Studienbeitrag für das Wintersemester 2026/2027 zu erlassen bzw. rückzuerstatten. § 4a letzter Satz findet Anwendung.
-Version since 2026-10-23 (BGBl. II Nr. 307/2026)
+Version since 2026-10-23 (BGBl. II Nr. 307/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281339)
 
 ## § 5 StubeiV
 **Sicherstellung der Einhebung**
@@ -88,12 +88,12 @@ Version since 2026-10-23 (BGBl. II Nr. 307/2026)
 (3) Die Bundesrechenzentrum GmbH hat anhand der Buchungsdaten des Empfängerkreditinstitutes die eingezahlten Beiträge, die automationsunterstützt oder durch einen von der jeweiligen Universität oder Pädagogischen Hochschule damit beauftragten Dritten einer oder einem Studierenden zugeordnet werden konnten, den von der Universität oder Pädagogischen Hochschule an den Datenverbund übermittelten Daten hinzuzufügen und der Universität oder Pädagogischen Hochschule, auf deren Studienbeitragskonto eingezahlt wurde, sowie allfälligen weiteren von dieser oder diesem Studierenden besuchten Universitäten bzw. Pädagogischen Hochschulen täglich bekannt zu geben.
 (4) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 Z 1 bis 7 BilDokG 2020 nachgewiesen wurden, für den Zweck der Refundierung des Studienbeitrages bei Mehrfachstudien die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
 (5) Die Bundesvertretung der Studierenden und die Hochschulvertretungen sind berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 Z 1 bis 7 BilDokG 2020 nachgewiesen wurden, für den Zweck der Rückerstattung von Studierendenbeiträgen und allfälligen Sonderbeiträgen die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
-Version since 2022-08-09 (BGBl. II Nr. 301/2022)
+Version since 2022-08-09 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246756)
 
 ## § 6 StubeiV
 **Verweisungen**
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
-Version since 2019-07-01
+Version since 2019-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216321)
 Decisions (1 of 1):
 - [VwGH 2004/10/0056](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2008/12/JWT_2004100056_20081215X00.md) 2008-12-15 [before current version]
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StubeiV%20%C2%A76)
@@ -110,7 +110,7 @@ Decisions (1 of 1):
 (8) § 4b in der Fassung der Verordnung BGBl. II Nr. 28/2026 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (9) Der Titel sowie § 4c in der Fassung der Verordnung BGBl. II Nr. 76/2026 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (10) Die §§ 4a bis 4c in der Fassung der Verordnung BGBl. II Nr. 307/2026 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2026-10-23 (BGBl. II Nr. 307/2026)
+Version since 2026-10-23 (BGBl. II Nr. 307/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281340)
 
 ## § 8 StubeiV
 **Außerkrafttreten**
@@ -118,7 +118,7 @@ Version since 2026-10-23 (BGBl. II Nr. 307/2026)
 - 1. der Bundesministerin für Unterricht, Kunst und Kultur über Studienbeiträge an Pädagogischen Hochschulen (Hochschul-Studienbeitragsverordnung – HStBV), BGBl. II Nr. 245/2007, zuletzt geändert durch BGBl. II Nr. 211/2015, und
 - 2. der Bundesministerin für Bildung, Wissenschaft und Kultur über Studienbeiträge (Studienbeitragsverordnung 2004 – StubeiV 2004), BGBl. II Nr. 55/2004, zuletzt geändert durch BGBl. II Nr. 17/2017,
 treten mit dem Inkrafttreten dieser Verordnung außer Kraft.
-Version since 2019-07-01
+Version since 2019-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216323)
 
 ## Anl. 1 StubeiV
 **Anlage**
@@ -171,7 +171,7 @@ Version since 2019-07-01
 | Uganda | Uganda |
 | Yemen | Jemen |
 | Zambia | Sambia |
-Version since 2022-10-01 (BGBl. II Nr. 301/2022)
+Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246758)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

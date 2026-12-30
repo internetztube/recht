@@ -10,13 +10,13 @@ State law, first published LGBl. Nr. 77/2025. [in force today (official)](https:
 (3) Die Fläche des Naturschutzgebietes „Siegendorfer Pußta, Heide und Rochus“ wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im pdf-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
 (4) In Anlage 2 erfolgt in einem Übersichtsplan im Maßstab 1 : 13 000 die deklarative Darstellung der Ausdehnungsfläche des Naturschutzgebietes „Siegendorfer Pußta, Heide und Rochus“.
 (5) In den Anlagen 3, 4, 5 und 5.1 erfolgt die deklarative planliche Darstellung der Teilbereiche des Naturschutzgebietes „Siegendorfer Pußta, Heide und Rochus“.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028611)
 
 ## § 2 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 2**
 **Schutzgegenstand und Schutzzweck**
 Schutzgegenstand und Schutzzweck ist die Erhaltung der Tier- und Pflanzenarten und der Lebensräume der in § 1 angeführten Gebiete.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028612)
 
 ## § 3 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 3**
@@ -43,14 +43,14 @@ beeinträchtigt, verboten, soweit ein solcher nicht im Interesse der Sicherheit 
 - 13. die Teilgebiete „Siegendorfer Pußta“ und „Siegendorfer Heide“ außerhalb von gekennzeichneten Wegen zu betreten;
 - 14. das Teilgebiet „Siegendorfer Rochus“ zwischen 1. März und 1. Oktober außerhalb von gekennzeichneten Wegen zu betreten;
 - 15. im Gebiet außerhalb von gekennzeichneten Fahrwegen zu reiten oder zu fahren.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028613)
 
 ## § 4 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 4**
 **Land- und forstwirtschaftliche Nutzung, Jagd**
 (1) Die übliche land- und forstwirtschaftliche Nutzung ist, eingeschränkt durch die Verbote des § 3 Abs. 2 Z 1 bis 4, Z 8 und Z 11, weiterhin erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd, eingeschränkt durch das Verbot des § 3 Abs. 2 Z 10 und 11, wird durch diese Verordnung nicht berührt.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028614)
 
 ## § 5 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 5**
@@ -59,27 +59,27 @@ Version since 2025-10-23
 (2) Eine Ausnahmebewilligung nach Abs. 1 ist befristet oder unter Auflagen und Bedingungen zu erteilen, sofern dies erforderlich ist, um
 - 1. den Schutzzweck (§ 2) soweit als möglich zu wahren oder
 - 2. sicherzustellen, dass der Eingriff nur zum Zweck, den die Antragstellerin oder der Antragsteller geltend macht, und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028615)
 
 ## § 6 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 6**
 **Erlaubte Maßnahmen**
 Die Landesregierung kann entgegen den Bestimmungen des § 3 Maßnahmen (Pflegemaßnahmen oder Maßnahmen zur Verbesserung der Voraussetzungen für Flora und Fauna) durchführen oder durchführen lassen, sofern diese zur Erhaltung der Ursprünglichkeit der Natur, der Tier- und Pflanzenwelt, der traditionell durch extensive landwirtschaftliche Nutzung entstandenen Grünlandlebensräume oder des ökologischen Gleichgewichtes und zur Wahrung oder Verbesserung des Schutzzweckes notwendig sind.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028616)
 
 ## § 7 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 7**
 **Strafbestimmungen, Wiederherstellung**
 (1) Übertretungen der in § 3 enthaltenen Bestimmungen sowie die Nichteinhaltung der nach § 5 erteilten Ausnahmebewilligungen werden gemäß § 78 des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der geltenden Fassung, geahndet.
 (2) Bei verbotenen Eingriffen gemäß § 3 hat die Behörde die Verpflichtete oder den Verpflichteten aufzufordern, binnen vier Wochen um nachträgliche Ausnahmebewilligung gemäß § 5 anzusuchen. Kommt die oder der Verpflichtete dieser Aufforderung nicht nach, wird die Bewilligung nicht erteilt oder steht von vornherein fest, dass einer nachträglichen Bewilligung rechtliche Interessen entgegenstehen, hat die Behörde die Wiederherstellung des gesetzmäßigen Zustandes binnen angemessener Frist zu verfügen. Die Bestimmungen des § 55 Abs. 2, 4, 5 und 6 NG 1990 sind sinngemäß anzuwenden.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028617)
 
 ## § 8 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 8**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung, womit Teile der KG Siegendorf zum Landschaft- und Teilnaturschutzgebiet erklärt werden, LGBl. Nr. 31/1970, gemäß den Bestimmungen des § 81 Abs. 2 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 19/2025, außer Kraft.
-Version since 2025-10-23
+Version since 2025-10-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028618)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

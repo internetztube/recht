@@ -16,7 +16,7 @@ erforderlich ist.
 (5) Der für die Tätigkeiten der Fonds erforderliche Sachaufwand kann unmittelbar aus Fondsmitteln bestritten werden.
 (6) Die Fonds sind ermächtigt, sich bei der technisch-administrativen Durchführung ihrer Aufgaben, insbesondere der Verwaltung bestehender Rechtsverhältnisse, geeigneter physischer oder juristischer Personen zu bedienen, sofern dies im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit gelegen ist. Unter dieser Voraussetzung sind die Fonds ferner ermächtigt, bei langfristigen Verträgen über rückzahlbare Förderungen oder zur Finanzierung der Fonds dem anderen Vertragsteil eine Vereinbarung zwecks Beendigung des Vertragsverhältnisses anzubieten.
 (7) Die Auflösung der Fonds bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151565)
 
 ## § 2 Abwicklung der Bundeswohnbaufonds
 **Rechnungslegung**
@@ -24,7 +24,7 @@ Version since 1989-01-01
 (2) Der Jahresabschluß hat den Grundsätzen ordnungsgemäßer Buchführung zu entsprechen.
 (3) Der Jahresabschluß ist unter Einbeziehung der Buchführung durch einen oder mehrere sachverständige Prüfer (Abschlußprüfer) zu prüfen. Die Abschlußprüfer werden durch die Fonds gemeinsam bestellt. Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden. Die Abschlußprüfer haben unter sinngemäßer Anwendung des § 273 des Handelsgesetzbuches in der jeweils geltenden Fassung, über das Ergebnis der Prüfung schriftlich zu berichten. Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so haben die Abschlußprüfer dies durch einen Vermerk zu bestätigen, der zu datieren ist. Sind Einwendungen zu erheben, so haben die Abschlußprüfer die Bestätigung zu versagen oder einzuschränken. Die Verantwortlichkeit der Abschlußprüfer richtet sich sinngemäß nach § 275 des Handelsgesetzbuches in der jeweils geltenden Fassung.
 (4) Der geprüfte und mit einem Bestätigungsvermerk versehene Jahresabschluß sowie der Prüfungsbericht sind bis zum 30. Juni des Folgejahres dem Bundesminister für Finanzen und den Ländern zur Kenntnis zu bringen.
-Version since 1992-01-11 (BGBl. Nr. 14/1992)
+Version since 1992-01-11 (BGBl. Nr. 14/1992), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152928)
 
 ## § 3 Abwicklung der Bundeswohnbaufonds
 **Verfügung über Jahresüberschüsse**
@@ -38,41 +38,41 @@ Version since 1992-01-11 (BGBl. Nr. 14/1992)
 | Tirol | 7,80% |
 | Vorarlberg | 4,24% |
 | Wien | 26,07% |
-Version since 2008-01-01 (BGBl. I Nr. 103/2007)
+Version since 2008-01-01 (BGBl. I Nr. 103/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094203)
 
 ## § 4 Abwicklung der Bundeswohnbaufonds
 **Übergangsbestimmungen**
 § 4. (1) Der Erlös aus der gemäß § 1 Abs. 1 Z 2 des Bundesgesetzes, mit dem Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds getroffen sowie das Wohnbauförderungsgesetz 1984 und das Bundesfinanzgesetz 1988 geändert werden, BGBl. Nr. 373/1988, vorgesehenen Verwertung wird mit 4 Milliarden Schilling festgestellt.
 (2) Der im Jahre 1988 an Bund und Länder überwiesene, über den Verwertungserlös gemäß Abs. 1 hinausgehende Betrag von 1,3 Milliarden Schilling stellt eine Vorauszahlung auf die Zahlungsverpflichtung der Fonds gemäß § 5 Abs. 4 dar.
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151568)
 
 ## § 5 Abwicklung der Bundeswohnbaufonds
 § 5. (1) Zum 1. Jänner 1989 ist eine den Grundsätzen ordnungsgemäßer Buchführung entsprechende gemeinsame Eröffnungsbilanz der Fonds zu erstellen.
 (2) In der Eröffnungsbilanz und in allen weiteren Jahresabschlüssen ist in der erforderlichen Höhe für die zukünftige Gewährung von Starthilfen gemäß § 6 des Startwohnungsgesetzes, BGBl. Nr. 264/1982, im Zusammenhalt mit Art. II Abs. 4 des Bundesverfassungsgesetzes BGBl. Nr. 640/1987 sowie für den für die gesamte Abwicklungsdauer erforderlichen Personal- und Sachaufwand der Fonds vorzusorgen.
 (3) Zum 31. August 1989 ist ein dem § 2 Abs. 2 bis 4 entsprechender Zwischenabschluß (Bilanz und Gewinn- und Verlustrechnung für die Zeit vom 1. Jänner 1989 bis 31. August 1989) zu erstellen.
 (4) Das im Zwischenabschluß zum 31. August 1989 ausgewiesene Fondskapital ist bis längstens 31. Dezember 1989 zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr 1989 geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989 auf die Länder aufzuteilen.
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151569)
 
 ## § 7 Abwicklung der Bundeswohnbaufonds
 **II. ABSCHNITT**
 § 7. (Anm.: Änderung des Bundesfinanzgesetzes 1989, BGBl. Nr. 1/1989)
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151571)
 
 ## § 8 Abwicklung der Bundeswohnbaufonds
 **III. ABSCHNITT**
 **Wohnbauförderungsbeitrag**
 § 8. Die Eingänge gemäß dem Bundesgesetz über die Einhebung eines Wohnbauförderungsbeitrages, BGBl. Nr. 13/1952, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 376/1986, sind vom Bundes-Wohn- und Siedlungsfonds an den Bund zu überweisen.
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151572)
 
 ## § 9 Abwicklung der Bundeswohnbaufonds
 **IV. ABSCHNITT**
 § 9. (Anm.: Änderung des Wohnbauförderungsgesetzes 1984, BGBl. Nr. 482)
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151573)
 
 ## § 10 Abwicklung der Bundeswohnbaufonds
 **V. ABSCHNITT**
 § 10. (Anm.: Änderung des Bundesgesetzes, mit dem Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds getroffen sowie das Wohnbauförderungsgesetz 1984 und das Bundesfinanzgesetz 1988 geändert werden, BGBl. Nr. 373/1988)
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151574)
 
 ## § 11 Abwicklung der Bundeswohnbaufonds
 **VI. ABSCHNITT**
@@ -82,7 +82,7 @@ Version since 1989-01-01
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 100/2003)
 (4) § 2 Abs. 3 und § 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 14/1992 treten mit dem Ablauf des Tages in Kraft an dem das zuletzt genannte Bundesgesetz kundgemacht worden ist.
 (5) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2007 tritt mit 1. Jänner 2008 in Kraft.
-Version since 2007-12-29 (BGBl. I Nr. 103/2007)
+Version since 2007-12-29 (BGBl. I Nr. 103/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094204)
 
 ## § 12 Abwicklung der Bundeswohnbaufonds
 § 12. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -91,7 +91,7 @@ Version since 2007-12-29 (BGBl. I Nr. 103/2007)
 - 3. der Bundesminister für Justiz hinsichtlich des § 1 Abs. 1 zweiter Satz,
 - 4. der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen hinsichtlich des § 4,
 - 5. der Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der übrigen Bestimmungen.
-Version since 1989-01-01
+Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151576)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

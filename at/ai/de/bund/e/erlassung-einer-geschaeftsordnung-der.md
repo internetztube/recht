@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 314/2002. [in force today (official)](ht
 ## § 1 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Geschäftsordnung der Wettbewerbskommission Rechtsgrundlage**
 § 1. Gemäß § 16 Abs. 1 WettbG wird eine Wettbewerbskommission (Kommission) als beratendes Organ bei der Bundeswettbewerbsbehörde eingerichtet.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034132)
 
 ## § 2 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Organisation der Wettbewerbskommission**
@@ -19,14 +19,14 @@ Version since 2002-08-10
 (8) Die Mitglieder und im Vertretungsfall die Ersatzmitglieder sind gehalten, an den Sitzungen teilzunehmen. Sie haben eine länger als eine Woche dauernde Ortsabwesenheit oder Verhinderung durch Krankheit u. dgl. unverzüglich schriftlich der Geschäftsstelle der Bundeswettbewerbsbehörde mitzuteilen.
 (9) Lässt sich ein Mitglied der Wettbewerbskommission durch sein Ersatzmitglied vertreten, so ist dies der Geschäftsstelle der Bundeswettbewerbsbehörde durch eine kurze Mitteilung anzuzeigen.
 (10) Die Mitglieder (Ersatzmitglieder) sind auf ihr schriftliches Ersuchen durch den Bundesminister für Wirtschaft und Arbeit ihres Amtes zu entheben; ebenso auf Antrag jener Stelle, die sie vorgeschlagen hat. Mitglieder (Ersatzmitglieder), die zu fachkundigen Laienrichtern des Kartellgerichts oder des Kartellobergerichts bestellt wurden oder die Funktion eines Kartellbevollmächtigten übernommen haben, sind jedenfalls unverzüglich zu entheben. Wird die Enthebung wegen eines Verstoßes in Zusammenhang mit Abs. 6 notwendig, dann ist die Kommission vorher zu hören. Im Übrigen ist § 7 Abs. 5 WettbG auf Mitglieder (Ersatzmitglieder) sinngemäß anzuwenden.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034133)
 
 ## § 3 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Arbeitsweise**
 § 3. (1) Die Einrichtung von Senaten zur Behandlung von bestimmten Angelegenheiten oder Arten von Angelegenheiten ist zulässig, wenn kein Mitglied Einspruch dagegen erhebt.
 (2) Zur Vereinfachung der Arbeitsweise in der Kommission bzw. in den Senaten sind moderne elektronische Technologien bestmöglich zu verwenden.
 (3) Die Kommission kann beschließen, Sachverständige heranzuziehen. Bei finanziellen Auswirkungen ist im Einvernehmen mit der Bundeswettbewerbsbehörde vorzugehen.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034134)
 
 ## § 4 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Aufgaben**
@@ -34,7 +34,7 @@ Version since 2002-08-10
 (2) Die Kommission hat der Bundeswettbewerbsbehörde jährlich bis 1. Oktober über Schwerpunkte bei Erfüllung der Aufgaben der Bundeswettbewerbsbehörde Vorschläge zu erstatten.
 (3) Die Kommission ist berechtigt, gegenüber der Bundeswettbewerbsbehörde zu beim Kartellgericht angemeldeten Zusammenschlüssen eine begründete schriftliche Empfehlung über das Stellen eines Prüfungsantrages abzugeben. Eine solche Empfehlung muss bis spätestens eine Woche vor Ablauf der für den Prüfungsantrag vorgesehenen Frist bei der Bundeswettbewerbsbehörde einlangen. Auf Verlangen eines Kommissionsmitgliedes hat die Kommission eine begründete schriftliche Empfehlung (Unterstützung oder Ablehnung) hinsichtlich der Stellung eines Antrages auf Prüfung eines angemeldeten Zusammenschlusses an die Bundeswettbewerbsbehörde abzugeben.
 (4) Zu Entwürfen des Bundesministers für Wirtschaft und Arbeit für eine Geschäftsordnung der Kommission bzw. für allfällige Änderungen dieser Geschäftsordnung sowie zur beabsichtigten Amtsenthebung eines Mitgliedes (Ersatzmitgliedes) durch den Bundesminister für Wirtschaft und Arbeit gibt die Kommission ihre Stellungnahme ab.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034135)
 
 ## § 5 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Wahl des Vorsitzenden (Stellvertreter)**
@@ -42,7 +42,7 @@ Version since 2002-08-10
 (2) Der Vorsitzende und dessen Stellvertreter werden jeweils für die Dauer ihrer Bestellung als Mitglied gewählt.
 (3) Sind der Vorsitzende und sein Stellvertreter verhindert, übernimmt das an Jahren älteste Mitglied den Vorsitz.
 (4) Bei Ausscheiden des Vorsitzenden ist vom Stellvertreter des Vorsitzenden nach erfolgter Nachbestellung des Mitglieds durch den Bundesminister für Wirtschaft und Arbeit die Kommission unverzüglich für die Wahl eines neuen Vorsitzenden einzuberufen. Ist auch der Stellvertreter des Vorsitzenden ausgeschieden, hat das an Jahren älteste Mitglied in gleicher Weise tätig zu werden.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034136)
 
 ## § 6 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Einberufung und Meinungsbildung**
@@ -55,13 +55,13 @@ Version since 2002-08-10
 (5) Die Kommission ist beschlussfähig, wenn mindestens vier Mitglieder (deren jeweilige Ersatzmitglieder) anwesend sind.
 (6) Die Kommission entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (7) Der Vorsitzende bzw. sein Stellvertreter kann eine schriftliche Abstimmung ohne Einberufung der Kommission anordnen, wenn es sich um eine Angelegenheit von geringerer Bedeutung oder um eine dringende Angelegenheit handelt, es sei denn, dass zwei Mitglieder diesem Verfahren widersprechen.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034138)
 
 ## § 7 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Teilnahmerecht an den Sitzungen**
 § 7. (1) Der Generaldirektor der Bundeswettbewerbsbehörde und der Leiter der Geschäftsstelle (als sein Stellvertreter) können an den Sitzungen der Kommission ohne Stimmrecht teilnehmen, um den Informationsfluss sicherzustellen; sie sind in jedem Fall von der Einberufung einer Sitzung in angemessener Frist zu verständigen.
 (2) Die Ersatzmitglieder können auch bei Anwesenheit des Mitglieds der Kommission an den Sitzungen teilnehmen, allerdings ohne Stimmrecht und ohne Anspruch auf Entschädigung.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034139)
 
 ## § 8 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Geschäftsführung**
@@ -69,7 +69,7 @@ Version since 2002-08-10
 - a) Das Führen aller laufenden Geschäfte der Kommission und die Sicherstellung der notwendigen Information der Kommissionsmitglieder (Ersatzmitglieder).
 - b) Das Vorbereiten der Sitzungen der Kommission, einschließlich deren Einberufung in Abstimmung mit dem Vorsitzenden sowie das Bereitstellen eines Schriftführers. Dieser hat den wesentlichen Inhalt der Sitzung protokollarisch zusammenzufassen, wobei Zeit, Ort und Dauer der Sitzung, die Namen der Teilnehmer, die Abstimmungsergebnisse sowie das Zustandekommen einer Empfehlung nach § 17 WettbG festzuhalten sind. Die Protokolle sind unverzüglich den Mitgliedern und Ersatzmitgliedern der Kommission zur Verfügung zu stellen.
 - c) Das Führen der Mitglieder- und Ortsabwesenheitsliste und die entsprechende Information des Vorsitzenden (des Stellvertreters) der Kommission.
-Version since 2002-08-10
+Version since 2002-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034140)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Lehrpläne – Alevitischer Religionsunterricht an Volksschulen, Hauptsc
 type: "verordnungen"
 first_published: "BGBl. II Nr. 14/2014"
 source_id: "20008767"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008767"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

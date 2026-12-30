@@ -4,11 +4,11 @@ Federal act, first published BGBl. II Nr. 252/2009. [in force today (official)](
 
 ## § 1 DAC-Verordnung „Leithaberg“
 § 1. Der politische Bezirk Eisenstadt Umgebung, die Freistädte Eisenstadt und Rust, die politischen Gemeinden Jois und Winden sowie in der Gemeinde Neusiedl am See die Rieden Hausberg, Neuberg, Marthalwald und Landstraße Hutweide bilden das Weinbaugebiet Leithaberg.
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230104)
 
 ## § 1a DAC-Verordnung „Leithaberg“
 § 1a. Im Sinne dieser Verordnung bezeichnet der Begriff „Schauetikett“ ein Etikett, das nicht sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, enthält.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253619)
 
 ## § 2 DAC-Verordnung „Leithaberg“
 § 2. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe der Bezeichnung „Leithaberg“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein gemäß § 10 des Weingesetzes 2009, sowie folgenden Anforderungen entspricht
@@ -28,28 +28,28 @@ Version since 2023-06-24 (BGBl. II Nr. 191/2023)
   - d) Roter Leithaberg DAC mit näherer Herkunftsbezeichnung (Orts- und Riedenwein), darf ab 1. Mai des zweiten auf die Ernte folgenden Jahres zur Erlangung der staatlichen Prüfnummer eingereicht werden.
 - 9. Die für einen Wein mit der Bezeichnung „Leithaberg DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Leithaberg DAC“ verwendet werden. Im Falle einer Abwertung des eingereichten Weins auf Qualitätswein der g.U. Burgenland ist dies dem Regionalen Weinkomitee Burgenland nach Rechtskraft des Bescheides, mit dem die staatliche Prüfnummer verliehen wurde, durch den Prüfnummerninhaber unverzüglich schriftlich mitzuteilen.
 - 10. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer hat ausschließlich im Bundesamt für Weinbau in Eisenstadt zu erfolgen. Alle Koster der amtlichen Kostkommission müssen vom Regionalen Komitee Burgenland hinsichtlich der Beurteilung des typischen Geschmacksprofils von Leithaberg DAC geschult worden sein. Der Wein entspricht in sensorischer Hinsicht, wenn die Frage „Ist das Erzeugnis unter der Bezeichnung „Leithaberg DAC“ verkehrsfähig?“ von mindestens vier der sechs Koster mit „ja“ beantwortet wurde. Bei einer ablehnenden Beurteilung des Weines als „Leithaberg-DAC“ mit einem Kostergebnis von drei zu drei ist die Probe einer anderen amtlichen Weinkostkommission nochmals vorzulegen. Für die Inanspruchnahme des mit der Erledigung verbundenen Mehraufwandes hat der Antragsteller ein Entgelt nach Maßgabe des Tarifs gemäß der Verordnung über einen Tarif für die Erteilung der staatlichen Prüfnummer, BGBl. II Nr. 221/2011 in der jeweils geltenden Fassung, zu entrichten.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253614)
 
 ## § 3 DAC-Verordnung „Leithaberg“
 § 3. Wein mit der Verkehrsbezeichnung „Leithaberg DAC“ ist im Weinbaugebiet Leithaberg herzustellen und abzufüllen. Eine Herstellung und Abfüllung außerhalb des Weinbaugebietes darf nur mit Genehmigung des Regionalen Weinkomitees Burgenland erfolgen. Eine solche Genehmigung kann dann erteilt werden, wenn die Weingärten des Herstellers im Weinbaugebiet Leithaberg liegen.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253615)
 
 ## § 4 DAC-Verordnung „Leithaberg“
 § 4. Wein mit der Bezeichnung „Leithaberg-DAC“ darf lediglich mit einer staatlichen Prüfnummer für „Leithaberg-DAC“ transportiert werden. Das gleiche gilt für sämtliche Verschnittanteile eines Weines mit der Bezeichnung „Leithaberg-DAC“, der durch Verschneiden mehrerer Teilmengen hergestellt wird.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253616)
 
 ## § 5 DAC-Verordnung „Leithaberg“
 § 5. Wer einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Leithaberg DAC“ stellt, hat dies dem Regionalen Weinkomitee Burgenland schriftlich (auch E-Mail oder Fax) mitzuteilen.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253617)
 
 ## § 6 DAC-Verordnung „Leithaberg“
 § 6. Wein mit der Bezeichnung „Leithaberg-DAC“ darf nur abgegeben werden, wenn die Flasche mit einer spezifischen Kapsel versehen ist, deren Aussehen das Regionale Weinkomitee Burgenland festlegt. Diese Kapsel kann lediglich mit einer entsprechenden Ermächtigung des Regionalen Weinkomitees Burgenland bezogen werden. Das Regionale Weinkomitee Burgenland hat die Höhe des Betrages festzusetzen und den Betrag einzuheben. Das Bundesamt für Weinbau in Eisenstadt hat die dafür notwendigen Daten dem Regionalen Weinkomitee Burgenland zur Verfügung zu stellen. Die dadurch erworbenen Mittel sind – nach Abzug der Verwaltungskosten – für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis von Wein mit der Bezeichnung „Leithaberg-DAC“ sowie für Marketing und PR-Maßnahmen für diesen Wein zu verwenden.
-Version since 2009-07-31
+Version since 2009-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108991)
 
 ## § 7 DAC-Verordnung „Leithaberg“
 § 7. (1) Diese Verordnung gilt für roten Leithaberg DAC ab dem Jahrgang 2008 und für weißen Leithaberg DAC ab dem Jahrgang 2009.
 (2) § 3 in der Fassung der Verordnung, BGBl. II Nr. 191/2023, gilt für Wein mit der Verkehrsbezeichnung „Leithaberg DAC“, welcher ab dem Inkrafttreten des von der Europäischen Kommission erlassenen Durchführungsrechtsaktes zur Genehmigung der am 21. Februar 2020 bei der Europäischen Kommission eingereichten Änderung der Produktspezifikation der geschützten Ursprungsbezeichnung Leithaberg in Verkehr gesetzt wird.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253618)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

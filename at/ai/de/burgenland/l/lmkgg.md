@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 12/2008. [in force today (official)](https:
 **§ 1**
 **Gegenstand der Gebühr**
 Für die Untersuchungen und Kontrollen nach dem LMSVG und nach § 5 Z 2 der Lebensmittel-Direktvermarktungsverordnung wird eine Gebühr erhoben.
-Version since 2008-01-01
+Version since 2008-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008227)
 
 ## § 2 Bgld. LMKGG
 **§ 2**
@@ -20,13 +20,13 @@ Version since 2008-01-01
 - 1. ein Zuschlag für die Schlachttier- und Fleischuntersuchung (§ 53 LMSVG) und die Trichinenuntersuchung (§ 5 Z 2 der Lebensmittel-Direktvermarktungsverordnung, BGBl. II Nr. 108/2006, in der Fassung BGBl. II Nr. 3/2007), die an Samstagen, Sonn- und Feiertagen oder an anderen Tagen in der Zeit von 19 Uhr bis 6 Uhr durchgeführt werden;
 - 2. ein Sonderzuschlag für eine zusätzliche Untersuchung gemäß § 9 Fleischuntersuchungsverordnung 2006 - FlUVO, BGBl. II Nr. 109/2006, in der Fassung BGBl. II Nr. 82/2007, einschließlich Probenentnahme, Verpackung, Versand und endgültige Beurteilung, wenn diese Untersuchung durch das Verschulden der oder des Verfügungsberechtigten erforderlich geworden ist;
 - 3. ein Zuschlag für die Verwaltung sowie für die Aus- und Fortbildung der Aufsichtsorgane.
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021506)
 
 ## § 3 Bgld. LMKGG
 **§ 3**
 **Gebührenpflichtige oder Gebührenpflichtiger**
 Zur Entrichtung der Gebühren ist die oder der über das Tier Verfügungsberechtigte verpflichtet. Eine direkte Verrechnung zwischen der oder dem Gebührenpflichtigen und dem Aufsichtsorgan ist unzulässig. Die Durchführung der Schlachttier- und Fleischuntersuchung kann vom Nachweis der Zahlung eines angemessenen Vorschusses, spätestens am letzten Werktag vor der Untersuchung, abhängig gemacht werden.
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021507)
 
 ## § 4 Bgld. LMKGG
 **§ 4**
@@ -35,19 +35,19 @@ Version since 2019-10-24 (LGBl. Nr. 73/2019)
 (2) Der Gebührenanspruch entsteht mit Beginn der Untersuchung oder mit Eintreffen des Aufsichtsorgans am Untersuchungsort für den Fall, dass die oder der über das Tier Verfügungsberechtigte die Schlachtung nicht oder erst zu einem anderen Zeitpunkt vornehmen will.
 (3) Die Gebühren werden einen Monat nach Bekanntgabe der zu entrichtenden Gebühr gemäß Abs. 1 fällig, wenn die oder der Gebührenpflichtige keinen Antrag auf Erlassung eines Bescheids stellt. Wird ein solcher Antrag gestellt, werden die Gebühren einen Monat nach Erlassung des Bescheids fällig.
 (4) Die Gebühren vermindern oder erhöhen sich jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt „Statistik Österreich“ verlautbarten Verbraucherpreisindex 2015 oder des an seine Stelle tretenden Index ergibt. Der Berechnung der neuen Beträge ist jeweils die Indexzahl des Monats September zu Grunde zu legen. Die neuen Beträge sind jeweils auf volle 10 Cent zu runden und gelten ab dem 1. Jänner des Folgejahres für das ganze Kalenderjahr. Die Landesregierung hat die Änderung der Gebühren im Landesgesetzblatt zu verlautbaren.
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021508)
 
 ## § 5 Bgld. LMKGG
 **§ 5**
 **Abgabenbehörde**
 Die Abgabenbehörde ist die Bezirksverwaltungsbehörde.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015711)
 
 ## § 6 Bgld. LMKGG
 **§ 6**
 **Pflichten des Aufsichtsorgans**
 Das Aufsichtsorgan hat der Abgabenbehörde die durchgeführten Untersuchungen und Kontrollen spätestens am 10. des der Untersuchung oder Kontrolle folgenden Monats zu melden. Das Aufsichtsorgan hat die hierfür von der Landesregierung aufgelegten Formblätter zu verwenden.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015712)
 
 ## § 7 Bgld. LMKGG
 **§ 7**
@@ -61,12 +61,12 @@ Version since 2014-01-01 (LGBl. Nr. 79/2013)
 Die bei der Untersuchung von Proben anfallenden Versand- und Laborkosten von Untersuchungsanstalten gebühren jeweils in voller Höhe.
 (3) Als Grundlage für die Berechnung der Reisekosten des Aufsichtsorgans gilt die Entfernung vom Dienstort oder Berufssitz desselben bis zum Ort der Amtshandlung. Innerhalb des Dienstortes oder des Ortes des Berufssitzes bleibt die Entfernung von zwei km unberücksichtigt. Falls sich das Aufsichtsorgan bereits im Ortsgebiet der vorzunehmenden Untersuchung oder Kontrolle aufhält, entfällt der Anspruch auf die Reisekosten. Werden solche Tätigkeiten am selben Tag an verschiedenen Orten durchgeführt, hat das Aufsichtsorgan die Wegstrecke nach den Grundsätzen der Zumutbarkeit, Zweckmäßigkeit und Sparsamkeit anzulegen. Jedenfalls darf bei der Ausübung mehrerer dieser Tätigkeiten am selben Tag an verschiedenen Orten, die in einem Zuge durchgeführt werden können, jeweils nur der insgesamt kürzeste fahr- oder gangbare Weg berechnet werden. Werden mehrere dieser Tätigkeiten am selben Tag an einem Ort in einem Zug vorgenommen, steht das Kilometergeld nur einmal zu. Gleiches gilt, wenn die Tätigkeit des Aufsichtsorgans aus Gründen unterbrochen wird, die von ihm zu vertreten sind.
 (4) Aus Gründen der Zweckmäßigkeit der Abrechnung kann das Kilometergeld der Höhe nach begrenzt oder pauschaliert werden.
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021509)
 
 ## § 8 Bgld. LMKGG
 **§ 8**
 (Anm.: § 8 entfällt mit LGBl. Nr. 73/2019).
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021510)
 
 ## § 9 Bgld. LMKGG
 **§ 9**
@@ -78,7 +78,7 @@ Version since 2019-10-24 (LGBl. Nr. 73/2019)
 (2) Verwaltungsübertretungen nach Abs. 1 Z 1 sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 300 Euro zu bestrafen.
 (3) Verwaltungsübertretungen nach Abs. 1 Z 2 und Z 3 sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 500 Euro zu bestrafen.
 (4) Der Versuch ist strafbar.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015713)
 
 ## § 10 Bgld. LMKGG
 **§ 10**
@@ -87,7 +87,7 @@ Version since 2014-01-01 (LGBl. Nr. 79/2013)
 (2) Die Bgld. Fleischuntersuchungsgebühren-Verordnung, LGBl. Nr. 74/1995, zuletzt geändert durch die Verordnung, LGBl. Nr. 26/2005, bleibt bis zur Erlassung einer Verordnung aufgrund dieses Landesgesetzes als Landesgesetz in Kraft.
 (3) § 4 Abs. 1, §§ 5, 6 und 9 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (4) § 2 Abs. 1 und 4, §§ 3, 4 Abs. 1 und 4 sowie § 7 Abs. 1 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 8.
-Version since 2019-10-24 (LGBl. Nr. 73/2019)
+Version since 2019-10-24 (LGBl. Nr. 73/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021511)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

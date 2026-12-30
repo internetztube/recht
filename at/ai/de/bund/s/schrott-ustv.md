@@ -4,23 +4,23 @@ Ordinance, first published BGBl. II Nr. 129/2007. [in force today (official)](ht
 
 ## § 1 Schrott-UStV
 § 1. Bei den im § 2 angeführten Umsätzen wird die Steuer vom Leistungsempfänger geschuldet, wenn dieser Unternehmer ist. Der leistende Unternehmer haftet für diese Steuer.
-Version since 2007-06-16
+Version since 2007-06-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087858)
 
 ## § 2 Schrott-UStV
 § 2. Es handelt sich um folgende Umsätze:
 - 1. Die Lieferung der in der Anlage aufgezählten Gegenstände.
 - 2. Die sonstigen Leistungen in Form des Sortierens, Zerschneidens, Zerteilens (einschließlich der Demontage) und des Pressens der in der Z 3 sowie in der Anlage zu Z 1 genannten Gegenstände.
 - 3. Die Lieferung von Bruchgold, das offensichtlich nicht mehr dem ursprünglichen Zweck entsprechend wieder verwendet werden soll, sowie die Lieferung von aus solchem Bruchgold hergestellten Barren oder Granulaten. Dies gilt sinngemäß auch für andere Edelmetalle. Unter Bruchgold ist jeglicher Goldschmuck sowie sonstige Objekte aus Gold, die zerbrochen, zerstört oder beschädigt sind und somit nicht mehr für ihren ursprünglichen Zweck verwendet werden können, zu verstehen, wie beispielsweise alte Ketten, Ringe und andere nicht mehr getragene Schmuckgegenstände, Besteck, Münzen, goldene Federspitzen, defekte Goldbarren, aber auch Zahngoldabfälle (Dentallegierungen) oder sonstige Edelmetallreste in jeder Form.
-Version since 2012-09-28 (BGBl. II Nr. 320/2012)
+Version since 2012-09-28 (BGBl. II Nr. 320/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142548)
 
 ## § 3 Schrott-UStV
 § 3. Unter § 2 Z 1 fällt auch die Lieferung von Zusammensetzungen (Mischungen) aus den in der Anlage zu § 2 Z 1 genannten Gegenständen oder in Verbindung mit anderen Gegenständen (zB Verbundstoffe), wenn das Entgelt überwiegend für die in der Anlage zu § 2 Z 1 genannten Gegenstände geleistet wird. Dasselbe gilt für die Lieferung der genannten Gegenstände, nachdem sie gereinigt, sortiert, geschnitten, fragmentiert oder gepresst wurden.
-Version since 2007-06-16
+Version since 2007-06-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087860)
 
 ## § 4 Schrott-UStV
 § 4. (1) Die Verordnung ist auf Umsätze anzuwenden, die nach dem 30. Juni 2007 ausgeführt werden.
 (2) § 2 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 320/2012 ist auf Umsätze anzuwenden, die nach dem 30. September 2012 ausgeführt werden.
-Version since 2012-09-28 (BGBl. II Nr. 320/2012)
+Version since 2012-09-28 (BGBl. II Nr. 320/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142549)
 
 ## Anl. 1 Schrott-UStV
 **Anlage (zu § 2 Z 1)**
@@ -58,7 +58,7 @@ Version since 2012-09-28 (BGBl. II Nr. 320/2012)
 | 31. | Abfälle und Schrott aus Niob (Columbium), Rhenium, Gallium, Indium, Vanadium und Germanium | 8112 92 21 |
 | 32. | Abfälle und Schrott aus Cermets | 8113 00 40 |
 | 33. | Abfälle und Schrott von elektrischen Primärelementen, Primärbatterien und Akkumulatoren; ausgebrauchte elektrische Primärelemente, Primärbatterien und Akkumulatoren | 8548 10 |
-Version since 2007-06-16
+Version since 2007-06-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087862)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

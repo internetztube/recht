@@ -5,19 +5,19 @@ Ordinance, first published BGBl. II Nr. 246/2024. [in force today (official)](ht
 ## § 1 Rodentizidsachkundeverordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung gilt für Biozidprodukte, die antikoagulante, rodentizide Wirkstoffe enthalten und nur für die berufliche Verwendung zugelassen sind.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265124)
 
 ## § 2 Rodentizidsachkundeverordnung
 **Berufsmäßige Verwender**
 § 2. Berufsmäßige Verwender im Sinne dieser Verordnung sind natürliche Personen, die im Rahmen ihrer beruflichen Tätigkeit Biozidprodukte verwenden, sofern diese berufliche Tätigkeit nicht primär dem Einsatz von Biozidprodukten dient.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265125)
 
 ## § 3 Rodentizidsachkundeverordnung
 **Sachkundeschulung**
 § 3. (1) Inhalt und Umfang der Schulungen sind im Anhang dieser Verordnung festgelegt.
 (2) Mit der Durchführung von Sachkundeschulungen gemäß Abs. 1 hat die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie fachlich und organisatorisch geeignete Stellen zu betrauen.
 (3) Die durchführenden Stellen sind berechtigt, die Sachkundeschulungen gegen kostendeckendes Entgelt anzubieten. Sie müssen einmal jährlich, spätestens bis zum 31. Jänner des Folgejahres, die Anzahl der Personen, die an den Sachkundeschulungen teilgenommen haben, an die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie melden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265126)
 
 ## § 4 Rodentizidsachkundeverordnung
 **Sachkundenachweis**
@@ -31,7 +31,7 @@ Version since 2026-01-01
 (3) Wird im Jahr vor Ablauf der sechsjährigen Frist eine geeignete Weiterbildung gemäß dem Anhang erfolgreich absolviert, verlängert sich die Gültigkeit des Sachkundenachweises um weitere sechs Jahre.
 (4) Sachkundenachweise, die von den in anderen Vertragsstaaten des Europäischen Wirtschaftsraums zuständigen Stellen gemäß den vorgenannten Anforderungen dieser Verordnung ausgestellt wurden, sind den Sachkundenachweisen dieser Verordnung gleichzuhalten.
 (5) Als sachkundig gelten jedenfalls Schädlingsbekämpfer in Ausübung des Gewerbes gemäß § 128 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, und Drogisten in Ausübung des Gewerbes gemäß § 104 des genannten Bundesgesetzes.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265127)
 
 ## § 5 Rodentizidsachkundeverordnung
 **Abgabe von Biozidprodukten**
@@ -43,17 +43,17 @@ Version since 2026-01-01
 - 2. eines Nachweises über das Vorliegen der Sachkunde im Sinne des § 4 Abs. 5
 abgegeben werden.
 (3) Eine Abgabe in Form der Selbstbedienung ist nicht zulässig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265128)
 
 ## § 6 Rodentizidsachkundeverordnung
 **Inkrafttreten**
 § 6. Diese Verordnung tritt am 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265129)
 
 ## § 7 Rodentizidsachkundeverordnung
 **Notifikationshinweis**
 § 7. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2023/0642/AT).
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265130)
 
 ## Anl. 1 Rodentizidsachkundeverordnung
 **Anhang**
@@ -76,7 +76,7 @@ Vorgehen bei der integrierten Schädlingsbekämpfung (vorbeugende Maßnahmen, Be
 **5. Kennzeichnungsvorschriften**
 Rechtliche Grundlagen gemäß der Verordnung (EG) Nr. 1272/2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. Nr. L 353 vom 31.12.2008 S. 1 (Verpackung und Kennzeichnung, Gefahrenpiktogramme, Signalwörter, Gefahrenhinweise (H-Sätze) und Sicherheitshinweise (P-Sätze)),
 Sicherheitsdatenblatt gemäß der Verordnung (EG) Nr. 1907/2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG) Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und 2000/21/EG der Kommission, ABl. Nr. L 369 vom 30.12.2006 S. 1 (REACH-VO).
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265131)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

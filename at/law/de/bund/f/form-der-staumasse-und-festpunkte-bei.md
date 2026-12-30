@@ -4,6 +4,8 @@ short: "Form der Staumaße und Festpunkte bei wasserrechtlich bewilligten Anlage
 type: "verordnungen"
 first_published: "BGBl. Nr. 64/1935"
 source_id: "10010216"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010216"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

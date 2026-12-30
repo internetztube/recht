@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 134/2018. [in force today (official)](ht
 - 2. auf Grund dienstvertraglicher Vereinbarung zur Absolvierung der Grundausbildung verpflichtet sind.
 (2) Beamtinnen und Beamte, welche bei Rechtsnachfolgern oder Unternehmen, die durch Maßnahmen der Umgründung aus der Österreichischen Postbus AG hervorgegangen sind, verwendet werden und gemäß § 17 Abs. 1a Satz 1 PTSG der Österreichischen Postbus AG zur Dienstleistung zugewiesen sind, können an Ausbildungsmaßnahmen nach Maßgabe freier Plätze gegen Kostenersatz teilnehmen.
 (3) Die Ausbildung gilt für Beamtinnen und Beamte der Verwendungsgruppen PT 1 bis PT 6.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204267)
 
 ## § 2 Postbus – Grundausbildungsverordnung 2018
 **Ziel der Grundausbildung**
@@ -22,7 +22,7 @@ Version since 2018-06-28
 - 3. Vermittlung der organisatorischen Grundlagen und Besonderheiten der angestrebten Tätigkeit,
 - 4. Vermittlung der Umsetzung der theoretischen Ausbildung in die berufliche Praxis und
 - 5. Vermittlung der Ziele des Diversity Managements.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204268)
 
 ## § 3 Postbus – Grundausbildungsverordnung 2018
 **II. Abschnitt**
@@ -33,7 +33,7 @@ Version since 2018-06-28
 § 3. (1) Beamtinnen und Beamte können ein Ansuchen für die Grundausbildung an das elektronische Bewerbungspostfach unter Vorlage eines Motivationsschreibens, eines Lebenslaufs und einer von der Führungskraft erstellten Dienstbeschreibung zu Handen des Personalamtes stellen. Die Beamtin bzw. der Beamte hat zuvor eine Verwendung auf der angestrebten Ernennung in der gem. BDG vorgesehenen Dauer aufweisen.
 (2) Das Personalamt hat die Beamtin oder den Beamten unter den gesetzlichen Voraussetzungen und nach Maßgabe freier Kapazitäten zur Grundausbildung zuzuweisen.
 (3) Sollten die eingereichten Unterlagen nicht entsprechen, sind diese binnen zwei Wochen nach Aufforderung zu verbessern und neuerlich einzureichen. Sollte keine ordnungsgemäße Nachreichung erfolgen, kommt es zu keiner Zuweisung zur Grundausbildung.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204269)
 
 ## § 4 Postbus – Grundausbildungsverordnung 2018
 **Ausgestaltung der Ausbildung**
@@ -52,7 +52,7 @@ Version since 2018-06-28
 (7) Beamtinnen und Beamte, welche der Verwendungsgruppe PT 5 bis PT 6 angehören, haben eine Konzeptarbeit zu verfassen, welche in einem inhaltlichen Zusammenhang mit der dienstlichen Tätigkeit zu stehen hat und deren Umfang von der jeweiligen Verwendung abhängt. Das Thema der Konzeptarbeit ist vom Personalamt nach Vorlage eines Exposé vorab freizugeben.
 (8) Das Abschlusstutorium dient der Vermittlung der Rahmenbedingungen der Prüfungen. Die vollständige Teilnahme am Tutorium muss nachweislich bestätigt sein.
 (9) Die Zweckmäßigkeit dieser Ausbildungsformen ist vom zuständigen Personalamt regelmäßig zu evaluieren und die Ergebnisse sind bei der Zuweisung zur Grundausbildung zu berücksichtigen.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204270)
 
 ## § 5 Postbus – Grundausbildungsverordnung 2018
 **2. Unterabschnitt**
@@ -62,27 +62,27 @@ Version since 2018-06-28
 (3) Die Zulassung der Beamtin oder des Beamten zur Dienstprüfung erfolgt soweit die Ernennungserfordernisse für die betreffende Verwendung erfüllt sind und nach deren bzw. dessen schriftlichen Ansuchen durch das Personalamt nach Vorlage
 - 1. des Nachweises der Teilnahme am Einführungs- und Abschlusstutorium,
 - 2. die Abgabe der Fachbereichs- bzw. Konzeptarbeit.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204271)
 
 ## § 6 Postbus – Grundausbildungsverordnung 2018
 § 6. (1) Die Dienstprüfung besteht aus drei Teilen, nämlich aus einer schriftlich und einer mündlich zu absolvierenden Prüfung sowie eine Fachbereichs- bzw. Konzeptarbeit.
 (2) Voraussetzung für den Antritt zur mündlichen Prüfung ist die positiv absolvierte schriftliche Prüfung und die positiv bewertete Fachbereichs- bzw. Konzeptarbeit. Die Bewertung erfolgt durch die Dienstprüfungskommission.
 (3) Die mündliche Prüfung beinhaltet auch einen Diskurs über die Fachbereichs- bzw. Konzeptarbeit vor der Dienstprüfungskommission.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204272)
 
 ## § 7 Postbus – Grundausbildungsverordnung 2018
 **Zeugnis**
 § 7. (1) Über die bestandene Dienstprüfung ist auf Anweisung der Dienstprüfungskommission vom Personalamt ein Zeugnis auszustellen.
 (2) Die Ausfertigung ist an die Beamtin bzw. den Beamten vom Personalamt zu versenden. Eine Kopie ist im Personalakt abzulegen und aufzubewahren.
 (3) Im Zeugnis sind die schriftliche und mündliche Prüfung anzuführen, zu bezeichnen sowie das Thema der Fachbereichs- bzw. Konzeptarbeit anzuführen.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204273)
 
 ## § 8 Postbus – Grundausbildungsverordnung 2018
 **III. Abschnitt**
 **DIENSTPRÜFUNGSKOMMISSION**
 § 8. (1) Der/die Vorsitzende und die erforderlichen weiteren Mitglieder der Dienstprüfungskommission sowie deren Stellvertreter sind von der Leitung des beim Vorstand der Österreichischen Postbus AG eingerichteten Personalamtes auf die Dauer von 5 Jahren zu bestellen.
 (2) Die Zugehörigkeit zur Dienstprüfungskommission endet mit Ausscheiden aus dem Personalstand bzw. mit Abbestellung durch die Leitung des beim Vorstand der Österreichischen Postbus AG eingerichteten Personalamtes. Die ausgeschiedenen Mitglieder sind durch neue Mitglieder zu ersetzen.
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204274)
 
 ## Anl. 1 Postbus – Grundausbildungsverordnung 2018
 **Anlage 1: Inhalte und Mindeststunden der theoretischen Ausbildung § 4 Abs. 2**
@@ -230,7 +230,7 @@ VI. Für Arbeitsplätze der Verwendungsgruppe 6:
 | Werkstätten und Kraftfahrzeugtechnik | 7 |
 | Verkehrsentwicklung und Verkehrssysteme | 15 |
 | Verkehrsmarkt | 10 |
-Version since 2018-06-28
+Version since 2018-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204275)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

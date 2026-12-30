@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 301 Wiener Südrand Straße im Be
 type: "verordnungen"
 first_published: "BGBl. II Nr. 352/2000"
 source_id: "20000973"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000973"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

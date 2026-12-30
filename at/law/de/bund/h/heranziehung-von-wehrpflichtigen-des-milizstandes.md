@@ -4,6 +4,8 @@ short: "Heranziehung von Wehrpflichtigen des Milizstandes zum Einsatzpräsenzdie
 type: "sonstige"
 first_published: "BGBl. II Nr. 131/2020"
 source_id: "20011104"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011104"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

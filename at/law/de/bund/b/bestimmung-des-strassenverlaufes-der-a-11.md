@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 11 Karawanken Autobahn im Bereich
 type: "verordnungen"
 first_published: "BGBl. Nr. 341/1989"
 source_id: "10011864"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011864"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

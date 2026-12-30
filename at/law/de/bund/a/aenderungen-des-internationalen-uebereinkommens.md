@@ -4,6 +4,8 @@ short: "Änderungen des Internationalen Übereinkommens von 1974 zum Schutz des 
 type: "verordnungen"
 first_published: "BGBl. Nr. 503/1990"
 source_id: "10011986"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011986"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

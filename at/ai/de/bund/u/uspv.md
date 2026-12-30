@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 69/2010. [in force today (official)](htt
 **Allgemeine Bestimmungen**
 **Gegenstand**
 §1. Die Bundesministerinnen und Bundesminister haben im Rahmen der Mitwirkung an der Einrichtung und am Betrieb des Unternehmensserviceportals gemäß §3 Abs.3 des Unternehmensserviceportalgesetzes (USPG), BGBl.I Nr.52/2009, Basisinformationen (§2 Z1), Fachinformationen (§2 Z2) und Änderungsinformationen (§2 Z3) nach den Bestimmungen dieser Verordnung bereitzustellen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115838)
 
 ## § 2 USPV
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2010-03-01
 - 1. Basisinformationen geben allgemeine Beschreibungen zur Erfüllung von Informationsverpflichtungen.
 - 2. Fachinformationen geben weiterführende Beschreibungen zur Erfüllung von Informationsverpflichtungen.
 - 3. Änderungsinformationen geben einen Überblick über Inhalte der nach Einschätzung der Bundesministerinnen und Bundesminister für Unternehmen besonders relevanten veröffentlichten Gesetzesvorschläge und Verordnungen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115839)
 
 ## § 3 USPV
 **2. Abschnitt**
@@ -23,7 +23,7 @@ Version since 2010-03-01
 **Initialbefüllung mit Basis- und Fachinformationen**
 §3. (1) Jede Bundesministerin bzw. jeder Bundesminister hat zum Zweck der Einrichtung des Unternehmensserviceportals dafür zu sorgen, dass die Basisinformationen und Fachinformationen ihres bzw. seines Wirkungsbereichs gemäß der zum Zeitpunkt der Bereitstellung geltenden Rechtslage im Unternehmensserviceportal zur Verfügung stehen.
 (2) Die zeitliche Abfolge und das Zusammenwirken bei der Einrichtung (Initialbefüllung) sind von der gemeinsamen Redaktion (§8) unter Einbeziehung der Bundesministerien zu planen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115840)
 
 ## § 4 USPV
 **Bereitstellung von Änderungsinformationen**
@@ -33,27 +33,27 @@ Version since 2010-03-01
 sowie
 - 3. mit Kundmachung einer Verordnung
 im Zusammenwirken mit der gemeinsamen Redaktion gemäß §9 zu erfolgen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115841)
 
 ## § 5 USPV
 **Laufende Bereitstellung von Basis- und Fachinformationen**
 §5. Basisinformationen und Fachinformationen sind von der jeweils zuständigen Bundesministerin bzw. dem jeweils zuständigen Bundesminister im Unternehmensserviceportal zu aktualisieren oder neu bereitzustellen. Dies hat möglichst zeitnah zum Inkrafttreten der Rechtsvorschrift im Zusammenwirken mit der gemeinsamen Redaktion gemäß §9 zu erfolgen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115842)
 
 ## § 6 USPV
 **Informationsstruktur**
 §6. Die Bundesministerinnen und Bundesminister haben die von der gemeinsamen Redaktion zur Verfügung gestellten Informationsstrukturen und Vorlagen für Basisinformationen, Fachinformationen und Änderungsinformationen zu verwenden.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115843)
 
 ## § 7 USPV
 **Technische Umsetzung**
 §7. Die Bereitstellung von Basisinformationen, Fachinformationen und Änderungsinformationen gemäß den §§3 bis 6 hat durch die zuständige Bundesministerin bzw. den zuständigen Bundesminister unter Verwendung der vom Unternehmensserviceportal bereitgestellten Anwendung zur Informationsaufbereitung und -übermittlung zu erfolgen.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115844)
 
 ## § 8 USPV
 **Gemeinsame Redaktion**
 §8. Die Bundesministerin bzw. der Bundesminister für Finanzen und die Bundeskanzlerin bzw. der Bundeskanzler haben zu deren Unterstützung eine gemeinsame Redaktion für redaktionelle und organisatorische Aufgaben vorzusehen, die insbesondere die Überarbeitung und Veröffentlichung von Informationen vornimmt.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115845)
 
 ## § 9 USPV
 **Zusammenwirken mit der gemeinsamen Redaktion (Redaktionsprozess)**
@@ -64,20 +64,20 @@ Version since 2010-03-01
 - 3. eine neue Version der Informationen zu erstellen, die von der gemeinsamen Redaktion innerhalb von fünf Arbeitstagen nochmals einer Qualitätssicherung zu unterziehen ist.
 (3) Hat die jeweils zuständige Bundesministerin bzw. der jeweils zuständige Bundesminister innerhalb von zehn Arbeitstagen die Änderungsvorschläge der gemeinsamen Redaktion unwidersprochen gelassen, so kann die Version mit den Änderungsvorschlägen oder die Information in jener Version, wie sie zuvor von der Bundesministerin bzw. dem Bundesminister bereitgestellt wurde, von der gemeinsamen Redaktion veröffentlicht werden.
 (4) Die gemeinsame Redaktion hat im Unternehmensserviceportal erkenntlich zu machen, welche jeweils zuständige Bundesministerin bzw. welcher jeweils zuständige Bundesminister die im Unternehmensserviceportal veröffentlichten Informationen bereitgestellt hat.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115846)
 
 ## § 10 USPV
 **Zusammenwirken mit anderen Portalen**
 §10. (1) Die Bundesministerin bzw. der Bundesminister für Finanzen und die Bundeskanzlerin bzw. der Bundeskanzler haben auf Synergien zwischen Unternehmensserviceportal und Bürgerserviceportal hinzuwirken.
 (2) Soweit Informationen im Unternehmensserviceportal den Anwendungsbereich der Richtlinie2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr.L376 vom 27.12.2006 S.36, betreffen, werden diese im Ausmaß der Informationspflichten des einheitlichen Ansprechpartners diesem über eine technische Schnittstelle bereitgestellt.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115847)
 
 ## § 11 USPV
 **3. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten**
 §11. Diese Verordnung tritt mit 1.März 2010 in Kraft.
-Version since 2010-03-01
+Version since 2010-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115848)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,28 +10,28 @@ Ordinance, first published BGBl. II Nr. 311/2015. [in force today (official)](ht
 - a) auf eine Übertragung des neuen humanen A/H1N1-Virus in österreichische Schweinebestände oder
 - b) auf eine Ansteckung des Menschen mit dem neuen humanen A/H1N1-Virus durch Schweine aus österreichischen Beständen
 vorliegen, sind vom jeweiligen Landeshauptmann Stichprobenuntersuchungen auf A/H1N1 in österreichischen Schweinebeständen nach dem, von der Bundesministerin für Gesundheit erstellten, Stichprobenplan durchzuführen. Die vorgeschriebenen Untersuchungen haben nach Möglichkeit in Verbindung mit anderen amtlichen, veterinären Untersuchungen zu erfolgen, die bereits in der österreichischen Schweinepopulation durchgeführt werden.
-Version since 2015-10-17
+Version since 2015-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175404)
 
 ## § 2 Überwachungsprogramme-Verordnung 2015
 **Probennahme**
 § 2. Die Probennahmen sind von Amtstierärzten/-ärztinnen oder von amtlichen Tierärzten/-ärztinnen gemäß § 2 Abs. 6 TGG, durchzuführen. Der Landeshauptmann kann sich für Probennahmen bei Rindern, Schafen, Ziegen und Schweinen bei Bedarf auch der amtlichen Tierärzte/-ärztinnen gemäß § 24 Abs. 3 und 4 des Lebensmittelsicherheits- und Verbraucherschutzgesetzes, BGBl. I Nr. 13/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 67/2014, oder für Probennahmen bei Geflügel gemäß § 3 der Geflügelhygieneverordnung 2007, BGBl. II Nr. 100/2007, zuletzt geändert durch die Verordnung BGBl. II Nr. 219/2013, bedienen.
-Version since 2015-10-17
+Version since 2015-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175405)
 
 ## § 3 Überwachungsprogramme-Verordnung 2015
 **Durchführung der Laboruntersuchungen**
 § 3. Die Untersuchungen der Proben sind in einem von der Bundesministerin für Gesundheit im Programm bezeichneten Labor mit den dort vorgegebenen Methoden, die spezifischen EU-Rechtstexten bzw. dem Stand der Wissenschaft entsprechen, durchzuführen.
-Version since 2015-10-17
+Version since 2015-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175406)
 
 ## § 4 Überwachungsprogramme-Verordnung 2015
 **Verhältnis zu anderen Bestimmungen**
 § 4. (1) Die Bestimmungen der Geflügelhygieneverordnung 2007 finden hinsichtlich der in dieser Verordnung geregelten Untersuchungen keine Anwendung. Die gleichzeitige Durchführung von Probennahmen aufgrund der Bestimmungen der Geflügelhygieneverordnung 2007 und aufgrund der gemäß § 1 Abs. 1 dieser Verordnung erstellten Stichprobenpläne ist zulässig.
 (2) Wird bei Schweinen Schweinepest oder ein diesbezüglicher Verdacht festgestellt, so ist gemäß der Verordnung über Schutz- und Tilgungsmaßnahmen zur Bekämpfung der Klassischen Schweinepest bei Hausschweinen (Schweinepest-Verordnung 2003), BGBl. II Nr. 199/2003, vorzugehen.
-Version since 2021-05-13 (BGBl. II Nr. 217/2021)
+Version since 2021-05-13 (BGBl. II Nr. 217/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233741)
 
 ## § 5 Überwachungsprogramme-Verordnung 2015
 **Kosten**
 § 5. Die Kosten für die Durchführung der Untersuchungsprogramme sowie für die Antibiotikaresistenz-Testungen sind nach § 7 Abs. 2 TGG vom Bund zu tragen.
-Version since 2015-10-17
+Version since 2015-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175408)
 
 ## § 6 Überwachungsprogramme-Verordnung 2015
 **Schlussbestimmungen**
@@ -41,7 +41,7 @@ Version since 2015-10-17
 (3) Durch diese Verordnung werden folgende Vorschriften des Unionsrechts in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2003/99/EG zur Überwachung von Zoonosen und Zoonoseerregern und zur Änderung der Entscheidung 90/424/EG des Rates sowie zur Aufhebung der Richtlinie 92/117/EWG, ABl. Nr. L 325 vom 12.12.2003, S. 31;
 - 2. Durchführungsbeschluss (EU) 2020/1729 zur Überwachung und Meldung von antimikrobieller Resistenz bei zoonotischen und kommensalen Bakterien und zur Aufhebung des Durchführungsbeschlusses 2013/652/EU, ABl. Nr. L 387 vom 19.11.2020, S. 8.
-Version since 2021-05-13 (BGBl. II Nr. 217/2021)
+Version since 2021-05-13 (BGBl. II Nr. 217/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233742)
 
 ## Anl. 1 Überwachungsprogramme-Verordnung 2015
 **ANHANG**
@@ -56,7 +56,7 @@ Ausgewählte Erreger gemäß § 1 Abs. 1:
 - 6. Extended-Spectrum-Betalaktamase-(ESBL)-bildende E. coli
 - 7. AmpC-bildende E. coli
 - 8. Carbapenemase-bildende E. coli
-Version since 2015-10-17
+Version since 2015-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175410)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

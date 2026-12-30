@@ -8,7 +8,7 @@ Notice, first published BGBl. II Nr. 63/2001. [in force today (official)](https:
   - b) die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, Zl. 551.352/95-VIII/1/99, mit der die Tarife für das Netzbereitstellungsentgelt bestimmt werden, kundgemacht im Amtsblatt zur Wiener Zeitung am 18. Februar 1999,
 gesetzwidrig waren.
 - 2. Die beiden Verordnungen sind nicht mehr anzuwenden.
-Version since 2001-01-31
+Version since 2001-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

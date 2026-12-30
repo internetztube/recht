@@ -40,7 +40,7 @@ Warmwasserduschen und/oder Trockner für Toiletten;
 - 10. Stomaversorgung und Inkontinenzhilfen;
 - 11. für Querschnittgelähmte und Beschädigte mit gleichzuachtenden Zuständen sowie dauernd oder fast ständig Bettlägrige alle die Pflege erleichternden Hilfsmittel, wenn der ärztliche Sachverständige die Notwendigkeit befürwortet; insbesondere auch Spezialbetten, Trapezträger, wenn die Umrüstung des Bettes als Hilfe nicht ausreicht;
 - 12. sonstige Hilfsmittel, die für Behinderte entwickelt worden oder für sie besonders geeignet sind, wenn der Beschädigte darauf angewiesen ist.
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106293)
 
 ## Art. 1 § 2 Orthopädische Versorgung in der Kriegsopferversorgung
 **Umfang der Ausstattung**
@@ -53,7 +53,7 @@ Version since 1992-03-01
 (3) Jährlich können bis zu zwei Paar Schuhe (§ 1 Abs. 3 Z 5) orthopädisch zugerichtet werden. Den Trägern von orthopädischen Schuhen oder serienmäßig gefertigten Spezialschuhen (§ 1 Abs. 3 Z 6) sind Schuhe für den nichtbeschädigten Fuß beizustellen. Ober- oder Unterarm- oder Handamputierten oder Handverletzten sind Handschuhe für die nichtbeschädigte Hand beizustellen.
 (4) Handbetriebene Rollstühle sind bei Bedarf zweifach, jeweils einer für den Haus- oder Straßengebrauch beizustellen. Dem Beschädigten steht nur ein elektrisch betriebener Rollstuhl zu, wobei in Ausnahmefällen und bei dringendem Bedarf für beide Verwendungszwecke je ein elektrisch betriebener Rollstuhl beigestellt wird.
 (5) Leistungen nach § 1 Abs. 3 Z 3, Abs. 4 Z 6, 10, 11 und 12 sind nach dem jeweiligen Bedarf beizustellen.
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106294)
 
 ## Art. 1 § 3 Orthopädische Versorgung in der Kriegsopferversorgung
 **Wiederherstellung und Erneuerung, Gebrauchsdauer**
@@ -76,7 +76,7 @@ Version since 1992-03-01
 - 7. Krankenstöcke 2 Jahre
 - 8. Rollstühle 5 Jahre
 - 9. Hörapparate oder andere Schallverstärker 5 Jahre
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106295)
 
 ## Art. 1 § 4 Orthopädische Versorgung in der Kriegsopferversorgung
 **Kostenersatz und Zuschüsse zu Kosten**
@@ -89,25 +89,25 @@ und
 (4) Ein Zuschuß zu den Kosten der in Abs. 3 genannten Leistungen setzt voraus, daß diese wegen der Dienstbeschädigungsfolgen erforderlich sind und von der Behörde vorgeschrieben werden.
 (5) Nach Bewilligung eines Zuschusses gemäß Abs. 3 entsteht ein Anspruch auf eine neuerliche Bewilligung frühestens nach Ablauf von fünf Jahren. Voraussetzung hiefür ist die wegen Neubeschaffung eines mehrspurigen Kraftfahrzeuges erforderliche behinderungsgerechte Ausstattung dieses Fahrzeuges.
 (6) Die unter Abs. 3 angeführten Beträge sind mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 10 Euro, anzupassen.
-Version since 2002-01-01 (BGBl. I Nr. 70/2001)
+Version since 2002-01-01 (BGBl. I Nr. 70/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019937)
 
 ## Art. 1 § 5 Orthopädische Versorgung in der Kriegsopferversorgung
 **Beihilfen zur Anschaffung von mehrspurigen Kraftfahrzeugen**
 § 5. (1) An Stelle eines hand- oder elektrisch betriebenen Rollstuhles für den Straßengebrauch ist dem Beschädigten auf Antrag eine Beihilfe zur Beschaffung eines Personenkraftfahrwagens oder Invalidenkraftfahrzeuges zu gewähren, wenn er zur Führung eines solchen berechtigt ist. Die Beihilfe zur Beschaffung eines Personenkraftfahrwagens beträgt 4 905,42 Euro, zur Beschaffung eines Invalidenkraftfahrzeuges 7 361,76 Euro; die Beihilfe darf den tatsächlichen Betrag der Beschaffungskosten nicht übersteigen. Reparaturen und Betriebskosten für den mittels der Beihilfe beschafften Personenkraftfahrwagen bzw. das Invalidenkraftfahrzeug werden nicht ersetzt.
 (2) Nach Bewilligung einer Beihilfe entsteht ein Anspruch auf eine neuerliche Beihilfe frühestens nach Ablauf von fünf Jahren. Voraussetzung hiefür ist die Neubeschaffung eines Personenkraftfahrwagens oder eines Invalidenkraftfahrzeuges und das Weiterbestehen des Anspruches auf einen Rollstuhl für den Straßengebrauch.
 (3) Die unter Abs. 1 angeführten Beträge sind mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 10 Euro, anzupassen.
-Version since 2002-01-01 (BGBl. I Nr. 70/2001)
+Version since 2002-01-01 (BGBl. I Nr. 70/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019939)
 
 ## Art. 1 § 6 Orthopädische Versorgung in der Kriegsopferversorgung
 **Führhunde**
 § 6. (1) Der Blinde (§ 19 Abs. 2 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152) muß nach fachmännischem Urteil in der Lage sein, sich eines Führhundes mit Erfolg zu bedienen; er ist zur entsprechenden Pflege des Führhundes verpflichtet. Bei Mißbrauch, grober Vernachlässigung oder Mißhandlung kann der Führhund entzogen werden.
 (2) Die Kosten für eine tierärztliche Behandlung einschließlich der Heilmittel sind zu ersetzen. Desgleichen sind die Kosten für die Unterbringung und Pflege des Führhundes während der Pflege des Blinden in einer Krankenanstalt und während einer erweiterten Heilbehandlung (§ 24 Abs. 2 des Kriegsopferversorgungsgesetzes 1957) des Blinden zu ersetzen.
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106298)
 
 ## Art. 2 Orthopädische Versorgung in der Kriegsopferversorgung
 **ARTIKEL II**
 Diese Verordnung tritt mit 1. März 1992 in Kraft.
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12106299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

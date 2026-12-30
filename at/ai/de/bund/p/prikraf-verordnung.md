@@ -7,13 +7,13 @@ Ordinance, first published BGBl. II Nr. 145/2002. [in force today (official)](ht
 § 1. Der Fonds zur Finanzierung privater Krankenanstalten (im folgenden Privatkrankenanstalten-Finanzierungsfonds, abgekürzt PRIKRAF genannt) hat folgende Organe:
 - 1. Geschäftsführung,
 - 2. Fondskommission.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029146)
 
 ## § 2 PRIKRAF-Verordnung
 **Geschäftsführung**
 § 2. (1) Die Geschäftsführung besteht aus einem/einer Geschäftsführer/in und den erforderlichen Mitarbeitern/innen. Sie hat alle Aufgaben des Fonds wahrzunehmen, die nicht ausdrücklich einem anderen Organ vorbehalten sind. Insbesondere hat sie die Fondskommission bei der Erfüllung der ihr zugewiesenen Aufgaben zu unterstützen und die Beschlüsse der Fondskommission vorzubereiten und umzusetzen. Weiters hat sie allen Verpflichtungen, die sich aus der Aufsicht über den Fonds ergeben, nachzukommen.
 (2) Der Geschäftsführer/Die Geschäftsführerin ist nach öffentlicher Ausschreibung befristet zu bestellen. Die Bestellung und Abberufung erfolgt durch den Bundesminister für soziale Sicherheit und Generationen. Weitere Mitarbeiter/innen der Geschäftsführung können vom/von der Geschäftsführer/in mit Zustimmung der Fondskommission befristet angestellt und gekündigt bzw. entlassen werden.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029147)
 
 ## § 3 PRIKRAF-Verordnung
 **Zusammensetzung der Fondskommission**
@@ -28,7 +28,7 @@ Version since 2002-03-09
 - 2. Wegfall der Handlungs- oder Geschäftsfähigkeit,
 - 3. Verzicht.
 (4) Für jedes Mitglied ist von der zur Entsendung des Mitgliedes berufenen Institution ein Ersatzmitglied namhaft zu machen. Das Ersatzmitglied ist berechtigt, bei nicht dauerhafter Verhinderung des Mitgliedes die Vertretung in der Fondskommission wahrzunehmen.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029148)
 
 ## § 4 PRIKRAF-Verordnung
 **Geschäftsordnung der Fondskommission**
@@ -41,7 +41,7 @@ Version since 2002-03-09
 (5) Ist die Fondskommission nicht beschlussfähig, weil kein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist, hat innerhalb von drei Wochen neuerlich eine Sitzung zur selben Tagesordnung stattzufinden. In dieser Sitzung, zu der die Mitglieder nachweislich einzuladen sind, können Beschlüsse mit der Mehrheit der abgegebenen Stimmen gefasst werden, auch wenn kein vom Hauptverband der Sozialversicherungsträger entsandtes Mitglied anwesend ist.
 (6) Die Fondskommission kann, wenn dies zur Behandlung einzelner Tagesordnungspunkte erforderlich erscheint, Experten/Expertinnen beiziehen. Das Verfahren ist in der Geschäftsordnung zu regeln.
 (7) In der Fondskommission sind den Vertretern/Vertreterinnen des Bundes und der Sozialversicherung und den beteiligten Finanzierungspartnern/innen auf Verlangen Auskünfte über finanzierungsrelevante Angelegenheiten zu erteilen.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029149)
 
 ## § 5 PRIKRAF-Verordnung
 **Aufgaben der Fondskommission**
@@ -60,12 +60,12 @@ Version since 2002-03-09
 (2) Unbeschadet der Pflichten gemäß § 7 hat die Fondskommission dem Bundesministerium für soziale Sicherheit und Generationen und dem Bundesministerium für Finanzen jeweils bis zum 31. März des Folgejahres einen Bericht über Tätigkeit und Gebarung des Fonds im abgelaufenen Kalenderjahr vorzulegen.
 (3) Die Mitglieder der Fondskommission sowie beigezogene Experten/Expertinnen sind unbeschadet der Bestimmungen des § 5 Abs. 2 und des § 7 zur Verschwiegenheit gegenüber Dritten verpflichtet. Die Verschwiegenheitspflichten gemäß § 460a Abs. 1, 2 und 5 ASVG sind sinngemäß anzuwenden. Der Geschäftsführung sowie beauftragten externen Mitarbeitern/Mitarbeiterinnen sind vergleichbare Verschwiegenheitspflichten vertraglich zu überbinden.
 (4) Allgemeine Verlautbarungen der Fondskommission sind im Internet oder in einer sonst geeigneten Art und Weise kundzumachen.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029150)
 
 ## § 6 PRIKRAF-Verordnung
 **Sanktionen**
 § 6. Verstößt eine Fondskrankenanstalt gegen die Bestimmungen des Gesetzes über die Dokumentation im Gesundheitswesen, gegen die vom Bundesministerium für soziale Sicherheit und Generationen periodisch übermittelten Codierungsrichtlinien oder begeht sie eine im Katalog gemäß § 5 Abs. 1 Z 8 genannte Pflichtverletzung, sind von der Fondskommission wirksame Maßnahmen zur Herstellung des rechtmäßigen Zustandes einzuleiten. Das Verfahren ist in der Geschäftsordnung zu regeln.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029151)
 
 ## § 7 PRIKRAF-Verordnung
 **Aufsicht**
@@ -79,7 +79,7 @@ Version since 2002-03-09
 - 6. das Sanktionsstatut.
 (3) Der Bundesminister für soziale Sicherheit und Generationen oder von ihm beauftragte Organe sind berechtigt, sich über alle Angelegenheiten des PRIKRAF zu informieren. Die Organe des PRIKRAF sind verpflichtet, dem Bundesminister für soziale Sicherheit und Generationen oder den von ihm beauftragten Organen Auskünfte über alle Angelegenheiten des PRIKRAF zu erteilen, Geschäftsstücke und sonstige Unterlagen über die bezeichneten Gegenstände vorzulegen, vom Bundesminister für soziale Sicherheit und Generationen oder von den beauftragten Organen angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
 (4) Der Bundesminister für soziale Sicherheit und Generationen oder von ihm beauftragte Organe sind berechtigt, an den Sitzungen der Fondskommission teilzunehmen. Die Protokolle über die Sitzungen der Organe des PRIKRAF sind im Wege der Aufsicht dem Bundesminister für soziale Sicherheit und Generationen unverzüglich vorzulegen.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029152)
 
 ## § 8 PRIKRAF-Verordnung
 **Schluss- und Übergangsbestimmungen**
@@ -87,7 +87,7 @@ Version since 2002-03-09
 (2) In Abweichung von § 4 Abs. 2 erfolgt die erstmalige Einberufung der Fondskommission durch den Bundesminister für soziale Sicherheit und Generationen, der hiebei nicht an die gemäß § 4 Abs. 4 vorgesehenen Regelungen gebunden ist.
 (3) Bis zur Bestellung des/der Geschäftsführers/Geschäftsführerin sind die Agenden der Geschäftsführung vom/von der Vorsitzenden der Fondskommission wahrzunehmen.
 (4) Diese Verordnung tritt am 9. März 2002 in Kraft.
-Version since 2002-03-09
+Version since 2002-03-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029153)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

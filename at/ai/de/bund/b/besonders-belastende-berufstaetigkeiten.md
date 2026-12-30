@@ -12,13 +12,13 @@ Ordinance, first published BGBl. II Nr. 105/2006. [in force today (official)](ht
   - a) Exekutivorganen des öffentlichen Sicherheitsdienstes nach dem Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, die zumindest die Hälfte ihrer monatlichen Dienstzeit tatsächlich als wachespezifischen Außendienst zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit ausüben,
   - b) Bediensteten der Justizwache, die zumindest die Hälfte ihrer monatlichen Dienstzeit tatsächlich in Abteilungen, in denen Insassinnen und Insassen untergebracht sind, sowie in Anstaltsbetrieben und Werkstätten, in denen Insassinnen und Insassen ausgebildet und beschäftigt werden oder bei Vorführungen von Insassinnen und Insassen innerhalb und Ausführungen außerhalb der Justizanstalten eingesetzt sind, und
   - c) Soldatinnen und Soldaten während eines Auslandseinsatzes nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, sofern der Anteil des Außendienstes im Rahmen des Auslandseinsatzes dem nach lit. a maßgebenden entspricht.
-Version since 2023-01-01 (BGBl. II Nr. 31/2022)
+Version since 2023-01-01 (BGBl. II Nr. 31/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241626)
 
 ## § 2 Besonders belastende Berufstätigkeiten
 **In-Kraft-Treten**
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
 (2) § 1 Z 4 in der Fassung des BGBl. II Nr. 31/2022 tritt am 1. Jänner 2023 in Kraft.
-Version since 2022-01-27 (BGBl. II Nr. 31/2022)
+Version since 2022-01-27 (BGBl. II Nr. 31/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241627)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

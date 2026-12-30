@@ -5,18 +5,18 @@ State law, first published LGBl. Nr. 13/2025. [in force today (official)](https:
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1506
 **§ 1**
 Für die Gemeinde St. Andrä am Zicksee wird die Neuwahl des Bürgermeisters ausgeschrieben.
-Version since 2025-03-22
+Version since 2025-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027823)
 
 ## § 2 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1506
 **§ 2**
 (1) Als Wahltag wird der 15. Juni 2025 festgelegt.
 (2) Als Tag der engeren Wahl des Bürgermeisters wird der 13. Juli 2025 bestimmt.
-Version since 2025-03-22
+Version since 2025-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027824)
 
 ## § 3 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1506
 **§ 3**
 Stichtag für die Wahl des Bürgermeisters ist der 21. März 2025.
-Version since 2025-03-22
+Version since 2025-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027825)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

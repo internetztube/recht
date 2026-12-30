@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 100 Schilling „20 Jahre Staatsvertrag“
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 256/1975"
 source_id: "10004214"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004214"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

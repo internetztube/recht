@@ -4,6 +4,8 @@ short: "Fahne und Wappen der Flämischen Gemeinschaft und Emblem der Behörden F
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 109/2003"
 source_id: "20002517"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002517"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

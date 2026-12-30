@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 31 Abs. 1 lit. b des Gerichtsgebührengesetzes v
 type: "kundmachungen"
 first_published: "BGBl. Nr. 642/1988"
 source_id: "10000948"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000948"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

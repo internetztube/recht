@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 322/1998. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Gegenstand dieser Verordnung ist die Erhöhung der Zuverlässigkeit von Schutzmaßnahmen bei indirektem Berühren in elektrischen Anlagen und die längerfristige Vereinheitlichung der diesbezüglichen Vorgangsweise in den öffentlichen Verteilungsnetzen der Elektrizitätsversorgungsunternehmen (EVU) mit der Nennspannung 400/230 V (in der Folge kurz Verteilungsnetze genannt) und in den daran unmittelbar angeschlossenen elektrischen Verbraucheranlagen.
 (2) Auf elektrische Anlagen, welche nicht aus öffentlichen Verteilungsnetzen sondern aus eigenen Stromquellen des Betreibers gespeist werden, findet diese Verordnung nur insoweit Anwendung, als keine speziellen technischen Anforderungen hinsichtlich des Betriebes dieser elektrischen Anlagen vorliegen und dementsprechend abweichende Schutzmaßnahmen bei indirektem Berühren getroffen sind.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158811)
 
 ## § 2 Nullungsverordnung
 **Begriffsbestimmungen; verwiesene Österreichische Bestimmungen für die Elektrotechnik**
@@ -15,7 +15,7 @@ Version since 1998-09-17
 - 2. Hauptleitungen: alle Verbindungsleitungen einschließlich der zugehörigen Sicherungs- oder Verteilerkästen und allfälliger sonstiger elektrischer Betriebsmittel ab dem Hausanschluß bis zu den Meßeinrichtungen (Zähler);
 - 3. Nullungsverbindung: eine möglichst kurze, elektrisch leitfähige Verbindung, mit welcher der PEN-Leiter im ersten dafür geeigneten Sicherungs- oder Verteilerkasten einer Verbraucheranlage direkt oder über den Hauptpotentialausgleich mit dem Schutzleiter verbunden wird (siehe Anlage).
 (2) Die Teile der Österreichischen Bestimmung für die Elektrotechnik ÖVE-EN 1, auf die in dieser Verordnung verwiesen wird, sind im Anhang zur Elektrotechnikverordnung 1993 – ETV 1993, BGBl. Nr. 47/1994, abgedruckt.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158812)
 
 ## § 3 Nullungsverordnung
 **Umstellung öffentlicher Verteilungsnetze zur Anwendung der Schutzmaßnahme Nullung (TN-System) in den Verbraucheranlagen; Meldung**
@@ -34,18 +34,18 @@ Version since 1998-09-17
 | 1. Juli 2008 | Trafostationsbereiche |
 (6) Jeweils zum 1. Juli der Jahre 2000, 2002, 2004, 2006 und 2008 ist, soweit noch relevant, die verbliebene Anzahl von Trafostationsbereichen, die noch nicht für die Anwendung der Schutzmaßnahme Nullung freigegeben wurden, von den EVU an das Bundesministerium für wirtschaftliche Angelegenheiten zu melden und ein allfälliges Zurückbleiben hinter der Planung gemäß Abs. 5 zu begründen. Ferner ist die Anzahl jener Trafostationsbereiche zu melden, in denen von der Regelung des § 4 Abs. 2 Gebrauch gemacht wurde, solange die Voraussetzungen für die Einhaltung der Ausschaltbedingung in diesen Trafostationsbereichen noch nicht zur Gänze geschaffen worden sind.
 (7) Die gemäß Abs. 5 erster Satz erstellte Liste ist von den EVU entsprechend den erfolgenden Freigaben der Anwendung der Schutzmaßnahme Nullung laufend zu aktualisieren. Anfragestellern sind diesbezüglich bereits ab Inkrafttreten dieser Verordnung vom jeweiligen EVU kostenlos verbindliche Auskünfte zu erteilen.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158813)
 
 ## § 4 Nullungsverordnung
 **Technische Grundsätze für Maßnahmen in Verteilungsnetzen mit der Nennspannung 400/230 V zur Freigabe der Schutzmaßnahme Nullung**
 § 4. (1) Kriterium für die Freigabe eines umzustellenden Verteilungsnetzes für die Anwendung der Schutzmaßnahme Nullung in den Verbraucheranlagen ist die Erfüllung der Nullungsbedingungen gemäß den mittels jeweils gültiger Elektrotechnikverordnung verbindlich erklärten SNT-Vorschriften im Normalschaltzustand des Verteilungsnetzes.
 (2) Wenn zum Zeitpunkt einer Umstellung die Ausschaltbedingung in Netzteilen eines Trafostationsbereiches noch nicht eingehalten werden kann, so ist die Freigabe der Anwendung der Schutzmaßnahme Nullung für diesen Trafostationsbereich mit Ausnahme der betroffenen Netzteile zulässig, jedoch sind bis zum Ende der Übergangsperiode gemäß § 3 Abs. 4 auch in diesen Netzteilen die Voraussetzungen für die Einhaltung der Ausschaltbedingung zu schaffen, falls dies technisch möglich und wirtschaftlich vertretbar ist.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158814)
 
 ## § 5 Nullungsverordnung
 § 5. (1) Blanke Niederspannungs-Freileitungen mit obenliegendem N-Leiter in Verteilungsnetzen, die für die Anwendung der Schutzmaßnahme Nullung freigegeben werden sollen, gelten hinsichtlich der Anforderung gemäß ÖVE-EN 1, Teil 1/1989, § 10.3.3.6 als „bestehende Freileitungsnetze“ im Sinne dieser Bestimmungen.
 (2) Wenn der N-Leiter eines umzustellenden Verteilungsnetzes an Netzausläufern nicht geerdet ist, kann die 2. Nullungsbedingung gemäß ÖVE-EN 1, Teil 1/1989, § 10.3.2 entweder durch das Errichten von Erdungsanlage im EVU-Verteilnetz oder durch Herstellung der Nullungsverbindung in mindestens einer, den Bestimmungen des § 6 entsprechenden Verbraucheranlage erfüllt werden.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158815)
 
 ## § 6 Nullungsverordnung
 **Technische Grundsätze für Verbraucheranlagen zur Anwendung der Schutzmaßnahme Nullung**
@@ -62,19 +62,19 @@ Version since 1998-09-17
 (7) Sind im Bereich der Hauptleitungen elektrische Betriebsmittel vorhanden, welche keine Schutzmaßnahme bei indirektem Berühren aufweisen und für die diesbezüglich in den geltenden Vorschriften keine Ausnahmebestimmungen enthalten sind, so sind diese im Zusammenhang mit der Umstellung der Verbraucheranlage in die Schutzmaßnahme Nullung einzubeziehen.
 (8) Zur Umstellung der Verbraucheranlagen auf die Schutzmaßnahme Nullung ist die Nullungsverbindung gemäß § 2 Abs. 3 herzustellen. Für diese Verbindung gilt ÖVE-EN 1, Teil 1/1989, § 21; sie ist als Schutzleiter gemäß ÖVE-EN 1, Teil 1/1989, § 21.3.1 zu bemessen. Dabei ist Tab. 21-2, Spalten 1 bis 3 anzuwenden, wobei jedoch ausnahmsweise, entgegen ÖVE-EN 1, Teil 1/1989, § 21.4.2, zweiter Satz, der neu als PEN-Leiter gekennzeichnete Leiter (früher Neutralleiter) mit der für den Neutralleiter vorgesehenen Klemme oder Schiene verbunden bleiben darf.
 (9) Die Umstellung der Schutzmaßnahme in einer Verbraucheranlage auf Nullung ist keine wesentliche Änderung im Sinne von § 1 Abs. 3 ETG 1992.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158816)
 
 ## § 7 Nullungsverordnung
 § 7. (1) In bestehenden landwirtschaftlichen Anlagen mit Nutztierhaltung ist die Umstellung auf die Schutzmaßnahme Nullung gemäß § 6 zulässig, wenn ein Hauptpotentialausgleich vorhanden ist, in den die metallenen Aufstallungen, Entmistungsanlagen, metallenen Wasserverbrauchsleitungen usw. des Stalles über Potentialausgleichsleiter gemäß den geltenden SNT-Vorschriften einbezogen sind.
 (2) Unbeschadet der Regelungen des § 6 sind für bestehende Verbraucheranlagen im Einflußbereich elektrischer Bahnen oder im Einflußbereich der Erdungsanlagen von Hochspannungsanlagen mit starrer Sternpunkterdung die Zulässigkeit bzw. die Möglichkeiten der Umstellung auf die Schutzmaßnahme Nullung mit den Betreibern der Bahnanlagen bzw. der Hochspannungsanlagen zu klären. Allenfalls sind erforderliche Ersatzmaßnahmen festzulegen oder es ist in solchen Fällen, sofern die Schutzmaßnahme Nullung nur mit wirtschaftlich nicht vertretbarem Aufwand realisierbar ist, von der Anwendung des § 3 abzusehen.
 (3) Werden im Einflußbereich elektrischer Bahnen oder im Einflußbereich der Erdungsanlagen von Hochspannungsanlagen mit starrer Sternpunkterdung neue öffentliche Verteilungsnetze errichtet, ist unbeschadet der Regelungen des § 6 die Anwendbarkeit der Schutzmaßnahme Nullung zu prüfen. Erforderlichenfalls ist die Anwendbarkeit geeigneter anderer Schutzmaßnahmen mit den Betreibern der Bahnanlagen bzw. der Hochspannungsanlagen zu klären.
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158817)
 
 ## Anl. 1 Nullungsverordnung
 **Anlage**
 Für die Anordnung und Dimensionierung der Nullungsverbindung (5) bestehen je nach den örtlichen Verhältnissen einer Anlage grundsätzlich mehrere Möglichkeiten. Die Querschnittsdimensionierung hat gemäß § 6 Abs. 8 zu erfolgen. Beispielhaft wird in den tieferstehenden Prinzipschaltbildern dargestellt, wie der Anschluß des PEN-Leiters an den PE-Leiter bzw. an den Hauptpotentialausgleich vorzugsweise erfolgen kann.
 /Dokumente/Bundesnormen/NOR12158818/image001.png
-Version since 1998-09-17
+Version since 1998-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

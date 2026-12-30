@@ -421,11 +421,11 @@ Ordinance, first published BGBl. II Nr. 339/2026. [in force today (official)](ht
 - 414. WU (Wirtschaftsuniversität) Wien – Stiftung
 - 415. zt archiv gmbh – das digitale Urkundenarchiv für ZiviltechnikerInnen
 - 416. Zukunftsfonds der Republik Österreich
-Version since 2026-12-03
+Version since 2026-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282107)
 
 ## § 2 Bundeshaftungsobergrenzenverordnung 2026
 § 2. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft. Zugleich tritt die Bundeshaftungsobergrenzenverordnung 2025, BGBl. II Nr. 278/2025, außer Kraft.
-Version since 2026-12-03
+Version since 2026-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282108)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

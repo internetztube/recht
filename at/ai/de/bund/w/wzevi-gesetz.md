@@ -12,7 +12,7 @@ Federal act, first published BGBl. I Nr. 46/2023. [in force today (official)](ht
 (6) Bei der Wiener Zeitung GmbH ist zur Beratung bei der Wahrnehmung der Aufgaben gemäß § 3 ein Beirat mit fünf fachkundigen Personen aus den Gebieten der Medien-, Publizistik- und Kommunikationswissenschaft, der Politikwissenschaft, der Wirtschaftswissenschaften, der Internationalen Politik und Außenpolitik oder der Rechtswissenschaften einzurichten, wobei zumindest zwei Mitglieder über hinreichende mehrjährige Erfahrung in einem Medium, vorzugsweise in einer Redaktion, verfügen müssen. Der Beirat muss zumindest zwei Frauen als Mitglieder umfassen. Die Mitglieder werden vom Bundeskanzler/von der Bundeskanzlerin auf die Dauer von zwei Jahren bestellt. Eine einmalige Wiederbestellung ist zulässig. Der Beirat kann bei Ausscheiden von Mitgliedern Vorschläge für die Bestellung neuer Mitglieder unterbreiten. Er ist anzuhören, bevor ein neues Mitglied bestellt wird. Der Beirat tritt bei Bedarf, mindestens aber zweimal jährlich, zusammen. Der Beirat wählt aus seiner Mitte eine/n Vorsitzende/n und eine/n Stellvertreter/in und hat sich eine Geschäftsordnung zu geben, in der jedenfalls der Abstimmungsmodus zu regeln ist. Die Mitgliedschaft ist ein unbesoldetes Ehrenamt, es besteht jedoch ein Anspruch auf Aufwandsersatz (z. B. Reise- oder Aufenthaltskosten). Die Mitglieder sind zur gewissenhaften und objektiven Ausübung ihrer Funktion sowie zur Verschwiegenheit über die ihnen bei der Ausübung dieser Tätigkeit bekannt gewordenen Tatsachen verpflichtet.
 (7) Dem Beirat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
 (8) Der Aufsichtsrat der Wiener Zeitung GmbH hat alle zwei Jahre bis Ende Juni, erstmals bis 30. Juni 2025, die Umsetzung dieses Bundesgesetzes zu evaluieren und dem Bundeskanzler/der Bundeskanzlerin darüber einen Bericht zu erstatten, den dieser/diese unverzüglich der Bundesregierung vorzulegen hat.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252947)
 
 ## § 2 WZEVI-Gesetz
 **Aufgaben der Wiener Zeitung GmbH**
@@ -35,7 +35,7 @@ Version since 2023-05-01
 - 2. in Informationen gemäß Abs. 1 Z 7 iVm Abs. 2 die registerführenden sowie die dateiführenden Stellen und
 - 3. in der Bereitstellung von Veröffentlichungen und sonstigen Verlautbarungen in EVI gemäß Abs. 1 Z 6 die Rechtsträger und Stellen gemäß Z 1 und die registerführenden sowie die dateiführenden Stellen gemäß Z 2.
 (8) Die Wiener Zeitung GmbH ist bei der Verarbeitung der personenbezogenen Daten gemäß Abs. 1 Z 4 bis 7 Auftragsverarbeiter (Art. 4 Z 8 in Verbindung mit Art. 28 DSGVO) für die datenschutzrechtlichen Verantwortlichen. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252948)
 
 ## § 3 WZEVI-Gesetz
 **Wiener Zeitung**
@@ -45,7 +45,7 @@ Version since 2023-05-01
 - 2. Förderung des Verständnisses und des Interesses für und an politischen Sachverhalten, kulturellen, wissenschaftlichen sowie gesellschaftlichen Entwicklungen;
 - 3. Stärkung der politischen und kulturellen Bildung und des demokratiepolitischen Bewusstseins, insbesondere durch die Vermittlung von Wissen über politische Prozesse, Strukturen und Inhalte;
 - 4. Erstellung, Verbreitung und Veröffentlichung von Informationen über wirtschaftliche, wissenschaftliche und kulturelle Themen unter besonderer Berücksichtigung des Standorts Österreich und Themenstellungen der Europäischen Union in Bezug auf Österreich.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252949)
 
 ## § 4 WZEVI-Gesetz
 **Media Hub Austria**
@@ -57,7 +57,7 @@ Version since 2023-05-01
 - 3. Vermittlung von Medienwissen an Bürgerinnen und Bürger zur bewussten Mediennutzung, zum Verständnis der verschiedenen Aspekte der Medien und Medieninhalte und deren kritischer Bewertung.
 (4) Zur Beratung bei der Wahrnehmung der Aufgaben nach Abs. 3 Z 1 hat die Wiener Zeitung GmbH einen Beirat einzurichten. Die Wiener Zeitung GmbH hat nähere Bestimmungen über die Zusammensetzung der Mitglieder sowie die Aufgaben des Beirats zu treffen und diese auf ihrer Website zu veröffentlichen.
 (5) Der Media Hub Austria soll zur Erfüllung seiner Aufgaben nach Abs. 3 nationale und internationale Kooperationen, insbesondere mit Medienunternehmen, Bildungseinrichtungen, Hochschulen oder Netzwerken, eingehen. Zur Entwicklung von Medieninnovationen, Geschäftsideen und Förderung von Neugründungen können im Rahmen des Media Hub Austria öffentlich-private-Partnerschafts-Modelle eingerichtet werden.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252950)
 
 ## § 5 WZEVI-Gesetz
 **Elektronische Verlautbarungs- und Informationsplattform des Bundes**
@@ -66,20 +66,20 @@ Version since 2023-05-01
 (3) Über EVI sollen Verlautbarungen zentral veröffentlicht werden und ein vereinfachter und vereinheitlichter Zugang zu den Verlautbarungen geschaffen werden.
 (4) Über EVI soll unter Beachtung des Datenschutzes eine vernetzte und übergreifende Suche über die auf EVI nach den Bestimmungen der §§ 6 und 7 veröffentlichten Verlautbarungen ermöglicht werden. Die Wiener Zeitung GmbH hat durch technische oder programmgesteuerte Vorkehrungen Maßnahmen zu treffen, dass eine Suche und Auswertung nach besonderen Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO ausgeschlossen ist.
 (5) In Hinkunft ist bei der Einrichtung von Registern mit Informationscharakter im Sinne des § 2 Abs. 1 Z 7 von Bundesorganen die Integration in EVI zu berücksichtigen. Bei zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehenden Registern ist unter Beachtung des § 2 Abs. 2 unter Mitwirkung der registerführenden Bundesorgane diese Integration so rasch wie möglich vorzunehmen. Die Wiener Zeitung GmbH hat jährlich bis Ende März einen Bericht über den Stand der Integration im vorangegangenen Kalenderjahr dem Bundeskanzler/der Bundeskanzlerin zu erstatten, den dieser/diese unverzüglich der Bundesregierung vorzulegen hat.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252951)
 
 ## § 6 WZEVI-Gesetz
 **Bundesgesetzlich vorgesehene Verlautbarungen**
 § 6. (1) Die in Bundesgesetzen angeordneten Verlautbarungen in der Wiener Zeitung oder im Amtsblatt zur Wiener Zeitung haben anstelle dieses Mediums auf EVI zu erfolgen. Soweit nicht nach dem Bundesgesetzblattgesetz – BGBlG, BGBl. I Nr. 100/2003, oder anderen Bundesgesetzen die Verlautbarung im Bundesgesetzblatt vorgesehen ist, sollen alle durch Bundesgesetz angeordneten Verlautbarungen (z. B. auf der Website eines Bundesministeriums) zusätzlich auch auf EVI erfolgen oder auf EVI zugänglich gemacht werden.
 (2) Die Veröffentlichung der Verlautbarungen gemäß Abs. 1 erfolgt auf Veranlassung der hiezu bundesgesetzlich verpflichteten Rechtsträger oder hiefür zuständigen Stellen. Derartige Verlautbarungen werden entsprechend den Bundesgesetzen oder Anordnungen wirksam, aufgrund deren die Veröffentlichung der Verlautbarung zu erfolgen hat.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252952)
 
 ## § 7 WZEVI-Gesetz
 **Sonstige Verlautbarungen**
 § 7. (1) Die Bundesdienststellen sollen Verlautbarungen, die für die Allgemeinheit bestimmt und von öffentlichem oder wirtschaftlichem Interesse sind, jedenfalls auch auf EVI veröffentlichen oder zugänglich machen.
 (2) Den Ländern und Gemeinden steht es frei, die Veröffentlichung von Verlautbarungen auf der elektronischen Verlautbarungs- und Informationsplattform vorzusehen und vorzunehmen oder zugänglich zu machen.
 (3) § 6 Abs. 2 gilt sinngemäß.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252953)
 
 ## § 8 WZEVI-Gesetz
 **Content-Agentur Austria**
@@ -92,14 +92,14 @@ Version since 2023-05-01
 (4) Die zuständigen Bundesorgane sind ermächtigt, mit der Wiener Zeitung GmbH schriftliche Rahmenvereinbarungen über die Leistungen gemäß Abs. 2 abzuschließen.
 (5) Unbeschadet der Bestimmung des Abs. 4 kann der/die sachlich zuständige Bundesminister/in im Einvernehmen mit dem Bundeskanzler/der Bundeskanzlerin, wenn dies im öffentlichen Interesse gelegen ist, die Wiener Zeitung GmbH durch Verordnung mit Aufgaben gemäß Abs. 2 betrauen. In diesem Fall gilt Betriebspflicht. In der Verordnung ist das Entgelt gemäß Abs. 3 festzulegen.
 (6) Alle Umsätze der Content-Agentur Austria aus Beauftragungen durch Bundesdienststellen sind von der Wiener Zeitung GmbH jeweils bis zum 31. Jänner eines Kalenderjahres über das vorangegangene Kalenderjahr auf EVI für die Allgemeinheit zugänglich zu machen.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252954)
 
 ## § 9 WZEVI-Gesetz
 **Mitwirkung der BRZ GmbH**
 § 9. (1) Die Wiener Zeitung GmbH kann zur ITtechnischen Wartung, Betreuung und Weiterentwicklung der elektronischen Verlautbarungs- und Informationsplattform (§ 2 Abs. 1 Z 3) die gemäß § 1 Abs. 1 des Bundesgesetzes über die Bundesrechenzentrum GmbH (BRZ GmbH), BGBl. Nr. 757/1996, eingerichtete BRZ GmbH heranziehen. Dabei sind die gemäß dem IKTKonsolidierungsgesetz, BGBl. I Nr. 35/2021, festgelegten Standards anzuwenden.
 (2) Die näheren Details, insbesondere die Höhe des zu leistenden Entgelts, ist in einer Vereinbarung zwischen der Wiener Zeitung GmbH und der BRZ GmbH festzulegen.
 (3) Bei Heranziehung der BRZ GmbH nach Abs. 1 übt diese die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Sie ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252955)
 
 ## § 10 WZEVI-Gesetz
 **Finanzierung**
@@ -110,12 +110,12 @@ Version since 2023-05-01
 (2) Soweit in EVI neue Register im Sinne des § 2 Abs. 1 Z 7, die nach dem Inkrafttreten dieses Bundesgesetzes eingerichtet werden, aufgenommen oder sonstige zusätzliche Aufgaben verrichtet werden, ist vom Bund ein angemessenes Entgelt an die Wiener Zeitung GmbH zu leisten.
 (3) Der Bund kann nach Maßgabe der im jährlichen Bundesfinanzgesetz für Zwecke der Wiener Zeitung GmbH vorgesehenen Mittel außerordentliche Aufwendungen unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Wiener Zeitung GmbH unbedingt erforderlich ist. Die Auszahlung dieser Vergütung bedarf des Einvernehmens zwischen dem Bundeskanzler/der Bundeskanzlerin und dem Bundesminister für Finanzen/der Bundesministerin für Finanzen.
 (4) Im Rechnungswesen sind die gemäß § 2 Abs. 1 Z 3 bis 7, § 3, § 4 und § 8 erbrachten Aufgaben in getrennten Rechnungskreisen darzustellen. Eine Finanzierung der Aufgaben gemäß § 8 durch die Beiträge des Bundes gemäß Abs. 1 ist unzulässig. Gewinne aus Leistungen, die nicht im Wettbewerb erbracht werden, dürfen nicht wettbewerbsverzerrend für Leistungen verwendet werden, die im Wettbewerb erbracht werden.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252956)
 
 ## § 11 WZEVI-Gesetz
 **Verweisungen auf andere Rechtsvorschriften**
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252957)
 
 ## § 12 WZEVI-Gesetz
 **Inkrafttreten, Außerkrafttreten von Rechtvorschriften, Übergangsbestimmungen**
@@ -129,7 +129,7 @@ Version since 2023-05-01
 - 2. für die Aufgaben gemäß § 3 jährlich 5 Millionen Euro;
 - 3. für die Aufgaben gemäß § 4 jährlich 3,5 Millionen Euro.
 (7) § 12 Abs. 6 in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269681)
 
 ## § 13 WZEVI-Gesetz
 **Vollziehung**
@@ -139,7 +139,7 @@ Version since 2025-07-01 (BGBl. I Nr. 25/2025)
 - 3. hinsichtlich der §§ 6, 7, 8 und 10 Abs. 2 der/die jeweils zuständige Bundesminister/Bundesministerin,
 - 4. hinsichtlich des § 2 Abs. 2 der Bundeskanzler/die Bundeskanzlerin im Einvernehmen mit dem/der jeweils zuständigen Bundesminister/Bundesministerin,
 - 5. im Übrigen der Bundeskanzler/die Bundeskanzlerin.
-Version since 2023-05-01
+Version since 2023-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252959)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

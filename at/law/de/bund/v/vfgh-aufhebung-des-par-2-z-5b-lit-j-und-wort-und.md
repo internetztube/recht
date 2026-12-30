@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung des § 2 Z 5b lit. j und Wort- und Zeichenfolgen in § 16
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 103/2026"
 source_id: "20013329"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013329"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

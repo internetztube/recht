@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der Ausdruck „Stiefeltern'' in § 2 Abs. 1 und 2 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 265/1991"
 source_id: "10001128"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001128"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

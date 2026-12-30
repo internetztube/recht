@@ -33,7 +33,7 @@ State law, first published LGBl. Nr. 74/1995. [in force today (official)](https:
 - 1. nur die Schlachttieruntersuchung ohne nachfolgende Fleischuntesuchung oder bei Schlachtung einschließlich Notschlachtungen nur die Fleischuntersuchung durchgeführt wurde,
 - 2. die Untersuchung am angeführten Untersuchungsort nicht durchgeführt werden kann, weil der über das Tier (die Tiere) Verfügungsberechtigte die angemeldete(n) Schlachtung(en) nicht oder erst zu einem späteren Zeitpunkt vornehmen will.
 (5) Der Gebührenpflichtige hat neben der gemäß den Abs. 1 und 4 zu entrichtenden Gebühr auch die Kosten für einen von einer Untersuchungsanstalt durchgeführte bakteriologische Fleischuntersuchung zuzüglich der Kosten für die Probeentnahme und den Versand zu tragen, wenn diese durch die Unterlassung der Anmeldung zur Schlachtung oder wegen einer unzulässigen Entfernung oder Bearbeitung einzelner Teile vor der Untersuchung erforderlich geworden ist (§ 25 Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982, in der Fassung des Bundesgesetzes BGBl. Nr. 118/1994).
-Version since 2004-10-01 (LGBl. Nr. 26/2005)
+Version since 2004-10-01 (LGBl. Nr. 26/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005178)
 
 ## § 2 FLEISCHUNTERSUCHUNGSGEBUEHREN-VERORDNUNG
 **§ 2**
@@ -41,7 +41,7 @@ Version since 2004-10-01 (LGBl. Nr. 26/2005)
 (1) Für sämtliche nach dem Fleischuntersuchungsgesetz durchzuführenden Untersuchungen und Kontrollen wird ein Zuschlag für die Ausgleichskasse in Höhe der im § 1 Spalte 3 angeführten Beträge festgelegt.
 (2) Für Schlachttier- und Fleischuntersuchungen, Trichinenschauen und Überprüfungen gemäß § 28 Abs. 3 des Fleischuntersuchungsgesetzes, BGBl. Nr. 118/1994 sowie für Auslandsfleischuntersuchungen, die an Samstagen, an Sonntagen, gesetzlichen Feiertagen oder an Wochentagen in der Zeit zwischen 19.00 und 6.00 Uhr durchgeführt werden, wird ein Zuschlag in der Höhe von 100 % der sich nach § 1 ergebenden Gesamtgebühr festgelegt.
 (3) Für eine Verzögerung der Untersuchung auf die Weise, daß die Schlachttier- und Fleischuntersuchung erst mehr als eine halbe Stunde nach der vom Verfügungsberechtigten angegebenen Zeit stattfinden kann, wird ein Zuschlag in der Höhe eines Betrages von 11,62 Euro für jede angefangene halbe Stunde festgelegt.
-Version since 2002-01-01 (LGBl. Nr. 2/2002)
+Version since 2002-01-01 (LGBl. Nr. 2/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002217)
 
 ## § 3 FLEISCHUNTERSUCHUNGSGEBUEHREN-VERORDNUNG
 **§ 3**
@@ -54,7 +54,7 @@ Version since 2002-01-01 (LGBl. Nr. 2/2002)
 - 5. Angabe von sonstigen Untersuchungen oder Probeentnahmen und Einsendungen.
 Die Landesregierung hat für die Aufzeichnungen Formblätter aufzulegen, die zu verwenden sind.
 (2) Die Aufzeichnungen sind der Landesregierung monatlich, bis zum 5. des Folgemonats zu übermitteln.
-Version since 1995-05-01
+Version since 1995-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005707)
 
 ## § 4 FLEISCHUNTERSUCHUNGSGEBUEHREN-VERORDNUNG
 **§ 4**
@@ -64,7 +64,7 @@ Version since 1995-05-01
 - 1. für die bakteriologische Untersuchung mit 14,53 Euro zuzüglich der Versandkosten und
 - 2. für andere amtlich angeordnete Proben mit 10,17 Euro zuzüglich der Versandkosten festgelegt.
 (3) Übersteigt die Summe der Grundgebühren und/oder Mindestgebühren, die dem einzelnen Untersuchungsorgan aufgrund seiner in einer Gemeinde in einem Monat durchgeführten Untersuchungen zusteht, den Betrag von 1.450 Euro, fließen 40 % des Mehrbetrages der Ausgleichskasse zu.
-Version since 2002-01-01 (LGBl. Nr. 2/2002)
+Version since 2002-01-01 (LGBl. Nr. 2/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002218)
 
 ## § 5 FLEISCHUNTERSUCHUNGSGEBUEHREN-VERORDNUNG
 **§ 5**
@@ -76,13 +76,13 @@ Aus den Mitteln der Ausgleichskasse sind zu tragen:
 - 4. die Kosten für den Amtssachaufwand;
 - 5. die Kosten für die Fortbildung der Fleischuntersuchungsorgane;
 - 6. der sonstige Aufwand, der dem Land durch die Vollziehung dieses Gesetzes entsteht.
-Version since 1995-05-01
+Version since 1995-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005709)
 
 ## § 6 FLEISCHUNTERSUCHUNGSGEBUEHREN-VERORDNUNG
 **§ 6**
 **Inkrafttreten**
 Diese Verordnung tritt mit 1. Mai 1995 in Kraft.
-Version since 1995-05-01
+Version since 1995-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016108)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

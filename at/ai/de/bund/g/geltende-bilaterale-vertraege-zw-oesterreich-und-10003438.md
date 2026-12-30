@@ -28,7 +28,7 @@ Abkommen zwischen der Bundesregierung der Republik Österreich und der Regierung
 Abkommen zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die Zusammenarbeit auf den Gebieten der Kultur, Wissenschaft und Erziehung vom 14. April 1972;
 Abkommen zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die Förderung und den Schutz von Investitionen vom 25. Oktober 1989.
 Bilaterale Verträge, die zwischen Österreich und der Sozialistischen Föderativen Republik Jugoslawien abgeschlossen wurden, die in dieser Liste nicht angeführt sind, werden im Verhältnis zwischen Österreich und Kroatien als nicht in Kraft stehend angesehen.
-Version since 1996-09-07
+Version since 1996-09-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038886)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

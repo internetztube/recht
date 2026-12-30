@@ -29,7 +29,7 @@ Artikel 4 lautet:
 **„Artikel 4**
 **Geltungsdauer, Kündigung**
 Diese Vereinbarung wird für den Zeitraum 1.1.2009 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017, BGBl. I Nr. 116/2016 geschlossen. Die Vertragsparteien verzichten für diesen Zeitraum auf ihr Recht, die Vereinbarung zu kündigen.“
-Version since 2017-07-12
+Version since 2017-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019520)
 
 ## Art. 2 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS-1140
 **Artikel II**
@@ -38,7 +38,7 @@ Version since 2017-07-12
 - 1. die nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und beim Bundeskanzleramt die Mitteilungen der Länder darüber vorliegen sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen erfüllt sind.
 (2) Das Bundeskanzleramt hat die Vertragsparteien über die Mitteilungen nach Abs. 1 unverzüglich in Kenntnis zu setzen.
-Version since 2017-07-12
+Version since 2017-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019517)
 
 ## Art. 3 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS-1140
 **Artikel III**
@@ -46,7 +46,7 @@ Version since 2017-07-12
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern, mit der die Vereinbarung gemäß Art. 15a B-VG über die Abgeltung stationärer medizinischer Versorgungsleistungen von öffentlichen Krankenanstalten für Insassen von Justizanstalten geändert wird am 26. Jänner 2017 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
 Diese Vereinbarung tritt gemäß ihrem Art. II Abs. 1 für den Bund und alle Länder mit 12. Juli 2017 in Kraft.
-Version since 2017-07-12
+Version since 2017-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019518)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

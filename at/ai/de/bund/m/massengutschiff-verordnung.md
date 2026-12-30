@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 222/2004. [in force today (official)](ht
 ## § 1 Massengutschiff-Verordnung
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Massengutschiffe gemäß SOLAS-Übereinkommen (§ 1 Z 1 SSEG), die unter österreichischer Flagge fahren und einen Seehafen eines Mitgliedstaates der Europäischen Union anlaufen.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052134)
 
 ## § 2 Massengutschiff-Verordnung
 **Begriffsbestimmungen**
@@ -16,17 +16,17 @@ Version since 2004-05-25
   - c. ein Tankschiff, das dazu bestimmt ist, Öl oder Massengut in fester Form zu befördern (kombiniertes Tank-Massengutschiff);
 - 2. „Trockenmassengut“ oder „festes Massengut“: fester Stoff, weder Flüssigkeit noch Gas, der aus einer Mischung von Teilchen, Granulat oder sonstigen größeren Stoffbestandteilen von üblicherweise einheitlicher Zusammensetzung besteht und der unmittelbar ohne Verwendung von zusätzlichen Behältern in die Laderäume eines Schiffes geladen wird;
 - 3. „BLU-Code“: Der im Anhang der IMO-Entschließung A.862(20) vom 27. November 1997 enthaltene Verhaltenscode für das sichere Be- und Entladen von Massengutschiffen.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052135)
 
 ## § 3 Massengutschiff-Verordnung
 **Verantwortlichkeit des Kapitäns**
 § 3. Die Verantwortlichkeit für das sichere Be- und Entladen eines Massengutschiffes liegt beim Kapitän des Schiffes.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052136)
 
 ## § 4 Massengutschiff-Verordnung
 **Meldepflichten des Kapitäns**
 § 4. Der Kapitän eines Massengutschiffes hat der Umschlagsanlage rechtzeitig vor der erwarteten Ankunftszeit des Schiffes an der Umschlagsanlage die Informationen gemäß Anhang III der Richtlinie 2001/96/EG zur Festlegung von harmonisierten Vorschriften und Verfahrensregeln für das sichere Be- und Entladen von Massengutschiffen, ABl. Nr. L 13 vom 16.1.2002, S. 9, zu liefern.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052137)
 
 ## § 5 Massengutschiff-Verordnung
 **Ladungserklärung**
@@ -35,7 +35,7 @@ Version since 2004-05-25
 - 2. im Fall eines Konzentrates oder einer sonstigen Ladung, die breiartig werden kann, zusätzliche Angaben in Form einer Bescheinigung über den Feuchtigkeitsgehalt der Ladung sowie über den Grenzwert für den Feuchtigkeitsgehalt, bis zu dem die Ladung noch befördert werden darf;
 - 3. gegebenenfalls Erklärung über die Dichte fester Massengutladungen.
 (2) Die Angaben gemäß Abs. 1 sind vom Kapitän in eine Ladungserklärung aufzunehmen, die dem Muster gemäß Anhang 5 des BLU-Codes zu entsprechen hat.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052138)
 
 ## § 6 Massengutschiff-Verordnung
 **Lade- und Löschplan**
@@ -43,22 +43,22 @@ Version since 2004-05-25
 (2) Der Lade- bzw. Löschplan ist nach dem Muster gemäß Anhang 2 des BLU-Codes zu erstellen, hat die IMO-Nummer des Schiffes zu enthalten und ist vom Kapitän zu unterfertigen; die sich aus der Richtlinie 2001/96/EG ergebende Verpflichtung des Vertreters der Umschlagsanlage, den Lade- bzw. Löschplan ebenfalls zu unterfertigen, bleibt unberührt. Jede Änderung des Lade- oder Löschplanes, die die Sicherheit des Schiffes oder der Besatzung gefährden könnte, ist vom Kapitän im Einvernehmen mit dem Vertreter der Umschlagsanlage schriftlich festzulegen.
 (4) Nach Abschluss des Ladens bzw. Löschens ist vom Kapitän schriftlich zu bestätigen, dass das Laden bzw. Löschen gemäß dem Lade- bzw. Löschplan sowie den allenfalls vereinbarten Änderungen erfolgt ist; die sich aus der Richtlinie 2001/96/EG ergebende Verpflichtung des Vertreters der Umschlagsanlage, diese Bestätigung ebenfalls zu unterfertigen, bleibt unberührt. Sind am Schiff während der Lade- bzw. Löscharbeiten Schäden entstanden, sind in die Bestätigung Angaben über diese Schäden sowie über allenfalls erfolgte Reparaturen aufzunehmen. Wurde Ladung gelöscht, ist in die Bestätigung die Feststellung aufzunehmen, dass die Laderäume geleert und gemäß den Anordnungen des Kapitäns gereinigt wurden.
 (5) Der Lade- bzw. Löschplan sowie alle später vereinbarten Änderungen sind sowohl auf dem Schiff als auch auf der Umschlagsanlage sechs Monate lang aufzubewahren.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052139)
 
 ## § 7 Massengutschiff-Verordnung
 **Sicherheitsprüfliste**
 § 7. Vor Beginn des Ladens bzw. Löschens ist vom Kapitän anhand der Leitlinien gemäß Anhang 4 des BLU-Codes gemeinsam mit dem Vertreter der Umschlagsanlage eine Sicherheitsüberprüfung durchzuführen. Das Ergebnis ist in einer Sicherheitsprüfliste nach dem Muster gemäß Anhang 4 des BLU-Codes einzutragen, die Liste ist vom Kapitän zu unterfertigen; die sich aus der Richtlinie 2001/96/EG ergebende Verpflichtung des Vertreters der Umschlagsanlage, den ihn betreffenden Teil der Sicherheitsprüfliste auszufüllen und die Liste ebenfalls zu unterfertigen, bleibt unberührt.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052140)
 
 ## § 8 Massengutschiff-Verordnung
 **Verpflichtungen des Kapitäns vor und während des Ladens und Löschens**
 § 8. Vor und während des Ladens oder Löschens hat der Kapitän den Verpflichtungen gemäß Anhang IV der Richtlinie 2001/96/EG nachzukommen.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052141)
 
 ## § 9 Massengutschiff-Verordnung
 **Kommunikation**
 § 9. Der Kapitän hat im Einvernehmen mit dem Vertreter der Umschlagsanlage sicherzustellen, dass zwischen Schiff und Umschlagsanlage für den Austausch von Informationen und für die Erteilung von Anordnungen eine wirksame und dauernde Nachrichtenverbindung eingerichtet ist.
-Version since 2004-05-25
+Version since 2004-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052142)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

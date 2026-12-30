@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 199/2003. [in force today (official)](ht
 **Anwendungsbereich und Allgemeines**
 § 1. (1) Die Bestimmungen dieser Verordnung sind anzuwenden, wenn bei Schweinen, die gemäß § 1 Abs. 1 TSG in Stallungen oder in fest umfriedeten Gebieten oder anderweitig als Haustiere oder in Tiergärten oder in ähnlicher Weise gezüchtet oder gehalten werden, der Verdacht oder der Ausbruch von Klassischer Schweinepest (KSP) vorliegt.
 (2) Die Maßnahmen nach dieser Verordnung sind gemäß den §§ 20, 24, 25 und 43 TSG und gemäß § 35 des Fleischuntersuchungsgesetzes durchzuführen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040128)
 
 ## § 2 Schweinepest-Verordnung 2003
 **2. Abschnitt**
@@ -15,7 +15,7 @@ Version since 2003-04-01
 § 2. (1) Nach der gemäß § 20 TSG verhängten vorläufigen Sperre hat der gemäß § 21 Abs. 1 TSG entsendete Amtstierarzt unverzüglich Untersuchungsmaßnahmen gemäß dem mit der Entscheidung der Kommission vom 1. Februar 2002, Nr. 2002/106/EG (ABl. Nr. L039 vom 9. 2. 2002) genehmigten Handbuch zur Diagnose der Klassischen Schweinepest, veröffentlicht in den „Amtlichen Veterinärnachrichten“ vom 25. Februar 2002, Nr. 1, im Folgenden genannt „Diagnosehandbuch“, einzuleiten, um nach den Verfahren des Diagnosehandbuches das Vorliegen der Klassischen Schweinepest zu bestätigen oder auszuschließen. Die entnommenen Proben sind an die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH, veterinärmedizinische Untersuchungen in Mödling (im Folgenden genannt „AGES-Mödling“) einzusenden.
 (2) Die Kennzeichnung und das Bestandsregister gemäß der Tierkennzeichnungsverordnung 1997, BGBl. II Nr. 369/1997, in der jeweils geltenden Fassung, sind zu überprüfen.
 (3) Epidemiologische Untersuchungen sind auf der Grundlage der Krisenpläne des Bundesministeriums für soziale Sicherheit und Generationen und der darin enthaltenen Unterlagen vorzunehmen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040129)
 
 ## § 3 Schweinepest-Verordnung 2003
 § 3. (1) Bei Bestätigung der Klassischen Schweinepest sind sämtliche Schweine des Seuchenbetriebes unverzüglich unter amtlicher Aufsicht zu töten und unschädlich zu beseitigen. Die Ausnahmen nach den Abs. 6 und 7 bleiben hievon unberührt. Von den getöteten Schweinen ist gemäß dem Diagnosehandbuch unverzüglich eine ausreichende Anzahl von Proben zu nehmen und an das nationale Referenzlabor der AGES-Mödling einzusenden, um Art und Dauer der Einschleppung des KSP-Virus festzustellen.
@@ -31,13 +31,13 @@ Die Wiedereinstellung von Schweinen hat mit der Einstellung von Schweinen zu beg
 - 3. Wiedereingestellte Schweine dürfen erst dann aus dem Betrieb verbracht werden, wenn die Negativbefunde der serologischen Untersuchung vorliegen.
 (6) Besteht der Betrieb aus zwei oder mehreren Produktionseinheiten, so darf, – damit die Mast der Schweine abgeschlossen werden kann –, für die gesunden Produktionseinheiten eines infizierten Betriebes von einer Tötungsanordnung gemäß Abs. 1 mit Zustimmung des Bundesministers für soziale Sicherheit und Generationen abgesehen werden, sofern der Amtstierarzt feststellt, dass die betreffenden Produktionseinheiten auf Grund ihrer Struktur, ihres Umfangs und des Abstands zwischen ihnen sowie auf Grund ihrer Funktionen in bezug auf Unterbringung, Haltung und Fütterung völlig voneinander getrennt sind, sodass sich das KSP-Virus nicht von einer Produktionseinheit auf eine andere ausbreiten kann.
 (7) Wenn ein KSP-Ausbruch in einem Labor, einem Zoo, einem Wildpark oder einem Gehege bestätigt worden ist, in dem die Schweine zu wissenschaftlichen Zwecken, zur Arterhaltung oder zur Erhaltung seltener Rassen gehalten werden, so kann mit Zustimmung des Bundesministers für soziale Sicherheit und Generationen von einer Tötung sämtlicher Schweine des Betriebes gemäß Abs. 1 und von der unschädlichen Beseitigung des gesamten Schweinespermas beziehungsweise der Schweineeizellen und -embryonen gemäß Abs. 2 Abstand genommen werden, sofern mit sonstigen Maßnahmen zur Verhinderung der Verbreitung der KSP das Auslangen gefunden werden kann.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040130)
 
 ## § 4 Schweinepest-Verordnung 2003
 **3. Abschnitt**
 **Schutz- und Überwachungszone**
 § 4. Um den Seuchenbetrieb ist eine Schutzzone mit einem Mindestradius von 3 km und eine Überwachungszone mit einem Mindestradius von 10 km einzurichten. Hierbei ist gemäß den jeweiligen geographischen und epidemiologischen Verhältnissen sowie unter Berücksichtigung der Verbringungs- und Handelsstrukturen bei Schweinen und des Vorhandenseins von Schlachtbetrieben vorzugehen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040131)
 
 ## § 5 Schweinepest-Verordnung 2003
 § 5. (1) In der Schutzzone gelten folgende Bestimmungen:
@@ -62,7 +62,7 @@ erfolgen.
 - 1. alle Maßnahmen zur Reinigung und Desinfektion der Seuchenbetriebe durchgeführt wurden;
 - 2. die Schweine in allen Betrieben gemäß dem Diagnosehandbuch klinischen Untersuchungen und Laboruntersuchungen auf das KSP-Virus mit negativem Ergebnis unterzogen worden sind.
 (3) Die Untersuchungen gemäß Abs. 2 Z 2 sind frühestens 30 Tage nach der Grobreinigung und der Vordesinfektion der Seuchenbetriebe vorzunehmen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040132)
 
 ## § 6 Schweinepest-Verordnung 2003
 § 6. (1) In der Überwachungszone gelten folgende Bestimmungen:
@@ -85,11 +85,11 @@ erfolgen.
 - 1. alle Maßnahmen zur Reinigung und Desinfektion der Seuchenbetriebe durchgeführt wurden;
 - 2. die Schweine in allen Betrieben gemäß dem Diagnosehandbuch klinischen Untersuchungen und Laboruntersuchungen auf das KSP-Virus mit negativem Ergebnis unterzogen worden sind.
 (3) Die Untersuchungen gemäß Abs. 2 Z 2 sind frühestens 21 Tage nach der Grobreinigung und der Vordesinfektion der Seuchenbetriebe vorzunehmen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040133)
 
 ## § 7 Schweinepest-Verordnung 2003
 § 7. Jene Schlachtbetriebe, die in der Schutz- oder Überwachungszone gelegen sind oder die vom Landeshauptmann für die Übernahme von Schweinen aus einer dieser Zonen bestimmt wurden, sind von der Bezirksverwaltungsbehörde laufend zu überwachen, insbesondere auch hinsichtlich der Reinigung und Desinfektion der Transportmittel und Ausrüstungsgegenstände, die mit Schlachttieren in Berührung kommen oder gekommen sind. Die Desinfektion hat mit den vom Bundesminister gemäß § 3 Abs. 3 festgelegten Desinfektionsmitteln unmittelbar nach der Entladung an Ort und Stelle zu erfolgen. Die durchgeführte Desinfektion der Transportmittel und Ausrüstungsgegenstände ist durch den Fleischuntersuchungstierarzt oder Amtstierarzt zu bestätigen.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040134)
 
 ## § 8 Schweinepest-Verordnung 2003
 **4. Abschnitt**
@@ -97,7 +97,7 @@ Version since 2003-04-01
 § 8. (1) Die Bezirksverwaltungsbehörde hat im Zuge der epidemiologischen Nachforschungen die Kontaktbetriebe innerhalb und außerhalb der Schutz- und Überwachungszonen zu ermitteln und dem Landeshauptmann zu melden. Der Landeshauptmann hat die Liste dieser Betriebe dem Bundesminister für soziale Sicherheit und Generationen ehestmöglich mitzuteilen.
 (2) Die Kontaktbetriebe sind bei Seuchenverdacht gemäß § 20 TSG so lange den erforderlichen Maßnahmen zur Verhinderung der Seuchenverbreitung zu unterziehen, bis der Verdacht auf das Vorhandensein des KSP-Virus ausgeschlossen werden kann.
 (3) „Kontaktbetriebe“ im Sinne der Abs. 1 und 2 sind alle jene Betriebe, die mit Tieren oder Gegenständen aus einem Seuchenbetrieb in Kontakt gekommen sind, wenn hiebei eine Übertragung der KSP nicht ausgeschlossen werden kann.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040135)
 
 ## § 9 Schweinepest-Verordnung 2003
 **5. Abschnitt**
@@ -111,14 +111,14 @@ Version since 2003-04-01
 - 5. epidemiologische Untersuchungen sind gemäß dem Krisenplan des Bundesministeriums für soziale Sicherheit und Generationen durchzuführen;
 - 6. für Betriebe, aus denen die infizierten Schweine oder Tierkörper stammen, gilt der 2. Abschnitt dieser Verordnung;
 - 7. die Wiedereinstallung von Tieren zur Schlachtung oder zum Transport ist frühestens 24 Stunden nach Abschluss der Reinigung und Desinfektion zu gestatten.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040136)
 
 ## § 10 Schweinepest-Verordnung 2003
 **6. Abschnitt**
 **Schlussbestimmungen**
 § 10. (1) Diese Verordnung tritt mit dem ersten Tag des auf die Kundmachung folgenden Monatsersten in Kraft. Mit dieser Verordnung wird die Richtlinie des Rates vom 23. Oktober 2001 über Maßnahmen der Gemeinschaft zur Bekämpfung der Klassischen Schweinepest Nr. 2001/89/EG (ABl. Nr. L316 vom 1. 12. 2001) in österreichisches Recht umgesetzt.
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Schweinepest-Verordnung, BGBl. Nr. 678/1995, außer Kraft.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040137)
 
 ## Anl. 1 Schweinepest-Verordnung 2003
 **ANHANG**
@@ -139,7 +139,7 @@ Version since 2003-04-01
 - 1. aw nicht mehr als 0,93;
 - 2. pH nicht mehr als 6.
 Diese Erzeugnisse dürfen nur unter amtlicher, tierärztlicher Überwachung zubereitet und müssen vor jeder Ansteckung oder Wiederansteckung geschützt werden.
-Version since 2003-04-01
+Version since 2003-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040138)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

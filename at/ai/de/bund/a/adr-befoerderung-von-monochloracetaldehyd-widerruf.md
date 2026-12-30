@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Bundesminister für Verkehr der Bundesrepublik Deu
 Das Bundesministerium für öffentliche Wirtschaft und Verkehr hat den Eingang des Widerrufes am 30. August 1990 bestätigt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 302/1983
-Version since 1990-11-17
+Version since 1990-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152492)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

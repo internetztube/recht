@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 79/1977. [in force today (official)](https:
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071606)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger
 **Durchführung der praktischen Prüfung**
@@ -30,7 +30,7 @@ Version since 1977-03-01
 (7) Für die Bewertung im Gegenstand „Prüfarbeit“ sind folgende Kriterien maßgebend:
 Maßhaltigkeit und Sauberkeit,
 fachgerechte Ausführung der Prüfarbeit.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071607)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger
 **Durchführung der theoretischen Prüfung**
@@ -46,14 +46,14 @@ Zuschnittsberechnung.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat das Anfertigen des Entwurfes eines Werkstückes nach Formatangaben zu umfassen.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071608)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071609)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger
 **Zusatzprüfung**
@@ -61,14 +61,14 @@ Version since 1977-03-01
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Etui- und Kassettenerzeuger kann eine Zusatzprüfung im Lehrberuf Kartonagewarenerzeuger abgelegt werden. Diese hat den Gegenstand „Fachgespräch“ zu umfassen.
 (3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 sinngemäß.
 (4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 Abs. 4 bis 6 sinngemäß.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071610)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Kartonagewarenerzeuger ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. März 1977 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 1. März 1977 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben, und die bis 31. August 1977 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. September 1977 in Kraft.
-Version since 1977-03-01
+Version since 1977-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071611)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

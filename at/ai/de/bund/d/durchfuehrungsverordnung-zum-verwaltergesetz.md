@@ -10,16 +10,16 @@ Ordinance, first published BGBl. Nr. 7/1947. [in force today (official)](https:/
 - 4. Die Errichtung und die Auflösung von Zweigniederlassungen oder Betriebsstätten.
 - 5. Der Abschluß und die Auflösung von Dienstverträgen mit leitenden Angestellten.
 - 6. Satzungsänderungen.
-Version since 1947-01-09
+Version since 1947-01-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003624)
 
 ## § 2 Durchführungsverordnung zum Verwaltergesetz
 § 2. [Zu § 15, Abs. (3), des Gesetzes.] (1) Einer natürlichen oder juristischen Person können, wenn das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung im öffentlichen Interesse nicht eine Ausnahme zuläßt, nicht mehr als zwei öffentliche Verwaltungen übertragen werden.
 (2) Öffentliche Verwalter, deren vor Inkrafttreten dieser Verordnung erfolgte Bestellung im Widerspruch zu den Bestimmungen des vorstehenden Absatzes steht, sind abzuberufen, sofern das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung nicht ihrer Weiterbelassung zustimmt.
-Version since 1947-01-09
+Version since 1947-01-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003626)
 
 ## § 3 Durchführungsverordnung zum Verwaltergesetz
 § 3. Die Bestimmungen der §§ 1 und 2 dieser Verordnung gelten sinngemäß für sonstige Vermögenschaften und Vermögensrechte.
-Version since 1947-01-09
+Version since 1947-01-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003628)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

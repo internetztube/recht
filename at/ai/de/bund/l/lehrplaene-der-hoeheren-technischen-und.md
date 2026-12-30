@@ -174,11 +174,12 @@ Open the part you need:
 - [Anl. 1/33 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/168.md): Bildungs- und Lehraufgabe:
 - [Anl. 1/33 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/169.md): Lehrstoff:
 - [Anl. 1/33 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/170.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/34 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/171.md): Anlage 1.34
-- [Anl. 1/34 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/172.md): Lehrstoff:
-- [Anl. 1/34 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/173.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/34 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/174.md): Lehrstoff:
-- [Anl. 1/34 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/175.md): Lehrstoff:
+- [Anl. 1/33 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/171.md)
+- [Anl. 1/34 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/172.md): Anlage 1.34
+- [Anl. 1/34 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/173.md): Lehrstoff:
+- [Anl. 1/34 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/174.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/34 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/175.md): Lehrstoff:
+- [Anl. 1/34 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/176.md): Lehrstoff:
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

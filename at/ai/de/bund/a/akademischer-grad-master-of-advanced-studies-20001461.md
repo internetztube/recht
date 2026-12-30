@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 276/2001. [in force today (official)](ht
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Health Promotion)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Health Promotion“ den akademischen Grad „Master of Advanced Studies (Health Promotion)“, abgekürzt „MAS“, zu verleihen.
-Version since 2001-08-31
+Version since 2001-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021113)
 
 ## § 2 Akademischer Grad „Master of Advanced Studies (Health Promotion)“
 § 2. Diese Verordnung tritt mit 31. August 2001 in Kraft.
-Version since 2001-08-31
+Version since 2001-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021114)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

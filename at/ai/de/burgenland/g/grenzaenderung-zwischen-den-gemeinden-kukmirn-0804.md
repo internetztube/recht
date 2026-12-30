@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 59/2010. [in force today (official)](https:
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KUKMIRN-0804
 **§1**
 Die Gemeindegrenze zwischen den Gemeinden Kukmirn und Rohr im Burgenland wird nach Maßgabe des §2 geändert.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010670)
 
 ## § 2 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KUKMIRN-0804
 **§2**
@@ -13,13 +13,13 @@ Version since 2011-01-01
 (2) Die Gemeindegrenze im ersten Teilbereich zwischen den Gemeinden Kukmirn (KG 31007 Eisenhüttl) und Rohr im Burgenland (KG 31041 Rohr) verläuft ausgehend vom unverändert gebliebenen Grenzpunkt Nr.1025 der KG Rohr über die neuen Grenzpunkte Nr.15296, 12033, 12035, 1187, 11077, 15306, 15295, 15309, 15310, 15312, 15314, 15316, 1195, 15324, 15323, 1193, 1096, 1095, 1088, 15321, 15297, 15307, 15319, 15318, 12063, 12062, 12042, 12041, 12040 zum unverändert gebliebenen Grenzpunkt Nr.4033 der KG Eisenhüttl.
 (3) Die Gemeindegrenze im zweiten Teilbereich zwischen den Gemeinden Kukmirn (KG 31007 Eisenhüttl) und Rohr im Burgenland (KG 31041 Rohr) verläuft ausgehend vom unverändert gebliebenen Grenzpunkt Nr.30 der KG Rohr über die neuen Grenzpunkte Nr.1869, 1868, 1866, 11216, 11217, 11218, 12522, 11220, 11221, 11222, 11223, 12521, 11224, 11225, 11226, 11227, 11228, 11229, 11230, 10859, 10858, 298, 296, 294, 10832 zum unverändert gebliebenen Grenzpunkt Nr.10831 der KG Eisenhüttl sowie ausgehend vom unverändert gebliebenen Grenzpunkt Nr.10824 der KG Eisenhüttl über die neuen Grenzpunkte Nr.10825, 10823, 11144, 11143, 11142, 11141, 11140, 11139, 11138 zum unverändert gebliebenen Grenzpunkt Nr.6205 der KG Eisenhüttl.
 (4) Der neue Grenzverlauf und die Koordinaten der Grenzpunkte, die im Gauß-Krüger-System berechnet und im Koordinatenverzeichnis des Amtes der Burgenländischen Landesregierung, Abteilung 4b - Hauptreferat Agrartechnik, ausgewiesen sind, sind zu Abs. 1 in der Anlage 1 und zu Abs. 2 und 3 in der Anlage 2 ersichtlich.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010671)
 
 ## § 3 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KUKMIRN-0804
 **§3**
 (1) Die Verordnung LGBl. Nr. 59/2010 tritt mit dem der Kundmachung im Landesgesetzblatt für das Burgenland folgenden 1.Jänner in Kraft.
 (2) Die im §2 Abs.4 genannten Anlagen werden gemäß §6 Bgld. Verlautbarungsgesetz1990 kundgemacht und sind für die Dauer ihrer Wirksamkeit bei der Marktgemeinde Kukmirn, bei der Gemeinde Rohr im Burgenland, bei der Bezirkshauptmannschaft Güssing und bei der für Gemeindewesen zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung sind sie auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010672)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

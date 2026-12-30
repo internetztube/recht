@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 41/1997. [in force today (official)](https:
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0407
 **§ 1**
 Der Gemeinde Wiesen wird das Recht zur Führung der Bezeichnung “Marktgemeinde” verliehen.
-Version since 1997-09-07
+Version since 1997-09-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006221)
 
 ## § 2 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0407
 **§ 2**
 Diese Verordnung tritt mit 7. September 1997 in Kraft.
-Version since 1997-09-07
+Version since 1997-09-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006222)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

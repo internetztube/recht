@@ -10,12 +10,12 @@ Federal act, first published BGBl. Nr. 458/1969. [in force today (official)](htt
 (3) Der Bundesminister für Finanzen ist berechtigt, im Falle eines Verkaufes der Aktien der Österreichische Postsparkasse Aktiengesellschaft gemäß § 3 Abs. 3 des Bundesgesetzes über die Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft, BGBl. Nr. 742/1996, in der Fassung BGBl. I Nr. 25/2000 in einem Ausmaß von mehr als 50 vH, namens des Bundes die Bürgschaft des Bundes gemäß Abs. 2 unter Einhaltung einer einmonatigen Frist zum Monatsletzten frühestens zum 31. Dezember 2000 aufzukündigen. Im Falle der Aufkündigung sind diese und der Kündigungstermin spätestens vier Wochen vor dessen Eintritt durch den Bundesminister für Finanzen im Bundesgesetzblatt kundzumachen.
 (4) Für Verbindlichkeiten der Österreichische Postsparkasse Aktiengesellschaft, die vor dem Wirksamwerden der Kündigung begründet sind, einschließlich von dem Grunde nach schon bestehenden vertraglichen Verpflichtungen aus Anwartschaften, bleibt die Haftung des Bundes als Bürge aufrecht. Für die Haftung des Bundes ist maßgeblich, dass Auszahlungen stets zu Lasten der zuerst einbezahlten Beträge zu erfolgen haben. Für Verbindlichkeiten aus Spar- und Wertpapierkonten ist auf den Einlagenstand einschließlich zuzurechnender Zinsen zum Zeitpunkt des Wirksamwerdens der Kündigung der Bürgschaft abzustellen, auch wenn die Kontobezeichnung oder Kontonummer bei sonstiger Identität der Einlage später geändert wird.
 (5) Für die Abgeltung der aufrecht bleibenden Haftung des Bundes gemäß Abs. 2 und Abs. 4 ist von der Österreichische Postsparkasse Aktiengesellschaft binnen zwei Monaten nach Inkrafttreten dieses Bundesgesetzes mit dem Bundesminister für Finanzen ein angemessenes Haftungsentgelt zu vereinbaren. Als Bemessungsgrundlage für das Haftungsentgelt dienen jene Fremdwährungsschuldverschreibungen und Euroschuldverschreibungen der Österreichische Postsparkasse Aktiengesellschaft, soweit sie nicht unmittelbar für Kredite und Darlehen an die Republik Österreich (Post- und Telegraphenverwaltung) verwendet wurden, die auf Grund der aufrecht bleibenden Haftung des Bundes gemäß Abs. 2 und Abs. 4 einen Zinsenvorteil aufweisen. Die Höhe des Haftungsentgelts beträgt höchstens 0,1 vH p. a. der Bemessungsgrundlage. Dieses Haftungsentgelt kann in einem oder mehreren Teilbeträgen entrichtet werden.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007588)
 
 ## § 2 Postsparkassengesetz 1969
 § 2. (1) Die Österreichische Post Aktiengesellschaft hat im Namen und auf Rechnung der Österreichische Postsparkasse Aktiengesellschaft im Postscheck- und Postsparverkehr Einzahlungen entgegenzunehmen und Auszahlungen zu leisten; sie ist mit der Vermittlung und dem Abschluß aller anderen Bankgeschäfte der Österreichische Postsparkasse Aktiengesellschaft betraut. Die Bestimmungen über die von der Österreichische Post Aktiengesellschaft für die Österreichische Postsparkasse Aktiengesellschaft zu besorgenden Geschäfte sind von der Österreichische Postsparkasse Aktiengesellschaft mit Zustimmung der Österreichische Post Aktiengesellschaft zu erlassen. Die österreichische Postsparkasse AG ist berechtigt, durch die gemäß § 34 Gewerbeordnung 1994 genannten Gewerbetreibenden im Postscheck- und Postsparverkehr Einzahlungen entgegenzunehmen und Auszahlungen zu leisten.
 (2) Die Grundsätze der Zusammenarbeit zwischen der Österreichische Post Aktiengesellschaft und der Österreichische Postsparkasse Aktiengesellschaft, insbesondere die für die Leistungen der Österreichische Post Aktiengesellschaft im Sinne des Abs. 1 angemessene Vergütung, sind in einem langfristigen Kooperationsvertrag zwischen den beiden Aktiengesellschaften festzulegen. Gleiches gilt sinngemäß für die Zusammenarbeit zwischen den Gewerbetreibenden und der PSK gemäß § 2 Abs. 1 letzter Satz.
-Version since 2002-07-17 (BGBl. I Nr. 108/2002)
+Version since 2002-07-17 (BGBl. I Nr. 108/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032806)
 
 ## § 7 Postsparkassengesetz 1969
 **ABSCHNITT II**
@@ -31,13 +31,13 @@ Version since 2002-07-17 (BGBl. I Nr. 108/2002)
 (8) Die der Österreichischen Postsparkasse Aktiengesellschaft zur Dienstleistung zugewiesenen Bundesbediensteten haben, wenn sie innerhalb von fünf Jahren nach dem Inkrafttreten dieser Bestimmung aus dem Bundesdienst austreten beziehungsweise kündigen, Anspruch auf Aufnahme in ein Arbeitsverhältnis zur Österreichischen Postsparkasse Aktiengesellschaft mit Wirksamkeit von dem auf die Beendigung ihres Dienstverhältnisses zum Bund folgenden Tag zu den zu diesem Zeitpunkt geltenden kollektivrechtlichen Bestimmungen. Die beim Bund verbrachte Dienstzeit ist dabei für alle dienstzeitabhängigen Ansprüche anzurechnen.
 (9) Die Bundesrechenzentrum GmbH hat die ihr obliegenden Aufgaben für die dem Österreichischen Postsparkassenamt angehörenden Bundesbediensteten weiterhin zu übernehmen. Die Haushaltsverrechnung des Österreichischen Postsparkassenamtes hinsichtlich der Besoldung der Bundesbediensteten ist von der Bundesrechenzentrum GmbH mitzubesorgen.
 (10) (Anm.: aufgehoben durch BGBl. I Nr. 25/2000)
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007590)
 
 ## § 14 Postsparkassengesetz 1969
 **ABSCHNITT III**
 **Geschäftsbetrieb**
 § 14. Im Scheck- und Überweisungsverkehr der Österreichische Postsparkasse Aktiengesellschaft kann für jede physische oder juristische Person oder Personengesellschaft des Handelsrechtes, Behörde oder Anstalt ein Scheckkonto (Postscheckkonto) eröffnet werden.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007591)
 
 ## § 15 Postsparkassengesetz 1969
 § 15. (1) Die Österreichische Postsparkasse Aktiengesellschaft hat an ihren Schaltern, ihren Zweigstellen sowie durch die Österreichische Post Aktiengesellschaft Geldbeträge als Spareinlagen auf Postsparbücher zu übernehmen, die eingelegten Gelder zu verzinsen und sie bei Kündigung des Verfügungsberechtigten gegen Vorlage des Postsparbuches zurückzuzahlen.
@@ -47,7 +47,7 @@ Version since 2000-05-17 (BGBl. I Nr. 25/2000)
 (5) Der Verfügungsberechtigte hat den Verlust des Postsparbuches der Österreichische Postsparkasse Aktiengesellschaft unverzüglich anzuzeigen. Diese hat durch Aufgebot öffentlich bekanntzugeben, daß nach Ablauf eines Monates vom Tag der Veröffentlichung das Postsparbuch für nichtig erklärt wird, sofern innerhalb dieser Frist kein Anspruch erhoben wird. Das Aufgebot erfolgt durch Aushang in der Dauer eines Monates bei der Stelle, welche das Postsparbuch ausgestellt hat. Nachdem das Postsparbuch von der Österreichische Postsparkasse Aktiengesellschaft für nichtig erklärt worden ist, kann aus diesem niemand mehr Ansprüche stellen. Der Sparer erhält über sein Guthaben ein neues Postsparbuch.
 (6) Wird innerhalb der Aufgebotsfrist von dritter Seite ein Anspruch geltend gemacht, ist das Aufgebot gegenstandslos. Die Beteiligten sind auf den ordentlichen Rechtsweg zu verweisen.
 (7) Die Österreichische Postsparkasse Aktiengesellschaft kann mit ausländischen Postverwaltungen vertraglich vereinbaren, dass Einlagen auf ausländische Postsparbücher und Rückzahlungen aus diesen im Gebiet der Republik Österreich und Einlagen auf österreichische Postsparbücher und Rückzahlungen aus diesem im Ausland erfolgen.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007592)
 Decisions (1 of 1):
 - [OGH 5Ob109/75](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1975/07/JJT_19750708_OGH0002_0050OB00109_7500000_000.md) 1975-07-08 [before current version]: Postsparbuch, Rechtsnatur eines auf den Namen lautenden -, Postsparbuch, zur schenkungsweisen Übergabe eines genügt nicht die bloße, Übergabe der Berechtigungskarte, Schenkungsweise Abtretung, zur eines Postsparbuches genügt nicht die, bloß …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Postsparkassengesetz%201969%20%C2%A715)
@@ -55,26 +55,26 @@ Decisions (1 of 1):
 ## § 17 Postsparkassengesetz 1969
 § 17. (1) Auf die Forderung gegen die Österreichische Postsparkasse Aktiengesellschaft aus einem Postsparbuch oder einem Überbringersparbuch kann nur gemäß § 296 der Exekutionsordnung, RGBl. Nr. 79/1896, oder gemäß § 67 der Abgabenexekutionsordnung, BGBl. Nr. 104/1949, Vollstreckung geführt werden. Ein gerichtliches Drittverbot im Sinne des § 379 Abs. 3 Z 3 der Exekutionsordnung ist hinsichtlich einer solchen Forderung nicht zulässig.
 (2) Von der Pfändung im Sinne des Abs. 1 hat im gerichtlichen Vollstreckungsverfahren das Exekutionsgericht, im finanzbehördlichen Vollstreckungsverfahren das Finanzamt und im Verwaltungsvollstreckungsverfahren die Vollstreckungsbehörde die Österreichische Postsparkasse Aktiengesellschaft zur Vermeidung der Nichtigerklärung des Sparbuches (§ 15 Abs. 5 und § 16 Abs. 2) zu verständigen.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007593)
 
 ## § 19 Postsparkassengesetz 1969
 § 19. Die Österreichische Postsparkasse Aktiengesellschaft hat die Aushänge gemäß § 35 Abs. 1 lit. a, b und d BWG auch in den Schalterräumen der Postämter zu gewährleisten.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007594)
 
 ## § 20 Postsparkassengesetz 1969
 § 20. Die Bedingungen für den Postscheck- und den Postsparverkehr zwischen der Österreichische Postsparkasse Aktiengesellschaft und deren Kunden sind in Geschäftsbestimmungen enthalten, die im „Amtsblatt zur Wiener Zeitung“ kundzumachen sind.
-Version since 1997-05-14 (BGBl. Nr. 742/1996)
+Version since 1997-05-14 (BGBl. Nr. 742/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088307)
 
 ## § 21 Postsparkassengesetz 1969
 § 21. Zur Deckung ihres Aufwandes ist die Österreichische Postsparkasse Aktiengesellschaft berechtigt, ihren Kunden geleistete Dienste und gelieferte Drucksorten in Rechnung zu stellen.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007595)
 
 ## § 22 Postsparkassengesetz 1969
 § 22. (1) Die Österreichische Postsparkasse Aktiengesellschaft kann die Aufnahme von Geschäftsverbindungen ohne Angabe von Gründen ablehnen.
 (2) Die Österreichische Postsparkasse Aktiengesellschaft haftet im Postscheckverkehr, ausgenommen im Falle eines vorsätzlichen Verschuldens, weder für die rechtzeitige Buchung von Einzahlungen noch für die rechtzeitige Ausführung von Aufträgen jeder Art, sondern lediglich für die eingezahlten Beträge.
 (3) (Anm.: Aufgehoben durch § 36 Abs. 6, BGBl. Nr. 63/1979.)
 (4) (Anm.: Aufgehoben durch Art. I Z 15, BGBl. Nr. 80/1983.)
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007596)
 
 ## § 24 Postsparkassengesetz 1969
 **ABSCHNITT IV**
@@ -83,7 +83,7 @@ Version since 2000-05-17 (BGBl. I Nr. 25/2000)
 (2) Den Dienststellen des Bundes, die bei Inkrafttreten dieses Bundesgesetzes Liegenschaften und Gebäude benützen, welche gemäß Abs. 1 auf die Österreichische Postsparkasse übertragen werden, steht dieses Recht der Benützung im bisherigen Ausmaß weiterhin zu.
 (3) Die Österreichische Postsparkasse übernimmt alle im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aufrechten, von der Republik Österreich, Österreichisches Postsparkassenamt, nach dem 26. April 1945 erworbenen Forderungen und nach diesem Zeitpunkt eingegangene Verpflichtungen.
 (4) Die Vermögensübertragungen gemäß Abs. 1 und 3 sind von allen bundesgesetzlich geregelten Abgaben befreit.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007597)
 
 ## § 29 Postsparkassengesetz 1969
 § 29. (1) Dieses Bundesgesetz tritt am 1. Jänner 1970 in Kraft. Mit diesem Zeitpunkt treten außer Kraft:
@@ -94,11 +94,11 @@ I. Novelle zum Postsparkassengesetz, BGBl. Nr. 104/1931, soweit es noch in Geltu
 (3) Die §§ 1 Abs. 4 und 5, 5, 11 Abs. 1, 12, 16, 19 und 23 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 treten mit dem 1. Jänner 1994 in Kraft; die §§ 6 und 25 treten mit dem 1. Jänner 1994 außer Kraft.
 (4) § 7 in der Fassung von Art. II Z 3 des Bundesgesetzes BGBl. Nr. 742/1996 tritt mit 1. Jänner 1997 in Kraft.
 (5) § 2, § 20, § 22 Abs. 2 sowie § 27 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 742/1996 treten mit Eintragung der Einbringung des Unternehmens der Österreichischen Postsparkasse gemäß Art. I § 1 des Bundesgesetzes BGBl. Nr. 742/1996 in das Firmenbuch in Kraft. § 1 Abs. 4 tritt mit Eintragung der Einbringung des Unternehmens der Österreichischen Postsparkasse gemäß Art. I § 1 des Bundesgesetzes BGBl. Nr. 742/1996 in das Firmenbuch außer Kraft. Dieser Zeitpunkt ist im Bundesgesetzblatt durch den Bundesminister für Finanzen zu verlautbaren.
-Version since 1996-12-21 (BGBl. Nr. 742/1996)
+Version since 1996-12-21 (BGBl. Nr. 742/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088310)
 
 ## § 31 Postsparkassengesetz 1969
 § 31. Mit der Vollziehung des § 17 ist, soweit es sich um Gerichtsgebühren handelt, der Bundesminister für Justiz, mit der Vollziehung der übrigen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 2 und des § 15 Abs. 5 und 7 im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie, betraut.
-Version since 2000-05-17 (BGBl. I Nr. 25/2000)
+Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007598)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ Other, first published BGBl. Nr. 49/1921. [in force today (official)](https://ww
 - a) die Bundesregierung, soweit solche Verträge in der Form von Regierungsübereinkommen abgeschlossen werden;
 - b) den ressortmäßig zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Äußeres und, falls das Bundesministerium für Äußeres ressortmäßig zuständig ist, den Bundesminister für Äußeres, soweit solche Verträge in Form von Ressortübereinkommen abgeschlossen werden;
 - c) den ressortmäßig zuständigen Bundesminister, soweit sich solche Verträge als bloße Verwaltungsübereinkommen darstellen.
-Version since 1921-01-12
+Version since 1921-01-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12001330)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

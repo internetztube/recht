@@ -8,7 +8,7 @@ Notice, first published BGBl. Nr. 166/1989. [in force today (official)](https://
 - 2. die Kundmachung des Magistrates der Stadt Wien vom 1. Juni 1987 betreffend Beschränkungen bei Fiaker-Standplätzen im Bereich des 1. Wiener Gemeindebezirks (kundgemacht im Amtsblatt der Stadt Wien Nr. 23/1987)
 als gesetzwidrig aufgehoben.
 (2) Die Aufhebungen treten mit Ablauf des 31. Mai 1989 in Kraft.
-Version since 1989-06-01
+Version since 1989-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012890)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

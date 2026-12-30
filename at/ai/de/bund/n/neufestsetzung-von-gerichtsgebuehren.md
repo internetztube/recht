@@ -205,13 +205,13 @@ von „25 Euro“ auf „31 Euro“,
 jeweils von „45 Euro“ auf „55 Euro“,
 von „4 Euro“ auf „4,92 Euro“ und
 von „50 Euro“ auf „62 Euro“.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269132)
 
 ## Art. 2 Neufestsetzung von Gerichtsgebühren
 **Artikel II**
 (1) Diese Verordnung tritt mit Ausnahme des in Abs. 2 angeführten Gebührenbetrags mit 1. April 2025 in Kraft. Sie ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich derer der Anspruch auf die Gebühr nach dem 31. März 2025 begründet wird.
 (2) Z 18 lit. b tritt mit 1. Jänner 2026 in Kraft und ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2025 begründet wird.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269133)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

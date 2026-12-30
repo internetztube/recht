@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 105/2025. [in force today (official)](ht
 **Allgemeines**
 § 1. (1) Gemäß § 39 Z 5 des Mindestbesteuerungsgesetzes – MinBestG, BGBl. I Nr. 187/2023, sind die laufenden erfassten Steuern (§ 37 MinBestG) einer Geschäftseinheit für das Geschäftsjahr um die aus einer Eigenkapitalbeteiligung an einer steuerlich transparenten Einheit außerhalb der Unternehmensgruppe (qualifizierte Eigenkapitalbeteiligung) zugerechneten steuerlichen Vorteile zu erhöhen, die den laufenden Steueraufwand vermindert haben.
 (2) Gegenstand dieser Verordnung sind Begriffsbestimmungen (§ 2) und nähere Regelungen zur Anwendung des § 39 Z 5 MinBestG (§ 3) sowie zur Vorgangsweise im Zusammenhang mit der proportionalen Abschreibungsmethode (§ 4).
-Version since 2025-06-12
+Version since 2025-06-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269589)
 
 ## § 2 Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 **Begriffsbestimmungen**
@@ -23,7 +23,7 @@ Eine qualifizierte Eigenkapitalbeteiligung liegt jedoch nicht vor, wenn
 - 2. steuerliche Verluste, multipliziert mit dem nominellen Ertragsteuersatz der Geschäftseinheit, die die Beteiligung an der steuerlich transparenten Einheit hält.
 (3) Die „proportionale Abschreibungsmethode“ bezeichnet eine Rechnungslegungsmethode, bei der die Geschäftseinheit, die die Beteiligung an der steuerlich transparenten Einheit hält, in ihrem Abschluss den Investitionsbetrag (Abs. 4) in eine qualifizierte Eigenkapitalbeteiligung gemäß Abs. 1 proportional im Verhältnis der im jeweiligen Geschäftsjahr zugerechneten steuerlichen Vorteile zu den über die gesamte Laufzeit der Eigenkapitalbeteiligung insgesamt erwarteten zugerechneten steuerlichen Vorteilen abschreibt und den jährlichen Abschreibungsbetrag als Bestandteil des laufenden Steueraufwands ausweist.
 (4) „Investitionsbetrag“ bezeichnet die aktivierten Anschaffungskosten für die qualifizierte Eigenkapitalbeteiligung abzüglich sämtlicher Anschaffungsnebenkosten.
-Version since 2025-06-12
+Version since 2025-06-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269590)
 
 ## § 3 Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 **Hinzurechnung gemäß § 39 Z 5 MinBestG**
@@ -37,7 +37,7 @@ Version since 2025-06-12
 - 4. Erlöse aus der anteiligen oder gänzlichen Veräußerung der Eigenkapitalbeteiligung.
 (3) Sofern der Investitionsbetrag (§ 2 Abs. 4) in die qualifizierte Eigenkapitalbeteiligung (§ 2 Abs. 1) bereits gemäß Abs. 2 auf null vermindert wurde, sind die laufenden erfassten Steuern um spätere zugerechnete Beträge aus Posten gemäß Abs. 2 Z 1 bis 4 zu kürzen. Diese Kürzung gilt für die Beträge aus den in Abs. 2 Z 3 oder 4 angeführten Posten oder aus anerkannten Steuergutschriften jedoch nur, soweit diese den Gesamtbetrag der nach Abs. 1 hinzugerechneten steuerlichen Vorteile insgesamt nicht übersteigen.
 (4) Bei einer qualifizierten Eigenkapitalbeteiligung (§ 2 Abs. 1) werden steuerwirksame Gewinne und Verluste bei der Ermittlung des Mindeststeuer-Gewinns oder -Verlusts der beteiligten Geschäftseinheit ungeachtet des § 18 Abs. 4 MinBestG nicht einbezogen.
-Version since 2025-06-12
+Version since 2025-06-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269591)
 
 ## § 4 Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 **Proportionale Abschreibungsmethode**
@@ -45,12 +45,12 @@ Version since 2025-06-12
 - 1. Die Minderung des Investitionsbetrages (§ 2 Abs. 4) gemäß § 3 Abs. 2 erfolgt jährlich proportional im Verhältnis der im jeweiligen Geschäftsjahr zugerechneten steuerlichen Vorteile (§ 2 Abs. 2) zu den über die gesamte Laufzeit der qualifizierten Eigenkapitalbeteiligung insgesamt erwarteten zugerechneten steuerlichen Vorteile (§ 2 Abs. 2).
 - 2. Eine Hinzurechnung gemäß § 3 Abs. 1 hat zu unterbleiben, soweit der Minderungsbetrag gemäß Z 1 bereits für Zwecke der Rechnungslegung als Abschreibungsbetrag den laufenden Steueraufwand erhöht hat.
 (2) Auf Antrag der berichtspflichtigen Geschäftseinheit kann die beteiligte Geschäftseinheit unwiderruflich die proportionale Abschreibungsmethode in Bezug auf die qualifizierte Eigenkapitalbeteiligung (§ 2 Abs. 1) für Zwecke des § 39 Z 5 MinBestG anwenden. Der Antrag ist für das erste Geschäftsjahr auszuüben, in dem die beteiligte Geschäftseinheit diese Eigenkapitalbeteiligung erwirbt oder erstmalig in den Anwendungsbereich des Mindestbesteuerungsgesetzes oder vergleichbarer ausländischer Regelungen fällt.
-Version since 2025-06-12
+Version since 2025-06-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269592)
 
 ## § 5 Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 **Inkrafttreten**
 § 5. Diese Verordnung ist erstmalig auf Geschäftsjahre anzuwenden, die ab dem 31. Dezember 2023 beginnen.
-Version since 2025-06-12
+Version since 2025-06-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269593)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

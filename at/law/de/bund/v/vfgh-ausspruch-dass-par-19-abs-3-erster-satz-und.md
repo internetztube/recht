@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 19 Abs. 3 erster Satz und Abs. 4 des Ärztegeset
 type: "kundmachungen"
 first_published: "BGBl. Nr. 798/1994"
 source_id: "10001353"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001353"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

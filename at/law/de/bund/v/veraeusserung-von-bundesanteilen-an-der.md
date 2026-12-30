@@ -4,6 +4,8 @@ short: "Veräußerung von Bundesanteilen an der Gemeinnützige Wohnbaugesellscha
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 136/2004"
 source_id: "20003815"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003815"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

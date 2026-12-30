@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 60/1996. [in force today (official)](https:
 
 ## § 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-0439
 In der Gemeinde Piringsdorf wird ein örtlicher Tourismusverband errichtet.
-Version since 1996-06-08
+Version since 1996-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006190)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

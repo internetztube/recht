@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 2 Abs. 1 Z 2 der COVID-19-Maßnahmenverordnung g
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 359/2021"
 source_id: "20011632"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011632"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

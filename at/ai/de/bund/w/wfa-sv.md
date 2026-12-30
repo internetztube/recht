@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 496/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der sozialen Auswirkungen im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und zur vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145819)
 
 ## § 2 WFA-SV
 **Begriffsbestimmungen**
@@ -17,28 +17,28 @@ Version since 2013-01-01
 - 4. Die Gruppe der erheblich materiell deprivierte Personen umfasst Personen, die sich grundlegende Güter nicht leisten beziehungsweise grundlegende Bedürfnisse finanziell nicht abdecken können (beispielsweise die ausreichende Warmhaltung der Wohnung, ein Telefon oder eine Waschmaschine sind finanziell nicht leistbar oder Zahlungsrückstände bei Miete, Betriebskosten oder Krediten können nicht abgebaut werden).
 - 5. Bei Haushalten mit keiner oder sehr niedriger Erwerbsintensität handelt es sich um Haushalte, in denen die Summe der Erwerbstätigkeit aller Haushaltsmitglieder im erwerbsfähigen Alter im Laufe eines Jahres weniger als 20% des Erwerbspotenzials des Haushaltes beträgt.
 - 6. Beschäftigungsmultiplikatoren geben an, welche Beschäftigungseffekte von nachfragebedingten Veränderungen ausgehen und werden regelmäßig nach wissenschaftlichen Methoden bestimmt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145820)
 
 ## § 3 WFA-SV
 **Vereinfachte Abschätzung**
 § 3. Im Rahmen der vereinfachten Abschätzung ist zu prüfen, ob die Wirkungsdimension Soziales voraussichtlich wesentlich betroffen ist. Dabei ist zu schätzen, wie viele Personen durch das Regelungsvorhaben oder das sonstige Vorhaben in Hinblick auf die in Anlage 1 angeführten Fragestellungen betroffen sein könnten. Im Rahmen der vereinfachten Abschätzung der Auswirkungen auf den Arbeitsmarkt sind die Nachfrageeffekte der Maßnahme zu beurteilen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145821)
 
 ## § 4 WFA-SV
 **Vertiefende Abschätzung**
 § 4. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlichen wesentlichen sozialen Auswirkungen nach den Vorgaben in Anlage 2 genauer zu prüfen. Bei der vertiefenden Abschätzung zum Arbeitsmarkt sind mittels Beschäftigungsmultiplikatoren auch mittelbare Beschäftigungseffekte, die aus nachfragebedingten Veränderungen resultieren, zu berücksichtigen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145822)
 
 ## § 5 WFA-SV
 **Beurteilungszeitraum**
 § 5. Die vertiefende Abschätzung ist jeweils auf einen Zeitraum von fünf Jahren ab Umsetzung der Regelung bzw. Realisierung des sonstigen Vorhabens zu beziehen. Die Darstellung der Auswirkungen kann anhand eines für diesen Zeitraum typischen Jahres erfolgen, wobei auftretende Besonderheiten im zeitlichen Verlauf anzuführen sind. Davon abweichend sind die Ergebnisse der Abschätzung der Auswirkungen auf die Beschäftigung gemäß den Beschäftigungsmultiplikatoren laut der Anlage 2 Z 2 für jedes der fünf Jahre gesondert darzustellen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145823)
 
 ## § 6 WFA-SV
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) Die Auswirkungen auf die Europa-2020-Sozialzielgruppe (Anlage 1 Z 3 und Anlage 2 Z 3) sind abweichend von Abs. 1 erst beginnend mit dem 1. Juli 2013 abzuschätzen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145824)
 
 ## Anl. 1 WFA-SV
 **Anlage 1 zu § 3**
@@ -50,7 +50,7 @@ Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | 3. Auswirkungen auf die Europa-2020-Sozialzielgruppe | Hat die Regelung/das Vorhaben aufgrund der Änderung der Nettoeinkommen (beispielsweise durch eine Änderung von Sozialleistungen, Sozialbeiträgen) Auswirkungen auf die Europa-2020-Sozialzielgruppe? |
 | 4. Auswirkungen auf die gesellschaftliche Teilhabe von Menschen mit Behinderung (in Hinblick auf deren Beschäftigungssituation sowie außerhalb der Arbeitswelt) | Hat die Regelung/das Vorhaben Auswirkungen auf die gesellschaftliche Teilhabe von Menschen mit Behinderung 1. im Hinblick auf deren Beschäftigungssituation (Änderungen bei der Erfüllung der Beschäftigungspflicht im Sinne des Behinderteneinstellungsgesetzes oder der Arbeitslosenrate) oder 2. außerhalb der Arbeitswelt (wie etwa in den Bereichen Bildung, Gesundheit, Bauen, Verkehr, Information, Kommunikation)? |
 | 5. Auswirkungen auf die Personen, die Pflegegeld nach dem Bundespflegegeldgesetz beziehen | Wie viele Bezieherinnen und Bezieher von Pflegegeld werden von der Regelung/vom Vorhaben direkt oder indirekt (weil sich die Regelung/das Vorhaben auf pflegende Angehörige oder soziale Dienste auswirkt) betroffen sein? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145825)
 
 ## Anl. 2 WFA-SV
 **Anlage 2 zu § 4**
@@ -76,7 +76,7 @@ Die Auswirkungen auf die Beschäftigung sind, soweit sie unter Heranziehung der 
 | unmittelbar auf die pflegebedürftigen Menschen? | Worin bestehen die Auswirkungen auf pflegebedürftige Menschen? Hat das Vorhaben Auswirkungen insbesondere im Hinblick auf die Einstufung nach dem Bundespflegegesetz, die Einkommenssituation, die gesundheitliche Situation? Auf wie viele pflegebedürftige Menschen wird sich das Vorhaben nach der praktischen Umsetzung auswirken? Sind Personengruppen (z.B. ältere oder jüngere Menschen, Frauen, Männer) unterschiedlich betroffen und in welchem Ausmaß? |
 | auf pflegende Angehörige? | Worin bestehen die Auswirkungen auf pflegende Angehörige? Hat das Vorhaben Auswirkungen insbesondere im Hinblick auf die Vereinbarkeit von Pflege und Beruf, die Einkommenssituation oder die sozialversicherungs-rechtliche Absicherung pflegender Angehöriger? Auf wie viele pflegebedürftige Menschen/pflegende Angehörige wird sich das Vorhaben nach der praktischen Umsetzung auswirken? Sind Personengruppen (z.B. ältere oder jüngere Menschen, Frauen, Männer) unterschiedlich betroffen und in welchem Ausmaß? |
 | auf soziale Dienste für pflegebedürftige Menschen? | Worin bestehen die Auswirkungen auf soziale Dienste? Hat das Vorhaben Auswirkungen insbesondere im Hinblick auf die Verfügbarkeit oder die Leistbarkeit von Dienstleistungen sozialer Dienste? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145826)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

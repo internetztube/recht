@@ -7,13 +7,13 @@ Federal act, first published BGBl. Nr. 212/1992. [in force today (official)](htt
 § 1. Den Vorschriften dieses Bundesgesetzes unterliegen
 - 1. Dampfkessel, soweit diese in den Geltungsbereich des Kesselgesetzes, BGBl. Nr. 211/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 80/2007, fallen;
 - 2. Wärmekraftmaschinen (Dampf- oder Verbrennungskraftmaschinen als Kolbenmaschinen oder Turbinen), soweit sie nicht zum Antrieb von Kraftfahrzeugen, Eisenbahnfahrzeugen, Wasserfahrzeugen oder Luftfahrzeugen dienen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110105)
 
 ## § 2 DKBG
 **Gegenstand des Gesetzes und Begriffsbestimmungen**
 § 2. (1) Dieses Bundesgesetz regelt die Bedienung und Beaufsichtigung von Dampfkesseln und Wärmekraftmaschinen.
 (2) Die Begriffsbestimmungen des § 2 des Kesselgesetzes gelten auch für dieses Bundesgesetz.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153022)
 
 ## § 3 DKBG
 **Betriebswärter**
@@ -28,24 +28,24 @@ Version since 1993-01-01
 - e) Motorenwärter für Gas-, Otto-, Dieselmotoren udgl.;
 (Anm.: lit. f und g aufgehoben durch BGBl. I Nr. 96/2009)
 (5) Die Dauer der in Abs. 3 genannten praktischen Verwendung ist vom Bundesminister für Wirtschaft, Familie und Jugend entsprechend den fachlichen Erfordernissen durch Verordnung festzulegen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110106)
 
 ## § 4 DKBG
 **Pflichten des Betriebswärters**
 § 4. Die Betriebswärter sind verpflichtet, für den sicheren und ordnungsgemäßen und im Rahmen ihrer Möglichkeiten für einen energieeffizienten Betrieb der von ihnen bedienten Dampfkesseln oder Wärmekraftmaschinen zu sorgen. Sie haben für deren hinreichende Pflege und Instandsetzung Sorge zu tragen. Bei Auftreten von Störungen oder Schäden, die der Betriebswärter nicht selbst beheben kann, hat er den Betreiber unverzüglich zu informieren. Ist der sichere Betrieb der Dampfkesseln oder Wärmekraftmaschinen nicht mehr gewährleistet, so sind diese außer Betrieb zu setzen. Die Betriebswärter haben ihr Befähigungszeugnis so zu verwahren, daß es auf Verlangen von hiezu befugten Organen jederzeit vorgewiesen werden kann.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153024)
 
 ## § 5 DKBG
 **Ausübung des Betriebswärterdienstes**
 § 5. (1) Zur Wahrung des sicheren Betriebes eines Dampfkessels oder einer Wärmekraftmaschine ist in der Regel die ständige Anwesenheit des Betriebswärters erforderlich. Bei Dampfkesseln oder Wärmekraftmaschinen mit automatisierten Bedienungs- und Kontrolleinrichtungen darf sich der Betriebswärter, soweit sicherheitstechnisch vertretbar, von der Anlage entfernen. Auf die Dauer einer nach gesetzlichen Vorschriften gewährten Beurlaubung oder im Falle einer Erkrankung dürfen Dampfkessel oder Wärmekraftmaschinen auch von einer sachkundigen Hilfsperson beaufsichtigt werden, wenn diese Hilfsperson dem § 3 Abs. 2 entspricht und vorher vom Betriebswärter mit seinen Aufgaben und Pflichten nachweislich vertraut gemacht worden ist.
 (2) Nähere Bestimmungen über den Betrieb von Dampfkesseln oder Wärmekraftmaschinen ohne ständige Beaufsichtigung und über die Verwendung von Hilfspersonen für ihre Bedienung und Beaufsichtigung sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110107)
 
 ## § 6 DKBG
 **Prüfung der Betriebswärter**
 § 6. (1) Die Prüfung der Betriebswärter gemäß § 3 Abs. 4 erfolgt mündlich oder schriftlich, ergänzt durch eine praktische Verwendungsprobe, die nach Möglichkeit an der zu bedienenden Anlagenart vorzunehmen ist. Über die positiv verlaufene Prüfung und Verwendungsprobe ist vom Prüfer (§ 7) ein Zeugnis auszustellen; seine Geltung erstreckt sich über das ganze Bundesgebiet.
 (2) Nähere Bestimmungen über die Zulassung zur Prüfung, über den Prüfungsstoff und das Zeugnis sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110108)
 
 ## § 7 DKBG
 **Prüfer für Betriebswärter**
@@ -55,7 +55,7 @@ Version since 2009-08-19 (BGBl. I Nr. 96/2009)
 (4) Zur Prüfung der Dampfkesselwärter gemäß § 3 Abs. 4 lit. a sind die mit der Überwachung von Dampfkesseln betrauten Kesselprüfer gemäß § 21 Abs. 2 Z 3 Kesselgesetz ohne besondere Bestellung berechtigt.
 (5) Name, Wohnsitz und Prüfungsbefugnis der vom Landeshauptmann bestellten Prüfungskommissäre sind von diesem amtlich kundzumachen.
 (6) Nähere Bestimmungen über die Bestellung der Prüfungskommissäre und über die Höhe der Prüfungsgebühren sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110109)
 
 ## § 8 DKBG
 **Aufsicht über die Betriebswärter**
@@ -63,7 +63,7 @@ Version since 2009-08-19 (BGBl. I Nr. 96/2009)
 (2) Behörde ist die Bezirksverwaltungsbehörde. Bei Betriebswärtern für den Betrieb von Anlagen, die dem Gewerberecht oder Bergrecht unterliegen, ist Behörde im Sinne dieses Bundesgesetzes die nach diesen Rechtsmaterien zuständige Behörde.
 (3) Betriebswärtern, bei denen die Voraussetzungen des § 3 Abs. 1 nicht mehr zutreffen oder die sich im Dienst trotz Ermahnung als unverläßlich erweisen oder ihren Pflichten in gröblicher Weise nicht nachkommen, ist von der Behörde die Befähigung abzuerkennen und das Befähigungszeugnis zu entziehen.
 (4) Nähere Bestimmungen über die Ausübung der Aufsicht über die Betriebswärter sind durch Verordnung des Bundesministers für Wirtschaft, Familie und Jugend festzulegen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110110)
 
 ## § 9 DKBG
 **Äquivalenzbestimmung**
@@ -72,7 +72,7 @@ Version since 2009-08-19 (BGBl. I Nr. 96/2009)
 (3) Personen aus einem Herkunftsmitgliedstaat, in dem die rechtskonforme Bedienung und Beaufsichtigung von Dampfkesseln und Wärmekraftmaschinen nicht reglementiert ist, dürfen solche Tätigkeiten vorübergehend und gelegentlich ausüben, wenn eine Nachprüfung der vorgelegten Nachweise durch den Bundesminister für Wirtschaft, Familie und Jugend ergibt, dass keine mangelnde Berufsqualifikation vorliegt, welche schwerwiegende sicherheitstechnische Beeinträchtigungen beim Betrieb der Anlage erwarten lässt. Der Bundesminister für Wirtschaft, Familie und Jugend kann erforderlichenfalls ergänzend dazu eine Eignungsprüfung durch einen Prüfungskommissar oder einen Anpassungslehrgang über die vorgesehene Wartungstätigkeit vorschreiben.
 (4) Der Bundesministers für Wirtschaft, Familie und Jugend hat die Entscheidung über die Bewertung der vorgelegten Nachweise und gegebenenfalls das Ergebnis der Eignungsprüfung oder Ausbildung gemäß Abs. 3 dem Antragsteller binnen einer Frist von höchstens einem Monat nach Eingang der vollständigen Unterlagen mitzuteilen. Wenn im Verfahren Schwierigkeiten auftreten, die zu einer Verzögerung der Entscheidung führen könnten, so unterrichtet der Bundesminister für Wirtschaft, Familie und Jugend den Antragsteller innerhalb eines Monats nach Eingang des Antrages und der Begleitdokumente über die Gründe für diese Verzögerung und über den Zeitplan für eine Entscheidung. Die Entscheidung muss vor Ablauf des zweiten Monats ab Eingang der vollständigen Unterlagen vom Bundesminister für Wirtschaft, Familie und Jugend ergehen. Wenn bis zum Ablauf des zweiten Monats ab Eingang der vollständigen Unterlagen beim Bundesminister für Wirtschaft, Familie und Jugend keine Reaktion des Bundesministers für Wirtschaft, Familie und Jugend erfolgt, darf die Tätigkeit ausgeübt werden.
 (5) Für Betriebswärter aus nicht dem EWR angehörenden Staaten können Befähigungszeugnisse im Einzelfall vom Bundesminister für Wirtschaft, Familie und Jugend durch Bescheid anerkannt werden, wenn die Ausbildung und Praxis, die der Betriebswärter in diesem Staat absolviert hat, den Bestimmungen dieses Bundesgesetzes gleichwertig sind.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110111)
 
 ## § 10 DKBG
 **Erleichterungen**
@@ -93,37 +93,37 @@ Version since 2009-08-19 (BGBl. I Nr. 96/2009)
 - f) von Maschinen und Motoren, die nur in Notfällen, zB bei Stromausfall, und zu Kontrollzwecken in Betrieb genommen werden, soweit nicht die Erleichterung nach Abs. 1 lit. g in Betracht kommt.
 (3) Betriebswärter für die Bedienung und Beaufsichtigung von Dampfkesseln oder Wärmekraftmaschinen, die nicht unter die Erleichterungen nach Abs. 1 oder 2 fallen, können zur Prüfung auch ohne Nachweis der theoretischen Ausbildung zugelassen werden, doch ist in diesem Falle bei positivem Prüfungsergebnis die Wartungsbefugnis auf die zu wartende Anlage einzuschränken.
 (4) In begründeten Ausnahmefällen können vom Bundesminister für Wirtschaft, Familie und Jugend nach Maßgabe des § 4 im Einzelfall mit Bescheid sowie in Fällen, die über den Einzelfall hinausgehende Bedeutung haben, mit Verordnung weitergehende Erleichterungen bewilligt werden.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110112)
 
 ## § 11 DKBG
 **Strafbestimmungen**
 § 11. Eine Verwaltungsübertretung begeht und ist dafür, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, von der Behörde mit Geldstrafe
 - a) bis zu 7 260 € zu bestrafen, wer gegen die Bestimmungen des § 3 Abs. 1, des § 4 oder des § 5 Abs. 1 verstößt;
 - b) bis zu 2 180 € zu bestrafen, wer als Prüfungskommissär (§ 7) Personen zur Prüfung zuläßt, die nicht die Voraussetzungen des § 6 Abs. 2 oder des § 10 Abs. 3 und 4 erfüllen, oder ein Zeugnis ausstellt, obwohl die geprüfte Person bei der Prüfung keine ausreichenden Fachkenntnisse nachgewiesen hat.
-Version since 2002-01-01 (BGBl. I Nr. 136/2001)
+Version since 2002-01-01 (BGBl. I Nr. 136/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40023843)
 
 ## § 12 DKBG
 **Übergangsbestimmungen**
 § 12. (1) Die vor Inkrafttreten dieses Bundesgesetzes auf Grund der bisher geltenden Vorschriften ausgestellten Zeugnisse für Betriebswärter oder anerkannte ausländische Befähigungsnachweise behalten weiterhin ihre Gültigkeit.
 (2) Die vor Inkrafttreten dieses Bundesgesetzes auf Grund der bisher geltenden Vorschriften erfolgten Bestellungen von Prüfungskommissären bleiben durch dieses Bundesgesetz unberührt.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153032)
 
 ## § 13 DKBG
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1993 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor seinem Inkrafttreten erlassen werden, treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
-Version since 2001-11-28 (BGBl. I Nr. 136/2001)
+Version since 2001-11-28 (BGBl. I Nr. 136/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40023844)
 
 ## § 14 DKBG
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Familie und Jugend betraut.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110113)
 
 ## § 15 DKBG
 **Umsetzung von Rechtsakten der Europäischen Gemeinschaft**
 § 15. Mit diesem Bundesgesetz wird der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen nachgekommen.
-Version since 2009-08-19 (BGBl. I Nr. 96/2009)
+Version since 2009-08-19 (BGBl. I Nr. 96/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110114)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 501/2004. [in force today (official)](ht
 
 ## § 1 Schließung der Auktionshalle beim Bezirksgericht Innsbruck
 § 1. Die Auktionshalle beim Bezirksgericht Innsbruck wird geschlossen.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40060077)
 
 ## § 2 Schließung der Auktionshalle beim Bezirksgericht Innsbruck
 § 2. Diese Verordnung tritt mit 1. Jänner 2005 in Kraft.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40060078)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

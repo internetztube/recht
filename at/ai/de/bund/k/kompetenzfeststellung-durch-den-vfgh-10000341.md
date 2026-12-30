@@ -7,7 +7,7 @@ Notice, first published BGBl. Nr. 47/1960. [in force today (official)](https://w
 2. Die Regelung der Arbeitszeit und des Urlaubs von Arbeitern und Angestellten der Strahlenbetriebe ist eine Angelegenheit des Arbeiter- und Angestelltenschutzes, in der
 - a) soweit es sich nicht um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, die Gesetzgebung und die Vollziehung dem Bund gemäß Art. 10 Abs. 1 Z 11 B.-VG.,
 - b) soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, die Gesetzgebung über die Grundsätze dem Bund, die Erlassung von Ausführungsgesetzen und die Vollziehung den Ländern gemäß Art. 12 Abs. 1 Z 4 B.-VG. zusteht.“
-Version since 1960-02-20
+Version since 1960-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005933)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

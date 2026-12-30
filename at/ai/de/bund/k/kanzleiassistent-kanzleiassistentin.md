@@ -5,7 +5,8 @@ Ordinance, first published BGBl. II Nr. 63/2020. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kanzleiassistent-kanzleiassistentin/1.md): Lehrberuf Kanzleiassistent/Kanzleiassistentin · Berufsprofil
-- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kanzleiassistent-kanzleiassistentin/2.md): Berufsbild · Inkrafttreten und Schlussbestimmungen
+- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kanzleiassistent-kanzleiassistentin/2.md): Berufsbild
+- [§ 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kanzleiassistent-kanzleiassistentin/3.md): Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

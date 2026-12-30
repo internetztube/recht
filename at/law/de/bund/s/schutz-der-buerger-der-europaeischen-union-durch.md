@@ -4,6 +4,8 @@ short: "Schutz der Bürger der Europäischen Union durch die diplomatischen und 
 type: "verordnungen"
 first_published: "BGBl. III Nr. 259/2002"
 source_id: "20002404"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002404"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

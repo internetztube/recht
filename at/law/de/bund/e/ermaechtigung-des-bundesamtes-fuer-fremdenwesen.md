@@ -4,6 +4,8 @@ short: "Ermächtigung des Bundesamtes für Fremdenwesen und Asyl gemäß § 31a 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 344/2019"
 source_id: "20010812"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010812"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

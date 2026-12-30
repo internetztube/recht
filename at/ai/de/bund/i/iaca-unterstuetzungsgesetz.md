@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](h
 ## § 1 IACA-Unterstützungsgesetz
 **Ziel**
 § 1. Ziel dieses Bundesgesetzes ist es, die Internationale Anti-Korruptionsakademie (IACA) bei der Förderung effektiver und effizienter Korruptionsprävention und -bekämpfung zu unterstützen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258143)
 
 ## § 2 IACA-Unterstützungsgesetz
 **Leistung von Zuwendungen an IACA**
@@ -15,7 +15,7 @@ Version since 2024-01-01
 (4) Bis zum 30. Juni eines jeden Kalenderjahres ist dem Bundesminister für Inneres von der IACA der zahlenmäßige Nachweis über die konkrete Verwendung der Zuwendungen im vorangegangenen Kalenderjahr zu übermitteln und ein Bericht über die mithilfe der Zuwendungen gesetzten Maßnahmen vorzulegen. Die IACA entscheidet über die jeweilige konkrete Verwendung der Zuwendungen im Rahmen der Zwecke gemäß Abs. 1. Der zahlenmäßige Nachweis der konkreten Mittelverwendung hat durch eine von einer unabhängigen Wirtschaftsprüfungsgesellschaft unterzeichnete, systematische Belegaufstellung in Höhe der gewährten Zuwendungen zu erfolgen und die Bestätigung dieser Wirtschaftsprüfungsgesellschaft zu enthalten, dass die angeführten Belege tatsächlich bezahlt und die Zuwendungsmittel gemäß Abs. 1 verwendet wurden.
 (5) Erfolgt der Nachweis nicht fristgerecht oder nicht vollständig, kann der IACA die Nachreichung der ausständigen Nachweise innerhalb einer angemessenen Frist mit der Wirkung aufgetragen werden, dass bei Unterbleiben der Nachreichung die im entsprechenden Berichtszeitraum erfolgten Zuwendungen, soweit für deren Verwendung kein oder kein vollständiger Nachweis erbracht wurde, zurückzuzahlen ist und die Auszahlung der folgenden Beträge bis zum vollständigen Nachweis unterbleibt.
 (6) Die in Abs. 1 genannten Zuwendungen sind alle drei Jahre ab dem Inkrafttreten dieses Bundesgesetzes einer Evaluierung zu unterziehen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258144)
 
 ## § 3 IACA-Unterstützungsgesetz
 **Zuwendungsvertrag**
@@ -25,17 +25,17 @@ Version since 2024-01-01
 - 2. die erforderlichen Aufzeichnungen zu führen und Belege aufzubewahren, die die zweckgewidmete sowie sparsame, wirtschaftliche und zweckmäßige Verwendung der Zuwendungen nachweisen,
 - 3. ihre Ansprüche aus dem Zuwendungsvertrag nicht zu zedieren und
 - 4. die Zuwendungen des vorangegangenen Kalenderjahres gemäß § 2 Abs. 5 zurückzuzahlen, sofern die Berichtslegung und Abrechnung nicht fristgerecht oder nicht vollständig erfolgt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258145)
 
 ## § 4 IACA-Unterstützungsgesetz
 **Vollziehung**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258146)
 
 ## § 5 IACA-Unterstützungsgesetz
 **Inkrafttreten**
 § 5. Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258147)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

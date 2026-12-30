@@ -39,7 +39,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Chişinău | – | Lima | – | Rabat | – | Washington | 13 |
 | Dakar | 8 | Lissabon | – | Ramallah | 45 | Wilna | – |
 | Damaskus | 3 | London | 15 | Riga | 7 | Zürich | 47 |
-Version since 2026-06-13
+Version since 2026-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278429)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

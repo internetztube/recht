@@ -18,21 +18,21 @@ Ordinance, first published BGBl. Nr. 160/1968. [in force today (official)](https
 - b) ORGANISATION EUROPEENE POUR LA RECHERCHE NUCLEAIRE
 - c) EUROPEAN ORGANIZATION FOR NUCLEAR RESEARCH
 - d) CERN.
-Version since 1968-11-15
+Version since 1968-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027785)
 
 ## § 2 Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der Europäischen Organisation für kernphysikalische Forschung
 § 2. Diese Verordnung tritt sechs Monate nach ihrer Kundmachung in Kraft.
-Version since 1968-11-15
+Version since 1968-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027786)
 
 ## Anl. 1 Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der Europäischen Organisation für kernphysikalische Forschung
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12027787/image001.png
-Version since 1968-11-15
+Version since 1968-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027787)
 
 ## Anl. 2 Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der Europäischen Organisation für kernphysikalische Forschung
 **Anlage 2**
 /Dokumente/Bundesnormen/NOR12027788/image001.png
-Version since 1968-11-15
+Version since 1968-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027788)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

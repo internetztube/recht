@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 165/2023. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung für jene Bediensteten im Ressortbereich des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die aufgrund des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86/1948, oder dienstvertraglicher Regelungen zur Absolvierung einer Grundausbildung verpflichtet sind oder für die gemäß BDG 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
 (2) Diese Verordnung gilt nicht für die Bediensteten des Österreichischen Patentamtes.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253203)
 
 ## § 2 GA VO-BMK 2022
 **Grundausbildungsziele**
@@ -15,12 +15,12 @@ Version since 2023-06-03
 - 1. jene Kenntnisse, Erfahrungen und Fähigkeiten zu vermitteln, die zur Erfüllung der Aufgaben auf dem Arbeitsplatz erforderlich sind,
 - 2. die Besonderheiten des Dienstes im Ressortbereich nahezubringen und
 - 3. umfassende Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253204)
 
 ## § 3 GA VO-BMK 2022
 **Ausbildungsformen**
 § 3. Die Grundausbildung erfolgt in Form von Seminaren, Lehrgängen, e-learning-Systemen, Traineeprogrammen, Schulungen am Arbeitsplatz, praktischen Verwendungen und Selbststudien. Weiters können Hospitationen und Praktika vorgesehen werden. Die Grundausbildung setzt sich aus internen und externen Ausbildungsmodulen zusammen.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253205)
 
 ## § 4 GA VO-BMK 2022
 **Aufbau**
@@ -30,12 +30,12 @@ Version since 2023-06-03
   - a. Allgemeine theoretische Ausbildung
   - b. Ressortspezifische theoretische Ausbildung
   - c. Jobrotation
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253206)
 
 ## § 5 GA VO-BMK 2022
 **Ausbildungsleiter:in**
 § 5. Ausbildungsleiter:in ist der:die Leiter:in der für die Grundausbildung zuständigen Organisationseinheit im Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253207)
 
 ## § 6 GA VO-BMK 2022
 **Ausbildungsplan**
@@ -50,7 +50,7 @@ Version since 2023-06-03
 (3) Der Ausbildungsplan ist derart zu gestalten, dass eine Absolvierung der Grundausbildung innerhalb der gesetzlich festgelegten Frist möglich ist.
 (4) Mit der Kenntnisnahme des Ausbildungsplanes gilt der:die Auszubildende als zur Grundausbildung zugewiesen.
 (5) Die Teilnahme an Lehrveranstaltungen und die Absolvierung von Prüfungen im Rahmen der Grundausbildung gelten als Dienstzeit.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253208)
 
 ## § 7 GA VO-BMK 2022
 **Erstorientierung**
@@ -58,7 +58,7 @@ Version since 2023-06-03
 - 1. durch Zurverfügungstellung geeigneter Unterlagen sowie Unterweisungen durch seinen:seine Vorgesetzte:n über Organisation und Aufgaben des Ressortbereichs zu informieren sowie
 - 2. durch Besuch von Kursen ehestmöglich in die ressortspezifischen Anwendungen der elektronischen Datenverarbeitung einzuschulen.
 (2) Die Erstorientierung hat der allgemeinen theoretischen Ausbildung zeitlich voranzugehen und durch Verwendung des:der Auszubildenden in jener Organisationseinheit zu erfolgen, in der sich dessen:deren Stammarbeitsplatz befindet. Die Erstorientierung soll möglichst innerhalb von zwei Monaten nach Dienstantritt abgeschlossen sein.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253209)
 
 ## § 8 GA VO-BMK 2022
 **Allgemeine theoretische Ausbildung**
@@ -66,14 +66,14 @@ Version since 2023-06-03
 (2) Die Module und Mindestdauer der allgemeinen theoretischen Ausbildung für die einzelnen Verwendungs- bzw. Entlohnungsgruppen sind in Anlage 1 geregelt.
 (3) Die in Anlage 1 angeführten Module sind aus dem Bildungsprogramm der Verwaltungsakademie des Bundes bzw. des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu absolvieren.
 (4) Der:Die Auszubildende hat die Teilnahme- sowie Prüfungsbestätigungen über die absolvierten Module dem Prüfungssenat im Wege des:der Ausbildungsleiter:in vorzulegen.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253210)
 
 ## § 9 GA VO-BMK 2022
 **Ressortspezifische theoretische Ausbildung**
 § 9. (1) Die ressortspezifische theoretische Ausbildung erfolgt durch Selbststudium. Dem:Der Auszubildenden werden hierfür geeignete Studienunterlagen bzw. Informationen zur Verfügung gestellt.
 (2) Die Prüfung für diesen Ausbildungsabschnitt erfolgt mündlich vor einem:einer Einzelprüfer:in.
 (3) Der:die Auszubildende hat die Prüfungsbestätigung über die erfolgreiche Absolvierung dem Prüfungssenat im Wege des:der Ausbildungsleiter:in vorzulegen.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253211)
 
 ## § 10 GA VO-BMK 2022
 **Jobrotation**
@@ -82,7 +82,7 @@ Version since 2023-06-03
 (3) Die Gesamtdauer der Jobrotation beträgt für Auszubildende der Verwendungs- bzw. Entlohnungsgruppe
 - 1. A1 und A2 bzw. v1 und v2: 15 Arbeitstage (fünf Arbeitstage pro Organisationseinheit)
 - 2. A3 und A4 bzw. v3 und v4: sechs Arbeitstage (zwei Arbeitstage pro Organisationseinheit)
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253212)
 
 ## § 11 GA VO-BMK 2022
 **Dienstprüfungskommission**
@@ -91,7 +91,7 @@ Version since 2023-06-03
 (3) Die Dienstprüfungskommission hat in Prüfungssenaten zu entscheiden. Diese werden aus den Mitgliedern der Dienstprüfungskommission gebildet. Sie bestehen aus einer:einem Senatsvorsitzenden, seiner:ihrer Stellvertreter:in und zwei weiteren Mitgliedern.
 (4) Die Mitgliedschaft zur Dienstprüfungskommission ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, der Außerdienststellung und der Erteilung eines Urlaubes von mehr als drei Monaten.
 (5) Die Mitgliedschaft zur Dienstprüfungskommission endet mit Ablauf der Bestellungsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland, sowie mit dem Ausscheiden aus dem Dienststand.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253213)
 
 ## § 12 GA VO-BMK 2022
 **Dienstprüfung (Prüfungsordnung)**
@@ -102,24 +102,24 @@ Version since 2023-06-03
 (5) Über die bestandene Dienstprüfung ist von dem:der Vorsitzenden der Dienstprüfungskommission ein Dienstprüfungszeugnis nach dem Muster der Anlage 2 auszustellen. Wurde eine Teilprüfung oder die ressortspezifische theoretische Prüfung mit Auszeichnung abgeschlossen, so ist dies im Dienstprüfungszeugnis zu vermerken. Die anderweitigen Ausbildungen oder sonstigen Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständigen Arbeiten, die dem Auszubildenden gemäß § 30 BDG 1979 auf die Grundausbildung angerechnet wurden, sind im Dienstprüfungszeugnis anzuführen. Ebenso sind die Organisationseinheiten anzugeben, in welchen der:die Bedienstete Jobrotationen absolviert hat.
 (6) Eine nicht bestandene Teilprüfung oder die ressortspezifische theoretische Prüfung kann dreimal wiederholt werden. Die dritte Wiederholung hat im Ressort vor einem Prüfungssenat gemäß § 11 Abs. 3 stattzufinden.
 (7) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253214)
 
 ## § 13 GA VO-BMK 2022
 **Anrechnung**
 § 13. (1) Die erfolgreiche Absolvierung von anderweitigen Ausbildungen oder sonstigen Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständigen Arbeiten kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden und ist im Dienstprüfungszeugnis festzuhalten.
 (2) Eine Anrechnung kann nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch den:die Ausbildungsleiter:in erfolgen.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253215)
 
 ## § 14 GA VO-BMK 2022
 **Übergangsbestimmungen**
 § 14. (1) Jene Bediensteten, die vor dem 1. Jänner 2022 einer Grundausbildung zugewiesen wurden, dürfen die Grundausbildung nach den Bestimmungen der zum Zeitpunkt der Zuweisung geltenden Bestimmungen abschließen.
 (2) Die Übergangsbestimmungen für Bedienstete im Ressortbereich des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die mit Inkrafttreten der Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020, vom Planstellenbereich des vormaligen Bundesministeriums für Nachhaltigkeit und Tourismus in die Personalhoheit des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie übertragen wurden und der Grundausbildung vor dem 29. Jänner 2020 nach den Bestimmungen der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Grundausbildung im BMLFUW, BGBl. II Nr. 27/2017 zugewiesen wurden, sind mittels eigener Verordnung geregelt.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253216)
 
 ## § 15 GA VO-BMK 2022
 **Außerkrafttreten**
 § 15. Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie über die Grundausbildung für die Bediensteten des Ressortbereichs (Grundausbildungsverordnung-BMK), BGBl. II Nr. 108/2021, außer Kraft.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253217)
 
 ## Anl. 1 GA VO-BMK 2022
 **Anlage 1 Module und Mindeststunden der allgemeinen theoretischen Ausbildung gemäß § 8 Abs. 2**
@@ -156,7 +156,7 @@ Version since 2023-06-03
 | ba. Pflichtwahlmodul aus dem Fachgebiet „Gender, Gleichstellung und Diversity“ |
 | bb. Wahlmodul 2 |
 * Es sind mindestens zwei unterschiedliche Wahlmodule zu absolvieren. Es ist ein Pflichtwahlmodul aus dem Fachgebiet „Gender, Gleichstellung und Diversity“ des Bildungsprogramms der Verwaltungsakademie des Bundes zu absolvieren.
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253218)
 
 ## Anl. 2 GA VO-BMK 2022
 **Anlage 2 zu § 12 Abs. 5**
@@ -177,7 +177,7 @@ geboren am …………….. in ……………… hat in den nachstehenden Ausb
 | Anderweitige Ausbildungen oder sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Arbeiten, die dem:der Auszubildenden gemäß § 30 BDG 1979 auf die Grundausbildung angerechnet wurden |
 **Wien, am…….**
 **(Vorsitzende:r der Dienstprüfungskommission)**
-Version since 2023-06-03
+Version since 2023-06-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253219)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

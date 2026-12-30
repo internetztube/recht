@@ -44,16 +44,16 @@ Zu den Pflanzenschutz- und Schädlingsbekämpfungsmitteln zählen auch jene Stof
 - 9. Abpuffern von hydraulischen Belastungsstößen und Schmutzfrachtspitzen durch Mengenausgleich;
 - 10. Einsatz physikalischer, chemischer, physikalisch-chemischer oder biologischer Abwasserreinigungsverfahren sowie deren Kombinationen bei Direkt- und Indirekteinleitern;
 - 11. vom Abwasser gesonderte Entsorgung von Produktionsrückständen sowie von Rückständen, die bei der Abwasserreinigung anfallen, als Abfall (AWG, BGBl. Nr. 325/1990 idgF).
-Version since 1997-12-03
+Version since 1997-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140293)
 
 ## § 2 AEV Pflanzenschutzmittel
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 2 ist die Bewilligungsfrist für die Parameter Cadmium (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 7), Nickel (Nr. 8), Quecksilber (Nr. 9), Zink (Nr. 10), Zinn (Nr. 11), Freies Chlor (Nr. 12), Gesamt-Chlor (Nr. 13), Ammonium (Nr. 14), Cyanid leicht freisetzbar (Nr. 16), Sulfid (Nr. 20), AOX (Nr. 24), POX (Nr. 25), Phenolindex (Nr. 26), BTXE (Nr. 27), HCH (Nr. 28), DDT (Nr. 29), Pentachlorphenol (Nr. 30), Drine (Nr. 31) und HCB (Nr. 32) der Anlage A mit fünf Jahren gesondert zu begrenzen.
-Version since 1997-12-03
+Version since 1997-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140294)
 
 ## § 3 AEV Pflanzenschutzmittel
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Für einen Abwasserinhaltsstoff, dessen Emissionswert in Anlage A als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht aus der Multiplikation dieses Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 3 (ausgedrückt in Tonnen Wirkstoff pro Tag).
-Version since 1997-12-03
+Version since 1997-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140295)
 
 ## § 4 AEV Pflanzenschutzmittel
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -66,14 +66,14 @@ Version since 1997-12-03
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 32 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215016)
 
 ## § 5 AEV Pflanzenschutzmittel
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 4 hat innerhalb von zwei Jahren den Anforderungen des § 1 Abs. 4 zu entsprechen.
 (3) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (4) § 4 Abs. 4, Anlage A Pkt. 2.4 und Pkt. 19 und Anlage A Fußnote g) und i) bis s) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215017)
 
 ## Anl. 1 AEV Pflanzenschutzmittel
 **Anlage A**
@@ -164,7 +164,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - q) Entsprechend Richtlinie 86/280 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für PCP (ber. als C6Cl5OH).
 - r) Entsprechend Richtlinie 88/347 EWG. Der Ausdruck Drine bezeichnet die Summe von Aldrin (ber. als C12H8Cl6), Dieldrin (ber. als C12H8Cl6O), Endrin (ber. als C12H8Cl6O) und Isodrin (ber. als C12H8Cl6). Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für Drine.
 - s) Entsprechend Richtlinie 88/347 EWG. Der produktionsspezifische Emissionswert bezieht sich auf die Tonne installierte Herstellungskapazität einer Anlage gemäß § 1 Abs. 3 für HCB. Bei der Herstellung von Quintozen oder Tecnazen durch Chlorierung von Nitrobenzol bezieht sich der produktionsspezifische Emissionswert auf die Tonne installierte Herstellungskapazität für Quintozen (ber. als C6Cl5NO2) oder Tecnazen (ber. als C6HCl4NO2).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215018)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

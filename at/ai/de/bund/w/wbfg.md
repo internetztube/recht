@@ -5,10 +5,10 @@ Federal act, first published BGBl. Nr. 148/1985. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 3c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/1.md): Betrauung einer Abwicklungsstelle · Heranziehung der Kommission in Angelegenheiten der Wasserwirtschaft · Evaluierungsbericht
-- [§ 4 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/2.md)
-- [§ 12a to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/3.md): Wasserwirtschaftsfonds
-- [§ 25 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/4.md)
-- [§ 34 to Art. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/5.md): Vollziehung · Inkrafttreten und Übergangsbestimmungen · Geschlechtsneutrale Bezeichnungen
+- [§ 4 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/2.md)
+- [§ 12 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/3.md)
+- [§ 21 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/4.md): Wasserwirtschaftsfonds
+- [§ 31 to Art. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wbfg/5.md): Vollziehung · Inkrafttreten und Übergangsbestimmungen · Geschlechtsneutrale Bezeichnungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

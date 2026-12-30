@@ -4,6 +4,8 @@ short: "Embleme der Organisation für wirtschaftliche Zusammenarbeit und Entwick
 type: "verordnungen"
 first_published: "BGBl. II Nr. 12/2013"
 source_id: "20008193"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008193"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

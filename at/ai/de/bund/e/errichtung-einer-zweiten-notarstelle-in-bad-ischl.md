@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 261/1994. [in force today (official)](https
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Bad Ischl
 Im Sprengel des Landesgerichtes Wels wird mit Wirksamkeit vom 1. Juli 1994 eine weitere Notarstelle mit dem Amtssitz in Bad Ischl errichtet.
-Version since 1994-04-07
+Version since 1994-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037533)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

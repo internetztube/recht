@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 322/1971. [in force today (official)](https://
 
 ## Art. 1 Kurzbezeichnung - UPOV
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, wird kundgemacht, daß die Bezeichnung UPOV als Kurzbezeichnung des Internationalen Verbandes zum Schutz von Pflanzenzüchtungen (Union internationale pour la protection des obtentions vegetales) von der Registrierung nach dem Markenschutzgesetz ausgeschlossen ist.
-Version since 1971-08-18
+Version since 1971-08-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028863)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

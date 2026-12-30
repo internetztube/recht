@@ -32,7 +32,7 @@ Vereinbarung vom 24. November 1989 zur Fortsetzung der vorteilhaften Wirtschafts
 Vereinbarung vom 29. November/22. Dezember 1989 zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und der für das ADR zuständigen Behörde der Deutschen Demokratischen Republik gemäß Rn. 10602 ADR betreffend Übergangsvorschriften hinsichtlich der ADR-Novelle 1. Jänner 1990 (BGBl. Nr. 60/1990)
 Abkommen vom 13. Februar 1990 zwischen der Österreichischen Bundesregierung und der Regierung der Deutschen Demokratischen Republik über die Aufhebung der Sichtvermerkspflicht (BGBl. Nr. 111/1990)
 Das Erlöschen dieser Verträge mit 3. Oktober 1990 wurde mit Note der Österreichischen Botschaft in Bonn Zl. 41.30.60/2-A/94 vom 14. Jänner 1994 bestätigt.
-Version since 1994-03-25
+Version since 1994-03-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014925)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

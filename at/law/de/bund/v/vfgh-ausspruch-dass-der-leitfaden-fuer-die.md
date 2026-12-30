@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der Leitfaden für die Anwendung des Beschlusses 1/
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 258/1998"
 source_id: "10001551"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001551"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

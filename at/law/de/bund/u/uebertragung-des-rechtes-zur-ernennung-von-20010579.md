@@ -4,6 +4,8 @@ short: "Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von n
 type: "verordnungen"
 first_published: "BGBl. II Nr. 43/2019"
 source_id: "20010579"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010579"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

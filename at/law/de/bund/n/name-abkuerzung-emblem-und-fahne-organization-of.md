@@ -4,6 +4,8 @@ short: "Name, Abkürzung, Emblem und Fahne - Organization of the Black Sea Econo
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 107/2003"
 source_id: "20002515"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002515"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

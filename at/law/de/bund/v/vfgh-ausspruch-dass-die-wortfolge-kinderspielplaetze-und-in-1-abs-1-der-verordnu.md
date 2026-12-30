@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Wortfolge \"Kinderspielplätze und\" in § 1 Ab
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 12/2022"
 source_id: "20011787"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011787"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

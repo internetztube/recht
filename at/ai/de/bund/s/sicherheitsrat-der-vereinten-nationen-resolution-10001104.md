@@ -32,7 +32,7 @@ TÄTIG WERDEND nach Kapitel VII der Charta
 - 6. ERSUCHT alle Mitgliedstaaten sowie die Vereinten Nationen, die Sonderorganisationen und die anderen internationalen Organisationen des Systems der Vereinten Nationen, alle geeigneten Maßnahmen zu ergreifen, um mit der Regierung und dem Volk von Kuwait beim Wiederaufbau ihres Landes zusammenzuarbeiten;
 - 7. BESCHLIESST, daß Irak dem Generalsekretär und dem Sicherheitsrat Mitteilung zu erstatten hat, sobald es die oben bezeichneten Maßnahmen getroffen hat;
 - 8. BESCHLIESST, daß der Sicherheitsrat zur Gewährleistung der raschen und endgültigen Beendigung der Feindseligkeiten aktiv mit der Angelegenheit befaßt bleibt.
-Version since 1991-03-19
+Version since 1991-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013462)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

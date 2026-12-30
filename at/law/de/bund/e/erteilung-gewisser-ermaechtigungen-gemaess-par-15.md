@@ -4,6 +4,8 @@ short: "Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministerienge
 type: "verordnungen"
 first_published: "BGBl. Nr. 463/1985"
 source_id: "10000822"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000822"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

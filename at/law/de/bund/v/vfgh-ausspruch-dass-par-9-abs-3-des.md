@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 9 Abs. 3 des Artenhandelsgesetzes verfassungswid
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 56/2010"
 source_id: "20006832"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006832"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

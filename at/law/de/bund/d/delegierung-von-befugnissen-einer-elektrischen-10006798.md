@@ -4,6 +4,8 @@ short: "Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH 
 type: "verordnungen"
 first_published: "BGBl. Nr. 515/1985"
 source_id: "10006798"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006798"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

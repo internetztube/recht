@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 28/2019. [in force today (official)](htt
 § 1. Diese Verordnung legt die technischen Standards für das auf Packungen von Tabakerzeugnissen, die in Verkehr gebracht werden, angebrachte fälschungssichere Sicherheitsmerkmal fest und gilt für
 - 1. Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2019 und
 - 2. Tabakerzeugnisse außer Zigaretten und Tabak zum Selbstdrehen ab 20. Mai 2024.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212649)
 
 ## § 2 TabSMV
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2019-01-31
 - 2. „offen“ bedeutet mit einem menschlichen Sinn — ohne Rückgriff auf externe Vorrichtungen — unmittelbar wahrnehmbar. Es gilt die Annahme, dass die in der Norm ISO 12931:2012 genannte Kategorie „offen“ von Authentifizierungslösungen dieser Begriffsbestimmung entspricht;
 - 3. „halb verdeckt“ bedeutet mit den menschlichen Sinnen nicht unmittelbar wahrnehmbar, doch mittels externer Vorrichtungen — zum Beispiel einer UV-Lampe oder eines speziellen Stifts oder Markers, deren Anwendung kein spezielles Know-how oder eine Fachschulung erfordert — mit einem menschlichen Sinn wahrnehmbar. Es gilt die Annahme, dass die in der Norm ISO 12931:2012 genannte Kategorie „halb verdeckt“ von Authentifizierungslösungen unter Nutzung von Standard-Tools dieser Begriffsbestimmung entspricht;
 - 4. „verdeckt“ bedeutet mit den menschlichen Sinnen nicht unmittelbar wahrnehmbar und nur mittels eigens hiefür angefertigter Instrumente oder professioneller Laborausrüstung feststellbar. Es gilt die Annahme, dass die in der Norm ISO 12931:2012 genannten Kategorien „verdeckt“ von Authentifizierungslösungen, die eigens hiefür angefertigte Instrumente und eine forensische Analyse erfordern, dieser Begriffsbestimmung entsprechen.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212650)
 
 ## § 3 TabSMV
 **Sicherheitsmerkmal**
@@ -27,7 +27,7 @@ Version since 2019-01-31
 - 4. Mikrodruck (halb verdeckt)
 - 5. Molekularer Taggant (verdeckt)
 (2) Mindestens eines der Authentifizierungselemente nach Abs. 1 ist von einem unabhängigen Drittanbieter bereitzustellen, der die Anforderungen des § 7 erfüllt.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212651)
 
 ## § 4 TabSMV
 **Anbringung der Sicherheitsmerkmale an den Packungen**
@@ -39,17 +39,17 @@ Version since 2019-01-31
 - 1. die Identifizierung und Überprüfung der Echtheit einer Einzelpackung eines Tabakerzeugnisses während der gesamten Zeit ermöglichen, in der sich dieses auf dem Markt befindet, und
 - 2. die Packung vor einem Austausch, einer Wiederverwendung oder einer sonstigen Veränderung schützen.
 (3) Das Sicherheitsmerkmal muss auf der kleinsten Einzelverpackung angebracht sein.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212652)
 
 ## § 5 TabSMV
 **Integrität der Sicherheitsmerkmale**
 § 5. Besteht der Verdacht, dass die Integrität eines Authentifizierungselementes beeinträchtigt ist, kann die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz den Austausch oder die Änderung des betreffenden Sicherheitsmerkmals verlangen.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212653)
 
 ## § 6 TabSMV
 **Überprüfung der Echtheit von Tabakerzeugnissen**
 § 6. Hersteller und Importeure von Tabakerzeugnissen sind verpflichtet, den Zollbehörden und dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz auf schriftliche Aufforderung unentgeltlich Muster ihrer derzeit auf dem Markt befindlichen Tabakerzeugnisse zur Verfügung zu stellen. Die Muster müssen in Packungen bereitgestellt werden und das angebrachte Sicherheitsmerkmal aufweisen. Die zuständigen Behörden haben die Muster der Europäischen Kommission auf deren Ersuchen hin zur Verfügung stellen.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212654)
 
 ## § 7 TabSMV
 **Unabhängigkeit der Anbieter von Authentifizierungselementen**
@@ -70,14 +70,14 @@ Version since 2019-01-31
 (8) Anbieter von Authentifizierungselementen melden dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und der Europäischen Kommission unverzüglich, wenn sie Drohungen oder anderen Versuchen unzulässiger Einflussnahme ausgesetzt sind, die ihre Unabhängigkeit tatsächlich oder potenziell beeinträchtigen können.
 (9) Behörden oder öffentlich-rechtliche Unternehmen gelten ebenso wie ihre Unterauftragnehmer als von der Tabakindustrie unabhängig.
 (10) Unternehmen haben darauf Bedacht zu nehmen, dass Verfahren zur Überwachung der Einhaltung der Unabhängigkeitskriterien gemäß Abs. 1 von der Kommission in regelmäßigen Abständen überprüft werden. Die Ergebnisse dieser Überprüfung werden veröffentlicht und fließen in den Bericht über die Anwendung der Richtlinie 2014/40/EU zur Angleichung der Rechts- und Verwaltungsvorschrift der Mitgliedstaaten über die Herstellung, die Aufmachung und den Verkauf von Tabakerzeugnissen und verwandten Erzeugnissen und zur Aufhebung der Richtlinie 2001/37/EG, ABl. Nr. L 127 vom 29.04.2014 S.1, ein, der in Artikel 28 der genannten Richtlinie vorgesehen ist.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212655)
 
 ## § 8 TabSMV
 **Inkrafttreten und Übergangsbestimmung**
 § 8. (1) Diese Verordnung tritt mit Ablauf des Tages der Freigabe zur Abfrage im Bundesgesetzblatt in Kraft.
 (2) Zigaretten und Tabak zum Selbstdrehen, die vor dem 20. Mai 2019 in der Europäischen Union hergestellt oder in die Europäische Union eingeführt werden und kein Sicherheitsmerkmal gemäß dieser Verordnung aufweisen, dürfen bis zum Ablauf des 19. Mai 2020 im freien Verkehr bleiben.
 (3) Tabakerzeugnisse, welche nicht Zigaretten und Tabak zum Selbstdrehen sind, die vor dem 20. Mai 2024 in der Europäischen Union hergestellt oder in die Europäische Union eingeführt werden und kein Sicherheitsmerkmal gemäß dieser Verordnung aufweisen, dürfen bis zum Ablauf des 19. Mai 2026 im freien Verkehr bleiben.
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212656)
 
 ## Anl. 1 TabSMV
 **ANLAGE**
@@ -91,7 +91,7 @@ Version since 2019-01-31
 | Hologramm Anzeige einer vollständig dreidimensionalen fotografischen Erfassung eines Lichtfelds, die sich je nach Blickwinkel verändert. | Thermochrome Druckfarbe Wärmeempfindliche Druckfarbe, die auf Temperaturwechsel reagiert. Die Druckfarbe ändert bei einem Temperaturwechsel den Farbton oder verschwindet ganz. | Reagenzfarben (verdeckt) Farblose oder transparente Druckfarben, die bei Reaktion mit einem bestimmten Lösungsmittel sichtbar werden, das mithilfe eigens hiefür angefertigter Instrumente unter Laborbedingungen aufgebracht wird. |
 | Farblose oder transparente Druckfarben, die bei Reaktion mit einem bestimmten Lösungsmittel sichtbar werden, das mithilfe eines speziellen Stifts oder Markers aufgebracht wird. |
 | UV-Druckfarben Ultraviolette Farben, die unter speziellen UV-Lampen sichtbar werden. |
-Version since 2019-01-31
+Version since 2019-01-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212657)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

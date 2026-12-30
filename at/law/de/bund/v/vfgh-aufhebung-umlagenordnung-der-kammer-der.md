@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung Umlagenordnung der Kammer der Architekten und Ingenieurko
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 341/2003"
 source_id: "20002825"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002825"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

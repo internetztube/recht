@@ -4,6 +4,8 @@ short: "Ermächtigungen des Österreichischen Gemeindebundes und des Österreich
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. I Nr. 61/1998"
 source_id: "10001522"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001522"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

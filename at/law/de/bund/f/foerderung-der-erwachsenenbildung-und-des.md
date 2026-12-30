@@ -4,6 +4,8 @@ short: "Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bunde
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 171/1973"
 source_id: "10009356"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009356"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

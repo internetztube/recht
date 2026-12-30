@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 248/2024. [in force today (official)](ht
 - 3. der delegierten Verordnung (EU) 2020/689 hinsichtlich Vorschriften betreffend Überwachung, Tilgungsprogramme und den Status „seuchenfrei“ für bestimmte gelistete und neu auftretende Seuchen, ABl. Nr. L 174 vom 03.06.2020 S. 211, zuletzt geändert durch die delegierte Verordnung (EU) 2023/1798, ABl. Nr. L 233 vom 21.09.2023 S. 24.
 hinsichtlich der Bekämpfung der Blauzungenkrankheit.
 (2) Wird eine vektorfreie Zeit für Österreich festgelegt, so wird diese in den „Amtlichen Verbraucher- und Veterinärnachrichten“ veröffentlicht.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265170)
 
 ## § 2 BZK-BV
 **Begriffsbestimmungen und Verweisungen**
@@ -26,12 +26,12 @@ Version since 2024-09-14
 - 7. VIS: das gemäß § 20 des Kontroll- und Digitalisierungs-Durchführungsgesetzes, BGBl. I Nr. 171/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024, eingerichtete Veterinärregister.
 (2) Sofern nicht ausdrücklich anders bestimmt, gelten die Begriffsbestimmungen der in § 1 genannten Verordnungen sowie jene des Tiergesundheitsgesetzes 2024, BGBl. I Nr. 53/2024, als Begriffsbestimmungen dieser Verordnung.
 (3) Soweit in dieser Verordnung auf Bestimmungen in anderen Verordnungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265171)
 
 ## § 3 BZK-BV
 **Status „seuchenfrei“**
 § 3. Österreich setzt im Sinne von Art. 82 Abs. 3 der delegierten Verordnung (EU) 2020/689 den Status „seuchenfrei“ für die Blauzungenkrankheit für die Gebiete in der Blauzungenzone aus.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265172)
 
 ## § 4 BZK-BV
 **2. Abschnitt**
@@ -39,7 +39,7 @@ Version since 2024-09-14
 **Maßnahmen bei Seuchenverdacht**
 § 4. (1) Nach der Meldung des Verdachts der Blauzungenkrankheit gemäß § 36 des Tiergesundheitsgesetzes 2024 (TGG 2024), BGBl. I Nr. 53/2024 hat der Tierhalter unverzüglich die Erfassung und Zählung aller Tiere des Bestandes unter Angabe der Anzahl bereits verendeter, infizierter oder ansteckungsverdächtiger Tiere vorzunehmen; diese Zählung ist laufend auf den neuesten Stand zu bringen, um alle im Verdachtszeitraum geborenen oder verendeten Tiere zu erfassen; diese Daten sind der amtlichen Tierärztin bzw. dem amtlichen Tierarzt auf Verlangen vorzulegen und können bei jeder Kontrolle überprüft werden.
 (2) Wenn dies aus veterinärfachlichen Gründen erforderlich ist, kann die Behörde auch in Betrieben, in denen ein Verdacht auf einen Ausbruch der Blauzungenkrankheit besteht, Maßnahmen gemäß § 5 anordnen.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268552)
 
 ## § 5 BZK-BV
 **Maßnahmen bei Seuchenausbruch**
@@ -54,13 +54,13 @@ Version since 2025-03-01 (BGBl. II Nr. 29/2025)
 - 1. Die Tiere sind zu den Zeiten, zu denen die Vektoren aktiv sind, in Stallungen unterzubringen, sofern die erforderlichen Mittel für die Durchführung dieser Maßnahme, d.h. insbesondere ausreichend große und dafür geeignete Stallungen, verfügbar sind.
 - 2. Die Tiere, die Gebäude, in denen sie untergebracht sind (insbesondere Orte, die für Vektoren ökologisch günstig sind), sowie die Umgebung sind regelmäßig mit zugelassenen Insektiziden zu behandeln; die Häufigkeit dieser Behandlungen ist unter Berücksichtigung der Remanenz des verwendeten Insektizids und der klimatischen Bedingungen festzulegen, um Angriffe der Vektoren so weit wie möglich zu vermeiden.
 (5) Weiters kann die Behörde anordnen, dass einzelne Tiere, bei denen der Erreger der Blauzungenkrankheit nachgewiesen wurde, nicht aus dem Betrieb verbracht werden dürfen.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268553)
 
 ## § 6 BZK-BV
 **Maßnahmen zur Verhinderung der Ausbreitung der Seuche**
 § 6. (1) Die Maßnahmen der §§ 4 und 5 können unter Berücksichtigung der epidemiologischen Lage vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Kundmachung in den „Amtlichen Verbraucher- und Veterinärnachrichten“ auf an den Seuchenbetrieb angrenzende Gebiete ausgedehnt werden, sofern dies zur Hintanhaltung der Ausbreitung der Krankheit erforderlich ist.
 (2) Die Behörde hat für eine geeignete Kennzeichnung und Kundmachung der von Maßnahmen gemäß §§ 4 und 5 betroffenen Gebiete sowie für eine geeignete Information der Bevölkerung über die dort geltenden Restriktionsmaßnahmen zu sorgen.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265175)
 
 ## § 7 BZK-BV
 **Aufhebung der Betriebssperre**
@@ -71,7 +71,7 @@ Version since 2024-09-14
 - 4. allenfalls erforderliche Maßnahmen nach § 5 Abs. 4 angeordnet wurden.
 (2) Abweichend von Abs. 1 sind Einzeltiersperren nach § 5 Abs. 5 aufzuheben, sobald der Erreger nicht mehr nachgewiesen werden kann.
 (3) Ebenso können Sperren nach § 4 Abs. 2 oder § 5 aufgehoben werden, wenn sich keine empfänglichen Tiere mehr im Betrieb befinden oder sich dieser Betrieb in einer Blauzungenzone befindet.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268554)
 
 ## § 8 BZK-BV
 **3. Abschnitt**
@@ -86,12 +86,12 @@ Version since 2025-03-01 (BGBl. II Nr. 29/2025)
 - 5. der Einrichtungen und des Personals zur Kontrolle etwaiger Verbringungen von empfänglichen Tieren innerhalb der Zonen, insbesondere, wenn die zu tötenden Tiere aus ihrem Ursprungsbetrieb verbracht werden müssen,
 - 6. der Seuchenlage im benachbarten Ausland,
 zur Blauzungenzone erklärt.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265177)
 
 ## § 9 BZK-BV
 **Verbringungen innerhalb der Blauzungenzone**
 § 9. Bei Verbringungen innerhalb österreichischer Blauzungenzonen können Tiere empfänglicher Arten aus nicht gesperrten Betrieben verbracht werden, wenn sie am Tag der Verbringung keine klinischen Symptome der Blauzungenkrankheit aufweisen. Eine entsprechende Bestätigung ist vom Tierhalter auszustellen. Bei Rindern kann diese Bestätigung im AMA-Viehverkehrsschein/Lieferschein, bei Schafen und Ziegen im VIS-Begleitdokument oder im AMA-Viehverkehrsschein/Lieferschein integriert werden.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265178)
 
 ## § 10 BZK-BV
 **Verbringungen aus einer Blauzungenzone**
@@ -101,7 +101,7 @@ Version since 2024-09-14
 - 3. Die Tiere wurden einem PCR-Test mit negativem Ergebnis unterzogen, der an Proben durchgeführt wurde, die mindestens 14 Tage nach dem Datum des Schutzes vor Vektorangriffen entnommen wurden und
 - 4. Die Einhaltung von Z 1 und 2 werden vom Unternehmer bestätigt. Bei Rindern kann diese Bestätigung im AMA-Viehverkehrsschein/Lieferschein, bei Schafen und Ziegen im VIS-Begleitdokument oder im AMA-Viehverkehrsschein/Lieferschein integriert werden.
 (2) Verbringungen empfänglicher Arten in einen anderen Mitgliedstaat der Europäischen Union erfolgen nach den Bestimmungen der delegierten Verordnung (EU) 2020/688.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265179)
 
 ## § 11 BZK-BV
 **Impfungen**
@@ -112,7 +112,7 @@ Version since 2024-09-14
 (2) Gemäß § 29 Abs. 4 TGG 2024 hat die behandelnde Tierärztin bzw. der behandelnde Tierarzt die beabsichtigte Impfung der zuständigen Behörde zeitgerecht im Voraus sowie unmittelbar nach deren Durchführung zur Kenntnis zu bringen. Über durchgeführte Impfungen ist mittels VIS eine vollständige Dokumentation zu führen.
 (3) Die Anzahl der in einem Kalenderjahr durchgeführten Impfungen gemäß Abs. 1 ist dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz vom Landeshauptmann bis längstens 30. April des Folgejahres bekanntzugeben.
 (4) Impfungen mit abgeschwächten Lebendimpfstoffen sind verboten.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268555)
 
 ## § 11a BZK-BV
 **Amtliches Impfprogramm**
@@ -121,32 +121,32 @@ Version since 2025-03-01 (BGBl. II Nr. 29/2025)
 (3) Die administrative Durchführung des Impfprogrammes gemäß Abs. 1 wird gemäß § 64 Abs. 3 des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2024, an die gemäß § 64 Abs. 2 TAMG von den Landeshauptleuten anerkannten Tiergesundheitsdienste übertragen.
 (4) Für die Durchführung der Impfung am Betrieb und der entsprechenden Dokumentation im VIS sind in dem Programm gemäß Abs. 1 TGD-Tierärztinnen oder TGD-Tierärzte im Sinne des § 2 Z 8 der Tiergesundheitsdienst-Verordnung 2009, BGBl. II Nr. 434/2009, heranzuziehen. Im Rahmen ihrer Aufgaben haben diese den Vor- und Zunamen, die Kontaktdaten und die jeweiligen Tiere des betroffenen Tierhalters bzw. der betroffenen Tierhalterin über das VIS zu verarbeiten.
 (5) Etwaige Abgeltungsbeträge für die Dokumentation der Impfung können im amtlichen Impfprogramm festgelegt werden.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268557)
 
 ## § 12 BZK-BV
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Außerkrafttretensbestimmungen**
 § 12. Die Bluetongue-Bekämpfungsverordnung 2013, BGBl. II Nr. 287/2013, zuletzt geändert durch die Verordnung BGBl. II Nr. 202/2024, tritt im Zeitpunkt des Inkrafttretens dieser Verordnung außer Kraft.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265181)
 
 ## § 13 BZK-BV
 **Inkrafttretensbestimmung**
 § 13. (1) Diese Verordnung tritt im Zeitpunkt ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) Das Inhaltsverzeichnis, § 4 Abs. 1, § 5 Abs. 1 Z 1 und Abs. 2, § 7 Abs. 1 und 3, § 11 Abs. 1 und § 11a in der Fassung der Verordnung BGBl. II Nr. 29/2025 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2025-03-01 (BGBl. II Nr. 29/2025)
+Version since 2025-03-01 (BGBl. II Nr. 29/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268556)
 
 ## Anl. 1 BZK-BV
 **Anlage 1**
 **Blauzungenzone**
 Das gesamte Bundesgebiet
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265183)
 
 ## Anl. 2 BZK-BV
 **Anlage 2**
 **Serotypen gegen die Impfungen erlaubt sind**
 Alle Serotypen.
-Version since 2024-09-14
+Version since 2024-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265184)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

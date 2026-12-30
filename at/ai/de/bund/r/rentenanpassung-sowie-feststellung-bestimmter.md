@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 247/2025. [in force today (official)](ht
 **Artikel I**
 **Anpassung in der Kriegsopferversorgung**
 § 1. Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Kriegsopferversorgungsgesetzes 1957 verbindlich.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272980)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 2 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
@@ -59,7 +59,7 @@ nach Vollendung des bei einer Minderung der Erwerbsfähigkeit von
 | …………………………statt je 143,20 € mit je 147,10 €; |
 | 14. im § 74 Abs. 2 | …………………………statt 66,70 € mit 68,50 €, |
 | …………………………statt 12,60 € mit 12,90 €. |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272981)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 3 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
@@ -81,14 +81,14 @@ bei einer Summe von mindestens
 | 250 mit ….............. 548,70 € |
 | 280 mit …...............627,00 € |
 (3) Der gemäß § 35 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 aus dem Hundertsatz des Betrages der Grundrente für erwerbsunfähige Schwerbeschädigte errechnete und gerundete Grundrentenbetrag wird mit 313,50 € festgestellt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272982)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 1 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
 **Artikel II**
 **Anpassung in der Opferfürsorge**
 § 1. Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Opferfürsorgegesetzes verbindlich.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272983)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 2 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
@@ -101,20 +101,20 @@ NOTE: in force only until 2026-12-31
 | 4. im § 11 Abs. 10 | ……………………….statt 398,40 € mit 409,20 €; |
 | 5. im § 12a Abs. 1 | ……………………….statt 1 779,90 € mit 1 828,00 €, |
 | ……………………….statt 713,00 € mit 732,30 €. |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272984)
 NOTE: in force only until 2026-12-31
 
 ## Art. 3 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
 **Artikel III**
 **Anpassung in der Impfschadenentschädigung**
 Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Impfschadengesetzes verbindlich.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272985)
 NOTE: in force only until 2026-12-31
 
 ## Art. 4 Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
 **Artikel IV**
 Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272986)
 NOTE: in force only until 2026-12-31
 
 ---

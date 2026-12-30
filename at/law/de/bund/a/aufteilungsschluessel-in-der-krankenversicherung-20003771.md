@@ -4,6 +4,8 @@ short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (
 type: "verordnungen"
 first_published: "BGBl. II Nr. 436/2004"
 source_id: "20003771"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003771"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

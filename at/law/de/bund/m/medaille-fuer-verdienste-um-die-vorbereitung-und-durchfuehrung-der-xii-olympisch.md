@@ -4,6 +4,8 @@ short: "Medaille für Verdienste um die Vorbereitung und Durchführung der XII. 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 255/1976"
 source_id: "10009424"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009424"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

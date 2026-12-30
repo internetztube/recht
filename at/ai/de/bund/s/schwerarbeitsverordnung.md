@@ -12,23 +12,23 @@ Ordinance, first published BGBl. II Nr. 104/2006. [in force today (official)](ht
 - 5. zur berufsbedingten Pflege (Pflegeassistenz, Pflegefachassistenz und gehobener Dienst für Gesundheits- und Krankenpflege) von erkrankten oder behinderten Menschen, sofern dabei die Ausübung von bloßen Verwaltungstätigkeiten nicht überwiegend erfolgt, oder
 - 6. trotz Vorliegens einer Minderung der Erwerbsfähigkeit (§ 14 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970) von mindestens 80%, sofern für die Zeit nach dem 30. Juni 1993 Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes, BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze bestanden hat.
 (2) Als besonders belastende Berufstätigkeiten gelten jedenfalls auch alle Tätigkeiten, für die ein Nachtschwerarbeits-Beitrag nach Art. XI Abs. 3 NSchG geleistet wurde, ohne dass daraus ein Anspruch auf Sonderruhegeld nach Art. X NSchG entstanden ist, sowie alle Tätigkeiten, für die Zuschläge zum Sachbereich Urlaub der BauarbeiterUrlaubs- und Abfertigungskasse nach den §§ 21 und 21a des BauarbeiterUrlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, zu entrichten sind.
-Version since 2026-01-01 (BGBl. II Nr. 224/2025)
+Version since 2026-01-01 (BGBl. II Nr. 224/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272278)
 
 ## § 2 Schwerarbeitsverordnung
 **Tätigkeiten unter chemischen oder physikalischen Einflüssen**
 § 2. Eine Tätigkeit im Sinne des § 1 Abs. 1 Z 3 gilt nur dann als besonders belastend, wenn dadurch eine Minderung der Erwerbsfähigkeit im Sinne des § 203 ASVG von mindestens 10% verursacht wurde.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076336)
 
 ## § 3 Schwerarbeitsverordnung
 **Schwere körperliche Arbeit**
 § 3. Ob eine bestimmte Tätigkeit als schwere körperliche Arbeit im Sinne des § 1 Abs. 1 Z 4 gilt, ist nach den in der Anlage zu dieser Verordnung festgeschriebenen Grundsätzen festzustellen.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076337)
 
 ## § 4 Schwerarbeitsverordnung
 **Schwerarbeitsmonat**
 § 4. (1) Ein Schwerarbeitsmonat ist jeder Kalendermonat, in dem eine oder mehrere Tätigkeiten nach § 1 Abs. 1 zumindest in jenem Ausmaß ausgeübt wurden, das einen Versicherungsmonat im Sinne des § 231 Z 1 lit. a ASVG begründet. Arbeitsunterbrechungen bleiben dabei außer Betracht, solange die Pflichtversicherung in der Pensionsversicherung weiter besteht.
 (2) Abweichend von Abs. 1 erster Satz ist ein Schwerarbeitsmonat jeder Kalendermonat, in dem eine Tätigkeit nach § 1 Abs. 1 Z 5 für zumindest 12 Tage im Schichtdienst ausgeübt wurde.
-Version since 2026-01-01 (BGBl. II Nr. 224/2025)
+Version since 2026-01-01 (BGBl. II Nr. 224/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272279)
 
 ## § 5 Schwerarbeitsverordnung
 **Meldung der Schwerarbeitszeiten**
@@ -38,7 +38,7 @@ Version since 2026-01-01 (BGBl. II Nr. 224/2025)
 - 3. die Dauer der Tätigkeiten nach Z 1.
 Die Meldung ist jeweils bis Ende Februar des Kalenderjahres, das der Verrichtung der Tätigkeiten nach Z 1 folgt, unter sinngemäßer Anwendung des § 41 ASVG zu erstatten. Personen, die nach dem GSVG oder FSVG oder BSVG versichert sind, haben die Meldung der Schwerarbeitszeiten ab dem 1. Jänner 2007 in gleicher Weise selbst zu erstatten.
 (2) Die BauarbeiterUrlaubs- und Abfertigungskasse hat alle Tätigkeiten, für die im § 1 Abs. 2 genannte Zuschläge zu entrichten sind, unter sinngemäßer Anwendung des Abs. 1 an den Dachverband der Sozialversicherungsträger zu melden.
-Version since 2020-01-01 (BGBl. II Nr. 413/2019)
+Version since 2020-01-01 (BGBl. II Nr. 413/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219918)
 
 ## § 6 Schwerarbeitsverordnung
 **In-Kraft-Treten**
@@ -46,7 +46,7 @@ Version since 2020-01-01 (BGBl. II Nr. 413/2019)
 (2) § 1 Abs. 2 und § 5 in der Fassung der Verordnung BGBl. II Nr. 201/2013 treten mit 1. September 2013 in Kraft.
 (3) § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 413/2019 tritt mit 1. Jänner 2020 in Kraft.
 (4) Die §§ 1 Abs. 1 Z 5 und 4 in der Fassung der Verordnung BGBl. II Nr. 224/2025 treten mit 1. Jänner 2026 in Kraft.
-Version since 2025-10-23 (BGBl. II Nr. 224/2025)
+Version since 2025-10-23 (BGBl. II Nr. 224/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272280)
 
 ## Anl. 1 Schwerarbeitsverordnung
 **Anlage**
@@ -62,7 +62,7 @@ Für die Festlegung der Schwerarbeits-Grenze ist die Lage der „Energetischen D
 Die Einstufung von beruflichen Tätigkeiten als „energetische Schwerarbeit“ erfolgt nach folgenden Grundsätzen:
 Die Arbeitsenergieumsatz-Richtwerte werden nach arbeitsmedizinischen Standards ermittelt. Auf dieser Grundlage werden Tätigkeitsbeschreibungen mit ihren Jouleverbrauchswerten erstellt und hinsichtlich ihrer Dimensionen umgerechnet.
 Schließlich wird geprüft, ob durch die mit einem bestimmten Beruf verbundenen Tätigkeiten (Tätigkeitsbilder) die vorgegebene Kilojoulegrenze (8 374 bei Männern bzw. 5 862 bei Frauen) pro Tag erreicht oder überschritten wird.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

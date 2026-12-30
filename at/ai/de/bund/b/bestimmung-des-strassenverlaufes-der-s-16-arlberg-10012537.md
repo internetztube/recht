@@ -12,7 +12,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 158,589 und endet bei km 15
 - 4. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrassen einschließlich der Rampen der Anschlußstelle „Pians“ aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Tiroler Landesregierung sowie bei den Gemeinden Pians, Grins, Strengen und Flirsch aufliegenden Planunterlagen (Plan Nr. 850a im Maßstab 1:2000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung werden die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 12/1990, bezüglich der Rampen der Anschlußstelle „Pians“ und der B 171 Tiroler Straße sowie die Verordnung des Bundesministers für Bauten und Technik vom 2. November 1977, BGBl. Nr. 546, von Bau-km 7,6 bis Bau-km 7,83 (nur Bergfahrt) abgeändert.
-Version since 1995-09-30
+Version since 1995-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12156215)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 95/2012. [in force today (official)](ht
 ## § 1 KBeglG
 **Anwendungsbereich**
 § 1. Dieses Bundesgesetz regelt die Vornahme von Beglaubigungen und die Anbringung sonstiger Vermerke auf Urkunden durch die Konsularbehörden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143249)
 
 ## § 2 KBeglG
 **Begriffsbestimmungen**
@@ -14,7 +14,7 @@ Version since 2013-01-01
 - 2. „Vertretungsbehörden“: die örtlich zuständigen österreichischen Berufsvertretungsbehörden sowie jene Honorarkonsuln, die der Bundesminister für europäische und internationale Angelegenheiten mit der Wahrnehmung von Aufgaben nach diesem Bundesgesetz unter seiner Aufsicht betraut;
 - 3. „Urkunden“: auf Papier oder elektronisch errichtete öffentliche und private Urkunden; und
 - 4. „Quellendokumente“: Urkunden mit Ausnahme von bloßen Beglaubigungs- und Vidimierungsvermerken.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143250)
 
 ## § 3 KBeglG
 **Beglaubigungen**
@@ -37,7 +37,7 @@ Version since 2013-01-01
     - – eine Überprüfung auf Kosten jener Person, die die Urkunde zur Beglaubigung vorlegt, vornehmen lassen, und
     - – eine persönliche Vorsprache jeder Person verlangen, deren Erscheinen für eine solche Überprüfung nötig ist.
 (4) Bestehen begründete Zweifel an der Echtheit eines Beglaubigungsvermerks, an der Echtheit einer Urkunde, an der inhaltlichen Richtigkeit einer ausländischen öffentlichen oder einer privaten Urkunde, an der Richtigkeit einer Übersetzung oder an der Echtheit einer Unterschrift, oder besteht der Verdacht der Verletzung oder Umgehung von Rechtsvorschriften oder einer sonstigen missbräuchlichen Verwendung, so hat die Konsularbehörde die Beglaubigung zu verweigern. Die Verweigerung kann unbeschadet allenfalls zu ergreifender sonstiger Maßnahmen auf der Urkunde vermerkt werden, soweit dies rechtlich zulässig ist.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143251)
 
 ## § 4 KBeglG
 **Sonstige Vermerke**
@@ -46,37 +46,37 @@ Version since 2013-01-01
 - 2. es sich bei einem auf einer Urkunde angegebenen Übersetzer um einen im Amtsbereich der Vertretungsbehörde staatlich anerkannten Übersetzer handelt.
 (2) Vertretungsbehörden können nach Maßgabe der vorhandenen technischen Voraussetzungen die Übereinstimmung einer von der Vertretungsbehörde angefertigten elektronischen Kopie einer Urkunde mit dieser Urkunde durch eine Amtssignatur im Sinne des § 19 des E-Government-Gesetzes, BGBl. I Nr. 10/2004, bestätigen, sofern die Bestätigung zur Verwendung in Österreich dient.
 (3) Auf die Erteilung von Vermerken gemäß Abs. 1 und Abs. 2 sind § 3 Abs. 2 und Abs. 4 sinngemäß anzuwenden. In einem Vermerk gemäß Abs. 1 Z 1 und Abs. 2 ist darauf hinzuweisen, dass die Bestätigung keine Beglaubigung darstellt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143252)
 
 ## § 5 KBeglG
 **Vermerke auf elektronisch errichteten Urkunden**
 § 5. Die Anbringung von Beglaubigungs- und sonstigen Vermerken auf elektronisch errichteten Urkunden ist nur an den dafür ausgestatteten Konsularbehörden und nur in jenen Fällen möglich, die durch Verordnung des Bundesministers für europäische und internationale Angelegenheiten festgelegt wurden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143253)
 
 ## § 6 KBeglG
 **Verfahren**
 § 6. Der Bundesminister für europäische und internationale Angelegenheiten regelt das Verfahren zur Vornahme von Beglaubigungen und zur Anbringung sonstiger Vermerke nach diesem Bundesgesetz durch Verordnung. In einer solchen Verordnung kann die Vornahme von Beglaubigungen von Urkunden bestimmter Staaten ausgesetzt werden, wenn keine zuverlässige Überprüfung der Echtheit oder inhaltlichen Richtigkeit dieser Urkunden gewährleistet werden kann.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143254)
 
 ## § 7 KBeglG
 **Sprachliche Gleichbehandlung**
 § 7. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143255)
 
 ## § 8 KBeglG
 **Verweisung auf andere Bundesgesetze**
 § 8. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143256)
 
 ## § 9 KBeglG
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für europäische und internationale Angelegenheiten betraut.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143257)
 
 ## § 10 KBeglG
 **Inkrafttreten**
 § 10. Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Auswärtige Angelegenheiten vom 16. März 1984 betreffend Beglaubigungen durch österreichische Vertretungsbehörden im Ausland, BGBl. Nr. 140/1984, außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143258)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

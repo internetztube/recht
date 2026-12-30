@@ -5,14 +5,14 @@ Ordinance, first published BGBl. II Nr. 215/2021. [in force today (official)](ht
 ## § 1 LBVO-abschlPrüf
 **Geltungsbereich, Regelungsgegenstand**
 § 1. Diese Verordnung findet Anwendung auf die Beurteilung von Prüfungsgebieten der Klausurprüfung und die mündliche Prüfung der Hauptprüfung einer Prüfungskandidatin oder eines Prüfungskandidaten an öffentlichen und an mit Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962 und im Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966 geregelten Schularten sowie deren in Semester gegliederter Sonderformen, oder von Prüfungen gemäß dem Berufsreifeprüfungsgesetz, BGBl. I Nr. 68/1997.
-Version since 2022-05-03 (BGBl. II Nr. 175/2022)
+Version since 2022-05-03 (BGBl. II Nr. 175/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243999)
 
 ## § 2 LBVO-abschlPrüf
 **Grundsätze der Leistungsbeurteilung**
 § 2. (1) Es sind nur eigenständige Leistungen einer Prüfungskandidatin oder eines Prüfungskandidaten zu beurteilen.
 (2) Die Klausurarbeit kann, ganz oder teilweise, im Schreibmodus „digital“ durch Eingabe in ein digitales Endgerät und „handschriftlich“ durch Schreiben auf Papier verfasst werden. Die Entscheidung darüber trifft die Prüferin oder der Prüfer im Einvernehmen mit der oder dem Vorsitzenden der Prüfungskommission. Eine Klausurarbeit unter Einsatz eines digitalen Endgerätes ist nur zulässig, wenn dies im Unterricht ausreichend geübt wurde und eine gesicherte Prüfungsumgebung gewährleistet ist.
 (3) Zulässige Hilfsmittel sind in den Prüfungsordnungen festgelegt. Wenn die Klausurarbeit im Schreibmodus „digital“ verfasst wird, kann ein Textverarbeitungsprogramm verwendet werden. Der Einsatz des Korrekturmodus eines Textverarbeitungsprogrammes widerspricht nicht der eigenständigen Leistung, wobei die Prüfungskandidatin oder der Prüfungskandidat darauf hinzuweisen ist, dass auch unrichtige automatische Korrekturen der Leistung zugerechnet werden.
-Version since 2021-05-12
+Version since 2021-05-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233661)
 
 ## § 3 LBVO-abschlPrüf
 **Gesamthafte Beurteilung**
@@ -29,12 +29,12 @@ Version since 2021-05-12
 (4) Bei Schulen mit Semesterbeurteilung bilden die Leistungsbeurteilungen der beiden lehrplanmäßig letzten Semester, in welchen der Unterrichtsgegenstand unterrichtet wurde, die Leistungen der letzten Schulstufe aufgrund der gutachterlichen Beurteilung durch die Lehrperson.
 (5) Besteht ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen und sind die Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand unterrichtet wurde, zu berücksichtigen, sind für die Beurteilung die Leistungen in den einzelnen Unterrichtsgegenständen entsprechend dem Stundenausmaß anteilsmäßig zu gewichten.
 (6) Ergibt eine Feststellung gemäß Abs. 5 keine eindeutige, ganzzahlige, Beurteilungsstufe, so ist bis einschließlich eines Wertes von 0,50 auf die geringere Zahl abzurunden, bei mehr als 0,50 aufzurunden.
-Version since 2026-09-25 (BGBl. II Nr. 283/2026)
+Version since 2026-09-25 (BGBl. II Nr. 283/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280779)
 
 ## § 4 LBVO-abschlPrüf
 **Gesamthafte Betrachtung von Aufgabenstellungen und grundlegende Anforderungen**
 § 4. Die Aufgabenstellungen sind auf der Grundlage des Lehrplanes und unter Bedachtnahme auf dessen unterschiedliche Anforderungen sowie auf die jeweils anzuwendende Prüfungsordnung so zu bestimmen, dass die im Prüfungsgebiet gestellten Anforderungen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben in Erfüllungsgraden oder einer Punkteskalierung aufgrund dieser Verordnung erfasst und beurteilt werden können. Die Aufgabenstellungen sind so zu gestalten, dass für eine Beurteilung mit „Sehr gut“ jedenfalls der Nachweis der Anwendung des Wissens und Könnens auf neuartige Aufgabenstellungen erbracht sein muss und für eine Beurteilung mit „Genügend“ die erforderlichen Kompetenzen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben grundlegend nachgewiesen sein müssen.
-Version since 2021-05-12
+Version since 2021-05-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233663)
 
 ## § 5 LBVO-abschlPrüf
 **Anforderungen und Beurteilungsstufen einzelner schriftlicher Prüfungsgebiete**
@@ -47,19 +47,19 @@ Version since 2021-05-12
 der vollständigen Erfüllung der gestellten Anforderungen gemäß § 4.
 (2) In den standardisierten Prüfungsgebieten „Latein“ und „Griechisch“ sind die Aufgaben so zu gestalten, dass in den Kompetenzbereichen Übersetzen und Interpretieren jeweils 50 vH der Anforderungen erfüllt sein müssen, um die Beurteilungsstufe „Genügend“ zu erreichen.
 (3) In den standardisierten Prüfungsgebieten „Mathematik“ und „Angewandte Mathematik“ sind die Aufgaben so zu gestalten, dass die erforderlichen Kompetenzen in der Erfassung und in der Anwendung des Lehrstoffes sowie in der Durchführung der Aufgaben für die Beurteilungsstufe „Genügend“ grundlegend nachgewiesen sein müssen.
-Version since 2021-05-12
+Version since 2021-05-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233664)
 
 ## § 6 LBVO-abschlPrüf
 **Anwendung anderer Rechtsvorschriften und Verweisungen**
 § 6. Die Anwendung anderer Regelungen, insbesondere der Prüfungsordnungen einzelner Schularten, bleibt von dieser Verordnung unberührt. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2021-05-12
+Version since 2021-05-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233665)
 
 ## § 7 LBVO-abschlPrüf
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 und § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 175/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 3 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 283/2026 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet abweichend davon auf abschließende Prüfungen mit Haupttermin ab 2027 Anwendung. Bis zum Wirksamwerden sind die genannten Bestimmungen in der Fassung vor der Verordnung BGBl. II Nr. 283/2026 sowie für die Wiederholungen der bis vor dem Haupttermin im Schuljahr 2027 stattgefundenen abschließenden Prüfungen auch über diesen Zeitpunkt hinaus anzuwenden.
-Version since 2026-09-25 (BGBl. II Nr. 283/2026)
+Version since 2026-09-25 (BGBl. II Nr. 283/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280780)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

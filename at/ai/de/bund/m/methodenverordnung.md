@@ -4,29 +4,29 @@ Federal act, first published BGBl. Nr. 495/1989. [in force today (official)](htt
 
 ## § 1 Methodenverordnung
 § 1. Für die Untersuchung von Wein und Obstwein auf die im Anhang genannten Kriterien (Parameter) sind die dort vorgeschriebenen Methoden heranzuziehen.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143907)
 
 ## § 2 Methodenverordnung
 § 2. Im Anhang nicht genannte, aber in der Praxis gebräuchliche Methoden dürfen angewendet werden, sofern dies aus Gründen der Raschheit, Einfachheit und Kostenersparnis geboten ist und vergleichbare Ergebnisse erreicht werden. Ergibt diese Untersuchung den Verdacht, daß der Wein nicht den weinrechtlichen Bestimmungen entspricht, sind die im Anhang genannten Methoden heranzuziehen.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143908)
 
 ## § 3 Methodenverordnung
 § 3. § 1 schließt jedoch eine weiterführende Untersuchung auf nicht im Anhang genannte Kriterien nicht aus, wenn dies für die Begutachtung notwendig ist.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143909)
 
 ## § 4 Methodenverordnung
 § 4. Für den Fall, daß für eine Untersuchung im Anhang mehrere Methoden vorgesehen sind oder nicht im Anhang angeführte Methoden verwendet werden, ist die angewandte Methode im Untersuchungszeugnis anzugeben.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143910)
 
 ## § 5 Methodenverordnung
 § 5. Der auf dem Flaschenschild angegebene Alkoholgehalt darf um höchstens 0,5 Vol.-%, bei Qualitätsweinen, die mehr als 3 Jahre in Flaschen gelagert wurden, und bei Schaumweinen um 0,8 Vol.-%, vom tatsächlichen Wert abweichen.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143911)
 
 ## § 6 Methodenverordnung
 § 6. Der Gehalt an unvergorenem Zucker darf
 - 1. bei einem Restzuckergehalt bis 10 g/l um höchstens 0,5 g/l,
 - 2. bei einem Restzuckergehalt ab 10 g/l um höchstens 5% von der angegebenen Bezeichnung abweichen.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143912)
 
 ## Anl. 1 Methodenverordnung
 **Anhang**
@@ -171,7 +171,7 @@ Die Toleranzgrenze beträgt 5,0 mg Sorbinsäure pro Liter Wein.
 **26. DIETHYLENGLYKOL (Verfälschungsmittel):**
 **Methode:**
 Die Bestimmung des Diethylenglykols (DEG) in Wein wird gaschromatographisch (GC) vorgenommen, wobei die Absicherung von DEG-positiven Befunden massenspektrometrisch (MS) zu erfolgen hat. Werte unter 2 mg pro Liter Wein dürfen nicht auf das Vorhandensein von zugesetztem DEG zurückgeführt werden.
-Version since 1999-07-24 (BGBl. I Nr. 141/1999)
+Version since 1999-07-24 (BGBl. I Nr. 141/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143913)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

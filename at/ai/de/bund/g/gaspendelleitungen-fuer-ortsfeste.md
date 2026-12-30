@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 558/1991. [in force today (official)](https
 
 ## § 1 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 1. Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 4 Abs. 2 für bereits genehmigte gewerbliche Betriebsanlagen mit ortsfesten Kraftstoffbehältern (§ 2 Z 1).
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087096)
 
 ## § 2 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 2. Im Sinne dieser Verordnung sind bzw. ist
@@ -20,11 +20,11 @@ etwaiger Puffertanksysteme;
 - 9. Auslieferungslager eine Einrichtung für die Lagerung von Ottokraftstoff und seine Umfüllung in Straßentankfahrzeuge, Eisenbahnkesselwagen oder Binnenschiffe einschließlich aller Lagertanks am Ort der Einrichtung;
 - 10. Tankstelle eine Einrichtung zur Abgabe von Ottokraftstoff aus ortsfesten Lagertanks an Kraftstofftanks von Kraftfahrzeugen;
 - 11. Zwischenlagerung von Dämpfen die Zwischenlagerung von Dämpfen in einem Festdachtank eines Auslieferungslagers mit dem Ziel, später zwecks Rückgewinnung in ein anderes Auslieferungslager verbracht zu werden. Die Beförderung von Dämpfen zwischen Lagertanks innerhalb eines Auslieferungslagers gilt nicht als Zwischenlagerung von Dämpfen im Sinne dieser Verordnung.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087097)
 
 ## § 3 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 3. Gewerbliche Betriebsanlagen mit ortsfesten Kraftstoffbehältern müssen, soweit die §§ 3a und 3c nicht anderes bestimmen, mit Schlauch- oder Rohrleitungen („Gaspendelleitungen“) ausgestattet sein, durch die die bei der Abgabe von Kraftstoffen entstehenden und ausströmenden Kraftstoffdämpfe in den ortsfesten Kraftstoffbehälter zurückgeleitet werden („System zur Gasrückführung“).
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087098)
 
 ## § 3a Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 3a. (1) Gewerbliche Betriebsanlagen mit ortsfesten Kraftstoffbehältern müssen, wenn ein System zur Gasrückführung nach § 3 technisch nicht möglich (wie bei ortsfesten Kraftstoffbehältern mit Schwimmdächern) oder aus technischen Gründen nicht zweckmäßig (wie bei der Untenbefüllung von Straßentankfahrzeugen) ist, soweit die Absätze 3 bis 5 nicht anderes bestimmen, ab dem 31. Dezember 1995 eine Dampfrückgewinnungseinrichtung gemäß Abs. 2 aufweisen.
@@ -37,7 +37,7 @@ Version since 1995-12-30 (BGBl. Nr. 904/1995)
 - 2. mindestens einmal im Monat die Verbindungsschläuche und rohre auf undichte Stellen kontrollieren oder kontrollieren lassen
 und
 - 3. durch die entsprechende Ausrüstung der Füllstelle (zB mit einem Notschalter) sicherstellen, daß bei Entweichen von Dämpfen die Befüllung an der Füllstelle sofort abgebrochen wird.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087099)
 
 ## § 3b Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 3b. (1) Gewerbliche Betriebsanlagen mit ortsfesten Kraftstoffbehältern, in denen Straßentankfahrzeuge befüllt werden, müssen, soweit die folgenden Absätze nicht anderes bestimmen, ab dem 31. Dezember 1995 mit mindestens einer Füllstelle ausgestattet sein, die den Anforderungen des als Anlage 3 angeschlossenen Anhangs IV zur Richtlinie 94/63/EG entspricht; die Verpflichtung zur Ausstattung mit mindestens einer der Anlage 3 entsprechenden Füllstelle gilt nicht für im Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestehende Betriebsanlagen im Sinne des ersten Teilsatzes mit einem jährlichen Durchsatz von nicht mehr als 25 000 t.
@@ -45,7 +45,7 @@ Version since 1995-12-30 (BGBl. Nr. 904/1995)
 (3) Am 31. Dezember 1995 bereits bestehende Betriebsanlagen gemäß Abs. 1, deren jährlicher Durchsatz 25 000 t überschreitet, müssen ab dem 31. Dezember 2001 die im Abs. 1 angeführte Füllstelle aufweisen.
 (4) Gewerbliche Betriebsanlagen gemäß Abs. 1 dürfen, soweit Abs. 5 nicht anderes bestimmt, ab dem 31. Dezember 2004 nur noch Füllstellen aufweisen, die den Anforderungen der Anlage 3 entsprechen.
 (5) Abs. 4 gilt nicht für am 31. Dezember 1995 bereits bestehende gewerbliche Betriebsanlagen gemäß Abs. 1, deren jährlicher Durchsatz 10 000 t unterschreitet.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087100)
 
 ## § 3c Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 3c. (1) Gewerbliche Betriebsanlagen, in denen Tankstellen-Lagertanks und bzw. oder Festdachtanks für die Zwischenlagerung von Dämpfen mit Ottokraftstoff befüllt werden und deren jährlicher Durchsatz 100 m3 oder mehr beträgt, müssen dem als Anlage 4 angeschlossenen Anhang III zur Richtlinie 94/63/EG, soweit die folgenden Absätze nicht anderes bestimmen, ab dem 31. Dezember 1995 entsprechen.
@@ -56,12 +56,12 @@ oder
 müssen der Anlage 4 ab dem 31. Dezember 1998 entsprechen.
 (3) Nicht unter den Abs. 2 fallende am 31. Dezember 1995 bereits bestehende Betriebsanlagen gemäß Abs. 1 mit einem jährlichen Durchsatz von mehr als 500 m3 müssen der Anlage 4 ab dem 31. Dezember 2001 entsprechen.
 (4) Nicht unter die Absätze 2 und 3 fallende am 31. Dezember 1995 bereits bestehende Betriebsanlagen gemäß Abs. 1 müssen dem Anhang 4 ab dem 31. Dezember 2004 entsprechen.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087101)
 
 ## § 4 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 1992 in Kraft.
 (2) Im Zeitpunkt des Inkrafttretens dieser Verordnung bereits genehmigte Betriebsanlagen mit ortsfesten Kraftstoffbehältern müssen der Verordnung spätestens vier Jahre nach dem Inkrafttreten entsprechen.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077999)
 
 ## Anl. 1 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 **Anlage 1**
@@ -86,7 +86,7 @@ Die Reproduzierbarkeit muß mindestens 95% des Meßwertes betragen.
 3. Die zuständigen Behörden der Mitgliedstaaten sorgen dafür, daß die Verbindungsschläuche und rohre in regelmäßigen Abständen auf undichte Stellen überprüft werden.
 4. Die zuständigen Behörden der Mitgliedstaaten sorgen dafür, daß bei Entweichen von Dämpfen die Befüllung an der Füllstelle sofort abgebrochen wird. Die Füllstelle muß für einen solchen Abbruch ausgerüstet sein.
 5. Falls das Befüllen beweglicher Behältnisse von oben zulässig ist, muß der Füllstutzen des Ladearms nahe am Boden des beweglichen Behältnisses gehalten werden, um ein Hochspritzen bei der Befüllung zu verhindern.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087102)
 
 ## Anl. 2 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 **Anlage 2**
@@ -96,7 +96,7 @@ Version since 1995-12-30 (BGBl. Nr. 904/1995)
 2. Bei den Messungen sind mindestens drei Meßwerte in Form von Halbstundenmittelwerten zu bestimmen.
 3. Der Emissionsgrenzwert gilt als überschritten, wenn ein Meßwert abzüglich der oberen Fehlergrenze des Meßverfahrens den Grenzwert überschreitet.
 4. Die in der Z 1 genannte VDI-Richtlinien (Richtlinie des Vereins Deutscher Ingenieure) ist beim Österreichischen Normungsinstitut, Heinestraße 38, Postfach 130, A-1021 Wien, erhältlich.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087103)
 
 ## Anl. 3 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 **Anlage 3**
@@ -137,7 +137,7 @@ Die Befüllung darf nur möglich sein, wenn die kombinierte Masse/Überfüll-Kon
 Wird die Ladekapazität überschritten oder ist das Fahrzeug nicht mehr ausreichend geerdet, so schließt die Überwachungseinrichtung an der Füllstelle das Produktventil der Füllstelle.
 - 5.2. Drucküberwachung des Dampfsammelsystems
 Die Befüllung darf nur möglich sein, wenn der Dampfpendelschlauch an das Fahrzeug angeschlossen ist und die verdrängten Dämpfe aus dem Fahrzeug frei in das Dampfsammelsystem der Anlage strömen können.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087104)
 
 ## Anl. 4 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 **Anlage 4**
@@ -145,7 +145,7 @@ Version since 1995-12-30 (BGBl. Nr. 904/1995)
 **ANHANG III**
 **ANFORDERUNGEN AN BEFÜLLUNGSANLAGEN UND LAGERTANKS IN TANKSTELLEN SOWIE IN AUSLIEFERUNGSLAGERN, IN DENEN DÄMPFE ZWISCHENGELAGERT WERDEN**
 Dämpfe, die bei der Umfüllung von Ottokraftstoff in Tankstellen-Lagertanks und Festdachtanks für die Zwischenlagerung von Dämpfen verdrängt werden, müssen durch eine dampfdichte Verbindungsleitung in das bewegliche Behältnis, mit dem der Ottokraftstoff angeliefert wird, zurückgeführt werden. Eine Befüllung darf nur vorgenommen werden, wenn diese Vorrichtungen angebracht sind und ordnungsgemäß funktionieren.
-Version since 1995-12-30 (BGBl. Nr. 904/1995)
+Version since 1995-12-30 (BGBl. Nr. 904/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087105)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

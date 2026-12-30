@@ -8,7 +8,7 @@ Notice, first published BGBl. Nr. 591/1988. [in force today (official)](https://
 - 2. die Kundmachung des Landeshauptmannes von Tirol vom 29. Mai 1987 über die Höchstanzahl der Fahrzeuge, für die Konzessionen zur Ausübung des mit Kraftfahrzeugen betriebenen Platzfuhrwerks-Gewerbes (Taxi-Gewerbes) im Gebiet der Landeshauptstadt Innsbruck erteilt werden dürfen (verlautbart im Boten für Tirol, Nr. 548/1987),
 als gesetzwidrig aufgehoben.
 (2) Die Aufhebungen treten mit Ablauf des 30. November 1988 in Kraft.
-Version since 1988-12-01
+Version since 1988-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012082)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

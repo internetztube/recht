@@ -46,12 +46,12 @@ Ordinance, first published BGBl. II Nr. 204/2005. [in force today (official)](ht
 - b. Dienstgrad „Gruppeninspektor“ jedenfalls erst nach einer im Exekutivdienst tatsächlich zurückgelegten Gesamtdienstzeit von zehn Jahren.
 (5) War ein Beamter gemäß des § 145a Abs. 2a und Abs. 3 BDG in der Fassung vor der 2. Dienstrechts-Novelle 2003, BGBl. I Nr. 130/2003, aufgrund seiner Funktion zur Führung einer höheren Verwendungsbezeichnung oder eines höheren Amtstitels berechtigt, als sich dies nach dieser Verordnung ergibt, führt der Beamte diesen (höheren) Amtstitel als Dienstgrad so lange weiter, bis nach den Bestimmungen dieser Verordnung ein allfälliger höherer Dienstgrad erworben wird. Abs. 3 gilt. Die vorstehenden Bestimmungen sind mit der Maßgabe anzuwenden, dass für Wachebeamten der Verwendungsgruppe W1 die Bestimmungen für Exekutivbedienstete der Verwendungsgruppe E1 und für Wachebeamten der Verwendungsgruppe W2 die Bestimmungen für Exekutivbedienstete der Verwendungsgruppen E2a und E2b gelten.
 (6) War ein Beamter zum Zeitpunkt des Inkrafttretens dieser Verordnung zur Führung des Amtstitels „Oberinspektor“ berechtigt, führt der Beamte diesen Amtstitel als Dienstgrad so lange weiter, bis nach den Bestimmungen dieser Verordnung ein allfälliger höherer Dienstgrad erworben wird. Abs. 3 gilt sinngemäß.
-Version since 2017-01-02 (BGBl. II Nr. 353/2016)
+Version since 2017-01-02 (BGBl. II Nr. 353/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187993)
 
 ## § 2 Führen von Dienstgraden im Exekutivdienst
 § 2. (1) Anlässlich der Versetzung in den Ruhestand durch Erklärung oder des Übertrittes in den Ruhestand, kann den Beamten des Exekutivdienstes der Verwendungsgruppen E1, E2a und E2b anstelle ihres Dienstgrades der für ihre Verwendungsgruppe vorgesehene nächsthöhere Dienstgrad verliehen werden, ohne dass daran Rechtsfolgen in dienst- oder besoldungsrechtlicher Hinsicht geknüpft sind.
 (2) Die Exekutivbeamten des Ruhestandes sind berechtigt, den Dienstgrad zu führen, zu dessen Führung sie im Zeitpunkt der Versetzung oder des Übertrittes in den Ruhestand berechtigt waren. Sie haben dabei dem Dienstgrad den Zusatz „im Ruhestand“ („i.R.“) hinzuzufügen.
-Version since 2017-10-31 (BGBl. II Nr. 297/2017)
+Version since 2017-10-31 (BGBl. II Nr. 297/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198819)
 
 ## § 3 Führen von Dienstgraden im Exekutivdienst
 § 3. (1) Die im Ausland verwendeten Beamten des Exekutivdienstes können ermächtigt werden, für die Dauer dieser Verwendung den folgenden Dienstgrad zu führen, sofern dies für die Ausübung ihrer Funktion notwendig ist und sie nicht bereits aufgrund anderer Bestimmungen dieser Verordnung den gleichen oder einen höheren Dienstgrad führen:
@@ -63,11 +63,11 @@ Version since 2017-10-31 (BGBl. II Nr. 297/2017)
 - 2. sie zu Kontingentskommandanten oder deren Stellvertreter ernannt werden und
 - 3. die betroffenen Exekutivbediensteten nicht bereits aufgrund anderer Bestimmungen dieser Verordnung den gleichen Dienstgrad führen.
 (3) Soweit in dienst- oder besoldungsrechtlichen Vorschriften Rechtsfolgen an die Innehabung bestimmter Dienstgrade geknüpft werden, ist bei den in den Abs. 1 und 2 angeführten Beamten des Exekutivdienstes von jenem Dienstgrade auszugehen, der ihnen auf Grund ihrer dienstrechtlichen Stellung im Inland gebührt hätte.
-Version since 2005-07-02
+Version since 2005-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065668)
 
 ## § 4 Führen von Dienstgraden im Exekutivdienst
 § 4. Soweit in dieser Verordnung geschlechtsspezifische Ausdrücke verwendet werden, beziehen sich diese auf Frauen wie Männer gleichermaßen.
-Version since 2005-07-02
+Version since 2005-07-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065669)
 
 ## § 5 Führen von Dienstgraden im Exekutivdienst
 § 5. (1) Diese Verordnung tritt am 2. Juli 2005 in Kraft.
@@ -76,7 +76,7 @@ Version since 2005-07-02
 (4) § 1 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 122/2013 tritt mit dem der Kundmachung dieser Verordnung folgenden Tag in Kraft.
 (5) § 1 Abs. 1 lit. c und Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 353/2016 treten mit 2. Jänner 2017 in Kraft. Ein Beamter, der bis zum Zeitpunkt des Inkrafttretens dieser Verordnung, BGBl. II Nr. 353/2016, zur Führung des Dienstgrades „Gruppeninspektor“ berechtigt war, führt diesen Dienstgrad weiter.
 (6) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 297/2017 tritt mit 31. Oktober 2017 in Kraft.
-Version since 2017-11-01 (BGBl. II Nr. 297/2017)
+Version since 2017-11-01 (BGBl. II Nr. 297/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198820)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

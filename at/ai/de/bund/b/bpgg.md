@@ -10,14 +10,14 @@ Open the part you need:
 - [§ 11 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/4.md): Ersatz zu Unrecht empfangener Pflegegelder · Ruhen des Anspruches · Ersatzansprüche des Trägers der Sozialhilfe · Ersatzansprüche der Entscheidungsträger · Pfändung und Verpfändung
 - [§ 16 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/5.md): Übergang von Schadenersatzansprüchen · Auszahlung · Auszahlung und Vorschüsse bei Familienhospizkarenz · Bezugsberechtigung und Fortsetzung des Verfahrens
 - [§ 20 to § 21b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/6.md): Ersatz von Geldleistungen durch Sachleistungen · Einkommensteuer- und Gebührenfreiheit · 3a. ABSCHNITT
-- [§ 21c to § 21g](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/7.md): 3b. Abschnitt · 3c. Abschnitt
-- [§ 21h to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/8.md): Angehörigenbonus · 4. ABSCHNITT
+- [§ 21c to § 21f](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/7.md): 3b. Abschnitt
+- [§ 21g to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/8.md): 3c. Abschnitt · Angehörigenbonus · 4. ABSCHNITT
 - [§ 23 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/9.md): 5. ABSCHNITT · 6. ABSCHNITT · Antragstellung
 - [§ 25a to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/10.md): Begutachtung · Mitwirkungspflicht · Bescheide · Ersatz von Reisekosten · Sachverständige · Verarbeitung von personenbezogenen Daten · Mitwirkung
 - [§ 33a to § 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/11.md): 6a. Abschnitt · Information und Kontrolle · Förderung von Projekten der Pflegevorsorge · Online Informationsangebote · 7. ABSCHNITT · 8. ABSCHNITT · Inkrafttreten von Verordnungen · 9. ABSCHNITT
 - [§ 43 to § 47a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/12.md)
-- [§ 48 to § 48d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/13.md): Übergangsbestimmungen zur Novelle BGBl. I Nr. 128/2008 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 58/2011 · Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2013
-- [§ 48e to § 48h](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/14.md): Übergangsbestimmung zur Novelle BGBl. I Nr. 40/2014 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 12/2015 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 129/2022 · Mitwirkung der Abgabenbehörden des Bundes
+- [§ 48 to § 48c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/13.md): Übergangsbestimmungen zur Novelle BGBl. I Nr. 128/2008 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 111/2010 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 58/2011
+- [§ 48d to § 48h](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/14.md): Übergangsbestimmung zur Novelle BGBl. I Nr. 138/2013 · Übergangsbestimmung zur Novelle BGBl. I Nr. 40/2014 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 12/2015 · Übergangsbestimmungen zur Novelle BGBl. I Nr. 129/2022 · Mitwirkung der Abgabenbehörden des Bun …
 - [§ 49 to Art. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpgg/15.md): Inkrafttreten · Artikel II · 3. TEIL
 
 ---

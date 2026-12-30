@@ -4,6 +4,8 @@ short: "Übertragung der Durchführung der elektronischen Wahlen an die Bundesre
 type: "verordnungen"
 first_published: "BGBl. II Nr. 38/2009"
 source_id: "20006199"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006199"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Pauschaler Kostenersatz des Bundes an die Länder für Aufwendungen im Z
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 185/2022"
 source_id: "20012097"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012097"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -31,17 +31,17 @@ für die Jahre Faktor
 2002 1,030
 2003 1,025
 2004 1,015
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006171)
 
 ## § 2 AUFWERTUNGSFAKTOREN-UND-HOECHSTBEITRAGSGRUNDLAGE
 Höchstbeitragsgrundlage
 § 2. Die tägliche Höchstbeitragsgrundlage gemäß § 19 Abs. 4 LBPG 2002 beträgt für das Kalenderjahr 2006 125,00 Euro.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006172)
 
 ## § 3 AUFWERTUNGSFAKTOREN-UND-HOECHSTBEITRAGSGRUNDLAGE
 In-Kraft-Treten
 § 3. Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006173)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

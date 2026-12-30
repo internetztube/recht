@@ -4,13 +4,13 @@ Notice, first published BGBl. II Nr. 278/2016. [in force today (official)](https
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2016-10-11
+Version since 2016-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187040)
 
 ## § 2 Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik
 § 2. In der Anlage (Lehrplan des Lehrganges für Sonderkindergartenpädagogik [einschließlich Lehrgänge für Berufstätige]) zur Verordnung über den Lehrplan des Lehrganges für Sonderkindergartenpädagogik, BGBl. II Nr. 354/1999, in der Fassung der Verordnungen BGBl. II Nr. 283/2003 und BGBl. II Nr. 256/2006, lautet in Abschnitt V (Lehrpläne für den Religionsunterricht) die lit. a (Katholischer Religionsunterricht):
   - „a) Katholischer Religionsunterricht:
 Siehe die Bekanntmachung BGBl. II Nr. 278/2016 in der geltenden Fassung.“
-Version since 2016-10-11
+Version since 2016-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187041)
 
 ## Anl. 1 Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik
 **Anlage**
@@ -47,7 +47,7 @@ Die Schülerinnen und Schüler können Alltagsrituale, Stilleübungen und Gebets
 - - Achtsamkeit und Spiritualität
 - - Gebet und Gebetserziehung, Gebetsformen und –haltungen; Gebetbücher für Kinder
 - - Sakralraumpädagogik
-Version since 2016-10-11
+Version since 2016-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187042)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

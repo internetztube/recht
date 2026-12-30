@@ -16,7 +16,7 @@ Artikel III
 - 7. für den IV. Jahrgang mit 1. September 1991 und
 - 8. für den V. Jahrgang mit 1. September 1992.
 (2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren Lehranstalt für Berufstätige für Elektrotechnik (Anlage 2.2), der Höheren Lehranstalt für Berufstätige für elektrische Nachrichtentechnik und Elektronik (Anlage 2.3), des Kollegs für Elektrotechnik (Anlage 3.3.1) und des Kollegs für elektrische Nachrichtentechnik und Elektronik (Anlage 3.3.2) außer Kraft.
-Version since 1988-08-10
+Version since 1988-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161970)
 
 ## Art. 3 § 1 Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 **Artikel III**
@@ -92,7 +92,7 @@ in Kraft;
 - 1. Artikel I § 1 Z 1 bis 3 und Z 6 und 7, Artikel II und IV sowie die Anlagen 1.7, 1.8, 1.9, 7.7 und 7.8 treten hinsichtlich der I. Jahrgänge mit Ablauf des 31. August 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit Ablauf des 31. August der Folgejahre jahrgangsweise auslaufend außer Kraft.
 - 2. Artikel I § 1 Z 3 und 4 (Anm.: richtig wäre: Z 4 und 5), Artikel II und IV sowie die Anlagen 3.7 und 3.8 treten hinsichtlich der 1. Semester mit 1. September 2016, hinsichtlich der 2. Semester mit 1. Februar 2017 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise auslaufend.
 - 3. Artikel I § 1 Z 8, Artikel II und IV sowie Anlage 7.9 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
-Version since 2015-11-18 (BGBl. II Nr. 340/2015)
+Version since 2015-11-18 (BGBl. II Nr. 340/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176865)
 
 ## Art. 3 § 2 Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 § 2. (1) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984, enthaltenen Lehrpläne der Höheren Lehranstalt für Elektrotechnik (Anlage 1.3.1) sowie der Höheren Lehranstalt für elektrische Nachrichtentecknik und Elektronik (Anlage 1.3.2) außer Kraft.
@@ -137,7 +137,7 @@ Wirkerei und Strickerei (Anlage 1.5.2),
 - 7. Höhere Lehranstalt für Tourismus - Aufbaulehrgang (Anlage 7.7),
 - 8. Höhere Lehranstalt für Mode und Bekleidungstechnik - Aufbaulehrgang (Anlage 7.8).
 (6) Mit dem Inkrafttreten der Änderungen dieser Verordnung gemäß deren Artikel III § 1 Abs. 8 Z 3 tritt der in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten, BGBl. Nr. 492/1977, zuletzt geändert durch die Verordnung BGBl. Nr. 665/1995 enthaltene Lehrplan des Kollegs für Fremdenverkehrsberufe (Anlage 3.7) außer Kraft.
-Version since 1998-09-12 (BGBl. II Nr. 314/1998)
+Version since 1998-09-12 (BGBl. II Nr. 314/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12116144)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

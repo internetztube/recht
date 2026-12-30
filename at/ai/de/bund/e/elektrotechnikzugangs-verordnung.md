@@ -32,7 +32,7 @@ Ordinance, first published BGBl. II Nr. 41/2003. [in force today (official)](htt
 - 2. der erfolgreiche Besuch einer im § 1 Z 3 lit. a genannten berufsbildenden höheren Schule oder
 - 3. die erfolgreiche Ablegung der Lehrabschlussprüfung in einem Lehrberuf, dessen schwerpunktmäßige Ausbildung im Bereich der elektrischen Energietechnik liegt, oder
 - 4. der erfolgreiche Besuch einer nicht in Z 2 angeführten Schule, deren schwerpunktmäßige Ausbildung im Bereich der elektrischen Energietechnik liegt.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102599)
 Decisions (1 of 1):
 - [VwGH 2010/04/0114](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2010040114_20120925X00.md) 2012-09-25: Begründung Mit dem angefochtenen Bescheid wurde im Instanzenzug gemäß § 66 Abs. 4 AVG und den §§ 18, 19 GewO 1994 sowie § 1 Elektrotechnikzugangs-Verordnung festgestellt, dass die individuelle Befähigung des Beschwerdeführers für das Gewerbe "Elektrotechnik" nicht vorliege.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Elektrotechnikzugangs-Verordnung%20%C2%A71)
@@ -40,7 +40,7 @@ Decisions (1 of 1):
 ## § 2 Elektrotechnikzugangs-Verordnung
 **Zulassungsvoraussetzungen bei eingeschränktem Berechtigungsumfang**
 § 2. Zur Ausübung des Gewerbes der Elektrotechnik unter Ausschluss der Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 2 festgelegten Lehrgangs über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 9 die Notwendigkeit einer entsprechenden Tätigkeit betreffend die Errichtung von Alarmanlagen.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102600)
 
 ## § 3 Elektrotechnikzugangs-Verordnung
 § 3. Die fachliche Qualifikation zur eingeschränkten Ausübung des Gewerbes der Elektrotechnik umfassend die Installation elektrischer Starkstromanlagen und -einrichtungen, beschränkt auf Nennspannungen bis einschließlich 42 Volt oder Leistungen bis einschließlich 100 Watt, ist durch die im Folgenden angeführten Belege als erfüllt anzusehen:
@@ -48,7 +48,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
   - 2. a) durch das Zeugnis über die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Elektrotechnik oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) den erfolgreichen Abschluss des in der Anlage 1 festgelegten Lehrganges über elektrotechnische Sicherheitsvorschriften und
   - c) eine mindestens zweijährige fachliche Tätigkeit.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038616)
 
 ## § 4 Elektrotechnikzugangs-Verordnung
 § 4. Zur Ausübung des Gewerbes der Elektrotechnik eingeschränkt auf die Errichtung von Alarmanlagen entfällt bei den Voraussetzungen gemäß § 1 Abs. 1 Z 2 bis 4 die Notwendigkeit der Absolvierung des in Anlage 1 festgelegten Lehrgangs über elektrotechnische Sicherheitsvorschriften, bei den Tätigkeiten gemäß § 1 Abs. 1 Z 5 bis 9 die Notwendigkeit fachlicher Tätigkeiten, ausgenommen solche betreffend die Errichtung von Alarmanlagen. Zusätzlich kann die fachliche Qualifikation für die solcherart eingeschränkte Gewerbeausübung auch durch folgende Belege erbracht werden:
@@ -60,23 +60,23 @@ Version since 2003-01-29
   - b) die erfolgreich abgelegte Unternehmerprüfung, sofern diese nicht auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 entfällt, und
   - c) eine mindestens zweijährige fachliche Tätigkeit und
   - d) den erfolgreichen Abschluss des in der Anlage 2 festgelegten Lehrganges über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102601)
 
 ## § 5 Elektrotechnikzugangs-Verordnung
 **Nichtberücksichtigung lange zurückliegender Ausbildungen**
 § 5. Ein Zeugnis über den erfolgreichen Abschluss des Lehrganges über elektrotechnische Sicherheitsvorschriften, ein Zeugnis über eine fachliche Tätigkeit und ein Zeugnis über die erfolgreich abgelegte Befähigungsprüfung sind nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses seit dem Abschluss des Lehrganges oder seit der Beendigung der fachlichen Tätigkeit oder seit der Ablegung der Prüfung zehn Jahre lang nicht mehr die den Gegenstand des Gewerbes der Elektrotechnik bildenden Tätigkeiten ausgeübt hat.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038618)
 
 ## § 6 Elektrotechnikzugangs-Verordnung
 **Übergangsbestimmung**
 § 6. (1) Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung gemäß § 4 Z 4 der Verordnung BGBl. Nr. 436/1982 sowie gemäß § 5 der Verordnung BGBl. Nr. 972/1994 gelten nach Maßgabe des § 4 als Zeugnis über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1.
 (2) Das Zeugnis über den erfolgreichen Abschluss des Lehrganges gemäß Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 41/2003 gilt als Zeugnis über den erfolgreichen Abschluss des Lehrganges gemäß Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 149/2023.
-Version since 2023-05-20 (BGBl. II Nr. 149/2023)
+Version since 2023-05-20 (BGBl. II Nr. 149/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253001)
 
 ## § 7 Elektrotechnikzugangs-Verordnung
 **Inkrafttreten**
 § 7. § 6 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 149/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2023-05-20 (BGBl. II Nr. 149/2023)
+Version since 2023-05-20 (BGBl. II Nr. 149/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253002)
 
 ## Anl. 1 Elektrotechnikzugangs-Verordnung
 **Anlage 1**
@@ -97,7 +97,7 @@ Version since 2023-05-20 (BGBl. II Nr. 149/2023)
 | Schutzmaßnahmen in den Niederspannungsanlagen (Schutzkleinspannungen, Schutztrennung, Schutzisolierung, Schutzerdung, Schutzleitungssystem, FI-Schutzschaltung, Prüfung der Schutzmaßnahmen, Reparatur von Geräten) | 6 |
 | praktische Übungen (Erdungsmessungen, Bestimmung des spezifischen Erdungswiderstandes, Schleifenwiderstandsmessungen, Prüfung der FI-Schutzschaltung, Prüfung des Potentialausgleiches, Isolationswiderstandsmessung) | 8 |
 - 3. Die Gesamtzahl der Lehrstunden des Lehrganges hat mindestens 34 zu betragen.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038620)
 
 ## Anl. 2 Elektrotechnikzugangs-Verordnung
 **Anlage 2**
@@ -113,7 +113,7 @@ Version since 2003-01-29
 | Grundlagen der Funkübertragung in den Bereichen Einbruchmeldetechnik, Brandmeldetechnik, Videoüberwachung und Zutrittskontrolle | 4 |
 - 3. Die Gesamtanzahl der Lehrstunden des Lehrganges hat mindestens 120 zu betragen.
 - 4. Das Lehrgangszeugnis hat eine Bestätigung zu enthalten, dass der Besuch des Lehrganges auf Grund einer Leistungsbeurteilung als erfolgreich bewertet wurde.
-Version since 2023-05-20 (BGBl. II Nr. 149/2023)
+Version since 2023-05-20 (BGBl. II Nr. 149/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253003)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

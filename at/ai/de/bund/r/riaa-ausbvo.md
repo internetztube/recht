@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 279/2012. [in force today (official)](ht
 - 1. zur Notwendigkeit und Dauer der jeweiligen Ausbildungsdienste,
 - 2. zu den persönlichkeitsbildenden Ausbildungsinhalten sowie
 - 3. zur Absolvierung von Ausbildungsdiensten im Bereich des Finanzwesens nach § 9c RStDG und Exkursionen.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142085)
 
 ## § 2 RiAA-AusbVO
 **Obligatorische Ausbildungsstationen**
@@ -20,7 +20,7 @@ Version since 2012-10-01
 - 5. bei einer Rechtsanwältin oder einem Rechtsanwalt (oder bei einer Notarin bzw. einem Notar oder bei der Finanzprokuratur) in der Dauer von mindestens vier Monaten sowie
 - 6. bei einer Opferschutz- oder Fürsorgeeinrichtung in der Dauer von mindestens zwei Wochen
 zu leisten.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142086)
 
 ## § 3 RiAA-AusbVO
 **Fakultative Ausbildungsstationen**
@@ -43,7 +43,7 @@ geleistet werden.
 - 7. anerkannte Wirtschaftstreuhandgesellschaften und
 - 8. geeignete Unternehmen.
 (3) Die Eignung eines Unternehmens (Abs. 2 Z 8) ist unter dem Gesichtspunkt der Möglichkeit, Richteramtsanwärterinnen und Richteramtsanwärter in wirtschaftlichen und betriebswirtschaftlichen Abläufen und Zusammenhängen (§ 10 Abs. 3 RStDG) auszubilden, zu beurteilen.
-Version since 2015-07-01 (BGBl. II Nr. 164/2015)
+Version since 2015-07-01 (BGBl. II Nr. 164/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40171653)
 
 ## § 4 RiAA-AusbVO
 **Ausbildungsinhalte**
@@ -59,7 +59,7 @@ Version since 2015-07-01 (BGBl. II Nr. 164/2015)
 - 7. in Angelegenheiten der Gleichbehandlung und Antidiskriminierung, der Mobbing-Prävention und -Sanktion sowie der Toleranz und des Umgangs mit Angehörigen fremder Ethnien
 besonders geschult werden.
 (4) Den Richteramtsanwärterinnen und Richteramtsanwärtern ist der nötige Einblick in den Behördenaufbau im Allgemeinen sowie den Aufbau und die Organisation der österreichischen Justiz einschließlich des Strafvollzugs im Besonderen zu geben. Dabei sind auch die Strukturen der Justizverwaltung sowie die Grundzüge der Personal- und Wirtschaftsverwaltung zu vermitteln, weiters die wesentlichen Grundlagen der Dienstaufsicht und der inneren Revision sowie der Justizstatistiken und der Informationstechnik-Anwendungen in der Justiz.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142088)
 Decisions (1 of 1):
 - [VfGH G264/2018 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2018/09/JFT_20180924_18G00264_00.md) 2018-09-24: Zurückweisung eines Parteiantrags auf Aufhebung von Bestimmungen der RAO und ZPO; prozessleitende Entscheidung eines Landesgerichtes über die Nichtzulassung der Vornahme von Prozesshandlungen durch einen nicht substitutionsberechtigten Rech … | cites: Da es sich dabei jedoch nicht um eine Vertretung des Anwaltes handle, sei §15 RAO nicht anzuwenden, sondern es müsse analog §4 RiAA-AusbVO herangezogen werden; dieser regle die Ausbildung von Rechtsanwaltsanwärtern.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=RiAA-AusbVO%20%C2%A74)
@@ -67,7 +67,7 @@ Decisions (1 of 1):
 ## § 5 RiAA-AusbVO
 **Exkursionen**
 § 5. Der Präsident oder die Präsidentin des Oberlandesgerichts hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen den Richteramtsanwärterinnen und Richteramtsanwärtern Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit im Dienste der Justiz von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter oder Vertreterinnen dieser Dienststellen, zu veranstalten.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142089)
 
 ## § 6 RiAA-AusbVO
 **Inkrafttreten und Übergangsbestimmungen**
@@ -75,7 +75,7 @@ Version since 2012-10-01
 (1a) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 164/2015 tritt mit 1. Juli 2015 in Kraft.
 (2) Vor dem 1. Oktober 2012 absolvierte Ausbildungsdienste und zeiten sind einzurechnen.
 (3) Die nach den bisherigen Bestimmungen vollständig absolvierten Ausbildungsdienste gelten auch dann als abgeschlossen, wenn nach der vorliegenden Verordnung nunmehr eine längere oder kürzere Dauer für den jeweiligen Ausbildungsdienst vorgesehen ist.
-Version since 2015-06-25 (BGBl. II Nr. 164/2015)
+Version since 2015-06-25 (BGBl. II Nr. 164/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40171654)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

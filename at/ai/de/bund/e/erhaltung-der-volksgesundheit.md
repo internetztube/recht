@@ -6,15 +6,15 @@ Ordinance, first published BGBl. Nr. 274/1981. [in force today (official)](https
 § 1. Als vordringliche Maßnahmen zur Erhaltung der Volksgesundheit werden bezeichnet:
 - 1. Impfung (aktive Immunisierung) gegen die Frühsommermeningoencephalitis;
 - 2. humangenetische Vorsorgemaßnahmen insbesondere durch genetische Familienberatung, pränatale Diagnose und zytogenetische Untersuchungen.
-Version since 1981-06-11
+Version since 1981-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007215)
 
 ## § 2 Erhaltung der Volksgesundheit
 § 2. Ziel der im § 1 Z 1 bezeichneten Maßnahme ist der Schutz der Bevölkerung vor der Frühsommermeningoencephalitis.
-Version since 1981-06-11
+Version since 1981-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007219)
 
 ## § 3 Erhaltung der Volksgesundheit
 § 3. Ziel der in § 1 Z 2 bezeichneten Maßnahmen ist die Senkung des Risikos des Auftretens von genetisch bedingten Erkrankungen.
-Version since 1981-06-11
+Version since 1981-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007220)
 
 ## § 4 Erhaltung der Volksgesundheit
 § 4. Für die in § 1 Z 2 bezeichneten Maßnahmen kommen folgende Personenkreise in Betracht:
@@ -26,7 +26,7 @@ Version since 1981-06-11
   - d) bereits mehrere Fehl- oder Totgeburten auftraten, die weder gynäkologisch, andrologisch noch endokrinologisch erklärt werden können;
   - e) Blutsverwandtschaft der Partner vorliegt; oder
   - f) Verdacht auf mutagene oder teratogene Schädigung besteht.
-Version since 1981-06-11
+Version since 1981-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007221)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

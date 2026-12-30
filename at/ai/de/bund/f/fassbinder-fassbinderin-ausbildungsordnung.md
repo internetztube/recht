@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 275/2005. [in force today (official)](ht
 ## § 1 Fassbinder/Fassbinderin-Ausbildungsordnung
 Lehrberuf Fassbinder/Fassbinderin
 § 1. Der Lehrberuf Fassbinder/Fassbinderin ist mit einer Lehrzeit von drei Jahren eingerichtet.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069159)
 
 ## § 2 Fassbinder/Fassbinderin-Ausbildungsordnung
 Berufsprofil
@@ -20,7 +20,7 @@ Berufsprofil
 - 8. Reinigen, Warten und Reparieren von Gebinden,
 - 9. Durchführen der Funktionsprüfung und Qualitätskontrolle,
 - 10. Kundenorientiertes Verhalten und Kundenberatung insbesondere über Gebindeformen in der Kellereiwirtschaft.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069160)
 
 ## § 3 Fassbinder/Fassbinderin-Ausbildungsordnung
 Berufsbild
@@ -141,7 +141,7 @@ ____________________________________________________________________
 Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069161)
 
 ## § 4 Fassbinder/Fassbinderin-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -150,7 +150,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Holzbearbeitungstechnik, Angewandte Mathematik und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069162)
 
 ## § 5 Fassbinder/Fassbinderin-Ausbildungsordnung
 Praktische Prüfung
@@ -172,7 +172,7 @@ Die Durchführung der Aufgabe soll projektartig in der Form durchgeführt werden
 - 2. fachgerechtes Aufsetzen und Ausfertigen eines Gebindes,
 - 3. Oberflächenbeschaffenheit,
 - 4. fachgerechtes Verwenden der Werkzeuge.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069163)
 
 ## § 6 Fassbinder/Fassbinderin-Ausbildungsordnung
 Fachgespräch
@@ -180,7 +180,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei können Unterlagen über Maschinen, Geräte, Werkzeuge und Werkstoffe (zB Sicherheitsdaten- und Verarbeitungsblätter) herangezogen werden. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069164)
 
 ## § 7 Fassbinder/Fassbinderin-Ausbildungsordnung
 Theoretische Prüfung
@@ -189,7 +189,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069165)
 
 ## § 8 Fassbinder/Fassbinderin-Ausbildungsordnung
 Holzbearbeitungstechnik
@@ -203,7 +203,7 @@ Holzbearbeitungstechnik
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je drei Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069166)
 
 ## § 9 Fassbinder/Fassbinderin-Ausbildungsordnung
 Angewandte Mathematik
@@ -213,26 +213,26 @@ Angewandte Mathematik
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069167)
 
 ## § 10 Fassbinder/Fassbinderin-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung hat das Anfertigen einer Werkzeichnung zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069168)
 
 ## § 11 Fassbinder/Fassbinderin-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069169)
 
 ## § 12 Fassbinder/Fassbinderin-Ausbildungsordnung
 In-Kraft-Treten
 § 12. Diese Verordnung tritt mit 1. Juli 2005 in Kraft.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069170)
 
 ## § 13 Fassbinder/Fassbinderin-Ausbildungsordnung
 Schlussbestimmungen
@@ -240,7 +240,7 @@ Schlussbestimmungen
 (2) Die Prüfungsordnung für den Lehrberuf Binder, BGBl. Nr. 69/1977, zuletzt geändert durch die Verordnung BGBl. Nr. 341/1992, tritt unbeschadet Abs. 3 mit Ablauf des 30. Juni 2006 außer Kraft.
 (3) Lehrlinge, die am 30. Juni 2005 im Lehrberuf Binder ausgebildet werden, können gemäß den in Abs. 1 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 2 angeführten Prüfungsordnung antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Binder gemäß den in Abs. 1 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Fassbinder/Fassbinderin voll anzurechnen.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069171)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

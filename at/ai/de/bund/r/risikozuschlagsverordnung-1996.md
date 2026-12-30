@@ -9,11 +9,11 @@ Ordinance, first published BGBl. Nr. 369/1996. [in force today (official)](https
 | 50. Lebensjahres | 1,66; |
 | 55. Lebensjahres | 2,22; |
 | 60. Lebensjahres | 2,34. |
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112063)
 
 ## § 2 Risikozuschlagsverordnung 1996
 § 2. Als Zeitpunkt der Beitragsentrichtung gemäß § 1 gilt der Zeitpunkt der Antragstellung, wenn unverzüglich ab dem Zeitpunkt der Feststellung der Berechtigung zur Beitragsentrichtung die Zahlung der Teilbeträge aufgenommen wird oder der Gesamtbetrag – soweit keine Teilbeträge vereinbart wurden – innerhalb von drei Monaten ab der schriftlichen Verständigung durch den Versicherungsträger über die Berechtigung zur Beitragsentrichtung entrichtet wird.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112064)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

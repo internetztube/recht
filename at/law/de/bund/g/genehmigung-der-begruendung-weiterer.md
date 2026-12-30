@@ -4,6 +4,8 @@ short: "Genehmigung der Begründung weiterer Vorbelastungen durch die Bundesmini
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 111/2010"
 source_id: "20007062"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007062"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

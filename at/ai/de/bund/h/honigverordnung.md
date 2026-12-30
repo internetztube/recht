@@ -5,11 +5,11 @@ Ordinance, first published BGBl. II Nr. 40/2004. [in force today (official)](htt
 ## § 1 Honigverordnung
 **Geltungsbereich und Begriffsbestimmungen**
 § 1. Diese Verordnung gilt für die in den §§ 2 bis 4 beschriebenen Erzeugnisse.
-Version since 2004-01-21
+Version since 2004-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049431)
 
 ## § 2 Honigverordnung
 § 2. Im Sinne dieser Verordnung ist „Honig“ der natursüße Stoff, der von Bienen der Art Apis mellifera erzeugt wird, indem die Bienen Nektar von Pflanzen, Absonderungen lebender Pflanzenteile oder auf den lebenden Pflanzenteilen befindliche Sekrete von an Pflanzen saugenden Insekten aufnehmen, diese mit arteigenen Stoffen versetzen, umwandeln, einlagern, dehydratisieren und in den Waben des Bienenstockes speichern und reifen lassen.
-Version since 2004-01-21
+Version since 2004-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049432)
 
 ## § 3 Honigverordnung
 § 3. Honigarten werden unterschieden:
@@ -29,7 +29,7 @@ Durch Schleudern der entdeckelten, brutfreien Waben gewonnener Honig;
   - e) „Presshonig“
 Durch Pressen der brutfreien Waben ohne Erwärmen oder mit geringem Erwärmen auf höchstens 45°C gewonnener Honig.
 (Anm.: lit f aufgehobehn durch BGBl. II Nr. 50/2026)
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276586)
 
 ## § 4 Honigverordnung
 § 4. „Backhonig“ ist Honig, der für industrielle Zwecke oder als Zutat für andere Lebensmittel, die anschließend verarbeitet werden, geeignet ist und der
@@ -37,11 +37,11 @@ Version since 2026-06-14 (BGBl. II Nr. 50/2026)
 - 2. in Gärung übergegangen sein oder gegoren haben kann, oder
 - 3. überhitzt worden sein kann oder
 - 4. gewonnen worden sein kann, indem anorganische oder organische Fremdstoffe so entzogen wurden, dass Pollen in erheblichem Maße entfernt wurden.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276587)
 
 ## § 5 Honigverordnung
 § 5. Die vom Geltungsbereich erfassten Erzeugnisse müssen den im Anhang festgelegten Anforderungen entsprechen.
-Version since 2004-01-21
+Version since 2004-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049435)
 
 ## § 6 Honigverordnung
 **Kennzeichnung**
@@ -56,32 +56,32 @@ Version since 2004-01-21
 (4) Wurde „Backhonig“ als Zutat in einem zusammengesetzten Lebensmittel verwendet, so darf in der Bezeichnung des zusammengesetzten Lebensmittels die Bezeichnung „Honig“ anstelle der Bezeichnung „Backhonig“ verwendet werden. Im Verzeichnis der Zutaten ist jedoch die Bezeichnung „Backhonig“ zu verwenden.
 (5) Bei „Backhonig“ ist auf den Transportbehältern, den Verpackungen und in den Handelsunterlagen eindeutig die Bezeichnung gemäß § 4 anzugeben.
 (6) Pollen ist ein natürlicher Bestandteil von Honig und nicht als Zutat im Sinne von Art. 2 Abs. 2 lit. f der Verordnung (EU) Nr. 1169/2011 der in §§ 2 bis 4 definierten Erzeugnisse zu betrachten.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276588)
 
 ## § 7 Honigverordnung
 § 7. (1) Auf dem Etikett ist das Ursprungsland, in dem der Honig erzeugt wurde, anzugeben.
 (2) Hat der Honig seinen Ursprung in mehr als einem EU-Mitgliedstaat oder Drittland, so sind die Ursprungsländer, in denen der Honig erzeugt wurde, auf dem Etikett im Hauptsichtfeld in absteigender Reihenfolge ihres Gewichtsanteils zusammen mit dem jeweiligen Prozentsatz, den die einzelnen Ursprungsländer repräsentieren, anzugeben. Für jeden einzelnen Anteil der Mischung, berechnet auf der Grundlage der Dokumentation zur Rückverfolgbarkeit des Unternehmers, ist eine Toleranzspanne von 5 % zulässig.
 (3) Bei Packungsgrößen, die Nettomengen an Honig von weniger als 30 g enthalten, dürfen die Namen der Ursprungsländer durch einen aus zwei Buchstaben bestehenden Code gemäß der neuesten geltenden Fassung der internationalen ÖNORM EN ISO 3166-1 (aus zwei Buchstaben bestehender Ländercode; Alpha 2) ersetzt werden.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276589)
 
 ## § 8 Honigverordnung
 **Schlussbestimmungen**
 § 8. (1) Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über Honig, BGBl. Nr. 941/1994, außer Kraft.
 (2) § 3 Z 2, § 4, § 6 Abs. 1 bis 5, § 7, § 8, § 9 Abs. 3 und § 10 in der Fassung der Verordnung BGBl. II Nr. 50/2026 treten mit 14. Juni 2026 in Kraft.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276590)
 
 ## § 9 Honigverordnung
 § 9. (1) Erzeugnisse gemäß § 1, die nicht dieser Verordnung, jedoch der Verordnung BGBl. Nr. 941/1994 entsprechen, dürfen bis zum 31. Juli 2004 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
 (2) Erzeugnisse gemäß § 1, die dieser Verordnung in der Fassung vor der Verordnung BGBl. II Nr. 209/2015 entsprechen und vor dem Inkrafttreten der Verordnung BGBl. II Nr. 209/2015 gekennzeichnet wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
 (3) Erzeugnisse, die nicht den Anforderungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 50/2026 entsprechen und vor dem 14. Juni 2026 gekennzeichnet wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276591)
 
 ## § 10 Honigverordnung
 § 10. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2001/110/EG über Honig, ABl. Nr. L 10 vom 12.01.2002 S. 47.
 - 2. Richtlinie 2014/63/EU zur Änderung der Richtlinie 2001/110/EG über Honig, ABl. Nr. L 164 vom 03.06.2014 S. 1.
 - 3. Richtlinie (EU) 2024/1438 zur Änderung der Richtlinien des Rates 2001/110/EG über Honig, 2001/112/EG über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, 2001/113/EG über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung und 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 2024/1438 vom 24.05.2024.
-Version since 2026-06-14 (BGBl. II Nr. 50/2026)
+Version since 2026-06-14 (BGBl. II Nr. 50/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276592)
 
 ## Anl. 1 Honigverordnung
 **ANHANG**
@@ -120,7 +120,7 @@ Honig hat folgende Merkmale aufzuweisen:
 | – Im Allgemeinen, mit Ausnahme von Backhonig | höchstens 40 mg/kg |
 | (vorbehaltlich der Bestimmungen unter Buchstabe a) zweiter Gedankenstrich), |
 | – Honig mit angegebenem Ursprung in Regionen mit tropischem Klima und Mischungen solcher Honigarten | höchstens 80 mg/kg. |
-Version since 2015-07-28 (BGBl. II Nr. 209/2015)
+Version since 2015-07-28 (BGBl. II Nr. 209/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172751)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

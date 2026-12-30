@@ -6,22 +6,22 @@ Federal act, first published BGBl. Nr. 448/1980. [in force today (official)](htt
 § 1. (1) Der Bundesminister für Land- und Forstwirtschaft hat ein land- und forstwirtschaftliches Betriebsinformationssystem (LFBIS) einzurichten und zu führen. Hiebei kann er sich der automationunterstützten Datenverarbeitung bedienen.
 (2) Der Bundesminister für Land- und Forstwirtschaft wird ermächtigt, mit den Ländern Vereinbarungen nach Art. 15a B-VG zum Zwecke der Übertragung von Aufgaben des LFBIS an andere öffentlich-rechtliche Körperschaften, die Aufgaben auf land- und forstwirtschaftlichem Gebiet besorgen, abzuschließen. Beim Abschluß solcher Vereinbarungen ist Bedacht zu nehmen auf die Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit der Verwaltung oder auf die Verbesserung des Datenverkehrs im Sinne dieses Bundesgesetzes. In solchen Vereinbarungen ist dafür vorzusorgen, daß die beauftragten Rechtsträger an die Bestimmungen diese Bundesgesetzes gebunden werden.
 (3) Nach Maßgabe einer vom Bundesminister für Land- und Forstwirtschaft nach Anhörung des Österreichischen Statistischen Zentralamtes zu erlassenden Verordnung können dem Österreichischen Statistischen Zentralamt aus den im Abs. 2 zweiter Satz genannten Gründen die Verarbeitung und Übermittlung von Daten des LFBIS übertragen werden, soweit diese Daten mit Aufgaben der Bundesstatistik in Zusammenhang stehen.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132855)
 
 ## § 2 LFBIS-Gesetz
 § 2. (1) Der Bundesminister für Land- und Forstwirtschaft darf Daten, die einzelne land- und forstwirtschaftliche Betriebe betreffen (im folgenden Daten genannt), insoweit ermitteln, verarbeiten und benützen, als dies zu Erfüllung der ihm auf Grund des Bundesministeriengesetzes 1973, BGBl. Nr. 389, oder auf Grund anderer Gesetze übertragenen Aufgaben eine wesentliche Voraussetzung bildet. Dabei sind auch die Belange der umfassenden Landesverteidigung zu berücksichtigen.
 (2) Die im Abs. 1 und in den §§ 3 bis 8 genannten Daten sind in das LFBIS aufzunehmen.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132856)
 
 ## § 3 LFBIS-Gesetz
 § 3. (1) Das Österreichische Statistische Zentralamt hat die im Zuge von Erhebungen, die vom Bundesminister für Land- und Forstwirtschaft auf Grund des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, durch Verordnung angeordnet wurden, ermittelten Daten an den Bundesminister für Land- und Forstwirtschaft zu übermitteln, soweit dies in dieser Verordnung angeordnet wurde.
 (2) Das Österreichische Statistische Zentralamt hat Berichtigungen, Änderungen und Ergänzungen von im Abs. 1 genannten Daten dem Bundesminister für Land- und Forstwirtschaft zu übermitteln.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132857)
 
 ## § 4 LFBIS-Gesetz
 § 4. (1) Durch die Aufnahme von Daten, die gemäß den §§ 10 bis 13 des Mineralölsteuergesetzes 1981, ermittelt wurden, in das LFBIS wird § 2 Abs. 1 Z 19 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, nicht berührt.
 (2) Das LFBIS darf auch für Zwecke der Mineralölsteuervergütung benützt werden.
-Version since 1982-01-01 (BGBl. Nr. 597/1981)
+Version since 1982-01-01 (BGBl. Nr. 597/1981), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132858)
 
 ## § 5 LFBIS-Gesetz
 § 5. Die Abgabenbehörden des Bundes haben nach Maßgabe des § 10 Abs. 4 folgende Daten der Einheitswertbescheide für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens an den Bundesminister für Land- und Forstwirtschaft zu übermitteln:
@@ -32,21 +32,21 @@ Version since 1982-01-01 (BGBl. Nr. 597/1981)
 - 5. Einheitswert,
 - 6. Fläche und Hektarsatz je Unterart des land- und forstwirtschaftlichen Vermögens,
 - 7. Zuschläge und Abschläge gemäß § 40 des Bewertungsgesetzes 1955.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132859)
 
 ## § 6 LFBIS-Gesetz
 § 6. Der Milchwirtschaftsfonds hat die Einzelrichtmengen und die von den Bearbeitungs- und Verarbeitungsbetrieben von den einzelnen Milcherzeugern übernommenen Mengen im Sinne des Marktordnungsgesetzes 1967, BGB. Nr. 36/1968, an den Bundesminister für Land- und Forstwirtschaft zu übermitteln.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132860)
 
 ## § 7 LFBIS-Gesetz
 § 7. (1) Daten, die für Förderungsmaßnahmen des Bundes ermittelt worden sind, dürfen in das LFBIS nur dann aufgenommen werden, wenn dadurch der Aussagewert des LFBIS verbessert wird und schutzwürdige Interessen des Betroffenen nicht verletzt werden.
 (2) Personen, die bei Förderungen aus Bundesmitteln mitwirken, sind zu verpflichten, die im Abs. 1 genannten, von ihnen ermittelten Daten an den Bundesminister für Land- und Forstwirtschaft zu übermitteln.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132861)
 
 ## § 8 LFBIS-Gesetz
 § 8. (1) Daten, die der Bundesminister für Land- und Forstwirtschaft in Vollziehung der Gesetze oder bei Verwaltung des Bundesvermögens ermittelt hat oder die an ihn entsprechend den Bestimmungen der §§ 7 oder 18 DSG, BGBl. Nr. 565/1978, übermittelt worden sind, dürfen in das LFBIS nur dann ausgenommen werden, wenn dadurch der Aussagewert des LFBIS verbessert wird und schutzwürdige Interessen des Betroffenen nicht verletzt werden.
 (2) § 8 des Landwirtschaftsgesetzes 1976, BGBl. Nr. 299, bleibt unberührt.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132862)
 
 ## § 9 LFBIS-Gesetz
 § 9. (1) Der Bundesminister für Land- und Forstwirtschaft darf Daten des LFBIS – ausgenommen die ihm gemäß § 5 übermittelten Daten – übermitteln
@@ -62,7 +62,7 @@ zu übermitteln.
 (6) Auf Grund anderer Rechtsvorschriften bestehende gesetzliche Verpflichtungen zur Übermittlung von Daten werden durch dieses Bundesgesetz nicht berührt. Die im § 3 genannten Daten unterliegen – ausgenommen für Zwecks der Mineralölsteuervergütung – der Verschwiegenheit auch gegenüber Abgabenbehörden.
 (7) Die gemäß § 5 dem Bundesminister für Land- und Forstwirtschaft übermittelten Daten darf der Bundesminister für Land- und Forstwirtschaft nicht an Dritte übermitteln.
 (8) § 7 Abs. 2 DSG bleibt – unbeschadet der Bestimmungen der Abs. 5, Abs. 6 zweiter Satz und Abs. 7 – unberührt.
-Version since 1982-01-01 (BGBl. Nr. 597/1981)
+Version since 1982-01-01 (BGBl. Nr. 597/1981), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132863)
 
 ## § 10 LFBIS-Gesetz
 § 10. (1) In das LFBIS sind erstmals alle Daten aufzunehmen, die im § 2 umschrieben sind und denen im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aktuelle Bedeutung zukommt.
@@ -70,7 +70,7 @@ Version since 1982-01-01 (BGBl. Nr. 597/1981)
 (3) In das LFBIS können bei Zutreffen der im § 2 Abs. 1 genannten Voraussetzungen auch Daten aufgenommen werden, die gemäß den §§ 7 bis 10 des Bundesmineralölsteuergesetzes, BGBl. Nr. 67/1966, ermittelt wurden.
 (4) Das Verfahren der Übermittlung der im § 3 genannten Daten an den Bundesminister für Land- und Forstwirtschaft ist nach Maßgabe der technisch-organisatorischen Möglichkeiten und unter Bedachtnahme auf die Erfordernisse des LFBIS durch Verordnung zu bestimmen. Vor Erlassung der Verordnung ist das Österreichische Statistische Zentralamt anzuhören.
 (5) Das Verfahren der Übermittlung an den Bundesminister für Land- und Forstwirtschaft und der Zeitpunkt der erstmaligen Übermittlung von im § 5 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
-Version since 1982-01-01 (BGBl. Nr. 597/1981)
+Version since 1982-01-01 (BGBl. Nr. 597/1981), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132864)
 
 ## § 11 LFBIS-Gesetz
 § 11. (1) Der Bundesminister für Land- und Forstwirtschaft hat zur Vorbereitung und Vorberatung von Geschäften, die den Datenverkehr auf Grund dieses Bundesgesetzes betreffen, einen Beirat einzusetzen.
@@ -83,7 +83,7 @@ Version since 1982-01-01 (BGBl. Nr. 597/1981)
 - 5. Erstattung von Vorschlägen zur Verbesserung des Datenverkehrs im Rahmen des LFBIS,
 - 6. Beratung von Angelegenheiten des LFBIS, die von einem Beiratsmitglied zur Diskussion gestellt werden,
 - 7. Erlassung einer Geschäftsordnung, die vom Bundesminister für Land- und Forstwirtschaft zu genehmigen ist.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132865)
 
 ## § 12 LFBIS-Gesetz
 § 12. (1) Den Vorsitz im Beirat führt der Bundesminister für Land- und Forstwirtschaft oder ein von ihm beauftragter Beamter aus dem Personalstand des Bundesministeriums für Land- und Forstwirtschaft; als weitere Beratungsmitglieder sind vom Bundesminister für Land- und Forstwirtschaft zu bestellen:
@@ -101,7 +101,7 @@ Version since 1980-10-29
 (6) Beiratsmitglieder sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Beirat bekanntgewordenen Umstände verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Betroffenen geboten ist.
 (7) Das Ergebnis der Sitzungen des Beirates ist schriftlich festzuhalten.
 (8) Gültige Beschlüsse des Beirates bedürfen der einfachen Mehrheit der abgegebenen Stimmen.
-Version since 1995-01-01 (BGBl. Nr. 505/1994)
+Version since 1995-01-01 (BGBl. Nr. 505/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132866)
 Decisions (1 of 1):
 - [VwGH 89/12/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1993/02/JWT_1989120124_19930217X00.md) 1993-02-17 [before current version]: Auch ist mit der fachlichen Betreuung des LFBIS-Beirates nicht die im § 12 Abs. 1 LFBIS-Gesetz vorgesehene Möglichkeit als beauftragter Beamter aus dem Personalstand des Bundesministeriums an Stelle des Bundesministers für Land- und Forstwirtschaft den Vorsitz in diesem Beirat zu führen verbunden.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LFBIS-Gesetz%20%C2%A712)
@@ -112,7 +112,7 @@ Decisions (1 of 1):
 - 1. hinsichtlich des § 5 und des § 10 Abs. 4 der Bundesminister für Finanzen,
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Land- und Forstwirtschaft
 betraut.
-Version since 1980-10-29
+Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132867)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

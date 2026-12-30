@@ -4,6 +4,8 @@ short: "Zwölfte Wiederauffüllung der Mittel der Internationalen Entwicklungsor
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 152/1999"
 source_id: "10005176"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005176"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

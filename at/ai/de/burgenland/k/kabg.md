@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 41/1984. [in force today (official)](https:
 **§ 1**
 **Kanalisationsanlage**
 Unter einer Kanalisationsanlage ist die Gesamtheit aller Einrichtungen einer Gemeinde zu verstehen, durch welche die in der Gemeinde anfallenden Abwässer (Schmutzwässerung und Niederschlagswässer) gesammelt, abgeleitet und gereinigt werden. Diesem Zweck dienende Einrichtungen eines anderen Rechtsträgers, an denen die Gemeinde beteiligt ist, sind wie Teile der Kanalisationsanlage zu behandeln.
-Version since 1990-03-31 (LGBl. Nr. 37/1990)
+Version since 1990-03-31 (LGBl. Nr. 37/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009582)
 
 ## § 2 KAbG
 **2. Abschnitt**
@@ -25,14 +25,14 @@ Version since 1990-03-31 (LGBl. Nr. 37/1990)
 (9) Anschlußgrundflächen sind Flächen im Sinne des § 1 Abs. 4 Bgld. Kanalanschlußgesetz 1989.
 (10) Für die Kanalisationsbeiträge samt Nebengebühren sowie für die Kanalbenützungsgebühren haftet auf dem Grundstück (Baurecht) ein gesetzliches Pfandrecht.
 (11) Die nach diesem Gesetz an Eigentümer von Anschlussgrundflächen oder Bauwerken erlassenen Bescheide wirken auch gegen alle späteren Eigentümer.
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027116)
 
 ## § 3 KAbG
 **§ 3**
 **Beitragssatz**
 (1) Der Beitragssatz ist vom Gemeinderat durch Verordnung festzusetzen. Er darf jenen Betrag nicht überschreiten, der sich aus der Teilung der abgerechneten Errichtungskosten der Kanalisationsanlage (§ 2 Abs. 1 und 2) durch die um 10 v.H. erhöhte Summe aller Berechnungsflächen gemäß § 5 Abs. 2 in der Gemeinde ergibt. Für die Ermittlung der Summe aller Berechnungsflächen in der Gemeinde ist der 30.09. des jeweiligen Jahres bzw. des Vorjahres maßgebend.
 (2) Der Beitragssatz kann neu festgesetzt werden, wenn sich auf Grund einer Änderung der Kanalisationsanlage die der letzten Festsetzung des Beitragssatzes zugrundeliegenden Baukosten um mindestens 2 v.H. erhöht haben.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015018)
 
 ## § 4 KAbG
 **§ 4**
@@ -41,7 +41,7 @@ Version since 2014-01-02 (LGBl. Nr. 72/2013)
 (2) Die Berechnungsfläche hat 10 v.H. der als Bauland gewidmeten Anschlußgrundfläche zu betragen.
 (3) Der Abgabenanspruch entsteht mit dem Zeitpunkt der Betriebsfertigstellung des Sammelkanals. Erfolgt die Betriebsfertigstellung jedoch vor der Widmung der betreffenden Anschlußgrundfläche als Bauland, so entsteht der Abgabenanspruch mit der Rechtswirksamkeit der Widmung.
 (4) Zum Bauland gemäß Abs. 1 bis 3 zählt nicht das Aufschließungsgebiet (§ 33 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 49/2019, in der jeweils geltenden Fassung).
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027117)
 
 ## § 5 KAbG
 **§ 5**
@@ -84,7 +84,7 @@ Version since 2024-10-23 (LGBl. Nr. 67/2024)
 | Dies sind Betriebe oder Einrichtungen, die durch ihre Zweckbestimmung die Kanalisationsanlage in einem wesentlich höheren Maß beanspruchen, als einem nach lit. a - k berechneten Anschlussbeitrag entspricht. Das Ausmaß der dem Sonderbetrieb dienenden Gebäudefläche ist mit einem Bewertungsfaktor zu vervielfachen, der die durch den Betrieb verursachte Gesamtbelastung erfasst. Für die Berechnung dieses Bewertungsfaktors sind die einwohneräquivalenten Belastungsgrundwerte (Hydraulische Belastung 0,004 l/s EGW, Organische Belastung 60 g BSB5/EGW d bzw. 100 g CSB/EGW d) heranzuziehen. Hierüber ist ein Gutachten einzuholen. |
 (3) Der Abgabenanspruch entsteht mit der Rechtskraft des Anschlußbescheides bzw. der Anschlußbewilligung.
 (4) Auf den Anschlußbeitrag sind der Erschließungsbeitrag und der vorläufige Anschlußbeitrag in der Höhe des tatsächlichen geleisteten Betrages anzurechnen. Soweit der Abgabenschuldner oder einer seiner Rechtsvorgänger aufgrund privatrechtlicher Vereinbarungen mit der Gemeinde bereits Beiträge zur Deckung der Errichtungskosten erbracht hat, sind diese mit dem tatsächlich geleisteten Betrag bei der Vorschreibung des Anschlussbeitrages zu berücksichtigen.
-Version since 2015-01-02 (LGBl. Nr. 11/2015)
+Version since 2015-01-02 (LGBl. Nr. 11/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016962)
 
 ## § 6 KAbG
 **§ 6**
@@ -94,7 +94,7 @@ Version since 2015-01-02 (LGBl. Nr. 11/2015)
 (3) Der Abgabenanspruch entsteht mit Rechtskraft des Bescheides über die wasserrechtliche Bewilligung der Errichtung oder Änderung der Kanalisationsanlage.
 (4) Entsteht die Anschlußpflicht nicht innerhalb von 10 Jahren ab dem im Abs. 3 genannten Zeitpunkt, ist der vorläufige Anschlußbeitrag in der Höhe des tatsächlich geleisteten Betrages zurückzuzahlen.
 (5) Sofern ein vorläufiger Anschlußbeitrag erhoben wurde, hat die Gemeinde nach Vorliegen der Endabrechnung über die Kosten der Errichtung oder Änderung der Kanalisationsanlage unverzüglich den endgültigen Anschlußbeitrag (§ 5) zu erheben.
-Version since 1990-03-31 (LGBl. Nr. 37/1990)
+Version since 1990-03-31 (LGBl. Nr. 37/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009586)
 
 ## § 7 KAbG
 **§ 7**
@@ -102,7 +102,7 @@ Version since 1990-03-31 (LGBl. Nr. 37/1990)
 (1) Wenn sich die Berechnungsfläche, die für die Bemessung des Anschlußbeitrages (§ 5) maßgeblich war oder im Falle eines verjährten Abgabenanspruches maßgeblich gewesen wäre, ändert, ist ein Ergänzungsbeitrag zum Anschlußbeitrag zu erheben.
 (2) Die Höhe des Ergänzungsbeitrages ist nach den Bestimmungen der §§ 3 und 5 unter Zugrundelegung des Ausmaßes der zusätzlichen Berechnungsfläche zu bemessen.
 (3) Der Abgabenanspruch entsteht mit Erstattung eines positiven Schlussüberprüfungsprotokolls gemäß § 27 Abs. 2 und 3 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung. Wenn jedoch eine Baubewilligung und somit ein Schlussüberprüfungsprotokoll nicht erforderlich ist, entsteht der Abgabenanspruch mit der Vollendung des Vorhabens, das eine Änderung nach Abs. 1 bewirkt.
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027118)
 
 ## § 8 KAbG
 **§ 8**
@@ -111,7 +111,7 @@ Version since 2024-10-23 (LGBl. Nr. 67/2024)
 (2) Die Höhe des Nachtragsbeitrages ist nach den Bestimmungen der §§ 3 und 5 unter Zugrundelegung des Ausmaßes der Erhöhung des Beitragssatzes zu bemessen.
 (3) Auf den Nachtragsbeitrag ist der vorläufige Nachtragsbeitrag in der Höhe des tatsächlich geleisteten Betrages anzurechnen.
 (4) Der Abgabenanspruch entsteht mit der Rechtswirksamkeit der Erhöhung des Beitragssatzes.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015021)
 
 ## § 9 KAbG
 **§ 9**
@@ -120,7 +120,7 @@ Version since 2014-01-02 (LGBl. Nr. 72/2013)
 (2) Die Höhe des vorläufigen Nachtragsbeitrages ist nach den Bestimmungen der §§ 3 und 5 unter Zugrundelegung des Ausmaßes der Erhöhung des Beitragssatzes zu bemessen. Hiebei sind für die Festsetzung des Beitragssatzes die veranschlagten Errichtungskosten der Änderung der Kanalisationsanlage heranzuziehen.
 (3) Der Abgabenanspruch entsteht mit der Rechtskraft des Bescheides über die wasserrechtliche Bewilligung der Änderung der Kanalisationsanlage.
 (4) Soferne ein vorläufiger Nachtragsbeitrag erhoben wurde, hat die Gemeinde nach Vorliegen der Endabrechnung über die Kosten der Änderung der Kanalisationsanlage unverzüglich den endgültigen Nachtragsbeitrag (§ 8) zu erheben.
-Version since 1990-03-31 (LGBl. Nr. 37/1990)
+Version since 1990-03-31 (LGBl. Nr. 37/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009587)
 
 ## § 10 KAbG
 **3. Abschnitt**
@@ -130,7 +130,7 @@ Version since 1990-03-31 (LGBl. Nr. 37/1990)
 (1) Soferne Gemeinden auf Grund bundesgesetzlicher Ermächtigung durch Verordnung des Gemeinderates Gebühren für die Benützung der Kanalisationsanlage vorschreiben, gelten hiefür die Bestimmungen dieses Abschnittes.
 (2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
 (3) Für die Berechnung von Kanalbenützungsgebühren ist die Übermittlung von Wasserverbrauchsdaten seitens der Wasserversorger an die zuständige Abgabenbehörde zulässig.
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027119)
 
 ## § 11 KAbG
 **§ 11**
@@ -142,33 +142,33 @@ Version since 2024-10-23 (LGBl. Nr. 67/2024)
 (3) Der Abgabenanspruch entsteht mit Beginn des Monats, in dem erstmalig die Benützung der Kanalisationsanlage möglich ist.
 (4) Die Kanalbenützungsgebühr ist mit ihrem Jahresbetrag festzusetzen.
 (5) Die Festsetzung gemäß Abs. 4 gilt auch für die folgenden Jahre, soweit nicht infolge einer Änderung der Voraussetzungen für die Festsetzung des Jahresbetrages ein neuer Abgabenbescheid zu erlassen ist. Entsteht der Abgabenanspruch während des Jahres, ist die Kanalbenützungsgebühr für dieses Jahr nur in dem verhältnismäßigen Anteil der Jahresgebühr festzusetzen. Dasselbe gilt sinngemäß im Falle einer Veränderung der bisherigen Gebühr. Die Kanalbenützungsgebühr wird am 15. Feber, 15. Mai, 15. August und 15. November zu je einem Viertel ihres Jahresbetrages fällig.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015022)
 
 ## § 12 KAbG
 **§ 12**
 **Abgabenschuldner**
 (1) Abgabenschuldner ist der Eigentümer der im § 5 Abs. 1 genannten Anschlußgrundfläche. § 2 Abs. 4 und 5 gilt sinngemäß.
 (2) Ist die im § 5 Abs. 1 genannte Anschlußgrundfläche vermietet, verpachtet oder sonst zum Gebrauch überlassen, so ist die Kanalbenützungsgebühr dem Inhaber (Mieter, Pächter, Fruchtnießer) vorzuschreiben. Der Eigentümer haftet persönlich für die Abgabenschuld.
-Version since 1990-03-31 (LGBl. Nr. 37/1990)
+Version since 1990-03-31 (LGBl. Nr. 37/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009590)
 
 ## § 13 KAbG
 **4. Abschnitt**
 **§ 13**
 **Ortsverwaltungsteile**
 Die Gemeinden werden ermächtigt, für Ortsverwaltungsteile (Stadtbezirke) sowie für Feriensiedlungen und Ferienzentren (§ 14a Abs. 2 und 3 des Burgenländischen Raumplanungsgesetzes) gesonderte Abgabenverordnungen zu erlassen. Hiebei ist von den Errichtungskosten der Kanalisationsanlage und der Summe der Berechnungsflächen des jeweiligen Ortsverwaltungsteiles (Stadtbezirkes), Ferienzentrums oder der Feriensiedlung auszugehen. Die Kosten gemeinsamer Anlagen sind zwischen diesen Bereichen im Verhältnis der hydraulischen und organischen Belastung aufzuteilen. Hierüber ist ein Gutachten eines Amtssachverständigen des Amtes der Bgld. Landesregierung einzuholen.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015023)
 
 ## § 14 KAbG
 **§ 14**
 **Eigener Wirkungsbereich**
 Die in diesem Gesetz den Gemeinden übertragenen Aufgaben sind solche des eigenen Wirkungsbereiches.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015024)
 
 ## § 14a KAbG
 **§ 14a**
 **Verordnungsermächtigung zur Anzeigepflicht**
 Die Gemeinden werden ermächtigt, durch Verordnung eine Anzeigepflicht des Abgabenschuldners für jede Änderung des Abgabengegenstandes zu normieren.
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027120)
 
 ## § 15 KAbG
 **§ 15**
@@ -180,7 +180,7 @@ Version since 2024-10-23 (LGBl. Nr. 67/2024)
 (5) Den Abgabenschuldnern gemäß § 2 Abs. 3 zweiter Satz sind jene Grundstückseigentümer gleichzuhalten, deren Grundstücke vor Inkrafttreten dieses Gesetzes ohne Erlassung eines Bescheides über die Anschlußverpflichtung oder Anschlußbewilligung an die Kanalisationsanlage angeschlossen wurden.
 (6) Soweit vor Inkrafttreten dieses Gesetzes die Entrichtung der (vorläufigen) Kanalanschlußgebühr bzw. Sondergebühr in Raten gewährt wurde, verjährt das Recht, diese Abgaben einzuheben und zwangsweise einzubringen binnen fünf Jahren nach Ablauf des Kalenderjahres, in dem die letzte Rate zu entrichten ist.
 (7) Das gesetzliche Pfandrecht und die dingliche Wirkung gelten erst für jene Kanalisationsbeiträge und Kanalbenützungsgebühren, bei denen der Abgabenanspruch nach dem Inkrafttreten dieses Gesetzes entsteht.
-Version since 2014-01-02 (LGBl. Nr. 72/2013)
+Version since 2014-01-02 (LGBl. Nr. 72/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015025)
 
 ## § 16 KAbG
 **§ 16**
@@ -192,13 +192,13 @@ Version since 2014-01-02 (LGBl. Nr. 72/2013)
 § 2 Abs. 8, 10 und 11, § 3 Abs. 1, § 4 Abs. 1, 3 und 4, § 5 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 1, § 13, § 14a und § 15 Abs. 7 mit 2. Jänner 2014.
 (5) § 5 Abs. 2 Z 1 und Z 2 in der Fassung des Gesetzes LGBl. Nr. 11/2015 tritt rückwirkend mit 2. Jänner 2014 in Kraft.
 (6) § 2 Abs. 8, § 4 Abs. 4, § 7 Abs. 3, § 10 Abs. 3 sowie die Paragraphenbezeichnung samt Überschrift zu § 14a in der Fassung des Gesetzes LGBl. Nr. 67/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-10-23 (LGBl. Nr. 67/2024)
+Version since 2024-10-23 (LGBl. Nr. 67/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027121)
 
 ## § 17 KAbG
 **§ 17**
 **Außerkrafttreten**
 Mit dem Inkrafttreten dieses Gesetzes tritt das Gesetz vom 27. September 1956, LGBl. Nr. 1/1957, über die Einhebung einer Gebühr für den Anschluß an die Gemeindekanalanlage, in der Fassung des Gesetzes vom 18. Oktober 1966, LGBl. Nr. 9/1967, außer Kraft.
-Version since 1984-12-01
+Version since 1984-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002795)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

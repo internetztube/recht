@@ -26,7 +26,7 @@ Ausgenommen sind
 Diese Ausnahme gilt jedoch nicht für ab dem 1. Jänner 2007 begründete Arbeitsverhältnisse von Transitmitarbeiterinnen und Transitmitarbeitern zu Arbeitgeberinnen und Arbeitgebern, soweit diese Arbeitgeberinnen und Arbeitgebern keinem Kollektivvertrag unterworfen sind, die im Rahmen von Sozialökonomischen Betrieben (SÖB) und/oder Gemeinnützigen Beschäftigungsprojekten (GBP) mit der Zielsetzung der (Re)Integration arbeiten, diese Transitmitarbeiterinnen und Transitmitarbeiter verpflichtend psychosozial begleitet und betreut werden und diese Maßnahmen vom Arbeitsmarktservice, den Ländern und/oder dem Sozialministeriumservice gefördert sind.
 Ab 1. Jänner 2015 gilt diese Ausnahme darüber hinaus auch nicht für niederschwellig, fallweise Beschäftigte (Personen, die durch bestehende Maßnahmen wie SÖB, GBP, AMS Aktivierungs-, Betreuungs-, Beratungs- oder Qualifizierungsmaßnahmen nicht erreichbar sind oder noch nicht erreicht werden können), die im Rahmen von Sozial-ökonomischen Betrieben (SÖB) und/oder Gemeinnützigen Beschäftigungsprojekten (GBP) und/oder anderen arbeitsmarktpolitischen Projekten mit der Zielsetzung der Integration arbeiten, in denen niederschwellig, fallweise Beschäftigte verpflichtend psychosozial begleitet und betreut werden und diese Maßnahmen vom ESF und/oder von den Ländern und/oder dem Sozialministeriumservice gefördert sind.
 Für diese nicht ausgenommenen Arbeitsverhältnisse gilt die gegenständliche Satzungserklärung, soweit sie sich auf die §§ 1, 3, 4 Abs. 1 und 3 bis 6, §§ 6, 7, 9, § 10 Abs. 1 bis 6, §§ 11, 13, 15, 26, 27, 28, 29a, 30a, 37, 40 und 41 Z 1 des in § 2 angeführten Kollektivvertrags bezieht.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277628)
 
 ## § 2 Erklärung des Kollektivvertrages für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ) zur Satzung
 **Inhalt der Satzung**
@@ -43,12 +43,12 @@ beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumenten
   - § 42
 - 3. Soweit in § 30a Z 1 auf das Inkrafttreten von § 30a Abs. 1 (in der Fassung 1.1.2004) abgestellt wird, tritt an Stelle dieses Datums das des Inkrafttretens der Satzung (§ 3).
 - 4. Soweit in § 41 Z 2/B auf das Inkrafttreten des Kollektivvertrags Bezug genommen wird, tritt an Stelle dieses Datums das Datum „1. Mai 2006“. Für Arbeitsverhältnisse, für die diese Satzung erst nach dem 1. Mai 2006 wirksam wird, gilt eine Optierungsfrist von sechs Monaten ab dem Wirksamwerden der Satzung.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277629)
 
 ## § 3 Erklärung des Kollektivvertrages für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ) zur Satzung
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. April 2026 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277630)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

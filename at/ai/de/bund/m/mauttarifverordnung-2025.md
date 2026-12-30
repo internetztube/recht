@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 298/2025. [in force today (official)](ht
 | Tarifgruppe | Kraftfahrzeuge |
 | E | CO2-Emissionsklasse 5 |
 | A | andere CO2-Emissionsklassen |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273501)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Mauttarifverordnung 2025
@@ -20,12 +20,12 @@ NOTE: in force only until 2026-12-31
 Kat. 2 = Kraftfahrzeuge mit zwei Achsen
 Kat. 3 = Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen
 Kat. 4 = Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273502)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Mauttarifverordnung 2025
 § 3. Die Tarife zur Anlastung der Infrastrukturkosten gemäß § 2 erhöhen sich gemäß § 9 Abs. 7 Z 2 des Bundesstraßen-Mautgesetzes 2002 – BStMG, BGBl. I Nr. 109/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2025, für die Strecke der A 12 zwischen der Staatsgrenze bei Kufstein und dem Knoten Innsbruck/Amras (A 13) um einen Aufschlag in der Höhe von 25 %.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273503)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Mauttarifverordnung 2025
@@ -99,7 +99,7 @@ NOTE: in force only until 2026-12-31
 | E | 2,3341 | 3,2684 | 4,9010 |
 | A | 9,3380 | 13,0736 | 19,6103 |
 ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273504)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Mauttarifverordnung 2025
@@ -115,12 +115,12 @@ NOTE: in force only until 2026-12-31
 | A 13 | ASt Matrei/Steinach bis ASt Nösslach | 5,6176 | 22,4774 |
 | A 13 | ASt Nösslach bis ASt Brennersee | 5,0412 | 20,1716 |
 | A 13 | ASt Brennersee bis Staatsgrenze Brennerpass | 0,9968 | 3,9886 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273505)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Mauttarifverordnung 2025
 § 6. Die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten gemäß § 4 lit. h bis p und § 5 beinhalten einen Aufschlag gemäß § 9 Abs. 7 Z 2 BStMG in der Höhe von 25 %.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273506)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Mauttarifverordnung 2025
@@ -131,7 +131,7 @@ NOTE: in force only until 2026-12-31
 | B | EURO-Emissionsklassen V und EEV |
 | C | EURO-Emissionsklasse IV |
 | D | EURO–Emissionsklassen 0 bis III |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273507)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Mauttarifverordnung 2025
@@ -142,7 +142,7 @@ NOTE: in force only until 2026-12-31
 | B | 2,10 | 3,20 | 4,00 |
 | C | 4,00 | 5,30 | 7,00 |
 | D | 5,60 | 7,70 | 10,30 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273508)
 NOTE: in force only until 2026-12-31
 
 ## § 9 Mauttarifverordnung 2025
@@ -161,18 +161,18 @@ NOTE: in force only until 2026-12-31
 | 3 | 4,78 | 6,38 | 9,34 |
 | 2 | 4,94 | 6,60 | 9,66 |
 | 1 | 5,28 | 7,06 | 10,33 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273509)
 NOTE: in force only until 2026-12-31
 
 ## § 10 Mauttarifverordnung 2025
 § 10. Das Vermittlungsentgelt gemäß § 8c Abs. 2 BStMG beträgt 28 456 Euro einschließlich Umsatzsteuer.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273510)
 NOTE: in force only until 2026-12-31
 
 ## § 11 Mauttarifverordnung 2025
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Mauttarifverordnung 2024, BGBl. II Nr. 410/2024, außer Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273511)
 NOTE: in force only until 2026-12-31
 
 ---

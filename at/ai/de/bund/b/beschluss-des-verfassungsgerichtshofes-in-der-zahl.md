@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Beschluss vom 11. März 2025, E 4624/2024-11,
 - II. Zur Beantwortung der in Spruchpunkt I. genannten Rechtsfragen hat der Verfassungsgerichtshof die Regelungen des ORF-Beitrags-Gesetzes 2024, BGBl. I Nr. 112/2023, sowie § 31 ORF-Gesetz, BGBl. Nr. 379/1984, idF BGBl. I Nr. 112/2023, anzuwenden.
 - III. Der Verfassungsgerichtshof wird die Rechtsfragen in dem zu E 4624/2024 protokollierten Beschwerdeverfahren behandeln.
 - IV. Der Bundeskanzler ist gemäß § 86a Abs. 2 VfGG zur unverzüglichen Kundmachung des Spruches dieses Beschlusses im BGBl. II verpflichtet. Auf die mit der Kundmachung eintretenden in § 86a Abs. 3 VfGG genannten Rechtsfolgen wird verwiesen.“
-Version since 2025-03-19
+Version since 2025-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268948)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

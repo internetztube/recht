@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 407/2006. [in force today (official)](ht
 Zusätzlich zu den gemäß § 25 Abs. 4 des Bundes-Personalvertretungsgesetzes freigestellten Personalvertretern können beim Bundesministerium für Inneres unter Fortzahlung der laufenden Bezüge mit Ausnahme der Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienst freigestellt werden:
 - 1. im Bereich des Zentralausschusses für die Bediensteten des öffentlichen Sicherheitswesens bis zu 21 Bedienstete,
 - 2. im Bereich des Zentralausschusses für die Bediensteten der Sicherheitsverwaltung ein Bediensteter oder eine Bedienstete.
-Version since 2006-10-31
+Version since 2006-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40083807)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

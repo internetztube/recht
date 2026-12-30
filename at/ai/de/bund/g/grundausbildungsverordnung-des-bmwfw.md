@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 319/2016. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung für jene Bediensteten im Bundesministerium für Wissenschaft, Forschung und Wirtschaft – Verwaltungsbereich Wirtschaft, die auf Grund des Vertragsbedienstetengesetzes 1948 oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind, oder für die gemäß Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
 (2) Diese Verordnung gilt nicht für Bedienstete des Bundesamtes für Eich- und Vermessungswesen.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187605)
 
 ## § 2 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Ziele der Grundausbildung**
@@ -15,17 +15,17 @@ Version since 2016-12-01
 - 1. die Vermittlung jener Kenntnisse, die zu einer qualitativ hochwertigen Erfüllung der Aufgaben auf dem Arbeitsplatz erforderlich sind,
 - 2. die Bediensteten mit den Besonderheiten des Dienstes im Bundesministerium für Wissenschaft, Forschung und Wirtschaft – Verwaltungsbereich Wirtschaft vertraut zu machen, ihren flexiblen Einsatz zu unterstützen und
 - 3. Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187606)
 
 ## § 3 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Ausbildungsleiter**
 § 3. Ausbildungsleiter ist der Leiter der für die Grundausbildung zuständigen Abteilung im Bundesministerium für Wissenschaft, Forschung und Wirtschaft – Verwaltungsbereich Wirtschaft.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187607)
 
 ## § 4 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Ausbildungsformen**
 § 4. Die Grundausbildung bzw. Teile davon können in Form von Seminaren, Traineeprogrammen, Hausarbeiten, Projektarbeiten, e-learning oder Selbststudium gestaltet werden.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187608)
 
 ## § 5 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Aufbau der Grundausbildung**
@@ -36,7 +36,7 @@ Version since 2016-12-01
 (2) Für Bedienstete aller übrigen Verwendungs- bzw. Entlohnungsgruppen besteht die Grundausbildung aus folgenden Ausbildungsabschnitten:
 - 1. Basisausbildung,
 - 2. Theoretische Grundlagen.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187609)
 
 ## § 6 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Ausbildungsplan**
@@ -47,12 +47,12 @@ Version since 2016-12-01
 (5) Mit der nachweislichen Kenntnisnahme des Ausbildungsplanes gilt der Bedienstete als der Grundausbildung zugewiesen.
 (6) Der Ausbildungsplan hat auch festzuhalten, ob von der Ablegung einer Teilprüfung nach Absolvierung einzelner Fächer der theoretischen Grundlagen abgesehen werden kann.
 (7) Der Ausbildungsplan hat weiters festzulegen, ob die Absolvierung der Ausbildungsinhalte der theoretischen Grundlagen im Rahmen des Bildungsprogrammes des Bundeskanzleramtes inklusive der darin vorgesehenen Einzelprüfungen zu erfolgen hat.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187610)
 
 ## § 7 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Basisausbildung**
 § 7. Die Basisausbildung beginnt mit dem Dienstantritt und umfasst die Vermittlung jener Kenntnisse, die für den Dienst unmittelbar notwendig sind. Die Basisausbildung hat den theoretischen Grundlagen und der Job Rotation zeitlich voran zu gehen und erfolgt durch die Verwendung in jener Organisationseinheit, in der sich der Stammarbeitsplatz des Bediensteten befindet. Die Basisausbildung soll möglichst innerhalb von sechs Monaten nach Dienstantritt abgeschlossen sein.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187611)
 
 ## § 8 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Job Rotation**
@@ -64,7 +64,7 @@ Version since 2016-12-01
 - 3. Abteilung mit unterschiedlichem Aufgabengebiet zum Stammarbeitsplatz, wobei jedoch ein Zusammenhang mit der Stammabteilung besteht. Im Rahmen dieser Zuteilung kann auch eine Zuteilung zu einer ausländischen Vertretungsbehörde (z. B. Ständige Vertretung Österreichs bei der EU in Brüssel) oder einer externen Einrichtung, mit der das Bundesministerium für Wissenschaft, Forschung und Wirtschaft – Verwaltungsbereich Wirtschaft eine Vereinbarung getroffen hat, erfolgen, wenn zum Aufgabengebiet des Stammarbeitsplatzes ein entsprechender Bezug besteht.
 (4) Für die Dauer des Rotationsprogramms wird vom Ausbildungsleiter jedem Bediensteten gemäß § 8 Abs. 2 ein für die Begleitung, Unterstützung und praktische Hilfe verantwortlicher und entsprechend ausgebildeter Mentor zur Seite gestellt.
 (5) Das Rotationsprogramm soll möglichst innerhalb eines Jahres absolviert werden.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187612)
 
 ## § 9 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Theoretische Grundlagen**
@@ -78,7 +78,7 @@ Version since 2016-12-01
 - 4. Angehörige der Verwendungs- bzw. Entlohnungsgruppe A3, v3,
 - 5. Angehörige der Verwendungs- bzw. Entlohnungsgruppe A4, A5, v4.
 (5) Die Ausbildungsinhalte gelten auch für Bedienstete vergleichbarer Besoldungs-, Verwendungs- bzw. Entlohnungsgruppen.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187613)
 
 ## § 10 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Inhalte der theoretischen Grundlagen**
@@ -165,7 +165,7 @@ Version since 2016-12-01
 | Menschen mit Behinderungen | 2 |
 | Compliance | 2 |
 | Gesamt | 121 |
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187614)
 
 ## § 11 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Dienstprüfungskommission**
@@ -173,7 +173,7 @@ Version since 2016-12-01
 (2) Der Vorsitzende und die übrigen Mitglieder der Dienstprüfungskommission sind vom Bundesminister für Wissenschaft, Forschung und Wirtschaft für die Dauer von vier Jahren zu bestellen.
 (3) Bei Bedarf kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (4) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst bzw. bei einer Außerdienststellung.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187615)
 
 ## § 12 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Prüfungsordnung**
@@ -185,24 +185,24 @@ Version since 2016-12-01
 (6) Für die erfolgreiche Ablegung der Dienstprüfung müssen Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1, v1 alle Teilprüfungen bestanden und die Job Rotation positiv absolviert haben. Bedienstete der übrigen Verwendungs- bzw. Entlohnungsgruppen müssen alle Teilprüfungen bestanden haben. Die Beurteilung über das Bestehen der Teilprüfungen und die positive Absolvierung der Job Rotation obliegt der Dienstprüfungskommission.
 (7) Über die bestandene Dienstprüfung ist vom Vorsitzenden der Dienstprüfungskommission ein Zeugnis auszustellen. Ist der Prüfungserfolg in einem Fach der theoretischen Grundlagen oder im Hinblick auf die Job Rotation als ausgezeichnet zu bewerten, so ist das im Prüfungszeugnis zu vermerken. Die praktischen Verwendungen gemäß § 8 Abs. 3 sind kurz zu beschreiben.
 (8) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187616)
 
 ## § 13 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Anrechnungsbestimmung**
 § 13. Aus Gründen der Zweckmäßigkeit können auch von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes organisierte Ausbildungsfächer in Anspruch genommen werden. Der erfolgreiche Besuch solcher Ausbildungsfächer bzw. der Nachweis von praktischen beruflichen Erfahrungen kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Anrechnungen sowie der Prüfungserfolg sind im Zeugnis festzuhalten.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187617)
 
 ## § 14 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Inkrafttreten und Übergangsbestimmung**
 § 14. (1) Die Grundausbildungsverordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft (Grundausbildungsverordnung des BMWFW – Verwaltungsbereich Wirtschaft) in der Fassung der Verordnung BGBl. II Nr. 319/2016 tritt mit 1.12.2016 in Kraft. Die vor dem 1.12.2016 geltenden Bestimmungen zur Grundausbildung für das Bundesministerium für Wissenschaft, Forschung und Wirtschaft – Verwaltungsbereich Wirtschaft treten mit demselben Tag außer Kraft.
 (2) § 1 Abs. 2, § 10 Abs. 6 und § 12 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 29/2005 treten mit 1. Februar 2005 in Kraft.
 (3) Auf Grundausbildungen, welche vor dem 1.12.2016 begonnen wurden, ist die Grundausbildungsverordnung des BMWA, BGBl. II Nr. 344/2003, zuletzt geändert durch BGBl. II Nr. 29/2005, weiterhin anzuwenden.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187618)
 
 ## § 15 Grundausbildungsverordnung des BMWFW –Verwaltungsbereich Wirtschaft
 **Geschlechtsspezifische Bezeichnungen**
 § 15. Soweit personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2016-12-01
+Version since 2016-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187619)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

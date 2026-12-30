@@ -10,7 +10,7 @@ Artikel 9 lautet:
 **„Artikel 9**
 **Geltungsdauer, Kündigung**
 Diese Vereinbarung gilt bis 31. Dezember 2014. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.“
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013700)
 
 ## Art. 2 GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A-0903
 **Artikel II**
@@ -19,7 +19,7 @@ Version since 2011-01-01
 - 1. die nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und beim Bundeskanzleramt die Mitteilungen der Länder darüber vorliegen sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen erfüllt sind.
 (2) Das Bundeskanzleramt hat die Vertragsparteien über die Mitteilungen nach Abs. 1 unverzüglich in Kenntnis zu setzen.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013697)
 
 ## Art. 3 GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A-0903
 **Artikel III**
@@ -27,7 +27,7 @@ Version since 2011-01-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern, mit der die Vereinbarung über die gemeinsame Förderung der 24-Stunden-Betreuung geändert wird, am 1. März 2012 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. II Abs. 1 in allen Bundesländern rückwirkend mit 1. Jänner 2011 in Kraft.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013698)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

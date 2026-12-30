@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 479/2001. [in force today (official)](https
 
 ## Art. 1 Lehrplan – Evangelischer Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 Der in der Anlage wiedergegebene Lehrplan für den evangelischen Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen (ausgenommen die Sonderschule für schwerstbehinderte Kinder) wurde vom Evangelischen Oberkirchenrat A. und H. B. erlassen und wird hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2001-12-22
+Version since 2001-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027260)
 
 ## Anl. 1 Lehrplan – Evangelischer Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 **Anlage**
@@ -158,7 +158,7 @@ Kernbereich 2
 Kernbereich 3
 - – Glaube und Wissenschaft
 - – Religiöser Fundamentalismus
-Version since 2020-09-01 (BGBl. II Nr. 395/2019)
+Version since 2020-09-01 (BGBl. II Nr. 395/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219808)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

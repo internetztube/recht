@@ -6,8 +6,8 @@ Federal act, first published BGBl. Nr. 324/1977. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 1b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/1.md): Voraussetzungen des Anspruches · Insolvenz-Entgelt für Abfertigung wegen Verschlechterung der Wirtschaftslage und bei überschuldetem Nachlass · Insolvenz-Entgelt für Übertragungsbeträge
-- [§ 2 to § 3a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/2.md): Sprachliche Gleichbehandlung und Verweisungen · Ausmaß des Insolvenz-Entgelts · für Entgelt und Ansprüche aus nicht ausgeglichenen Zeitguthaben vor der Insolvenz
+- [§ 1 to § 1a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/1.md): Voraussetzungen des Anspruches · Insolvenz-Entgelt für Abfertigung wegen Verschlechterung der Wirtschaftslage und bei überschuldetem Nachlass
+- [§ 1b to § 3a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/2.md): Insolvenz-Entgelt für Übertragungsbeträge · Sprachliche Gleichbehandlung und Verweisungen · Ausmaß des Insolvenz-Entgelts · für Entgelt und Ansprüche aus nicht ausgeglichenen Zeitguthaben vor der Insolvenz
 - [§ 3b to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/3.md): Für weitere Ansprüche · Bei besonderem Kündigungs- und Entlassungsschutz · Für Betriebspensionen · Gewährung von Insolvenz-Entgelt bei Vorliegen berücksichtigungswürdiger Gründe
 - [§ 5 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/4.md): Antrag
 - [§ 7 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iesg/5.md): Entscheidung und Auszahlung · Pfändung, Verpfändung und Übertragung · Widerruf und Rückforderung · Streit über den Anspruch auf Insolvenz-Entgelt

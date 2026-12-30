@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung § 6 Abs. 2 3. und 4. Satz der Satzung der Vorsorgeeinric
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 63/2009"
 source_id: "20006224"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006224"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

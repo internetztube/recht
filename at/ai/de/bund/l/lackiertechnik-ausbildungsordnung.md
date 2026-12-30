@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 145/2013. [in force today (official)](ht
 **Lehrberuf Lackiertechnik**
 § 1. (1) Der Lehrberuf Lackiertechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Lackiertechniker oder Lackiertechnikerin) zu bezeichnen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151113)
 
 ## § 2 Lackiertechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -18,7 +18,7 @@ Version since 2013-06-01
 - 5. Gestalten und Designen von Sonderlackierungen,
 - 6. Durchführen von Qualitätskontrollen an Werkstücken,
 - 7. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151114)
 
 ## § 3 Lackiertechnik-Ausbildungsordnung
 **Berufsbild**
@@ -78,7 +78,7 @@ unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben
 /Dokumente/Bundesnormen/NOR40151115/image001.png
 auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
 (3) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151115)
 
 ## § 4 Lackiertechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -87,7 +87,7 @@ Version since 2013-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151116)
 
 ## § 5 Lackiertechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -95,7 +95,7 @@ Version since 2013-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151117)
 
 ## § 6 Lackiertechnik-Ausbildungsordnung
 **Fachkunde**
@@ -109,7 +109,7 @@ Version since 2013-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151118)
 
 ## § 7 Lackiertechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -121,14 +121,14 @@ Version since 2013-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151119)
 
 ## § 8 Lackiertechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer Werkzeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151120)
 
 ## § 9 Lackiertechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -149,7 +149,7 @@ Version since 2013-06-01
 - 2. Sauberkeit und Exaktheit der Ausführung,
 - 3. Abstimmen der Farbtöne,
 - 4. Verwenden der richtigen Werkzeuge, Geräte und Maschinen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151121)
 
 ## § 10 Lackiertechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -157,19 +157,19 @@ Version since 2013-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Im Fachgespräch soll der/die Prüfungskandidat/in zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Apparate, Geräte, Werkzeuge oder Schautafeln heranzuziehen. Fragen über die fachgerechte Entsorgung sowie über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151122)
 
 ## § 11 Lackiertechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151123)
 
 ## § 12 Lackiertechnik-Ausbildungsordnung
 **Doppellehre und eingeschränkte Zusatzprüfung**
 § 12. (1) Eine Doppellehre ist in der Kombination der Lehrberufe Lackiertechnik und Karosseriebautechnik ausgeschlossen.
 (2) Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Karosseriebautechnik oder Karosseur/in kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Lackiertechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gelten die §§ 10 und 11 sinngemäß.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151124)
 
 ## § 13 Lackiertechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -178,7 +178,7 @@ Version since 2013-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Lackierer, BGBl. Nr. 209/1976, tritt unbeschadet Abs. 4 mit Ablauf des 31. Mai 2014 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2013 im Lehrberuf Lackierer ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit ausgebildet werden und können innerhalb eines Jahres nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Lackierer zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Lackiertechnik voll anzurechnen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151125)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

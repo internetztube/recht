@@ -4,6 +4,8 @@ short: "Sitzungsgeld der Mitglieder des Unabhängigen Parteien-Transparenz-Senat
 type: "verordnungen"
 first_published: "BGBl. II Nr. 241/2013"
 source_id: "20008549"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008549"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

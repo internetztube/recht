@@ -40,7 +40,7 @@ ZTNr. 0207 42 B2, ZTNr. 0207 42 B3a, ZTNr. 0207 42 B3b und ZTNr. 0207 42 B4 der 
 - q) des § 1 ZTNr. 0207 42 der Verordnung vom 19. Jänner 1994, Zl. 63.601/01-VI/A/3b/94, ABl. Nr. 23 vom 30. Jänner 1994,
 - r) des § 1 ZTNr. 0207 42 A1 und ZTNr. 0207 42 A2 der Verordnung vom 20. April 1994, Zl. 63.601/02-VI/A/3b/94, ABl. Nr. 99 vom 30. April 1994 und
 - s) des § 1 ZTNr. 0207 42 A1 und ZTNr. 0207 42 A2 der Verordnung vom 12. Juli 1994, Zl. 63.601/03-VI/A/3b/94, ABl. Nr. 175 vom 31. Juli 1994.
-Version since 1995-12-16
+Version since 1995-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015533)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

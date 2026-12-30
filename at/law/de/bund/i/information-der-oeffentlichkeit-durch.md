@@ -4,6 +4,8 @@ short: "Information der Öffentlichkeit durch Lebensmittelunternehmer im Einzelh
 type: "verordnungen"
 first_published: "BGBl. II Nr. 334/2011"
 source_id: "20007490"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007490"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

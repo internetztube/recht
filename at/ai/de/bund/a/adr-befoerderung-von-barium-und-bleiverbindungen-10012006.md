@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Bundesminister für Verkehr der Republik Österrei
 Die für das ADR zuständige Behörde Ungarns hat am 23. August 1990 dem Widerruf zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 362/1981
-Version since 1990-11-01
+Version since 1990-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152495)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 163/2021. [in force today (official)](h
 ## § 1 SFBG
 **Regelungsgegenstand**
 § 1. Dieses Bundesgesetz regelt die Mindestziele für Auftraggeber bei der Beschaffung bzw. dem Einsatz sauberer Straßenfahrzeuge.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236633)
 
 ## § 2 SFBG
 **Begriffsbestimmungen**
@@ -21,7 +21,7 @@ Version since 2021-07-28
     - aa) mit alternativen Kraftstoffen gemäß Art. 2 Z 4 der Verordnung (EU) 2023/1804 über den Aufbau der Infrastruktur für alternative Kraftstoffe und zur Aufhebung der Richtlinie 2014/94/EU, ABl. Nr. L 234 vom 22.09.2023 S. 1, betrieben wird, wobei Kraftstoffe ausgenommen sind, die aus Rohstoffen erzeugt wurden, bei welchen gemäß Art. 3 der delegierten Verordnung (EU) 2019/807 zur Ergänzung der Richtlinie (EU) 2018/2001 im Hinblick auf die Bestimmung der Rohstoffe mit hohem Risiko indirekter Landnutzungsänderungen, in deren Fall eine wesentliche Ausdehnung der Produktionsflächen auf Flächen mit hohem Kohlenstoffbestand zu beobachten ist, und die Zertifizierung von Biokraftstoffen, flüssigen Biobrennstoffen und Biomasse-Brennstoffen mit geringem Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 133 vom 21.5.2019 S. 1, ein hohes Risiko indirekter Landnutzungsänderungen besteht; bei Fahrzeugen, die mit flüssigen Biokraftstoffen oder synthetischen oder paraffinhaltigen Kraftstoffen betrieben werden, dürfen diese Kraftstoffe nicht mit konventionellen fossilen Kraftstoffen vermischt werden, oder
     - bb) ein Elektrofahrzeug gemäß Art. 2 Z 22 der Verordnung (EU) 2023/1804 ist.
 - 5. Straßenfahrzeug ist ein Fahrzeug der Klasse M oder N gemäß Art. 4 Abs. 1 lit. a und b der Verordnung (EU) 2018/858.
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275238)
 
 ## § 3 SFBG
 **Geltungsbereich**
@@ -31,14 +31,14 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 - 3. der Vergabe von Dienstleistungsaufträgen gemäß § 7 BVergG 2018, deren geschätzter Auftragswert die in den §§ 12 Abs. 1 Z 1 oder 3 oder 185 Abs. 1 Z 2 BVergG 2018 genannten Schwellenwerte übersteigt und die die in Anhang II genannten Dienstleistungen zum Gegenstand haben, bei deren Erbringung Straßenfahrzeuge eingesetzt werden sollen,
 - 4. der Vergabe von Dienstleistungsaufträgen gemäß § 7 BVergG 2018 über die Nachrüstung von Straßenfahrzeugen zu sauberen Straßenfahrzeugen, und
 - 5. der Nachrüstung von Straßenfahrzeugen zu sauberen Straßenfahrzeugen, soweit diese nicht bereits gemäß Z 4 erfasst ist.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236635)
 
 ## § 4 SFBG
 **Ausnahmen vom Geltungsbereich**
 § 4. Dieses Bundesgesetz gilt nicht für die Beschaffung bzw. den Einsatz von
 - 1. den in Art. 2 Abs. 2 und 3 sowie Anhang I Teil A Nrn. 5.2 bis 5.5 und Anhang I Teil A Nr. 5.7 der Verordnung (EU) 2018/858 genannten Straßenfahrzeugen und
 - 2. Straßenfahrzeugen der Klasse M3 gemäß Art. 4 Abs. 1 lit. a sublit. iii der Verordnung (EU) 2018/858, mit Ausnahme von Fahrzeugen der Klasse M3 gemäß Art. 9 Abs. 6 der Verordnung (EU) 2019/2144 über die Typgenehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge im Hinblick auf ihre allgemeine Sicherheit und den Schutz der Fahrzeuginsassen und von ungeschützten Verkehrsteilnehmern, zur Änderung der Verordnung (EU) 2018/858 und zur Aufhebung der Verordnungen (EG) Nr. 78/2009, (EG) Nr. 79/2009 und (EG) Nr. 661/2009 sowie der Verordnungen (EG) Nr. 631/2009, (EU) Nr. 406/2010, (EU) Nr. 672/2010, (EU) Nr. 1003/2010, (EU) Nr. 1005/2010, (EU) Nr. 1008/2010, (EU) Nr. 1009/2010, (EU) Nr. 19/2011, (EU) Nr. 109/2011, (EU) Nr. 458/2011, (EU) Nr. 65/2012, (EU) Nr. 130/2012, (EU) Nr. 347/2012, (EU) Nr. 351/2012, (EU) Nr. 1230/2012 und (EU) 2015/166 der Kommission, ABl. Nr. L 325 vom 16.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 398 vom 11.11.2021 S. 29, zuletzt geändert durch die Delegierte Verordnung (EU) 2025/1122 zur Änderung der Verordnung (EU) 2019/2144, um den regulatorischen Entwicklungen in Bezug auf die vom Weltforum für die Harmonisierung der Regelungen für Kraftfahrzeuge der Wirtschaftskommission der Vereinten Nationen für Europa angenommenen Änderungen der UN-Regelungen Nr. 25, 34, 79, 100, 117, 127 und 152 und neuen UN-Regelungen Nr. 167, 169 und 171 Rechnung zu tragen, ABl. Nr. L 2025/1122 vom 12.08.2025.
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275239)
 
 ## § 5 SFBG
 **Mindestanteile und Bezugszeiträume**
@@ -47,14 +47,14 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 (3) Der erste Bezugszeitraum umfasst den Zeitraum vom 3. August 2021 bis zum 31. Dezember 2025. Der Mindestanteil an sauberen Straßenfahrzeugen für diesen Bezugszeitraum beträgt 38,5% für saubere leichte Straßenfahrzeuge, 10% für saubere schwere Straßenfahrzeuge der Klassen N2 und N3 und 45% für saubere schwere Straßenfahrzeuge der Klasse M3, wobei bei letzteren die Hälfte des Mindestanteils auf emissionsfreie schwere Straßenfahrzeuge entfällt.
 (4) Der zweite Bezugszeitraum umfasst den Zeitraum vom 1. Jänner 2026 bis zum 31. Dezember 2030. Der Mindestanteil an sauberen Straßenfahrzeugen für diesen Bezugszeitraum beträgt 38,5% für saubere leichte Straßenfahrzeuge, 15% für saubere schwere Straßenfahrzeuge der Klassen N2 und N3 und 65% für saubere schwere Straßenfahrzeuge der Klasse M3, wobei bei letzteren die Hälfte des Mindestanteils auf emissionsfreie schwere Straßenfahrzeuge entfällt.
 (5) Jeder weitere Bezugszeitraum erfasst eine Zeitspanne von jeweils fünf Jahren, beginnend mit 1. Jänner 2031. Für die Mindestanteile dieser Bezugszeiträume ist Abs. 4 anzuwenden.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236637)
 
 ## § 6 SFBG
 **Zurechnung zu einem Bezugszeitraum**
 § 6. (1) Bei Aufträgen und Konzessionsverträgen gemäß § 3 Z 1 bis 4 sind die beschafften, einzusetzenden oder nachzurüstenden Straßenfahrzeuge jenem Bezugszeitraum zuzurechnen, in dem die Zuschlagserteilung im betreffenden Vergabeverfahren erfolgt. Die Zuschlagserteilung zum Abschluss einer Rahmenvereinbarung ist für die Zurechnung nicht zu berücksichtigen.
 (2) Wird ein für die Erbringung einer Dienstleistung gemäß § 3 Z 2 oder 3 eingesetztes Straßenfahrzeug oder ein Straßenfahrzeug gemäß § 3 Z 5 zu einem sauberen Straßenfahrzeug nachgerüstet, ist dieses Straßenfahrzeug jenem Bezugszeitraum zuzurechnen, in welchem der Auftraggeber die Meldung über die Nachrüstung gemäß § 3 Z 2 oder 3 erhält bzw. in dem die Nachrüstung gemäß § 3 Z 5 abgeschlossen wurde.
 (3) Kommt es aufgrund einer Vertragsänderung oder aufgrund einer gerichtlichen Entscheidung zu einer nachträglichen Änderung der Gesamtzahl der beschafften, einzusetzenden oder nachzurüstenden Straßenfahrzeuge, ist diese Änderung im Zeitpunkt der Gültigkeit der Vertragsänderung bzw. der Rechtskraft der Entscheidung zu berücksichtigen.
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275240)
 
 ## § 7 SFBG
 **Berichterstattung**
@@ -65,7 +65,7 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 (5) Die Bundesministerin für Justiz hat den Umsetzungsbericht gemäß Art. 10 Abs. 2 der Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zu erstellen.
 (________________
 Anm. 1: vgl. BGBl. II Nr. 88/2025)
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275241)
 
 ## § 8 SFBG
 **Strafbestimmung**
@@ -73,7 +73,7 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 - 1. ein Straßenfahrzeug der Klasse M3, N2 oder N3, das kein Straßenfahrzeug gemäß § 2 Z 4 lit. b sublit. bb ist, einem Mindestanteil für saubere schwere Straßenfahrzeuge gemäß § 5 zurechnet, dieses Fahrzeug jedoch mit anderen Kraftstoffen als jenen gemäß § 2 Z 4 lit. b sublit. aa betreibt, oder
 - 2. die Berichterstattungspflicht gemäß § 7 Abs. 1 oder 2 verletzt,
 begeht eine Verwaltungsübertretung und ist im Falle der Z 1 mit einer Geldstrafe bis zu 30 000 Euro und im Falle der Z 2 mit einer Geldstrafe bis zu 10 000 Euro zu bestrafen.
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275242)
 
 ## § 9 SFBG
 **Geldbuße**
@@ -88,18 +88,18 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 Hat der Auftraggeber den betreffenden Mindestanteil deshalb nicht erreicht, weil die Beschaffung bzw. der Einsatz von sauberen bzw. emissionsfreien Straßenfahrzeugen aufgrund der technischen Eigenschaften der am Markt verfügbaren sauberen bzw. emissionsfreien Straßenfahrzeuge die Erfüllung seiner Aufgaben ausgeschlossen hätte, ist insoweit keine Geldbuße zu verhängen.
 (5) Eine Geldbuße darf nur binnen drei Jahren nach Ende des Bezugszeitraumes verhängt werden.
 (6) Die Einnahmen aus der Geldbuße sind zweckgebunden für die Dekarbonisierung des öffentlichen Straßenpersonenverkehrs im Rahmen der Finanzierung jener Verkehrsdienste zu verwenden, die aus Mitteln gemäß den §§ 24 Abs. 2 und 26 Abs. 3 des Öffentlicher Personennah- und Regionalverkehrsgesetzes 1999 – ÖPNRVG 1999, BGBl. I Nr. 204/1999, finanziert werden.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236641)
 
 ## § 10 SFBG
 **Verweisungen, personenbezogene Bezeichnungen**
 § 10. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, ist dies als Verweisung auf die jeweils geltende Fassung zu verstehen.
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für alle Geschlechter.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236642)
 
 ## § 11 SFBG
 **Vollziehung**
 § 11. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 9 Abs. 6 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und im Übrigen die Bundesministerin für Justiz betraut.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236643)
 
 ## § 12 SFBG
 **Inkrafttretensvorschriften und Umsetzungshinweis**
@@ -111,7 +111,7 @@ Version since 2021-07-28
 (4) Dieses Bundesgesetz gilt nicht für Aufträge, die aufgrund einer Rahmenvereinbarung oder eines dynamischen Beschaffungssystems vergeben werden, bei welchen das jeweilige Vergabeverfahren vor Ablauf des 2. August 2021 gemäß Abs. 2 oder 3 bekannt gemacht oder eingeleitet wurde.
 (5) Mit diesem Bundesgesetz wird die Richtlinie 2009/33/EG über die Förderung sauberer Straßenfahrzeuge zur Unterstützung einer emissionsarmen Mobilität, ABl. Nr. L 120 vom 15.5.2009 S. 5, zuletzt geändert durch den Beschluss (EU) 2024/1254 zur Änderung der Richtlinien 2009/12/EG, 2009/33/EG und (EU) 2022/1999 und der Richtlinie 96/67/EG im Hinblick auf bestimmte Berichtspflichten in den Bereichen Straßenverkehr und Luftfahrt, ABl. Nr. L 2024/1254 vom 30.04.2024, zuletzt berichtigt durch ABl. Nr. L 220 vom 07.09.2023 S. 23, umgesetzt.
 (6) Die §§ 2 Z 4 lit. b sublit. aa und sublit. bb, 4 Z 2, 6 Abs. 1, 7, 8 Z 2 und 12 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2026 treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
-Version since 2026-02-28 (BGBl. I Nr. 8/2026)
+Version since 2026-02-28 (BGBl. I Nr. 8/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275243)
 
 ## Anl. 1 SFBG
 **Anhang I**
@@ -121,7 +121,7 @@ Version since 2026-02-28 (BGBl. I Nr. 8/2026)
 | M1, M2 oder N1 | 50 | 80% | 0 | Keine Angabe |
 1) Angegebene maximale Emissionswerte für die Anzahl ultrafeiner Partikel (PN) in #/km und Stickoxide (NOx) im mg/km im praktischen Fahrbetrieb (RDE), wie in Nr. 48 der Übereinstimmungsbescheinigung gemäß der Durchführungsverordnung (EU) 2020/683 zur Durchführung der Verordnung (EU) 2018/858 hinsichtlich der administrativen Anforderungen für die Genehmigung und Marktüberwachung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge, ABl. Nr. L 163 vom 26.5.2020 S. 1, angegeben, sowohl für vollständige als auch für innerstädtische RDEFahrten.
 2) Die geltenden Emissionsgrenzwerte gemäß Anhang I der Verordnung (EG) Nr. 715/2007.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236645)
 
 ## Anl. 2 SFBG
 **Anhang II**
@@ -136,7 +136,7 @@ Version since 2021-07-28
 | 641211001 | Postzustellung |
 | 641212002 | Paketzustellung |
 1) Gemäß der Verordnung (EG) Nr. 2195/2002 über das Gemeinsame Vokabular für öffentliche Aufträge (CPV), ABl. Nr. L 340 vom 16.12.2002 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 569/2009, ABl. Nr. L 188 vom 18.07.2009 S. 14.
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236647)
 
 ## Anl. 3 SFBG
 **Anhang III**
@@ -152,7 +152,7 @@ Der Bericht gemäß § 7 hat folgende Daten zu enthalten:
 - 8. Gesamtzahl aller schweren Straßenfahrzeuge der Klasse M3 (Busse)
 - 9. Gesamtzahl der sauberen, nicht emissionsfreien schweren Straßenfahrzeuge der Klasse M3 (Busse)
 - 10. Gesamtzahl der emissionsfreien schweren Straßenfahrzeuge der Klasse M3 (Busse)
-Version since 2021-07-28
+Version since 2021-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236649)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

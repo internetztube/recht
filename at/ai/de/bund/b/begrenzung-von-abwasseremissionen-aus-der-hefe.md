@@ -30,15 +30,15 @@ Spiritus im Sinne dieser Verordnung ist ein Äthanol-Wassergemisch mit einem Ät
 - 7. Einsatz kombinierter anaerob-aerober biologischer Reinigungsverfahren mit Kohlenstoffabbau, Nitrifikation und Stickstoffelimination bei Direkteinleitern;
 - 8. vom Abwasser getrennte Behandlung und Entsorgung der bei der Melassevorbehandlung, der Fermentation und bei der Abwasserbehandlung anfallenden festen Rückstände;
 - 9. Eindampfung hochkonzentrierter Abwässer aus Prozessen gemäß Abs. 2 Z 1 und Weiterverwertung der Eindampfrückstände als Futter- oder Bodenverbesserungsmittel.
-Version since 1995-12-31
+Version since 1995-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12138145)
 
 ## § 2 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Gesamt-Chlor (Nr. 8), Ammonium (Nr. 9), Cyanid-Gesamt (Nr. 11), Nitrit (Nr. 13), Sulfid (Nr. 16) und AOX (Nr. 20) der Anlage A sowie für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff der Anlage B der AAEV gesondert zu begrenzen; die Frist hat 10 Jahre zu betragen.
-Version since 1995-12-31
+Version since 1995-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12138146)
 
 ## § 3 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Die höchstzulässige Tagesfracht für den Parameter CSB bei einer Anlage gemäß § 1 Abs. 2 Z 2 ergibt sich aus der Multiplikation der im wasserrechtlichen Bewilligungsbescheid festzulegenden maximalen Tagesverarbeitungskapazität für Zucker mit dem Emissionswert. Die auf Grund einer aktuellen Zucker-Verarbeitungssituation zulässige CSB-Tagesfracht aus einer Anlage gemäß § 1 Abs. 2 Z 2 ergibt sich aus der Multiplikation der aktuellen Zucker-Tagesverarbeitungsmenge eines Kalendermonates mit dem Emissionswert. Ms aktuelle Tagesverarbeitungsmenge eines Kalendermonates gilt der arithmetische Mittelwert der Zucker-Tagesverarbeitungsmengen aller Verarbeitungstage eines Kalendermonates.
-Version since 1995-12-31
+Version since 1995-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12138147)
 
 ## § 4 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 § 4. (1) Ein Emissionswert für einen Abwasserparameter gemäß Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -52,13 +52,13 @@ Version since 1995-12-31
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 bis 11 oder Nr. 13 bis 20 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert und Ges. geb. Stickstoff gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214928)
 
 ## § 5 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen gemäß Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 4 Abs. 4, Anlage A Fußnote g), i) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214929)
 
 ## Anl. 1 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 **Anlage A**
@@ -127,7 +127,7 @@ k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene
 l) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 1 aus der Herstellung von Spiritus aus Wein erforderlich.
 m) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für den Parameter Gesamter organisch gebundener Kohlenstoff.
 n) Für Abwasser gemäß § 1 Abs. 2 Z 2 34 kg/t. Der Emissionswert bezieht sich auf die in einer Anlage gemäß § 1 Abs. 2 Z 2 verarbeitete Menge an Zucker.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214930)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 754 Abs. 2 letzter Halbsatz des ABGB verfassungs
 type: "kundmachungen"
 first_published: "BGBl. Nr. 287/1991"
 source_id: "10001129"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001129"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

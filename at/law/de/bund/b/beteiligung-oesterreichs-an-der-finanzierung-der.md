@@ -4,6 +4,8 @@ short: "Beteiligung Österreichs an der Finanzierung der Kreditvergabe des Inter
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 71/2010"
 source_id: "20006857"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006857"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

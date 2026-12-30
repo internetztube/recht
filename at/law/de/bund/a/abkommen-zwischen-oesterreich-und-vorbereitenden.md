@@ -4,6 +4,8 @@ short: "Abkommen zwischen Österreich und Vorbereitenden Kommission für CTBTO �
 type: "verordnungen"
 first_published: "BGBl. III Nr. 71/1997"
 source_id: "10001509"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001509"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

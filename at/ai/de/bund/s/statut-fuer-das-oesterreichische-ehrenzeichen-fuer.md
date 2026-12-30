@@ -5,11 +5,11 @@ Ordinance, first published BGBl. II Nr. 37/2024. [in force today (official)](htt
 ## § 1 Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst
 § 1. (1) Aufgaben der bzw. des Vorsitzenden der Kurien für die Verleihung des Österreichischen Ehrenzeichens für Wissenschaft und Kunst, die Art der Abstimmung innerhalb der Kurien und die Protokollführung sind nach den Bestimmungen der Anlage durchzuführen.
 (2) Die Dekorationen und die Art des Tragens sind in der Beilage geregelt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260285)
 
 ## § 2 Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst
 § 2. Diese Verordnung tritt mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministeriums für Unterricht vom 10. August 1956 über das Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst, BGBl. Nr. 180/1956, zuletzt geändert durch die Verordnung BGBl. Nr. 504/1994, außer Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260286)
 
 ## Anl. 1 Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst
 **Anlage**
@@ -41,7 +41,7 @@ Das Ehrenzeichen wird an einem um den Hals geschlungenen 45 mm breiten roten Ban
 Das Ehrenkreuz I. Klasse wird als Steckkreuz an der linken Brustseite getragen.
 3. Das Ehrenkreuz besteht aus einem 44 mm hohen und breiten achtspitzigen rot emaillierten Kreuz mit einem schmäleren achtspitzigen weiß emaillierten Mittelkreuz, dessen Spitzen über das rot emaillierte Kreuz hinausragen. In der Mitte der Kreuzbalken befindet sich eine goldene, 12 mm breite und mit einem 1.5 mm breiten goldenen Lorbeerkranz umgebene kreisrunde Platte, auf der sich in leicht überhöhten goldenen Buchstaben die Inschrift „LITTERIS ET ARTIBUS“ befindet.
 Das Ehrenkreuz wird an der linken Brustseite entweder an einem 45 mm breiten dreieckig gefalteten roten Band oder an einem 45 mm breiten maschenartig genähten roten Band getragen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260287)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

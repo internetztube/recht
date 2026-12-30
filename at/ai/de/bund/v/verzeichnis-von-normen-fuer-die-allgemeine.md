@@ -147,7 +147,7 @@ Bezüglich der ÖNORM EN 1273 wird auf die Verordnung des Bundesministers für S
 Bezüglich der ÖNORM EN ISO 4210 Teil 1 bis 9 sowie ÖNORM EN 14344 und ÖNORM EN 14872 wird auf die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über Fahrräder, Fahrradanhänger und zugehörige Ausrüstungsgegenstände (Fahrradverordnung), BGBl. II Nr. 146/2001, geändert durch BGBl. II Nr. 297/2013, verwiesen.
 Die angeführte ÖNORM EN ISO 9994: 2008 05 01 enthält abweichend zur Mitteilung der Kommission 2015/C 335/01 bereits das Amendment 1:2008.
 Bezüglich der ÖVE/ÖNORM EN 60065 und ÖVE/ÖNORM EN 60950-1 wird auf den Durchführungsbeschluss 2012/29/EU der Kommission vom 13. Januar 2012, ABl. L 13 vom 17. Januar 2012, verwiesen: die Übereinstimmung der ÖVE/ÖNORM EN 60065 und ÖVE/ÖNORM EN 60950-1 mit den allgemeinen Sicherheitsanforderungen der Richtlinie 2001/95/EG bezieht sich auf den Schutz gegen übermäßige Lautstärke aus tragbaren Abspielgeräten entsprechend EN 60065:2002/A12:2011 und EN 60950-1:2006/A12:2011.
-Version since 2018-09-04
+Version since 2018-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207262)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

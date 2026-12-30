@@ -17,11 +17,11 @@ Ordinance, first published BGBl. II Nr. 2/2007. [in force today (official)](http
 - 11. Bundesanstalt für alpenländische Milchwirtschaft (Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Bestimmung der Bundesanstalt für alpenländische Milchwirtschaft als Organisationseinheit, bei der die Flexibilisierungsklausel zur Anwendung gelangt, BGBl.II Nr.288/2007, in der Fassung BGBl.II Nr.396/2010),
 - 12. Österreichisches Patentamt (Verordnung des Bundesministers für Verkehr, Innovation und Technologie über die Anwendung der Flexibilisierungsklausel beim Österreichischen Patentamt, BGBl. II Nr. 472/2004, in der Fassung BGBl. II Nr. 457/2010)
 werden ermächtigt, in den einzelnen Finanzjahren des Projektzeitraumes bis 31.Dezember 2012 überplanmäßige Ausgaben nach Maßgabe des §17a Abs.3 BHG zu leisten.
-Version since 2011-01-14 (BGBl. II Nr. 8/2001)
+Version since 2011-01-14 (BGBl. II Nr. 8/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125918)
 
 ## § 2 Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
 §2. Soweit in dieser Verordnung auf andere Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, sofern nicht auf eine bestimmte Fassung verwiesen wird.
-Version since 2011-01-14 (BGBl. II Nr. 8/2011)
+Version since 2011-01-14 (BGBl. II Nr. 8/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125919)
 
 ## § 3 Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
 §3. (1) Diese Verordnung tritt am 1.Jänner 2007 in Kraft.
@@ -31,7 +31,7 @@ Version since 2011-01-14 (BGBl. II Nr. 8/2011)
 (3) §2 in der Fassung der Verordnung BGBl.II Nr.399/2007 tritt mit 1.Jänner 2008 in Kraft.
 (4) §1 und §3 in der Fassung der Verordnung BGBl.II Nr.62/2010 treten mit Kundmachung dieser Verordnung in Kraft.
 (5) §1, die Neubezeichnung der bisherigen §§ 4 und 5 und § 3 (neu) Abs. 5 in der Fassung der Verordnung BGBl.II Nr.8/2011 treten am Tag nach der Kundmachung in Kraft. Gleichzeitig treten die §§2 und 3(alt), die Verordnung des Bundesministers für Finanzen über die Ermächtigung der Leiter von Organisationseinheiten des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gemäß §17aBHG zu überplanmäßigen Ausgaben, BGBl. II Nr. 303/2007, sowie die Verordnung des Bundesministers für Finanzen über die Ermächtigung des Leiters des Österreichischen Patentamtes gemäß § 17a BHG zu überplanmäßigen Ausgaben, BGBl. II Nr. 33/2007, außer Kraft.
-Version since 2011-01-14 (BGBl. II Nr. 8/2011)
+Version since 2011-01-14 (BGBl. II Nr. 8/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125920)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

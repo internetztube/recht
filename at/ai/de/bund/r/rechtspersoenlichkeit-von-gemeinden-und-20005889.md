@@ -15,7 +15,7 @@ Notice, first published BGBl. II Nr. 251/2008. [in force today (official)](https
 Evangelische Pfarrgemeinde A.u.H.B. Amstetten-Waidhofen/Ybbs.
 - 10. Der Name der Diakonie Wien, einer Einrichtung der Evangelischen Kirche, wurde mit Wirkung vom 3. März 2008 geändert in:
 Stadtdiakonie Wien.
-Version since 2025-10-25 (BGBl. II Nr. 228/2025)
+Version since 2025-10-25 (BGBl. II Nr. 228/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272347)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

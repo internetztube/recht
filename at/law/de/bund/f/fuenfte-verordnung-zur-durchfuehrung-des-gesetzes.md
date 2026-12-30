@@ -4,6 +4,8 @@ short: "Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in
 type: "verordnungen"
 first_published: "dRGBl. I S 147/1943"
 source_id: "10011250"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011250"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,14 +5,14 @@ Ordinance, first published BGBl. II Nr. 415/2024. [in force today (official)](ht
 ## § 1 Recyclinggips-Verordnung
 **Ziele**
 § 1. Ziel dieser Verordnung ist die Erfüllung unionsrechtlicher Zielvorgaben in Bezug auf das hochwertige Recycling und die Kreislaufführung von Gips durch den Rückbau und die Trennpflicht beim Bau oder Abbruch von Bauwerken und die Sicherstellung einer hohen Qualität von Recyclinggips.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267589)
 
 ## § 2 Recyclinggips-Verordnung
 **Geltungsbereich**
 § 2. Diese Verordnung gilt für
 - 1. bei Bau- oder Abbruchtätigkeiten anfallende Gipsplattenabfälle und Calciumsulfatestrichabfälle,
 - 2. Gipsabfälle gemäß Anhang 1 zur Verwendung für die Herstellung von Gipsplatten im Baubereich, bei denen die Abfalleigenschaft gemäß § 5 Abs. 2 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, endet (Recyclinggips).
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267590)
 
 ## § 3 Recyclinggips-Verordnung
 **Begriffsbestimmungen**
@@ -28,7 +28,7 @@ Version since 2025-01-01
 - 9. Recyclinggips (RC-Gips): ein aus aufbereitetem Gipsabfall hergestellter Baustoff gemäß EU-Bauprodukte-Verordnung, der das Ende der Abfalleigenschaft gemäß dieser Verordnung erreicht hat und als Ersatz für Naturgips verwendet werden kann;
 - 10. Rückstellprobe: ein aliquoter Anteil der Feldprobe, der für allfällige Kontrolluntersuchungen aufbewahrt wird und
 - 11. Stichprobe: eine Probe, die an einem bestimmten Ort zu einem bestimmten Zeitpunkt gezogen wird; eine Stichprobe wird nicht einzeln untersucht, sondern mit anderen Stichproben zu einer qualifizierten Stichprobe zusammengefasst.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267591)
 
 ## § 4 Recyclinggips-Verordnung
 **Pflichten bei Bau- oder Abbruchtätigkeiten (Trennpflicht)**
@@ -40,7 +40,7 @@ Sofern eine Schad- und Störstofferkundung gemäß der Recycling-Baustoffverordn
 (2) Ist die Trennung gemäß Abs. 1 am Anfallsort technisch nicht möglich oder mit unverhältnismäßigen Kosten verbunden, so hat sie in einer dafür genehmigten Behandlungsanlage zu erfolgen.
 (3) Calciumsulfatestrichabfälle sind der Abfallart SN 31438 24 „Gips“ mit der Spezifizierung „Calciumsulfatestrich (Anhydritestrich)“ zuzuordnen.
 (4) Der Bauherr und der Bauunternehmer sind für die Trennung und die trockene Lagerung der Abfälle verantwortlich. Der Bauherr ist weiters für die Bereitstellung der hiefür erforderlichen Flächen und Einrichtungen verantwortlich. Der Bauherr und der Bauunternehmer haben die Trennung zu dokumentieren und die Dokumentation mindestens sieben Jahre nach Abschluss des Abbruchs oder des Neubaus eines Bauwerks aufzubewahren und der Behörde auf Verlangen vorzulegen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267592)
 
 ## § 5 Recyclinggips-Verordnung
 **Zulässige Eingangsmaterialien für RC-Gips**
@@ -62,7 +62,7 @@ Version since 2025-04-01
 - 15. organische Substanzen (zB Dichtungen, Kleber);
 - 16. anderen Abfällen (zB Dosen, Jausenreste, Leergebinde, Schutzausrüstungen, Sperrmüll).
 Abfälle, bei denen eine Kontamination, die im Rahmen der nachfolgenden Aufbereitung nicht entfernt werden kann, bekannt oder zu vermuten ist (zB aufgrund von Un- oder Störfällen), dürfen nicht für die Herstellung von RC-Gips verwendet werden.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267593)
 
 ## § 6 Recyclinggips-Verordnung
 **Abfallende für RC-Gips**
@@ -76,12 +76,12 @@ Version since 2025-01-01
 (8) Der Hersteller von RC-Gips muss fortlaufende Aufzeichnungen über die Abnehmer des abgegebenen RC-Gipses (Name, Adresse, Menge, Datum der Übergabe) führen und sieben Jahre aufbewahren.
 (9) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie müssen auf Verlangen die Beurteilungsnachweise gemäß Abs. 1 und Aufzeichnungen gemäß Abs. 8 vorgelegt werden. Beurteilungsnachweise und Konformitätserklärungen, die nicht elektronisch im Wege des Registers gemäß § 22 AWG 2002 übermittelt wurden, müssen mindestens sieben Jahre nach Ablauf der Gültigkeit aufbewahrt werden.
 (10) Nicht verwertbare Rückstände, die bei der Herstellung von RC-Gips anfallen, sind ordnungsgemäß zu beseitigen.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267594)
 
 ## § 7 Recyclinggips-Verordnung
 **Beginn der verpflichtenden Verwendung elektronischer Spezifikationen und Anwendungen**
 § 7. Für elektronische Übermittlungen sind die durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie am EDM-Portal (edm.gv.at) veröffentlichten Spezifikationen und die für die elektronischen Übermittlungen über das Register eingerichteten Anwendungen zu verwenden. Die Verwendung der jeweiligen Anwendung ist nach Ablauf eines Monats nach ihrer Übernahme in den Regelbetrieb verpflichtend. Die Information über die Übernahme in den Regelbetrieb erfolgt am EDM-Portal.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267595)
 
 ## § 8 Recyclinggips-Verordnung
 **Inkrafttreten und Übergangsbestimmungen**
@@ -89,7 +89,7 @@ Version since 2025-01-01
 (2) § 4 tritt mit 1. April 2025 in Kraft.
 (3) Abweichend von Anhang 1 Punkt 4 dürfen Analysen der Umweltparameter bis zum Ablauf des 31. Dezember 2025 durch externe befugte Fachpersonen oder Fachanstalten durchgeführt werden, die keine dafür akkreditierten Konformitätsbewertungsstellen sind.
 (4) Bescheidmäßige Bestimmungen, die dieser Verordnung widersprechen, treten mit Inkrafttreten dieser Verordnung außer Kraft.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267596)
 
 ## Anl. 1 Recyclinggips-Verordnung
 **Anhang 1**
@@ -166,7 +166,7 @@ Die Untersuchungsergebnisse sind in einem Beurteilungsnachweis zu dokumentieren.
 Ein Beurteilungsnachweis für eine Erstuntersuchung ist längstens zwei Jahre gültig. Ein Beurteilungsnachweis für eine Folgeuntersuchung ist bis zur nächsten Folgeuntersuchung aber maximal sechs Monate gültig.
 Bei jeder Änderung des Aufbereitungsprozesses für RC-Gips, die Auswirkungen auf die Qualität des RC-Gipses haben kann, muss eine neue Erstuntersuchung durchgeführt werden.
 Der Hersteller von RC-Gips hat nachweislich ein Managementsystem gemäß ÖNORM EN ISO 9001 „Qualitätsmanagementsysteme – Anforderungen“, ausgegeben am 15. November 2015, oder gemäß ÖNORM EN ISO 14001 „Umweltmanagementsysteme – Anforderungen mit Anleitung zur Anwendung“, ausgegeben am 15. November 2015, einzurichten oder ist eine im EMAS-Register eingetragene Organisation gemäß Umweltmanagementgesetz (UMG), BGBl. I Nr. 96/2001, zuletzt geändert durch BGBl. I Nr. 98/2013, oder eine eingetragene Organisation gemäß einer Verordnung nach § 15 Abs. 5 UMG. Die Einhaltung der Vorgaben dieser Verordnung sind im Rahmen dieser Managementsysteme zu dokumentieren.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267597)
 
 ## Anl. 2 Recyclinggips-Verordnung
 **Anhang 2**
@@ -178,7 +178,7 @@ Version since 2025-01-01
 | 4) Das oben beschriebene Produkt ist konform mit den Anforderungen der folgenden Dokumente: § 6 und Anhang 1 der Recyclinggips-Verordnung, BGBl. II Nr. 415/2024 |
 | 5) Zusätzliche Angaben: – Kennung des zugehörigen Beurteilungsnachweises: – Gültigkeit des zugehörigen Beurteilungsnachweises: – Die Untersuchungen wurden von folgender externen befugten Fachperson oder Fachanstalt durchgeführt: – Angabe zur bestimmungsgemäßen Verwendung: |
 | 6) Unterzeichnet für und im Namen von: (Ort und Datum der Ausstellung) (Name, Funktion) (Unterschrift oder Äquivalent, autorisiert durch den Aussteller) |
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267598)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

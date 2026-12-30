@@ -4,6 +4,8 @@ short: "Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichi
 type: "verordnungen"
 first_published: "BGBl. II Nr. 22/2019"
 source_id: "20010560"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010560"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

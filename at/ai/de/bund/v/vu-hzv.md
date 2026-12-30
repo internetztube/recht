@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 299/2015. [in force today (official)](ht
 - 3. Laufzeit der Verpflichtung und daraus resultierende Wiederveranlagungsrisiken;
 - 4. Gebot der Tarifselbsttragung gemäß § 92 Abs. 3 VAG 2016;
 - 5. Kapitalmarktsituation.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175130)
 
 ## § 2 VU-HZV
 **Höchstzulässiger Rechnungszins**
@@ -25,7 +25,7 @@ Version since 2016-01-01
 - 2. Verträge gegen Einmalprämie mit einer Laufzeit von höchstens acht Jahren und
 - 3. Verträge ohne Gewinnbeteiligung.
 Der für Verträge gemäß Z 1 bis 3 verwendete Zinssatz hat um einen angemessenen Wert niedriger zu sein als die durchschnittliche Nettorendite der Kapitalanlagen in der Lebensversicherung.
-Version since 2022-07-01 (BGBl. II Nr. 354/2021)
+Version since 2022-07-01 (BGBl. II Nr. 354/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237196)
 
 ## § 3 VU-HZV
 **Zinszusatzrückstellung**
@@ -41,12 +41,12 @@ den durchschnittlichen Garantiezinssatz eines Versicherungsunternehmens im Jahre
 (4) Für Versicherungsverträge gemäß §§ 108g bis 108i EStG 1988 (prämienbegünstigte Zukunftsvorsorge), für die eine Zusatzrückstellung gemäß der Prämienbegünstigte Zukunftsvorsorge Zusatzrückstellungs-Verordnung, BGBl. II Nr. 297/2015, in der jeweils geltenden Fassung, gebildet wird, ist insoweit keine Zinszusatzrückstellung zu bilden.
 (5) Ist die Summe der Posten gemäß § 4 Abs. 1 Z 1 bis 14 der Lebensversicherung-Gewinnbeteiligungsverordnung – LV-GBV, BGBl. II. Nr. 292/2015, in der jeweils geltenden Fassung, negativ, kann die Zinszusatzrückstellung maximal im Unterschiedsbetrag aufgelöst werden. Der Auflösungsbetrag ist der Zinszusatzrückstellung gleichmäßig binnen längstens fünf Jahren nach der Auflösung wieder zuzuführen, solange der Wert gemäß Abs. 2 nicht erreicht ist.
 (6) Ist das Rückstellungserfordernis gemäß Abs. 2 des Geschäftsjahres geringer als der im Vorjahr rückgestellte Betrag, kann die Zinszusatzrückstellung maximal im Ausmaß der Differenz aufgelöst werden. Der Ertrag aus einer solchen Auflösung ist bei der Ermittlung der Bemessungsgrundlage gemäß § 4 Abs. 1 Z 16 LV-GBV, in der jeweils geltenden Fassung solange zu berücksichtigen, bis die Summe der jährlichen Auflösungsbeträge die Summe der Aufwendungen für die Dotierung der Zinszusatzrückstellung gemäß § 4 Abs. 1 Z 15 LV-GBV, in der jeweils geltenden Fassung, erreicht.
-Version since 2026-12-15 (BGBl. II Nr. 361/2026)
+Version since 2026-12-15 (BGBl. II Nr. 361/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282307)
 
 ## § 4 VU-HZV
 **Grundsatz der Stetigkeit**
 § 4. Die Berechnung der versicherungstechnischen Rückstellungen in der Lebensversicherung unterliegt dem Grundsatz der Stetigkeit und hat die Beteiligung der Versicherten am Überschuss in angemessener Weise über die gesamte Laufzeit des Versicherungsvertrages zu berücksichtigen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175133)
 
 ## § 5 VU-HZV
 **Inkrafttreten**
@@ -57,7 +57,7 @@ Version since 2016-01-01
 (5) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 354/2021 tritt mit 1. Juli 2022 in Kraft und ist auf Versicherungsverträge anzuwenden, die nach dem 30. Juni 2022 abgeschlossen werden oder deren Versicherungsbeginn nach dem 30. September 2022 liegt.
 (6) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 429/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (7) § 3 Abs. 2 erster Satz in der Fassung der Verordnung BGBl. II Nr. 361/2026 tritt mit 15. Dezember 2026 in Kraft.
-Version since 2026-12-08 (BGBl. II Nr. 361/2026)
+Version since 2026-12-08 (BGBl. II Nr. 361/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282308)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,24 +5,24 @@ Other, first published BGBl. II Nr. 171/2023. [in force today (official)](https:
 ## § 1 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Anwendungsbereich**
 § 1. Diese Entschließung regelt die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei, für die gemäß dem Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist oder die gemäß § 67 Vertragsbedienstetengesetz 1948 oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253336)
 
 ## § 2 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Ziele der Grundausbildung**
 § 2. Ziel der Grundausbildung ist es, den Mitarbeiterinnen und Mitarbeitern Grund- und Übersichtskenntnisse sowie fachliche und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, die Besonderheiten des Dienstes in der Präsidentschaftskanzlei und Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253337)
 
 ## § 3 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Organisation der Grundausbildung**
 § 3. (1) Die Grundausbildung wird von der Gruppe III – Verwaltung der Präsidentschaftskanzlei organisiert, die auch die dienstrechtlich erforderlichen Maßnahmen einleitet sowie die Auszubildenden in Fragen der Grundausbildung berät.
 (2) Als Vortragende (Lehrbeauftragte) sind entsprechend qualifizierte Bedienstete bzw. qualifizierte externe Vortragende heranzuziehen.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253338)
 
 ## § 4 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Ausbildungsformen**
 § 4. (1) Die Grundausbildung bzw. Teile davon können in Form von Seminaren, Einzelunterricht, e-learning/mobile Learning, Training oder praktische Verwendung am Arbeitsplatz oder Selbststudium gestaltet werden.
 (2) Der Umfang von Seminaren wird in Unterrichtseinheiten festgelegt. Eine Unterrichtseinheit erstreckt sich über die Dauer von 50 Minuten.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253339)
 
 ## § 5 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Aufbau der Grundausbildung**
@@ -31,7 +31,7 @@ Version since 2023-06-08
 - 2. der theoretischen Ausbildung und
 - 3. der praktischen Verwendung.
 (2) Die Grundausbildung erfolgt auf Grund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen entweder teilweise oder zur Gänze getrennt.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253340)
 
 ## § 6 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Erstorientierung**
@@ -40,14 +40,14 @@ Version since 2023-06-08
 - 2. die Einschulung in spezifische EDV-Anwendungen und
 - 3. grundlegende Informationen zu den Bereichen Dienst- und Besoldungsrecht des Öffentlichen Dienstes.
 (2) Die Erstorientierung hat der theoretischen Grundausbildung möglichst voranzugehen und erfolgt durch die Verwendung am Stammarbeitsplatz.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253341)
 
 ## § 7 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Theoretische Ausbildung**
 § 7. Die theoretische Ausbildung umfasst
 - 1. die allgemeine theoretische Ausbildung an der Verwaltungsakademie des Bundes (VAB), sowie
 - 2. die interne theoretische Ausbildung.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253342)
 
 ## § 8 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Allgemeine theoretische Ausbildung**
@@ -58,7 +58,7 @@ Version since 2023-06-08
 - 1. für A 1/v1 rechtskundig: Einführung in den öffentlichen Dienst, Legistik, Rechtsschutz und Höchstgerichte, Unionsrecht, Dienstrecht und Compliance sowie Haushaltsrecht;
 - 2. für A 1/v1 und A 2/v2: Einführung in den öffentlichen Dienst, Verfassungsrecht, Unionsrecht, Allgemeines Verwaltungsverfahrensrecht, Dienstrecht und Compliance sowie Haushaltsrecht;
 - 3. A 3/v3/h1 und A 4/v4/h2/h3: Einführung in den öffentlichen Dienst, Verfassungsrecht, Unionsrecht, Allgemeines Verwaltungsverfahrensrecht, Dienstrecht und Compliance sowie Haushaltsrecht und Persönlichkeitsbildung.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253343)
 
 ## § 9 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Interne theoretische Ausbildung**
@@ -66,12 +66,12 @@ Version since 2023-06-08
 - 1. verfassungsrechtliche Stellung des Bundespräsidenten, sowie
 - 2. rechtliche und organisatorische Aufgabenstellungen der Präsidentschaftskanzlei
 und ist im Ausmaß von 8 Unterrichtseinheiten zu absolvieren.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253344)
 
 ## § 10 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Praktische Verwendung**
 § 10. Die praktische Verwendung hat für einen Zeitraum von mindestens sechs Monaten auf dem Stammarbeitsplatz der bzw. des Auszubildenden zu erfolgen.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253345)
 
 ## § 11 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Ausbildungsplan**
@@ -84,7 +84,7 @@ Version since 2023-06-08
 (3) Der Ausbildungsplan ist derart zu gestalten, dass ein Abschluss der Grundausbildung innerhalb der Ausbildungsphase gemäß § 138 Abs. 2 BDG 1979 bzw. der in § 32 Abs. 2 Z 4 lit. a VBG 1948 genannten Fristen möglich ist.
 (4) Mit Abschluss des Ausbildungsgespräches gemäß Abs. 1 und durch nachweisliche Übernahme des Ausbildungsplans ist die oder der Auszubildende der Grundausbildung zugewiesen.
 (5) Die Teilnahme an Unterrichtseinheiten, Kursen usw. sowie die Ablegung von Prüfungen gelten als Dienst.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253346)
 
 ## § 12 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Prüfungsordnung**
@@ -94,7 +94,7 @@ Version since 2023-06-08
 (4) Ein nicht bestandener Prüfungsteil kann zweimal wiederholt werden. Die zweite Wiederholungsprüfung ist jedenfalls vor einem Prüfungssenat abzuhalten. Es ist zu gewährleisten, dass jeder nicht bestandene Prüfungsteil innerhalb von sechs Monaten wiederholt werden kann.
 (5) Absolvierte Unterrichtseinheiten sind durch die Vorlage von Teilnahme- und Prüfungsbestätigungen zu belegen.
 (6) Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Prüfungsteile der Dienstprüfung zu bezeichnen und die jeweilige Beurteilung festzuhalten. Das Original des Zeugnisses ist der oder dem Auszubildenden auszuhändigen. Eine Kopie des Zeugnisses ist gemeinsam mit den Teilprüfungsprotokollen im Personalakt abzulegen.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253347)
 
 ## § 13 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Dienstprüfungskommission**
@@ -103,20 +103,20 @@ Version since 2023-06-08
 (3) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes, mit der rechtskräftigen Verhängung einer Disziplinarstrafe oder mit Zurücklegen der Funktion. Sie ruht während der Dauer einer Karenzierung oder Suspendierung.
 (4) Bei Ausscheiden und bei Bedarf von Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (5) Die Mitglieder der Dienstprüfungskommission sind in Ausübung ihres Amtes selbständig und unabhängig.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253348)
 
 ## § 14 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Anrechnung**
 § 14. (1) Auf die Grundausbildung können nach den Grundsätzen des § 30 BDG 1979 Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes, sowie sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Arbeiten angerechnet werden. Die Anrechnungen sind im Ausbildungsplan und im Zeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Vorsitzende oder den Vorsitzenden der Dienstprüfungskommission zu erfolgen.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253349)
 
 ## § 15 Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei
 **Inkrafttreten und Übergangsbestimmungen**
 § 15. (1) Diese Entschließung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Entschließung des Bundespräsidenten über die Grundausbildung für die Bediensteten der Präsidentschaftskanzlei, BGBl. II Nr. 163/2004, außer Kraft.
 (2) Grundausbildungen, deren tatsächlicher Beginn vor dem 31. Dezember 2022 liegt, werden nach den bis zur Kundmachung dieser Entschließung geltenden Bestimmungen abgeschlossen.
 (3) Grundausbildungen, die zwischen dem 1. Jänner 2023 und dem Tag der Kundmachung nach den mit dieser Entschließung festgelegten Grundsätzen begonnen und erfolgreich absolviert wurden, gelten als Grundausbildungen gemäß dieser Entschließung.
-Version since 2023-06-08
+Version since 2023-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253350)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

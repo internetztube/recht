@@ -37,7 +37,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Teheran | - | Tokio | 72 | Valletta | 6 | Zürich | 51 |
 | Tel Aviv | 19 | Toronto | 13 | Warschau | - |
 | Tiflis | - | Tripolis | - | Washington | 1 |
-Version since 2012-02-10
+Version since 2012-02-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136213)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

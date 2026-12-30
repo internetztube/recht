@@ -12,13 +12,13 @@ State law, first published LGBl. Nr. 30/2026. [in force today (official)](https:
 - 4. für eine Vollwaise bis zur Vollendung des 24. Lebensjahres 722,58 Euro und nach diesem Zeitpunkt 1.308,39 Euro;
 - 5. für eine frühere Ehegattin oder einen früheren Ehegatten 1.308,39 Euro.
 (2) Abs. 1 Z 1, 2 und 5 ist auch auf eingetragene Partnerinnen und Partner anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029237)
 
 ## § 2 ERGAENZUNGSZULAGENVERORDNUNG-2026
 **§ 2**
 (1) Diese Verordnung tritt rückwirkend mit 1. Jänner 2026 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Ergänzungszulagenverordnung 2025, LGBl. Nr. 39/2025, außer Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029238)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

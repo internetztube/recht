@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 313/2017. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für Lenkerinnen/Lenker von Kraftfahrzeugen auf öffentlichen Straßen, auf die § 17 Abs. 3 des Arbeitszeitgesetzes (AZG) anzuwenden ist.
 (2) Lenkerinnen/Lenker im Sinne dieser Verordnung sind Personen, die ein Kraftfahrzeug, sei es auch nur für kurze Zeit, selbst lenken oder sich im Kraftfahrzeug befinden, um es gegebenenfalls lenken zu können.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198930)
 
 ## § 2 LP-VO
 **Lenkprotokolle**
@@ -23,7 +23,7 @@ Version since 2018-01-01
   - b) täglich weniger als vier Stunden, sofern die wöchentliche Lenkzeit weniger als ein Fünftel der Wochenarbeitszeit (§ 3 Abs. 1 AZG) beträgt.
 In diesen Fällen sind die Lenkzeiten und Lenkpausen auch nicht in die Arbeitszeitaufzeichnungen gemäß § 26 AZG aufzunehmen. Werden Lenkprotokolle geführt, obwohl dazu keine Verpflichtung besteht, gelten diese als Arbeitszeitaufzeichnungen gemäß § 26 AZG.
 (3) Das Zentral-Arbeitsinspektorat hat auf der Website der Arbeitsinspektion Muster für Lenkprotokolle zum Download zur Verfügung zu stellen.
-Version since 2022-06-01 (BGBl. II Nr. 166/2022)
+Version since 2022-06-01 (BGBl. II Nr. 166/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243853)
 
 ## § 3 LP-VO
 **Pflichten der Arbeitgeberin/des Arbeitgebers**
@@ -40,14 +40,14 @@ Version since 2022-06-01 (BGBl. II Nr. 166/2022)
 - 3. Abweichend von § 4 Abs. 2 sind spätestens nach 28 Tagen die Dateien vom Gerät herunterzuladen und im Betrieb aufzubewahren, von den Dateien sind unverzüglich Sicherungskopien zu erstellen und auf einem externen Datenträger zu speichern.
 - 4. Abweichend von § 4 Abs. 3 dritter Satz sind fehlerhafte Aufzeichnungen durch Bedienungsfehler sowie Abweichungen nach § 15d AZG in ein Lenkprotokoll einzutragen. Abs. 4 ist anzuwenden.
 Bei einem Defekt des Gerätes sind Lenkprotokolle ersatzweise händisch zu führen.
-Version since 2022-06-01 (BGBl. II Nr. 166/2022)
+Version since 2022-06-01 (BGBl. II Nr. 166/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243854)
 
 ## § 4 LP-VO
 **Pflichten der Lenkerin/des Lenkers**
 § 4. (1) Die Lenkerinnen und Lenker haben an Tagen, an denen sie ein Kraftfahrzeug lenken, soweit im Folgenden nicht anderes bestimmt wird, laufend Eintragungen in das Lenkprotokoll vorzunehmen und die Lenkprotokolle der letzten 56 Kalendertage mit sich zu führen. Diese Protokolle sind den Kontrollorganen über deren Verlangen vorzuweisen. Eine Verwendung verschiedener Lenkprotokolle an einem Tag ist nicht zulässig. Zulässig ist hingegen die Zusammenfassung der Lenkprotokolle einer Woche in einem Dokument. Dabei reicht eine einzige Unterschrift der Lenkerin/des Lenkers für diesen Zeitraum.
 (2) Die Lenkerin/der Lenker hat die Lenkprotokolle der Arbeitgeberin/dem Arbeitgeber mindestens einmal monatlich zur Überprüfung und Unterfertigung (§ 3 Abs. 3) vorzulegen. Nach dem Ende der Frist gemäß Abs. 1 sind die Protokolle der Arbeitgeberin/dem Arbeitgeber zur Aufbewahrung zu übergeben.
 (3) Die Lenkerin/der Lenker hat das Lenkprotokoll selbst auszufüllen und zu unterschreiben. Alle Einträge müssen klar und genau sein. Wenn es erforderlich ist, einen Eintrag zu korrigieren, so muss die Korrektur in einer Weise erfolgen, die den Originaleintrag deutlich erkennen lässt. Die Daten gemäß § 5 Abs. 1 Z 1 bis 3 können vorab auch von anderen Personen bzw. automationsunterstützt in das Lenkprotokoll eingetragen werden.
-Version since 2022-06-01 (BGBl. II Nr. 166/2022)
+Version since 2022-06-01 (BGBl. II Nr. 166/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243855)
 
 ## § 5 LP-VO
 **Form und Gestaltung der Lenkprotokolle**
@@ -78,20 +78,20 @@ Version since 2022-06-01 (BGBl. II Nr. 166/2022)
   - c) anstelle der Unterschrift eine geeignete Identifikation (Benutzerkennung und Kennwort) am Gerät erfolgt und dies nachprüfbar aufgezeichnet wird.
 Die Unterschrift gemäß Z 6 lit. b sowie Hinweise auf die erfolgte Identifikation gemäß Z 6 lit. c sind in die Ausdrucke gemäß Z 4 aufzunehmen. Das Verzeichnis gemäß § 3 Abs. 3 kann ebenfalls elektronisch geführt werden. Hinsichtlich der Unterschrift gilt Z 6.
 (5) Die Arbeitgeberin/der Arbeitgeber hat die Lenkerin/den Lenker in der Arbeitszeit ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen.
-Version since 2022-06-01 (BGBl. II Nr. 166/2022)
+Version since 2022-06-01 (BGBl. II Nr. 166/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243856)
 
 ## § 6 LP-VO
 **Übergangsbestimmung**
 § 6. (1) Allgemeine persönliche Fahrtenbücher nach der Fahrtenbuchverordnung – FahrtbV, BGBl. Nr. 461/1975, können bis Ablauf des 31. Dezember 2018 an Stelle der nach § 2 dieser Verordnung vorgeschriebenen Lenkprotokolle weiter verwendet werden.
 (2) Geeignete Nachweise, die durch Bescheid oder durch Kenntnisnahme auf Grund von § 8 Abs. 3 FahrtbV zugelassen wurden, treten mit Ablauf des 31. Dezember 2017 außer Kraft.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198935)
 
 ## § 7 LP-VO
 **In- und Außerkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
 (2) Die Fahrtenbuchverordnung – FahrtbV, BGBl. Nr. 461/1975, tritt mit Ablauf des 31. Dezember 2017 außer Kraft. Ihre Vorschriften gelten jedoch weiterhin, wenn Fahrtenbücher gemäß § 6 weiter verwendet werden.
 (3) § 2 Abs. 1 und 2, § 3 Abs. 5, § 4 Abs. 1 und 3 sowie § 5 Abs. 3 bis 5 in der Fassung der Verordnung BGBl. II Nr. 166/2022 treten mit 1. Juni 2022 in Kraft. Die Frist in § 4 Abs. 1 beträgt bis zum Ablauf des 30. Dezember 2024 28 Tage.
-Version since 2022-04-27 (BGBl. II Nr. 166/2022)
+Version since 2022-04-27 (BGBl. II Nr. 166/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243857)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

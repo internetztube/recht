@@ -20,17 +20,17 @@ Studienrichtung
 | Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
 | Elektrotechnik | Bakkalaureatsstudium Elektrotechnik | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
 | Magisterstudium Energietechnik Magisterstudium Automatisierungstechnik Magisterstudium Telekommunikation Magisterstudium Computertechnik Magisterstudium Mikroelektronik | 4 4 4 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-Version since 2003-10-01 (BGBl. II Nr. 436/2003)
+Version since 2003-10-01 (BGBl. II Nr. 436/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045087)
 
 ## § 2 Studienstandortverordnung Technische Universität Wien
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2001-09-01
+Version since 2001-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40020168)
 
 ## § 3 Studienstandortverordnung Technische Universität Wien
 § 3. (1) Diese Verordnung tritt mit 1. September 2001 in Kraft.
 (2) § 1 und § 3 in der Fassung der Verordnung BGBl. II Nr. 347/2001 tritt mit 1. Oktober 2001 in Kraft.
 (3) § 1 in der Fassung der Verordnung BGBl. II Nr. 436/2003 tritt mit 1. Oktober 2003 in Kraft.
-Version since 2003-09-17 (BGBl. II Nr. 436/2003)
+Version since 2003-09-17 (BGBl. II Nr. 436/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045088)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

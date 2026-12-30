@@ -17,13 +17,13 @@ der Vereinten Nationen
 New York
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 248/1950
-Version since 1991-08-15
+Version since 1991-08-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013487)
 
 ## Anl. 1 Einräumung von Privilegien und Immunitäten
 **(Übersetzung)**
 ANLAGE XV
 (Anm.: Der Text der Anlage XV wurde in BGBl. Nr.248/1950 eingearbeitet)
-Version since 1991-08-15
+Version since 1991-08-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013488)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

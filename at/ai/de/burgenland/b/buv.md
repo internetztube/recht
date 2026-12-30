@@ -11,7 +11,7 @@ Die Leistung von Einsätzen nach dieser Verordnung erfolgt
 - 1. zur Bekämpfung von Bränden, zur Durchführung von Sicherungsmaßnahmen nach einem Brand und als Brandsicherheitswachdienst (Feuerpolizei);
 - 2. zur Abwehr von und Hilfe bei Unfällen und Elementarereignissen (Gefahrenpolizei) und
 - 3. zur Abwehr und Bekämpfung von Katastrophen (§ 2 Abs. 1 Katastrophenhilfegesetz, LGBl. Nr. 5/1986).
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005527)
 
 ## § 2 BUV
 **Alarmierung**
@@ -22,7 +22,7 @@ Version since 1995-12-29
 - 3. Meldung bei der Brandmeldestelle, beim Gemeideamt oder bei der nächsten Sicherheitsdienststelle.
 (2) Für die Warnung und Alarmierung mittels Sirene werden folgende Signale festgelegt:
 /Dokumente/Landesnormen/LBG12005528/image001.jpg
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005528)
 
 ## § 3 BUV
 **Warn- und Alarmeinrichtungen**
@@ -38,7 +38,7 @@ Version since 1995-12-29
 - 1. Entgegennahme von Meldungen (§ 2 Abs. 1);
 - 2. Warnung und Alarmierung (Zivilbevölkerung, Behörden, Feuerwehr, sonstige Hilfs- und Rettungsdienste) und
 - 3. Unterstützung der Einsatzleitung.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005529)
 
 ## § 4 BUV
 **Alarmplan, Alarmierungsordnung**
@@ -48,7 +48,7 @@ Version since 1995-12-29
 (3) In der Alarmierungsordnung ist festzulegen, welche Feuerwehren, Behörden, Hilfs- und Rettungsdienste, Unternehmen und Einzelpersonen entsprechend der Einsatzart und Alarmstufe zu alarmieren sind.
 (4) Für Einsätze, bei denen besonders große Gefahren für Menschen, Tiere oder Sachwerte zu erwarten sind oder bei denen die Tätigkeit der Einsatzkräfte besonders schwierig ist (zB Objekte mit hohem brandschutztechnischem Risiko gemäß § 9 Abs. 5 Z 3 Burgenländisches Kehrgesetz, LGBl. Nr. 15/2007, in der Fassung des Gesetzes LGBl. Nr. 24/2014, gefährliche Substanzen) sind vom örtlich zuständigen Orts-(Stadt-)feuerwehrkommandanten Sonderalarmpläne und Sonderalarmierungsordnungen zu erstellen.
 (5) Für Einsätze, die über das Gemeindegebiet hinausgehen (z. B. Autobahnen, Gewässer) und für die die Erstellung von Sonderalarmplänen und Sonderalarmierungsordnungen nach Abs. 4 notwendig ist, sind diese vom nächsthöheren, örtlich zuständigen Feuerwehrkommandanten (Abschnitts-, Bezirks-, Landesfeuerwehrkommandant) zu erstellen.
-Version since 2014-08-06 (LGBl. Nr. 34/2014)
+Version since 2014-08-06 (LGBl. Nr. 34/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016286)
 
 ## § 5 BUV
 **2. ABSCHNITT**
@@ -59,7 +59,7 @@ Version since 2014-08-06 (LGBl. Nr. 34/2014)
 (2) Bei Einsätzen, die nicht der örtlichen Feuer- und Gefahrenpolizei zuzurechnen sind, sind die behördlichen Aufgaben von der Bezirksverwaltungsbehörde zu besorgen, sofern gesetzlich nicht etwas anderes angeordnet ist.
 (3) Der Behörden-Einsatzleiter ist berechtigt und bei Bedarf verpflichtet, der Feuerwehr die entsprechenden Weisungen zu erteilen. Werden behördliche Anordnungen nicht oder nicht rechtzeitig erteilt, kommt die Weisungsbefugnis dem Feuerwehr-Einsatzleiter zu.
 (4) §§ 19 ff Katastrophenhilfegesetz, LGBl. Nr. 5/1986, und § 2 Wehrgesetz 1990, BGBl. Nr. 305, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 43/1995, bleiben unberührt.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005531)
 
 ## § 6 BUV
 **Feuerwehr-Einsatzleitung**
@@ -71,7 +71,7 @@ Version since 1995-12-29
 (5) Dem Einsatzleiter unterstehen alle im Einsatz befindlichen Feuerwehreinheiten einschließlich der Sondereinheiten (§ 23).
 (6) Bei Einsätzen, bei denen Sondereinheiten zum Einsatz kommen, hat der Einsatzleiter den Kommandanten der Sondereinheit als Berater beizuziehen.
 (7) Bei Einsätzen in Betrieben, in denen eine Betriebsfeuerwehr vorhanden ist, hat der Einsatzleiter den Betriebsfeuerwehrkommandanten als Berater beizuziehen.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005532)
 
 ## § 7 BUV
 **Einsatzleitstelle**
@@ -80,7 +80,7 @@ Version since 1995-12-29
 (2) Der Einsatzleitstelle obliegt die Unterstützung des Feuerwehr-Einsatzleiters in allen Führungs- und Versorgungsangelegenheiten.
 (3) Die Einsatzleitstelle ist mit Personal und Führungsmitteln entsprechend Art und Umfang des Einsatzes auszustatten.
 (4) Der Behörden-Einsatzleiter hat bei Bedarf eine Einsatzleitstelle der Behörde zu errichten. Abs. 1 bis 3 sind anzuwenden. §§ 5 und 6 der Verordnung der Burgenländischen Landesregierung vom 22. April 1987, mit der Richtlinien für die einheitliche Gestaltung der Katastrophenschutzpläne erlassen werden, LGBl. Nr. 30, bleiben unberührt.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005533)
 
 ## § 8 BUV
 **Weisungsrecht**
@@ -92,7 +92,7 @@ Version since 1995-12-29
 - 3. jedes Feuerwehrmitglied, das auf Grund seiner im jeweiligen Einsatz ausgeübten Funktion zur Erteilung von Weisungen (Befehlen) berechtigt ist, gegenüber allen seiner Weisungsbefugnis unterstehenden Feuerwehrmitgliedern.
 (3) Der Behörden-Einsatzleiter hat seine Weisungen (Aufträge) grundsätzlich an den Feuerwehr-Einsatzleiter bzw. an die Feuerwehr-Einsatzleitstelle zu richten. Sein Weisungsrecht erstreckt sich nicht auf innerdienstliche Angelegenheiten der Feuerwehr.
 (4) Der Feuerwehr-Einsatzleiter hat seine Weisungen (Befehle) grundsätzlich an die ihm unmittelbar unterstellten Kommandanten (Gruppenkommandanten, Zugskommandanten usw.) zu richten.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005534)
 
 ## § 9 BUV
 **3. ABSCHNITT**
@@ -103,13 +103,13 @@ Version since 1995-12-29
 (2) Der Einsatzleiter hat die Lage zu erkunden, zu beurteilen, einen Entschluß über die zu setzenden Maßnahmen zu fassen, die erforderlichen Weisungen zu erteilen und deren Durchführung laufend zu überwachen. Das gleiche gilt für jedes Feuerwehrmitglied, das im Einsatz eine Kommandantenfunktion ausübt, soweit dies zur Ausübung der Funktion notwendig ist.
 (3) Alle Feuerwehreinheiten haben sich bei der Einsatzleitstelle zu melden und den Einsatzbefehl entgegenzunehmen. Bei Verlassen des Einsatzortes haben sie sich beim Einsatzleiter abzumelden.
 (4) Bei allen Einsatzmaßnahmen ist auf die Sicherheit der Einsatzkräfte und allenfalls sonstiger anwesender Personen zu achten. Erforderlichenfalls ist der Einsatzbereich abzusperren.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005535)
 
 ## § 10 BUV
 **Pflicht zur Einsatzleistung**
 **§ 10**
 Jede Feuerwehr (jedes Feuerwehrmitglied) ist verpflichtet, einer ihr (ihm) geltenden Alarmierung Folge zu leisten (§ 26 Bgld. FWG 1994).
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005536)
 
 ## § 11 BUV
 **Eingriffe in Rechte Dritter**
@@ -122,14 +122,14 @@ nach § 9 Bgld. FWG 1994 oder sonstigen bundes- und landesgesetzlichen Vorschrif
 (2) Eingriffe im Sinne des Abs. 1 erfolgen auf Weisung des Behörden-Einsatzleiters. § 5 Abs. 3 ist anzuwenden.
 (3) Eingriffe im Sinne des Abs. 1 dürfen nur erfolgen, wenn dies unbedingt notwendig ist, um den Einsatzerfolg sicherzustellen. Dabei ist mit möglichster Schonung des Betroffenen und seines Eigentums vorzugehen.
 (4) Der Betroffene ist über sein Recht auf Entschädigung oder Schadenersatz zu informieren.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005537)
 
 ## § 12 BUV
 **Brandwache**
 **§ 12**
 (1) Nach Bekämpfung eines Brandes ist eine Brandwache einzurichten, sofern dies notwendig ist, um einen Wiederausbruch zu verhindern oder andere Gefahren abzuwehren.
 (2) Die Einteilung der Brandwache (Kommandant, Mannschaft, Ausrüstung) obliegt dem Feuerwehr-Einsatzleiter. Für die Brandwache sind möglichst ausgeruhte Feuerwehrmitglieder in entsprechender Anzahl einzuteilen.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005538)
 
 ## § 13 BUV
 **Sicherungs- und Aufräumungsarbeiten nach einem Brand**
@@ -137,7 +137,7 @@ Version since 1995-12-29
 (1) Nach einem Brand hat der Eigentümer des Gebäudes unverzüglich, jedoch ohne die Brandursachenermittlung zu beeinträchtigen, die erforderlichen Sicherungsmaßnahmen zu treffen und Aufräumungsarbeiten durchzuführen bzw. zu veranlassen.
 (2) Der Eigentümer eines vom Brand betroffenen Gebäudes hat für die vorläufige Unterbringung der Bewohner zu sorgen, wenn deren Verbleib an der Brandstelle nicht möglich ist. Er hat weiters dafür vorzusorgen, daß geborgene Gegenstände vor unbefugtem Zugriff oder Beschädigung vorläufig bewahrt und gerettete Tiere vorläufig an einem sicheren Ort untergebracht und versorgt werden.
 (3) Werden die Maßnahmen nach Abs. 1 und 2 nicht oder nicht rechtzeitig getroffen, so hat die Gemeinde die entsprechenden Maßnahmen dem Eigentümer mit Bescheid aufzutragen. Bei Gefahr im Verzug hat die Gemeinde ohne weiteres Verfahren und ohne Anhörung des Eigentümers die notwendigen Maßnahmen auf Kosten und Gefahr des Eigentümers zu verfügen und sofort durchführen zu lassen. Die Feuerwehr darf zu Sicherungs- und Aufräumungsarbeiten nur herangezogen werden, wenn diese nicht auf andere Art verrichtet werden können und der Orts-(Stadt-)feuerwehrkommandant hiezu die Zustimmung erteilt.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005539)
 
 ## § 14 BUV
 **Ermittlung der Brandursache**
@@ -146,14 +146,14 @@ Version since 1995-12-29
 (2) Diese Erhebungen obliegen der Behörde (§ 5). § 22 Abs. 3 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 505/1994 und der Kundmachung BGBl. Nr. 662/1992, bleibt unberührt.
 (3) Der Feuerwehr-Einsatzleiter hat Wahrnehmungen und Gegenstände, die auf die Brandursache schließen lassen, an die Behörde weiterzuleiten.
 (4) Bei der Ermittlung der Brandursache sind die erforderlichen Sachverständigen beizuziehen.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005540)
 
 ## § 15 BUV
 **Einsatzbericht**
 **§ 15**
 (1) Nach jedem Einsatz ist ein Einsatzbericht entsprechend den vom Landesfeuerwehrkommandanten herauszugebenden Richtlinien zu verfassen und dem Landesfeuerwehrkommando unverzüglich vorzulegen.
 (2) Alle Einsatzberichte sind vom Landesfeuerwehrkommando statistisch zu erfassen und auszuwerten. Das Ergebnis der Auswertung ist der Landesregierung jährlich vorzulegen.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005541)
 
 ## § 16 BUV
 **4. ABSCHNITT**
@@ -169,7 +169,7 @@ Version since 1995-12-29
 - 5. der Katastrophenhilfsdienst-Zug,
 - 6. die Katastrophenhilfsdienst-Bereitschaft und
 - 7. die Sondereinheiten.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005542)
 
 ## § 17 BUV
 **Löschgruppe**
@@ -177,28 +177,28 @@ Version since 1995-12-29
 (1) Die Löschgruppe besteht aus dem Gruppenkommandanten, dem Melder, dem Maschinisten sowie dem Angriffs-, dem Wasser- und dem Schlauchtrupp (jeweils bestehend aus Truppführer und Truppmann).
 (2) Bei der Tanklöschgruppe kann der Schlauchtrupp entfallen.
 (3) Die Löschgruppe ist mit einem für den Brandeinsatz geeigneten Einsatzfahrzeug (Löschfahrzeug) auszustatten.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005543)
 
 ## § 18 BUV
 **Löschzug**
 **§ 18**
 (1) Der Löschzug besteht aus dem Zugskommandanten und mindestens zwei Löschgruppen.
 (2) Zur Unterstützung des Zugskommandanten kann dem Löschzug, insbesondere wenn dieser selbständig eingesetzt ist, ein Zugtrupp angegliedert werden. Dieser besteht mindestens aus dem Zugtruppkommandanten, einem Funker und einem Melder. Sofern der Zugskommandant keine andere Anordnung trifft, ist der Zugtruppkommandant zugleich Zugskommandant-Stellvertreter.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005544)
 
 ## § 19 BUV
 **Technischer Trupp**
 **§ 19**
 (1) Der technische Trupp besteht aus dem Truppkommandanten, dem Truppmann und dem Maschinisten.
 (2) Der technische Trupp ist mit einem für den technischen Einsatz geeigneten Einsatzfahrzeug (Rüstfahrzeug, Sonderfahrzeug) auszustatten.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005545)
 
 ## § 20 BUV
 **Technische Gruppe**
 **§ 20**
 (1) Die technische Gruppe besteht aus dem Gruppenkommandanten, zwei Maschinisten sowie dem Rettungs-, dem Geräte- und dem Sicherungstrupp (jeweils bestehend aus Truppführer und Truppmann).
 (2) Die technische Gruppe ist mit einem für den technischen Einsatz geeigneten Einsatzfahrzeug (Rüstfahrzeug, Sonderfahrzeug) und einem Löschfahrzeug auszustatten. Beide Fahrzeugtypen können in einem Fahrzeug kombiniert werden; in diesem Fall wird der zweite Maschinist durch einen Melder ersetzt.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005546)
 
 ## § 21 BUV
 **Katastrophenhilfsdienst-Zug (KHD-Zug)**
@@ -206,7 +206,7 @@ Version since 1995-12-29
 (1) Der KHD-Zug besteht aus dem Zugskommandanten, dem Zugtrupp und mehreren taktischen Einheiten (Löschgruppen, technische Trupps, technische Gruppen).
 (2) Der Zugtrupp besteht aus dem Zugtruppkommandanten (zugleich Zugskommandanten-Stellvertreter) sowie den erforderlichen Kraftfahrern, Funkern und Meldern.
 (3) Der KHD-Zug ist mit den erforderlichen Einsatzfahrzeugen auszustatten.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005547)
 
 ## § 22 BUV
 **Katastrophenhilfsdienst-Bereitschaft (KHD-Bereitschaft)**
@@ -214,13 +214,13 @@ Version since 1995-12-29
 (1) Im Bereich jeder Bezirkshauptmannschaft ist eine KHD-Bereitschaft einzurichten. Diese besteht aus dem Bereitschaftskommando, dem Kommandozug und mindestens drei KHD-Zügen.
 (2) Das Bereitschaftskommando besteht aus dem Bereitschaftskommandanten, dem Bereitschaftskommandant-Stellvertreter sowie dem erforderlichen Führungspersonal.
 (3) Der Kommandozug unterstützt das Bereitschaftskommando bei der Führung und Versorgung der Bereitschaft. Er besteht aus dem Zugskommandanten und dem erforderlichen Unterstützungspersonal.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005548)
 
 ## § 23 BUV
 **Sondereinheiten**
 **§ 23**
 Für besondere Einsatzaufgaben können Sondereinheiten (Gruppen, Züge) errichtet werden. Organisation, Stärke und Ausrüstung der Sondereinheiten richten sich nach den Aufgaben, zu deren Bewältigung sie errichtet werden.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005549)
 
 ## § 24 BUV
 **5. ABSCHNITT**
@@ -236,7 +236,7 @@ im Anlaßfall
   - a) Brandentdeckung und Brandmeldung;
   - b) Erste und Erweiterte Löschhilfe.
 (3) Der Brandsicherheitswachdienst ist in der erforderlichen Stärke (Mannschaft und Ausrüstung) vorzusehen und von der Feuerwehr durchzuführen. Vom Orts-(Stadt-, Betriebs-)feuerwehrkommandanten ist eines der eingeteilten Feuerwehrmitglieder zum Kommandanten der Brandsicherheitswache zu ernennen. Personen unter 18 Jahren dürfen zum Brandsicherheitswachdienst nicht herangezogen werden.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005550)
 
 ## § 25 BUV
 **6. ABSCHNITT**
@@ -244,7 +244,7 @@ Version since 1995-12-29
 **Personenbezogene Ausdrücke**
 **§ 25**
 Wenn Funktionen nach dieser Verordnung von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
-Version since 1995-12-29
+Version since 1995-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005551)
 
 ## § 26 BUV
 **Inkrafttreten, Außerkrafttreten**
@@ -254,7 +254,7 @@ Version since 1995-12-29
 - 2. die Feuerwehrorganisationsverordnung, LGBl. Nr. 65/1935;
 - 3. die Verordnung der Burgenländischen Landesregierung über die Verwendung der Ortsfeuerwehren, LGBl. Nr. 5/1937.
 (2) § 4 Abs. 4 in der Fassung der Verordnung LGBl. Nr. 34/2014 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2014-08-06 (LGBl. Nr. 34/2014)
+Version since 2014-08-06 (LGBl. Nr. 34/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016287)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

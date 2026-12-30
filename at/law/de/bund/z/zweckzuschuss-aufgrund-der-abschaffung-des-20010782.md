@@ -4,6 +4,8 @@ short: "Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Un
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 95/2019"
 source_id: "20010782"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010782"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

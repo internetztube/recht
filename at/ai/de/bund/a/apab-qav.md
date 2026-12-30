@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 166/2026. [in force today (official)](ht
 
 ## § 1 APAB-QAV
 § 1. Die Beantragung einer Qualitätssicherungsprüfung gemäß § 29 Abs. 1 APAG hat mittels des dafür auf der Website der APAB bereitgestellten Formulars zu erfolgen. Sofern die Antragstellung über ein entsprechendes Webformular der APAB möglich ist, hat die Antragstellung auf diesem Weg zu erfolgen.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278957)
 
 ## § 2 APAB-QAV
 § 2. Bei Antragstellung sind jedenfalls nachstehende Informationen anzugeben:
@@ -16,19 +16,19 @@ Version since 2026-07-03
 - 6. der Name der qualifizierten Assistenten unter Angabe ihrer beruflichen Qualifikation gemäß § 2 Z 9 APAG, sofern qualifizierte Assistenten gemäß § 28 APAG der Qualitätssicherungsprüfung beigezogen werden,
 - 7. das jeweilige Gesamthonorar für die angebotene Qualitätssicherungsprüfung.
 - 8. die jeweils veranschlagten Stunden für die Durchführung der jeweiligen Qualitätssicherungsprüfung, aufgeteilt in jene für den verantwortlichen Qualitätssicherungsprüfer sowie jene für den jeweiligen qualifizierten Assistenten, aufgeschlüsselt in die Bereiche Planung, Firm-Review, File-Review, Berichterstattung und Sonstiges (zB Reisezeiten). Ebenso sind die Gesamtstunden anzugeben.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278958)
 
 ## § 3 APAB-QAV
 § 3. Die den vorgeschlagenen Qualitätssicherungsprüfern für die Angebotserstellung bereitgestellten Informationen gemäß der APAB-Angebotsinformationsverordnung sind integraler Bestandteil eines Antrags gemäß § 29 Abs. 1 APAG und diesem jedenfalls beizulegen. Bei Antragstellung über ein Webformular werden diese Informationen automatisch Teil des Antrags.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278959)
 
 ## § 4 APAB-QAV
 § 4. Die Angebote zur Durchführung der Qualitätssicherungsprüfung der drei vorgeschlagenen Qualitätssicherungsprüfer sind dem Antrag anzuschließen.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278960)
 
 ## § 5 APAB-QAV
 § 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt die APAB-Dreiervorschlagsverordnung, BGBl. II Nr. 395/2017, außer Kraft.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278961)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

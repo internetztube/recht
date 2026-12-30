@@ -4,6 +4,8 @@ short: "14. Wiederauffüllung der Mittel der Internationalen Entwicklungsorganis
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 110/2005"
 source_id: "20004325"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004325"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

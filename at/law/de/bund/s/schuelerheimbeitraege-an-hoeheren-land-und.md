@@ -4,6 +4,8 @@ short: "Schülerheimbeiträge an höheren land- und forstwirtschaftlichen Lehran
 type: "verordnungen"
 first_published: "BGBl. Nr. 393/1989"
 source_id: "10009679"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009679"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

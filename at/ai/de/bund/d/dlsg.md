@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 45/2005. [in force today (official)](ht
 (2) Arbeitsberechtigt ist, wer zur Aufnahme einer Beschäftigung im Bundesgebiet oder im jeweiligen Bundesland ohne Erteilung einer Beschäftigungsbewilligung berechtigt ist.
 (3) Befristete Arbeitsverhältnisse im Sinne des Abs. 1 können ohne zahlenmäßige Begrenzung und auch unmittelbar hintereinander abgeschlossen werden, ohne dass dadurch ein Arbeitsverhältnis auf unbestimmte Zeit entsteht.
 (4) Entgeltgrenze ist die monatliche Geringfügigkeitsgrenze gemäß § 5 Abs. 2 Z 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955. Die Entgeltgrenze gilt für sämtliche Entgelte eines Arbeitnehmers aus Arbeitsverhältnissen im Sinne des Abs. 1 mit einem bestimmten Arbeitgeber in einem Kalendermonat. Urlaubsersatzleistungen und aliquote Sonderzahlungen sind für die Entgeltgrenze nicht zu berücksichtigen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064822)
 Decisions (2 of 2):
 - [VwGH Ra 2021/08/0127](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2021080127_20221220L00.md) 2022-12-20: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: § 1 Abs. 1 DLSG) eine abweichende Regelung enthält.
 - [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 "Die als erwiesen angenommene Tat" Begriff T … | cites: Nach § 1 Abs. 1 DLSG eigneten sich nur einfache haushaltstypische Dienstleistungen im Privathaushalt zur Entlohnung mittels Dienstleistungsscheck.
@@ -23,7 +23,7 @@ Decisions (2 of 2):
 (5) Bei erstmaliger Entlohnung eines bestimmten Arbeitnehmers mit Dienstleistungsscheck und im Falle von Änderungen hat der Arbeitgeber dem Arbeitnehmer ein Beiblatt zu übergeben und zu bestätigen, dass seine Angaben auf den von ihm übergebenen Dienstleistungsschecks richtig sind.
 (6) Verfügt der Arbeitgeber noch nicht über eine ecard, so hat er auf dem Beiblatt die zur Vergabe einer ecard durch den Dachverband der Sozialversicherungsträger (Dachverband) erforderlichen Daten, insbesondere sein Geburtsdatum und seine Anschrift, anzugeben.
 (7) Mit der Übergabe von Dienstleistungsschecks in Höhe des nach Abs. 3 geschuldeten Entgelts sowie eines allenfalls erforderlichen Beiblattes an den Arbeitnehmer sind sämtliche Entgeltverpflichtungen und sozialversicherungsrechtlichen Verpflichtungen des Arbeitgebers auf Grund von Arbeitsverhältnissen im Sinne des § 1 Abs. 1 erfüllt. Darüber hinausgehende Ansprüche und Verpflichtungen, die sich aus der Nichteinhaltung oder Nichterfüllung der Rahmenbedingungen für Arbeitsverhältnisse gemäß § 1 ergeben, bleiben unberührt.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210865)
 Decisions (1 of 1):
 - [VwGH Ra 2021/08/0127](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2021080127_20221220L00.md) 2022-12-20: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Damit in Zusammenhalt steht, dass nach § 2 Abs. 3 DLSG das Entgelt neben dem entsprechend der jeweiligen Arbeitszeit gebührenden Stundenlohn auch eine Abgeltung für nicht verbrauchten Urlaub nach § 10 Urlaubsgesetz und die aliquoten Sonderzahlungen zu enthalten hat.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A72)
@@ -34,7 +34,7 @@ Decisions (1 of 1):
 (2) Der Arbeitnehmer hat die in einem Kalendermonat erhaltenen Dienstleistungsschecks spätestens bis zum Ablauf des nächsten Kalendermonates der Österreichischen Gesundheitskasse zu übermitteln.
 (3) Bei erstmaliger Vorlage und im Falle von Änderungen hat der Arbeitnehmer ein Beiblatt zu übermitteln. Der Arbeitnehmer hat auf dem Beiblatt die zur Bearbeitung erforderlichen Daten, insbesondere seinen Namen, seine Anschrift, seine Staatsangehörigkeit und einen Hinweis, auf welchem Weg eine rasche Kontaktaufnahme möglich ist (e-mail-Adresse, Faxnummer, Telefonnummer), anzugeben und zu bestätigen, dass die ihn betreffenden Angaben auf dem Beiblatt und auf den von ihm vorgelegten Dienstleistungsschecks richtig sind. Zur Erleichterung der Auszahlung des Entgelts hat der Arbeitnehmer nach Möglichkeit auch ein Girokonto bei einer Kreditunternehmung anzugeben.
 (4) Verfügt der Arbeitnehmer noch nicht über eine ecard, so hat er auf dem Beiblatt auch weitere zur Vergabe einer ecard durch den Dachverband erforderliche Daten, insbesondere sein Geburtsdatum, anzugeben.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210866)
 
 ## § 4 DLSG
 **Dienstleistungsscheck**
@@ -49,14 +49,14 @@ Version since 2020-01-01 (BGBl. I Nr. 100/2018)
 (4) Der Dienstleistungsscheck kann nur eingelöst werden, wenn die erforderlichen Angaben auf dem Dienstleistungsscheck oder auf einem Beiblatt vorliegen.
 (5) Die Österreichische Gesundheitskasse hat dem Arbeitnehmer das Entgelt jeweils auf ein Girokonto des Arbeitnehmers bei einer Kreditunternehmung auszuzahlen. Ist die Überweisung auf ein Konto nicht möglich, so hat die Auszahlung der Leistungen jeweils durch Postanweisung zu erfolgen.
 (6) Der Dienstleistungsscheck ist auch gültig, wenn der Arbeitnehmer nicht arbeitsberechtigt im Sinne des § 1 Abs. 2 ist.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210867)
 
 ## § 5 DLSG
 **Zuständigkeit**
 § 5. (1) Für die Schaffung und Aufrechterhaltung der organisatorischen Voraussetzungen für den Einsatz und die Einlösung von Dienstleistungsschecks sind die Österreichische Gesundheitskasse sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger zuständig.
 (2) Die Österreichische Gesundheitskasse sowie der gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmte Versicherungsträger und der Dachverband haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich auf Weisung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
 (Anm.: Abs. 3 aufgehoben durch Art. 27 Z 7, BGBl. I Nr. 100/2018)
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210884)
 Decisions (1 of 1):
 - [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem eigenen Wirkungsbereich zuzuordnende - Kernaufgaben der Sozia … | cites: 3. Rechtslage: 3.1. Die §§5 ff. DLSG, BGBl. I 45/2005 idF BGBl. I 114/2005, lauten auszugsweise: 3.1. Die §§5 ff.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A75)
@@ -66,7 +66,7 @@ Decisions (1 of 1):
 § 6. (1) Für die Erfassung der für die Vollziehung dieses Bundesgesetzes erforderlichen Aufwendungen im übertragenen Wirkungsbereich sind eigene Rechnungskreise einzurichten, die eine Zuordnung dieses Aufwandes der Österreichischen Gesundheitskasse sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Dachverbandes unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit eindeutig ermöglichen.
 (2) Die der Erfüllung der Aufgaben dieses Bundesgesetzes im übertragenen Wirkungsbereich und der Übermittlung der Lohnzettel gemäß § 69 Abs. 7 EStG dienenden (anteiligen) laufenden Personal- und Sachaufwendungen der Österreichischen Gesundheitskasse sowie des gemäß § 7 Abs. 2 als Kompetenzzentrum bestimmten Versicherungsträgers und des Dachverbandes sind unter Bedachtnahme auf die Ergebnisse der Kostenrechnung zu ermitteln und, soweit diese durch den Verwaltungskostenanteil (§ 4 Abs. 3) nicht gedeckt sind, vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen. Diese Aufwendungen sind jeweils monatlich in Höhe der zu erwartenden anteiligen Aufwendungen zu bevorschussen und nach Vorliegen der endgültigen Abrechnungen auszugleichen.
 (3) Die zur Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, erforderlichen einmaligen Aufwendungen sind in der nachgewiesenen Höhe vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210869)
 Decisions (1 of 1):
 - [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem eigenen Wirkungsbereich zuzuordnende - Kernaufgaben der Sozia … | cites: Der unmittelbare Anspruch auf Ersatz des im Zusammenhang mit dem Vollzug des DLSG entstandenen Aufwandes ergebe sich aufgrund der ausdrücklichen Anordnung in §6 DLSG. Die Klägerin stütze ihr Begehren jedoch subsidiär "auf jeden erdenklichen Rechtsgrund, insbesondere Geschäftsführung ohne Auftrag, Schadenersatz und bereicherungsrechtliche Anspruchsgrundlagen". Da die beklagte Partei die Erfüllung der Ansprüche der klagende …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A76)
@@ -78,23 +78,23 @@ Decisions (1 of 1):
 (3) Das Kompetenzzentrum kann Dienstleister, insbesondere für die Herstellung und den Vertrieb von Dienstleistungsschecks, heranziehen.
 (4) Das Kompetenzzentrum hat darauf zu achten, dass der Dienstleistungsscheck Sicherheitsmerkmale aufweist, die eine Aufdeckung gefälschter Dienstleistungsschecks ermöglichen.
 (5) Der Dachverband hat die technischen Vorkehrungen zur automationsunterstützten Verarbeitung der Daten auf den Dienstleistungsschecks und den Beiblättern sicher zu stellen.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210870)
 
 ## § 8 DLSG
 **Mitwirkungsverpflichtungen**
 § 8. (1) Arbeitnehmer, die Arbeitsverhältnisse im Sinne des § 1 Abs. 1 eingehen, haben den Trägern der Sozialversicherung und den von den Trägern der Sozialversicherung beauftragten Dienstleistern, dem Arbeitsmarktservice und den Bezirksverwaltungsbehörden umgehend, spätestens innerhalb von 14 Tagen, die zur Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen und Nachweise zu erbringen.
 (2) Arbeitgeber, die Arbeitsverhältnisse im Sinne des § 1 Abs. 1 eingehen, haben den Trägern der Sozialversicherung und den von den Trägern der Sozialversicherung beauftragten Dienstleistern, dem Arbeitsmarktservice und den Bezirksverwaltungsbehörden umgehend, spätestens innerhalb von 14 Tagen, die zur Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064829)
 
 ## § 9 DLSG
 **Prüfung der Arbeitsberechtigung**
 § 9. Ergeben sich Zweifel an der Arbeitsberechtigung des Arbeitnehmers, so ist diese vom Arbeitsmarktservice zu prüfen. Bei fehlender Arbeitsberechtigung ist Anzeige an die zuständige Bezirksverwaltungsbehörde zu erstatten.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064830)
 
 ## § 10 DLSG
 **Verwaltungsübertretung**
 § 10. Wer als Arbeitgeber ein Arbeitsverhältnis im Sinne des § 1 Abs. 1 mit einem Arbeitnehmer, der nicht gemäß § 1 Abs. 2 arbeitsberechtigt ist, eingeht, begeht eine Verwaltungsübertretung. Bei erstmaliger Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen und von einer Strafe abzusehen. Bei jeder weiteren Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 200 Euro zu bestrafen. § 28 des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, ist auf solche Verwaltungsübertretungen nicht anzuwenden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064831)
 Decisions (1 of 1):
 - [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 "Die als erwiesen angenommene Tat" Begriff T … | cites: … lte das Landesverwaltungsgericht Oberösterreich diesen Sachverhalt dahingehend, dass nur für den Fall, dass die verrichteten Hilfsarbeiten unter das Dienstleistungsscheckgesetz (DLSG) fielen, die Ausnahmebestimmung nach § 10 DLSG in Betracht komme.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A710)
@@ -102,40 +102,40 @@ Decisions (1 of 1):
 ## § 11 DLSG
 **Evaluierung**
 § 11. Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Umsetzung und die Auswirkungen dieses Bundesgesetzes nach Ablauf eines Jahres nach In-Kraft-Treten dieses Bundesgesetzes evaluiert werden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064832)
 
 ## § 12 DLSG
 **Verhältnis zu anderen Rechtsvorschriften**
 § 12. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt wird, bleiben die sonstigen arbeitsrechtlichen Regelungen, insbesondere jene des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, unberührt.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064833)
 
 ## § 13 DLSG
 **Sprachliche Gleichbehandlung**
 § 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064834)
 
 ## § 14 DLSG
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
-Version since 2020-01-01 (BGBl. I Nr. 100/2018)
+Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210871)
 
 ## § 15 DLSG
 **In-Kraft-Treten**
 § 15. Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft und gilt für Arbeitsverhältnisse, die nach Ablauf des 31. Dezember 2005 abgeschlossen werden. Vorbereitungshandlungen zur Durchführung dieses Bundesgesetzes, einschließlich des Abschlusses entsprechender Vereinbarungen und Verträge, können bereits ab dem Tag nach der Kundmachung dieses Bundesgesetzes begonnen werden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064836)
 
 ## § 16 DLSG
 § 16. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2014 tritt mit 1. Juli 2014 in Kraft.
-Version since 2014-04-25 (BGBl. I Nr. 30/2014)
+Version since 2014-04-25 (BGBl. I Nr. 30/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161707)
 
 ## § 17 DLSG
 § 17. § 5 Abs. 2 (hinsichtlich der Änderung durch Z 6) und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 8. Jänner 2018 in Kraft.
-Version since 2018-12-23 (BGBl. I Nr. 100/2018)
+Version since 2018-12-23 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210872)
 
 ## § 18 DLSG
 § 18. § 2 Abs. 6, § 3 Abs. 2 und Abs. 4, § 4 Abs. 5, § 5 (hinsichtlich der Änderungen durch Z 3, 5 und 7), § 6 Abs. 1 und Abs. 2 sowie § 7 Abs. 1, Abs. 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
-Version since 2018-12-23 (BGBl. I Nr. 100/2018)
+Version since 2018-12-23 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210873)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

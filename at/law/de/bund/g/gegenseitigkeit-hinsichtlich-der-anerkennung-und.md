@@ -4,6 +4,8 @@ short: "Gegenseitigkeit hinsichtlich der Anerkennung und der Vollstreckung im Ve
 type: "verordnungen"
 first_published: "BGBl. Nr. 314/1970"
 source_id: "10002178"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002178"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -26,11 +26,11 @@ Ordinance, first published BGBl. II Nr. 300/2000. [in force today (official)](ht
 | Magisterstudium Angewandte Geoinformatik; Magisterstudium Landschafts-, Stadt- und Regionalmanagement | 4 4 | für alle Magisterstudien: „Magistra der Naturwissenschaften“ bzw. „Magister der Naturwissenschaften“, abgekürzt jeweils „Mag. rer. nat.“ |
 | Erdwissenschaften | Bakkalaureatsstudium Erdwissenschaften | 6 | „Bakkalaurea der Naturwissenschaften“ bzw. „Bakkalaureus der Naturwissenschaften“, abgekürzt jeweils „Bakk. rer. nat.“ |
 | Magisterstudium Erdwissenschaften | 4 | „Magistra der Naturwissenschaften“ bzw. „Magister der Naturwissenschaften“, abgekürzt jeweils „Mag. rer. nat.“ |
-Version since 2003-10-01 (BGBl. II Nr. 430/2003)
+Version since 2003-10-01 (BGBl. II Nr. 430/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045067)
 
 ## § 2 Studienstandortverordnung Universität Salzburg
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2000-09-15
+Version since 2000-09-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011383)
 
 ## § 3 Studienstandortverordnung Universität Salzburg
 § 3. (1) Diese Verordnung tritt nach Ablauf des Tages der Kundmachung in Kraft.
@@ -39,7 +39,7 @@ Version since 2000-09-15
 (4) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 231/2002 tritt mit 25. Juni 2002 in Kraft.
 (5) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 187/2003 tritt mit 1. April 2003 in Kraft.
 (6) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II. Nr. 430/2003 tritt mit 1. Oktober 2003 in Kraft.
-Version since 2003-09-17 (BGBl. II Nr. 430/2003)
+Version since 2003-09-17 (BGBl. II Nr. 430/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045068)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

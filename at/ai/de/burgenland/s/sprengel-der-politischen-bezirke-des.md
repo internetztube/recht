@@ -19,7 +19,7 @@ Der Sprengel des politischen Bezirkes Neusiedl am See umfasst folgende Gemeinden
 | 12. | Kittsee | 26. | Winden am See |
 | 13. | Mönchhof | 27. | Zurndorf |
 | 14. | Neudorf |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007738)
 
 ## § 2 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 2**
@@ -36,7 +36,7 @@ Der Sprengel des politischen Bezirkes Eisenstadt-Umgebung umfasst folgende Gemei
 | 10. | Neufeld an der Leitha | 22. | Zagersdorf |
 | 11. | Oggau am Neusiedler See | 23. | Zillingtal |
 | 12. | Oslip |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007739)
 
 ## § 3 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 3**
@@ -51,7 +51,7 @@ Der Sprengel des politischen Bezirkes Mattersburg umfasst folgende Gemeinden:
 | 8. | Loipersbach im Burgenland | 18. | Wiesen |
 | 9. | Marz | 19. | Zemendorf-Stöttera |
 | 10. | Mattersburg |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007740)
 
 ## § 4 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 4**
@@ -70,7 +70,7 @@ Der Sprengel des politischen Bezirkes Oberpullendorf umfasst folgende Gemeinden:
 | 12. | Mannersdorf an der Rabnitz | 26. | Unterrabnitz-Schwendgraben |
 | 13. | Markt Sankt Martin | 27. | Weingraben |
 | 14. | Neckenmarkt | 28. | Weppersdorf |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007741)
 
 ## § 5 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 5**
@@ -91,7 +91,7 @@ Der Sprengel des politischen Bezirkes Oberwart umfasst folgende Gemeinden:
 | 14. | Markt Allhau | 30. | Weiden bei Rechnitz |
 | 15. | Markt Neuhodis | 31. | Wiesfleck |
 | 16. | Mischendorf | 32. | Wolfau |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007742)
 
 ## § 6 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 6**
@@ -110,7 +110,7 @@ Der Sprengel des politischen Bezirkes Güssing umfasst folgende Gemeinden:
 | 12. | Inzenhof | 26. | Tobaj |
 | 13. | Kleinmürbisch | 27. | Tschanigraben |
 | 14. | Kukmirn | 28. | Wörterberg |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007743)
 
 ## § 7 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 7**
@@ -121,12 +121,12 @@ Der Sprengel des politischen Bezirkes Jennersdorf umfasst folgende Gemeinden:
 | 4. | Jennersdorf | 10. | Rudersdorf |
 | 5. | Königsdorf | 11. | Sankt Martin an der Raab |
 | 6. | Minihof-Liebau | 12. | Weichselbaum |
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007744)
 
 ## § 8 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 8**
 Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 10. Jänner 1990, LGBl. Nr. 56, mit der die Sprengel der politischen Bezirke des Burgenlandes mit Ausnahme der Städte mit eigenem Statut festgelegt wurden, außer Kraft.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007745)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

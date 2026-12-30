@@ -38,16 +38,16 @@ Ordinance, first published BGBl. II Nr. 218/2000. [in force today (official)](ht
 - 9. Einsatz physikalischer, physikalisch-chemischer oder chemischer (zB Sedimentation, Neutralisation, Strippung, Fällung/Flockung, Oxidation/Reduktion) oder biologischer Abwasserreinigungsverfahren sowie deren Kombination beim Direkt- und Indirekteinleiter;
 - 10. vom Abwasser getrennte Entsorgung der bei der Abwasserreinigung anfallenden Rückstände, die nicht wieder verwertet werden können, als Abfall;
 - 11. Einsatz von wärme- und säurebeständigen Werkstoffen für Verbrennungsgas- und Kondensatableitungen sowie für Wärmetauscher bei Brennwertfeuerungsanlagen.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237896)
 
 ## § 2 AEV Abluftreinigung
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 WRG 1959 erfasst:
 Toxizität, Antimon, Arsen, Blei, Cadmium, Chrom – Gesamt, Cobalt, Kupfer, Nickel, Quecksilber, Zink, Zinn, Ammonium, Cyanid leicht freisetzbar, Nitrit, Sulfid, Adsorbierbare org. geb. Halogene (AOX), Kohlenwasserstoff-Index, Ausblasbare org. geb. Halogene (POX), Phenolindex und Summe der flüchtigen aromat. Kohlenwasserstoffe Benzol, Toluol, Xylole und Ethylbenzol (BTXE).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214737)
 
 ## § 3 AEV Abluftreinigung
 § 3. Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Inhaltsstoffe zu beurteilen.
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009273)
 
 ## § 4 AEV Abluftreinigung
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -90,7 +90,7 @@ Mengenproportionale Mischprobe mit Probenahme über die gesamte Prüfung oder Te
 nachweislich in zweijährlichen Prüfintervallen durch einen Fachbetrieb oder eine Fachperson auf Zustand und Funktion überprüft wird sowie von einem Sachverständigen oder einer geeigneten Anstalt die Nichtüberschreitung der Emissionsbegrenzung gemäß Anlage A bestätigt wird und
 - 5. bezüglich Betrieb und Wartung der Kondensatreinigungsanlage und der Beseitigung der anfallenden Rückstände schriftliche Aufzeichnungen geführt werden und der Behörde gleichzeitig mit den Ergebnissen der Prüfung nach Z 4 unverzüglich nach deren Vorliegen bekanntgegeben werden.
 (6) Probenahme und Analyse für einen Parameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214738)
 
 ## § 5 AEV Abluftreinigung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -100,7 +100,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (5) Wenn eine am Tag des Inkrafttretens der Verordnung BGBl. II Nr. 201/2014 rechtmäßig bestehende Einleitung von wässrigem Kondensat aus einer Verbrennungsanlage mit Rückgewinnung von Restwärme aus dem Verbrennungsgas in eine öffentliche Kanalisation den Anforderungen nach § 4 Abs. 4 AEV Abluftreinigung, BGBl. II Nr. 218/2000, oder BGBl. II Nr. 62/2005, entspricht, so gelten die Emissionsbegrenzungen für die Parameter der Anlage A Spalte II im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung als eingehalten (§ 4 Abs. 4).
 (6) § 2, § 4 Abs. 4 Z 4 lit. f), § 4 Abs. 5 und 6, Anlage A A 1 und A 3 und Anlage A Fußnote g) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 (7) § 1 Abs. 1 Z 8 sowie § 1 Abs. 3 Z 2, 6 und 7 in der Fassung der Verordnung BGBl. II Nr. 389/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237897)
 
 ## Anl. 1 AEV Abluftreinigung
 **Anlage A**
@@ -188,7 +188,7 @@ Version since 2021-09-10 (BGBl. II Nr. 389/2021)
 - e) Durch Parameter Toxizität begrenzt.
 - f) Bei wässrigem Kondensat aus einer Brennwertfeuerungsanlage, die ausschließlich mit chemisch nicht behandelter Biomasse befeuert wird, ist eine höhere Emissionsbegrenzung zulässig, sofern sichergestellt ist, dass dadurch keine Beeinträchtigungen der biologischen Abbauvorgänge in der öffentlichen Abwasserreinigungsanlage hervorgerufen werden.
 - g) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Kanalisations- oder Kläranlagenbereich festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214740)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 315/2010. [in force today (official)](ht
 - 2. ein Militärflugplatz, der gemäß §62 Abs.3 LFG für Zwecke der Zivilluftfahrt benützt wird.
 (3) Die Einhaltung der in Abs.1 genannten Vorgaben ist von der zuständigen Behörde mit der Ausstellung eines Flughafen-Zertifikates zu beurkunden.
 (4) Im Anwendungsbereich dieser Verordnung tritt im Falle von Militärflugplätzen, die gemäß §62 Abs.3 LFG für Zwecke der Zivilluftfahrt benützt werden, an die Stelle des Halters des Flughafens der Inhaber der Bewilligung gemäß §62 LFG.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122035)
 
 ## § 2 FZV
 **Antrag auf Ausstellung eines Flughafen-Zertifikates**
@@ -25,13 +25,13 @@ Version since 2010-10-01
 - 5. die höchste Feuerbekämpfungskategorie des Flughafens.
 (3) Dem Antrag ist ein Exemplar des Flughafen-Handbuches in Papierform anzuschließen, welches für die Dauer der Gültigkeit des Zertifikates bei der zuständigen Behörde verbleibt. Das Flughafen-Handbuch ist außerdem in elektronischer Form an die zuständige Behörde zu übermitteln. Ein weiteres Exemplar des Flughafen-Handbuches sowie ein Exemplar der Aeronautical Information Publication (AIP Austria) sind jeweils in der aktuellsten Fassung auf dem Flughafen in geeigneter Art und Weise zur jederzeitigen Einsicht für die zuständige Behörde aufzubewahren.
 (4) Auf Verlangen der zuständigen Behörde hat der Halter des Flughafens seine Verfügungsmacht über das Flughafenareal nachzuweisen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122036)
 
 ## § 3 FZV
 **Zuständige Behörde**
 §3. (1) Zuständige Behörde im Sinne dieser Verordnung ist die Bundesministerin für Verkehr, Innovation und Technologie als Aufsichtsbehörde über Flughäfen gemäß §141 LFG.
 (2) Die für die Vollziehung des §78 Abs.3 LFG im Hinblick auf den jeweiligen Flughafen örtlich zuständige Bezirksverwaltungsbehörde ist von der zuständigen Behörde vom Ergebnis des Zertifizierungsverfahrens schriftlich in Kenntnis zu setzen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122037)
 
 ## § 4 FZV
 **Flughafen-Handbuch**
@@ -141,7 +141,7 @@ Sind für einen Bereich mehrere Personen zuständig, sind alle relevanten Person
 (3) Im Falle einer wesentlichen Änderung des Flughafen-Handbuches hat der Flughafenhalter der zuständigen Behörde unverzüglich eine Ausfertigung der geänderten Fassung des Flughafen-Handbuches zu übermitteln. Bei sonstigen Änderungen des Flughafen-Handbuches hat der Flughafenhalter jedenfalls am Ende des Jahres, in dem diese Änderungen erfolgt sind, die geänderte Fassung des Flughafen-Handbuches der zuständigen Behörde zu übermitteln. Die zuständige Behörde hat die Änderungen dahingehend zu überprüfen, ob die Sicherheit des Betriebes des Flughafens weiterhin gewährleistet ist. Die §§8 und 11 sind anzuwenden.
 (4) Sollte das Flughafen-Handbuch als Loseblattsammlung gestaltet sein, ist das Verzeichnis über den Austausch von Einlageblättern in einem gesonderten Ordner oder am Ende des Flughafen-Handbuches zwecks ordnungsgemäßer Nachvollziehbarkeit aufzubewahren.
 (5) Zur Vermeidung deckungsgleicher Inhalte mit anderen vom Flughafenhalter zu erstellenden Unterlagen (zB Zivilflugplatz-Benützungsbedingungen, Feuerwehrbetriebshandbücher, Betriebshandbuch Erste-Hilfe-Station, Einsatzpläne der Flughafenhalter) ist es zulässig, diese Unterlagen als Bestandteile des Flughafen-Handbuches in dieses zu integrieren.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122038)
 
 ## § 5 FZV
 **Zertifizierungsvoraussetzungen**
@@ -150,43 +150,43 @@ Version since 2010-10-01
 - 2. die im Flughafen-Handbuch dargelegten Einrichtungen und Verfahren geeignet sind, den bewilligten Flughafenbetrieb sicher und reibungslos durchführen zu können,
 - 3. ausreichend erfahrene und ausgebildete Fachkräfte vorhanden sind, um die sicherheitsrelevanten Aufgaben durchführen zu können und
 - 4. der Antragsteller in der Lage ist, für den Flughafen ein effektives und umfassendes Sicherheitsmanagement System (SMS) sicherzustellen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122039)
 
 ## § 6 FZV
 **Ausstellung des Flughafen-Zertifikates**
 §6. Das Flughafen-Zertifikat ist von der zuständigen Behörde auszustellen, wenn
 - 1. der Flughafen und dessen Einrichtungen den anwendbaren Regelungen und Bewilligungen entspricht und
 - 2. auf Grund der Angaben im Flughafen-Handbuch sowie auf Grund der Ergebnisse von Überprüfungen durch die zuständige Behörde die Anforderungen gemäß §5 als erfüllt angesehen werden können.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122040)
 
 ## § 7 FZV
 **Form und Veröffentlichung des Flughafen-Zertifikates**
 §7. (1) Das Zertifikat ist dem Antragsteller in Form einer Urkunde im Sinne der Anlage 2 auszustellen.
 (2) Das Zertifikat ist von der Bundesministerin für Verkehr, Innovation und Technologie sowie vom Antragsteller auf der jeweiligen Homepage zu veröffentlichen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122041)
 
 ## § 8 FZV
 **Dauer und Gültigkeit des Flughafen-Zertifikates**
 §8. (1) Das Zertifikat ist für eine Gültigkeitsdauer von 5 Jahren auszustellen.
 (2) Werden Voraussetzungen, die zur Ausstellung des Zertifikates geführt haben, nicht mehr erfüllt, ist das Zertifikat nicht mehr gültig. Die zuständige Behörde kann von Amts wegen oder auf Antrag des Flughafenhalters darüber einen Feststellungsbescheid erlassen und die Rückgabe des Zertifikates vorschreiben.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122042)
 
 ## § 9 FZV
 **Verlängerung des Flughafen-Zertifikates**
 §9. Spätestens sechs Monate vor Ablauf der Gültigkeit des Zertifikates hat der Flughafenhalter einen Antrag gemäß §2 auf Verlängerung des Zertifikates bei der zuständigen Behörde zu stellen. Die Verlängerung des Zertifikates hat unter denselben Voraussetzungen wie die erstmalige Ausstellung des Zertifikates zu erfolgen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122043)
 
 ## § 10 FZV
 **Wechsel des Flughafenhalters**
 §10. (1) Eine Übertragung des Zertifikates auf einen anderen Flughafenhalter ist nicht zulässig. Bei einem Wechsel des Flughafenhalters hat der bisherige Inhaber des Zertifikates dieses der zuständigen Behörde unverzüglich zurückzustellen. Der neue Flughafenhalter hat einen neuen Antrag gemäß §2 auf Ausstellung einer Flughafen-Zertifizierung zu stellen.
 (2) Abweichend von Abs.1 kann die zuständige Behörde auf Antrag des neuen Flughafenhalters bei einem bloßen Wechsel in der Person des Flughafenhalters unter Beibehaltung des bestehenden bescheidmäßig festgelegten Betriebsumfanges des Flughafens einer Übertragung des Zertifikates zustimmen.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122044)
 
 ## § 11 FZV
 **Aufsichtsmaßnahmen**
 §11. (1) Werden wesentliche Mängel im Zuge von Überprüfungen von der zuständigen Behörde festgestellt oder dieser auf andere Weise bekannt, welche geeignet sind, den sicheren und reibungslosen Betrieb des Flughafens zu gefährden, und werden diese Mängel nicht innerhalb der von der zuständigen Behörde festgelegten Frist beseitigt oder die betrieblichen Verfahren zur Vermeidung dieser Mängel nicht zufriedenstellend angepasst, hat die zuständige Behörde gemäß §8 Abs.2 die Ungültigkeit des Zertifikates mit Bescheid festzustellen. § 8 Abs. 2 erster Satz bleibt unberührt.
 (2) Die Bestimmungen der §§76, 77 sowie 141 LFG bleiben unberührt.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122045)
 
 ## § 12 FZV
 **2. Teil**
@@ -194,23 +194,23 @@ Version since 2010-10-01
 **Gebühren**
 §12. (1) Für die Ausstellung des Zertifikates ist vom Antragsteller im Falle eines Flughafens mit mehr als fünf Millionen Passagieren pro Jahr im zivilen Flugbetrieb eine Gebühr von 50000 Euro, in allen anderen Fällen eine Gebühr von30000Euro zu entrichten.
 (2) Die Verpflichtung zur Entrichtung der Gebühr tritt zum Zeitpunkt der Zustellung des Zertifikates ein. Die Gebühr ist binnen 14 Tagen an das Bundesministerium für Verkehr, Innovation und Technologie mittels Überweisung durch Erlagschein zu entrichten. Wird die Gebühr nicht ohne weiteres entrichtet, ist diese in einem abgesonderten Bescheid vorzuschreiben.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122046)
 
 ## § 13 FZV
 **Übergangsbestimmungen**
 §13. Flughäfen, deren Betrieb zum Zeitpunkt des Inkrafttretens dieser Verordnung bewilligt ist, müssen bis längstens zum Ablauf des 31.Dezember 2010 ein Zertifikat gemäß dieser Verordnung innehaben.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122047)
 
 ## § 14 FZV
 **In- und Außerkrafttreten**
 §14. Diese Verordnung tritt mit 1. Oktober 2010 in Kraft.
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122048)
 
 ## Anl. 1 FZV
 **Anlage 1**
 Musterantragsformular (siehe unter Anlagen)
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122052)
 
 ## Anl. 2 FZV
 **Anlage 2**
@@ -227,7 +227,7 @@ Wien, am
 L.S.
 (Trockenstempel)
 Für die Bundesministerin:
-Version since 2010-10-01
+Version since 2010-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122050)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

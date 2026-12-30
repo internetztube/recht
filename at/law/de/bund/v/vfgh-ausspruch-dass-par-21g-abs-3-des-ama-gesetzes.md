@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 21g Abs. 3 des AMA-Gesetzes 1992 verfassungswidr
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 74/2014"
 source_id: "20008963"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008963"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

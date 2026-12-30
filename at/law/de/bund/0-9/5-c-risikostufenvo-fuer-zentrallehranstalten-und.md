@@ -4,6 +4,8 @@ short: "5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und fors
 type: "verordnungen"
 first_published: "BGBl. II Nr. 462/2021"
 source_id: "20011691"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011691"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

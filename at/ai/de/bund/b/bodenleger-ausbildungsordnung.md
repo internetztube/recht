@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 153/1998. [in force today (official)](ht
 ## § 1 Bodenleger-Ausbildungsordnung
 Lehrberuf in der Raumgestaltung
 § 1. In der Raumgestaltung ist der Lehrberuf Bodenleger mit einer dreijährigen Lehrzeit eingerichtet.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090411)
 
 ## § 2 Bodenleger-Ausbildungsordnung
 Berufsprofil
@@ -22,7 +22,7 @@ Berufsprofil
 - 10. Verlegen von Bodenbelägen und Holzböden,
 - 11. Erstpflegen sowie Oberflächenbehandlung und Oberflächenvergütung von Belägen,
 - 12. Entfernen und umweltgerechte Entsorgung von Belägen und Hilfsstoffen.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090412)
 
 ## § 3 Bodenleger-Ausbildungsordnung
 Berufsbild
@@ -145,7 +145,7 @@ Vorschriften zum Schutz des Lebens und der Gesundheit
 29. Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 Vorschriften
 --------------------------------------------------------------------
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090413)
 
 ## § 4 Bodenleger-Ausbildungsordnung
 Lehrabschlußprüfung
@@ -154,7 +154,7 @@ Gliederung
 (2) Die praktische Prüfung umfaßt die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfaßt die Gegenstände Fachkunde, Fachrechnen und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule für den Lehrberuf Bodenleger oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090414)
 
 ## § 5 Bodenleger-Ausbildungsordnung
 Praktische Prüfung
@@ -185,7 +185,7 @@ Prüfarbeit
 - 3. Ebenflächigkeit,
 - 4. richtiges Verwenden der Meßinstrumente und Werkzeuge,
 - 5. richtiger Einsatz der Materialien.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090415)
 
 ## § 6 Bodenleger-Ausbildungsordnung
 Fachgespräch
@@ -193,7 +193,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs (Gesprächsvorgabe durch Schilderung von Situationen bzw. Problemen) zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090416)
 
 ## § 7 Bodenleger-Ausbildungsordnung
 Theoretische Prüfung
@@ -202,7 +202,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anläßlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090417)
 
 ## § 8 Bodenleger-Ausbildungsordnung
 Fachkunde
@@ -215,7 +215,7 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090418)
 
 ## § 9 Bodenleger-Ausbildungsordnung
 Fachrechnen
@@ -227,33 +227,33 @@ Fachrechnen
 (2) Das Verwenden von Rechenbehelfen, Formeln, Tabellen und Richtlinien ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090419)
 
 ## § 10 Bodenleger-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung hat die Anfertigung einer Verlegeskizze nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090420)
 
 ## § 11 Bodenleger-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlußprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend'' bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraums von drei bis sechs Monaten nach der nicht bestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nicht bestandenen Lehrabschlußprüfung abgelegt werden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090421)
 
 ## § 13 Bodenleger-Ausbildungsordnung
 Übergangsbestimmung
 § 13. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Belagsverleger kann bis zum Ablauf des 31. Dezember 2000 eine Zusatzprüfung im Lehrberuf Bodenleger abgelegt werden. Diese erstreckt sich auf den Gegenstand Prüfarbeit im Umfang des § 5 Abs. 1 Z 3 (Verlegen eines Holzbodens) und auf den Gegenstand Fachgespräch. Hiefür gelten die §§ 5 und 6 sinngemäß.
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Steinholzleger und Spezialestrichhersteller kann bis zum Ablauf des 31. Dezember 2000 eine Zusatzprüfung im Lehrberuf Bodenleger abgelegt werden. Diese erstreckt sich auf den Gegenstand Prüfarbeit im Umfang des § 5 Abs. 1 Z 2 (Verlegen eines Bodenbelages) und auf den Gegenstand Fachgespräch. Hiefür gelten die §§ 5 und 6 sinngemäß.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090423)
 
 ## § 14 Bodenleger-Ausbildungsordnung
 Schlußbestimmungen
 § 14. (1) Diese Verordnung tritt mit 1. Juli 1998 in Kraft.
 (2) Die Bodenleger-Ausbildungsverordnung, BGBl. Nr. 1087/1994, tritt mit Ablauf des 30. Juni 1998 außer Kraft.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090424)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

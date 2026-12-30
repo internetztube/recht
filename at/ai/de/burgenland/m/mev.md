@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 70/2008. [in force today (official)](https:
 **§ 1**
 **Allgemeines zu den Modellfunktionen**
 Die Aufgabenbereiche der in § 3h Abs. 1 des Landesvertragsbedienstetengesetzes 1985 angeführten Vertragsbediensteten werden durch die folgenden Bestimmungen als Modellfunktionen festgelegt. Jede Modellfunktion besteht aus einer Modellstelle oder aus mehreren Modellstellen.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008790)
 
 ## § 2 MEV
 **§ 2**
@@ -17,13 +17,13 @@ Version since 2008-07-01
 (2) Für die Festlegung der Modellstellen sind die in der Anlage 1 zum Landesvertragsbedienstetengesetz 1985 angeführten Anforderungsarten heranzuziehen. Jede Anforderungsart ist gewichtet (Merkmalsgewicht) und gliedert sich in zwei ebenfalls gewichtete Bewertungsaspekte (Aspektgewicht).
 (3) Die Bewertungsaspekte im Sinne der Anlage 1 zum Landesvertragsbedienstetengesetz 1985 sind in Stufen unterteilt, die über Textbausteine definiert sind und denen je nach Anforderungsgrad ein Stufenwert zugeordnet ist. Die Textbausteine samt Anforderungsgrad sind in den Anlagen 2 und 3 zum Landesvertragsbedienstetengesetz 1985 dargestellt.
 (4) Die Summe der gewichteten Stufenwerte innerhalb einer Anforderungsart ergibt den Anforderungswert, die Summe der gewichteten Anforderungswerte ergibt den Stellenwert einer Modellstelle.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008791)
 
 ## § 3 MEV
 **§ 3**
 **Einreihungsplan**
 Die Modellfunktionen und die Zuordnung der Modellstellen zu den ihrem Stellenwert entsprechenden Bewertungsgruppen sind im Einreihungsplan (Anlage 1 zu dieser Verordnung) dargestellt.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008792)
 
 ## § 4 MEV
 **2. Abschnitt**
@@ -52,7 +52,7 @@ Bezirkshauptfrau oder Bezirkshauptmann
 Leitung Generalsekretariat
 Abteilungsleitung
 (5) Die Stellenprofile dieser Modellstellen sind einschließlich des Stellenwerts in der Anlage 2 festgelegt.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008793)
 
 ## § 5 MEV
 **§ 5**
@@ -61,7 +61,7 @@ Version since 2008-07-01
 (2) Sie besteht aus der folgenden Modellstelle:
 Führungsposition Landesamtsdirektor-Stellvertretung
 (3) Das Stellenprofil dieser Modellstelle ist einschließlich des Stellenwerts in der Anlage 2 festgelegt.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008794)
 
 ## § 6 MEV
 **§ 6**
@@ -70,7 +70,7 @@ Version since 2008-07-01
 (2) Sie besteht aus der folgenden Modellstelle:
 Führungsposition Landesamtsdirektorin oder Landesamtsdirektor
 (3) Das Stellenprofil dieser Modellstelle ist einschließlich des Stellenwerts in der Anlage 2 festgelegt.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008795)
 
 ## § 7 MEV
 **§ 7**
@@ -84,7 +84,7 @@ Expertin oder Experte 3
 Expertin oder Experte 2
 Expertin oder Experte 1
 (3) Die Stellenprofile dieser Modellstellen sind einschließlich des Stellenwerts in der Anlage 3 festgelegt.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008796)
 
 ## § 8 MEV
 **3. Abschnitt**
@@ -92,12 +92,12 @@ Version since 2008-07-01
 **§ 8**
 **In-Kraft-Treten**
 Diese Verordnung tritt mit 1. Juli 2008 in Kraft.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008797)
 
 ## Anl. 1 MEV
 **Anlage 1**
 /Dokumente/Landesnormen/LBG40008798/image001.jpg
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008798)
 
 ## Anl. 2 MEV
 **Anlage 2**
@@ -118,7 +118,7 @@ Version since 2008-07-01
 /Dokumente/Landesnormen/LBG40012191/image015.jpg
 /Dokumente/Landesnormen/LBG40012191/image016.jpg
 /Dokumente/Landesnormen/LBG40012191/image017.jpg
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012191)
 
 ## Anl. 3 MEV
 **Anlage 3**
@@ -127,7 +127,7 @@ Version since 2008-07-01
 /Dokumente/Landesnormen/LBG40012192/image003.jpg
 /Dokumente/Landesnormen/LBG40012192/image004.jpg
 /Dokumente/Landesnormen/LBG40012192/image005.jpg
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012192)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

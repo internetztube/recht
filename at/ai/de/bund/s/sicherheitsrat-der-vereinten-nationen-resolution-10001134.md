@@ -28,7 +28,7 @@ SOWIE KENNTNIS NEHMEND von den vom 5. Juli 1991 (S/22775), 12. Juli 1991 (S/2278
 - 6. BESCHLIESST nach Kapitel VII der Charta der Vereinten Nationen, daß alle Staaten zur Herstellung von Frieden und Stabilität in Jugoslawien alle Lieferungen von Waffen und militärischen Ausrüstungen an Jugoslawien sofort mit einem allgemeinen und vollständigen Embargo belegen werden, bis der Sicherheitsrat nach Konsultationen zwischen dem Generalsekretär und der Regierung Jugoslawiens etwas anderes beschließt;
 - 7. FORDERT alle Staaten AUF, sich jeglicher Handlungen zu enthalten, die zur Erhöhung der Spannungen und zur Behinderung oder Verzögerung eines friedlichen und auf dem Verhandlungswege herbeigeführten Ausgangs des Konflikts in Jugoslawien beitragen könnten, was allen Jugoslawen gestatten würde, ihre Zukunft in Frieden zu bestimmen und aufzubauen;
 - 8. BESCHLIESST, bis zur Herbeiführung einer friedlichen Lösung mit dieser Angelegenheit befaßt zu bleiben.
-Version since 1991-11-27
+Version since 1991-11-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013626)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

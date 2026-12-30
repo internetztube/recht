@@ -4,6 +4,8 @@ short: "Durchführung von befristeten Sondermaßnahmen zur Stützung des Sektors
 type: "verordnungen"
 first_published: "BGBl. II Nr. 210/2011"
 source_id: "20007343"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007343"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

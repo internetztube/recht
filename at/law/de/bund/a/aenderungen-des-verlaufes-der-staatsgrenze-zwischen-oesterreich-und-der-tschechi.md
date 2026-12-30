@@ -4,6 +4,8 @@ short: "Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 117/2004"
 source_id: "20003567"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003567"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,7 +5,7 @@ Notice, first published BGBl. Nr. 385/1923. [in force today (official)](https://
 ## Art. 1 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 1.**
 Wenn ein österreichischer Staatsbürger in Schweden und ein schwedischer Staatsbürger in Österreich von einer Geisteskrankheit befallen wird, wird seine Aufnahme in eine Heilanstalt, seine Entlassung aus derselben und allenfalls sein Tod dem diplomatischen oder konsularischen Vertreter des in Betracht kommenden Staates mitgeteilt werden.
-Version since 1922-04-10
+Version since 1922-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129187)
 
 ## Art. 2 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 2.**
@@ -21,23 +21,23 @@ Die im Artikel 1 vorgesehenen Notifizierungen haben unbedingt den Namen der Irre
 - 9. Name der Person, über deren Ersuchen der Kranke in die Anstalt aufgenommen wurde,
 - 10. ob die Aufnahme auf Grund eines ärztlichen Zeugnisses erfolgt ist, sowie Datum des Zeugnisses, Name und Wohnort des Arztes,
 - 11. Gesundheitszustand des Kranken, ob dieser seine Heimbeförderung zuläßt, sowie Angabe der Zahl der notwendigen Begleitpersonen.
-Version since 1922-04-10
+Version since 1922-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129188)
 
 ## Art. 3 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 3.**
 In allen Fällen, in welchen die österreichische und die schwedische Regierung um die Heimbeförderung eines geisteskranken österreichischen oder schwedischen Staatsangehörigen ansucht, wird dieses Ersuchsschreiben mit allen im Artikel 2 enthaltenen Angaben versehen sein.
-Version since 1922-04-10
+Version since 1922-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129189)
 
 ## Art. 4 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 4.**
 Wenn ein österreichischer oder schwedischer Geisteskranker heimbefördert wurde, wird das gesamte ärztliche Aktenmaterial der Irrenanstalt den österreichischen oder schwedischen Behörden ausgefolgt werden.
-Version since 1922-04-10
+Version since 1922-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129190)
 
 ## Art. 5 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 5.**
 Die gegenwärtige Vereinbarung tritt am heutigen Tage in Kraft.
 Wien, am 10. April 1922.
-Version since 1922-04-10
+Version since 1922-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129191)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

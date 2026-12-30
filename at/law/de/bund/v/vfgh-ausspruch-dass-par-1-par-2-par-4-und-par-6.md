@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 1, § 2, § 4 und § 6 der Verordnung betreffend
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 351/2020"
 source_id: "20011254"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011254"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

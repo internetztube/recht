@@ -4,6 +4,8 @@ short: "Amtliche Prüfungs- und Gewährzeichen des Königreichs der Niederlande 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 151/2004"
 source_id: "20003267"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003267"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

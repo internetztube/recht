@@ -26,11 +26,11 @@ Ordinance, first published BGBl. II Nr. 395/2016. [in force today (official)](ht
 | Generalleutnant ………………………………….... | 16,25 vH |
 | General …………………………………………… | 16,68 vH |
 (2) Für Anspruchsberechtigte mit einem anders festgesetzten Dienstgrad gilt der Hundertsatz für den gleichwertigen Dienstgrad.
-Version since 2016-12-17
+Version since 2016-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188633)
 
 ## § 2 Dienstgradzulage
 § 2. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Landesverteidigung und Sport über die Dienstgradzulage, BGBl. II Nr. 417/2002, außer Kraft.
-Version since 2016-12-17
+Version since 2016-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188634)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

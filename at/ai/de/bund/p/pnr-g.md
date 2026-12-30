@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 64/2018. [in force today (official)](ht
 § 1. (1) Dieses Bundesgesetz regelt die Verarbeitung von Fluggastdaten zur Vorbeugung, Verhinderung und Aufklärung von mit gerichtlicher Strafe bedrohten Handlungen gemäß § 165 Abs. 3 zweiter Fall, §§ 278b bis 278g und § 282a Strafgesetzbuch – StGB, BGBl. Nr. 60/1974, sowie solchen mit gerichtlicher Strafe bedrohten Handlungen, die einer der im Anhang angeführten Kategorien zuzuordnen und mit einer Freiheitsstrafe, deren Obergrenze mindestens drei Jahre beträgt, bedroht sind.
 (2) Für die Verarbeitung von Fluggastdaten ist die Fluggastdatenzentralstelle (Passenger Information Unit – PIU) beim Bundesminister für Inneres eingerichtet.
 (3) Die Bestimmungen der Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975, bleiben unberührt.
-Version since 2025-12-13 (BGBl. I Nr. 87/2025)
+Version since 2025-12-13 (BGBl. I Nr. 87/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272837)
 
 ## § 2 PNR-G
 **Datenübermittlung durch Luftfahrtunternehmen**
@@ -16,7 +16,7 @@ Version since 2025-12-13 (BGBl. I Nr. 87/2025)
 (3) Bei Flügen mit Code-Sharing zwischen mehreren Luftfahrtunternehmen trifft die Verpflichtung gemäß Abs. 1 jenes Luftfahrtunternehmen, das den Flug durchführt.
 (4) Ungeachtet der in Abs. 1 genannten Zeitpunkte sind die Sicherheitsbehörden, Zollbehörden sowie den mit Aufgaben der wehr- oder militärbefugnisgesetzlichen Vollziehung betrauten Organen und Behörden der militärischen Nachrichtendienste ermächtigt, im Wege der Fluggastdatenzentralstelle von Luftfahrtunternehmen Auskunft über Fluggastdaten (§ 3) zu verlangen, wenn dies erforderlich ist, um eine bestimmte und gegenwärtige Gefahr durch eine in § 1 Abs. 1 genannte strafbare Handlung abzuwehren. Das Luftfahrtunternehmen ist verpflichtet, die Auskünfte unverzüglich und kostenlos der Fluggastdatenzentralstelle zu übermitteln. Die Verantwortung für die rechtliche Zulässigkeit des Auskunftsverlangens trifft die anfragende Behörde. Anfragen an Luftfahrtunternehmen nach anderen gesetzlichen Regelungen bleiben unberührt.
 (5) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung den Anwendungsbereich des Abs. 1 auf Personen, die mit einem Luftfahrzeug aus einem Mitgliedstaat der Europäischen Union nach Österreich oder aus Österreich in einen Mitgliedstaat der Europäischen Union befördert werden, zu erstrecken.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206150)
 
 ## § 3 PNR-G
 **Fluggastdaten**
@@ -41,7 +41,7 @@ Version since 2018-08-17
 - 18. etwaige erhobene erweiterte Fluggastdaten (API-Daten), einschließlich Art, Nummer, Ausstellungsland und Ablaufdatum von Identitätsdokumenten, Staatsangehörigkeit, Familienname, Vornamen, Geschlecht, Geburtsdatum, Luftfahrtunternehmen, Flugnummer, Tag des Abflugs und der Ankunft, Flughafen des Abflugs und der Ankunft, Uhrzeit des Abflugs und der Ankunft und
 - 19. alle vormaligen Änderungen der unter den Z 1 bis 18 aufgeführten Fluggastdaten.
 (2) Daten, die der Fluggastdatenzentralstelle von den Luftfahrtunternehmen übermittelt wurden und die nicht Fluggastdaten nach Abs. 1 sind, sind unverzüglich nach Kenntnisnahme zu löschen. Gleiches gilt, wenn Fluggastdaten besondere Kategorien von personenbezogenen Daten (§ 39 Datenschutzgesetz – DSG, BGBl. I Nr. 165/1999) enthalten.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206151)
 
 ## § 4 PNR-G
 **Verarbeitung von Fluggastdaten**
@@ -53,14 +53,14 @@ abzugleichen und das Ergebnis dieses Abgleichs gemeinsam mit den Fluggastdaten (
 (3) Zur Verifizierung eines anhand des Abgleichs (Abs. 1) erfassten Treffers ist die Fluggastdatenzentralstelle ermächtigt, Abfragen in Datenverarbeitungen für Zwecke der Sicherheitsverwaltung, des Asyl- und Fremdenwesens sowie der Strafrechtspflege durchzuführen, das Ergebnis der Verifizierung an die in Abs. 2 genannten Behörden zu übermitteln sowie das Ergebnis der Verifizierung und die veranlassten Maßnahmen und Verwaltungsdaten in einer Datenverarbeitung (Trefferverwaltung) zu verarbeiten.
 (4) Daten in der PNR-Datenbank und in der Trefferverwaltung sind fünf Jahre nach Übermittlung durch die Luftfahrtunternehmen zu löschen.
 (5) § 50 DSG gilt mit der Maßgabe, dass jedenfalls über die Verarbeitungsvorgänge der Erhebung, Abfrage, Offenlegung und Löschung Protokollaufzeichnungen zu führen, fünf Jahre aufzubewahren und danach zu löschen sind.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206152)
 
 ## § 5 PNR-G
 **Festlegung von Kriterien**
 § 5. (1) Die Festlegung der Kriterien für den Abgleich nach § 4 Abs. 1 Z 2 erfolgt durch die Fluggastdatenzentralstelle. Die Kriterien sind regelmäßig, mindestens alle sechs Monate, zu überprüfen.
 (2) Die Kriterien bestehen aus verdachtsbegründenden und verdachtsentlastenden Prüfungsmerkmalen und müssen zielgerichtet, verhältnismäßig und bestimmt sein. Verdachtsbegründende Prüfungsmerkmale beruhen auf Tatsachen zu strafbaren Handlungen im Sinne des § 1 Abs. 1 und müssen geeignet sein, Personen zu identifizieren, die für den Zweck des § 1 Abs. 1 bedeutsame Prüfungsmerkmale erfüllen. Verdachtsentlastende Prüfungsmerkmale dienen dazu, Personen, die unter verdachtsbegründende Prüfungsmerkmale fallen, auszuschließen. Bei den Kriterien sind die Prüfungsmerkmale so zu kombinieren, dass die Zahl der unter ein Kriterium fallenden Personen möglichst gering ist. Besondere Kategorien von personenbezogenen Daten (§ 39 DSG) dürfen nicht Gegenstand eines Prüfungsmerkmals sein.
 (3) Zur Festlegung oder Aktualisierung von Kriterien ist die Fluggastdatenzentralstelle ermächtigt, die in der PNR-Datenbank und in der Trefferverwaltung verarbeiteten Daten zu analysieren.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206153)
 
 ## § 6 PNR-G
 **Depersonalisierung**
@@ -68,7 +68,7 @@ Version since 2018-08-17
 (2) Die Aufhebung der Depersonalisierung ist aufgrund eines begründeten Ersuchens einer in § 7 genannten Behörde zulässig
 - 1. zur Vorbeugung oder Verhinderung einer bestimmten strafbaren Handlung gemäß § 1 Abs. 1 nach Ermächtigung des Rechtsschutzbeauftragten (§ 91a SPG, § 74a Finanzstrafgesetz, BGBl. Nr. 129/1958, § 57 Militärbefugnisgesetz BGBl. I Nr. 86/2000) oder
 - 2. zur Aufklärung einer bestimmten strafbaren Handlung gemäß § 1 Abs. 1 oder Verhinderung von im Rahmen einer kriminellen oder terroristischen Vereinigung oder einer kriminellen Organisation (§§ 278 bis 278b StGB) geplanten strafbaren Handlungen auf Anordnung der Staatsanwaltschaft auf Grund einer gerichtlichen Bewilligung oder auf Anordnung des Gerichts nach den Bestimmungen der StPO; § 139 Abs. 2 und 4 StPO gilt sinngemäß.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206154)
 
 ## § 7 PNR-G
 **Übermittlung von Fluggastdaten durch die Fluggastdatenzentralstelle**
@@ -77,17 +77,17 @@ Version since 2018-08-17
 (3) Die Fluggastdatenzentralstelle ist ermächtigt, die Fluggastdaten eines anderen Mitgliedstaates unter den Voraussetzungen des Abs. 2 an die Behörden von Drittstaaten zu übermitteln, wenn die Fluggastdatenzentralstelle dieses Mitgliedstaates in die Übermittlung einwilligt. Kann die Einwilligung nicht rechtzeitig eingeholt werden, ist die Übermittlung nur dann zulässig, wenn diese unerlässlich ist, um eine gegenwärtige Gefahr durch eine in § 1 Abs. 1 genannte strafbare Handlung in einem Mitgliedstaat oder einem Drittstaat abzuwehren. Die für die Einwilligung zuständige Fluggastdatenzentralstelle ist unverzüglich zu unterrichten.
 (4) Die Flugastdatenzentralstelle ist ermächtigt, Übermittlungen gemäß Abs. 1 bis 3 sowie die dafür erforderlichen Verwaltungsdaten in der Trefferverwaltung (§ 4 Abs. 3) zu verarbeiten.
 (5) Justizielle Zusammenarbeit nach dem Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union – EU-JZG, BGBl. I Nr. 36/2004, dem Auslieferungs- und Rechtshilfegesetz – ARHG, BGBl. Nr. 529/1979, dem Bundesgesetz über die Zusammenarbeit mit dem Internationalen Strafgerichtshof, BGBl. I Nr. 135/2002, dem Bundesgesetz über die Zusammenarbeit mit den internationalen Gerichten, BGBl. Nr. 263/1996, oder nach zwischenstaatlichen Vereinbarungen bleibt unberührt.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206155)
 
 ## § 8 PNR-G
 **Datenschutzbeauftragter**
 § 8. Die Kontrolle der Rechtmäßigkeit sämtlicher Verarbeitungsvorgänge in der PNR-Datenbank und in der Trefferverwaltung obliegt einem weisungsfreien Datenschutzbeauftragten (§§ 5 und 57 DSG) beim Bundesminister für Inneres. Der Datenschutzbeauftragte ist von der Aufhebung der Depersonalisierung gemäß § 6 Abs. 2 Z 1 sowie von jeder Übermittlung an Drittstaaten gemäß § 7 Abs. 2 und 3 zu informieren.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206156)
 
 ## § 9 PNR-G
 **Auskunftsrecht**
 § 9. In einem Auskunftsverfahren (§ 44 DSG) über die gemäß diesem Bundesgesetz verarbeiteten Daten hat der Auskunftswerber unter Nachweis seiner Identität in dem ihm zumutbaren Ausmaß mitzuwirken sowie Angaben zu seiner Fluggasteigenschaft und seinen Flugbewegungen zu erbringen, um ungerechtfertigten oder unverhältnismäßigen Aufwand bei der Auskunftserteilung durch die Fluggastdatenzentralstelle zu vermeiden. Das Auskunftsrecht umfasst nicht die Auskunft über bereits depersonalisierte Daten (§ 6 Abs. 1).
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206157)
 
 ## § 10 PNR-G
 **Verwaltungsübertretungen**
@@ -99,34 +99,34 @@ Version since 2018-08-17
 innehaben.
 (3) Juristische Personen können wegen Verwaltungsübertretungen gemäß Abs. 1 auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 2 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (4) Für Verwaltungsübertretungen gemäß Abs. 1, die nicht im Inland begangen wurden, richtet sich die örtliche Zuständigkeit nach jenem Ort im Inland, an dem die Verwaltungsübertretung festgestellt wurde.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206158)
 
 ## § 11 PNR-G
 **Sprachliche Gleichbehandlung**
 § 11. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206159)
 
 ## § 12 PNR-G
 **Verweisungen**
 § 12. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206160)
 
 ## § 13 PNR-G
 **Bezugnahme auf Richtlinien**
 § 13. Durch dieses Bundesgesetz wird die Richtlinie (EU) 2016/681 über die Verwendung von Fluggastdatensätzen (PNR-Daten) zur Verhütung, Aufdeckung, Ermittlung und Verfolgung von terroristischen Straftaten und schwerer Kriminalität, ABl. Nr. L 119 vom 04.05.2016 S. 132 (PNR-RL), umgesetzt.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206161)
 
 ## § 14 PNR-G
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
 (3) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2025 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2025-12-13 (BGBl. I Nr. 87/2025)
+Version since 2025-12-13 (BGBl. I Nr. 87/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272838)
 
 ## § 15 PNR-G
 **Vollziehung**
 § 15. Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Inneres, der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz, der Bundesminister für Landesverteidigung sowie der Bundesminister für Finanzen, je nach ihrem Wirkungskreis, betraut.
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206163)
 
 ## Anl. 1 PNR-G
 **Anhang**
@@ -157,7 +157,7 @@ Version since 2018-08-17
 - 24. Sabotage
 - 25. Handel mit gestohlenen Kraftfahrzeugen
 - 26. Wirtschaftsspionage
-Version since 2018-08-17
+Version since 2018-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206164)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

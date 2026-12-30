@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 315 Reschen Straße und der A 12 
 type: "verordnungen"
 first_published: "BGBl. Nr. 128/1995"
 source_id: "10012481"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012481"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

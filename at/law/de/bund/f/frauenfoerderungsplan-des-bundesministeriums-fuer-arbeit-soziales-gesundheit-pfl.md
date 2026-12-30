@@ -4,6 +4,8 @@ short: "Frauenförderungsplan des Bundesministeriums für Arbeit, Soziales, Gesu
 type: "verordnungen"
 first_published: "BGBl. II Nr. 275/2025"
 source_id: "20013036"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013036"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

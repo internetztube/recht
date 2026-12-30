@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 142/2013. [in force today (official)](ht
 **Lehrberuf Textilchemie**
 § 1. (1) Der Lehrberuf Textilchemie ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Textilchemiker oder Textilchemikerin) zu bezeichnen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151079)
 
 ## § 2 Textilchemie-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2013-06-01
 - 6. Durchführen von textilphysikalischen und analytischen Arbeitstechniken zum Beispiel zur Faseranalyse oder zur Bestimmung von Echtheiten,
 - 7. Anwenden der in der Textilindustrie verwendeten Prüfvorschriften und Prüfnormen,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151080)
 
 ## § 3 Textilchemie-Ausbildungsordnung
 **Berufsbild**
@@ -83,7 +83,7 @@ Version since 2013-06-01
 | 50. | Kenntnis der Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 51. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151081)
 
 ## § 4 Textilchemie-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -92,7 +92,7 @@ Version since 2013-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Chemie, Technologie und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151082)
 
 ## § 5 Textilchemie-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -100,7 +100,7 @@ Version since 2013-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist.
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151083)
 
 ## § 6 Textilchemie-Ausbildungsordnung
 **Chemie**
@@ -111,7 +111,7 @@ Version since 2013-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich sechs Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151084)
 
 ## § 7 Textilchemie-Ausbildungsordnung
 **Technologie**
@@ -123,7 +123,7 @@ Version since 2013-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151085)
 
 ## § 8 Textilchemie-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -136,7 +136,7 @@ Version since 2013-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 120 Minuten zu beenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151086)
 
 ## § 9 Textilchemie-Ausbildungsordnung
 **Praktische Prüfung**
@@ -151,7 +151,7 @@ Version since 2013-06-01
 - 3. richtige Rezepterstellung,
 - 4. Musterkonformität,
 - 5. richtige Protokollführung und Ergebnisbeurteilung.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151087)
 
 ## § 10 Textilchemie-Ausbildungsordnung
 **Fachgespräch**
@@ -159,13 +159,13 @@ Version since 2013-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Der/die Prüfungskandidat/in hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Schautafeln, Zeichnungen, Materialproben, Demonstrationsobjekte, Prüfstücke und Geräte heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151088)
 
 ## § 11 Textilchemie-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151089)
 
 ## § 12 Textilchemie-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -176,7 +176,7 @@ Version since 2013-06-01
 (5) Lehrlinge, die am 31. Mai 2013 im Lehrberuf Textilchemie ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (6) Lehrlinge, die am 31. Mai 2013 im Lehrberuf Stoffdrucker ausgebildet werden, können gemäß den in Abs. 3 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 4 angeführten Prüfungsordnung antreten.
 (7) Die Lehrzeiten, die im Lehrberuf Textilchemie gemäß den in Abs. 2 angeführten Ausbildungsordnung oder im Lehrberuf Stoffdrucker gemäß den in Abs. 3 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Textilchemie gemäß dieser Verordnung voll anzurechnen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

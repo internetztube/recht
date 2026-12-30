@@ -5,31 +5,31 @@ Ordinance, first published BGBl. II Nr. 137/1999. [in force today (official)](ht
 ## § 1 Giftinformations-Verordnung 1999
 **Meldestelle**
 § 1. Meldestelle im Sinne dieser Verordnung ist die Umweltbundesamt GmbH. Sie wird zur Erfassung und Auswertung der Meldungen gemäß § 37 Abs. 2 ChemG 1996 herangezogen.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143422)
 
 ## § 2 Giftinformations-Verordnung 1999
 **Meldepflicht für Zubereitungen**
 § 2. (1) Wer als Verantwortlicher gemäß § 27 Abs. 1 ChemG 1996 sehr giftige, giftige oder ätzende Zubereitungen in Verkehr setzt, die für jedermann im Einzelhandel erhältlich sind, hat diese Zubereitungen bis längstens zwei Wochen nach dem erstmaligen Inverkehrsetzen der Meldestelle zu melden.
 (2) Die Meldung hat bei Zubereitungen, die in der Zeit vom 16. Mai 1997 bis zum Zeitpunkt des Inkrafttretens dieser Verordnung im Bundesgebiet in Verkehr gesetzt worden sind, bis spätestens neun Monate nach dem Inkrafttreten dieser Verordnung zu erfolgen.
 (3) Die Meldung hat schriftlich auf einem Formblatt nach dem Muster der Anlage 1 oder in einer für die Meldestelle geeigneten elektronischen Form zu erfolgen, wobei jedenfalls Angaben zu den Punkten 1 bis 8 des Formblattes vorzulegen sind. Der Meldung ist das Sicherheitsdatenblatt anzuschließen. Soweit die im Formblatt vorgesehenen Angaben im Sicherheitsdatenblatt enthalten sind, kann im Formblatt auf die entsprechende Position des Sicherheitsdatenblattes verwiesen werden.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143423)
 
 ## § 3 Giftinformations-Verordnung 1999
 § 3. Die Meldepflicht gemäß § 2 gilt nicht für Pflanzenschutzmittel, deren Inverkehrbringen nach dem Pflanzenschutzmittelgesetz 1997, BGBl. I Nr. 60/1997, zulässig ist.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143424)
 
 ## § 4 Giftinformations-Verordnung 1999
 § 4. (1) Der Meldepflichtige gemäß § 2 Abs. 1 hat der Meldestelle weiters jede Änderung einer oder mehrerer der im Formblatt gemäß § 2 Abs. 3 anzugebenden Daten unter Angabe der Meldungsnummer (§ 5) unverzüglich zu melden. Insbesondere ist auch zu melden, wenn die Zubereitung nicht mehr in Verkehr gesetzt wird.
 (2) Die Änderungsmeldung hat schriftlich auf einem Formblatt nach dem Muster der Anlage 2 oder in einer für die Meldestelle geeigneten elektronischen Form zu erfolgen. Der Änderungsmeldung ist das aktualisierte Sicherheitsdatenblatt anzuschließen. Soweit die geänderten Angaben im Sicherheitsdatenblatt enthalten sind, kann im Formblatt auf die entsprechende Position des Sicherheitsdatenblattes verwiesen werden.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143425)
 
 ## § 5 Giftinformations-Verordnung 1999
 § 5. Die Meldestelle hat dem Melder den Eingang jeder Meldung gemäß §§ 2 oder 4 schriftlich zu bestätigen und bei Meldungen gemäß § 2 zusätzlich die der Zubereitung zugeordnete Meldungsnummer bekannt zu geben.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143426)
 
 ## § 6 Giftinformations-Verordnung 1999
 § 6. Die Meldestelle hat die gemeldeten Daten der Vergiftungsinformationszentrale des Österreichischen Bundesinstituts für Gesundheitswesen laufend zur Verfügung zu stellen.
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143427)
 
 ## § 7 Giftinformations-Verordnung 1999
 **Mitteilungspflicht bei Vergiftungen**
@@ -41,37 +41,37 @@ Version since 1999-05-01
 - 3. sofern im Falle einer Erkrankung mit Todesfolge eine Obduktion durchgeführt wird, nach deren Abschluß
 unverzüglich zu erfolgen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 289/2005)
-Version since 2005-09-08 (BGBl. II Nr. 289/2005)
+Version since 2005-09-08 (BGBl. II Nr. 289/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069292)
 
 ## § 8 Giftinformations-Verordnung 1999
 **Formblätter – Vertraulichkeit**
 § 8. (1) Formblätter nach dem Muster der Anlagen 1 bis 3 sind beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und bei der Umweltbundesamt GmbH kostenlos erhältlich.
 (2) In Formblättern nach dem Muster der Anlagen 1 und 2 enthaltene Angaben, die ein Betriebs- oder Geschäftsgeheimnis darstellen, sind auf Verlangen des Melders von der Umweltbundesamt GmbH als vertraulich zu kennzeichnen und zu behandeln.
 (3) Die auf Grund dieser Verordnung gemeldeten personenbezogenen Daten dürfen, soweit dies zu medizinischen Zwecken erforderlich ist, an ausländische Vergiftungsinformationszentralen weitergegeben werden. Im übrigen ist für den Datenverkehr § 55 Abs. 4 ChemG 1996 anzuwenden.
-Version since 2005-09-08 (BGBl. II Nr. 289/2005)
+Version since 2005-09-08 (BGBl. II Nr. 289/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069293)
 
 ## § 9 Giftinformations-Verordnung 1999
 **Inkrafttreten, Schlußbestimmungen**
 § 9. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Giftinformations-Verordnung, BGBl. Nr. 204/1994, außer Kraft.
 (2) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, mit der das Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften nach Richtlinie 83/189/EWG in der Fassung der Richtlinien 88/182/EWG und 94/10/EG kodifiziert wird, der Europäischen Kommission notifiziert (Notifikationsnummer 98/412/A).
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143430)
 
 ## Anl. 1 Giftinformations-Verordnung 1999
 **Anlage 1**
 **Meldung einer sehr giftigen, giftigen oder ätzenden Zubereitung (erstmalige Meldung) gemäß § 2 Giftinformations-Verordnung 1999**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143431)
 
 ## Anl. 2 Giftinformations-Verordnung 1999
 **Anlage 2**
 **Änderungsmeldung einer sehr giftigen, giftigen oder ätzenden Zubereitung gemäß § 4 Giftinformations-Verordnung 1999**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
-Version since 1999-05-01
+Version since 1999-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12143432)
 
 ## Anl. 3 Giftinformations-Verordnung 1999
 **Anlage 3**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2005-09-08 (BGBl. II Nr. 289/2005)
+Version since 2005-09-08 (BGBl. II Nr. 289/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069294)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

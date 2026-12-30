@@ -4,6 +4,8 @@ short: "Gleichstellung von Südtirolern mit österreichischen Staatsbürgern auf
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 57/1979"
 source_id: "10005469"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005469"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

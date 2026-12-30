@@ -4,6 +4,8 @@ short: "Erhöhung der Quote Österreichs beim Internationalen Währungsfonds und
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 309/1971"
 source_id: "10004087"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004087"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

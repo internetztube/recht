@@ -9,7 +9,7 @@ In den Geltungsbereich des Art. V des Bundesgesetzes, mit dem das Nachtschicht-S
 - 2. die nicht bereits durch Art. V § 2 des Bundesgesetzes BGBl. Nr. 473/1992 einbezogen sind und
 - 3. die in der Zeit zwischen 22 und 6 Uhr mindestens 6 Stunden in einer bettenführenden Station einer burgenländischen Landeskranken- oder pflegeanstalt beschäftigt sind und während dieser Zeit unmittelbar Betreuungs- und Behandlungsarbeit für Patienten leisten, sofern nicht in diese Arbeitzeit regelmäßig und in erheblichem Ausmaß Arbeitsbereitschaft fällt.
 Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005704)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

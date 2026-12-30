@@ -11,7 +11,7 @@ Dieses Gesetz soll unter besonderer Verantwortlichkeit von Erziehungsberechtigte
 - 3. junge Menschen vor Gefahren geschützt werden, denen sie aufgrund ihres Alters und Entwicklungsstandes nicht gewachsen sind,
 - 4. das Bewusstsein der Gesellschaft für den Schutz junger Menschen gestärkt wird und
 - 5. die Eltern und sonstigen Erziehungsberechtigten bei der Erziehung der Jugend unterstützt werden.
-Version since 2017-07-01 (LGBl. Nr. 37/2017)
+Version since 2017-07-01 (LGBl. Nr. 37/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019291)
 
 ## § 2 JUGENDSCHUTZGESETZ-2002
 **§ 2**
@@ -19,7 +19,7 @@ Version since 2017-07-01 (LGBl. Nr. 37/2017)
 Das Land Burgenland hat dafür Sorge zu tragen, dass junge Menschen und Erziehungsberechtigte jeweils altersadäquat über
 - 1. Inhalt und Sinn dieses Gesetzes und
 - 2. körperliche, psychische und soziale Entwicklung gefährdende Faktoren, wie zB Gewalt, sexueller Missbrauch und Suchtmittelmissbrauch, informiert und aufgeklärt werden.
-Version since 2017-07-01 (LGBl. Nr. 37/2017)
+Version since 2017-07-01 (LGBl. Nr. 37/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019292)
 
 ## § 3 JUGENDSCHUTZGESETZ-2002
 **§ 3**
@@ -30,7 +30,7 @@ Im Sinne dieses Gesetzes sind
 - 3. Begleitpersonen: Erziehungsberechtigte nach Z 2 oder Personen ab dem vollendeten 18. Lebensjahr, denen durch die Erziehungsberechtigten die Aufsicht über junge Menschen beruflich, vertraglich oder vorübergehend übertragen worden ist, sowie Personen, die im Rahmen einer Jugendorganisation mit der Führung von Kindern und Jugendlichen betraut worden sind.
 - 4. Allgemein zugängliche Orte: zB Straßen, Gassen, Plätze, öffentliche Verkehrsmittel, Einkaufszentren, Handelsbetriebe für Konsumgüter des täglichen Bedarfs sowie Gaststätten und sonstige Lokale, sofern für deren Besuch nach diesem Gesetz nicht spezielle Vorschriften bestehen.
 - 5. Öffentliche Veranstaltungen: Veranstaltungen, die allgemein zugänglich sind und nicht von vornherein auf einen in sich geschlossenen und nach außen abgegrenzten Personenkreis beschränkt sind. Nicht als öffentliche Veranstaltungen im Sinne dieses Gesetzes gelten der Religionsausübung dienende Zusammenkünfte.
-Version since 2007-01-20 (LGBl. Nr. 4/2007)
+Version since 2007-01-20 (LGBl. Nr. 4/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007506)
 
 ## § 4 JUGENDSCHUTZGESETZ-2002
 **§ 4**
@@ -39,7 +39,7 @@ Junge Menschen, die bei einem Verhalten angetroffen werden, das aufgrund dieses 
 - 1. den mit der Vollziehung dieses Gesetzes betrauten behördlichen Organen und
 - 2. den Erwachsenen, die sich andernfalls einer Übertretung nach diesem Gesetz schuldig machen könnten,
 ihr Alter, zB durch einen Lichtbildausweis, nachzuweisen.
-Version since 2017-07-01 (LGBl. Nr. 37/2017)
+Version since 2017-07-01 (LGBl. Nr. 37/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019293)
 
 ## § 5 JUGENDSCHUTZGESETZ-2002
 **§ 5**
@@ -47,7 +47,7 @@ Version since 2017-07-01 (LGBl. Nr. 37/2017)
 (1) Erziehungsberechtigten und Begleitpersonen obliegt es im Rahmen ihrer Verantwortlichkeiten, den jungen Menschen innerhalb der Grenzen dieses Gesetzes jene Einschränkungen aufzuerlegen, die nach ihrem Entwicklungsstand im Einzelfall erforderlich sind.
 (2) Erziehungsberechtigte und Begleitpersonen haben unbeschadet der Bestimmungen des Abs. 1 mit den ihnen zur Verfügung stehenden Mitteln dafür zu sorgen, dass die ihrer Aufsicht unterstehenden jungen Menschen die Jugendschutzbestimmungen einhalten.
 (3) Begleitpersonen von jungen Menschen, die bei einem Verhalten angetroffen werden, das aufgrund dieses Gesetzes nicht jungen Menschen jeden Alters gestattet ist, haben den mit der Vollziehung dieses Gesetzes betrauten behördlichen Organen ihre Identität, zB durch einen Lichtbildausweis, nachzuweisen.
-Version since 2017-07-01 (LGBl. Nr. 37/2017)
+Version since 2017-07-01 (LGBl. Nr. 37/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019294)
 
 ## § 6 JUGENDSCHUTZGESETZ-2002
 **§ 6**
@@ -55,19 +55,19 @@ Version since 2017-07-01 (LGBl. Nr. 37/2017)
 (1) Unternehmerinnen oder Unternehmer und Veranstalterinnen oder Veranstalter sowie deren Beauftragte haben im Rahmen ihres Betriebs oder ihrer Veranstaltungen dafür zu sorgen, dass die auf ihre Tätigkeiten anwendbaren Bestimmungen dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen von jungen Menschen eingehalten werden. Sie haben zu diesem Zwecke auf junge Menschen in zumutbarer Weise einzuwirken. Dies kann insbesondere durch Aufklärung, Feststellung des Alters, Verweigerung des Alkoholausschankes an unter 16-Jährige, Verweigerung der Abgabe von Tabakwaren und verwandten Erzeugnissen an unter 18-Jährige, Verweigerung des Zutrittes sowie Verweisung aus Räumlichkeiten oder von Grundstücken geschehen.
 (2) Unternehmerinnen oder Unternehmer und Veranstalterinnen oder Veranstalter sowie deren Beauftragte haben auf Beschränkungen, die für den Betrieb oder die Veranstaltung nach diesem Gesetz oder auf Grund dieses Gesetzes erlassenen Verordnungen gelten, deutlich sichtbar hinzuweisen.
 (3) Die Landesregierung kann durch Verordnung bestimmen, welche Hinweise und notwendigen Beschränkungen in Betrieben, Lokalen und Räumlichkeiten oder bei Veranstaltungen im Hinblick auf die Sicherstellung der Einhaltung der Bestimmungen dieses Gesetzes zu erfolgen haben. In dieser Verordnung kann auch festgelegt werden, wie die Unternehmerinnen oder Unternehmer und die Veranstalterinnen oder Veranstalter diese Hinweise anbringen oder sonst in geeigneter Weise verlautbaren müssen.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020466)
 
 ## § 7 JUGENDSCHUTZGESETZ-2002
 **§ 7**
 **Allgemeine Pflichten**
 Unbeschadet der in den §§ 5 und 6 bestehenden Verpflichtungen ist es jedermann verboten, Handlungen oder Unterlassungen zu begehen, welche die Gefahr von Verwahrlosung oder Entwicklungsstörungen bei jungen Menschen herbeiführen können bzw. jungen Menschen die Übertretung der Bestimmungen dieses Gesetzes zu ermöglichen oder sie zu solchen Übertretungen zu veranlassen.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002729)
 
 ## § 8 JUGENDSCHUTZGESETZ-2002
 **§ 8**
 **Aufenthalt an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen**
 Der Aufenthalt an allgemein zugänglichen Orten und der Besuch von öffentlichen Veranstaltungen ist jungen Menschen bis zur Vollendung des 14. Lebensjahres nur in der Zeit von 5.00 Uhr bis 23.00 Uhr und bis zur Vollendung des 16. Lebensjahres nur in der Zeit von 5.00 Uhr bis 1.00 Uhr erlaubt. Darüber hinaus dürfen sich junge Menschen bis zur Vollendung des 16. Lebensjahres jeweils nur mit einer Begleitperson an allgemein zugänglichen Orten aufhalten oder öffentliche Veranstaltungen besuchen oder wenn ein rechtfertigender Grund (zB Heimweg) vorliegt.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020467)
 
 ## § 9 JUGENDSCHUTZGESETZ-2002
 **§ 9**
@@ -75,7 +75,7 @@ Version since 2019-01-01 (LGBl. Nr. 81/2018)
 (1) Junge Menschen dürfen sich nicht in Lokalen oder Betriebsräumlichkeiten aufhalten, sofern diese wegen ihrer Art, Lage, Ausstattung oder Betriebsweise junge Menschen in ihrer Entwicklung im Sinne des § 1 dieses Gesetzes gefährden könnten, wie zB Lokale und Räumlichkeiten in denen Prostitution oder die Anbahnung von Prostitution ausgeübt wird, Peepshows, Swingerclubs, Wettbüros oder Glücksspielhallen.
 (2) Die Landesregierung kann darüber hinaus durch Verordnung bestimmen, in welchen sonstigen Lokalen und Räumlichkeiten, die wegen ihrer Art, Lage, Ausstattung oder Betriebsweise junge Menschen in ihrer Entwicklung gefährden können, der Aufenthalt von jungen Menschen verboten ist.
 (3) Jungen Menschen ist der Zutritt zu Räumlichkeiten, in denen Glücksspielautomaten im Rahmen der Einzelaufstellung aufgestellt sind, verboten. Personen, in deren Räumlichkeiten Glücksspielautomaten im Rahmen der Einzelaufstellung betrieben werden, sind verpflichtet, zu gewährleisten, dass junge Menschen keinen Zutritt zu diesen Räumlichkeiten haben, und in diesem Sinne durch ein Identifikationssystem sicher zu stellen, dass junge Menschen diese Räumlichkeiten nicht betreten können.
-Version since 2017-07-01 (LGBl. Nr. 37/2017)
+Version since 2017-07-01 (LGBl. Nr. 37/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019296)
 
 ## § 10 JUGENDSCHUTZGESETZ-2002
 **§ 10**
@@ -88,7 +88,7 @@ Version since 2017-07-01 (LGBl. Nr. 37/2017)
 (3) Junge Menschen dürfen solche Medien, Datenträger oder Gegenstände nicht erwerben, besitzen oder verwenden und solche Veranstaltungen nicht besuchen sowie solche Dienstleistungen nicht in Anspruch nehmen.
 (4) Wer gewerbsmäßig Medien, Datenträger, Gegenstände oder Dienstleistungen im Sinne von Abs. 1 anbietet, vorführt, weitergibt oder zugänglich macht, hat durch geeignete Vorkehrungen, insbesondere durch räumliche Abgrenzungen, zeitliche oder technische Beschränkungen, Aufschriften oder mündliche Hinweise sicherzustellen, dass junge Menschen davon ausgeschlossen sind.
 (5) Die Landesregierung kann mit Verordnung Medien, Datenträger (zB Abbildungen, Schriften, Filme, Videos, CD, DVD, Disketten oder ähnliche Informationsträger), Gegenstände und Dienstleistungen, die eine Gefährdung im Sinne des Abs. 1 bewirken können, als jugendgefährdend bezeichnen.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020468)
 
 ## § 11 JUGENDSCHUTZGESETZ-2002
 **§ 11**
@@ -102,7 +102,7 @@ an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen verboten.
 (2) Junge Menschen dürfen Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 37/2018 fallen, nicht besitzen oder zu sich nehmen. Dies gilt nicht, wenn deren Anwendung über ärztliche Anordnung zu Heilzwecken erfolgt.
 (3) Es ist verboten, jungen Menschen bis zum vollendeten 16. Lebensjahr alkoholische Getränke und jungen Menschen bis zum vollendeten 18. Lebensjahr alkoholische Getränke gemäß Abs. 1 Z 2 lit. a sowie Erzeugnisse gemäß Abs. 1 Z 2 lit. b einschließlich der technischen Ausrüstung und Nachfüllungen an allgemein zugänglichen Orten und bei öffentlichen Veranstaltungen anzubieten oder an sie abzugeben.
 (4) Abweichend von Abs. 1 und 2 ist der Erwerb und Besitz der genannten Substanzen nicht verboten, wenn der Erwerb oder Besitz Folge eines Testkaufes ist, der durch eine Einrichtung veranlasst wurde, die von der Behörde zur Durchführung solcher Testkäufe ermächtigt worden ist.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020469)
 
 ## § 12 JUGENDSCHUTZGESETZ-2002
 **§ 12**
@@ -118,7 +118,7 @@ Version since 2019-01-01 (LGBl. Nr. 81/2018)
 - 2. alkoholische Getränke und Erzeugnisse gemäß § 11 Abs. 1 Z 2 einschließlich der technischen Ausrüstung, die junge Menschen entgegen einem Verbot gemäß § 11 Abs. 1 erwerben oder besitzen;
 - 3. Drogen und Stoffe, die geeignet sind, rauschähnliche Zustände, Süchtigkeit, Betäubung oder physische und psychische Erregungszustände hervorzurufen und nicht unter das Suchtmittelgesetz - SMG, BGBl. I Nr. 112/1997, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, fallen, die junge Menschen entgegen den Bestimmungen des § 11 Abs. 2 besitzen.
 (8) Die Geldstrafen fließen dem Land zu und sind für Zwecke der Jugendwohlfahrt zu verwenden.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020470)
 
 ## § 13 JUGENDSCHUTZGESETZ-2002
 **§ 13**
@@ -129,12 +129,12 @@ Version since 2019-01-01 (LGBl. Nr. 81/2018)
 - 2. Maßnahmen, die für die Einleitung oder Durchführung von Verwaltungsstrafverfahren erforderlich sind,
 - 3. Anwendung körperlichen Zwanges.
 (3) Bei der Anwendung der im Abs. 2 vorgesehenen Maßnahme ist an dem Grundsatz festzuhalten, dass das jeweils gelindeste noch zum Ziel führende Mittel anzuwenden ist.
-Version since 2007-01-20 (LGBl. Nr. 4/2007)
+Version since 2007-01-20 (LGBl. Nr. 4/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007511)
 
 ## § 14 JUGENDSCHUTZGESETZ-2002
 **§ 14**
 (Anm: entfallen mit LGBl. Nr. 4/2007)
-Version since 2007-01-20 (LGBl. Nr. 4/2007)
+Version since 2007-01-20 (LGBl. Nr. 4/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007512)
 
 ## § 15 JUGENDSCHUTZGESETZ-2002
 **§ 15**
@@ -146,13 +146,13 @@ Version since 2007-01-20 (LGBl. Nr. 4/2007)
 (5) § 12 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
 (6) Die Änderungen der §§ 1, 2, 4, 5 Abs. 3, §§ 8, 9 Abs. 1, § 10 Abs. 1 und 2, § 11 Abs. 1 bis 3 und § 12 Abs. 2 und 7 in der Fassung des Gesetzes LGBl. Nr. 37/2017 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (7) Die Änderungen des § 6 Abs. 1, §§ 8, 10 Abs. 1, § 11 Abs. 1 bis 3, § 12 Abs. 7 sowie § 16 in der Fassung des Gesetzes LGBl. Nr. 81/2018 treten mit 1. Jänner 2019 in Kraft.
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020471)
 
 ## § 16 JUGENDSCHUTZGESETZ-2002
 **§ 16**
 **Informationsverfahren**
 Das Gesetz LGBl. Nr. 81/2018 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2018/286/A).
-Version since 2019-01-01 (LGBl. Nr. 81/2018)
+Version since 2019-01-01 (LGBl. Nr. 81/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020472)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

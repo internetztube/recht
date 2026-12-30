@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 29/1979. [in force today (official)](https:
 ## § 1 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 1**
 Das „Haidel“ in der KG. Nickelsdorf wird zum Teilnaturschutzgebiet (Tier- und Pflanzenschutzgebiet) erklärt. Das Schutzgebiet umfaßt Teile des Grundstückes Nr. 929/2 der KG. Nickelsdorf. Die Grenzen des Schutzgebietes sind in der Anlage festgelegt.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006948)
 
 ## § 2 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 2**
@@ -20,34 +20,34 @@ Version since 1979-03-27
 - g) standortfremde Tiere und Pflanzen auszusetzen;
 - i) störenden Lärm zu erregen;
 - j) die Flächen zu düngen.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006949)
 
 ## § 3 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 3**
 (1) Die bisher übliche landwirtschaftliche Nutzung als Hutweide jedoch ohne Düngung ist erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd wird durch die Verordnung nicht berührt, doch ist das Aufstellen von Hochständen verboten.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006950)
 
 ## § 4 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 4**
 Die Landesregierung kann im Einzelfall Ausnahmen von den im § 2 angeordneten Verboten und Beschränkungen bewilligen, wenn der Eingriff aus Gründen naturwissenschaftlicher Forschung oder für Heilzwecke oder aus volkswirtschaftlichen Interessen erforderlich ist.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006951)
 
 ## § 5 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 5**
 Übertretungen der im §§ 2 und 3 enthaltenen Bestimmungen werden gemäß § 29 des Naturschutzgesetzes geahndet.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006952)
 
 ## § 6 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 6**
 (1) Unabhängig von einer Bestrafung hat die Landesregierung Personen, die entgegen den Bestimmungen dieser Verordnung oder den auf Grund dieser Verordnung erlassenen Bescheiden verbotene Eingriffe oder genehmigungspflichtige Eingriffe ohne Genehmigung vorgenommen haben, aufzutragen, binnen einer angemessenen Frist die vorgenommenen Veränderungen oder Anlagen zu beseitigen oder den früheren Zustand wiederherzustellen, soweit es die geschützten Interessen erfordern.
 (2) Die bei einem Auftrag gem. Abs. 1 entstehenden Kosten hat der Verpflichtete zu tragen. Der Grundeigentümer hat die zu Erfüllung dieser Verpflichtung erforderlichen Maßnahmen zu dulden.
 (3) Ein Auftrag gem. Abs. 1 ist nicht mehr zulässig, wenn nach Beendigung der richtswidrigen Handlung mehr als drei Jahre verstrichen sind.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006953)
 
 ## Anl. 1 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **Anlage**
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006954)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

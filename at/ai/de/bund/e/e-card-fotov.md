@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 231/2019. [in force today (official)](ht
 - 3. Im Anschluss an den Versand der ecard ist das Lichtbild unverzüglich, spätestens aber nach Ablauf von zwei Monaten zu löschen.
 (3) Lichtbilder, die aus behördlichen Beständen beigestellt werden, haben den für die jeweilige Behörde geltenden Anforderungen an Lichtbilder zu entsprechen, die zum Zeitpunkt der Ermittlung des Lichtbildes durch die jeweilige Behörde gegolten haben.
 (4) Für die Beschaffung der Lichtbilder sind die beim Bund vorhandenen Datenspeicherungen und Verwaltungsabläufe in zweckentsprechender und kostengünstiger Weise zur Verfügung zu stellen und zu verwenden.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216939)
 
 ## § 2 e-card FotoV
 **Beibringung von Lichtbildern durch den Karteninhaber/die Karteninhaberin**
@@ -25,7 +25,7 @@ beizubringen.
 - 2. sich in stationärer Anstaltspflege (§§ 144 ff. ASVG, §§ 95 ff. GSVG, §§ 89 ff. BSVG und §§ 66 ff. B-KUVG) befindet.
 Die Befreiung nach diesem Absatz gilt für die Dauer des jeweiligen Zustandes einschließlich acht Wochen danach. Die Einschätzung eines Sozialversicherungsträgers, dass ein solcher Zustand vorliegt, gilt für die genannte Gesamtdauer auch dann, wenn ein anderer Sozialversicherungsträger zuständig werden sollte und ist von diesem ohne neuerliches Prüfverfahren anzuerkennen.
 (3) Von der verpflichtenden Beibringung eines Lichtbildes sind Personen ausgenommen, die bis 31. Dezember 2031 im Jahr der Ausgabe einer ecard das 70. Lebensjahr vollenden oder bereits vollendet haben.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216940)
 
 ## § 3 e-card FotoV
 **Verwendung des Lichtbildes**
@@ -34,12 +34,12 @@ Version since 2019-08-02
 - 1. bei ecards, die kein Lichtbild aufweisen, die Anspruchsberechtigung durch zusätzliche Abläufe überprüft wird,
 - 2. Übergangsfristen (Toleranzfristen) von höchstens fünf Monaten bestehen, um das Nachbringen von Lichtbildern oder die entsprechenden Antragstellungen bei den zuständigen Behörden zu ermöglichen,
 - 3. Gesundheitsdiensteanbieter/innen, die einen Vertrag mit einem oder mehreren Sozialversicherungsträgern über die Erbringung von Leistungen abgeschlossen haben, ihre Patienten/Patientinnen über das Auslaufen von Fristen nach Z 2 informieren können.
-Version since 2020-03-26 (BGBl. II Nr. 116/2020)
+Version since 2020-03-26 (BGBl. II Nr. 116/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221652)
 
 ## § 4 e-card FotoV
 **Anforderungen an den Kartenkörper**
 § 4. Ecards, die mit einem Lichtbild ausgestattet werden, sind mit optischen, dem Stand der Technik entsprechenden Sicherheitsmerkmalen unter Berücksichtigung der wirtschaftlichen Vertretbarkeit gegen Fälschung zu schützen.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216942)
 
 ## § 5 e-card FotoV
 **Information der Karteninhaber/innen**
@@ -52,7 +52,7 @@ Version since 2019-08-02
 - 1. falls ihnen im Wege des ecard-Systems einschlägige Informationen zur Verfügung gestellt werden (zB über die Notwendigkeit des Beibringens eines Lichtbildes), den bei ihnen befindlichen Patientinnen und Patienten diese Informationen weiterzugeben und
 - 2. Informationsblätter (Folder, Broschüren) über die Anbringung und Verwendung des Lichtbildes auf der ecard, die ihnen von der Sozialversicherung zur Verfügung gestellt werden, zur Entnahme durch die Patientinnen und Patienten bereitzustellen.
 Informationen über das Erfordernis der Beibringung eines Lichtbildes sowie die Bereitstellung von Informationsblättern (Z 2) haben auch durch Dienstgeber/innen im Zuge der Anmeldung eines/einer Dienstnehmers/Dienstnehmerin zu erfolgen.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216943)
 
 ## § 6 e-card FotoV
 **Identitätsprüfung im Leistungsfall**
@@ -61,7 +61,7 @@ Version since 2019-08-02
 - 2. als ELGA-Gesundheitsdiensteanbieter/innen im Rahmen der Elektronischen Gesundheitsakte (4. Abschnitt Gesundheitstelematikgesetz 2012) ELGA-Gesundheitsdaten verwenden.
 Eine mit einem Lichtbild ausgestattete ecard ersetzt im Regelfall die Vorlage eines amtlichen Lichtbildausweises. Bei Zweifeln an der Erkennbarkeit der Person im Vergleich zum Lichtbild auf der ecard sind jedoch zusätzliche Unterlagen (Ausweise, Nämlichkeitsunterlagen) beizuziehen.
 (2) Die Verpflichtung nach Abs. 1 besteht nicht für Gesundheitsdiensteanbieter/innen, die aufgrund vertraglicher, bundes- oder landesgesetzlicher Bestimmungen bereits zu einer Identitätsprüfung in diesen Fällen verpflichtet sind.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216944)
 
 ## § 7 e-card FotoV
 **Verwendung personenbezogener Daten**
@@ -70,7 +70,7 @@ Version since 2019-08-02
 - 1. Daten der Übermittlung nach § 1, insbesondere, aus welchem behördlichen Bestand das Lichtbild übermittelt wurde, und das Datum und die Uhrzeit der Übermittlung, personenbezogen zu verarbeiten und deren Verwendung zu protokollieren und
 - 2. bei den beistellenden Behörden tagesaktuell automatisiert zu ermitteln, ob für eine bestimmte Person ein Lichtbild für die Verwendung auf der ecard vorhanden ist und diese Daten in einer eigenen Datenbank zur Verfügung zu halten.
 Der Hauptverband bzw. Dachverband ist des Weiteren ermächtigt, den Sozialversicherungsträgern zur Information der Karteninhaber/innen (§ 5) die dafür notwendigen Informationen zur Verfügung zu stellen.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216945)
 
 ## § 8 e-card FotoV
 **Kostentragung**
@@ -87,7 +87,7 @@ Version since 2019-08-02
 (2) Der Kostenersatz nach Abs. 1 erfolgt in den Jahren 2021 bis 2024 einmal jährlich bedarfsgerecht auf Basis einer vorzulegenden Kostenzusammenfassung, wobei der Kostenersatz insgesamt mit einem Betrag von 7,5 Millionen Euro begrenzt ist. Die Kostenzusammenfassung ist vorab durch einen/eine vom Hauptverband bzw. Dachverband zu beauftragenden Wirtschaftsprüfer/in auf sachliche und rechnerische Richtigkeit zu prüfen. Das Prüfergebnis ist der Kostenzusammenfassung beizulegen.
 (3) Kosten der Betroffenen für die Beibringung von Lichtbildern nach § 2 sind Kosten die in dem jeweiligen Verfahren vor den Behörden nach § 1 anfallen und von den Betroffenen selbst zu bestreiten sind.
 (4) Die sich aus der Heranziehung des Führerscheinregisters nach § 31a Abs. 8 Z 3 ASVG ergebenden laufenden Aufwendungen sind vom Bundesministerium für Verkehr, Innovation und Technologie zu tragen. Diese Kosten sind im Jahr 2019 mit 75 000 Euro, in den Jahren 2020 bis 2023 mit 138 000 Euro und ab dem Jahr 2024 mit 126 000 Euro begrenzt.
-Version since 2019-08-02
+Version since 2019-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216946)
 
 ## § 9 e-card FotoV
 **Schlussbestimmungen und Inkrafttreten**
@@ -98,7 +98,7 @@ Version since 2019-08-02
 - 2. innerhalb der letzten zwölf Monate kein Leistungsanspruch in der gesetzlichen Krankenversicherung bestanden hat.
 Eine Information nach § 5 ist in diesen Fällen nicht notwendig.
 (4) § 3 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 116/2020 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2020-03-26 (BGBl. II Nr. 116/2020)
+Version since 2020-03-26 (BGBl. II Nr. 116/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221653)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

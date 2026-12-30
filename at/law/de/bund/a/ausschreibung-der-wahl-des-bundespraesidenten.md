@@ -4,6 +4,8 @@ short: "Ausschreibung der Wahl des Bundespräsidenten, Festsetzung des Wahltages
 type: "verordnungen"
 first_published: "BGBl. II Nr. 273/2022"
 source_id: "20011959"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011959"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

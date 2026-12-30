@@ -14,14 +14,14 @@ Ordinance, first published BGBl. II Nr. 419/2016. [in force today (official)](ht
 - 5. die Dokumentation der Finanzlage- und Steuerpositionen.
 (2) Das Master File enthält die Informationen für die multinationale Unternehmensgruppe als Ganzes. Ungeachtet dessen ist eine Dokumentation gegliedert nach einzelnen Geschäftsbereichen dann zulässig, wenn sie stichhaltig durch die konkreten Sachverhalte gerechtfertigt werden kann, z. B. weil die multinationale Unternehmensgruppe so aufgebaut ist, dass manche größere Geschäftsbereiche weitgehend unabhängig sind, oder weil manche Geschäftsbereiche erst vor kurzem erworben wurden. Im Fall einer Präsentation nach Geschäftsbereichen ist darauf zu achten, dass die zentralisierten Konzernfunktionen und die Geschäftsvorfälle zwischen verschiedenen Geschäftsbereichen im Master File richtig beschrieben sind. Auch im Fall einer Präsentation nach Geschäftsbereichen soll das gesamte Master File mit allen Geschäftsbereichen zur Verfügung stehen.
 (3) Die Anforderungen des Master File sind auch dann erfüllt, wenn Verweise auf bestehende Unterlagen gemacht werden und diese gleichzeitig mitübermittelt werden.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188980)
 
 ## § 2 VPDG-DV
 **Organisationsaufbau der multinationalen Unternehmensgruppe**
 § 2. Der „Organisationsaufbau der multinationalen Unternehmensgruppe“ hat folgende grafische Darstellungen zu enthalten:
 - 1. die Rechts- und Eigentumsstruktur der multinationalen Unternehmensgruppe und
 - 2. die geografische Verteilung der operativen Geschäftseinheiten der multinationalen Unternehmensgruppe.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188981)
 
 ## § 3 VPDG-DV
 **Beschreibung der Geschäftstätigkeit**
@@ -32,7 +32,7 @@ Version since 2016-12-22
 - 4. die wesentlichen geografischen Märkte für die Produkte und Dienstleistungen im Sinne der Z 2,
 - 5. die ausgeübten Schlüsselfunktionen, die wesentlichen übernommenen Risiken und die wesentlichen genutzten Vermögenswerte der einzelnen Geschäftseinheiten für die Wertschöpfung der multinationalen Unternehmensgruppe in Form einer kurzen Funktionsanalyse und
 - 6. die wesentlichen während des Veranlagungsjahrs erfolgten Umstrukturierungen der Geschäftstätigkeit sowie Anschaffungen und Veräußerungen von Beteiligungen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188982)
 
 ## § 4 VPDG-DV
 **Dokumentation der immateriellen Werte**
@@ -42,7 +42,7 @@ Version since 2016-12-22
 - 3. eine Auflistung wesentlicher Vereinbarungen zwischen identifizierten verbundenen Unternehmen in Bezug auf immaterielle Werte, einschließlich Kostenumlagevereinbarungen, wesentliche Forschungsdienstleistungsvereinbarungen und Lizenzvereinbarungen,
 - 4. eine allgemeine Beschreibung der Verrechnungspreispolitik der multinationalen Unternehmensgruppe in Bezug auf Forschung und Entwicklung und immaterielle Werte und
 - 5. eine allgemeine Beschreibung aller wesentlichen Übertragungen von Rechten an immateriellen Werten zwischen verbundenen Unternehmen der multinationalen Unternehmensgruppe während des betreffenden Veranlagungsjahrs, einschließlich der entsprechenden Geschäftseinheiten, Staaten und Vergütungen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188983)
 
 ## § 5 VPDG-DV
 **Dokumentation der unternehmensgruppeninternen Finanztätigkeiten**
@@ -50,14 +50,14 @@ Version since 2016-12-22
 - 1. eine allgemeine Beschreibung der Finanzierung der multinationalen Unternehmensgruppe, einschließlich wesentlicher Vereinbarungen mit unternehmensgruppenfremden Kreditgebern,
 - 2. die Identifizierung der Geschäftseinheiten der multinationalen Unternehmensgruppe, die eine wesentliche Finanzierungsfunktion ausüben, wobei die Staaten oder Gebiete, nach deren Rechtsvorschriften diese organisiert sind, und der Ort der tatsächlichen Geschäftsleitung anzuführen sind, und
 - 3. eine Beschreibung der Verrechnungspreispolitik der multinationalen Unternehmensgruppe in Bezug auf Finanzierungsvereinbarungen zwischen verbundenen Unternehmen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188984)
 
 ## § 6 VPDG-DV
 **Dokumentation der Finanzlage und Steuerpositionen**
 § 6. Die „Dokumentation der Finanzlage und Steuerpositionen“ der multinationalen Unternehmensgruppe hat zu enthalten:
 - 1. den konsolidierten Abschluss der multinationalen Unternehmensgruppe für das betreffende Veranlagungsjahr, sofern ein solcher für anderweitige Zwecke zu erstellen ist, und
 - 2. eine Auflistung und kurze Beschreibung bestehender Vorabverständigungen über die Verrechnungspreisgestaltung („Advance Pricing Arrangements“) der multinationalen Unternehmensgruppe sowie anderer Vorabentscheidungen im Zusammenhang mit der Aufteilung der Erträge zwischen den verschiedenen Staaten oder Gebieten.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188985)
 
 ## § 7 VPDG-DV
 **2. Abschnitt**
@@ -68,7 +68,7 @@ Version since 2016-12-22
 - 2. die Dokumentation der wesentlichen unternehmensgruppeninternen Geschäftsvorfälle, sofern sich diese direkt oder indirekt auf die Ermittlung und Prüfung der angemessenen gruppeninternen Verrechnungspreisgestaltung auswirken, und
 - 3. die Finanzinformationen.
 (2) Die Anforderungen an das Local File sind auch dann erfüllt, wenn Verweise auf bestehende Unterlagen gemacht werden und diese gleichzeitig mitübermittelt werden.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188986)
 
 ## § 8 VPDG-DV
 **Beschreibung der inländischen Geschäftseinheit**
@@ -76,7 +76,7 @@ Version since 2016-12-22
 - 1. eine Beschreibung der Managementstruktur der inländischen Geschäftseinheit, ein Organigramm der inländischen Geschäftseinheit und eine Beschreibung der Personen, an welche die inländische Geschäftsleitung berichtet, sowie der Staaten oder Gebiete, in denen diese Personen ansässig sind,
 - 2. eine Beschreibung der Geschäftstätigkeit und der Geschäftsstrategie der inländischen Geschäftseinheit; es ist darzulegen, ob die inländische Geschäftseinheit an Umstrukturierungen der Geschäftstätigkeit oder Übertragungen immaterieller Werte, die im laufenden oder im vorangegangen Veranlagungsjahr erfolgt sind, beteiligt oder von ihnen betroffen war; dabei sind jene Aspekte der Geschäftsvorfälle zu erläutern, die sich auf die inländische Geschäftseinheit auswirken, und
 - 3. eine Auflistung der wesentlichen Mitbewerber.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188987)
 
 ## § 9 VPDG-DV
 **Dokumentation der wesentlichen unternehmensgruppeninternen Geschäftsvorfälle**
@@ -95,7 +95,7 @@ Version since 2016-12-22
 - 12. eine Beschreibung der Gründe für die Schlussfolgerung, dass die relevanten Geschäftsvorfälle unter Anwendung der ausgewählten Verrechnungspreismethode fremdvergleichskonform vergütet wurden,
 - 13. eine Zusammenfassung der Finanzinformationen, die bei der Anwendung der Verrechnungspreismethode verwendet wurden, und
 - 14. eine Kopie bestehender Vorabverständigungen über die Verrechnungspreisgestaltung („Advance Pricing Arrangements“) sowie sonstiger Vorabentscheidungen, an denen die inländische Steuerverwaltung nicht beteiligt ist und die mit den genannten Geschäftsvorfällen in Zusammenhang stehen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188988)
 
 ## § 10 VPDG-DV
 **Finanzinformationen**
@@ -103,20 +103,20 @@ Version since 2016-12-22
 - 1. einen geprüften Jahresabschluss, der im Rahmen der jährlichen Rechnungslegung der Geschäftseinheit für das betreffende Veranlagungsjahr erstellt worden ist; liegt dieser nicht vor, ist ein ungeprüfter Jahresabschluss vorzulegen,
 - 2. Informationen und einen Aufteilungsschlüssel, aus denen hervorgeht, wie die bei der Anwendung der Verrechnungspreismethode verwendeten Finanzdaten mit dem Jahresabschluss verknüpft werden können, und
 - 3. Übersichtstabellen über die einschlägigen Finanzdaten der in der Analyse verwendeten Vergleichsgrößen und die Quellen, denen diese Daten entnommen wurden.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188989)
 
 ## § 11 VPDG-DV
 **3. Abschnitt**
 **Länderbezogener Bericht**
 **Dokumentationssprache**
 § 11. Die zusätzlichen Informationen im Sinne der Anlage 3 zum länderbezogenen Bericht sind in englischer Sprache zu führen.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188990)
 
 ## § 12 VPDG-DV
 **4. Abschnitt**
 **Zeitlicher Anwendungsbereich**
 § 12. Diese Verordnung ist auf eine zu erstellende Dokumentation anzuwenden, die sich auf Wirtschaftsjahre ab dem 1. Jänner 2016 bezieht.
-Version since 2016-12-22
+Version since 2016-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188991)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

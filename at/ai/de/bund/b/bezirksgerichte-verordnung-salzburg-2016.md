@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 7/2016. [in force today (official)](http
 | 1. Neumarkt bei Salzburg | Seekirchen am Wallersee |
 | 2. Oberndorf |
 | 3. Thalgau |
-Version since 2023-03-01
+Version since 2023-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178882)
 
 ## § 2 Bezirksgerichte-Verordnung Salzburg 2016
 **Sprengel der Bezirksgerichte**
@@ -21,14 +21,14 @@ Version since 2023-03-01
 | 4. Sankt Johann im Pongau | Altenmarkt im Pongau, Bad Gastein, Bad Hofgastein, Bischofshofen, Dorfgastein, Eben im Pongau, Filzmoos, Flachau, Forstau, Goldegg, Großarl, Hüttau, Hüttschlag, Kleinarl, Mühlbach am Hochkönig, Pfarrwerfen, Radstadt, Sankt Johann im Pongau, Sankt Martin am Tennengebirge, Sankt Veit im Pongau, Schwarzach im Pongau, Untertauern, Wagrain, Werfen, Werfenweng. |
 | 5. Tamsweg | Göriach, Lessach, Mariapfarr, Mauterndorf, Muhr, Ramingstein, Sankt Andrä im Lungau, Sankt Margarethen im Lungau, Sankt Michael im Lungau, Tamsweg, Thomatal, Tweng, Unternberg, Weißpriach, Zederhaus. |
 | 6. Zell am See | Bramberg am Wildkogl, Bruck an der Großglocknerstraße, Dienten am Hochkönig, Fusch an der Großglocknerstraße, Hollersbach im Pinzgau, Kaprun, Krimml, Lend, Leogang, Lofer, Maishofen, Maria Alm am Steinernen Meer, Mittersill, Neukirchen am Großvenediger, Niedernsill, Piesendorf, Rauris, Saalbach-Hinterglemm, Saalfelden am Steinernen Meer, Sankt Martin bei Lofer, Stuhlfelden, Taxenbach, Unken, Uttendorf, Viehhofen, Wald im Pinzgau, Weißbach bei Lofer, Zell am See. |
-Version since 2023-03-01 (BGBl. II Nr. 169/2022)
+Version since 2023-03-01 (BGBl. II Nr. 169/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243872)
 
 ## § 3 Bezirksgerichte-Verordnung Salzburg 2016
 **Inkrafttreten und Übergangsregelungen**
 § 3. (1) Diese Verordnung tritt mit 1. März 2023 in Kraft.
 (2) Die Verordnung der Bundesregierung über die Zusammenlegung von Bezirksgerichten und über die Sprengel der verbleibenden Bezirksgerichte im Bundesland Salzburg (Bezirksgerichte-Verordnung Salzburg 2015), BGBl. II Nr. 321/2015, tritt mit Ablauf des 28. Februar 2023 außer Kraft.
 (3) § 2 Z 2 sowie § 3 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 169/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-03-01 (BGBl. II Nr. 169/2022)
+Version since 2023-03-01 (BGBl. II Nr. 169/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243873)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

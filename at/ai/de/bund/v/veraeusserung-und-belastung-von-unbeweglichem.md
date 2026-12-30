@@ -21,11 +21,11 @@ Federal act, first published BGBl. Nr. 44/1981. [in force today (official)](http
 | In Tirol |
 | Tausch |
 | 4. Die im Teilungsplan des Stadtbauamtes Innsbruck vom 9. Juni 1980, V. Zl. 4/79, mit 3 bezeichnete Teilfläche des Grundstückes Nr. 771 Baufläche, mit 1 bezeichnete Teilfläche des Grundstückes 583 Wiese sowie die mit 5 bezeichnete Teilfläche des Grundstückes 583 Wiese (Grundstück Nr. 583/2 neu), sämtliche inneliegend in EZ 84 II, KG. Innsbruck | 50 439 120 |
-Version since 1981-02-07
+Version since 1981-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208445)
 
 ## § 2 Veräußerung und Belastung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1981-02-07
+Version since 1981-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208446)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

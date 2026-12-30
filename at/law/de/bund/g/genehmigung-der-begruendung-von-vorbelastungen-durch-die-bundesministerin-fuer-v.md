@@ -4,6 +4,8 @@ short: "Genehmigung der Begründung von Vorbelastungen durch die Bundesministeri
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 41/2014"
 source_id: "20008873"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008873"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

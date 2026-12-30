@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 299/2018. [in force today (official)](ht
 
 ## § 1 DAC-Verordnung „Weststeiermark“
 § 1. Das Herkunftsgebiet für Weststeiermark DAC entspricht dem Weinbaugebiet Weststeiermark.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265204)
 
 ## § 2 DAC-Verordnung „Weststeiermark“
 § 2. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Weststeiermark („Gebietswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
@@ -20,27 +20,27 @@ Version since 2024-09-17 (BGBl. II Nr. 250/2024)
 - 10. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 11. Bei Weststeiermark DAC der Kategorie Gebietswein mit der traditionellen Bezeichnung „Schilcher“ ist diese als „Schilcher Klassik“ anzugeben.
 - 12. Die Rebsorte darf am Etikett nicht größer als die Bezeichnung Weststeiermark angegeben werden.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253634)
 
 ## § 3 DAC-Verordnung „Weststeiermark“
 § 3. Wein mit der Verkehrsbezeichnung „Weststeiermark DAC“ ist im Weinbaugebiet Steiermark herzustellen und abzufüllen. Die Herstellung und Abfüllung außerhalb des Weinbaugebietes Steiermark dürfen nur nach Meldung an sowie Genehmigung durch das Regionale Weinkomitee Steiermark erfolgen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren muss die Herkunft Weststeiermark ersichtlich sein.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209766)
 
 ## § 4 DAC-Verordnung „Weststeiermark“
 § 4. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Weststeiermark DAC“ zu stellen, hat dies dem Regionalen Weinkomitee Steiermark schriftlich oder per E-Mail mitzuteilen.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209767)
 
 ## § 5 DAC-Verordnung „Weststeiermark“
 § 5. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209768)
 
 ## § 6 DAC-Verordnung „Weststeiermark“
 § 6. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Weststeiermark DAC“ wird das Regionale Weinkomitee Steiermark ermächtigt, Beiträge einzuheben. Die Höhe der Beiträge ist vom Regionalen Weinkomitee Steiermark festzusetzen. Für die Umsetzung der Maßnahmen können Dritte beauftragt werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209769)
 
 ## § 7 DAC-Verordnung „Weststeiermark“
 § 7. Weine mit der Bezeichnung „Weststeiermark“ bis einschließlich des Jahrgangs 2017 dürfen weiterhin unter Einhaltung der allgemeinen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209770)
 
 ## § 8 DAC-Verordnung „Weststeiermark“
 § 8. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Weststeiermark und der Angabe einer ortsübergreifenden Weinbaugemeinde gemäß Anhang 1 („Ortswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Weststeiermark DAC sowie folgenden Anforderungen entspricht:
@@ -53,11 +53,11 @@ Version since 2018-11-30
 - 7. Die Bezeichnung „Weststeiermark DAC“ und die Gemeinde sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Weststeiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 - 8. Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (Anm.: Art. 3 Z 2 der Novelle BGBl. II Nr. 250/2024 lautet: „§ 8 Abs. 8 entfällt“. Der Paragraph hat keine Absätze, daher konnte die Anweisung nicht durchgeführt werden.)
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230111)
 
 ## § 8a DAC-Verordnung „Weststeiermark“
 § 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist. Bei Blauem Wildbacher, ausgebaut als Schilcher, darf der Begriff „Reserve“ verwendet werden, wenn der früheste Verkaufstermin um 12 Monate später als zu den in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 genannten Daten festgelegt ist.
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230113)
 
 ## § 9 DAC-Verordnung „Weststeiermark“
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Weststeiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Weststeiermark DAC sowie folgenden Anforderungen entspricht:
@@ -69,13 +69,13 @@ Version since 2020-12-22 (BGBl. II Nr. 587/2020)
 - 6. Die Bezeichnung „Weststeiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Weststeiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 (7) Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (8) Bei Riedenweinen, die aus den abgegrenzten DAC-Ortsweingebieten stammen, ist die Ried ausschließlich in Verbindung mit dem Namen einer im Anhang angeführten ortsübergreifenden Weinbaugemeinde, in der die Ried gelegen ist, anzugeben.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265206)
 
 ## § 10 DAC-Verordnung „Weststeiermark“
 § 10. (1) Vor Inkrafttreten dieser Verordnung gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
 (2) Qualitätsweine mit der Angabe des Weinbaugebietes Steiermark dürfen keine kleinere geographische Angabe als „Steiermark“ enthalten.
 (3) Mit Inkrafttreten dieser Verordnung tritt die DAC-Verordnung „Schilcherland“, BGBl. II Nr. 273/2017, außer Kraft.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209773)
 
 ## Anl. 1 DAC-Verordnung „Weststeiermark“
 **Anhang**
@@ -92,7 +92,7 @@ Leitsorten: Blauer Wildbacher als Schilcher ausgebaut, Sauvignon blanc
 **Eibiswald:**
 Von der Gemeinde Wies die Katastralgemeinden Limberg, Mitterlimberg, Buchegg, Gaißeregg, Wies, Pörbach, Aug, Altenmarkt, Etzendorf, Vordersdorf, Kogl, Wernersdorf und Unterfresen, von der Gemeinde Eibiswald die Katastralgemeinden Wuggitz, Pitschgau, Haselbach, Oberlatein, Kornriegl, Feisternitz, Hörmsdorf, Sterglegg, Aichberg, Aibl und Stammeregg, von der Gemeinde St. Martin im Sulmtal die Katastralgemeinde Pitschgauegg, Tombach, Kopreinigg, Gasseldorf, Oberhart und Bergla und von der Gemeinde Pölfing – Brunn die Katastralgemeinden Jagernigg und Brunn
 Leitsorten: Blauer Wildbacher als Schilcher ausgebaut, Sauvignon blanc
-Version since 2022-01-27 (BGBl. II Nr. 30/2022)
+Version since 2022-01-27 (BGBl. II Nr. 30/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241670)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

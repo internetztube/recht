@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die §§ 48 bis 51 der vom Hauptverband der österr
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 223/2009"
 source_id: "20006393"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006393"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

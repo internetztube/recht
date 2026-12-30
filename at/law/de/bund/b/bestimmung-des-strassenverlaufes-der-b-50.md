@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 50 Burgenland Straße und der B 5
 type: "verordnungen"
 first_published: "BGBl. II Nr. 287/2001"
 source_id: "20001471"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001471"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

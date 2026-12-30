@@ -12,24 +12,24 @@ Ordinance, first published BGBl. II Nr. 29/2026. [in force today (official)](htt
 - 3. die Hofmusikkapelle,
 - 4. das Fernmeldebüro und
 - 5. Bedienstete, die als lebende Subventionen in Museen eingesetzt sind
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276199)
 
 ## § 2 BMWKMS-GAVO 2026
 **Ziel der Grundausbildung**
 § 2. Ziel der Grundausbildung ist es, den Mitarbeiterinnen und Mitarbeitern Grund- und Übersichtskenntnisse sowie fachliche und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, die Besonderheiten des Dienstes im Ressortbereich und Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276200)
 
 ## § 3 BMWKMS-GAVO 2026
 **Ausbildungsleiterin und Ausbildungsleiter, Mentorin und Mentor**
 § 3. (1) Ausbildungsleiterin oder Ausbildungsleiter ist jene Person, die nach der Geschäftseinteilung des Bundesministeriums für Wohnen, Kunst, Kultur, Medien und Sport für die Grundausbildung zuständig ist.
 (2) Für die Dauer der Grundausbildung wird von der Ausbildungsleiterin oder vom Ausbildungsleiter jeder und jedem Auszubildenden eine oder ein für die Begleitung, Unterstützung und praktische Hilfe verantwortliche oder verantwortlicher und entsprechend geeignete Mentorin oder geeigneter Mentor zur Seite gestellt. Die Ausübung der Funktion als Mentorin oder Mentor erfolgt freiwillig.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276201)
 
 ## § 4 BMWKMS-GAVO 2026
 **Ausbildungsformen**
 § 4. (1) Die Grundausbildung bzw. Teile davon können in Form von Seminaren, Lehrgängen, Hospitation, Rotationsarbeitsplätzen, Hausarbeiten, Projektarbeiten, e-learning/mobile Learning oder Selbststudium gestaltet werden.
 (2) Bei der Zuweisung zu einer der genannten Ausbildungsformen ist auf die familiären und persönlichen Verhältnisse der Auszubildenden Rücksicht zu nehmen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276202)
 
 ## § 5 BMWKMS-GAVO 2026
 **Aufbau der Grundausbildung**
@@ -38,7 +38,7 @@ Version since 2026-02-19
 - 2. der theoretischen Ausbildung und
 - 3. der praktischen Verwendung.
 (2) Die Grundausbildung erfolgt auf Grund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen entweder zur Gänze oder teilweise getrennt.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276203)
 
 ## § 6 BMWKMS-GAVO 2026
 **Erstorientierung**
@@ -48,14 +48,14 @@ Version since 2026-02-19
 - 3. ein Basispaket zu den Bereichen Dienst- und Besoldungsrecht, Dienstethos und sprachlich sensibilisierte Kommunikation.
 (2) Die Erstorientierung hat der theoretischen Grundausbildung und der allfälligen Verwendung auf einem Rotationsarbeitsplatz möglichst voranzugehen und erfolgt durch die Verwendung am Stammarbeitsplatz.
 (3) Jede und jeder Auszubildende der Zentralleitung hat zeitnah nach Dienstantritt die Einführungsveranstaltung des Bundesministeriums für Wohnen, Kunst, Kultur, Medien und Sport zu besuchen. Im Rahmen der Einführungsveranstaltung erfolgt insbesondere die Vorstellung der einzelnen Organisationseinheiten des Präsidiums und der Fachsektionen. Die Ausbildungsleiterin oder der Ausbildungsleiter hat in Abstimmung mit den betroffenen Organisationseinheiten der Zentralleitung die Einführungsveranstaltung zu organisieren.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276204)
 
 ## § 7 BMWKMS-GAVO 2026
 **Theoretische Ausbildung**
 § 7. Die theoretische Ausbildung umfasst folgende Bereiche:
 - 1. allgemeine theoretische Ausbildung, welche an der Verwaltungsakademie des Bundes (VAB) erfolgt, sowie
 - 2. ressortinterne theoretische Ausbildung.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276205)
 
 ## § 8 BMWKMS-GAVO 2026
 **Allgemeine theoretische Ausbildung**
@@ -72,7 +72,7 @@ Version since 2026-02-19
 - 3. A 3/v3/h1 und A 4/v4/h2/h3: Einführung in den öffentlichen Dienst, Verfassungsrecht, Unionsrecht, Allgemeines Verwaltungsverfahrensrecht, Dienstrecht und Compliance sowie Haushaltsrecht und Persönlichkeitsbildung.
 (4) Im Rahmen der individuellen Schwerpunktausbildung gemäß Abs. 1 Z 2 sind Wahlmodule so zu wählen, dass zumindest ein Modul zu soft skills absolviert wird, davon ausgenommen sind Mitarbeiterinnen und Mitarbeiter der Entlohnungsgruppe h1, h2 und h3. Dabei kann sowohl aus dem Bildungsprogramm an der Verwaltungsakademie des Bundes (VAB) als auch aus dem allfälligen internen Aus- und Weiterbildungsprogramm gewählt werden.
 (5) Eine Unterrichtseinheit im Rahmen der allgemeinen theoretischen Ausbildung erstreckt sich über die Dauer von mindestens 50 Minuten.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276206)
 
 ## § 9 BMWKMS-GAVO 2026
 **Ressortinterne theoretische Ausbildung**
@@ -103,7 +103,7 @@ Version since 2026-02-19
 - 20. Technische Grundlagen der Telekommunikation
 - 21. Grundzüge des Postrechtes
 (4) Die in Abs. 3 genannten Module der ressortinternen theoretischen Ausbildung sind keine Module im Sinne des § 8 Abs. 1 Z 2.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276207)
 
 ## § 10 BMWKMS-GAVO 2026
 **Praktische Verwendung**
@@ -113,7 +113,7 @@ Version since 2026-02-19
 zu erfolgen.
 (2) Für Auszubildende der Verwendungs-/Entlohnungsgruppen A1, A 2, v1 oder v2 hat eine praktische Verwendung auf einem Rotationsarbeitsplatz zu erfolgen. Auszubildende der übrigen Verwendungs- bzw. Entlohnungsgruppen können abhängig von den Anforderungen an den Arbeitsplatz und nach Maßgabe der organisatorischen Möglichkeiten einem Rotationsarbeitsplatz zugeteilt werden.
 (3) Der Besuch eines Rotationsarbeitsplatzes kann in besonders begründeten Fällen außerhalb des Dienstortes erfolgen, wenn das Tätigkeitsfeld in engem inhaltlichem Zusammenhang mit dem Arbeitsplatz steht und wirtschaftliche Verhältnismäßigkeit gegeben ist. Eine Gleichwertigkeits- und Zweckmäßigkeitsprüfung hat im Vorhinein durch die Ausbildungsleiterin oder den Ausbildungsleiter zu erfolgen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276208)
 
 ## § 11 BMWKMS-GAVO 2026
 **Ausbildungsplan**
@@ -127,7 +127,7 @@ Version since 2026-02-19
 - 6. gegebenenfalls die nähere Ausgestaltung des Rotationsarbeitsplatzes gemäß § 10.
 (3) Der Ausbildungsplan ist derart zu gestalten, dass ein Abschluss der Grundausbildung innerhalb der genannten Fristen gemäß § 138 Abs. 2 BDG 1979 bzw. § 32 Abs. 2 Z 4 lit. a VBG 1948 möglich ist.
 (4) Mit Abschluss des Ausbildungsgespräches und durch nachweisliche Übernahme des Ausbildungsplans ist die oder der Auszubildende der Grundausbildung zugewiesen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276209)
 
 ## § 12 BMWKMS-GAVO 2026
 **Prüfungsordnung**
@@ -137,7 +137,7 @@ Version since 2026-02-19
 (4) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die zweite Wiederholungsprüfung ist jedenfalls vor einem Prüfungssenat abzuhalten. Die Ausbildungsabteilung hat zu gewährleisten, dass jede nicht bestandene Teilprüfung innerhalb von sechs Monaten wiederholt werden kann.
 (5) Absolvierte Module sind durch Vorlage von Teilnahme- und Prüfungsbestätigungen oder einer Bestätigung über die Projektarbeit zu belegen.
 (6) Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Teilprüfungen der Dienstprüfung zu bezeichnen und die jeweilige Beurteilung festzuhalten sowie die absolvierten Wahlmodule anzuführen. Das Original des Zeugnisses ist der Mitarbeiterin oder dem Mitarbeiter auszuhändigen. Eine Kopie des Zeugnisses ist gemeinsam mit den Teilprüfungsprotokollen im Personalakt abzulegen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276210)
 
 ## § 13 BMWKMS-GAVO 2026
 **Prüfungskommission**
@@ -146,19 +146,19 @@ Version since 2026-02-19
 (3) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes, mit der rechtskräftigen Verhängung einer Disziplinarstrafe oder mit Zurücklegen der Funktion. Sie ruht während der Dauer einer Karenzierung oder Suspendierung.
 (4) Bei Ausscheiden und bei Bedarf von Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (5) Die Mitglieder der Dienstprüfungskommission sind in Ausübung dieses Amtes selbstständig und unabhängig.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276211)
 
 ## § 14 BMWKMS-GAVO 2026
 **Anrechnung**
 § 14. (1) Auf die Grundausbildung können nach den Grundsätzen des § 30 BDG 1979 Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes, sowie sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Arbeiten angerechnet werden. Die Anrechnungen sind im Ausbildungsplan und im Zeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Ausbildungsleiterin oder den Ausbildungsleiter zu erfolgen.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276212)
 
 ## § 15 BMWKMS-GAVO 2026
 **Inkrafttreten und Übergangsphase**
 § 15. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport über die Grundausbildung der Bediensteten des Ressorts, BGBl. II Nr. 512/2022, außer Kraft.
 (2) Grundausbildungen, deren Ausbildungspläne bis zum Tag der Kundmachung dieser Verordnung genehmigt wurden, werden nach den bis zum Tag der Kundmachung gültigen Bestimmungen abgeschlossen. Im Einzelfall kann davon abgesehen werden, sofern dies mit den in der Verordnung festgesetzten Zielen vereinbar ist und dies von der oder dem Bediensteten gewünscht wird. Hiefür gilt eine Frist von zwei Jahren ab Wirksamkeit der Bundesministeriengesetz-Novelle 2025.
-Version since 2026-02-19
+Version since 2026-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276213)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

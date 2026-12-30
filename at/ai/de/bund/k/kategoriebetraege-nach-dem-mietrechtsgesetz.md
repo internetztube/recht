@@ -26,7 +26,7 @@ Die Kategoriebeträge nach dem Mietrechtsgesetz (§ 16 Abs. 2 MRG in der Fassung
     - c) für Wohnungen der Ausstattungskategorie C mit 14,80 S und
     - d) für Wohnungen der Ausstattungskategorie D mit 7,40 S.
 Berechtigt eine Wertsicherungsvereinbarung den Vermieter zu einer Erhöhung des Hauptmietzinses (§ 16 Abs. 9 zweiter Satz MRG), so hat der Hauptmieter dem Vermieter den erhöhten Hauptmietzins von dem auf das Wirksamwerden der Indexveränderung folgenden Zinstermin an zu entrichten, wenn der Vermieter dem Hauptmieter in einem nach Wirksamwerden der Indexveränderung ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, sein darauf gerichtetes Erhöhungsbegehren bekanntgibt.
-Version since 1994-04-01
+Version since 1994-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037551)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

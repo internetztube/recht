@@ -4,11 +4,11 @@ Ordinance, first published BGBl. Nr. 738/1996. [in force today (official)](https
 
 ## § 1 Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts
 § 1. Die Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts im Rauch einer Zigarette hat nach den Verfahren, die in den im Anhang dieser Verordnung genannten ISO-Normen beschrieben werden, zu erfolgen.
-Version since 2004-05-20 (BGBl. II Nr. 217/2004)
+Version since 2004-05-20 (BGBl. II Nr. 217/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052117)
 
 ## § 2 Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts
 § 2. Bei der Beurteilung der Ergebnisse von Kontrollmessungen ist das Vertrauensintervall gemäß ISO 8243, Abschnitt 7.3, zu berücksichtigen.
-Version since 1996-12-21
+Version since 1996-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139234)
 
 ## Anl. 1 Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts
 **Anhang**
@@ -21,7 +21,7 @@ Version since 1996-12-21
 Karl-Fischer-Verfahren“).
 - 7. ISO 8454 „Cigarettes – Determination of carbon monoxide in the vapour phase of cigarette smoke – NIDR method“ (DIN ISO 8454 „Zigaretten – Bestimmungen des Kohlenmonoxidgehalts in der Gasphase von Zigarettenrauch – NIDR-Verfahren“)
 Die in diesem Anhang enthaltenen Prüfnormen sowie jene Prüfnormen, auf die in den genannten Prüfnormen verwiesen ist, sind beim Österreichischen Normungsinstitut (ON), A-1021 Wien, Heinestraße 38, Postfach 130, Tel. (0 22 2) 213 00/805, Telefax: (0 22 2) 213 00/818 erhältlich.
-Version since 2004-05-20 (BGBl. II Nr. 217/2004)
+Version since 2004-05-20 (BGBl. II Nr. 217/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052118)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

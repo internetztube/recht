@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 45/2001. [in force today (official)](htt
 ## § 1 KflG-DV
 **Konzessionsantrag**
 § 1. Der Konzessionsantrag hat inhaltlich dem Muster in Anlage 1 zu entsprechen.
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015921)
 
 ## § 2 KflG-DV
 **Haltestellenzeichen**
@@ -20,7 +20,7 @@ Version since 2001-01-19
 (3) Die Haltestellenbezeichnung ist bei Gestaltung des Haltestellenzeichens nach Abs. 1 Z 1 oder 4 entweder auf einer Zusatztafel oder separat neben dem Aushangfahrplan anzuführen.
 (4) Die Haltestellenzeichen sind mit wetterbeständiger Farbe im Farbton RAL 1023 (Verkehrsgelb) und im Farbton RAL 6024 (Verkehrsgrün) oder mit reflektierendem Material gleichen Farbtons zu belegen. Diesfalls ist in erster Linie die festgelegte Farbtönung bei Tageslicht maßgebend. Die Haltestellenzeichen können in gleicher Form und Farbe auch als beleuchtete Transparente hergestellt werden.
 (5) Das Anbringen von Fremdwerbung oder von Verkaufsautomaten an den für die Haltestellenzeichen vorgesehenen Ständern ist verboten. Hievon ausgenommen sind Fahrkartenautomaten.
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015922)
 
 ## § 3 KflG-DV
 **Fahrdienst**
@@ -29,7 +29,7 @@ Version since 2001-01-19
 - 2. die Einsatzzeit (§ 16 Arbeitszeitgesetz, BGBl. Nr. 461/1969) in einem durch Alkohol, Medikamente oder Suchtmittel beeinträchtigten Zustand oder in einer sonst nicht geeigneten körperlichen oder geistigen Verfassung anzutreten, oder während der Einsatzzeit Alkohol oder die körperliche oder geistige Verfassung beeinträchtigende Medikamente oder Suchtmittel zu sich zu nehmen,
 - 3. während der Fahrt mit anderen Personen mehr als das Notwendigste zu sprechen,
 - 4. in den Linienfahrzeugen zu rauchen sowie Ton- oder Bildwiedergabegeräte zu benützen, die ihn von seinen Aufgaben ablenken könnten.
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015923)
 
 ## § 4 KflG-DV
 **Benützung der Fahrzeuge**
@@ -42,7 +42,7 @@ Version since 2001-01-19
 - 6. das Fahrzeug mit Rollschuhen oder Inlineskates zu betreten,
 - 7. in ein von Bediensteten der Verkehrsunternehmen als vollbesetzt bezeichnetes Fahrzeug einzusteigen.
 (2) Die Verbote des Abs. 1 Z 1 bis 6 sowie die Zahl der zugelassenen Sitz- und Stehplätze sind in den als Linienfahrzeugen eingesetzten Omnibussen und Gelenkkraftfahrzeugen deutlich ersichtlich zu machen.
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015924)
 
 ## Anl. 1 KflG-DV
 **Anlage 1**
@@ -109,22 +109,22 @@ von nach
 | 9. Bemerkungen |
 | 10. Ich versichere, dass ich alle Angaben in diesem Antrag und in den Beilagen nach bestem Wissen richtig und vollständig gemacht habe |
 | Ort, Datum | Firmenmäßige Zeichnung des Antragstellers |
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015925)
 
 ## Anl. 2 KflG-DV
 **Anlage 2**
 /Dokumente/Bundesnormen/NOR40015926/image001.png
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015926)
 
 ## Anl. 3 KflG-DV
 **Anlage 3**
 /Dokumente/Bundesnormen/NOR40015927/image001.png
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015927)
 
 ## Anl. 4 KflG-DV
 **Anlage 4**
 /Dokumente/Bundesnormen/NOR40015928/image001.png
-Version since 2001-01-19
+Version since 2001-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015928)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

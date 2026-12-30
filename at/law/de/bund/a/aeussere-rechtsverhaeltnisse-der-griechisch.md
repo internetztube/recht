@@ -4,6 +4,8 @@ short: "Äußere Rechtsverhältnisse der griechisch-orientalischen Kirche in Ös
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 229/1967"
 source_id: "10009290"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009290"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

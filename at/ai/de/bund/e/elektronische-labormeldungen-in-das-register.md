@@ -13,12 +13,12 @@ Ordinance, first published BGBl. II Nr. 184/2013. [in force today (official)](ht
 - 5. Details zum Analysenergebnis und
 - 6. Kategorie der Probe.
 (4) Im Falle eines technischen Ausfalls des Registers hat die Meldung innerhalb von 24 Stunden auf andere geeignete Weise (z.B. telefonisch) zu erfolgen.
-Version since 2023-07-01 (BGBl. II Nr. 159/2023)
+Version since 2023-07-01 (BGBl. II Nr. 159/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253159)
 
 ## § 2 Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 § 2. (1) Die elektronische Übermittlung hat ausschließlich über eine vom Bundesministerium für Gesundheit zur Verfügung gestellte Schnittstelle für Laborinformationssysteme zu erfolgen.
 (2) Labors sind verpflichtet, die jeweils gültige Version der Laborschnittstellenbeschreibung, die vom Bundesministerium für Gesundheit zur Verfügung gestellt wird, zur Übermittlung der Daten zu nutzen.
-Version since 2020-07-18 (BGBl. II Nr. 323/2020)
+Version since 2020-07-18 (BGBl. II Nr. 323/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224774)
 
 ## § 3 Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 § 3. (1) Labors haben mittels eines auf der Homepage des Bundesministeriums für Gesundheit bereitgestellten Formulars folgende Angaben zu übermitteln:
@@ -31,7 +31,7 @@ Version since 2020-07-18 (BGBl. II Nr. 323/2020)
 (3) Die Bezirksverwaltungsbehörde hat insbesondere die Vollständigkeit und Richtigkeit der Angaben nach Abs. 1 zu prüfen und dem Labor gegebenenfalls die zur Erlangung des bereitgestellten Zertifikats erforderlichen Zugangsdaten zur Authentifizierung auszuhändigen.
 (4) Auf Basis der gemäß Abs. 1 in elektronischer Form festgestellten Identität hat ein Abgleich dieser Daten mit den im eHealth-Verzeichnisdienst (§ 10 des Gesundheitstelematikgesetzes 2012 (GTelG 2012), BGBl. I Nr. 111/2012, in der jeweils geltenden Fassung) zwecks Überprüfung der Rolle (§ 5 GTelG 2012) gespeicherten Daten durch die Bezirksverwaltungsbehörde zu erfolgen.
 (5) Die Weitergabe des Zertifikats ist unzulässig. Der Verlust des Zertifikats ist unverzüglich dem Bundesministerium für Gesundheit bekannt zu geben.
-Version since 2021-12-31 (BGBl. II Nr. 117/2020)
+Version since 2021-12-31 (BGBl. II Nr. 117/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221694)
 
 ## § 4 Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 § 4. (1) Die Verpflichtung zur elektronischen Meldung tritt mit 1. Jänner 2014 in Kraft.
@@ -41,7 +41,7 @@ Version since 2021-12-31 (BGBl. II Nr. 117/2020)
 (5) § 1 Abs. 3 Z 1 und § 4 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 626/2020 treten mit 1. Jänner 2021 in Kraft.
 (6) Die Änderungen in § 1 Abs. 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 384/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 1 Abs. 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 159/2023 tritt mit 1. Juli 2023 in Kraft.
-Version since 2023-06-02 (BGBl. II Nr. 159/2023)
+Version since 2023-06-02 (BGBl. II Nr. 159/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253160)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

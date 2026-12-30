@@ -8,14 +8,14 @@ Ordinance, first published LGVBlTir. Nr. 77/1922. [in force today (official)](ht
 **Name und Sitz**
 Die Genossenschaft führt den Namen:
 „Ziller-Regulierungs-Genossenschaft Mayrhofen“ und hat ihren Sitz in Mayrhofen.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046044)
 
 ## § 2 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 2.**
 **Zweck und Umfang**
 Aufgabe der Genossenschaft ist die Fertigstellung der begonnenen und die Erhaltung der vollendeten Schutz- und Regulierungsbauten am Ziller im Gemeindegebiete von Mayrhofen, im Sinne des Gesetzes vom 27. Juli 1909, L. G. Bl. Nr. 149.
 Der Umfang des genossenschaftlichen Unternehmens ist aus dem beim Obmanne der Genossenschaft erliegenden Lageplan samt Parzellenverweis und Personenregister (Konkurrenzoperat) ersichtlich.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046045)
 
 ## § 3 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 3.**
@@ -23,7 +23,7 @@ Version since 1922-08-01
 Die Eigentümer der in dem Genossenschaftsgebiete liegenden Grund- und Bauparzellen sind Mitglieder der Genossenschaft und zu allen aus diesem Verhältnisse entspringenden Leistungen verpflichtet. Diese Verpflichtung ist nach § 61 des Tiroler Wasserrechtsgesetzes vom 28. August 1870 eine Grundlast, welche auf jeden Eigentümer der bezeichneten Parzellen übergeht und bis zum Betrage dreijähriger Rückstände den Vorrang von anderer Reallasten unmittelbar nach den staatlichen Steuern und öffentlichen Abgaben hat.
 Diese Verpflichtung erlischt bloß mit der ordnungsmäßigen Ausscheidung des belasteten Grundstückes oder Bauobjektes aus der Genossenschaft oder mit der Auslösung der letzteren.
 Die Mitglieder sind berechtigt und verpflichtet, an den Versammlungen der Genossenschaft mit beschließender Stimme teilzunehmen oder sich durch Bevollmächtigte vertreten zu lassen und die ihnen von der Genossenschaftsversammlung übertragenen Funktionen auszuüben.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046046)
 
 ## § 4 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 4.**
@@ -50,13 +50,13 @@ Eine außerordentliche Generalversammlung ist einzuberufen, wenn
 - 1.) eine wesentliche Änderung des beschlossenen Bauprogrammes notwendig wird;
 - 2.) eine Überschreitung des Kostenvoranschlages zu gewärtigen ist, welche die Höhe einer Umlage übersteigt; oder wenn
 - 3.) mindestens ein Drittel der Mitglieder, welches mindestens über ein Drittel der nach dem Werte des zu schützenden Eigentums (§ 56 Wasserrechtsgesetz) zu berechnenden Stimmen verfügen, die Einberufung einer Versammlung schriftlich verlangen.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046047)
 
 ## § 5 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 5.**
 **Vereinsleitung**
 Die Genossenschaft wird durch den Ausschuß und den Obmann, bezw. dessen Stellvertreter geleitet.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046048)
 
 ## § 6 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 6.**
@@ -75,7 +75,7 @@ Ergibt sich bei dieser Wahl keine absolute Majorität, so entscheidet die engere
 Die Gewählten sind verpflichtet, die Wahl anzunehmen; bei Ablehnung gelten die für die Ausschußwahl festgesetzten Bestimmungen. Dem Ausschuß obliegt die Vorbereitung der Anträge für die Genossenschaftsversammlung, die Durchführung der in derselben gefaßten Beschlüsse, die Ausführung der Erhaltungsbauten, die Überwachung der Einhaltung der bereits vollendeten Anlagen, die Verwaltung des Genossenschaftsvermögens, die Evidenthaltung des Katasters und unter Zuziehung von Sachverständigen die Einschätzung der im Laufe der Zeit entstehenden Neubauten und neu einzubeziehenden Grundparzellen; er bestimmt die Höhe und Anzahl der Beitragsleistungen und besorgt die Einhebung der Beiträge.
 Ergibt sich im Laufe des Geschäftsjahres eine notwendige Überschreitung des Voranschlages, so darf der Ausschuß zur Deckung derselben Beiträge bis zur Höhe einer Umlage gegen nachträgliche Genehmigung der Genossenschaftsversammlung einheben oder ein Darlehen unter Garantie der Genossenschaft aufnehmen.
 Der Ausschuß faßt seine Beschlüsse in je nach Bedarf abzuhaltenden Sitzungen mit absoluter nach Köpfen zu berechnender Stimmenmehrheit. Er verhandelt und beschließt unter Vorsitz des Obmannes. Letzterer gibt bei der Abstimmung seine Stimme zuletzt ab. Bei Stimmengleichheit gibt die Stimme des Obmannes den Ausschlag. Für abgängige oder verhinderte Ausschußmitglieder treten die Ersatzmänner ein.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046049)
 
 ## § 7 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 7.**
@@ -83,19 +83,19 @@ Version since 1922-08-01
 Der Obmann, oder in dessen Verhinderung dessen Stellvertreter, hat die Genossenschaft nach außen zu vertreten, die Genossenschaftsurkunden zu unterzeichnen, die Genossenschaftsversammlungen und Ausschußsitzungen einzuberufen und den Vorsitz in denselben zu führen. Bei Erledigung der Stelle des Obmannes oder dessen Stellvertreters während der Funktionsperiode ist eine Neuwahl vorzunehmen. Die Funktionsdauer des Obmannes oder dessen Stellvertreters beträgt drei Jahre.
 In wichtigen Angelegenheiten hat der Obmann immer einen Beschluß des Ausschusses einzuholen; er ist für seine Handlungen und Veranlassungen der Bezirkshauptmannschaft Schwaz verantwortlich.
 Bei Elementarereignissen ist er verpflichtet, zum Schutze der Anlagen alle notwendigen Vorkehrungen zu treffen. Wesentliche Abänderungen im Baugrogramm darf er jedoch nur bei Gefahr im Verzuge vornehmen. Er hat jedoch über seine Verfügungen dem Ausschusse in der nächsten Sitzung Bericht zu erstatten.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046050)
 
 ## § 8 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 8.**
 **Rechnungs-Revisoren**
 Zur Prüfung der von der Vereinsleitung zu verfassenden und 14 Tage vor der ordentlichen Genossenschaftsversammlung zur Einsicht aller Genossen aufzulegenden Jahresrechnung werden in der in § 6 vorgeschriebenen Weise von der Genossenschaftsversammlung alljährlich zwei Rechnungsrevisoren gewählt, welche die Rechnung und den Kassabestand zu prüfen und der Genossenschaftsversammlung Bericht zu erstatten haben.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046051)
 
 ## § 9 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 9.**
 **Schiedsgericht**
 Streitigkeiten aus dem Genossenschaftsverhältnisse zwischen den Genossen unter sich und zwischen diesen und der Genossenschaft werden vom Schiedsgerichte mit Ausschluß jedes weiteren Rechtsweges entschieden. Das Schiedsgericht besteht aus drei von der Genossenschaftsversammlung nach § 6 auf drei Jahre zu wählenden Schiedsrichtern, welche einen aus ihnen zum Obmann wählen. Schiedsrichter können nur solche Genossen sein, welche in den Ausschuß wählbar sind. Das Schiedsgericht, welches über Verlangen der Parteien zu beeidigen ist, hat nach Anhörung beider Streitteile nach bestem Wissen und Gewissen mit absoluter Stimmenmehrheit zu entscheiden und jedem der Streitteile auf Verlangen schriftlich und mit Gründen versehen diese Entscheidung mitzuteilen.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046052)
 
 ## § 10 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 10.**
@@ -105,46 +105,46 @@ Die Einnahmen der Genossenschaft bestehen:
 Die Höhe und Anzahl dieser Beitragsleistung bestimmt der Ausschuß, von welcher Bestimmung die Mitglieder durch ortsübliche Kundmachung zu verständigen sind. Dieselben sind längstens innerhalb 30 Tagen nach erfolgter Kundmachung einzuzahlen, widrigenfalls dieselben im Sinne des § 69 des Wasserrechtsgesetzes vom 28. August 1870 nebst 6% Verzugszinsen und sämtlichen Betreibungskosten eingebracht werden. Eine Stundung länger als 30 Tage kann nur von der Genossenschaftsversammlung in Ausnahmsfällen bewilligt werden. Rückständige Beiträge werden im politischen Zwangswege eingehoben;
 - b) Subventionsbeiträge von Seite des Bundes und Landes;
 - c) allfällige Strafgelder.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046053)
 
 ## § 11 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 11.**
 **Erhaltungsfond**
 Die Kosten für die normale Einhaltung der Bauten werden bis zu dem Zeitpunkte, wo die Erhaltung der Wasserbauten im Allgemeinen auf gesetzliche Grundlage gestellt sein wird, durch Einhebung einer entsprechenden Umlage seitens der Genossenschaftsmitglieder aufgebracht.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046054)
 
 ## § 12 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 12.**
 **Genossenschaftsbeiträge**
 Nach Festsetzung des genossenschaftlichen Voranschlages und des sich daraus ergebenden Umlagenperzentes sind vom Ausschusse die Jahresbeiträge für alle Mitglieder zu berechnen, die Zahlungsaufträge auszufertigen und durch die Gemeinde zustellen zu lassen.
 Behufs eventueller zwangsweiser Eintreibung sind die Rückstandsausweise an das Steueramt Zell a. Z zu senden.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046055)
 
 ## § 13 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 13.**
 **Bekanntmachung der Beschlüsse**
 Die Beschlüsse der Genossenschaftsversammlung und wichtige Beschlüsse des Ausschusses sind an der Amtstafel der Gemeinde Mayrhofen zu veröffentlichen.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046056)
 
 ## § 14 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 14.**
 **Strafbestimmungen**
 Unentschuldigtes Ausbleiben von den Ausschußsitzungen, in besonderen Fällen eventuell auch von den Genossenschaftsversammlungen, wird mit einer Geldstrafe bis zu 10.000 K zu Gunsten der Genossenschaftskassa bestraft.
 Die Strafamtshandlung obliegt dem Ausschusse und ist geben die Bestrafung die Beschwerde an die Bezirkshauptmannschaft Schwaz binnen acht Tagen von der Kundmachung der Strafe an zulässig.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046057)
 
 ## § 15 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 15.**
 **Einbeziehung und Ausscheidung einzelner Grundstücke und Objekte**
 Die Genossenschaftsversammlung beantragt die Einbeziehung von Grundstücken und Objekten, welche bisher dem Genossenschaftsverbande noch nicht angehörten, ebenso der im Laufe der Zeit entstehenden Neubauten, welche durch den Zweck des Unternehmens geschützt und gesichert erscheinen. Ebenso kann die Genossenschaftsversammlung Grundstücke und Objekte aus dem Genossenschaftsverbande ausscheiden. Die Ausscheidung einzelner Grundstücke gegen den Willen der Mehrheit ist nur im Falle des § 63, Wasserrechtsgesetz, zulässig, d. h. wenn für die ausscheidenden Grundstücke der angestrebte Zweck binnen einer angemessenen Frist nach Vollendung der Anlage, innerhalb welcher die Erfolge zutage treten müssen, nicht erreicht worden ist. Hierüber entscheidet die Bezirkshauptmannschaft Schwaz.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046058)
 
 ## § 16 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **§ 16.**
 **Auflösung der Genossenschaft**
 Die Auflösung der Genossenschaft und Verfügung über das Vermögen derselben kann nach Erfüllung der Verbindlichkeiten gegen dritte Personen und nach anderweitiger, vollständiger Sicherstellung der künftigen Erhaltung der der Genossenschaft anvertrauten Regulierungswerke von der Genossenschaftsversammlung bei Anwesenheit von mindestens zwei Drittel der Genossen oder deren Bevollmächtigte, welche über mindestens zwei Drittel der nach dem Werte des zu schützenden Eigentums (§ 55 Wasserrechtsgesetz) zu berechnenden Stimmen verfügen, mit absoluter Stimmenmehrheit beschlossen werden. Außerdem ist hiezu die Genehmigung der Landesregierung erforderlich.
 Das vorhandene Vermögen hat in diesem Falle die Gemeinde Mayrhofen vorläufig in Verwaltung zu übernehmen. Außerdem ist es der Bezirkshauptmannschaft Schwaz als der zuständigen Behörde vorbehalten, im Falle es wünschenswert erscheint, nach vorausgegangener Anhörung der Ziller-Regulierungs-Genossenschaft Mayrhofen die Angliederung derselben an andere Wassergenossenschaften im Zillertale zu gemeinschaftlicher Geschäftsführung oder zu einer Gesamtgenossenschaft zu verfügen.
-Version since 1922-08-01
+Version since 1922-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046059)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

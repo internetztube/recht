@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 81 Bleiburger Straße im Bereich 
 type: "verordnungen"
 first_published: "BGBl. Nr. 168/1987"
 source_id: "10011651"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011651"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

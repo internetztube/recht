@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 338/2012. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung enthält nähere Bestimmungen über das Controlling im Hinblick auf die Personalausgaben an land- und forstwirtschaftlichen Berufs- und Fachschulen gemäß § 4 des Finanzausgleichsgesetzes 2008.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142788)
 
 ## § 2 LfLLCV
 **Begriffsbestimmungen**
@@ -18,7 +18,7 @@ Version since 2012-10-11
   - a) jede Unterrichtsstunde gemäß § 61 Abs. 1 Z 1 oder Abs. 12 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54, in Verbindung mit § 114 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes – LLDG 1985, BGBl. Nr. 296/1985, oder gemäß § 61 Abs. 1 Z 1 oder Abs. 12 GehG in Verbindung mit § 45 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86, in Verbindung mit § 1 Abs. 1 lit. a des Land- und forstwirtschaftlichen Landesvertragslehrpersonengesetzes – LLVG, BGBl. Nr. 244/1969 sowie Zeiten, die als Erziehertätigkeiten gemäß § 60 LLDG 1985 in die Lehrverpflichtung einzurechnen sind, sofern für die Unterrichtsstunde oder die Erziehertätigkeiten der land- und forstwirtschaftlichen Landeslehrperson eine Vergütung gebührt (dauernde Mehrdienstleistung);
   - b) jede Unterrichtsstunde gemäß § 61 Abs. 8 oder 12 GehG in Verbindung mit § 114 Abs. 1 LLDG 1985 bzw. gemäß § 61 Abs. 8 oder 12 GehG in Verbindung mit § 45 VBG in Verbindung mit § 1 Abs. 1 lit. a LLVG, für welche der Landeslehrperson eine Vergütung gebührt (Einzelmehrdienstleistung).
 (2) Sonstige dienst- und besoldungsrechtliche Begriffe sind im Sinne der einschlägigen Vorschriften, auf die in der Anlage Bezug genommen wird, insbesondere entsprechend den Bestimmungen des LLDG 1985, des GehG, des LLVG, des VBG, des Land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975, des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609 (WV), des Mutterschutzgesetzes 1979 – MSchG, BGBl. Nr. 221 (WV), der Reisegebührenvorschrift 1955, BGBl. Nr. 133 und des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, zu verstehen.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142789)
 
 ## § 3 LfLLCV
 **2. Abschnitt**
@@ -27,13 +27,13 @@ Version since 2012-10-11
 § 3. (1) Die Länder haben dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft die Daten in der Darstellung gemäß der Anlage elektronisch so zu übermitteln, dass ein Datensatz einer Person entspricht (anonymisierte Individualdatensätze). Bei der Übermittlung ist das in der Anlage vorgesehene Datenformat zu verwenden.
 (2) Erhebungsstichtag ist der letzte Tag eines jeden Monats. Die zum jeweiligen Erhebungsstichtag erfassten Daten müssen spätestens am zehnten Tag des zweitfolgenden Monats übermittelt werden.
 (3) Vor der Übermittlung der Daten sind alle zur Gewährleistung der Richtigkeit erforderlichen Bearbeitungen im Datenbestand durchzuführen.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142790)
 
 ## § 4 LfLLCV
 **Informationsrechte und -pflichten der Länder**
 § 4. (1) Jedes Land hat das Recht, in die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft geführte Datenbank hinsichtlich der vom jeweiligen Land übermittelten Daten unentgeltlich Einsicht zu nehmen und diese Daten für die Zwecke des § 4 des Finanzausgleichsgesetzes 2008 zu verarbeiten.
 (2) Auf Verlangen des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat das jeweilige Land umgehend, jedenfalls binnen sechs Wochen, die übermittelten Daten zu erläutern, bei nicht vollständiger Übermittlung der Daten die vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft genau benannten Angaben zu ergänzen und Rückfragen des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu beantworten.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142791)
 
 ## § 5 LfLLCV
 **3. Abschnitt**
@@ -41,24 +41,24 @@ Version since 2012-10-11
 **Vergleich der Stellenpläne mit den erhobenen Daten**
 § 5. (1) Als Grundlage für die Kontrolle im Hinblick auf die Personalausgaben an land- und forstwirtschaftlichen Berufs- und Fachschulen eines jeden Landes ist der vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit der Bundesministerin für Finanzen gemäß Art. IV Abs. 2 und 3 des Bundesverfassungsgesetzes BGBl. Nr. 316/1975 genehmigte Stellenplan heranzuziehen.
 (2) Die gemäß § 3 übermittelten Daten sind zur Information des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Personalausgaben an land- und forstwirtschaftlichen Berufs- und Fachschulen und insbesondere dazu zu verwenden, um den genehmigten Stellenplan eines jeden Landes mit den tatsächlichen Gegebenheiten vergleichen zu können.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142792)
 
 ## § 6 LfLLCV
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Geltung und Wirksamkeit anderer Rechtsvorschriften**
 § 6. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der mit dem Inkrafttreten dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142793)
 
 ## § 7 LfLLCV
 **Übergangsbestimmungen**
 § 7. Sofern es aus technischen Gründen nicht möglich ist, die Voraussetzungen für die elektronische Datenübermittlung gemäß § 3 in Verbindung mit der Anlage für alle Felder bis Inkrafttreten dieser Verordnung zu schaffen, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit der Bundesministerin für Finanzen Formblätter für die Übermittlung von Daten für die Felder, für die eine elektronische Übermittlung noch nicht möglich ist, zur Verfügung stellen, bis die vollständige technische Umsetzung in allen Ländern erfolgt ist. Die entsprechenden Daten dürfen in diesem Falle unter Verwendung der Formblätter übermittelt werden.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142794)
 
 ## § 8 LfLLCV
 **Inkrafttreten**
 § 8. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142795)
 
 ## Anl. 1 LfLLCV
 **Anlage**
@@ -131,7 +131,7 @@ Sofern in der Spalte „Definition“ der nachfolgenden Tabellen die Buchstabenf
 | AUFW | 8-stellig, numerisch (NK) | Aufwandsentschädigung |
 | ABFE | 8-stellig, numerisch (NK) | Abfertigung |
 | PRAB | 8-stellig, numerisch (NK) | Prüfungsabgeltung |
-Version since 2012-10-11
+Version since 2012-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142797)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

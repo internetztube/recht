@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 35/2004. [in force today (official)](htt
 § 1. Dieser Verordnung unterliegen:
 - 1. Schweine, die nicht gemäß § 1 Abs. 1 TSG in Stallungen oder in fest umfriedeten Gebieten wie Haustiere gezüchtet und gehalten werden (Wildschweine) und
 - 2. Gebiete, in denen bei Schweinen gemäß Z 1 der Verdacht oder der Ausbruch der Klassischen Schweinepest (KSP) festgestellt wurde.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049585)
 
 ## § 2 Wildschweine-Schweinepestverordnung 2003
 **Anwendung des TSG**
@@ -17,7 +17,7 @@ Begriffe „Tiereigentümer“, „Tierbesitzer“ und „Tierhalter“ durch de
 (3) In Seuchengebieten sind von jedem erlegten oder verendeten Tier von einem amtlich beauftragten Tierarzt Proben zu entnehmen und zur weiteren Untersuchung an das österreichische Referenzlabor für Klassische Schweinepest zu senden.
 (4) Fleisch von Wildschweinen, bei denen die Untersuchung auf Klassische Schweinepest ein negatives Ergebnis erbracht hat und bei dem auch sonst keine Gründe zur Beanstandung vorliegen, ist gemäß Anhang Kapitel 5 Z 3 der Wildfleisch-Verordnung, BGBl. Nr. 400/1994, in der jeweils geltenden Fassung, zu kennzeichnen. Untaugliches Material ist gemäß der Verordnung (EG) Nr. 1774/2002 (ABl. Nr. L 273 vom 10. Oktober 2002) als Material der Kategorie 2 einzustufen und dementsprechend weiter zu behandeln.
 (5) § 30 TSG ist mit der Maßgabe anzuwenden, dass die Seuche dann als erloschen zu erklären ist, wenn die Maßnahmen sowohl des Tilgungsplanes gemäß § 3 dieser Verordnung als auch des Überwachungsplanes gemäß § 4 dieser Verordnung durchgeführt wurden und im Seuchengebiet im Verlauf einer Frist von mindestens zwei Jahren kein Fall von Klassischer Schweinepest bei Wildschweinen mehr festgestellt wurde.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049586)
 
 ## § 3 Wildschweine-Schweinepestverordnung 2003
 **Tilgungsplan**
@@ -32,14 +32,14 @@ Version since 2004-02-01
 - 6. die Vorgangsweise bei der Beseitigung von verendet aufgefundenen oder erlegten Wildschweinen einschließlich der Untersuchung durch den Tierarzt gemäß § 2 Abs. 3 und der Probenahme gemäß dem Diagnosehandbuch, veröffentlicht in den „Amtlichen Veterinärnachrichten“ vom 25. Februar 2002, Nr. 1;
 - 7. die epidemiologischen Erhebungen, die an jedem erlegten oder verendet aufgefundenen Wildschwein durchzuführen sind.
 (4) Der Landeshauptmann hat mindestens alle sechs Monate einen detaillierten Bericht über die in Abs. 3 genannten Angaben im Tilgungsplan an das Bundesministerium für Gesundheit und Frauen zu übermitteln.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049587)
 
 ## § 4 Wildschweine-Schweinepestverordnung 2003
 **Überwachungsplan**
 § 4. (1) Nach Ablauf von mindestens zwölf Monaten ab dem letzten bestätigten Fall der Klassischen Schweinepest bei Wildschweinen im ausgewiesenen Seuchengebiet hat der Landeshauptmann mit Zustimmung der Bundesministerin für Gesundheit und Frauen den Tilgungsplan durch einen mindestens zwölf Monate gültigen Überwachungsplan zu ersetzen.
 (2) Der Überwachungsplan hat zumindest die Angaben gemäß § 3 Abs. 3 Z 3, 6 und 7 zu enthalten.
 (3) Die Sachverständigengruppe nach § 3 Abs. 1 ist auch zur Unterstützung des Landeshauptmannes im Rahmen des Überwachungsplanes berufen.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049588)
 
 ## § 5 Wildschweine-Schweinepestverordnung 2003
 **Hausschweine haltende Betriebe im Seuchengebiet**
@@ -50,18 +50,18 @@ Version since 2004-02-01
 - 4. Angemessene Desinfektionsmaßnahmen beim Betreten und Verlassen des Betriebes sowie Unterweisung der betroffenen Personen über die Einhaltung von Hygienemaßnahmen zur Eindämmung der Gefahr einer Verbreitung des KSP-Virus.
 - 5. Untersuchung aller erkrankten oder verendeten Schweine im Betrieb durch den Amtstierarzt.
 - 6. Probenahmen für serologische Untersuchungen anlässlich der Schlachtung.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049589)
 
 ## § 6 Wildschweine-Schweinepestverordnung 2003
 **Verbot des innergemeinschaftlichen Handels**
 § 6. Schweine, Schweinesperma, -embryonen oder -eizellen dürfen aus dem ausgewiesenen Seuchengebiet nicht in den innergemeinschaftlichen Handel gebracht werden.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049590)
 
 ## § 7 Wildschweine-Schweinepestverordnung 2003
 **Schlussbestimmungen**
 § 7. (1) Diese Verordnung tritt mit dem ersten Tag des auf die Kundmachung folgenden Monats in Kraft.
 (2) Die Wildschweine-Schweinepestverordnung, BGBl. Nr. 427/1994, tritt mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
-Version since 2004-02-01
+Version since 2004-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049591)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

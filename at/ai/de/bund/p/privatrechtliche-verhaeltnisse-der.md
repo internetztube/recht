@@ -4,11 +4,11 @@ Federal act, first published dRGBl. S 868/1898. [in force today (official)](http
 
 Open the part you need:
 
-- [§ 1 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/1.md): Erster Abschnitt. · Zweiter Abschnitt. · Dritter Abschnitt. · Vierter Abschnitt.
-- [§ 35 to § 60](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/2.md)
-- [§ 61 to § 93](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/3.md): Fünfter Abschnitt. · Sechster Abschnitt.
-- [§ 94 to § 132](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/4.md): Siebenter Abschnitt. · Achter Abschnitt. · Neunter Abschnitt. · Zehnter Abschnitt.
-- [§ 133](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/5.md)
+- [§ 1 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/1.md): Erster Abschnitt. · Zweiter Abschnitt. · Dritter Abschnitt. · Vierter Abschnitt.
+- [§ 31 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/2.md)
+- [§ 57 to § 81](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/3.md): Fünfter Abschnitt.
+- [§ 82 to § 111](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/4.md): Sechster Abschnitt. · Siebenter Abschnitt.
+- [§ 112 to § 133](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatrechtliche-verhaeltnisse-der/5.md): Achter Abschnitt. · Neunter Abschnitt. · Zehnter Abschnitt.
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

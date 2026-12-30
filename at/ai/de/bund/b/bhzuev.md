@@ -21,7 +21,7 @@ Ordinance, first published BGBl. Nr. 278/1995. [in force today (official)](https
 - 11. Ausländer/-innen, die gemäß § 69a NAG besonderen Schutz genießen;
 - 12. niedergelassene ausländische Jugendliche;
 - 13. Ausländer, die Ehegatten oder unverheiratete minderjährige Kinder (einschließlich Stief- und Adoptivkinder) eines auf Dauer rechtmäßig niedergelassenen und beschäftigten Ausländers sind.
-Version since 2011-07-01 (BGBl. II Nr. 206/2011)
+Version since 2011-07-01 (BGBl. II Nr. 206/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129680)
 Decisions (8 of 47):
 - [VwGH 2011/09/0117](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/07/JWT_2011090117_20110712X00.md) 2011-07-12: … des Asylverfahrens vor dem Asylgerichtshof zu Recht ableiten, dass für AR kein gültiger Aufenthaltstitel und deshalb keine fortgeschrittene Integration im Sinne des § 4 Abs. 6 Z. 2 AuslBG bzw. § 4 Abs. 6 Z. 6 AuslBG iVm § 1 Z. 1 BHZÜV des AR vorliege.
 - [VwGH 2008/09/0171](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2008/10/JWT_2008090171_20081016X00.md) 2008-10-16 [before current version]: … er Aberkennung der aufschiebenden Wirkung) zu Recht ableiten, dass für SN kein gültiger Aufenthaltstitel und deshalb keine fortgeschrittene Integration im Sinne des § 4 Abs. 6 Z. 2 AuslBG bzw. § 4 Abs. 6 Z. 6 AuslBG iVm § 1 Z. 1 BHZÜV des SH vorliege.
@@ -35,7 +35,7 @@ Decisions (8 of 47):
 
 ## § 2 BHZÜV
 § 2. Die Ausstellung von Sicherungsbescheinigungen und die Erteilung von Beschäftigungsbewilligungen gemäß § 1 ist nur zulässig, solange die überzogene Bundeshöchstzahl den Anteil von 8 vH am österreichischen Arbeitskräftepotential nicht erreicht hat. Für die Berechnung des Ausschöpfungs- und Überziehungsgrades der Bundeshöchstzahl sind die vom Arbeitsmarktservice Österreich monatlich veröffentlichten Arbeitsmarktdaten und die Statistik über die bewilligungspflichtig beschäftigten Ausländer und Ausländerinnen heranzuziehen.
-Version since 2011-07-01 (BGBl. II Nr. 206/2011)
+Version since 2011-07-01 (BGBl. II Nr. 206/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129681)
 Decisions (1 of 1):
 - [VwGH 95/09/0295](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1996/02/JWT_1995090295_19960208X00.md) 1996-02-08 [before current version]: Sachverhalt Sachverhaltsfeststellung Materielle Wahrheit Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht | cites: … n-Überziehungsverfahren vorliegen und auch der Antrag der beschwerdeführenden Partei anhand der in § 1 BHZÜV taxativ aufgezählten besonderen Bewilligungstatbestände zu prüfen war (weil die in § 12a Abs. 2 AuslBG bzw. in § 2 BHZÜV genannte Grenze von 9 v.H. des österreichischen Arbeitskräftepotentials im Beschwerdefall nicht überschritten war), bestehen seitens des Verwaltungsgerichtshofes keine verfassungsrechtlichen Bedenken gegen die (in diesem Fall) angewandten Bestimmungen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BHZ%C3%9CV%20%C2%A72)
@@ -44,7 +44,7 @@ Decisions (1 of 1):
 § 3. (1) § 1 Z 1, 2, 5 und 8 bis 11 in der Fassung der Verordnung BGBl. II Nr. 256/1997 treten mit 1. Jänner 1998 in Kraft.
 (2) § 1 Z 3, 5, 10 und 11 sowie § 2 in der Fassung der Verordnung BGBl. II Nr. 206/2011 treten mit 1. Juli 2011 in Kraft.
 (3) § 1 Z 8 in der Fassung der Verordnung BGBl. II Nr. 55/2006 tritt mit 30. Juni 2011 außer Kraft.
-Version since 2011-06-30 (BGBl. II Nr. 206/2011)
+Version since 2011-06-30 (BGBl. II Nr. 206/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129682)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

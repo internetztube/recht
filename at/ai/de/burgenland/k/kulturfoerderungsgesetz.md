@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 9/1981. [in force today (official)](https:/
 (2a) Das Land soll nach Maßgabe der vorhandenen Ressourcen insbesondere auch Anregungen zu kultureller Tätigkeit und diesbezügliche Beratung, Information und Hilfestellung leisten. Es soll nach Maßgabe der vorhandenen Ressourcen Veranstaltungen (wie öffentliche Diskussionen, Ausstellungen, Aufführungen, öffentliche Präsentationen) abhalten, Maßnahmen zu kulturpolitischen Schwerpunkten setzen, eigene Rechtsträger für kulturelles Handeln gründen, kulturwissenschaftliche Untersuchungen beauftragen sowie die Öffentlichkeit informieren. Darüber hinaus kann das Land Entwicklungspläne für die einzelnen kulturellen Bereiche erstellen.
 (3) Das kulturelle Schaffen ist frei. Die Kulturförderung stellt einen Beitrag zur Sicherung dieser Freiheit dar.
 (4) Förderungen sind nach Maßgabe der im Landesvoranschlag vorgesehenen Mittel unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu gewähren.
-Version since 2017-01-01 (LGBl. Nr. 81/2016)
+Version since 2017-01-01 (LGBl. Nr. 81/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018396)
 
 ## § 2 KULTURFOERDERUNGSGESETZ
 **§ 2**
@@ -36,7 +36,7 @@ Im Sinne des § 1 sind insbesondere zu fördern:
 - 18. Volkskunst
 - 19. Wissenschaft und Forschung
 - 20. Wissenschaftliches Archiv- und Bibliothekswesen
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028955)
 
 ## § 3 KULTURFOERDERUNGSGESETZ
 **§ 3**
@@ -56,7 +56,7 @@ Version since 2026-01-01 (LGBl. Nr. 109/2025)
 erfolgen.
 (2) Die Förderung kann natürlichen und juristischen Personen gewährt werden, die für das kulturelle Leben von Bedeutung sind.
 (3) Bei der Errichtung von baulichen Anlagen des Landes, die öffentlichen Zwecken dienen, ist ein angemessener Teil der Bausumme für die künstlerische Ausgestaltung zu verwenden.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028956)
 
 ## § 4 KULTURFOERDERUNGSGESETZ
 **§ 4**
@@ -82,7 +82,7 @@ zu regeln.
 (7) Die Landesregierung und ihre Kontrollinstanzen sowie von ihr hierzu beauftragte Organe, haben das Recht, in sämtliche das geförderte Vorhaben betreffende Unterlagen Einsicht zu nehmen. Zudem obliegt dem Landes-Rechnungshof die Prüfung der widmungsgemäßen Verwendung und Wirksamkeit der vom Land gewährten finanziellen Förderungen. Im Rahmen der ihr gemäß § 4a Abs. 2 dieses Gesetzes betrauten Aufgaben ist auch die Kulturförderung Burgenland GmbH befugt, Einsicht in sämtliche das jeweilige Fördervorhaben betreffende Unterlagen zu nehmen.
 (8) Durch die Förderung der kulturellen Betätigung nach diesem Gesetz wird die Förderung der Kultur durch andere öffentliche Förderungsträger sowie die private Förderungstätigkeit nicht berührt. Eine Abstimmung der Förderungsmaßnahmen mit solchen anderer Förderungsträger ist aber anzustreben.
 (9) Auf die Gewährung einer Förderung sowie auf eine bestimmte Art und Höhe der Förderung besteht kein Rechtsanspruch.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028957)
 
 ## § 4a KULTURFOERDERUNGSGESETZ
 **§ 4a**
@@ -93,7 +93,7 @@ Version since 2026-01-01 (LGBl. Nr. 109/2025)
 (4) Die Entscheidung über die Gewährung von Förderungen in den von der Kulturförderung Burgenland GmbH betreuten Förderbereichen obliegt der Landesregierung. Die Kulturförderung Burgenland GmbH ist mit der Durchführung der bewilligten Förderungen beauftragt und Leistende Stelle im Sinne des § 6 Burgenländisches Förderungstransparenzgesetz - Bgld. FTG, LGBl. Nr. 57/2025. Das Land hat für die Kulturförderung Burgenland GmbH die Verpflichtung zur Einhaltung der Bestimmungen des Bgld. FTG durch geeignete Maßnahmen sicherzustellen.
 (5) Förderbereiche, die in Abs. 1 nicht ausdrücklich genannt sind, unterliegen nicht der Zuständigkeit der Kulturförderung Burgenland GmbH.
 (6) Über die gemäß den Bestimmungen dieses Gesetzes durchgeführten Maßnahmen hat die Kulturförderung Burgenland GmbH der Landesregierung jährlich zu berichten.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028961)
 
 ## § 5 KULTURFOERDERUNGSGESETZ
 **§ 5**
@@ -107,7 +107,7 @@ Version since 2026-01-01 (LGBl. Nr. 109/2025)
 - 6. Baukultur und Ortsbildpflege
 - 7. Kulturinitiativen und spartenübergreifende Kultur
 (2) Den Kulturbeiräten gehören mindestens fünf und maximal acht in den im Abs. 1 Z 1 bis 7 genannten Bereichen tätige oder sonst fachlich befähigte Mitglieder an. Diese Mitglieder sind von der Landesregierung über Vorschlag des für die kulturellen Angelegenheiten zuständigen Mitgliedes der Landesregierung zu bestellen.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028958)
 
 ## § 6 KULTURFOERDERUNGSGESETZ
 **§ 6**
@@ -128,13 +128,13 @@ Der Verzicht ist dem Vorsitzenden schriftlich zu erklären. Er wird mit dem Einl
 (10) Die Kulturbeiräte fassen ihre Beschlüsse mit einfacher Mehrheit der Stimmen der anwesenden Mitglieder.
 (11) Die Kulturbeiräte geben sich ihre Geschäftsordnung mit Beschluss bei Anwesenheit von mindestens drei Viertel der Mitglieder.
 (12) Die Geschäftsstelle der Kulturbeiräte ist die Kulturförderung Burgenland GmbH für die in den § 4a Abs. 1 angeführten Bereiche. Für alle anderen in § 2 angeführten Bereiche, die nicht durch § 4a ausgenommen sind, übt die nach der Geschäftseinteilung des Amtes der Landesregierung zuständige Abteilung die Geschäftsstellentätigkeit aus.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028959)
 
 ## § 7 KULTURFOERDERUNGSGESETZ
 **§ 7**
 **Kulturberichte**
 Die Landesregierung hat jährlich einen Kulturbericht mit einer Darlegung der auf Grund dieses Gesetzes durchgeführten Förderungsmaßnahmen des vorangegangenen Kalenderjahres herauszugeben. Die Landesregierung hat diesen Bericht dem Landtag umgehend zur Kenntnis zu bringen. Dieser Bericht ist zudem den Kulturbeiräten zu übermitteln.
-Version since 2017-01-01 (LGBl. Nr. 81/2016)
+Version since 2017-01-01 (LGBl. Nr. 81/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018402)
 
 ## § 8 KULTURFOERDERUNGSGESETZ
 **§ 8**
@@ -144,14 +144,14 @@ Version since 2017-01-01 (LGBl. Nr. 81/2016)
 (3) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (4) § 6 Abs. 10a in der Fassung des Gesetzes LGBl. Nr. 13/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (5) §§ 2, 3 Abs. 1, § 4 Abs. 6 und 7, §§ 4a, 5 Abs. 1 und 2, § 6 Abs. 3, 5, 8, 9, 10 und 12 sowie § 9 in der Fassung des Gesetzes LGBl. Nr. 109/2025 treten mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01 (LGBl. Nr. 109/2025)
+Version since 2026-01-01 (LGBl. Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028960)
 
 ## § 9 KULTURFOERDERUNGSGESETZ
 **§ 9**
 **Übergangsbestimmungen**
 (1) Die bis zum Inkrafttreten des Gesetzes LGBl. Nr. 109/2025 eingelangten, nicht erledigten Förderungsansuchen sind nach den Bestimmungen des Bgld. Kulturförderungsgesetzes LGBl. Nr. 9/1981, in der Fassung des Gesetzes LGBl. Nr. 13/2022 zu erledigen. Die ab Inkrafttreten des Gesetzes LGBl. Nr. 109/2025 eingelangten Förderungsanträge sind von der Kulturförderung Burgenland GmbH nach den Bestimmungen dieses Gesetzes zu erledigen.
 (2) Die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 109/2025 bestehenden Kulturbeiräte bleiben bis zum Ablauf der laufenden Funktionsperiode weiterhin im Amt bestehen. Die erstmalige Bestellung der Mitglieder des in § 5 Abs. 1 Z 7 vorgesehenen Beirats ist nach dem Inkrafttreten dieses Gesetzes für die restliche Funktionsdauer des Landtages vorzunehmen.
-Version since 2026-01-01 (LGBl. Nr. 106/2025)
+Version since 2026-01-01 (LGBl. Nr. 106/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028962)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

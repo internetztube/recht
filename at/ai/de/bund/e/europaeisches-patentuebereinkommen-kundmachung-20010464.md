@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 689/1996. [in force today (official)](https
 
 ## Art. 1 Europäisches Patentübereinkommen – Kundmachung einer Änderung der Ausführungsordnung
 Die Kundmachung des Beschlusses des Verwaltungsrates der Europäischen Patentorganisation vom 14. Juni 1996 zur Änderung der Ausführungsordnung zum Übereinkommen über die Erteilung europäischer Patente (Europäisches Patentübereinkommen) (BGBl. Nr. 350/1979, zuletzt geändert durch BGBl. Nr. 603/1995) hat dadurch zu erfolgen, daß dieser Beschluß im Österreichischen Patentamt (Wien 1, Kohlmarkt 8–10) zur Einsichtnahme während der Amtsstunden aufgelegt wird.
-Version since 1996-12-11
+Version since 1996-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209851)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

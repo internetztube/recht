@@ -5,18 +5,18 @@ State law, first published LGBl. Nr. 14/2011. [in force today (official)](https:
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0829
 **§ 1**
 Für die Gemeinde Halbturn wird die Neuwahl des Bürgermeisters ausgeschrieben.
-Version since 2011-02-16
+Version since 2011-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011874)
 
 ## § 2 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0829
 **§ 2**
 (1) Als Wahltag wird der 15. Mai 2011 festgelegt.
 (2) Als Tag der engeren Wahl wird der 12. Juni 2011 bestimmt.
-Version since 2011-02-16
+Version since 2011-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011875)
 
 ## § 3 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0829
 **§ 3**
 Stichtag für die Neuwahl des Bürgermeisters ist der 15. Feber 2011.
-Version since 2011-02-16
+Version since 2011-02-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011876)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

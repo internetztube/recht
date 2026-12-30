@@ -5,36 +5,36 @@ Ordinance, first published BGBl. II Nr. 440/2005. [in force today (official)](ht
 ## § 1 VP-WO
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Wahl der Vertrauenspersonen (Stellvertreter) der Zivildienstpflichtigen, die einen ordentlichen Zivildienst leisten.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072929)
 
 ## § 2 VP-WO
 **Wahlbereich**
 § 2. (1) Die Vertrauenspersonen (Stellvertreter) werden in gemäß § 4 ZDG anerkannten Einrichtungen und Einsatzstellen gewählt, sofern bei diesen mindestens fünf Zivildienstleistende unmittelbar eingesetzt sind (§ 37b Abs. 1 Z 1 ZDG).
 (2) Sind bei einer Einrichtung eine oder mehrere Einsatzstellen anerkannt, so sind in diesen Vertrauenspersonen (Stellvertreter) zu wählen. In diesem Fall gilt für die bei der Einrichtung direkt eingesetzten Zivildienstleistenden die Einrichtung als Einsatzstelle. Eine gemeinsame Vertretung für die der Einrichtung insgesamt zugewiesenen Zivildienstleistenden (Zentralvertretung) ist nicht durchzuführen (§ 37b Abs. 2 ZDG).
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072930)
 
 ## § 3 VP-WO
 **Wahlberechtigung**
 § 3. Alle Zivildienstpflichtigen, die einen ordentlichen Zivildienst leisten, sind bei ihrer Einrichtung oder Einsatzstelle (§ 2) aktiv und passiv wahlberechtigt.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072931)
 
 ## § 4 VP-WO
 **Durchführung der Wahl**
 § 4. (1) Die Wahl ist von der jeweiligen Einrichtung oder Einsatzstelle (§ 2) durchzuführen.
 (2) Der Rechtsträger der Einrichtung hat die Anzahl der jeweils bei seinen Einrichtungen oder Einsatzstellen eingesetzten Zivildienstleistenden der Bezirksverwaltungsbehörde binnen einer Woche ab Dienstantritt der Zivildienstleistenden bekannt zu geben.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072932)
 
 ## § 5 VP-WO
 **Anzahl der Vertrauenspersonen und Stellvertreter**
 § 5. Die Wahlberechtigten haben aus ihren Reihen in Einrichtungen oder Einsatzstellen
 - 1. mit 5 bis 19 Zivildienstleistenden eine Vertrauensperson und einen Stellvertreter,
 - 2. mit 20 und mehr Zivildienstleistenden eine Vertrauensperson und zwei Stellvertreter zu wählen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072933)
 
 ## § 6 VP-WO
 **Neuwahlen**
 § 6. Ist sowohl die Funktion der Vertrauensperson als auch die des (der) Stellvertreter(s) erloschen (§ 37d Abs. 4 ZDG) oder hat eine Abberufung nach § 18 stattgefunden, so ist eine Neuwahl durchzuführen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072934)
 
 ## § 7 VP-WO
 **Wahltag, Stichtag und Wahlort**
@@ -42,7 +42,7 @@ Version since 2006-01-01
 (2) Als Stichtag für die Feststellung der Wahlberechtigung gilt jeweils der elfte Tag vor dem Wahltag.
 (3) Wahlberechtigte dürfen vom Stichtag bis zur Beendigung der Wahl nur mit Zustimmung der Zivildienstserviceagentur zu einer anderen Einsatzstelle, zur Einrichtung selbst oder von dieser zu einer Einsatzstelle zugeteilt werden.
 (4) Der Rechtsträger der Einrichtung hat Beginn und Dauer der Stimmabgabe sowie das Wahllokal so zu bestimmen, und an einer für alle Zivildienstleistenden zugänglichen Stelle kundzumachen, dass jeder Wahlberechtigte von seinem Wahlrecht Gebrauch machen kann.
-Version since 2010-11-01 (BGBl. II Nr. 339/2010)
+Version since 2010-11-01 (BGBl. II Nr. 339/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122433)
 
 ## § 8 VP-WO
 **Wahlkommission und Wählerliste**
@@ -52,14 +52,14 @@ Version since 2010-11-01 (BGBl. II Nr. 339/2010)
 - 1. der Abschluss und die Bekanntgabe der Wahlvorschläge,
 - 2. die Durchführung der Wahl und
 - 3. die Aufnahme einer Niederschrift über die Sitzungen der Wahlkommission (Anlage 1), den Wahlvorgang und die Stimmenzählung sowie die Übergabe der Wählerliste (Anlage 2), des Abstimmungsverzeichnisses (Anlage 3), der Stimmzettel (Anlage 4a oder 4b) und der Niederschriften nach beendeter Wahl an die Bezirksverwaltungsbehörde.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192054)
 
 ## § 9 VP-WO
 **Wahlvorschläge**
 § 9. (1) Jedem Wahlberechtigten steht es frei, dem Wahlleiter einen Kandidaten für die Wahl der Vertrauensperson vorzuschlagen. Der Wahlleiter hat in alphabetischer Reihenfolge die Namen der vorgeschlagenen Kandidaten nach Einholung ihrer Zustimmung zusammenzufassen (Anlage 5) und der Wahlkommission spätestens am achten Tag vor dem Wahltag vorzulegen.
 (2) Die fristgerecht eingelangten Wahlvorschläge sind von der Wahlkommission spätestens am achten Tag vor dem Wahltag abzuschließen.
 (3) Die Zusammenfassung der Wahlvorschläge ist vor Beginn der Wahl in der Wahlzelle anzuschlagen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072937)
 
 ## § 10 VP-WO
 **Übermittlung der Wahlunterlagen bei Briefwahl**
@@ -71,7 +71,7 @@ Version since 2006-01-01
 zu übermitteln oder persönlich auszuhändigen.
 (2) Der Stimmzettel und das Wahlkuvert haben von gleicher Beschaffenheit zu sein wie die beim Wahlvorgang im Wahllokal verwendeten.
 (3) Die Unterlagen nach Abs. 1 sind den Wahlberechtigten so zeitgerecht zu übermitteln oder auszuhändigen, dass ihre Stimmen unter Berücksichtigung des Postweges bis zur Beendigung der Stimmabgabe am Wahltag bei der Wahlkommission einlangen können.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072938)
 
 ## § 11 VP-WO
 **Wahlvorgang im Wahllokal**
@@ -81,14 +81,14 @@ Version since 2006-01-01
 (4) Der Wahlberechtigte hat sich allein in die vorgesehene Wahlzelle zu begeben, die so einzurichten ist, dass die Stimmabgabe unbeobachtet durchgeführt werden kann. Der Wahlberechtigte hat im Stimmzettel den Vor- und Familiennamen des von ihm Gewählten einzutragen oder anzukreuzen (Anlage 4a oder 4b). Sodann hat er den Stimmzettel in das Wahlkuvert zu geben. Das Wahlkuvert ist dem Wahlleiter zu übergeben, der es ungeöffnet in die Wahlurne zu legen hat. Der Name des Wählers ist in der Wählerliste zu kennzeichnen und in das Abstimmungsverzeichnis einzutragen.
 (5) Jeder Wahlberechtigte ist berechtigt, wegen Nichtaufnahme in die Wählerliste, Nichtentgegennahme eines Wahlvorschlages oder Verletzung der Vorschriften über den Wahlvorgang Einspruch beim Wahlleiter zu erheben. Die Wahlkommission hat diese Einsprüche unverzüglich zu prüfen. Der Wahlleiter hat über sie nach Anhörung der übrigen Mitglieder der Wahlkommission zu entscheiden. Wurde die im Einspruch behauptete Rechtswidrigkeit erwiesen und war sie auf das Wahlergebnis von Einfluss, so hat der Rechtsträger der Einrichtung die Neudurchführung der Wahl zu veranlassen.
 (6) Nach Ablauf der festgesetzten Wahlzeit oder sobald alle Wahlberechtigten gewählt haben, hat der Wahlleiter den Wahlvorgang für beendet zu erklären.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192055)
 
 ## § 12 VP-WO
 **Wahlvorgang bei Briefwahl**
 § 12. (1) Bei Durchführung einer Briefwahl ist die Beachtung der Grundsätze eines geheimen und persönlichen Wahlrechtes sicherzustellen.
 (2) Der Wahlleiter hat auf den einlangenden Briefumschlägen Datum und Uhrzeit des Einlangens zu vermerken und diese Briefumschläge ungeöffnet unter Verschluss bis zur Beendigung des Wahlvorganges im Wahllokal aufzubewahren.
 (3) Bezüglich Wahlberechtigter, die mittels Briefwahl ihre Stimme abgegeben haben, ist in der Wählerliste ein entsprechender Vermerk anzubringen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072940)
 
 ## § 13 VP-WO
 **Ermittlung des Wahlergebnisses**
@@ -99,7 +99,7 @@ Version since 2006-01-01
 - 4. die Zahl der im Abstimmungsverzeichnis eingetragenen Wahlberechtigten, die Zahl der abgegebenen Wahlkuverts und den mutmaßlichen Grund, falls die vorgenannten Zahlen nicht übereinstimmen, festzustellen.
 (2) Der Wahlleiter hat die Wahlkuverts zu öffnen und gemeinsam mit den übrigen Mitgliedern der Wahlkommission die Gültigkeit der abgegebenen Stimmzettel zu prüfen.
 (3) Zu spät einlangende Briefumschläge sind ungeöffnet mit einem entsprechenden Vermerk zu versehen und zu den Wahlakten zu legen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072941)
 
 ## § 14 VP-WO
 **Gültigkeit der Stimmzettel**
@@ -112,7 +112,7 @@ Version since 2006-01-01
 - 5. sonst aus ihm nicht eindeutig hervorgeht, welchem Zivildienstleistenden der Wähler seine Stimme geben wollte.
 (3) Werden in einem Wahlkuvert mehr als ein Stimmzettel vorgefunden, die auf den gleichen Namen lauten, so ist nur ein Stimmzettel gültig. Werden zwei oder mehrere Stimmzettel, die auf verschiedene Namen lauten, vorgefunden, so sind alle ungültig. Ein leeres Wahlkuvert gilt als ungültige Stimme.
 (4) Worte, Bemerkungen oder Zeichen, die zu anderen Zwecken als zur Bezeichnung des gewählten Zivildienstleistenden angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hierdurch nicht ein Ungültigkeitsgrund nach Abs. 2 oder 3 ergibt.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072942)
 
 ## § 15 VP-WO
 **Stimmenzählung**
@@ -123,25 +123,25 @@ Version since 2006-01-01
 festzustellen.
 (2) Die Wahlkommission hat sodann die Zahl der für die einzelnen Zivildienstleistenden abgegebenen gültigen Stimmen festzustellen. Jener Zivildienstleistende, auf den die meisten Stimmen entfallen, ist zur Vertrauensperson gewählt. Zum (ersten) Stellvertreter ist jener Zivildienstleistende gewählt, der nach der gewählten Vertrauensperson die nächstniedrigere Stimmenanzahl erhalten hat. Ist nach § 5 ein zweiter Stellvertreter zu wählen, so ist neben dem ersten Stellvertreter jener Zivildienstleistende zum Stellvertreter gewählt, welcher die nächstniedrigere Stimmenanzahl aufweist. Bei Stimmengleichheit entscheidet das Los. Die Auslosung hat der Wahlleiter vorzunehmen.
 (3) Erachtet ein Mitglied der Wahlkommission das Ergebnis der Stimmenzählung für unrichtig, so kann es die unverzügliche Überprüfung der Stimmenzählung verlangen. Diese Überprüfung hat die Wahlkommission durchzuführen. Ergibt sich daraus die Unrichtigkeit des Ergebnisses der Stimmenzählung, so ist dieses unverzüglich richtig zu stellen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072943)
 
 ## § 16 VP-WO
 **Annahme der Wahl**
 § 16. (1) Nach Beendigung der Stimmenzählung ist die Annahmebestätigung der gewählten Vertrauensperson und des (der) Stellvertreter(s) einzuholen. Lehnt die Vertrauensperson die Wahl ab, so gilt der (erste) Stellvertreter als Vertrauensperson gewählt. Die dadurch erforderliche Bestellung des Stellvertreters (der Stellvertreter) richtet sich nach § 15 Abs. 2. Gleiches gilt, wenn ein Stellvertreter die Wahl ablehnt.
 (2) Das Ergebnis der Stimmenzählung sowie einer allfälligen Überprüfung und das Ergebnis der Befragung der gewählten Zivildienstleistenden über die Annahme der Wahl sind in der Niederschrift gemäß § 8 Abs. 2 Z 3 fest zu halten. Diese ist von den Mitgliedern der Wahlkommission zu unterzeichnen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072944)
 
 ## § 17 VP-WO
 **Kundmachung**
 § 17. (1) Das Wahlergebnis und die Namen der Vertrauensperson sowie des (der) Stellvertreter(s) sind von der Wahlkommission unter Mitwirkung des Rechtsträgers der Einrichtung unverzüglich in den Einrichtungen oder Einsatzstellen an einer für alle Zivildienstleistenden zugänglichen Stelle kundzumachen.
 (2) Die Zivildienstserviceagentur, der Landeshauptmann und die Bezirksverwaltungsbehörde sind vom Rechtsträger der Einrichtung über eine durchgeführte Wahl – wie auch über eine Abberufung nach § 18 – unverzüglich in Kenntnis zu setzen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072945)
 
 ## § 18 VP-WO
 **Abberufung**
 § 18. (1) Bei einer Abstimmung über die Abberufung einer Vertrauensperson oder eines Stellvertreters (§ 37d Abs. 3 ZDG) sind die Bestimmungen dieser Verordnung mit der Maßgabe sinngemäß anzuwenden, dass die Stimmzettel auf „ja“ oder „nein“ zu lauten haben.
 (2) Für die Abberufung einer Vertrauensperson (Stellvertreters) ist die Mehrheit der abgegebenen gültigen Stimmen erforderlich. Bei Stimmengleichheit gilt die Vertrauensperson (Stellvertreter) in ihrer Funktion bestätigt.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072946)
 
 ## § 19 VP-WO
 **Anfechtung**
@@ -151,14 +151,14 @@ Version since 2006-01-01
 (4) Wird eine Wahl für ungültig erklärt, so ist sie unverzüglich neu durchzuführen.
 (5) Ergibt die Überprüfung keinen Anlass zur Richtigstellung des Wahlergebnisses, so hat die Bezirksverwaltungsbehörde den Einspruch abzuweisen.
 (6) Die Entscheidung der Bezirksverwaltungsbehörde kann durch kein ordentliches Rechtsmittel angefochten werden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072947)
 
 ## § 20 VP-WO
 **In-Kraft-Treten**
 § 20. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft. Die Verordnung des Bundesministers für Inneres über die Wahl des Vertrauensmannes der Zivildienstleistenden (Vertrauensmänner-Wahlordnung), BGBl. II Nr. 95/2001, tritt mit Ablauf des 31. Dezember 2005 außer Kraft.
 (2) Die §§ 7 Abs. 1, 8 Abs. 2, 11 Abs. 4 sowie die Anlagen 2, 3 4b und 5 in der Fassung der Verordnung BGBl. II Nr. 339/2010 treten mit 1. November 2010 in Kraft.
 (3) § 8 Abs. 2, § 11 Abs. 4 sowie die Anlagen 2, 3, 4b und 5 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192056)
 
 ## Anl. 1 VP-WO
 **ANLAGE 1**
@@ -179,7 +179,7 @@ Version since 2017-04-01 (BGBl. II Nr. 87/2017)
 - 12. Abstimmungsverzeichnis (Beilage)
 - 13. Anzahl der gültigen und ungültigen Stimmzettel (Beilagen)
 - 14. Datum und Unterschriften der Mitglieder der Wahlkommission
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072949)
 
 ## Anl. 2 VP-WO
 | Anlage 2 |
@@ -190,7 +190,7 @@ Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
 | Nr. | Familienname und Vorname | Geburtsjahr |
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192057)
 
 ## Anl. 3 VP-WO
 | Anlage 3 |
@@ -201,7 +201,7 @@ Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
 | Laufende Nr. | Familienname und Vorname | Nr. in der Wählerliste |
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192058)
 
 ## Anl. 4a VP-WO
 | Anlage 4a |
@@ -209,7 +209,7 @@ Version since 2017-04-01 (BGBl. II Nr. 87/2017)
 | für die |
 | Wahl zur Vertrauensperson |
 | Ich wähle zur Vertrauensperson |
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072952)
 
 ## Anl. 4b VP-WO
 | Anlage 4b |
@@ -227,7 +227,7 @@ Version since 2006-01-01
 | /Dokumente/Bundesnormen/NOR40192059/image001.png |
 | /Dokumente/Bundesnormen/NOR40192059/image001.png |
 | /Dokumente/Bundesnormen/NOR40192059/image001.png |
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192059)
 
 ## Anl. 5 VP-WO
 | Anlage 5 |
@@ -238,7 +238,7 @@ Wahlbereich (Einrichtung bzw. Einsatzstelle):
 Einrichtung:
 Rechtsträger:
 | Familienname und Vorname | Geburtsdatum |
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192060)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

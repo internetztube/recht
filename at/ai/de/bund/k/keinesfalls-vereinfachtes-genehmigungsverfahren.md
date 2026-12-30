@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 265/1998. [in force today (official)](ht
 
 ## § 1 Keinesfalls vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 § 1. Die in der Anlage zu dieser Verordnung angeführten die Voraussetzungen des § 359b Abs. 4 GewO 1994 erfüllenden Arten von Betriebsanlagen sind keinesfalls dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089990)
 
 ## § 2 Keinesfalls vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 § 2. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089991)
 
 ## Anl. 1 Keinesfalls vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 **Anlage**
@@ -79,7 +79,7 @@ Version since 1998-09-01
 - 63. Anlagen zur Herstellung, Verarbeitung, Wiedergewinnung oder Vernichtung von Explosivstoffen
 - 64. Kottrocknungsanlagen
 - 65. Anlagen, in denen täglich mehr als 10 t oder jährlich mehr als 3 000 t Abfälle gemäß § 2 des Abfallwirtschaftsgesetzes – AWG, BGBl. Nr. 325/1990, in der Fassung des Bundesgesetzes BGBl. Nr. 434/1996 behandelt werden
-Version since 1998-09-01
+Version since 1998-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089992)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

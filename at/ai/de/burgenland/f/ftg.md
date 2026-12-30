@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 57/2025. [in force today (official)](https:
 - 1. die Erfassung von Leistungsangeboten betreffend Förderungen im Sinne des § 2 und
 - 2. die Gewährung und Abwicklung von Förderungen im Sinne des § 2
 in Ergänzung zu den Bestimmungen des Transparenzdatenbankgesetzes 2012 – TDBG 2012, soweit dies in die Gesetzgebungszuständigkeit des Landes fällt.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028261)
 
 ## § 2 Bgld. FTG
 **§ 2**
@@ -40,13 +40,13 @@ Version since 2025-08-28
 - 4. Sozialversicherungsleistungen, Ruhe- und Versorgungsbezüge (§ 4 Abs. 1 Z 1 lit. a in Verbindung mit § 6 TDBG 2012),
 - 5. Ersparnisse aus begünstigten Haftungsentgelten und verbilligten Fremdkapitalzinsen (§ 4 Abs. 1 Z 1 lit. e in Verbindung mit § 10 TDBG 2012) sowie
 - 6. Sachleistungen (§ 4 Abs. 1 Z 1 lit. f in Verbindung mit § 11 TDBG 2012).
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028262)
 
 ## § 3 Bgld. FTG
 **§ 3**
 **Leistungsempfängerin und Leistungsempfänger**
 Leistungsempfängerin oder Leistungsempfänger ist, wer eine Förderung im Sinne des § 2 erhalten hat. Als Leistungsempfängerin oder Leistungsempfänger gilt eine Person auch insoweit, als sie eine Förderung erhalten hat, die einer Personenmehrzahl ohne eigene Rechtspersönlichkeit gewährt worden ist, wenn die Personenmehrzahl ohne eigene Rechtspersönlichkeit nicht im Ergänzungsregister eingetragen worden ist (§ 6 Abs. 4 EGovernment-Gesetz - E-GovG).
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028263)
 
 ## § 4 Bgld. FTG
 **§ 4**
@@ -57,32 +57,32 @@ Version since 2025-08-28
 - 3. einer oder eines bestimmten einzelnen Begünstigten
 zu verwenden. Dazu zählt insbesondere die Verpflichtung zur Erbringung einer Sachleistung im Sinne des § 4 Abs. 1 Z 1 lit. f TDBG 2012 in Verbindung mit § 11 TDBG 2012.
 (2) Zahlungen an Leistungsverpflichtete sind insoweit wie Förderungen im Sinne des § 2 zu behandeln, als eine Verpflichtung zur Verwendung im Sinne des Abs. 1 Z 1 bis 3 besteht. Leistungsverpflichtete haben die gleichen Rechte wie Leistungsempfängerinnen und Leistungsempfänger.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028264)
 
 ## § 5 Bgld. FTG
 **§ 5**
 **Leistungsdefinierende Stelle**
 (1) Leistungsdefinierende Stelle für Förderungen im Sinne des § 2 ist die Landesregierung.
 (2) Die Landesregierung kann mit Verordnung eine andere Einrichtung für Leistungsangebote innerhalb des jeweiligen Wirkungsbereichs dieser Einrichtung als leistungsdefinierende Stelle bestimmen.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028265)
 
 ## § 6 Bgld. FTG
 **§ 6**
 **Leistende Stellen**
 Leistende Stelle für Förderungen im Sinne des § 2 ist jede inländische Stelle, der die Abwicklung dieser Förderung in Bezug auf eine Leistungsempfängerin bzw. einen Leistungsempfänger (§ 3) oder eine Leistungsverpflichtete bzw. einen Leistungsverpflichteten (§ 4) obliegt. Insoweit die auszahlende Stelle vom Anwendungsbereich des § 38 Bankwesengesetz erfasst ist, gilt die im Abwicklungsprozess vorgelagerte Einrichtung als leistende Stelle.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028266)
 
 ## § 7 Bgld. FTG
 **§ 7**
 **Abfrageberechtigte Stellen**
 Abfrageberechtigte Stelle für eine Leistung ist die leistende Stelle (§ 6) sowie jede Einrichtung, die an der Abwicklung einer Förderung in Bezug auf eine Leistungsempfängerin bzw. einen Leistungsempfänger (§ 3) oder eine Leistungsverpflichtete bzw. einen Leistungsverpflichteten (§ 4) beteiligt ist und für deren Aufgabe die Verarbeitung von aus dem Transparenzportal (§ 1 TDBG 2012) abrufbaren Daten zum Zweck der Gewährung, Einstellung oder Rückforderung einer Förderung erforderlich ist.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028267)
 
 ## § 8 Bgld. FTG
 **§ 8**
 **Abwicklung von Förderungen durch vom Land Burgenland verschiedene Rechtsträger**
 Werden Förderungen im Sinne des § 2 von einem vom Land betrauten Rechtsträger abgewickelt oder gewährt, sind diese nur dann als Leistungsangebot zu erfassen und Mitteilungen darauf zu melden, wenn der Rechtsträger, der diese Leistungen gewährt, hinsichtlich seiner gesamten Gebarung der Kontrolle durch den Rechnungshof unterliegt. Das Land hat für diese Rechtsträger die Verpflichtung zur Einhaltung der Bestimmungen dieses Gesetzes durch geeignete Maßnahmen sicherzustellen.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028268)
 
 ## § 9 Bgld. FTG
 **§ 9**
@@ -90,7 +90,7 @@ Version since 2025-08-28
 (1) Zur Vermeidung unerwünschter Doppel- bzw. Mehrfachförderungen aus öffentlichen Mitteln und zur Gewährleistung eines effizienten und zielgerichteten Mitteleinsatzes sind die leistungsdefinierenden Stellen (§ 5) verpflichtet, vor Erlassung oder Änderung eines Förderungsprogrammes eine Abfrage der Leistungsangebote im Transparenzportal gemäß § 1 Abs. 1 TDBG 2012 vorzunehmen.
 (2) Die leistungsdefinierenden Stellen (§ 5) sind verpflichtet, für Förderungen im Sinne des § 2 ehestmöglich Leistungsangebote zu erfassen und diese laufend aktuell zu halten. § 21 TDBG 2012 mit Ausnahme dessen Abs. 1 Z 1 und Z 6 TDBG 2012 ist anzuwenden.
 (3) Die leistungsdefinierenden Stellen (§ 5) haben bis spätestens 1. März eines jeden Kalenderjahres für das jeweils vorangegangene Kalenderjahr die Vollständigkeit der Anlage der Leistungsangebote samt deren Aktualisierung durch Vorlage von Vollständigkeitserklärungen an den Bundesminister für Finanzen zu bestätigen bzw. fehlende Leistungsangebote anzuführen und zu begründen.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028269)
 
 ## § 10 Bgld. FTG
 **§ 10**
@@ -99,13 +99,13 @@ Version since 2025-08-28
 (2) Die Mitteilungen haben nach Maßgabe des § 25 Abs. 1 Z 1, 2, 3, 3a, 3b, 3c, 4, 6, 7, 9, 10 und Abs. 1b sowie der §§ 28 und 29 Abs. 1 TDBG 2012 zu erfolgen.
 (3) Eine nachträgliche Richtigstellung der mitgeteilten Daten durch die leistende Stelle ist unverzüglich oder, wenn dies unzumutbar ist, spätestens bis zum Ablauf des Monats, dem Bundesminister für Finanzen mitzuteilen. Im Fall einer nachträglichen Richtigstellung ist Abs. 2 anzuwenden.
 (4) Die leistenden Stellen (§ 6) haben bis spätestens 1. März eines jeden Kalenderjahres für das jeweils vorangegangene Kalenderjahr die Vollständigkeit der Mitteilungen durch Vorlage von Vollständigkeitserklärungen an den Bundesminister für Finanzen zu bestätigen bzw. fehlende Mitteilungen anzuführen und zu begründen.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028270)
 
 ## § 11 Bgld. FTG
 **§ 11**
 **Transparenzportalabfrage**
 Um unerwünschte Doppel- bzw. Mehrfachförderungen aus öffentlichen Mitteln zu vermeiden und einen effizienten und zielgerichteten Mitteleinsatz zu gewährleisten, haben abfrageberechtigte Stellen (§ 7), sofern dies zur Erfüllung des Überprüfungszwecks gemäß § 2 Abs. 1 Z 4 TDBG 2012 notwendig ist, spätestens vor Gewährung einer Förderung gemäß § 2 eine personenbezogene Abfrage gemäß § 32 Abs. 6 TDBG 2012 vorzunehmen, wobei die abfrageberechtigten Stellen berechtigt sind, jene Daten der potentiellen sowie tatsächlichen Leistungsempfängerinnen oder Leistungsempfänger weiter zu verarbeiten, die für die Gewährung, die Einstellung oder die Rückforderung einer Förderung jeweils erforderlich sind.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028271)
 
 ## § 12 Bgld. FTG
 **§ 12**
@@ -155,7 +155,7 @@ Die gesetzten Maßnahmen sind zu dokumentieren und in allgemeiner Form den betro
 - 5. Rückforderung der Fördermittel bei Vorliegen eines Widerrufsgrundes.
 (8) Personenbezogene Daten, die gemäß Abs. 1 bis 3 verarbeitet werden, sind - sofern keine rechtliche Verpflichtung dem entgegensteht und eine selektive frühere Löschung gemäß Abs. 4 Z 6 nicht stattfindet - spätestens zehn Jahre nach der Beendigung der vollständigen Abwicklung der Förderung zu löschen.
 (9) Die leistenden Stellen gemäß § 6 sind ermächtigt, zum Zwecke der Durchführung von Mitteilungen gemäß § 10 Eintragungen der Leistungsempfängerinnen und Leistungsempfänger, die keine natürlichen Personen sind, im Ergänzungsregister für sonstige Betroffene gemäß § 6b E-GovG vorzunehmen, sofern für eine Leistungsempfängerin oder einen Leistungsempfänger keine Stammzahl gemäß § 6 Abs. 3 Z 1 bis 5 E-GovG und keine Ordnungsnummer im Ergänzungsregister für sonstige Betroffene gemäß § 6 Abs. 3 Z 6 E-GovG existiert.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028272)
 
 ## § 13 Bgld. FTG
 **§ 13**
@@ -168,14 +168,14 @@ Soweit in diesem Landesgesetz auf bundesrechtliche Regelungen verwiesen wird und
 - 5. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2024;
 - 6. Meldegesetz 1991 - MeldeG, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023;
 - 7. Transparenzdatenbankgesetz 2012 - TDBG 2012, BGBl. I Nr. 99/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2023.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028273)
 
 ## § 14 Bgld. FTG
 **§ 14**
 **Inkrafttretens- und Übergangsbestimmung**
 (1) Dieses Landesgesetz tritt am 28. August 2025 in Kraft.
 (2) Die Verpflichtungen dieses Landesgesetzes betreffend Leistungsmitteilungen gemäß § 2 Abs. 5 Z 1 und 2 durch Landesorgane sind jedenfalls ab 28. Februar 2026 und jene gemäß § 2 Abs. 5 Z 3 durch vom Land verschiedene Rechtsträger jedenfalls ab 28. August 2026 zu erfüllen.
-Version since 2025-08-28
+Version since 2025-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028274)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

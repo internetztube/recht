@@ -5,13 +5,13 @@ Federal act, first published BGBl. Nr. 140/1974. [in force today (official)](htt
 ## § 1 Bundessportakademiengesetz
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz regelt die Organisation und Führung von Schulen, die die Aufgabe haben, junge Menschen zu gesunden, tüchtigen, pflichttreuen und verantwortungsbewußten Bewegungserziehern und Sportlehrern heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Aufgaben ihres Berufes zu erfüllen und bestrebt sind, an ihrer Fortbildung weiterzuarbeiten.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182143)
 
 ## § 2 Bundessportakademiengesetz
 **Aufbau der Schulen**
 § 2. (1) Die Schulen zur Ausbildung von Bewegungserziehern und Sportlehrern umfassen Lehrgänge mit einer nach der Vorbildung der Schüler und dem im Lehrplan vorgesehenen Bildungsziel unterschiedlichen Dauer von einem bis sechs Semestern. Sie sind mittlere Schulen im Sinne des § 3 Abs. 4 Z 6 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962.
 (2) Die sechssemestrigen Lehrgänge schließen an die 8. Lehrplanstufe an.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182144)
 
 ## § 3 Bundessportakademiengesetz
 **Lehrplan**
@@ -29,7 +29,7 @@ Version since 2016-09-01 (BGBl. I Nr. 56/2016)
 In den Lehrplänen kann vorgesehen werden, dass Pflichtgegenstände zusammengefasst als ein Pflichtgegenstand geführt werden.
 (4) Neben den Pflichtgegenständen können auch Freigegenstände vorgesehen werden, die eine Vertiefung des Unterrichtes in den Pflichtgegenständen oder weitere Kenntnisse bieten.
 (5) Im Lehrplan kann vorgesehen werden, daß während des Ausbildungslehrganges entsprechende Praxiszeiten außerhalb der Schule zurückzulegen sind, soweit dies zur Erreichung des Bildungszieles zweckmäßig ist. Ferner kann in den Lehrplänen die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Lehrgangsbesuches ohne Einschränkung des Bildungszieles zweckmäßig ist.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182145)
 
 ## § 3a Bundessportakademiengesetz
 **Sprachstartgruppen und Sprachförderkurse**
@@ -37,52 +37,52 @@ Version since 2016-09-01 (BGBl. I Nr. 56/2016)
 (2) In den Sprachstartgruppen ist im Ausmaß von elf Wochenstunden an Stelle von vorgesehenen Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch zu unterrichten. Sprachstartgruppen können in geblockter Form sowie klassen-, schulstufen-, schul- oder schulartübergreifend geführt werden. Sprachstartgruppen können vorzeitig beendet und die Schülerinnen und Schüler darauf aufbauend in Sprachförderkurse übergeführt werden.
 (3) In den Sprachförderkursen, die an Stelle von oder aufbauend auf Sprachstartgruppen geführt werden können, ist im Ausmaß von elf Wochenstunden integrativ im Unterricht von Pflichtgegenständen nach dem im betreffenden Lehrplan verordneten Pflichtgegenstand Deutsch zu unterrichten.
 (4) Sprachstartgruppen und Sprachförderkurse dauern ein oder höchstens zwei Unterrichtsjahre und können nach Erreichen der erforderlichen Sprachkompetenz durch die Schülerin oder den Schüler auch nach kürzerer Dauer beendet werden. Bei der Durchführung von Sprachstartgruppen und Sprachförderkursen sind im Sinne der Qualitätssicherung und -entwicklung verpflichtend Diagnose- und Förderinstrumente einzusetzen. Eine umfassende Evaluierung insbesondere der Wirkungen der Sprachförderungsmaßnahmen sowie der Effizienz des damit zusammenhängenden Ressourceneinsatzes hat bis 31. Jänner 2019 zu erfolgen.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182154)
 
 ## § 4 Bundessportakademiengesetz
 **Aufnahmsvoraussetzungen**
 § 4. (1) Voraussetzung für die Aufnahme in sechssemestrige Lehrgänge sind der erfolgreiche Abschluss der 8. Schulstufe und die Erfüllung der allgemeinen Schulpflicht sowie die erfolgreiche Ablegung einer Eignungsprüfung, durch welche die für die Ausübung des Berufs der Bewegungserzieherin und der Sportlehrerin oder des Bewegungserziehers und des Sportlehrers erforderlichen Kenntnisse der deutschen Sprache sowie die körperliche Eignung der Schülerin oder des Schülers festzustellen sind. Weiters ist bis zum Antritt zur Befähigungs- oder Abschlussprüfung die Qualifikation im Bereich „Erste Hilfe“ durch den erfolgreichen Abschluss eines den Vorgaben bekannter Rettungseinsatzorganisationen entsprechenden Erste-Hilfe-Kurses im Ausmaß von 16 Stunden nachzuweisen.
 (2) Für die Aufnahme in einen anderen als sechssemestrigen Lehrgang ist über die im Abs. 1 genannten Voraussetzungen hinaus die Erfüllung der allgemeinen Schulpflicht sowie ein Lebensalter, bei dem der Aufnahmswerber im Kalenderjahr des Abschlusses des Lehrganges zumindest das 18. Lebensjahr vollenden wird, Voraussetzung.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182146)
 
 ## § 5 Bundessportakademiengesetz
 **Schulbesuch**
 § 5. (1) Die Schüler haben den theoretischen und praktischen Unterricht und die sonstigen verbindlich vorgeschriebenen Schulveranstaltungen während der vorgeschriebenen Schulzeit regelmäßig und pünktlich zu besuchen. Ein Fernbleiben ist nur im Falle gerechtfertigter Verhinderung des Schülers zulässig.
 (2) Sofern der Schüler nachweist, daß er das im Lehrplan geforderte Bildungsziel des betreffenden Unterrichtsgegenstandes durch einen anderweitigen Unterricht erreicht hat, ist er auf sein Ansuchen von dem betreffenden Unterrichtsgegenstand zu befreien. Über die Befreiung hat der Schulleiter unter Anwendung der Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, in der geltenden Fassung, zu entscheiden.
-Version since 1998-01-10 (BGBl. I Nr. 24/1998)
+Version since 1998-01-10 (BGBl. I Nr. 24/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119559)
 
 ## § 6 Bundessportakademiengesetz
 **Leistungsbeurteilung**
 § 6. (1) Am Ende jedes Semesters sind die Leistungen in jedem Unterrichtsgegenstand zu beurteilen. Sofern das Bildungsziel in einem Unterrichtsgegenstand nicht erreicht wurde, ist das Semester zu wiederholen.
 (2) Von der Wiederholung eines Semesters gemäß Abs. 1 kann abgesehen werden, wenn trotz des Mangels in einem Unterrichtsgegenstand erwartet werden kann, daß der Schüler bis zum Ende der Ausbildung das für die Berufsausübung notwendige Wissen und Können erwirbt; hiebei ist insbesondere auf die Erfordernisse bei der Abschlußprüfung Bedacht zu nehmen. Die diesbezügliche Entscheidung auf Grund eines Antrages des Schülers obliegt dem Schulleiter unter Anwendung der Bestimmungen des AVG.
-Version since 1999-05-12 (BGBl. I Nr. 76/1999)
+Version since 1999-05-12 (BGBl. I Nr. 76/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12128514)
 
 ## § 7 Bundessportakademiengesetz
 **Befähigungsprüfung, Abschlussprüfung**
 § 7. (1) Die Ausbildung zum Bewegungserzieher an Schulen ist durch eine Befähigungsprüfung, die übrigen Ausbildungen sind durch Abschlußprüfungen abzuschließen.
 (2) Der zuständige Bundesminister hat durch Verordnung unter Bedachtnahme auf den Lehrplan der betreffenden Art der Sportlehrerausbildung, insbesondere auf das Bildungsziel dieser Ausbildung, die Prüfungsgegenstände festzulegen.
 (3) Die Abschlussprüfung der Lehrgänge zur Instruktorin oder zum Instruktor ist vor den die betreffenden Unterrichtsgegenstände unterrichtenden Lehrerinnen oder Lehrern als Prüferin oder Prüfer abzulegen. Die Abschlussprüfung der Lehrgänge zur Bewegungserzieherin und zur Sportlehrerin oder zum Bewegungserzieher und zum Sportlehrer sind vor einer Kommission abzulegen, deren Vorsitzende oder Vorsitzender vom zuständigen Regierungsmitglied zu bestellen ist. Die Vorsitzende oder der Vorsitzende muss Expertin oder Experte auf dem Gebiet des Sportwesens sein und eine entsprechende pädagogische Ausbildung besitzen. Die weiteren Mitglieder der Prüfungskommission sind die die betreffenden Unterrichtsgegenstände unterrichtenden Lehrerinnen oder Lehrer als Prüferinnen oder Prüfer.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182155)
 
 ## § 8 Bundessportakademiengesetz
 **Lehrer**
 § 8. (1) Der Unterricht ist durch Fachlehrer zu erteilen.
 (2) Für jede Schule sind ein Leiter und die erforderliche Anzahl von Lehrern für die einzelnen Unterrichtsgegenstände sowie im Falle der Gliederung in Fachabteilungen Abteilungsvorstände zu bestellen. Darüber hinaus können bei Bedarf auf bestimmte oder unbestimmte Zeit Lehrbeauftragte bestellt werden. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182148)
 
 ## § 9 Bundessportakademiengesetz
 **Bundessportakademien**
 § 9. (1) Die Errichtung und Erhaltung der öffentlichen Schulen zur Ausbildung von Bewegungserzieherinnen und Sportlehrerinnen oder Bewegungserziehern und Sportlehrern obliegt dem Bund als gesetzlichem Schulerhalter. Diese Schulen haben die Bezeichnung „Bundessportakademien“ zu führen. Zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 56/2016 bestehende Bundesanstalten für Leibeserziehung haben ab dem genannten Zeitpunkt die Bezeichnung „Bundessportakademien“ zu führen.
 (2) Bundessportakademien können nach Maßgabe des Bedarfes durch Verordnung errichtet werden, wenn die räumlichen (Klassenräume, Übungsstätten und Nebenräume), sachlichen und personellen Voraussetzungen sichergestellt sind.
 (3) Der Unterricht an den Bundessportakademien ist unentgeltlich.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182149)
 
 ## § 10 Bundessportakademiengesetz
 **Anwendung sonstiger schulrechtlicher Vorschriften**
 § 10. (1) Die Bestimmungen des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, des Privatschulgesetzes, BGBl. Nr. 244/1962, und des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, alle in der jeweils geltenden Fassung, bleiben durch dieses Bundesgesetz unberührt.
 (2) Soweit dieses Bundesgesetz bezüglich der inneren Ordnung nicht anderes bestimmt, finden die für berufsbildende Schulen auf der Sekundarstufe (§ 3 Abs. 2 Z 1 lit. b und Abs. 4 Z 7 des Schulorganisationsgesetzes) geltenden Bestimmungen des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, Anwendung.
 (3) Hinsichtlich der Unterrichtszeit gelten die für die Bildungsanstalten geltenden Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985. Der Bundesminister darf durch Verordnung eine abweichende Regelung insoweit treffen, als dies im Hinblick auf die besonderen Erfordernisse der in diesem Bundesgesetz geregelten Lehrgänge unter Bedachtnahme auf den jeweiligen Lehrplan erforderlich ist.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182150)
 
 ## § 10a Bundessportakademiengesetz
 **Zweckgebundene Gebarung**
@@ -93,7 +93,7 @@ Version since 2016-09-01 (BGBl. I Nr. 56/2016)
 (5) Gemäß Abs. 2 bis 4 eingehobene Entgelte bzw. Beiträge sind im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden vorrangig für die Bedeckung der durch die Überlassung entstandenen Mehrausgaben sowie weiters für andere Zwecke der Schule zu verwenden.
 (6) Sofern durch die Überlassung von Teilen der Schulliegenschaft gemäß Abs. 1 Mietverhältnisse begründet werden, unterliegen diese nicht den Bestimmungen des Mietrechtsgesetzes.
 (7) Andere als durch Schulraumüberlassung (Abs. 1 bis 6) vereinnahmte Drittmittel sind durch die Leiter von Bundessportakademien im Sinne des § 36 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule zu verausgaben.
-Version since 2016-09-01 (BGBl. I Nr. 56/2016)
+Version since 2016-09-01 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182151)
 
 ## § 10b Bundessportakademiengesetz
 **Teilrechtsfähigkeit**
@@ -118,13 +118,13 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 (9) Erbringt der Bund im Rahmen der Tätigkeiten gemäß Abs. 5 Leistungen, so ist hiefür ein Entgelt zu leisten, welches zweckgebunden für die Bedeckung der durch die Leistung des Bundes entstandenen Mehrausgaben zu verwenden ist. § 36 und § 64 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, in der geltenden Fassung, finden Anwendung.
 (10) Im Falle der Auflösung einer Einrichtung mit Rechtspersönlichkeit geht ihr Vermögen auf den Bund über. Der Bund hat als Träger von Privatrechten Verpflichtungen aus noch offenen Verbindlichkeiten der Einrichtung mit Rechtspersönlichkeit bis zur Höhe des übernommenen Vermögens zu erfüllen.
 (11) Die Einrichtungen mit Rechtspersönlichkeit unterliegen der Aufsicht der Schulbehörden und der Kontrolle durch den Rechnungshof.
-Version since 2021-01-01 (BGBl. I Nr. 19/2021)
+Version since 2021-01-01 (BGBl. I Nr. 19/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230665)
 
 ## § 11 Bundessportakademiengesetz
 **Übergangsbestimmungen**
 § 11. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehenden Bundesanstalten für Leibeserziehung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes einzurichten und zu führen; hiebei findet § 9 Abs. 2 keine Anwendung.
 (2) Lehrgänge an Bundesanstalten für Leibeserziehung, die vor dem Inkrafttreten dieses Bundesgesetzes begonnen wurden, sind nach den bisherigen Vorschriften zum Abschluß zu führen.
-Version since 1974-09-01
+Version since 1974-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119567)
 
 ## § 12 Bundessportakademiengesetz
 **Inkrafttreten**
@@ -141,12 +141,12 @@ Version since 1974-09-01
 (7) § 10a Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2015 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) Die Überschrift des Bundesgesetzes, § 1, § 2 Abs. 1 und 2, § 3 Abs. 1, 2 und 3, § 3a samt Überschrift, § 4 Abs. 1 und 2, die Überschrift des § 7 sowie § 7 Abs. 3, § 8 Abs. 2, § 9 samt Überschrift, § 10 Abs. 2 und 3, § 10a Abs. 1, 4, 5 und 7 sowie § 10b Abs. 1, 2, 3, 4, 5, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten mit 1. September 2016 in Kraft.
 (9) § 10b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 tritt mit 1. Jänner 2021 in Kraft.
-Version since 2021-01-08 (BGBl. I Nr. 19/2021)
+Version since 2021-01-08 (BGBl. I Nr. 19/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230666)
 
 ## § 13 Bundessportakademiengesetz
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung und Frauen, hinsichtlich des § 9 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
-Version since 2014-07-10 (BGBl. I Nr. 48/2014)
+Version since 2014-07-10 (BGBl. I Nr. 48/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163017)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

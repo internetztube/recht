@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 690/1986. [in force today (official)](https
 
 ## Art. 1 Errichtung einer Notarstelle in Seekirchen am Wallersee
 Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. Juli 1987 eine weitere Notarstelle mit dem Amtssitz in Seekirchen am Wallersee errichtet.
-Version since 1986-12-24
+Version since 1986-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209466)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

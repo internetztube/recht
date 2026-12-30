@@ -7,16 +7,16 @@ Ordinance, first published BGBl. II Nr. 226/2008. [in force today (official)](ht
 § 1. Diese Verordnung ist anzuwenden auf:
 - 1. Gewerbetreibende, die das Gewerbe der Baumeister (§ 99 GewO 1994) in eingeschränktem oder vollem Umfang ausüben und
 - 2. Gewerbetreibende, die ein Teilgewerbe, das aus dem Gewerbe der Baumeister stammt, ausüben.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099641)
 
 ## § 2 Standesregeln für das Gewerbe der Baumeister
 **Standesgemäßes Verhalten**
 § 2. Die im § 1 genannten Gewerbetreibenden haben ihre Tätigkeit gewissenhaft mit der Sorgfalt eines ordentlichen Unternehmers auszuüben. Sie sind verpflichtet, jedes standeswidrige Verhalten zu unterlassen.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099643)
 
 ## § 3 Standesregeln für das Gewerbe der Baumeister
 § 3. Standeswidrig ist ein Verhalten im Geschäftsverkehr mit den Auftraggebern oder ein Verhalten anderen Berufsangehörigen gegenüber, das geeignet ist, das Ansehen des Berufsstandes zu beeinträchtigen oder gemeinsame Interessen des Berufsstandes zu schädigen.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099644)
 
 ## § 4 Standesregeln für das Gewerbe der Baumeister
 § 4. Die im § 1 genannten Gewerbetreibenden verhalten sich im Geschäftsverkehr mit den Auftraggebern insbesondere dann standeswidrig, wenn sie
@@ -29,7 +29,7 @@ Version since 2008-07-01
 - 7. die Verschwiegenheitspflicht, die ihnen im Rahmen ihrer Berufsausübung von ihrem Auftraggeber auferlegt wurde, nicht einhalten oder
 - 8. im Zuge einer Sachverständigentätigkeit Befund und Gutachten nicht nach bestem Wissen und Gewissen, nicht unparteilich oder nicht nach dem Stand der Technik erstellen oder
 - 9. bei der Entrichtung von Umlagen, Beiträgen und Zuschlägen an Körperschaften öffentlichen Rechts, insbesondere im Zusammenhang mit Um- und Neugründung, beharrlich säumig sind.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099645)
 
 ## § 5 Standesregeln für das Gewerbe der Baumeister
 § 5. Die im § 1 genannten Gewerbetreibenden verhalten sich gegenüber anderen Berufsangehörigen oder Angehörigen anderer Berufe insbesondere dann standeswidrig, wenn sie
@@ -37,12 +37,12 @@ Version since 2008-07-01
 - 2. andere Berufsangehörige oder Angehörige anderer Berufe oder deren Leistungen in unsachlicher Weise herabsetzen oder
 - 3. vorsätzlich oder grob fahrlässig als Planer oder Generalunternehmer zu Lasten des Auftragnehmers oder Subunternehmers grob mangelhafte Ausschreibungsunterlagen verfassen und ausarbeiten oder
 - 4. Leistungen unter bewusster Missachtung der Grundsätze einer wirtschaftlichen und verantwortungsvollen Unternehmensführung oder ohne sachlich gerechtfertigte Gründe unter den Selbstkosten des Unternehmers erbringen.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099646)
 
 ## § 6 Standesregeln für das Gewerbe der Baumeister
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099647)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 38/2003. [in force today (official)](htt
 - 8. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Damenkleidermacher oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Mode mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102588)
 
 ## § 2 Zugangsvoraussetzungen für das verbundene Handwerk der Damenkleidermacher, der Herrenkleidermacher und der Wäschewarenerzeugung
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Herrenkleidermacher (§ 94 Z 12 GewO 1994) als erfüllt anzusehen:
@@ -50,7 +50,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 8. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Herrenkleidermacher oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung im Bereich Mode mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102591)
 
 ## § 3 Zugangsvoraussetzungen für das verbundene Handwerk der Damenkleidermacher, der Herrenkleidermacher und der Wäschewarenerzeugung
 § 3. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Wäschewarenerzeugung (§ 94 Z 12 GewO 1994) als erfüllt anzusehen:
@@ -68,7 +68,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Wäschewarenerzeuger oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102593)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

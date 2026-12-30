@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 303/2024. [in force today (official)](ht
 **Allgemeines**
 **Anwendungsbereich**
 § 1. Diese Verordnung dient der Prävention des Eintrages von Vogelseuchen in Betriebe sowie der Überwachung von Vogelseuchen in Österreich.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266222)
 
 ## § 2 VGV
 **Begriffsbestimmungen**
@@ -20,7 +20,7 @@ Version since 2024-11-08
 - 6. HPAI-Risikogebiete: Die in den Amtlichen Verbraucher- und Veterinärnachrichten kundgemachten Gebiete, die aufgrund von epidemiologischen Kriterien als Gebiete mit erhöhtem und stark erhöhtem Risiko des Auftretens der Hochpathogenen Aviären Influenza definiert wurden.
 - 7. HPAI: Hochpathogene Aviäre Influenza
 (2) Sofern in Abs. 1 nicht ausdrücklich anderes bestimmt ist, gelten die Begriffsbestimmungen des Tiergesundheitsgesetzes 2024 als Begriffsbestimmungen dieser Verordnung.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266223)
 
 ## § 3 VGV
 **2. Abschnitt**
@@ -31,18 +31,18 @@ Version since 2024-11-08
 - 2. Bei der Erstellung des Überwachungsprogrammes ist die Risikobewertung der AGES, die laufend aktualisiert wird, zu berücksichtigen.
 - 3. Die Koordination der Probennahmen und die Wahl der Untersuchungsmethode haben durch das nationale Referenzlabor zu erfolgen. Die Probennahmen sind unter der Verantwortung des Landeshauptmannes bzw. der Landeshauptfrau von den amtlichen Tierärzten durchzuführen. Der Landeshauptmann bzw. die Landeshauptfrau hat die Proben unmittelbar nach der Probenahme im VIS zu erfassen.
 - 4. Die Untersuchungen sind durch das nationale Referenzlabor durchzuführen.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266224)
 
 ## § 4 VGV
 **Allgemeine Meldepflicht bei Auffinden toter Wasser- oder Greifvögel**
 § 4. Jede Person, die tote Wasservögel oder tote Greifvögel auffindet, hat dies unverzüglich der Bezirksverwaltungsbehörde zu melden. Die Bezirksverwaltungsbehörde hat gegebenenfalls die Bergung verendeter Wasser- oder Greifvögel zu veranlassen, diese an das nationale Referenzlabor einzusenden und im VIS zu erfassen. Dabei sind entsprechende Biosicherheitsmaßnahmen zu beachten.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266225)
 
 ## § 5 VGV
 **Nationales Referenzlabor; Berichte**
 § 5. (1) Das nationale Referenzlabor für Vogelseuchen ist die AGES.
 (2) Das nationale Referenzlabor hat dem Bundesminister regelmäßig einen Bericht über die Ergebnisse der Untersuchungen nach § 3 und § 4 zu übermitteln.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266226)
 
 ## § 6 VGV
 **Allgemeine Meldepflicht für Halter von Geflügel und anderen Vögeln**
@@ -67,7 +67,7 @@ Version since 2024-11-08
 - 1. Name, Anschrift und Geburtsdatum des Tierhalters, sowie
 - 2. einer allfällig vorhandenen LFBIS-Nummer,
 zu melden.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266227)
 Decisions (1 of 1):
 - [OGH 8Ob555/87](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1987/10/JJT_19871021_OGH0002_0080OB00555_8700000_000.md) 1987-10-21 [before current version]: Nach dem hier in Frage kommenden § 6 lit b VGV sei die grundverkehrsbehördliche Genehmigung eines Rechtserwerbes zu versagen, wenn anzunehmen ist, daß das Grundstück nur zur Kapitalanlage oder zum Zwecke erworben wird, um es als Ganzes oder geteilt mit Gewinn weiterzuveräußern.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VGV%20%C2%A76)
@@ -79,7 +79,7 @@ Decisions (1 of 1):
 § 7. (1) Die Abhaltung von Tierausstellungen, Tierschauen, Tiermärkten, Tierbörsen und sonstigen Veranstaltungen, bei denen Vögel ausgestellt, getauscht, gehandelt oder vorgeführt werden, sowie von Vogelflugwettbewerben unterliegt der amtstierärztlichen Überwachung. Derartige Veranstaltungen sind bei der Behörde mindestens eine Woche vor ihrer Abhaltung unter Angabe von Zeit und Ort der Veranstaltung sowie Zahl und Art der verwendeten Vögel anzuzeigen.
 (2) Die Anzeige gemäß Abs. 1 kann auch bei jener Behörde eingebracht werden, die nach den Vorschriften über das Veranstaltungsrecht zur Entgegennahme von Meldungen für die jeweilige Veranstaltung zuständig ist. Diese Behörde hat die Anzeige sodann an die für die Veranstaltung örtlich zuständige Bezirksverwaltungsbehörde weiterzuleiten.
 (3) Die Behörde kann in HPAI-Risikogebieten, die als Gebiete mit stark erhöhtem Risiko ausgewiesen sind, unter Berücksichtigung der epidemiologischen Situation Veranstaltungen gemäß Abs. 1 durch Bescheid untersagen oder nur unter Vorschreibung bestimmter Auflagen und Bedingungen zulassen.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266228)
 
 ## § 8 VGV
 **Pflichten des Unternehmers in Risikogebieten**
@@ -101,22 +101,22 @@ Version since 2024-11-08
 - 1. Abfall der Futter- und Wasseraufnahme von mehr als 20% oder
 - 2. Abfall der Eierproduktion um mehr als 5% für mehr als zwei Tage oder
 - 3. Mortalitätsrate höher als 3% in einer Woche.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266229)
 
 ## § 9 VGV
 **Reinigung und Desinfektion**
 § 9. Sollte im Zuge eines Ausbruches mit der HPAI eine Reinigung und Desinfektion erforderlich sein, ist hiebei nach den Vorgaben von Anlage 2 der Geflügelpest-Verordnung 2007, BGBl. II Nr. 309/2007, in der jeweils geltenden Fassung, vorzugehen.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266230)
 
 ## § 10 VGV
 **Abgrenzung zu anderen Rechtsakten**
 § 10. Diese Verordnung gilt unbeschadet der Geflügelhygieneverordnung 2007, in der jeweils geltenden Fassung.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266231)
 
 ## § 11 VGV
 **Inkrafttretensbestimmung**
 § 11. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2024-11-08
+Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266232)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

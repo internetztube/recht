@@ -4,6 +4,8 @@ short: "Neues Emblem der Internationalen Organisation für Fernmeldesatelliten (
 type: "kundmachungen"
 first_published: "BGBl. Nr. 825/1993"
 source_id: "10003165"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003165"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

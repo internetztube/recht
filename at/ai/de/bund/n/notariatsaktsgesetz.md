@@ -15,17 +15,17 @@ An den sonst bestehenden besonderen Bestimmungen, betreffend das Erforderniß de
 - 1. für Rechtsgeschäfte des täglichen Lebens und für bankübliche Verträge über die Eröffnung von Girokonten;
 - 2. für andere Rechtsgeschäfte, ausgenommen Bürgschaftserklärungen, wenn der blinde Mensch dem Vertragspartner ausdrücklich erklärt, auf die Einhaltung der Formvorschrift des Abs. 1 lit. e zu verzichten.
 (4) Auf die Ungültigkeit eines Rechtsgeschäftes wegen Fehlens des nach § 1 Abs. 1 lit. e erforderlichen Notariatsaktes kann sich nur die behinderte Person berufen.
-Version since 2010-01-01 (BGBl. I Nr. 75/2009)
+Version since 2010-01-01 (BGBl. I Nr. 75/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108891)
 
 ## § 2 Notariatsaktsgesetz
 § 2. Liegenschaften, Superädifikate und Baurechte können nur im Wege öffentlicher Versteigerung unter Einhaltung der in den §§ 87a bis 87e NO vorgeschriebenen Beurkundung von Tatsachen und Erklärungen durch einen Notar freiwillig feilgeboten werden.
-Version since 2009-01-01 (BGBl. I Nr. 68/2008)
+Version since 2009-01-01 (BGBl. I Nr. 68/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097932)
 
 ## § 3 Notariatsaktsgesetz
 **§. 3.**
 Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 Ischl, am 25. Juli 1871.
-Version since 1871-11-01
+Version since 1871-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12019842)
 
 ## Art. 12 § 1 Notariatsaktsgesetz
 **Artikel XII**
@@ -36,7 +36,7 @@ Version since 1871-11-01
 (3) (Anm.: betrifft andere Rechtsvorschrift)
 (4) (Anm.: betrifft andere Rechtsvorschrift)
 (5) (Anm.: betrifft andere Rechtsvorschrift)
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40098426)
 
 ## Art. 16 Notariatsaktsgesetz
 **Artikel XVI**
@@ -45,12 +45,12 @@ Version since 2008-07-01
 Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates vom 26. Oktober 2005 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung (ABl. Nr. L 309 vom 25.11.2005, S. 15) und die Richtlinie 2006/70/EG der Kommission vom 1. August 2006 mit Durchführungsbestimmungen für die Richtlinie 2005/60/EG des Europäischen Parlaments und des Rates hinsichtlich der Begriffsbestimmung von „politisch exponierten Personen“ und der Festlegung der technischen Kriterien für vereinfachte Sorgfaltspflichten sowie für die Befreiung in Fällen, in denen nur gelegentlich oder in sehr eingeschränktem Umfang Finanzgeschäfte getätigt werden (ABl. Nr. L 214 vom 4.8.2006, S. 29), in Art. I (§§ 8a bis 8f, 9, 9a und 12 RAO im Verein mit den geltenden §§ 21b Abs. 2 und 23 RAO sowie dem Bundesgesetz vom 28. Juni 1990, BGBl. Nr. 474, über das Disziplinarrecht der Rechtsanwälte und Rechtsanwaltsanwärter – Disziplinarstatut für Rechtsanwälte und Rechtsanwaltsanwärter) und Art. II (§§ 36a bis 36f, 37, 37a, 49 und 154 NO im Verein mit dem geltenden § 117 sowie den Bestimmungen des X. Hauptstücks der NO) sowie Art. XX (§ 20 RAPG und § 20 NPG) umgesetzt,
 - 2. die Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. Nr. L 255 vom 30.9.2005, S. 22) in Art. III (ABAG) und Art. V (§§ 24, 31, 32 und 37 EIRAG im Verein mit den geltenden Bestimmungen des 3. und 4. Hauptstücks des EIRAG) umgesetzt.
-Version since 2007-12-29
+Version since 2007-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40095106)
 
 ## Art. 17 § 15 Notariatsaktsgesetz
 **(Anm.: Zu § 1, RGBl. Nr. 76/1871)**
 § 15. § 1 Notariatsaktsgesetz (Art. IX) ist auf alle nach dem 31. Dezember 2007 errichteten Urkunden und abgegebenen Erklärungen anzuwenden.
-Version since 2007-12-29
+Version since 2007-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40095107)
 
 ## Art. 18 § 1 Notariatsaktsgesetz
 **Artikel 18**
@@ -58,11 +58,11 @@ Version since 2007-12-29
 **Personenbezogene Bezeichnungen**
 **(Anm.: Zu § 1, RGBl. Nr. 76/1871)**
 § 1. Bei allen personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109637)
 
 ## Art. 18 § 4 Notariatsaktsgesetz
 § 4. Auf vor dem Inkrafttreten dieses Bundesgesetzes geschlossene Ehepakte sind die bisher geltenden Bestimmungen weiter anzuwenden.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109638)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

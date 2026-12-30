@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 276/2016. [in force today (official)](ht
 
 ## § 1 55. Nachtrag zum Arzneibuch
 § 1. Das Österreichische Arzneibuch, Amtliche Ausgabe 2016, wird in Kraft gesetzt.
-Version since 2016-10-05
+Version since 2016-10-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187015)
 
 ## § 2 55. Nachtrag zum Arzneibuch
 § 2. Das Österreichische Arzneibuch, Amtliche Ausgabe 2015, wird außer Kraft gesetzt.
-Version since 2016-10-05
+Version since 2016-10-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187016)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

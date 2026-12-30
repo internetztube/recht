@@ -4,6 +4,8 @@ short: "Ermächtigung zur Übernahme der Rückerstattung der Kühlgeräteentsorg
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 63/2011"
 source_id: "20007383"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007383"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

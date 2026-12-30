@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 307/1996. [in force today (official)](https://
 
 ## Art. 1 Gegenseitiger Warenverkehr - Kündigung des Notenwechsels
 Der am 15. Oktober 1956 durchgeführte Notenwechsel zwischen der österreichischen Gesandtschaft in Teheran und dem Iranischen Außenministerium über den gegenseitigen Warenverkehr wurde gemäß der vereinbarten Regelung durch Österreich mit Schreiben vom 5. Juni 1996 mit Wirkung zum 1. August 1996 gekündigt.
-Version since 1996-07-06
+Version since 1996-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087774)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

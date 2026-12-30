@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 289/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273244)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
@@ -27,7 +27,7 @@ Bei Häusern mit Holzstiegen erhöht sich das Entgelt gemäß Z 1 um 20%.
 (3) Die als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten im Hause (§ 4 Abs. 1 Z 1 lit. a bis d des Hausbesorgergesetzes) erforderlichen Materialien in Form eines monatlichen Zuschlags zu leistende Vergütung wird mit 15 % des nach Abs. 1 Z 1 ermittelten Entgelts festgesetzt.
 (4) Das für das Öffnen des Tores in der vorgeschriebenen Sperrzeit zu entrichtende Sperrgeld wird, wenn die Dienste der Hausbesorgerin bzw. des Hausbesorgers (oder der bestellten Vertreterin bzw. des bestellten Vertreters) vor 24 Uhr in Anspruch genommen werden, mit 6 €, wenn diese Dienste nach 24 Uhr in Anspruch genommen werden, mit 7 € festgesetzt.
 (5) Die sich aus Abs. 1 und 3 ergebende Summe ist kaufmännisch auf Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273245)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
@@ -50,13 +50,13 @@ NOTE: in force only until 2026-12-31
 (7) Für eine gemäß § 4 Abs. 3 des Hausbesorgergesetzes vereinbarte Anwesenheitspflicht gebührt ein Stundenlohn von 10,74 €. An Sonn- und Feiertagen erhöht sich dieser Stundenlohn auf 21,48 €.
 (8) Sind andere Reinigungsarbeiten nach Abs. 1 bis 3 aus besonderen Gründen an einem Sonn- und Feiertag durchzuführen, gebührt hiefür ein Zuschlag von 100%.
 (9) Für die Betreuung einer Waschmaschine samt allfälligen Zusatzgeräten in einer Gemeinschaftswaschküche gebührt ein Entgelt von 31,88 € monatlich. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung dieser Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe. Für die Abrechnung von Waschgeldern (Münzzähler und dergleichen) gebührt ein Betrag von 14,67 € monatlich pro Waschküche.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273246)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
 **Gehsteigreinigung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 2 einbezogen sind, gebührt je Quadratmeter Gehsteigfläche die gemäß § 2 Abs. 1 Z 2 festgesetzte Entlohnung für die Reinigung von Gehsteigen sowie für die Bestreuung bei Glatteis.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273247)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
@@ -64,19 +64,19 @@ NOTE: in force only until 2026-12-31
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273248)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273249)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Oberösterreich
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 2. Dezember 2024, M 16/2024/XXVI/99/16, BGBl. II Nr. 334/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273250)
 NOTE: in force only until 2026-12-31
 
 ---

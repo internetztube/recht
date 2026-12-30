@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 67/2018. [in force today (official)](htt
 ## § 1 A-IUV
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Seveso-Betriebe, die den Bestimmungen der §§ 59a bis 59m des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 70/2017, betreffend die Beherrschung der Gefahren schwerer Unfälle mit Seveso-Stoffen unterliegen.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200995)
 
 ## § 2 A-IUV
 **Begriffsbestimmungen**
@@ -17,7 +17,7 @@ Version since 2018-04-12
 - 5. systematisches Verfahren eine vor der Anwendung dokumentiert festgelegte Art und Weise der Prüfung, Beurteilung und Bewertung zum Nachweis der Erfüllung der Anforderungen des § 59b AWG 2002; für sämtliche Bestandteile des Anwendungsbereiches des systematischen Verfahrens müssen einheitliche Anwendungsbedingungen gegeben sein;
 - 6. anerkannte Methode oder anerkannte Annahme eine dem Stand der Technik (§ 2 Abs. 8 Z 1 AWG 2002) entsprechende Untersuchungsmethode oder dieser Methode zugrunde liegende Annahme zur Gefahrenermittlung und Beurteilung von Sicherheitseinrichtungen, die im einschlägigen Fachbereich bekannt und zugänglich ist;
 - 7. Auditierung eine systematische, nach festgelegten Regeln von einer vom Inhaber des Seveso-Betriebes unabhängigen Stelle durchgeführte Untersuchung.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200996)
 
 ## § 3 A-IUV
 **Sicherheitskonzept**
@@ -32,7 +32,7 @@ Version since 2018-04-12
 (2) Der Inhaber des Seveso-Betriebes muss die Umsetzung des Sicherheitskonzepts durch angemessene Mittel und Strukturen spezifisch für jeden Standort nachweisen. Der Nachweis der Umsetzung besteht
 - 1. für Betriebe der unteren Klasse in einer geschlossenen Dokumentation entsprechend den Festlegungen gemäß Abs. 1 Z 1 bis 7, wobei Umfang und Inhalt des Nachweises den Erfordernissen des Einzelfalls angepasst sein müssen;
 - 2. für Betriebe der oberen Klasse in der Vorlage des Sicherheitsberichts (§ 5) und im Vorhandensein des internen Notfallplans (§ 9) sowie des Sicherheitsmanagementsystems (§ 10).
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200997)
 
 ## § 4 A-IUV
 **Meldung von Industrieunfällen**
@@ -45,7 +45,7 @@ Version since 2018-04-12
   - c) innerhalb des Seveso-Betriebes zu Sachschäden von mindestens zwei Millionen Euro
 geführt haben,
 - 3. ein nicht von der Z 1 oder von der Z 2 erfasstes Ereignis mit einem oder mehreren Seveso-Stoffen, wenn der Inhaber des Seveso-Betriebes Grund zur Annahme haben muss, dass dieses Ereignis zu erheblichen Folgen für die menschliche Gesundheit und Umwelt oder zu erheblichen Sachschäden geführt hat.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200998)
 
 ## § 5 A-IUV
 **Sicherheitsbericht**
@@ -58,7 +58,7 @@ Version since 2018-04-12
 - 6. eine zusammenfassende Darstellung des Sicherheitsmanagementsystems (§ 10);
 - 7. eine Angabe darüber, dass der für die Durchführung des externen Notfallplans zuständigen Behörde Informationen zur Erstellung des externen Notfallplans übermittelt wurden.
 (2) Im Sicherheitsbericht sind die an seiner Erstellung beteiligten relevanten Organisationen anzugeben.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200999)
 
 ## § 6 A-IUV
 **Beschreibung des Seveso-Betriebes und seiner Umgebungsverhältnisse**
@@ -76,7 +76,7 @@ die einen Industrieunfall verursachen oder das Risiko und die Folgen eines solch
 - 7. Beschreibung der wichtigsten Tätigkeiten und Produkte sowie der sicherheitsrelevanten Anlagen und Anlagenteile;
 - 8. Beschreibung und planliche Darstellung des Betriebs einschließlich seiner Anlagen und Anlagenteile;
 - 9. Beschreibung und schematische Darstellung der Behandlungsverfahren und Verfahrensabläufe sowie die Angabe von Behandlungsverfahrens- und Lagerbedingungen, gegebenenfalls unter Angabe verfügbarer Informationen über bewährte Verfahren.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201000)
 
 ## § 7 A-IUV
 **Nachweis der Ermittlung der Gefahren von Industrieunfällen und Beschreibung der Bereiche, die von einem Industrieunfall betroffen sein können**
@@ -89,12 +89,12 @@ Version since 2018-04-12
 betrachtet werden.
 - 3. Ausmaß und Schwere der ermittelten Industrieunfallszenarien müssen aufgrund des Ergebnisses der Ermittlung der Eintrittswahrscheinlichkeit oder der Bedingungen des Eintretens von Industrieunfallszenarien gemäß Z 2 (erforderlichenfalls durch Auswirkungsbetrachtungen) abgeschätzt und dargestellt werden (durch Karten, Bilder oder gegebenenfalls Beschreibungen, aus welchen die Reichweite der Bereiche ersichtlich ist).
 - 4. Die Ermittlung der sicherheitsrelevanten Anlagen und Anlagenteile im Sinne der Z 1 und der Industrieunfallvoraussetzungen im Sinne der Z 2 und die Beurteilung von Ausmaß und Schwere der ermittelten Industrieunfallszenarien muss unter Anwendung systematischer Verfahren und anerkannter Methoden erfolgen. Als Eintrittsvoraussetzungen müssen Ereignisse bezeichnet werden, die aufgrund anerkannter Annahmen ausgewählt wurden. Werden andere Methoden angewendet, so müssen die dafür herangezogenen Grundlagen dokumentiert werden.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201001)
 
 ## § 8 A-IUV
 **Darstellung der Maßnahmen zur Verhütung von Industrieunfällen und zur Begrenzung der Folgen von Industrieunfällen**
 § 8. Die vorgesehenen Maßnahmen zur Verhütung von Industrieunfällen und zur Begrenzung ihrer Folgen müssen beschrieben werden, insbesondere die hierzu erforderlichen technischen Parameter und die Ausrüstung zur Sicherung des Seveso-Betriebes einschließlich seiner Anlagen und Anlagenteile; hiefür müssen vergangene Unfälle und Zwischenfälle im Zusammenhang mit den im Seveso-Betrieb vorhandenen Stoffen bzw. eingesetzten Verfahren beachtet und daraus gezogene Lehren einschließlich ausdrücklich darauf bezugnehmender, spezifischer Maßnahmen zur Verhinderung von Industrieunfällen berücksichtigt werden. Zusätzlich müssen die vorhandenen Einrichtungen zur Begrenzung der Folgen von Industrieunfällen beschrieben werden (beispielsweise Melde- und Schutzsysteme, technische Vorrichtungen zur Begrenzung von ungeplanten Freisetzungen, einschließlich Berieselungsanlagen, Dampfabschirmung, Auffangvorrichtung oder -behälter, Notabsperrventile, Inertisierungssysteme oder Löschwasserrückhaltung).
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201002)
 
 ## § 9 A-IUV
 **Interner Notfallplan**
@@ -109,7 +109,7 @@ Version since 2018-04-12
 - 7. Angaben über die Vorkehrungen zur Auslösung und Durchführung der Meldung an die für die Durchführung des externen Notfallplans zuständigen Behörde sowie über die Alarmierung innerhalb des Geländes des Seveso-Betriebes;
 - 8. Angaben über Vorkehrungen zur Unterstützung von Abhilfemaßnahmen außerhalb des Geländes des Seveso-Betriebes;
 - 9. Darlegung, in welcher Form der interne Notfallplan mit der für die Durchführung des externen Notfallplans zuständigen Behörde abgestimmt wurde.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201003)
 
 ## § 10 A-IUV
 **Sicherheitsmanagementsystem**
@@ -130,17 +130,17 @@ Version since 2018-04-12
   - a) das System des Inhabers des Seveso-Betriebes für die Meldung von Industrieunfällen und Beinahe-Unfällen (§ 2 Abs. 9 Z 12 AWG 2002), insbesondere solcher, bei denen die Schutzmaßnahmen versagt haben, und
   - b) die entsprechenden Untersuchungen und Folgemaßnahmen auf Grundlage der gesammelten Erfahrungen;
 - 7. Verfahren für eine regelmäßige systematische Beurteilung des Sicherheitskonzepts und der Wirksamkeit und Eignung des Sicherheitsmanagementsystems (Auditierung) eingerichtet sind und die oberste Leitung der Betriebsorganisation eine dokumentierte Überprüfung des Sicherheitskonzepts, des Sicherheitsmanagementsystems und der Aktualisierungen des Sicherheitskonzepts oder des Sicherheitsmanagementsystems einschließlich notwendiger Änderungen gemäß den Ergebnissen der Audits und Überprüfungen vornimmt.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201004)
 
 ## § 11 A-IUV
 **Umsetzungshinweis**
 § 11. Durch diese Verordnung wird die Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, umgesetzt.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201005)
 
 ## § 12 A-IUV
 **In- und Außerkrafttreten**
 § 12. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt Artikel II der Industrieunfallverordnung – IUV, BGBl. II Nr. 354/2002, in der Fassung der Verordnung BGBl. II Nr. 14/2010, außer Kraft.
-Version since 2018-04-12
+Version since 2018-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201006)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ mit der Überschrift „Sachverhaltsermittlung'',
 in Abschnitt 1.7 Abs. 5 der zweite Satz und
 in Abschnitt 5.3.5 Absatz 2.
 Die Aufhebung tritt mit Ablauf des 31. März 1994 in Kraft.
-Version since 1994-01-22
+Version since 1994-01-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014894)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

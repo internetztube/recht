@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 125/1994. [in force today (official)](https://
 
 ## Art. 1 Beendigung der pragmatischen Weiteranwendung des Abkommens zwischen dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Finanzen der Republik Österreich einerseits und dem Bundessekretariat für Außenhandel der Sozialistischen Föderativen Republik Jugoslawien andererseits über die Anerkennung von Zeugnissen über den Ursprung und die handwerkliche Herstellung von Waren für Zwecke der zollfreien oder zollermäßigten Einfuhr nach Österreich im Verhältnis zur „Bundesrepublik Jugoslawien“ (Serbien und Montenegro)
 Die pragmatische Weiteranwendung des Abkommens zwischen dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Finanzen der Republik Österreich einerseits und dem Bundessekretariat für Außenhandel der Sozialistischen Föderativen Republik Jugoslawien andererseits über die Anerkennung von Zeugnissen über den Ursprung und die handwerkliche Herstellung von Waren für Zwecke der zollfreien oder zollermäßigten Einfuhr nach Österreich (BGBl. Nr. 300/1975) wird im Verhältnis zur „Bundesrepublik Jugoslawien“ (Serbien und Montenegro) beendet.
-Version since 1994-02-23
+Version since 1994-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12053542)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

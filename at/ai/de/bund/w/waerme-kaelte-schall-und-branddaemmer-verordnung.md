@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 99/2003. [in force today (official)](htt
 - 8. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Wärme-, Kälte- und Schallisolierer, Isoliermonteur oder Wärme-, Kälte-, Schall- und Brandschutztechnik oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2021-03-01 (BGBl. II Nr. 84/2021)
+Version since 2021-03-01 (BGBl. II Nr. 84/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231387)
 
 ## § 2 Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Wärme-, Kälte-, Schall- und Branddämmer eingeschränkt auf Bauwerksabdichter als erfüllt anzusehen:
@@ -37,11 +37,11 @@ Version since 2021-03-01 (BGBl. II Nr. 84/2021)
   - a) den erfolgreichen Abschluss des in der Anlage festgelegten Lehrganges für das Ausbildungsprofil Bauwerksabdichter und
   - b) eine mindestens dreijährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) und
   - c) die erfolgreich abgelegte Unternehmerprüfung, sofern diese nicht auf Grund einer Verordnung gemäß § 25 Abs. 3 GewO 1994 entfällt.
-Version since 2021-03-01 (BGBl. II Nr. 84/2021)
+Version since 2021-03-01 (BGBl. II Nr. 84/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231388)
 
 ## § 3 Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 § 3. Die dem bisherigen Text vorangestellte Paragrafenbezeichnung, § 1 Z 3 lit. b, § 1 Z 5 lit. a, § 1 Z 8 lit. a, § 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 84/2021 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2021-02-20 (BGBl. II Nr. 84/2021)
+Version since 2021-02-20 (BGBl. II Nr. 84/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231389)
 
 ## Anl. 1 Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 **Anlage**
@@ -72,7 +72,7 @@ Version since 2021-02-20 (BGBl. II Nr. 84/2021)
 | Prüfung Theorie | 3 |
 | Prüfung Praxis | 48 |
 - 3. Die Gesamtanzahl der Lehrstunden hat mindestens 158 Stunden zu betragen.
-Version since 2021-03-01 (BGBl. II Nr. 84/2021)
+Version since 2021-03-01 (BGBl. II Nr. 84/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231390)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 56/1995. [in force today (official)](https:
 **Artikel 1**
 **Gegenstand der Vereinbarung**
 Die Vertragsparteien kommen überein, das Inverkehrbringen von Kleinfeuerungen gemäß dieser Vereinbarung zu regeln.
-Version since 1995-06-17
+Version since 1995-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005710)
 
 ## Art. 2 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 2**
@@ -39,7 +39,7 @@ der Feuerung des Heizkessels mit dem widmungsgemäßen Brennstoff zugeführt wir
 - 22. Inverkehrbringen
   - a) das erstmalige Abgeben oder Versenden einer Kleinfeuerung oder eines Bauteiles einer Kleinfeuerung zum Zwecke des Anschlusses,
   - b) das Herstellen, Zusammenfügen oder Einführen einer Kleinfeuerung oder eines Bauteils von Kleinfeuerungen für den Eigengebrauch.Als Inverkehrbringen gilt nicht das Überlassen von Kleinfeuerungen oder Bauteilen von Kleinfeuerungen zum Zwecke der Prüfung, der Lagerung, Verschrottung, Abänderung oder Instandsetzung sowie das Rückliefern von zur Prüfung, Lagerung, Abänderung oder Instandsetzung übernommenen Kleinfeuerungen oder Bauteilen von Kleinfeuerungen an den Auftraggeber.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006642)
 
 ## Art. 3 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **2. Abschnitt**
@@ -47,7 +47,7 @@ Version since 1998-07-25 (LGBl. Nr. 53/1998)
 **Artikel 3**
 **Kleinfeuerungen**
 Kleinfeuerungen dürfen nur in Verkehr gebracht werden, wenn sie die Anforderungen dieser Vereinbarung erfüllen.
-Version since 1995-06-17
+Version since 1995-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005711)
 
 ## Art. 4 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 4**
@@ -55,7 +55,7 @@ Version since 1995-06-17
 (1) Der Nachweis der Erfüllung der Anforderungen des III. Abschnittes dieser Vereinbarung ist, sofern die Absätze 2 und 3 nichts anderes bestimmen, durch die Vorlage eines Prüfberichtes einer zugelassenen Stelle (staatlich autorisierte Anstalten und akkreditierte Stellen einer Vertragspartei des europäischen Wirtschaftsraumes im Rahmen des fachlichen Umfanges der Akkreditierung) zu erbringen. Der Prüfbericht hat eine zusammenfassende Beurteilung, daß die beschriebene Kleinfeuerung den Anforderungen dieser Vereinbarung entspricht, zu enthalten. Bei Serienprodukten genügt der Nachweis für ein Erzeugnis dieser Serie. Für die Bestimmung einer Baureihe sind die einschlägigen ÖNORMEN oder andere gleichwertige technische Regeln einer Vertragspartei des Abkommens über den europäischen Wirtschaftsraum heranzuziehen.
 (2) Für ortsfest gesetzte Öfen oder Herde gilt der Nachweis der Erfüllung der Anforderungen des 3. Abschnittes als erbracht, wenn derjenige, der die Kleinfeuerung in Verkehr bringt, in der technischen Dokumentation (Artikel 5) bestätigt, daß die Abmessungen und die Ausführung jener Teile der Kleinfeuerung, die für die Erfüllung der Anforderungen des 3. Abschnittes notwendig sind, mit denen eines Ofens oder Herdes übereinstimmen, für den bereits der Nachweis gemäß Abs. 1 erbracht worden ist.
 (3) Für ortsfest gesetzte Öfen und Herde, für die der Nachweis nach Abs. 2 nicht erbracht werden kann, gilt der Nachweis der Erfüllung der Anforderungen des 3. Abschnittes als erbracht, wenn derjeinge, der die Kleinfeuerung in Verkehr bringt, unter Zugrundelegung der Ofenberechnung und des Bauplanes des Ofens oder Herdes in der technischen Dokumentation (Artikel 5) bestätigt, daß der ortsfest gesetzte Ofen oder Herd einer für die Planung und den Bau solcher Öfen oder Herde als geeignet anerkannten Richtlinie entspricht. Eine solche Richtlinie ist als geeignet anerkannt, wenn durch hiezu befugte Stellen (Abs. 1) durchgeführte diesbezügliche Untersuchungen ergeben haben, daß entsprechend dieser Richtlinie geplante und gesetzte Öfen oder Herde die Anforderungen des 3. Abschnittes der Vereinbarung erfüllen.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006643)
 
 ## Art. 5 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 5**
@@ -67,7 +67,7 @@ Version since 1998-07-25 (LGBl. Nr. 53/1998)
 - 4. bei händisch beschickten Kleinfeuerungen (Art. 8 Abs. 3 lit. a)
 falls erforderlich der Hinweis, daß die Kleinfeuerung nur mit einem Pufferspeicher betrieben werden darf.
 (2) Bauteile von Kleinfeuerungen müssen mit einem Hinweis versehen sein, aus dem hervorgeht, mit welchem Brenner bzw. mit welchem Kessel sie kombiniert werden können, damit die Kleinfeuerung nachweislich den Anforderungen dieser Vereinbarung entspricht.
-Version since 1995-06-17
+Version since 1995-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005712)
 
 ## Art. 6 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 6**
@@ -83,7 +83,7 @@ An der Kleinfeuerung ist am Brenner und am Kessel oder wo dies nicht möglich is
 - 8. zulässige Betriebstemperatur (des Wärmeträgers) in ºCelsius;
 - 9. Elektroanschluß (V, Hz, A) und Leistungsaufnahme (W);
 - 10. bei händisch beschickten Kleinfeuerungsanlagen, falls erforderlich, der Hinweis, daß die Kleinfeuerungsanlage nur mit einem Pufferspeicher betrieben werden darf.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006644)
 
 ## Art. 7 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **3. Abschnitt**
@@ -112,7 +112,7 @@ Zehn Monate nach Inkrafttreten der Vereinbarung dürfen folgende Emissionsgrenzw
 | 20 | 30***) | 35 | 40***) |
 | 20 | 30 | 20 | 40 |
 *** Der NOX-Grenzwert darf für Durchlauferhitzer (Durchlaufwasserheizer), Vorratswasserheizer und Einzelöfen um höchstens 100% überschritten werden.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006645)
 
 ## Art. 8 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 8**
@@ -128,7 +128,7 @@ Weiters gilt:
 Die Emissionsgrenzwerte für CO, NOx und OGC sind als arithmetische Mittelwerte der Emission während der gesamten Versuchszeit (zumindest 3 Stunden) anzugeben. Der Emissionswert für Staub ist der aus zumindest 3 Halbstundenmittelwerten der Versuchszeit gebildete arithmetische Mittelwert. Bei kleinster Teillast des Wärmeleistungsbereiches ist lediglich der Nachweis des Einhaltens der Emissionsgrenzwerte für CO und OGC zu erbringen. Das Erreichen des Teillastbetriebes muß durch eine vorhandene selbsttätige Regelung erfolgen.
 (4) Bei flüssigen Brennstoffen ist der Stickstoffgehalt anzugeben. Bei flüssigen Brennstoffen beziehen sich die Emissionsgrenzwerte für NOx auf einen Stickstoffgehalt von 140 mg/kg an organisch gebundenem Stickstoff im Heizöl. Bei höheren bzw. bei niedrigeren Stickstoffgehalten des Brennstoffes ist der Grenzwert für NOx wie folgt zu ermitteln.Bei Stickstoffgehalten des Brennstoffes, die den oben angeführten Basiswert von 140 mg/kg überschreiten, ist der Grenzwert für NOx pro zusätzlichem 1 mg Stickstoff pro kg Brennstoff um 0,06 mg/MJ höher anzusetzen, jedoch höchstens mit 130 mg/MJ. Bei niedrigerem Gehalt an organisch gebundenem Stickstoff im Brennstoff ist der Grenzwert für NOx pro 1 mg Stickstoff im Brennstoff um 0,06 mg/MJ niedriger anzusetzen.
 (5) Feuerungsanlagen, die ausschließlich für den Betrieb mit Flüssiggas konstruiert sind, sind mit dem Prüfgas G 31, alle übrigen Feuerungsanlagen, die mit Gas betrieben werden, mit dem Prüfgas C 20 zu prüfen.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006646)
 
 ## Art. 9 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **4. Abschnitt**
@@ -136,26 +136,26 @@ Version since 1998-07-25 (LGBl. Nr. 53/1998)
 **Artikel 9**
 **Übergangsbestimmungen**
 Lagerbestände an Kleinfeuerungen, die den Anforderungen dieser Vereinbarung nicht entsprechen, dürfen bis 16 Monate nach Inkrafttreten der Vereinbarung in Verkehr gebracht werden.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006647)
 
 ## Art. 10 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 10**
 **Durchführung der Vereinbarung**
 (1) Die zur Durchführung dieser Vereinbarung notwendigen Vorschriften werden längstens zehn Monate nach Inkrafttreten dieser Vereinbarung erlassen.
 (2) Die Vertragsparteien verpflichten sich, spätestens innerhalb von fünf Jahren nach Inkrafttreten dieser Vereinbarung wiederum Verhandlungen aufzunehmen, um die zwischenzeitlich erfolgte Weiterentwicklung des Standes der Technik zu berücksichtigen.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006648)
 
 ## Art. 11 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 11**
 **Inkrafttreten**
 Diese Vereinbarung, in der Fassung der am 5. Juni 1997 unterzeichneten Vereinbarung über eine Änderung der Vereinbarung über Schutzmaßnahmen betreffend Kleinfeuerungen, tritt einen Monat nach dem Tag in Kraft, an dem beim Depositar - das ist die Verbindungsstelle der Bundesländer beim Amt der NÖ Landesregierung - die schriftlichen Mitteilungen aller Vertragsparteien eingelangt sind, daß die nach den verfassungsrechtlichen Bestimmungen notwendigen Voraussetzungen für das Inkrafttreten der Vereinbarung über eine Änderung der Vereinbarung über Schutzmaßnahmen betreffend Kleinfeuerungen erfüllt sind. Diese Vereinbarung tritt einen Monat nach dem Tag in Kraft, an dem beim Depositar - das ist die Verbindungsstelle der Bundesländer beim Amt der Niederösterreichsichen Landesregierung - die schriftlichen Mitteilungen aller Vertragsparteien eingelangt sind, daß die nach den verfassungsrechtlichen Bestimmungen notwendigen Voraussetzungen für das Inkrafttreten der Vereinbarung erfüllt sind.
-Version since 1998-07-25 (LGBl. Nr. 53/1998)
+Version since 1998-07-25 (LGBl. Nr. 53/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006649)
 
 ## Art. 12 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 12**
 **Kündigung**
 Jede Vertragspartei kann die Vereinbarung jederzeit schriftlich kündigen. Die Kündigung wird sechs Monate nach Ablauf des Tages, an dem sie beim Depositar einlangt, wirksam. Die Vereinbarung bleibt für die übrigen Vertragsparteien weiter in Kraft.
-Version since 1995-06-17
+Version since 1995-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005713)
 
 ## Art. 13 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **Artikel 13**
@@ -173,7 +173,7 @@ Für das Land Wien: Der Landeshauptmann: Zilk
 Für das Land Salzburg: Der Landeshauptmann: Katschthaler
 Der Burgenländische Landtag hat dieser Vereinbarung am 3. März 1995 gemäß Artikel 83 Abs. 2 L-VG die Zustimmung erteilt.
 Diese Vereinbarung tritt gemäß ihrem Artikel 11 am 17. Juni 1995 in Kraft.
-Version since 1995-06-17
+Version since 1995-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005714)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

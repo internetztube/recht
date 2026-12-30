@@ -4,23 +4,23 @@ Ordinance, first published BGBl. Nr. 514/1982. [in force today (official)](https
 
 ## § 1 Einräumung von Privilegien und Immunitäten
 § 1. Die Liga der Arabischen Staaten und das Büro der Liga der Arabischen Staaten in Österreich (im folgenden “Büro” genannt) genießen Privilegien und Immunitäten nach Maßgabe dieser Verordnung.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010330)
 
 ## § 2 Einräumung von Privilegien und Immunitäten
 § 2. Das Eigentum und die Vermögenswerte der Liga der Arabischen Staaten, soweit diese sich ausschließlich zum Zweck der Durchführung der Aufgaben des Büros in Österreich befinden, sind von der österreichischen Gerichtsbarkeit befreit, es sei denn, daß die Liga der Arabischen Staaten ausdrücklich auf dieses Vorrecht verzichtet hat.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010331)
 
 ## § 3 Einräumung von Privilegien und Immunitäten
 § 3. (1) Die Räumlichkeiten des Büros sind unverletzlich. Die Räumlichkeiten des Büros, ihre Einrichtung und die sonstigen darin befindlichen Gegenstände sowie die Beförderungsmittel des Büros genießen Immunität von jeder Durchsuchung, Beschlagnahme, Pfändung oder Vollstreckung.
 (2) Die amtlichen Schriftstücke der Liga der Arabischen Staaten, wo immer sie sich befinden, sowie die zum Büro gehörigen Archive sind jederzeit unverletzlich.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010332)
 
 ## § 4 Einräumung von Privilegien und Immunitäten
 § 4. In dem Ausmaß, als dies ausschließlich zum Zweck der Durchführung der Aufgaben des Büros erforderlich ist, kann die Liga der Arabischen Staaten, ohne irgendwelchen Kontrollen oder Vorschriften unterworfen zu sein,
 - a) jegliche Zahlungsmittel auf gesetzlich zulässigem Wege erwerben, besitzen und über sie verfügen;
 - b) über Guthaben in jeder beliebigen Währung verfügen;
 - c) ihre Zahlungsmittel nach oder aus Österreich oder innerhalb Österreichs übertragen.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010333)
 
 ## § 5 Einräumung von Privilegien und Immunitäten
 § 5. Der Liga der Arabischen Staaten werden für die Durchführung der Aufgaben ihres Büros in Österreich (amtliche Tätigkeit) die folgenden Privilegien und Immunitäten gewährt:
@@ -45,11 +45,11 @@ Version since 1982-12-01
 (2) Befreiung von Zöllen und sonstigen Eingangs- und Ausgangsabgaben sowie von wirtschaftlichen Ein- und Ausfuhrverboten und -beschränkungen hinsichtlich der für den amtlichen Gebrauch des Büros ein- oder ausgeführten Waren, einschließlich der Dienstfahrzeuge und der Ersatzteile für diese.
 (3) Die für die Lieferungen und sonstigen Leistungen, die die Liga der Arabischen Staaten im Zusammenhang mit ihrer amtlichen Tätigkeit empfängt, in Rechnung gestellte und von ihr bezahlte Umsatzsteuer wird nach Maßgabe des Bundesgesetzes vom 19. Mai 1976, BGBl. Nr. 257, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen Rang stehenden Mitglieder vergütet.
 (4) Die gemäß Abs. 2 abgabenfrei eingeführten Waren dürfen während eines Zeitraumes von zwei Jahren nach der zollamtlichen Abfertigung zum freien Verkehr weder entgeltlich noch unentgeltlich anderen Personen überlassen oder übertragen werden.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010334)
 
 ## § 6 Einräumung von Privilegien und Immunitäten
 § 6. Die Liga der Arabischen Staaten und das Büro werden in bezug auf den amtlichen Verkehr zwischen ihnen in gleicher Weise behandelt, wie der amtliche Verkehr zwischen in Österreich akkreditierten diplomatischen Missionen und ihren Entsendestaaten auf der Grundlage des Art. 27 des Wiener Übereinkommens über diplomatische Beziehungen (BGBl. Nr. 66/1966).
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010335)
 
 ## § 7 Einräumung von Privilegien und Immunitäten
 § 7. (1) Der Leiter und die Angestellten des Büros, die dem Bundesministerium für Auswärtige Angelegenheiten von der Liga der Arabischen Staaten notifiziert werden, genießen Privilegien und Immunitäten nach Maßgabe dieser Bestimmung.
@@ -67,11 +67,11 @@ Version since 1982-12-01
 - f) sie sind vom Militärdienst in Österreich befreit;
 - g) sie sind hinsichtlich der von ihnen zur Durchführung der Aufgaben des Büros ausgeübten Tätigkeit von der Anwendung der österreichischen Rechtsvorschriften im Bereich der Sozialversicherung befreit.
 (5) Der Leiter des Büros hat, sofern er weder österreichischer Staatsbürger noch in Österreich ständig ansässig ist, unter den gleichen Voraussetzungen Zugang zu den im Wiener Internationalen Zentrum eingerichteten “Commissary”, wie die im diplomatischen Rang stehenden Angestellten der internationalen Organisationen in Wien.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010336)
 
 ## § 8 Einräumung von Privilegien und Immunitäten
 § 8. Diese Verordnung tritt mit 1. Dezember 1982 in Kraft.
-Version since 1982-12-01
+Version since 1982-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010337)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

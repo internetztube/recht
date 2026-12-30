@@ -32,7 +32,7 @@ TÄTIG WERDEND nach Kapitel VII der Charta der Vereinten Nationen,
 - b) kein von der Besatzungsmacht eingesetztes Regime anzuerkennen;
 10. ERSUCHT den Generalsekretär, dem Rat über den Stand der Durchführung dieser Resolution Bericht zu erstatten und den ersten Bericht innerhalb von 30 Tagen vorzulegen;
 11. BESCHLIESST, diesen Punkt auf seiner Tagesordnung zu belassen und seine Bemühungen zur baldigen Beendigung der Invasion durch Irak fortzusetzen.
-Version since 1990-08-14
+Version since 1990-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013356)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

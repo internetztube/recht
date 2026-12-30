@@ -26,12 +26,12 @@ hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://fin
 (9) Die elektronische Übermittlung der Meldung gemäß § 4 Abs. 1 des Gemeinsamer Meldestandard-Gesetzes, BGBl. I Nr. 116/2015 in der Fassung des Bundesgesetzes, BGBl. I Nr. 163/2015, hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung der Meldung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
 (10) Die elektronische Übermittlung der Kapitalertragsteuer-Anmeldung gemäß § 96 Abs. 3 EStG 1988 hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden.
 (11) Die elektronische Übermittlung des länderbezogenen Berichts gemäß § 8 Abs. 1 des Verrechnungspreisdokumentationsgesetzes, BGBl. I Nr. 77/2016, geändert durch das Bundesgesetz, BGBl. I Nr. 117/2016, hat nach der FinanzOnline-Verordnung 2006 im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. § 2 ist nicht anzuwenden. Die Übermittlung des Berichts ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
-Version since 2017-11-07
+Version since 2017-11-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201452)
 NOTE: in force only until 2026-12-31
 
 ## § 2 FOnErklV
 § 2. Dem Steuerpflichtigen bzw. der zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugten Person ist die elektronische Übermittlung der Steuererklärung unzumutbar, wenn er bzw. sie nicht über die dazu erforderlichen technischen Voraussetzungen verfügt. Der Steuerpflichtige bzw. die zur Geschäftsführung oder Vertretung einer Gesellschaft oder Gemeinschaft befugte Person muss daher die Steuererklärung, die er bzw. sie selbst einreicht, nur dann elektronisch übermitteln, wenn er bzw. sie über einen Internet-Anschluss verfügt und er bzw. die Gesellschaft oder Gemeinschaft wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist. Reicht ein inländischer berufsmäßiger Parteienvertreter die Erklärung ein, so besteht die Verpflichtung zur elektronischen Übermittlung nur dann, wenn der Parteienvertreter über einen Internet-Anschluss verfügt und wegen Überschreitens der Umsatzgrenze zur Abgabe von Umsatzsteuervoranmeldungen verpflichtet ist.
-Version since 2006-12-28
+Version since 2006-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086047)
 NOTE: in force only until 2026-12-31
 
 ## § 3 FOnErklV
@@ -41,7 +41,7 @@ NOTE: in force only until 2026-12-31
 (4) Der Umfang der elektronisch zu übermittelnden Anträge im Sinn des § 1 Abs. 4 bestimmt sich nach § 1 Abs. 2 FonV 2006.
 (5) Der Umfang der elektronisch zu übermittelnden Anmeldung, Abgabenerklärung und Aufzeichnungen im Sinn des § 1a bestimmt sich nach § 1 Abs. 2 FOnV 2006.
 (6) Der Umfang der an die FFG gerichteten Anforderung eines Gutachtens gemäß § 108c Abs. 8 EStG 1988 und § 118a BAO sowie der Umfang eines von der FFG gemäß § 108c Abs. 8 EStG 1988 und § 118a BAO erstellten Gutachtens bestimmt sich nach der Forschungsprämienverordnung, BGBl. II Nr. 515/2012.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145974)
 NOTE: in force only until 2026-12-31
 Decisions (1 of 1):
 - [VwGH 2012/15/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/07/JWT_2012150001_20130725X00.md) 2013-07-25: § 3 der FOnErklV lautet: Paragraph 3, der FOnErklV lautet: "(1)Absatz eins,Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach Paragrap …
@@ -50,7 +50,7 @@ Decisions (1 of 1):
 ## § 4 FOnErklV
 § 4. (1) Umsatzsteuervoranmeldungen sind elektronisch erstmals für den Zeitraum April 2003 zu übermitteln.
 (2) Die elektronische Übermittlung der Zusammenfassenden Meldung hat bis zum Ablauf des auf den Kalendermonat (Meldezeitraum) folgenden Kalendermonates zu erfolgen. Bei vierteljährlichem Voranmeldungszeitraum hat diese Übermittlung bis zum Ablauf des auf das Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates zu erfolgen.
-Version since 2009-09-11
+Version since 2009-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110233)
 NOTE: in force only until 2026-12-31
 
 ## § 5 FOnErklV
@@ -67,7 +67,7 @@ NOTE: in force only until 2026-12-31
 (11) § 1 Abs. 8 in der Fassung der Verordnung BGBl. II Nr. 40/2013 tritt mit 1. Jänner 2013 in Kraft.
 (12) Die elektronische Übertragung von Meldungen im Sinn des § 1 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 310/2016 ist nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
 (13) § 1 Abs. 11 in der Fassung der Verordnung BGBl. II Nr. 83/2018 tritt mit 7. November 2017 in Kraft.
-Version since 2019-04-28
+Version since 2019-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201453)
 NOTE: in force only until 2026-12-31
 
 ---

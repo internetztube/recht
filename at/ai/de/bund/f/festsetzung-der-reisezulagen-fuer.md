@@ -184,12 +184,12 @@ Federal act, first published BGBl. II Nr. 434/2001. [in force today (official)](
 | V. AUSTRALIEN |
 | Australien | 47,3 | 39,9 |
 | Neuseeland | 32,5 | 36,4 |
-Version since 2025-01-01 (BGBl. I Nr. 143/2024)
+Version since 2025-01-01 (BGBl. I Nr. 143/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269306)
 
 ## § 2 Festsetzung der Reisezulagen für Dienstverrichtungen im Ausland
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2002 in Kraft.
 (2) Gemäß § 75a der Reisegebührenvorschrift 1955 tritt die auf Gesetzesstufe gehobene Verordnung der Bundesregierung über die Festsetzung von Reisezulagen für Dienstverrichtungen im Ausland, BGBl. Nr. 483/1993, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 665/1994, mit Ablauf des 31. Dezember 2001 außer Kraft.
-Version since 2025-01-01 (BGBl. I Nr. 143/2024)
+Version since 2025-01-01 (BGBl. I Nr. 143/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269307)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

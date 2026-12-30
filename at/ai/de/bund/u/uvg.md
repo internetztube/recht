@@ -8,11 +8,12 @@ Open the part you need:
 - [§ 5 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/2.md): Höhe · Versagen der Vorschüsse · Beginn und Dauer
 - [§ 9 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/3.md): Vertretung · Zuständigkeit · Besondere Verfahrensbestimmungen · Antrag
 - [§ 13 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/4.md): Bewilligung · Rechtsmittel · Vollzug
-- [§ 17 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/5.md): Weitergewährung der Vorschüsse · Änderung der Vorschüsse · Einstellung der Vorschüsse · Mitteilungspflicht
-- [§ 22 to § 26](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/6.md): Ersatz zu Unrecht gewährter Vorschüsse · Gebühren · Rückzahlung der Vorschüsse
-- [§ 27 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/7.md): Übergang der Unterhaltsforderungen auf den Bund
-- [§ 31 to § 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/8.md): Eintreibung durch den Bund · Örtliche Zuständigkeit des Oberlandesgerichts · Automationsunterstützter Datenverkehr · Vollziehung · Inkrafttreten und Übergangsbestimmungen
-- [Art. 18 § 1 to Art. 96](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/9.md): Artikel 18 · Artikel XVIII · Artikel XXXI · Artikel XXXII · Artikel 96
+- [§ 17 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/5.md): Weitergewährung der Vorschüsse · Änderung der Vorschüsse · Einstellung der Vorschüsse
+- [§ 21 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/6.md): Mitteilungspflicht · Ersatz zu Unrecht gewährter Vorschüsse · Gebühren
+- [§ 26 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/7.md): Rückzahlung der Vorschüsse
+- [§ 30 to § 36](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/8.md): Übergang der Unterhaltsforderungen auf den Bund · Eintreibung durch den Bund · Örtliche Zuständigkeit des Oberlandesgerichts · Automationsunterstützter Datenverkehr · Vollziehung
+- [§ 37 to Art. 18 § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/9.md): Inkrafttreten und Übergangsbestimmungen · Artikel 18 · Artikel XVIII
+- [Art. 31 to Art. 96](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uvg/10.md): Artikel XXXI · Artikel XXXII · Artikel 96
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -15,7 +15,7 @@ Diese Umstände, in Verbindung mit der Notwendigkeit, Österreichs Sichtvermerks
 Das Aide-Memoire wurde am 27. Oktober 1994 dem Botschafter der Tunesischen Republik an der Republik Österreich überreicht.
 ______________________
 *) Kundgemacht in BGBl. Nr. 254/1965
-Version since 1994-11-30
+Version since 1994-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12064942)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bundesgesetz, mit dem im Zivilrecht begleitende Maßnahmen für die Einf
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 125/1998"
 source_id: "10003642"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003642"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

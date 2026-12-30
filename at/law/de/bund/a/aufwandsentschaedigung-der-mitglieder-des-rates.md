@@ -4,6 +4,8 @@ short: "Aufwandsentschädigung der Mitglieder des Rates für Forschung und Techn
 type: "verordnungen"
 first_published: "BGBl. II Nr. 236/2002"
 source_id: "20002056"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002056"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

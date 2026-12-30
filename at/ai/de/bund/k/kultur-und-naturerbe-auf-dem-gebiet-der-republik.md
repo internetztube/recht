@@ -13,7 +13,7 @@ Das Komitee für das Erbe der Welt aufgrund des Übereinkommens zum Schutz des K
     - - Kulturlandschaft Fertö/Neusiedlersee gemäß Beschluss 25COM I.A zu Nr. 772 (25. Sitzung des Komitees vom 11. bis 16. Dezember 2001);
     - - Historisches Zentrum von Wien gemäß Beschluss 25COM I.A zu Nr. 1033 (25. Sitzung des Komitees vom 11. bis 16. Dezember 2001);
     - - Prähistorische Pfahlbauten rund um die Alpen gemäß Beschluss 35COM 8B.35 (35. Sitzung des Komitees vom 19. bis 29. Juni 2011).
-Version since 2012-07-27
+Version since 2012-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40141486)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

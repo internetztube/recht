@@ -10,7 +10,7 @@ V 21/03-5 bis 52/03-5, dem Bundesminister für Wirtschaft und Arbeit zugestellt 
 Berufshaftpflichtversicherungsprämie" und "31. Juli 2002 1/2
 Berufshaftpflichtversicherungsprämie" in Punkt 8 des am 30. November 2001 von der Kammervollversammlung der Kammer der Architekten und Ingenieurkonsulenten für Steiermark und Kärnten gefassten, als "Kammerumlage 2002" bezeichneten Beschlusses, kundgemacht in den KammerNachrichten Nr. 5/01 (Dezember 2001),
 S 10 f., werden als gesetzwidrig aufgehoben.
-Version since 2003-07-26
+Version since 2003-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042402)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

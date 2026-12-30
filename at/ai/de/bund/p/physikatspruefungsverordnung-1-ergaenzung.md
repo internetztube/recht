@@ -35,7 +35,7 @@ Die Wahl der speziellen Prüfungsobjekte aus dem bestimmten Thema steht dem Prü
 Bei der Prüfung sind die Eigenschaften und Wirkungen der bestimmten Gifte, die Vorkehrungen und Mittel, durch welche der schädlichen Einwirkungen der Gifte auf den menschlichen, tierischen und pflanzlichen Organismus vorgebeugt werden könne und die Wirkung und der relative Wert der Gegengifte bei eintretenden Vergiftungen zu berücksichtigen.
 4. In Absicht auf die bei der mündlichen ärztlichen Prüfung (§ 12) durch das Los zu bestimmenden zwei Fragen aus dem Gebiete der Hygiene und Sanitätsgesetzkunde ist die Lehre der öffentlichen Gesundheitspflege, mit Ausschluß der Veterinärgegenstände, in eine entsprechende Anzahl größerer abgegrenzter Themata zu zerlegen, und der Kandidat innerhalb der Grenzen des Themas sowohl über die hygienischen Gesichtspunkte eines oder mehrerer bestimmter Gegenstände, als über die im Gegenstande gültigen Sanitätsgesetze und Verordnungen zu prüfen.
 (Anm.: Z 5 gegenstandslos)
-Version since 1873-09-05
+Version since 1873-09-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092184)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

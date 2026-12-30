@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 194/2023. [in force today (official)](ht
 - 2. die inhaltlichen Voraussetzungen gemäß § 3 erfüllen,
 - 3. dem jeweiligen Beitragsschuldner gemäß § 4 zurechenbar sind und
 - 4. in einem Verzeichnis gemäß § 5 ausgewiesen werden.
-Version since 2025-07-01 (BGBl. II Nr. 244/2025)
+Version since 2025-07-01 (BGBl. II Nr. 244/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272865)
 
 ## § 2 EKB-InvestitionsV
 **Zeitliche Zuordnung von Investitionen**
@@ -38,7 +38,7 @@ angefallen sind, kann für diese Teilbeträge ein Absetzbetrag ausschließlich n
 - 4. Weichen die tatsächlichen (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten des Investitionsvorhabens von den geschätzten und dem Absetzbetrag gemäß Z 3 zu Grunde gelegten Kosten um mehr als 10 % ab oder fallen die Voraussetzungen für die Zurechnung zu einem verbundenen Unternehmen gemäß § 4 Abs. 2 weg, gilt dies als rückwirkendes Ereignis gemäß § 295a BAO und der EKB-S bzw. der EKB-F ist entsprechend anzupassen.
 (3) Soweit (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten von Investitionsvorhaben bereits als Absetzbetrag in einem früheren Erhebungszeitraum geltend gemacht wurden, können diese nicht in einem späteren Erhebungszeitraum geltend gemacht werden.
 (4) Begünstigte Investitionen können für Vorauszahlungen nach § 6 Abs. 2 EKBSG für den betreffenden Erhebungszeitraum berücksichtigt werden.
-Version since 2025-07-01 (BGBl. II Nr. 244/2025)
+Version since 2025-07-01 (BGBl. II Nr. 244/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272866)
 
 ## § 3 EKB-InvestitionsV
 **Inhaltliche Voraussetzungen für die Begünstigung**
@@ -64,7 +64,7 @@ zu erstellen.
 - 1. eine technische Beschreibung der gesetzten Investition,
 - 2. eine nachvollziehbare und detaillierte Beschreibung der herangezogenen Daten und deren Herleitungen, der Datenquellen und der Mess- und Berechnungsmethoden sowie
 - 3. eine Bestätigung über das Ausmaß der Energieeinsparung und darüber, dass durch die betreffende Energieeffizienzmaßnahme der Schwellenwert in Abs. 1 Z 1 lit. d zumindest erreicht wird.
-Version since 2024-09-07 (BGBl. II Nr. 244/2024)
+Version since 2024-09-07 (BGBl. II Nr. 244/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264957)
 
 ## § 4 EKB-InvestitionsV
 **Zurechenbarkeit zum Beitragsschuldner**
@@ -78,11 +78,11 @@ Version since 2024-09-07 (BGBl. II Nr. 244/2024)
 - 3. Bei der Zurechnung zu mehreren Beitragsschuldnern, die im Verhältnis zueinander keine verbundenen Unternehmen im Sinne der Z 1 sind (z. B. Partnerunternehmen eines Joint Venture), sind die Investitionen im Verhältnis der Anteile der Beitragsschuldner bzw. Gruppen von Beitragsschuldnern am Stamm- oder Nennkapital des investierenden Unternehmens aufzuteilen. Die einer Gruppe von Beitragsschuldnern zugerechneten Investitionen sind innerhalb der Gruppe nach Z 2 aufzuteilen.
 - 4. In den Erhebungszeiträumen 2 bis 7 bzw. Kalenderjahr 2024 ist auch eine Zurechnung von Investitionen von Beitragsschuldnern an mit ihnen verbundene Beitragsschuldner möglich. Dabei sind Investitionen zunächst beim jeweiligen Beitragsschuldner für die Geltendmachung eines Absetzbetrages zu verwenden. Nur soweit Investitionen beim jeweiligen Beitragsschuldner selbst nicht geltend gemacht werden können, ist eine Zurechnung an andere, verbundene Beitragsschuldner möglich. Die Zurechnung richtet sich nach den Z 2 und 3.
 (3) In Fällen, in denen eine Personengesellschaft Beitragsschuldner ist, können Investitionen im Sonderbetriebsvermögen der Gesellschafter wie Investitionen der Personengesellschaft berücksichtigt werden.
-Version since 2025-07-01 (BGBl. II Nr. 244/2025)
+Version since 2025-07-01 (BGBl. II Nr. 244/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272867)
 
 ## § 5 EKB-InvestitionsV
 § 5. Bei Wirtschaftsgütern, für die der Absetzbetrag geltend gemacht wird, ist dieser im Anlageverzeichnis bzw. in der Anlagekartei auszuweisen. Die Verzeichnisse sind der Abgabenbehörde auf Verlangen vorzulegen.
-Version since 2023-06-27
+Version since 2023-06-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253684)
 
 ## § 6 EKB-InvestitionsV
 **Inkrafttreten und Schlussbestimmung**
@@ -90,7 +90,7 @@ Version since 2023-06-27
 - 1. Investitionen, für die (Teil-)Anschaffungs- oder (Teil-)Herstellungskosten nach dem 31. Dezember 2021 anfallen;
 - 2. Investitionsvorhaben, die nach dem 31. Dezember 2021 begonnen werden.
 (2) Der Titel, § 1, § 2 Abs. 1, 2 und 4 und § 4 Abs. 2 Z 4, jeweils in der Fassung der Verordnung BGBl. II Nr. 244/2025, treten mit 1. Juli 2025 in Kraft und sind ab dem Erhebungszeitraum 3 oder ab dem Kalenderjahr 2025 – für 2025 in Bezug auf das zweite bis vierte Quartal – anwendbar.
-Version since 2025-11-26 (BGBl. II Nr. 244/2025)
+Version since 2025-11-26 (BGBl. II Nr. 244/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272868)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

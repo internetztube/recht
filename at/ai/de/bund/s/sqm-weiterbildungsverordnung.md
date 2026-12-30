@@ -5,29 +5,29 @@ Ordinance, first published BGBl. II Nr. 258/2020. [in force today (official)](ht
 ## § 1 SQM-Weiterbildungsverordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die verpflichtende Weiterbildung für die Bediensteten des Schulqualitätsmanagements.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223770)
 
 ## § 2 SQM-Weiterbildungsverordnung
 **Ziel der Weiterbildung**
 § 2. Ziel der Weiterbildung ist, die Bediensteten des Schulqualitätsmanagements für deren Aufgaben gemäß der Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung betreffend das Schulqualitätsmanagement (SQM-VO), BGBl. II Nr. 158/2019, zu qualifizieren.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223771)
 
 ## § 3 SQM-Weiterbildungsverordnung
 **Inhalt und Umfang der Weiterbildung**
 § 3. (1) Die in der Anlage angeführten Kompetenzen werden in den Weiterbildungsveranstaltungen erworben.
 (2) Die Bediensteten des Schulqualitätsmanagements sind verpflichtet, an einem Lehrgang für Bedienstete des Schulqualitätsmanagements im in der Anlage festgesetzten Umfang teilzunehmen.
 (3) Die Bediensteten des Schulqualitätsmanagements einschließlich der Leiterinnen und Leiter einer Bildungsregion sind verpflichtet, an dem jährlich stattfindenden Schulaufsichtskongress teilzunehmen.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223772)
 
 ## § 4 SQM-Weiterbildungsverordnung
 **Sonderbestimmung für die Leitung einer Bildungsregion**
 § 4. Gemäß § 226 Abs. 2 und § 273 Abs. 6 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, sowie § 48s Abs. 2 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, sind die Leiterinnen und Leiter einer Bildungsregion verpflichtet, in einem Zeitraum von vier Jahren und sechs Monaten ab dem Zeitpunkt ihrer Bestellung als Leiterinnen und Leiter einer Bildungsregion den Lehrgang für Bedienstete des Schulqualitätsmanagements sowie spezifische Weiterbildungsveranstaltungen im Ausmaß von 50 Stunden zu absolvieren.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223773)
 
 ## § 5 SQM-Weiterbildungsverordnung
 **Inkraftreten**
 § 5. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223774)
 
 ## Anl. 1 SQM-Weiterbildungsverordnung
 **Anlage 1**
@@ -47,7 +47,7 @@ Für die Wahrnehmung der Aufgaben gemäß der SQM-VO, BGBl. II Nr. 158/2019, wer
 **Organisationsform des Lehrgangs**
 Der Lehrgang für Bedienstete des Schulqualitätsmanagements ist modular aufgebaut. Er wird blockweise bzw. über einen Zeitraum von ca. acht Monaten (300 Stunden – wobei sich diese in Präsenzstunden und Selbststudium unterteilen) angeboten.
 Nach Absolvierung des Lehrgangs wird seitens des Bundesministeriums für Bildung, Wissenschaft und Forschung ein Zertifikat ausgestellt.
-Version since 2020-06-10
+Version since 2020-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223775)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

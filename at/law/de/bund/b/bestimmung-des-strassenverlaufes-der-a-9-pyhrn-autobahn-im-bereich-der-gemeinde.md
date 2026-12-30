@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn im Bereich der G
 type: "verordnungen"
 first_published: "BGBl. II Nr. 351/2000"
 source_id: "20000972"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000972"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

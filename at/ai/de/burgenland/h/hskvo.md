@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 61/2021. [in force today (official)](https:
 **§ 1**
 **Inhalt**
 Diese Verordnung regelt den Nachweis der erforderlichen Sachkunde für das Halten von auffälligen Hunden.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023867)
 
 ## § 2 Bgld. HSkVO
 **§ 2**
@@ -21,7 +21,7 @@ Version since 2021-07-22
 Zur Durchführung eines Ausbildungskurses sind Personen gemäß § 4 Abs. 2 berechtigt.
 (2) Die Schulungsunterlagen sind der Landesregierung vor Beginn der Ausbildung und nach jeder Änderung zur Durchsicht und Kenntnisnahme vorzulegen. Für Schulungen dürfen nur Unterlagen verwendet werden, die von der Landesregierung zur Kenntnis genommen wurden. Äußert sich die Landesregierung nicht innerhalb einer Frist von sechs Wochen nach Einlangen, gelten die Schulungsunterlagen als zur Kenntnis genommen.
 (3) Die maximale Teilnehmerzahl des allgemeinen Teils von Ausbildungskursen beschränkt sich auf 25 Personen.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023868)
 
 ## § 3 Bgld. HSkVO
 **§ 3**
@@ -48,7 +48,7 @@ Version since 2021-07-22
   - g) Verhalten in einer Hundezone
   - h) Fahren mit öffentlichen Verkehrsmitteln
   - i) Verhalten gegenüber aufdringlichen Personen
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023869)
 
 ## § 4 Bgld. HSkVO
 **§ 4**
@@ -78,7 +78,7 @@ Version since 2021-07-22
 - 7. Unterschrift der oder des zur Ausstellung der Ausbildungsbestätigung Berechtigten.
 (9) Den zur Ausstellung der Ausbildungsbestätigung Berechtigten sind vor Ausstellung der Bestätigung entsprechende Nachweise über die Identität der Hundehalterin oder des Hundehalters und des Hundes vorzulegen.
 (10) Diese Bestätigung ist der Behörde jeweils nach erfolgtem Ausbildungskurs zu übermitteln.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023870)
 
 ## § 5 Bgld. HSkVO
 **§ 5**
@@ -86,23 +86,23 @@ Version since 2021-07-22
 (1) Die Erbringung der allgemeinen oder der praktischen Sachkunde kann entfallen, wenn die Hundehalterin oder der Hundehalter gegenüber der oder dem zur Ausstellung der Ausbildungsbestätigung Berechtigten die Absolvierung einer vergleichbaren Ausbildung mit diesem Hund nachweisen kann, die den Anforderungen nach den §§ 2 oder 3 entspricht.
 (2) Die Erbringung der allgemeinen Sachkunde kann zudem entfallen, wenn die Hundehalterin oder der Hundehalter gegenüber der oder dem zur Ausstellung der Ausbildungsbestätigung Berechtigten die Absolvierung dieser Ausbildung bereits im Zusammenhang mit der Haltung eines anderen Hundes nachweisen kann.
 (3) Über die Anerkennung einer derartigen Ausbildung entscheidet die für die Ausstellung des Sachkundenachweises im Burgenland gemäß § 4 ermächtigte Person.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023871)
 
 ## § 6 Bgld. HSkVO
 **§ 6**
 **Nichtbestehen und Wiederholung der Prüfung**
 Bei Nichtbestehen der Prüfung gemäß § 3 ist die Absolvierung von zehn Trainingsstunden bei einer oder einem gemäß § 4 genannten Ausbildnerin oder Ausbildner nachzuweisen. Bei Nichtbestehen der Prüfung gemäß § 3 ist eine zweimalige Wiederholung innerhalb einer Gesamtfrist von sechs Monaten zulässig. Bei der letztmalig zulässigen Wiederholung der Prüfung muss jedenfalls eine Amtstierärztin oder ein Amtstierarzt anwesend sein.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023872)
 
 ## § 7 Bgld. HSkVO
 **§ 7**
 **Inkrafttreten**
 Diese Verordnung sowie die Anlage 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023873)
 
 ## Anl. 1 Bgld. HSkVO
 **Anlage 1**
-Version since 2021-07-22
+Version since 2021-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023875)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

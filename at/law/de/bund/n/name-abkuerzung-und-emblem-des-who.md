@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem des WHO – Rahmenübereinkommens zur Eindä
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 51/2011"
 source_id: "20007167"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007167"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -16,7 +16,7 @@ Federal act, first published BGBl. I Nr. 12/2012. [in force today (official)](ht
 - 8. „Zentrales Online-Sammelsystem“: „Online-Sammelsystem“ gemäß Art. 10 der Verordnung (EU) 2019/788;
 - 9. „Individuelle Online-Sammelsysteme“: „Individuelle Online-Sammelsysteme“ gemäß Art. 11 der Verordnung (EU) 2019/788;
 - 10. „Mitgliedstaat“: jeder Staat, der Vertragspartei des Vertrages über die Europäische Union ist.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221241)
 
 ## § 3 EBIG
 **Überprüfung und Bescheinigung von Unterstützungsbekundungen**
@@ -42,13 +42,13 @@ Version since 2020-03-22 (BGBl. I Nr. 22/2020)
 (7) Die Bundeswahlbehörde hat das Ergebnis der Überprüfung gemäß Abs. 6 gleichzeitig mit der Übermittlung der Bescheinigung gemäß Art. 12 Abs. 5 der Verordnung auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
 (8) Innerhalb von einem Monat nach der Ausstellung der Bescheinigung gemäß Abs. 6, frühestens jedoch nach Ablauf der Frist gemäß § 4 Abs. 1, hat die Bundeswahlbehörde alle Unterstützungsbekundungen sowie etwaige Kopien davon zu vernichten und das Dateisystem gemäß Abs. 2 zu löschen, sofern nicht beim Verfassungsgerichtshof eine Anfechtung gemäß § 4 anhängig ist. In diesem Fall hat die Vernichtung innerhalb einer Woche nach Abschluss des Verfahrens vor dem Verfassungsgerichtshof zu erfolgen.
 (9) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221243)
 
 ## § 4 EBIG
 **Anfechtung der Bürgerinitiative**
 § 4. (1) Innerhalb von vier Wochen nach dem Tag einer Verständigung gemäß § 2 Abs. 5 oder § 3 Abs. 4 oder nach dem Tag der Verlautbarung gemäß § 3 Abs. 7 kann die Feststellung der Bundeswahlbehörde wegen Rechtswidrigkeit des Verfahrens von einer Organisatorengruppe beim Verfassungsgerichtshof angefochten werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung der Feststellung der Bundeswahlbehörde zu enthalten. In der Anfechtung ist auch ein bevollmächtigter Vertreter namhaft zu machen.
 (2) Auf das Verfahren über solche Anfechtungen sind die Bestimmungen der §§ 68 Abs. 2, 69 Abs. 1 sowie 70 Abs. 1 und 4 des Verfassungsgerichtshofgesetzes 1953, BGBl. Nr. 85/1953, sinngemäß anzuwenden. Der Verfassungsgerichtshof hat in seinem Erkenntnis gegebenenfalls auch die ziffernmäßige Ermittlung der Bundeswahlbehörde richtigzustellen.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221244)
 
 ## § 5 EBIG
 **Verwaltungsübertretungen**
@@ -57,27 +57,27 @@ Version since 2020-03-22 (BGBl. I Nr. 22/2020)
 - 2. bei Vorlage der Nachweise zum Online-Sammelsystem (§ 2 Abs. 2) falsche Angaben zu den mit der Durchführungsverordnung verabschiedeten technischen Spezifikationen macht oder
 - 3. bei Vorlage von Unterstützungsbekundungen gemäß § 3 Abs. 1 auf dem Formular gemäß Anhang V zur Verordnung falsche Angaben macht.
 (2) Als Tatort gilt der Sitz der Bundeswahlbehörde.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221245)
 
 ## § 6 EBIG
 **Ermächtigung des Bundeswahlleiters durch die Bundeswahlbehörde**
 § 6. Die Bundeswahlbehörde kann in Bezug auf eine geplante Bürgerinitiative, die gemäß Art. 6 der Verordnung registriert worden ist, zu den ihr nach den §§ 2 und 3 obliegenden Zuständigkeiten den Bundeswahlleiter ermächtigen. Die Ermächtigung kann auf bestimmte Verfahrensschritte eingeschränkt werden.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221246)
 
 ## § 7 EBIG
 **Gebührenfreiheit**
 § 7. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften und Bestätigungen sind von den Verwaltungsabgaben des Bundes befreit.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137379)
 
 ## § 8 EBIG
 **Weibliche Form der Funktionsbezeichnungen**
 § 8. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so ist die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, zu verwenden.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137380)
 
 ## § 9 EBIG
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137381)
 
 ## § 10 EBIG
 **Inkrafttreten und Außerkrafttreten**
@@ -86,14 +86,14 @@ Version since 2012-04-01
 (3) § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016 tritt mit 1. Juli 2016 in Kraft.
 (4) § 3 Abs. 2, 6, 8 und 9 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) Im Inhaltsverzeichnis die Wortfolge „Individuelle Online-Sammelsysteme“ in § 2 und die Wortfolge „Inkrafttreten und Außerkrafttreten“ in § 10, § 1, die Wortfolge „Individuelle Online-Sammelsysteme“ in der Überschrift zu § 2, §§ 2 Abs. 1, 2, 3 und 4, 3 Abs. 1, 2, 3, 5 Z 3 und die Wortfolge „Art. 12 Abs. 5“ in Abs. 6 und Abs. 7, die Wortfolge „von einer Organisatorengruppe“ in § 4 Abs. 1, § 5 Abs. 1, die Wortfolge „gemäß Art. 6 der Verordnung registriert worden ist“ in § 6, die Wortfolge „Inkrafttreten und Außerkrafttreten“ in der Überschrift zu § 10 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 tritt mit 31. März 2024 außer Kraft.
-Version since 2020-03-22 (BGBl. I Nr. 22/2020)
+Version since 2020-03-22 (BGBl. I Nr. 22/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221247)
 
 ## Art. 25 EBIG
 **Artikel 25**
 **Notifikationshinweis**
 **(Anm.: aus BGBl. I Nr. 50/2016, zu § 2, BGBl. I Nr. 12/2012)**
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft (kodifizierter Text), ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2016/142/A).
-Version since 2016-07-09
+Version since 2016-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182031)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

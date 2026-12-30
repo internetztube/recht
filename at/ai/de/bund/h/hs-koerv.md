@@ -27,7 +27,7 @@ Ordinance, first published BGBl. II Nr. 401/2022. [in force today (official)](ht
 - 20. Universität für künstlerische und industrielle Gestaltung Linz
 - 21. Akademie der bildenden Künste Wien
 - 22. Universität für Weiterbildung Krems
-Version since 2022-10-29
+Version since 2022-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247849)
 
 ## § 2 HS-KöRV
 **Hochschülerinnen- und Hochschülerschaften an Pädagogischen Hochschulen**
@@ -40,7 +40,7 @@ Version since 2022-10-29
 - 6. Pädagogische Hochschule Wien
 - 7. Kirchliche Pädagogische Hochschule Wien/Krems
 - 8. Private Pädagogische Hochschule der Diözese Linz
-Version since 2022-10-29
+Version since 2022-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247850)
 
 ## § 3 HS-KöRV
 **Hochschülerinnen- und Hochschülerschaften an Fachhochschulen**
@@ -61,19 +61,19 @@ Version since 2022-10-29
 - 14. MCI Management Center Innsbruck
 - 15. Fachhochschule Kufstein Tirol
 - 16. Fachhochschule Campus Wien
-Version since 2022-10-29
+Version since 2022-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247851)
 
 ## § 4 HS-KöRV
 **Hochschülerinnen- und Hochschülerschaften an Privathochschulen**
 § 4. An folgenden Privathochschulen sind Hochschülerinnen- und Hochschülerschaften als Körperschaften öffentlichen Rechts eingerichtet:
 - 1. Sigmund Freud PrivatUniversität Wien
 - 2. UMIT TIROL – Private Universität für Gesundheitswissenschaften und -technologie
-Version since 2022-10-29
+Version since 2022-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247852)
 
 ## § 5 HS-KöRV
 **Inkrafttreten; Außerkrafttreten**
 § 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt die Verordnung über die Feststellung der Bildungseinrichtungen, an denen im Durchschnitt der letzten drei Studienjahre mehr als 1.000 Studierende zugelassen waren, BGBl. II Nr. 372/2014, zuletzt geändert durch die Verordnung BGBl. II Nr. 75/2017, mit Inkrafttreten dieser Verordnung außer Kraft.
-Version since 2022-10-29
+Version since 2022-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247853)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

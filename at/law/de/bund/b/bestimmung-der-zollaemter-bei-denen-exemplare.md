@@ -4,6 +4,8 @@ short: "Bestimmung der Zollämter, bei denen Exemplare, Teile oder Erzeugnisse g
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 196/1982"
 source_id: "10010429"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010429"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

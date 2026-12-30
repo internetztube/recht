@@ -4,6 +4,8 @@ short: "Vereinfachung des Meldewesens und Entrichtung der Beiträge zur Krankenv
 type: "verordnungen"
 first_published: "BGBl. Nr. 44/1988"
 source_id: "10008663"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008663"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

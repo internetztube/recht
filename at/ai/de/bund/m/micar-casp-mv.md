@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 71/2026. [in force today (official)](htt
 **Allgemeine Bestimmungen**
 **Zweck**
 § 1. Diese Verordnung dient der Festlegung der Meldestichtage, Meldeintervalle, Gliederung und Inhalte von Meldungen durch Anbieter von Kryptowerte-Dienstleistungen gemäß § 10 Abs. 1 und 2 MiCA-VVG.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276803)
 
 ## § 2 MiCAR-CASP-MV
 **Anwendungsbereich**
@@ -15,7 +15,7 @@ Version since 2026-06-15
 - 1. die gemäß Art. 59 Abs. 1 Buchstabe a der Verordnung (EU) 2023/1114 berechtigt ist aufgrund einer Zulassung als Anbieter von Kryptowerte-Dienstleistungen gemäß Art. 63 der Verordnung (EU) 2023/1114 oder
 - 2. der es gemäß Art. 59 Abs. 1 Buchstabe b der Verordnung (EU) 2023/1114 als Finanzunternehmen gestattet ist gemäß Art. 60 der Verordnung (EU) 2023/1114
 in der Union Kryptowerte-Dienstleistungen anzubieten.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276804)
 
 ## § 3 MiCAR-CASP-MV
 **Meldekonventionen**
@@ -24,12 +24,12 @@ Version since 2026-06-15
 - 1. Gemäß dem durchschnittlichen Euro-Kassapreis am Meldestichtag der drei volumenstärksten Anbieter von Kryptowerte-Dienstleistungen, die eine Handelsplattform für Kryptowerte in der Europäischen Union gemäß Art. 3 Abs. 1 Z 16 Buchstabe b der Verordnung (EU) 2023/1114 betreiben oder
 - 2. gemäß dem zuletzt verfügbaren Marktkurs eines allgemein anerkannten Kursdatenanbieters für Kryptowerte.
 Die gewählte Kursquelle ist zu dokumentieren und konsistent anzuwenden.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276805)
 
 ## § 4 MiCAR-CASP-MV
 **Meldeweg**
 § 4. Meldungen von meldepflichtigen Personen gemäß § 2 Z 1 und 2 sind an die FMA zu erstatten.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276806)
 
 ## § 5 MiCAR-CASP-MV
 **2. Abschnitt**
@@ -40,7 +40,7 @@ Version since 2026-06-15
 - 1. den Jahresabschluss und prudentielle aufsichtsrechtliche Sicherheitsvorkehrungen gemäß § 6 Abs. 3 ist unverzüglich nach Abschluss des Geschäftsjahres, spätestens jedoch innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres, zu übermitteln;
 - 2. Informationen zu Kryptowerte-Dienstleistungen, Tätigkeiten, Aufträgen und Geschäften gemäß § 6 Abs. 4 ist jeweils zum Stichtag 30. Juni und 31. Dezember zu erstellen und unverzüglich, spätestens bis zum jeweils 11. August und 11. Februar, zu übermitteln;
 - 3. Informationen zu Kryptowerte-Dienstleistungen, Tätigkeiten, Aufträgen und Geschäften gemäß § 7 Abs. 2 ist jeweils zum Stichtag 31. Dezember zu erstellen und unverzüglich, spätestens bis zum 11. Februar, zu übermitteln.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276807)
 
 ## § 6 MiCAR-CASP-MV
 **Meldungen von Personen mit Zulassung gemäß Art. 63 der Verordnung (EU) 2023/1114**
@@ -66,7 +66,7 @@ zu erfolgen.
 - 8. Angaben zur Beratung zu Kryptowerten gemäß Anlage 3 Abschnitt 8 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe h der Verordnung (EU) 2023/1114;
 - 9. Angaben zur Portfolioverwaltung von Kryptowerten gemäß Anlage 3 Abschnitt 9 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe i der Verordnung (EU) 2023/1114;
 - 10. Angaben zur Erbringung von Transferdienstleistungen für Kryptowerte für Kunden gemäß Anlage 3 Abschnitt 10 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe j der Verordnung (EU) 2023/1114.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276808)
 
 ## § 7 MiCAR-CASP-MV
 **Meldungen von Finanzunternehmen, denen die Erbringung von Kryptowerte-Dienstleistungen gemäß Art. 60 gestattet ist**
@@ -82,7 +82,7 @@ Version since 2026-06-15
 - 8. Angaben zur Beratung zu Kryptowerten gemäß Anlage 3 Abschnitt 8 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe h der Verordnung (EU) 2023/1114;
 - 9. Angaben zur Portfolioverwaltung von Kryptowerten gemäß Anlage 3 Abschnitt 9 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe i der Verordnung (EU) 2023/1114;
 - 10. Angaben zur Erbringung von Transferdienstleistungen für Kryptowerte für Kunden gemäß Anlage 3 Abschnitt 10 bei Erbringung der Kryptowerte-Dienstleistung gemäß Art. 3 Abs. 1 Z 16 Buchstabe j der Verordnung (EU) 2023/1114.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276809)
 
 ## § 8 MiCAR-CASP-MV
 **3. Abschnitt**
@@ -93,35 +93,35 @@ Version since 2026-06-15
 - 1. Soweit auf Bestimmungen des MiCA-Verordnung-Vollzugsgesetzes – MiCA-VVG, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 anzuwenden;
 - 2. soweit auf Bestimmungen der Verordnung (EU) 2023/1114 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, geändert durch Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90658 vom 30.10.2024;
 - 3. soweit auf Bestimmungen des Unternehmensgesetzbuchs – UGB, dRGBl. S. 219/1897, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 anzuwenden.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276810)
 
 ## § 9 MiCAR-CASP-MV
 **Sprachliche Gleichbehandlung**
 § 9. Soweit in dieser Verordnung personenbezogene Bezeichnungen angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276811)
 
 ## § 10 MiCAR-CASP-MV
 **Inkrafttreten**
 § 10. Diese Verordnung tritt mit 15. Juni 2026 in Kraft und ist erstmals auf Meldungen anzuwenden, deren Meldestichtag nach dem 15. Juni 2026 liegt.
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276812)
 
 ## Anl. 1 MiCAR-CASP-MV
 **Anlage 1**
 **zu unternehmensbezogenen Stammdaten der MiCAR Crypto-Asset Service Provider Meldeverordnung (MiCAR-CASP-MV)**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276813)
 
 ## Anl. 2 MiCAR-CASP-MV
 **Anlage 2**
 **zu sonstigen unternehmensbezogenen Daten betreffend den Jahresabschluss und prudentielle aufsichtliche Sicherheitsvorkehrungen der MiCAR Crypto-Asset Service Provider Meldeverordnung (MiCAR-CASP-MV)**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276814)
 
 ## Anl. 3 MiCAR-CASP-MV
 **Anlage 3**
 **zu sonstigen unternehmensbezogenen Daten betreffend Informationen zu Kryptowerte Dienstleistungen, Tätigkeiten, Aufträgen und Geschäften der MiCAR Crypto-Asset Service Provider Meldeverordnung (MiCAR-CASP-MV)**
 (Anm.: Anlage 3 als PDF dokumentiert)
-Version since 2026-06-15
+Version since 2026-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276815)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

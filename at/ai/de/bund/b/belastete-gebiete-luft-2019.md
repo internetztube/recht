@@ -40,47 +40,47 @@ Ordinance, first published BGBl. II Nr. 101/2019. [in force today (official)](ht
 - 7. Wien:
   - a) das Stadtgebiet von Wien mit Ausnahme der Katastralgemeinden Josefsdorf, Kahlenbergerdorf, Kaiserebersdorf Herrschaft, Landjägermeisteramt und Salmannsdorf (Stickstoffdioxid),
   - b) im Stadtgebiet von Wien die Katastralgemeinden Innere Stadt, Leopoldstadt, Landstraße, Wieden, Margareten, Mariahilf, Neubau, Josefstadt, Alsergrund, Brigittenau (PM10).
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213918)
 
 ## § 2 Belastete Gebiete (Luft) 2019
 **Umsetzung von Unionsrecht**
 § 2. Durch diese Verordnung wird die Richtlinie 2011/92/EU über die Umweltverträglichkeitsprüfung bei bestimmten öffentlichen und privaten Projekten, ABl. Nr. L 26 vom 28.01.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/52/EU, ABl. Nr. L 124 vom 25.04.2014 S. 1, umgesetzt.
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213919)
 
 ## § 3 Belastete Gebiete (Luft) 2019
 **Inkrafttreten, Außerkrafttreten**
 § 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt die Verordnung über belastete Gebiete (Luft) zum Umweltverträglichkeitsprüfungsgesetz 2000, BGBl. II Nr. 166/2015 außer Kraft.
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213920)
 
 ## Anl. 1 Belastete Gebiete (Luft) 2019
 **Anlage 1**
 **Belastetes Gebiet Linz Zentrum**
 (Anm.: Anlage 1 als PDF dargestellt)
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213921)
 
 ## Anl. 2 Belastete Gebiete (Luft) 2019
 **Anlage 2**
 **Belastetes Gebiet Hallein**
 (Anm.: Anlage 2 als PDF dargestellt)
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213922)
 
 ## Anl. 3 Belastete Gebiete (Luft) 2019
 **Anlage 3**
 **Belastetes Gebiet Blei im Staubniederschlag (Tirol)**
 (Anm.: Anlage 3 als PDF dargestellt)
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213923)
 
 ## Anl. 4 Belastete Gebiete (Luft) 2019
 **Anlage 4**
 **Belastetes Gebiet Lustenau**
 (Anm.: Anlage 4 als PDF dargestellt)
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213924)
 
 ## Anl. 5 Belastete Gebiete (Luft) 2019
 **Anlage 5**
 **Belastetes Gebiet Höchst**
 (Anm.: Anlage 5 als PDF dargestellt)
-Version since 2019-04-24
+Version since 2019-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213925)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

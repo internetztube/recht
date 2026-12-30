@@ -62,7 +62,7 @@ a) Flüssigzucker, bei dem die Farbe in Lösung 25 ICUMSA-Einheiten (nach dem Ve
 b) Invertflüssigzucker und Invertzuckersirup, bei denen
 – der Gehalt an Leitfähigkeitsasche 0,1% nicht übersteigt;
 – die Farbe in Lösung 25 ICUMSA-Einheiten (nach dem Verfahren in Anhang lit. c) nicht übersteigt.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045336)
 
 ## § 2 Zuckerverordnung
 **Kennzeichnungsbestimmungen**
@@ -73,21 +73,21 @@ Version since 2003-10-11
 (5) Bei Flüssigzucker, Invertflüssigzucker und Invertzuckersirup ist der Gehalt an Trockenmasse und Invertzucker anzugeben.
 (6) Bei Invertzuckersirup, der Kristalle in der Lösung enthält, ist der Zusatz „kristallisiert“ anzugeben.
 (7) Enthalten die in § 1 Z 7 und 8 genannten Erzeugnisse mehr als 5% Fruktose in Gewicht in der Trockenmasse, so sind sie im Hinblick auf ihre Sachbezeichnung und als Zutaten als „Glukose-Fruktose-Sirup“ oder als „Fruktose-Glukose-Sirup“ bzw. als „getrockneter Glukose-Fruktose-Sirup“ oder als „getrockneter Fruktose-Glukose-Sirup“ zu kennzeichnen, je nachdem, ob der Glukose- oder der Fruktosebestandteil den größeren Anteil ausmacht.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045337)
 
 ## § 3 Zuckerverordnung
 **Schlussbestimmungen**
 § 3. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung über Zucker und einige Zuckerarten, BGBl. Nr. 551/1994, außer Kraft.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045338)
 
 ## § 4 Zuckerverordnung
 § 4. (1) Erzeugnisse, die nicht den Bestimmungen dieser Verordnung, jedoch den Bestimmungen der Verordnung über Zucker und einige Zuckerarten, BGBl. Nr. 551/1994, entsprechen, dürfen bis zum 12. Juli 2004 in Verkehr gebracht werden.
 (2) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 12. Juli 2004 entsprechend den Bestimmungen der Verordnung über Zucker und einige Zuckerarten, BGBl. Nr. 551/1994, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045339)
 
 ## § 5 Zuckerverordnung
 § 5. Durch diese Verordnung wird die Richtlinie 2001/111/EG des Rates vom 20. Dezember 2001 über bestimmte Zuckerarten für die menschliche Ernährung, ABl. Nr. L 10 vom 12. Jänner 2002, in österreichisches Recht umgesetzt.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045340)
 
 ## Anl. 1 Zuckerverordnung
 **Anhang**
@@ -96,7 +96,7 @@ Ein „Punk“ entspricht
 - a) bei dem Farbtyp: 0,5 Einheiten nach der Methode des Braunschweiger Instituts für landwirtschaftliche Technologie und Zuckerindustrie, wie sie in Abschnitt A Z 2 des Anhangs zur Verordnung (EWG) Nr. 1265/69 der Kommission vom 1. Juli 1969 über die Methoden zur Bestimmung der Qualität von Zucker, der von den Interventionsstellen gekauft wird, ABl. Nr. L 163 vom 1. Juli 1969, angegeben ist;
 - b) beim Aschegehalt: 0,0018% nach der Methode der International Commission for Uniform Methods of Sugar Analyses (ICUMSA), wie sie in Abschnitt A Z 1 des Anhangs der Verordnung (EWG) Nr. 1265/69 angegeben ist;
 - c) bei der Farbe in Lösung: 7,5 Einheiten nach der in Abschnitt A Z 3 des Anhangs der Verordnung (EWG) Nr. 1265/69 angegebenen ICUMSA-Methode.
-Version since 2003-10-11
+Version since 2003-10-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

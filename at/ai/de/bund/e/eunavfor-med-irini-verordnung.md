@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 222/2020. [in force today (official)](ht
 - 2. Beobachtungs- und Überwachungstätigkeiten zu illegalen Ausfuhren von Erdöl aus Libyen in Durchführung der Maßnahmen der Vereinten Nationen;
 - 3. den Kapazitätsaufbau und die Schulung der libyschen Küstenwache sowie der libyschen Marine bei Strafverfolgungsaufgaben auf See, insbesondere zur Verhinderung von Schleuserkriminalität und Menschenhandel und
 - 4. einen Beitrag zur Zerschlagung des Geschäftsmodells der Schleuser- und Menschenhändlernetze durch die Aufdeckung und Beobachtung von Schleuser- und Menschenhändlernetzen.
-Version since 2020-05-23
+Version since 2020-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223416)
 
 ## § 2 EUNAVFOR MED IRINI – Verordnung
 **Befugnisse und Mittel**
@@ -24,12 +24,12 @@ Version since 2020-05-23
 - 6. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen gegen EUNAVFOR MED IRINI oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 7. Maßnahmen zum Schutz und zur Sicherung der EUNAVFOR MED IRINI oder anderer im Rahmen des Einsatzes zu schützender Personen und Sachen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019 betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 7 angewendet werden.
-Version since 2020-05-23
+Version since 2020-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223417)
 
 ## § 3 EUNAVFOR MED IRINI – Verordnung
 **In- und Außerkrafttreten**
 § 3. Mit Inkrafttreten dieser Verordnung tritt die Zweite Verordnung der Bundesregierung über die Befugnisse der zum Auslandseinsatz in das südliche zentrale Mittelmeer entsendeten Personen (2. EUNAVFOR MED Operation SOPHIA – Verordnung), BGBl. II Nr. 273/2016, außer Kraft.
-Version since 2020-05-23
+Version since 2020-05-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223418)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

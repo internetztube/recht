@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 257/2023. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung regelt die Information, die Kontrolle und Abrechnung der Personalausgaben für administrative Assistenzen an öffentlichen allgemeinbildenden Pflichtschulen gemäß § 4 Abs. 9 des Finanzausgleichsgesetzes 2017 (FAG 2017), BGBl. I Nr. 116/2016.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255488)
 
 ## § 2 AdminAss-Controllingverordnung
 **Begriffsbestimmungen**
@@ -19,7 +19,7 @@ Version since 2023-09-01
 - 5. unter monatlicher Bedarfsmeldung: die Meldung der für den Folgemonat als voraussichtlich zu refundierender Personalaufwand zu veranschlagenden Aktivitätsbezüge der administrativen Assistenzen (66,67 vH Bundesanteil);
 - 6. unter Detailanforderung: die Meldung der im laufenden Monat zu refundierenden Aktivitätsbezüge der administrativen Assistenzen (66,67 vH Bundesanteil);
 - 7. unter Höchstbetrag: der auf Grundlage der Volkszahl je Schuljahr und Bundesland zu ermittelnde Betrag in Euro an den gesamten Bundesmitteln gemäß § 4 Abs. 9 Finanzausgleichsgesetz 2017 (FAG 2017), BGBl. I Nr. 116/2016.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255489)
 
 ## § 3 AdminAss-Controllingverordnung
 **2. Abschnitt**
@@ -28,13 +28,13 @@ Version since 2023-09-01
 § 3. (1) Die Länder haben der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung Daten über Personen, die als administrative Assistenzen an öffentlichen allgemeinbildenden Pflichtschulen arbeiten, in der Darstellung gemäß der Anlage elektronisch so zu übermitteln, dass ein Datensatz einer Person entspricht (pseudonymisierte Individualdatensätze). Bei Übermittlung ist das in der Anlage vorgesehene Datenformat zu verwenden.
 (2) Erhebungsstichtag ist der letzte Tag eines jeden Monats. Berichtstermin für den jeweiligen Monatsstand ist spätestens der zehnte Tag des zweitfolgenden Monats.
 (3) Vor der Übermittlung der Daten sind alle erforderlichen Bearbeitungen im Datenbestand durchzuführen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255490)
 
 ## § 4 AdminAss-Controllingverordnung
 **Informationsrechte und -pflichten der Bundesländer**
 § 4. (1) Jedes Land hat das Recht, in die von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung geführte Datenbank hinsichtlich der von ihm übermittelten Daten unentgeltlich Einsicht zu nehmen und diese zu nutzen.
 (2) Auf Verlangen der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung hat das jeweilige Land umgehend, jedenfalls binnen sechs Wochen, die übermittelten Daten zu erläutern, bei nicht vollständiger Übermittlung der Daten die von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung genau benannten Angaben zu ergänzen und Rückfragen zu beantworten.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255491)
 
 ## § 5 AdminAss-Controllingverordnung
 **3. Abschnitt**
@@ -45,7 +45,7 @@ Version since 2023-09-01
 - 2. 0,25 Vollbeschäftigungsäquivalente für Schulen mit 80 bis 200 Schülerinnen und Schülern,
 - 3. bis zu 0,25 Vollbeschäftigungsäquivalente für Schulen mit weniger als 80 Schülerinnen und Schülern,
 wobei grundsätzlich eine Bündelung mehrerer Schulstandorte zur Erzielung eines höheren Beschäftigungsausmaßes angestrebt werden soll. Die obig genannten Richtwerte können in Abhängigkeit vom jeweiligen Bedarf je Schulstandort, insbesondere in Hinblick auf die Zahl der Schülerinnen und Schüler des Standortes, über- oder unterschritten werden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255492)
 
 ## § 6 AdminAss-Controllingverordnung
 **Eingesetzte Vollbeschäftigungsäquivalente**
@@ -55,42 +55,42 @@ Die für das Schuljahr gemeldeten Werte aus den Datenfeldern BAUSM und BAUSMK de
 - 2. Die Zahl der Mehrdienstleistungen der 12 Monate eines Schuljahres in Stunden aus dem Datenfeld MDL sind zu addieren und durch (4,33 x 12 x 40) zu teilen.
 - 3. Der Summe der gemäß Z 1 errechneten Vollbeschäftigungsäquivalente (Grundbeschäftigung) sind die gemäß Z 2 ermittelten Vollbeschäftigungsäquivalente (umgerechnete Mehrdienstleistungen) hinzuzuzählen.
 - 4. Die so ermittelte Zahl der eingesetzten Vollbeschäftigungsäquivalente wird auf zwei Stellen nach dem Komma gerundet.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255493)
 
 ## § 7 AdminAss-Controllingverordnung
 **Monatliche Bedarfsmeldung und Detailanforderung**
 § 7. (1) Die Länder haben dem Bundesministerium für Bildung, Wissenschaft und Forschung bis spätestens 15. eines jeden Monats, sofern dieser ein Werktag ist, ansonsten spätestens an dem, dem 15. vorangehenden Werktag, die monatliche Bedarfsmeldung zu übermitteln.
 (2) Die Länder haben dem Bundesministerium für Bildung, Wissenschaft und Forschung bis spätestens 12. eines jeden Monats, sofern dieser ein Werktag ist, ansonsten spätestens an dem, dem 12. vorangehenden Werktag, die Detailanforderung zu übermitteln. Das Bundesministerium für Bildung, Wissenschaft und Forschung hat den Ländern hierzu vor Beginn des jeweiligen Schuljahres einen exakten Terminplan der Detailanforderungstermine bereitzustellen.
 (3) Für ein Schuljahr kann je Bundesland in Summe maximal der Höchstbetrag angefordert werden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255494)
 
 ## § 8 AdminAss-Controllingverordnung
 **Abrechnung**
 § 8. (1) Die Abrechnung eines Schuljahres erfolgt durch die Gegenüberstellung der Summe der refundierten monatlichen Detailanforderungen mit der Summe der gemeldeten Werte aus dem Datenfeld PERSAUFW multipliziert mit 66,67 vH.
 (2) Stellt der Bund eine Abweichung fest, so hat er dies dem betreffenden Bundesland mitzuteilen und es aufzufordern, binnen zwei Wochen Stellung zu beziehen. Der Bund ist verpflichtet, sich binnen weiterer zwei Wochen zu der Stellungnahme des Landes zu äußern.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255495)
 
 ## § 9 AdminAss-Controllingverordnung
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Geltung und Wirksamkeit anderer Rechtsvorschriften**
 § 9. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der mit dem Inkrafttreten dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255496)
 
 ## § 10 AdminAss-Controllingverordnung
 **Personenbezogene Bezeichnungen**
 § 10. Soweit in dieser Verordnung sowie in der Anlage auf natürliche Personen bezogene Bezeichnungen angeführt sind, beziehen sich diese auf alle Geschlechtsformen in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255497)
 
 ## § 11 AdminAss-Controllingverordnung
 **Übergangsbestimmung**
 § 11. Sofern die elektronische Datenübermittlung gemäß § 3 in Verbindung mit der Anlage nicht in ausreichender Qualität erfolgt, kann das Bundesministerium für Bildung, Wissenschaft und Forschung zusätzlich zur Datenübermittlung gemäß § 3 die Übermittlung von Daten unter Verwendung von zur Verfügung gestellten Formblättern anordnen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255498)
 
 ## § 12 AdminAss-Controllingverordnung
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit 1. September 2023 in Kraft.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255499)
 
 ## Anl. 1 AdminAss-Controllingverordnung
 **Anlage zu § 3 Abs. 1**
@@ -127,7 +127,7 @@ Sofern in der Spalte „Definition“ der nachfolgenden Tabellen die Buchstabenf
 | KIZU | 8-stellig, numerisch (NK) | Kinderzuschuss |
 | AUFW | 8-stellig, numerisch (NK) | Aufwandsentschädigung |
 | ABFE | 8-stellig, numerisch (NK) | Abfertigung alt |
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255500)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

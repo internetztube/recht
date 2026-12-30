@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 438/2012. [in force today (official)](ht
 **Lehrberuf Seilbahntechnik**
 § 1. (1) Der Lehrberuf Seilbahntechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Seilbahntechniker oder Seilbahntechnikerin) zu bezeichnen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145033)
 
 ## § 2 Seilbahntechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2013-01-01
 - 6. Anwenden der betrieblichen Signal- und Kommunikationsanlagen wie zB von Funksystemen,
 - 7. Beraten und Informieren von Kunden sowie Behandeln von Reklamationen,
 - 8. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheits- und Umweltschutzvorschriften sowie von Normen und Qualitätsstandards.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145034)
 
 ## § 3 Seilbahntechnik-Ausbildungsordnung
 **Berufsbild**
@@ -80,7 +80,7 @@ Version since 2013-01-01
 | 47. | Die für den Lehrberuf relevanten Maßnahmen und Vorschriften zum Schutze der Umwelt: Grundkenntnisse der betrieblichen Maßnahmen zum sinnvollen Energieeinsatz im berufs-relevanten Arbeitsbereich; Grundkenntnisse der im berufsrelevanten Arbeitsbereich anfallenden Reststoffe und über deren Trennung, Verwertung sowie über die Entsorgung des Abfalls |
 | 48. | Kenntnis der einschlägigen maschinenbautechnischen und elektrotechnischen Bau- und Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit unter besonderer Beachtung der von den Versorgungseinrichtungen ausgehenden Gefahren |
 | 49. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145035)
 
 ## § 4 Seilbahntechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -89,7 +89,7 @@ Version since 2013-01-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Seilbahntechnik, Technologie und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145036)
 
 ## § 5 Seilbahntechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -98,7 +98,7 @@ Version since 2013-01-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145037)
 
 ## § 6 Seilbahntechnik-Ausbildungsordnung
 **Seilbahntechnik**
@@ -112,7 +112,7 @@ Version since 2013-01-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145038)
 
 ## § 7 Seilbahntechnik-Ausbildungsordnung
 **Technologie**
@@ -125,7 +125,7 @@ Version since 2013-01-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145039)
 
 ## § 8 Seilbahntechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -137,7 +137,7 @@ Version since 2013-01-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145040)
 
 ## § 9 Seilbahntechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -151,7 +151,7 @@ Version since 2013-01-01
 - 2. richtiger und maßgenauer Zusammenbau nach vorgegebenen Richtlinien,
 - 3. richtige Montage und Funktionsfähigkeit,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge und Messgeräte.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145041)
 
 ## § 10 Seilbahntechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -159,13 +159,13 @@ Version since 2013-01-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten festzustellen. Im Fachgespräch soll der Prüfungskandidat zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind, Werkzeuge, Demonstrationsobjekte, Arbeitsbehelfe oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten nicht möglich ist.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145042)
 
 ## § 11 Seilbahntechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht Genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145043)
 
 ## § 12 Seilbahntechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -173,7 +173,7 @@ Version since 2013-01-01
 (2) Die Ausbildungsordnung für den Lehrberuf Seilbahnfachmann/Seilbahnfachfrau, BGBl. II Nr. 107/2008, tritt unbeschadet Abs. 3 mit Ablauf des 31. Dezember 2012 außer Kraft.
 (3) Lehrlinge, die am 31. Dezember 2012 im Lehrberuf Seilbahnfachmann/Seilbahnfachfrau ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Seilbahnfachmann/Seilbahnfachfrau gemäß der in Abs. 2 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Seilbahntechnik voll anzurechnen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145044)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

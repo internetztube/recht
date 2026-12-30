@@ -64,7 +64,7 @@ TÄTIG WERDEND nach Kapitel VII der Satzung der Vereinten Nationen,
 19. BITTET alle Staaten NACHDRÜCKLICH, auf den Anfang Mai 1992 vom Amt des Hochkommissärs der Vereinten Nationen für die Flüchtlinge, von UNICEF und von der Weltgesundheitsorganisation herausgegebenen Revidierten gemeinsamen Appell zu humanitärer Unterstützung zu reagieren;
 20. WIEDERHOLT die in Ziffer 2 der Resolution 752 (1992) enthaltene Aufforderung, daß alle Parteien ihre Bemühungen im Rahmen der Konferenz über Jugoslawien fortsetzen und daß die drei Bevölkerungsgruppen in Bosnien und Herzegowina ihre Gespräche über eine Verfassung für Bosnien und Herzegowina wiederaufnehmen;
 21. BESCHLIESST, mit dieser Frage aktiv befaßt zu bleiben und erforderlichenfalls umgehend weitere Schritte zur Herbeiführung einer friedlichen Lösung im Einklang mit den einschlägigen Resolutionen des Rates zu prüfen.
-Version since 1992-06-30
+Version since 1992-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013855)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

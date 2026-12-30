@@ -18,7 +18,7 @@ Ordinance, first published BGBl. II Nr. 72/2003. [in force today (official)](htt
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Orgelbauer oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102590)
 
 ## § 2 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Harmonikamacher (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:
@@ -36,7 +36,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Harmonikamacher oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102592)
 
 ## § 3 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 3. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Klaviermacher (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:
@@ -54,7 +54,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Klaviermacher und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102594)
 
 ## § 4 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 4. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Streich- und Saiteninstrumenteerzeuger (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:
@@ -72,7 +72,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Streich- und Saiteninstrumenteerzeuger oder den erfolgreichen Besuch der Fachschule für Kunsthandwerk, Ausbildungszweig Musikinstrumentenbau, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102595)
 
 ## § 5 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 5. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Holzblasinstrumenteerzeuger (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:
@@ -90,7 +90,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Holzblasinstrumenteerzeuger und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102596)
 
 ## § 6 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 6. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Blechblasinstrumenteerzeuger (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:
@@ -109,7 +109,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Blechblasinstrumenteerzeuger und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102597)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

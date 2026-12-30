@@ -4,6 +4,8 @@ short: "Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 248/2008"
 source_id: "20005887"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005887"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

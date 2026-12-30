@@ -7,7 +7,7 @@ Auf Grund des § 4a Abs. 2 des Markenschutzgesetzes 1953, BGBl. Nr. 38, wird im 
 Diese Hoheitszeichen sind
 - 1. die kanadische Staatsfahne, deren Darstellung im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt,
 - 2. das Emblem, das aus dem roten Ahornblatt besteht, wie es im Mittelfeld der kanadischen Staatsfahne ersichtlich ist.
-Version since 1967-05-13
+Version since 1967-05-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12027580)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

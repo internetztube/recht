@@ -4,6 +4,8 @@ short: "Teilweise Aufhebung des Abkommens zwischen Österreich und der Türkei �
 type: "kundmachungen"
 first_published: "BGBl. Nr. 66/1990"
 source_id: "10005698"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005698"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

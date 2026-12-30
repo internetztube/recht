@@ -4,7 +4,7 @@ Federal act, first published BGBl. Nr. 264/1966. [in force today (official)](htt
 
 ## § 1 Sicherheitsfilmgesetz
 § 1. Dieses Bundesgesetz gilt für Laufbildfilme (Negativ- und Positivfilme), die gewerbsmäßig verwendet, bearbeitet, behandelt, gelagert oder in den inländischen Verkehr gebracht werden.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069139)
 
 ## § 2 Sicherheitsfilmgesetz
 **Begriffsbestimmungen**
@@ -12,21 +12,21 @@ Version since 1967-04-01
 (2) Sicherheitsfilm ist ein Film, der schwer entzündlich und schwer brennbar ist.
 (3) Anerkannter Sicherheitsfilm ist ein Film, der von der Behörde (§ 5) als Sicherheitsfilm anerkannt worden ist.
 (4) Unter „gewerbsmäßig in den inländischen Verkehr bringen“ im Sinne dieses Bundesgesetzes ist jede gewerbsmäßige Abgabe von Laufbildfilmen ohne Rücksicht auf den Herstellungsort, ohne Rücksicht auf den Rechtstitel, auf den sich die Abgabe gründet, und ohne Rücksicht darauf, ob dadurch Eigentum übertragen wird oder nicht, zu verstehen.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069140)
 
 ## § 3 Sicherheitsfilmgesetz
 **Gewerbsmäßiger Verkehr mit Laufbildfilmen**
 § 3. Laufbildfilme dürfen nur dann gewerbsmäßig verwendet, bearbeitet, behandelt oder in den inländischen Verkehr gebracht werden, wenn sie
 - a) zur Gänze auf anerkanntem Sicherheitsfilm (§ 2 Abs. 3) hergestellt und
 - b) in vorgeschriebener Weise gekennzeichnet sind (§ 6).
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069141)
 
 ## § 4 Sicherheitsfilmgesetz
 **Lagerung von Laufbildfilmen**
 § 4. (1) Die gewerbsmäßige Lagerung von Laufbildfilmen, die nicht den Voraussetzungen des § 3 lit. a und lit. b entsprechen, ist verboten.
 (2) Der nach dem Standort des Unternehmens zuständige Landeshauptmann hat im Einzelfall durch Bescheid Ausnahmen vom Verbot des Abs. 1 zuzulassen, wenn es sich um die Lagerung von Laufbildfilmen von dokumentarischem, künstlerischem oder wissenschaftlichem Wert handelt und die Sicherheit der Lagerung von Nitrofilmen gewährleistet ist.
 (3) Die Bestimmungen der Abs. 1 und 2 finden keine Anwendung auf die Lagerung von Laufbildfilmen durch Personen, die Filmmaterial gewerbsmäßig herstellen.
-Version since 1969-04-01
+Version since 1969-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069142)
 
 ## § 5 Sicherheitsfilmgesetz
 **Anerkennung**
@@ -41,7 +41,7 @@ Version since 1969-04-01
 - d) wie die Prüfung durchzuführen ist, wobei auch die Durchführung einer bestimmten Zahl von Versuchen angeordnet werden kann.
 (6) Im Ausland anerkannten Sicherheitsfilm kann der Landeshauptmann auch ohne das gemäß Abs. 4 erforderliche Gutachten anerkennen, wenn die Anerkennung im Ausland nach gleichwertigen Grundsätzen, wie sie für die Anerkennung im Inland vorgeschrieben sind, ausgesprochen worden ist.
 (7) Die Anerkennung gilt für das ganze Bundesgebiet. Der gemäß § 5 Abs. 1 zur Anerkennung jeweils zuständige Landeshauptmann hat die anderen Landeshauptmänner, das Bundesministerium für Handel, Gewerbe und Industrie und das Bundesministerium für soziale Verwaltung von seinen Entscheidungen zu verständigen.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069143)
 
 ## § 6 Sicherheitsfilmgesetz
 **Kennzeichnung**
@@ -49,23 +49,23 @@ Version since 1967-04-01
 (2) Behälter zur Aufbewahrung von Laufbildfilmen, die den Voraussetzungen des § 3 nicht entsprechen, müssen mit einem auf die Feuergefährlichkeit des Inhaltes hinweisenden Kennzeichen versehen sein, das sie von den Behältern für Laufbildsicherheitsfilme deutlich unterscheidet.
 (3) Das Bundesministerium für Handel, Gewerbe und Industrie hat die Art der Kennzeichnung der Laufbildsicherheitsfilme und der im Abs. 2 genannten Behälter durch Verordnung festzulegen.
 (4) Eine Kennzeichnung gemäß Abs. 1 darf nur auf Laufbildsicherheitsfilmen angebracht werden.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069144)
 
 ## § 7 Sicherheitsfilmgesetz
 **Verbot der Änderung von Laufbildsicherheitsfilmen**
 § 7. Laufbildsicherheitsfilme dürfen keiner Behandlung unterzogen werden, durch die sie die Eigenschaft verlieren, schwer entzündlich und schwer brennbar zu sein.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069145)
 
 ## § 8 Sicherheitsfilmgesetz
 **Bestimmungen über die Betriebsanlagen**
 § 8. (1) Die Anlagen, die zur Ausübung der im § 1 genannten Tätigkeiten dienen, bedürfen der Genehmigung durch die Gewerbebehörde gemäß den Vorschriften des III. Hauptstückes der Gewerbeordnung ebenso wie die Änderungen dieser Anlagen (§ 32 GewO).
 (2) Die Bestimmungen des Abs. 1 finden keine Anwendung auf die gewerbsmäßige Lagerung von weniger als 300 kg Laufbildsicherheitsfilmen.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069146)
 
 ## § 9 Sicherheitsfilmgesetz
 **Probeentnahme**
 § 9. Bestehen Zweifel, ob Laufbildfilme den Voraussetzungen des § 3 entsprechen, so sind die Gewerbebehörden befugt, in den im § 8 genannten Anlagen Filmproben zum Zwecke der Untersuchung kostenlos zu entnehmen.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069147)
 
 ## § 10 Sicherheitsfilmgesetz
 **Strafbestimmungen**
@@ -76,7 +76,7 @@ Version since 1967-04-01
 - d) wer Laufbildsicherheitsfilme einer nach § 7 unzulässigen Behandlung unterzieht;
 - e) wer die kostenlose Entnahme einer Filmprobe entgegen der Bestimmung des § 9 verweigert oder vereitelt;
 - f) wer die Bestimmung des § 11 Abs. 4 übertritt.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069148)
 
 ## § 11 Sicherheitsfilmgesetz
 **Übergangsbestimmungen**
@@ -86,7 +86,7 @@ Version since 1967-04-01
 (4) Personen, die die in Abs. 3 bezeichneten Laufbildfilme gewerbsmäßig vertreiben oder verleihen, haben eine Bescheinigung auszustellen, in der bestätigt wird, daß der Laufbildfilm auf einem Film der im Abs. 3 bezeichneten Art hergestellt ist.
 (5) Auf Behälter zur Aufbewahrung der im Abs. 3 bezeichneten Laufbildfilme findet § 6 Abs. 2 keine Anwendung.
 (6) Die Bestimmungen des Arbeitsinspektionsgesetzes 1956, BGBl. Nr. 147, werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069149)
 
 ## § 12 Sicherheitsfilmgesetz
 **Schlußbestimmungen**
@@ -99,12 +99,12 @@ die Verordnung zur Durchführung der Verordnung über den Sicherheitsfilm vom 31
 die Zweite Verordnung zur Durchführung der Verordnung über den Sicherheitsfilm vom 28. März 1940, Deutsches RGBl. I S. 569, und
 die Dritte Verordnung zur Durchführung der Verordnung über den Sicherheitsfilm vom 25. Juli 1942, Deutsches RGBl. I S. 478, außer Kraft.
 (5) Mit dem im Abs. 2 genannten Zeitpunkt tritt die Verordnung vom 31. Jänner 1922, BGBl. Nr. 79, betreffend den gewerbsmäßigen Verkehr mit Filmen, soweit ihre Bestimmungen nicht bereits durch dieses Bundesgesetz außer Wirksamkeit gesetzt worden sind, außer Kraft.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069150)
 
 ## § 13 Sicherheitsfilmgesetz
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Handel, Gewerbe und Industrie betraut.
-Version since 1967-04-01
+Version since 1967-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069151)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

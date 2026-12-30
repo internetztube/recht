@@ -12,23 +12,23 @@ Das Fahren mit Lastkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht
 - e) auf der L 267 Alte Nordsüd Straße von Straßenkilometer 0,000 (Kreuzungsbereich L 267 / L 223) bis Straßenkilometer 5,752 (Kreuzungsbereich L 267 / L 325);
 - f) auf der L 325 Zagersdorfer Straße von Straßenkilometer 0,000 (Kreuzungsbereich L 325 / B 50) bis Straßenkilometer 4,224 (Kreuzungsbereich L 325 / L 212);
 - g) auf der P 455 Baumgartner Straße von Straßenkilometer 0,000 (Kreuzungsbereich L 455 / L 112 / L 224) bis Straßenkilometer 3,624 (Staatsgrenze).
-Version since 2008-04-16
+Version since 2008-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008458)
 
 ## § 2 ERLASSUNG-VON-FAHRVERBOTEN-FUER-LASTKRAFTFAHRZEU
 **§ 2**
 (1) Von den im § 1 angeführten Verboten ausgenommen ist der Ziel- und Quellverkehr der Gemeinden Mattersburg, Zagersdorf, Antau, Draßburg, Baumgarten, Schattendorf, Loipersbach, Rohrbach, Marz, Pöttelsdorf und Zemendorf-Stöttera. Unter Ziel- und Quellverkehr im Sinne dieser Verordnung sind Fahrten zu verstehen, die entweder ihren Ursprung oder ihr Ziel in den genannten Gemeinden haben.
 (2) Weiters sind Ausbildungs- und Prüfungsfahrten mit Fahrschulfahrzeugen von den im § 1 angeführten Verboten ausgenommen.
-Version since 2008-04-16
+Version since 2008-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008459)
 
 ## § 3 ERLASSUNG-VON-FAHRVERBOTEN-FUER-LASTKRAFTFAHRZEU
 **§ 3**
 Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.
-Version since 2008-04-16
+Version since 2008-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008460)
 
 ## § 4 ERLASSUNG-VON-FAHRVERBOTEN-FUER-LASTKRAFTFAHRZEU
 **§ 4**
 Diese Verordnung tritt nach Kundmachung im Landesgesetzblatt und mit Anbringung der Verkehrszeichen gemäß § 52 lit. a Z 7a StVO 1960 in Kraft.
-Version since 2008-04-16
+Version since 2008-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40008461)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

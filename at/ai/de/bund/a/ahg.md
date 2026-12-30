@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 20/1949. [in force today (official)](http
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/1.md): I. Abschnitt
-- [§ 7 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/2.md): II. Abschnitt
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/1.md): I. Abschnitt
+- [§ 6 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/2.md): II. Abschnitt
 - [§ 11 to Art. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/3.md): III. Abschnitt · Artikel II · Artikel III
 - [Art. 8 § 2 to Art. 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg/4.md): Übergangsbestimmungen · Verwaltungsmaßnahmen · Anhängige Verfahren · Artikel XL · Artikel XLI
 

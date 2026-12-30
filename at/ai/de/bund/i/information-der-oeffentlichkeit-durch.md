@@ -20,7 +20,7 @@ sein.
 - 2. bei unverpackten Lebensmitteln bis zum Ende der zu erwartenden Haltbarkeit,
 höchstens jedoch zwei Wochen im Einzelhandel zu verbleiben. Die Information muss in allen Betrieben eines Unternehmens zugänglich sein, in denen das betroffene Lebensmittel in Verkehr gebracht wurde.
 (5) Verfügt der Lebensmittelunternehmer über eine Internetseite, die auch dem Fernabsatz der Lebensmittel dient, so hat die Information der Öffentlichkeit gemäß Abs. 1 auch auf dieser für den Verbraucher unmittelbar erkennbar zu erfolgen.
-Version since 2011-10-19
+Version since 2011-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132217)
 
 ## § 2 Information der Öffentlichkeit durch Lebensmittelunternehmer im Einzelhandel
 § 2. Im Fall von lebensmittelbedingten Krankheitsausbrüchen gemäß § 43 Abs. 3 LMSVG hat der Aushang durch den Lebensmittelunternehmer im Einzelhandel folgende Informationen zu enthalten:
@@ -31,11 +31,11 @@ Version since 2011-10-19
 - 5. den Hinweis, dass die Warnung nicht besagt, dass die Gefährdung vom Erzeuger, Hersteller, Importeur oder Vertreiber verursacht worden ist, und
 - 6. die getroffenen oder beabsichtigten Maßnahmen.
 § 1 Abs. 2 erster Satz sowie Abs. 3, 4 und 5 ist anzuwenden.
-Version since 2011-10-19
+Version since 2011-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132218)
 
 ## § 3 Information der Öffentlichkeit durch Lebensmittelunternehmer im Einzelhandel
 § 3. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2011-10-19
+Version since 2011-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132219)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 55/2026. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung der Bediensteten im Ressortbereich des Bundesministeriums für Frauen, Wissenschaft und Forschung, die in einem öffentlich-rechtlichen oder vertraglichen Dienstverhältnis zum Bund stehen und für die gemäß Beamten-Dienstrechtsgesetz 1979 (BDG 1979) der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist, oder die auf Grund des Vertragsbedienstetengesetzes 1948 (VBG) oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind.
 (2) Bedienstete anderer Ressorts, ausgegliederter Rechtsträger oder Personen, die in keinem Dienst- oder Vertragsverhältnis zum Bund stehen, können an Ausbildungsmaßnahmen nach Maßgabe freier Plätze teilnehmen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276641)
 
 ## § 2 Grundausbildungsverordnung - BMFWF
 **Ziele der Grundausbildung**
 § 2. Mit der Grundausbildung sollen den Bediensteten Grund- und Übersichtskenntnisse sowie fachliche, methodische und soziale Fähigkeiten und deren praktische Anwendung für den vorgesehenen Aufgabenbereich vermittelt werden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276642)
 
 ## § 3 Grundausbildungsverordnung - BMFWF
 **Organisation der Grundausbildung**
@@ -20,7 +20,7 @@ Version since 2026-01-01
 (3) Die Ausbildungsbeauftragte oder der Ausbildungsbeauftragte der Dienstbehörde (Personalstelle) unterstützt die unmittelbare Vorgesetzte oder den unmittelbaren Vorgesetzten bei der Erstellung der Ausbildungspläne gemäß § 8 der vorliegenden Grundausbildungsverordnung. Sie führen gemeinsam mit der oder dem Auszubildenden ein Ausbildungsgespräch über den Aufbau und Ablauf der Grundausbildung.
 (4) Als Vortragende für die einzelnen Ausbildungsfächer sind fachlich qualifizierte Personen heranzuziehen. Für die ressortintern durchzuführenden Ausbildungsfächer werden diese von der Ausbildungsleiterin oder vom Ausbildungsleiter bestellt. Vortragende, die im Rahmen der Basislehrgänge an der Verwaltungsakademie des Bundes tätig sind, werden von der Verwaltungsakademie des Bundes bestellt.
 (5) Die Organisation und Durchführung von einzelnen Ausbildungsabschnitten der Grundausbildung kann an Dienstbehörden (Personalstellen) des Ressorts oder an andere geeignete Einrichtungen übertragen werden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276643)
 
 ## § 4 Grundausbildungsverordnung - BMFWF
 **Aufbau der Grundausbildung**
@@ -29,7 +29,7 @@ Version since 2026-01-01
 - 2. einer theoretischen Ausbildung sowie
 - 3. einer praktischen Verwendung bestehend aus der Verwendung am Stammarbeitsplatz und gegebenenfalls einer Jobrotation.
 - (2) Die Grundausbildung erfolgt aufgrund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen entweder zur Gänze oder teilweise getrennt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276644)
 
 ## § 5 Grundausbildungsverordnung - BMFWF
 **Erstorientierung**
@@ -38,7 +38,7 @@ Version since 2026-01-01
 - 2. die Einschulung in die Nutzung des ELAK bzw. fachspezifischer IT-Anwendungen im nachgeordneten Bereich und
 - 3. Informationen zu den Bereichen Dienst- und Besoldungsrecht sowie Gleichstellung und Diversität, sowie ELearnings zur Vermittlung von Basiswissen zu ausgewählten Themenfeldern wie Gleichbehandlung, Ethik im öffentlichen Dienst sowie Datenschutz und Informationssicherheit gemäß der Anlage.
 (2) Die Erstorientierung hat der theoretischen Ausbildung sowie der Jobrotation voranzugehen und erfolgt innerhalb der ersten sechs Monate durch die Verwendung am Stammarbeitsplatz.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276645)
 
 ## § 6 Grundausbildungsverordnung - BMFWF
 **Theoretische Ausbildung**
@@ -50,7 +50,7 @@ Version since 2026-01-01
 (4) Die Ausbildungsfächer können in allen zeitgemäßen und zweckmäßigen Formen der Wissensvermittlung (z. B. Präsenzkurse, E-Learning, Selbststudium, in einer sonstigen geeigneten Ausbildungsform oder eine Kombination dieser Ausbildungsformen) zur Steigerung der Qualifikation organisiert werden.
 (5) Sofern die Ablegung des Basislehrgangs an der Verwaltungsakademie des Bundes vorgesehen ist, haben die Auszubildenden die Nachweise über die Ablegung der Prüfungen der Ausbildungsleiterin bzw. dem Ausbildungsleiter vorzulegen.
 (6) Die Dienstbehörden (Personalstellen) können Bedienstete aus Gründen der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit auch zu Ausbildungsveranstaltungen zuweisen, die von anderen Bundesdienststellen oder von Einrichtungen außerhalb des Bundes angeboten werden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276646)
 
 ## § 7 Grundausbildungsverordnung - BMFWF
 **Praktische Verwendung**
@@ -63,7 +63,7 @@ zu erfolgen.
 (4) Wird eine Bedienstete oder ein Bediensteter von einer niedrigeren Verwendungs- bzw. Entlohnungsgruppe in die Verwendungs- bzw. Entlohnungsgruppen A 1, A oder v 1 überstellt und wurde die Frist nach § 32 Abs. 2 Z 4 lit. a VBG bzw. die Ausbildungsphase gemäß § 138 Abs. 2 Z 1 BDG 1979 bereits abgeschlossen, besteht keine Verpflichtung eine Jobrotation im Rahmen der Grundausbildung für die Verwendungs- bzw. Entlohnungsgruppen A 1, A oder v 1 zu absolvieren.
 (5) Zur Verwendung auf Rotationsarbeitsplätzen außerhalb der Bundesverwaltung bedarf es der Zustimmung der oder des Auszubildenden (§ 39a BDG 1979, § 6b VBG).
 (6) Die Ausbildungsleiterin oder der Ausbildungsleiter kann Bediensteten der Verwendungs- bzw. Entlohnungsgruppen A2, B und v2 auf begründeten Antrag nach Befassung der oder des unmittelbaren Vorgesetzten die Teilnahme an einer Jobrotation gewähren, sofern diese für die Verwendung am Arbeitsplatz nützlich ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276647)
 
 ## § 8 Grundausbildungsverordnung - BMFWF
 **Ausbildungsplan**
@@ -77,14 +77,14 @@ Version since 2026-01-01
 (3) Der Ausbildungsplan ist derart zu gestalten, dass ein Abschluss der Grundausbildung innerhalb der gemäß § 32 Abs. 2 Z 4 lit. a VBG bzw. gemäß § 138 BDG 1979 vorgesehenen Fristen möglich ist.
 (4) Durch die nachweisliche Übernahme des Ausbildungsplans gilt die oder der Auszubildende als zur Grundausbildung zugewiesen.
 (5) Bei einem Wechsel des Arbeitsplatzes oder bei längeren Abwesenheiten vom Dienst (z. B. Karenzurlaub, längere Krankenstände) einer Auszubildenden oder eines Auszubildenden ist von der Ausbildungsbeauftragten oder dem Ausbildungsbeauftragten eine entsprechende Anpassung des Ausbildungsplans (z. B. Verschiebung von Ausbildungsfächern) vorzunehmen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276648)
 
 ## § 9 Grundausbildungsverordnung - BMFWF
 **Anrechnung**
 § 9. (1) Auf die Grundausbildung können nach den Grundsätzen der §§ 30 BDG 1979 und 67 VBG anderweitige Ausbildungen, sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbständige Arbeiten gegen Vorlage der Zeugnisse bzw. sonstiger geeigneter Nachweise angerechnet werden, soweit sie mit entsprechenden Teilen der Grundausbildung gleichwertig sind und dies im Hinblick auf die Ziele der Grundausbildung zweckmäßig ist.
 (2) Die Anrechnung von einzelnen Teilen der von der Verwaltungsakademie des Bundes organisierten Basislehrgängen ist nicht möglich. Es können nur komplette Basislehrgänge angerechnet werden.
 (3) Anrechnungen sind im Zeugnis mit dem Vermerk „angerechnet“ festzuhalten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276649)
 
 ## § 10 Grundausbildungsverordnung - BMFWF
 **Prüfungsordnung**
@@ -96,7 +96,7 @@ Version since 2026-01-01
 (6) Zur Eigenvorbereitung auf die Dienstprüfung sind angemessene Zeit und entsprechende Unterstützung zu gewähren.
 (7) Über den Verlauf einer Teilprüfung ist von der Einzelprüferin oder vom Einzelprüfer nachweislich festzuhalten, ob die Teilprüfung als „mit Auszeichnung bestanden“, „bestanden“ oder „nicht bestanden“ zu qualifizieren ist.
 (8) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die zweite Wiederholungsprüfung hat jedenfalls vor einem Prüfungssenat unter Vorsitz der oder des Vorsitzenden der Dienstprüfungskommission oder deren bzw. dessen Stellvertretung und zwei Einzelprüferinnen oder Einzelprüfern stattzufinden. Die Dienstbehörde (Personalstelle) hat zu gewährleisten, dass jede nicht bestandene Teilprüfung innerhalb von drei Monaten wiederholt werden kann.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276650)
 
 ## § 11 Grundausbildungsverordnung - BMFWF
 **Prüfungskommission**
@@ -104,24 +104,24 @@ Version since 2026-01-01
 (2) Als Einzelprüferinnen oder Einzelprüfer dürfen nur Personen bestellt werden, die fachlich qualifiziert und als Vortragende tätig sind.
 (3) Personen, die im Rahmen der Basislehrgänge der Verwaltungsakademie des Bundes als Einzelprüferinnen und Einzelprüfer tätig sind, werden von der Verwaltungsakademie des Bundes bestellt.
 (4) Den Vorsitz der Dienstprüfungskommission führt die Ausbildungsleiterin oder der Ausbildungsleiter.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276651)
 
 ## § 12 Grundausbildungsverordnung - BMFWF
 **Zeugnis**
 § 12. (1) Über die bestandene Dienstprüfung ist von der oder dem Vorsitzenden der Dienst-prüfungskommission ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Teilprüfungen der Dienstprüfung zu bezeichnen, die jeweilige Beurteilung festzuhalten sowie eine allfällige Jobrotation und sonstige zur Grundausbildung zählende Ausbildungsteile anzuführen.
 (2) Das Original des Zeugnisses ist der oder dem Bediensteten auszuhändigen; eine Kopie ist im Personalakt abzulegen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276652)
 
 ## § 13 Grundausbildungsverordnung - BMFWF
 **Inkrafttreten und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2026 in Kraft. Zugleich treten die Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung über die Grundausbildung für die Bediensteten des Bundesministeriums für Bildung, Wissenschaft und Forschung (Grundausbildungsverordnung – BMBWF), BGBl. II Nr. 97/2023, für die Bediensteten des Bereichs Wissenschaft und Forschung sowie die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Ausbildung und Prüfung für den Dienst in der Psychologischen Studentenberatung, BGBl. II Nr. 258/1999, außer Kraft.
 (2) Auf Bedienstete, die die Grundausbildung zum 1. Jänner 2026 bereits begonnen haben, ist diese Verordnung anzuwenden. Bis dahin erbrachte Ausbildungsinhalte bzw. Ausbildungsteile sind anzurechnen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276653)
 
 ## Anl. 1 Grundausbildungsverordnung - BMFWF
 **Anlage: Inhalte sowie Dauer und Gesamtstunden der Erstorientierung und der theoretischen Ausbildung**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276654)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

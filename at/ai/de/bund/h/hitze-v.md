@@ -6,14 +6,14 @@ Ordinance, first published BGBl. II Nr. 325/2025. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für Arbeiten, die im Freien in Arbeitsstätten, im Freien auf Baustellen und im Freien auf auswärtigen Arbeitsstellen im Sinne des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, verrichtet werden und bei denen Arbeitnehmerinnen und Arbeitnehmer Hitze oder natürlicher UV-Strahlung ausgesetzt sind oder ausgesetzt sein können.
 (2) Arbeiten von kurzer Dauer sind ausgenommen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274780)
 
 ## § 2 Hitze-V
 **Begriffsbestimmungen**
 § 2. (1) Unter Hitze im Sinne dieser Verordnung ist die Hitze zu verstehen, die durch die Sonneneinstrahlung entsteht.
 (2) Unter natürlicher UV-Strahlung im Sinn dieser Verordnung ist natürliche UV-Strahlung zu verstehen, die bei Hitze gemäß § 2 Abs. 1 auftreten kann.
 (3) Der UV-Index der Weltgesundheitsorganisation beschreibt den am Boden erwarteten Tagesspitzenwert der sonnenbrandwirksamen UV-Strahlung. Je höher der UV-Index, desto höher ist die UV-Belastung und desto kürzer ist die Zeitdauer bis ein UV-induzierter Schaden bei Exposition eintritt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274781)
 
 ## § 3 Hitze-V
 **Ermittlung und Beurteilung der Gefahren**
@@ -33,7 +33,7 @@ Version since 2026-01-01
 - 10. eine mögliche Erhöhung der UV-Belastung durch Oberflächenreflexion, zB bei Arbeiten mit Metallblechen oder Glasflächen,
 - 11. Akklimatisierung der Arbeitnehmerinnen und Arbeitnehmer oder,
 - 12. besondere Gefahren aufgrund von Hitzewellen, zB zunehmende Erschöpfung von Arbeitnehmerinnen und Arbeitnehmern.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274782)
 
 ## § 4 Hitze-V
 **Festlegung von Maßnahmen**
@@ -48,20 +48,20 @@ Version since 2026-01-01
 (3) Die Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 müssen in Arbeitsstätten, auf Baustellen und auswärtigen Arbeitsstellen für alle Arbeitnehmerinnen und Arbeitnehmer sowie für die Arbeitsinspektorate elektronisch oder in Papierform einsehbar sein.
 (4) Die Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 sind umzusetzen, wenn die GeoSphere Austria eine Hitzewarnung mindestens der Stufe 2 (Vorsicht, gelb) ausweist.
 (5) Werden in einer Arbeitsstätte, auf einer Baustelle oder einer auswärtigen Arbeitsstelle Arbeitnehmerinnen und Arbeitnehmer mehrerer Arbeitgeberinnen und Arbeitgeber beschäftigt, so haben die betroffenen Arbeitgeberinnen und Arbeitgeber bei der Durchführung der Maßnahmen gegen Gefahren durch Hitze und natürliche UV-Strahlung zusammenzuarbeiten, insbesondere hat eine Koordination zu Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 zu erfolgen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274783)
 
 ## § 5 Hitze-V
 **Besondere Schutzmaßnahmen**
 § 5. (1) Den Arbeitnehmerinnen und Arbeitnehmern ist bei Hitze auch auf auswärtigen Arbeitsstellen Trinkwasser oder ein anderes gesundheitlich einwandfreies, alkoholfreies Getränk zur Verfügung zu stellen.
 (2) Für persönliche Schutzausrüstung gilt der Vorrang von Kopfschutz mit UV-Schutzfunktion und UV-Schutzkleidung vor Hautschutz (Sonnenschutzcreme). Arbeitgeberinnen und Arbeitgeber müssen Schutzkleidung im Sinn des § 16 Abs. 2 Z 7 der Verordnung Persönliche Schutzausrüstung – PSA-V, BGBl. II Nr. 77/2014, gegen natürliche UV-Strahlung zur Verfügung stellen, die den Körper ausreichend bedeckt, wie zumindest T-Shirts mit UV-Schutzfunktion bis zur Mitte des Oberarms und Hosen mit UV-Schutzfunktion bis zum Knie, und dafür sorgen, dass diese getragen werden. Die Geltung der PSA-V bleibt unberührt.
 (3) Für Aufenthaltsräume in Containern oder ähnlichen Einrichtungen in Arbeitsstätten, auf Baustellen und auswärtigen Arbeitsstellen sind alle Maßnahmen auszuschöpfen, damit eine übermäßige Erwärmung nicht eintritt. Erforderlichenfalls ist für eine ausreichende Kühlung zu sorgen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274784)
 
 ## § 6 Hitze-V
 **Arbeiten in Arbeitsmitteln im Freien**
 § 6. (1) Arbeitgeberinnen und Arbeitgeber haben dafür zu sorgen, dass Krankabinen ausreichend gekühlt werden können (Kühlgerät).
 (2) Arbeitgeberinnen und Arbeitgeber dürfen in Tagbauen und auf Baustellen nur selbstfahrende Arbeitsmittel zur Verfügung stellen, deren Fahrzeugkabinen mit einer Klimatisierung ausgestattet sind. Dies gilt auch für auswärtige Arbeitsstellen mit ähnlichen Bedingungen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274785)
 
 ## § 7 Hitze-V
 **Information und Unterweisung**
@@ -71,7 +71,7 @@ Version since 2026-01-01
 - 3. Zugang zur aktuellen Hitzewarnung und zum aktuellen UV-Index sowie Bedeutung der Informationen,
 - 4. Schutzmaßnahmen gegen Hitze und natürliche UV-Strahlung und,
 - 5. Möglichkeit einer Untersuchung nach § 5 Abs. 1 Z 7 der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz – VGÜ, BGBl. II Nr. 27/1997.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274786)
 
 ## § 8 Hitze-V
 **Geltende Strafbestimmungen**
@@ -83,7 +83,7 @@ Version since 2026-01-01
 - 5. § 5 Abs. 1, § 6 und § 9 Abs. 3 zweiter Satz sowie § 9 Abs. 4 zweiter Satz nach § 130 Abs. 1 Z 19 ASchG,
 - 6. § 5 Abs. 2 nach § 130 Abs. 1 Z 26 ASchG,
 - 7. § 5 Abs. 3 nach § 130 Abs. 1 Z 15 ASchG.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274787)
 
 ## § 9 Hitze-V
 **Schluss- und Übergangsbestimmungen**
@@ -91,7 +91,7 @@ Version since 2026-01-01
 (2) Die Verordnung tritt mit 1. Jänner 2026 in Kraft.
 (3) § 6 Abs. 1 ist auf Krankabinen, die im Zeitpunkt des Inkrafttretens der Verordnung nicht gekühlt werden können, erst ab 1. Juni 2027 anwendbar. Für die Verwendung betroffener Arbeitsmittel sind andere geeignete Maßnahmen gemäß § 4 festzulegen.
 (4) § 6 Abs. 2 ist auf Arbeitsmittel mit Fahrzeugkabinen ohne Klimatisierung, die im Zeitpunkt des Inkrafttretens der Verordnung bereits eingesetzt werden, nicht anwendbar. Für die Verwendung dieser Arbeitsmittel sind andere geeignete Maßnahmen gemäß § 4 festzulegen. Ein Umstieg auf Klimatisierung muss bei der Anschaffung eines entsprechenden anderen Arbeitsmittels erfolgen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274788)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

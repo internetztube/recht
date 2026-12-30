@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Vorsteher des Justiz- und Polizeidepartements der 
 Das Bundesamt für Polizeiwesen der Schweiz hat am 14. Februar 1991 dem Widerruf zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 278/1987
-Version since 1991-04-27
+Version since 1991-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152668)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

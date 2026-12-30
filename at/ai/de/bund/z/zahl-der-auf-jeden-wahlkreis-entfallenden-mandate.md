@@ -56,11 +56,11 @@ Notice, first published BGBl. II Nr. 180/2023. [in force today (official)](https
 | 9E | Wien Süd-West | 6 |
 | 9F | Wien Nord-West | 5 |
 | 9G | Wien Nord | 7 |
-Version since 2023-06-14
+Version since 2023-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253402)
 
 ## § 2 Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Nationalrates
 § 2. Die Verteilung der Mandate gemäß § 1 ist allen Wahlen des Nationalrates zugrunde zu legen, die vom Inkrafttreten dieser Kundmachung an bis zur Verlautbarung der Kundmachung der Mandatsverteilung auf Grund der jeweils nächsten Volkszählung oder auf Grund einer Kundmachung gemäß § 5 Abs. 3 NRWO nach Wirksamwerden einer Gebietsänderung stattfinden.
-Version since 2023-06-14
+Version since 2023-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253403)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

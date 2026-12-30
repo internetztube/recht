@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 49/2024. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/1.md): Anwendungsbereich · Begriffsbestimmungen · Expositionsgrenzwert · Auslösewert · Grenzwerte für bestimmte Räume · Bewertungen und Messungen · Ermittlung und Beurteilung der Gefahren · Information, Unterweisung, Anhörung und Beteiligung der Arbeitnehmerinnen und …
-- [§ 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/2.md): Schlussbestimmungen
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/1.md): Anwendungsbereich · Begriffsbestimmungen · Expositionsgrenzwert · Auslösewert · Grenzwerte für bestimmte Räume · Bewertungen und Messungen · Ermittlung und Beurteilung der Gefahren · Information, Unterweisung, Anhörung und Beteiligung der Arbeitnehmerinnen und …
+- [§ 16 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/2.md): Übergangsbestimmungen · Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

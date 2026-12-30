@@ -4,6 +4,8 @@ short: "Evangelische Kirche - Rechtspersönlichkeit von Gemeinden und Einrichtun
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 176/2011"
 source_id: "20007314"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007314"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

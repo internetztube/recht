@@ -4,6 +4,8 @@ short: "Erklärung von Verstößen gegen bestimmte einstweilige Verfügungen zum
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 152/2013"
 source_id: "20008528"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008528"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 51/2004. [in force today (official)](https:
 
 ## Art. 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0270
 Der Gemeinde Weppersdorf wird das Recht zur Führung der Bezeichnung „Marktgemeinde“ verliehen.
-Version since 2004-07-28
+Version since 2004-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004065)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

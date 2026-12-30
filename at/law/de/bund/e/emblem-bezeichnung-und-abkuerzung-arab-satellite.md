@@ -4,6 +4,8 @@ short: "Emblem, Bezeichnung und Abkürzung - Arab Satellite Communications Organ
 type: "kundmachungen"
 first_published: "BGBl. Nr. 625/1983"
 source_id: "10002609"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002609"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

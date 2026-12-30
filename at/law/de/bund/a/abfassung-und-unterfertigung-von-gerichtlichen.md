@@ -4,6 +4,8 @@ short: "Abfassung und Unterfertigung von gerichtlichen Entscheidungen in Zivil- 
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 372/1915"
 source_id: "10000032"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000032"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

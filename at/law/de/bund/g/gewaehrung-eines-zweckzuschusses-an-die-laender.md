@@ -4,6 +4,8 @@ short: "Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von I
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 140/2022"
 source_id: "20011981"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011981"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Kündigung des Abkommens zwischen dem Bundesminister für Handel, Gewerb
 type: "kundmachungen"
 first_published: "BGBl. Nr. 988/1994"
 source_id: "10004924"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004924"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

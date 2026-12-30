@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 183/2012. [in force today (official)](ht
 **Lehrberuf Papiertechnik**
 § 1. (1) Der Lehrberuf Papiertechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Papiertechniker oder Papiertechnikerin) zu bezeichnen.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140220)
 
 ## § 2 Papiertechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2012-06-01
 - 6. Durchführen einfacher Montage- und Demontagearbeiten an betriebsspezifischen Maschinen und Anlagen,
 - 7. Durchführen von berufsspezifischen chemischen und physikalischen Untersuchungsmethoden an Stoff- und Papierproben,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140221)
 
 ## § 3 Papiertechnik-Ausbildungsordnung
 **Berufsbild**
@@ -71,7 +71,7 @@ Version since 2012-06-01
 | 44. | Kenntnis der Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 45. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140222)
 
 ## § 4 Papiertechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -80,7 +80,7 @@ Version since 2012-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140223)
 
 ## § 5 Papiertechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -89,7 +89,7 @@ Version since 2012-06-01
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140224)
 
 ## § 6 Papiertechnik-Ausbildungsordnung
 **Fachkunde**
@@ -103,7 +103,7 @@ Version since 2012-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 120 Minuten zu beenden.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140225)
 
 ## § 7 Papiertechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -115,14 +115,14 @@ Version since 2012-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 120 Minuten zu beenden.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140226)
 
 ## § 8 Papiertechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat nach Angaben das Anfertigen einer Zeichnung in Schemaform für die Aufbereitung und Erzeugung von Halbstoffen und Papier zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 90 Minuten zu beenden.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140227)
 
 ## § 9 Papiertechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -144,7 +144,7 @@ Simulationen:
 - 2. Sauberkeit,
 - 3. richtige Funktionsfähigkeit,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge und Geräte.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140228)
 
 ## § 10 Papiertechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -152,13 +152,13 @@ Version since 2012-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten festzustellen. Der Prüfungskandidat hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile, Zeichnungen oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140229)
 
 ## § 11 Papiertechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140230)
 
 ## § 12 Papiertechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -167,7 +167,7 @@ Version since 2012-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Papiertechniker, BGBl. Nr. 335/1992, in der Fassung der Verordnung BGBl. Nr. 163/1993, tritt unbeschadet Abs. 4 mit Ablauf des 31. Mai 2012 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2012 im Lehrberuf Papiertechniker ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Papiertechniker gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Papiertechnik gemäß dieser Verordnung voll anzurechnen.
-Version since 2012-06-01
+Version since 2012-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140231)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

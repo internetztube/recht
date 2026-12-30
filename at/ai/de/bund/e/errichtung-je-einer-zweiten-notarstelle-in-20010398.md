@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 412/1974. [in force today (official)](https
 
 ## Art. 1 Errichtung je einer zweiten Notarstelle in Kitzbühel, Kufstein und Lienz
 Im Sprengel des Landesgerichtes Innsbruck werden mit Wirksamkeit vom 1. Jänner 1975 je eine weitere Notarstelle mit dem Amtssitz in Kitzbühel, Kufstein und Lienz errichtet.
-Version since 1974-07-26
+Version since 1974-07-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209410)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

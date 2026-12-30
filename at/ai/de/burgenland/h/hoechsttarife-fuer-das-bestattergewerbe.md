@@ -8,12 +8,12 @@ State law, first published LGBl. Nr. 73/1995. [in force today (official)](https:
 (2) Die Umsatzsteuer ist im Höchsttarif nicht inbegriffen.
 (3) Entgelte für Bestattungsleistungen, die in diesem Tarif nicht angeführt sind, dürfen in einer dem Aufwand entsprechenden Höhe vereinbart werden.
 (4) Art und Umfang des Leistungsangebotes der Bestatter umfaßt drei Klassen nach Maßgabe der Leistungsverzeichnisses in der Anlage 2 dieser Verordnung
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005749)
 
 ## § 2 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 2**
 Die im Zusammenhang mit der Beschaffung der erforderlichen Unterlagen zur Durchführung des Bestattungsauftrages entstehenden Barauslagen dürfen vom Bestatter gesondert in Rechnung gestellt werden.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005750)
 
 ## § 3 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 3**
@@ -24,28 +24,28 @@ Version since 1995-11-23
 - a) ein Zuschlag von höchstens 35 % in Rechnung gestellt werden, wenn die Leistungen an Werktagen in der Zeit von 17 bis 22 Uhr oder an Freitagen in der Zeit von 12 Uhr bis 22 Uhr oder an Samstagen in der Zeit von 6 bis 22 Uhr erbracht werden müssen;
 - b) ein Zuschlag von höchstens 70 % in Rechnung gestellt werden, wenn die Leistungen zur Nachtzeit, das ist von 22 bis 6 Uhr oder an Sonn- und Feiertagen erbracht werden müssen.
 (3) Zu den Absätzen der Tarifposten 4 und 7 in der Anlage 1 dieser Verordnung darf ein Zuschlag entsprechend den tatsächlichen Aufwendungen, jedoch von höchstens 100 %, in Rechnung gestellt werden, wenn diese Leistungen nachweislich mit Mehraufwendungen, insbesondere infolge des notwendigen Einsatzes besonderer Beförderungsmittel, Geräten oder mit außergewöhnlichen Erschwernisses, etwa im Hinblick auf den Zustand des Toten, verbunden sind.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005751)
 
 ## § 4 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 4**
 Bei Überführungen im Inland ist zur Berechnung der Fahrkilometer für die Hin- und Rückfahrt die kürzeste Fahrtstrecke zugrunde zu legen.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005752)
 
 ## § 5 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 5**
 Nur tatsächlich erbrachte Leistungen dürfen in Rechnung gestellt werden. Der Bestatter hat dem Auftraggeber über diese Leistungen eine den Tarifposten in der Anlage 1 dieser Verordnung entsprechende Rechnung zu stellen.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005753)
 
 ## § 6 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 6**
 Übertretungen dieser Verordnung werden nach den Bestimmungen der Gewerbeordnung 1994 bestraft.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005754)
 
 ## § 7 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **§ 7**
 (1) Diese Verordnung tritt mit 1. Jänner 1996 in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Landeshauptmanns von Burgenland vom 10. Juni 1976, LGBl. Nr. 26, betreffend die Höchsttarife für das Bestattergewerbe, in der Fassung der Verordnung LGBl. Nr. 101/1993, außer Kraft.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005755)
 
 ## Anl. 1 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **Anlage 1**
@@ -110,7 +110,7 @@ Version since 1995-11-23
 | Begleitperson pro angefangene halbe Stunde | 8,99 |
 | Zuschlag bis 40 Kilometer | 62,95 |
 | Zuschlag von 41 bis 100 Kilometer | 35,21 |
-Version since 2002-08-01 (LGBl. Nr. 82/2002)
+Version since 2002-08-01 (LGBl. Nr. 82/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003066)
 
 ## Anl. 2 HOECHSTTARIFE-FUER-DAS-BESTATTERGEWERBE
 **Anlage 2**
@@ -122,7 +122,7 @@ Aufbahrung in neuzeitlich ausgestatteter Leichenhalle, entsprechende Dekoration,
 Aufbahrung in neuzeitlich ausgestatteter Leichenhalle, 12 Lichtquellen, die verschiedener Art sein können (Kandelaber, Schweinwerfer, Leuchter, Wandleuchten usw.), Aufbahrungstisch bzw. umkleideter Bahrwagen, Abräumung und Reinigung der Aufbahrungsgegenstände oder Aufbahrung in ausspaliertem Raum (15 Laufmeter Vorhang und Draperie), Aufbahrungstisch mit Abdecktuch und Draperie, Kreuztuch, 8 Leuchter, Tisch mit Kreuz, Weihwasserbehälter und 2 Vorleuter, 10 Kranzständer, Zubringung, Abräumung und Reinigung der Aufbahrungsgegenstände.
 **3. Klasse**
 Aufbahrung in neuzeitlich ausgestatteter Leichenhalle, 6 Lichtquellen, die verschiedener Art sein können (Kandelaber, Scheinwerfer, Leuchter, Wandleuchten usw.), Aufbahrungstisch bzw. umkleideter Bahrwagen, Abräumung und Reinigung der Aufbahrungsgegenstände, Besorgung laut Tarifpost 1 oder Aufbahrungstisch mit Abdecktuch, Kreuztuch, 6 Leuchter, Tisch mit Kreuz, Weihwasserbehälter und 2 Vorleuter, 2 Kranzständer, Zubringung, Abräumung und Reinigung der Aufbahrungsgegenstände, Besorgung laut Tarifpost 1.
-Version since 1995-11-23
+Version since 1995-11-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005224)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

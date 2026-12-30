@@ -16,7 +16,7 @@ Wien, 10. April 1981 (BGBl. Nr. 194/1982)
 Moskau, 12. September 1988 (BGBl. Nr. 130/1990)
 - 6. Abkommen zwischen der Republik Österreich und der Union der Sozialistischen Sowjetrepubliken über die Förderung und den gegenseitigen Schutz von Investitionen
 Moskau, 8. Februar 1990 (BGBl. Nr. 387/1991).
-Version since 1998-01-13
+Version since 1998-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040052)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

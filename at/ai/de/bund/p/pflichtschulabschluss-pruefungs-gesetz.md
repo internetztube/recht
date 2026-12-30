@@ -6,8 +6,8 @@ Federal act, first published BGBl. I Nr. 72/2012. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflichtschulabschluss-pruefungs-gesetz/1.md): Regelungsinhalt und Regelungszweck · Zulassung zur Pflichtschulabschluss-Prüfung · Prüfungsgebiete der Pflichtschulabschluss-Prüfung · Prüfungskommission der Pflichtschulabschluss-Prüfung · Durchführung der Pflichtschulabschluss-Prüfung · Beurteilung von Teilp …
-- [§ 13 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflichtschulabschluss-pruefungs-gesetz/2.md): Inkrafttreten · Vollziehung · Anlage 1 · Anlage 2
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflichtschulabschluss-pruefungs-gesetz/1.md): Regelungsinhalt und Regelungszweck · Zulassung zur Pflichtschulabschluss-Prüfung · Prüfungsgebiete der Pflichtschulabschluss-Prüfung · Prüfungskommission der Pflichtschulabschluss-Prüfung · Durchführung der Pflichtschulabschluss-Prüfung · Beurteilung von Teilp …
+- [§ 12a to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflichtschulabschluss-pruefungs-gesetz/2.md): Übergangsbestimmung · Inkrafttreten · Vollziehung · Anlage 1 · Anlage 2
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

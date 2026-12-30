@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 235/2021. [in force today (official)](ht
 **Zustimmung zur Besetzung**
 § 1. (1) Die Zustimmung zur Besetzung einer Planstelle wird, soweit im Folgenden nichts anderes bestimmt wird, erteilt.
 (2) Unter Besetzung von Planstellen mit Beamtinnen oder Beamten ist die Ernennung auf eine Planstelle zu verstehen.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234347)
 
 ## § 2 Planstellenbesetzungsverordnung 2021
 **Keine generelle Zustimmung**
@@ -30,7 +30,7 @@ Version since 2021-06-01
 - 4. aus dem Bereich der Lehrpersonen und Schulaufsicht für die Überstellung in die Verwendungsgruppen S 1, SI 1, SI 2, SQM, L PH, PH 1 oder in die Entlohnungsgruppen l ph, ph 1, sqm;
 - 5. aus dem Bereich der Post- und Fernmeldehoheitsverwaltung für die Besetzung von Planstellen der Verwendungsgruppe PF 1;
 - 6. wenn die Besetzung einer Planstelle als Überstellung in eine andere Besoldungsgruppe oder in ein anderes Entlohnungsschema erfolgt – mit Ausnahme der Überstellung von II l auf I l gemäß § 90m VBG.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234348)
 
 ## § 3 Planstellenbesetzungsverordnung 2021
 **Besetzung von Planstellen im Zusammenhang mit Wahrungsfunktionen und § 113e Gehaltsgesetz 1956 (GehG), BGBl. Nr. 54/1956**
@@ -38,17 +38,17 @@ Version since 2021-06-01
 (2) Keine generelle Zustimmung gemäß § 1 erfolgt in jenen Ressorts, in denen eine Organisationsänderung gemäß § 113e GehG durchgeführt wurde
 - 1. bei der Besetzung eines Arbeitsplatzes, der eine geringere Bewertung aufweist, als die vom Bediensteten eingenommene Planstelle,
 - 2. für die Besetzung einer Planstelle mit Bediensteten, deren Verwendung nach der Organisationsänderung gemäß § 113e GehG höher als ihre bisherige besoldungsrechtliche Einstufung ist, solange im Rahmen dieser Organisationsänderung Bedienstete vorhanden sind, deren Verwendung niedriger als ihre besoldungsrechtliche Einstufung ist.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234349)
 
 ## § 4 Planstellenbesetzungsverordnung 2021
 **Zustimmung zu Beförderungen**
 § 4. Die Zustimmung zur Ernennung in die nächsthöhere Dienstklasse wird erteilt, wenn die in der Anlage angegebenen Voraussetzungen gemäß BDG 1979 vorliegen. Die Zustimmung gilt unter der Bedingung, dass die Beförderung mit einem 1. Jänner oder 1. Juli wirksam werden soll. Die Arbeitsplatzwertigkeit und die bisher gehandhabte Beförderungspraxis sind dabei zu berücksichtigen.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234350)
 
 ## § 5 Planstellenbesetzungsverordnung 2021
 **Beizuschließende Daten**
 § 5. Dem Antrag auf Zustimmung zur Besetzung einer Planstelle sind der der Besetzung zugrundeliegende Text der Ausschreibung oder Bekanntmachung sowie die zur Prüfung des Vorliegens der Ernennungserfordernisse gemäß BDG 1979 erforderlichen Daten beizuschließen.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234351)
 
 ## § 6 Planstellenbesetzungsverordnung 2021
 **Berichte**
@@ -57,27 +57,27 @@ Version since 2021-06-01
 - 1. deren besoldungsrechtliche Stellung sich aufgrund der Einstufung in eine Wahrungsfunktion ergibt und
 - 2. die eine Ergänzungszulage gemäß § 113e GehG erhalten.
 (3) Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport stellt geeignete Formulare für die in dieser Verordnung vorgesehenen Anträge und Berichte in elektronischer Form zur Verfügung.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234352)
 
 ## § 7 Planstellenbesetzungsverordnung 2021
 **Verweisungen auf andere Rechtsvorschriften**
 § 7. Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234353)
 
 ## § 8 Planstellenbesetzungsverordnung 2021
 **Aufhebung der Planstellenbesetzungsverordnung 2012**
 § 8. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Frauen und öffentlichen Dienst zur Besetzung von Planstellen und zur Förderung der internen Mobilität (Planstellenbesetzungsverordnung 2012), BGBl. II Nr. 73/2012, außer Kraft.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234354)
 
 ## § 9 Planstellenbesetzungsverordnung 2021
 **Inkrafttreten**
 § 9. Diese Verordnung tritt mit 1. Juni 2021 in Kraft.
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234355)
 
 ## Anl. 1 Planstellenbesetzungsverordnung 2021
 **Anlage**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 2021-06-01
+Version since 2021-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234356)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,10 +8,10 @@ Open the part you need:
 - [§ 5 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/2.md)
 - [§ 9 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/3.md): III. Enteignungsverfahren
 - [§ 15 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/4.md)
-- [§ 22 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/5.md): B. Festsetzung der Entschädigung durch das Gericht
-- [§ 30 to § 35](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/6.md): C. Leistung der Entschädigung · IV. Vollzug der Enteignung.
-- [§ 36 to § 47](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/7.md): Rückübereignung · V. Verfahren im Falle von Betriebsstörungen. · VI. Vorarbeiten. · VII. Schlußbestimmungen.
-- [§ 48 to Art. 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/8.md): Artikel XXXI
+- [§ 22 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/5.md): B. Festsetzung der Entschädigung durch das Gericht
+- [§ 29 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/6.md): C. Leistung der Entschädigung
+- [§ 35 to § 43](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/7.md): IV. Vollzug der Enteignung. · Rückübereignung · V. Verfahren im Falle von Betriebsstörungen. · VI. Vorarbeiten. · VII. Schlußbestimmungen.
+- [§ 44 to Art. 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbeg/8.md): Artikel XXXI
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

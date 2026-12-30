@@ -4,6 +4,8 @@ short: "Einrichtung von Regionalbüros der Anwaltschaft für Gleichbehandlung in
 type: "verordnungen"
 first_published: "BGBl. II Nr. 126/2017"
 source_id: "20009869"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009869"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,7 +6,7 @@ Federal act, first published BGBl. Nr. 661/1983. [in force today (official)](htt
 **I. ABSCHNITT**
 **Gegenstand der Förderung**
 § 1. Der Bund gewährt zur Förderung der Errichtung von 5 000 Wohnungen, deren Baubeginn in die Jahre 1984 und 1985 fällt, sowie von 5 000 Wohnungen, deren Baubeginn in die Jahre 1986 und 1987 fällt, Zinsen- und Annuitätenzuschüsse zu Hypothekardarlehen, die zur Finanzierung der Baukosten aufgenommen werden. Bei Einsatz von Eigenmitteln des Förderungswerbers gewährt der Bund Zuschüsse zu deren Verzinsung.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149386)
 
 ## § 2 Bundes-Sonderwohnbaugesetz 1983
 **Voraussetzungen für die Förderung**
@@ -20,7 +20,7 @@ Version since 1983-12-31
 - 7. das Land bereit ist, für Darlehen gemäß § 1 die Bürgschaft zu übernehmen, soweit der Förderungswerber keine ausreichende Sicherheit bieten kann;
 - 8. bei Gebäuden mit Eigentumswohnungen der Förderungswerber Eigenmittel im Ausmaß von mindestens 10 vH der Baukosten aufbringt.
 (2) Gewährt ein Land höhere Zuschüsse als der Bund, so kommt ihm hinsichtlich der Mehrleistung Gestaltungsfreiheit zu; die Vereinbarung einer späteren Rückzahlung der Mehrleistung ist möglich.
-Version since 1985-01-01 (BGBl. Nr. 482/1984)
+Version since 1985-01-01 (BGBl. Nr. 482/1984), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149387)
 
 ## § 3 Bundes-Sonderwohnbaugesetz 1983
 § 3. (1) Die Gewährung von Zuschüssen setzt voraus, daß sich der Förderungswerber verpflichtet,
@@ -28,14 +28,14 @@ Version since 1985-01-01 (BGBl. Nr. 482/1984)
 - 2. für seine Eigenmittel eine Verzinsung von höchstens 1 vH über dem jeweiligen Eckzinssatz gemäß § 20 Kreditwesengesetz, BGBl. Nr. 63/1979, anzurechnen;
 - 3. die Wohnungen nur an Personen zu vergeben, deren jährliches Einkommen (Familieneinkommen) im Sinne des § 2 Abs. 1 Z 12 und 13 Wohnbauförderungsgesetz 1968 den in § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Betrag nicht übersteigt. Dieser Grenzwert erhöht sich in dem in § 8 Abs. 3 Wohnbauförderungsgesetz 1968 festgesetzten Ausmaß.
 (2) Der in Abs. 1 Z 1 angeführte Beitrag zur Annuität erhöht sich ab dem vierten Jahr der Tilgung jährlich entsprechend den Änderungen des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1976 oder eines an seine Stelle getretenen Index. Der Bundesminister für Bauten und Technik kann im Einvernehmen mit dem Bundesminister für Finanzen und nach Anhörung der Länder durch Verordnung einen geringeren Erhöhungssatz festlegen; hiebei ist insbesondere auf die Einkommensentwicklung Bedacht zu nehmen.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149388)
 
 ## § 4 Bundes-Sonderwohnbaugesetz 1983
 **Zuteilung der Bundesmittel**
 § 4. (1) Die Länder haben dem Bundesministerium für Bauten und Technik beim Amt der Landesregierung eingebrachte und von dem dazu berufenen Wohnbauförderungsbeirat positiv begutachtete baureife Projekte vorzulegen. Die Vorlage hat für Wohnungen, deren Baubeginn in die Jahre 1984 und 1985 fällt, bis 30. Juni 1984, für Wohnungen, deren Baubeginn in die Jahre 1986 und 1987 fällt, bis 30. Juni 1986 zu erfolgen.
 (2) Der Bund fördert in jedem Land so viele der insgesamt zu errichtenden Wohneinheiten, als ihm nach dem Verteilungsschlüssel gemäß § 5 Abs. 3 Wohnbauförderungsgesetz 1968 zukommt. In begründeten Ausnahmefällen kann eine geringfügige Überschreitung der Quote eines Landes durch den Bundesminister für Bauten und Technik genehmigt werden. Hat ein Land weniger Wohnungen gemeldet, als seinem Anteil entspricht, so sind die verbleibenden Wohneinheiten auf die übrigen Länder nach Maßgabe der Meldungen entsprechend dem Verteilungsschlüssel aufzuteilen.
 (3) Die von den Ländern benötigten Bundesmittel sind von ihnen unter Bekanntgabe des Fälligkeitszeitpunktes so anzufordern, daß die Auszahlung zeitgerecht erfolgen kann.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149389)
 
 ## § 5 Bundes-Sonderwohnbaugesetz 1983
 **Gewährung der Zuschüsse**
@@ -44,49 +44,49 @@ Version since 1983-12-31
 (3) Das Land darf Annuitätenzuschüsse nur auszahlen, wenn der Förderungswerber nachweist, daß er seinen Anteil an der schuldscheinmäßigen Annuität geleistet hat.
 (4) Die Auszahlung von Zuschüssen ist im Falle einer Kündigung des Hypothekardarlehens einzustellen. Das gleiche gilt, wenn der Förderungswerber die Liegenschaft ohne Zustimmung des Landes durch ein Rechtsgeschäft unter Lebenden ins Eigentum einer anderen Person überträgt, welche die Voraussetzungen gemäß § 3 Abs. 1 Z 3 nicht erfüllt; in diesem Fall oder wenn das Hypothekardarlehen widmungswidrig verwendet wird, hat das Land die vom Zeitpunkt der Übertragung oder der widmungswidrigen Verwendung an geleisteten Zuschüsse zurückzufordern.
 (5) Wurde die Gewährung von Zuschüssen für die Errichtung von Eigentumswohnungen zugesichert, so ist auf dem jeweiligen Liegenschaftsanteil auf die Dauer der Förderung ein Veräußerungsverbot zugunsten des Landes einzuverleiben. Dieses wirkt gegen Dritte und bindet auch die Rechtsnachfolger. § 22 Abs. 2 und 3 Wohnbauförderungsgesetz 1968 ist sinngemäß anzuwenden.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149390)
 
 ## § 5a Bundes-Sonderwohnbaugesetz 1983
 § 5a. Von einer Einstellung der Zuschußauszahlung und einer Rückforderung geleisteter Zuschüsse im Fall einer Überschreitung der angemessenen Gesamtbaukosten (§ 2 Abs. 1 Z 1)
 - 1. ist abzusehen, wenn der gesamte überschreitende Baukostenanteil durch eine zusätzliche Förderung des Landes,
 - 2. kann abgesehen werden, wenn der gesamte überschreitende Baukostenanteil aus Eigenmitteln des Förderungsnehmers
 finanziert wird und sichergestellt ist, daß der Förderungszweck trotzdem erreicht wird.
-Version since 1993-06-01 (BGBl. Nr. 800/1993)
+Version since 1993-06-01 (BGBl. Nr. 800/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154556)
 
 ## § 5b Bundes-Sonderwohnbaugesetz 1983
 § 5b. Die Höhe der nach § 5 ermittelten Zuschüsse bleibt gegenüber der bisherigen Vertragslage unverändert, wenn sich der Förderungswerber verpflichtet, eine Verringerung der Annuität durch Zinssatzsenkungen in Form einer Änderung des Vertrages über das Hypothekardarlehen, durch Laufzeitverlängerungen oder durch den Einsatz anderer Finanzierungsmittel den Mietern oder sonstigen Nutzungsberechtigten entgeltmindernd anzurechnen.
-Version since 1999-01-01 (BGBl. I Nr. 147/1999)
+Version since 1999-01-01 (BGBl. I Nr. 147/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12159420)
 
 ## § 6 Bundes-Sonderwohnbaugesetz 1983
 **Prüfung durch Organe des Bundes**
 § 6. (1) Eine Abrechnung über die ordnungsgemäße Verwendung der Bundeszuschüsse ist vom Amt der Landesregierung am Ende jeden Jahres, längstens jedoch bis zum 31. März des folgenden Jahres dem Bundesministerium für Bauten und Technik vorzulegen, das das Einvernehmen mit dem Bundesministerium für Finanzen herzustellen hat. Dem Bericht ist eine Aufstellung über die Förderungsmaßnahmen anzuschließen.
 (2) Das Bundesministerium für Bauten und Technik und das Bundesministerium für Finanzen sind berechtigt, durch ihre Organe die Einhaltung der Vorschriften dieses Gesetzes zu überwachen. Die Länder sind verpflichtet, den Organen des Bundesministeriums für Bauten und Technik und des Bundesministeriums für Finanzen auf Verlangen in die bezughabenden Geschäftsstücke, sonstigen Unterlagen und Belege Einsicht zu gewähren, die erforderlichen Auskünfte zu erteilen und die Besichtigung der geförderten Gebäude zu ermöglichen.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149391)
 
 ## § 7 Bundes-Sonderwohnbaugesetz 1983
 **Wohnbeihilfe**
 § 7. (1) Die Länder haben aus den ihnen nach dem Wohnbauförderungsgesetz 1968 zufließenden Mitteln für die nach diesem Bundesgesetz geförderten Mietwohnungen Wohnbeihilfe (§ 15 Wohnbauförderungsgesetz 1968) zu gewähren.
 (2) Die Länder können durch Verordnung festlegen, ob und in welchem Ausmaß für die nach diesem Bundesgesetz geförderten Eigentumswohnungen Wohnbeihilfe in sinngemäßer Anwendung des § 15 Wohnbauförderungsgesetz 1968 gewährt wird.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149392)
 
 ## § 8 Bundes-Sonderwohnbaugesetz 1983
 **Gebührenbefreiung**
 § 8. (1) Die durch dieses Bundesgesetz unmittelbar veranlaßten Schriften und die zur Finanzierung eines nach diesem Bundesgesetz geförderten Bauvorhabens erforderlichen Rechtsgeschäfte sind von den Stempel- und Rechtsgebühren befreit.
 (2) Die gerichtliche Beglaubigung der Unterschrift des Förderungswerbers auf den zur pfandrechtlichen Sicherstellung des Darlehens errichteten Urkunden, die gerichtlichen Eingaben und die grundbücherlichen Eintragungen zur pfandrechtlichen Sicherstellung von Hypothekardarlehen, die zur Finanzierung der nach diesem Bundesgesetz geförderten Bauvorhaben erforderlich sind, sind von den Gerichtsgebühren befreit.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149393)
 
 ## § 9 Bundes-Sonderwohnbaugesetz 1983
 **II. ABSCHNITT**
 **Änderung des Bundes-Sonderwohnbaugesetzes 1982**
 § 9. (Anm.: Änderung des Bundes-Sonderwohnbaugesetztes, BGBl. Nr. 165/1982)
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149394)
 
 ## § 10 Bundes-Sonderwohnbaugesetz 1983
 **III. ABSCHNITT**
 **Übergang**
 § 10. (1) Auf Antrag des Förderungsnehmers ist § 3 Bundes-Sonderwohnbaugesetz 1982 in der Fassung des II. Abschnittes dieses Bundesgesetzes auch auf Fälle anzuwenden, in denen die Zusicherung der Förderung vor dem Inkrafttreten dieses Bundesgesetzes ergangen ist.
 (2) Auf Antrag des Förderungsnehmers werden Zuschüsse zur Verzinsung von zur Vorfinanzierung eingesetzten Eigenmitteln gemäß § 5 Abs. 1 letzter Satz in Verbindung mit § 2 Abs. 1 Z 5 Bundes-Sonderwohnbaugesetz 1983 nachträglich auch in Förderungsfällen gemäß dem Bundes-Sonderwohnbaugesetz 1982 geleistet.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149395)
 
 ## § 11 Bundes-Sonderwohnbaugesetz 1983
 **IV. ABSCHNITT**
@@ -99,12 +99,12 @@ Version since 1983-12-31
 - 5. hinsichtlich des § 8 Abs. 2 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen,
 - 6. hinsichtlich der übrigen Bestimmungen unter Bedachtnahme auf Abs. 2 die Landesregierungen.
 (2) Die Vollziehung des § 9 richtet sich nach § 10 Bundes-Sonderwohnbaugesetz 1982 in der Fassung dieses Bundesgesetzes.
-Version since 1983-12-31
+Version since 1983-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12149396)
 
 ## § 12 Bundes-Sonderwohnbaugesetz 1983
 **Inkrafttreten**
 § 12. Dieses Bundesgesetz tritt mit 31. Dezember 1983, § 2 Z 5 in der Fassung des Bundesgesetzes BGBl. Nr. 482/1984 tritt mit 1. Jänner 1985, § 5a in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993 tritt mit 1. Juni 1993 in Kraft.
-Version since 1993-11-27 (BGBl. Nr. 800/1993)
+Version since 1993-11-27 (BGBl. Nr. 800/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154557)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

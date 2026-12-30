@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 233/1970. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/boschaetzg-1970/1.md)
-- [§ 16a to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/boschaetzg-1970/2.md): Anlage
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/boschaetzg-1970/1.md)
+- [§ 16 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/boschaetzg-1970/2.md): Anlage
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

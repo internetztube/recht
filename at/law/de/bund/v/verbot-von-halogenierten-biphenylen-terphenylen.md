@@ -4,6 +4,8 @@ short: "Verbot von halogenierten Biphenylen, Terphenylen, Naphthalinen und Diphe
 type: "verordnungen"
 first_published: "BGBl. Nr. 210/1993"
 source_id: "10010753"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010753"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

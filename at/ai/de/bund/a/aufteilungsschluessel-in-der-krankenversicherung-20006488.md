@@ -20,7 +20,7 @@ Für das Kalenderjahr 2008 wird für die Aufteilung der Beiträge in der Kranken
 | Betriebskrankenkasse Zeltweg | 0,11477 |
 | Betriebskrankenkasse Kapfenberg | 0,45841 |
 | Versicherungsanstalt für Eisenbahnen und Bergbau | 0,06578 |
-Version since 2009-10-10
+Version since 2009-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111030)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

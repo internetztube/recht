@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 100 Schilling „500 Jahre Münzstätte Ha
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 431/1977"
 source_id: "10004261"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004261"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

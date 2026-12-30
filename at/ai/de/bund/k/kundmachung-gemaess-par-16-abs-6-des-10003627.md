@@ -22,7 +22,7 @@ In § 45 Abs. 1 MRG
 In § 45 Abs. 1a MRG von 32,80 S auf 34,50 S.
 Diese Erhöhung wird am 1. April 1998 mietrechtlich wirksam (§ 16 Abs. 6 dritter Satz MRG).
 Berechtigt eine Wertsicherungsvereinbarung den Vermieter zu einer Erhöhung des Hauptmietzinses (§ 16 Abs. 9 MRG) oder verlangt der Vermieter auf Grund der Indexveränderung einen höheren Erhaltungs- und Verbesserungsbeitrag als bisher (§ 45 Abs. 1 und 1a MRG), so hat der Hauptmieter dem Vermieter den erhöhten Hauptmietzins (den erhöhten Erhaltungs- und Verbesserungsbeitrag) von dem auf das Wirksamwerden der Indexveränderung folgenden Zinstermin an (das ist bei gesetzlicher Mietzinsfälligkeit nach § 15 Abs. 3 MRG frühestens der 1. Mai 1998) zu entrichten, wenn der Vermieter dem Hauptmieter in einem nach dem 1. April 1998 ergehenden Schreiben, jedoch spätestens 14 Tage vor dem Termin, sein darauf gerichtetes Erhöhungsbegehren bekanntgibt.
-Version since 1998-03-07
+Version since 1998-03-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040452)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

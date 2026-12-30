@@ -4,6 +4,8 @@ short: "Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleich
 type: "verordnungen"
 first_published: "BGBl. II Nr. 255/2021"
 source_id: "20011564"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011564"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

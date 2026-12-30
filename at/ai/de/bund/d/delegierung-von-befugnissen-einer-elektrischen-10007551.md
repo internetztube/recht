@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 480/1994. [in force today (official)](https
 
 ## Art. 1 Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Niederösterreich und an den LH von Oberösterreich
 Die Landeshauptmänner von Niederösterreich und Oberösterreich werden ermächtigt, anstelle des Bundesministers für wirtschaftliche Angelegenheiten die aufgrund des Starkstromwegegesetzes 1968 zum Bau und Betrieb erforderlichen Amtshandlungen einschließlich der Erlassung der Bescheide im Rahmen ihres jeweiligen Wirkungsbereiches für die elektrische Leitungsanlage der Bewilligungswerberin Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft „110 kV-Leitung Enns – Mauthausen“ vorzunehmen.
-Version since 1994-07-01
+Version since 1994-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083271)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

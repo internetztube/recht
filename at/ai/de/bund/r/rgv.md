@@ -14,8 +14,8 @@ Open the part you need:
 - [§ 33 to § 35d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/8.md): ABSCHNITT VIIa
 - [§ 35e to § 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/9.md): ABSCHNITT VIII
 - [§ 38 to § 46](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/10.md): Organe des Wachkörpers Bundespolizei sowie rechtskundige Organe bei den Landespolizeidirektionen · Richter und Staatsanwälte
-- [§ 47 to § 67](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/11.md): Strafvollzugsbedienstete an Justizanstalten · Universitätslehrer · Lehrer · Bodenschätzung · Spielbankenaufsicht · Steueraufsicht · Salinen · Land- und forstwirtschaftliche Betriebe und Anstalten · Wildbach- und Lawinenverbauung und Waldstandsaufnahme · Agrard …
-- [§ 68 to § 74](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/12.md): PTA-Bereich und Fernmeldebehörde · Militärpersonen, Berufsoffiziere und Beamte der Heeresverwaltung · Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen · III. HAUPTSTÜCK
+- [§ 47 to § 65](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/11.md): Strafvollzugsbedienstete an Justizanstalten · Universitätslehrer · Lehrer · Bodenschätzung · Spielbankenaufsicht · Steueraufsicht · Salinen · Land- und forstwirtschaftliche Betriebe und Anstalten · Wildbach- und Lawinenverbauung und Waldstandsaufnahme · Agrard …
+- [§ 66 to § 74](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/12.md): Straßenbaudienst · PTA-Bereich und Fernmeldebehörde · Militärpersonen, Berufsoffiziere und Beamte der Heeresverwaltung · Teilnahme an Ausbildungs- und Fortbildungsveranstaltungen · III. HAUPTSTÜCK
 - [§ 75 to Art. 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rgv/13.md): IV. HAUPTSTÜCK · Inkrafttreten von Änderungen dieses Bundesgesetzes · Vollziehung · Artikel II · 7. Hauptstück
 
 ---

@@ -4,6 +4,8 @@ short: "Erklärung des Kollektivvertrages des Vorarlberger Sozial- und Gesundhei
 type: "verordnungen"
 first_published: "BGBl. II Nr. 98/2026"
 source_id: "20013153"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013153"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

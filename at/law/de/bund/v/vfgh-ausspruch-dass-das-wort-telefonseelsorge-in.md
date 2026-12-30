@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass das Wort \"Telefonseelsorge\" in Anlage 2 lit. e Z 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 327/2003"
 source_id: "20002811"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002811"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Leistungsstipendien an Pädagogischen Hochschulen für das Studienjahr 2
 type: "verordnungen"
 first_published: "BGBl. II Nr. 209/2026"
 source_id: "20013241"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013241"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

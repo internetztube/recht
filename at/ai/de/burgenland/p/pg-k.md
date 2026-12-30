@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 1/1993. [in force today (official)](https:/
 (1) Landesbedienstete, deren Dienststelle eine Landeskranken- oder Pflegeanstalt ist, werden mit Wirksamkeit vom 1. Jänner 1993 unter Wahrung ihrer Rechte und Pflichten als Landesbedienstete der Krankenanstaltengesellschaft m.b.H. Burgenland (KRAGES) zur Dienstleistung zugewiesen.
 (2) Sonstige Landesbedienstete können mit ihrer Zustimmung unter Wahrung ihrer Rechte und Pflichten als Landesbedienstete jederzeit der KRAGES zur Dienstleistung zugewiesen werden.
 (3) Die Geschäftsführerin oder der Geschäftsführer der KRAGES ist Dienststellenleiterin oder Dienststellenleiter im Sinne der dienst- und organisationsrechtlichen Vorschriften und damit Vorgesetzte oder Vorgesetzter aller Landesbediensteten, die bei der KRAGES ihren Dienst versehen.
-Version since 2009-01-01 (LGBl. Nr. 10/2009)
+Version since 2009-01-01 (LGBl. Nr. 10/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009057)
 
 ## § 2 Bgld. PG-K
 **§ 2**
@@ -21,7 +21,7 @@ Version since 2009-01-01 (LGBl. Nr. 10/2009)
 - d) allgemeine Sozialleistungen des Landes im Rahmen des Dienstverhältnisses, die im Wege der Dienstnehmervertretung gewährt werden,
 - e) allgemeine Anwendungs- und Auslegungsfragen der dienst- und besoldungsrechtlichen Vorschriften zur Sicherung eines einheitlichen Rechtsvollzuges.
 (3) Unbeschadet der Bestimmung des § 2a Abs. 3 letzter Satz ist die Landesregierung gegenüber den der KRAGES zugewiesenen Landesbeamtinnen und Landesbeamten Dienstbehörde.
-Version since 2026-09-30 (LGBl. Nr. 66/2026)
+Version since 2026-09-30 (LGBl. Nr. 66/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029643)
 
 ## § 2a Bgld. PG-K
 **§ 2a**
@@ -39,19 +39,19 @@ Version since 2026-09-30 (LGBl. Nr. 66/2026)
 Neben den durch § 2 Abs. 2 ausgenommenen Zuständigkeiten ist jedenfalls auch die Aufnahme von Landesvertragsbediensteten von der Zuständigkeit des Rechtsträgers ausgenommen. Im Falle der Beendigung des Dienstverhältnisses (Kündigung, Entlassung) ist zuvor die Zustimmung der KRAGES einzuholen.
 (5) Die Landesregierung ist gegenüber den einem Rechtsträger zugewiesenen Landesbeamtinnen und Landesbeamten Dienstbehörde.
 (6) Das für Personalangelegenheiten zuständige Mitglied des Vorstands oder der Geschäftsführung des Rechtsträgers ist fachlich und innerdienstlich Vorgesetzte oder Vorgesetzter der oder des zugewiesenen Landesbediensteten.
-Version since 2026-09-30 (LGBl. Nr. 66/2026)
+Version since 2026-09-30 (LGBl. Nr. 66/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029644)
 
 ## § 2b Bgld. PG-K
 **§ 2b**
 **Weisungszusammenhang**
 Die mit den Aufgaben der Dienstbehörde oder des Dienstgebers sowie mit den Aufgaben der oder des Vorgesetzten betrauten Organe der KRAGES und die mit den Aufgaben des Dienstgebers sowie der oder des Vorgesetzten betrauten Organe des Rechtsträgers sind in diesen Angelegenheiten an die Weisungen der Landesregierung gebunden. Wird eine Weisung im Sinne des ersten Satzes von einem Organ der KRAGES oder eines Rechtsträgers nicht befolgt, so geht die Zuständigkeit in dieser konkreten Angelegenheit auf die Landesregierung über. Die vom Zuständigkeitsübergang betroffenen Bediensteten sowie das im zweiten Satz angeführte Organ der KRAGES oder des Rechtsträgers sind vom Zuständigkeitsübergang unverzüglich schriftlich zu verständigen.
-Version since 2026-09-30 (LGBl. Nr. 66/2026)
+Version since 2026-09-30 (LGBl. Nr. 66/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029645)
 
 ## § 2c Bgld. PG-K
 **§ 2c**
 **Datenübermittlung**
 Die KRAGES hat dem Rechtsträger jene personenbezogenen Daten im Sinn des Art. 4 Z 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, zu übermitteln, die dieser zur ordnungsgemäßen Wahrnehmung seiner aus diesem Gesetz ergebenden Rechte und Pflichten benötigt. Der Rechtsträger hat der KRAGES jene personenbezogenen Daten zu übermitteln, die zur ordnungsgemäßen Ausübung der Diensthoheit bzw. der Dienstgeberaufgaben erforderlich sind. Diese Ermächtigungen beziehen sich, soweit zumindest einer der in Art. 9 Abs. 2 DSGVO angeführten Fälle vorliegt, auch auf besondere Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO.
-Version since 2026-09-30 (LGBl. Nr. 66/2026)
+Version since 2026-09-30 (LGBl. Nr. 66/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029647)
 
 ## § 3 Bgld. PG-K
 **§ 3**
@@ -60,7 +60,7 @@ Version since 2026-09-30 (LGBl. Nr. 66/2026)
 (2) Der Titel und §§ 1, 2, 2a und 2b in der Fassung des Gesetzes LGBl. Nr. 10/2009 treten mit 1. Jänner 2009 in Kraft.
 (3) § 2a Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 54/2015 tritt mit 1. Jänner 2014 in Kraft.
 (4) § 2 Abs. 2 lit. e, § 2a Abs. 4a, §§ 2b und 2c in der Fassung des Gesetzes LGBl. Nr. 66/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-09-30 (LGBl. Nr. 66/2026)
+Version since 2026-09-30 (LGBl. Nr. 66/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029646)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

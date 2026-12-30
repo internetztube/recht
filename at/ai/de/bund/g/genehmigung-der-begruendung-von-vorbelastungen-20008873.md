@@ -4,11 +4,11 @@ Federal act, first published BGBl. I Nr. 41/2014. [in force today (official)](ht
 
 ## § 2 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162747)
 
 ## § 3 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 § 3. Mit dem Inkrafttreten dieses Bundesgesetzes tritt § 1 des Bundesgesetzes, mit dem die Begründung von Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie genehmigt wird, BGBl. I Nr. 105/2012, außer Kraft.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162748)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

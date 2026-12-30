@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 93/2015. [in force today (official)](ht
 ## § 1 Gentechnik-Anbauverbots-Rahmengesetz
 **Ziel**
 § 1. Ziel dieses Bundesgesetzes ist – im Sinne des Vorsorgeprinzips – die Koordinierung der Agrar- und Umweltpolitik zur Vermeidung von unerwünschten Auswirkungen von gentechnisch veränderten Organismen, um die natürlichen Lebensgrundlagen, die biologische Vielfalt sowie die bäuerliche Land- und Forstwirtschaft unter Berücksichtigung der ökologischen Verträglichkeit, regionalen Ausgewogenheit und Bedachtnahme auf die Berggebiete und sonstige benachteiligte Gebiete zu erhalten.
-Version since 2015-08-04
+Version since 2015-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40173096)
 
 ## § 2 Gentechnik-Anbauverbots-Rahmengesetz
 **Beirat zur Koordinierung der Gentechnikvorsorge**
@@ -21,7 +21,7 @@ Version since 2015-08-04
 (5) Den Vorsitz im Beirat führt der Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, den stellvertretenden Vorsitz führt der Vertreter jenes Landes, das den Vorsitz im Rahmen des Bundesrats führt.
 (6) Dem Beirat haben überdies jeweils ein Vertreter der Landwirtschaftskammer Österreich, der Bundeskammer für Arbeiter und Angestellte, des Umweltbundesamtes und der Agentur für Gesundheit und Ernährungssicherheit sowie ein Vertreter des Ökobüros, des Umweltdachverbandes, der ARGE Gentechnik-frei und der Saatgutwirtschaft anzugehören. Die Vertreter des Umweltbundesamtes und der Agentur für Gesundheit und Ernährungssicherheit sowie die Vertreter des Ökobüros, des Umweltdachverbandes, der ARGE Gentechnik-frei und der Saatgutwirtschaft verfügen im Beirat über kein Stimmrecht. Zur fachlichen Beratung einzelner spezifischer Themen können weitere Experten und Interessenvertretungen beigezogen werden.
 (7) Die näheren Bestimmungen über die Arbeitsweise des Beirats werden in einer Geschäftsordnung festgelegt. Der Vorschlag der Geschäftsordnung wird vom Vorsitzenden des Beirates im Einvernehmen mit dem Vertreter des Bundesministeriums für Gesundheit vorgelegt.
-Version since 2015-08-04
+Version since 2015-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40173097)
 
 ## § 3 Gentechnik-Anbauverbots-Rahmengesetz
 **Maßnahmen zur Gentechnikvorsorge**
@@ -43,12 +43,12 @@ Version since 2015-08-04
 (5) Wenn Gründe nach Abs. 2 oder Abs. 3 für das gesamte Bundesgebiet zutreffen, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Zustimmung des Beirates gemäß § 2 durch Verordnung den Anbau zu untersagen. Die Untersagung kann gemäß Art. 26b Abs. 3 der Richtlinie 2001/18/EG auch eine Gruppe von nach Kulturpflanzen oder Merkmalen festgelegten GVO umfassen.
 (6) Wird der Anbau einer Gruppe von nach Kulturpflanzen oder Merkmalen festgelegten GVO gemäß Abs. 5 durch Verordnung untersagt, so können die Begründungen auch für jede weitere in der EU zugelassene GVO-Sorte dieser Pflanze oder dieses Merkmals herangezogen werden.
 (7) Im Falle der Erlassung einer Verordnung nach Abs. 5 tritt diese vollständig an die Stelle von Anbauverboten nach Abs. 1; diese ist nach den landesrechtlichen Vorschriften zu vollziehen.
-Version since 2015-08-04
+Version since 2015-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40173098)
 
 ## § 4 Gentechnik-Anbauverbots-Rahmengesetz
 **Vollzugsklausel**
 § 4. Die Vollziehung der §§ 1 und 2 obliegt dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hinsichtlich § 3 der Bundesregierung.
-Version since 2015-08-04
+Version since 2015-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40173099)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

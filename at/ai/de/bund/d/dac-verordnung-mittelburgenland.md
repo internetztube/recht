@@ -33,27 +33,27 @@ Ordinance, first published BGBl. II Nr. 56/2010. [in force today (official)](htt
   - – Der Wein darf nicht vor dem 1. März des auf die Ernte zweitfolgenden Jahres an den Verbraucher abgegeben werden. Ein Antrag zur Erlangung der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ darf ab 1. Jänner des auf die Ernte zweitfolgenden Jahres gestellt werden.
 - 11. Die für einen Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Mittelburgenland DAC“ verwendet werden.
 - 12. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ hat im Bundesamt für Weinbau in Eisenstadt zu erfolgen.
-Version since 2018-07-24 (BGBl. II Nr. 184/2018)
+Version since 2018-07-24 (BGBl. II Nr. 184/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205555)
 
 ## § 2 DAC-Verordnung „Mittelburgenland“
 §2. Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ ist im Anbaugebiet Mittelburgenland herzustellen. Eine Herstellung außerhalb des Gebietes darf nur mit Genehmigung des Bundesamtes für Weinbau nach Anhörung des Regionalen Weinkomitees Burgenland erfolgen. Eine solche Genehmigung kann insbesondere dann erteilt werden, wenn die Weingärten des Herstellers im Mittelburgenland gelegen sind und die Herstellung des Weines auf einem Betrieb des Herstellers außerhalb des Mittelburgenlands erfolgt oder wenn Flächenverträge zwischen einem Hersteller mit einem Betrieb außerhalb des Mittelburgenlandes und Besitzern von Weingärten im Mittelburgenland bestehen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren sind der Herkunftsort, Grundstücksnummer(n) und Fläche(n) anzuführen.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115912)
 
 ## § 3 DAC-Verordnung „Mittelburgenland“
 §3. Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ darf außerhalb des Anbaugebietes Mittelburgenland lediglich mit staatlicher Prüfnummer transportiert werden.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115913)
 
 ## § 4 DAC-Verordnung „Mittelburgenland“
 §4. Wer beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ zu stellen, hat dies jährlich dem regionalen Weinkomitee Burgenland schriftlich (auch e-mail oder Fax) mitzuteilen.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115914)
 
 ## § 5 DAC-Verordnung „Mittelburgenland“
 §5. Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ darf nur abgegeben werden, wenn die Flasche mit einer spezifischen Kapsel versehen ist, deren Aussehen das regionale Weinkomitee Burgenland festlegt und in einer in den Verkehrskreisen verbreiteten Fachpublikation veröffentlicht. Diese Kapsel kann lediglich mit einer entsprechenden Ermächtigung des regionalen Weinkomitees Burgenland bezogen werden. Dieses Komitee hat die Höhe des Betrages festzusetzen, der von ihm im Rahmen der Ermächtigungserteilung einzuheben ist, und die Veröffentlichung der Höhe des Betrages in einer dafür geeigneten und in den Verkehrskreisen verbreiteten Fachpublikation zu veranlassen. Die dadurch erworbenen Mittel sind – nach Abzug der Verwaltungskosten – für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Mittelburgenland DAC“ zu verwenden.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115915)
 
 ## § 6 DAC-Verordnung „Mittelburgenland“
 §6. Diese Verordnung gilt für Wein ab dem Jahrgang 2005. §1 Z5 erster Satz jedoch erst für Wein ab dem Jahrgang 2007; Qualitätswein bis einschließlich des Jahrganges 2006 darf weiterhin unter Einhaltung der bisherigen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115916)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

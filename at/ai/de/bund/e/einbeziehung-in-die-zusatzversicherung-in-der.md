@@ -66,15 +66,15 @@ Ordinance, first published BGBl. II Nr. 213/2026. [in force today (official)](ht
 - 25. die Mitglieder des Vereins „Suchhundestaffel RESCUE-DOGS Austria“;
 - 26. die Mitglieder des Vereins „Alpine Suchhunde Tirol“;
 - 27. die Mitglieder des Vereins „RHVÖ (Rettungshunde Verband Österreich)“.
-Version since 2026-07-16
+Version since 2026-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279613)
 
 ## § 2 Einbeziehung in die Zusatzversicherung in der Unfallversicherung
 § 2. Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
-Version since 2026-07-16
+Version since 2026-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279614)
 
 ## § 3 Einbeziehung in die Zusatzversicherung in der Unfallversicherung
 § 3. Gleichzeitig mit dem Inkrafttreten dieser Verordnung treten die Verordnungen BGBl. Nr. 153/1980, BGBl. Nr. 218/1980, BGBl. Nr. 297/1980, BGBl. Nr. 27/1981, BGBl. Nr. 624/1981, BGBl. Nr. 408/1982, BGBl. Nr. 613/1982, BGBl. Nr. 216/1983, BGBl. Nr. 45/1984, BGBl. Nr. 135/1984, BGBl. Nr. 476/1984, BGBl. Nr. 437/1986, BGBl. Nr. 626/1986, BGBl. Nr. 112/1987, BGBl. Nr. 404/1987, BGBl. Nr. 154/1988, BGBl. Nr. 715/1988, BGBl. Nr. 94/1990, BGBl. Nr. 794/1990, BGBl. Nr. 717/1991, BGBl. Nr. 856/1992, BGBl. Nr. 362/1995, BGBl. Nr. 720/1996, BGBl. II Nr. 117/1998, BGBl. II Nr. 58/1999, BGBl. II Nr. 134/1999, BGBl. II Nr. 160/1999, BGBl. II Nr. 221/2000, BGBl. II Nr. 333/2000, BGBl. II Nr. 400/2000, BGBl. II Nr. 8/2001, BGBl. II Nr. 435/2001, BGBl. II Nr. 165/2003, BGBl. II Nr. 294/2003, BGBl. II Nr. 517/2004, BGBl. II Nr. 426/2006, BGBl. II Nr. 4/2008, BGBl. II Nr. 362/2008, BGBl. II Nr. 23/2009, BGBl. II Nr. 329/2011, BGBl. II Nr. 300/2012, BGBl. II Nr. 180/2013, BGBl. II Nr. 374/2014, BGBl. II Nr. 214/2015, BGBl. II Nr. 288/2016, BGBl. II Nr. 204/2021, BGBl. II Nr. 289/2021, BGBl. II Nr. 141/2022, BGBl. II Nr. 415/2022, BGBl. II Nr. 408/2023 und BGBl. II Nr. 188/2025 außer Kraft.
-Version since 2026-07-16
+Version since 2026-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279615)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

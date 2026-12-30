@@ -39,7 +39,7 @@ Zollamt Feldkirch (ausgenommen die Zweigstellen Bangs, Meiningen, Nofels und Tos
 Zollamt Wolfurt,
 Zollamt Höchst,
 Zollamt Hörbranz (ausgenommen die Zweigstellen Unterhochsteg und Oberhochsteg.)
-Version since 1996-04-18 (BGBl. Nr. 179/1996)
+Version since 1996-04-18 (BGBl. Nr. 179/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139487)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

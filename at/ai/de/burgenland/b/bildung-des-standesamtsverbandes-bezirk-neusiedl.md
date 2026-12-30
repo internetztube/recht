@@ -29,7 +29,7 @@ Zurndorf
 werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den Standesämtern obliegenden Aufgaben zu einem Gemeindeverband (Standesamtsverband) vereinigt.
 (2) Der Standesamtsverband nach Abs. 1 und der kraft gesetzlicher Anordnung des § 47 Abs. 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311/1985, in der Fassung des Gesetzes BGBl. I Nr. 104/2014, gebildete Staatsbürgerschaftsverband werden als zusammengeschlossener Standesamts- und Staatsbürgerschaftsverband (§ 5 Abs. 5 des Personenstandsgesetzes 2013) geführt.
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Neusiedl am See“ und hat seinen Sitz in Neusiedl am See.
-Version since 2024-01-01 (LGBl. Nr. 98/2023)
+Version since 2024-01-01 (LGBl. Nr. 98/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026098)
 
 ## § 2 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-NEUSIEDL
 **§ 2**
@@ -38,7 +38,7 @@ Version since 2024-01-01 (LGBl. Nr. 98/2023)
 (3) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 65/2018 tritt mit 1. Jänner 2019 in Kraft.
 (4) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 99/2019 tritt mit 1. Jänner 2020 in Kraft.
 (5) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 98/2023 tritt mit 1. Jänner 2024 in Kraft.
-Version since 2024-01-01 (LGBl. Nr. 98/2023)
+Version since 2024-01-01 (LGBl. Nr. 98/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026099)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

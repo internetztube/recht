@@ -17,12 +17,12 @@ Ordinance, first published BGBl. II Nr. 159/2020. [in force today (official)](ht
 | 10. | 3 | 2 | Sachbearbeiter/in im Fernmeldebüro |
 | 11. | 5 | A | Sachbearbeiter/in in der Abteilung Technik im Fernmeldebüro |
 | 12. | 5 | – | Assistenz/Mithilfe im Fernmeldebüro |
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222753)
 
 ## § 2 PT-Zuordnungsverordnung/Fernmeldebehörde
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
 (2) Die PT-Zuordnungsverordnung/Post- und Fernmeldehoheitsverwaltung, BGBl. II Nr. 128/2018, tritt mit Ablauf des 31. Dezember 2019 außer Kraft.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222754)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

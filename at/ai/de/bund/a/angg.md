@@ -9,8 +9,8 @@ Open the part you need:
 - [Art. 1 § 9 to Art. 1 § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/3.md): Ablaufhemmung von Verjährungs- und Verfallsfristen bei Dienstverhinderung · Provision. · § 11. · § 12.
 - [Art. 1 § 13 to Art. 1 § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/4.md): § 13. · Gewinnbeteiligung. · Zahlungsfrist. · Remuneration. · Urlaub
 - [Art. 1 § 18 to Art. 1 § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/5.md): Fürsorgepflicht. · Endigung des Dienstverhältnisses durch Ablauf der Zeit. · Kündigung. · § 21.
-- [Art. 1 § 22 to Art. 1 § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/6.md): Freizeit während der Kündigungsfrist · Abfertigung. · Tod des Angestellten.
-- [Art. 1 § 25 to Art. 1 § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/7.md): Vorzeitige Auflösung. · § 26. · § 27. · § 28.
+- [Art. 1 § 22 to Art. 1 § 23a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/6.md): Freizeit während der Kündigungsfrist · Abfertigung.
+- [Art. 1 § 24 to Art. 1 § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/7.md): Tod des Angestellten. · Vorzeitige Auflösung. · § 26. · § 27. · § 28.
 - [Art. 1 § 29 to Art. 1 § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/8.md): § 29. · § 30. · § 31. · § 32.
 - [Art. 1 § 34 to Art. 1 § 38](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/9.md): Frist zur Geltendmachung der Ansprüche. · Konkurrenzklausel. · § 37. · Konventionalstrafen.
 - [Art. 1 § 39 to Art. 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg/10.md): Zeugnis. · § 41. · § 42. · Artikel II · Artikel III. · Artikel IV. · Artikel V. · Artikel VII. · Artikel X. · Artikel XI

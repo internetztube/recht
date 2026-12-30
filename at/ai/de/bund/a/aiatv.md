@@ -38,7 +38,7 @@ das Land Burgenland;
 - 18. Aufsichtsbezirk (Oberösterreich West):
 die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding und Vöcklabruck.
 (Anm.: Z 19 aufgehoben durch BGBl. II Nr. 400/2016)
-Version since 2021-05-01 (BGBl. II Nr. 400/2016)
+Version since 2021-05-01 (BGBl. II Nr. 400/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188832)
 
 ## § 2 AiatV
 **Sitz der allgemeinen Arbeitsinspektorate**
@@ -58,7 +58,7 @@ für den 18. Aufsichtsbezirk in Vöcklabruck.
 - 1. Außenstelle Leoben zum Sitz in Graz
 - 2. Außenstelle Lienz zum Sitz in Innsbruck
 - 3. Außenstelle Krems zum Sitz in St. Pölten
-Version since 2024-01-01 (BGBl. II Nr. 305/2023)
+Version since 2024-01-01 (BGBl. II Nr. 305/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256302)
 
 ## § 3 AiatV
 **Arbeitsinspektorat für Bauarbeiten**
@@ -70,7 +70,7 @@ Version since 2024-01-01 (BGBl. II Nr. 305/2023)
 (6) In Verwaltungsstrafverfahren, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG das Arbeitsinspektorat für Bauarbeiten zuständig, wenn sich das Verwaltungsstrafverfahren auf Baustellen bezieht, die in seinem örtlichen Wirkungsbereich gelegen sind. Ist in einem Verwaltungsstrafverfahren das Arbeitsinspektorat für Bauarbeiten zu beteiligen und findet im Beschwerdeverfahren eine mündliche Verhandlung außerhalb seines örtlichen Wirkungsbereiches statt, so kann sich das Arbeitsinspektorat für Bauarbeiten durch ein Organ jenes allgemeinen Arbeitsinspektorates vertreten lassen, das am Verhandlungsort seinen Sitz hat.
 (7) Wird ein Verwaltungsverfahren im Sinne des § 12 ArbIG ohne Antrag eines Arbeitsinspektorates eingeleitet, so ist das Arbeitsinspektorat für Bauarbeiten zu beteiligen, wenn sich das Verfahren auch auf eine oder mehrere im örtlichen Wirkungsbereich gelegene Baustelle bezieht.
 (8) Für die Durchführung von Verwaltungsverfahren ist das Arbeitsinspektorat für Bauarbeiten nur zuständig, wenn sich das Verfahren auf im örtlichen Wirkungsbereich gelegene Baustellen bezieht und diese Baustellen keiner Betriebsstätte organisatorisch zuzurechnen sind. Die Aufgaben und Befugnisse nach § 10 Abs. 3 bis 6 stehen dem Arbeitsinspektorat für Bauarbeiten hinsichtlich aller im örtlichen Wirkungsbereich gelegenen Baustellen unabhängig davon zu, ob diese Baustelle einer Betriebsstätte organisatorisch zuzurechnen sind.
-Version since 2019-11-01 (BGBl. II Nr. 400/2016)
+Version since 2019-11-01 (BGBl. II Nr. 400/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188835)
 
 ## § 4 AiatV
 **Wahrnehmung des Arbeitnehmerschutzes nach dem Heimarbeitsgesetz 1960**
@@ -78,7 +78,7 @@ Version since 2019-11-01 (BGBl. II Nr. 400/2016)
 (2) Wenn Auftraggeber/innen außerhalb jenes Aufsichtsbezirkes bzw. örtlichen Wirkungsbereiches (Abs. 1), in dem sie ihren Standort haben, Heimarbeiter/innen beschäftigen, so stehen die Befugnisse auch jenem Arbeitsinspektorat zu, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich diese Personen ihren Aufenthalt haben.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 400/2016)
 (4) In Verwaltungsstrafverfahren wegen Übertretung von §§ 16 oder 17 des Heimarbeitsgesetzes 1960, die ohne Anzeige eines Arbeitsinspektorates eingeleitet wurden, ist im Sinne des § 15 Abs. 6 ArbIG jenes Arbeitsinspektorat zuständig, in dessen Aufsichtsbezirk bzw. örtlichem Wirkungsbereich der Auftraggeber/die Auftraggeberin, auf die sich das Verfahren bezieht, seinen/ihren Standort hat.
-Version since 2019-11-01 (BGBl. II Nr. 400/2016)
+Version since 2019-11-01 (BGBl. II Nr. 400/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188836)
 
 ## § 4a AiatV
 **Zuständigkeit für Post und Telekommunikation**
@@ -88,7 +88,7 @@ Version since 2019-11-01 (BGBl. II Nr. 400/2016)
 - 2. von Unternehmen und Betrieben, die überwiegend Mietleitungen gemäß § 3 Z 12 des Telekommunikationsgesetzes 2003, BGBl. I Nr. 70/2003, zur Verfügung stellen sowie von Unternehmen und Betrieben, die überwiegend öffentlichen Telefondienst gemäß § 3 Z 16 des Telekommunikationsgesetzes 2003 erbringen,
 - 3. von Sozial- und Wohlfahrtseinrichtungen, die sich in Gebäuden oder auf Grundstücken von Unternehmen oder Betrieben gemäß Z 1 befinden, überwiegend für Bedienstete von Unternehmen oder Betrieben gemäß Z 1 bestimmt sind und unter maßgeblicher Beteiligung von Unternehmen oder Betrieben gemäß Z 1 oder von Bediensteten von Unternehmen oder Betrieben gemäß Z 1 geführt werden,
 - 4. von Betrieben von Gebietskörperschaften und Gemeindeverbänden, soweit auf sie mindestens eine der in Z 1 bis 3 genannten Voraussetzungen zutrifft.
-Version since 2015-10-01 (BGBl. II Nr. 269/2015)
+Version since 2015-10-01 (BGBl. II Nr. 269/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174835)
 
 ## § 5 AiatV
 **Inkrafttreten**
@@ -114,7 +114,7 @@ Gleichzeitig treten in § 1 die Ausführungen zum 17. Aufsichtsbezirk außer Kra
 - 2. am 1. November 2019 vom Arbeitsinspektorat für den 4. Aufsichtsbezirk auf das Arbeitsinspektorat für den 2. Aufsichtsbezirk;
 - 3. am 1. Mai 2021 vom Arbeitsinspektorat für den 17. Aufsichtsbezirk auf das Arbeitsinspektorat für den 8. Aufsichtsbezirk.
 (11) § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 305/2023 tritt mit 1. Jänner 2024 in Kraft.
-Version since 2023-10-11 (BGBl. II Nr. 305/2023)
+Version since 2023-10-11 (BGBl. II Nr. 305/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256303)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

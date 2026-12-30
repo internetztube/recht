@@ -7,7 +7,7 @@ Notice, first published BGBl. I Nr. 85/2004. [in force today (official)](https:/
 (2) Mit demselben Erkenntnis hat der Verfassungsgerichtshof die Wortfolge “während der gesamten mit der Ausführung der Geschäfte verbrachten Zeit” in Tarifpost 7 Abs. 1 des Rechtsanwaltstarifgesetzes, BGBl. Nr. 189/1969, in der Fassung BGBl. I Nr. 71/1999, als verfassungswidrig aufgehoben.
 (3) Die Aufhebung tritt mit Ablauf des 30. Juni 2005 in Kraft.
 (4) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
-Version since 2004-07-23
+Version since 2004-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054071)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

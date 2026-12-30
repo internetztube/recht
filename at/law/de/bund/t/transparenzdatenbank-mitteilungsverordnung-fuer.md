@@ -4,6 +4,8 @@ short: "Transparenzdatenbank – Mitteilungsverordnung für Haftungen und Fremdk
 type: "verordnungen"
 first_published: "BGBl. II Nr. 612/2020"
 source_id: "20011417"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011417"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

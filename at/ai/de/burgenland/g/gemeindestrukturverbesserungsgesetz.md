@@ -10,7 +10,7 @@ Im politischen Bezirk Neusiedl am See werden folgende Gemeinden zu einer neuen G
 - 2. die Gemeinden Gattendorf, Neudorf bei Parndorf und Potzneusiedl zur Gemeinde Gattendorf-Neudorf,
 - 3. die Gemeinde Edelstal und Kittsee
 zur Gemeinde Kittsee.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001568)
 
 ## § 2 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§2**
@@ -19,7 +19,7 @@ Im politischen Bezirk Eisenstadt-Umgebung werden folgende Gemeinden zu einer neu
 - 2. die Gemeinden Siegendorf im Burgenland und Zagersdorf zur Gemeinde Siegendorf im Burgenland
 - 3. die Gemeinden Steinbrunn und Zillingtal
 zur Gemeinde Steinbrunn-Zillingtal.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001569)
 
 ## § 3 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§3**
@@ -33,7 +33,7 @@ zur Gemeinde Mattersburg,
 - 5. die Gemeinden Pöttelsdorf, Stöttera und Zemendorf zur Gemeinde Pöttelsdorf,
 - 6. die Gemeinden Krensdorf und Sigleß
 zur Gemeinde Sigleß.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001570)
 
 ## § 4 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§4**
@@ -64,7 +64,7 @@ zur Gemeinde Pilgersdorf,
 - 15. die Gemeinden Lackendorf, Raiding und Unterfrauenhaid zur Gemeinde Raiding-Unterfrauenhaid,
 - 16. die Gemeinden Dörfl im Burgenland und Steinberg an der Rabnitz zur Gemeinde Steinberg-Dörfl,
 - 17. die Gemeinden Kalkgruben, Tschurndorf und Weppersdorf zur Gemeinde Weppersdorf.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001571)
 
 ## § 5 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§5**
@@ -106,7 +106,7 @@ zur Gemeinde Unterwart,
 zur Gemeinde Weiden bei Rechnitz,
 - 22. die Gemeinden Schönherrn, Schreibersdorf, Weinberg im Burgenland und Wiesfleck
 zur Gemeinde Wiesfleck.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001572)
 
 ## § 6 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§ 6**
@@ -129,7 +129,7 @@ zur Gemeinde Ollersdorf im Burgenland,
 zur Gemeinde Strem,
 - 12. die Gemeinden Deutsch Tschantschendorf, Hasendorf im Burgenland, Kroatisch Tschantschendorf, Punitz, Tobaj und Tudersdorf
 zur Gemeinde Tobaj.
-Version since 1991-06-01 (LGBl. Nr. 52/1990)
+Version since 1991-06-01 (LGBl. Nr. 52/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009486)
 
 ## § 7 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§7**
@@ -147,14 +147,14 @@ zur Gemeinde Jennersdorf,
 zur Gemeinde Rudersdorf,
 - 9. die Gemeinden Doiber, Gritsch, Neumarkt an der Raab, Oberdrosen, Sankt Martin an der Raab und Welten zur Gemeinde Sankt Martin an der Raab,
 - 10. die Gemeinden Kroboteck, Rosendorf und Weichselbaum zur Gemeinde Weichselbaum.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001574)
 
 ## § 8 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **II. Abschnitt**
 **§8**
 (1) Die Gemeinden, die gemäß den Bestimmungen der §§1 - 7 zu neuen Gemeinden vereinigt werden, hören mit dem Tage des Inkrafttretens dieses Gesetzes als eigene Gemeinden zu bestehen auf. Unbeschadet der Bestimmungen der §§9 und 10 hat die Vereinigung den vollständigen Übergang der Rechte und Pflichten der aufgelösten Gemeinden auf die neugebildete Gemeinde zur Folge.
 (2) Kosten, die anläßlich dieser Vereinigung entstehen, hat die neugeschaffene Gemeinde zu tragen.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001575)
 
 ## § 9 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§ 9**
@@ -162,7 +162,7 @@ Version since 1971-01-01
 (2) (Verfassungsbestimmung) Alle Verwaltungsgemeinschaften, denen eine der in den §§ 1 - 7 genannten Gemeinden angehört, sind aufgelöst. In die Rechtsnachfolge hinsichtlich des Dienstverhältnisses der Bediensteten sowie der Sachmittel tritt, wenn alle der betreffenden Verwaltungsgemeinschaft angehörenden Gemeinden zu einer neuen Gemeinde vereinigt worden sind, diese, sonst, sofern im § 10 nichts anderes bestimmt ist, jene neugebildete oder in den §§ 1 - 7 nicht genannte Gemeinde, in der der Sitz der Verwaltungsgemeinschaft gelegen ist.
 (3) Die auf Grund des Gemeindesanitätsgesetzes 1955 bestehenden, durch die Vereinigung gemäß den §§ 1 - 7 betroffenen Sanitätskreise bleiben unberührt. Doch hat die Vereinigung sämtlicher Gemeinden eines Sanitätskreises dessen Auflösung zur Folge; in die Rechtsnachfolge tritt hinsichtlich des Dienstverhältnisses des Kreisarztes die neugebildete Gemeinde.
 (4) Die auf Grund des Sprengelhebammengesetzes, LGBl. Nr. 13/1950, in der Fassung der 1. Sprengelhebammengesetznovelle, LGBl. Nr. 25/1970, bestehenden Hebammensprengel werden durch dieses Gesetz nicht berührt.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001576)
 
 ## § 10 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§10 (Verfassungsbestimmung)**
@@ -179,49 +179,49 @@ Version since 1971-01-01
 | 9. Mogersdorf - Weichselbaum | 9. Mogersdorf - Deutsch Minihof - Kroboteck – Rosendorf - Wallendorf - Weichselbaum |
 | 10. Rudersdorf - Deutsch Kaltenbrunn | 10. Rudersdorf - Deutsch Kaltenbrunn - Dobersdorf - Rohrbrunn |
 (2) Die Rechtsnachfolge hinsichtlich der Dienstverhältnisse der Bediensteten sowie der Sachmittel tritt in bezug auf die Verwaltungsgemeinschaft Krensdorf - Hirm die Gemeinde Hirm-Antau und in bezug auf die Verwaltungsgemeinschaft Kleinmürbisch - Großmürbisch - Glasing - Inzenhof Tschanigraben - Neustift bei Güssing die Gemeinde Neustift bei Güssing an.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001577)
 
 ## § 11 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **III. Abschnitt**
 **§11 (Verfassungsbestimmung)**
 (1) Die Gemeinderäte der Gemeinden, die gemäß den Bestimmungen der §§1 - 7 zu neuen Gemeinden vereinigt werden, sind mit dem Tage des Inkrafttretens dieses Gesetzes aufgelöst.
 (2) Die Landesregierung hat für die gemäß §§1 - 7 neugebildeten Gemeinden Gemeinderatswahlen innerhalb von 6 Wochen nach Inkrafttreten dieses Gesetzes auszuschreiben. Für diese Gemeinden hat die im Jahre 1972 fällige Ausschreibung von Gemeinderatswahlen zu entfallen; die fünfjährige Funktionsdauer (§16 Absatz 1 der Burgenländischen Gemeindeordnung) wird für diese neugewählten Gemeinderäte bis zu jenem Zeitpunkt verlängert, zu welchem nach Ablauf des Jahres 1972 allgemeine Gemeinderatswahlen für alle Gemeinden gemäß §2 Abs.1 der Gemeindewahlordnung1967, LGBl. Nr.22, ausgeschrieben werden.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001578)
 
 ## § 12 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§ 12 (Verfassungsbestimmung)**
 (1) Die Verwaltung der gemäß den Bestimmungen der §§ 1 - 7 neugebildeten Gemeinden hat bis zur Angelobung des vom neuen Gemeinderat gewählten Bürgermeisters jeweils der bisherige Bürgermeister jener aufgelösten Gemeinde fortzuführen, die bei der letzten Gemeinderatswahl von den jeweils zu einer Gemeinde vereinigten Gemeinden die größte Zahl an Wahlberechtigten aufzuweisen hatte. Dieser bis zur Angelobung des neugewählten Bürgermeisters die Amtsgeschäfte führende Bürgermeister hat sich eines Beirates zu bedienen, der aus den bisherigen Mitgliedern der Gemeindevorstände aller jeweils aufgelösten Gemeinden besteht. Seine Tätigkeit hat sich auf die laufenden oder unaufschiebbaren Angelegenheiten zu beschränken.
 (2) Dem vorübergehend die Amtsgeschäfte führenden Bürgermeister (Absatz 1) gebührt aus Gemeindemitteln eine Aufwandsentschädigung in der Höhe der Aufwandsentschädigung des Bürgermeisters einer Gemeinde, deren Einwohnerzahl jener der neugebildeten Gemeinde entspricht. Die Entschädigung ist vom neugewählten Bürgermeister nachträglich zur Anweisung zu bringen.
 (3) Die konstituierende Sitzung des neugewählten Gemeinderates hat der vorübergehend die Amtsgeschäfte führende Bürgermeister einzuberufen. Den Vorsitz in der konstituierenden Sitzung hat das an Jahren älteste Gemeinderatsmitglied zu führen.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001579)
 
 ## § 13 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§13**
 Die bestehende Organisation der Feuerwehren im Burgenland wird durch dieses Gesetz nicht berührt.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001580)
 
 ## § 14 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§14**
 (1) Durch Gebietsänderungen gemäß §§1 - 7 wird der Umfang der bestehenden Genossenschaftsjagdgebiete nicht berührt.
 (2) In den gemäß §§1 - 7 neugebildeten Gemeinden bilden die im Bereich einer Katastralgemeinde gelegenen Grundstücke, die nicht als Eigenjagdgebiet anerkannt sind, ein Genossenschaftsjagdgebiet.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001581)
 
 ## § 15 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§15 (Verfassungsbestimmung)**
 Im Zeitpunkt des Inkrafttretens dieses Gesetzes anhängige Verwaltungsverfahren sind von den Organen der neugebildeten Gemeinden weiterzuführen.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001582)
 
 ## § 16 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **IV. Abschnitt**
 **§16 (Verfassungsbestimmung)**
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen; dies gilt für die Besorgung von Verwaltungsaufgaben gemäß §12 Absatz 1 jedoch nur insoweit, als diese Aufgaben in den die verschiedenen Gebiete der Verwaltung regelnden Gesetzen als solche des eigenen Wirkungsbereiches bezeichnet sind.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001583)
 
 ## § 17 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **§17 (Verfassungsbestimmung)**
 (1) Dieses Gesetz tritt am 1.Jänner 1971 in Kraft.
 (2) Satzungen für die im §10 Absatz 1 unter A jeweils genannten Verwaltungsgemeinschaften können von der Landesregierung schon vor dem 1.Jänner 1971 erlassen werden; sie treten jedoch frühestens mit diesem Zeitpunkt in Kraft. Die Gemeinderäte der beteiligten Gemeinden können nach dem 1.Jänner 1971 neue Satzungen erlassen.
-Version since 1971-01-01
+Version since 1971-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001584)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 11. Oktober 2007, G 221-223/06
 § 17 Z 2 lit. d und der Bindestrich unter der Überschrift „NE 3“ im § 18 Abs. 1 Z 6 der Verordnung der Energie-Control Kommission, mit der die Tarife für die Systemnutzung bestimmt werden (Systemnutzungstarife-Verordnung 2003, SNT-VO 2003), verlautbart im Amtsblatt zur Wiener Zeitung vom 9. Oktober 2003, und
 § 19 Abs. 1 Z 3 lit. d der SNT-VO 2003 in der Fassung der Verordnung der Energie-Control Kommission, mit der die Verordnung der Energie-Control Kommission, mit der die Tarife für die Systemnutzung bestimmt werden (Systemnutzungstarife-Verordnung 2003, SNT-VO 2003), geändert wird, verlautbart im Amtsblatt zur Wiener Zeitung vom 27. Mai 2005,
 werden als gesetzwidrig aufgehoben.“
-Version since 2007-12-21
+Version since 2007-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093159)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

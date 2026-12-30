@@ -38,7 +38,7 @@ Der Beginn des Ladens der nationalen Daten ist an das Inkrafttreten der Beitritt
 Die SIS-Steuerungsgruppe wird beauftragt, die Zentrale Gruppe und den Exekutivausschuß kontinuierlich über den Stand der Fortschritte bei dem Laden der Echtdaten zu informieren.
 - 4. Die Bestimmungen über den Schutz personenbezogener Daten im Übereinkommen zur Durchführung des Schengener Übereinkommens finden in Österreich in vollem Umfang Anwendung.
 Wien, den 7. Oktober 1997
-Version since 1997-11-29
+Version since 1997-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12065924)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

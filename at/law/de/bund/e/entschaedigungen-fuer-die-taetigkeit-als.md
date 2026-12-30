@@ -4,6 +4,8 @@ short: "Entschädigungen für die Tätigkeit als Verwaltungskörpermitglied bei 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 139/2020"
 source_id: "20011117"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011117"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

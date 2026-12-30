@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 140/2005. [in force today (official)](ht
 - 2. Bohrverfahren zur Gewinnung fester mineralischer Rohstoffe durch Herstellen von Schächten und Strecken,
 - 3. das Herstellen von Laderäumen durch Bohrungen zur Gewinnung fester mineralischer Rohstoffe (Bohrlochsprengungen),
 - 4. Sondier- und Erkundungsbohrungen, sofern Bohranlagen mit einer höchstzulässigen Hakenlast oder Tragfähigkeit von 150 kN verwendet werden und keine Möglichkeit von Ausbrüchen besteht.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064898)
 
 ## § 2 BohrarbV
 **Begriffsbestimmungen**
@@ -22,13 +22,13 @@ Version since 2005-05-25
 (2) Behandlungsarbeiten sind Arbeiten an fertig gestellten Bohrlöchern mit Hilfe von Behandlungsanlagen, die der Sicherung, Erhaltung, Wiederherstellung oder Erhöhung der Förderkapazität dienen.
 (3) Die Bohr- oder Behandlungsanlage ist ein Tragwerk (Mast, Unterbau) einschließlich der mit dem Tragwerk unmittelbar verbundenen maschinellen Ausrüstung.
 (4) Ausbruch (Blowout) ist das unkontrollierte, Gefahr bringende Zu-Tage-Treten von Gasen oder Flüssigkeiten aus dem Bohrloch.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064899)
 
 ## § 3 BohrarbV
 **Aufsichtsperson**
 § 3. (1) Bei der Durchführung von Bohr- und Behandlungsarbeiten muss eine vom/von der Arbeitgeber/in benannte fachkundige Person anwesend sein, die auf die Durchführung und Einhaltung der für die beschäftigten Arbeitnehmer/innen erforderlichen Schutzmaßnahmen zu achten hat, falls der/die Arbeitgeber/in nicht selbst im erforderlichen Ausmaß anwesend ist oder nicht über die hierfür erforderlichen Fähigkeiten und Qualifikationen verfügt. Im Fall der Verhinderung ist für eine geeignete fachkundige Vertretung zu sorgen.
 (2) Abs. 1 gilt nicht, wenn Arbeitnehmer/innen ausschließlich mit mindergefährlichen Instandsetzungs- oder Überwachungsarbeiten beschäftigt werden. In diesem Fall muss der/die Arbeitgeber/in oder die Aufsichtsperson zumindest ständig erreichbar sein und sich mindestens einmal pro Schicht mit den Arbeitnehmer/innen in Verbindung setzen.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064900)
 
 ## § 4 BohrarbV
 **Gefahrenermittlung und -beurteilung sowie Festlegung von Schutzmaßnahmen**
@@ -42,14 +42,14 @@ Version since 2005-05-25
 - 7. potenzielle Zündquellen,
 - 8. gefährliche Arbeiten oder normalerweise gefahrlose Arbeiten, die sich mit anderen Arbeitsvorgängen überschneiden und die daher in ihrer Gesamtwirkung eine ernste Gefährdung bewirken können,
 - 9. Absturz und Fall.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064901)
 
 ## § 5 BohrarbV
 **Schriftliche Anweisungen, Arbeitsfreigabe**
 § 5. (1) Für die Durchführung der Bohr- und Behandlungsarbeiten sind schriftliche Anweisungen (§ 14 Abs. 5 ASchG) zu erstellen. Diese Anweisungen haben auch Informationen über den Einsatz von Schutzausrüstungen und Rettungseinrichtungen sowie Vorgehensweisen im Notfall zu enthalten.
 (2) Für gemäß § 4 Z 8 ermittelte Arbeiten ist ein schriftliches Arbeitsfreigabesystem samt den erforderlichen Schutz- und Rettungsmaßnahmen vor, während und nach Abschluss der Arbeiten vorzusehen außer die Ermittlung und Beurteilung der Gefahren führt zu dem Ergebnis, dass dies nicht erforderlich ist.
 (3) Es ist dafür zu sorgen, dass die in Abs. 2 genannten Arbeiten erst durchgeführt werden, wenn der/die Arbeitgeber/in oder die Aufsichtsperson sich überzeugt hat, dass die laut Arbeitsfreigabesystem festgelegten Schutz- und Rettungsmaßnahmen durchgeführt sind, und die Arbeitsfreigabe erteilt hat.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064902)
 
 ## § 6 BohrarbV
 **Prüfung und Wartung von Bohr- und Behandlungsanlagen**
@@ -81,7 +81,7 @@ Version since 2005-05-25
 - 2. die betroffenen Arbeitnehmer/innen über die Mängel der Anlage informiert wurden.
 (8) Für die systematische Wartung von Bohr- und Behandlungsanlagen ist ein geeigneter Wartungsplan zu erstellen. Für die Wartung sind geeignete fachkundige Personen heranzuziehen. Es ist ein Wartungsbuch über die durchgeführten Wartungen zu führen. Es ist dafür zu sorgen, dass Wartungsplan und Wartungsbuch am Einsatzort aufliegen.
 (9) Für selbstfahrende Bohr- und Behandlungsanlagen, deren zulässige Hakenlast oder Tragfähigkeit weniger als 150kN beträgt, sind abweichend von den Abs. 1 und 2 sowie Abs. 4 bis 7 die Bestimmungen der Arbeitsmittelverordnung – AM-VO, BGBl. II Nr. 164/2000 in der geltenden Fassung, für selbstfahrende Arbeitsmittel anzuwenden.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064903)
 
 ## § 7 BohrarbV
 **Kommunikations-, Warn- und Alarmsysteme**
@@ -89,7 +89,7 @@ Version since 2005-05-25
 - 1. erforderliche Kommunikationssysteme eingerichtet sind, um im Bedarfsfall unverzüglich Hilfs- und Rettungsmaßnahmen einzuleiten,
 - 2. ein akustisch-optisches Warn- und Alarmsystem eingerichtet ist, das je nach Erfordernis in jeden besetzten Bereich Warn- und Alarmsignale übertragen kann außer die Ermittlung und Beurteilung der Gefahren führt zu dem Ergebnis, dass dies nicht erforderlich ist,
 - 3. Alarmauslösevorrichtungen an geeigneten Stellen eingerichtet sind.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064904)
 
 ## § 8 BohrarbV
 **Sammelstellen und Namensliste**
@@ -97,30 +97,30 @@ Version since 2005-05-25
 - 1. Sammelstellen für Notfälle festgelegt werden, die entsprechend gekennzeichnet sind,
 - 2. eine Namensliste aller tatsächlich anwesenden Personen geführt wird.
 (2) Abs. 1 gilt nicht, wenn die Ermittlung und Beurteilung der Gefahren zu dem Ergebnis führt, dass dies nicht erforderlich ist.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064905)
 
 ## § 9 BohrarbV
 **Sicherheitsübungen**
 § 9. (1) Es ist dafür zu sorgen, dass spätestens eine Woche nach Beginn der Bohr- und Behandlungsarbeiten und dann in Abständen von längstens einem Monat Sicherheitsübungen zu Flucht- und Rettungszwecken unter Einbeziehung der Sammelstellen und Namenslisten durchgeführt werden.
 (2) Bei diesen Übungen ist für eine Unterweisung der Arbeitnehmer/innen, denen Aufgaben für den Notfall zugewiesen wurden, die den Einsatz, die Benutzung oder die Bedienung von Schutzausrüstungen und Rettungseinrichtungen erfordern, zu sorgen. Gegebenenfalls ist dafür zu sorgen, dass die Arbeitnehmer/innen, denen solche Aufgaben zugewiesen wurden, auch die korrekte Benutzung oder Bedienung dieser Ausrüstungen und Einrichtungen einüben.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064906)
 
 ## § 10 BohrarbV
 **Fernbedienung in Notfällen**
 § 10. Die Systeme zur Absperrung und Druckentlastung von Bohrlöchern und Rohrleitungen müssen im Fall von Störungen von geeigneten Stellen aus, z. B. vom Bedienungsstand oder von einer sonstigen sicheren Stelle, sicher fernbedienbar sein. Diese geeigneten Stellen sind im Sicherheits- und Gesundheitsschutzdokument festzulegen.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064907)
 
 ## § 11 BohrarbV
 **Bohrlochkontrolle**
 § 11. Während der Bohr- und Behandlungsarbeiten ist für die Verwendung geeigneter Überwachungseinrichtungen sowie Bohrlochkontrollgeräte wie Absperr-, Totpump- und Druckentlastungseinrichtungen zum Schutz gegen Ausbrüche zu sorgen, sofern die Möglichkeit von Ausbrüchen besteht.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064908)
 
 ## § 12 BohrarbV
 **Brandschutz**
 § 12. (1) Es sind geeignete Maßnahmen zu treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Arbeitnehmer/innen zu vermeiden.
 (2) Es ist jedenfalls für Maßnahmen des erhöhten Brandschutzes im Sinn des § 45 Abs. 2 bis Abs. 4 und Abs. 6 der Arbeitsstättenverordnung – AStV, BGBl. II Nr. 368/1998 in der geltenden Fassung, zu sorgen, sofern die Möglichkeit besteht, dass brennbare Gase oder Flüssigkeiten erbohrt werden oder im Zuge von Behandlungsarbeiten zu Tage treten.
 (3) § 42 AStV gilt auch für auswärtige Arbeitsstellen. Für Prüfungen von Brandmeldeanlagen, Löschgeräten und stationären Löschanlagen auf auswärtigen Arbeitsstellen gilt § 13 AStV.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064909)
 
 ## § 13 BohrarbV
 **Schutz vor gesundheitsgefährdender Atmosphäre**
@@ -133,18 +133,18 @@ Version since 2005-05-25
 (4) Bei tatsächlich oder möglicherweise auftretender unatembarer Atmosphäre sind umluftunabhängige Atemschutzgeräte für den unmittelbaren Einsatz als Flucht- und Rettungsmittel am Arbeitsplatz vorzusehen außer die Ermittlung und Beurteilung der Gefahren führt zu dem Ergebnis, dass dies nicht erforderlich ist.
 (5) Es ist dafür zu sorgen, dass Arbeitnehmer/innen die erforderlichen Atemschutzgeräte stets bei sich führen, sobald sich die Bohrarbeiten Gebirgsschichten nähern, die gesundheitsgefährdende Gase oder in Flüssigkeiten gelöste Gase führen können.
 (6) Abs. 5 gilt auch für die Beschäftigung von Arbeitnehmer/innen mit Behandlungsarbeiten, bei denen die Möglichkeit des plötzlichen Austretens Gefahr bringender Mengen gesundheitsgefährdender Gase besteht.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064910)
 
 ## § 14 BohrarbV
 **Wiederbelebungsgeräte**
 § 14. Geeignete Wiederbelebungsgeräte sind in ausreichender Zahl zur Verfügung zu stellen und zu warten, wenn Arbeitnehmer/innen gesundheitsgefährdenden oder unatembaren Atmosphären ausgesetzt sein können. Die Aufbewahrungsorte müssen leicht zugänglich und gekennzeichnet sein. Für die Bedienung dieser Geräte muss eine ausreichende Zahl von Arbeitnehmer/innen zur Verfügung stehen.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064911)
 
 ## § 15 BohrarbV
 **Arbeitsplätze**
 § 15. (1) Es ist dafür zu sorgen, dass Standflächen unter Berücksichtigung der Art der auszuführenden Arbeiten ausreichend groß und tragsicher gestaltet werden. Bei vereisten Standflächen ist durch geeignete Vorkehrungen eine Gefährdung der Arbeitnehmer/innen zu verhindern.
 (2) Es ist für eine ausreichende Beleuchtung der Arbeitsplätze zu sorgen, wenn das Tageslicht nicht ausreicht. Auf solchen Arbeitsplätzen ist für eine von der Beleuchtung unabhängige Notbeleuchtung zu sorgen, die die Umgebung zumindest so erhellt, dass die Arbeitnehmer/innen die Arbeitsplätze sicher verlassen können.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064912)
 
 ## § 16 BohrarbV
 **Gerüstbühnen**
@@ -152,7 +152,7 @@ Version since 2005-05-25
 (2) Es ist für eine Umkleidung der Gerüstbühnen zu sorgen, wenn es die Witterungsverhältnisse erfordern und es die Bauart und Betriebsweise der Gerüste zulässt. Dient die Umkleidung auch der Absturzsicherung, ist dafür zu sorgen, dass sie ausreichend widerstandsfähig ausgeführt ist und die Schutzwirkung einer Umwehrung im Sinn des § 17 Abs. 2 Z 2 bietet.
 (3) Auf den Gerüstbühnen sind erforderlichenfalls Vorkehrungen anzubringen, damit sich die dort beschäftigten Arbeitnehmer/innen bei Kälte aufwärmen können.
 (4) An Gerüstbühnen, die sich oberhalb der Arbeitsbühne befinden und an denen ständige Arbeitsplätze eingerichtet sind, ist für Rettungseinrichtungen, wie Abseilvorrichtungen, zu sorgen, die im Notfall ein sicheres und rasches Verlassen des Gefahrenbereiches ermöglichen, wenn die Gefahr des Auftretens gesundheitsgefährdender oder unatembarer Atmosphäre, von Bränden oder von Ausbrüchen nicht ausgeschlossen werden kann. Der Gebrauch der Rettungseinrichtungen ist in regelmäßigen Abständen zu üben.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064913)
 
 ## § 17 BohrarbV
 **Sicherung gegen Absturz**
@@ -166,14 +166,14 @@ Version since 2005-05-25
 - 2. Umwehrungen (Geländer) an den Absturzkanten, die aus Brust-, Mittel- und Fußwehren bestehen. Bei Wandöffnungen, Stiegenpodesten und Standflächen zur Bedienung oder Wartung von Arbeitsmitteln bis zu einer Absturzhöhe von zwei Metern und bei Stiegenläufen können die Fußwehren entfallen,
 - 3. auf Flächen bis 20 Grad Neigung stabile Abgrenzungen durch Brustwehren aus Holz, Metallrohr, gespannten Seilen oder Ketten.
 (3) Die Anbringung von Absturzsicherungen kann entfallen, wenn der hiefür erforderliche Aufwand unverhältnismäßig hoch gegenüber dem Aufwand für die durchzuführende Arbeit ist. In diesen Fällen müssen die Arbeitnehmer/innen mit entsprechender persönlicher Schutzausrüstung gesichert sein.
-Version since 2005-05-25
+Version since 2005-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064914)
 
 ## § 18 BohrarbV
 **In-Kraft-Treten und Außerkrafttreten, Richtlinienumsetzung**
 § 18. (1) Gemäß § 195 Abs. 2 des Mineralrohstoffgesetzes – MinroG, BGBl. I Nr. 38/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 21/2002 und die Kundmachung BGBl. I Nr. 83/2003, wird festgestellt, dass die Arbeitnehmerschutzbestimmungen der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert durch die Verordnung BGBl. II Nr. 358/2004, im Anwendungsbereich dieser Verordnung außer Kraft treten.
 (2) Diese Verordnung dient der Umsetzung von Bestimmungen der Richtlinie 92/91/EWG, ABl. Nr. L 348 vom 28.11.1992.
 (3) Das Inhaltsverzeichnis, die Überschrift zu § 18 und § 18 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 339/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-12-31 (BGBl. II Nr. 339/2025)
+Version since 2025-12-31 (BGBl. II Nr. 339/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274791)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

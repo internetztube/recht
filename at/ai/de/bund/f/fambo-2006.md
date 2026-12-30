@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 394/2006. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für Betriebe, die Fütterungsarzneimittel herstellen, kontrollieren oder in Verkehr bringen, samt allen Betriebsstätten, auch wenn diese im Sinne des § 46 Gewerbeordnung 1994, BGBl. Nr. 194, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 84/2006, nicht unter die Bestimmungen über weitere Betriebsstätten fallen.
 (2) Diese Verordnung gilt insoweit nicht für landwirtschaftliche Betriebe, als diese gemäß § 6 Abs. 6 zweiter Satz Tierarzneimittelkontrollgesetz, BGBl. I Nr. 28/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 153/2005, Fütterungsarzneimittel herstellen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082597)
 
 ## § 2 FAMBO 2006
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2006-11-01
 (3) „Futtermittel“ sind pflanzliche oder tierische Erzeugnisse im natürlichen Zustand, frisch oder haltbar gemacht, und die Erzeugnisse ihrer industriellen Verarbeitung sowie organische und anorganische Stoffe, mit oder ohne Zusatzstoffe, die einzeln (Einzelfuttermittel) oder in Mischungen (Mischfuttermittel) zur Tierernährung durch Fütterung bestimmt sind.
 (4) „Zusatzstoffe“ sind Stoffe, die in der Tierernährung verwendet werden und insbesondere geeignet sind, die Beschaffenheit von Futtermitteln günstig zu beeinflussen, den Ernährungsbedarf der Tiere zu decken, die tierische Erzeugung zu verbessern, besondere Ernährungszwecke zu erzielen oder Belästigungen durch tierische Ausscheidungen zu verringern.
 (5) „Arbeitsraum“ ist jeder Raum, in dem Fütterungsarzneimittel hergestellt, kontrolliert oder in Verkehr gebracht werden.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082598)
 
 ## § 3 FAMBO 2006
 **Betriebsorganisation, Personal**
@@ -24,7 +24,7 @@ Version since 2006-11-01
 (3) Jeder Betrieb hat ein Organisationsschema mit eindeutiger Angabe der betriebsinternen Aufgaben- und Verantwortungsbereiche zu erstellen, das im Betrieb aufliegen muss.
 (4) Den Mitarbeiterinnen und Mitarbeitern in leitender oder verantwortlicher Stellung sind ausreichende Befugnisse einzuräumen, damit sie ihrer Verantwortung nachkommen können.
 (5) Das gesamte Personal ist schriftlich über seine Aufgaben- und Verantwortungsbereiche sowie Befugnisse eindeutig zu informieren, insbesondere bei jeder Änderung gemäß § 7 Abs. 2.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082599)
 
 ## § 4 FAMBO 2006
 **Räumlichkeiten, Ausrüstung und Reinigung**
@@ -39,7 +39,7 @@ Version since 2006-11-01
 - 1. nicht mehr als 1/200 des Arzneimittelwirkstoffgehaltes aus dem zuvor hergestellten oder transportierten Fütterungsarzneimittel nachweisbar ist, und
 - 2. bei Tieren, die mit diesem Produkt gefüttert werden bzw. wurden, es zu keiner Überschreitung der zulässigen Höchstmengen für pharmakologisch wirksame Stoffe gemäß der Verordnung (EWG) Nr. 2377/90 vom 26. Juni 1990 zur Schaffung eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarzneimittelrückstände in Nahrungsmitteln tierischen Ursprungs (ABl. Nr. L 224 vom 18. August 1990, S 1) kommen kann.
 (6) Die Ausrüstung für Misch- oder Herstellungsvorgänge muss einer angemessenen und regelmäßigen Prüfung nach im Voraus schriftlich erstellten Verfahrensanweisungen unterzogen werden. Fütterungsarzneimittelhersteller müssen die Funktionstüchtigkeit der Mischanlagen in Bezug auf die Homogenität nachweisen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082600)
 
 ## § 5 FAMBO 2006
 **Herstellung von Fütterungsarzneimitteln**
@@ -54,14 +54,14 @@ verwenden.
   - b) das Fütterungsarzneimittel für den Anwendungszeitraum haltbar ist,
   - c) das Futtermittel, das zur Herstellung des Fütterungsarzneimittels verwendet wird, kein Antibiotikum oder Kokzidiostatikum enthält, das bereits als Wirkstoff in der Fütterungsarzneimittel-Vormischung enthalten ist, und
   - d) die Arzneimitteltagesdosis in einer Menge Futtermittel enthalten ist, die mindestens der halben täglichen Futterration der behandelten Tiere entspricht und bei Wiederkäuern den täglichen Bedarf an nichtmineralischen Ergänzungsfuttermitteln mindestens zur Hälfte deckt.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082601)
 
 ## § 6 FAMBO 2006
 § 6. (1) Fütterungsarzneimittelhersteller haben zu gewährleisten, dass die verschiedenen Produktionsvorgänge nach vorher schriftlich erstellten Verfahrensanweisungen durchgeführt werden, damit die kritischen Punkte des Herstellungsverfahrens ermittelt, überprüft und beherrscht werden können.
 (2) Fütterungsarzneimittelhersteller müssen die erforderlichen technischen und organisatorischen Maßnahmen treffen, um Kreuzkontaminationen, Verwechslungen und Fehler zu vermeiden. Weiters haben sie über ausreichende und geeignete Mittel zu verfügen, um während des Herstellungsvorganges Kontrollen durchführen zu können.
 (3) Fütterungsarzneimittelhersteller haben im Hinblick auf den Schutz der Gesundheit von Mensch und Tier die Herstellung, insbesondere im Hinblick auf verbotene Futtermittel, unerwünschte Stoffe und Reinigungsmittelrückstände sowie andere Kontaminanten, zu überwachen und geeignete Kontrollstrategien zur Gefahrenminimierung vorzusehen.
 (4) Fütterungsarzneimittelhersteller haben Stoffe, die nicht als Futtermittel geeignet sind, zu identifizieren und isolieren. Derartige Stoffe, die insbesondere undefinierte Mengen von Tierarzneimitteln, Kontaminanten oder sonstige gefährliche Stoffe enthalten, sind von Fütterungsarzneimittelherstellern zu beseitigen und dürfen nicht als Futtermittel oder zur Herstellung von Fütterungsarzneimitteln verwendet werden.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082602)
 
 ## § 7 FAMBO 2006
 **System der Gefahrenanalyse und kritischen Kontrollpunkte**
@@ -74,7 +74,7 @@ Version since 2006-11-01
 - 6. Festlegung von Verifizierungsverfahren, um festzustellen, ob die in den Z 1 bis 5 genannten Maßnahmen vollständig sind und wirksam funktionieren, und
 - 7. Erstellung von Aufzeichnungen, die der Art und Größe des gesamten Umfangs des Betriebes angemessen sind, um nachweisen zu können, dass die in den Z 1 bis 6 genannten Maßnahmen für die Herstellung der Fütterungsarzneimittel angewendet werden.
 (2) Wenn Veränderungen in einem Herstellungsprozess, einer Erzeugungs-, Verarbeitungs-, Lagerungs- oder Vertriebsstufe vorgenommen werden, haben Fütterungsarzneimittelhersteller und Betriebe, die Fütterungsarzneimittel in Verkehr bringen, das Verfahren zu überprüfen und die erforderlichen Änderungen vorzunehmen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082603)
 
 ## § 8 FAMBO 2006
 **Qualitätskontrolle**
@@ -91,14 +91,14 @@ Version since 2006-11-01
 - 12 Monate bei Forellen und nicht genannten Tierarten,
 - 9 Monate bei Schwein, Schaf, Ziege, Farmwild und Puten, 6 Monate bei Kalb und Fohlen,
 - 3 Monate bei Hühnern und Kaninchen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082604)
 
 ## § 9 FAMBO 2006
 **Kennzeichnung**
 § 9. (1) Betriebe, die Fütterungsarzneimittel in Verkehr bringen, haben diese mit einer dem Futtermittelgesetz 1999 entsprechenden Kennzeichnung zu versehen und Verpackungen oder Behältnisse deutlich sichtbar mit dem Wort „Fütterungsarzneimittel“ zu kennzeichnen.
 (2) Werden Fütterungsarzneimittel in Tankwagen oder ähnlichen Behältnissen in Verkehr gebracht, müssen die Angaben nach Abs. 1 in den mitgeführten Begleitpapieren enthalten sein.
 (3) Bei der Abgabe von Fütterungsarzneimitteln unmittelbar an den/die Tierhalter/Tierhalterin ist diesem/dieser eine Ausfertigung der Gebrauchsinformation der Fütterungsarzneimittel-Vormischung, die zur Herstellung des Fütterungsarzneimittels verwendet wurde, zu übergeben.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082605)
 
 ## § 10 FAMBO 2006
 **Dokumentation**
@@ -107,7 +107,7 @@ Version since 2006-11-01
 (3) Jeder Betrieb, der Fütterungsarzneimittel in Verkehr bringt, hat Aufzeichnungen über die genaue Herkunft der Ware und bei Abgabe von Fütterungsarzneimitteln unmittelbar an den/die Tierhalter/Tierhalterin den Namen und die Anschrift des/der Tierhalters/Tierhalterin sowie des/der verschreibenden Tierarztes/Tierärztin zu führen.
 (4) Aufzeichnungen gemäß Abs. 2 und 3 sind mindestens fünf Jahre ab der letzten Eintragung aufzubewahren und dem Bundesamt für Sicherheit im Gesundheitswesen jederzeit auf dessen Verlangen vorzulegen.
 (5) Betriebe, die Fütterungsarzneimittel herstellen oder in Verkehr bringen, haben Aufzeichnungen zu führen, die die Rückverfolgbarkeit jeder in Verkehr gebrachten Charge eines Fütterungsarzneimittels sicherstellen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082606)
 
 ## § 11 FAMBO 2006
 **Lagerhaltung und Transport**
@@ -117,28 +117,28 @@ Version since 2006-11-01
 (4) Zur Umhüllung ist Verpackungsmaterial zu verwenden, das einen Austritt des Fütterungsarzneimittels wirksam unterbindet. Fütterungsarzneimittel dürfen nur in geschlossenen Verpackungen oder Behältnissen derart in Verkehr gebracht werden, dass deren Verschluss oder Plombierung beim Öffnen so beschädigt wird, dass eine Wiederbefüllung nach dem Öffnen ausgeschlossen ist.
 (5) Werden Fütterungsarzneimittel in Tankwagen oder ähnlichen Behältnissen in Verkehr gebracht, sind diese vor jeder erneuten Benutzung so zu reinigen, dass eine unerwünschte Beeinflussung oder Kontamination nachfolgender Futtermittel oder Fütterungsarzneimittel wirksam unterbunden wird.
 (6) Die Behälter und die Ausrüstung für die Beförderung, Lagerung, Handhabung und Wiegearbeiten von Fütterungsarzneimitteln sind sauber zu halten. Weiters ist dafür zu sorgen, dass Rückstände von Reinigungs- und Desinfektionsmitteln minimiert werden.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082607)
 
 ## § 12 FAMBO 2006
 **Beanstandungen und Produktrückruf**
 § 12. (1) Betriebe, die Fütterungsarzneimittel herstellen oder in Verkehr bringen, haben ein System zur Aufzeichnung und Überprüfung von Beanstandungen von Fütterungsarzneimitteln zu betreiben.
 (2) Betriebe, die Fütterungsarzneimittel herstellen oder in Verkehr bringen, haben weiters ein System zum schnellen Rückruf von Fütterungsarzneimitteln zu betreiben, den Verbleib der zurückgerufenen Fütterungsarzneimittel schriftlich festzuhalten und erforderlichenfalls auch einen Ausschluss der weiteren Verwendung dieser Fütterungsarzneimittel sicherzustellen.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082608)
 
 ## § 13 FAMBO 2006
 **Einfuhr aus dem EWR**
 § 13. Bei der Einfuhr von Fütterungsarzneimitteln aus einer Vertragspartei des Europäischen Wirtschaftsraumes muss jeder Sendung eine Bescheinigung der zuständigen Behörde nach dem Muster in Anhang B der Richtlinie 90/167/EWG des Rates vom 26. März 1990 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft (ABl. Nr. L 092 vom 7. April 1990, S 42) beigefügt sein.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082609)
 
 ## § 14 FAMBO 2006
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 14. Durch diese Verordnung wird die Richtlinie 90/167/EWG vom 26. März 1990 zur Festlegung der Bedingungen für die Herstellung, das Inverkehrbringen und die Verwendung von Fütterungsarzneimitteln in der Gemeinschaft umgesetzt.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082610)
 
 ## § 15 FAMBO 2006
 **In-Kraft-Treten**
 § 15. Diese Verordnung tritt mit 1. November 2006 in Kraft.
-Version since 2006-11-01
+Version since 2006-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40082611)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

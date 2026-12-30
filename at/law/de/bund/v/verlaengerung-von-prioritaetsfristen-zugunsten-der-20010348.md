@@ -4,6 +4,8 @@ short: "Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen de
 type: "kundmachungen"
 first_published: "BGBl. Nr. 115/1948"
 source_id: "20010348"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010348"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

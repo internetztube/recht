@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 68/2003. [in force today (official)](htt
 - 3. Das Zeugnis über die erfolgreich absolvierte Ausbildung zum Physiotherapeuten oder Heilmasseur und die Unternehmerprüfung. Unbeschadet § 23 Abs. 2 GewO 1994 entfällt die Unternehmerprüfung, wenn der Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als Physiotherapeut oder als Heilmasseur erbracht wird.
 (2) Unter einer fachlichen Tätigkeit im Sinne des Abs. 1 ist eine hauptberufliche, nicht im Rahmen eines Lehrverhältnisses zurückgelegte Beschäftigung im Rahmen einer befugten Berufsausübung zu verstehen; diese Beschäftigung muss überwiegend klassische Massage sowie Reflexzonenmassage (Segmentmassage, Bindegewebsmassage, Fußreflexzonenmassage), Akupunktmassage und Lymphdrainage zum Gegenstand haben.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 135/2009)
-Version since 2017-01-17 (BGBl. II Nr. 20/2017)
+Version since 2017-01-17 (BGBl. II Nr. 20/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190451)
 
 ## § 2 Massage-Verordnung
 § 2. (1) Für eine auf das ganzheitlich in sich geschlossene System
@@ -25,13 +25,13 @@ Version since 2017-01-17 (BGBl. II Nr. 20/2017)
 erforderlich.
 (2) Für die Ausübung anderer als im Abs. 1 genannter ganzheitlich in sich geschlossener Systeme ist die erfolgreiche Absolvierung des in der Anlage 7 festgelegten Ausbildungsprofils erforderlich.
 (3) Ausübungsberechtigte für ganzheitlich in sich geschlossene Systeme sind zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten verpflichtet, innerhalb von jeweils fünf Jahren, Fortbildungen in der Dauer von mindestens 40 Stunden zu besuchen. über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
-Version since 2017-01-17 (BGBl. II Nr. 20/2017)
+Version since 2017-01-17 (BGBl. II Nr. 20/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190452)
 
 ## § 3 Massage-Verordnung
 **Übergangsbestimmung**
 § 3. (1) Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 4. März 1986, BGBl. Nr. 175, über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, in der Fassung der Verordnung BGBl. Nr. 397/1989, oder gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für das gebundene Gewerbe der Masseure, BGBl. Nr. 618/1993, erworben wurden, gelten als Zeugnisse gemäß § 1 Abs. 1 Z 2 dieser Verordnung.
 (2) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft
-Version since 2017-01-17 (BGBl. II Nr. 20/2017)
+Version since 2017-01-17 (BGBl. II Nr. 20/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190453)
 
 ## Anl. 1 Massage-Verordnung
 **Anlage 1**
@@ -51,7 +51,7 @@ Version since 2017-01-17 (BGBl. II Nr. 20/2017)
 | Praktische Übungen klassische Massage, BGM, SM, FRZ, APM, ML …………….. | 205 |
 | Recht ………………………………………………………………………………… | 10 |
 - 3. Die Gesamtzahl der Lehrstunden des Lehrganges hat mindestens 705 zu betragen.
-Version since 2009-05-07 (BGBl. II Nr. 135/2009)
+Version since 2009-05-07 (BGBl. II Nr. 135/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105656)
 
 ## Anl. 2 Massage-Verordnung
 **Anlage 2**
@@ -65,7 +65,7 @@ Version since 2009-05-07 (BGBl. II Nr. 135/2009)
 | Balneologie einschließlich Kurmittelanwendungen ………………………….. | 10 |
 | Praktische Exkursion …………………………………………………………. | 20 |
 - 3. Die Gesamtzahl der Lehrstunden des Lehrganges hat mindestens 130 zu betragen.
-Version since 2009-05-07 (BGBl. II Nr. 135/2009)
+Version since 2009-05-07 (BGBl. II Nr. 135/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105657)
 
 ## Anl. 3 Massage-Verordnung
 **Anlage 3**
@@ -81,7 +81,7 @@ Version since 2009-05-07 (BGBl. II Nr. 135/2009)
 | Persönlichkeitsentwicklung und Schulung der Wahrnehmung (Schulung von Selbstreflexion und Wahrnehmung, Persönlichkeitsentwicklung im Sinne der Shiatsu-Begegnung, begleitende Gesprächsführung, ethische Grundlagen uä. mehr) .. | 100 |
 | Übungspraxis (begleitende Fallanalysen, Supervision) ……………………………… | 30 |
 Die gesamte theoretisch/praktische Ausbildung umfasst mindestens 650 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 Shiatsu-Sitzungen protokolliert nachgewiesen werden.
-Version since 2009-05-07 (BGBl. II Nr. 135/2009)
+Version since 2009-05-07 (BGBl. II Nr. 135/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105658)
 
 ## Anl. 4 Massage-Verordnung
 **Anlage 4**
@@ -97,7 +97,7 @@ Version since 2009-05-07 (BGBl. II Nr. 135/2009)
 | 8. Grundlagen der Kommunikation (Vermittlung der ayurvedischen Grundprinzipien und Klienten/-innengespräche) | 20 |
 | 9. Recht | 10 |
 Die gesamte theoretische und praktische Ausbildung umfasst mindestens 765 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 Einzelanwendungen, davon mindestens 50 unter Supervision, protokolliert nachgewiesen werden.
-Version since 2009-05-07 (BGBl. II Nr. 135/2009)
+Version since 2009-05-07 (BGBl. II Nr. 135/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105659)
 
 ## Anl. 5 Massage-Verordnung
 **Anlage 5**
@@ -111,7 +111,7 @@ Version since 2009-05-07 (BGBl. II Nr. 135/2009)
 | 6. Recht | 10 |
 | 7. Praktische Übungen der Anwendungstechniken | 80 |
 Die gesamte theoretische und praktische Ausbildung umfasst mindestens 775 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 dokumentierte Tuina An Mo Anwendungen, davon mindestens 50 unter Supervision, nachgewiesen werden.
-Version since 2009-05-07 (BGBl. II Nr. 135/2009)
+Version since 2009-05-07 (BGBl. II Nr. 135/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105660)
 
 ## Anl. 6 Massage-Verordnung
 **Anlage 6**
@@ -125,7 +125,7 @@ Version since 2009-05-07 (BGBl. II Nr. 135/2009)
 | 6. Einführung in die buddhistische Meditation | 30 |
 | 7. Praktische Übungen der Anwendungstechniken | 130 |
 Die gesamte theoretische und praktische Ausbildung umfasst mindestens 785 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 dokumentierte Jamche-Kunye Anwendungen, davon mindestens 50 unter Supervision, nachgewiesen werden.
-Version since 2017-01-17 (BGBl. II Nr. 20/2017)
+Version since 2017-01-17 (BGBl. II Nr. 20/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190455)
 
 ## Anl. 7 Massage-Verordnung
 **Anlage 7**
@@ -138,7 +138,7 @@ Version since 2017-01-17 (BGBl. II Nr. 20/2017)
 | 5. Recht | 10 |
 | 6. Praktische Übungen der Anwendungstechniken | 55 |
 Die gesamte theoretische und praktische Ausbildung umfasst mindestens 650 Ausbildungsstunden während einer Dauer von drei Jahren. Zudem müssen mindestens 150 Anwendungen dokumentiert nachgewiesen werden, davon mindestens 50 unter Supervision.
-Version since 2017-01-17 (BGBl. II Nr. 20/2017)
+Version since 2017-01-17 (BGBl. II Nr. 20/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190454)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

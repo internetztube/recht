@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 441/2015. [in force today (official)](ht
 - 4. der Schutz von Zivilpersonen und des Personals der Vereinten Nationen,
 - 5. die Schaffung eines sicheren Umfelds für die Leistung von humanitärer Hilfe und für die Rückkehr der Binnenvertriebenen und der Flüchtlinge und
 - 6. die Unterstützung und Überwachung der bestehenden Waffenstillstandsabkommen.
-Version since 2015-12-22
+Version since 2015-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177246)
 
 ## § 2 MINUSMA-Verordnung
 **Befugnisse und Mittel**
@@ -24,7 +24,7 @@ Version since 2015-12-22
 - 4. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen, gegen MINUSMA oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 5. Maßnahmen zum Schutz und zur Sicherung von MINUSMA oder anderer im Rahmen des Einsatzes zu schützender Personen und Sachen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 8 angewendet werden.
-Version since 2015-12-22
+Version since 2015-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177247)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

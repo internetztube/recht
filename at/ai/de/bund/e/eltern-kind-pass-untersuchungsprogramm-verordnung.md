@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 241/2026. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Zielbestimmung**
 § 1. Zur Sicherstellung der medizinischen Grundbetreuung und Beratung der Schwangeren und des Kindes wird ein Eltern-Kind-Pass-Untersuchungsprogramm festgelegt.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280441)
 
 ## § 2 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Kinderbetreuungsgeld**
 § 2. Die zur Weitergewährung des Kinderbetreuungsgeldes gemäß Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001 idgF, in voller Höhe gemäß § 2 Abs. 1 und 2 EKPG erforderlichen ärztlichen Untersuchungen haben, sofern § 9 Abs. 2 und 3 nichts anderes bestimmt, aus fünf ärztlichen Untersuchungen der Schwangeren gemäß § 3 Abs. 2 bis 6 und fünf ärztlichen Untersuchungen des Kindes gemäß § 10 Abs. 2 bis 6 zu bestehen. Alle weiteren in dieser Verordnung genannten Untersuchungen, Gespräche und Beratungen sind freiwilliger Natur und haben daher für die Weitergewährung des Kinderbetreuungsgeldes außer Betracht zu bleiben.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280442)
 
 ## § 3 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **2. Abschnitt**
@@ -24,7 +24,7 @@ Version since 2026-10-01
 (4) Die dritte Untersuchung ist ab der 24. bis spätestens in der 28. Schwangerschaftswoche vorzunehmen und hat eine labormedizinische Untersuchung gemäß Anlage A zu umfassen.
 (5) Die vierte Untersuchung ist ab der 30. bis spätestens in der 34. Schwangerschaftswoche vorzunehmen.
 (6) Die fünfte Untersuchung ist ab der 35. bis spätestens in der 38. Schwangerschaftswoche vorzunehmen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280443)
 
 ## § 4 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Ultraschalluntersuchungen der Schwangeren**
@@ -33,35 +33,35 @@ Version since 2026-10-01
 (3) Die zweite Ultraschalluntersuchung ist ab der 18. bis spätestens in der 22. Schwangerschaftswoche vorgesehen.
 (4) Die dritte Ultraschalluntersuchung ist ab der 30. bis spätestens in der 34. Schwangerschaftswoche vorgesehen.
 (5) Die vierte Ultraschalluntersuchung ist ab der 35. bis spätestens in der 38. Schwangerschaftswoche vorgesehen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280444)
 
 ## § 5 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Allgemein- und familienmedizinische Untersuchung**
 § 5. Ab der 14. bis spätestens in der 20. Schwangerschaftswoche ist eine allgemein- und familienmedizinische Untersuchung durch Ärztinnen / Ärzte der Allgemeinmedizin bzw. Fachärztinnen / Fachärzte für Allgemeinmedizin und Familienmedizin gemäß Anlage A vorgesehen. Die allgemein- und familienmedizinische Untersuchung kann erst nach Durchführung einer ärztlichen Untersuchung der Schwangeren gemäß § 3 Abs. 2 oder bei verspätet festgestellter Schwangerschaft gemäß § 3 Abs. 3 erfolgen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280445)
 
 ## § 6 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Gesundheitsgespräch**
 § 6. Ab der 14. bis spätestens in der 20. Schwangerschaftswoche ist ein Gesundheitsgespräch wahlweise durch Hebammen, Ärztinnen / Ärzte der Allgemeinmedizin bzw. Fachärztinnen / Fachärzte für Allgemeinmedizin und Familienmedizin gemäß Anlage A vorgesehen. Das Gesundheitsgespräch kann erst nach Durchführung einer ärztlichen Untersuchung der Schwangeren gemäß § 3 Abs. 2 oder bei verspätet festgestellter Schwangerschaft gemäß § 3 Abs. 3 erfolgen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280446)
 
 ## § 7 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Hebammenberatungen**
 § 7. (1) Ab der 14. bis spätestens in der 20. Schwangerschaftswoche ist eine Beratung durch eine Hebamme gemäß Anlage A vorgesehen. Die erste Hebammenberatung kann erst nach Durchführung einer ärztlichen Untersuchung der Schwangeren gemäß § 3 Abs. 2 oder bei verspätet festgestellter Schwangerschaft gemäß § 3 Abs. 3 erfolgen.
 (2) Ab der 24. bis spätestens in der 34. Schwangerschaftswoche ist eine weitere Beratung durch eine Hebamme gemäß Anlage A vorgesehen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280447)
 
 ## § 8 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Elternberatung**
 § 8. Ab ärztlich festgestellter Schwangerschaft bis zur Vollendung des ersten Lebensjahres des Kindes ist eine Beratung gemäß Anlage A durch eine Familienberatungsstelle gemäß Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, vorgesehen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280448)
 
 ## § 9 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Verspätete Feststellung der Schwangerschaft**
 § 9. (1) Eine Überschreitung der in § 3 Abs. 2 bis 6 angeführten Untersuchungstermine hat zur Weitergewährung des Kinderbetreuungsgeldes in voller Höhe außer Betracht zu bleiben, wenn sie aus einem von der Schwangeren nicht zu vertretenden Grund erfolgt (§§ 7 Abs. 3 Z 1 und 24c Abs. 2 Z 1 KBGG).
 (2) War die Schwangerschaft trotz ärztlicher Untersuchung erst nach der 20. Schwangerschaftswoche feststellbar, oder kann die Schwangere glaubhaft machen, dass für sie kein Anlass zu einer solchen Untersuchung bestand, auf Grund deren sie Kenntnis von ihrer Schwangerschaft erhalten hätte können, genügt für die Weitergewährung des Kinderbetreuungsgeldes in voller Höhe die Vornahme der ab dem Zeitpunkt der Feststellung der Schwangerschaft vorgesehenen Untersuchungen der Schwangeren gemäß § 3 Abs. 2 bis 6, die in Anlage A genannten labormedizinischen Untersuchungen und die Untersuchungen des Kindes gemäß § 10 Abs. 2 bis 6.
 (3) Falls die Geburt vor dem in § 3 Abs. 4, 5 oder 6 angeführten Untersuchungstermin erfolgt, genügt für die Weitergewährung des Kinderbetreuungsgeldes in voller Höhe die Vornahme der bis zur Geburt vorgesehenen Untersuchungen sowie der Untersuchungen des Kindes gemäß § 10 Abs. 2 bis 6.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280449)
 
 ## § 10 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **3. Abschnitt**
@@ -74,12 +74,12 @@ Version since 2026-10-01
 (5) Die vierte Untersuchung ist ab dem 7. bis spätestens im 9. Lebensmonat vorzunehmen. Sie hat eine Untersuchung des Hals-, Nasen- und Ohrenbereiches gemäß Anlage B einzuschließen.
 (6) Die fünfte Untersuchung ist ab dem 10. bis spätestens im 14. Lebensmonat vorzunehmen. Sie hat eine Augenuntersuchung gemäß Anlage B einzuschließen.
 (7) Bei den Untersuchungen ist auf die in dem jeweiligen Alter erreichte Entwicklung des Kindes Bedacht zu nehmen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280450)
 
 ## § 11 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Überschreitung der Untersuchungstermine**
 § 11. Eine Überschreitung der in § 10 Abs. 2 bis 6 festgelegten Untersuchungstermine hat zur Weitergewährung des Kinderbetreuungsgeldes in voller Höhe außer Betracht zu bleiben, wenn sie aus einem von den Eltern nicht zu vertretenden Grund erfolgt (§§ 7 Abs. 3 Z 1 und 24c Abs. 2 Z 1 KBGG).
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280451)
 
 ## § 12 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Weitere vorgesehene ärztliche Untersuchungen des Kindes**
@@ -90,29 +90,29 @@ Version since 2026-10-01
 (5) Die neunte Untersuchung ist ab dem 58. bis spätestens im 62. Lebensmonat vorgesehen.
 (6) Diese Untersuchungen sind nicht Voraussetzung für die Weitergewährung des Kinderbetreuungsgeldes in voller Höhe.
 (7) Bei den Untersuchungen ist auf die in dem jeweiligen Alter erreichte Entwicklung des Kindes Bedacht zu nehmen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280452)
 
 ## § 13 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Hörscreening des Kindes**
 § 13. In der ersten bis spätestens in der 4. Lebenswoche des Kindes ist ein Hörscreening gemäß Anlage B in einer Krankenanstalt vorgesehen.
-Version since 2026-10-01 (BGBl. II Nr. 287/2026)
+Version since 2026-10-01 (BGBl. II Nr. 287/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281001)
 
 ## § 14 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Hüftultraschalluntersuchung des Kindes**
 § 14. In der ersten Lebenswoche des Kindes sowie ab der 6. bis spätestens in der 8. Lebenswoche ist entsprechend dem Stand der medizinischen Wissenschaft jeweils eine Hüftultraschalluntersuchung gemäß Anlage B vorgesehen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280454)
 
 ## § 15 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Augenfachärztliche Untersuchung des Kindes**
 § 15. Ab dem 22. bis spätestens im 36. Lebensmonat des Kindes ist eine Untersuchung der Augen durch eine Fachärztin / einen Facharzt für Augenheilkunde und Optometrie gemäß Anlage B vorgesehen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280455)
 
 ## § 16 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **4. Abschnitt**
 **In- und Außerkrafttreten**
 § 16. (1) Diese Verordnung tritt mit 1. Oktober 2026 in Kraft und ist auf Schwangerschaften und Geburten nach dem 30. September 2026 anzuwenden. Diese Verordnung ist auch für Schwangere und Kinder anzuwenden, die bis zu diesem Zeitpunkt vom Anwendungsbereich der Mutter-Kind-Pass-Verordnung 2002 (MuKiPassV), BGBl. II Nr. 470/2001, erfasst waren. Gleichzeitig tritt die Mutter-Kind-Pass-Verordnung 2002 außer Kraft.
 (2) § 13 in der Fassung der Verordnung BGBl. II Nr. 287/2026 tritt mit 1. Oktober 2026 in Kraft.
-Version since 2026-10-01 (BGBl. II Nr. 287/2026)
+Version since 2026-10-01 (BGBl. II Nr. 287/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281002)
 
 ## Anl. 1 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Anlage A**
@@ -223,7 +223,7 @@ Im Rahmen der Elternberatung ist insbesondere über folgende Themen zu informier
 - • Information/Beratung über arbeitsrechtliche und finanzielle Bedingungen
 - • Information/Beratung über Themen zur Erwerbstätigkeit und Vereinbarkeit
 - • Information/Beratung über Themen zur Elternschaft
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280457)
 
 ## Anl. 2 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **Anlage B**
@@ -259,7 +259,7 @@ Im Rahmen der augenfachärztlichen Untersuchung des Kindes sind insbesondere fol
 - • Anamnese und Besprechung von Befunden und/oder Auffälligkeiten
 - • Beurteilung des Sehvermögens
 - • Information über Notwendigkeit weiterer Untersuchungen und Therapien
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280458)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 398/2001"
 source_id: "20001637"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001637"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

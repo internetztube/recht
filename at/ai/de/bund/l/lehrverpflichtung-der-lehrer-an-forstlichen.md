@@ -9,7 +9,7 @@ Die Lehrverpflichtung der Lehrer an forstlichen Ausbildungsstätten des Bundes u
 - c) für chemische, physikalische und mikrobiologische Übungen (Praktika) im Labor 0,875 Werteinheiten;
 - d) im allgemeinbildenden Unterricht, soweit er nicht unter lit. b fällt, 0,875 Werteinheiten und
 - e) im praktischen Unterricht 0,825 Werteinheiten.
-Version since 1990-09-01
+Version since 1990-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12104829)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

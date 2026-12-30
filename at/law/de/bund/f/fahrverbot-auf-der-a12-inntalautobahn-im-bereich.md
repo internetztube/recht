@@ -4,6 +4,8 @@ short: "Fahrverbot auf der A12 Inntalautobahn im Bereich Anschlussstelle Wattens
 type: "verordnungen"
 first_published: "BGBl. II Nr. 289/2020"
 source_id: "20011207"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011207"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

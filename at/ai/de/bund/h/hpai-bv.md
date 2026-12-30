@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 284/2024. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung dient der Bekämpfung der Hochpathogenen Aviären Influenza (HPAI).
 (2) Hinsichtlich des in Abs. 1 genannten Zieles dient diese Verordnung auch der Durchführung der Verordnung (EU) 2016/429 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit (im Folgenden: AHL) ABl. Nr. L 84 vom 31.03.2016, S.1, zuletzt geändert durch die delegierte Verordnung (EU) 2018/1629, ABl. Nr. L 272 vom 31.10.2018, S. 11, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 224 vom 24.06.2021, S. 42 inklusive der einschlägigen darauf basierenden Rechtsakten der Europäischen Union insbesondere der delegierten Verordnung (EU) 2020/687 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. Nr. L 174 vom 03.06.2020, S. 64, zuletzt geändert durch die delegierte Verordnung (EU) 2021/1140, ABl. Nr. 247 vom 13.07.2021, S. 50.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265849)
 
 ## § 2 HPAI-BV
 **Begriffsbestimmungen**
@@ -16,14 +16,14 @@ Version since 2024-10-22
 (2) Im Sinne dieser Verordnung gelten außerdem folgende Begriffsbestimmungen:
 - 1. Tier gelisteter Art: Die im Anhang der Durchführungsverordnung (EU) 2018/1882 für die Hochpathogene Aviäre Influenza gelisteten Arten.
 - 2. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265850)
 
 ## § 3 HPAI-BV
 **2. Hauptstück**
 **Hochpathogene Aviäre Influenza**
 **Sperrzone**
 § 3. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz erklärt durch Veröffentlichung in den Amtlichen Verbraucher- und Veterinärnachrichten Gebiete zur Sperrzone, bestehend aus Schutzzone, Überwachungszone und gegebenenfalls weitere Sperrzone.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265851)
 
 ## § 4 HPAI-BV
 **Maßnahmen in der Sperrzone – Verbringungen von toten Tieren**
@@ -31,12 +31,12 @@ Version since 2024-10-22
 - 1. in Österreich befinden oder,
 - 2. wenn die Verarbeitung und Beseitigung in Österreich nicht möglich ist, in einem anderen Mitgliedsstaat der Europäischen Union befinden. In diesem Fall muss die Verbringung im Einklang mit den Bestimmungen des Art. 48 Abs. 1 und 3 der Verordnung (EG) Nr. 1069/2009 erfolgen.
 (2) Transportmittel für Verbringungen toter gehaltener Tiere gelisteter Arten aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265852)
 
 ## § 5 HPAI-BV
 **Maßnahmen in der Sperrzone – Verbringungen von lebenden Tieren und deren Erzeugnissen**
 § 5. Transportmittel für Verbringungen gehaltener Tiere gelisteter Arten und Erzeugnisse davon aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265853)
 
 ## § 6 HPAI-BV
 **Maßnahmen in einer Sperrzone – Betriebe in Sperrzonen**
@@ -48,7 +48,7 @@ Version since 2024-10-22
   - a) Personen, die mit gehaltenen Tieren gelisteter Arten oder deren Erzeugnissen in Berührung kommen, geeignete Maßnahmen treffen, um das Risiko der Übertragung der HPAI auf ein Minimum zu reduzieren und
   - b) die Anzahl der Personen, die mit gehaltenen Tieren gelisteter Arten in Berührung kommen, auf ein erforderliches Ausmaß reduziert wird.
 - 5. Die Unternehmerin bzw. der Unternehmer hat Aufzeichnungen über alle Personen, die den Betrieb besuchen zu führen. Diese Aufzeichnungen sind jedoch nicht erforderlich, wenn die Besucherinnen und Besucher keinen Zugang zu den Bereichen haben, in denen die Tiere gehalten werden. Die Unternehmerin bzw. der Unternehmer hat diese Aufzeichnungen der Behörde auf Anfrage zur Verfügung zu stellen.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265854)
 
 ## § 7 HPAI-BV
 **Verbote in der Sperrzone**
@@ -72,7 +72,7 @@ Version since 2024-10-22
 (4) Abweichend von Abs. 3 sind die in Abs. 3 genannten Erzeugnisse nicht von den in Abs. 1 vorgesehenen Verboten ausgenommen, wenn
 - 1. die Erzeugnisse während des Herstellungsprozesses, der Lagerung und des Transports nicht eindeutig von Erzeugnissen getrennt waren, die nicht für eine Versendung außerhalb der Sperrzone zugelassen sind, oder
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265855)
 
 ## § 8 HPAI-BV
 **Verbringungen von Erzeugnissen**
@@ -84,12 +84,12 @@ Version since 2024-10-22
 - 1. außerhalb der Überwachungszone gehalten wurden,
 - 2. außerhalb der Überwachungszone gehalten und geschlachtet wurden oder
 - 3. außerhalb der Überwachungszone gehalten und in der Schutzzone geschlachtet wurden.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265856)
 
 ## § 9 HPAI-BV
 **Inkrafttreten**
 § 9. Diese Verordnung tritt mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2024-10-22
+Version since 2024-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265857)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

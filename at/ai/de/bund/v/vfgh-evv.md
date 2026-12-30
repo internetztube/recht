@@ -15,7 +15,7 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (3) Wer Schriftsätze oder Beilagen zu Schriftsätzen im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) einbringt, hat sich hiefür einer auf der Website www.edikte.justiz.gv.at bekannt gemachten Übermittlungsstelle zu bedienen. Die Übermittlungsstelle hat sicherzustellen, dass Schriftsätze und Beilagen zu Schriftsätzen nur dann übernommen und weiterverarbeitet werden, wenn sie der Schnittstellenbeschreibung (§ 3) entsprechen.
 (4) Hat die Übermittlungsstelle (Abs. 3) die Daten der Eingabe zur Weiterleitung an die Bundesrechenzentrum GmbH übernommen, so hat sie dies dem Einbringer sofort mitzuteilen und den Zeitpunkt (Tag und Uhrzeit) dieser Rückmeldung zu protokollieren; dieses Datum ist mit den Daten der Eingabe zu übermitteln. Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind.
 (5) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 8 ERV 2021 findet sinngemäß Anwendung.
-Version since 2022-03-22 (BGBl. II Nr. 117/2022)
+Version since 2022-03-22 (BGBl. II Nr. 117/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242987)
 Decisions (4 of 4):
 - [VfGH DS1/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/08/JFT_20250812_25DS00001_00.md) 2025-08-12: Abweisung einer Beschwerde betreffend die verpflichtende Verwendung des Web-basierten Elektronischen Rechtsverkehrs (Web-ERV) zur Einbringung von Schriftsätzen in Verfahren vor dem VfGH; Zuständigkeit des VfGH – und nicht der Datenschutzbeh …
 - [VfGH E2314/2023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/11/JFT_20231128_23E02314_00.md) 2023-11-28: Abweisung eines Antrags auf Wiedereinsetzung in den vorigen Stand; Sorgfaltspflichtverletzung mangels Überprüfung der elektronischen Versendung der Eingabe
@@ -31,29 +31,29 @@ Decisions (4 of 4):
 (4) Ausfertigungen von Erledigungen des Verfassungsgerichtshofes sind mit einer elektronischen Signatur zu versehen, die § 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, in der Fassung BGBl. I Nr. 50/2016, zu entsprechen hat.(Anm. 1) Jede Verwendung der elektronischen Signatur des Verfassungsgerichtshofes ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (_____________________
 Anm. 1: Z 8 der Novelle BGBl. II Nr. 117/2022 lautet: „§ 2 Abs. 6 erster Satz lautet: „Ausfertigungen von Erledigungen des Verfassungsgerichtshofes sind mit einer elektronischen Signatur zu versehen, die § 19 E-GovG zu entsprechen hat.“.“ Gemeint ist möglicherweise § 2 Abs. 4 erster Satz.)
-Version since 2022-03-22 (BGBl. II Nr. 117/2022)
+Version since 2022-03-22 (BGBl. II Nr. 117/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242988)
 
 ## § 3 VfGH-EVV
 **Schnittstellenbeschreibung**
 § 3. Hinsichtlich des elektronischen Rechtsverkehrs (§ 1 Abs. 1 Z 1) hat der Präsident eine Beschreibung der Art der Datenübermittlung, der vollständigen Datenstruktur, der zulässigen Beilagenformate einschließlich der Regeln über die Feldinhalte und den höchstzulässigen Umfang für alle Dokumentarten (Schnittstellenbeschreibung) auf der Website www.vfgh.gv.at bekannt zu machen. Dokumente, die im Wege des elektronischen Rechtsverkehrs (§ 1 Abs. 1 Z 1) eingebracht bzw. übermittelt werden, haben der Schnittstellenbeschreibung zu entsprechen.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148854)
 
 ## § 4 VfGH-EVV
 **Datensicherheit**
 § 4. (1) Zur Sicherung vor Missbräuchen ist von den an der elektronischen Einbringung von Schriftsätzen und Beilagen (§ 1) Beteiligten durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass die Eingabe nur von demjenigen elektronisch eingebracht werden kann, der in der Eingabe als Einbringer bezeichnet wird. Bei der Registrierung einer natürlichen Person als Einbringer bei einer Übermittlungsstelle ist von dieser die Identität des Einbringers zu prüfen.
 (2) Ebenso ist sicherzustellen, dass die Daten von Dokumenten im Sinne des § 2 nur aus dem Verfügungsbereich des in der Zustellung bestimmten Empfängers abgerufen werden können und dort vor missbräuchlichen Zugriffen gesichert werden.
 (3) Zur Sicherstellung der Datenintegrität hat jede Übertragung im elektronischen Rechtsverkehr (§ 1 Abs. 1 Z 1) verschlüsselt zu erfolgen. Zur Sicherstellung der Authentizität sind von allen an der Übertragung Beteiligten Zertifikate, die von einem Vertrauensdiensteanbieter gemäß Art. 3 Z 19 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 257 vom 29.1.2015 S. 19, ausgestellt sind, zu verwenden. In der Kommunikation zwischen der Übermittlungsstelle und der Bundesrechenzentrum GmbH können auch von der Bundesrechenzentrum GmbH ausgestellte Zertifikate verwendet werden.
-Version since 2016-08-10 (BGBl. II Nr. 221/2016)
+Version since 2016-08-10 (BGBl. II Nr. 221/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186184)
 
 ## § 5 VfGH-EVV
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 8. April 2013 in Kraft. Ab diesem Tag können Dokumente im Sinne des § 14a Abs. 1 VfGG durch Anwendung eines Verfahrens im Sinne des § 1 Abs. 1 elektronisch eingebracht bzw. übermittelt werden.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148856)
 
 ## § 6 VfGH-EVV
 **Sprachliche Gleichbehandlung**
 § 6. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2013-04-08
+Version since 2013-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148857)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

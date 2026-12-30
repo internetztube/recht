@@ -9,7 +9,7 @@ Notice, first published BGBl. II Nr. 535/2006. [in force today (official)](https
 - 4. Inverkehrbringer in Österreich haben im Wege ihres Vertriebsnetzes Maßnahmen zu setzen, um eine entsprechende Nachrüstung bereits ausgelieferter Maschinen zu ermöglichen, um die Übereinstimmung mit der angeführten grundlegenden Sicherheitsanforderung herzustellen. Nachrüstungen müssen für den Verwender der Maschine kostenlos erfolgen. Ist eine Nachrüstung aus wirtschaftlichen Gründen nicht möglich, so sind die Maschinen, soweit greifbar, zurückzunehmen.
 - 5. Die Marktüberwachungsbehörden haben zur Umsetzung dieser Kundmachung entsprechende behördliche Maßnahmen zu setzen.
 - 6. Die österreichischen Interessenverbände der einschlägigen Inverkehrbringer und Vertreiber in Österreich werden aufgefordert, bei der Herstellung des Rechtszustandes mitzuwirken.
-Version since 2006-12-30
+Version since 2006-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086132)
 
 ## Anl. 1 Verbot des Inverkehrbringens einer Maschine
 **Anlage**
@@ -71,7 +71,7 @@ Nach Durchlaufen der vorgeschriebenen Verfahren vertritt die Kommission daher di
 Brüssel, den 24/XI/2006.
 Für die Kommission:
 Günter VERHEUGEN, Vize-Präsident der Kommission
-Version since 2006-12-30
+Version since 2006-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086133)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

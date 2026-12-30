@@ -4,11 +4,11 @@ State law, first published LGBl. Nr. 32/1996. [in force today (official)](https:
 
 ## § 1 AUFLOESUNG-DES-LANDTAGES-0429
 § 1. Der Landtag wird gemäß Artikel 13 Abs. 1 L-VG vor Ablauf der XVI. Gesetzgebungsperiode aufgelöst.
-Version since 1996-03-22
+Version since 1996-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005959)
 
 ## § 2 AUFLOESUNG-DES-LANDTAGES-0429
 § 2. Das Gesetz tritt mit dem Tage der Kundmachung im Landesgesetzblatt für das Burgenland in Kraft.
-Version since 1996-03-22
+Version since 1996-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005960)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

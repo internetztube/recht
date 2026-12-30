@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem - Organisation for the Harmonisation of Busi
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 404/2002"
 source_id: "20002279"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002279"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -12,13 +12,13 @@ Ordinance, first published BGBl. II Nr. 471/2011. [in force today (official)](ht
 - 1. zu deren Abschluss die Ökostromabwicklungsstelle nach Maßgabe des Ökostromgesetzes verpflichtet ist und
 - 2. für die im Jahr 2012 ein Antrag auf Kontrahierung bei der Ökostromabwicklungsstelle gestellt wurde.
 (4) Für Anlagen, für welche bereits einmal ein Vertrag mit der Ökostromabwicklungsstelle abgeschlossen wurde, gelten der Tarif und die Laufzeit gemäß den Konditionen des erstmaligen Vertragsabschlusses.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135248)
 
 ## § 2 ÖSVO 2012
 **Mindestwirkungsgrad**
 § 2. (1) Bei Anlagen auf Basis von fester oder flüssiger Biomasse, von Abfall mit hohem biogenen Anteil oder von Biogas sowie bei Mischfeuerungsanlagen sind die in der Verordnung bestimmten Preise nur dann zu gewähren, wenn ein Brennstoffnutzungsgrad (§ 5 Abs. 1 Z 5 ÖSG) von mindestens 60% erreicht wird. Für Geothermieanlagen sind die in der Verordnung bestimmten Preise nur dann zu gewähren, wenn ein gesamtenergetischer Nutzungsgrad von mindestens 60% erreicht wird.
 (2) Die Erreichung des Brennstoffnutzungsgrades bzw. gesamtenergetischen Nutzungsgrades ist durch ein Konzept vor Inbetriebnahme der Anlage zu belegen. Weiters ist die Erreichung des Brennstoffnutzungsgrades bzw. gesamtenergetischen Nutzungsgrades für jedes abgeschlossene Kalenderjahr bis spätestens März des Folgejahres der Ökostromabwicklungsstelle nachzuweisen, wobei die ersten drei Monate nach Inbetriebnahme nicht einzurechnen sind.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135249)
 
 ## § 3 ÖSVO 2012
 **Geltungsdauer der Preise**
@@ -26,14 +26,14 @@ Version since 2012-01-01
 - 1. für Anlagen gemäß §§ 5 bis 7 und 11 für einen Zeitraum von 13 Jahren und
 - 2. für Anlagen gemäß §§ 8 bis 10 für einen Zeitraum von 15 Jahren
 ab Inbetriebnahme der Anlage.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135250)
 
 ## § 4 ÖSVO 2012
 **Begriffsbestimmungen**
 § 4. Im Sinne dieser Verordnung bezeichnet der Ausdruck
 - 1. „feste Biomasse“ forstliche Brennstoffe und halmgutartige Brennstoffe sowie deren Früchte (ÖNORM CEN/TS 14588);
 - 2. „rein landwirtschaftliche Substrateinsatzstoffe“ Wirtschaftsdünger sowie Pflanzen zum Zweck der Biogaserzeugung aus der Grünland- und Ackernutzung einschließlich deren Silage sowie feld- und hoffallende Ernterückstände.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135251)
 
 ## § 5 ÖSVO 2012
 **Preise für Ökostrom aus Photovoltaik**
@@ -44,17 +44,17 @@ Version since 2012-01-01
 - 1. über 5 kWpeakbis 20 kWpeak 25 Cent/kWh;
 - 2. über 20 kWpeak 19 Cent/kWh.
 (3) Das zusätzliche Unterstützungsvolumen (§ 21b ÖSG) für die Förderung elektrischer Energie aus Photovoltaikanlagen gemäß Abs. 2 darf 500 000 Euro pro Jahr nicht übersteigen.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135252)
 
 ## § 6 ÖSVO 2012
 **Preis für Ökostrom aus Windkraftanlagen**
 § 6. Für die Abnahme elektrischer Energie aus Windkraftanlagen wird ein Preis von 9,5 Cent/kWh bestimmt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135253)
 
 ## § 7 ÖSVO 2012
 **Preis für Ökostrom aus Geothermie**
 § 7. Für die Abnahme elektrischer Energie aus Geothermie wird ein Preis von 7,5 Cent/kWh bestimmt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135254)
 
 ## § 8 ÖSVO 2012
 **Preise für Ökostrom aus fester Biomasse und Abfällen mit hohem biogenen Anteil sowie Festsetzung des Wärmepreises**
@@ -79,13 +79,13 @@ Soweit die Leistung von Anlagen auf Basis von fester Biomasse, über die ein Ver
 - 4. bei Kombinationen der Einsatzstoffe aus Z 1 bis 3 kommt ein anteiliger Tarif nach den eingesetzten Brennstoffmengen, bezogen auf die Brennstoffwärmeleistung zur Anwendung.
 (4) Die Tarife gemäß Abs. 2 und 3 gelten unabhängig davon, ob die verwendeten Abfälle mit hohem biogenen Anteil in ihrer ursprünglichen Form eingesetzt werden oder aber durch vorheriges Hacken, Pressen oder andere Behandlungsschritte in ihrer Form und Dichte verändert werden.
 (5) Für Ökostromanlagen auf Basis von fester Biomasse, für die ein Einspeisetarif gemäß der Verordnung BGBl. II Nr. 508/2002, in der Fassung der Verordnung BGBl. II Nr. 254/2005, gewährt wird (§ 11 Abs. 1 ÖSG), wird eine kombinierte Unterstützung für elektrische Energie und Wärme vorgesehen, wenn das bisherige maximale Förderausmaß nicht überschritten wird. Das maximale Förderausmaß bestimmt sich aus dem Produkt aus der Einspeisemenge an elektrischer Energie der ersten zwölf Monate nachdem der Vollbetrieb aufgenommen wurde und dem gewährten Einspeisetarif abzüglich des Marktpreises. § 20 ÖSG ist sinngemäß anzuwenden. Das maximale Förderausmaß ist unter Zugrundelegung dieser Berechnung weiters mit einer Volllaststundenzahl in Höhe von 6 000 Stunden begrenzt. Der Unterstützungstarif für die Wärme ist je Leistungsklasse mit der Formel WT=ET/4,4 – WP zu berechnen, wobei „WT“ den Unterstützungstarif für Wärme in Cent/kWh, „ET“ den gewährten Einspeisetarif in Cent/kWh und „WP“ den Wärmepreis in Cent/kWh bezeichnet. Der Wärmepreis beträgt 2,4 Cent/kWhth.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135255)
 
 ## § 9 ÖSVO 2012
 **Preise für Ökostrom aus flüssiger Biomasse**
 § 9. (1) Für die Abnahme elektrischer Energie aus flüssiger Biomasse wird ein Preis von 5,8 Cent/kWh bestimmt.
 (2) Für elektrische Energie, die in KWK-Anlagen erzeugt wird, die ausschließlich auf Basis von flüssiger Biomasse betrieben werden und für die in dem gemäß § 1 Abs. 3 Z 2 bestimmten Zeitraum ein Antrag gemäß § 10a Abs. 5 ÖSG auf Abnahme von Ökostrom zu den durch diese Verordnung bestimmten Preisen gestellt worden ist, besteht ein Zuschlag von 2 Cent/kWh, sofern diese Anlagen das Effizienzkriterium gemäß § 8 Abs. 2 KWK-Gesetz, BGBl. I Nr. 111/2008, erfüllen.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135256)
 
 ## § 10 ÖSVO 2012
 **Preise für Ökostrom aus Biogas**
@@ -101,7 +101,7 @@ Version since 2012-01-01
 - 1. für Anlagen mit einer Engpassleistung bis 500 kW 16,5 Cent/kWh;
 - 2. für Anlagen mit einer Engpassleistung von mehr als 500 kW 13,0 Cent/kWh.
 (7) Für elektrische Energie aus Anlagen gemäß Abs. 6 besteht ein Zuschlag von 2 Cent/kWh für jene Mengen an elektrischer Energie aus Gas gemäß § 10a Abs. 10 ÖSG, wenn die in das Netz eingespeisten Gase auf Erdgasqualität aufbereitet worden sind (Technologiebonus).
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135257)
 
 ## § 11 ÖSVO 2012
 **Preise für Ökostrom aus Deponie- und Klärgas**
@@ -109,7 +109,7 @@ Version since 2012-01-01
 - 1. für Klärgas 6 Cent/kWh;
 - 2. für Deponiegas 5 Cent/kWh.
 (2) Die Preise für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen, die Deponie- und Klärgas als Energieträger verwenden, werden nach der eingesetzten Gasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung, festgesetzt.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135258)
 
 ## § 12 ÖSVO 2012
 **Preise für bestimmte rohstoffabhängige Anlagen nach Ablauf der Kontrahierungspflicht**
@@ -122,12 +122,12 @@ Version since 2012-01-01
 - a) mit einer Engpassleistung von bis zu 250 kW 9,5 Cent/kWh;
 - b) mit einer Engpassleistung von mehr als 250 kW 8,0 Cent/kWh.
 (2) Bei Biogasanlagen mit einem Einsatz von anderen als rein landwirtschaftlichen Substrat-Einsatzstoffen werden die in Abs. 1 Z 2 festgesetzten Preise um 20% reduziert.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135259)
 
 ## § 13 ÖSVO 2012
 **Inkrafttreten**
 § 13. Diese Verordnung tritt mit 1. Jänner 2012 in Kraft.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135260)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

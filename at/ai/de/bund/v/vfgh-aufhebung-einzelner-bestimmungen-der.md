@@ -11,7 +11,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 19.Juni 2009, V455-459/08-12, 
 4. jeweils die lit.f des §19 Abs.1 Z4, 5, 6 und 7 der Systemnutzungstarife-Verordnung 2003 idF der Verordnung der Energie-Control Kommission, mit der die Systemnutzungstarife-Verordnung 2003 geändert wird, Zl.K SNT 004/04, K SNT 005/04, K SNT 008/04, K SNT 011/04, K SNT 018/04, verlautbart im Amtsblatt zur Wiener Zeitung Nr.101 vom 27.Mai 2005,
 5. §19 Abs.1 Z3 lit.d sowie jeweils die lit.f des §19 Abs.1 Z4, 5, 6 und 7 der Verordnung der Energie-Control Kommission, mit der die Tarife für die Systemnutzung bestimmt werden (Systemnutzungstarife-Verordnung 2006, SNT-VO 2006), Zl.K SNT 100/05, verlautbart im Amtsblatt zur Wiener Zeitung Nr.240 vom 10.Dezember 2005.
 II.Der Bundesminister für Wirtschaft, Familie und Jugend ist zur unverzüglichen Kundmachung dieser Aufhebungen im Bundesgesetzblatt II verpflichtet.“
-Version since 2009-08-20
+Version since 2009-08-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109547)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -11,13 +11,13 @@ Diese Verordnung regelt die Grundausbildung für die Gemeindebediensteten der En
 - 1. § 32 Abs. 1 Gemeindebedienstetengesetz 1971 in Verbindung mit § 23 Abs. 1 Burgenländisches Landesvertragsbedienstetengesetz 2013 - Bgld. LVBG 2013 oder
 - 2. § 56 Abs. 2 (§ 133f Abs. 1 Z 2) Bgld. GemBG 2014 in Verbindung mit Anlage 1 des Burgenländischen Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997
 der erfolgreiche Abschluss einer Grundausbildung als Einstufungsvoraussetzung vorgesehen ist.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029202)
 
 ## § 2 AusbVOHandwD-Gem
 **§ 2**
 **Aufbau der Grundausbildung**
 Die Grundausbildung erfolgt durch praktische Verwendung (Schulung am Arbeitsplatz) und durch einen Ausbildungslehrgang.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029203)
 
 ## § 3 AusbVOHandwD-Gem
 **2. Abschnitt**
@@ -32,7 +32,7 @@ Für den Ausbildungslehrgang sind nachstehend angeführte Gegenstände (zu absol
 - 5. Umweltschutz
 - 6. Verkehrstechnik, Baustellenabsicherung
 - 7. Fahrzeug- und Gerätetechnik, Ladegutsicherung
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029204)
 
 ## § 4 AusbVOHandwD-Gem
 **§ 4**
@@ -41,7 +41,7 @@ Version since 2026-03-13
 (2) Gemeindebedienstete können auf Antrag zu einem Ausbildungslehrgang zugewiesen werden, wenn der erfolgreiche Abschluss der betreffenden Grundausbildung für die von den Gemeindebediensteten angestrebte Entlohnungsgruppe vorgeschrieben ist, sie von der Bürgermeisterin oder dem Bürgermeister angemeldet werden und die Bürgermeisterin oder der Bürgermeister in der Anmeldung bestätigt, dass eine Überstellung in eine solche Entlohnungsgruppe seitens der Gemeinde beabsichtigt ist.
 (3) Die Teilnahme am Ausbildungslehrgang erfordert grundsätzlich eine mindestens sechsmonatige praktische Verwendung im handwerklichen Dienst.
 (4) Bei Vorliegen besonders berücksichtigungswürdiger Umstände kann die praktische Verwendung gemäß Abs. 3 teilweise nachgesehen werden.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029205)
 
 ## § 5 AusbVOHandwD-Gem
 **3. Abschnitt**
@@ -49,7 +49,7 @@ Version since 2026-03-13
 **§ 5**
 **Allgemeines**
 Die erfolgreiche Absolvierung der Grundausbildung ist durch die erfolgreiche Ablegung der Dienstprüfung nachzuweisen.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029206)
 
 ## § 6 AusbVOHandwD-Gem
 **§ 6**
@@ -58,7 +58,7 @@ Version since 2026-03-13
 (2) Die Zulassung zur Dienstprüfung erfordert eine Anwesenheit im Ausbildungslehrgang im Ausmaß von zumindest 75% der Lehrgangszeit.
 (3) Die Dienstprüfung besteht aus mündlichen oder schriftlichen Teilprüfungen, die zu Teilprüfungsfächern zusammengefasst werden (§ 7). Jedes Teilprüfungsfach ist als Einzelprüfung (§ 35 Abs. 2 LBDG 1997) abzulegen. Die Entscheidung, ob die Teilprüfung mündlich oder schriftlich abzulegen ist, trifft die Einzelprüferin oder der Einzelprüfer. Als Einzelprüferinnen und Einzelprüfer können nur Mitglieder der Prüfungskommission oder die oder der Vorsitzende der Prüfungskommission herangezogen werden.
 (4) Die Dienstprüfung gilt als erfolgreich abgelegt, wenn alle für die jeweilige Verwendung vorgeschriebenen mündlichen oder schriftlichen Teilprüfungen bestanden worden sind.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029207)
 
 ## § 7 AusbVOHandwD-Gem
 **§ 7**
@@ -66,27 +66,27 @@ Version since 2026-03-13
 (1) Die mündlichen oder schriftlichen Teilprüfungen umfassen die gemäß § 3 für die betreffende Verwendung vorgesehenen Gegenstände mit Ausnahme der in § 3 Z 4, 5 und 7 angeführten Gegenstände. Das Teilprüfungsfach I umfasst die Gegenstände des § 3 Z 1 und 2. Das Teilprüfungsfach II umfasst die Gegenstände des § 3 Z 3 und 6.
 (2) Die Vorbereitung der mündlichen oder schriftlichen Teilprüfungen und die Auswertung der Prüfungsergebnisse erfolgt durch Einzelprüferinnen oder Einzelprüfer.
 (3) Bei Nichtbestehen eines Teilprüfungsfaches gemäß Abs. 1 kann dieses zweimal wiederholt werden. Die Wiederholungsfrist beträgt jeweils mindestens drei Wochen.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029208)
 
 ## § 8 AusbVOHandwD-Gem
 **§ 8**
 **Nachweis über die Grundausbildung**
 (1) Über die erfolgreich abgeschlossene Grundausbildung ist ein Nachweis auszustellen. Im Nachweis sind sämtliche Prüfungsgegenstände der Teilprüfungen zu bezeichnen. Wurde ein Teilprüfungsfach mit ausgezeichnetem Erfolg abgeschlossen, so ist dies im Nachweis zu vermerken.
 (2) Ausmaß und Umfang der Anrechnung einer Ausbildung oder Prüfung (§ 10) sind in einem Nachweis zu bezeichnen.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029209)
 
 ## § 9 AusbVOHandwD-Gem
 **§ 9**
 **Prüfungskommission**
 (1) Für die Dienstprüfung ist eine Prüfungskommission beim Amt der Burgenländischen Landesregierung einzurichten, die aus der erforderlichen Anzahl von Einzelprüferinnen oder Einzelprüfern aus dem Stand der Landes- und Gemeindebediensteten zu bestellen ist. Vortragende beim Ausbildungslehrgang sind dabei vorzugsweise zu berücksichtigen.
 (2) Zur oder zum Vorsitzenden der Prüfungskommission dürfen nur Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A/a und B/b oder gleichwertiger Verwendungs- und Entlohnungsgruppen (Bgld. LVBG 2013 bzw. LBDG 1997) sowie sonstige, in ihrem Fach anerkannte, wissenschaftlich tätige Personen als auch Bedienstete mit einer Mindesteinstufung im Gehaltsband B1/11 (Bgld. LBedG 2020) bestellt werden.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029210)
 
 ## § 10 AusbVOHandwD-Gem
 **§ 10**
 **Anrechnung auf die Grundausbildung**
 Die oder der Vorsitzende der Prüfungskommission kann erfolgreiche Ausbildungen und Prüfungen der oder des Gemeindebediensteten auf die Grundausbildung insoweit anrechnen, als dies mit Rücksicht auf die Aufgabenstellung des Arbeitsplatzes zweckmäßig erscheint.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029211)
 
 ## § 11 AusbVOHandwD-Gem
 **4. Abschnitt**
@@ -99,13 +99,13 @@ Soweit in dieser Verordnung auf landesrechtliche Regelungen verwiesen wird und n
 - 3. Burgenländisches Landesvertragsbedienstetengesetz 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, in der Fassung des Gesetzes LGBl. Nr. 104/2024,
 - 4. Burgenländisches Landesbeamten-Dienstrechtsgesetz 1997 - LBDG 1997, LGBl. Nr. 17/1998, in der Fassung des Gesetzes LGBl. Nr. 104/2014,
 - 5. Burgenländisches Landesbedienstetengesetz 2020 - Bgld. LBedG 2020, LGBl. Nr. 95/2019, in der Fassung des Gesetzes LGBl. Nr. 104/2024.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029212)
 
 ## § 12 AusbVOHandwD-Gem
 **§ 12**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-03-13
+Version since 2026-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029213)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

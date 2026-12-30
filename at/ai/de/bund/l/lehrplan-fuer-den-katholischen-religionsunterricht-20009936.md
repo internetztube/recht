@@ -4,13 +4,13 @@ Notice, first published BGBl. II Nr. 198/2017. [in force today (official)](https
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten jeweils mit Wirksamkeit vom 1. September 2017 an die Stelle der Bekanntmachung BGBl. II Nr. 235/1999.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195190)
 
 ## § 2 Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen
 § 2. In der Anlage zur Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten über den Lehrplan der Polytechnischen Schule; Bekanntmachung der Lehrpläne für den Religionsunterricht an dieser Schule, BGBl. II Nr. 236/1997, zuletzt geändert durch die Verordnung BGBl. II Nr. 174/2015, lautet im VI. Abschnitt (Lehrpläne für den Religionsunterricht) lit. a (Katholischer Religionsunterricht) samt Überschrift:
   - „a) Katholischer Religionsunterricht
 Siehe die Bekanntmachung BGBl. II Nr. 198/2017.“
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195191)
 
 ## Anl. 1 Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen
 **Anlage**
@@ -84,7 +84,7 @@ Das Wirken des Hl. Geistes in „geisterfüllten“ Menschen
 Die in Klammern angeführten Bibelstellen sind als Anregung zu verstehen.
 **Lehrstoff für den Erweiterungsbereich:**
 Der Lehrstoff für den Erweiterungsbereich ist von Religionslehrerinnen und Religionslehrern von der entsprechend den konkreten Notwendigkeiten und Bedürfnissen der Schülerinnen und Schüler einer Klasse heraus zu entwickeln. Sie können so konkreter den örtlichen und zeitlichen Gegebenheiten, wie diese im Schulalltag und im religiösen Leben der Regionen vorzufinden sind, gerecht werden. Sie können und werden auch Themen des Kernstoffes erweitern und vertiefen.
-Version since 2017-09-01
+Version since 2017-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195192)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

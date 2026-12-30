@@ -4,6 +4,8 @@ short: "Eigentumsverhältnisse an den Unternehmen der österreichischen Elektriz
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. I Nr. 143/1998"
 source_id: "10007996"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007996"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,22 +6,22 @@ Federal act, first published BGBl. Nr. 422/1974. [in force today (official)](htt
 **Artikel I**
 (1) Der Allgemeine Teil des Strafgesetzbuches ist auch auf Taten anzuwenden, die in anderen auf Gesetzesstufe stehenden, als Bundesrecht geltenden Rechtsvorschriften, im folgenden als Bundesgesetze bezeichnet, mit gerichtlicher Strafe bedroht werden, soweit diese Gesetze nichts anderes bestimmen.
 (2) § 7 Abs. 1 des Strafgesetzbuches ist auf eine Bestimmung in einem Bundesgesetz, wonach eine Tat vor dem Inkrafttreten des Strafgesetzbuches als Vergehen oder Übertretung mit Strafe bedroht war, nur anzuwenden, wenn diese Bestimmung mit oder nach dem Inkrafttreten des Strafgesetzbuches ausdrücklich geändert worden ist.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029473)
 
 ## Art. 2 Strafrechtsanpassungsgesetz
 **Artikel II**
 Die Bestimmungen in Bundesgesetzen, wonach die mit gerichtlicher Strafe bedrohten Handlungen Verbrechen, Vergehen oder Übertretungen sind, werden aufgehoben. Ob eine Handlung ein Verbrechen oder ein Vergehen ist, wird durch § 17 des Strafgesetzbuches bestimmt.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029474)
 
 ## Art. 3 Strafrechtsanpassungsgesetz
 **Artikel III**
 An die Stelle der gerichtlichen Strafarten schwerer Kerker, Kerker, strenger Arrest und Arrest tritt in Bundesgesetzen die Strafart Freiheitsstrafe.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029475)
 
 ## Art. 4 Strafrechtsanpassungsgesetz
 **Artikel IV**
 Ist in Bundesgesetzen in einer gerichtlichen Strafbestimmung eine drei Jahre nicht übersteigende Freiheitsstrafe mit einer Untergrenze angedroht, so entfällt die Untergrenze dieser Strafdrohung.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029476)
 
 ## Art. 5 Strafrechtsanpassungsgesetz
 **Artikel V**
@@ -33,17 +33,17 @@ Version since 1975-01-01
 (2) Ist in Bundesgesetzen in einer gerichtlichen Strafbestimmung neben einer Freiheitsstrafe von mehr als sechs Monaten wahlweise eine Geldstrafe angedroht, so beträgt deren Obergrenze 360 Tagessätze.
 (3) Ist in Bundesgesetzen in einer gerichtlichen Strafbestimmung neben einer Freiheitsstrafe von nicht mehr als sechs Monaten eine Geldstrafe angedroht, so tritt an die Stelle der zusätzlich angedrohten Geldstrafe eine wahlweise. Für diese Geldstrafe und die Geldstrafen, die sonst neben einer Freiheitsstrafe angedroht sind, gelten künftig die Strafrahmen nach den Abs. 1 und 2.
 (4) Ist in Bundesgesetzen in einer gerichtlichen Strafbestimmung neben einer Freiheitsstrafe von mehr als sechs Monaten eine Geldstrafe zwingend angedroht, so tritt an die Stelle dieser zwingenden Vorschrift die Bestimmung, daß die Geldstrafe neben der Freiheitsstrafe verhängt werden kann.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029477)
 
 ## Art. 6 Strafrechtsanpassungsgesetz
 **Artikel VI**
 Ist in Bundesgesetzen in einer gerichtlichen Strafbestimmung ausschließlich eine Geldstrafe angedroht, so beträgt deren Obergrenze einen Tagessatz für je 1000 S der bisher angedrohten Geldstrafe, jedoch mindestens zwei Tagessätze und höchstens 360 Tagessätze.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029478)
 
 ## Art. 7 Strafrechtsanpassungsgesetz
 **Artikel VII**
 In Bundesgesetzen enthaltene Bestimmungen über gerichtliche Verfallsersatz- und Wertersatzstrafen sowie über Geldstrafen, deren Betrag oder Höchstbetrag sich jeweils für den einzelnen Fall durch das Verhältnis zur Höhe eines Wertes, Nutzens oder Schadens ergibt, bleiben unberührt; ebenso die Bestimmungen über das Ausmaß der an die Stelle der genannten Strafen tretenden Ersatzfreiheitsstrafen.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029479)
 
 ## Art. 8 Strafrechtsanpassungsgesetz
 **Artikel VIII**
@@ -59,20 +59,20 @@ Version since 1975-01-01
 - 5. statt bisher „Vergehen“ künftig „gerichtlich strafbare Handlungen, die mit mehr als sechsmonatiger Freiheitsstrafe bedroht sind, mit Ausnahme jener strafbaren Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind“;
 - 6. statt bisher „Übertretungen“ künftig „gerichtlich strafbare Handlungen, die mit keiner strengeren Strafe als einer sechsmonatigen Freiheitsstrafe bedroht sind“.
 (6) Die Bestimmungen der vorhergehenden Absätze sind auch auf Auslieferungsverträge anzuwenden.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029480)
 
 ## Art. 9 Strafrechtsanpassungsgesetz
 **Artikel IX**
 (1) In Bundesgesetzen enthaltene Bestimmungen über Landesverweisung und Abschaffung, über Polizeiaufsicht, über Einweisung in ein Arbeitshaus und über die Aberkennung des Rechtes zur Ausübung eines Gewerbes durch Strafurteil werden aufgehoben.
 (2) Verschärfungen einer Kerker- oder Arreststrafe im Sinne des Österreichischen Strafgesetzes 1945, A. Slg. Nr. 2, die Landesverweisung, die Abschaffung und die Zulässigkeit der Stellung unter Polizeiaufsicht sowie die Aberkennung des Rechtes zur Ausübung eines Gewerbes sind in Strafurteilen nicht mehr auszusprechen.
 (3) Die bereits ausgesprochene Landesverweisung oder Abschaffung einer Person, die nicht die österreichische Staatsbürgerschaft besitzt, gilt als Aufenthaltsverbot nach den Bestimmungen des Fremdenpolizeigesetzes, BGBl. Nr. 75/1954.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029481)
 
 ## Art. 10 Strafrechtsanpassungsgesetz
 **Artikel X**
 **(Verfassungsbestimmung)**
 Die Art. I, II, III, IV, V und VIII Abs. 1 sind auch auf gerichtliche Strafbestimmungen in Bundesverfassungsgesetzen anzuwenden.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029482)
 
 ## Art. 11 Strafrechtsanpassungsgesetz
 **Artikel XI**
@@ -114,12 +114,12 @@ Version since 1975-01-01
 - 34. das Antikorruptionsgesetz, BGBl. Nr. 116/1964;
 - 35. § 257 des Aktiengesetzes 1965, BGBl. Nr. 98;
 - 36. § 106 des Kartellgesetzes, BGBl. Nr. 460/1972;
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029483)
 
 ## Art. 12 Strafrechtsanpassungsgesetz
 **Artikel XII**
 Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973 der Bundesminister für Justiz, der Bundesminister für Auswärtige Angelegenheiten, der Bundesminister für Bauten und Technik, der Bundesminister für Finanzen, der Bundesminister für Gesundheit und Umweltschutz, der Bundesminister für Handel, Gewerbe und Industrie, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für soziale Verwaltung, der Bundesminister für Unterricht und Kunst, der Bundesminister für Verkehr und der Bundesminister für Wissenschaft und Forschung betraut.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029484)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

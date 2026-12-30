@@ -11,7 +11,7 @@ Die Rechtsgrundlagen
   - iii) für die Vorschreibung eines Beitrages zu den Kosten des Strafverfahrens gemäß § 64 Abs. 2 VStG, BGBl. Nr. 52/1991 idF BGBl. I Nr. 33/2013,
 sind grundsätzlich mit dem Unionsrecht (insbesondere Art. 56 AEUV und Art. 49 Abs. 3 der Charta der Grundrechte der Europäischen Union) vereinbar.
 - I. 2. Auf die mit der Kundmachung eintretenden, in § 38a Abs. 4 VwGG genannten Rechtsfolgen wird verwiesen.
-Version since 2022-03-12
+Version since 2022-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242942)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

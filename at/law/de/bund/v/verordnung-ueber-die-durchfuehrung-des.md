@@ -4,6 +4,8 @@ short: "Verordnung über die Durchführung des Praktikantenabkommens zwischen Ö
 type: "verordnungen"
 first_published: "BGBl. III Nr. 31/2006"
 source_id: "20004612"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004612"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

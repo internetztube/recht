@@ -4,6 +4,8 @@ short: "Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxid
 type: "verordnungen"
 first_published: "BGBl. Nr. 738/1996"
 source_id: "10010956"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010956"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

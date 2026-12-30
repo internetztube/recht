@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 152/2018. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemieverfahrenstechnik-ausbildungsordnung/1.md): Lehrberuf Chemieverfahrenstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Chemie und Physik · Technologie · Angewandte Mathematik · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung
-- [§ 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemieverfahrenstechnik-ausbildungsordnung/2.md): Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemieverfahrenstechnik-ausbildungsordnung/1.md): Lehrberuf Chemieverfahrenstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Chemie und Physik · Technologie · Angewandte Mathematik · Praktische Prüfung
+- [§ 10 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemieverfahrenstechnik-ausbildungsordnung/2.md): Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

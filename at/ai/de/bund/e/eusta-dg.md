@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 94/2021. [in force today (official)](ht
 **Grundsätze**
 § 1. (1) Dieses Bundesgesetz dient der Durchführung der EUStAVO (§ 2 Z 2).
 (2) Bei der Wahrnehmung ihrer Aufgaben hat die Europäische Staatsanwaltschaft, soweit sich aus der EUStAVO oder den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, nach den allgemeinen Vorschriften über das Strafverfahren vorzugehen und in den Fällen des Art. 30 Abs. 2 und 3 EUStAVO die nach innerstaatlichen Vorschriften vorgesehenen Voraussetzungen und Bedingungen für die Anordnung und Durchführung von Ermittlungsmaßnahmen und für Beweisaufnahmen zu beachten.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234505)
 
 ## § 2 EUStA-DG
 **Begriffsbestimmungen**
@@ -19,12 +19,12 @@ Version since 2021-05-29
 - 4. „teilnehmender Mitgliedstaat“: einen Mitgliedstaat, der an der Errichtung der EUStA teilnimmt;
 - 5. „nicht teilnehmender Mitgliedstaat“: einen Mitgliedstaat, der nicht an der Errichtung der EUStA teilnimmt;
 - 6. „Drittstaat“: einen Staat, der nicht Mitgliedstaat ist.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234506)
 
 ## § 3 EUStA-DG
 **Anwendungsbereich**
 § 3. Die Bestimmungen dieses Bundesgesetzes sind in Verfahren zur Aufklärung von Straftaten anzuwenden, für die die EUStA nach den Art. 22, 23 und 120 Abs. 2 EUStAVO zuständig ist und ihre Zuständigkeit nach Art. 25 Abs. 1 bis 4 dieser Verordnung ausüben kann.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234507)
 
 ## § 4 EUStA-DG
 **Wahrnehmung der Aufgaben im Bundesgebiet**
@@ -35,61 +35,61 @@ Version since 2021-05-29
 - 4. die Vertretung im Verfahren vor dem Oberlandesgericht sowie
 - 5. die Vertretung im Verfahren zur Wiederaufnahme und zur Wiedereinsetzung.
 (2) Die EUStA nimmt die ihr in der EUStAVO zugewiesenen Aufgaben durch einen der Delegierten Europäischen Staatsanwälte wahr, die für die Republik Österreich ernannt wurden. In den in Art. 28 Abs. 4 EUStAVO genannten Ausnahmefällen kann auch die für die Republik Österreich ernannte Europäische Staatsanwältin die Aufgaben wahrnehmen.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234508)
 
 ## § 5 EUStA-DG
 **Datenschutz**
 § 5. Auf die Verarbeitung personenbezogener Daten durch die EUStA sind die §§ 74 und § 75 der Strafprozessordnung (StPO), BGBl. Nr. 631/1975, nur in dem Fall anzuwenden, dass sich die Aktenführung nach innerstaatlichen Rechtsvorschriften richtet oder die EUStA Datenverarbeitungen des Bundes nutzt. In diesem Umfang unterliegt die EUStA jedoch nicht der Aufsicht durch die Datenschutzbehörde (§ 31 Datenschutzgesetz – DSG, BGBl. I Nr. 165/1999).
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234509)
 
 ## § 6 EUStA-DG
 **Übertragung der Zuständigkeit**
 § 6. In Fällen des Art. 25 Abs. 4 EUStAVO hat die zuständige Staatsanwaltschaft die Zustimmung dazu zu erteilen, dass die EUStA Straftaten verfolgt, wenn
 - 1. die EUStA besser in der Lage ist, die Ermittlungen durchzuführen und die Straftaten aufzuklären, und
 - 2. im Einzelfall schutzwürdige Interessen des Opfers nicht überwiegen.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234510)
 
 ## § 7 EUStA-DG
 **Zuständigkeitskonflikt**
 § 7. Über Zuständigkeitskonflikte zwischen einer Staatsanwaltschaft und der EUStA (Art. 25 Abs. 6 EUStAVO) hat der Oberste Gerichtshof durch Dreiersenate (§ 7 des Bundesgesetzes vom 19. Juni 1968 über den Obersten Gerichtshof, BGBl. Nr. 328/1968) zu entscheiden. Auf Verlangen nur eines Mitgliedes des Dreiersenates hat der einfache Senat die Entscheidung zu treffen.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234511)
 
 ## § 8 EUStA-DG
 **Anzeigepflicht**
 § 8. Wird einer Behörde oder einer öffentlichen Dienststelle der Verdacht einer in die Zuständigkeit der EUStA fallenden Straftat nach § 3 bekannt, die ihren gesetzmäßigen Wirkungsbereich betrifft, so ist sie zur Anzeige an die EUStA verpflichtet.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234512)
 
 ## § 9 EUStA-DG
 **Beginn des Strafverfahrens**
 § 9. Das Strafverfahren ist von der EUStA einzuleiten (Art. 26 Abs. 1 EUStAVO). Die Einleitung durch die Kriminalpolizei oder Finanzstrafbehörde ist zulässig, wenn Maßnahmen zu setzen sind, die keinen Aufschub dulden.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234513)
 
 ## § 10 EUStA-DG
 **Gerichtliche Zuständigkeit für Ermittlungsverfahren der EUStA**
 § 10. In Ermittlungsverfahren der EUStA obliegen gerichtliche Entscheidungen dem Landesgericht, an dessen Sitz sich die Staatsanwaltschaft befindet, die für das Strafverfahren nach den §§ 20a, 25 bis 27 StPO, nach den §§ 197 und 198 des Finanzstrafgesetzes (FinStrG), BGBl. Nr. 21/1959, nach § 15 des Verbandsverantwortlichkeitsgesetzes (VbVG), BGBl. I Nr. 151/2005, oder nach § 29 des Jugendgerichtsgesetzes 1988 (JGG), BGBl. Nr. 599/1988, zuständig wäre. § 36 Abs. 2 und § 38 StPO sind anzuwenden.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234514)
 
 ## § 10a EUStA-DG
 **Teilnahme der EUStA unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
 § 10a. Das Gericht hat der EUStA auf deren Antrag die Teilnahme an einer Verhandlung oder einer gerichtlichen Beweisaufnahme (§ 104 StPO) im Ermittlungsverfahren unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung zu ermöglichen, wenn der Dienstort des zuständigen Delegierten Europäischen Staatsanwalts außerhalb des Sprengels des zuständigen Gerichts liegt.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270740)
 
 ## § 11 EUStA-DG
 **Gerichtliche Zuständigkeit bei grenzüberschreitenden Ermittlungen nach Art. 31 EUStAVO**
 § 11. Ist im Fall von grenzüberschreitenden Ermittlungen der EUStA eine Maßnahme im Bundesgebiet durchzuführen, und ist nach innerstaatlichem Recht eine gerichtliche Bewilligung oder ein gerichtlicher Beschluss zur Vollstreckung der Maßnahme erforderlich (Art. 31 Abs. 3 EUStAVO), so obliegt diese Entscheidung dem Landesgericht für Strafsachen Wien. Die innerstaatliche Entscheidung darf die Anordnung der Maßnahme samt Begründung nicht beurteilen.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270732)
 
 ## § 12 EUStA-DG
 **Amtshilfe**
 § 12. Die EUStA kann nach Maßgabe des § 76 Abs. 1 bis 2a StPO die Unterstützung aller Behörden und öffentlichen Dienststellen des Bundes, der Länder und der Gemeinden sowie anderer durch Gesetz eingerichteter Körperschaften und Anstalten des öffentlichen Rechts unmittelbar in Anspruch nehmen.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234516)
 
 ## § 13 EUStA-DG
 **Rechtsschutzbeauftragter**
 § 13. (1) Die EUStA hat im Ermittlungsverfahren den Rechtsschutzbeauftragten (§ 47a StPO) nicht um Ermächtigung zur Antragstellung nach § 115l Abs. 1 und § 147 Abs. 2 StPO zu ersuchen.
 (2) Dem Rechtsschutzbeauftragen steht ein Recht auf Einbringung eines Antrags auf Fortführung des Ermittlungsverfahrens in keinem Fall zu.
 (3) In Bezug auf Verfahren der EUStA besteht keine Pflicht des Rechtsschutzbeauftragten, der Bundesministerin für Justiz über seine Tätigkeit und seine Wahrnehmungen zu berichten.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270733)
 
 ## § 14 EUStA-DG
 **Einstellung des Ermittlungsverfahrens**
@@ -100,36 +100,36 @@ Version since 2025-11-01 (BGBl. I Nr. 65/2025)
 - 2. eine Verurteilung aufgrund ausreichend geklärten Sachverhalts naheliegt oder
 - 3. kein Grund für die Einstellung des Verfahrens oder den Rücktritt von der Verfolgung vorliegt.
 (4) Soll das Ermittlungsverfahren auf der Grundlage von mit dem Beschuldigten vereinbarten Bedingungen endgültig abgeschlossen werden (Art. 40 EUStAVO), sind die Bestimmungen über den Rücktritt von der Verfolgung nach innerstaatlichem Recht sinngemäß anzuwenden.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234518)
 
 ## § 15 EUStA-DG
 **Haupt- und Rechtsmittelverfahren**
 § 15. (1) Dem Landesgericht als Schöffengericht obliegt das Hauptverfahren aufgrund einer Anklage der EUStA (Art. 36 EUStAVO).
 (2) Ein Einspruch gegen die Anklageschrift kann auch aus dem Grund erhoben werden (§ 212 Z 6 StPO), dass die Anklageschrift entgegen Art. 36 Abs. 3 EUStAVO ein Gericht im Inland anruft. Das Gericht kann derartige Bedenken gegen seine Zuständigkeit dem Oberlandesgericht mitteilen (§ 213 Abs. 6 StPO). Ruft die Anklageschrift entgegen Art. 36 Abs. 3 EUStAVO ein Gericht im Inland an, hat das Oberlandesgericht die Anklageschrift zurückzuweisen.
 (3) Die EUStA hat im Rechtsmittelverfahren vor dem Obersten Gerichtshof die Rechte einer Beteiligten des Strafverfahrens.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270734)
 
 ## § 16 EUStA-DG
 **Außergewöhnlich hohe Kosten einer Ermittlungsmaßnahme**
 § 16. Wenn die Kosten der Durchführung einer Ermittlungsmaßnahme ein außergewöhnlich hohes Ausmaß erreichen, hat der Delegierte Europäische Staatsanwalt einen begründeten Antrag auf Kostenersatz an die EUStA zu stellen. Ein außergewöhnlich hohes Ausmaß ist jedenfalls anzunehmen, wenn die Kosten 100.000 Euro übersteigen. Die Entscheidung der EUStA, Kosten zu ersetzen, ist zum Akt zu nehmen oder im Akt zu dokumentieren.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234520)
 
 ## § 17 EUStA-DG
 **2. Abschnitt**
 **Internationale Zusammenarbeit**
 **Allgemeine Voraussetzungen**
 § 17. Die EUStA hat lediglich die in diesem Abschnitt angeführten Bestimmungen des Auslieferungs- und Rechtshilfegesetzes (ARHG), BGBl. Nr. 529/1979, des EUJZG und des Island-Norwegen-Vereinigtes Königreich-Übergabegesetzes (INVÜG), BGBl. I. Nr. 20/2020, sinngemäß anzuwenden.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270735)
 
 ## § 18 EUStA-DG
 **Anwendung von Bestimmungen über die Auslieferung und den (Europäischen) Haftbefehl**
 § 18. In Verfahren der EUStA sind die Bestimmungen des I. Hauptstücks des ARHG und die §§ 68 bis 70 ARHG über die Erwirkung der Auslieferung, § 1 Abs. 2, die §§ 3, 4 sowie die Bestimmungen des 4. Abschnitts des II. Hauptstücks des EUJZG über die Erwirkung der Vollstreckung eines Europäischen Haftbefehls und die §§ 1, 4 und 6 bis 9 INVÜG über die Auslieferung aus Island und Norwegen (Übergabe) sinngemäß anzuwenden; der Europäische Haftbefehl (§ 2 Z 1 EUJZG) und der Haftbefehl (§ 6 Abs. 1 INVÜG) sind jedoch nicht vom Gericht zu bewilligen.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270736)
 
 ## § 19 EUStA-DG
 **Anwendung von Bestimmungen über Sicherstellungsentscheidungen**
 § 19. In Verfahren der EUStA sind § 1 Abs. 2 und die §§ 44 bis 51 EUJZG nur in dem Fall sinngemäß anzuwenden, dass eine Sicherstellung in einem nicht teilnehmenden Mitgliedstaat erwirkt werden soll.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234523)
 
 ## § 20 EUStA-DG
 **Anwendung von Bestimmungen über die Rechtshilfe und die Europäische Ermittlungsanordnung**
@@ -138,7 +138,7 @@ Version since 2021-05-29
 - 2. unter den besonderen Voraussetzungen des Art. 31 Abs. 6 EUStAVO die Vollstreckung einer Europäischen Ermittlungsanordnung in einem anderen teilnehmenden Mitgliedstaat zu erwirken ist oder eine solche im Bundesgebiet vollstreckt werden soll oder
 - 3. die EUStA um Übermittlung von Aktenbestandteilen der von ihr geführten Ermittlungsverfahren oder um Auskunft über diese ersucht wird und noch nicht Anklage erhoben wurde.
 (2) Ist in einem inländischen Strafverfahren die EUStA um Übermittlung von Aktenbestandteilen der von ihr geführten Ermittlungsverfahren oder um Auskunft über diese zu ersuchen und wurde noch nicht Anklage erhoben, sind die §§ 56 bis 56b EUJZG sinngemäß anzuwenden.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234524)
 
 ## § 21 EUStA-DG
 **Anwendung von Bestimmungen über die sonstige Zusammenarbeit in Strafsachen**
@@ -146,7 +146,7 @@ Version since 2021-05-29
 (2) Die Bestimmungen des I. Hauptstücks des ARHG und die §§ 76a und 76b ARHG sowie die §§ 60 bis 62 und 76 EUJZG sind sinngemäß anzuwenden, wenn sich die EUStA an einer gemeinsamen Ermittlungsgruppe beteiligen soll.
 (3) Die EUStA hat die §§ 77 bis 80 EUJZG sinngemäß anzuwenden, wenn Strafregisterauskünfte über Staatsangehörige anderer Mitgliedstaaten einzuholen sind.
 (4) Beabsichtigt das Gericht, in einem anderen Mitgliedstaat die Überwachung einer Entscheidung über die Anwendung gelinderer Mittel zu erwirken, so sind die §§ 115 bis 121 EUJZG sinngemäß anzuwenden.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234525)
 
 ## § 22 EUStA-DG
 **3. Abschnitt**
@@ -156,24 +156,24 @@ Version since 2021-05-29
 (2) Die Bestimmungen des StAG über den Verkehr mit dem Gericht (§ 32 Abs. 1) und die Einsicht in Gerichtsakten (§ 33) sind anzuwenden. Der Ermittlungsakt ist sinngemäß nach § 34c StAG zu führen.
 (3) Die §§ 34a und 34b StAG gelten nur insoweit, als die EUStA die jeweiligen Datenverarbeitungen des Bundes nutzt.
 (4) Für Beschwerden gegen einen Delegierten Europäischen Staatsanwalt wegen dessen Amtsführung (Aufsichtsbeschwerde) ist § 37 StAG sinngemäß anzuwenden. Die Beschwerde ist bei dem für die Republik Österreich ernannten Europäischen Staatsanwalt einzubringen.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270737)
 
 ## § 23 EUStA-DG
 **Anwendung von Bestimmungen des GebAG**
 § 23. Die §§ 23a und 52 des Gebührenanspruchsgesetzes (GebAG), BGBl. Nr. 136/1975, sind mit der Maßgabe anzuwenden, dass im Anwendungsbereich des § 23a GebAG die Bestimmung der Gebühren durch den Leiter der Staatsanwaltschaft zu erfolgen hat, die für das Strafverfahren zuständig wäre (§ 10).
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234527)
 
 ## § 23a EUStA-DG
 **Anwendung von Bestimmungen der Reisegebührenvorschrift 1955**
 § 23a. Ein Delegierter Europäischer Staatsanwalt hat nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, Anspruch auf den Ersatz des Mehraufwandes, der ihm durch eine Dienstreise oder durch eine Dienstverrichtung im Dienstort entsteht. Der Anspruch ist ausgeschlossen, wenn die Dienstreise oder Dienstverrichtung lediglich der internen Funktionsweise der EUStA dient.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270741)
 
 ## § 24 EUStA-DG
 **4. Abschnitt**
 **Justizverwaltung**
 **Innerstaatliche Sicherstellung des Betriebs und der Funktionsfähigkeit der EUStA**
 § 24. Die Organe der Justizverwaltung haben in ihren Zuständigkeitsbereichen die personellen und sachlichen Voraussetzungen für den Betrieb der EUStA im Inland unter Beachtung der Grundsätze der Gesetzmäßigkeit, Zweckmäßigkeit, Wirtschaftlichkeit und Sparsamkeit zu gewährleisten. Die Organe der Justizverwaltung haben dabei die Unabhängigkeit der EUStA nach Art. 6 EUStAVO zu achten.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234528)
 
 ## § 25 EUStA-DG
 **5. Abschnitt**
@@ -181,23 +181,23 @@ Version since 2021-05-29
 **Verweisungen**
 § 25. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (2) In anderen Bundesgesetzen enthaltene Bezugnahmen auf die Staatsanwaltschaft gelten auch als Bezugnahmen auf die EUStA, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
-Version since 2021-05-29
+Version since 2021-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234529)
 
 ## § 26 EUStA-DG
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Tag in Kraft.
 (2) § 10a samt Überschrift, die §§ 11, 13 Abs. 1 und 3, § 15 Abs. 3, die §§ 17, 18, § 23a samt Überschrift, die Überschrift des Dritten Abschnitts, § 26 Abs. 1, § 27 samt Überschrift und § 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270738)
 
 ## § 27 EUStA-DG
 **Übergangsbestimmungen**
 § 27. § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2025 ist nicht in Verfahren anzuwenden, in denen der unterstützende Delegierte Europäische Staatsanwalt nach Art. 31 Abs. 3 der Verordnung (EU) 2017/1939 die gerichtliche Bewilligung bereits vor dem Inkrafttreten des genannten Bundesgesetzes beantragt hat.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270742)
 
 ## § 28 EUStA-DG
 **Vollziehung**
 § 28. Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz, der Bundesminister für Inneres und der Bundesminister für Finanzen – je nach ihrem Wirkungsbereich – betraut.
-Version since 2025-11-01 (BGBl. I Nr. 65/2025)
+Version since 2025-11-01 (BGBl. I Nr. 65/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

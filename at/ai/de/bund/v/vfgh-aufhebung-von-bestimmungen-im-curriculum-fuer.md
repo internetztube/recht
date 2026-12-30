@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 26. Juni 2020, GZ G 303/2019-1
 - 2. § 3 Abs. 3 des Curriculums für das Masterstudium Betriebswirtschaft, Mitteilungsblatt der Universität Wien vom 28. Juni 2016, 42. Stück, Nr. 261, wird als gesetzwidrig aufgehoben.
 - 3. Die Wort- und Zeichenfolge "• Sprachenzentrum der Universität Wien: Sprachkompetenznachweis auf Niveau C1;" in § 2 der Verordnung des Rektorats der Universität Wien zum Nachweis über Englischkenntnisse im Rahmen der Zulassung zu Studien, Mitteilungsblatt der Universität Wien vom 16. Dezember 2016, 11. Stück, Nr. 41, wird als gesetzwidrig aufgehoben.
 - 4. Die Aufhebungen treten mit Ablauf des 31. Dezember 2020 in Kraft.
-Version since 2020-08-18
+Version since 2020-08-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226036)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

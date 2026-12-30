@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 65/2019"
 source_id: "20010596"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010596"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

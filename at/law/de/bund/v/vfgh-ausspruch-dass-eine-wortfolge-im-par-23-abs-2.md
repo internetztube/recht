@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge im § 23 Abs. 2 des Güterbeförderu
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 37/2002"
 source_id: "20001748"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001748"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

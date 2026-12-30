@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung des Landeshauptmanns von Tirol vom 2
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 503/2021"
 source_id: "20011719"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011719"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -47,7 +47,7 @@ Wien: ………………………………………………………………�
 (3) Der Bundeszuschuss wird in der Höhe von maximal € 960,-- pro Kind für das Kindergartenjahr 2013/14 und in der Höhe von maximal € 980,-- pro Kind für das Kindergartenjahr 2014/15 gewährt.“
 6. In Art. 9 Abs. 1 wird die Wortfolge „als Ausgleich für den Aufwand“ durch die Wortfolge „für Zwecke“ ersetzt.
 7. In Art. 9 Abs. 3 wird die Wortfolge „bis 31. Juli eines Kalenderjahres“ durch die Wortfolge „bis 30. September eines Kalenderjahres“ ersetzt.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014732)
 
 ## Art. 2 EINFUEHRUNG-DER-FRUEHEN-FOERDERUNG-IN
 **Abschnitt II**
@@ -59,7 +59,7 @@ Version since 2013-10-01
 (6) Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat die Vereinbarung gemäß Art. 15a B-VG über eine Änderung der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in institutionellen Kinderbetreuungseinrichtungen am 26. September 2013 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
 Diese Vereinbarung tritt gemäß ihrem Abschnitt II Abs. 1 für den Bund sowie die Länder Kärnten, Oberösterreich, Steiermark, Tirol und Vorarlberg am 1. September 2013 in Kraft. Sie wird gemäß ihrem Abschnitt II Abs. 3 gegenüber dem Land Burgenland und dem Land Niederösterreich mit 1. Oktober 2013 wirksam.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014734)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

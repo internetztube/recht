@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 425/2009. [in force today (official)](ht
 ## § 1 VgEV
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Eisenbahnen im Sinne des § 1 des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60, in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2009.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112449)
 
 ## § 2 VgEV
 **Genehmigungsfreie Vorhaben**
@@ -13,7 +13,7 @@ Version since 2009-12-10
 - 1. bei Neu-, Erweiterungs-, Erneuerungs- und Umbauten, soweit sie keine umfangreichen zu einer Verbesserung der Gesamtleistung der Eisenbahn führenden Arbeiten bedingen;
 - 2. bei Veränderungen eisenbahnsicherungstechnischer Einrichtungen und für die Inbetriebnahme von veränderten Schienenfahrzeugen, soweit die Veränderungen keine umfangreichen zu einer Verbesserung der Gesamtleistung führenden Arbeiten bedingen;
 - 3. für die Inbetriebnahme von Kleinstfahrzeugen mit Schienenfahrwerk sowie Zweiwegefahrzeugen, die ausschließlich in Bereichen eingesetzt werden, die für den sonstigen Verkehr auf der Eisenbahn gesperrt sind.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112450)
 
 ## § 3 VgEV
 **Umfangreiche Arbeiten**
@@ -45,25 +45,25 @@ Version since 2009-12-10
   - b) Brandschutz (Veränderung der Brandschutzmaßnahmen und Brandschutzeinrichtungen);
   - c) Arbeitssicherheit und Umweltschutz (Änderungen an Einrichtungen die für den Arbeitsschutz relevant sind sowie Veränderungen der umweltrelevanten Parameter);
   - d) fahrzeugseitige Steuerungs- und Überwachungssysteme, einschließlich der anwendbaren Software, wenn nicht zweifelsfrei auszuschließen ist, dass die Änderungen an Schienenfahrzeugen in keinem Widerspruch zu zulassungstechnischen oder normativen Vorgaben und betrieblichen Regelwerken stehen oder ein Sicherheitskonzept, wie zB das Ausfallverhalten berühren oder sich auf die Bedienung des Fahrzeuges auswirken.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112451)
 
 ## § 4 VgEV
 **Fahrzeuge**
 § 4. (1) Kleinstfahrzeuge mit Schienenfahrwerk im Sinne des § 36 Abs. 1 Z 3 EisbG sind Schienenfahrzeuge mit einer Eigenmasse von maximal 3,5 Tonnen, die ausschließlich mit einer Höchstgeschwindigkeit bis zu 20 km/h fahren.
 (2) Zweiwegefahrzeuge im Sinne des § 36 Abs. 1 Z 3 EisbG sind Fahrzeuge, die sowohl auf Straßen als auch auf Gleisen fahren können.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112452)
 
 ## § 5 VgEV
 **Verbesserung der Gesamtleistung**
 § 5. (1) Eine Verbesserung der Gesamtleistung der Eisenbahn im Sinne des § 36 Abs. 1 Z 1 EisbG ist gegeben, wenn durch die Arbeiten eine Erhöhung der Kapazität der Eisenbahn, eine Erhöhung der Verfügbarkeit der Eisenbahn, eine Erweiterung des betrieblichen Einsatzgebietes der Schienenfahrzeuge, eine Erhöhung der Geschwindigkeit auf der Eisenbahn, eine Verkürzung der Fahrzeit oder eine Verbesserung der Effizienz erreicht werden kann.
 (2) Eine Verbesserung der Gesamtleistung infolge der Veränderung einer eisenbahnsicherungstechnischen Einrichtung im Sinne des § 36 Abs. 1 Z 2 EisbG ist gegeben, wenn durch die Arbeiten eine Erhöhung der Kapazität der Eisenbahn, der Verfügbarkeit der Eisenbahn oder der Geschwindigkeit auf der Eisenbahn oder eine Verkürzung der Fahrzeit erreicht werden kann.
 (3) Eine Verbesserung der Gesamtleistung infolge der Veränderung eines Schienenfahrzeuges im Sinne des § 36 Abs. 1 Z 2 EisbG ist gegeben, wenn durch die Arbeiten eine Erhöhung der Kapazität, eine Erhöhung der Verfügbarkeit, eine Erweiterung des betrieblichen Einsatzgebietes des Schienenfahrzeuges, eine Erhöhung der Geschwindigkeit, eine Verkürzung der Fahrzeit oder eine Verbesserung der Effizienz erreicht werden kann.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112453)
 
 ## § 6 VgEV
 **Aufzeichnungspflichten**
 § 6. Das Eisenbahnunternehmen hat über die Durchführung genehmigungsfreier Vorhaben nach § 36 Abs. 1 und 3 EisbG Aufzeichnungen zu führen, aus denen auch das Vorliegen der Voraussetzungen für eine genehmigungsfreie Bauführung hervorgeht. Die Aufzeichnungen sind den für den Bau und die Instandhaltung wesentlichen Unterlagen beizugeben.
-Version since 2009-12-10
+Version since 2009-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112454)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

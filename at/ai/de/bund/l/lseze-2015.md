@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 9/2016. [in force today (official)](http
 ## § 1 LSEZE 2015
 **Erhebungsgegenstand**
 § 1. Zum Zwecke der Erstellung von Statistiken gemäß § 6 Abs. 1 des Devisengesetzes 2004 werden von der Oesterreichischen Nationalbank (OeNB) bei den im § 2 angeführten statistischen Einheiten Exporte und Importe von Dienstleistungen gemäß vorliegender Verordnung im Kalenderjahr 2015 oder, bei einem vom Kalenderjahr abweichenden Wirtschaftsjahr, in jenem Wirtschaftsjahr, das im Kalenderjahr 2015 abgeschlossen wird, (Berichtsperiode) erhoben. Die erhobenen Daten dienen der Evaluierung und Aktualisierung der Grundgesamtheit der für die Meldungslegungen gemäß der Meldeverordnung ZABIL 1/2012 der Oesterreichischen Nationalbank relevanten Meldepopulationen.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178893)
 
 ## § 2 LSEZE 2015
 **Erhebungsbereich, Statistische Einheiten**
@@ -19,7 +19,7 @@ die schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Abteilungen 05 bis 43
 (3) Eine Arbeitsgemeinschaft ist ein Zusammenschluss mehrerer Unternehmen, die sich vertraglich zur gemeinsamen Durchführung eines Projektes verpflichtet haben und deren kaufmännische Leitung einem dieser Unternehmen obliegt, unabhängig davon, ob sie als Außen- oder Innengesellschaft oder als Mischform tätig wird.
 (4) Ein Verband von Körperschaften öffentlichen Rechts ist ein Zusammenschluss mehrerer Körperschaften öffentlichen Rechts, die sich vertraglich zur gemeinsamen Durchführung einer Tätigkeit gemäß den Abteilungen 36 bis 39 der Systematik der Wirtschaftstätigkeiten ÖNACE 2008 oder zu einer mit einer solchen Tätigkeit verbundenen Dienstleistung verpflichtet haben und diese Tätigkeit selbständig, regelmäßig und zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
 (5) Von der Wirtschaftstätigkeit gemäß Abs. 1 sind die Privatzimmervermietung gemäß § 2 Abs. 1 Z 9 Gewerbeordnung 1994 (GewO 1994) und der Buschenschank gemäß § 2 Abs. 9 der GewO 1994 ausgenommen.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178907)
 
 ## § 3 LSEZE 2015
 **Erhebungsmerkmale**
@@ -28,14 +28,14 @@ Version since 2016-01-15
 - 2. die Gesamtsumme der Erlöse aus den in der Berichtsperiode erbrachten grenzüberschreitenden Dienstleistungen (Dienstleistungsexporte); sowie davon die Gesamtsumme der Erlöse aus Dienstleistungen, die an Länder außerhalb der EU (EXTRA-EU) erbracht wurden; ferner Angaben zu den zwei Hauptpartnerländern in der Extra-EU;
 - 3. die Gesamtsumme der Aufwendungen für die in der Berichtsperiode bezogenen grenzüberschreitenden Dienstleistungen (Dienstleistungsimporte); sowie davon die Gesamtsumme der Aufwendungen für Dienstleistungen, die aus Ländern außerhalb der EU (EXTRA-EU) bezogen wurden; ferner Angaben zu den zwei Hauptpartnerländern in der Extra-EU.
 (2) Als grenzüberschreitende Dienstleistungen gelten die in der Anlage zu dieser Verordnung angeführten Dienstleistungsarten.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178894)
 
 ## § 4 LSEZE 2015
 **Erhebungsart**
 § 4. Die Erhebungsmerkmale werden von der OeNB auf folgende Arten erhoben:
 - 1. die Merkmale gemäß § 3 Abs. 1 Z 1 durch Heranziehung der Daten des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000,
 - 2. alle übrigen Merkmale gemäß § 3 Abs. 1 durch Befragung.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178895)
 
 ## § 5 LSEZE 2015
 **Auskunftspflicht**
@@ -55,12 +55,12 @@ Version since 2016-01-15
 oder
 - 2. 2,5 Millionen Euro im Wirtschaftszweig gemäß der Abteilung 43 der ÖNACE 2008 hatten.
 (4) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die eine statistische Einheit, über die gemäß Abs. 1 bis 3 Auskunftspflicht besteht, im eigenen Namen betreiben und die durch Übermittlung der Zugangsberechtigung zur Auskunftserteilung aufgefordert werden (§ 6). Hat ein Unternehmer einen Fiskalvertreter gemäß § 27 Abs. 7 und 8 des Umsatzsteuergesetzes 1994 beauftragt, so ist der Fiskalvertreter, sofern ihm die Zugangsberechtigung zur elektronischen Meldung übermittelt wurde (§ 6), zur Auskunftserteilung verpflichtet.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178896)
 
 ## § 6 LSEZE 2015
 **Erhebung**
 § 6. Die Befragung (§ 4 Z 2) erfolgt durch ein bundesweit einheitlich gestaltetes elektronisches Erhebungsformular, zu welchem den Betreibern von statistischen Einheiten, über die Auskunftspflicht besteht (§ 5), oder im Fall des § 5 Abs. 4 zweiter Satz dem Fiskalvertreter, die notwendige Zugangsberechtigung brieflich übermittelt wird.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178897)
 
 ## § 7 LSEZE 2015
 **Mitwirkungspflicht der Auskunftspflichtigen**
@@ -68,18 +68,18 @@ Version since 2016-01-15
 (2) Soweit beim Auskunftspflichtigen die technischen Voraussetzungen für eine elektronische Meldung nicht gegeben sind, so hat der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der im Übermittlungsschreiben angegebenen Stelle und Adresse schriftlich mitzuteilen. Es werden dann Erhebungsformulare in Papierform zugestellt, die bis zum 30. September 2016 ausgefüllt der angegebenen Stelle und Adresse postalisch zu übermitteln sind.
 (3) Sind keine Erlöse oder Aufwendungen aus grenzüberschreitenden Dienstleistungen in der Berichtsperiode angefallen, müssen die Erhebungsformulare mit einer Null befüllt übermittelt werden.
 (4) Meldepflichtige, die aufgrund der Meldeverordnung ZABIL 1/2012 der Oesterreichischen Nationalbank Meldungen betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs erstatten, sind von der Auskunftspflicht gemäß § 5 dieser Verordnung befreit.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178898)
 
 ## § 8 LSEZE 2015
 **Form**
 § 8. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178899)
 
 ## § 9 LSEZE 2015
 **Schlussbestimmungen**
 § 9. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Oesterreichischen Nationalbank betreffend statistische Erhebungen über die Importe und Exporte von Dienstleistungen und grenzüberschreitende Finanzbeziehungen, erschienen im Amtsblatt zur Wiener Zeitung Nr. 160 vom 20. August 2009 außer Kraft.
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178900)
 
 ## § 10 LSEZE 2015
 **Verweisungen**
@@ -92,7 +92,7 @@ Version since 2016-01-15
 - 6. Körperschaftsteuergesetz 1988, BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015;
 - 7. Umsatzsteuergesetz 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2015;
 - 8. Meldeverordnung ZABIL 1/2012 der Oesterreichischen Nationalbank betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs, Amtsblatt zur Wiener Zeitung. Nr. 186 vom 26.9.2012;
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178901)
 
 ## Anl. 1 LSEZE 2015
 **ANLAGE**
@@ -125,7 +125,7 @@ Architekturleistungen, Ingenieurleistungen, wissenschaftliche und übrige techni
 18. Persönliche Dienstleistungen, Kultur und Freizeit
 Audiovisuelle und damit verbundene künstlerische Dienstleistungen, Gesundheitsdienstleistungen, Bildungsdienstleistungen, Dienstleistungen im Zusammenhang mit dem Kulturerbe und der Freizeit, übrige persönliche Dienstleistungen.
 19. Transithandel (An- und Verkäufe)
-Version since 2016-01-15
+Version since 2016-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178902)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

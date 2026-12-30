@@ -4,6 +4,8 @@ short: "Privilegien und Immunitäten des Europarates (BGBl. Nr. 127/1957) begün
 type: "kundmachungen"
 first_published: "BGBl. Nr. 242/1965"
 source_id: "10000411"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000411"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

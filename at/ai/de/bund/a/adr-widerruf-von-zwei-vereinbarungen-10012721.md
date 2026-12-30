@@ -9,7 +9,7 @@ Die Vereinbarungen zwischen dem Minister für Verkehr der Republik Italien und d
 sind auf Grund der mit 1. Jänner 1997 in Kraft getretenen Änderungen der Anlage A und B zum Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) *1) obsolet und nach Herstellung des beiderseitigen Einvernehmens mit diesem Tag widerrufen worden.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. III Nr. 22/1997
-Version since 1997-09-24
+Version since 1997-09-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157908)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

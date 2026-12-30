@@ -9,13 +9,13 @@ Ordinance, first published BGBl. II Nr. 378/2005. [in force today (official)](ht
 - 2. die in dem Steuerlager über dem Gehalt von 85% vol am Gemisch beigemischt wurden, oder
 - 3. die Mineralöl beigemischt wurden, für das im Steuergebiet keine Mineralölsteuer entrichtet wird.
 (3) Der Antrag ist vom Inhaber des Steuerlagers, der die Mineralölsteuer entrichtet hat, beim Zollamt Österreich schriftlich einzubringen. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Vornahme der Mischung folgenden Kalenderjahres zu stellen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228979)
 
 ## § 2 Bioethanolgemischverordnung
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
 (2) Die Verordnung in der Fassung des BGBl. II Nr. 63/2016 tritt mit 1. März 2016 in Kraft.
 (3) § 1 Abs. 3 erster Satz in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228980)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

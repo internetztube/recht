@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 301/2025. [in force today (official)](ht
 
 ## § 1 Erneuerbaren-Förderbeitragsverordnung 2026
 § 1. Der von allen an das öffentliche Elektrizitätsnetz angeschlossenen Endverbrauchern gemäß § 75 Abs. 1 des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2025, zu entrichtende Erneuerbaren-Förderbeitrag wird für das Kalenderjahr 2026 mit 7,32% des österreichweit durchschnittlichen, je Netzebene zu entrichtenden Netznutzungs- und Netzverlustentgelts gemäß der Systemnutzungsentgelte-Verordnung 2018 (SNEV 2018), BGBl. II Nr. 398/2017, in der Fassung der Verordnung BGBl. II Nr. 370/2024, festgelegt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273598)
 
 ## § 2 Erneuerbaren-Förderbeitragsverordnung 2026
 § 2. (1) Für die Netzentgeltkomponente Netznutzungsentgelt (Leistung) gelten für das Kalenderjahr 2026 folgende Beträge:
@@ -32,11 +32,11 @@ Version since 2026-01-01
 - 4. auf der Netzebene 5 0,013 Cent/kWh;
 - 5. auf der Netzebene 6 0,011 Cent/kWh;
 - 6. auf der Netzebene 7 0,037 Cent/kWh.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273599)
 
 ## § 3 Erneuerbaren-Förderbeitragsverordnung 2026
 § 3. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft; zugleich tritt mit Ablauf des 31. Dezember 2025 die Erneuerbaren-Förderbeitragsverordnung 2025, BGBl. II Nr. 419/2024, außer Kraft; sie ist auf für das Kalenderjahr 2025 zu entrichtende Erneuerbaren-Förderbeiträge weiterhin anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273600)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

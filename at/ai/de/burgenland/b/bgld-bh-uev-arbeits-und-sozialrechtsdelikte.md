@@ -27,14 +27,14 @@ Bei folgenden Verwaltungsübertretungen wird in den spezifisch genannten Angeleg
 - 19. Verwaltungsübertretungen nach dem Gewerbliches Sozialversicherungsgesetz – GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024, einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 20. Verwaltungsübertretungen nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2024, einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 21. Verwaltungsübertretungen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz – BUAG, BGBl. Nr. 414/1972, in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2025, einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide.
-Version since 2026-02-01
+Version since 2026-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029076)
 
 ## § 2 BGLD-BH-UEV-ARBEITS-UND-SOZIALRECHTSDELIKTE
 **§ 2**
 **Inkrafttretens- und Übergangsbestimmungen**
 (1) Diese Verordnung tritt mit 1. Februar 2026 in Kraft.
 (2) Die zum Zeitpunkt des Inkrafttretens der Verordnung, LGBl. Nr. 6/2026, anhängigen Verfahren sind von der bis dahin zuständigen Behörde weiterzuführen.
-Version since 2026-02-01
+Version since 2026-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029077)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

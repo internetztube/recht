@@ -7,13 +7,13 @@ Ordinance, first published BGBl. II Nr. 242/2023. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Regelungsgegenstand**
 § 1. Diese Verordnung regelt gemäß § 43 Abs. 3 Bundes-Energieeffizienzgesetz (EEffG), BGBl. I Nr. 72/2014 zuletzt geändert durch BGBl. I Nr. 59/2023 das Format, die Struktur und die Gliederung des standardisierten Berichtswesens zum Nachweis durchgeführter Energieaudits und eingeführter Managementsysteme für verpflichtete Unternehmen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255206)
 
 ## § 2 EEff-SKV
 **Begriffsbestimmungen**
 § 2. (1) Soweit im Folgenden nichts anderes bestimmt wird, gelten die Begriffsbestimmungen des EEffG.
 (2) Im Sinne dieser Verordnung bezeichnet der Ausdruck „Volllaststunden“ die Anzahl an Betriebsstunden einer technischen Anlage in jedem Lastzustand bezogen auf die Nennlast.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255207)
 
 ## § 3 EEff-SKV
 **2. Abschnitt**
@@ -23,7 +23,7 @@ Version since 2023-08-19
 (2) Alle vom standardisierten Kurzbericht umfassten Unternehmen sind mit Firma und Wirtschaftsabteilung gemäß Wirtschaftsklassifikation nach ÖNACE 2008 im Sinne des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, in der Fassung des Bundesgesetzes BGBl. I Nr. 185/2022, anzugeben.
 (3) Für jedes vom standardisierten Kurzbericht umfasste Unternehmen ist bekanntzugeben, ob ein Energieaudit gemäß § 42 Abs. 1 Z 1 EEffG, ein anerkanntes Managementsystem gemäß § 42 Abs. 1 Z 2 EEffG oder eine Kombination daraus umgesetzt wurde. Wurden mehrere Energieaudits für verschiedene Unternehmen eines Konzerns durchgeführt, so sind diese fortlaufend zu nummerieren.
 (4) Für jedes vom standardisierten Kurzbericht umfasste Unternehmen hat, sofern verfügbar, die Bekanntgabe von entweder der Firmenbuchnummer, der ZVR-Zahl gemäß Vereinsgesetz 2002 (VerG), BGBl. I Nr. 66/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2021, oder der Ordnungsnummer gemäß Ergänzungsregisterverordnung 2022 (ERegV 2022), BGBl. II Nr. 241/2022, zu erfolgen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255208)
 
 ## § 4 EEff-SKV
 **Energieverbrauch**
@@ -39,7 +39,7 @@ Version since 2023-08-19
 - 4. die Entnahme von Wärme aus dem Boden oder der Umgebung.
 (3) Abgegebene Energiemengen sind jene Energiemengen, die an natürliche oder juristische Personen entgeltlich oder unentgeltlich weitergegeben werden. Nicht davon umfasst sind jene Energiemengen, die an die Umwelt verlorengehen.
 (4) Der Nettojahresenergieverbrauch ist jene Energiemenge, bewertet nach dem Energiegehalt, die bei der Umwandlung von Energie verloren geht oder endverbraucht wird, und berechnet sich aus dem Bruttojahresenergieverbrauch abzüglich abgegebener Energiemengen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255209)
 
 ## § 5 EEff-SKV
 **Abwärmepotenziale**
@@ -49,7 +49,7 @@ Version since 2023-08-19
 - 3. Mitteltemperatur zwischen 50 °C und 200 °C und
 - 4. Hochtemperatur ab 200 °C.
 (2) Möglichkeiten zur Nutzung der identifizierten verfügbaren Wärmemengen gemäß Abs. 1 sind in jährlichen Energiemengen in kWh pro Jahr bezogen auf die Temperaturniveaus gemäß Abs. 1 anzuführen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255210)
 
 ## § 6 EEff-SKV
 **Hauptenergieverbrauchende Faktoren und wesentliche Energieverbrauchsbereiche**
@@ -80,7 +80,7 @@ Version since 2023-08-19
 - 3. Personenverkehr (Pendelverkehr);
 - 4. Güterverkehr;
 - 5. sonstige Nutzungen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255211)
 
 ## § 7 EEff-SKV
 **Energieleistungskennzahlen**
@@ -111,7 +111,7 @@ Version since 2023-08-19
 - 10. Wasserfahrzeuge;
 - 11. sonstige Kraftfahrzeuge.
 (4) Die Angaben zu den Energieleistungskennzahlen gemäß Abs. 1 bis Abs. 3 haben bezogen auf den wesentlichen Energieverbrauchsbereich im standardisierten Kurzbericht unter Darlegung von deren Entwicklung im Vergleich zum letzten gemeldeten Energieauditbericht oder standardisierten Kurzbericht zu erfolgen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255212)
 
 ## § 8 EEff-SKV
 **Relevante Energieeffizienzmaßnahmen**
@@ -122,7 +122,7 @@ Version since 2023-08-19
 - 4. Investitionskosten der Energieeffizienzmaßnahme in Euro;
 - 5. jährliche Energiekosteneinsparung der Energieeffizienzmaßnahme in Euro pro Jahr;
 - 6. angewandtes Verfahren zur Berechnung der Wirtschaftlichkeit, insbesondere Darlegung, ob ein dynamisches Wirtschaftlichkeitsberechnungsverfahren angewendet wurde.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255213)
 
 ## § 9 EEff-SKV
 **Umgesetzte Energieeffizienzmaßnahmen**
@@ -132,37 +132,37 @@ Version since 2023-08-19
 - 3. jährliche Energieeinsparung je Energieträger in kWh pro Jahr;
 - 4. getätigte Investitionskosten der Energieeffizienzmaßnahme in Euro;
 - 5. jährliche Energiekosteneinsparung in Euro pro Jahr.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255214)
 
 ## § 10 EEff-SKV
 **Angaben zu den Mitwirkenden**
 § 10. (1) Bei Energieaudits sind Vorname, Nachname und Firma der Energieauditorinnen bzw. Energieauditoren anzuführen. Für gemäß § 44 EEffG fachlich qualifizierte Energieauditorinnen bzw. Energieauditoren, die in der elektronischen Liste gemäß § 45 EEffG geführt werden, ist die eindeutige Identifikationsnummer anzugeben, mit der diese auf der elektronischen Liste geführt werden.
 (2) Bei anerkannten Managementsystemen sind Vorname, Nachname und Firma der verantwortlichen Personen anzuführen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255215)
 
 ## § 11 EEff-SKV
 **Zertifikate und Registriernummern**
 § 11. Dem standardisierten Kurzbericht ist für jedes eingesetzte Managementsystem das im Jahr der Durchführung gültige Zertifikat beizulegen. Alternativ ist im standardisierten Kurzbericht die entsprechende Registriernummer anzugeben und deren Gültigkeitsdauer auszuweisen.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255216)
 
 ## § 12 EEff-SKV
 **3. Abschnitt**
 **Format des standardisierten Kurzberichts**
 **Elektronische Meldeformulare**
 § 12. Die Angaben gemäß den §§ 3 bis 11 sind in elektronischer Form unter Verwendung der von der EControl vorgegebenen Formulare auf der elektronischen Meldeplattform gemäß § 59 EEffG an die EControl zu übermitteln.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255217)
 
 ## § 13 EEff-SKV
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Sprachliche Gleichbehandlung**
 § 13. Soweit in dieser Verordnung personenbezogene Bezeichnungen in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf alle Geschlechter.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255218)
 
 ## § 14 EEff-SKV
 **Inkrafttreten**
 § 14. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255219)
 
 ## Anl. 1 EEff-SKV
 **Anhang**
@@ -177,7 +177,7 @@ Version since 2023-08-19
 | Sonstige Erneuerbare | Geothermie, Photovoltaik, Reaktionswärme, Solarthermie, Umgebungswärme, Wasserkraft, Windenergie |
 | Wasserstoff | Wasserstoffe |
 | Sonstige | Abfälle (nicht erneuerbare Anteile), synthetisches Gas |
-Version since 2023-08-19
+Version since 2023-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255220)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 193/2002. [in force today (official)](ht
 
 ## § 1 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 1. Kleinlastkraftwagen und Kleinbusse fallen nicht unter die Begriffe “Personenkraftwagen” und “Kombinationskraftwagen”.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030727)
 
 ## § 2 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 2. Als Kleinlastkraftwagen können nur solche Fahrzeuge angesehen werden, die sich sowohl nach dem äußeren Erscheinungsbild als auch von der Ausstattung her erheblich von einem der Personenbeförderung dienenden Fahrzeug unterscheiden. Das Fahrzeug muss so gebaut sein, dass ein Umbau in einen Personen- oder Kombinationskraftwagen mit äußerst großem technischen und finanziellen Aufwand verbunden und somit wirtschaftlich sinnlos wäre.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030728)
 
 ## § 3 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 3. (1) Fahrzeuge, die vom Aufbau der Karosserie her auch als Personen- oder Kombinationskraftwagen gefertigt werden, können nur bei Vorliegen folgender Mindesterfordernisse als Kleinlastkraftwagen eingestuft werden:
@@ -22,24 +22,24 @@ Version since 2002-05-18
 - 8. Das Fahrzeug muss kraftfahrrechtlich und zolltarifarisch als Lastkraftwagen (Kraftfahrzeug für die Warenbeförderung) einzustufen sein.
 - 9. Für Geländefahrzeuge, die keine Fußmulde aufweisen, gilt ergänzend Folgendes: Die Trennvorrichtung hinter der Sitzreihe (vergleiche Punkt 1) muss im unteren Bereich in einer Trennwand bestehen, die sich nach hinten waagrecht etwa 20 cm fortsetzen muss. Diese Trennwandfortsetzung muss mit der Originalbodenplatte so fest verbunden werden, dass eine Trennung nur unter Beschädigung der Originalbodenplatte möglich wäre. Bezüglich geeigneter Maßnahmen zur Herstellung dieser Verbindung siehe Punkt 6.
 (2) Der Kleinlastkraftwagen muss die angeführten Merkmale bereits werkseitig aufweisen. “Werkseitig” bedeutet, dass allenfalls für die Einstufung als Kleinlastkraftwagen noch erforderliche Umbaumaßnahmen bereits vom Erzeuger oder in dessen Auftrag oder von dem gemäß § 29 Abs. 2 Kraftfahrgesetz 1967 Bevollmächtigten oder in dessen Auftrag durchgeführt werden müssen.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030729)
 
 ## § 4 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 4. Nicht als Personen- oder Kombinationskraftwagen sind unter den im § 2 angeführten allgemeinen Voraussetzungen weiters folgende Fahrzeuge anzusehen (Kleinlastkraftwagen im weiteren Sinn):
 - - Kastenwagen; das sind Fahrzeuge, die bereits werkseitig (§ 3 Abs. 2) so konstruiert sind, dass sie einen vom Führerhaus abgesetzten kastenförmigen Laderaum aufweisen. Die Fahrzeuge sind mit hinteren Flügeltüren ausgestattet und dürfen außer einem kleinen rechtsseitigen Sichtfenster (Höchstausmaß 38 cm × 38 cm), das mit einem Innenschutzgitter versehen sein muss, keine seitlichen Laderaumfenster aufweisen. Diese Fahrzeuge müssen kraftfahrrechtlich und zolltarifarisch als Lastkraftwagen (Kraftfahrzeuge für die Warenbeförderung) einzustufen sein.
 - - Pritschenwagen (Pick-Up-Fahrzeuge); das sind Fahrzeuge, die bereits werkseitig (§ 3 Abs. 2) so konstruiert sind, dass sie ein geschlossenes Führerhaus (mit einer Sitzreihe oder mit zwei Sitzreihen) und eine sich daran anschließende, grundsätzlich offene Ladefläche aufweisen. Die Ladefläche kann auch mit einem Hardtop, einer Plane oder einer ähnlichen zum Schutz der Transportgüter bestimmten Zusatzausstattung versehen werden. Die Fahrzeuge müssen kraftfahrrechtlich und zolltarifarisch als Lastkraftwagen (Kraftfahrzeuge für die Warenbeförderung) einzustufen sein.
 - - Leichenwagen; das sind Fahrzeuge, die sich sowohl von der Bauweise (geschlossenes Führerhaus, durchgehende seitliche Verglasung des Laderaumes) als auch von der Ausstattung (spezielle Vorrichtungen für den Sargtransport) her wesentlich von den üblichen Typen von Personen- und Kombinationskraftwagen unterscheiden.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030730)
 
 ## § 5 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 5. Unter einem Kleinbus ist ein Fahrzeug zu verstehen, das ein kastenwagenförmiges Äußeres sowie Beförderungsmöglichkeiten für mehr als sechs Personen (einschließlich des Fahrzeuglenkers) aufweist. Bei der Beurteilung der Personenbeförderungskapazität ist nicht auf die tatsächlich vorhandene Anzahl der Sitzplätze, sondern auf die auf Grund der Bauart und Größe des Fahrzeuges maximal zulässige Personenbeförderungsmöglichkeit abzustellen. Es ist auch unmaßgebend, ob ein nach diesen Kriterien als Kleinbus anerkanntes Fahrzeug Zwecken des Personentransportes oder des Lastentransportes dient oder kombiniert eingesetzt wird.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030731)
 
 ## § 6 Steuerliche Einstufung von Fahrzeugen als Kleinlastkraftwagen und Kleinbusse
 § 6. (1) Die Verordnung ist in Bezug auf die Umsatzsteuer in allen nicht rechtskräftigen Fällen anzuwenden.
 (2) Die Verordnung ist in Bezug auf die Einkommensteuer auf Fahrzeuge anzuwenden, die ab 8. Jänner 2002 angeschafft (hergestellt) werden bzw. bei denen der Beginn der entgeltlichen Überlassung ab 8. Jänner 2002 erfolgt.
 (3) Entsprechend dem In-Kraft-Treten dieser Verordnung tritt die Verordnung BGBl. Nr. 273/1996 außer Kraft.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030732)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

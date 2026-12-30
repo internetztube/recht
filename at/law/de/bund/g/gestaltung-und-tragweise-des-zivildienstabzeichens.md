@@ -4,6 +4,8 @@ short: "Gestaltung und Tragweise des Zivildienstabzeichens für Zivildienstleist
 type: "verordnungen"
 first_published: "BGBl. II Nr. 340/2010"
 source_id: "20006972"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006972"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung §§ 62 bis 69 sowie Feststellung der Gesetzwidrigkeit de
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 14/2012"
 source_id: "20007638"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007638"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

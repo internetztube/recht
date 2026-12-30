@@ -17,12 +17,12 @@ Ordinance, first published BGBl. II Nr. 476/2002. [in force today (official)](ht
 | 10. Oberstaatsanwaltschaft Innsbruck | der Finanzlandesdirektion Tirol |
 | 11. Präsident des Oberlandesgerichtes Innsbruck | der Finanzlandesdirektion Tirol |
 | 12. Bundespersonalstelle für Bewährungshilfe | des Bundesministeriums für Finanzen |
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037923)
 
 ## § 2 Übertragung von Buchhaltungsaufgaben
 § 2. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. Jänner 2003 in Kraft.
 (2) Die Verordnung des Bundesministers für Justiz betreffend Übertragung von Buchhaltungsaufgaben, BGBl. II Nr. 57/1998, tritt mit Ablauf des 31. Dezember 2002 außer Kraft.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037924)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

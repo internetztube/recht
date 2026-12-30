@@ -13,13 +13,13 @@ Federal act, first published BGBl. I Nr. 85/2024. [in force today (official)](ht
 - 4. unabhängig ist und nicht unter dem Einfluss von Personen – Verbraucher ausgenommen – steht, insbesondere Unternehmern, die ein wirtschaftliches Interesse an der Erhebung einer Verbandsklage haben, einschließlich im Falle einer Finanzierung durch Dritte, und sie zu diesem Zweck über Verfahren verfügt, die eine solche Einflussnahme sowie Interessenkonflikte zwischen ihr, ihren Finanzierern und Verbraucherinteressen verhindern, und
 - 5. auf geeignete Weise – insbesondere auf ihrer Website – in klarer und verständlicher Sprache Angaben, die die Einhaltung der Kriterien der Z 1 bis 4 belegen, sowie Angaben zu den Quellen ihrer Finanzierung im Allgemeinen, ihrer Organisations-, Management- und Mitgliederstruktur, ihres Satzungszwecks und ihren Tätigkeiten öffentlich zugänglich macht.
 (2) Über die Anerkennung hat der Bundeskartellanwalt zu entscheiden.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263916)
 
 ## § 2 QEG
 **Anerkennung einer Qualifizierten Einrichtung für innerstaatliche Verbandsklagen**
 § 2. (1) Eine gemäß österreichischem Recht errichtete juristische Person ist auf ihren Antrag mit Bescheid als Qualifizierte Einrichtung für innerstaatliche Verbandsklagen anzuerkennen, wenn zusätzlich zu den in § 1 Abs. 1 genannten Kriterien auf Grund ihrer bisherigen Tätigkeit sowie ihrer personellen, sachlichen und finanziellen Ausstattung gesichert erscheint, dass sie ihre satzungsmäßigen Aufgaben auch künftig dauerhaft wirksam und sachgerecht erfüllen wird und sie nicht mehr als 20 Prozent ihrer finanziellen Mittel durch unentgeltliche finanzielle Zuwendungen von Unternehmen wie Spenden und Schenkungen bezieht.
 (2) Über die Anerkennung hat der Bundeskartellanwalt zu entscheiden.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263917)
 Decisions (3 of 3):
 - [OGH 1Ob104/26i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/09/JJT_20260925_OGH0002_0010OB00104_26I0000_000.md) 2026-09-25: Text Begründung: [1] Der Kläger ist eine nach § 2 Abs 1 QEG (Qualifizierte-Einrichtungen-Gesetz) anerkannte Qualifizierte Einrichtung für Verbandsklagen nach § 5 QEG. Die Beklagte ist ein Energiehandelsunternehmen.
 - [OGH 8Ob143/25z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/05/JJT_20260520_OGH0002_0080OB00143_25Z0000_000.md) 2026-05-20: Text Begründung: [1] Der Kläger ist eine im Sinne des § 2 QEG (Qualifizierte-Einrichtungen-Gesetz) anerkannte Qualifizierte Einrichtung für innerstaatliche Verbandsklagen nach § 5 QEG und begehrt mit seiner Verbandsklage auf Abhilfe von der Erstbeklagten 170.707,92 EUR sA hinsichtlich der Fahrzeuge der Marke V*, von der …
@@ -29,7 +29,7 @@ Decisions (3 of 3):
 ## § 3 QEG
 **Gesetzlich anerkannte Qualifizierte Einrichtungen**
 § 3. Die Wirtschaftskammer Österreich und die Bundesarbeitskammer sind Qualifizierte Einrichtungen im Sinn der §§ 1 und 2, der Österreichische Landarbeiterkammertag, die Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Österreichische Gewerkschaftsbund, der Verein für Konsumenteninformation und der Österreichische Seniorenrat sind Qualifizierte Einrichtungen im Sinn des § 2.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263918)
 Decisions (1 of 1):
 - [OGH 7Ob142/25w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/11/JJT_20251119_OGH0002_0070OB00142_25W0000_000.md) 2025-11-19: Text Entscheidungsgründe: [1] Der Kläger ist eine in § 178g Abs 1 VersVG genannte Institution und eine qualifizierte Einrichtung gemäß § 3 QEG. Der Beklagte ist ein Versicherungsverein auf Gegenseitigkeit.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=QEG%20%C2%A73)
@@ -44,7 +44,7 @@ Decisions (1 of 1):
 - 3. die Qualifizierte Einrichtung der Aufforderung des Bundeskartellanwalts zur Vorlage eines Prozessfinanzierungsvertrags (§ 6 Abs. 4 zweiter Satz) nicht fristgerecht nachkommt.
 (4) Wird die Qualifizierte Einrichtung aufgelöst, so hat der Bundeskartellanwalt das Erlöschen der Anerkennung mit Bescheid festzustellen.
 (5) Der Bundeskartellanwalt hat die Aberkennung gemäß Abs. 3 und das Erlöschen gemäß Abs. 4 den Gerichten mitzuteilen, bei denen ein Verfahren anhängig ist, in dem die Qualifizierte Einrichtung Partei ist, deren Anerkennung aberkannt wurde oder erloschen ist.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263919)
 
 ## § 5 QEG
 **2. Abschnitt**
@@ -60,7 +60,7 @@ Version since 2024-07-18
 zu erheben.
 (4) Bei Geltendmachung eines Anspruchs auf Unterlassung ist die Qualifizierte Einrichtung nicht verpflichtet nachzuweisen, dass einzelnen betroffenen Verbrauchern ein tatsächlicher Verlust oder Schaden entstanden ist oder dass beim Unternehmer Vorsatz oder Fahrlässigkeit vorgelegen sind.
 (5) Die Befugnisse gemäß den vorstehenden Absätzen stehen auch den von der Kommission gemäß Art. 5 Abs. 1 der Richtlinie (EU) 2020/1828 veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union zu, sofern deren Satzungszweck die Klagsführung rechtfertigt.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263920)
 Decisions (4 of 4):
 - [OGH 1Ob104/26i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/09/JJT_20260925_OGH0002_0010OB00104_26I0000_000.md) 2026-09-25: Text Begründung: [1] Der Kläger ist eine nach § 2 Abs 1 QEG (Qualifizierte-Einrichtungen-Gesetz) anerkannte Qualifizierte Einrichtung für Verbandsklagen nach § 5 QEG. Die Beklagte ist ein Energiehandelsunternehmen.
 - [OGH 8Ob143/25z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/05/JJT_20260520_OGH0002_0080OB00143_25Z0000_000.md) 2026-05-20: Text Begründung: [1] Der Kläger ist eine im Sinne des § 2 QEG (Qualifizierte-Einrichtungen-Gesetz) anerkannte Qualifizierte Einrichtung für innerstaatliche Verbandsklagen nach § 5 QEG und begehrt mit seiner Verbandsklage auf Abhilfe von der Erstbeklagten 170.707,92 EUR sA hinsichtlich der Fahrzeuge der Marke V*, von der Erst- und der Zweitbeklagten zur ungeteilten Hand 79.266,15 EUR sA hinsichtlich der Fahrzeuge der Marke A*, von der Erst- …
@@ -75,7 +75,7 @@ Decisions (4 of 4):
 (2) Der Drittfinanzierer darf weder ein Wettbewerber des beklagten Unternehmers noch von diesem wirtschaftlich oder rechtlich abhängig sein.
 (3) Entscheidungen der Qualifizierten Einrichtung im Zusammenhang mit einer Abhilfeklage einschließlich Entscheidungen über Vergleiche dürfen durch den Drittfinanzierer nicht ungebührlich zum Nachteil der Kollektivinteressen der betroffenen Verbraucher beeinflusst werden. Die Qualifizierte Einrichtung hat Interessenkonflikte zu vermeiden und darauf zu achten, dass der Schutz der betroffenen Verbraucher immer im Mittelpunkt der Entscheidungen steht.
 (4) Nimmt die Qualifizierte Einrichtung für eine konkrete Verbandsklage Drittfinanzierung in Anspruch, so hat sie diesen Umstand und den Namen des Drittfinanzierers dem Gericht mitzuteilen. Den Prozessfinanzierungsvertrag selbst oder dessen Inhalt muss sie jedoch nicht dem Gericht, sondern nur nach Maßgabe von dessen Anordnungen im Verfahren vor dem Bundeskartellanwalt vorlegen bzw. offenlegen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263921)
 
 ## § 7 QEG
 **4. Abschnitt**
@@ -90,7 +90,7 @@ Version since 2024-07-18
 - 6. ihre Organisations-, Management- und Mitgliederstruktur, und
 - 7. die Beschreibung des Verfahrens, das zur Verhinderung einer Einflussnahme sowie von Interessenkonflikten zwischen ihr, ihren Finanzierern und den Interessen der einem von ihr geführten Verbandsklageverfahren beigetretenen Verbrauchern eingerichtet ist.
 (2) Sie haben auch ihren Tätigkeitsbericht gemäß § 8 sowie eine Liste aller europäischen Qualifizierten Einrichtungen durch einen Link zur entsprechenden Website der Europäischen Kommission zu veröffentlichen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263922)
 
 ## § 8 QEG
 **Tätigkeitsbericht**
@@ -98,7 +98,7 @@ Version since 2024-07-18
 - 1. die Anzahl und Art der eingebrachten Klagen,
 - 2. die Art der Verstöße und
 - 3. die Ergebnisse dieser Verbandsklagen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263923)
 
 ## § 9 QEG
 **Pflichten der Qualifizierten Einrichtungen im Rahmen der Führung eines Verbandsklageverfahrens**
@@ -120,14 +120,14 @@ Version since 2024-07-18
 (6) Qualifizierte Einrichtungen müssen die Interessen der Beigetretenen in der konkreten Verbandsklage repräsentieren und sie über den Fortgang des Verfahrens regelmäßig informieren.
 (7) Qualifizierte Einrichtungen müssen über die geplanten Abwicklungsmodalitäten einer allenfalls eingehenden Zahlung durch den Unternehmer informieren und die Abwicklung der Auszahlung unverzüglich durchführen.
 (8) Qualifizierte Einrichtungen sind berechtigt, die erforderlichen personenbezogenen Daten zu verarbeiten, soweit dies für die beabsichtigte Einleitung oder Durchführung eines Verfahrens erforderlich ist.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263924)
 
 ## § 10 QEG
 **Berichtspflichten der Qualifizierten Einrichtungen**
 § 10. (1) Qualifizierte Einrichtungen haben der Aufsichtsbehörde Änderungen ihres Namens, ihrer Adresse, ihres Satzungszwecks sowie alle Änderungen, die die Anerkennungsvoraussetzungen gemäß § 1 Abs. 1 und bei Qualifizierten Einrichtungen gemäß § 2 zusätzlich jene gemäß § 2 Abs. 1 betreffen, ohne unnötigen Aufschub mitzuteilen.
 (2) Qualifizierte Einrichtungen haben der Aufsichtsbehörde jährlich ihren Tätigkeitsbericht (§ 8) zu übermitteln.
 (3) Qualifizierte Einrichtungen haben der Aufforderung der Aufsichtsbehörde zu entsprechen und über deren Verlangen alle abverlangten Informationen zu erteilen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263925)
 
 ## § 11 QEG
 **5. Abschnitt**
@@ -139,30 +139,30 @@ Version since 2024-07-18
 - 1. Anzahl und Art der Verbandsklageverfahren, die von österreichischen Gerichten abgeschlossen wurden;
 - 2. Art der Verstöße und allgemeine Angaben zu den Verfahrensparteien, insbesondere ob es sich um eine öffentliche Stelle handelt und in welcher Branche der beklagte Unternehmer tätig ist und
 - 3. Ergebnisse dieser Verbandsklagen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263926)
 
 ## § 12 QEG
 **Weitere Aufgaben der Aufsichtsbehörde**
 § 12. (1) Der Bundeskartellanwalt ist Kontaktstelle gemäß Art. 5 Abs. 5 der Richtlinie (EU) 2020/1828 für die Zwecke des § 4 Abs. 1. Dies ist der Kommission unter Anführung der genauen Bezeichnung und Kontaktdaten durch den Bundeskartellanwalt mitzuteilen.
 (2) Die Aufsichtsbehörde hat auf ihrer Website ein aktuelles Verzeichnis der Qualifizierten Einrichtungen mit Namen, Adresse und Satzungszweck und eine Liste aller europäischen Qualifizierten Einrichtungen durch einen Link zur Website der Europäischen Kommission zu veröffentlichen.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263927)
 
 ## § 13 QEG
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Vollziehung**
 § 13. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263928)
 
 ## § 14 QEG
 **Umsetzungshinweis**
 § 14. Mit diesem Bundesgesetz wird die Richtlinie 2020/1828/EU über Verbandsklagen zum Schutz der Kollektivinteressen der Verbraucher und zur Aufhebung der Richtlinie 2009/22/EG, ABl. Nr. L 409 vom 4. Dezember 2020 S. 1, umgesetzt.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263929)
 
 ## § 15 QEG
 **Inkrafttreten**
 § 15. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2024-07-18
+Version since 2024-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263930)
 Decisions (1 of 1):
 - [OGH 7Ob142/25w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/11/JJT_20251119_OGH0002_0070OB00142_25W0000_000.md) 2025-11-19: … tens eines Unternehmers zu verlangen, wenn dieser die kollektiven Interessen von Verbrauchern beeinträchtigt oder zu beeinträchtigen droht vergleiche auch Paragraph 619, Absatz eins, ZPO). [22] 2.2. Gemäß § 15 QEG tritt dieses Bundesgesetz mit dem auf die Kundmachung folgenden Tag in Kraft.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=QEG%20%C2%A715)

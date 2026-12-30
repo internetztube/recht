@@ -70,43 +70,43 @@ ______________________
 30) Veröffentlicht im Reichsgesetzblatt unter Nr. 64 vom Jahre 1913 und Nr. 266 vom Jahre 1908.
 31) Veröffentlicht im Reichsgesetzblatt unter Nr. 60 vom Jahre 1909.
 32) Veröffentlicht im Reichsgesetzblatt unter Nr. 186 vom Jahre 1892, Nr. 204 vom Jahre 1896, Nr. 210 vom Jahre 1896, Nr. 142 vom Jahre 1901 und Nr. 230 vom Jahre 1908.
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000885)
 
 ## Anl. 1 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anlage I.**
 **Zwischenstaatliches Übereinkommen über den Verkehr mit Kraftfahrzeugen.**
 (Anm.: Siehe nunmehr die Verträge BGBl. Nr. 222/1955, 289/1982, 291/1982)
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000886)
 
 ## Anl. 2 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anlage II.**
 **Übereinkommen, betreffend die Gründung eines Internationalen Verbandes für Veröffentlichung der Zolltarife**
 (Anm.: Wird bei 39/04 dokumentiert.)
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000887)
 
 ## Anl. 3 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anlage III.**
 **Protokoll.**
 (Anm.: Gegenstandslos.)
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000888)
 
 ## Anl. 5 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anlage V.**
 **Übereinkommen, über die Gründung eines ständigen landwirtschaftlichen Institutes in Rom**
 (Anm.: Wird bei 89/01 dokumentiert).
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000890)
 
 ## Anl. 6 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anhang VI.**
 **Übereinkommen zum Schutze der für die Landwirtschaft nützlichen Vögel.**
 (Anm.: Wird unter 89/08 dokumentiert.)
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000891)
 
 ## Anl. 7 Inkrafttreten gewisser internationaler Kollektivverträge
 **Anlage VII.**
 **Abkommen zur Regelung der Vormundschaft über Minderjährige,vom 12. Juni 1902.**
 (Anm.: Wird bei 29/02 dokumentiert.)
-Version since 1920-07-23
+Version since 1920-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12000892)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

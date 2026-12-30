@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 31/1999. [in force today (official)](https:
 **Artikel I**
 **Gegenstand der Vereinbarung**
 Gegenstand der Vereinbarung ist die Erhaltung und Weiterentwicklung des Nationalparks Neusiedler See-Seewinkel.
-Version since 1999-05-16
+Version since 1999-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007315)
 
 ## Art. 2 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel II**
@@ -14,13 +14,13 @@ Version since 1999-05-16
 (1) Der Nationalpark Neusiedler See-Seewinkel im Sinne dieser Vereinbarung umfasst eine Fläche von 9.671 ha. Die Nationalparkflächen erstrecken sich über die Katastralgemeinden Illmitz, Apetlon, Neusiedl am See, Weiden am See, Andau, Tadten und Podersdorf am See. Zur Erläuterung der Lage der Nationalparkflächen und deren Zuordnung zu Natur- und Bewahrungszonen dient die Anlage 1, die einen integrierenden Bestandteil dieser Vereinbarung bildet.
 (2) (Anm.: entfallen mit LGBl. Nr. 3/2026)
 (3) Jede Veränderung der Nationalparkflächen des Nationalparks Neusiedler See-Seewinkel bedarf der Herstellung des Einvernehmens der Vertragsparteien.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029054)
 
 ## Art. 3 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel III**
 **Grenzüberschreitender Nationalpark**
 Die Vertragsparteien stellen fest, dass sie den grenzüberschreitenden österreichisch-ungarischen Nationalpark Neusiedler See-Seewinkel zielorientiert weiterentwickeln werden. Sie werden einander laufend über die dafür notwendigen Schritte informieren.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029055)
 
 ## Art. 4 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel IV**
@@ -31,7 +31,7 @@ Dem Betrieb und der Erhaltung des Nationalparks Neusiedler See-Seewinkel liegen 
 - 3. die Erhaltung und Weiterentwicklung des Nationalparks Neusiedler See-Seewinkel unter Bedachtnahme auf die Akzeptanz der Bevölkerung und unter Einhaltung der Kriterien der Weltnaturschutzunion (IUCN – International Union for Conservation of Nature) (IUCN (1994), Richtlinien für Management-Kategorien von Schutzgebieten) für die Kategorie II – Nationalpark;
 - 4. die Weiterentwicklung des auf den vorhandenen naturräumlichen Gegebenheiten aufbauenden, grenzüberschreitenden Nationalparks Neusiedler Se-Seewinkel mit der Republik Ungarn voranzutreiben;
 - 5. die Wahrnehmung der Möglichkeiten von Nutzungen des Gebietes für Bildung und Erholung und zu Zwecken der Wissenschaft und Forschung.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029056)
 
 ## Art. 5 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel V**
@@ -51,7 +51,7 @@ Version since 2026-01-18 (LGBl. Nr. 3/2026)
 - 11. die Zusammenarbeit und den Austausch mit den anderen österreichischen Nationalparks;
 - 12. die Erfüllung sonstiger Aufgaben und Verpflichtungen, die sich aus dem Burgenländischen Nationalparkgesetz oder aus dieser Vereinbarung ergeben.
 (3) Das Land Burgenland verpflichtet die Nationalparkgesellschaft, den Organen des Bundes sowie der Landesregierung als Aufsichtsbehörde zur Überwachung der ordnungs- und widmungsgemäßen Verwendung der gewährten Zuschüsse jederzeit Einsicht in die Bücher und Belege zu gestatten und die erforderlichen Auskünfte zu erteilen.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029057)
 
 ## Art. 6 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel VI**
@@ -70,12 +70,12 @@ Bestehende Verträge für die unter Abs. 2 Z 1 bis 3 angeführten Leistungen, we
 (7) Über die Höhe der jährlichen, in den Voranschlagsentwürfen vorzusehenden Beträge, ist zwischen den Vertragsparteien spätestens bis zum 15. September des jeweiligen Vorjahres das Einvernehmen herzustellen. Die in den Voranschlägen für Zwecke des Nationalparks vorgesehenen Beträge sind der Nationalparkgesellschaft über deren Ansuchen nach Maßgabe des tatsächlichen Bedarfes zur Verfügung zu stellen. Die Nationalparkgesellschaft ist vom Land Burgenland zu verpflichten, den Vertragsparteien innerhalb von vier Monaten nach Ablauf des Jahres einen Bericht über die widmungsgemäße Verwendung der zur Verfügung gestellten Beträge vorzulegen. Widmungswidrig verwendete Mittel können von den Vertragsparteien nach Maßgabe der einschlägigen Haushaltsvorschriften zurückgefordert werden.
 (8) Die Vertragsparteien stimmen überein, dass sie um eine finanziell maßvolle Durchführung des Projekts Nationalpark Neusiedler See-Seewinkel gemäß den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bemüht sein werden.
 (9) Die Vertragsparteien kommen weiters überein, über die in diesem Artikel festgelegte Finanzierung des Nationalparks Neusiedler See-Seewinkel – sofern nicht eine der Vertragsparteien von der Kündigungsregelung (Art. XII) Gebrauch macht – neu zu verhandeln, wenn sich im Verlauf der Realisierung des Projektes erweisen sollte, dass diese Regelung den tatsächlichen Erfordernissen nicht gerecht wird oder insbesondere die angestrebte finanzielle Ausgewogenheit nicht oder nur mit nachteiligen Auswirkungen erreichbar ist. Nachteilige Auswirkungen sind jedenfalls dann gegeben, wenn die Durchführung von Maßnahmen nicht wegen eines unabweislichen Bedarfes erfolgt, sondern lediglich der Herbeiführung einer möglichst gleichmäßigen finanziellen Belastung der Vertragsparteien dient.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029058)
 
 ## Art. 7 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel VII**
 (Anm.: entfallen mit LGBl. Nr. 3/2026)
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029059)
 
 ## Art. 8 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel VIII**
@@ -84,7 +84,7 @@ Version since 2026-01-18 (LGBl. Nr. 3/2026)
 (2) Das Nationalparkforum tritt nach Bedarf, jedenfalls aber einmal in jedem Jahr zusammen. Die Einberufung einer Sitzung erfolgt durch den Nationalparkdirektor oder die Nationalparkdirektorin.
 (3) Beschlüsse des Nationalparkforums sind Empfehlungen an die Nationalparkgesellschaft.
 (4) (Anm.: entfallen mit LGBl. Nr. 3/2026)
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029060)
 
 ## Art. 9 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel IX**
@@ -93,13 +93,13 @@ Version since 2026-01-18 (LGBl. Nr. 3/2026)
 (2) Die Mitglieder sind von der Landesregierung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft auf die Dauer von fünf Jahren zu entsenden bzw. bestellen. Wiederholte Entsendungen bzw. Bestellungen sind zulässig.
 (3) Voraussetzung für die Entsendung bzw. Bestellung ist eine nachgewiesene wissenschaftliche Qualifikation auf Fachgebieten, die für den Nationalpark erforderlich sind. Die Bestellungsdauer beträgt maximal fünf Jahre. Ein begründeter Widerruf der Bestellung ist zulässig. Für die Tätigkeit im Wissenschaftlichen Beirat gebührt kein Entgelt. Die Mitglieder haben Anspruch auf Ersatz der Reisekosten.
 (4) Die Konstituierung erfolgt in einer von der Landesregierung einzuberufenden Sitzung. Bei dieser wählt der Wissenschaftliche Beirat aus seiner Mitte den Vorsitzenden oder die Vorsitzende und den Stellvertreter oder die Stellvertreterin. Der Wissenschaftliche Beirat gibt sich selbst eine Geschäftsordnung und hat bei Bedarf, mindestens jedoch einmal im Jahr, Sitzungen abzuhalten. Weiters ist auf Verlangen einer Vertragspartei eine Sitzung einzuberufen. Zu den Sitzungen ist der Direktor oder die Direktorin der Nationalparkgesellschaft Neusiedler See-Seewinkel einzuladen.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029061)
 
 ## Art. 10 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel X**
 **Schlichtungsverfahren**
 Bei Meinungsverschiedenheiten über den Verstoß gegen Vertragsbestimmungen ist jede Vertragspartei bereit, über Verlangen des Vertragspartners zu der Streitfrage umfassende Stellung zu nehmen und sich um eine einvernehmliche Beilegung zu bemühen.
-Version since 1999-05-16
+Version since 1999-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007324)
 
 ## Art. 11 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel XI**
@@ -114,14 +114,14 @@ Version since 1999-05-16
 Gleichzeitig treten Art. II Abs. 2, Art. VI Abs. 5 und 6, Art. VII und Art. VIII Abs. 4 außer Kraft.
 (4) Das Bundeskanzleramt hat dem Land die Erfüllung der Voraussetzungen nach Abs. 3 sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
 (5) Diese Änderungsvereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029062)
 
 ## Art. 12 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel XII**
 **Geltungsdauer, Kündigung**
 (1) Diese Vereinbarung wird auf unbestimmte Zeit abgeschlossen. Sie kann von den Vertragsparteien frühestens zehn Jahre nach ihrem Inkrafttreten schriftlich gekündigt werden.
 (2) Eine Kündigung wird sechs Monate nach ihrem Einlagen bei der anderen Vertragspartei wirksam. Auf zivilrechtliche Verpflichtungen einer Vertragspartei, die vor einer Kündigung im Sinne der vorliegenden Vereinbarung eingegangen wurden, werden ungeachtet der Kündigung die Bestimmungen der vorliegenden Vereinbarung von beiden Vertragsparteien bis zur Endigung der zivilrechtlichen Verpflichtung, längstens aber zehn Jahre, weiter angewandt. Im Falle einer Kündigung werden die Vertragsparteien die ihnen offenstehenden Möglichkeiten zur Lösung von zivilrechtlichen Verpflichtungen wahrnehmen.
-Version since 1999-05-16
+Version since 1999-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007326)
 
 ## Art. 13 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel XIII**
@@ -129,15 +129,15 @@ Version since 1999-05-16
 Diese Vereinbarung wird in zwei Urschriften ausgefertigt. Je eine Ausfertigung wird beim Bundeskanzleramt und beim Amt der Burgenländischen Landesregierung hinterlegt. An diese Stellen sind auch alle die Vereinbarungen betreffenden Erklärungen und Mitteilungen schriftlich zu richten.
 Der Burgenländische Landtag hat der Vereinbarung zwischen dem Bund und dem Land Burgenland zur Erhaltung und Weiterentwicklung des Nationalparks Neusiedler See-Seewinkel am 22. Oktober 1998 gemäß Ar. 83 Abs. 2 L-VG zugestimmt.
 Die Vereinbarung tritt gemäß Art. XI Abs. 1 mit 16. Mai 1999 in Kraft.
-Version since 1999-05-16
+Version since 1999-05-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007327)
 
 ## Anl. 1 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Anlage 1**
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029064)
 
 ## Anl. 2 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Anlage 2**
-Version since 2026-01-18 (LGBl. Nr. 3/2026)
+Version since 2026-01-18 (LGBl. Nr. 3/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029065)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

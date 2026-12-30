@@ -4,6 +4,8 @@ short: "Genehmigung der Begründung von Vorbelastungen durch die Bundesministeri
 type: "verordnungen"
 first_published: "BGBl. I Nr. 229/2021"
 source_id: "20011779"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011779"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

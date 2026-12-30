@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 411/1933. [in force today (official)](https://
 
 ## Art. 1 Handels- und Schiffahrtsvertrag
 Da der Austausch der Ratifikationsurkunden zum Zusatzprotokoll vom 14. April 1932 zum österreichisch-italienischen Handels- und Schiffahrtsvertrag vom 28. April 1923 am 11. August 1933, stattgefunden hat, ist dieses Zusatzprotokoll, das bereits mit 5. November 1932 durch Notenwechsel provisorisch in Geltung gesetzt wurde (B. G. Bl. Nr. 322 von 1932), nunmehr endgültig in Kraft getreten.
-Version since 1933-09-20
+Version since 1933-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

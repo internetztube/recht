@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Worte \"Musiker und\" in § 4 Abs. 3 Z 3 des AS
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 202/1999"
 source_id: "20000096"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000096"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

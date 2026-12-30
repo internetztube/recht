@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 195/2013. [in force today (official)](ht
 - a) Fachlich: Die Landesinnungen der Orthopädieschuhmacher.
 - b) Örtlich: Die Bundesländer Kärnten, Steiermark und Salzburg.
 - c) Persönlich: Alle Arbeitgeber/innen und die von diesen Arbeitgeber/innen beschäftigten Arbeiter/innen und Lehrlinge, sofern ihre Arbeitsverhältnisse nicht schon durch einen gültigen Kollektivvertrag (ausgenommen Kollektivverträge gemäß § 18 Abs. 4 ArbVG) erfasst sind.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152851)
 
 ## § 2 Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 **Inhalt der Satzung**
@@ -19,12 +19,12 @@ Version since 2013-06-01
 beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz unter Registerzahl KV 231/2002 hinterlegt und im „Amtsblatt zur Wiener Zeitung“ am 15. Juli 2002 kundgemacht,
 **wird zur Satzung erklärt.**
 (2) Von der Satzungserklärung ausgenommen werden die §§ 1, 6 Z 5, 25 und 26.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152852)
 
 ## § 3 Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. Juni 2013 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152853)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

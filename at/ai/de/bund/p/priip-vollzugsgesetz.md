@@ -5,13 +5,13 @@ Federal act, first published BGBl. I Nr. 15/2018. [in force today (official)](ht
 ## § 1 PRIIP-Vollzugsgesetz
 **Zweck dieses Gesetzes**
 § 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1, zuletzt geändert durch die Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275785)
 
 ## § 2 PRIIP-Vollzugsgesetz
 **Altersvorsorgeprodukte**
 § 2. (1) Verträge der prämienbegünstigten Zukunftsvorsorge gemäß § 108g des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. I Nr. 400/1988, Pensionszusatzversicherungen gemäß § 108b Abs. 1 Z 4 EStG 1988 sowie Verträge zur Zukunftssicherung gemäß § 3 Abs. 1 Z 15 lit. a EStG 1988 gelten als Altersvorsorgeprodukte gemäß Art. 2 Abs. 2 lit. e der Verordnung (EU) Nr. 1286/2014.
 (2) Bei Vertragsabschlüssen nach dem 30. September 2018 über Verträge der prämienbegünstigten Zukunftsvorsorge gemäß § 108g EStG 1988 und Pensionszusatzversicherungen gemäß § 108b Abs. 1 Z 4 EStG 1988 haben Zukunfsvorsorgeeinrichtungen und Versicherungsunternehmen vom Kunden jene Informationen einzuholen, die benötigt werden, um dessen Wünsche und Bedürfnisse, insbesondere im Hinblick auf dessen finanzielle Verhältnisse und Vorsorgeziele, zu ermitteln und dem Kunden aus den zur Befriedigung seiner Wünsche und Bedürfnisse geeigneten Verträgen jenen Vertrag zu empfehlen, der den Wünschen und Bedürfnissen am besten entspricht. Weitere gesetzliche Beratungspflichten bleiben unberührt.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201128)
 
 ## § 3 PRIIP-Vollzugsgesetz
 **Zuständige Behörde und ESAP-Sammelstelle**
@@ -26,7 +26,7 @@ Version since 2018-04-25
 (3) Die FMA ist die Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 29a Abs. 3 der Verordnung (EU) Nr. 1286/2014.
 (4) Die FMA ist Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 1286/2014 angeführter Informationen.
 (5) Die FMA ist als datenschutzrechtliche Verantwortliche gemäß Art. 4 Z 7 Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, im Zusammenhang mit den Aufgaben gemäß Abs. 3 und 4 sowie gemäß Art. 29a Abs. 4 der Verordnung (EU) Nr. 1286/2014 zur Verarbeitung von personenbezogenen Daten im Sinne der Datenschutz-Grundverordnung ermächtigt.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275786)
 
 ## § 4 PRIIP-Vollzugsgesetz
 **Aufsichtsmaßnahmen und -befugnisse**
@@ -42,7 +42,7 @@ Version since 2026-02-19 (BGBl. I Nr. 5/2026)
 (5) Zur Wahrnehmung der Aufgaben gemäß § 3 Abs. 1 ist die FMA befugt, von allen natürlichen und juristischen Personen, die auf Grund bundesgesetzlicher Vorschriften berechtigt sind, über ein PRIIP zu beraten, ein PRIIP anzubieten oder es zu verkaufen, Auskünfte und Unterlagen aller Art zu verlangen und Kopien davon zu erhalten.
 (6) Die FMA kann von ihren Befugnissen gemäß Abs. 1 auch ausschließlich für die Zwecke einer Zusammenarbeit oder eines Informationsaustausches nach Art. 22 der Verordnung (EU) Nr. 1286/2014 Gebrauch machen, auch wenn die Verhaltensweise, die Gegenstand der Ermittlungen ist, keinen Verstoß gegen eine im Inland geltende Vorschrift darstellt.
 (7) Die FMA kann für die Übermittlung der Daten gemäß § 3 Abs. 4 und Art. 29a Abs. 1 der Verordnung (EU) Nr. 1286/2014 durch Verordnung ein bestimmtes Format, zusätzlich beizufügende Metadaten und die Übermittlungsmodalitäten festlegen, wenn dies unter Berücksichtigung der unionsrechtlichen Vorgaben zweckmäßig erscheint.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275787)
 
 ## § 5 PRIIP-Vollzugsgesetz
 **Strafbestimmungen**
@@ -56,7 +56,7 @@ Version since 2026-02-19 (BGBl. I Nr. 5/2026)
 - 7. gegen Art. 19 der Verordnung (EU) Nr. 1286/2014 verstößt, indem er nicht oder nicht in der vorgeschriebenen Weise geeignete Verfahren und Vorkehrungen zur Einreichung und Beantwortung von Beschwerden vorsieht oder nicht oder nicht in der vorgeschriebenen Weise geeignete Verfahren und Vorkehrungen vorsieht, durch die gewährleistet wird, dass Kleinanlegern wirksame Beschwerdeverfahren im Fall von grenzüberschreitenden Streitigkeiten zur Verfügung stehen,
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 700 000 Euro oder bis zu dem Zweifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich der Nutzen beziffern lässt, zu bestrafen.
 (2) Wer als Veranwortlicher (§ 9 VStG) eines Rechtsträgers gemäß § 3 Abs. 1 Z 1 oder 2 gegen Beschlüsse der EIOPA gemäß Art. 16 Abs. 1 der Verordnung (EU) Nr. 1286/2014 oder gegen Bescheide oder Verordnungen der FMA gemäß Art. 17 Abs. 1 der Verordnung (EU) Nr. 1286/2014 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 70 000 Euro zu bestrafen.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201131)
 
 ## § 6 PRIIP-Vollzugsgesetz
 **Strafbestimmungen betreffend juristische Personen**
@@ -72,19 +72,19 @@ innehaben, gegen eine der in § 5 Abs. 1 Z 1 bis 7 angeführten Verpflichtungen 
 - 3. bis zum Zweifachen des aus dem Verstoß gezogenen Nutzens einschließlich eines vermiedenen Verlustes, soweit sich diese beziffern lassen.
 Der jährliche Gesamtumsatz gemäß Z 2 bestimmt sich nach dem letzten festgestellten Jahresabschluss. Handelt es sich bei der juristischen Person um eine Muttergesellschaft oder eine Tochtergesellschaft der Muttergesellschaft, die einen konsolidierten Abschluss nach der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinie 78/660/EWG und 83/349/EWG, ABl. L 182 vom 29.6.2013 S. 19, aufzustellen hat, so ist der maßgebliche jährliche Gesamtumsatz der jährliche Gesamtumsatz oder die entsprechende Einkunftsart gemäß den einschlägigen Rechnungslegungsvorschriften, der oder die im letzten verfügbaren konsolidierten Abschluss ausgewiesen ist, der vom zuständigen Organ der Muttergesellschaft an der Spitze festgestellt wurde. Soweit die FMA die Grundlagen für den jährlichen Gesamtumsatz nicht ermitteln oder berechnen kann, hat sie diese zu schätzen. Dabei sind alle Umstände zu berücksichtigen, die für die Schätzung von Bedeutung sind.
 (4) Wer gegen Art. 29a Abs. 1 der Verordnung (EU) Nr. 1286/2014 verstößt, indem er das in Art. 5 Abs. 1 der Verordnung (EU) Nr. 1286/2014 genannte Basisinformationsblatt nicht oder nicht in der vorgeschriebenen Weise gleichzeitig mit der Veröffentlichung dieses Basisinformationsblatts an die FMA übermittelt oder gegen Art. 29a Abs. 2 der Verordnung (EU) Nr. 1286/2014 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275788)
 
 ## § 7 PRIIP-Vollzugsgesetz
 **Wirksame Ahndung von Verstößen**
 § 7. Bei der Festsetzung der Art einer Aufsichtsmaßnahme gemäß § 4 oder einer Geldstrafe gemäß den §§ 5 und 6 sowie bei der Bemessung der Höhe einer Geldstrafe sind, soweit angemessen, insbesondere die in Art. 25 der Verordnung (EU) Nr. 1286/2014 genannten Umstände zu berücksichtigen. Die Bestimmungen des VStG bleiben davon unberührt.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201133)
 
 ## § 8 PRIIP-Vollzugsgesetz
 **Information an Kleinanleger**
 § 8. Hat die FMA eine oder mehrere Geldstrafen gemäß § 5 Abs. 1 Z 1 bis 7 und § 6 Abs. 1 und 2 verhängt oder eine oder mehrere Aufsichtsmaßnahmen gemäß § 4 Abs. 2 ergriffen, so hat sie
 - 1. den betroffenen Kleinanleger direkt über die verwaltungsrechtlichen Sanktionen oder Aufsichtsmaßnahmen zu informieren und ihm mitzuteilen, wo Beschwerden einzureichen oder Schadenersatzansprüche anzumelden sind, oder
 - 2. von dem PRIIP-Hersteller oder der Person, die über die PRIIP berät oder sie verkauft, zu verlangen, eine entsprechende Mitteilung und Information an den betroffenen Kleinanleger zu richten.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201134)
 
 ## § 9 PRIIP-Vollzugsgesetz
 **Veröffentlichung von Sanktionen und Aufsichtsmaßnahmen**
@@ -93,13 +93,13 @@ Version since 2018-04-25
 (3) Wird ein Rechtsmittel gegen eine der Veröffentlichung gemäß Abs. 1 zugrunde liegende Entscheidung erhoben, so ist dies sowie das Ergebnis dieses Verfahrens in gleicher Weise wie die ursprüngliche Veröffentlichung bekannt zu machen. Wird einem solchen Rechtsmittel in einem gerichtlichen Verfahren aufschiebende Wirkung zuerkannt, so hat die FMA dies ebenso bekannt zu machen. Wird dem Rechtsmittel stattgegeben, so hat die FMA die Veröffentlichung gemäß Abs. 1 richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder von ihrer offiziellen Website zu entfernen.
 (4) Ist eine Veröffentlichung gemäß Abs. 1 nicht von der offiziellen Website der FMA zu entfernen, so ist sie für fünf Jahre aufrecht zu erhalten. Dabei ist die Veröffentlichung personenbezogener Daten jedoch nur so lange aufrecht zu erhalten, so lange nicht die Kriterien für eine anonymisierte Veröffentlichung vorliegen.
 (5) Die Abs. 2 bis 4 sind auch auf die Bekanntmachung eines Bescheides gemäß Art. 17 Abs. 5 der Verordnung (EU) Nr. 1286/2014 anzuwenden. Auf Veröffentlichungen gemäß § 4 Abs. 2 Z 5 finden die Abs. 2 und 4 Anwendung.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201135)
 
 ## § 10 PRIIP-Vollzugsgesetz
 **Meldungen an die europäischen Aufsichtsbehörden**
 § 10. (1) Die FMA hat der jeweils zuständigen Europäischen Aufsichtsbehörde jährlich eine zusammenfassende Information über alle gemäß § 4 Abs. 2 Z 2 bis 5 ergriffenen Aufsichtsmaßnahmen sowie alle gemäß den §§ 5 und 6 verhängten Geldstrafen zu übermitteln.
 (2) Hat die FMA rechtskräftig verhängte Geldstrafen und rechtskräftig ergriffene Aufsichtsmaßnahmen gemäß § 9 Abs. 1 veröffentlicht, so unterrichtet sie gleichzeitig die jeweils zuständige Europäische Aufsichtsbehörde darüber.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201136)
 
 ## § 11 PRIIP-Vollzugsgesetz
 **Meldung von Verstößen an die FMA**
@@ -108,12 +108,12 @@ Version since 2018-04-25
 - 1. benachteiligt, insbesondere nicht beim Entgelt, beim beruflichen Aufstieg, bei Maßnahmen der Aus- und Weiterbildung, bei der Versetzung oder bei der Beendigung des Arbeitsverhältnisses, oder
 - 2. nach strafrechtlichen Vorschriften verantwortlich gemacht werden,
 es sei denn, die Meldung ist vorsätzlich unwahr abgegeben worden. Dem Arbeitgeber oder einem Dritten steht ein Schadenersatzanspruch nur bei einer offenbar unrichtigen Meldung, die der Arbeitnehmer mit Schädigungsvorsatz erstattet hat, zu. Die Berechtigung zur Abgabe von Meldungen darf vertraglich nicht eingeschränkt werden. Entgegenstehende Vereinbarungen sind unwirksam.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201137)
 
 ## § 12 PRIIP-Vollzugsgesetz
 **Besondere Verfahrensbestimmungen**
 § 12. Die von der FMA gemäß diesem Bundesgesetz verhängten Geldstrafen fließen dem Bund zu.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201138)
 
 ## § 13 PRIIP-Vollzugsgesetz
 **Kosten**
@@ -121,17 +121,17 @@ Version since 2018-04-25
 - 1. demjenigen Rechnungskreis gemäß § 19 FMABG oder,
 - 2. soweit innerhalb des Rechnungskreises gemäß Bundesgesetz Subrechnungskreise einzurichten sind, demjenigen Subrechnungskreis
 zuzuordnen, dem die Wahrnehmung von Aufsichtsaufgaben nach den in § 3 Abs. 1 für den jeweiligen Rechtsträger angeführten Aufsichtsgesetzen zuzuordnen sind.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201139)
 
 ## § 14 PRIIP-Vollzugsgesetz
 **Sprachliche Gleichbehandlung**
 § 14. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201140)
 
 ## § 15 PRIIP-Vollzugsgesetz
 **Vollziehung**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2018-04-25
+Version since 2018-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201141)
 
 ## § 16 PRIIP-Vollzugsgesetz
 **Verweise**
@@ -140,12 +140,12 @@ Version since 2018-04-25
 - 1. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinie 78/660/EWG und 83/349/EWG, ABl. L 182 vom 29.6.2013 S. 19, in der Fassung der Richtlinie (EU) 2024/1306, ABl. Nr. L 2024/1306 vom 8.5.2024;
 - 2. Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 9.12.2014 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023;
 - 3. Verordnung (EU) 2023/2859 zur Einrichtung eines zentralen europäischen Zugangsportals für den zentralisierten Zugriff auf öffentlich verfügbare, für Finanzdienstleistungen, Kapitalmärkte und Nachhaltigkeit relevante Informationen, ABl. Nr. L 2023/2859 vom 20.12.2023, in der Fassung der Richtlinie (EU) 2024/1760, ABl. Nr. L 2024/1760 vom 05.07.2024.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275789)
 
 ## § 17 PRIIP-Vollzugsgesetz
 **Inkrafttreten und Übergangsbestimmungen**
 § 17. § 1, die Überschrift zu § 3, § 3 Abs. 3 bis 5, § 4 Abs. 2, 4 und 7, § 6 Abs. 3 und 4 und § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2026 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Die FMA hat der Europäischen Wertpapier- und Marktaufsichtsbehörde (ESMA) bis zum 9. Jänner 2028 mitzuteilen, dass sie Sammelstelle im Sinne von Art. 2 Nr. 2 der Verordnung (EU) 2023/2859 gemäß Art. 29a Abs. 3 der Verordnung (EU) Nr. 1286/2014 ist. Die FMA hat der ESMA bis zum 9. Jänner 2030 mitzuteilen, dass sie Sammelstelle gemäß Art. 3 Abs. 2 der Verordnung (EU) 2023/2859 für die Erhebung freiwillig übermittelter, in der Verordnung (EU) Nr. 1286/2014 angeführter Informationen ist.
-Version since 2026-02-19 (BGBl. I Nr. 5/2026)
+Version since 2026-02-19 (BGBl. I Nr. 5/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275790)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

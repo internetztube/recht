@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 36/2017. [in force today (official)](https:
 **§ 1**
 **Brauchbarkeit von Jagdhunden**
 Ein Jagdgebrauchshund (Jagdhund) hat die in § 2 angeführten Voraussetzungen zu erfüllen und die in § 3 angeführten Eigenschaften bei einer Brauchbarkeitsprüfung nachzuweisen.
-Version since 2017-06-10
+Version since 2017-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019269)
 
 ## § 2 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 2**
@@ -21,7 +21,7 @@ Version since 2017-06-10
   - e) Brackierhunde
   - f) Apportierhunde.
 (2) Die oder der Jagdausübungsberechtigte hat den Tod oder den Verlust der Leistungsfähigkeit eines Jagdhundes, zu dessen Bereithaltung sie oder er gemäß § 92 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, verpflichtet ist, der Bezirksverwaltungsbehörde unverzüglich zu melden. Das Höchstalter wird durch die erforderliche Leistungsfähigkeit begrenzt.
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026334)
 
 ## § 3 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 3**
@@ -33,7 +33,7 @@ Version since 2024-04-16 (LGBl. Nr. 20/2024)
 (5) (Anm.: entfallen mit LGBl. Nr. 20/2024)
 (6) (Anm.: entfallen mit LGBl. Nr. 20/2024)
 (7) Die Kosten der Brauchbarkeitsprüfung werden durch Nenngelder, welche die Eigentümer der Hunde vor der Prüfung zu entrichten haben, gedeckt. Die Höhe des Nenngeldes beträgt 70 Euro.
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026335)
 
 ## § 4 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 4**
@@ -49,7 +49,7 @@ Version since 2024-04-16 (LGBl. Nr. 20/2024)
 (9) Nicht mehr funktionsfähige Abzugeisen sind, wenn ihre Weiterverwendung beabsichtigt ist, innerhalb von zwei Monaten wieder in Stand zu setzen und neuerlich zur Überprüfung vorzulegen. Entspricht das Abzugeisen noch immer nicht den Anforderungen, ist die eingestanzte Kennzahl zu entfernen. Hievon ist die zuständige Bezirksverwaltungsbehörde zu verständigen. Die Weiterverwendung derartiger Abzugeisen ist verboten.
 (10) Aufgestellte Abzugeisen sind nach oben zu verblenden (Greifvogelschutz).
 (11) Auf das Vorhandensein von Abzugeisen ist durch Anbringen von Warnzeichen aufmerksam zu machen; diese müssen leicht wahrnehmbar und erkennbar sein und sind mit dem Entfernen der aufgestellten Fangeisen zu beseitigen.
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026336)
 
 ## § 5 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 5**
@@ -61,14 +61,14 @@ Version since 2024-04-16 (LGBl. Nr. 20/2024)
 4. für Schalenwild über 100 kg mindestens 3.000 Joule.
 Bei Schalenwild über 100 kg hat zudem das Kaliber mindestens 7 mm zu betragen. Für die Bejagung von Raubzeug ist Feuerwaffenmunition mit Deformationsgeschossen oder Zerlegungsgeschossen zu verwenden. Vollmantel bzw. formstabile Geschosse sind verboten.
 (2) Für die Abgabe von Fangschüssen mit Faustfeuerwaffen hat die Auftreffenergie (EO) mindestens 500 Joule und der Kaliberdurchmesser mindestens 9 mm zu betragen.
-Version since 2017-06-10
+Version since 2017-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019273)
 
 ## § 6 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 6**
 **Verwendung von Narkosewaffen und Narkosemitteln**
 (1) Narkosewaffen und Narkosemittel dürfen in Wildgehegen oder sonst im Interesse der Jagdwirtschaft oder der Wissenschaft, insbesondere auch zur Bekämpfung von Wildkrankheiten, nur für Zwecke des Lebendfanges einzelner Wildstücke verwendet werden. Das Fleisch des auf diese Weise gefangenen Wildes darf erst unter Einhaltung der Wartefrist, die für das eingesetzte Narkosemittel vorsehen ist, dem Verzehr durch Menschen zugeführt werden.
 (2) Der Lebendfang von Wildtieren mit Narkosewaffen und Narkosemitteln ist zumindest eine Woche vorher der Bezirksverwaltungsbehörde unter Bekanntgabe von Art, der höchstens beabsichtigten Stückzahl, Verwendungszweck und durchführungsberechtigter Person zu melden.
-Version since 2017-06-10
+Version since 2017-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019274)
 
 ## § 7 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 7**
@@ -76,14 +76,14 @@ Version since 2017-06-10
 (1) Die Hinweistafeln für die Kennzeichnung der Wildschutzgebiete gemäß § 96 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, sind nach dem Muster der Anlage 2 zu gestalten. Sie sind aus witterungsbeständigem Material mit den Ausmaßen von 50 cm Höhe und 25 cm Breite herzustellen.
 (2) Die Tafeln haben Angaben über die örtlich zuständige Bezirksverwaltungsbehörde, die Geschäftszahl des Bescheides, mit dem das Wildschutzgebiet verfügt wurde, und die zeitliche Begrenzung der verfügten Sperre zu enthalten. Darüber hinaus ist durch die Aufschrift „Wildschutzgebiet“ auf den Zweck dieser Sperre hinzuweisen.
 (3) Die oder der Jagdausübungsberechtigte ist verpflichtet, auf den Tafeln unauslöschbar und unverwischbar die dem Abs. 2 entsprechenden Eintragungen vorzunehmen. Unvollständig beschriftete Tafeln stellen keinen verbindlichen Hinweis auf ein bestehendes Wildschutzgebiet dar.
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026337)
 
 ## § 8 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 8**
 **Anbringung der Hinweistafeln**
 (1) Die oder der Jagdausübungsberechtigte hat Wildschutzgebiete ausreichend zu kennzeichnen, wobei die Tafeln jedenfalls an jenen Stellen anzubringen sind, wo öffentliche Straßen und Wege, markierte Wege und Forststraßen, Schiabfahrten und Langlaufloipen in das Wildschutzgebiet führen.
 (2) Die Tafeln sind gut sichtbar, nicht höher als 3 m über dem Boden anzubringen. Es ist vorzusorgen, dass sie durch Gras, Äste und Unterwuchs nicht verdeckt werden.
-Version since 2017-06-10
+Version since 2017-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019276)
 
 ## § 9 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 9**
@@ -91,15 +91,15 @@ Version since 2017-06-10
 (1) Diese Verordnung sowie die Anlage 1 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die §§ 91 bis 98 der Bgld. Jagdverordnung, LGBl. Nr. 23/2005, in der Fassung der Verordnung LGBl. Nr. 3/2016, treten mit dem der Kundmachung folgenden Tag außer Kraft.
 (3) § 2 Abs. 1, § 3 Abs. 3, § 3 Abs. 6 und 7, § 4 Abs. 3 und 5 bis 9, § 7 Abs. 1 sowie die Anlage 1 und Anlage 2 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 3 Abs. 5.
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026338)
 
 ## Anl. 1 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **Anlage 1**
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026339)
 
 ## Anl. 2 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **Anlage 2**
-Version since 2024-04-16 (LGBl. Nr. 20/2024)
+Version since 2024-04-16 (LGBl. Nr. 20/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026342)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

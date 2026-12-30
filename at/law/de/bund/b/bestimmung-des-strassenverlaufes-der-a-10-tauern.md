@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Anschlußs
 type: "verordnungen"
 first_published: "BGBl. Nr. 161/1993"
 source_id: "10012244"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012244"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

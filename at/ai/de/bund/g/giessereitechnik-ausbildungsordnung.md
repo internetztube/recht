@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 194/2010. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giessereitechnik-ausbildungsordnung/1.md): Lehrberuf Gießereitechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Eingeschränkte Zusatzprüfung
-- [§ 14 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giessereitechnik-ausbildungsordnung/2.md): Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Inkrafttreten
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giessereitechnik-ausbildungsordnung/1.md): Lehrberuf Gießereitechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung
+- [§ 13 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giessereitechnik-ausbildungsordnung/2.md): Eingeschränkte Zusatzprüfung · Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

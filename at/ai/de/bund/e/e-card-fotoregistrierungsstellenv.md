@@ -140,7 +140,7 @@ Ordinance, first published BGBl. II Nr. 227/2024. [in force today (official)](ht
 - 133. 9963 St. Jakob in Defereggen
 - 134. 9971 Matrei in Osttirol
 - 135. 9974 Prägraten am Großvenediger
-Version since 2025-12-01 (BGBl. II Nr. 245/2025)
+Version since 2025-12-01 (BGBl. II Nr. 245/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272869)
 
 ## § 2 e-card FotoregistrierungsstellenV
 **Fotoregistrierungsstellen für nicht-österreichische Staatsbürgerinnen und Staatsbürger**
@@ -243,13 +243,13 @@ Version since 2025-12-01 (BGBl. II Nr. 245/2025)
 - 96. 9932 Innervillgraten
 - 97. 9963 St. Jakob in Defereggen
 - 98. 9974 Prägraten am Großvenediger
-Version since 2025-12-01 (BGBl. II Nr. 245/2025)
+Version since 2025-12-01 (BGBl. II Nr. 245/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272870)
 
 ## § 3 e-card FotoregistrierungsstellenV
 **Inkrafttreten**
 § 3. Diese Verordnung tritt nach Ablauf einer Woche nach dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 1 und § 2 jeweils samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 245/2025 treten mit 1. Dezember 2025 in Kraft.
-Version since 2025-11-26 (BGBl. II Nr. 245/2025)
+Version since 2025-11-26 (BGBl. II Nr. 245/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272871)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

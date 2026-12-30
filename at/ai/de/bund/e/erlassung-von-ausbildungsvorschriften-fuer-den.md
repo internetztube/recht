@@ -302,21 +302,21 @@ _____________________________________________________________________
 führung und die betrieblichen Buchungsunter-
 lagen
 _____________________________________________________________________
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077141)
 
 ## § 2 Erlassung von Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler
 § 2. In Fällen der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sind dem Lehrling die Fertigkeiten und Kenntnisse beider Lehrberufe in der in den beiden Berufsbildern festgelegten zeitlichen Reihenfolge unter Bedachtnahme auf die sich gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer zu vermitteln.
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077142)
 
 ## § 5 Erlassung von Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler
 **Schlußbestimmungen**
 § 5. Diese Verordnung tritt mit 1. Juli 1990 in Kraft.
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077145)
 
 ## § 6 Erlassung von Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler
 § 6. (1) Die Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler, Verordnung BGBl. Nr. 190/1971 (Anlage 15), in der Fassung der Verordnungen BGBl. Nr. 510/1976 (Art. I Z 1) und 291/1979 (Art. I Z 12) treten - unbeschadet der Bestimmung gemäß Abs. 2 - mit Ablauf des 30. Juni 1990 außer Kraft.
 (2) Lehrlinge, die am 1. Juli 1990 im Lehrberuf Waffen- und Munitionshändler im 3. Lehrjahr ausgebildet werden, sind bis zum Ablauf der vereinbarten Lehrzeit nach dem Berufsbild der in Z 2 (Anm.: richtig: Abs. 1) angeführten Ausbildungsvorschriften auszubilden.
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077146)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

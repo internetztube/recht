@@ -5,17 +5,17 @@ Federal act, first published BGBl. Nr. 68/1991. [in force today (official)](http
 ## Art. 1 2. WÄG
 **Artikel I**
 (Anm.: Änderung des Wohnungsgemeinnützigkeitsgesetzes, BGBl. Nr. 139/1979)
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152656)
 
 ## Art. 2 2. WÄG
 **Artikel II**
 (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152657)
 
 ## Art. 3 2. WÄG
 **Artikel III**
 (Anm.: Änderung des Aktiengesetzes 1965, BGBl. Nr. 98)
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152658)
 
 ## Art. 4 § 1 2. WÄG
 **Artikel IV**
@@ -23,7 +23,7 @@ Version since 1991-03-01
 **ABSCHNITT I**
 **Zwischennutzung bis zur geförderten Sanierung**
 § 1. Für Wohnungen in Gebäuden (Baulichkeiten) mit mehr als zwei selbständigen Wohnungen kann – auch ohne Vorliegen der Voraussetzungen nach § 29 Abs. 1 des Mietrechtsgesetzes bis zum Beginn der Aufnahme der Sanierungsarbeiten – schriftlich ein Hauptmietvertrag mit einem Hauptmieter im Sinne des § 2 dieses Artikels mit einer insgesamt drei Jahre nicht übersteigenden Dauer schriftlich vereinbart werden, wenn eine Sanierung der Wohnungen unter Zuhilfenahme von Förderungsmitteln einer Gebietskörperschaft beabsichtigt ist und dies der Förderungsträger schriftlich bestätigt.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152659)
 
 ## Art. 4 § 2 2. WÄG
 § 2. (1) Die Landesregierung, in deren Bereich unter Zuhilfenahme von Förderungsmitteln einer Gebietskörperschaft Sanierungen von Wohnungen in Gebäuden (Baulichkeiten) durchgeführt werden, hat mit Bescheid für den örtlichen Wirkungsbereich eine gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienende Körperschaft, Religionsgesellschaft oder sonstige Personengemeinschaften auf deren Antrag als zum Abschluß von befristeten Hauptmietverträgen im Sinne des § 1 berechtigt anzuerkennen, wenn
@@ -31,12 +31,12 @@ Version since 1991-03-01
 - 2. der Antragsteller die ausreichende Gewähr dafür bietet, gemeinnützige, mildtätige Zwecke zur Hilfe von Wohnraumsuchenden zu erfüllen.
 (2) Die Anerkennung ist mit Bescheid zu entziehen, wenn die Gewähr für die tatsächliche Erfüllung dieser gemeinnützigen, mildtätigen Zwecke nicht mehr besteht.
 (3) Bescheide über die Entziehung der Zuerkennung der Berechtigung zum Abschluß von befristeten Hauptmietverträgen im Sinne des § 1 sind zusätzlich dem Bundesminister für Justiz zur Bekanntmachung innerhalb angemessener Frist zuzustellen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152660)
 
 ## Art. 4 § 3 2. WÄG
 § 3. (1) Der nach § 2 anerkannte Hauptmieter hat die gleiche Rechtsstellung wie ein Wohnungseigentumsmieter (§ 2 des Mietrechtsgesetzes).
 (2) Die nach diesem Artikel mit Wohnraum versorgten Nutzungsberechtigten fallen nicht in den Anwendungsbereich des Mietrechtsgesetzes.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152661)
 
 ## Art. 4 § 4 2. WÄG
 **ABSCHNITT II**
@@ -47,7 +47,7 @@ Version since 1991-03-01
 - 2. sich die Leerstehung aus den ordnungsgemäß gelegten Abrechnungen nach den mietrechtlichen Rechnungslegungsvorschriften über die Kalenderjahre 1989 und 1990 ergibt.
 (3) Eine einmalige Verlängerung um bis zu weiteren drei Jahren ist zulässig, sofern der Hauptmietzins nicht höher ist, als der ursprünglich vereinbarte, zulässige Hauptmietzins unter Berücksichtigung der Indexveränderungen im Ausmaß des § 16 Abs. 4 des Mietrechtsgesetzes; Mietzinsvorschriften in förderungsrechtlichen Bestimmungen werden hiedurch nicht berührt.
 (4) Wird ein nach Maßgabe dieser Absätze befristeter Mietvertrag mit dem ausdrücklichen Hinweis „Befristeter Mietvertrag gemäß § 4 Art. IV 2. WÄG“ vergebührt, so ist die nach Abs. 3 zulässige einmalige Verlängerung gebührenfrei.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152662)
 
 ## Art. 5 2. WÄG
 **Artikel V**
@@ -70,7 +70,7 @@ Version since 1991-03-01
   - a) der Bundesminister für Justiz hinsichtlich §§ 1, 3 und 4 Abs. 1 und 2 und der Bekanntmachungspflicht nach § 2 Abs. 3;
   - b) der Bundesminister für Finanzen hinsichtlich § 4 Abs. 4;
   - c) die Landesregierungen hinsichtlich der übrigen Bestimmungen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152663)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

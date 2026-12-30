@@ -23,11 +23,11 @@ Federal act, first published BGBl. I Nr. 9/2009. [in force today (official)](htt
 | W | 349 | alle | 01505 Kahlenbergerdorf |
 | W | 6373 | alle | 01657 Leopoldstadt |
 | OÖ | 867 | alle | 49105 Kirchdorf an der Krems |
-Version since 2016-12-21 (BGBl. I Nr. 109/2016)
+Version since 2016-12-21 (BGBl. I Nr. 109/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188443)
 
 ## § 2 Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2009-03-07
+Version since 2009-03-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104404)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

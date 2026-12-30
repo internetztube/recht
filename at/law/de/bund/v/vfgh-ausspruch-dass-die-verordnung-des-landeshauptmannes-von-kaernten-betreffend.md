@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung des Landeshauptmannes von Kärnten b
 type: "kundmachungen"
 first_published: "BGBl. Nr. 955/1993"
 source_id: "10001248"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001248"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

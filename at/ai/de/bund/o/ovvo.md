@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 141/2014. [in force today (official)](ht
 ## § 1 OVVO
 **Gegenstand**
 § 1. Diese Verordnung findet Anwendung auf die Übermittlung von Informationen über die Charakterisierung von Spenderinnen/Spendern und Organen, die Übermittlung der für die Sicherstellung der Rückverfolgbarkeit der Organe notwendigen Informationen und die Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162751)
 
 ## § 2 OVVO
 **Begriffsbestimmungen**
@@ -14,18 +14,18 @@ Version since 2014-06-13
 - 1. „bevollmächtigte Stelle“ eine Einrichtung, der gemäß Artikel 17 Abs. 1 der Richtlinie 2010/53/EU über Qualitäts- und Sicherheitsstandards für zur Transplantation bestimmte menschliche Organe, ABl. Nr. L 207 vom 06.08.2010 S. 14, in der Fassung der Berichtigung ABl. Nr. L 243 vom 16.09.2010 S. 68, Aufgaben übertragen wurden oder eine europäische Organisation für den Organaustausch, der im Einklang mit Artikel 21 der Richtlinie 2010/53/EU Aufgaben übertragen wurden;
 - 2. „nationale Spender-/Empfängeridentifikationsnummer“ den Identifikationscode, der einem Spender oder Empfänger gemäß einem auf nationaler Ebene eingerichteten Identifikationssystem nach Artikel 10 Abs. 2 der Richtlinie 2010/53/EU zugeordnet wird;
 - 3. „Spezifikation des Organs“ die anatomische Beschreibung eines Organs, einschließlich seiner Art (z.B. Herz, Leber), gegebenenfalls seiner Lage (links oder rechts) im Körper und ob es sich um ein vollständiges Organ oder um einen Teil eines Organs handelt, mit Angabe des Lappens oder Segments des Organs.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162752)
 
 ## § 3 OVVO
 **Bevollmächtigte Stelle**
 § 3. Die bevollmächtigte Stelle der Republik Österreich im Sinne dieser Verordnung ist die Stiftung Eurotransplant International.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162753)
 
 ## § 4 OVVO
 **Informationen über die Charakterisierung von Spenderinnen/Spendern und Organen**
 § 4. (1) Die jeweilige Entnahmeeinheit ist verpflichtet, der Stiftung Eurotransplant International die erhobenen Informationen zur Charakterisierung der/des Spenderin/Spenders und der bereitgestellten Organe gemäß den Anlagen A und B OTPG unverzüglich zu übermitteln.
 (2) Falls einige der nach Abs. 1 zu übermittelnden Informationen zum Zeitpunkt der ersten Übermittlung nicht verfügbar sind sondern erst später verfügbar werden, hat die Entnahmeeinheit diese Informationen so rechtzeitig zu übermitteln, dass medizinische Entscheidungen getroffen werden können.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162754)
 
 ## § 5 OVVO
 **Informationen zur Gewährleistung der Rückverfolgbarkeit von Organen**
@@ -40,7 +40,7 @@ zu übermitteln.
 - 2. gegebenenfalls das Datum der Transplantation und
 - 3. den Namen und die Kontaktdaten des Transplantationszentrums
 zu übermitteln.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162755)
 
 ## § 6 OVVO
 **Meldung schwerwiegender Zwischenfälle und schwerwiegender unerwünschter Reaktionen**
@@ -48,12 +48,12 @@ Version since 2014-06-13
 (2) Das jeweilige Transplantationszentrum ist verpflichtet, die Stiftung Eurotransplant International unverzüglich über einen schwerwiegenden Zwischenfall oder eine schwerwiegende unerwünschte Reaktion, der/die mit einer/einem Spenderin/Spender in Verbindung steht, deren/dessen Organe nicht im Inland entnommen wurden, zu unterrichten und der Stiftung Eurotransplant International einen ersten Bericht mit den Informationen gemäß Anlage I zu übermitteln, sofern diese verfügbar sind.
 (3) Werden in den in den Abs. 1 und 2 genannten Fällen weitere Informationen bekannt, sind diese unverzüglich an die Stiftung Eurotransplant International weiterzuleiten.
 (4) Die jeweilige Entnahmeeinheit und/oder das jeweilige Transplantationszentrum sind verpflichtet, der Stiftung Eurotransplant International innerhalb von drei Monaten nach Vorlage des ersten Berichts einen Abschlussbericht mit den Informationen gemäß Anlage II zu übermitteln.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162756)
 
 ## § 7 OVVO
 § 7. (1) Entnahmeeinheiten und Transplantationszentren sind gemäß § 14 Abs. 1 OTPG verpflichtet, schwerwiegende Zwischenfälle, die sich auf die Qualität und Sicherheit von Organen auswirken und auf die Bereitstellung, Charakterisierung, Konservierung oder den Transport der Organe zurückgeführt werden können und schwerwiegende unerwünschte Reaktionen, die während oder nach der Transplantation beobachtet und auf die Bereitstellung, Charakterisierung, Konservierung oder den Transport der Organe zurückgeführt werden können, binnen dreier Werktage der Gesundheit Österreich GmbH zu melden.
 (2) Die bei Auftreten eines schwerwiegenden Zwischenfalls oder einer schwerwiegenden unerwünschten Reaktion getroffenen Maßnahmen sind gemäß § 14 Abs. 2 OTPG binnen dreier Werktage der Gesundheit Österreich GmbH zu melden.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162757)
 
 ## § 8 OVVO
 **Form der Übermittlung**
@@ -67,12 +67,12 @@ Version since 2014-06-13
 „Enthält personenbezogene Daten. Vor unerlaubter Verbreitung und dem Zugang durch Unbefugte schützen.“.
 (2) In Notfällen ist ein mündlicher Austausch der Informationen gemäß dieser Verordnung zulässig, wobei dem eine schriftliche Übermittlung, die den Vorgaben gemäß Abs. 1 entspricht, zu folgen hat.
 (3) Die Informationen nach Abs. 1 sind so zu dokumentieren, dass sie auf Anfrage verfügbar gemacht werden können.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162758)
 
 ## § 9 OVVO
 **Umsetzungshinweis**
 § 9. Durch diese Verordnung wird die Durchführungsrichtlinie 2012/25/EU zur Festlegung von Informationsverfahren für den Austausch von zur Transplantation bestimmten Organen zwischen den Mitgliedstaaten, ABl. Nr. L 275 vom 10.10.2012 S. 27, umgesetzt.
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162759)
 
 ## Anl. 1 OVVO
 **Anlage I**
@@ -91,7 +91,7 @@ Version since 2014-06-13
 - 12. Datum und Uhrzeit der Feststellung des schwerwiegenden Zwischenfalls oder der schwerwiegenden unerwünschten Reaktion (JJJJ/MM/TT hh/mm)
 - 13. Beschreibung des schwerwiegenden Zwischenfalls oder der schwerwiegenden unerwünschten Reaktion
 - 14. tatsächliche/vorgeschlagene Sofortmaßnahmen
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162760)
 
 ## Anl. 2 OVVO
 **Anlage II**
@@ -106,7 +106,7 @@ Version since 2014-06-13
 - 8. Untersuchungsergebnis und Schlussfolgerungen
 - 9. Präventiv- und Korrekturmaßnahmen
 - 10. Schlussfolgerung/Follow-up, sofern nötig
-Version since 2014-06-13
+Version since 2014-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162761)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

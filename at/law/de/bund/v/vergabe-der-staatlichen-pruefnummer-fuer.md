@@ -4,6 +4,8 @@ short: "Vergabe der staatlichen Prüfnummer für österreichischen Qualitätswei
 type: "bundesgesetze"
 first_published: "BGBl. II Nr. 141/1997"
 source_id: "10011079"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011079"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

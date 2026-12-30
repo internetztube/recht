@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 279/2000. [in force today (official)](ht
 
 ## § 1 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 1. Im Falle einer Selbstberechnung von bundesrechtlich geregelten öffentlichen Abgaben in Euro ist – ausgenommen in den in § 2 angeführten Fällen – der jeweils angeführte Schillingbetrag in Euro umzurechnen und auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011087)
 
 ## § 2 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 2. Im Falle der Selbstberechnung nachstehender Abgaben in Euro sind anstelle der in Schilling festgesetzten Steuersätze die folgenden Eurobeträge anzuwenden:
@@ -44,19 +44,19 @@ Version since 2000-09-01
 | Sicherheitsbeitrag: |
 | § 13 Abs. 1 | 59,50 | 4,324 |
 | § 13 Abs. 3 | 0,50 | 0,036 |
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011088)
 
 ## § 3 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 3. Bei der Anrechnung der zeitabhängigen Maut nach dem BStFG 1996 auf die in Euro selbst berechnete Straßenbenützungsabgabe sind die entsprechenden Mautbeträge ebenfalls in Euro umzurechnen und auf drei Dezimalstellen auf- und abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011089)
 
 ## § 4 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 4. Der in Euro selbst berechnete Abgabenbetrag oder die Summe der selbst berechneten Abgabenbeträge ist auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011090)
 
 ## § 5 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 5. Diese Verordnung ist auf Tatbestände anzuwenden, bei denen der Abgabenanspruch nach dem 31. Dezember 1998 entsteht.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011091)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

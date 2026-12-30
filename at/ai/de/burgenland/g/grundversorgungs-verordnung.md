@@ -25,7 +25,7 @@ Die Kostenhöchstsätze für Leistungen der Grundversorgung werden mit folgenden
 - 4. für die Sonderunterbringung von Pflegebedürftigen pro Person und Monat 2.480,00 Euro
 - 5. für den Schulbedarf pro Kind und Jahr 200,00 Euro
 - 6. für notwendige Bekleidungshilfe pro Person und Jahr 150,00 Euro
-Version since 2023-12-21
+Version since 2023-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026081)
 
 ## § 2 GRUNDVERSORGUNGS-VERORDNUNG
 **§ 2**
@@ -34,20 +34,20 @@ Version since 2023-12-21
 - 1. für die Person mit Einkünften aus einer Erwerbstätigkeit 110,00 Euro
 - 2. für jedes weitere im gemeinsamen Haushalt lebende Familienmitglied 80,00 Euro
 (2) Für Fremde mit Vertriebenenstatus gemäß der Vertriebenen-Verordnung - VertriebenenVO, BGBl. II Nr. 92/2022, in der Fassung der Verordnung BGBl. II Nr. 27/2023, wird die Grundversorgungsleistung um 65% des über dem Freibetrag liegenden Einkommens reduziert.
-Version since 2023-12-21
+Version since 2023-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026082)
 
 ## § 3 GRUNDVERSORGUNGS-VERORDNUNG
 **§ 3**
 **Rückwirkende Verrechnung**
 (1) Für hilfs- und schutzbedürftige Fremde in Unterbringungen einer organisierten Unterkunft können die Kostenhöchstsätze gemäß § 1 Z 1 dieser Verordnung auf Basis des Art. 5 der 15a B-VG Vereinbarung zwischen dem Bund und den Ländern, mit der insbesondere eine Erhöhung ausgewählter Kostenhöchstsätze des Art. 9 der Grundversorgungsvereinbarung sowie eine Erstversorgungspauschale festgelegt wird, BGBl. I Nr. 197/2022, von den Vertragspartnern rückwirkend ab dem 1. Jänner 2023 gegenverrechnet werden.
 (2) Für hilfs- und schutzbedürftige Fremde in Unterbringungen einer individuellen Unterkunft, die zum Zeitpunkt des Inkrafttretens dieser Verordnung noch im Bundesgebiet aufhältig sind, werden die Kostenhöchstsätze gemäß § 1 Z 2 dieser Verordnung zum Zeitpunkt des Inkrafttretens der Verordnung gegenverrechnet.
-Version since 2023-12-21
+Version since 2023-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026083)
 
 ## § 4 GRUNDVERSORGUNGS-VERORDNUNG
 **§ 4**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-12-21
+Version since 2023-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026084)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

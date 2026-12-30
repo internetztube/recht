@@ -4,6 +4,8 @@ short: "Oö. Geschäftsordnung der landwirtschaftlichen Einigungskommissionen un
 type: "verordnungen"
 first_published: "LGBlOÖ. Nr. 40/1950"
 source_id: "20010909"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010909"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

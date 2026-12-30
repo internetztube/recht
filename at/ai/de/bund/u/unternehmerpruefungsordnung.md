@@ -7,7 +7,7 @@ Ordinance, first published BGBl. Nr. 453/1993. [in force today (official)](https
 § 1. Der Anmeldung zur Unternehmerprüfung sind anzuschließen
 - a) Urkunden zum Nachweis des Vor- und Familiennamens,
 - b) der Nachweis über die Entrichtung der Prüfungsgebühr, sofern die Person gemäß § 4 Abs. 2 zur Entrichtung verpflichtet ist.
-Version since 2024-01-01 (BGBl. II Nr. 418/2023)
+Version since 2024-01-01 (BGBl. II Nr. 418/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258514)
 
 ## § 2 Unternehmerprüfungsordnung
 **Einladung zur und Rücktritt von der Unternehmerprüfung**
@@ -16,7 +16,7 @@ Version since 2024-01-01 (BGBl. II Nr. 418/2023)
 - 2. die zur Unternehmerprüfung mitzubringenden Unterlagen und Hilfsmittel.
 (2) Die zur Prüfung angemeldete Person kann vor Prüfungsbeginn ihren Rücktritt ohne Angabe von Gründen schriftlich bekannt geben, wenn die Bekanntgabe des Rücktritts spätestens 14 Kalendertage vor Prüfungsbeginn zur Post gegeben wird oder nachweislich auf sonstige Weise bei der Meisterprüfungsstelle einlangt.
 (3) Die zur Prüfung angemeldete Person kann unbeschadet des Abs. 2 auch noch bis zum Prüfungsbeginn ihren Rücktritt bekannt geben, wenn die Person in der Bekanntgabe glaubhaft macht, dass sie aus nicht von ihr zu vertretenden Gründen der Prüfung fernbleibt.
-Version since 2024-01-01 (BGBl. II Nr. 418/2023)
+Version since 2024-01-01 (BGBl. II Nr. 418/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258515)
 
 ## § 3 Unternehmerprüfungsordnung
 **Unternehmerprüfung**
@@ -30,7 +30,7 @@ Version since 2024-01-01 (BGBl. II Nr. 418/2023)
 (2) Die Unternehmerprüfung besteht aus einem schriftlichen Teil (Abs. 3) und einem mündlichen Teil (Abs. 4). Der Zeitraum zwischen dem Ende des schriftlichen und dem Beginn des mündlichen Teils darf zwei Stunden nicht unterschreiten und drei Monate nicht überschreiten.
 (3) Der schriftliche Teil umfaßt ein bereichsübergreifendes Fallbeispiel (Projektarbeit) sowie schwerpunktmäßig ausgewählte Verständnisfragen und kurze Fallbeispiele aus den Themenbereichen Marketing, Organisation und Rechnungswesen. Die Projektarbeit kann alle Themenbereiche berühren. Die Erledigung der schriftlichen Prüfungsaufgaben muß vom Kandidaten in vier Stunden erwartet werden können; davon sind zwei Stunden für die Projektarbeit vorzusehen. Der schriftliche Teil ist nach fünf Stunden zu beenden.
 (4) Der mündliche Teil umfaßt schwerpunktmäßig die im Abs. 1 Z 1, 4 und 6 genannten Themenbereiche. Dem Kandidaten sind Verständnisfragen zu stellen, wobei mindestens ein Fallbeispiel zu erörtern ist. Er darf außer in begründeten Ausnahmefällen nicht kürzer als 20 Minuten und nicht länger als 40 Minuten dauern.
-Version since 1994-08-01
+Version since 1994-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081235)
 
 ## § 4 Unternehmerprüfungsordnung
 **Prüfungsgebühr und Prüfungsentschädigung**
@@ -46,23 +46,23 @@ des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließl
 - 2. spätestens 14 Tage vor Prüfungsbeginn die Bekanntgabe ihres Rücktritts zur Post gegeben hat oder
 - 3. aus nachweislich nicht von ihr zu vertretenden Gründen von der Prüfung gänzlich oder teilweise fernbleibt und dies der Meisterprüfungsstelle spätestens 14 Tage nach dem Ende der Prüfung nachweislich mitteilt.
 (6) Den Mitgliedern der Prüfungskommission gebührt eine angemessene, ihrer Prüfungstätigkeit entsprechende Entschädigung, die die Prüfungsstelle aus neun Zehntel der Einnahmen von Prüfungsgebühren zu bezahlen hat, mit der Maßgabe, dass diese Entschädigung auch dann gebührt, wenn keine Prüfungsgebühr fällig wird. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
-Version since 2024-01-01 (BGBl. II Nr. 418/2023)
+Version since 2024-01-01 (BGBl. II Nr. 418/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258516)
 
 ## § 5 Unternehmerprüfungsordnung
 **Prüfungszeugnis**
 § 5. (1) Auf Grund des Beschlusses der Prüfungskommission hat die Prüfungsstelle über die bestandene Unternehmerprüfung ein Zeugnis entsprechend der Anlage 1 zu dieser Verordnung auszustellen (§ 350 Abs. 6 GewO 1973). Die Mitunterfertigung des Prüfungszeugnisses durch die Mitglieder der Prüfungskommission ist zulässig. Ein Zeugnis entsprechend der Anlage 1 zu dieser Verordnung ist dem Geprüften von der Prüfungsstelle (Meisterprüfungsstelle) auch dann auszustellen, wenn er bei einer Meisterprüfung oder bei einer Befähigungsprüfung für ein nicht bewilligungspflichtiges gebundenes Gewerbe, bei dem die Prüfung vor einer bei der Prüfungsstelle eingerichteten Kommission abzulegen ist, nur den Prüfungsteil Unternehmerprüfung bestanden hat.
 (2) Hat der Geprüfte bei einer Befähigungsprüfung für ein bewilligungspflichtiges gebundenes Gewerbe oder bei einer Befähigungsprüfung für ein nicht bewilligungspflichtiges gebundenes Gewerbe, bei dem die Prüfung vor einer vom Landeshauptmann zu bestellenden Kommission abzulegen ist, nur den Prüfungsteil Unternehmerprüfung bestanden, so ist ihm vom Landeshauptmann ein Zeugnis entsprechend der Anlage 2 zu dieser Verordnung auszustellen (§ 350 Abs. 6 GewO 1973).
-Version since 1993-07-10
+Version since 1993-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081237)
 
 ## § 6 Unternehmerprüfungsordnung
 **Wiederholungsprüfungen**
 § 6. Auf Wiederholungsprüfungen finden die §§ 1 bis 5 sinngemäß Anwendung. Hat der Kandidat die Unternehmerprüfung nur teilweise bestanden, so gelten bei der Festlegung des Umfanges der Wiederholungsprüfung durch die Prüfungskommission der schriftliche Teil und der mündliche Teil der Prüfung jeweils als ein Prüfungsgegenstand.
-Version since 1993-07-10
+Version since 1993-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081238)
 
 ## § 7 Unternehmerprüfungsordnung
 **Prüfungsteil Unternehmerprüfung**
 § 7. Wird die Unternehmerprüfung bei Meisterprüfungen oder bei sonstigen Befähigungsprüfungen als Prüfungsteil durchgeführt, so ist auf dessen Durchführung § 3 anzuwenden.
-Version since 1993-07-10
+Version since 1993-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081239)
 
 ## § 8 Unternehmerprüfungsordnung
 **Entfall des Prüfungsteiles Unternehmerprüfung**
@@ -103,12 +103,12 @@ Version since 1993-07-10
 - 10. ingenieurwissenschaftliche oder naturwissenschaftliche Studienrichtungen, sofern durch Zeugnis nachgewiesen wird, daß Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind,
 - 11. Universitätslehrgänge und Lehrgänge universitären Charakters, sofern durch Zeugnis nachgewiesen wird, daß Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind.
 (5) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er einen Fachhochschul-Studiengang erfolgreich abgeschlossen hat, in dem Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind.
-Version since 2004-04-01 (BGBl. II Nr. 114/2004)
+Version since 2004-04-01 (BGBl. II Nr. 114/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050716)
 
 ## § 8a Unternehmerprüfungsordnung
 **Unternehmerführerschein**
 § 8a. Die Unternehmerprüfung entfällt weiters, wenn der Prüfungswerber nachweist, dass er den Unternehmerführerschein der Wirtschaftskammer Österreich erfolgreich absolviert hat.
-Version since 2004-04-01 (BGBl. II Nr. 114/2004)
+Version since 2004-04-01 (BGBl. II Nr. 114/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050717)
 
 ## § 9 Unternehmerprüfungsordnung
 **Schlußbestimmung**
@@ -117,17 +117,17 @@ Version since 2004-04-01 (BGBl. II Nr. 114/2004)
 (3) § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) § 8 Abs. 1 Z 2 bis 4, § 8 Abs. 2 Z 2a, 3, 7a und 8 sowie § 8a in der Fassung der Verordnung BGBl. II Nr. 114/2004 treten mit dem dem Tag der Kundmachung folgenden Monatsersten in Kraft.
 (5) § 1 lit. b, § 2 samt Überschrift und § 4 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 418/2023 treten gleichzeitig mit dem Inkrafttreten des Meister- und Befähigungsprüfungs-Finanzierungsgesetzes in Kraft.
-Version since 2023-12-28 (BGBl. II Nr. 418/2023)
+Version since 2023-12-28 (BGBl. II Nr. 418/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258517)
 
 ## Anl. 1 Unternehmerprüfungsordnung
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR12081242/image001.png
-Version since 1993-07-10
+Version since 1993-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081242)
 
 ## Anl. 2 Unternehmerprüfungsordnung
 **Anlage 2**
 /Dokumente/Bundesnormen/NOR12081243/image001.png
-Version since 1993-07-10
+Version since 1993-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12081243)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

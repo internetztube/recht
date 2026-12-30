@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 277/2010. [in force today (official)](ht
 - 1. Statistiken über Einkommen von Personen und Privathaushalten sowie
 - 2. Statistiken über Lebensbedingungen
 für Kalenderjahre zu erstellen und zu veröffentlichen. Die Erstellung der Statistiken hat neben den Quer- auch Längsschnittdaten zu umfassen.
-Version since 2021-02-01 (BGBl. II Nr. 38/2021)
+Version since 2021-02-01 (BGBl. II Nr. 38/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231091)
 
 ## § 2 ELStV
 **Begriffsbestimmungen**
@@ -16,24 +16,24 @@ Version since 2021-02-01 (BGBl. II Nr. 38/2021)
 - 1. Privathaushalt: Eine alleinlebende Person oder eine Gruppe von Personen, die in einer privaten Wohnung als Wirtschaftsgemeinschaft zusammenleben.
 - 2. bPK-ZP: Bereichsspezifisches Personenkennzeichen „Zur Person“ gemäß Teil 1 der Anlage zu § 3 Abs. 1 der EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV).
 - 3. bPK-AS: Bereichsspezifisches Personenkennzeichen „Amtliche Statistik“ gemäß Teil 1 der Anlage zu § 3 Abs. 1 E-Gov-BerAbgrV.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121477)
 
 ## § 3 ELStV
 **Periodizität, Kontinuität**
 § 3. Die Erhebungen sind einmal jährlich durchzuführen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121478)
 
 ## § 4 ELStV
 **Statistische Einheiten**
 § 4. Statistische Einheiten sind Privathaushalte und deren Mitglieder.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121479)
 
 ## § 5 ELStV
 **Erhebungsmerkmale**
 § 5. Es sind von den Mitgliedern der Privathaushalte folgende Merkmale zu erheben:
 - 1. die gemäß den delegierten Rechtsakten und Durchführungsrechtsakten zur Verordnung (EU) 2019/1700 im Bereich Einkommen und Lebensbedingungen und für alle Bereiche gemeinsamen verpflichtend zu erhebenden Merkmale;
 - 2. Art der Heizung, Dienstgebernummer, persönliche Zufriedenheit, aktuelles Haushaltseinkommen, die finanziellen Möglichkeiten, die Leistbarkeit von Konsumgütern, die Teilhabemöglichkeiten von im Haushalt lebenden Kindern sowie Kinderbetreuungskosten, ehemaliger Besuch von Kindergarten oder Vorschule und Schulform bei Abschluss der Unterstufe von im Haushalt lebenden Personen ab 16 Jahren, Art, Teilnahme an Aus- und Weiterbildung sowie Kursteilnahmen in den letzten zwölf Monaten, ehemalige Staatsbürgerschaft, Vertrauen in andere Menschen und in das politische System, Überschuldung.
-Version since 2024-03-19 (BGBl. II Nr. 80/2024)
+Version since 2024-03-19 (BGBl. II Nr. 80/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260938)
 
 ## § 6 ELStV
 **Erhebungsarten**
@@ -94,12 +94,12 @@ durch Beschaffung von Verwaltungsdaten der Meldebehörden im Wege des zentralen 
 durch Beschaffung der Daten aus dem gemäß § 80 Gerichtsorganisationsgesetz – GOG von den Gerichten geführten Register des Exekutionsverfahrens.
 (2) Die restlichen Merkmale gemäß § 5 sowie jene Merkmale, die im Erhebungszeitpunkt als Verwaltungsdaten nicht oder nicht gemäß den Definitionen der Rechtsakte gemäß § 5 Z 1 verfügbar sind, sind personenbezogen in der Art der Befragung der Haushaltsmitglieder (§ 8 Abs. 4) im Rahmen der Stichprobe gemäß § 7 zu erheben und mit den gemäß Abs. 1 erhobenen Merkmalen zusammenzuführen.
 (3) Soweit die Behörden gemäß Abs. 1 Z 7 bis 11 die Daten bei der Bundesrechenzentrum GmbH verarbeiten, sind diese im Wege der Bundesrechenzentrum GmbH zu beschaffen.
-Version since 2024-03-19 (BGBl. II Nr. 80/2024)
+Version since 2024-03-19 (BGBl. II Nr. 80/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260939)
 
 ## § 7 ELStV
 **Auswahl der Stichprobe**
 § 7. Die Bundesanstalt hat für die jährliche Erhebung der Merkmale gemäß § 6 Abs. 2 eine Stichprobe von Haushalten entsprechend Artikel 12 und Anhang II und III der Verordnung (EU) 2019/1700 festzulegen.
-Version since 2021-02-01 (BGBl. II Nr. 38/2021)
+Version since 2021-02-01 (BGBl. II Nr. 38/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231094)
 
 ## § 8 ELStV
 **Durchführung der Erhebung**
@@ -107,39 +107,39 @@ Version since 2021-02-01 (BGBl. II Nr. 38/2021)
 (2) Für die Befragung im Rahmen der Stichprobe (§ 6 Abs. 2) hat die Bundesanstalt entsprechend § 6 die Haushalte aus den gemäß § 16b Abs. 1 des Meldegesetzes 1991 für die Wanderungsstatistik erhaltenen Meldedaten auszuwählen und die verschlüsselten bPK-ZP der Angehörigen der ausgewählten Haushalte dem Zentralen Melderegister in elektronischer Form zu übermitteln, das zum jeweiligen verschlüsselten bPK-ZP verknüpft mit dem zugehörigen verschlüsselten bPK-AS Namen, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes der betreffenden Person der Bundesanstalt in elektronischer Form bekannt zu geben hat. Die für die Durchführung der Befragung benötigten Daten der betreffenden Personen (Name, Geburtsdatum, Geschlecht und Adresse des Hauptwohnsitzes) sind, sobald die Erhebung der Querschnittdaten abgeschlossen ist, getrennt von den Quer- und Längsschnittdaten aufzubewahren und unmittelbar nach Erstellung der Längsschnittdaten zu löschen.
 (3) Die Befragung der statistischen Einheiten unterliegt nicht der Auskunftspflicht, sondern erfolgt durch freiwillige Auskunftserteilung. Eine Befragung von Haushaltsmitgliedern, die jünger als 16 Jahre sind, darf nur erfolgen, wenn die in § 5 Z 1 genannten Rechtsakte dies verpflichtend vorsehen.
 (4) Die Befragungen sind entweder durch persönliche Vorsprache von Interviewern (Face-to-Face-Interviews) oder im Wege telefonischer Interviews oder online durchzuführen. Die Auswahl aus diesen Erhebungsmethoden ist von der Bundesanstalt nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit und den Qualitätsanforderungen der Verordnung (EU) 2019/1700 und den zu dieser Verordnung ergangenen delegierten Rechtsakten sowie Durchführungsrechtsakten zu treffen.
-Version since 2021-02-01 (BGBl. II Nr. 38/2021)
+Version since 2021-02-01 (BGBl. II Nr. 38/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231095)
 
 ## § 9 ELStV
 **Pflichten der Inhaber von Verwaltungsdaten**
 § 9. (1) Die in § 6 genannten Inhaber von Verwaltungsdaten haben die Merkmale gemäß § 6 Abs. 1 auf Verlangen innerhalb von vier Wochen unentgeltlich auf elektronischem Datenträger zur Verfügung zu stellen.
 (2) Der Bundesminister für Inneres hat aus dem Zentralen Melderegister der Bundesanstalt die verschlüsselten bPK-AS und bPK-ZP für jene von der Bundesanstalt bekannt gegebenen Haushaltsmitglieder mitzuteilen, über die bei der Befragung gemäß § 6 Abs. 2 Auskünfte erteilt wurden, die jedoch in der Übermittlung gemäß § 8 Abs. 2 unter dieser Adresse nicht enthalten waren.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121484)
 
 ## § 10 ELStV
 **Information über Erhebungszweck und Datenschutz**
 § 10. Die Bundesanstalt hat die gemäß § 6 Abs. 2 zu befragenden Haushalte vor der erstmaligen Befragung in schriftlicher Form über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
-Version since 2021-02-01 (BGBl. II Nr. 38/2021)
+Version since 2021-02-01 (BGBl. II Nr. 38/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231096)
 
 ## § 11 ELStV
 **Veröffentlichung**
 § 11. Die Bundesanstalt hat bis Ende des dem Berichtsjahr folgenden Kalenderjahres die Hauptergebnisse der Erhebung unentgeltlich im Internet zu veröffentlichen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121486)
 
 ## § 12 ELStV
 **Evaluierung**
 § 12. Gemäß Art. 13 der Verordnung (EU) 2019/1700 hat die Bundesanstalt der Europäischen Kommission innerhalb von drei Monaten nach Ablauf der in Anhang V Z 2 lit. a der Verordnung (EU) 2019/1700 genannten Frist einen Qualitätsbericht vorzulegen.
-Version since 2021-02-01 (BGBl. II Nr. 38/2021)
+Version since 2021-02-01 (BGBl. II Nr. 38/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231097)
 
 ## § 13 ELStV
 **Kostenersatz**
 § 13. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Bundesanstalt den mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung verbundenen Aufwand gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten. Der pauschale Kostenersatz dafür beträgt ab dem Erhebungsjahr 2023 1.397.037 Euro. Der genannte Kostenersatz ist auf der Basis des von der Bundesanstalt ermittelten „Verbraucherpreisindex 2020“ (bzw. des allenfalls an dessen Stelle tretenden Index) wertgesichert, wobei die Indexzahl des Dezembers 2023 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird jedoch nur jeweils dann angewendet, wenn durch ihre Anwendung eine Erhöhung oder Verminderung des Kostenersatzes um mindestens 5 % eintritt. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl. Die Bezahlung erfolgt in drei Teilraten. Die erste Rate ist im Jahr vor dem Erhebungsjahr bis 31. Dezember im Ausmaß von 10% des Gesamtbetrages zu leisten, die zweite Rate ist bis 31. Dezember des Erhebungsjahres im Ausmaß von 60% des Gesamtbetrages zu leisten, die dritte Rate ist bis 31. Dezember des auf das Erhebungsjahr folgenden Jahres im Ausmaß von 30% des Gesamtbetrages zu leisten.
 (2) Im Jahr 2028 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und bei Bedarf durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen für die Erhebungsjahre ab 2028 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 Bundesstatistikgesetz 2000 offen zu legen.
-Version since 2024-03-19 (BGBl. II Nr. 80/2024)
+Version since 2024-03-19 (BGBl. II Nr. 80/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260940)
 
 ## § 14 ELStV
 **Verwendung der geschlechtsspezifischen Form**
 § 14. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121489)
 
 ## § 15 ELStV
 **Verweisungen**
@@ -161,13 +161,13 @@ Version since 2010-09-01
 - 15. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003, in der Fassung der Verordnung BGBl. II Nr. 477/2020;
 - 16. Studienförderungsgesetz 1992 – StudFG, BGBl. Nr. 305/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022;
 - 17. Gerichtsorganisationsgesetz – GOG, BGBl. Nr. 114/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023.
-Version since 2024-03-19 (BGBl. II Nr. 80/2024)
+Version since 2024-03-19 (BGBl. II Nr. 80/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260941)
 
 ## § 16 ELStV
 **Inkrafttreten**
 § 16. (1) Der Titel und die §§ 1, 5, 6, 7, 8 Abs. 3 und 4, 10, 12, 13 Abs. 1 und 2, 15 sowie 16 in der Fassung BGBl. II Nr. 38/2021 treten mit 1. Februar 2021 in Kraft.
 (2) Der § 5 Z 2, § 6 Abs. 1 Z 5 und Z 12, § 13 samt Überschrift und § 15 samt Überschrift in der Fassung BGBl. II Nr. 80/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-03-19 (BGBl. II Nr. 80/2024)
+Version since 2024-03-19 (BGBl. II Nr. 80/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260942)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

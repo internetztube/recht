@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 417/2006. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saatgutverordnung-2006/1.md): 1. Abschnitt · Artenverzeichnis · Termine für Anträge auf Anerkennung oder Zulassung · Saatgut für Züchtung, Forschung, Ausstellungen, amtliche und amtlich beauftragte Prüfungen und für persönlichen Gebrauch sowie pflanzengenetische Ressourcen · Erhaltungssort …
-- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saatgutverordnung-2006/2.md): 3. Abschnitt · Verfahren · Anforderungen · Überwachung · Pflichten · 4. Abschnitt
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saatgutverordnung-2006/1.md): 1. Abschnitt · Artenverzeichnis · Termine für Anträge auf Anerkennung oder Zulassung · Saatgut für Züchtung, Forschung, Ausstellungen, amtliche und amtlich beauftragte Prüfungen und für persönlichen Gebrauch sowie pflanzengenetische Ressourcen · Erhaltungssort …
+- [§ 9 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saatgutverordnung-2006/2.md): Verfahren · 3. Abschnitt · Anforderungen · Überwachung · Pflichten · 4. Abschnitt
 - [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saatgutverordnung-2006/3.md): Anlage zu § 2 und § 4
 
 ---

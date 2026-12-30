@@ -8,30 +8,30 @@ Federal act, first published BGBl. I Nr. 100/2018. [in force today (official)](h
 (3) Die durch den nach Abs. 2 erfolgten Übergang aller Rechte und Verbindlichkeiten der Versicherungsanstalt des österreichischen Notariates auf die Versorgungsanstalt unmittelbar veranlassten (anfallenden) Schriften, Rechtsvorgänge und Rechtsgeschäfte sind von der Grunderwerbsteuer, den Stempel- und Rechtsgebühren sowie von den Gerichts- und Justizverwaltungsgebühren befreit.
 (4) Der nach Abs. 2 erfolgte Übergang aller Rechte und Verbindlichkeiten der Versicherungsanstalt des österreichischen Notariates auf die Versorgungsanstalt gilt nicht als steuerbarer Umsatz im Sinne des Umsatzsteuergesetzes 1994; die übernehmende Versorgungsanstalt tritt für den Bereich der Umsatzsteuer unmittelbar in die Rechtsstellung der übertragenden Körperschaft ein und es gelten für Zwecke der Umsatzsteuer die Rechtsverhältnisse für diese Tätigkeit als Unternehmer/in weiter.
 (5) Der Versorgungsanstalt obliegt die Erstellung des Rechnungsabschlusses, des Geschäftsberichtes und der statistischen Nachweisungen der Versicherungsanstalt für das Jahr 2019.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210687)
 
 ## § 2 Überführung der Versicherungsanstalt des österreichischen Notariates in eine Versorgungsanstalt des österreichischen Notariates
 **Verwaltungskörper**
 § 2. (1) Die Amtsdauer der am 31. Dezember 2018 im Amt befindlichen Verwaltungskörper der Versicherungsanstalt des österreichischen Notariates sowie die Amtsdauer der Mitglieder des Vorstandes, der Rechnungsprüfer/innen und der ehemaligen Notare und Notarinnen als Mitglieder der Hauptversammlung endet am 31. Dezember 2019. Danach verlängert sich deren Amtsdauer bis zur Wahl und Konstituierung der entsprechenden Verwaltungskörper bzw. bis zur Wahl der Rechnungsprüfer/innen und der ehemaligen Notare und Notarinnen als Mitglieder der Hauptversammlung der Versorgungsanstalt des österreichischen Notariates.
 (2) Die Verwaltungskörper der Versicherungsanstalt des österreichischen Notariates haben bis 31. Dezember 2019 die für die Überführung nach § 1 notwendigen Maßnahmen zu setzen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210688)
 
 ## § 3 Überführung der Versicherungsanstalt des österreichischen Notariates in eine Versorgungsanstalt des österreichischen Notariates
 **Bedienstete**
 § 3. Die Verträge jener Dienstnehmer/innen, die am 31. Dezember 2019 Bedienstete der Versicherungsanstalt des österreichischen Notariates sind, gehen mit 1. Jänner 2020 unter Beibehaltung ihrer dienst-, besoldungs- und pensionsrechtlichen Stellung auf die Versorgungsanstalt des österreichischen Notariates über.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210689)
 
 ## § 4 Überführung der Versicherungsanstalt des österreichischen Notariates in eine Versorgungsanstalt des österreichischen Notariates
 **Anpassung der festen Beträge; Pensionsanpassung und Festsetzung des Beitragssatzes und des Solidaritätsbeitrages**
 § 4. (1) Die in den §§ 10 Abs. 2, 52 Abs. 1 und 6, 62 Abs. 5, 65 und 68 des Notarversorgungsgesetzes, BGBl. I Nr. 100/2018, angeführten festen (Mindest-)Beträge sind mit 1. Jänner 2020 mit dem von der Hauptversammlung der Versicherungsanstalt des österreichischen Notariates nach § 72 Abs. 4 Z 5 NVG für das Jahr 2020 festzusetzenden Anpassungsfaktor der 1. Stufe (§ 20 NVG) anzupassen.
 (2) Sämtliche laufenden Leistungen der Pensionsversicherung nach § 40 NVG, auf die am 31. Dezember 2019 Anspruch besteht, sind mit 1. Jänner 2020 mit dem von der Hauptversammlung der Versicherungsanstalt des österreichischen Notariates nach § 72 Abs. 4 Z 5 NVG festzusetzenden (festzustellenden) Anpassungsfaktor für das Jahr 2020 zu vervielfachen.
 (3) Der Beitragssatz und der Solidaritätsbeitrag für das Jahr 2020 sind von der Hauptversammlung der Versicherungsanstalt des österreichischen Notariates nach § 72 Abs. 4 Z 6 NVG festzusetzen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210690)
 
 ## § 5 Überführung der Versicherungsanstalt des österreichischen Notariates in eine Versorgungsanstalt des österreichischen Notariates
 **Inkrafttreten**
 § 5. Dieses Bundesgesetz tritt mit 1. Jänner 2019 in Kraft.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210691)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

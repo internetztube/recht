@@ -40,7 +40,7 @@ eine Beschwerde beim Landesverwaltungsgericht zu erheben, um einen möglichen Ve
 4. Dem § 81 wird folgender Abs. 22 angefügt:
 „(22) Umweltorganisationen im Sinne des § 52a Abs. 1 haben das Recht gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, gemäß § 52b Abs. 1 Beschwerde an das Landesverwaltungsgericht zu erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 52b Abs. 2 und 3 gilt sinngemäß.“
 5. Der letzte Satz der Anlage 1 - Leitfaden für die Naturverträglichkeitserklärung entfällt.
-Version since 2019-12-01
+Version since 2019-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021684)
 
 ## Art. 2 AARHUS-BETEILIGUNGSGESETZ
 **Artikel 2**
@@ -58,7 +58,7 @@ Das Burgenländische Jagdgesetz 2017 - Bgld. JagdG 2017, LGBl. Nr. 24/2017, in d
 „(10) § 78 Abs. 8 bis 10, § 95 Abs. 1 und 3, § 123 Abs. 4 und § 171 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 89/2019 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. Gleichzeitig treten die §§ 1 bis 10, 13 Abs. 2, §§ 14 bis 29, 31 bis 54, 56 bis 75, 77 bis 110, 122 bis 178 und 180 bis 193 des Bgld. Jagdgesetzes 2004, LGBl. Nr. 11/2005, in der Fassung des Gesetzes LGBl. Nr. 17/2016, außer Kraft.“
 6. Dem § 171 wird folgender Abs. 10 angefügt:
 „(10) Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, können gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, Beschwerde an das Landesverwaltungsgericht erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 78 Abs. 8 und 9 gelten sinngemäß.“
-Version since 2019-12-01
+Version since 2019-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021685)
 
 ## Art. 3 AARHUS-BETEILIGUNGSGESETZ
 **Artikel 3**
@@ -71,7 +71,7 @@ Das Fischereigesetz 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes, LGBl. N
 (3) Die Burgenländische Landesumweltanwaltschaft sowie die Umweltorganisationen, die gemäß § 19 Abs. 7 UVP-G 2000, BGBl. Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, anerkannt sind, sind befugt Rechtsmittel gegen Bescheide gemäß Abs. 2 an das Landesverwaltungsgericht zu erheben.“
 2. Dem § 75 wird folgender Abs. 7 angefügt:
 „(7) § 71 in der Fassung des Gesetzes LGBl. Nr. 89/2019 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft. Umweltorganisationen gemäß § 19 Abs. 7 UVP-G 2000, BGBl. I Nr. 697/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2018, können gegen Bescheide, die zwischen 23. November 2017 und dem Zeitpunkt des Inkrafttretens dieses Gesetzes in Rechtskraft erwachsen sind, Beschwerde an das Landesverwaltungsgericht erheben. Beschwerden gegen solche Bescheide haben keine aufschiebende Wirkung. § 71 Abs. 1 und 2 gelten sinngemäß.“
-Version since 2019-12-01
+Version since 2019-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021686)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,11 +8,11 @@ Ordinance, first published BGBl. II Nr. 354/2014. [in force today (official)](ht
 - 2. Burghauptmannschaft Österreich;
 - 3. Bundesmobilienverwaltung;
 - 4. Studienbeihilfenbehörde.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167498)
 
 ## § 2 Übertragung von Aufgaben nach § 7 Abs. 2 des BHG 2013
 § 2. Diese Verordnung tritt am 1. Jänner 2015 in Kraft. Die Verordnungen BGBl. II Nr. 80/2012 und BGBl. II Nr. 158/2012 treten mit Ablauf des 31. Dezember 2014 außer Kraft.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167499)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

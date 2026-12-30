@@ -28,53 +28,53 @@ Für diese Aufgaben besteht Betriebspflicht. Die luftfahrtüblichen Kundmachunge
 (2) Durch die Übertragung gemäß Abs. 1 Z 11, 14 und 15 werden die gemäß § 40 Abs. 4 bzw. § 69 Abs. 2 ZLLV 2010 übertragenen Zuständigkeiten nicht berührt.
 (3) Eine Durchschrift der Nachprüfungsbescheinigungen und gegebenenfalls der Verwendungsbescheinigungen nach Durchführung der Nachprüfungen gemäß Abs. 1 Z 14 und 15 sind der Austro Control GmbH spätestens bis zum Ende des Folgemonates zu übermitteln. Festgestellte Mängel, welche die Lufttüchtigkeit beeinträchtigen und vom Luftfahrzeughalter nicht fristgerecht behoben wurden, sind der Austro Control GmbH unverzüglich zu melden.
 (4) Von der Übertragung in Abs. 1 in Bezug auf Ultraleichtluftfahrzeuge oder Ultraleichtpiloten sind Hubschrauber und Luftschiffe samt den entsprechenden Berechtigungen für Piloten ausgenommen.
-Version since 2020-09-15 (BGBl. II Nr. 388/2020)
+Version since 2020-09-15 (BGBl. II Nr. 388/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226321)
 
 ## § 2 ÖAeCVO
 § 2. (1) Bei Durchführung der Aufgaben gemäß § 1 Abs. 1 sind die jeweils maßgeblichen Bestimmungen des Luftfahrtgesetzes, der Zivilluftfahrt-Personalverordnung 2006, der Zivilluftfahrzeug- und Luftfahrtgerät-Verordnung 2010 und der Zivilluftfahrzeug-Lärmzulässigkeitsverordnung 2005, in der jeweils geltenden Fassung, anzuwenden.
 (2) Alle Eintragungen in das gemäß § 1 Abs. 1 Z 9 geführte Register sind binnen zwei Monaten der Austro Control GmbH bekannt zu geben.
-Version since 2015-12-12 (BGBl. II Nr. 409/2015)
+Version since 2015-12-12 (BGBl. II Nr. 409/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176877)
 
 ## § 3 ÖAeCVO
 **Oberbehörde**
 § 3. Der Bundesminister für Verkehr, Innovation und Technologie ist in Verfahren auf Grund dieser Verordnung im Verhältnis zum Österreichischen Aero Club die sachlich in Betracht kommende Oberbehörde.
-Version since 2015-12-12 (BGBl. II Nr. 409/2015)
+Version since 2015-12-12 (BGBl. II Nr. 409/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176878)
 
 ## § 4 ÖAeCVO
 **Aufsicht**
 § 4. (1) Der Österreichische Aero Club unterliegt bei der Besorgung der gemäß § 1 übertragenen Angelegenheiten der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie. Dieser kann die Austro Control GmbH zur Unterstützung bei der Ausübung der Aufsicht heranziehen.
 (2) In den auf Grund dieser Verordnung übertragenen Angelegenheiten kann in begründeten Fällen eine Beschwerde an das Präsidium des Österreichischen Aero Clubs erhoben werden. Dieses hat innerhalb von sechs Wochen die notwendigen Maßnahmen zur Beseitigung des behaupteten Mißstandes zu setzen.
 (3) Wenn eine Beschwerde gemäß Abs. 2 ohne Erfolg geblieben ist, kann eine Aufsichtsbeschwerde an den Bundesminister für Verkehr, Innovation und Technologie erhoben werden.
-Version since 2006-01-20 (BGBl. II Nr. 12/2006)
+Version since 2006-01-20 (BGBl. II Nr. 12/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073923)
 
 ## § 5 ÖAeCVO
 § 5. Den Aufsichtsorganen des Bundesministers für Verkehr, Innovation und Technologie und der Austro Control GmbH ist, wo immer notwendig, jederzeit Zutritt zu gewähren, es ist ihnen bezüglich der mit dieser Verordnung übertragenen Angelegenheiten jede gewünschte Auskunft zu erteilen sowie Einsicht in die vorhandenen Unterlagen zu gewähren.
-Version since 2006-01-20 (BGBl. II Nr. 12/2006)
+Version since 2006-01-20 (BGBl. II Nr. 12/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073924)
 
 ## § 6 ÖAeCVO
 **Versicherung**
 § 6. (1) Der Österreichische Aero Club hat zur Sicherung schadenersatzrechtlicher Ansprüche Dritter, welche sich aus der Wahrnehmung der mit dieser Verordnung übertragenen Zuständigkeiten ergeben können, eine Haftpflichtversicherung mit den entsprechenden Deckungssummen abzuschließen.
 (2) Die Höhe der in Abs. 1 genannten Deckungssummen ist einer allfälligen Änderung der Zuständigkeiten gemäß Abs. 1 anzupassen.
 (3) Das Bestehen der Versicherung ist dem Bundesminister für Verkehr, Innovation und Technologie vor Aufnahme der Tätigkeiten nachzuweisen.
-Version since 2006-01-20 (BGBl. II Nr. 12/2006)
+Version since 2006-01-20 (BGBl. II Nr. 12/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073925)
 
 ## § 7 ÖAeCVO
 **Gebühren**
 § 7. (1) Die vom Österreichischen Aero Club für die Wahrnehmung dieser Zuständigkeiten einzuhebenden Gebühren sind dem Bundesminister für Verkehr, Innovation und Technologie vor Aufnahme der Tätigkeit zur Genehmigung vorzulegen.
 (2) Allfällige Änderungen der Gebühren sind dem Bundesminister für Verkehr, Innovation und Technologie mindestens zwei Monate vor ihrem geplanten Inkrafttreten zur Genehmigung vorzulegen.
 (3) Die Gebühren sind in luftfahrtüblicher Weise kundzumachen.
-Version since 2006-01-20 (BGBl. II Nr. 12/2006)
+Version since 2006-01-20 (BGBl. II Nr. 12/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073926)
 
 ## § 8 ÖAeCVO
 **Organisation**
 § 8. (1) Der Österreichische Aero Club hat vor Aufnahme seiner Tätigkeit einen Organisationsplan, aus dem die verantwortlichen und zeichnungsberechtigten Personen, deren fachliche Qualifikation sowie ihr örtlicher und sachlicher Zuständigkeitsbereich ersichtlich sind, dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
 (2) Jede Änderung des in Abs. 1 genannten Organisationsplanes ist spätestens vier Wochen vor ihrem geplanten Inkrafttreten dem Bundesminister für Verkehr, Innovation und Technologie zur Genehmigung vorzulegen.
-Version since 2006-01-20 (BGBl. II Nr. 12/2006)
+Version since 2006-01-20 (BGBl. II Nr. 12/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073927)
 
 ## § 8a ÖAeCVO
 **Sprachliche Gleichbehandlung**
 § 8a. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2015-12-12 (BGBl. II Nr. 409/2015)
+Version since 2015-12-12 (BGBl. II Nr. 409/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176880)
 
 ## § 9 ÖAeCVO
 **Inkrafttreten**
@@ -89,7 +89,7 @@ Version since 2015-12-12 (BGBl. II Nr. 409/2015)
 (9) § 1 Abs. 1 Z 2, Z 4 und Z 10 in der Fassung der Verordnung BGBl. II Nr. 261/2012 tritt mit 15. September 2012 in Kraft.
 (10) § 1, § 2 Abs. 2, die Überschrift zu § 3, § 3 sowie § 8a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 209/2015 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (11) § 1 Abs. 1 und Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 388/2020 tritt mit 15. September 2020 in Kraft
-Version since 2020-09-05 (BGBl. II Nr. 388/2020)
+Version since 2020-09-05 (BGBl. II Nr. 388/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226322)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

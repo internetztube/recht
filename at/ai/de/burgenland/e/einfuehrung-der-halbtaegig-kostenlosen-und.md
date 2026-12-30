@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 66/2009. [in force today (official)](https:
 **Zielsetzung**
 (1) Um allen Kindern beste Bildungsmöglichkeiten und Startchancen in das spätere Berufsleben unabhängig von ihrer sozioökonomischen Herkunft zu bieten, sollen Kinder im letzten Jahr vor Schulpflicht zum Besuch von geeigneten institutionellen Kinderbetreuungseinrichtungen im Ausmaß von mindestens 16 bis 20 Stunden an mindestens vier Tagen pro Woche verpflichtet werden.
 (2) Der halbtägige Besuch im Ausmaß von 20 Stunden pro Woche in den geeigneten institutionellen Kinderbetreuungseinrichtungen im letzten Jahr vor der Schulpflicht soll kostenlos sein, damit Familien weiter entlastet werden.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009443)
 
 ## Art. 2 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 2**
@@ -18,7 +18,7 @@ Version since 2009-09-01
 (4) Der zwischen den Vertragspartnern einvernehmlich erarbeitete Bildungsplan im Sinne des Artikels 3 Abs. 5 der „Vereinbarung gemäß Art. 15a B-VG über den Ausbau des institutionellen Kinderbetreuungsangebots und über die Einführung der verpflichtenden frühen sprachlichen Förderung in institutionellen Kinderbetreuungseinrichtungen sowie Schaffung eines bundesweiten vorschulischen Bildungsplanes“, BGBl. II Nr. 478/2008, ist einzuhalten.
 (5) Die Vertragspartner werden einvernehmlich aufbauend auf dem unter Abs. 4 genannten Bildungsplan ein zusätzliches integriertes Modul für 5-Jährige bis Juni 2010 erarbeiten das unter anderem auch die Stärkung der grundlegenden Kompetenzen des Kindes enthält. Es sind dabei insbesondere die Unterstützung der Schulreife und der Übergang zur Volksschule zu beachten. Die Kosten dafür trägt der Bund.
 (6) Für die häusliche Betreuung sowie die Betreuung durch eine Tagesmutter/einen Tagesvater gemäß Artikel 4 Abs. 2, wird im Einvernehmen mit den Ländern in Zusammenarbeit mit dem Charlotte-Bühler-Institut bis Juni 2010 ein Leitfaden entwickelt, an den sich diese Betreuerinnen und Betreuer halten müssen. Die Kosten dafür trägt der Bund.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009444)
 
 ## Art. 3 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 3**
@@ -32,7 +32,7 @@ Gebietskörperschaften, natürliche oder juristische Personen, die für die Bere
 Dieses entspricht dem Unterrichtsjahr im Sinne des § 8 Abs. 1 Schulzeitgesetz 1985, BGBl. Nr. 77/1985.
 - 4. Halbtägig verpflichtender Besuch:
 Vom Kindergartenerhalter festgelegter Zeitraum im Ausmaß von mindestens 16 bis 20 Stunden an mindestens vier Tagen pro Woche, in dem jedenfalls durch strukturiertes pädagogisches Handeln die Bildungsaufgaben gemäß Artikel 2 verfolgt werden.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009445)
 
 ## Art. 4 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 4**
@@ -43,14 +43,14 @@ Version since 2009-09-01
 (4) Der verpflichtende Besuch der institutionellen Kinderbetreuungseinrichtung hat an mindestens vier Tagen pro Woche für mindestens 16 bis 20 Stunden zu erfolgen.
 (5) Das Fernbleiben ist nur im Fall einer gerechtfertigten Verhinderung des Kindes zulässig. Diese liegt insbesondere bei Urlaub (max. 3 Wochen), Erkrankung des Kindes oder der Eltern sowie außergewöhnlichen Ereignissen vor.
 (6) Bei Verstoß gegen die Besuchspflicht sind verwaltungsstrafrechtlich bundesweit möglichst einheitliche Sanktionen gegen die Eltern beziehungsweise sonstige mit Pflege und Erziehung betraute Personen zu verhängen, die auf landesgesetzlicher Ebene zu regeln sind.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009446)
 
 ## Art. 5 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 5**
 **Kostenloser halbtägiger Besuch**
 (1) Die Länder verpflichten sich weiters, soweit erforderlich die Regelungen dahingehend zu ändern, dass für den halbtägigen Besuch im Ausmaß von 20 Stunden pro Woche keine Beiträge eingehoben werden bzw. ein kostenloser halbtägiger Besuch im Ausmaß von 20 Stunden pro Woche sichergestellt ist.
 (2) Die Verpflichtung gemäß Abs. 1 umfasst nicht die Verabreichung von Mahlzeiten oder die Teilnahme an Spezialangeboten.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009447)
 
 ## Art. 6 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 6**
@@ -118,7 +118,7 @@ Vorarlberg: …………………………………………………………�
 Wien: ……………………………………………………………………. 22,097 %
 (8) Die Aufteilung der Mittel zwischen Ländern und Gemeinden ist zwischen diesen zu vereinbaren.
 (9) Tritt die Vereinbarung für ein Land oder mehrere Länder in einem Kindergartenjahr nicht in Kraft, so erhöht sich für die übrigen Länder ihr Anteil am Bundeszuschuss unter Neuberechnung des Verteilungsschlüssels im Sinne der Abs. 2 bis 7 entsprechend.
-Version since 2013-10-01 (LGBl. Nr. 47/2013)
+Version since 2013-10-01 (LGBl. Nr. 47/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014735)
 
 ## Art. 7 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 7**
@@ -131,7 +131,7 @@ Version since 2013-10-01 (LGBl. Nr. 47/2013)
   - d) Stützmaßnahmen für Kinder mit besonderen Bedürfnissen.
   - e) Maßnahmen zur Förderung der Sprachenvielfalt
 (3) Bei der Schaffung von zusätzlichen Kinderbetreuungsplätzen sind die Regelungen der Vereinbarung gemäß Art. 15a B-VG über den Ausbau des institutionellen Kinderbetreuungsangebots, BGBl. I Nr. 120/2011, einzuhalten.
-Version since 2013-10-01 (LGBl. Nr. 47/2013)
+Version since 2013-10-01 (LGBl. Nr. 47/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014736)
 
 ## Art. 8 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 8**
@@ -139,7 +139,7 @@ Version since 2013-10-01 (LGBl. Nr. 47/2013)
 (1) Der Bundeszuschuss gemäß Artikel 6 dient zur Abdeckung jenes Aufwandes, der dem jeweiligen Land durch die kostenlose Betreuung von besuchspflichtigen Kindern entsteht.
 (2) Als Aufwand im Sinne des Abs. 1 gelten Förderungen an Erhalter einer institutionellen Kinderbetreuungseinrichtung, die Refundierung von Beiträgen an Eltern und andere mit der Obsorge betraute Personen, anteilige Personal- und Betriebskosten sowie weitere Kosten, die im direkten Zusammenhang mit dem verpflichtenden Besuch anfallen.
 (3) Der Bundeszuschuss wird in der Höhe von maximal € 960,-- pro Kind für das Kindergartenjahr 2013/14 und in der Höhe von maximal € 980,-- pro Kind für das Kindergartenjahr 2014/15 gewährt.
-Version since 2013-10-01 (LGBl. Nr. 47/2013)
+Version since 2013-10-01 (LGBl. Nr. 47/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014737)
 
 ## Art. 9 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 9**
@@ -147,28 +147,28 @@ Version since 2013-10-01 (LGBl. Nr. 47/2013)
 (1) Zum Nachweis der widmungsgemäßen Verwendung des Bundeszuschusses hat das Land die Höhe der Förderungen nach dieser Vereinbarung, die an öffentliche und private Erhalter einer institutionellen Kinderbetreuungseinrichtung oder an Erziehungsberechtigte, als Ersatz der Elternbeiträge gemäß Artikel 8 und für Zwecke gemäß Artikel 7 ausbezahlt wurden, wobei der Anteil für öffentliche und private Erhalter getrennt auszuweisen ist, darzustellen. Weiters hat das Land den Nachweis über die erfolgte Implementierung des Bildungsplanes gemäß Artikel 2 Abs. 4 zu erbringen.
 (2) Das Land hat den für das jeweilige Kindergartenjahr bevorschussten Zuschuss des Bundes soweit rückzuerstatten, als im betreffenden Kindergartenjahr die widmungsgemäße Verwendung des Zuschusses nicht nachgewiesen werden konnte.
 (3) Den Nachweis gemäß Abs. 1 hat das Land für jedes Kindergartenjahr gesondert dem Bundesministerium für Wirtschaft, Familie und Jugend bis 30. September eines Kalenderjahres, erstmals bis 31. Juli 2010, vorzulegen.
-Version since 2013-10-01 (LGBl. Nr. 47/2013)
+Version since 2013-10-01 (LGBl. Nr. 47/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014738)
 
 ## Art. 10 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 10**
 **Anpassung von Gesetzen**
 (1) Die zur Durchführung des Artikels 5 gegebenenfalls notwendigen Regelungen auf Landesebene sind bis längstens 1. September 2009, die zur Umsetzung des Artikels 4 soweit erforderlich notwendigen landesgesetzlichen Regelungen sind bis längstens 1. September 2010 in Kraft zu setzen.
 (2) Die Länder werden die in den landesgesetzlichen Regelungen vorgesehene Maximalanzahl an Kindern in den Gruppen der institutionellen Kinderbetreuungseinrichtungen nicht erhöhen und die Mindestanzahl an Betreuungspersonen für die Gruppen in den institutionellen Kinderbetreuungseinrichtungen nicht reduzieren. In begründeten Ausnahmefällen kann vorübergehend die Gruppengröße um ein bis zwei Kinder überschritten werden.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009452)
 
 ## Art. 11 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 11**
 **Zahlungen des Bundes**
 (1) Der Zuschuss des Bundes gemäß Art. 6 wird im September des jeweiligen Kindergartenjahres in der Höhe von insgesamt 25 Millionen und im Februar des jeweiligen Kindergartenjahres in der Höhe von insgesamt 45 Millionen auf die von den Ländern bekannt gegebenen Konten bevorschusst.
 (2) Die Auszahlung erfolgt durch das Bundesministerium für Wirtschaft, Familie und Jugend. Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen (Art. 8) aufgerechnet werden.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009453)
 
 ## Art. 12 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 12**
 **Evaluierung und Controlling**
 (1) Der Einsatz der Zweckzuschussmittel sowie die Auswirkungen der Förderung werden im Einvernehmen mit den Ländern einer Evaluierung unterzogen. Die Kosten dafür trägt der Bund.
 (2) Die Länder sind verpflichtet die widmungsgemäße Verwendung der Zweckzuschussmittel durch die Erhalter der institutionellen Kinderbetreuungseinrichtungen zu überprüfen..
-Version since 2011-11-01 (LGBl. Nr. 70/2011)
+Version since 2011-11-01 (LGBl. Nr. 70/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013006)
 
 ## Art. 13 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 13**
@@ -182,13 +182,13 @@ Version since 2011-11-01 (LGBl. Nr. 70/2011)
 - d) von Art. 11 Abs. 1 der entsprechende Termin für die erstmalige Auszahlung.
 (5) Das Bundeskanzleramt wird den Ländern die Erfüllung der Voraussetzungen nach Abs. 1, 2 oder 3 mitteilen.
 (6) Nach dem 31. Dezember 2010 können die Voraussetzungen für die Vereinbarung nicht mehr erstmalig erfüllt werden.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009455)
 
 ## Art. 14 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 14**
 **Geltungsdauer**
 Diese Vereinbarung tritt gegenüber dem jeweiligen Land mit dem gemäß Art. 9 erfolgten Nachweis der widmungsgemäßen Verwendung des ihm insgesamt gewährten Bundeszuschusses außer Kraft.
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009456)
 
 ## Art. 15 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 15**
@@ -196,7 +196,7 @@ Version since 2009-09-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG über die Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in institutionellen Kinderbetreuungseinrichtungen am 2. Juli 2009 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 13 Abs. 1 mit 1. September 2009 in Kraft
-Version since 2009-09-01
+Version since 2009-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009457)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

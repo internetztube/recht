@@ -5,23 +5,23 @@ Ordinance, first published BGBl. II Nr. 17/2009. [in force today (official)](htt
 ## § 1 Versteigerungsverordnung 2. Periode
 **Gesamtzahl der zu versteigernden Emissionszertifikate**
 § 1. Im Rahmen von in der Regel mindestens zwei Versteigerungen jährlich sind für die Periode 2008 bis 2012 insgesamt 2 000 000 Emissionszertifikate zu versteigern. Die Termine für die Versteigerungen und die jeweils zur Versteigerung gelangenden Zertifikatsmengen sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft festzulegen. Die erste Versteigerung findet im 1. Halbjahr 2009 statt.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104000)
 
 ## § 2 Versteigerungsverordnung 2. Periode
 **Teilnahmebedingungen**
 § 2. Alle Kontoinhaber, die in einem Register, das an das Europäische Transaktionslog oder über das internationale Transaktionslog an das Europäische Transaktionslog angeschlossen ist, ein Konto eingerichtet haben, sind berechtigt, an den Versteigerungsverfahren gemäß § 4 teilzunehmen.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104001)
 
 ## § 3 Versteigerungsverordnung 2. Periode
 **Versteigerungsmedium**
 § 3. (1) Die Versteigerung hat über das Internet zu erfolgen.
 (2) Mit der Durchführung der Versteigerung beauftragt der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine über die entsprechende Expertise verfügende Stelle.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104002)
 
 ## § 4 Versteigerungsverordnung 2. Periode
 **Versteigerungsverfahren**
 § 4. Die Versteigerung der Zertifikate ist in zwei Verfahren, ein nicht kompetitives und ein kompetives Verfahren, zu unterteilen. Das nicht kompetitive Verfahren findet einmal jährlich, jedenfalls vor dem 30. April des jeweiligen Jahres, statt. Das kompetitive Verfahren findet zweimal jährlich statt, wobei ein kompetitives Verfahren jedenfalls im Anschluss an ein nicht kompetitives Verfahren durchzuführen ist.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104003)
 
 ## § 5 Versteigerungsverordnung 2. Periode
 **Modalitäten für das nicht kompetitive Verfahren**
@@ -35,7 +35,7 @@ Version since 2009-01-17
 (8) Die am nicht kompetitiven Verfahren teilnehmenden Käufer sind im Anschluss an die darauffolgende kompetitive Versteigerung über den Verkaufspreis der Emissionszertifikate zu informieren.
 (9) Auf Anforderung sind die Emissionszertifikate längstens binnen sechs Werktagen nach Begleichung des Verkaufspreises der jeweiligen Auktion auf das Konto des Käufers zu buchen.
 (10) Auf Anforderung ist das verbleibende Vadium längstens binnen drei Werktagen auf das Bankkonto des Käufers rückzubuchen.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104004)
 
 ## § 6 Versteigerungsverordnung 2. Periode
 **Modalitäten für das kompetitive Verfahren**
@@ -49,12 +49,12 @@ Version since 2009-01-17
 (8) Die an der Versteigerung teilnehmenden Bieter sind im Anschluss an die Versteigerung über das Gesamtergebnis zu informieren, wobei die erfolgreichen Bieter Informationen über die zugeteilte Menge an Emissionszertifikaten und den Verkaufspreis erhalten.
 (9) Auf Anforderung sind die Emissionszertifikate längstens binnen sechs Werktagen nach Begleichung des Verkaufspreises der jeweiligen Auktion auf das Konto der erfolgreichen Bieter zu buchen.
 (10) Auf Anforderung ist das verbleibende Vadium längstens binnen drei Werktagen auf das Bankkonto der Bieter rückzubuchen.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104005)
 
 ## § 7 Versteigerungsverordnung 2. Periode
 **Bekanntmachung**
 § 7. Die Durchführung einer Versteigerung, der Mindestangebotspreis, die Gesamtmenge der zu versteigernden Emissionszertifikate sowie weitere relevante Informationen sind mindestens zwei Wochen vor dem Termin der jeweiligen Versteigerung in geeigneter Weise, jedenfalls auf der Homepage des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, bekannt zu machen.
-Version since 2009-01-17
+Version since 2009-01-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104006)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

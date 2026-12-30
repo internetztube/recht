@@ -7,17 +7,17 @@ Ordinance, first published BGBl. II Nr. 217/2026. [in force today (official)](ht
 **Allgemeines**
 **Erforderliche Nachweise**
 § 1. Die Befähigungen für das Gewerbe Versicherungsvermittlung in der Form Versicherungsagent, und in der Form Versicherungsmakler und Beratung in Versicherungsangelegenheiten (Versicherungsvermittlung im Sinne des § 94 Z 76 der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2025) sowie für die Versicherungsvermittlung bezüglich Lebens- und Unfallversicherungen im Rahmen des Gewerbes Gewerbliche Vermögensberatung (§ 94 Z 75 GewO 1994) können durch die in den folgenden Bestimmungen jeweils genannten Nachweise erbracht werden. Inwieweit durch bestimmte Ausbildungen Teile der Befähigungsprüfung entfallen, hat die jeweilige Prüfungsordnung festzulegen.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280081)
 
 ## § 2 Versicherungsvermittlungs-Verordnung 2026
 **Fachliche Tätigkeit**
 § 2. Als fachliche Tätigkeit im Sinne dieser Verordnung gelten Tätigkeiten im Sinne von § 18 Abs. 3 GewO 1994.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280082)
 
 ## § 3 Versicherungsvermittlungs-Verordnung 2026
 **Mitarbeiter von Versicherungsvermittlern**
 § 3. Die fachliche Qualifikation der direkt bei der Versicherungsvermittlung beschäftigten Mitarbeiter im Sinne von § 137b Abs. 2 GewO 1994 wird durch geeignete Ausbildungen wie etwa die Prüfung zur Erlangung des Außendienstzertifikats bei der Bildungsakademie der Österreichischen Versicherungswirtschaft (BÖV-Prüfung) oder den Nachweis auch umfangsmäßig und inhaltlich vergleichbarer interner Schulungen, die auch auf die vertriebenen Produkte eingeschränkt sein können, erfüllt. Als solche gelten auch vor Inkrafttreten dieser Verordnung von Mitarbeitern der Kreditinstitute absolvierte vergleichbare interne Schulungen.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280083)
 
 ## § 4 Versicherungsvermittlungs-Verordnung 2026
 **2. Abschnitt**
@@ -47,12 +47,12 @@ im Mindestausmaß von 60 ECTS nachweist.
   - 6. Versicherungszweigkunde (Sach-, Personen- und Vermögensversicherungen)
 im Mindestausmaß von insgesamt 30 ECTS beinhaltet.
 (5) Die fachliche Tätigkeit gemäß Abs. 2 und Abs. 3 hat unbeschadet § 2 Erfahrungen in den Bereichen Versicherungsvertragsrecht, Versicherungsvermittlerrecht sowie Versicherungszweigkunde (Sach-, Personen- und Vermögensversicherungen) zu beinhalten und in vollzeitlichem Umfang oder während einer entsprechenden Gesamtdauer in Teilzeit zu erfolgen. Lehrtätigkeiten gelten nicht als fachliche Tätigkeit. Die Beendigung dieser Tätigkeit darf nicht mehr als zehn Jahre zurückliegen, gerechnet ab dem Zeitpunkt der Einreichung des vollständigen Antrags der betroffenen Person bei der zuständigen Behörde.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280084)
 
 ## § 5 Versicherungsvermittlungs-Verordnung 2026
 **Eingeschränktes Gewerbe, Nebentätigkeit, Nebengewerbe**
 § 5. Wenn das Gewerbe Versicherungsagent in einem auf bestimmte Zweige gemäß Anlage A zu § 7 Abs. 4 des Versicherungsaufsichtsgesetzes 2016 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2026, eingeschränkten Umfang, in Nebentätigkeit oder als Nebengewerbe ausgeübt werden soll, wird die fachliche Qualifikation durch die auf die geplante Einschränkung abgestimmte eingeschränkte Befähigungsprüfung für Versicherungsvermittlung in der Form Versicherungsagent oder in der Form Versicherungsmakler und Beratung in Versicherungsangelegenheiten und zwar aus allgemeinem versicherungsspezifischem Grundwissen und spartenspezifischem Wissen, soweit für die konkreten Versicherungszweige nötig bzw. eine entsprechend eingeschränkte Tätigkeit gemäß § 4 Abs. 2 nachgewiesen.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280085)
 
 ## § 6 Versicherungsvermittlungs-Verordnung 2026
 **3. Abschnitt**
@@ -76,12 +76,12 @@ im Mindestausmaß von 60 ECTS nachweist.
   - 6. Spartenkunde (Sach-, Personen- und Vermögensversicherungen)
 im Mindestausmaß von insgesamt 30 ECTS beinhaltet.
 (4) Die fachliche Tätigkeit gemäß § 6 Abs. 2 hat unbeschadet § 2 Erfahrungen in den Bereichen Versicherungsvertragsrecht, Versicherungsvermittlerrecht sowie Spartenkunde (Sach-, Personen- und Vermögensversicherungen) zu beinhalten und in vollzeitlichem Umfang oder während einer entsprechenden Gesamtdauer in Teilzeit zu erfolgen. Lehrtätigkeiten gelten nicht als fachliche Tätigkeit. Die Beendigung dieser Tätigkeit darf nicht mehr als zehn Jahre zurückliegen, gerechnet ab dem Zeitpunkt der Einreichung des vollständigen Antrags der betroffenen Person bei der zuständigen Behörde.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280086)
 
 ## § 7 Versicherungsvermittlungs-Verordnung 2026
 **Eingeschränktes Gewerbe, Nebentätigkeit, Nebengewerbe**
 § 7. Wenn das Gewerbe der Versicherungsvermittlung in der Form Versicherungsmakler und Beratung in Versicherungsangelegenheiten in einem auf bestimmte Zweige gemäß Anlage A zum VAG eingeschränkten Umfang, als Nebentätigkeit oder als Nebengewerbe ausgeübt werden soll, wird die fachliche Qualifikation durch die auf die geplante Einschränkung abgestimmte eingeschränkte Befähigungsprüfung für Versicherungsvermittlung in der Form Versicherungsmakler und Beratung in Versicherungsangelegenheiten und zwar aus allgemeinem versicherungsspezifischem Grundwissen und spartenspezifischem Wissen, soweit für die konkreten Versicherungszweige nötig bzw. eine entsprechend eingeschränkte Tätigkeit gemäß § 6 Abs. 2 erfüllt.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280087)
 
 ## § 8 Versicherungsvermittlungs-Verordnung 2026
 **4. Abschnitt**
@@ -92,7 +92,7 @@ Version since 2026-07-23
 - 2. durch eine entsprechend auf die Vermittlung von Lebens- und Unfallversicherungen eingeschränkte fachliche Qualifikation, die durch entsprechende Zeugnisse gemäß § 1 Abs. 1 Z 2 der Verordnung des Bundesministers für Wirtschaft, Familie und Jugend über die Zugangsvoraussetzungen für das reglementierte Gewerbe Gewerbliche Vermögensberatung (Gewerblicher Vermögensberater-Verordnung idF BGBl. II Nr. 87/2012) nachgewiesen wird.
 Als fachlich einschlägige Ausbildung gilt eine Ausbildung, welche Lehrveranstaltungen im Bereich der Vermittlung von Lebens- und Unfallversicherungen beinhaltet. Als fachlich einschlägige Tätigkeit gilt eine Tätigkeit im Bereich der Vermittlung von Lebens- und Unfallversicherungen.
 (2) Weiters gilt die fachliche Qualifikation zur Vermittlung von Lebens- und Unfallversicherungen als Versicherungsagent oder als Versicherungsmakler und Berater in Versicherungsangelegenheiten im Rahmen des Gewerbes Gewerbliche Vermögensberatung als nachgewiesen, wenn durch eine entsprechend eingeschränkte Tätigkeit – je nach der Form – eine der Varianten in § 4 Abs. 2 und Abs. 5 oder § 6 Abs. 2 erfüllt wird.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280088)
 
 ## § 9 Versicherungsvermittlungs-Verordnung 2026
 **5. Abschnitt**
@@ -107,12 +107,12 @@ Version since 2026-07-23
 - 1. gemäß § 1 Abs. 1 Z 1 der Versicherungsagent-Verordnung, BGBl. II Nr. 96/2003, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 4 für das Gewerbe Versicherungsvermittlung in der Form Versicherungsagent,
 - 2. gemäß § 1 Abs. 1 Z 1 und Z 2 der Versicherungsmakler und -berater-Verordnung, BGBl. II Nr. 97/2003, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 6 für das Gewerbe Versicherungsvermittlung in der Form Versicherungsmakler und Beratung in Versicherungsangelegenheiten und
 - 3. gemäß § 1 Abs. 1 Z 1 der Vermögensberatungs-Verordnung, BGBl. II Nr. 95/2003, gelten als Zeugnisse hinsichtlich der gemäß § 8 für die Vermittlung von Lebens- und Unfallversicherungen im Rahmen des Gewerbes der Gewerblichen Vermögensberatung abgelegten Befähigungsprüfung für den gewerblichen Vermögensberater.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280089)
 
 ## § 10 Versicherungsvermittlungs-Verordnung 2026
 **Sprachliche Gleichbehandlung**
 § 10. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form unabhängig vom Geschlecht. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2026-07-23
+Version since 2026-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

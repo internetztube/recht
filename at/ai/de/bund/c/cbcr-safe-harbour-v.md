@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 357/2024. [in force today (official)](ht
 - 3. bei Anwendung der Erwerbsmethode bei einem Beteiligungserwerb gemäß § 4 vorgegangen wird.
 (4) Die Beurteilung, ob ein qualifizierter länderbezogener Bericht vorliegt, hat für jedes Safe-Harbour-Steuerhoheitsgebiet (§ 52 Abs. 1 MinBestG) gesondert zu erfolgen. Hiefür müssen die Voraussetzungen des Abs. 1 für sämtliche im selben Steuerhoheitsgebiet gelegene Geschäftseinheiten der Unternehmensgruppe vorliegen.
 (5) Für Zwecke des Abs. 4 liegt für im selben Steuerhoheitsgebiet gelegene Mitglieder einer Joint-Venture-Gruppe (§ 61 Abs. 1 MinBestG) ein gesondert zu beurteilendes Safe-Harbour-Steuerhoheitsgebiet (§ 52 Abs. 1 MinBestG) vor.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266870)
 
 ## § 2 CbCR-Safe-Harbour-V
 **Qualifizierte Finanzberichterstattung**
@@ -22,14 +22,14 @@ Version since 2024-12-06
 - 3. im Falle einer Geschäftseinheit, die allein aus Gründen der Größe oder der Wesentlichkeit nicht in den Konzernabschluss der Unternehmensgruppe einbezogen wird (unwesentliche Geschäftseinheit), der Jahresabschluss, der für die Erstellung des länderbezogenen Berichts der Unternehmensgruppe verwendet wird.
 (2) Als Finanzkonten gemäß Abs. 1 Z 1 gelten die für Konsolidierungszwecke an konzerneinheitliche Ansatz- und Bewertungsregeln angeglichenen Rechnungslegungsdaten (Reporting Packages).
 (3) Wurde für eine Betriebsstätte gemäß § 2 Z 13 MinBestG keine gesonderte Finanzberichterstattung gemäß Abs. 1 erstellt, kann der einer Betriebsstätte zuzuordnende Anteil an den Umsatzerlösen und dem Vorsteuergewinn auf der Grundlage der Ergebnisabgrenzung zwischen Stammhaus (§ 2 Z 41 MinBestG) und Betriebsstätte ermittelt werden. Zur Ergebnisabgrenzung zwischen Stammhaus und Betriebsstätte können jene Unterlagen herangezogen werden, die für Zwecke der Finanzberichterstattung, des Aufsichtsrechts, des Steuerreportings oder der internen Managementkontrolle erstellt wurden. Ein der Betriebsstätte zugeordneter Verlust darf den Vorsteuergewinn im Steuerhoheitsgebiet des Stammhauses nicht mindern.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266871)
 
 ## § 3 CbCR-Safe-Harbour-V
 **Einheitliche Verwendung der Rechnungslegungsdaten**
 § 3. (1) Eine qualifizierte Finanzberichterstattung für eine Geschäftseinheit liegt für ein Steuerhoheitsgebiet nur vor, wenn die für die vereinfachte Berechnung gemäß § 5 herangezogenen Rechnungslegungsdaten für diese Geschäftseinheit einheitlich aus derselben Finanzberichterstattung gemäß § 2 stammen.
 (2) Eine qualifizierte Finanzberichterstattung für ein Steuerhoheitsgebiet liegt nur vor, wenn die für die vereinfachte Berechnung gemäß § 5 herangezogenen Rechnungslegungsdaten sämtlicher Geschäftseinheiten dieses Steuerhoheitsgebiets mit Ausnahme von unwesentlichen Geschäftseinheiten und Betriebsstätten einheitlich entweder aus Finanzkonten gemäß § 2 Abs. 1 Z 1 oder aus Jahresabschlüssen gemäß § 2 Abs. 1 Z 2 stammen.
 (3) Die einheitliche Verwendung der Rechnungslegungsdaten gemäß Abs. 1 und Abs. 2 ist für sämtliche Geschäftsjahre beizubehalten, für die die vereinfachte Berechnung gemäß § 5 in Anspruch genommen wird. Dies gilt nicht, wenn aufgrund besonderer Umstände eine Änderung der Rechnungslegungsdaten erfolgt.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266872)
 
 ## § 4 CbCR-Safe-Harbour-V
 **Anwendung der Erwerbsmethode bei einem Beteiligungserwerb**
@@ -38,7 +38,7 @@ Version since 2024-12-06
 - 2. Eine Bereinigung der Firmenwertabschreibung liegt vor, wenn eine Firmenwertabschreibung aus Beteiligungserwerben nach dem 30. November 2021 dem Mindeststeuer-Nettogewinn hinzugerechnet wird:
   - a) für Zwecke des Routinegewinntests gemäß § 55 Abs. 1 Z 3 MinBestG; und
   - b) für Zwecke des Effektivsteuersatztests gemäß § 55 Abs. 1 Z 2 MinBestG, wenn nicht bereits in der Finanzberichterstattung gemäß § 2 Abs. 1 Z 1 und 2 in Bezug auf die Firmenwertabschreibung eine latente Steuerschuld aufgelöst oder ein latenter Steueranspruch angesetzt oder erhöht wurde.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266873)
 
 ## § 5 CbCR-Safe-Harbour-V
 **Vereinfachte Berechnung bei der Anwendung des temporären CbCR-Safe-Harbour**
@@ -53,7 +53,7 @@ Version since 2024-12-06
 - 1. Sind in dem im qualifizierten länderbezogenen Bericht auszuweisenden Vorsteuergewinn (-verlust) Aufwendungen im Sinne des § 6 Abs. 1 Z 1 und 2 enthalten, ist deren Ergebnisauswirkung zu neutralisieren und
 - 2. ist in dem in der qualifizierten Finanzberichterstattung auszuweisenden Ertragsteueraufwand ein Steueraufwand im Sinne des § 6 Abs. 1 Z 3 enthalten, ist dessen Ergebnisauswirkung zu neutralisieren.
 Erfolgt ein mehrfacher Abzug von Aufwendungen im Sinne des § 6 Abs. 1 Z 2 iVm Abs. 3 Z 1 bei im selben Steuerhoheitsgebiet gelegenen Geschäftseinheiten, ist bei einer dieser Geschäftseinheiten keine Neutralisierung der Ergebnisauswirkung gemäß Z 1 vorzunehmen.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266874)
 
 ## § 6 CbCR-Safe-Harbour-V
 **Hybride Gestaltungen**
@@ -93,12 +93,12 @@ Eine hybride Gestaltung gemäß Abs. 1 Z 3 liegt jedoch nicht vor, wenn die mehr
     - – vorgenommen worden wäre, wenn die Geschäftseinheit nicht die Möglichkeit der Verwertung dieser Steuerattribute im Rahmen einer nach dem 15. Dezember 2022 abgeschlossenen hybriden Gestaltung hätte; oder
   - b) die Zahlung, die die Aufwendungen verursacht hat, auch zu einer steuerlichen Abzugsfähigkeit bei einer im Steuerhoheitsgebiet der Gegenpartei (§ 30 Abs. 3 MinBestG) gelegenen Geschäftseinheit führt, ohne dass diese als Aufwand bei der Ermittlung des Vorsteuergewinnes für dieses Steuerhoheitsgebiet einbezogen wurde. Dies gilt auch für Fälle, in denen dies daraus resultiert, dass die Geschäftseinheit im Steuerhoheitsgebiet der Gegenpartei an einer transparenten Einheit beteiligt ist, in deren Abschluss die Zahlung als Aufwand erfasst wird.
 - 5. Ein Aufwand gilt nicht als im Abschluss einer volltransparenten Einheit (§ 2 Z 12 lit. a erster TS MinBestG) erfasst, insoweit er im Abschluss der an ihr beteiligten gruppenzugehörigen Gesellschafter (§ 2 Z 42 MinBestG) erfasst ist.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266875)
 
 ## § 7 CbCR-Safe-Harbour-V
 **Inkrafttreten**
 § 7. Diese Verordnung ist erstmalig auf Geschäftsjahre anzuwenden, die ab dem 31. Dezember 2023 beginnen.
-Version since 2024-12-06
+Version since 2024-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266876)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

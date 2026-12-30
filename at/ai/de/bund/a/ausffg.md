@@ -13,7 +13,7 @@ Federal act, first published BGBl. Nr. 215/1981. [in force today (official)](htt
 - 5. betreffend Beteiligungen oder beteiligungsähnliche Rechtsgeschäfte an Unternehmen mit Sitz im Ausland.
 (2) Der Bundesminister für Finanzen ist ferner ermächtigt, Haftungen für den Bestand eines bestimmten Austauschverhältnisses zwischen Euro und der Vertragswährung zu übernehmen (Kursrisiko).
 (3) Der Bundesminister für Finanzen ist ferner ermächtigt, Haftungen für Forderungen aus Krediten oder aus dem Erwerb von Forderungen zu übernehmen, sofern für diese Forderungen bereits Haftungen gem. Abs. 1 übernommen wurden.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093623)
 NOTE: in force only until 2027-12-31
 Decisions (3 of 3):
 - [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe ausschließlich durch bestimmte Beträge im rechtspolitischen  … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
@@ -23,7 +23,7 @@ Decisions (3 of 3):
 
 ## § 2 AusfFG
 § 2. Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093624)
 NOTE: in force only until 2027-12-31
 Decisions (1 of 1):
 - [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe ausschließlich durch bestimmte Beträge im rechtspolitischen  … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
@@ -31,12 +31,12 @@ Decisions (1 of 1):
 
 ## § 2a AusfFG
 § 2a. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Rechtsgeschäfte abzuschließen, durch die das Risiko des Gesamtportfolios aus Haftungen gemäß §§ 1 und 2 verbessert wird.
-Version since 2005-08-12 (BGBl. I Nr. 95/2005)
+Version since 2005-08-12 (BGBl. I Nr. 95/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067417)
 NOTE: in force only until 2027-12-31
 
 ## § 2b AusfFG
 § 2b. Der Bundesminister ist ferner ermächtigt, Haftungen für Verträge, welche zwischen Kreditunternehmungen zum Zwecke der Refinanzierung von Darlehens- und Kreditverträgen geschlossen werden, zu übernehmen, sofern für die zugrundeliegenden Darlehens- und Kreditverträge bereits Haftungen gemäß § 1 Abs. 1 Z 2 übernommen wurden (Verbriefung).
-Version since 2012-12-29 (BGBl. I Nr. 121/2012)
+Version since 2012-12-29 (BGBl. I Nr. 121/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145445)
 NOTE: in force only until 2027-12-31
 
 ## § 3 AusfFG
@@ -46,13 +46,13 @@ NOTE: in force only until 2027-12-31
 - 2. die Summe des gemeldeten Finanzierungsbedarfes und der bei Nichtmeldung als Finanzierungsbedarf geltenden Höchstbeträge aus Haftungen gemäß § 2.
 (3) Die in den Verträgen allenfalls vereinbarten Zinsen und Kosten sowie Haftungen gemäß § 1 Abs. 2 und Promessen sind auf den Haftungsrahmen nicht anzurechnen.
 (4) Die Haftungen können auf Euro, auf eine im Zeitpunkt des Vertragsabschlusses frei konvertierbare Währung oder auf eine Verrechnungswährung lauten. Werden Haftungen in fremder Währung übernommen, hat die Umrechnung in Euro zu dem von der Europäischen Zentralbank verlautbarten Referenzkurs für Devisen zu erfolgen.
-Version since 2017-04-25 (BGBl. I Nr. 43/2017)
+Version since 2017-04-25 (BGBl. I Nr. 43/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191808)
 NOTE: in force only until 2027-12-31
 
 ## § 4 AusfFG
 § 4. (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen und abgewickelt werden können.
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
-Version since 2022-12-07 (BGBl. I Nr. 193/2022)
+Version since 2022-12-07 (BGBl. I Nr. 193/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248350)
 NOTE: in force only until 2027-12-31
 
 ## § 5 AusfFG
@@ -66,7 +66,7 @@ NOTE: in force only until 2027-12-31
 (4) Die Mitglieder des Beirates und seine Ersatzmitglieder üben ihre Funktion ehrenamtlich aus.
 (5) Die Geschäfte des Beirates werden vom Bundesministerium für Finanzen geführt.
 (6) Alle Personen, die mit der Behandlung und Begutachtung von Ansuchen um Haftungsübernahmen befaßt sind, sind verpflichtet, über alle ihnen in Ausübung dieser Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
-Version since 2022-12-07 (BGBl. I Nr. 193/2022)
+Version since 2022-12-07 (BGBl. I Nr. 193/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248351)
 NOTE: in force only until 2027-12-31
 Decisions (2 of 2):
 - [OGH 7Ob379/97d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1998/06/JJT_19980623_OGH0002_0070OB00379_97D0000_000.md) 1998-06-23 [before current version]: Als ihre Bevollmächtigte wird gemäß § 5 AusfFG die ÖKB tätig.
@@ -75,7 +75,7 @@ Decisions (2 of 2):
 
 ## § 6 AusfFG
 § 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen, über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse sowie über übernommene Garantien für Großprojekte mit erheblichen ökologischen Auswirkungen hat der Bundesminister für Finanzen dem Hauptausschuss vierteljährlich schriftlich zu berichten. Über die Tätigkeit des Beirates gemäß § 5 Abs. 2 hat der Bundesminister für Finanzen dem Hauptausschuss jährlich einen Bericht vorzulegen, der nach Kenntnisnahme vom Bundesministerium für Finanzen veröffentlicht wird. Der Bundesminister für Finanzen hat über Haftungen von Projekten der Entwicklungsbank gemäß § 9 dem Hauptausschuss jährlich einen Bericht vorzulegen.
-Version since 2008-01-11 (BGBl. I Nr. 32/2008)
+Version since 2008-01-11 (BGBl. I Nr. 32/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096183)
 NOTE: in force only until 2027-12-31
 
 ## § 7 AusfFG
@@ -83,20 +83,20 @@ NOTE: in force only until 2027-12-31
 (2) Wird der Bund aus Haftungen gemäß §§ 1 und 2 in Anspruch genommen oder sind zur Abwendung von Haftungsfällen oder zur Schadensminimierung Zinsen und Kosten aufzuwenden, ist das jeweilige Guthaben auf dem Konto des Bundes für Zahlungen heranzuziehen. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
 (3) Solange das Guthaben nicht für Zahlungen verwendet wird, ist die Verwendung des diesem Guthaben des Bundes entsprechenden Betrages im Exportfinanzierungsverfahren des Bevollmächtigten einzusetzen. Im Ausmaß von bis zu 0,25 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens kann das Guthaben für Zwecke der Entwicklungsfinanzierung des Bundes bei der Entwicklungsbank gemäß § 9 eingesetzt werden.
 (4) Übersteigt das Guthaben zum 31. Dezember eines Kalenderjahres 1 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens oder eines allfällig höheren Rückstellungserfordernisses gemäß den haushaltsrechtlichen Bestimmungen des Bundes, ist bis zum 20. Jänner des folgenden Kalenderjahres die Hälfte des jeweils übersteigenden Betrages einer beim Bevollmächtigten gesondert einzurichtenden Risikodotation für Haftungsübernahmen gemäß § 1 und § 2 für Ukrainegeschäfte im AusfFG-Verfahren zuzuführen sowie zur Hälfte weiterhin an die Bundeskasse abzuführen.
-Version since 2023-12-23 (BGBl. I Nr. 152/2023)
+Version since 2023-12-23 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257425)
 NOTE: in force only until 2027-12-31
 
 ## § 8 AusfFG
 § 8. (1) Nach § 2 verbürgte Wechsel sind von der Wechselgebühr befreit.
 (2) Versicherungsverträge, für die eine Rückhaftung des Bundes gemäß § 1 Abs. 1 Z 4 erteilt wird, sind von der Versicherungssteuer ausgenommen.
-Version since 1981-06-01
+Version since 1981-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12073210)
 NOTE: in force only until 2027-12-31
 
 ## § 8a AusfFG
 § 8a. (1) Bis zum Abschluss eines Bevollmächtigungsvertrages gemäß § 5 Abs. 1 bleibt die Oesterreichische Kontrollbank Aktiengesellschaft weiterhin Bevollmächtigter des Bundes.
 (2) Wird ein neuer Bevollmächtigter gem. § 5 Abs. 1 beauftragt, sind die bis dahin von der Oesterreichischen Kontrollbank Aktiengesellschaft abgewickelten und noch nicht abgeschlossenen Geschäftsfälle von dieser gegen ein angemessenes Entgelt weiter zu bearbeiten.
 (3) Die Bundesregierung hat die Oesterreichische Kontrollbank Aktiengesellschaft zumindest zwei Jahre vor Einleitung eines geplanten Vergabeverfahrens gemäß § 5 Abs. 1 hievon in Kenntnis zu setzen.
-Version since 2003-08-21 (BGBl. I Nr. 71/2003)
+Version since 2003-08-21 (BGBl. I Nr. 71/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40043625)
 NOTE: in force only until 2027-12-31
 
 ## § 9 AusfFG
@@ -119,19 +119,19 @@ Das Gremium hat die Möglichkeit, Experten ohne Stimmrecht beizuziehen. Die Gesc
 (7) Die Verrechnungen zwischen dem Bund und der Entwicklungsbank betreffend Haftungsentgelte und Haftungszahlungen erfolgen im Wege des Bevollmächtigten über das Konto gemäß § 7; dasselbe gilt für Guthabensverwendungen gemäß § 7 Abs. 3.
 (8) Alle Eingänge aus treuhändigen Beteiligungen der Entwicklungsbank zugunsten des Bundes sind von dieser zu vereinnahmen und laufend auf einem gesonderten Konto des Bundes gutzuschreiben, das beim Bevollmächtigten des Bundes gemäß § 5 Abs. 1 einzurichten ist. Die Entwicklungsbank ist ermächtigt, die mit dem Bund vereinbarte Entschädigung sowie die Zahlungen für Wiederveranlagungen und Ersatzveranlagungen im Zusammenhang mit treuhändigen Beteiligungen diesem gesonderten Konto anzulasten. Auf Grundlage von entsprechenden Vorschaurechnungen der Entwicklungsbank ist vom Bund Sorge zu tragen, dass das Konto immer eine ausreichende Deckung für bereits eingegangene Verpflichtungen ausweist.
 (9) Der Bundesminister für Finanzen kann zur Wahrung seiner Interessen im Zusammenhang mit der Übernahme von Haftungen und bei der Abwicklung von Maßnahmen gemäß Abs. 2 einen Beauftragten und einen Stellvertreter des Beauftragten bei der Entwicklungsbank bestellen. Diesen Personen steht das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Hauptversammlungen und Sitzungen des Aufsichtsrates teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
-Version since 2017-04-25 (BGBl. I Nr. 43/2017)
+Version since 2017-04-25 (BGBl. I Nr. 43/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191810)
 NOTE: in force only until 2027-12-31
 
 ## § 10 AusfFG
 § 10. (1) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Dieses Bundesgesetz tritt mit 31. Dezember 2027 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 (Anm.: Abs. 3 aufgehoben durch Z 5, BGBl. I Nr. 43/2017)
-Version since 2022-12-07 (BGBl. I Nr. 193/2022)
+Version since 2022-12-07 (BGBl. I Nr. 193/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248352)
 NOTE: in force only until 2027-12-31
 
 ## § 11 AusfFG
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093627)
 NOTE: in force only until 2027-12-31
 
 ---

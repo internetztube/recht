@@ -162,20 +162,20 @@ Zweigelt Signum RT
 Zweigelt Solis RT
 Zweigelt Stella RT
 (2) Alle zum Zeitpunkt des Inkrafttretens dieser Verordnung ausgepflanzten und im Abs. 1 nicht klassifizierten Rebsorten, mit Ausnahme der Rebsorten Noah, Othello, Isabelle, Jacquez, Clinton und Herbémont, gelten bis 31. Dezember 2030 als vorübergehend zugelassene Rebsorten.
-Version since 2020-03-25
+Version since 2020-03-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022233)
 
 ## § 2 WEINBAUVERORDNUNG-2020
 **§ 2**
 **Voraussetzung für die Klassifizierung von weiteren Rebsorten**
 (1) Die Voraussetzungen des § 3 Abs. 5 Burgenländisches Weinbaugesetz 2019, LGBl. Nr. 90/2019, kann durch eine positive Stellungnahme einer Unterrichts- oder Versuchsanstalt nachgewiesen werden.
 (2) Werden Pflanzungen zu Versuchszwecken gemäß § 9 Abs. 1 Z 2 Burgenländisches Weinbaugesetz 2019, LGBl. Nr. 90/2019, genehmigt, sind zusätzlich die Ergebnisse einer Mikrovinifikation sowie einer sensorischen und analytischen Analyse zu berücksichtigen.
-Version since 2020-03-25
+Version since 2020-03-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022234)
 
 ## § 3 WEINBAUVERORDNUNG-2020
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
 Diese Verordnung LGBl. Nr. 18/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Weinbauverordnung, LGBl. Nr. 25/2003, in der Fassung der Verordnung LGBl. Nr. 85/2018, außer Kraft.
-Version since 2020-03-25
+Version since 2020-03-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022235)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

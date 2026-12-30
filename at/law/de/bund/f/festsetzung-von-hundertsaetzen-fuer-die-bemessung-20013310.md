@@ -4,6 +4,8 @@ short: "Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleich
 type: "verordnungen"
 first_published: "BGBl. II Nr. 295/2026"
 source_id: "20013310"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013310"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

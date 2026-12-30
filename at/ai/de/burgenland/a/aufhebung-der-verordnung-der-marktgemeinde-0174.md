@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 96/2002. [in force today (official)](https:
 Der § 1 der Verordnung des Gemeinderates der Marktgemeinde Markt Neuhodis über die Pflichten der Besitzer oder Verwahrer von Hunden vom 17. Mai 2002 wird als gesetzwidrig aufgehoben.
 Der Bezirkshauptmann:
 Mag. Heiling eh.
-Version since 2002-09-17
+Version since 2002-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003123)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

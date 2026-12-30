@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 155/2023. [in force today (official)](h
 ## § 1 AUA-Betriebspensions-Änderungsgesetz
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz gilt für Anwartschaften und Pensionsleistungen aus Betriebspensionszusagen von ehemaligen Arbeitnehmerinnen oder Arbeitnehmern und von ehemaligen Mitgliedern des Vorstandes der Austrian Airlines (AUA), es sei denn, auf diese Zusagen findet der Änderungs-Kollektivvertrag zur Pensionszusage für das Bordpersonal (PÄKV 2023) Anwendung.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258218)
 
 ## § 2 AUA-Betriebspensions-Änderungsgesetz
 **Übertragung von Anwartschaften und Leistungsansprüche auf eine Pensionskasse**
@@ -13,7 +13,7 @@ Version since 2023-12-23
 (2) Der Arbeit(Dienst)geber hat das dafür notwendige Deckungserfordernis nach § 48 Pensionskassengesetz (PKG), BGBl. Nr. 281/1990 grundsätzlich bis zum 1. Jänner 2024 an die Pensionskasse zu überweisen. Die Erstreckung der Überweisung auf längstens 10 Jahre gemäß § 48 PKG ist zulässig, wobei die Überweisung des Deckungserfordernisses zuzüglich der Rechnungszinsen jährlich jeweils bis zum 31. Dezember mindestens mit je einem Zehntel zu erfolgen hat; vorzeitige Überweisungen sind zulässig.
 (3) § 3 ist auf die Leistungsansprüche dieser Pensionskassenzusagen anzuwenden, wobei der Rechnungszinssatz entsprechend den Vorgaben des PKG festzusetzen ist. Sofern nicht bereits vorhanden, sind die gesetzlich zwingend erforderlichen Bestimmungen zum Leistungsrecht in den entsprechenden arbeitsrechtlichen Grundlagenvereinbarungen vorzusehen.
 (4) Mit der vollständigen Überweisung des Deckungserfordernisses wird der Arbeit(Dienst)geber aus der bisherigen Schuld und Haftung aus der direkten Leistungszusage frei.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258219)
 
 ## § 3 AUA-Betriebspensions-Änderungsgesetz
 **Umwandlung der (leistungsorientierten) Pensionskassenzusagen in beitragsorientierte Pensionskassenzusagen**
@@ -30,22 +30,22 @@ Version since 2023-12-23
 (5) Nach der Umstellung auf eine beitragsorientierte Pensionskassenzusage sind keine weiteren Beitragsleistungen des Arbeit(Dienst)gebers an die Pensionskasse mehr vorgesehen und es entfällt damit auch jegliche Nachschusspflicht des Arbeit(Dienst)gebers.
 (6) Zusammen mit den Beiträgen gem. Abs. 1 leistet der Arbeit(Dienst)geber eine einmalige, zusätzliche Dotierung der Schwankungsrückstellung in Höhe von 2 % der zum 1. Jänner 2024 vorhandenen Deckungsrückstellung. Sofern das Veranlagungsergebnis der Pensionskasse zum 31. Dezember 2023 den rechnungsmäßigen Überschuss übersteigt, ist der den rechnungsmäßigen Überschuss übersteigende Teil auf diese 2 % anzurechnen.
 (7) Die sich aus der Umstellung ergebenden Beiträge enthalten nicht die Kosten der Pensionskasse und die Versicherungssteuer, die beide vom Arbeit(Dienst)geber zusätzlich zu tragen sind.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258220)
 
 ## § 4 AUA-Betriebspensions-Änderungsgesetz
 **Verweisungen**
 § 4. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258221)
 
 ## § 5 AUA-Betriebspensions-Änderungsgesetz
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Wirtschaft betraut.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258222)
 
 ## § 6 AUA-Betriebspensions-Änderungsgesetz
 **Inkrafttreten**
 § 6. Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
-Version since 2023-12-23
+Version since 2023-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258223)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

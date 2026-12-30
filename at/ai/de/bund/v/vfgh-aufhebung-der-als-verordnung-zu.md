@@ -13,7 +13,7 @@ Diesen Aufenthaltstitel erhalten Asylwerber für die Dauer des Asylverfahrens (A
 Informationen über den Stand und die Dauer des Asylverfahrens sind in Zweifelsfällen von der zuständigen Asylbehörde einzuholen.
 Für § 19-Asylwerber sind im Hinblick auf die derzeitige Arbeitsmarktsituation und deren nur vorläufiges Aufenthaltsrecht, das auf Grund der künftig wesentlich rascher abgeschlossenen Asylverfahren in der Regel nur von kurzer Dauer sein wird, Beschäftigungsbewilligungen auch nach der dreimonatigen Wartefrist nur im Rahmen von Kontingenten gemäß § 5 zu erteilen.“
 des Erlasses des (ehemaligen) Bundesministers für Wirtschaft und Arbeit vom 11. Mai 2004, Z 435.006/6-II/7/04.
-Version since 2021-07-16
+Version since 2021-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236304)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 403/2003. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buehnen-fk-v/1.md): Allgemeine Bestimmungen · Voraussetzungen für den Nachweis der Fachkenntnisse · Durchführung der Ausbildung · Prüfungen · Zeugnisse zum Nachweis der Fachkenntnisse · Ausbildung im Ausland · Melde- und Auskunftspflichten · Ermächtigung
-- [§ 9 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buehnen-fk-v/2.md): Unterrichtsanstalten, Lehrberuf Veranstaltungstechnik · Übergangs- und Schlussbestimmungen
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buehnen-fk-v/1.md): Allgemeine Bestimmungen · Voraussetzungen für den Nachweis der Fachkenntnisse · Durchführung der Ausbildung · Prüfungen · Zeugnisse zum Nachweis der Fachkenntnisse · Ausbildung im Ausland · Melde- und Auskunftspflichten
+- [§ 8 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buehnen-fk-v/2.md): Ermächtigung · Unterrichtsanstalten, Lehrberuf Veranstaltungstechnik · Übergangs- und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

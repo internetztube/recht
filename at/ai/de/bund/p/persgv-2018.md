@@ -11,17 +11,17 @@ Ordinance, first published BGBl. II Nr. 63/2019. [in force today (official)](htt
 - 4. Personen, die ein Stipendium für das angestrebte Studium entweder auf Grund staatsvertraglicher Bestimmungen oder in gleicher Höhe aus jenen Mitteln einer österreichischen Gebietskörperschaft erhalten, die gemäß den Finanzvorschriften dieser Gebietskörperschaft ausdrücklich für Stipendien zu verwenden sind;
 - 5. Inhaberinnen und Inhaber von Reifeprüfungszeugnissen oder Reife- und Diplomprüfungszeugnissen österreichischer Auslandsschulen oder Inhaberinnen und Inhaber von staatlichen Abschlussprüfungen deutsch- oder ladinischsprachiger Südtiroler Sekundarschulen zweiten Grades, sofern damit nicht in Italien ohnehin der unmittelbare Hochschulzugang verbunden ist;
 - 6. Personen, die auf Grund der §§ 3, 8, 13 oder 75 Abs. 5 und 6 des Asylgesetzes 2005, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2017, oder nach früheren asylrechtlichen Bestimmungen, zum Aufenthalt im Bundesgebiet berechtigt sind.
-Version since 2019-03-05
+Version since 2019-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213436)
 
 ## § 2 PersGV 2018
 **Inkrafttreten, Außerkrafttreten**
 § 2. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge auf Zulassung zu einem Studium anzuwenden, die für das Wintersemester 2019/2020 und die Folgesemester gestellt werden; gleichzeitig tritt die Personengruppenverordnung 2014, BGBl. II Nr. 340/2013, außer Kraft.
-Version since 2019-03-05
+Version since 2019-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213437)
 
 ## § 3 PersGV 2018
 **Übergangsbestimmung**
 § 3. Die Personengruppenverordnung 2014, BGBl. II Nr. 340/2013, ist weiterhin auf alle bis einschließlich für das Sommersemester 2019 gestellten Anträge auf Zulassung zu einem Studium anzuwenden.
-Version since 2019-03-05
+Version since 2019-03-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213438)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

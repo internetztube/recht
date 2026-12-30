@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 134/2005. [in force today (official)](ht
 
 ## Art. 1 Zusätzliche Dienstfreistellungen von Personalvertretern
 Zusätzlich zu den gemäß § 25 Abs. 4 bzw. Abs. 5 des Bundes-Personalvertretungsgesetzes freigestellten Personalvertretern können im Bereich des Zentralausschusses beim Bundesministerium für Landesverteidigung eineinhalb Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme der Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienst freigestellt werden.
-Version since 2005-05-14
+Version since 2005-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064053)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

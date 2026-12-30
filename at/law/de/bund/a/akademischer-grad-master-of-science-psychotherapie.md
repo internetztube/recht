@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Science (Psychotherapie)“, Universität
 type: "verordnungen"
 first_published: "BGBl. II Nr. 12/2005"
 source_id: "20003898"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003898"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

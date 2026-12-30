@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 50 Schilling „WIG 74 – Wiener Internat
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 150/1974"
 source_id: "10004183"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004183"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

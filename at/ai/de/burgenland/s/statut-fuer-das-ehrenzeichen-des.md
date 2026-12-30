@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 32/2020. [in force today (official)](https:
 **Inhaber des Ehrenzeichens**
 (1) Das Ehrenzeichen des Landes Burgenland wird an Personen verliehen, die durch öffentliches oder privates Wirken besondere Leistungen für das allgemeine Wohl vollbracht oder sonst das Ansehen und die Entwicklung des Landes Burgenland gefördert haben, sowie an Personen, die sich Verdienste auf Sachgebieten erworben haben, die in Vollziehung Landessache sind.
 (2) Anregungen auf Verleihung des Ehrenzeichens des Landes Burgenland können im Wege der nach dem ordentlichen Wohnsitz des Auszuzeichnenden zuständigen Bezirksverwaltungsbehörde und in Ermangelung eines Wohnsitzes in Burgenland unmittelbar bei der Landesregierung gestellt werden.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022492)
 
 ## § 2 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 2**
@@ -39,7 +39,7 @@ Steckkreuz (Kleinod): Höhe 64 mm, Breite 64 mm. Vierteiliges Kreuz mit acht Spi
 - 9. Silberne Medaille des Landes Burgenland:
   - a) Medaille: Kreisrund, Durchmesser 40 mm, versilbert, mit Öse und Ring für das Band. Die Medaille zeigt auf der Vorderseite in Relief das burgenländische Landeswappen sowie seitlich je einen stilisierten Lorbeerzweig, auf der Rückseite die Inschrift „Für Verdienste“.
   - b) Band: Dreieckig gefaltetes 45 mm breites Moireeband in den zweifach aneinandergereihten Landesfarben Rot-Gold (Gelb).
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022493)
 
 ## § 3 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 3**
@@ -48,35 +48,35 @@ Version since 2020-09-01
 (3) Der Inhaber des Großen goldenen Ehrenzeichens des Landes Burgenland trägt die Dekoration an der linken Brustseite.
 (4) Der Inhaber des Großen silbernen Ehrenzeichens des Landes Burgenland trägt die Dekoration an der linken Brustseite.
 (5) Die Inhaber des goldenen Ehrenzeichens, des silbernen Ehrenzeichens, des Verdienstkreuzes sowie der Goldenen und Silbernen Medaille des Landes Burgenland tragen die Dekorationen am Bande an der linken Brustseite.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022494)
 
 ## § 4 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 4**
 Den Besitzern des Ehrenzeichens des Landes Burgenland ist das Tragen der ihnen verliehenen Dekorationen im bildgetreuen, verkleinerten Maßstab (Miniaturen) sowie in Form von Rosetten, Röllchen oder Leisten im Knopfloch der bürgerlichen Kleidung gestattet. Uniformträgern ist das Tragen von Ordensspangen mit aufgelegter Miniatur, Frauen das Tragen der Miniaturen an einem maschenartig genähten Bande gestattet.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022495)
 
 ## § 5 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 5**
 (1) Jede mit einem Ehrenzeichen des Landes Burgenland ausgezeichnete Person ist berechtigt, die ihr zukommenden Dekorationen in der in den §§ 3 und 4 festgelegten Art zu tragen und sich als Inhaber dieser Auszeichnung zu bezeichnen. Andere Vorrechte sind damit nicht verbunden.
 (2) Die Dekorationen verbleiben im Eigentum der Beliehenen und deren Erben. Ausgenommen hievon sind die gesetzlich besonders geregelten Fälle des Verlustes bzw. der Abnahme von Orden und Ehrenzeichen.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022496)
 
 ## § 6 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 6**
 (1) Über die Verleihung des Ehrenzeichens ist dem Ausgezeichneten eine Urkunde auszustellen, die gleichzeitig mit der Dekoration auszufolgen ist.
 (2) Die Verleihungsurkunde ist in einfacher Ausstattung anzufertigen.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022497)
 
 ## § 7 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 7**
 Personen, welche im Zeitpunkt des Inkrafttretens dieser Verordnung Inhaber eines Ehrenzeichens des Landes Burgenland sind, kann über Antrag oder von Amts wegen allenfalls ein Ehrenzeichen höherer Stufe nachträglich übergeben werden; dies jedoch nur unter der Voraussetzung, dass diesen Personen schon bei der seinerzeitigen Verleihung ein Ehrenzeichen höherer Stufe nach Maßgabe dieser Verordnung zugekommen wäre.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022498)
 
 ## § 8 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 8**
 (1) Diese Verordnung tritt am 1. September 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung LGBl. Nr. 32/2020 tritt die Verordnung, mit welcher das Statut für das Ehrenzeichen des Landes Burgenland neu festgesetzt wird, LGBl. Nr. 20/1967 in der Fassung der Verordnung LGBl. Nr. 25/1967, außer Kraft.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022499)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

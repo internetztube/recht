@@ -4,6 +4,8 @@ short: "Offizielle Zeichen betreffend Qualitätskennzeichen für Fischereiproduk
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 302/2003"
 source_id: "20002771"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002771"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

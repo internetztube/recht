@@ -4,6 +4,8 @@ short: "Aufhebung der bundesgesetzlichen Zweckbindung betreffend Erträgnisse au
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 25/2025"
 source_id: "20012912"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012912"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

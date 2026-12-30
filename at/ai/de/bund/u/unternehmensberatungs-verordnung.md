@@ -21,7 +21,7 @@ Ordinance, first published BGBl. II Nr. 94/2003. [in force today (official)](htt
   - a) den erfolgreichen Abschluss einer einschlägigen Grundausbildung der Beratungsberufe (zumindest im Ausmaß von 230 Stunden) und
   - b) eine mindestens zweieinhalbjährige fachlich einschlägige Tätigkeit.
 (2) Unter fachlich einschlägiger Tätigkeit im Sinne des Abs. 1 sind insbesondere Tätigkeiten im Gewerbe der Unternehmensberatung, der Leitung von Unternehmen, im leitenden Management oder als Wirtschaftstreuhänder, die die umfassende Analyse von Organisationen oder ihres Umfeldes, die Entwicklung von Lösungsansätzen und deren allfällige Umsetzung durch Beratung und Intervention sowie die Steuerung von Beratungs- und Kommunikationsprozessen innerhalb von Organisationen und gegenüber dem Markt zum Gegenstand haben, zu verstehen.
-Version since 2010-09-14 (BGBl. II Nr. 294/2010)
+Version since 2010-09-14 (BGBl. II Nr. 294/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121640)
 Decisions (4 of 4):
 - [VwGH Ra 2026/04/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/08/JWT_2026040005_20260817L00.md) 2026-08-17: Maßgeblich sei § 1 Abs. 1 Z 3 Unternehmensberatungs-Verordnung, da der Abschluss des rechtswissenschaftlichen Studiums als Abschluss einer fachlich einschlägigen Studienrichtung angesehen werden könne.
 - [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: Damit liege aber kein Studium im Sinn des § 1 Abs. 1 Z 3 lit. a der Unternehmensberatungs-Verordnung (Studienrichtung, die betriebswirtschaftliche und/oder wirtschaftsrechtliche Kenntnisse vermittelt) bzw. im Fall der individuellen Befähigung nach § 19 GewO 1994 kein Ergebnisäquivalent vor.
@@ -33,13 +33,13 @@ Decisions (4 of 4):
 Befähigungsnachweis für die auf den Personenkreis der Führungskräfte
 eingeschränkte Arbeitsvermittlung
 § 2. Die Befähigung zur Ausübung des Nebenrechtes der Unternehmensberater einschließlich der Unternehmensorganisatoren der auf den Personenkreis der Führungskräfte eingeschränkten Arbeitsvermittlung ist durch das Zeugnis über die hierfür vorgesehene erfolgreich abgelegte zusätzliche Befähigungsprüfung nachzuweisen.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039051)
 
 ## § 3 Unternehmensberatungs-Verordnung
 **Übergangsbestimmung**
 § 3. (1) Das Zeugnis über eine erfolgreich abgelegte Befähigungsprüfung gemäß § 2 der Verordnung BGBl. Nr. 254/1978 in der Fassung der Verordnung BGBl. Nr. 353/1989 sowie das Zeugnis über eine erfolgreich abgelegte Prüfung gemäß § 2 der Unternehmensberater-Befähigungsnachweisverordnung, BGBl. II Nr. 34/1998, gelten als Zeugnis über die Befähigungsprüfung gemäß § 1 Abs. 1 Z 1.
 (2) Der erfolgreiche Besuch der Hochschule für Welthandel in Wien gemäß der Studien- und Prüfungsordnung, BGBl. Nr. 318/1930, und der Besuch einer Technischen Hochschule gemäß der Verordnung des Bundesministeriums für Unterricht vom 21. Juli 1949, BGBl. Nr. 201, über die Staatsprüfungs- und Rigorosenordnung an den Technischen Hochschulen ist dem erfolgreichen Abschluss einer im § 1 Abs. 1 Z 3a genannten Studienrichtung gleichgestellt.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039052)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

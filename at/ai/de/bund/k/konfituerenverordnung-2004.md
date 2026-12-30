@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 367/2004. [in force today (official)](ht
 (2) Bei Mischungen wird der in Abs. 1 vorgeschriebene Mindestanteil der einzelnen Fruchtsorten proportional zu den verwendeten Prozentanteilen angepasst.
 (3) Diese Verordnung ist nicht anwendbar auf Erzeugnisse, die für die Herstellung von Backwaren, Konditorwaren und Mehlspeisen bestimmt sind.
 (4) Bei der Herstellung der in Abs. 1 genannten Erzeugnisse dürfen ausschließlich die in Anlage 1 genannten Zutaten und Rohstoffe verwendet werden, die mit Anlage 2 übereinstimmen.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276604)
 
 ## § 2 Konfitürenverordnung 2004
 **BEGRIFFSBESTIMMUNGEN**
@@ -45,11 +45,11 @@ wässriger Auszug von Früchten, der – abgesehen von technisch unvermeidbaren 
   - b) Fructosesirup
   - c) die aus Früchten gewonnenen Zuckerarten
   - d) brauner Zucker.
-Version since 2004-09-23
+Version since 2004-09-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055818)
 
 ## § 3 Konfitürenverordnung 2004
 § 3. Die in § 1 Abs. 1 definierten Erzeugnisse müssen mindestens 45 % lösliche Trockenmasse (Refraktometerwert) enthalten; hiervon ausgenommen sind die Erzeugnisse, die den Anforderungen der Verordnung (EG) Nr. 1924/2006 über nährwert- und gesundheitsbezogene Angaben, ABl. Nr. L 12 vom 18.01.2007 S. 3, zuletzt geändert durch die Verordnung (EU) Nr. 1047/2012, ABl. Nr. L 310 vom 09.11.2012 S. 36, in Bezug auf einen reduzierten Zuckeranteil entsprechen, und die Erzeugnisse bei denen Zucker ganz oder teilweise durch Süßungsmittel ersetzt wurde.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276605)
 
 ## § 4 Konfitürenverordnung 2004
 **KENNZEICHNUNGSBESTIMMUNGEN**
@@ -61,28 +61,28 @@ Version since 2026-06-14 (BGBl. II Nr. 52/2026)
 (6) Die Angabe gemäß Abs. 5 ist deutlich lesbar im selben Sichtfeld wie die Bezeichnung anzubringen.
 (7) Unbeschadet des Abs.1 können die in in § 1 Abs. 1 genannten Bezeichnungen gemäß den Gepflogenheiten auch für nicht unter diese Verordnung fallende Erzeugnisse verwendet werden, wenn das mit dem Schutz der Verbraucher vor Täuschung vereinbar ist.
 (8) Für das in § 1 Abs. 1 Z 5 definierte Erzeugnis kann in der Bezeichnung „Zitrusmarmelade“ das Wort „Zitrus“ durch die Bezeichnung der verwendeten Zitrusfrüchte ersetzt werden.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276606)
 
 ## § 5 Konfitürenverordnung 2004
 **SCHLUSSBESTIMMUNGEN**
 § 5. Mit In-Kraft-Treten dieser Verordnung tritt die Konfitürenverordnung, BGBl. Nr. 897/1995, außer Kraft.
-Version since 2004-09-23
+Version since 2004-09-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055821)
 
 ## § 6 Konfitürenverordnung 2004
 § 6. (1) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 12. Juli 2004 entsprechend den Bestimmungen der Konfitürenverordnung, BGBl. Nr. 897/1995, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
 (2) Erzeugnisse, die nicht den Anforderungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 52/2026 entsprechen und vor dem 14. Juni 2026 gekennzeichnet wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276607)
 
 ## § 7 Konfitürenverordnung 2004
 § 7. § 1 Abs. 1 Z 1, 2, 4, 5 und 6, § 3, § 4 Abs. 1 bis 4 und 6 bis 8, § 6, § 7, § 8, Anlage 1 Z 1 bis 13, sowie Anlage 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 52/2026 treten am 14. Juni 2026 in Kraft.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276608)
 
 ## § 8 Konfitürenverordnung 2004
 § 8. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2001/113/EG des Rates vom 20. Dezember 2001 über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung, ABl. Nr. L 10 vom 12.1.2002.
 - 2. Richtlinie 2004/84/EG des Rates vom 10. Juni 2004 zur Änderung der Richtlinie 2001/113/EG über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung, ABl. Nr. L 219 vom 19.6.2004.
 - 3. Richtlinie (EU) 2024/1438 zur Änderung der Richtlinien des Rates 2001/110/EG über Honig, 2001/112/EG über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, 2001/113/EG über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung und 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 2024/1438 vom 24.05.2024.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276611)
 
 ## Anl. 1 Konfitürenverordnung 2004
 **Anlage 1**
@@ -100,7 +100,7 @@ Den in § 1 Abs. 1 definierten Erzeugnissen können folgende Stoffe zugesetzt we
 - 11. Spirituosen, Wein und Likörwein, Nüsse, Kräuter, Gewürze, Vanille und Vanilleauszüge: in allen Erzeugnissen;
 - 12. Vanillin: in allen Erzeugnissen;
 - 13. Lebensmittelzusatzstoffe, sofern deren Verwendung gemäß den Bestimmungen der Verordnung (EG) Nr. 1333/2008 über Lebensmittelzusatzstoffe, ABl. Nr. L 354 vom 31.12.2008 S. 16, zuletzt geändert durch die Verordnung (EU) 2025/1337, ABl. Nr. L 2025/1337 vom 11.07.2025, zugelassen wurde.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276609)
 
 ## Anl. 2 Konfitürenverordnung 2004
 **Anlage 2**
@@ -111,7 +111,7 @@ Version since 2026-06-14 (BGBl. II Nr. 52/2026)
   - – Konzentrieren, sofern sie sich technisch dafür eignen.
 - 2. Aprikosen/Marillen und Pflaumen/Zwetschken, die zur Herstellung von Konfitüre bestimmt sind, dürfen anderen Trocknungsverfahren als der Gefriertrocknung unterzogen werden.
 - 3. Die Schalen von Zitrusfrüchten können in Lake haltbar gemacht werden.
-Version since 2026-06-14 (BGBl. II Nr. 52/2026)
+Version since 2026-06-14 (BGBl. II Nr. 52/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276610)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

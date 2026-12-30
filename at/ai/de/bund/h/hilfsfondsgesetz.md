@@ -5,13 +5,13 @@ Federal act, first published BGBl. Nr. 25/1956. [in force today (official)](http
 ## § 1 Hilfsfondsgesetz
 § 1. (1) Das Bundesministerium für Finanzen wird ermächtigt, zur Hilfeleistung an politische Verfolgte einen Betrag von insgesamt 550 Millionen Schilling zu widmen; dieser Betrag ist in einen zu diesem Zweck zu errichtenden Fonds einzubringen, dessen Aufgabe es ist, nach Maßgabe seiner Statuten Personen, die in der Zeit zwischen dem 5. März 1933 und dem 8. Mai 1945 aus politischen Gründen – mit Ausnahme wegen nationalsozialistischer Betätigung – verfolgt worden sind, ihren Wohnsitz und ständigen Aufenthalt im Auslande haben und keine im Opferfürsorgegesetz vorgesehenen Leistungen – ausgenommen Haftentschädigung – erhalten haben, Hilfe zu leisten.
 (2) Dieser Betrag ist innerhalb von elf Jahren, beginnend im Jahre 1955, in jährlichen Teilbeträgen, flüssigzumachen.
-Version since 1956-02-17
+Version since 1956-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026607)
 
 ## § 1a Hilfsfondsgesetz
 § 1a. (1) Das Bundesministerium für Finanzen wird ermächtigt, dem auf Grund des § 1 Abs. 1 dieses Bundesgesetzes errichteten Fonds einen weiteren Betrag von 600 Millionen Schilling zuzuwenden. Dieser Betrag ist in fünfzehn gleichen aufeinanderfolgenden Vierteljahresraten zu je 40 Millionen Schilling zur Zahlung fällig. Die Fälligkeit der ersten Rate tritt zwei Monate nach Inkrafttreten des Finanz- und Ausgleichsvertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland vom 27. November 1961 ein.
 (2) Der im Abs. 1 genannte Betrag ist nach Maßgabe der Fondsstatuten ausschließlich für Zuwendungen wegen Berufsschäden und wegen Schäden infolge des Abbruches oder einer mehr als 3 ½jährigen Unterbrechung einer Berufsausbildung oder einer vorberuflichen Ausbildung zu verwenden.
 (3) In den Statuten des Fonds ist sicherzustellen, daß Personen, die am 13. März 1938 die deutsche Staatsangehörigkeit besessen haben und infolge politischer Verfolgung aus Österreich ausgewandert sind, den im § 1 Abs. 1 genannten Begünstigten gleichgestellt werden. Der Ablauf der in den Fondsstatuten zur Stellung von Anträgen bestimmten Frist steht der Antragstellung der vorgenannten gleichgestellten Personen nicht entgegen; für derartige Anträge ist in den Fondsstatuten eine neue Frist zu setzen.
-Version since 1962-10-11 (BGBl. Nr. 178/1962)
+Version since 1962-10-11 (BGBl. Nr. 178/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026608)
 
 ## § 1b Hilfsfondsgesetz
 § 1b. (1) Der Bundesminister für Finanzen wird ermächtigt, dem Fonds zur Hilfeleistung an politisch Verfolgte einen weiteren Betrag von 440 Mill. S zu widmen, der in folgenden Teilbeträgen anzuweisen ist:
@@ -37,16 +37,16 @@ wenn die selbst nicht verfolgte Hinterbliebene die Voraussetzungen des Abs. 2 Z 
 (6) Ein Rechtsanspruch auf die Leistung einer Aushilfe besteht nicht.
 (7) Der Fonds trägt die Kosten seiner Verwaltung.
 (8) Die bei Auflösung des Fonds nicht verteilten Mittel sind dem Bund abzuführen.
-Version since 1977-01-01 (BGBl. Nr. 714/1976)
+Version since 1977-01-01 (BGBl. Nr. 714/1976), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026609)
 
 ## § 2 Hilfsfondsgesetz
 § 2. (1) Der zu errichtende Fonds sowie die von diesem gemäß den Statuten beteilten Personen – letztere hinsichtlich der ihnen aus dem Fonds zukommenden Leistungen – sind von allen bundesrechtlich geregelten Abgaben befreit. Die Abgabenbefreiung erstreckt sich jedoch nicht auf einen wirtschaftlichen Geschäftsbetrieb des Fonds, der über den Rahmen einer Vermögensverwaltung hinausgeht.
 (2) Die durch die Errichtung des Fonds unmittelbar veranlaßten Schriften sind von den Stempel- und Rechtsgebühren und von den Bundesverwaltungsabgaben befreit. Der Fonds ist von der Entrichtung der Stempelgebühren hinsichtlich seines Schriftverkehrs mit den öffentlichen Behörden und Ämtern befreit.
-Version since 1956-02-17
+Version since 1956-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026610)
 
 ## § 3 Hilfsfondsgesetz
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, bezüglich der Bundesverwaltungsabgaben die Bundesregierung betraut.
-Version since 1956-02-17
+Version since 1956-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026611)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,7 +20,7 @@ State law, first published LGBl. Nr. 33/1972. [in force today (official)](https:
 (12) Oberhalb oder seitlich der Siloluken muß ein Handgriff oder Haltebügel angebracht sein. Das Öffnen und Schließen der Luken sowie das Einsteigen in diese muß von einem sicheren Standplatz aus möglich sein. Die Silodecken und deren Öffnung von mehr als 0,40 m x 0,40 m lichter Weite sind mit Geländer zu versehen. Silopreßdecken dürfen nicht als Standplatz für das Verrichten von Arbeiten verwendet werden. Silos mit einer Höhe von mehr als 5 m sind mit einer fest verlegten Leiter oder mit Steigeisen auszustatten.
 (13) Fest verlegte Leitern sind so anzubringen, daß die Entfernung zwischen Sprossenfront und dem nächsten festen Gegenstand auf der Kletterseite mindestens 0,75 m, auf der Rückseite der Leiter mindestens 0,18 m beträgt. Von der Mittellinie der Leiter, nach beiden Seiten gemessen, muß ein freier Raum von mindestens 0,38 m Breite vorhanden sein. Lotrechte Leitern sowie Leitern, deren Lage von der Lotrechten nicht erheblich abweicht, müssen, wenn sie mehr als 5 m lang sind, von 3 m Höhe an eine durchlaufende Rückensicherung haben.
 (14) Steigeisen, die die Verbindung zu erhöhten oder vertieften Standplätzen bilden, dürfen nicht mehr als 0,40 m voneinander entfernt sein, sie müssen mindestens 0,18 m vom Mauerwerk abstehen. Im übrigen gilt Abs. 13 sinngemäß.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001692)
 
 ## § 2 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Abschnitt 2**
@@ -32,7 +32,7 @@ Version since 1972-11-04
 (4) Geländer sind standsicher herzustellen. Die Entfernung der oberen Geländerstange vom Fuß- oder Erdboden muß mindestens 1 m und darf höchstens 1,30 m betragen. Bei einer Geländerhöhe von mehr als 1,20 m ist eine Mittelstange anzubringen. Fußleisten müssen mindestens 5 cm hoch sein.
 (5) Stiegenläufe mit mehr als vier Stufen müssen mindestens auf einer Seite eine Anhaltestange besitzen. Freiliegende Stiegenläufe mit mehr als vier Stufen müssen an den absturzgefährlichen Stellen Geländer aufweisen. Es muß Vorsorge getroffen werden, daß abnehmbare Stiegen standfest und gegen Abgleiten gesichert aufgestellt werden können. Stiegenaustritte sind an den absturzgefährlichen Stellen mit Geländern und Fußleisten zu sichern.
 (6) Falltüren sind so anzuschlagen, daß die Türen eine sichere Umwehrung der Türöffnung bilden, und gegen Selbstzufallen zu sichern.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001693)
 
 ## § 40 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Abschnitt 5**
@@ -41,13 +41,13 @@ Version since 1972-11-04
 **§ 40**
 (1) Dienstnehmer, für die bei ihrer Beschäftigung die Möglichkeit einer Schädigung der Augen durch Staube, Splitter, Späne, Körner, ätzende oder heiße Flüssigkeiten, Dämpfe, glühende oder geschmolzene Materialien, blendendes Licht oder schädliche Strahlung besteht, sind Schutzbrillen, Schutzschirme oder Gesichtsmasken zur Verfügung zu stellen.
 (2) Dienstnehmern, die gesundheitsschädigenden Lärmeinwirkungen ausgesetzt sind, sind Gehörschutzmittel zur Verfügung zu stellen.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001729)
 
 ## § 41 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Schutz der Atmungsorgane**
 **§ 41**
 Dienstnehmern, deren Atmungsorgane einer gesundheitsschädlichen Einwirkung von Stauben, Dämpfen oder Gasen ausgesetzt sind, sind geeignete Atemschutzgeräte zur Verfügung zu stellen.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001730)
 
 ## § 42 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Arbeits- und Schutzkleidung**
@@ -58,7 +58,7 @@ Version since 1972-11-04
 (4) Für Arbeiten unter einer größeren betriebsbedingten Nässe-, Hitze- oder Kälteeinwirkung oder unter dem Einfluß gesundheitsschädlicher Strahlung ist den damit Beschäftigten die jeweils erforderliche Schutzkleidung zur Verfügung zu stellen.
 (5) Für Arbeiten im Freien ist erforderlichenfalls den Dienstnehmern Regen- und Kälteschutzkleidung zur Verfügung zu stellen.
 (6) Für Arbeiten an absturzgefährlichen Stellen sowie in Brunnen, Silos, Behältern, Schächten, Senk- und Jauchegruben, sind geprüfte Sicherheitsgürtel und Seile beizustellen.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001731)
 
 ## § 43 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Abschnitt 6**
@@ -66,7 +66,7 @@ Version since 1972-11-04
 **§ 43**
 (1) Auf das Verbot des Rauchens und der Verwendung von offenem Licht und Feuer sowie der Ausführung funkenbildender Arbeiten an Orten, an denen leicht brennbare Stoffe anfallen oder lagern, sowie an Orten, an denen leicht entzündliche oder feuergefährliche Stoffe erzeugt, verarbeitet oder gelagert werden, oder explosible Stau-, Dampf- oder Gas-Luftgemische entstehen können, ist durch deutlich sichtbare und dauerhafte Anschläge hinzuweisen.
 (2) In der Nähe der im Abs. 1 bezeichneten Orte sind nach Art und Umfang solcher Betriebsanlagen geeignete Feuerlöschmittel und Feuerlöschgeräte zur ersten Löschhilfe bereitzustellen. Diese müssen gut sichtbar, auffallend bezeichnet und leicht erreichbar sein. Die Feuerlöschgeräte sind mindestens alle zwei Jahre durch eine fachkundige Person auf ihren gebrauchsfähigen Zustand überprüfen zu lassen; über diese Prüfungen sind Nachweise zu führen.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001732)
 
 ## § 44 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Abschnitt 7**
@@ -75,7 +75,7 @@ Version since 1972-11-04
 **§ 44**
 (1) In jedem Betrieb sowie in vom Betrieb räumlich entfernten Arbeitsstätten und Unterkünften muß bei Verletzungen oder plötzlichen Erkrankungen Erste Hilfe geleistet werden können. Nötigenfalls ist der Verletzte oder Erkrankte sofort der Behandlung eines Arztes zuzuführen. Für eine vorläufige Versorgung Verletzter ist Sorge zu tragen.
 (2) Der Dienstgeber hat die für die Erste Hilfe notwendigen Mittel, und zwar insbesondere zur Blutstillung und vorläufigen Wundversorgung, in staubdicht schließenden Verbandbehältern, die in geeigneter Weise zu bezeichnen sind, jederzeit gebrauchsfertig und in hygienisch einwandfreiem Zustand bereitzuhalten Bei Ausstattung der Verbandbehälter ist auf die Anzahl der beschäftigten Dienstnehnmer, auf die Eigenart des Betriebes und seiner besonderen Gefahren Bedacht zu nehmen. Ferner muß eine Anleitung zur Ersten-Hilfe-Leistung in jedem Verbandkasten enthalten oder neben diesem angeschlagen sein. Bei der Waldarbeit sind jeder Arbeitspartie ausreichende Mittel für die Erste Hilfe mitzugeben.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001733)
 
 ## § 45 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Trinkwasser, Waschgelegenheiten, Aborte**
@@ -85,7 +85,7 @@ Version since 1972-11-04
 (3) Dienstnehmern, die bei ihrer Arbeit einer besonders starken Verschmutzung, der Einwirkung ätzender, giftiger oder infektiöser Stoffe oder großer Hitze ausgesetzt sind, sind zur Reinigung warmes Wasser, Seife, Handbürsten und Handtücher zur Verfügung zu stellen.
 (4) Den Dienstnehmern sind Abortanlagen zur Verfügung zu stellen, die den Vorschriften der Bauordnung und den Forderungen der Hygiene entsprechen müssen. Sie sind so anzulegen und auszustatten, daß sie ohne Gefahr der Erkältung benützt werden können.
 (5) Bei Abortanlagen, die nicht für Wasserspülung eingerichtet sind, müssen zur Vermeidung von Geruchsbelästigungen geeignete Vorkehrungen getroffen werden.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001734)
 
 ## § 46 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Umkleide-, Aufenthalts- und Wohnräume**
@@ -97,7 +97,7 @@ Version since 1972-11-04
 (5) Räume, die den Dienstnehmern für Wohnzwecke beigestellt werden, müssen den Bestimmungen der Bauordnung über Wohnräume entsprechen. Sie müssen insbesondere lüft- und beheizbar sowie beleuchtbar und versperrbar sein und mindestens ein unmittelbar ins Freie führendes Fenster haben. Dienstnehmern, die keinen eigenen Haushalt führen, sind ein versperrbarer Kleiderschrank und eine Bettstelle zur Verfügung zu stellen. Wird Bettwäsche beigestellt, so ist diese alle drei Wochen zu wechseln. Überdies muß der Wohnraum mit einem genügend großen Tisch und einer ausreichenden Zahl von Sitzgelegenheiten ausgestattet sein.
 (6) In jedem Wohnraum dürfen nur so viele Personen untergebracht werden, daß auf jede Person ein Luftraum von mindestens 10 m3 entfällt.
 (7) Für männliche und weibliche Dienstnehmer, die nicht miteinander verheiratet sind oder in Lebensgemeinschaft stehen, müssen die Wohnräume getrennt sein und getrennte Zugänge haben.
-Version since 1972-11-04
+Version since 1972-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001735)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -35,7 +35,7 @@ Ordinance, first published BGBl. II Nr. 256/2005. [in force today (official)](ht
 - – Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
 einzutragen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 383/2015)
-Version since 2025-12-31 (BGBl. II Nr. 337/2025)
+Version since 2025-12-31 (BGBl. II Nr. 337/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274973)
 
 ## § 2 Lohnkontenverordnung 2006
 § 2. (1) Folgende Bezüge, die nicht zum steuerpflichtigen Arbeitslohn gehören (§§ 3 und 26 EStG 1988), sind in das Lohnkonto aufzunehmen:
@@ -43,16 +43,16 @@ Version since 2025-12-31 (BGBl. II Nr. 337/2025)
 - 2. die steuerfreien Bezüge gemäß § 3 Abs. 1 Z 16b EStG 1988, die nicht steuerbaren Leistungen gemäß § 26 Z 4 EStG 1988, soweit es sich um Tagesgelder, Kilometergelder und pauschale Nächtigungsgelder handelt, sowie gemäß § 26 Z 5 lit. b, 6, 7 lit. a und Z 9 EStG 1988; bei § 26 Z 5 lit. b EStG 1988 ist ein Nachweis über die Höhe der Kosten der übernommenen Wochen-, Monats- oder Jahreskarte zum Lohnkonto zu nehmen.
 - 3. steuerfreie Mitarbeiterrabatte gemäß § 3 Abs. 1 Z 21 EStG 1988, die im Einzelfall 20% übersteigen.
 (2) Die steuerfreien Bezüge gemäß § 68 Abs. 1 und 2 EStG 1988 sind in das Lohnkonto aufzunehmen.
-Version since 2025-12-31 (BGBl. II Nr. 337/2025)
+Version since 2025-12-31 (BGBl. II Nr. 337/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274974)
 
 ## § 3 Lohnkontenverordnung 2006
 § 3. (1) Für Arbeitnehmer, die ausschließlich Bezüge gemäß § 25 Abs. 1 Z 4 lit. b EStG 1988 erhalten, die den Betrag von monatlich 200 Euro nicht übersteigen, kann die Führung eines Lohnkontos entfallen, sofern die erforderlichen Daten aus anderen Aufzeichnungen hervorgehen.
 (2) Für Arbeitnehmer, die ausschließlich steuerfreie pauschale Reiseaufwandsentschädigungen gemäß § 3 Abs. 1 Z 16c EStG 1988 erhalten, kann die Führung eines Lohnkontos entfallen, sofern die erforderlichen Daten aus anderen Aufzeichnungen hervorgehen.
-Version since 2024-02-24 (BGBl. II Nr. 64/2024)
+Version since 2024-02-24 (BGBl. II Nr. 64/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260524)
 
 ## § 4 Lohnkontenverordnung 2006
 § 4. Die Daten gemäß § 76 Abs. 1 EStG 1988 sowie gemäß Abs. 1 und 2 dieser Verordnung brauchen für Arbeitnehmer, die im Inland weder der beschränkten noch der unbeschränkten Steuerpflicht unterliegen, insoweit nicht in einem Lohnkonto angeführt werden, als sie aus anderen Aufzeichnungen des Arbeitgebers hervorgehen. Dies gilt nicht für Arbeitnehmer, die von inländischen Arbeitgebern ins Ausland entsendet werden.
-Version since 2005-08-24
+Version since 2005-08-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067434)
 
 ## § 5 Lohnkontenverordnung 2006
 § 5. (1) Diese Verordnung ist auf Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2005 enden.
@@ -61,7 +61,7 @@ Version since 2005-08-24
 (4) Für die Kalenderjahre 2022 und 2023 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Teuerungsprämie gemäß § 124b Z 408 EStG 1988 in das Lohnkonto aufzunehmen und auszuweisen, in welcher Höhe diese auf Grund einer lohngestaltenden Vorschrift gemäß § 68 Abs. 5 Z 1 bis 7 EStG 1988 geleistet wurde.
 (5) Für das Kalenderjahr 2024 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Mitarbeiterprämie gemäß § 124b Z 447 EStG 1988 aufzunehmen.
 (6) Für das Kalenderjahr 2025 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Mitarbeiterprämie gemäß § 124b Z 478 EStG 1988 aufzunehmen.
-Version since 2025-12-31 (BGBl. II Nr. 337/2025)
+Version since 2025-12-31 (BGBl. II Nr. 337/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274975)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

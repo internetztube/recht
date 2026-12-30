@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung des Rektorats der Universität Salzb
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 256/2010"
 source_id: "20006922"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006922"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

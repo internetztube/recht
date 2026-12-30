@@ -178,13 +178,13 @@ Ordinance, first published BGBl. II Nr. 440/2004. [in force today (official)](ht
 - 7. Praktische Übungen in den Grundsportarten
 - 8. Praktische Übungen in Gruppendynamik und Kommunikationstechniken
 - 9. Spezielle praktische Übungen
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192108)
 
 ## § 2 Ausmaß der Lehrverpflichtung der Bundeslehrer an Bundessportakademien
 § 2. (1) Diese Verordnung tritt mit 1. Oktober 2004 in Kraft.
 (2) Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht, Kunst und Sport über das Ausmaß der Lehrverpflichtung der Bundeslehrer an Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr. 348/1988, außer Kraft.
 (Anm.: (3)) Der Titel sowie § 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192109)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

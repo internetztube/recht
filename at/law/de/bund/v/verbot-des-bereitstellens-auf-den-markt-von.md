@@ -4,6 +4,8 @@ short: "Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzne
 type: "verordnungen"
 first_published: "BGBl. II Nr. 229/2009"
 source_id: "20006398"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006398"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 196/2009. [in force today (official)](ht
 **Lehrberuf Kälteanlagentechnik**
 § 1. (1) Der Lehrberuf Kälteanlagentechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Kälteanlagentechniker bzw. Kälteanlagentechnikerin) zu bezeichnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106507)
 
 ## § 2 Kälteanlagentechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -21,7 +21,7 @@ Version since 2009-07-01
 - 8. Ausführen der Arbeiten und Beachtung der facheinschlägigen Umweltvorschriften,
 - 9. Umgehen mit Kältemitteln unter Beachtung der Umweltverträglichkeit,
 - 10. Erfassen von technischen Daten und Anlegen von technischen Dokumentationen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106508)
 
 ## § 3 Kälteanlagentechnik-Ausbildungsordnung
 **Berufsbild**
@@ -69,7 +69,7 @@ Version since 2009-07-01
 | 40. | Kenntnis der einschlägigen Sicherheitsvorschriften und der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
 | 41. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106509)
 
 ## § 4 Kälteanlagentechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -78,7 +78,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Kälte- und Klimatechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106510)
 
 ## § 5 Kälteanlagentechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -87,7 +87,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106511)
 
 ## § 6 Kälteanlagentechnik-Ausbildungsordnung
 **Kälte und Klimatechnik**
@@ -100,7 +100,7 @@ Version since 2009-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106512)
 
 ## § 7 Kälteanlagentechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -113,7 +113,7 @@ Version since 2009-07-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106513)
 
 ## § 8 Kälteanlagentechnik-Ausbildungsordnung
 **Fachzeichnen**
@@ -122,7 +122,7 @@ Version since 2009-07-01
 - 2. einer Skizze für ein Regelschema einer kältetechnischen Anlage oder Einrichtung zu umfassen.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 75 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 90 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106514)
 
 ## § 9 Kälteanlagentechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -138,7 +138,7 @@ Version since 2009-07-01
 - 2. richtiger Zusammenbau,
 - 3. Funktionsfähigkeit,
 - 4. richtiges Verwenden der Messinstrumente und Werkzeuge.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106515)
 
 ## § 10 Kälteanlagentechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -146,14 +146,14 @@ Version since 2009-07-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Apparate, Geräte, Werkzeuge oder Schautafeln heranzuziehen. Fragen über die fachgerechte Entsorgung sowie über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106516)
 
 ## § 11 Kälteanlagentechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106517)
 
 ## § 12 Kälteanlagentechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -161,7 +161,7 @@ Version since 2009-07-01
 (2) Die Ausbildungsordnung für den Lehrberuf Kälteanlagentechniker, BGBl. Nr. 1091/1994, in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 30. Juni 2009 außer Kraft.
 (3) Lehrlinge, die am 30. Juni 2009 im Lehrberuf Kälteanlagentechniker ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Kälteanlagentechniker gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Kälteanlagentechnik gemäß dieser Verordnung voll anzurechnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106518)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

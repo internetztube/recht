@@ -5,13 +5,13 @@ State law, first published LGBl. Nr. 77/1991. [in force today (official)](https:
 ## § 1 SATZUNG-DER-LANDES-HYPOTHEKENBANK-BURGENLAND-HOL
 **§ 1**
 Aufgrund des § 16 Abs. 1 in Verbindung mit § 12 des Landes-Hypothekenbank Burgenland-Gesetzes, LGBl. Nr. 58/1991, wird die aus der Anlage ersichtliche Satzung der Landes-Hypothekenbank Burgenland Holding erlassen.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004032)
 
 ## § 2 SATZUNG-DER-LANDES-HYPOTHEKENBANK-BURGENLAND-HOL
 **§ 2**
 (1) Diese Verordnung tritt am 1. September 1991 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Satzung der Landes-Hypothekenbank Burgenland, LGBl. Nr. 15/1986 i.d.F. LGBl. Nr. 7/1987 außer Kraft.
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004033)
 
 ## Anl. 1 SATZUNG-DER-LANDES-HYPOTHEKENBANK-BURGENLAND-HOL
 **Anlage**
@@ -170,7 +170,7 @@ III. Jahresabschluß und Lagebericht
 IV. Schlußbestimmungen
 § 18 - Satzungsänderung, Auflösung der Holding
 § 19 - Übergangsbestimmungen
-Version since 1991-09-01
+Version since 1991-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004034)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

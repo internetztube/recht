@@ -4,6 +4,8 @@ short: "Aufhebung diverser Bestimmungen von Verordnungen über den Importausglei
 type: "kundmachungen"
 first_published: "BGBl. Nr. 61/1995"
 source_id: "10001373"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001373"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -10,7 +10,7 @@ Die neu herzustellenden Rampen 2, 3 und 4 der Anschlußstelle Weppersdorf (urspr
 - 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrassen einschließlich der Anschlußstellen Weppersdorf und Neutal mit ihren Rampen bzw. Zu- und Abfahrtsstraßen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Burgenländischen Landesregierung sowie bei den Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal aufliegenden Planunterlagen (Plan Nr. 885 im Maßstab 1 : 1 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik, BGBl. Nr. 16/1978, bezüglich der S 31 Burgenland Schnellstraße von km 27,792 bis km 30,12 und bezüglich der Rampen 2, 3 und 4 der Anschlußstelle Weppersdorf (ursprünglich Markt St. Martin/Weppersdorf) der B 62 Deutschkreutzer Straße von km 0,0 bis km 0,481 abgeändert.
-Version since 2001-02-17 (BGBl. II Nr. 88/2001)
+Version since 2001-02-17 (BGBl. II Nr. 88/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016589)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

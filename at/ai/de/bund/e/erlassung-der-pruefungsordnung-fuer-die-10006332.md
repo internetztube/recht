@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 261/1974. [in force today (official)](https
 - c) Pflanzenkunde.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1982-04-27 (BGBl. Nr. 183/1982)
+Version since 1982-04-27 (BGBl. Nr. 183/1982), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12073361)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 **Durchführung der praktischen Prüfung**
@@ -31,7 +31,7 @@ einfaches Feldmessen.
 (7) Für die Bewertung im Gegenstand „Prüfarbeit“ sind folgende Kriterien maßgebend:
 fachgerechte Ausführung,
 fachgerechtes Vorgehen bei Ausführung der Arbeit.
-Version since 1974-05-15
+Version since 1974-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069634)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 **Durchführung der theoretischen Prüfung**
@@ -56,14 +56,14 @@ Anatomie,
 Physiologie,
 handelsübliche Pflanzen.
 (10) Aus den ersten drei Bereichen ist je eine Aufgabe und aus dem vierten Bereich sind drei Aufgaben so zu stellen, daß sämtliche Aufgaben in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
-Version since 1974-05-15
+Version since 1974-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069635)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1974-05-15
+Version since 1974-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069636)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 **Zusatzprüfung**
@@ -71,14 +71,14 @@ Version since 1974-05-15
 (2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf „Blumenbinder und -händler (Florist)“ kann eine Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
 (4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
-Version since 2006-04-11 (BGBl. II Nr. 147/2006)
+Version since 2006-04-11 (BGBl. II Nr. 147/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077094)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 15. Mai 1974 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 15. Mai 1974 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben und die bis 31. Dezember 1974 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Jänner 1975 in Kraft.
-Version since 1982-04-27 (BGBl. Nr. 183/1982)
+Version since 1982-04-27 (BGBl. Nr. 183/1982), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12073363)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

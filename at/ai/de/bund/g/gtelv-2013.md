@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 506/2013. [in force today (official)](ht
 - 4. Konkretisierungen der Eintragung in bzw. die Austragung aus dem eHealth-Verzeichnisdienst (§§ 5 bis 8) sowie
 - 5. die Festlegung von Anforderungen für die Verarbeitung von Daten des eHealth-Verzeichnisdienstes (§ 9).
 (2) Nicht Gegenstand dieser Verordnung sind Regelungen zum 4. Abschnitt des GTelG 2012 (Elektronische Gesundheitsakte – ELGA).
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267984)
 
 ## § 2 GTelV 2013
 **2. Abschnitt**
@@ -21,7 +21,7 @@ Version since 2025-01-29 (BGBl. II Nr. 11/2025)
 **Rollen**
 § 2. (1) Bei der elektronischen Verarbeitung von Gesundheitsdaten und genetischen Daten (Art. 4 Z 15 und 13 DSGVO) haben Gesundheitsdiensteanbieter gemäß § 2 Z 2 GTelG 2012 ausschließlich die in der Anlage definierten Rollen zu verwenden. Gesundheitsdiensteanbieter, die in mehreren Rollen tätig werden, haben jeweils die auf den konkreten Verarbeitungsvorgang zutreffende Rolle zu verwenden.
 (2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann im Internet sowie über die Elektronische Verlautbarungs- und Informationsplattform des Bundes (EVI) gemäß § 5 WZEVI-Gesetz, BGBl. I Nr. 46/2023, eine nähere Beschreibung der in der Anlage genannten Rollen veröffentlichen, in der insbesondere einzelne Rollen erläutert oder Abgrenzungen der Rollen vorgenommen werden.
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267985)
 
 ## § 3 GTelV 2013
 **Aktualisierung des Rollenkataloges**
@@ -47,7 +47,7 @@ Version since 2025-01-29 (BGBl. II Nr. 11/2025)
 (7) Anträge, die den Kriterien gemäß Abs. 6 nicht entsprechen, sind mit Bescheid abzuweisen.
 (__________________
 Anm. 1: Art. 1 Z 6 der Novelle BGBl. II Nr. 11/2025 lautet: „In § 3 Abs. 3 Z 1, Z 2 und Z 4 wird jeweils die Wort- und Zeichenfolge „Antragstellerin/des Antragstellers“ durch die Wendung „antragstellenden Person“ ersetzt.“ In Abs. 3 Z 4 konnte diese Anweisung nicht eingearbeitet werden.)
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267986)
 Decisions (1 of 1):
 - [VwGH Ro 2025/11/0002](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/11/JWT_2025110002_20251111J00.md) 2025-11-11: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 Gemeinschaftsrecht Verordnung EURallg5 | cites: So hätten gemäß § 3 Abs. 1 GTelV 2013 Auftraggeber oder Dienstleister, die zur Auffassung gelangten, dass ihre Tätigkeit keiner der in Anlage 1 der GTelV 2013 genannten Rollen zugeordnet werden könne, bei einer Registrierungsstelle gemäß § 9 Abs. 3 GTelG 2012 die Eintragung einer neuen Rolle zu b …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=GTelV%202013%20%C2%A73)
@@ -70,28 +70,28 @@ zu enthalten sowie
 (4) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin (Anm. 1) hat im Rahmen der erstmaligen Eintragung von Gesundheitsdiensteanbietern in den eHealth-Verzeichnisdienst die eindeutige Kennung (OID) gemäß § 10 Abs. 1 Z 6 GTelG 2012 zu vergeben. Die Gesundheitsdiensteanbieter sind berechtigt, im Wege der zuständigen Registrierungsstelle den symbolischen Bezeichner festzulegen oder zu ändern, wenn diesbezüglich die Anforderungen gemäß § 10 Abs. 5 GTelG 2012 eingehalten werden.
 (_____________________
 Anm. 1: Art. 1 Z 17 der Novelle BGBl. II Nr. 11/2025 lautet: „In § 5 Abs. 2 und Abs. 5 wird jeweils die Wortfolge „Bundesminister für Gesundheit“ durch die Wortfolge „für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin“ ersetzt.“. Offensichtlich gemeint ist die Ersetzung in § 5 Abs. 2 und Abs.4.)
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267987)
 
 ## § 6 GTelV 2013
 **Eintragung durch Übermittlung aus Registern**
 § 6. (1) Die Registrierungsstellen gemäß § 9 Abs. 3 Z 1 GTelG 2012 haben dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin die in § 10 Abs. 1 GTelG 2012 genannten Daten von allen im jeweiligen Register gemäß § 9 Abs. 3 Z 1 lit. a bis i GTelG 2012 eingetragenen Gesundheitsdiensteanbietern zu übermitteln. Die Übermittlung hat von Montag bis Freitag zu erfolgen.
 (2) Die Pflicht zur Übermittlung gemäß Abs. 1 umfasst alle zum Übermittlungszeitpunkt zur Wahrnehmung der jeweiligen Rolle berechtigten Gesundheitsdiensteanbieter.
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 20, BGBl. II Nr. 11/2025)
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267988)
 
 ## § 7 GTelV 2013
 **Eintragung durch Meldung**
 § 7. (1) Die Registrierungsstellen gemäß § 9 Abs. 3 Z 2 GTelG 2012 haben dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin die in § 10 Abs. 1 GTelG 2012 genannten Daten der ihrem jeweiligen Wirkungsbereich zugeordneten Gesundheitsdiensteanbieter zu übermitteln. Die Übermittlung hat zumindest einmal monatlich, bei Wegfall der Berechtigung zur Wahrnehmung der Rolle jedoch unverzüglich, zu erfolgen.
 (2) Die Pflicht zur Übermittlung gemäß Abs. 1 umfasst alle zum Übermittlungszeitpunkt zur Wahrnehmung der jeweiligen Rolle berechtigten Gesundheitsdiensteanbieter.
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 22, BGBl. II Nr. 11/2025)
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267989)
 
 ## § 8 GTelV 2013
 **Eintragung durch Übermittlung an den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin**
 § 8. (1) Gesundheitsdiensteanbieter, für die gemäß § 9 Abs. 3 Z 3 GTelG 2012 der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die zuständige Registrierungsstelle ist, haben die für die Eintragung erforderlichen Daten gemäß § 10 Abs. 1 GTelG 2012 diesem oder dieser zu übermitteln. Jede Änderung dieser Daten, insbesondere der Wegfall der Berechtigung zur Wahrnehmung der Rolle, ist dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin unverzüglich zu übermitteln.
 (2) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat vor der erstmaligen Eintragung in den eHealth-Verzeichnisdienst die ihm oder ihr von dem Gesundheitsdiensteanbieter übermittelten Daten auf Vorliegen aller Voraussetzungen für die Eintragungen zu prüfen. Liegen die Voraussetzungen für die Eintragung vor, ist der Gesundheitsdiensteanbieter von dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin in den eHealth-Verzeichnisdienst einzutragen. Liegen die Voraussetzungen für die Eintragung nicht vor, ist über die nicht vorgenommene Eintragung ein Bescheid zu erlassen.
 (3) Beabsichtigt der Gesundheitsdiensteanbieter mit der Eintragung in den eHealth-Verzeichnisdienst auch die Eintragung in den Gesundheitsdiensteanbieterindex (§ 19 GTelG 2012), so hat er bei der Übermittlung der Daten gemäß Abs. 1 anzugeben, dass es sich bei ihm um einen ELGA-Gesundheitsdiensteanbieter (§ 2 Z 10 GTelG 2012) handelt und ist dies ausführlich zu begründen. Die Eintragung in den Gesundheitsdiensteanbieterindex setzt die Eintragung in den eHealth-Verzeichnisdienst voraus.
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267990)
 
 ## § 9 GTelV 2013
 **Verarbeitung von Daten des eHealth-Verzeichnisdienstes**
@@ -105,14 +105,14 @@ zu beschreiben.
 - 1. den Datenbestand zumindest einmal innerhalb von drei Werktagen zu aktualisieren,
 - 2. bei einer allfälligen Verknüpfung von Daten des eHealth-Verzeichnisdienstes mit eigenen Daten sicherzustellen, dass die Prüfung von Identität und Rolle von Gesundheitsdiensteanbietern ausschließlich anhand der vom eHealth-Verzeichnisdienst bereitgestellten Daten erfolgt (§ 4 Abs. 4 Z 2 iVm § 5 Abs. 1 GTelG 2012) und
 - 3. die Periodizität der Aktualisierung, die Protokollierung von Übermittlungen, die Maßnahmen zur Einhaltung der Anforderungen gemäß Z 2 sowie zur Einhaltung der technischen Anforderungen gemäß Abs. 1 in seinem IT-Sicherheitskonzept (§ 8 GTelG 2012) verbindlich festzulegen.
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267991)
 
 ## § 10 GTelV 2013
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Veröffentlichungen**
 § 10. Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin hat die in dieser Verordnung vorgesehenen Veröffentlichungen im Internet im Öffentlichen Gesundheitsportal Österreichs (§ 12a GTelG 2012) unter www.gesundheit.gv.at vorzunehmen.
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267992)
 
 ## § 11 GTelV 2013
 **Inkraft- und Außerkrafttreten**
@@ -120,7 +120,7 @@ Version since 2025-01-29 (BGBl. II Nr. 11/2025)
 (2) Mit Ablauf des 31. Dezember 2013 tritt die Gesundheitstelematikverordnung 2012, BGBl. II Nr. 483/2012, außer Kraft. Soweit die Gesundheitstelematikverordnung, BGBl. II Nr. 451/2008, in der Fassung der Verordnung BGBl. II Nr. 464/2010, noch in Geltung steht, tritt sie ebenfalls mit Ablauf des 31. Dezember 2013 außer Kraft.
 (3) § 1 Abs. 1 Z 5, die Überschrift des 2. Abschnitts, § 2, § 3 Abs. 1 und 2, Abs. 3 Z 1, 2, 4, 8 und 9 bis 11, Abs. 4, 6 und 7, § 5 Abs. 1 Z 1 bis 3 und Abs. 2 bis 4, § 6 Abs. 1, § 7 Abs. 1, § 8 samt Überschrift, die Überschrift zu § 9, § 9 und § 10 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 11/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 1 Abs. 1 Z 3, § 3 Abs. 5, § 4 samt Überschrift, § 6 Abs. 3, § 7 Abs. 3 und die Anlage 2 außer Kraft.
 (4) Für Medizinproduktehersteller (Teil 2 Z 34 der Anlage) ist § 2 Abs. 1 bis 31. Juli 2026 nicht anzuwenden.
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267993)
 
 ## Anl. 1 GTelV 2013
 **Anlage: Rollen**
@@ -195,7 +195,7 @@ Version since 2025-01-29 (BGBl. II Nr. 11/2025)
 - 37. Telemedizinischer Dienst
 - 38. National Contact Point (NCP)
 - 39. Schulgesundheitspflege
-Version since 2025-01-29 (BGBl. II Nr. 11/2025)
+Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267994)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

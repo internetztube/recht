@@ -10,7 +10,7 @@ Federal act, first published BGBl. I Nr. 31/2014. [in force today (official)](ht
 - 3. die Setzung von wachstums- und konjunkturbelebenden Impulsen.
 (2) Ein Rechtsanspruch auf Förderung besteht nicht.
 (3) Soweit eine Förderung nach diesem Bundesgesetz gewährt wird, können die zu Grunde liegenden Aufwendungen steuerlich nicht als Betriebsausgaben, Werbungskosten, Sonderausgaben oder außergewöhnliche Belastungen geltend gemacht werden.
-Version since 2024-05-01 (BGBl. I Nr. 51/2024)
+Version since 2024-05-01 (BGBl. I Nr. 51/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261493)
 
 ## § 2 Förderung von Handwerkerleistungen
 **Förderungsgegenstand und Förderungsvoraussetzungen**
@@ -21,23 +21,23 @@ Version since 2024-05-01 (BGBl. I Nr. 51/2024)
 (5) Der Förderungswerber muss nachweisen, dass die Zahlung auf das Konto des Leistungserbringers (Abs. 2) erfolgt ist.
 (6) Für die geförderte Arbeitsleistung dürfen keine weiteren Zuschüsse, Steuerbegünstigungen oder sonstige Förderungen in Anspruch genommen werden.
 (7) Die Maßnahmen müssen nach dem 1. März 2024 begonnen und vor dem 31. Dezember 2025 abgeschlossen werden.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269631)
 
 ## § 3 Förderung von Handwerkerleistungen
 **Förderungswerber**
 § 3. (1) Förderungswerber kann nur eine natürliche Person sein, die zum Zeitpunkt der Antragstellung in der Republik Österreich über einen aufrechten Wohnsitz verfügt.
 (2) Ist die Arbeitsleistung nicht vom Förderungswerber selbst beauftragt worden (insbesondere nicht vom Mieter, sondern vom Vermieter), so hat der Förderungswerber die auf ihn (anteilig) entfallenden Kosten mit einer entsprechenden Kostenabrechnung des Auftraggebers (insbesondere des Vermieters) nachzuweisen. Dies gilt sinngemäß für Maßnahmen, die im Auftrag einer Wohnungseigentümergemeinschaft erfolgen.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269632)
 
 ## § 4 Förderung von Handwerkerleistungen
 **Förderungsausmaß**
 § 4. Die Höhe der Förderung ist in den Richtlinien gemäß § 8 mit einem Fördersatz von 20% der förderbaren Kosten festzulegen, wenn die förderbaren Kosten je Rechnung und Förderwerber mindestens 250 Euro (ohne Umsatzsteuer) betragen. Die Höchstgrenze der förderbaren Kosten pro Förderungswerber, Wohneinheit und Kalenderjahr beträgt für im Jahr 2024 durchgeführte Maßnahmen 10 000 Euro (ohne Umsatzsteuer), für im Jahr 2025 durchgeführte Maßnahmen 7 500 Euro (ohne Umsatzsteuer). Pro Kalenderjahr und Förderwerber kann maximal ein Förderantrag genehmigt werden.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269633)
 
 ## § 5 Förderung von Handwerkerleistungen
 **Mitteleinsatz**
 § 5. Der Bundesminister für Wirtschaft, Energie und Tourismus kann Förderungen (einschließlich Verwaltungskosten) nach diesem Bundesgesetz im Gesamtausmaß von höchstens 300 Millionen Euro für die Jahre 2024 und 2025 gewähren.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269634)
 
 ## § 6 Förderung von Handwerkerleistungen
 **Abwicklungsstelle**
@@ -57,7 +57,7 @@ Version since 2025-07-01 (BGBl. I Nr. 26/2025)
 (6) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Gesetz der Kontrolle durch den Rechnungshof.
 (Anm.: Abs. 7 aufgehoben durch Art. 4 Z 8, BGBl. I Nr. 26/2025)
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 51/2024)
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269635)
 
 ## § 7 Förderung von Handwerkerleistungen
 **Förderungsverfahren**
@@ -67,7 +67,7 @@ Version since 2025-07-01 (BGBl. I Nr. 26/2025)
 (4) Bei Ablehnung sind dem Förderungswerber von der Abwicklungsstelle die für die Entscheidung maßgeblichen Gründe mitzuteilen.
 (5) Im Förderungsvertrag gemäß Abs. 3 sind Bedingungen, Auflagen und Vorbehalte aufzunehmen, die insbesondere der Einhaltung der Ziele dieses Bundesgesetzes dienen.
 (6) Die in den Verfahren nach diesem Bundesgesetz erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269636)
 
 ## § 8 Förderung von Handwerkerleistungen
 **Richtlinien**
@@ -84,7 +84,7 @@ Version since 2025-07-01 (BGBl. I Nr. 26/2025)
   - d) Einstellung und Rückforderung der Förderung
 - 6. Geltungsdauer,
 - 7. Evaluierung.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269637)
 
 ## § 8a Förderung von Handwerkerleistungen
 **Datenverarbeitung und -übermittlung zur Abwicklung und Kontrolle der Förderung**
@@ -99,23 +99,23 @@ Version since 2025-07-01 (BGBl. I Nr. 26/2025)
 - 2. personenbezogenen Daten der Dienstleister (insbesondere Name bzw. Firma, Anschrift bzw. Sitz, elektronische Zustelladresse).
 (8) Der Bundesminister für Wirtschaft, Energie und Tourismus und die Abwicklungsstelle haben alle Förderdaten zehn Jahre nach Ablauf des Kalenderjahres, in welchem die Förderung beantragt wurde, aufzubewahren und anschließend zu löschen.
 (9) Der Bundesminister für Wirtschaft, Energie und Tourismus wird ermächtigt, die nähere Ausgestaltung der Überprüfung des Vorliegens der Fördervoraussetzungen sowie weitere zur Kontrolle erforderliche datenschutzrechtliche Bestimmungen (insbesondere allfällige Anpassungen oder Ergänzungen von Daten) durch Aufnahme in die Förderungsrichtlinie gemäß § 8 festzulegen.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269638)
 
 ## § 9 Förderung von Handwerkerleistungen
 **Verweisung auf andere Rechtsvorschriften**
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2014-04-25
+Version since 2014-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162069)
 
 ## § 10 Förderung von Handwerkerleistungen
 **Personenbezogene Bezeichnungen**
 § 10. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2014-04-25
+Version since 2014-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162070)
 
 ## § 11 Förderung von Handwerkerleistungen
 **Vollziehung**
 § 11. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Energie und Tourismus betraut, hinsichtlich § 8 Abs. 1 der Bundesminister für Wirtschaft, Energie und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich § 8a Abs. 2 der Bundesminister für Inneres.
 (2) Der Bundesminister für Wirtschaft, Energie und Tourismus hat über die Vollziehung dieses Bundesgesetzes sowie über die dem Bund daraus erwachsenden Belastungen dem Nationalrat bis spätestens 31. Dezember 2024 zu berichten.
-Version since 2025-07-01 (BGBl. I Nr. 26/2025)
+Version since 2025-07-01 (BGBl. I Nr. 26/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269639)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

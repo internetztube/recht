@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 405/2009. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für die Berichtspflichten für landesgesundheitsfondsfinanzierte Krankenanstalten unabhängig davon, ob der Krankenanstaltenträger Unternehmer/Unternehmerin im Sinne des Unternehmensgesetzbuches (UGB) ist, und unabhängig von der Rechtsform des Krankenanstaltenträgers. Sie gilt für bestimmte periodisch zu erstellende, standardisierte externe Berichte und legt die Berichtsebenen, die Einzelberichte und deren Zwecke, Ziele, Inhalte, Berichtsobjekte, Gestaltung bzw. Schema, Verdichtungsgrad sowie die Adressaten, die Weitergabeform und die Erscheinungs- sowie Vorlagetermine fest.
 (2) Grundsätzlich hat das Krankenanstalten-Berichtswesen auf den vorhandenen Rechnungsabschlüssen für die Krankenanstalten bzw. die krankenanstaltenübergeordnete Ebene (zB Rechtsträger, Betreiber- bzw. Betriebsgesellschaften) zu basieren. Die Berichte haben, soweit sie aus dem bestehenden pagatorischen Rechnungswesen direkt ableitbar sind, auf Ebene der Krankenanstalten zu erfolgen und sind um zusätzliche Informationen der krankenanstaltenübergeordneten Ebene zu ergänzen. Die krankenanstaltenübergeordnete Ebene umfasst die Leistungen dieser Ebene sowie Bereiche, die von mehreren Krankenanstalten gemeinsam genützt werden (zB zentrale EDV, zentrale Buchhaltung). Wird ein Rechnungsabschluss nur für die krankenanstaltenübergeordnete Ebene erstellt, hat das Krankenanstalten-Berichtswesen auf dieser Ebene zu erfolgen, wobei für die in § 7 genannten Berichtsteile nach Maßgabe des § 7 und des Berichts-Handbuches (§ 10) eine Differenzierung auf Ebene der Krankenanstalten vorzunehmen ist.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112123)
 
 ## § 2 KRBV
 **Begriffsbestimmungen**
@@ -16,13 +16,13 @@ Version since 2010-01-01
 - 3. „Krankenanstalten-Berichtssystem“: Eine dem Informationszweck und -bedarf angepasste, geordnete Struktur von bestimmten Berichten einer Krankenanstalt bzw. der krankenanstaltenübergeordneten Ebene.
 - 4. „Berichte“: Unter einer internen oder externen Zwecksetzung zusammengefasste Informationen für interne (interne Berichte) oder externe (externe Berichte) Adressaten.
 - 5. „Berichts-Handbuch“: Das vom Bundesministerium für Gesundheit herausgegebene „Handbuch zum Krankenanstalten-Berichtswesen landesgesundheitsfondsfinanzierter Krankenanstalten“
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112124)
 
 ## § 3 KRBV
 **Finanzbuchführung, Inventar**
 § 3. (1) Zur ordnungsmäßigen Erfüllung der Berichtspflicht sind Bücher zu führen. Für die Finanzbuchführung, das Inventar und die Inventurverfahren gelten die §§ 190 bis 192 UGB.
 (2) Durch einen Kontenplan ist sicherzustellen, dass die verbuchten Geschäftsvorfälle nach einer sachlichen und zeitlichen Ordnung erfasst, in ihrer Entwicklung und Abwicklung verfolgt und einfach nachvollzogen werden können.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112125)
 
 ## § 4 KRBV
 **Rechnungsabschluss**
@@ -33,19 +33,19 @@ Version since 2010-01-01
 (5) Im Anhang, soweit ein solcher verpflichtend aufzustellen ist, sind die Bilanz und die Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage vermittelt wird. Für den Anhang gelten die §§ 236 ff. UGB.
 (6) Für die Aufstellung und den Inhalt des Rechnungsabschlusses gelten die Abgrenzungs-, Gliederungs- und Bewertungsvorschriften des UGB, soweit in dieser Verordnung in Verbindung mit dem Berichts-Handbuch (§ 10) nichts anderes bestimmt ist.
 (7) Sind im Rechnungsabschluss nicht landesgesundheitsfondsfinanzierte Bereiche (zB Langzeitpflegebereich) enthalten, sind diese, sofern dies das Rechnungswesen in seiner Differenziertheit (zB eigene Verrechnungskreise) zulässt, getrennt darzustellen. Macht der nicht landesgesundheitsfondsfinanzierte Bereich betragsmäßig über 50 % der im gesamten bzw. im zusammenfassenden Rechnungsabschluss ausgewiesenen Erträge bzw. Einnahmen aus, so kann im Einvernehmen mit dem Bundesministerium für Gesundheit eine vereinfachte Berichtslegung erfolgen.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112126)
 
 ## § 5 KRBV
 **Geschäftsjahr**
 § 5. Der Rechnungsabschluss ist in den ersten fünf Monaten des Geschäftsjahres für das vorangegangene Geschäftsjahr aufzustellen. Das Geschäftsjahr ist das Kalenderjahr.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112127)
 
 ## § 6 KRBV
 **Einzelvorschriften zum Rechnungsabschluss**
 § 6. (1) Für sämtliche Gegenstände des Anlage- und Umlaufvermögens sowie für die aktiven Rechnungsabgrenzungsposten besteht die grundsätzliche Aktivierungspflicht, sofern sie Aktivierungsfähigkeit aufweisen. Grundsätzliche Passivierungspflicht besteht für sämtliche Rückstellungen, Verbindlichkeiten und passiven Rechnungsabgrenzungsposten.
 (2) Vermögensgegenstände des Anlagevermögens mit zeitlich begrenzter Nutzung sind zu ihren Anschaffungs- oder Herstellungskosten, vermindert um Abschreibungen, anzusetzen. Kann eine Krankenanstalt, für die erstmals gemäß dieser Verordnung eine Bewertung des Anlagevermögens durchgeführt wird, zum Stichtag der Eröffnungsbilanz die effektiven Anschaffungs- oder Herstellungskosten nicht ohne unvertretbaren Aufwand feststellen, so können entsprechende Erfahrungs- oder Schätzwerte als Anschaffungs- oder Herstellungskosten angesetzt werden. Bereits abgeschriebene Anlagevermögensgegenstände sind mit einem Erinnerungsposten anzusetzen.
 (3) Unter der Bezeichnung „Eigenmittel i.w.S. + Mezzaninkapital“ ist der Unterschiedsbetrag zwischen der Summe aller Aktiva (Vermögen) einerseits und der Summe aller Schulden (Fremdkapital) andererseits als positive oder negative Größe zu berechnen.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112128)
 
 ## § 7 KRBV
 **Berichtssystem**
@@ -62,28 +62,28 @@ Dabei ist jedenfalls die Erlösstruktur für jede Krankenanstalt darzustellen. E
 (6) Der Bericht „Erlösstruktur“ hat nach dem im Berichts-Handbuch (§ 10) dargestellten Schema die Erlöse wiederzugeben.
 (7) Der Bericht „Zuschussstruktur“ hat nach dem im Berichts-Handbuch (§ 10) dargestellten Schema die Zuschüsse wiederzugeben.
 (8) Die angeführten Einzelberichte ergeben gemeinsam den Jahresbericht der Krankenanstalt, der zugleich der Gesamtbericht dieser Institution ist. Werden von einer übergeordneten Institution mehrere Krankenanstalten geführt, bilden die Jahresberichte der einzelnen Krankenanstalten gemeinsam den Gesamtbericht, der, soweit es das Berichts-Handbuch (§ 10) vorsieht, noch um den Jahresbericht der krankenanstaltenübergeordneten Ebene zu erweitern ist.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112129)
 
 ## § 8 KRBV
 **Vorlage, Aufbewahrung von Unterlagen und Aufbewahrungsfrist**
 § 8. (1) Die Einzelberichte sind vom Krankenanstaltenträger auf Vollständigkeit und Plausibilität zu prüfen, allenfalls richtig zu stellen und im Rahmen eines Gesamtberichts bis 30. Juni des Folgejahres dem Landeshauptmann zu übermitteln. Der Landeshauptmann hat die Einzelberichte auf Vollständigkeit und Plausibilität zu prüfen, allenfalls richtig zu stellen und diese dann im Rahmen eines Gesamtberichts dem Bundesministerium für Gesundheit bis 31. Juli vorzulegen.
 (2) Die Aufbewahrung von Unterlagen und die Aufbewahrungsfrist haben sich nach § 212 UGB zu richten.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112130)
 
 ## § 9 KRBV
 **Verweisungen**
 § 9. Soweit in dieser Verordnung auf Bestimmungen des UGB verwiesen wird, sind sie in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2009 anzuwenden.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112131)
 
 ## § 10 KRBV
 **Dokumentationsgrundlagen**
 § 10. Für die bundeseinheitliche Anwendung der Berichtspflichten sind die Bestimmungen im „Handbuch zum Krankenanstalten-Berichtswesen landesgesundheitsfondsfinanzierter Krankenanstalten“ des Bundesministeriums für Gesundheit samt den dazugehörenden Anhängen anzuwenden.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112132)
 
 ## § 11 KRBV
 **Inkrafttretens- und Übergangsbestimmungen**
 § 11. Diese Verordnung tritt mit 1. Jänner 2010 in Kraft und ist erstmals für den Berichtszeitraum des Jahres 2009 anzuwenden, wobei die Vorjahresdaten in der Meldung für das Jahr 2009 ausschließlich für die Berichte „Vermögens- und Kapitalstruktur“ sowie „Eigenmittelverteilungsrechnung“ anzugeben sind.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40112133)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -133,7 +133,7 @@ Washington -
 Wilna -
 Yverdon-les-Bains 12
 Zürich 14
-Version since 2008-01-11
+Version since 2008-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094627)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

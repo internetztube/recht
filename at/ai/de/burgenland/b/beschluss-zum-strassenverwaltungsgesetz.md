@@ -17,7 +17,7 @@ Gruppe C: 12, 19.
   - f) Königsdorferstraße. Von der Bundesstraße bei Königsdorf über Henndorf zur Landesstraße bei Jennersdorf 11 km.
 Bis zu der unter Punkt 2 bezeichneten Ergänzung des Straßenverwaltungsgesetzes sind die dort angeführten Straßen Gemeinschaftsstraßen.
 Es wird beurkundet, daß der vorstehende Beschluß gemäß Artikel 22 des Landesverfassungsgesetzes vom 15. Jänner 1926, L.G.Bl. Nr. 3, gefaßt worden ist.
-Version since 1928-08-17 (LGBl. Nr. 50/1928)
+Version since 1928-08-17 (LGBl. Nr. 50/1928), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000063)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

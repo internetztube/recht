@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 130/2009. [in force today (official)](https
 
 ## Art. 1 Lehrplan – Evangelischer Religionsunterricht an berufsbildenden Schulen
 Der in der Anlage wiedergegebene Lehrplan für den Evangelischen Religionsunterricht an berufsbildenden mittleren und höheren Schulen (einschließlich der Sonderformen) wurde vom Evangelischen Oberkirchenrat A. und H. B. erlassen und wird mit Wirksamkeit vom 1. September 2009 bekannt gemacht.
-Version since 2009-05-05
+Version since 2009-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40105504)
 
 ## Anl. 1 Lehrplan – Evangelischer Religionsunterricht an berufsbildenden Schulen
 **Anlage**
@@ -96,7 +96,7 @@ Semester 10:
 - – Religionskritik
 - – Friedensethik
 - – Zukunftsentwürfe, Utopien, Apokalypsen
-Version since 2020-09-01 (BGBl. II Nr. 395/2019)
+Version since 2020-09-01 (BGBl. II Nr. 395/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219809)
 
 ## Anl. 2 Lehrplan – Evangelischer Religionsunterricht an berufsbildenden Schulen
 **Anlage**
@@ -188,7 +188,7 @@ Semester 10:
 - – Religionskritik
 - – Thema „Frieden“ in der Elementarpädagogik
 - – Zukunftsentwürfe, Utopien, Apokalypsen
-Version since 2020-09-01 (BGBl. II Nr. 395/2019)
+Version since 2020-09-01 (BGBl. II Nr. 395/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219810)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

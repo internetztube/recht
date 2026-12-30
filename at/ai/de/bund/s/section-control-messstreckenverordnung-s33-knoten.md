@@ -8,15 +8,15 @@ Ordinance, first published BGBl. II Nr. 273/2021. [in force today (official)](ht
 (Anm.: lit. a mit Ablauf des 22.8.2021 außer Kraft getreten)
   - b) zwischen km 6,795 und km 0,600 der Richtungsfahrbahn St. Pölten einschließlich des im Gegenverkehr zu befahrenden Abschnitts der Richtungsfahrbahn Krems
 - 2. für die Fahrtrichtung Krems der Abschnitt der Richtungsfahrbahn Krems zwischen k 2,745 und km 6,725.
-Version since 2021-08-25
+Version since 2021-08-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235304)
 
 ## § 2 Section Control-Messstreckenverordnung S33 Knoten St. Pölten – St. Pölten Nord
 § 2. Beginn und Ende der überwachten Messstrecken sind anzukündigen.
-Version since 2021-06-26
+Version since 2021-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235300)
 
 ## § 3 Section Control-Messstreckenverordnung S33 Knoten St. Pölten – St. Pölten Nord
 § 3. § 1 Z 1 lit. a und Z 2 sowie § 2 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 1 Z 1 lit. b tritt mit 25. August 2021 in Kraft; § 1 Z 1 lit. a tritt mit Ablauf des 22. August 2021 außer Kraft.
-Version since 2021-06-26
+Version since 2021-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235301)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

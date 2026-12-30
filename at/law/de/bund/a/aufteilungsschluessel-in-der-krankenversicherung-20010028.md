@@ -4,6 +4,8 @@ short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (
 type: "verordnungen"
 first_published: "BGBl. II Nr. 299/2017"
 source_id: "20010028"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010028"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

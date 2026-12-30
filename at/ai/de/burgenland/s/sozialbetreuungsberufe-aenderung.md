@@ -9,7 +9,7 @@ Die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über 
 (Anm.: Die Änderungen wurden in die Vereinbarung über Sozialberufe, LGBl. Nr. 52/2005, eingearbeitet.)
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern, mit der die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe geändert wird, am 17. Oktober 2024 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß Art. 8a Abs. 2 zwischen dem Bund und den Ländern Vorarlberg, Tirol, Niederösterreich, Oberösterreich, Burgenland und Wien mit 1. Jänner 2025 in Kraft.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029256)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

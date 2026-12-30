@@ -4,6 +4,8 @@ short: "Initiative zur Schuldenreduktion für die ärmsten Entwicklungsländer -
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 118/2000"
 source_id: "20000987"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000987"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

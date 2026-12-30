@@ -4,6 +4,8 @@ short: "Leistung eines zusätzlichen Beitrages zum internationalen Fonds für la
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 348/1982"
 source_id: "10004352"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004352"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

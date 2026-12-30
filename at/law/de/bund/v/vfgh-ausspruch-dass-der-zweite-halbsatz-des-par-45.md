@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der zweite Halbsatz des § 45 der RL-BA 1977 gesetz
 type: "kundmachungen"
 first_published: "BGBl. Nr. 736/1990"
 source_id: "10001045"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001045"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 100/1993. [in force today (official)](https
 ## § 1 ERRICHTUNG-DES-TOURISTISCHEN-REGIONALVERBANDES-G
 **§ 1**
 In der Region Güssing wird im Interesse der Förderung des Tourismus der Regionalverband Güssing errichtet.
-Version since 1993-12-23
+Version since 1993-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006636)
 
 ## § 2 ERRICHTUNG-DES-TOURISTISCHEN-REGIONALVERBANDES-G
 **§ 2**
@@ -25,7 +25,7 @@ Rohr im Burgenland
 Sankt Michael im Burgenland
 Stegersbach
 Strem
-Version since 1996-05-04 (LGBl. Nr. 45/1996)
+Version since 1996-05-04 (LGBl. Nr. 45/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006638)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

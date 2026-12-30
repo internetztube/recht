@@ -6,12 +6,12 @@ Federal act, first published BGBl. I Nr. 121/2000. [in force today (official)](h
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Ausübungsvoraussetzungen, die Tätigkeit und Organisation von Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie.
 (2) Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie im Sinne dieses Bundesgesetzes sind Einrichtungen, die anhand der von Netzbetreibern und Marktteilnehmern zur Verfügung gestellten Daten, die Berechnung der für die einzelnen Marktteilnehmer und Netzbetreiber anfallende Ausgleichsenergie vornimmt, auf Basis von Angeboten von Stromerzeugern eine Rangfolge für den Abruf von Kraftwerken zur Aufbringung von Ausgleichsenergie erstellt und die Preise für Ausgleichsenergie ermittelt sowie Bilanzgruppen in organisatorischer und abrechnungstechnischer Hinsicht verwaltet.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013077)
 
 ## § 2 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Bilanzgruppenkoordinator**
 § 2. Wer eine Verrechnungsstelle für Transaktionen und Preisbildung für die Ausgleichsenergie betreibt, ist ein Bilanzgruppenkoordinator. Insoweit ein Bilanzgruppenkoordinator nach diesem Bundesgesetz als beliehenes Unternehmen handelt, hat es die ihm übertragenen Aufgaben unter Bedachtnahme auf das volkswirtschaftliche Interesse an einem funktionsfähigen Clearing und Settlement (§ 3 Abs. 1) zu besorgen.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013078)
 
 ## § 5 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Konzessionsrücknahme**
@@ -25,7 +25,7 @@ Version since 2000-12-02
 - 4. der Bilanzgruppenkoordinator seinen Aufgaben nachhaltig nicht sachgerecht und vorschriftsgemäß nachkommt.
 (3) Ein Bescheid, mit dem die Konzession zurückgenommen wird, wirkt wie ein Auflösungsbeschluss des Unternehmens, wenn nicht binnen drei Monaten nach Rechtskraft des Bescheides die Leitung und Verwaltung einer Verrechnungsstelle für Transaktionen und Preisbildung für die Ausgleichsversorgung als Unternehmensgegenstand aufgegeben wird und die Firma in diese Richtung geändert wird. Der Bundesminister für Wirtschaft und Arbeit hat eine Ausfertigung dieses Bescheides dem Firmenbuchgericht zuzustellen; die Konzessionsrücknahme ist in das Firmenbuch einzutragen.
 (4) Das Gericht hat auf Antrag der Finanzprokuratur, die vom Bundesminister für Wirtschaft und Arbeit in Anspruch zu nehmen ist, Abwickler zu bestellen, wenn die sonst zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten. Ist der Bundesminister für Wirtschaft und Arbeit der Ansicht, dass die zur Abwicklung berufenen Personen keine Gewähr für eine ordnungsgemäße Abwicklung bieten, so hat er im Wege der Finanzprokuratur bei dem für den Sitz des Bilanzgruppenkoordinators zuständigen, zur Ausübung der Gerichtsbarkeit in Handelssachen erster Instanz zuständigen Gerichtshof die Bestellung geeigneter Abwickler zu beantragen; der Gerichtshof entscheidet im Verfahren außer Streitsachen.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013081)
 
 ## § 6 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Erlöschen der Konzession**
@@ -37,7 +37,7 @@ Version since 2000-12-02
 - 5. mit der Eröffnung des Konkursverfahrens über das Vermögen des Bilanzgruppenkoordinators.
 (2) Das Erlöschen der Konzession ist vom Bundesminister für Wirtschaft und Arbeit durch Bescheid festzustellen. § 5 Abs. 3 und 4 sind anzuwenden.
 (3) Die Zurücklegung einer Konzession (Abs. 1 Z 3) ist nur schriftlich zulässig und nur dann, wenn zuvor die Leitung und Verwaltung der Verrechnungsstelle durch einen anderen Bilanzgruppenkoordinator übernommen worden ist.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013082)
 
 ## § 7 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Beteiligungen**
@@ -52,7 +52,7 @@ Version since 2000-12-02
 - 2. bis zur Feststellung durch den Bundesminister für Wirtschaft und Arbeit, dass der Grund für die erfolgte Untersagung nicht mehr besteht.
 (8) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 6, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 4 Abs. 1 Z 3 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 7 hat der Bundesminister für Wirtschaft und Arbeit beim gemäß Abs. 6 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihm bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Der Bilanzgruppenkoordinator und die betreffenden Aktionäre und sonstigen Anteilseigner haften dafür zur ungeteilten Hand. Gegen Beschlüsse, mit denen die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt werden, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Rekursgerichtes findet ein weiterer Rechtszug nicht statt.
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 8 Abs. 1 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013083)
 
 ## § 8 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Besondere Bewilligung**
@@ -62,7 +62,7 @@ Version since 2000-12-02
 - 3. für die Errichtung von Zweigstellen in einem Drittland.
 (2) Bei der Erteilung von Bewilligungen nach Abs. 1 gelten § 3 bis § 5 sinngemäß.
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Beschlüsse über solche Firmenbucheintragungen auch dem Bundesminister für Wirtschaft und Arbeit zuzustellen.
-Version since 2018-01-03 (BGBl. I Nr. 107/2017)
+Version since 2018-01-03 (BGBl. I Nr. 107/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195315)
 
 ## § 10 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Verfahren zur Ermittlung des Preises für Ausgleichsenergie**
@@ -70,7 +70,7 @@ Version since 2018-01-03 (BGBl. I Nr. 107/2017)
 (2) Die Preise für Ausgleichsenergie sind aus den Angeboten der für Ausgleichsenergielieferungen in Frage kommenden Kraftwerken (Bieterkurve) und der nachgefragten Ausgleichsenergie (Nachfragekurve) je Ausgleichsperiode zu bestimmen.
 (3) Die Preise für die Ausgleichsenergie sind unter Zugrundelegung eines marktorientierten Modells zu ermitteln. Dieses Modell ist von der Verrechnungsstelle zu erarbeiten und bedarf der Genehmigung der Regulierungsbehörde.
 (4) Der Preis für die Ausgleichsenergie in der Regelzone Vorarlberg richtet sich nach den Preisen im Regelblock der Energie Baden-Württemberg AG.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013086)
 
 ## § 11 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Allgemeine Bedingungen**
@@ -84,13 +84,13 @@ Version since 2000-12-02
 - 6. die wesentlichen, bei der Erfüllung ihrer Aufgaben zur Anwendung gelangenden Marktregeln.
 (3) Die Genehmigung ist, gegebenenfalls unter Vorschreibung von Auflagen, zu erteilen, wenn die Allgemeinen Bedingungen dem volkswirtschaftlichen Interesse an einem funktionsfähigen Strommarkt entsprechen und zur Erfüllung der im § 9 umschriebenen Aufgaben geeignet sind.
 (4) Der Bilanzgruppenkoordinator ist verpflichtet, über Aufforderung der Elektrizitäts-Control GmbH die Allgemeinen Bedingungen zu ändern oder neu zu erstellen.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013087)
 
 ## § 12 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Clearinggebühr**
 § 12. (1) Für die mit der Erfüllung der Aufgaben eines Bilanzgruppenkoordinators erbrachten Leistungen hat die Elektrizitäts-Control GmbH eine Gebühr tarifmäßig zu bestimmen. Dieser Gebühr sind die mit der Erfüllung der Aufgaben verbundenen Aufwendungen einschließlich eines angemessenen Gewinnzuschlages zugrunde zu legen. Die mit den Leistungen korrespondierenden Preisansätze sind kostenorientiert zu bestimmen. Bemessungsgrundlage ist der Umsatz an elektrischer Energie der jeweiligen Bilanzgruppe. Die besonderen Bilanzgruppen für Netzverluste sowie Transaktionen betreffend Ökoenergie sind nicht mit einer Clearinggebühr zu belasten.
 (2) Die Verlautbarung des zur Bestimmung der Clearinggebühr bestimmten Tarifes ist auf Kosten des Bilanzgruppenkoordinators von der Elektrizitäts-Control GmbH im Amtsblatt zur Wiener Zeitung zu veranlassen.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013088)
 
 ## § 13 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Inkrafttretens- und Übergangsbestimmung**
@@ -98,12 +98,12 @@ Version since 2000-12-02
 (2) Die Bilanzgruppenkoordinatoren haben Vorsorge zu treffen, dass die für die Aufnahme ihrer Tätigkeit erforderlichen organisatorischen und technischen Einrichtungen am 1. Oktober 2001 gegeben sind.
 (3) Sofern die Voraussetzungen für eine Vollliberalisierung des Elektrizitätsbinnenmarktes bereits zu einem früheren Zeitpunkt vorliegen, kann der Bundesminister für Wirtschaft und Arbeit durch Verordnung diesen Zeitpunkt frühestens auf den 1. Juli 2001 vorverlegen.
 (4) § 8 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft.
-Version since 2017-07-27 (BGBl. I Nr. 107/2017)
+Version since 2017-07-27 (BGBl. I Nr. 107/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195316)
 
 ## § 14 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft und Arbeit betraut. Hinsichtlich des § 7 hat die Vollziehung im Einvernehmen mit dem Bundesminister für Justiz zu erfolgen.
-Version since 2000-12-02
+Version since 2000-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013090)
 
 ## Art. 1 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Artikel 1**
@@ -116,7 +116,7 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 - 1. der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, zuletzt geändert durch die Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 23.06.2016 S. 1,
 - 2. der delegierten Verordnung (EU) 2017/565 zur Ergänzung der Richtlinie 2014/65/EU in Bezug auf die organisatorischen Anforderungen an Wertpapierfirmen und die Bedingungen für die Ausübung ihrer Tätigkeit sowie in Bezug auf die Definition bestimmter Begriffe für die Zwecke der genannten Richtlinie, ABl. Nr. L 87 S. 1, und
 - 3. der delegierten Verordnung (EU) 2017/567 zur Ergänzung der Verordnung (EU) Nr. 600/2014 im Hinblick auf Begriffsbestimmungen, Transparenz, Portfoliokomprimierung und Aufsichtsmaßnahmen zur Produktintervention und zu den Positionen, ABl. Nr. L 87 S. 90.
-Version since 2017-07-27
+Version since 2017-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195314)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

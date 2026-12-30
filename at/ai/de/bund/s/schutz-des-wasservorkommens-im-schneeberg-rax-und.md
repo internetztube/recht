@@ -4,12 +4,12 @@ Ordinance, first published BGBl. Nr. 353/1965. [in force today (official)](https
 
 ## § 1 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 1. Das Quell- und Grundwasservorkommen des im § 2 umschriebenen Gebietes wird – unbeschadet bestehender Rechte – vorzüglich der Trinkwasserversorgung gewidmet.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131098)
 
 ## § 2 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 2. Die Grenzen dieses Widmungsgebietes verlaufen über folgende Punkte und Linien:
 Vom Naßkamm nach Westen auf der Höhenschichtenlinie 1000 bis zum Steingraben-Bohnkogel (Kote 1094)-Auf der Öd (Kote 1100)-oberhalb Almbauer und Schlapfen zum Ziegler im Äußeren Krampengraben (Karlsgraben)-Sattel zwischen Kuhkogel und Glockriegel-„Ausgang“ (Kote 1248)-„Durchfall“-Nordflanke des Schwarzkogels (in zirka 1300m Höhe)-etwa 500m östlich um die Bodnerau zum Großen Draxlerkogel-Westflanke des kleinen Waxeneck-Tabersattel (Kote 1484)-Richtung Steinalpl bis zur Höhenschichtenlinie 1100-dieser entlang bis zum Schnittpunkt mit dem Baumtalgraben und weiter zur Großen Goldgrubhöhe (Kote 1425)-Kote 1415-Kote 1330-Glatzeter Kogel (Kote 1594)-Hüttenkogel (Kote 1391)-Rauhenstein (Kote 1529)-Kleiner Sonnleitstein (Kote 1404)-südlich der Wallneralm zum Zusammenfluß des Schwarzriegelbaches mit dem Naßbach-diesen abwärts bis zur Einmündung in die Schwarza-diese aufwärts bis zur Einmündung des Voistalbaches-der südlichen Seite der Voistalstraße entlang bis zum Wegscheidbauer-zum Sattel unterhalb der Sparbacherhütte (Kote 1248)-in Fallinie Richtung Losenheim bis zur Höhenschichtenlinie 1000-dieser entlang bis zum Schnittpunkt mit dem Mieseltal-Kaltwassersattel (Kote 1322)-in Fallinie zum Rohrbachgraben bis zur Höhenschichtenlinie 760-dieser entlang zum Bischofskogel-am Südrand der Rohrbachgrabenstraße entlang bis zur Puchberger Straße-dem Nordrand der Puchberger Straße folgend Richtung Stixenstein, die Mahrwiese im Osten umfahrend, dann der Höhenschichtenlinie 500 westlich von Sieding entlang bis zum Gadenweithtal-südlich der Fuchsleiten zur Kote 903 nördlich Prigglitz-Kote 912 nördlich vom Schlößl (St. Christof)-auf der Höhenschichtenlinie 900 bis zur westlichen Katastralgemeindegrenze nördlich Payerbach-dieser entlang zur Höhenschichtenlinie 700-dieser Höhenlinie entlang bis nördlich Hirschwang-gegenüber der Seilbahnstation die Schwarza querend-vom Westufer der Schwarza direkt zur Kote 876 nördlich Kleinau-Kote 1026 nördlich Großau-Kote 1176 nördlich Sonnleiten-Neukopf (Kote 1282)-auf der Höhenschichtenlinie 1200 bis zum Kerngraben-diesen abwärts zur Höhenschichtenlinie 1100-dieser entlang zum Lipmetsgraben-diesen abwärts zur Höhenschichtenlinie 1000-dieser entlang bis unterhalb des Naßkammes.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131099)
 
 ## § 3 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 3. Im Widmungsgebiet bedürfen nachstehende Maßnahmen neben einer allenfalls sonst notwendigen Genehmigung vor ihrer Durchführung auch einer Bewilligung der Wasserrechtsbehörde:
@@ -17,7 +17,7 @@ Version since 1965-12-31
 - b) Errichtung, Erweiterung oder wesentliche Änderung von Betrieben oder Anlagen, deren Abwasseranfall wegen seiner Menge oder Beschaffenheit das geschützte Wasservorkommen (§ 1) zu beeinträchtigen vermag;
 - c) Errichtung neuer der Personenbeförderung dienender Eisenbahnen im Sinne des Eisenbahngesetzes 1957, BGBl. Nr. 60, ebenso Trassenänderungen bestehender derartiger Eisenbahnen, soweit diese sich wesentlich auf das geschützte Wasservorkommen auszuwirken vermögen;
 - d) Errichtung und Erweiterung von Anlagen, die geeignet sind, das Widmungsgebiet über den Touristenwanderverkehr hinaus für den Massenverkehr zu erschließen, wie Straßen, Fahrwege, Schlepplifte, Park- und Campingplätze, Flugplätze und Außenlandungen (§ 9 des Luftfahrtgesetzes 1957, BGBl. Nr. 253).
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131100)
 
 ## § 4 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 4. Im Widmungsgebiet sind nachstehende Maßnahmen, soweit sie nicht bereits unter § 3 fallen, vor ihrer Ausführung der Wasserrechtsbehörde unter Vorlage der Pläne anzuzeigen:
@@ -26,7 +26,7 @@ Version since 1965-12-31
 - c) Anlage, Ausbau und Auflassung von Sand- und Schottergruben sowie von Müllablagerungsplätzen;
 - d) Anlage, Ausbau und Auflassung von Quellfassungen und Grundwasserbrunnen;
 - e) Verwendung und Lagerung von radioaktiven Stoffen und chemischen Schädlingsbekämpfungsmitteln.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131101)
 
 ## § 5 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 5. (1) Bei der Handhabung der Bestimmungen der §§ 9, 10, 28 bis 34 und 112 des Wasserrechtsgesetzes 1959 im Widmungsgebiet sind folgende Gesichtspunkte maßgebend:
@@ -36,20 +36,20 @@ Version since 1965-12-31
 - d) Erhaltung der natürlichen Verhältnisse durch pflegliche Wald- oder Weidewirtschaft und Beachtung des Landschaftsschutzes.
 (2) Die Bewilligung (§ 3) von Wasserversorgungs-, Betriebs- und Verkehrsanlagen ist an das Vorhandensein oder die Errichtung einer hygienisch und technisch einwandfreie Abwasserbeseitigung gebunden.
 (3) Das Interesse der Stadt Wien am Schutze der Wasservorkommen im Widmungsgebiet wird im Sinne der §§ 34 Abs. 6 und 54 Abs. 2 lit. e des Wasserrechtsgesetzes als rechtliches Interesse anerkannt.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131102)
 
 ## § 6 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 6. Das Ausfließen von chemisch oder biologisch nicht oder schwer abbaubaren Stoffen, wie insbesondere von Mineralölen, Pflanzenschutzmitteln u. dgl., ist unverzüglich vom Verursacher sowie vom Eigentümer, Besitzer oder Nutznießer des betroffenen Grundstückes der Wasserrechtsbehörde (Gewässeraufsicht) anzuzeigen.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131103)
 
 ## § 7 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 7. (1) Die Begrenzung des Widmungsgebietes ist in der Anlage dieser Verordnung festgehalten. Verläuft die Grenze in Gewässern, gehören diese noch zum Widmungsgebiet.
 (2) Bei den Ämtern der niederösterreichischen und steiermärkischen Landesregierung, bei den Bezirkshauptmannschaften Neunkirchen, Wiener Neustadt und Mürzzuschlag, beim Magistrat der Stadt Wien (Magistratsabteilung 31 – Wasserwerke) und bei den Gemeindeämtern Payerbach, Prigglitz, Puchberg am Schneeberg, Reichenau an der Rax, Schwarzau im Gebirge, Sieding, Vöstenhof, Gutenstein, Altenberg an der Rax, Kapellen und Neuberg an der Mürz ist eine Karte nach Abs. 1 aufzulegen.
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131104)
 
 ## Anl. 1 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 (Anm.: Plan als PDF dokumentiert)
-Version since 1965-12-31
+Version since 1965-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131105)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

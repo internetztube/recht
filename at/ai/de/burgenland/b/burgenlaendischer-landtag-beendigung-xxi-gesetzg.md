@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 69/2019. [in force today (official)](https:
 ## § 1 BURGENLAENDISCHER-LANDTAG-BEENDIGUNG-XXI-GESETZG
 **§ 1**
 Der Landtag wird gemäß Artikel 13 L-VG vor Ablauf der XXI. Gesetzgebungsperiode aufgelöst.
-Version since 2019-10-22
+Version since 2019-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021391)
 
 ## § 2 BURGENLAENDISCHER-LANDTAG-BEENDIGUNG-XXI-GESETZG
 **§ 2**
 Das Gesetz tritt mit dem Tag der Kundmachung im Landesgesetzblatt für das Burgenland in Kraft.
-Version since 2019-10-22
+Version since 2019-10-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021392)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

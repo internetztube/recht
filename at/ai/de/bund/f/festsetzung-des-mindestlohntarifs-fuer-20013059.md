@@ -20,7 +20,7 @@ die in ihrer Eigenschaft als Arbeitgeberinnen bzw. Arbeitgeber
   - a) Angestellte von Privatkindergärten, kinderkrippen und horten (Privatkindertagesheimen),
   - b) Tagesmütter(väter), die von Vereinen oder Privatkindergärten beschäftigt werden und im eigenen Haushalt, in betrieblichen Einrichtungen, in anderen Kinderbildungs- und –betreuungseinrichtungen oder in den Räumlichkeiten einer Gemeinde Kinder betreuen, und
   - c) Arbeitnehmerinnen bzw. Arbeitnehmer zur Kinderbetreuung in selbst organisierten bzw. elternverwalteten Kindergruppen/Kinderbetreuungseinrichtungen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273629)
 
 ## § 2 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Entgeltbestimmungen für Angestellte von Privatkindergärten, kinderkrippen und horten (Privatkindertagesheimen)**
@@ -52,7 +52,7 @@ Version since 2026-01-01
 (7) Wenn eine Kindergartenpädagogin bzw. ein -pädagoge die Kindergartenleiterin bzw. den –leiter durch mindestens 10 Kalendertage ununterbrochen vertritt, so gebührt der Vertreterin bzw. dem Vertreter eine Vertretungszulage von 1/30 der Leitungszulage pro Tag für die Dauer der tatsächlichen Vertretung.
 (8) Teilzeitbeschäftigte erhalten den aliquoten Teil der unter Abs. 1, 2, 3, 5 und 6 angeführten Gehaltssätze. Für eine Arbeitsstunde ist 1:165 des jeweiligen Bruttomonatsgehaltes zu rechnen. Die Leitungszulage gebührt in voller Höhe.
 (9) Als Berufsjahre für die Gehaltstafeln nach Abs. 1, 5 und 6 gelten die Zeiten, in welchen überwiegend Tätigkeiten in der Kinderbetreuung in einer Kinderbetreuungseinrichtung (§ 1 Z 1) ausgeübt werden, unabhängig davon, ob die Berufsjahre im Inland oder Ausland bzw. ob sie in einer Einrichtung, die diesem Mindestlohntarif unterliegt, oder einer anderen Einrichtung zurückgelegt werden. Die Gehaltserhöhung durch Eintritt in ein höheres Berufsjahr tritt mit dem ersten Tag desjenigen Monats in Kraft, in den der Beginn des neuen Berufsjahres fällt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273630)
 
 ## § 3 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Tagesmütter(väter), die von Vereinen oder Privatkindergärten beschäftigt werden und im eigenen Haushalt, in betrieblichen Einrichtungen, in anderen Kinderbildungs- und –betreuungseinrichtungen oder in den Räumlichkeiten einer Gemeinde Kinder betreuen**
@@ -61,7 +61,7 @@ Version since 2026-01-01
 (3) Tagesmütter(väter), die außerhalb der Normalarbeitszeit in der Zeit von 22 Uhr bis 6 Uhr schlafende Tageskinder betreuen, erhalten eine Pauschale von 40,10 €, an Sonn- und Feiertagen von 59,90 €.
 (4) Bei der Berechnung von Mehr- und Überstunden von Tagesmüttern(vätern) ist das jeweilige Monatsgehalt zu Grunde zu legen.
 (5) Teilzeitbeschäftigte erhalten den aliquoten Teil der unter Abs. 1 angeführten Gehaltssätze. Für eine Arbeitsstunde ist 1:165 des jeweiligen Bruttomonatsgehaltes zu rechnen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273631)
 
 ## § 4 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Entgeltbestimmungen für Arbeitnehmerinnen und Arbeitnehmer in Kindergruppen (z. B. in selbst organisierten Kindergruppen oder elternverwalteten Kindergruppen)**
@@ -77,7 +77,7 @@ Version since 2026-01-01
   - d) Tiroler Kinderbildungs- und Kinderbetreuungsgesetz, LGBl. Nr. 48/2010, zuletzt geändert durch LGBl. Nr. 71/2025: Kinderkrippen, Kindergruppen, Spielgruppen;
   - e) Vorarlberger Gesetz über die Bildung und Betreuung von Kindern, LGBl. Nr. 72/2022, zuletzt geändert durch LGBl. Nr. 50/2024: Kinderspielgruppen;
   - f) Wiener Tagesbetreuungsgesetz, LGBl. Nr. 73/2001, zuletzt geändert durch LGBl. Nr. 29/2024: Kindergruppen.
-Version since 2026-01-01 (BGBl. II Nr. 9/2026)
+Version since 2026-01-01 (BGBl. II Nr. 9/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275171)
 
 ## § 5 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Allgemeine Bestimmungen**
@@ -92,12 +92,12 @@ Version since 2026-01-01 (BGBl. II Nr. 9/2026)
 (9) Für Arbeiten am 24. und 31. Dezember gebührt ein Zuschlag von 100%.
 (10) Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 (11) Karenzen nach Mutterschutzgesetz bzw. Väter-Karenzgesetz, in der jeweils geltenden Fassung, sind im Ausmaß von höchstens 22 Monaten für die Einstufung in die Gehaltstafel bzw. den Anspruch auf den Zuschlag nach § 3 Abs. 1 zweiter Satz anzurechnen. Dies gilt für Karenzen, die ab dem 1. Jänner 2015 beginnen, soweit nicht gesetzlich eine weitergehende Anrechnung vorgesehen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273633)
 
 ## § 6 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Wirksamkeitsbeginn**
 § 6. Dieser Mindestlohntarif tritt mit 1. Jänner 2026 in Kraft. Er ändert den Mindestlohntarif vom 3. Dezember 2024, M 21/2024/XXII/96/1, BGBl. II Nr. 353/2024.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273634)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

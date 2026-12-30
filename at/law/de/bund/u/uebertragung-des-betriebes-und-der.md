@@ -4,6 +4,8 @@ short: "Übertragung des Betriebes und der Weiterentwicklung von IKT-Lösungen u
 type: "verordnungen"
 first_published: "BGBl. II Nr. 296/2025"
 source_id: "20013052"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013052"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

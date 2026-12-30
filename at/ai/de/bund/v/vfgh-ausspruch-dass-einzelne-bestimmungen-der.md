@@ -21,7 +21,7 @@ als verfassungswidrig aufgehoben.
 (3) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (4) Die als verfassungswidrig festgestellten und als verfassungswidrig aufgehobenen gesetzlichen Bestimmungen sind auch auf jenen Sachverhalt nicht mehr anzuwenden, der der beim Verfassungsgerichtshof zu G 108-112/91 anhängigen Rechtssache (Antrag des Verwaltungsgerichtshofes A 25/91) zugrunde liegt.
 Die als verfassungswidrig aufgehobenen Abs. 4 und 6 des Art. III der Marktordnungsgesetz-Novelle 1987, BGBl. Nr. 138, sind auch auf jenen Sachverhalt nicht mehr anzuwenden, der der beim Verfassungsgerichtshof zu G 113-115/91 anhängigen Rechtssache (Antrag des Verwaltungsgerichtshofes A 26/91) zugrunde liegt.
-Version since 1991-05-01
+Version since 1991-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013589)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

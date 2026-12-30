@@ -4,6 +4,8 @@ short: "Heimarbeitstarif für die Herstellung oder Bearbeitung von Waren aus Kun
 type: "verordnungen"
 first_published: "BGBl. II Nr. 253/2026"
 source_id: "20013283"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013283"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

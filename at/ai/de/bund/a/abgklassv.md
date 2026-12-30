@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 120/2012. [in force today (official)](ht
 (1a) In einer Verordnung gemäß § 14 Abs. 1 IG-L kann eine Übergangsfrist von höchstens sechs Monaten ab Inkrafttreten der Verordnung für die Anbringung der Kennzeichnungsplakette vorgesehen werden, wenn dies notwendig ist, um die Erlangung der Kennzeichnungsplakette zu ermöglichen.
 (2) Die Kennzeichnung gemäß § 14a Abs. 1 IG-L hat durch die Anbringung der gemäß dieser Verordnung zutreffenden Abgasklassen-Kennzeichnungsplakette zu erfolgen.
 (3) Die Anbringung einer die tatsächliche Abgasklasse eines Kraftfahrzeuges ausweisende Abgasklassen-Kennzeichnungsplakette im Sinne dieser Verordnung ist auch dann gestattet, wenn diese Plakette nicht zum Zweck der Inanspruchnahme einer Ausnahme von mit Verordnung gemäß § 14 Abs. 1 Z 1 IG-L erlassenen zeitlichen und räumlichen Beschränkungen angebracht wird.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165415)
 
 ## § 2 AbgKlassV
 **Identifizierung und Zuordnung von Kraftfahrzeugen zu Abgasklassen**
@@ -21,7 +21,7 @@ Version since 2014-11-01 (BGBl. II Nr. 272/2014)
 - d) ein von einer hierzu autorisierten Stelle ausgestellter CEMT-Nachweis der Übereinstimmung mit den technischen Anforderungen und Sicherheitsanforderungen für ein Kraftfahrzeug.
 Wenn in diesen Dokumenten keine Abgasklasse angegeben ist, dann ist die Identifizierung und Zuordnung nach den Bestimmungen der Anlage 1 durchzuführen.
 (2) Ist das Abgasverhalten eines Kraftfahrzeuges nicht gemäß Abs. 1 bestimmbar oder weicht es beispielsweise durch nachträgliche Änderungen von den allgemeinen Daten oder Eintragungen ab, so kann eine Identifizierung und Zuordnung eines Kraftfahrzeuges nach Abgasklasse anhand einer Bescheinigung des Erzeugers des Fahrzeuges oder eines inländischen Bevollmächtigten gemäß § 29 Abs. 2 KFG 1967 vorgenommen werden, mit der zumindest die Fahrzeugidentifizierungsnummer, die Fahrzeugklasse, die Antriebsart des Fahrzeugs, der Erzeuger und die jeweilige Abgasklasse zweifelsfrei und fachlich richtig bestätigt wird. Wenn keine Unterlagen verfügbar sind oder die vorhandenen Unterlagen keine verlässlichen Feststellungen hinsichtlich der Abgasklasse ermöglichen, so ist gemäß § 14a Abs. 2 IG-L vorzugehen.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165416)
 
 ## § 3 AbgKlassV
 **Aussehen, Abmessung und Beschaffenheit der Abgasklassen-Kennzeichnungsplakette**
@@ -33,7 +33,7 @@ Version since 2014-11-01 (BGBl. II Nr. 272/2014)
 (6) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 5“ fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 5 der Anlage 2 zu verwenden.
 (7) Für die Kennzeichnung von Fahrzeugen, die in die Abgasklasse „Euro 6“ oder höher fallen, ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 6 der Anlage 2 zu verwenden.
 (8) Für die Kennzeichnung von Fahrzeugen mit einem Alternativantrieb gemäß § 14 Abs. 2 Z 5 ist die Abgasklassen-Kennzeichnungsplakette gemäß der Abbildung 6 der Anlage 2 zu verwenden und der Buchstabe „A“ zu stanzen.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165417)
 
 ## § 4 AbgKlassV
 **Anbringung der Abgasklassen-Kennzeichnungsplakette am Kraftfahrzeug**
@@ -43,7 +43,7 @@ Version since 2014-11-01 (BGBl. II Nr. 272/2014)
 (3) Die Abgasklassen-Kennzeichnungsplakette muss innen am Fahrzeug angebracht sein; bei Fahrzeugen mit karosserieartigem Aufbau im rechten Seitenbereich der Windschutzscheibe, unmittelbar neben oder unter der Begutachtungsplakette gemäß § 57a KFG 1967; bei Fahrzeugen mit klappbaren Windschutzscheiben, mit Windschutzscheiben, die eine Anbringung der Abgasklassen-Kennzeichnungsplakette innerhalb der oben angeführten Maße nicht gestatten, sowie bei Fahrzeugen ohne Windschutzscheibe gilt das Mitführen der Abgasklassen-Kennzeichnungsplaketten mit den Fahrzeugpapieren als ordnungsgemäße Anbringung im Sinne des § 14a Abs. 1 IG-L.
 (4) Für Lastkraftwagen und Omnibusse mit einem höchstzulässigen Gesamtgewicht von über 3,5 Tonnen gilt, dass die Befugten im Sinne des § 5 nicht verpflichtet sind, die Abgasklassen-Kennzeichnungsplakette jeweils am Fahrzeug anzubringen. Nach der Identifizierung und Zuordnung des Fahrzeugs im Sinne des § 2 und der Durchführung der Lochungen im Sinne des Abs. 1 dürfen die Befugten im Sinne des § 5 die Abgasklassen-Kennzeichnungsplaketten für solche Fahrzeuge zur eigenverantwortlichen Anbringung am jeweiligen Kraftfahrzeug an den Fahrzeughalter oder seinen Bevollmächtigten ausfolgen.
 (5) Das Anbringen mehrerer Abgasklassen-Kennzeichnungsplaketten gemäß dieser Verordnung an einem Fahrzeug nebeneinander oder übereinander ist verboten.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165418)
 
 ## § 5 AbgKlassV
 **Befugte für die Identifizierung, Zuordnung und Anbringung der Abgasklassen-Kennzeichnungsplakette**
@@ -53,28 +53,28 @@ Version since 2014-11-01 (BGBl. II Nr. 272/2014)
 (4) Die Hersteller der Abgasklassen-Kennzeichnungsplaketten gemäß § 14a Abs. 3 IG-L dürfen diese nur an die Befugten im Sinne des Abs. 1 und 2 liefern.
 (5) Zum Zwecke der Sicherstellung der Erfordernisse des Abs. 3 dürfen die Hersteller von Abgasklassen-Kennzeichnungsplaketten Vertriebsgemeinschaften gründen. Die Mindestabnahmemenge von Abgasklassen-Kennzeichnungsplaketten beträgt jeweils 5 Stück. Bei Vorliegen besonderer Umstände, die die Abnahme geringerer Stückzahlen rechtfertigen, können Abgasklassen-Kennzeichnungsplaketten auch in geringerer Stückzahl bezogen werden, wenn der Bezieher die anfallenden Versandkosten bezahlt.
 (6) Die Hersteller der Abgasklassen-Kennzeichnungsplaketten sowie die Befugten gemäß Abs. 1 und 2 haben in ihrem jeweiligen Aufgabenbereich dafür zu sorgen, dass Aufträge von Fahrzeughaltern zur Kennzeichnung von Kraftfahrzeugen mit den zutreffenden Abgasklassen-Kennzeichnungsplaketten ordnungsgemäß und ohne unnötigen Verzug durchgeführt werden.
-Version since 2012-09-01 (BGBl. II Nr. 248/2012)
+Version since 2012-09-01 (BGBl. II Nr. 248/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140935)
 
 ## § 6 AbgKlassV
 **Grundlagen für die Preisfestlegung der Abgasklassen-Kennzeichnungsplakette und der Identifizierung, Zuordnung und Anbringung**
 § 6. (1) Für die Abgasklassen-Kennzeichnungsplakette wird ein Richtpreis von 2,50 € festgelegt. Der Preis für die Durchführung der Identifizierung, die Zuordnung und die Lochung sowie die erstmalige Anbringung der Abgasklassen-Kennzeichnungsplakette durch die Befugten gemäß § 5 Abs. 1 und 2 hat sich am maximal zu erwartenden zeitlichen Aufwand und den allgemein Anwendung findenden Stundensätzen für einschlägige Tätigkeiten in den gemäß § 57a KFG 1967 ermächtigten Stellen zu orientieren.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138156)
 
 ## § 7 AbgKlassV
 **Gleichwertigkeitsklausel**
 § 7. Der Abgasklassen-Kennzeichnungsplakette gemäß dieser Verordnung gleichwertige, durch Gesetz oder behördlich festgelegte und klar erkennbare Kennzeichnungen von nicht im Inland zugelassenen Kraftfahrzeugen gemäß den Vorschriften anderer Mitgliedstaaten des Europäischen Wirtschaftsraumes gelten als Kennzeichnung gemäß dieser Verordnung, wenn aus der jeweiligen Kennzeichnung zumindest die Abgasklasse oder die maßgeblichen Abgaswerte des Fahrzeuges und weitere für den Vollzug einer Maßnahme gemäß §14 IG-L notwendigen Informationen eindeutig ersichtlich sind. Kennzeichnungen, die dieser Gleichwertigkeitsklausel entsprechen, werden auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138157)
 
 ## § 8 AbgKlassV
 **Inkrafttreten**
 § 8. Diese Verordnung tritt am 1. September 2012 in Kraft.
 (2) § 1 Abs. 1 und 1a, § 2 Abs. 1, § 3, § 4 Abs. 1, 1a und 2, § 8 Abs. 2 sowie die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 272/2014 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165419)
 
 ## Anl. 1 AbgKlassV
 **Anlage 1**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165421)
 
 ## Anl. 2 AbgKlassV
 **Anlage 2**
@@ -177,7 +177,7 @@ Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen.
 Anschließend an den Schälversuch müssen folgende Effekte aufgetreten sein:
   - a) Die Folie muss sich bei Entfernung zerstören
   - b) Das Schutzzeichen muss deutlich erkennbar beschädigt sein, dh. das Schutzzeichen muss durch – über Augenschein – deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) beschädigt sein.
-Version since 2014-11-01 (BGBl. II Nr. 272/2014)
+Version since 2014-11-01 (BGBl. II Nr. 272/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165420)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

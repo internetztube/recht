@@ -4,6 +4,8 @@ short: "Politische und gerichtliche Organisierung des Erzherzogtumes Österreich
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 250/1853"
 source_id: "10000002"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000002"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

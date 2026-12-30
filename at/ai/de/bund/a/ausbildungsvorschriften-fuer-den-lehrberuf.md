@@ -137,18 +137,18 @@ berufsbezogenen Normen (Entsorgung, Emissionen, Immissionen)
 38. Grundkenntnisse der aushangspflichtigen arbeitsrechtlichen
 Vorschriften
 ---------------------------------------------------------------------
-Version since 1991-07-01
+Version since 1991-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077431)
 
 ## § 2 Ausbildungsvorschriften für den Lehrberuf Textilreiniger
 § 2. In Fällen der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sind dem Lehrling die Fertigkeiten und Kenntnisse beider Lehrberufe in der in den beiden Berufsbildern festgelegten zeitlichen Reihenfolge unter Bedachtnahme auf die sich gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer zu vermitteln.
-Version since 1991-07-01
+Version since 1991-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077432)
 
 ## § 5 Ausbildungsvorschriften für den Lehrberuf Textilreiniger
 Schlußbestimmungen
 § 5. (1) Diese Verordnung tritt mit 1. Juli 1991 in Kraft.
 (2) Die Ausbildungsvorschriften für den Lehrberuf Chemischputzer, Verordnung BGBl. Nr. 533/1976, geändert durch BGBl. Nr. 253/1983, treten, soweit im Abs. 3 nichts anderes bestimmt ist, mit Ablauf des 30. Juni 1993 außer Kraft.
 (3) Lehrlinge, die am 1. Juli 1991 im Lehrberuf Chemischputzer ausgebildet werden, sind bis zum Ablauf der vereinbarten Lehrzeit nach dem Berufsbild der in Abs. 2 genannten Ausbildungsvorschriften auszubilden.
-Version since 1991-07-01
+Version since 1991-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12077435)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

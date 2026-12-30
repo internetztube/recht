@@ -18,7 +18,7 @@ Ordinance, first published BGBl. Nr. 176/1991. [in force today (official)](https
 - 11. Höhere technische und gewerbliche Lehranstalten,
 - 12. Gewerbliche, technische und kunstgewerbliche Fachschulen.
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
-Version since 2022-09-05 (BGBl. II Nr. 2/2023)
+Version since 2022-09-05 (BGBl. II Nr. 2/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250506)
 
 ## § 2 Schulzeitverordnung
 **Sonderbestimmungen für die Werkschulheime**
@@ -26,7 +26,7 @@ Version since 2022-09-05 (BGBl. II Nr. 2/2023)
 - 1. Der Unterricht darf in der Regel nicht vor 7.30 Uhr beginnen;
 - 2. hinsichtlich des Unterrichtsendes können, wenn es aus pädagogischen Gründen zweckmäßig erscheint, höchstens zwei Unterrichtsstunden nach dem Abendessen abgehalten werden (Abendunterricht);
 - 3. eine Unterrichtsstunde hat 45 Minuten zu dauern.
-Version since 2014-08-01 (BGBl. II Nr. 190/2014)
+Version since 2014-08-01 (BGBl. II Nr. 190/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164226)
 
 ## § 3 Schulzeitverordnung
 **Sonderbestimmungen für die allgemeinbildenden höheren Schulen für Berufstätige**
@@ -34,27 +34,27 @@ Version since 2014-08-01 (BGBl. II Nr. 190/2014)
 (2) Für die allgemeinbildenden höheren Schulen für Berufstätige ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 überdies der 23. Dezember schulfrei.
 (3) Der Unterrichtsbeginn ist von Montag bis Freitag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. An Samstagen dürfen Unterrichtsstunden nur für Freigegenstände und unverbindliche Übungen angesetzt werden; der Unterricht darf frühestens um 8 Uhr beginnen, sofern der Samstagvormittag für die Mehrzahl der Schüler arbeitsfrei ist; andernfalls darf der Unterricht erst nach dem ortsüblichen Arbeitsschluß unter Bedachtnahme auf eine entsprechende Mittagspause beginnen. Der Unterricht darf von Montag bis Freitag bis längstens 22 Uhr, an Samstagen bis längstens 18 Uhr dauern.
 (4) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
-Version since 1991-04-12
+Version since 1991-04-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123445)
 
 ## § 4 Schulzeitverordnung
 **Sonderbestimmungen für die Bundes-Berufsschule für Uhrmacher in Karlstein, NÖ**
 § 4. (1) § 2 Abs. 2 des Schulzeitgesetzes 1985 gilt mit folgender Ergänzung: Kann die gemäß Art. V Z 2 lit. b der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, vorgeschriebene Dauer der Lehrgänge unter Bedachtnahme auf die Unterbrechungen zu Weihnachten, aus Anlass von Semesterferien und zu Ostern nicht eingehalten werden, so sind zunächst die Semesterferien, erforderlichenfalls die Hauptferien (jedoch um nicht mehr als zwei Wochen), entsprechend zu verkürzen.
 (2) Schultage sind jeweils die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 (unter Bedachtnahme auf die Sonderbestimmung des folgenden Abs. 3) des Schulzeitgesetzes 1985 schulfrei sind.
 (3) Die Zahl der Unterrichtsstunden an einem Schultag ist so zu bestimmen, dass die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe durch Tage, die gemäß § 2 Abs. 4 oder 5 des Schulzeitgesetzes 1985 schulfrei sind, um nicht mehr als ein Zehntel unterschritten wird.
-Version since 2007-04-03 (BGBl. II Nr. 81/2007)
+Version since 2007-04-03 (BGBl. II Nr. 81/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086998)
 
 ## § 5 Schulzeitverordnung
 **Sonderbestimmungen für die Fachschulen für Sozialberufe, die Fachschulen für Sozialberufe mit Pflegevorbereitung sowie die Höheren Lehranstalten für Pflege und Sozialbetreuung**
 § 5. (1) Bei der Durchführung von Pflichtpraktika tritt an die Stelle der Unterrichtsstunde die Arbeitsstunde in der Dauer von 60 Minuten. Wenn an einem Tag Unterrichtsstunden und im Rahmen der Pflichtpraktika Arbeitsstunden vorgesehen sind, darf die Gesamtzeit von neun vollen Stunden nicht überschritten werden. Wenn es die Art des Pflichtpraktikums erfordert, kann es auch an einem der nach § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfreien Tage stattfinden.
 (2) An den Höheren Lehranstalten für Pflege und Sozialbetreuung beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrgangs am letzten Samstag im Mai. Das Schuljahr des IV. Jahrganges beginnt am zweiten Montag im Oktober.
-Version since 2023-05-23 (BGBl. II Nr. 150/2023)
+Version since 2023-05-23 (BGBl. II Nr. 150/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253014)
 
 ## § 6 Schulzeitverordnung
 **Sonderbestimmungen für die berufsbildenden mittleren und höheren Schulen für Berufstätige (ausgenommen als Schulen für Berufstätige geführte Kollegs und Lehrgänge an den Bildungsanstalten sowie Bauhandwerkerschulen für Berufstätige)**
 § 6. (1) Für die berufsbildenden mittleren und höheren Schulen für Berufstätige ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
 (2) Der Unterrichtsbeginn ist von Montag bis Freitag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. An Samstagen darf der Unterricht frühestens um 8 Uhr beginnen, sofern der Samstagvormittag für die Mehrzahl der Schüler arbeitsfrei ist; andernfalls darf der Unterricht erst nach dem ortsüblichen Arbeitsschluß unter Bedachtnahme auf eine entsprechende Mittagspause beginnen. Der Unterricht darf von Montag bis Freitag bis längstens 22 Uhr, an Samstagen bis längstens 18 Uhr dauern.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
-Version since 2022-10-05 (BGBl. II Nr. 368/2022)
+Version since 2022-10-05 (BGBl. II Nr. 368/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247410)
 
 ## § 7 Schulzeitverordnung
 **Sonderbestimmungen für die Bauhandwerkerschulen (einschließlich der Berufstätigenform)**
@@ -66,7 +66,7 @@ Version since 2022-10-05 (BGBl. II Nr. 368/2022)
 Anm. 1: Art. 5 Z 3 der Novelle BGBl. II Nr. 368/2022 lautet: „In § 7 Abs. 1 zweiter Satz wird nach dem Wort „Lehrganges“ die Wendung „– an Bauhandwerkerschulen für Berufstätige auch der Semester –“ eingefügt.“ Gemeint ist wohl § 7 Abs. 1 dritter Satz.)
 (___________________
 Anm. 2: Art. 5 Z 4 der Novelle BGBl. II Nr. 368/2022 lautet: „In § 7 Abs. 1 dritter Satz wird das Zitat „§ 2 Abs. 4 bis 7“ durch das Zitat „§ 2 Abs. 4 bis 8“ ersetzt.“ Gemeint ist wohl § 7 Abs. 1 vierter Satz.)
-Version since 2022-10-05 (BGBl. II Nr. 368/2022)
+Version since 2022-10-05 (BGBl. II Nr. 368/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247411)
 
 ## § 8 Schulzeitverordnung
 **Sonderbestimmungen für die Schulen für Tourismus**
@@ -74,7 +74,7 @@ Version since 2022-10-05 (BGBl. II Nr. 368/2022)
 (2) An den Aufbaulehrgängen für Tourismus und den Tourismusfachschulen dauern die Hauptferien 13 Wochen. Sie beginnen für Schülerinnen und Schüler des I. und II. Jahrganges sowie der 1. und 2. Klasse nach Maßgabe einer Festlegung durch die Schulleiterin oder den Schulleiter nach Anhörung des Schulgemeinschaftsausschusses frühestens am 2. Samstag im Juni, spätestens am letzten Samstag im Juni.
 (3) An den Kollegs für Tourismus und den Hotelfachschulen dauern die Hauptferien 17 Wochen. Sie beginnen für Studierende des 2. Semesters sowie für Schülerinnen und Schüler der 1. und 2. Klasse nach Maßgabe einer Festlegung durch die Schulleiterin oder den Schulleiter nach Anhörung des Schulgemeinschaftsausschusses frühestens am 2. Samstag im Mai, spätestens am 2. Samstag im Juni.
 (4) Soweit der fachpraktische Unterricht an den in Abs. 1, 2 und 3 genannten Schulen ein Abweichen von § 3 Abs. 2 des Schulzeitgesetzes 1985 erfordert, ist dies mit Zustimmung der zuständigen Schulbehörde zulässig. Die Zustimmung darf für Schülerinnen und Schüler bis zum vollendeten 15. Lebensjahr nur bis 20.00 Uhr und für Schülerinnen und Schüler bis zum vollendeten 18. Lebensjahr nur bis 22.00 Uhr erteilt werden. Für ältere Schülerinnen und Schüler darf die Zustimmung nach 22.00 Uhr nur ausnahmsweise und unter gleichzeitiger Festlegung eines entsprechend späteren Unterrichtsbeginnes am nächsten Tag erteilt werden.
-Version since 2016-09-01 (BGBl. II Nr. 223/2016)
+Version since 2016-09-01 (BGBl. II Nr. 223/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186438)
 
 ## § 9 Schulzeitverordnung
 **Sonderbestimmungen für die Schulen für wirtschaftliche Berufe**
@@ -82,17 +82,17 @@ Version since 2016-09-01 (BGBl. II Nr. 223/2016)
 (2) An den höheren Lehranstalten für wirtschaftliche Berufe, einschließlich der Fachrichtungen „Umwelt und Wirtschaft“ sowie „Wasser- und Kommunalwirtschaft“, ausgenommen die Fachrichtungen „Kultur- und Kongressmanagement“, „Sozialmanagement“ sowie „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
 (3) An den höheren Lehranstalten für wirtschaftliche Berufe, Fachrichtung „Sozialmanagement“, beginnen die Hauptferien für Schülerinnen und Schüler des III. und IV. Jahrganges am 1. Juni.
 (4) An Kollegs für wirtschaftliche Berufe, ausgenommen die Fachrichtung „Kommunikations- und Mediendesign“, beginnen die Hauptferien für Studierende des 2. Semesters am 1. Juni.
-Version since 2021-09-01 (BGBl. II Nr. 51/2021)
+Version since 2021-09-01 (BGBl. II Nr. 51/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231171)
 
 ## § 9a Schulzeitverordnung
 **Sonderbestimmungen für höhere technische und gewerbliche Lehranstalten**
 § 9a. An der höheren Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
-Version since 2021-09-01 (BGBl. II Nr. 51/2021)
+Version since 2021-09-01 (BGBl. II Nr. 51/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231173)
 
 ## § 9b Schulzeitverordnung
 **Sonderbestimmungen für gewerbliche, technische und kunstgewerbliche Fachschulen**
 § 9b. An Fachschulen für Keramik und Ofenbau mit Ausbildungsschwerpunkt Keramik, für die nach Maßgabe des Lehrplans die Dauer des Pflichtpraktikums in der unterrichtsfreien Zeit schulautonom mit 16 Wochen festgelegt wurde, beginnt das Schuljahr für Schülerinnen und Schüler der 3. Klassen drei Wochen nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
-Version since 2022-09-05 (BGBl. II Nr. 2/2023)
+Version since 2022-09-05 (BGBl. II Nr. 2/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250508)
 
 ## § 10 Schulzeitverordnung
 **Sonderbestimmungen für die höheren land- und forstwirtschaftlichen Lehranstalten**
@@ -113,19 +113,19 @@ nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
   - b) „Lebensmittel- und Biotechnologie“ vier Wochen
 vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
-Version since 2021-10-01 (BGBl. II Nr. 415/2021)
+Version since 2021-10-01 (BGBl. II Nr. 415/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238142)
 
 ## § 10a Schulzeitverordnung
 **Sonderbestimmungen für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik**
 § 10a. (1) Für Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik (Berufstätigenform) ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
 (2) Der Unterrichtsbeginn ist von Montag bis Samstag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. Der Unterricht darf von Montag bis Freitag bis längstens 22.00 Uhr, an Samstagen bis längstens 18.00 Uhr dauern.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191923)
 
 ## § 11 Schulzeitverordnung
 **Schlussbestimmung**
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191925)
 
 ## § 12 Schulzeitverordnung
 **Inkrafttreten, Außerkrafttreten**
@@ -161,7 +161,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 (13) Die Überschriften der §§ 6 und 7 sowie § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 368/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (14) § 1 Abs. 1 Z 11 und 12 sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit dem Schuljahr 2022/23 in Kraft.
 (15) § 5 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 150/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2023-05-23 (BGBl. II Nr. 150/2023)
+Version since 2023-05-23 (BGBl. II Nr. 150/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253015)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

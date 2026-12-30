@@ -18,25 +18,25 @@ Diese Berufstitel sind:
 „KAMMERSÄNGER“/„KAMMERSÄNGERIN“,
 „KAMMERSCHAUSPIELER“/„KAMMERSCHAUSPIELERIN“ für Personen, die als Künstler an einem der Pflege der Musik oder der darstellenden Kunst gewidmeten österreichischen Kunstinstitut tätig sind;
 „PROFESSOR“/„PROFESSORIN“ für Personen, die auf dem Gebiet der Kunst oder der Wissenschaft tätig sind.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032398)
 
 ## Art. 2 Schaffung von Berufstiteln
 **Artikel II**
 Frauen, welchen der Berufstitel vor In-Kraft-Treten der Entschließung des Bundespräsidenten, BGBl. Nr. 493/1990, in männlicher Form verliehen wurde, können diesen Titel in der weiblichen Form führen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032399)
 
 ## Art. 3 Schaffung von Berufstiteln
 **Artikel III**
 (1) Personen, die mit einem Berufstitel ausgezeichnet werden, sind zu dessen Führung berechtigt und haben Anspruch, mit diesem Titel in amtlichen Verlautbarungen benannt zu werden.
 (2) Wer unbefugt einen Berufstitel führt, begeht, wenn dadurch kein gerichtlich zu ahndender Tatbestand verwirklicht wird, eine Verwaltungsübertretung.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032400)
 
 ## Art. 4 Schaffung von Berufstiteln
 **Artikel IV**
 (1) Von mehreren für die gleiche berufliche Tätigkeit nacheinander verliehenen Berufstiteln ist nur der zuletzt verliehene zu führen.
 (2) Berufstitel können neben Amtstiteln geführt werden, wenn sie im wesentlichen Wortlaut mit diesen nicht gleich sind.
 (3) Werden Berufs- und Amtstitel nebeneinander geführt, so wird der Berufstitel nach dem Amtstitel, jedoch immer vor einem allfälligen akademischen Grad geführt.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032401)
 
 ## Art. 5 Schaffung von Berufstiteln
 **Artikel V**
@@ -47,7 +47,7 @@ Version since 2002-06-29
 - 4. wegen einer oder mehrerer nach dem Verbotsgesetz 1947 begangener strafbarer Handlungen rechtskräftig verurteilt, gilt der Berufstitel als widerrufen.
 (2) Jenes Organ, welches nach dieser Entschließung die Verleihung des jeweiligen Berufstitels vorzuschlagen hat, ist zur Überprüfung des Eintritts eines Widerrufs berechtigt, die in § 2 Abs. 1 Z 1 bis 6 Strafregistergesetz 1968 genannten personenbezogenen Daten gemäß § 9 Abs. 1 Z 1 Strafregistergesetz 1968 aus dem Strafregister abzufragen und schriftlich dokumentiert zu verarbeiten. Es dürfen hierbei auch Daten über nicht getilgte strafgerichtliche Verurteilungen abgefragt werden, die einer beschränkten Auskunft gemäß § 6 Tilgungsgesetz unterliegen. Das zuständige Organ darf die personenbezogenen Daten nur zu dem Zweck der Überprüfung des Eintritts eines Widerrufs verarbeiten. Es hat die Strafregisterauskünfte nach erfolgter Inkenntnissetzung über den Widerruf des Berufstitels oder sonst nach erfolgter Überprüfung ohne Widerruf unverzüglich zu löschen.
 (3) Nach Widerruf eines Berufstitels ist die bzw. der Ausgezeichnete von jenem Organ, das den Berufstitel vorgeschlagen hat, über den ex lege Widerruf und den Wegfall der Berechtigung zum Führen des Berufstitels, schriftlich in Kenntnis zu setzen. Das zuständige Organ hat die Österreichische Präsidentschaftskanzlei über den Widerruf ehestmöglich zu informieren.
-Version since 2026-02-18 (BGBl. II Nr. 25/2026)
+Version since 2026-02-18 (BGBl. II Nr. 25/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276190)
 
 ## Art. 6 Schaffung von Berufstiteln
 **Artikel VI**
@@ -61,19 +61,19 @@ Version since 2026-02-18 (BGBl. II Nr. 25/2026)
 - 2. in den Fällen des Abs. 1 Z 1 eine Stellungnahme der bzw. des für europäische und internationale Angelegenheiten zuständigen Bundesministerin bzw. Bundesministers, und
 - 3. in den Fällen des Abs. 1 Z 2 analog zu § 24 Ehrenzeichengesetz eine Empfehlung des Ehrenzeichenbeirats einzuholen.
 (5) Ist die bzw. der Ausgezeichnete bereits verstorben, ist das Vorliegen der Aberkennungsvoraussetzung von jenem Organ, welches die Verleihung des Berufstitels vorgeschlagen hat, zu prüfen und festzustellen. Die erfolgte Aberkennung ist auf geeignete Weise zu veröffentlichen.
-Version since 2026-02-18 (BGBl. II Nr. 25/2026)
+Version since 2026-02-18 (BGBl. II Nr. 25/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276191)
 
 ## Art. 7 Schaffung von Berufstiteln
 **(Anm.: Artikel VII)**
 (1) Unbeschadet sonstiger Verleihungshindernisse dürfen Berufstitel nicht an Personen verliehen werden, die die Voraussetzungen für den Widerruf nach Artikel V oder die Aberkennung nach Artikel VI erfüllen.
 (2) Das Organ, welches die Verleihung des jeweiligen Berufstitels vorzuschlagen hat, hat vor Erstattung des Vorschlages zu prüfen, ob ein Verleihungshindernis im Sinne des Artikels V oder des Artikels VI vorliegt. Das Organ ist in diesem Zusammenhang berechtigt, die in § 2 Abs. 1 Z 1 bis 6 Strafregistergesetz 1968 genannten personenbezogenen Daten gemäß § 9 Abs. 1 Z 1 Strafregistergesetz 1968 aus dem Strafregister abzufragen und schriftlich dokumentiert zu verarbeiten. Es dürfen hierbei auch Daten über nicht getilgte strafgerichtliche Verurteilungen abgefragt werden, die einer beschränkten Auskunft gemäß § 6 Tilgungsgesetz unterliegen.
 (3) Das zuständige Organ darf die personenbezogenen Daten nur zu dem Zweck der Überprüfung des Vorliegens von Verleihungshindernissen verarbeiten. Es hat die Strafregisterauskünfte nach Verleihung des jeweiligen Berufstitels oder sonst nach erfolgter Überprüfung ohne Verleihung des jeweiligen Berufstitels unverzüglich zu löschen.
-Version since 2026-02-18 (BGBl. II Nr. 25/2026)
+Version since 2026-02-18 (BGBl. II Nr. 25/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276192)
 
 ## Art. 8 Schaffung von Berufstiteln
 **(Anm.: Artikel VIII)**
 (1) Mit dem Inkrafttreten dieser Entschließung wird die Entschließung des Bundespräsidenten, BGBl. II Nr. 261/2002 in der Fassung BGBl. II Nr. 49/2008, betreffend die Schaffung von Berufstiteln, abgeändert.
-Version since 2026-02-18 (BGBl. II Nr. 25/2026)
+Version since 2026-02-18 (BGBl. II Nr. 25/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276193)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

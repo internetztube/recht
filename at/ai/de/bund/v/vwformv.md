@@ -72,14 +72,14 @@ Ordinance, first published BGBl. II Nr. 400/2013. [in force today (official)](ht
 - – Formular G 2 zu § 19 AVG (Ladungsbescheid an Zeugen/Zeuginnen, Sachverständige, Dolmetscher/innen)
 - – Formular G 3 zu § 39 AVG (Verständigung von der Schließung des Ermittlungsverfahrens)
 (2) Soweit die Handhabung der Verwaltungsverfahrensgesetze im behördlichen Verfahren gemäß § 13 Abs. 1 des Volksgruppengesetzes – VoGrG, BGBl. Nr. 396/1976, in der Sprache einer Volksgruppe zu erfolgen hat, werden für sie die angeschlossenen, einen Bestandteil dieser Verordnung bildenden Formulare in kroatischer, slowenischer und ungarischer Sprache festgesetzt.
-Version since 2016-01-01 (BGBl. II Nr. 405/2015)
+Version since 2016-01-01 (BGBl. II Nr. 405/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176795)
 
 ## § 2 VwFormV
 § 2. Für die im § 1 festgesetzten Formulare gilt:
 - 1. Soweit sich die im Formular verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen kann die jeweils geschlechtsspezifische Form verwendet werden.
 - 2. Im Formular können Änderungen und Ergänzungen vorgenommen werden, die im Hinblick auf den maßgeblichen Sachverhalt, die Verwaltungsvorschriften, gebührenrechtliche Vorschriften oder eine Änderung der Rechtslage erforderlich sind.
 - 3. Soweit dadurch die vorgeschriebenen Angaben nicht beeinträchtigt werden, können die Gliederung oder die Gestaltung des Formulars geändert und auf dem Formular sonstige Angaben oder Abbildungen angebracht werden.
-Version since 2016-01-01 (BGBl. II Nr. 405/2015)
+Version since 2016-01-01 (BGBl. II Nr. 405/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176796)
 
 ## § 3 VwFormV
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesregierung über die bei der Handhabung der Verwaltungsverfahrensgesetze zu verwendenden Formulare (Verwaltungsformularverordnung – VwFormV), BGBl. II Nr. 508/1999, außer Kraft.
@@ -113,11 +113,11 @@ Version since 2016-01-01 (BGBl. II Nr. 405/2015)
 | Formular 56 | Formular 41 |
 (3) § 1, § 2, die Formulare 1 bis 57 und G 1 bis G 3 und die Formulare in kroatischer, slowenischer und ungarischer Sprache in der Fassung der Verordnung BGBl. II Nr. 405/2015 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
 (4) Unbeschadet des Abs. 2 können an Stelle der durch die Verordnung BGBl. II Nr. 405/2015 festgesetzten Formulare die durch die Verwaltungsformularverordnung, BGBl. II Nr. 400/2013, festgesetzten Formulare gleicher Nummer aufbrauchend weiterverwendet werden. Dies gilt nicht für die Formulare 22, 40 bis 43, 46, 47, 53 und 55.
-Version since 2015-12-11 (BGBl. II Nr. 405/2015)
+Version since 2015-12-11 (BGBl. II Nr. 405/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176797)
 
 ## Anl. 1 VwFormV
 (Anm.: Die Formulare sind als PDF dokumentiert und stehen als elektronisch ausfüllbare Word-Dokumente auf der Website des Bundeskanzleramtes zur Verfügung: Formulare nach der Verwaltungsformularverordnung)
-Version since 2016-01-01 (BGBl. II Nr. 405/2015)
+Version since 2016-01-01 (BGBl. II Nr. 405/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176798)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

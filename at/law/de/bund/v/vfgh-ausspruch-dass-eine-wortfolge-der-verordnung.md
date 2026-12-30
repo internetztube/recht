@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge der Verordnung über die Bundeshöch
 type: "kundmachungen"
 first_published: "BGBl. Nr. 373/1996"
 source_id: "10001451"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001451"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

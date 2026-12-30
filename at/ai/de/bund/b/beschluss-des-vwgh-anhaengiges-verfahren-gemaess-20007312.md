@@ -9,7 +9,7 @@ Ist die Wendung „als Verfolgte im Gebiet der Republik Österreich oder in eine
 2. Zur Beantwortung der in Z. 1 genannten Rechtsfrage hat der Verwaltungsgerichtshof folgende Rechtsvorschriften anzuwenden: § 502 Abs. 6 ASVG in der Fassung der Novelle BGBl. I Nr. 83/2009 iVm §§ 500 und 502 Abs. 1 und 4 ASVG.
 3. Der Verwaltungsgerichtshof wird die in Z. 1 genannte Rechtsfrage in dem zur Zl. 2011/08/0090 anhängigen Beschwerdeverfahren beantworten.
 4. Der Bundeskanzler ist zur unverzüglichen Kundmachung des Spruches dieses Beschlusses im Bundesgesetzblatt II verpflichtet. Auf die mit der Kundmachung eintretenden, in § 38a Abs. 3 VwGG genannten Rechtsfolgen wird verwiesen.
-Version since 2010-06-04
+Version since 2010-06-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129120)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -28,7 +28,7 @@ bei Amtstierärzten: der Landeshauptmann,
 bei Hochschulassistenten: das Rektorat der Tierärztlichen Hochschule,
 bei Verwendung an einer Bundesanstalt: die Anstaltsleitung, bei Militärtierärzten: die militärische Dienststelle und in den übrigen Fällen: die Bezirksverwaltungsbehörde.
 (5) Bei Vorliegen der Voraussetzungen nach diesem Paragraphen kann auch Personen, die nicht im Bundesdienste stehen, sofern sie österreichische Staatsbürger sind, die Ablegung der tierärztlichen Physikatsprüfung bewilligt werden.
-Version since 1952-04-12 (BGBl. Nr. 56/1952)
+Version since 1952-04-12 (BGBl. Nr. 56/1952), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092999)
 
 ## § 2 Tierärztliche Physikatsprüfungsordnung
 **Prüfungskommission**
@@ -37,7 +37,7 @@ Version since 1952-04-12 (BGBl. Nr. 56/1952)
 (3) Zum Schriftführer der Prüfungskommission und zu dessen Stellvertreter werden vom Bundesministerium für Land- und Forstwirtschaft tierärztliche Beamte, die dem Personalstande dieses Bundesministeriums angehören, gleichfalls auf die Dauer von drei Jahren bestellt.
 (4) Der Vorsitzende, dessen Stellvertreter oder Prüfungskommissäre haben sich ihres Amtes zu enthalten, wenn zwischen ihnen und einem Prüfungsbewerber Umstände vorliegen, die ihre Befangenheit im Sinne des § 7 AVG begründen.
 (5) Die Prüfungskommissäre haben auf ihrem Prüfungsgebiete die Prüfungsfragen zu stellen, es bleibt ihnen aber anheimgestellt, auch aus anderen Prüfungsgegenständen Fragen zu stellen, soweit diese mit ihrem Prüfungsgegenstande in Beziehung gebracht werden. Der Vorsitzende hat das Recht, Fragen aus dem gesamten Prüfungsstoff zu stellen.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092814)
 
 ## § 3 Tierärztliche Physikatsprüfungsordnung
 **Zulassung zur Prüfung**
@@ -45,7 +45,7 @@ Version since 1949-09-21
 (2) Die Ansuchen, welchen außer den im § 1 Abs. 1 geforderten Belegen noch ein kurzer Lebenslauf beizufügen ist, in welchem der Studiengang und die fachliche Betätigung nach Erlangung des tierärztlichen Diploms anzuführen sind, müssen bis längstens Ende Jänner oder beim Herbsttermin bis Ende Juli dem nach dem Wohnort des Prüfungswerbers zuständigen Landeshauptmanne vorgelegt werden.
 (3) Der Landeshauptmann hat die Ansuchen unter entsprechender Antragstellung bis längstens 1. März, beim Herbsttermin bis längstens 1. September dem Bundesministerium für Land- und Forstwirtschaft vorzulegen. Das Bundesministerium entscheidet über die Zulassung oder die Abweisung und verständigt hievon den Prüfungswerber, und zwar im Falle der Zulassung unter Bekanntgabe des Prüfungstermines.
 (4) Das Ansuchen kann zurückgezogen werden; es gilt als zurückgezogen, wenn der Prüfungsbewerber zu der für die Prüfung festgesetzten Stunde nicht oder derart verspätet erscheint, daß die Prüfung nicht mehr vorgenommen werden kann, oder wenn er während der Prüfung zurücktritt.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092815)
 
 ## § 4 Tierärztliche Physikatsprüfungsordnung
 **Prüfungsgegenstände**
@@ -76,7 +76,7 @@ Haltung und Wartung der Haustiere, Huf- und Klauenpflege, Alm- und Weidewirtscha
 - 7. Gerichtliche Veterinärmedizin.
 Gewährleistung (§§ 922 – 933 ABGB), Schadenersatz (§§ 1293 ff. ABGB), Altersbestimmung von Tierkrankheiten und Tiermängeln, Bestimmungen des Zivil- und Strafrechtes hinsichtlich der Tiere und tierischen Erzeugnisse, tierärztliche Sachverständigentätigkeit im Zivil- und Strafprozeß.
 (2) Die Prüfung besteht aus einem schriftlichen und einem mündlichen Prüfungsabschnitte. Zu letzterem haben Tierärzte unbeschränkt Zutritt.
-Version since 1952-04-12 (BGBl. Nr. 56/1952)
+Version since 1952-04-12 (BGBl. Nr. 56/1952), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12093000)
 
 ## § 5 Tierärztliche Physikatsprüfungsordnung
 **Schriftlicher Prüfungsabschnitt**
@@ -86,53 +86,53 @@ Version since 1952-04-12 (BGBl. Nr. 56/1952)
 (4) Die Einsichtnahme in Rechtsvorschriften ist gestattet, jedoch ist dies vom Prüfling auf der Arbeit zu vermerken und vom Aufsichtsbeamten zu überprüfen.
 (5) Während der Dauer der schriftlichen Prüfungsarbeit ist das Verlassen des Prüfungsraumes auf längere Zeit nicht gestattet.
 (6) Die Prüfungsarbeit ist vom Prüfling zu unterschreiben und vom Aufsichtsorgan unter Beifügen des Zeitpunktes der Abgabe zu übernehmen.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092816)
 
 ## § 6 Tierärztliche Physikatsprüfungsordnung
 **Mündlicher Prüfungsabschnitt**
 § 6. (1) Die mündliche Prüfung umfaßt nachstehende Prüfungsgegenstände: Veterinärwesen und Tierschutz, allgemeine und spezielle Seuchenlehre sowie Toxikologie, Pharmakognosie und Apothekenwesen (§ 4 Abs.1 Punkt 1, 2 und 5), sowohl theoretisch als auch praktisch. In klinischer Seuchenlehre hat auch eine besondere Prüfung über Seuchen bei Klauentieren stattzufinden. Außerdem ist der Prüfling noch aus einem der Gegenstände: Fleischhygiene, Lebensmittel tierischer Herkunft und Schlachthofkunde oder Milchhygiene, Lebensmittel nichttierischer Herkunft, Fütterungslehre und Futtermittelkunde oder Tierzucht und Tierhaltung oder gerichtliche Veterinärmedizin (§ 4 Abs.1 Punkt 3, 4, 6 und 7), sowohl theoretisch als auch praktisch zu prüfen. Die Bestimmung dieses Prüfungsgegenstandes obliegt dem Vorsitzenden. Dieser bestimmt auch die Dauer dieser Teilprüfungen.
 (2) Insbesondere hat jeder Prüfling die Obduktion einer Tierleiche und die klinische Untersuchung eines Tieres durchzuführen sowie ein dazugehöriges Gutachten zu verfassen.
 (3) Für die Ausarbeitung der im mündlichen Prüfungsabschnitte vorgesehenen schriftlichen Arbeiten ist vom Vorsitzenden über Vorschlag des Prüfers ein entsprechender Zeitraum festzusetzen.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092817)
 
 ## § 7 Tierärztliche Physikatsprüfungsordnung
 **Beurteilung der Prüfungsergebnisse**
 § 7. (1) Die Ergebnisse der Einzelprüfungen und das Gesamtergebnis sind „mit Auszeichnung bestanden“, „bestanden“ und „nicht bestanden“ zu beurteilen. Das Gesamtergebnis ist dann als „mit Auszeichnung bestanden“ zu beurteilen, wenn mehr als die Hälfte der Prüfungsgegenstände dieses Kalkül aufweisen; die Beurteilung lautet auf „nicht bestanden“, wenn der Prüfling dieses Kalkül entweder bei der schriftlichen Prüfungsarbeit oder auch nur in einem der Prüfungsgegenstände des mündlichen Prüfungsabschnittes erhalten hat.
 (2) Erkrankt ein Prüfling während der Prüfung oder wird ihm die weitere Teilnahme durch zwingende Gründe unmöglich gemacht, so entscheidet der Vorsitzende, inwieweit die Prüfung als abgelegt anzusehen oder inwieweit sie nachzuholen ist.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092839)
 
 ## § 8 Tierärztliche Physikatsprüfungsordnung
 **Wiederholung der Prüfung**
 § 8. (1) Wenn der Prüfling nur im schriftlichen Prüfungsabschnitte oder im mündlichen Prüfungsabschnitte in höchstens einem Gegenstand nicht entsprochen hat und die Prüfung im nächsten, spätestens im übernächsten Prüfungstermin wiederholt, so beschränkt sich die Wiederholung auf den schriftlichen Prüfungsabschnitt oder im mündlichen Prüfungsabschnitt auf den Gegenstand, in welchem nicht entsprochen wurde. Hat er aber bei der schriftlichen und in einem oder mehreren Gegenständen bei der mündlichen Prüfung oder in mehr als zwei Gegenständen bei der mündlichen Prüfung nicht entsprochen, so hat er die ganze Prüfung zu wiederholen.
 (2) Eine zweite Wiederholung ist nur in besonders berücksichtigungswürdigen Fällen – jedoch nicht vor Ablauf eines Zeitraumes von einem Jahr seit der letzten Prüfung – zu gestatten.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092818)
 
 ## § 9 Tierärztliche Physikatsprüfungsordnung
 **Prüfungszeugnis**
 § 9. (1) Prüflinge, welche die Prüfung bestanden haben, erhalten ein vom Vorsitzenden und vom Schriftführer unterschriebenes, mit dem Siegel der Prüfungskommission versehenes vorschriftsmäßig gestempeltes Zeugnis, welches den Tag der Prüfung und das Prüfungsergebnis zu enthalten hat.
 (2) Prüflinge, welche die Prüfung nicht bestanden haben, erhalten eine Verständigung über das Ergebnis der Prüfung.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092819)
 
 ## § 10 Tierärztliche Physikatsprüfungsordnung
 **Prüfungsniederschrift**
 § 10. Über den gesamten Prüfungsakt ist eine Niederschrift aufzunehmen. Diese hat die Fragen aus den Prüfungsgegenständen der beiden Prüfungsabschnitte, die Beurteilung der Prüfungskommissäre für ihre Prüfungsgegenstände und das Gesamtergebnis der zwei Prüfungsabschnitte sowie etwaige besondere Vorkommnisse zu enthalten.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092820)
 
 ## § 11 Tierärztliche Physikatsprüfungsordnung
 **Prüfungsgebühren**
 § 11. (1) Vor der Prüfung hat der Prüfungswerber eine Prüfungsgebühr in der Höhe von 150 S zu erlegen, wovon 135 S unter den Mitgliedern der Prüfungskommission zu gleichen Teilen zu verteilen sind. Aus dem Rest ist der Schriftführer zu entschädigen und sind die Kanzleiauslagen zu bestreiten.
 (2) Bei Wiederholung der Prüfung im ganzen oder zum Teile ist die volle Prüfungsgebühr neuerlich zu entrichten.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092821)
 
 ## § 12 Tierärztliche Physikatsprüfungsordnung
 **Außerkrafttreten der bisherigen Vorschriften**
 § 12. Mit dem Tage des Inkrafttretens dieser Kundmachung treten die bisher geltenden Vorschriften über die tierärztliche Physikatsprüfung, insbesondere die Verordnung vom 24. Jänner 1923, BGBl. Nr. 60, in der derzeit geltenden Fassung, außer Kraft.
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092822)
 
 ## § 13 Tierärztliche Physikatsprüfungsordnung
 **Übergangsbestimmungen**
 (Anm.: § 13 gegenstandslos)
-Version since 1949-09-21
+Version since 1949-09-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092823)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

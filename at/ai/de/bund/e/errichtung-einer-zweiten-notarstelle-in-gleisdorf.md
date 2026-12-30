@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 103/1997. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Gleisdorf
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Graz wird mit Wirksamkeit vom 1. Februar 1998 eine weitere Notarstelle mit den Amtssitz in Gleisdorf errichtet.
-Version since 1997-04-18
+Version since 1997-04-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

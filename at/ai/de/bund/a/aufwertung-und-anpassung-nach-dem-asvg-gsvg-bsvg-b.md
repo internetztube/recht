@@ -91,7 +91,7 @@ für die Jahre mit dem Faktor
 2023 ......................................... 1,147
 2024 ......................................... 1,046
 2025 ......................................... 1,000
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272988)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 2 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
@@ -168,12 +168,12 @@ NOTE: in force only until 2026-12-31
 - 70. im § 299a Abs. 6 statt 480,49 € mit 493,46 €,
 - 71. im § 502 Abs. 4 statt 44,22 € mit 47,45 €,
 - 72. im § 522k Abs. 2 statt 275,35 € mit 282,78 €,
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272989)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 3 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 3. Für das Kalenderjahr 2026 wurde die Höchstbeitragsgrundlage nach § 48 GSVG mit 8 085,00 € ermittelt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272990)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 4 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
@@ -211,14 +211,14 @@ NOTE: in force only until 2026-12-31
 - 31. im § 236 lit. a statt 1 199,68 € mit 1 287,26 €,
 - 32. im § 236 lit. a statt 669,81 € mit 718,71 €,
 - 33. im § 236 lit. b statt 669,81 € mit 718,71 €.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272991)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 5 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 5. Für das Kalenderjahr 2026 werden die Hundertsätze nach § 23 Abs. 2 BSVG wie folgt festgestellt:
 - 1. der Hundertsatz nach Z 1 mit 26,63301,
 - 2. die Hundertsätze nach Z 2 mit 29,59227, mit 24,04369, mit 16,64569, mit 13,50148, mit 9,98743, mit 7,39809, mit 5,54858 und mit 4,25390.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272992)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 6 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
@@ -261,14 +261,14 @@ NOTE: in force only until 2026-12-31
 - 36. im § 148f Abs. 3 statt 8 303,97 € mit 8 528,18 €,
 - 37. im § 149g Abs. 2 statt 15,41 € mit 15,83 €,
 - 38. im § 162 Abs. 5 statt 660,52 € mit 708,74 €.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272993)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 7 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 7. Für das Kalenderjahr 2026 wurden ermittelt:
 - 1. die monatliche Höchstbeitragsgrundlage nach § 19 Abs. 6 B-KUVG mit 6 930,00 €
 - 2. der im § 26a Abs. 2 B-KUVG genannte Betrag mit 29,25 €.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272994)
 NOTE: in force only until 2026-12-31
 
 ## Art. 1 § 8 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
@@ -277,33 +277,33 @@ NOTE: in force only until 2026-12-31
 - 3. im § 65a Abs. 5 Z 1 statt 10,31 € mit 11,06 €,
 - 4. im § 65a Abs. 5 Z 2 statt 17,67 € mit 18,96 €,
 - 5. im § 65a Abs. 5 Z 3 statt 25,04 € mit 26,87 €.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272995)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 1 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 **Artikel 2**
 § 1. Für das Kalenderjahr 2026 wird die Beitragsgrundlage nach § 76b Abs. 4 ASVG in der am 31. Dezember 2014 in Geltung gestandenen Fassung statt 51,36 € mit 55,11 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272996)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 2 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 2. Für das Kalenderjahr 2026 wird die Bemessungsgrundlage für Zeiten der Kindererziehung nach den §§ 239 Abs. 1 ASVG, 123 Abs. 1 GSVG und 114 Abs. 1 BSVG in der am 31. August 1996 in Geltung gestandenen Fassung statt 822,54 € mit jeweils 844,75 € f festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272997)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 3 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 3. Für das Kalenderjahr 2026 werden die Grenzbeträge nach den §§ 253c Abs. 2 ASVG, 131b Abs. 2 GSVG und 122b Abs. 2 BSVG in der am 31. Dezember 2003 in Geltung gestandenen Fassung statt 1 557,93 € mit jeweils 1 599,99 €, statt 2 077,23 € mit jeweils 2 133,32 €, statt 2 596,56 € mit jeweils 2 666,67 € und statt 3 115,86 € mit jeweils 3 199,99 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272998)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 4 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 4. Für das Kalenderjahr 2026 wird der Grenzbetrag nach den §§ 264 Abs. 6 ASVG, 145 Abs. 6 GSVG und 136 Abs. 6 BSVG in der am 30. September 2000 in Geltung gestandenen Fassung statt 2 157,53 € mit jeweils 2 215,78 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272999)
 NOTE: in force only until 2026-12-31
 
 ## Art. 2 § 5 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 5. Für das Kalenderjahr 2026 wird die Beitragsgrundlage für den Abgeltungsbetrag für Zeiten des Ausbildungsdienstes beim Bundesheer nach § 447g Abs. 3 Z 1 lit. f ASVG in der am 31. Dezember 2004 in Geltung gestandenen Fassung statt 791,49 € mit jeweils 849,27 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273000)
 NOTE: in force only until 2026-12-31
 
 ## Art. 3 § 1 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
@@ -316,17 +316,17 @@ NOTE: in force only until 2026-12-31
 - 5. in Stufe 5 statt 1 175,20 € mit 1 206,90 €,
 - 6. in Stufe 6 statt 1 641,10 € mit 1 685,40 €,
 - 7. in Stufe 7 statt 2 156,60 €.mit 2 214,80 €.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273001)
 NOTE: in force only until 2026-12-31
 
 ## Art. 3 § 2 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 2. Für das Kalenderjahr 2026 wird der Angehörigenbonus nach den §§ 21g Abs. 1 sowie 21h Abs. 1 BPGG statt 130,80 € mit 134,30 € und das monatliche Netto-Jahresdurchschnittseinkommen nach § 21h Abs. 2 Z 2 BPGG statt 1 594,50 € mit 1 710,90 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273002)
 NOTE: in force only until 2026-12-31
 
 ## Art. 3 § 3 Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 § 3. Für das Kalenderjahr 2026 wird der Pflegegeld-Betrag nach § 47 Abs. 1 letzter Satz BPGG statt 264,60 € mit 271,70 € festgestellt.
-Version since 2025-11-29
+Version since 2025-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273003)
 NOTE: in force only until 2026-12-31
 
 ---

@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 61/2015. [in force today (official)](ht
 ## § 1 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Zweck**
 § 1. Die Agentur für Passagier- und Fahrgastrechte ist einzurichten, um Streit- bzw. Beschwerdefälle über Verpflichtungen aus einem entgeltlichen Vertrag mit einem Verbraucher bzw. einer Verbraucherin und einem in § 2 Z 2 genannten Unternehmen und im Rahmen der Beförderung von Fahrgästen bzw. Fluggästen auf Eisenbahnen, mit Kraftfahrlinien, in der Luftfahrt und in der Schifffahrt bei einer unabhängigen Schlichtungsstelle zu klären und außergerichtlich beizulegen. Sie dient als alternative Streitbeilegungsstelle gemäß der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG, ABl. Nr. L 165 vom 18.6.2013 S. 63, und als Durchsetzungsstelle nach den in § 2 Z 1 zitierten unionsrechtlichen Verordnungen.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263457)
 
 ## § 2 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Begriffsbestimmung**
@@ -28,13 +28,13 @@ eingebracht werden;
 - 3. Beteiligte
   - a) einerseits der Einbringer bzw. die Einbringerin einer Beschwerde (in der Regel die Person, welche eine Beförderung als Fahrgast bzw. Fluggast beansprucht oder in Anspruch genommen hat, zur Nutzung berechtigt ist oder beabsichtigt zu nutzen) und
   - b) anderseits die betroffenen Unternehmen.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263458)
 
 ## § 3 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Einrichtung und Organisation**
 § 3. (1) Die Agentur für Passagier- und Fahrgastrechte ist von und bei der Schienen-Control GmbH einzurichten. Die Schienen-Control GmbH hat die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte organisatorisch und rechnerisch getrennt von der Erfüllung der anderen ihr gesetzlich zugewiesenen Aufgaben wahrzunehmen.
 (2) Zur Erfüllung der Aufgabe als Agentur für Passagier- und Fahrgastrechte sind das notwendige Personal und die notwendigen Mittel bereitzustellen, damit sie unabhängig von den betroffenen Unternehmern erfüllt werden kann.
-Version since 2015-05-28
+Version since 2015-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170578)
 
 ## § 4 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Aufwand**
@@ -43,7 +43,7 @@ Version since 2015-05-28
 (3) Die Höhe der Beiträge der von Schlichtungsverfahren betroffenen Unternehmer ist mit Verordnung des Bundesministers/der Bundesministerin für Verkehr, Innovation und Technologie pauschaliert und in gleicher Höhe für jedes einzelne Schlichtungsverfahren im Vorhinein für ein Geschäftsjahr festzusetzen und in der Folge gemäß Abs. 5 erforderlichenfalls anzupassen. Bei der Berechnung der Höhe der festzusetzenden Beiträge ist von der zu erwartenden Gesamtzahl an Schlichtungsverfahren pro Geschäftsjahr auszugehen und eine anteilige Tragung des Aufwandes der Schienen-Control GmbH aus Beiträgen der betroffenen Unternehmer im Ausmaß von 40 Prozent am Gesamtaufwand der Schienen-Control GmbH für die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte anzustreben.
 (4) Die Schienen-Control GmbH hat die Beiträge der Unternehmer den von Schlichtungsverfahren betroffenen Unternehmern pro Geschäftsjahr mit Bescheid vorzuschreiben und einzuheben.
 (5) Nach der Abrechnung eines Geschäftsjahres hat die SchienenControl GmbH die Entwicklung des zur Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte angefallenen Aufwandes, der vorgeschriebenen Beiträge der Unternehmer und des Anteiles des Bundes zu evaluieren. Diese Evaluierung hat in den ersten drei Geschäftsjahren nach dem Inkrafttreten dieses Gesetzes jährlich und danach alle drei Jahre zu erfolgen. Die Ergebnisse sind der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu berichten. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat auf der Grundlage der von der SchienenControl GmbH vorgelegten Ergebnisse der Evaluierung und unter Berücksichtigung des von der Bundesanstalt Statistik Österreich verlautbarten Harmonisierten Verbraucherpreisindex oder an seine Stelle tretenden Index die Verordnung gemäß Abs. 3 erforderlichenfalls anzupassen.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263459)
 
 ## § 5 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Einbringung**
@@ -56,7 +56,7 @@ Version since 2024-07-20 (BGBl. I Nr. 114/2024)
 - 3. des Eisenbahn-Beförderungs- und Fahrgastrechtegesetzes BGBl. I Nr. 40/2013, in der jeweils geltenden Fassung, und
 - 4. der Beilage 1 der Verordnung über die Einführung des Klimatickets BGBl. II Nr. 363/2021, in der Fassung BGBl. II Nr. 136/2024,
 zu überprüfen. Zu diesem Zweck haben die gemäß § 2 Z 2 lit. a bis f betroffenen Unternehmer alle erforderlichen Auskünfte zu erteilen, Unterlagen vorzulegen und Zutritt zu ihren Räumlichkeiten zu gewähren, soweit dies für die Überprüfung erforderlich ist.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263460)
 
 ## § 6 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Verfahrensweise**
@@ -68,33 +68,33 @@ Version since 2024-07-20 (BGBl. I Nr. 114/2024)
 (6) Die Richtlinien zur Verfahrensweise sind auf der Webseite der SchienenControl GmbH als solche für die Agentur für Passagier- und Fahrgastrechte zu veröffentlichen, samt den allgemeinen Informationen über die Möglichkeiten des Zugangs zur Schlichtung.
 (7) Strafbar sind die in § 2 Z 2 genannten Unternehmen auch dann, wenn sie die in § 2 Z 1 angeführten Bestimmungen im Ausland verletzen.
 (8) Die für die Verkehrsgenehmigung gemäß § 15 des Eisenbahngesetzes 1957, die für die Konzession bzw. Genehmigung gemäß § 1 Abs. 3 des Kraftfahrliniengesetzes, die für die Beförderungsbewilligung gemäß § 102 Abs. 1 des Luftfahrtgesetzes sowie die für die Konzession gemäß § 75 des Schifffahrtsgesetzes zuständigen nationalen Behörden sind verpflichtet, der SchienenControl GmbH auf Anfrage die zur Erfüllung ihrer Aufgaben notwendigen Informationen und Daten zu übermitteln.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263461)
 
 ## § 7 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Zusammenarbeit**
 § 7. Die Agentur für Passagier- und Fahrgastrechte hat bei der Behandlung von grenzüberschreitenden Beschwerdegegenständen mit betroffenen Stellen in den anderen Mitgliedstaaten der Europäischen Union zusammen zu arbeiten. Die Agentur für Passagier- und Fahrgastrechte hat sich bezüglich ihrer Tätigkeit auch an einem Austausch allgemeiner Informationen mit betroffenen Stellen in den anderen Mitgliedstaaten der Europäischen Union zu beteiligen.
-Version since 2015-05-28
+Version since 2015-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170582)
 
 ## § 8 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Mitteilungs- und Berichtspflichten**
 § 8. (1) Der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie hat bezüglich der Agentur für Passagier- und Fahrgastrechte die Aufgabe als zuständige Behörde einschließlich der Mitteilungspflichten gegenüber der Europäischen Kommission nach der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG, ABl. Nr. L 165 vom 18.06.2013 S. 63 wahrzunehmen. Die benötigten Informationen sind von der Schienen-Control GmbH zur Verfügung zu stellen.
 (2) Die SchienenControl GmbH hat jährlich einen zusammenfassenden Bericht über die Erfüllung ihrer Aufgabe als Agentur für Passagier- und Fahrgastrechte für die Bereiche Eisenbahnen, Kraftfahrlinien, Luftfahrt und Schifffahrt zu erstellen und der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu übermitteln, die bzw. der diesen Bericht dem Nationalrat vorzulegen hat. Der Bericht ist überdies auf der Webseite der SchienenControl GmbH als Bericht der Agentur für Passagier- und Fahrgastrechte zu veröffentlichen. Die SchienenControl GmbH kann darüber hinaus über die Kundenzufriedenheit und die Einhaltung der Fahrgastrechte öffentlich Bericht erstatten. Die Unternehmen haben auf Verlangen der SchienenControl GmbH Auskunft über die Kundenzufriedenheit zu geben, sofern entsprechende Daten oder Informationen den Unternehmen vorliegen.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263462)
 
 ## § 8a Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Strafbestimmungen**
 § 8a. Wer gegen die Verpflichtungen aus § 5 Abs. 2, 3 und 4 sowie§ 8 Abs. 2 verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafte bis zu 7 000 Euro zu bestrafen.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263464)
 
 ## § 9 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Verweisungen**
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2015-05-28
+Version since 2015-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170584)
 
 ## § 10 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Vollziehung**
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie betraut.
-Version since 2015-05-28
+Version since 2015-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170585)
 
 ## § 11 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Inkrafttreten, Übergang**
@@ -102,7 +102,7 @@ Version since 2015-05-28
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 78a des Eisenbahngesetzes 1957 bei der Schienen-Control GmbH oder gemäß § 139a des Luftfahrtgesetzes beim Bundesminister/bei der Bundesministerin für Verkehr, Innovation und Technologie anhängige Beschwerden sind von der Agentur für Passagier- und Fahrgastrechte weiter zu behandeln. Dafür sind keine Beiträge gemäß § 4 einzuheben.
 (3) § 6 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (2) § 1, § 2 Z 1 lit. a, Z 2 und 3, § 4 Abs. 5, die §§ 5 sowie 6 samt Überschriften, § 8 Abs. 2 sowie § 8a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 114/2024 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-07-20 (BGBl. I Nr. 114/2024)
+Version since 2024-07-20 (BGBl. I Nr. 114/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263463)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,17 +12,17 @@ State law, first published LGBl. Nr. 83/1991. [in force today (official)](https:
 (6) Die Kreditkosten dürfen nach Niveau der von der Bürges-Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten GesmbH festgelegten Förderungskonditionen nicht überschreiten.
 (7) Mindestens 25 v. H. der förderbaren Kosten sind aus Eigenmitteln aufzubringen.
 (8) Bei zweckwidriger Verwendung der Förderungsmittel sind diese, einschließlich bankmäßig üblichen Verzugszinsen, vom Förderungswerber dem Land Burgenland zurückzuerstatten.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004004)
 
 ## § 2 NAHVERSORGUNGSFOERDERUNG-FESTLEGUNG-VON-BEDINGUN
 **§ 2**
 Für Darlehen bis zu S 300.000,-- kann dieser Zinsenzuschuß auch in Form einer einmaligen Beihilfe gewährt werden.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004005)
 
 ## § 3 NAHVERSORGUNGSFOERDERUNG-FESTLEGUNG-VON-BEDINGUN
 **§ 3**
 Diese Verordnung tritt am 1.1.1991 in Kraft.
-Version since 1991-01-01
+Version since 1991-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004006)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

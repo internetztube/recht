@@ -13,7 +13,7 @@ Ordinance, first published BGBl. Nr. 513/1992. [in force today (official)](https
 6. Vorarlberg als Ozon-Überwachungsgebiet „Sechs“;
 7. Kärnten und Osttirol als Ozon-Überwachungsgebiet „Sieben“;
 8. Lungau und oberes Murtal als Ozon-Überwachungsgebiet „Acht“.
-Version since 1998-10-09 (BGBl. II Nr. 359/1998)
+Version since 1998-10-09 (BGBl. II Nr. 359/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12142572)
 
 ## § 2 Einteilung des Bundesgebietes in Ozon-Überwachungsgebiete
 **Zusammensetzung der Ozon-Überwachungsgebiete**
@@ -138,7 +138,7 @@ Version since 1998-10-09 (BGBl. II Nr. 359/1998)
 - b) Judenburg,
 - c) Knittelfeld,
 - d) Murau.
-Version since 1998-10-09 (BGBl. II Nr. 359/1998)
+Version since 1998-10-09 (BGBl. II Nr. 359/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12142573)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

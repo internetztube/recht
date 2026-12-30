@@ -5,24 +5,24 @@ Ordinance, first published BGBl. II Nr. 139/2016. [in force today (official)](ht
 ## § 1 Statistik der betrieblichen Bildung
 **Anordnung zur Erstellung der Statistik der betrieblichen Bildung**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund der Verordnung (EG) Nr. 1552/2005 über die Statistik der betrieblichen Bildung statistische Erhebungen durchzuführen und auf Grundlage der erhobenen Daten eine Statistik über die betriebliche Bildung für das Kalenderjahr 2015 zu erstellen und zu veröffentlichen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181671)
 
 ## § 2 Statistik der betrieblichen Bildung
 **Periodizität, Kontinuität**
 § 2. Die Erhebungen sind einmalig im Jahr 2016 über das vorangegangene Kalenderjahr (Berichtsperiode 2015) durchzuführen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181672)
 
 ## § 3 Statistik der betrieblichen Bildung
 **Statistische Einheiten**
 § 3. Statistische Einheiten im Sinne dieser Verordnung sind Unternehmen gemäß der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, die
 - 1. eine Tätigkeit der Wirtschaftszweige der Abschnitte B bis N und R bis S der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder eine mit diesen Tätigkeiten verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten und
 - 2. eine Mindestanzahl von zehn Beschäftigten aufweisen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181673)
 
 ## § 4 Statistik der betrieblichen Bildung
 **Erhebungsmerkmale**
 § 4. Bei allen statistischen Einheiten gemäß §§ 3 sind die unter Punkt 1 bis 5 der Anlage angeführten Merkmale zu erheben.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181674)
 
 ## § 5 Statistik der betrieblichen Bildung
 **Erhebungsarten**
@@ -33,44 +33,44 @@ Version since 2016-06-11
 - 3. die Merkmale gemäß Punkt 3.1 bis 3.5 der Anlage durch Verwendung der vom Bundes-ministerium für Finanzen nach der Steuerstatistik-Verordnung übermittelten und gemäß § 15 Abs. 1 des Bundesstatistikgesetzes 2000 anonymisierten Daten der Lohnzettel, Einkommen-steuer- und Arbeitnehmerveranlagungsbescheide;
 - 4. die Merkmale gemäß Punkt 4.1 und 4.2 der Anlage unter Heranziehung der gemäß § 15 Abs. 1 des Bundesstatistikgesetzes 2000 anonymisierten Daten der Bildungsstandstatistik (§ 10 des Bildungsdokumentationsgesetzes);
 - 5. die Merkmale gemäß Punkt 5.1 bis 5.29 der Anlage durch Befragung bei den statistischen Einheiten.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181675)
 
 ## § 6 Statistik der betrieblichen Bildung
 **Auswahl der Stichprobe**
 § 6. Die Bundesanstalt hat die statistischen Einheiten gemäß § 3 durch eine repräsentative Zufallsstichprobe entsprechend Anhang II der Verordnung (EG) Nr. 198/2006 zur Durchführung der Verordnung (EG) Nr. 1552/2005 des Europäischen Parlaments und des Rates über die Statistik der betrieblichen Bildung aus dem Register der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 auszuwählen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181676)
 
 ## § 7 Statistik der betrieblichen Bildung
 **Auskunftserteilung**
 § 7. (1) Die Auskunftserteilung über die von der Bundesanstalt gemäß § 6 ausgewählten statistischen Einheiten erfolgt auf freiwilliger Basis.
 (2) Zur Auskunftserteilung sind die natürlichen Personen, juristischen Personen oder Personengesellschaften des Handelsrechts, die die betreffenden statistischen Einheiten im eigenen Namen betreiben, heranzuziehen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181677)
 
 ## § 8 Statistik der betrieblichen Bildung
 **Pflichten des Inhabers von Verwaltungsdaten**
 § 8. Der Hauptverband der österreichischen Sozialversicherungsträger hat die Daten gemäß § 5 Abs. 2 Z 2 auf Verlangen der Bundesanstalt innerhalb von acht Wochen kostenlos auf elektronischen Datenträgern zur Verfügung zu stellen. Die Übermittlung von personenbezogenen Daten hat bei natürlichen Personen unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) gemäß Teil 1 der Anlage zu § 3 Abs. 1 der EGovernment-Bereichsabgrenzungsverordnung ohne Namen der Betroffenen zu erfolgen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181678)
 
 ## § 9 Statistik der betrieblichen Bildung
 **Veröffentlichung**
 § 9. (1) Die Bundesanstalt hat die Daten der Statistik der betrieblichen Bildung in Entsprechung des Artikels 11 der Verordnung (EG) Nr. 1552/2005 über die Statistik der betrieblichen Bildung bis spätestens Ende Juni 2017 an die Europäische Kommission (Eurostat) zu übermitteln.
 (2) Die Bundesanstalt hat die Hauptergebnisse in Form von Tabellen bis spätestens Oktober 2017 und in Form eines Berichtes bis spätestens März 2018 der Öffentlichkeit unentgeltlich im Internet zur Verfügung zu stellen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181679)
 
 ## § 10 Statistik der betrieblichen Bildung
 **Evaluierung**
 § 10. Gemäß Art. 9 der Verordnung (EG) Nr. 1552/2005 über die Statistik der betrieblichen Bildung hat die Bundesanstalt bis spätestens 21 Monate nach Ablauf des Berichtszeitraums der Erhebung der Europäischen Kommission (Eurostat) einen Qualitätsbericht vorzulegen.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181680)
 
 ## § 11 Statistik der betrieblichen Bildung
 **Kostenersatz**
 § 11. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft hat der Bundesanstalt die mit den Erhebungen und der Erstellung der Statistiken nach dieser Verordnung entstehenden Kosten in der Höhe von 330 045 Euro gemäß § 32 des Bundesstatistikgesetzes 2000 abzugelten.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181681)
 
 ## § 12 Statistik der betrieblichen Bildung
 **Verwendung der geschlechtsspezifischen Form**
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181682)
 
 ## § 13 Statistik der betrieblichen Bildung
 **Verweisungen**
@@ -81,7 +81,7 @@ Version since 2016-06-11
 - 4. Bildungsdokumentationsgesetz, BGBl. I Nr. 12/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015;
 - 5. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004;
 - 6. Steuerstatistik-Verordnung, BGBl. II Nr. 229/2003 in der Fassung der Verordnung BGBl. II Nr. 252/2011.
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181683)
 
 ## Anl. 1 Statistik der betrieblichen Bildung
 **Anlage**
@@ -137,7 +137,7 @@ Erhebungsmerkmale gemäß § 5
 - 5.27. Hemmnisse für zusätzliche betriebliche Weiterbildung
 - 5.28. Gründe für den Verzicht auf betriebliche Weiterbildung
 - 5.29. Gründe für die Ausbildung von Lehrlingen
-Version since 2016-06-11
+Version since 2016-06-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181684)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

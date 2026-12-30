@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 27/2001. [in force today (official)](https:
 ## § 1 ANORDNUNG-EINER-VOLKSBEFRAGUNG
 **§ 1**
 Für das Gebiet der Gemeinden Breitenbrunn, Donnerskirchen, Eisenstadt, Jois, Neusiedl am See, Oslip, Parndorf, Purbach am Neusiedler See, Schützen am Gebirge und Winden am See wird aufgrund des Beschlusses der Burgenländischen Landesregierung vom 31. Juli 2001 nach Maßgabe der folgenden Bestimmungen eine Volksbefragung angeordnet.
-Version since 2001-08-08
+Version since 2001-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001318)
 
 ## § 2 ANORDNUNG-EINER-VOLKSBEFRAGUNG
 **§ 2**
@@ -18,17 +18,17 @@ Die Fragestellung der Volksbefragung lautet:
 - - Gründung einer Regionalentwicklungsgesellschaft zur Stärkung der Wirtschaftskraft der Region Parndorf/Eisenstadt.
 Sind Sie dafür, dass ein solches Verkehrs- und Regionalentwicklungskonzept auf Basis kleinräumiger Umfahrungen (überdeckter Tieflagen etc.) für die Region Parndorf/Eisenstadt in einem offenen Planungsprozess mit Bürgerbeteiligung erarbeitet wird?
 JA O NEIN O“
-Version since 2001-08-08
+Version since 2001-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001319)
 
 ## § 3 ANORDNUNG-EINER-VOLKSBEFRAGUNG
 **§ 3**
 Als Tag der Volksbefragung wird der 30. September 2001 festgesetzt.
-Version since 2001-08-08
+Version since 2001-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001320)
 
 ## § 4 ANORDNUNG-EINER-VOLKSBEFRAGUNG
 **§ 4**
 Stichtag ist der 7. August 2001.
-Version since 2001-08-08
+Version since 2001-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001321)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

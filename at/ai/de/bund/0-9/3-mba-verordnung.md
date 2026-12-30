@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 16/2000. [in force today (official)](htt
 
 ## § 1 3. MBA-Verordnung
 § 1. Die Studiendekanin oder der Studiendekan der Wirtschaftsuniversität Wien hat an Absolventinnen und Absolventen des Aufbaustudiums Executive MBA der Wirtschaftsuniversität Wien den akademischen Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen.
-Version since 2000-03-01
+Version since 2000-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003212)
 
 ## § 2 3. MBA-Verordnung
 § 2. Diese Verordnung tritt mit 1. März 2000 in Kraft.
-Version since 2000-03-01
+Version since 2000-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003213)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

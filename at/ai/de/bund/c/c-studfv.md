@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 173/2020. [in force today (official)](ht
 ## § 1 C-StudFV
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Förderung von ordentlichen Studien an Bildungseinrichtungen gemäß § 3 Studienförderungsgesetz 1992 – StudFG, BGBl. Nr. 305/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2019, durch Studienbeihilfe, Beihilfe für ein Auslandsstudium, Studienabschluss-Stipendium und Mobilitätsstipendium. Sie gilt auch für die Förderung der Vorbereitung auf die Studienberechtigungsprüfung (§ 5 Abs. 1 StudFG) oder auf die Zusatzprüfung für die Zulassung zu einem Fachhochschul-Bachelorstudiengang (§ 5 Abs. 2 StudFG).
-Version since 2020-04-23
+Version since 2020-04-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222852)
 
 ## § 2 C-StudFV
 **Sondervorschrift zum Anspruch auf Studienförderung**
 § 2. Ein im Sommersemester 2020 bestehender Anspruch auf Studienförderung bleibt aufrecht, auch wenn eine überwiegende Behinderung am Studium als Folge der COVID-19-bedingten Einschränkungen des Hochschulbetriebs vorliegt.
-Version since 2020-04-23
+Version since 2020-04-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222853)
 
 ## § 3 C-StudFV
 **Sondervorschrift zur Verlängerung der Studienförderung**
@@ -20,18 +20,18 @@ Version since 2020-04-23
 (4) Für das Studienabschluss-Stipendium ist die Förderdauer auf Antrag um bis zu weitere sechs Monate zu verlängern, wenn glaubhaft gemacht wird, dass sich der Studienabschluss durch Folgen der COVID-19-Krise, insbesondere durch Einschränkungen im Hochschulbetrieb, Kinderbetreuungspflichten und Pflege von Angehörigen, verzögert.
 (5) Die Überschreitung der Altersgrenze gemäß § 6 Z 4 oder § 52b Abs. 3 Z 3 StudFG ist nachzusehen, wenn glaubhaft gemacht wird, dass diese durch die COVID-19-bedingten Einschränkungen des Hochschulbetriebs verursacht ist.
 (6) Für die Folgen eines Studienwechsels gemäß § 17 Abs. 1 Z 2 und Abs. 3 StudFG bleibt das Sommersemester 2020 außer Betracht. Abweichend davon ist das Sommersemester 2020 für den Ablauf der Wartezeit zu berücksichtigen.
-Version since 2020-04-23
+Version since 2020-04-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222854)
 
 ## § 4 C-StudFV
 **Sondervorschrift für Auslandsstudien**
 § 4. (1) Für die Beihilfe für ein Auslandsstudium ist der Studienerfolg zum Ausschluss der Rückzahlungsverpflichtung nicht zu erbringen, wenn das Auslandsstudium, für das die Förderung bewilligt wurde, zumindest teilweise in das Sommersemester 2020 gefallen ist und der vorzeitige Abbruch durch die COVID-19-Krise verursacht wurde.
 (2) Auch bei einem Abbruch des Auslandsstudiums, der durch die COVID-19-Krise verursacht wurde, sind bis einschließlich April 2020 ausbezahlte Raten der Beihilfe für ein Auslandsstudium nicht zurückzuzahlen.
-Version since 2020-04-23
+Version since 2020-04-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222855)
 
 ## § 5 C-StudFV
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist auf Ansprüche auf Studienförderungsmaßnahmen ab dem Sommersemester 2020 anzuwenden.
-Version since 2020-04-23
+Version since 2020-04-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222856)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

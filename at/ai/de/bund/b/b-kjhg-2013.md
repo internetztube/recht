@@ -20,7 +20,7 @@ Federal act, first published BGBl. I Nr. 69/2013. [in force today (official)](ht
 - 3. Angehörige gesetzlich geregelter Gesundheitsberufe, sofern sie ihre berufliche Tätigkeit nicht in einer im Abs. 1 genannten Einrichtung ausüben.
 (4) Die schriftliche Mitteilung hat jedenfalls Angaben über alle relevanten Wahrnehmungen und daraus gezogenen Schlussfolgerungen sowie Namen und Adressen der betroffenen Kinder und Jugendlichen und der mitteilungspflichtigen Person zu enthalten.
 (5) Berufsrechtliche Vorschriften zur Verschwiegenheit stehen der Erfüllung der Mitteilungspflicht gemäß Abs. 1 und Abs. 3 nicht entgegen.
-Version since 2020-01-01 (BGBl. I Nr. 105/2019)
+Version since 2020-01-01 (BGBl. I Nr. 105/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218041)
 Decisions (6 of 6):
 - [OGH 8Ob46/26m](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/06/JJT_20260624_OGH0002_0080OB00046_26M0000_000.md) 2026-06-24: 5.2. § 37 B-KJHG 2013 (Bundes-Kinder- und JugendhilfeG 2013 BGBl I 2013/69 idgF) regelt die Pflicht bestimmter, explizit aufgelisteter Personen und Institutionen, Gefährdungsmeldungen an den KJHT zu erstatten.
 - [OGH 1Ob39/24b](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/05/JJT_20240527_OGH0002_0010OB00039_24B0000_000.md) 2024-05-27: … und 382 c EO und über geeignete Opferschutzeinrichtungen (Paragraph 38 a, Absatz 4, SPG); - Erstattung einer „Mitteilung bei Verdacht der Kindeswohlgefährdung“ an den örtlich zuständigen Kinder- und Jugendhilfeträger (§ 37 B-KJHG);Erstattung einer „Mitteilung bei Verdacht der Kindeswohlgefährdung“ an den örtlich zuständigen Kinder- und Jugendhilfeträger (Paragraph 37, B-KJHG); - Kontaktaufnahme mit der StA, um ihr die Anordnung der Festnahme des Täters zu ermöglichen (§ 100 Abs 2 Z 2 …
@@ -33,7 +33,7 @@ Decisions (6 of 6):
 ## § 38 B-KJHG 2013
 **Amtshilfe**
 § 38. Die Organe des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und die Träger der Sozialversicherung sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches dem Kinder- und Jugendhilfeträger bei der Erfüllung seiner Aufgaben zur Hilfe verpflichtet.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149673)
 Decisions (1 of 1):
 - [OGH 1Ob24/25y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250624_OGH0002_0010OB00024_25Y0000_000.md) 2025-06-24: Die Zweitbeklagte übte nach ihrem unbestrittenen Vorbringen aufgrund des Wohnsitzes der Pflegeeltern im Wege der Amtshilfe gemäß § 38 B-KJHG die Pflegeaufsicht aus.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=B-KJHG%202013%20%C2%A738)
@@ -41,7 +41,7 @@ Decisions (1 of 1):
 ## § 39 B-KJHG 2013
 **Mitteilungen zur Ermittlung von Einkommensverhältnissen**
 § 39. Wirkt eine gegenüber Kindern, Jugendlichen und jungen Erwachsenen unterhaltspflichtige Person an der Ermittlung ihrer Einkommens- und Vermögensverhältnisse nicht ausreichend mit, so haben die Träger der Sozialversicherung, das Arbeitsmarktservice sowie die Arbeitgeber und Arbeitgeberinnen auf Ersuchen des Kinder- und Jugendhilfeträgers im Einzelfall über das Versicherungs- und Beschäftigungsverhältnis sowie Geldleistungen aufgrund von Arbeitslosigkeit Auskunft zu geben.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149674)
 
 ## § 40 B-KJHG 2013
 **Datenverarbeitung**
@@ -61,17 +61,17 @@ Version since 2013-05-01
 (6) Die gemäß Abs. 1 bis 3 verarbeiteten personenbezogenen Daten dürfen Gerichten nur soweit übermittelt werden, als diese zur Durchführung der jeweiligen Verfahren erforderlich sind und das Kindeswohl oder Verschwiegenheitspflichten der Weitergabe der Daten nicht entgegenstehen.
 (7) Der Kinder- und Jugendhilfeträger ist berechtigt, personenbezogene Daten gemäß Abs. 1 zum Zweck der Überprüfung des Anspruchs auf Familienbeihilfe an die Finanzverwaltung zu übermitteln.
 (8) Die verarbeiteten personenbezogenen Daten dürfen nur so lange aufbewahrt werden als es für die Zwecke, für die sie verarbeitet wurden, erforderlich ist.
-Version since 2018-05-25 (BGBl. I Nr. 32/2018)
+Version since 2018-05-25 (BGBl. I Nr. 32/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40203025)
 
 ## § 41 B-KJHG 2013
 **Befreiung von der Pflicht zur Entrichtung öffentlicher Abgaben**
 § 41. Eingaben an den Kinder- und Jugendhilfeträger, Beurkundungen und Ausfertigungen, die vom Kinder- und Jugendhilfeträger errichtet und beurkundet werden, sowie Vereinbarungen gemäß § 42 sind von Stempel- und Rechtsgebühren sowie sonstigen Verwaltungsabgaben des Bundes befreit.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149676)
 
 ## § 42 B-KJHG 2013
 **Vereinbarungen mit dem Kinder- und Jugendhilfeträger**
 § 42. Vereinbarungen über den Ersatz von Kosten der vollen Erziehung und der Betreuung von jungen Erwachsenen, die zwischen den Ersatzpflichtigen und dem Kinder- und Jugendhilfeträger geschlossen werden, haben die Wirkung eines gerichtlichen Vergleiches.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149677)
 Decisions (2 of 2):
 - [OGH 3Ob159/24i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/10/JJT_20241028_OGH0002_0030OB00159_24I0000_000.md) 2024-10-28: 2.3 Die Vorgängerbestimmungen zu §§ 42 und 43 B-KJHG 2013 fanden sich in den §§ 39 und 40 JWG. Diese Bestimmungen lauteten: [16] 2.3 Die Vorgängerbestimmungen zu Paragraphen 42 und 43 B-KJHG 2013 fanden sich in den Paragraphen 39 und 40 JWG. Diese Bestimmungen lauteten: „§ 39: Vereinbarungen über das Tragen oder d …
 - [OGH 4Ob191/15i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2016/02/JJT_20160223_OGH0002_0040OB00191_15I0000_000.md) 2016-02-23: Die Festlegung des Kostenersatzes erfolgt durch Vereinbarung oder gerichtliche Entscheidung (§§ 42 und 43 B-KJHG 2013).“„Die Kosten einer vollen Erziehung sind zunächst vom Kinder- und Jugendhilfeträger zu übernehmen.
@@ -80,7 +80,7 @@ Decisions (2 of 2):
 ## § 43 B-KJHG 2013
 **Gerichtliches Verfahren zur Festlegung des Kostenersatzes**
 § 43. Soweit eine Vereinbarung über den Ersatz von Kosten der vollen Erziehung und der Betreuung von jungen Erwachsenen nicht zustande kommt, entscheidet über entstandene wie künftig laufend entstehende Kosten, auch vor Fälligkeit des Ersatzanspruchs, auf Antrag des Kinder- und Jugendhilfeträgers das Pflegschaftsgericht im Verfahren außer Streitsachen. Die Regelungen über das Unterhaltsverfahren sind dabei anzuwenden. Ein Ersatz der Verfahrenskosten findet nicht statt.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149678)
 Decisions (8 of 9):
 - [OGH 10Ob36/25d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/07/JJT_20250710_OGH0002_0100OB00036_25D0000_000.md) 2025-07-10: Die gerichtliche Geltendmachung erfolgt nach den für das Unterhaltsverfahren geltenden Regelungen (§ 43 B-KJHG 2013). [17] 3.2. Ist das Kindeswohl gefährdet und ist zu erwarten, dass die Gefährdung nur durch Betreuung außerhalb der Familie oder des sonstigen bisherigen Wohnumfeldes abgewendet werden kann, ist Kindern und Jugendlichen volle Erziehung zu gewähren, sofern d …
 - [OGH 3Ob159/24i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/10/JJT_20241028_OGH0002_0030OB00159_24I0000_000.md) 2024-10-28: Der ordentliche Revisionsrekurs sei zulässig, weil zur Frage, ob ein Einigungsversuch durch den Kinder- und Jugendhilfeträger vor Einleitung eines gerichtlichen Verfahrens gemäß § 43 B-KJHG erforderlich sei, höchstgerichtliche Rechtsprechung fehle.
@@ -97,12 +97,12 @@ Decisions (8 of 9):
 § 44. (1) Erklärungen über die Anerkennung der Vaterschaft sowie damit im Zusammenhang stehende Erklärungen hat jeder Kinder- und Jugendhilfeträger zu beurkunden und zu beglaubigen.
 (2) Der Kinder- und Jugendhilfeträger hat Ausfertigungen der von ihm beurkundeten Erklärungen über die Anerkennung der Vaterschaft sowie damit im Zusammenhang stehende Erklärungen und der ihm dafür übergebenen beglaubigten Erklärungen der zuständigen Personenstandsbehörde zu übermitteln.
 (3) Erklärungen über die Zustimmung zur Adoption von Kindern und Jugendlichen und damit im Zusammenhang stehende Erklärungen hat jeder Kinder- und Jugendhilfeträger zu beurkunden und zu beglaubigen. Hat ein Kinder- und Jugendhilfeträger eine solche Zustimmung beurkundet, so hat er auch ihren Widerruf zu beurkunden. Auf Ersuchen des zuständigen Kinder- und Jugendhilfeträgers oder des Gerichts ist diesen eine beglaubigte Abschrift der Erklärung zu übermitteln.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149679)
 
 ## § 45 B-KJHG 2013
 **Mitfinanzierung des Bundes bei Forschung und Statistik**
 § 45. Bei bundesweit bedeutsamen Vorhaben kann der Bund entsprechende Forschungsarbeiten und statistische Erhebungen einleiten und mitfinanzieren. Dabei ist eine Zusammenarbeit mit allen Kinder- und Jugendhilfeträgern anzustreben.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149680)
 
 ## § 46 B-KJHG 2013
 **Zweckzuschüsse des Bundes**
@@ -118,7 +118,7 @@ Version since 2013-05-01
 | Wien: | 767.130 Euro |
 (2) Die Auszahlung erfolgt durch das Bundesministerium für Wirtschaft, Familie und Jugend jeweils im März, erstmals mit dem Monat, in dem das jeweilige Ausführungsgesetz in Kraft getreten ist, auf das vom Land bekannt gegebene Konto.
 (3) Tritt das jeweilige Ausführungsgesetz nach dem 31.12.2013 in Kraft, gebühren nur Zweckzuschüsse für das Jahr 2014.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149681)
 
 ## § 47 B-KJHG 2013
 **3. Teil (Schlussbestimmungen)**
@@ -128,7 +128,7 @@ Version since 2013-05-01
 (3) Die Ausführungsgesetze der Länder sind innerhalb eines Jahres, gerechnet vom Tag des Inkrafttretens dieses Bundesgesetzes zu erlassen.
 (4) Das Inhaltsverzeichnis, § 8 samt Überschrift, § 9 Abs. 4 sowie § 40 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (5) § 37 Abs. 1a und 2 in der Fassung des BGBl. I Nr. 105/2019 treten mit 1. Jänner 2020 in Kraft.
-Version since 2019-10-30 (BGBl. I Nr. 105/2019)
+Version since 2019-10-30 (BGBl. I Nr. 105/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218042)
 Decisions (1 of 1):
 - [OGH 10ObS137/20z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/01/JJT_20210119_OGH0002_010OBS00137_20Z0000_000.md) 2021-01-19: Vor der Einführung des B-KJHG (Inkrafttreten: 1. 5. 2013, § 47 Abs 1 B-KJHG) habe eine vergleichbare Regelung gefehlt (Geserick/Mazal/Petric, Pflegeeltern in Österreich 70). Da ein Pflegevertrag nicht als freier Dienstvertrag qualifiziert werden könne und auch keine Entgeltlichkeit gegeben sei, könne sein Abschluss keine Pflichtversi …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=B-KJHG%202013%20%C2%A747)

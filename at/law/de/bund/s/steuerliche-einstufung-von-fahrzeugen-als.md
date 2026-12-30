@@ -4,6 +4,8 @@ short: "Steuerliche Einstufung von Fahrzeugen als Personenkraftwagen und Kombina
 type: "verordnungen"
 first_published: "BGBl. Nr. 273/1996"
 source_id: "10005010"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005010"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

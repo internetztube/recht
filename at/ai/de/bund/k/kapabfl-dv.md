@@ -6,13 +6,13 @@ Ordinance, first published BGBl. II Nr. 91/2016. [in force today (official)](htt
 **Verfahren**
 § 1. (1) Diese Verordnung trifft nähere Regelungen für die elektronische Übertragung von Daten der Kreditinstitute, Zahlungsinstitute und der Österreichischen Bundesfinanzierungsagentur (ÖBFA) an den Bundesminister für Finanzen.
 (2) Die elektronische Übermittlung der Daten hat nach der FinanzOnline-Verordnung 2006, (FonV 2006), BGBl. II Nr. 97/2006, in der jeweils geltenden Fassung, im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. Die Übermittlung ist nur zulässig im Weg der Datenstromübermittlung und im Weg eines Webservices.
-Version since 2016-04-27
+Version since 2016-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180625)
 
 ## § 2 KapAbfl-DV
 **Teilnehmer**
 § 2. (1) Teilnehmer sind die Kreditinstitute und die Zahlungsinstitute (§ 1 Z 1 und 2 des Kapitalabfluss-Meldegesetzes), sowie die ÖBFA. Die Teilnehmer können sich zur Datenübermittlung eines Dienstleisters (insbesondere eines Rechenzentrums) bedienen, den sie dem Bundesminister für Finanzen namhaft machen müssen. Die Beendigung des Dienstleistungsverhältnisses ist dem Bundesminister für Finanzen unverzüglich mitzuteilen. In gleicher Weise haben die Kreditinstitute die Stammzahlenregisterbehörde sowie die Bundesanstalt Statistik Österreich davon zu verständigen.
 (2) Der Bundesminister für Finanzen kann im Einzelfall den Dienstleister ablehnen oder ihn bei sinngemäßer Anwendung des § 6 FonV 2006 ausschließen.
-Version since 2016-04-27
+Version since 2016-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180626)
 
 ## § 3 KapAbfl-DV
 **Ermittlung und Übermittlung der Daten**
@@ -35,7 +35,7 @@ Version since 2016-04-27
   - c) für laufende Meldungen von Kapitalabflüssen ab dem 1. Jänner 2017 jeweils ab dem ersten Tag des auf den Kapitalabfluss folgenden Monats.
 - 2. Verbundene Transaktionen: Kapitalabflüsse, die als eine verbundene Transaktion im Sinn des Kapitalabfluss-Meldegesetzes anzusehen sind, sind quartalsweise zusammenzurechnen und gelten im gesamten zusammengerechneten Betrag mit Ultimo des Kalenderquartals als abgeflossen, in welchem die Summe den Betrag von 50 000 Euro erstmals oder neuerlich erreicht.
 - 3. Datenübermittlungen in Bezug auf Kapitalzuflüsse aus der Schweizerischen Eidgenossenschaft und aus dem Fürstentum Liechtenstein sind nicht vor dem Vorliegen der jeweiligen technischen und organisatorischen Voraussetzungen zulässig, doch hat die BRZ GmbH als gesetzliche Dienstleisterin für den Bundesminister für Finanzen den Empfang von Datenübermittlungen spätestens ab dem 1. Dezember 2016 technisch zu ermöglichen. Dies gilt auch für die Übermittlung von Änderungen sowie erkannte Unrichtigkeiten in Bezug auf einen bereits übermittelten Datensatz.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230742)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

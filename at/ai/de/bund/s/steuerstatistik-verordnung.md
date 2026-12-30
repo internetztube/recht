@@ -14,7 +14,7 @@ in Verbindung mit Anlage I Z 17 des Bundesstatistikgesetzes 2000 statistische Er
 - 2. zur laufenden Ergänzung und Berichtigung des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000,
 - 3. zur Erstellung der Volkswirtschaftlichen Gesamtrechnungen sowie der Unternehmensstatistik und
 - 4. zur Erstellung aller weiteren Statistiken, gemäß deren Rechtsgrundlage die Verwendung der erhobenen Steuer- und Transferzahlungsdaten vorgesehen ist.
-Version since 2021-01-01 (BGBl. II Nr. 477/2020)
+Version since 2021-01-01 (BGBl. II Nr. 477/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227323)
 
 ## § 2 Steuerstatistik-Verordnung
 **Periodizität, Kontinuität, Referenzzeitraum**
@@ -26,7 +26,7 @@ Version since 2021-01-01 (BGBl. II Nr. 477/2020)
 Die Umsatzsteuerdaten der der Erhebung jeweils vorangegangenen drei Kalenderjahre.
 - 3. Monatlich:
 Die Daten der bei den Finanzbehörden seit der Erhebung im Vormonat eingelangten Umsatzsteuervoranmeldungen.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131107)
 
 ## § 3 Steuerstatistik-Verordnung
 **Statistische Einheiten, Erhebungsbereich**
@@ -34,17 +34,17 @@ Version since 2011-08-10 (BGBl. II Nr. 252/2011)
 - 1. alle natürlichen Personen, für die ein Lohnzettel, ein Einkommensteuer- oder ein Arbeitnehmerveranlagungsbescheid ausgestellt wurde oder die Transferzahlungen bezogen haben,
 - 2. alle Unternehmer und sonstigen juristischen Personen, für die ein Umsatz- oder Körperschaftsteuerbescheid ausgestellt wurde, oder die eine Umsatzsteuervoranmeldung eingereicht haben,
 - 3. alle Lohnzettelaussteller, soweit sie nicht schon durch Z 1 oder 2 erfasst sind.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131108)
 
 ## § 4 Steuerstatistik-Verordnung
 **Erhebungsmerkmale**
 § 4. Für die statistischen Einheiten gemäß § 3 sind die im Anhang und in § 10 Abs. 1 Z 1 sowie Abs. 2 Z 1 dieser Verordnung angeführten Merkmale zu erheben.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131109)
 
 ## § 5 Steuerstatistik-Verordnung
 **Erhebungsart**
 § 5. Die Erhebungen der Merkmale gemäß § 4 sind als Vollerhebungen in der Art der Beschaffung von Register- oder Verwaltungsdaten sowie durch Heranziehung von Daten der Bundesanstalt durchzuführen.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131110)
 
 ## § 6 Steuerstatistik-Verordnung
 **Pflichten der Inhaber von Register- oder Verwaltungsdaten**
@@ -54,15 +54,15 @@ Version since 2011-08-10 (BGBl. II Nr. 252/2011)
 - 3. Körperschaftsteuerdaten: bis 1. März,
 - 4. Umsatzsteuerdaten: jeweils bis 1. März, 1. Juni, 1. September, 1. Dezember,
 - 5. Daten der Umsatzsteuervoranmeldungen: bis 18. des Monats.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131111)
 
 ## § 7 Steuerstatistik-Verordnung
 § 7. Das Bundesministerium für Arbeit Familie und Jugend hat im Wege des Bundesministeriums für Finanzen die Register- oder Verwaltungsdaten gemäß Anhang, Abschnitt E auf Verlangen der Bundesanstalt bis zum 1. Juli jeden Jahres zu übermitteln.
-Version since 2020-11-14 (BGBl. II Nr. 477/2020)
+Version since 2020-11-14 (BGBl. II Nr. 477/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227325)
 
 ## § 8 Steuerstatistik-Verordnung
 § 8. Fallen die in den §§ 6 und 7 angegebenen Termine auf einen Samstag, Sonn- oder Feiertag, so gilt als Termin der jeweils vorangegangene letzte Werktag.
-Version since 2003-04-24
+Version since 2003-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040617)
 
 ## § 9 Steuerstatistik-Verordnung
 **Datenübermittlung**
@@ -70,7 +70,7 @@ Version since 2003-04-24
 (2) Die Übermittlung der Daten gemäß Anhang, Abschnitt A, D und E an die Bundesanstalt hat unter Verwendung bereichsspezifischer Personenkennzeichen (bPK-AS) ohne Name, Adresse und Sozialversicherungsnummer zu erfolgen. Für die Durchführung der Übermittlung gilt § 6 Abs. 1 bis 3 des Registerzählungsgesetzes sinngemäß.
 (3) Die Übermittlung der Daten gemäß Anhang, Abschnitt B, C, F bis I an die Bundesanstalt hat für Zwecke gemäß § 5 Abs. 2 Z 2 bis 4 und 8 des Bundesstatistikgesetzes 2000 personenbezogen zu erfolgen.
 (4) Nach Wegfall der in Abs. 3 genannten Zwecke sind die Identitätsdaten der Betroffenen von der Bundesanstalt gemäß § 15 Abs. 1 Bundesstatistikgesetz 2000 unverzüglich zu beseitigen.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131113)
 
 ## § 10 Steuerstatistik-Verordnung
 **Heranziehung von Daten der Bundesanstalt**
@@ -80,7 +80,7 @@ Version since 2011-08-10 (BGBl. II Nr. 252/2011)
 (2) Weiters hat die Bundesanstalt aus dem von ihr zu führenden Register der statistischen Einheiten
 - 1. die gemäß Anhang, Abschnitt B, C, F, G und I erhobenen Merkmale mit dem Merkmal „Institutioneller Sektor“ zu ergänzen und
 - 2. das gemäß Anhang, Abschnitt B bis D, F, G und I erhobene Merkmal „Klassifizierung (d.h. zugehöriger Code) laut ÖNACE“ mit dem entsprechenden Merkmal auf Vollständigkeit und Richtigkeit zu überprüfen.
-Version since 2011-08-10 (BGBl. II Nr. 252/2011)
+Version since 2011-08-10 (BGBl. II Nr. 252/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131115)
 
 ## § 11 Steuerstatistik-Verordnung
 **Verweisungen**
@@ -90,13 +90,13 @@ Version since 2011-08-10 (BGBl. II Nr. 252/2011)
 - 3. Erwerbs- und Wohnungsstatistikverordnung 2010 – EWStV 2010, BGBl. II Nr. 111/2010;
 - 4. Meldegesetz 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019;
 - 5. Registerzählungsgesetz, BGBl. I Nr. 33/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018.
-Version since 2021-01-01 (BGBl. II Nr. 477/2020)
+Version since 2021-01-01 (BGBl. II Nr. 477/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227324)
 
 ## § 12 Steuerstatistik-Verordnung
 **Inkrafttreten und Übergangsbestimmungen**
 § 12. (1) § 1 und § 11, jeweils in der Fassung BGBl. II Nr. 477/2020, treten mit 1. Jänner 2021 in Kraft.
 (2) Der Anhang in der Fassung BGBl. II Nr. 252/2011 ist für Datenübermittlungen vor dem 1. März 2021 anzuwenden.
-Version since 2020-11-14 (BGBl. II Nr. 477/2020)
+Version since 2020-11-14 (BGBl. II Nr. 477/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227327)
 
 ## Anl. 1 Steuerstatistik-Verordnung
 **Anhang**
@@ -207,7 +207,7 @@ Dienststellen- und Steuernummer
 Subjektidentifikationsnummer des Bundesministeriums für Finanzen
 sowie alle sonstigen in der Umsatzsteuervoranmeldung ausgewiesenen und EDV-mäßig
 gespeicherten Merkmale
-Version since 2020-11-14 (BGBl. II Nr. 477/2020)
+Version since 2020-11-14 (BGBl. II Nr. 477/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227326)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

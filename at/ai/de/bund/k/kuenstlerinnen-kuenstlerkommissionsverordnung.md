@@ -63,19 +63,19 @@ Ordinance, first published BGBl. II Nr. 405/2024. [in force today (official)](ht
   - l. FC Gloria – Feminismus Vernetzung Film
   - m. Forum Österreichischer Filmfestivals
 (2) Die unter Abs. 1 Z 1 bis 5 genannten Künstlerinnen-/Künstlervertretungen und Verwertungsgesellschaften sowie die IG Kultur Österreich, FIFTITU% – Vernetzungsstelle für Frauen* in Kunst und Kultur in Oberösterreich und der Kulturrat Österreich haben das Recht, in die allgemeine Kurie für die zeitgenössischen Ausformungen der Bereiche der Kunst und deren Berufungskurie je ein Mitglied und ein Ersatzmitglied zu entsenden.
-Version since 2024-12-24
+Version since 2024-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267537)
 
 ## § 2 Künstlerinnen/Künstlerkommissionsverordnung
 § 2. Die Zusammensetzung der Kurien in Bezug auf die Mitglieder gemäß § 11 Abs. 2 Z 3 Künstler-Sozialversicherungsfondsgesetz ist in einer von der Geschäftsführerin/vom Geschäftsführer zu erlassenden Geschäftseinteilung festzulegen. Darin ist hinsichtlich der in § 1 Abs. 1 Z 1 bis 5 genannten Kurien vorzusehen, dass die von den genannten Künstlerinnen/Künstlervertretungen und Verwertungsgesellschaften in die jeweilige Kurie entsandten Mitglieder im Sinne eines bedarfsorientierten Rotationsprinzips zum Einsatz kommen. Hinsichtlich der in § 1 Abs. 2 genannten allgemeinen Kurie ist bei der Zusammensetzung der Mitglieder gemäß § 11 Abs. 2 Z 3 Künstler-Sozialversicherungsfondsgesetz vorzusehen, dass diese Mitglieder solchen Organisationen angehören, die Kunstrichtungen vertreten, die für die in der jeweiligen Kuriensitzung zu beurteilenden Werke relevant sind.
-Version since 2024-12-24
+Version since 2024-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267538)
 
 ## § 3 Künstlerinnen/Künstlerkommissionsverordnung
 § 3. Die Geschäftseinteilung ist unverzüglich nach Kundmachung dieser Verordnung zu erlassen.
-Version since 2024-12-24
+Version since 2024-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267539)
 
 ## § 4 Künstlerinnen/Künstlerkommissionsverordnung
 § 4. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundeskanzlers über die Einrichtung der Künstlerkommission, BGBl. II Nr. 309/2008, außer Kraft.
-Version since 2024-12-24
+Version since 2024-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267540)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

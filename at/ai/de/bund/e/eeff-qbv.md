@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 264/2023. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Regelungsgegenstand**
 § 1. Diese Verordnung regelt gemäß § 44 Abs. 3 Bundes-Energieeffizienzgesetz (EEffG), BGBl. I Nr. 72/2014, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2023, die einheitliche Vorgehensweise für die Bewertung der fachlichen Qualifizierung und Requalifizierung der Energiedienstleisterinnen und Energiedienstleister.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255606)
 
 ## § 2 EEff-QBV
 **Begriffsbestimmungen**
@@ -18,7 +18,7 @@ Version since 2023-09-09
 - 4. „Leitung eines Referenzprojekts“ die inhaltliche, zeitliche, örtliche, finanzielle und/oder personelle Koordinierung eines Referenzprojekts;
 - 5. „maßgebliche Beteiligung an einem Referenzprojekt“ die inhaltliche Mitwirkung an einem Referenzprojekt, sofern diese mehrheitlich über ausschließlich administrative Tätigkeiten hinausgeht;
 - 6. „Referenzprojekt“ ein Energieaudit, eine Energieberatung oder ein Projekt mit einem Fokus auf Energieeffizienz oder erneuerbare Energien, die einem oder mehreren wesentlichen Energieverbrauchsbereichen zugeordnet werden können.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255607)
 
 ## § 3 EEff-QBV
 **2. Abschnitt**
@@ -30,7 +30,7 @@ Version since 2023-09-09
 - 2. theoretische Fachkenntnisse und
 - 3. praktische Erfahrungen
 nachzuweisen.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255608)
 
 ## § 4 EEff-QBV
 **Erforderliche Punkte**
@@ -39,7 +39,7 @@ Version since 2023-09-09
 (3) Energieberaterinnen und Energieberater benötigen 12 Punkte für die Eintragung in die elektronische Liste, davon zumindest 4 Punkte für absolvierte Ausbildungen und zumindest 4 Punkte für Referenzprojekte.
 (4) Energieauditorinnen und Energieauditoren benötigen für den Verbleib in der elektronischen Liste 10 neue Punkte seit der letzten Mitteilung gemäß § 66 Abs. 1 bzw. 3 EEffG (Erstmitteilung bzw. Folgemitteilung), davon zumindest 3 Punkte für absolvierte Ausbildungen und zumindest 5 Punkte für Referenzprojekte.
 (5) Energieberaterinnen und Energieberater benötigen für den Verbleib in der elektronischen Liste 6 neue Punkte seit der letzten Mitteilung gemäß § 66 Abs. 1 bzw. 3 EEffG (Erstmitteilung bzw. Folgemitteilung), davon zumindest 2 Punkte für absolvierte Ausbildungen und zumindest 3 Punkte für Referenzprojekte.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255609)
 
 ## § 5 EEff-QBV
 **3. Abschnitt**
@@ -49,7 +49,7 @@ Version since 2023-09-09
 - 1. 1 Punkt für den Abschluss einer facheinschlägigen Lehre oder Fachschule,
 - 2. 1 Punkt für den Abschluss einer allgemeinbildenden höheren Schule mit Matura, einer höheren technischen Lehranstalt mit Matura, eines Bachelorstudiums oder einer Meisterprüfung, wobei ein Zusatzpunkt vergeben wird, wenn dieser facheinschlägig ist und
 - 3. 2 Punkte für den Abschluss eines Master-, Diplom- oder Doktoratsstudiums, wobei ein Zusatzpunkt vergeben wird, wenn dieser facheinschlägig ist.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255610)
 
 ## § 6 EEff-QBV
 **Energiespezifische Zusatzausbildung**
@@ -58,7 +58,7 @@ Version since 2023-09-09
 (3) Eine Umrechnung von Lernaufwand in Punkte ist auf die nächste ganze Zahl zu runden.
 (4) Je energiespezifischer Zusatzausbildung können je Wissenschaftszweig gemäß Anhang maximal 5 Punkte erreicht werden.
 (5) Für Lehrtätigkeiten im Rahmen von energiespezifischen Zusatzausbildungen wird, abhängig von den Kursinhalten, 1 Punkt für einen oder mehrere wesentliche Energieverbrauchsbereiche gemäß Anhang vergeben. Die Lehrtätigkeit im Rahmen einer energiespezifischen Zusatzausbildung kann nur einmalig für eine Qualifizierung oder eine Requalifizierung angerechnet werden.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255611)
 
 ## § 7 EEff-QBV
 **Referenzprojekte**
@@ -73,7 +73,7 @@ Version since 2023-09-09
 - 4. 2 Punkte für die Leitung bei einem Referenzprojekt in einem mittleren Unternehmen oder in einem großen Unternehmen.
 (3) Der thematische Schwerpunkt eines Referenzprojekts bestimmt die Zuordnung zu einem oder mehreren wesentlichen Energieverbrauchsbereichen gemäß Anhang.
 (4) Die Anzahl der Punkte je Referenzprojekt erhöht sich um jeweils einen Punkt für jede 400. Arbeitsstunde, die die zu qualifizierende bzw. zu requalifizierende Person an dem Referenzprojekt maßgeblich beteiligt ist bzw. dieses geleitet hat, wenn das Referenzprojekt in einem Unternehmen mit einem Energieverbrauch von mindestens 28 GWh durchgeführt wurde.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255612)
 
 ## § 8 EEff-QBV
 **Ziviltechnikerinnen, Ziviltechniker und Ingenieurbüros**
@@ -82,7 +82,7 @@ Version since 2023-09-09
 - 2. 8 Punkte für die Eintragung in die elektronische Liste als Energieberaterin bzw. Energieberater;
 - 3. 5 Punkte für den Verbleib in der elektronischen Liste als Energieauditorin bzw. Energieauditor;
 - 4. 3 Punkte für den Verbleib in der elektronischen Liste als Energieberaterin bzw. Energieberater.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255613)
 
 ## § 9 EEff-QBV
 **4. Abschnitt**
@@ -106,19 +106,19 @@ sofern die Ausbildung von einer anerkannten oder zertifizierten Bildungseinricht
 - 3. Belege über die Planung oder Umsetzung von Projekten mit Fokus auf Energieeffizienz oder erneuerbare Energien,
 (5) Zulässige Nachweise für Dienstzeugnisse sind bei unselbstständigen Tätigkeiten unterfertigte marktübliche Zeugnisse, die insbesondere Firma, Beschäftigungsdauer, Berufsbezeichnung und Namen der Arbeitnehmerin bzw. des Arbeitnehmers beinhalten.
 (6) Zulässige Nachweise für selbstständige Tätigkeiten sind Auszüge aus dem Firmenbuch oder Gewerberegister, die nicht älter als sechs Monate vor der Erstmitteilung bzw. der Folgemitteilung sind.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255614)
 
 ## § 10 EEff-QBV
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Sprachliche Gleichbehandlung**
 § 10. Soweit in dieser Verordnung personenbezogene Bezeichnungen in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf alle Geschlechter.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255615)
 
 ## § 11 EEff-QBV
 **Inkrafttreten**
 § 11. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255616)
 
 ## Anl. 1 EEff-QBV
 **Anhang**
@@ -144,7 +144,7 @@ Tabelle: Zuteilungstabelle für wesentliche Energieverbrauchsbereiche je Wissens
 | Verfahrenstechnik | Fertigungstechnik | Produktionstechnik | X |
 | Verkehrswesen | X |
 | Wärmetechnik | Klimatechnik | Lüftungstechnik | X | X | X |
-Version since 2023-09-09
+Version since 2023-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255617)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

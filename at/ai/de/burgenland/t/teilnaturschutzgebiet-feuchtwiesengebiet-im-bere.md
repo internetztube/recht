@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 26/1991. [in force today (official)](https:
 **§ 1**
 (1) Das Feuchtwiesengebiet im Bereich der Ried “Luka” in der KG. Großmürbisch wird zum Teilnaturschutzgebiet erklärt. Das Schutzgebiet besteht aus den Grundstücken Nr. 2137, 2138, 2141, 2142, 2145 und 2146.
 (2) Die Grenzen des Schutzgebietes sind in der Anlage festgelegt.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004007)
 
 ## § 2 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 2**
@@ -21,13 +21,13 @@ Version since 1991-02-08
 - g) freilebenden Tieren nachzustellen, sie zu beunruhigen, zu ihrem Fang geeignete Vorrichtungen anzubringen, sie zu fangen oder zu töten, Larven, Puppen, Eier oder Nester und sonstige Brut- und Wohnstätten solcher Tiere aufzusuchen, fortzunehmen oder zu beschädigen, unbeschadet der auf Grund des Kulturpflanzenschutzgesetzes angeordneten Abwehrmaßnahmen gegen Schädlinge;
 - h) standortfremde Tiere oder Pflanzen auszusetzen;
 - i) störenden Lärm zu erregen.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004008)
 
 ## § 3 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 3**
 (1) Die bisher übliche landwirtschaftliche Nutzung ist mit der Einschränkung des § 2 Abs. 2 lit. a und c erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd sowie wasserbautechnisch notwendige Instandhaltungsarbeiten im Gerinne des Reinersdorferbaches werden durch diese Verordnung nicht berührt, die Anlage von Wildäckern und das Aufstellen von Hochständen ist jedoch verboten.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004009)
 
 ## § 4 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 4**
@@ -35,28 +35,28 @@ Version since 1991-02-08
 (2) Eine Ausnahmebewilligung nach Abs. 1 ist, soweit dies erforderlich ist, befristet oder unter Auflagen und Bedingungen zu erteilen, um
 - a) den Schutzzweck soweit als möglich zu wahren oder
 - b) sicherzustellen, daß der Eingriff nur zum Zweck, den der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004010)
 
 ## § 5 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 5**
 Die Landesregierung kann entgegen den Bestimmungen des § 2 Maßnahmen (Pflegemaßnahmen oder Maßnahmen zur Verbesserung der Voraussetzungen für Flora und Fauna) durchführen oder durchführen lassen, soferne diese zur Erhaltung des ökologischen Gleichgewichtes und zur Wahrung oder Verbesserung des Schutzzweckes notwendig sind.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004011)
 
 ## § 6 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 6**
 Übertretungen der in den §§ 2 und 3 enthaltenen Bestimmungen werden gem. § 29 des Naturschutzgesetzes, LGBl. Nr. 23/1961 i.d.g.F. geahndet.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004012)
 
 ## § 7 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **§ 7**
 (1) Unabhängig von einer Bestrafung hat die Landesregierung Personen, die entgegen den Bestimmungen dieser Verordnung oder den auf Grund dieser Verordnung erlassenen Bescheiden verbotene Eingriffe oder genehmigungspflichtige Eingriffe ohne Genehmigung vorgenommen haben oder die genehmigungspflichtige Bauten ohne Genehmigung errichtet haben, aufzutragen, binnen einer angemessenen Frist die vorgenommenen Veränderungen, Anlagen oder Bauten zu beseitigen oder den früheren Zustand wiederherzustellen, soweit es die geschützten Interessen erfordern.
 (2) Die bei einem Auftrag gem. Abs. 1 entstehenden Kosten hat der Verpflichtete zu tragen. Der Grundeigentümer hat die zur Erfüllung dieser Verpflichtung erforderlichen Maßnahmen zu dulden.
 (3) Ein Auftrag gemäß Abs. 1 ist nicht mehr zulässig, wenn nach Beendigung der rechtswidrigen Handlung mehr als drei Jahre verstrichen sind.
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004013)
 
 ## Anl. 1 TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-IM-BERE
 **Anlage**
-Version since 1991-02-08
+Version since 1991-02-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007010)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

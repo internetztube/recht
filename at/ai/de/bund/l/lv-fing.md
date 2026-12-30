@@ -11,7 +11,7 @@ Federal act, first published BGBl. I Nr. 185/2022. [in force today (official)](h
 - 3. die Beschaffungs-, Personal- und Investitionsplanung im Überblick und
 - 4. die konkreten Beschaffungsvorhaben (Laufzeit der Projekte über die Jahre, erwarteter budgetärer Umfang inklusive Komplementärkosten im Sach- und Personalaufwand, dadurch verbesserte Fähigkeiten im Vergleich zur bisherigen Ausrüstung, um den zu definierenden konkreten Risiken begegnen zu können.)
 (4) Der Landesverteidigungsbericht ist von der Bundesministerin für Landesverteidigung bzw. vom Bundesminister für Landesverteidigung jährlich zeitgleich mit den Regierungsvorlagen des jeweiligen Bundesfinanzrahmengesetzes und des jeweiligen Bundesfinanzgesetzes, rollierend aktualisiert, dem Nationalrat vorzulegen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248838)
 
 ## § 2 LV-FinG
 § 2. (1) Auf Basis des Bundesfinanzrahmengesetzes 2022 bis 2025 (BFRG 2022-2025), BGBl. I Nr. 196/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2022, sollen die Auszahlungsobergrenzen der Untergliederung 14 für den Zeitraum 2023 bis 2026 in Summe um den Betrag von 5,250 Mrd. Euro aufgestockt werden, wobei die Basis für die Aufstockung für das Finanzjahr 2026 auf die Auszahlungsobergrenze des Jahres 2022 referenziert. Die konkrete Festlegung der jeweiligen Auszahlungsobergrenzen der Untergliederung 14 erfolgt im Rahmen des jeweiligen Bundesfinanzrahmengesetzes und des jeweiligen Bundesfinanzgesetzes.
@@ -20,18 +20,18 @@ Version since 2023-01-01
 - 1. die die Schwellenwerte gemäß § 12 des Bundesvergabegesetzes 2018 – BVergG 2018, BGBl. I Nr. 65/2018, betragsmäßig überschreiten oder
 - 2. für die nach den haushaltsrechtlichen Bestimmungen das Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen herzustellen ist,
 einzurichten
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248839)
 
 ## § 3 LV-FinG
 § 3. Dieses Bundesgesetz tritt mit 1. Jänner 2023 in Kraft.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248840)
 
 ## § 4 LV-FinG
 § 4. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 1 die Bundesministerin bzw. der Bundesminister für Landesverteidigung,
 - 2. hinsichtlich des § 2 Abs. 1 die Bundesministerin bzw. der Bundesminister für Finanzen und
 - 3. hinsichtlich des § 2 Abs. 2 die Bundesregierung.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248841)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

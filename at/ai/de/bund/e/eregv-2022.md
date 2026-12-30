@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 241/2022. [in force today (official)](ht
 - 2. im Zuge der Registrierung der Funktion E-ID gemäß § 4a Abs. 1 und 2 E Government-Gesetz – E-GovG, BGBl. I Nr. 10/2004,
 - 3. auf Ersuchen eines Verantwortlichen des öffentlichen Bereichs bei Ausstattung einer Datenverarbeitung mit bereichsspezifischen Personenkennzeichen (bPK) gemäß § 10 Abs. 2 EGovG oder
 - 4. bei der Verwendung eines elektronischen Identifizierungsmittels eines anderen Mitgliedstaates der Europäischen Union gemäß § 6 Abs. 5 E-GovG.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245042)
 
 ## § 2 ERegV 2022
 **Eintragungsdaten**
@@ -26,23 +26,23 @@ Version since 2022-06-24
   - g) Art, Nummer oder Geschäftszahl, Ausstellungsbehörde, Ausstellungsdatum und, soweit vorhanden, Ausstellungsstaat eines amtlichen Lichtbildausweises im Sinne des § 1 Abs. 1 der Passgesetz-Durchführungsverordnung (PassG-DV), BGBl. II Nr. 223/2006, in der Fassung der Verordnung BGBl. II Nr. 325/2021, mit dem die Daten gemäß lit. a bis c, e und f nachgewiesen werden;
 - 2. bei einer Eintragung gemäß § 1 Z 3 in Verbindung mit § 4: die Daten gemäß Z 1 lit. a bis d und, soweit vorhanden, auch die Daten gemäß Z 1 lit. e bis g;
 - 3. bei einer Eintragung gemäß § 1 Z 4 in Verbindung mit § 5: die Daten gemäß Z 1 lit. a und b, die eindeutigen Kennungen, die vom übermittelnden Mitgliedstaat entsprechend den technischen Spezifikationen für die Zwecke der grenzüberschreitenden Identifizierung zur Verfügung gestellt wurden, und soweit vorhanden, auch die Daten gemäß Z 1 lit. c bis f.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245043)
 
 ## § 3 ERegV 2022
 **Antragstellung durch die betroffene Person**
 § 3. (1) Wenn die betroffene Person weder im ZMR noch im ERnP eingetragen ist oder im Falle einer Eintragung gemäß § 1 Z 3 und 4 bereits im ERnP erfasst ist, aber nicht alle Eintragungsdaten gemäß § 2 Z 1 lit. e bis g im Datensatz (§ 6 Abs. 1) enthalten sind oder die im ERnP eingetragenen Daten zu ändern sind, kann die betroffene Person die Eintragung in das ERnP bei dem Auftragsverarbeiter gemäß § 12 der Stammzahlenregisterbehördenverordnung 2022 – StZRegBehV 2022, BGBl. II Nr. 240/2022, beantragen. Die Eintragung im ERnP erfolgt durch die Stammzahlenregisterbehörde. Den betroffenen Personen ist nach erfolgter Eintragung im ERnP eine schriftliche Bestätigung über die eingetragenen Daten auszustellen.
 (2) Betroffene Personen haben die Eintragungsdaten mit Ausnahme der Daten gemäß § 2 Z 1 lit. c und d durch geeignete amtliche Dokumente nachzuweisen. Betroffene Personen, die nicht Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, haben den Nachweis durch ein gültiges Reisedokument zu erbringen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245044)
 
 ## § 4 ERegV 2022
 **Eintragungsersuchen eines Verantwortlichen des öffentlichen Bereichs**
 § 4. Im Zuge der Ausstattung einer Datenverarbeitung eines Verantwortlichen des öffentlichen Bereichs mit bPK kann der Verantwortliche der Datenverarbeitung für betroffene Personen, die weder im ZMR noch im ERnP eingetragen sind, bei der Stammzahlenregisterbehörde um Eintragung in das ERnP ersuchen. Dem Ersuchen ist nur zu entsprechen, wenn vom Verantwortlichen bestätigt wird, dass die Richtigkeit der Daten auf der Grundlage der dem Verantwortlichen zur Verfügung stehenden Nachweise geprüft wurde.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245045)
 
 ## § 5 ERegV 2022
 **Eintragung gemäß § 6 Abs. 5 E-GovG**
 § 5. Sofern ein gemäß Art. 6 Abs. 1 der Verordnung (EU) 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.8.2014 S. 73, zuletzt berichtigt durch ABl. Nr. L 155 vom 14.6.2016 S. 44 (im Folgenden: eIDAS-VO) anerkanntes elektronisches Identifizierungsmittel eines anderen Mitgliedstaats der Europäischen Union wie ein E-ID für Zwecke der eindeutigen Identifikation im Sinne des E-GovG verwendet wird, ist die Stammzahlenregisterbehörde ermächtigt, von der betroffenen Person zusätzliche Angaben insbesondere in Bezug auf das Bestehen eines E-ID oder eines Wohnsitzes zu verlangen, die eine eindeutige Zuordnung im ERnP oder ZMR ermöglichen. Eintragungen gemäß § 1 Z 4 sind nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig. Wird nachträglich festgestellt, dass die Zuordnung zu einem Eintrag im ZMR oder ERnP zu Unrecht erfolgt ist, hat die Stammzahlenregisterbehörde die Zuordnung unverzüglich aufzuheben.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245046)
 
 ## § 6 ERegV 2022
 **Eintragung und Registerinhalt**
@@ -53,19 +53,19 @@ Version since 2022-06-24
 (5) Sofern die Daten des Meldepflichtigen in Bezug auf den ersten Vornamen, den Familiennamen und das Geburtsdatum mit einem bereits vorhandenen Eintrag im ERnP übereinstimmen, eine eindeutige Zuordnung jedoch nicht möglich ist, daher eine Übernahme der Daten in das ZMR gemäß Abs. 4 dritter Satz nicht in Betracht kommt und ein neuer Datensatz im ZMR eingetragen wird, hat die Meldebehörde den Auftragsverarbeiter gemäß § 12 StZRegBehV 2022 hiervon automationsunterstützt zu verständigen. Kommt der Auftragsverarbeiter zu dem Ergebnis, dass es sich beim Eintrag im ERnP und im ZMR um dieselbe Person handelt, ist die Meldebehörde davon zu verständigen. Diese hat die Datensätze in weiterer Folge aus dem ERnP in das ZMR zu übernehmen und anschließend zusammenzuführen.
 (6) Wenn ein Datensatz aufgrund eines Ersuchens gemäß § 4 eingetragen wurde, kann dieser Verantwortliche des öffentlichen Bereichs die Löschung des Datensatzes bei der Stammzahlenregisterbehörde veranlassen, wenn bis zum Zeitpunkt der Veranlassung der Löschung kein Zugriff eines Dritten auf diesen Datensatz erfolgt ist.
 (7) Für Anträge und Ersuchen auf Eintragung oder Änderung des Registerinhaltes hat die Stammzahlenregisterbehörde ein Webformular und – soweit zweckmäßig – eine Schnittstelle zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245047)
 
 ## § 7 ERegV 2022
 **Änderungen des Registerinhaltes**
 § 7. (1) Werden von Verantwortlichen des öffentlichen Bereichs, deren Datenverarbeitung gemäß § 10 Abs. 2 E-GovG mit bPK ausgestattet wurde, ihnen zur Kenntnis gelangte Änderungen der Eintragungsdaten gemeldet, sind auch Art, Nummer oder Geschäftszahl, Ausstellungsbehörde, Ausstellungsdatum und, sofern es sich nicht um inländische amtliche Dokumente handelt, der Ausstellungsstaat jener amtlichen Dokumente anzugeben, mit denen die Änderungen nachgewiesen wurden.
 (2) Ändert sich bei betroffenen Personen, die gemäß § 1 Z 4 in das ERnP eingetragen sind, die eindeutige Kennung und ist sichergestellt, dass es sich um dieselbe Person handelt, so ist im Zuge einer Abfrage nach § 6 Abs. 2 der existierende Eintrag von Amts wegen zu berichtigen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245048)
 
 ## § 8 ERegV 2022
 **Verwendung des Registerinhaltes**
 § 8. (1) Das ERnP dient der Aufzeichnung jener Daten, die für den Nachweis der eindeutigen Identität (§ 2 Z 2 E-GovG) notwendig sind. Diese Daten dürfen nur für die in der Stammzahlenregisterbehördenverordnung 2022 geregelten Verfahren verwendet werden.
 (2) Jede Abfrage aus dem ERnP ist von der Stammzahlenregisterbehörde zu protokollieren. § 16a Abs. 2 und 3 MeldeG gilt sinngemäß.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245049)
 
 ## § 9 ERegV 2022
 **2. Abschnitt**
@@ -82,7 +82,7 @@ Version since 2022-06-24
 - 4. bei der Verwendung eines elektronischen Identifizierungsmittels eines anderen Mitgliedstaates der Europäischen Union gemäß § 6 Abs. 5 E-GovG oder
 - 5. zur Vornahme von Änderungen.
 (2) Ein Antrag oder Ersuchen gemäß Abs. 1 Z 1 bis 3 kann bei der Stammzahlenregisterbehörde oder bei einem dafür von ihr vorgesehenen Auftragsverarbeiter gestellt werden. Die Eintragung im ERsB erfolgt durch die Stammzahlenregisterbehörde oder – soweit dies gesetzlich vorgesehen ist – unmittelbar durch eine Institution im Sinne des Abs. 1 Z 2.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245050)
 
 ## § 10 ERegV 2022
 **Eintragungsdaten**
@@ -94,7 +94,7 @@ Version since 2022-06-24
 - 5. soweit Personen, die für die Betroffene oder den Betroffenen vertretungsbefugt sind, eingetragen werden sollen, Angaben über ihre eindeutige Identität (§ 2 Z 2 EGovG) sowie über den Umfang ihrer Vertretungsbefugnis.
 (2) Bei einer Eintragung gemäß § 9 Abs. 1 Z 4 sind die Daten gemäß Abs. 1 Z 1 und die eindeutigen Kennungen, die vom übermittelnden Mitgliedstaat entsprechend den technischen Spezifikationen für die Zwecke der grenzüberschreitenden Identifizierung zur Verfügung gestellt wurden und, soweit vorhanden, auch die Daten gemäß Abs. 1 Z 2 bis 4 und die in Z 2 UAbs. 2 lit. b bis g des Anhangs der Durchführungsverordnung (EU) Nr. 1501/2015 über den Interoperabilitätsrahmen gemäß Art. 12 Abs. 8 eIDAS-Verordnung, ABl. Nr. L 235 vom 9. 9.2015 S. 1, genannten zusätzlichen Merkmale einzutragen. Eintragungen gemäß § 9 Abs. 1 Z 4 sind nicht vor dem Vorliegen der technischen und organisatorischen Voraussetzungen zulässig.
 (3) Die Eintragungsdaten gemäß Abs. 1 sind, ausgenommen im Fall des § 9 Abs. 1 Z 3, durch geeignete Urkunden oder Nachweise zu belegen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245051)
 
 ## § 11 ERegV 2022
 **Registerinhalt**
@@ -103,28 +103,28 @@ Version since 2022-06-24
 (3) Soweit die Eintragungsdaten auf Angaben Betroffener beruhen, tragen diese die Verantwortung für ihre Richtigkeit.
 (4) Eintragungen im ERsB haben keine rechtlich konstitutive Wirkung.
 (5) Für Anträge und Ersuchen auf Eintragung oder Änderung des Registerinhaltes hat die Stammzahlenregisterbehörde ein Webformular und soweit zweckmäßig eine Schnittstelle zur Verfügung zu stellen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245052)
 
 ## § 12 ERegV 2022
 **Änderungen des Registerinhaltes**
 § 12. (1) Im ERsB eingetragene Betroffene, die aufgrund eines Antrages gemäß § 9 Abs. 1 Z 1 eingetragen sind, haben Änderungen der Eintragungsdaten der Stammzahlenregisterbehörde zu melden.
 (2) Verantwortliche des öffentlichen Bereichs können die ihnen zur Kenntnis gelangten Änderungen der Eintragungsdaten der Stammzahlregisterbehörde melden.
 (3) Die Berichtigung der Eintragungsdaten hat von Amts wegen zu erfolgen, wenn die Stammzahlenregisterbehörde Tatsachen erfährt, die die Unrichtigkeit oder Unzulässigkeit von Eintragungen bewirken.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245053)
 
 ## § 13 ERegV 2022
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Auftragsverarbeiter**
 § 13. Sofern die Stammzahlenregisterbehörde bei der Führung des Ergänzungsregisters gemäß § 7 Abs. 2 E-GovG Auftragsverarbeiter heranzieht, haben die erbrachten Leistungen insbesondere die Bereitstellung der erforderlichen Webformulare und Schnittstellen (§ 6 Abs. 7 und § 11 Abs. 5) sowie die Bereitstellung der technischen Voraussetzungen zur Führung des ERnP und des ERsB zu umfassen.
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245054)
 
 ## § 14 ERegV 2022
 **Inkrafttreten; Außerkrafttreten**
 § 14. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft. Gleichzeitig tritt die Ergänzungsregisterverordnung 2009 – ERegV 2009, BGBl. II Nr. 331/2009, außer Kraft. § 1 Z 2 und § 3 sind erst mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 E-GovG im Bundesgesetzblatt kundgemachten Zeitpunkt (Anm. 1) anwendbar. Bis zu diesem Zeitpunkt bleibt § 4 ERegV 2009 anwendbar. Für Zwecke des Pilotbetriebes gemäß § 25 Abs. 2 E-GovG sind § 1 Z 2 und § 3 bereits ab Inkrafttreten anwendbar.
 (_______________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
-Version since 2022-06-24
+Version since 2022-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245055)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

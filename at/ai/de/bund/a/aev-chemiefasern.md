@@ -41,17 +41,17 @@ weitestgehender Verzicht auf den Einsatz von Mischkondensatoren;
 - 8. Einsatz von Misch- und Ausgleichsbecken zur Abpufferung von Abwassermengen- und Schmutzfrachtspitzen;
 - 9. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Neutralisation, Sedimentation, Fällung/Flockung, Filtration, chemische Oxidation, Membrantechnik und Ähnliche) an Abwasserteilströmen und am Gesamtabwasser; Einsatz biologischer Abwasserreinigungsverfahren am Gesamtabwasser bei Indirekt- und Direkteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der bei der Produktion sowie bei der Abwasserreinigung anfallenden Rückstände oder deren externe Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214727)
 
 ## § 2 AEV Chemiefasern
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Kupfer (Nr. 5), Zink (Nr. 6), Freies Chlor (Nr. 7), Ammonium (Nr. 8), Cyanid leicht freisetzbar (Nr. 10), Sulfid (Nr. 14), Kohlenstoffdisulfid (Nr. 15), AOX (Nr. 18), Kohlenwasserstoff-Index (Nr. 20), POX (Nr. 21) und BTXE (Nr. 23).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214728)
 
 ## § 3 AEV Chemiefasern
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 ergibt sich die höchstzulässige Tagesfracht für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieser Emissionsbegrenzung mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Chemiefasern (ausgedrückt in Tonnen pro Tag) einer Anlage gemäß § 1 Abs. 3.
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009266)
 
 ## § 4 AEV Chemiefasern
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -64,13 +64,13 @@ Version since 2001-07-18
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 23 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214729)
 
 ## § 5 AEV Chemiefasern
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 1 Abs. 6 Z 7 lit. c, § 2, § 4 Abs. 4, Anlage A Pkt. 2, Anlage A Pkt. 20, Anlage A Fußnoten a), i) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214730)
 
 ## Anl. 1 AEV Chemiefasern
 **Anlage A**
@@ -161,7 +161,7 @@ Anstelle der Emissionsbegrenzung für die Konzentration ist bei Abwasser aus der
   - 3. 2 kg/t bei Anwendung des Acetatverfahrens (§ 1 Abs. 3 Z 1 lit. c)
 einzuhalten; die produktionsspezifischen Emissionsbegrenzungen beziehen sich auf die Tonne installierte Produktionskapazität für Chemiefaser.
 - n) Eine Abwassereinleitung gemäß § 1 Abs. 2 darf keine Beeinträchtigungen des Betriebes einer öffentlichen Abwasserreinigungsanlage durch Schaumbildung usw. hervorrufen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214731)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

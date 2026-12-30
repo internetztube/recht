@@ -4,6 +4,8 @@ short: "Beantwortung der im BGBl. II Nr. 170/2003 kundgemachten Rechtsfrage gem√
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 533/2006"
 source_id: "20005203"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005203"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

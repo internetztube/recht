@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse der 2. Richtungsfahrbahn beginnt bei km 21
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse der 2. Richtungsfahrbahn aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Steiermärkischen Landesregierung sowie bei den Gemeinden Sankt Stefan ob Stainz, Gundersdorf, Greisdorf, Ligist, Sankt Martin am Wöllmißberg und Edelschrott aufliegenden Planunterlagen (Plan Nr. 2a 10A3/98-1 im Maßstab 1 : 5 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik vom 25. Mai 1975, BGBl. Nr. 311, bezüglich der darin festgelegten „Talfahrt“ von km 210,490 bis km 226,749 abgeändert.
-Version since 1999-08-13
+Version since 1999-08-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12159316)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

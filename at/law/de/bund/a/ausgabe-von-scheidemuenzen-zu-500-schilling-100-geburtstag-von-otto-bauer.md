@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 500 Schilling „100. Geburtstag von Otto 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 308/1981"
 source_id: "10004342"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004342"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

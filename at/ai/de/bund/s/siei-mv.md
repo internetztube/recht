@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 391/2015. [in force today (official)](ht
 ## § 1 SiEi-MV
 **Darstellung der Meldungen**
 § 1. Sicherungseinrichtungen haben die Inhalte gemäß § 33 Abs. 1 ESAEG gemäß der Anlage (siehe Anlagen) darzustellen.
-Version since 2015-12-31
+Version since 2015-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176387)
 
 ## § 1a SiEi-MV
 **Qualifizierung der verfügbaren Finanzmittel**
@@ -22,14 +22,14 @@ Version since 2015-12-31
 - 2. der Gesamtbetrag der aus der betreffenden Insolvenz seit Beginn der Inanspruchnahme der Sicherungseinrichtung erhaltenen Rückflüsse und
 - 3. der Gesamtbetrag der Rückzahlungen aufgrund der entsprechenden Verbindlichkeit seit Beginn der Inanspruchnahme der Sicherungseinrichtung
 zu erfassen. Die „für die Inanspruchnahme spezifischen sonstigen verfügbaren Finanzmittel“ hinsichtlich dieser Inanspruchnahme der Sicherungseinrichtung sind zu bestimmen, indem die Gesamtzahl der Rückflüsse gemäß Z 2 mit der aktuellsten Kreditrate gemäß Z 1 multipliziert wird und dann der Gesamtbetrag der Rückzahlungen gemäß Z 3 abgezogen wird. Ist das Ergebnis negativ, sind sie mit Null anzunehmen. Anschließend sind die sonstigen verfügbaren Finanzmittel der Sicherungseinrichtung in einer Höhe festzustellen, die der Summe der „für die Inanspruchnahme spezifischen sonstigen verfügbaren Finanzmittel“ für jede Inanspruchnahme der Sicherungseinrichtung entspricht.
-Version since 2022-10-01 (BGBl. II Nr. 359/2022)
+Version since 2022-10-01 (BGBl. II Nr. 359/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247202)
 
 ## § 2 SiEi-MV
 **Meldetechnische Bestimmungen**
 § 2. (1) Sofern in der Anlage nicht anders angegeben, sind Beträge auf den Cent genau anzugeben.
 (2) Fremdwährungspositionen sind unter Zugrundelegung des Euro-Referenzkurses der Europäischen Zentralbank (EZB) zum Meldestichtag in Euro umzurechnen. Ist für eine Währung kein Euro-Referenzkurs der EZB verfügbar, so sind die Devisenmittelkurse zum Meldestichtag heranzuziehen.
 (3) Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung innerhalb der in § 33 Abs. 1 ESAEG genannten Fristen an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
-Version since 2016-09-15 (BGBl. II Nr. 257/2016)
+Version since 2016-09-15 (BGBl. II Nr. 257/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186775)
 
 ## § 3 SiEi-MV
 **Inkrafttreten**
@@ -38,7 +38,7 @@ Version since 2016-09-15 (BGBl. II Nr. 257/2016)
 (3) § 1a samt Überschrift und die Anlage in der Fassung der Verordnung BGBl. II Nr. 359/2022 treten mit 1. Oktober 2022 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2022 anzuwenden.
 (4) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 144/2024 ist erstmalig auf Meldungen zum Stichtag 31. Dezember 2024 anzuwenden.
 (5) Die Meldepositionen 4.4.1, 4.4.2 und 4.5.1 der Anlage in der Fassung der Verordnung BGBl. II Nr. 264/2026 treten mit 1. Oktober 2026 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2026 anzuwenden. Die Meldeposition 4.2.3 der Anlage in der Fassung der Verordnung BGBl. II Nr. 144/2024 tritt mit Ablauf des 30. September 2026 außer Kraft und ist letztmalig auf Meldungen zum Stichtag 31. Dezember 2025 anzuwenden.
-Version since 2026-09-04 (BGBl. II Nr. 264/2026)
+Version since 2026-09-04 (BGBl. II Nr. 264/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280650)
 
 ## Anl. 1 SiEi-MV
 **Anlage**
@@ -146,7 +146,7 @@ Version since 2026-09-04 (BGBl. II Nr. 264/2026)
 | C.4 Informationen über die Übertragung von Finanzmitteln einer Sicherungseinrichtung gemäß 4. Hauptstück 2. Abschnitt ESAEG |
 | 21. | Gesamtbetrag der von anderen Sicherungseinrichtungen übertragenen Finanzmittel gemäß § 39 Abs. 2 ESAEG |
 | 22. | Gesamtbetrag der an andere Sicherungseinrichtungen übertragenen Finanzmittel gemäß § 39 Abs. 2 ESAEG |
-Version since 2026-10-01 (BGBl. II Nr. 264/2026)
+Version since 2026-10-01 (BGBl. II Nr. 264/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280651)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

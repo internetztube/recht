@@ -20,7 +20,7 @@ sowie Beschäftigungsverhältnisse, für die das Heimarbeitsgesetz 1960, BGBl. N
 - 5. das Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der jeweils geltenden Fassung
 in der jeweils geltenden Fassung anzuwenden ist.
 (4) Im Regelungsbereich des Kollektivvertrages gemäß § 13 Abs. 6 des Bundesforstegesetzes, BGBl. Nr. 793/1996, sind die Bestimmungen dieses Bundesgesetzes nicht anzuwenden.
-Version since 2002-07-01 (BGBl. I Nr. 100/2002)
+Version since 2002-07-01 (BGBl. I Nr. 100/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041156)
 Decisions (2 of 2):
 - [OGH 8ObA218/02w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/12/JJT_20021219_OGH0002_008OBA00218_02W0000_000.md) 2002-12-19: Auch nimmt es von seinem Anwendungsbereich ausdrücklich Arbeitsverhältnisse, die zu Gemeinden bestehen aus (vgl § 1 Abs 2 Z 2 Arbeiter-Abfertigungsgesetz). Der Oberste Gerichtshof hat bereits ausgesprochen , dass diese Bestimmung im Hinblick auf Art 21 Abs 1 B-VG idF Nov 1974 geschaffen wurde (vgl auch RIS-Justiz RS0050412 mwN OGH 4 Ob 110/85 und 8 Ob 134/97g).
 - [OGH 4Ob110/85](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1986/03/JJT_19860325_OGH0002_0040OB00110_8500000_000.md) 1986-03-25 [before current version]: Wenngleich nämlich die Ausnahme gemäß § 1 Abs.2 Z.2 Arbeiter-Abfertigungsgesetz im Hinblick auf Art.21 Abs.1 B-VG idF der Novelle 1974 geschaffen wurde, wonach den Ländern die Gesetzgebung und Vollziehung in den Angelegenheiten der Bediensteten der ... Gemeinden ... obliegt (Martinek-Schwarz, Abfertigung, Auflösung des Arbeitsverhältniss …
@@ -34,7 +34,7 @@ Decisions (2 of 2):
 - 2. ab 1. Jänner 2021 aus auf Beitragsleistungen der Arbeitgeber/innen beruhenden Anwartschaften gemäß § 481 ASVG,
 die über die aus der gesetzlichen Pensionsversicherung gebührenden Leistungen hinausgehen, in die Abfertigung eingerechnet.
 (3) Arbeitnehmer in Arbeitskräfteüberlassungsbetrieben (§ 2 Abs. 2 lit. h BUAG) oder in Mischbetrieben (§ 3 BUAG), die während der Dauer des Arbeitsverhältnisses zu Beschäftigungen herangezogen werden, die für den Sachbereich der Abfertigungsregelungen abwechselnd dem Geltungsbereich dieses Bundesgesetzes und dem des BUAG unterliegen, haben unbeschadet der Häufigkeit des Wechsels und der Dauer der Beschäftigungen nach ununterbrochener dreijähriger Dauer des Arbeitsverhältnisses bei dessen Auflösung Anspruch auf Abfertigung nach Maßgabe der Bestimmungen dieses Bundesgesetzes. Dem Arbeitnehmer gebührt von der unter Berücksichtigung der Gesamtdauer des Arbeitsverhältnisses zustehenden Abfertigung der Anteil, der dem Verhältnis der im Geltungsbereich dieses Bundesgesetzes zurückgelegten Beschäftigungszeiten zur Gesamtdauer des Arbeitsverhältnisses entspricht. § 13a Abs. 1a und § 13c Abs. 5 letzter Satz BUAG sind sinngemäß anzuwenden.
-Version since 2018-12-23 (BGBl. I Nr. 100/2018)
+Version since 2018-12-23 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210567)
 Decisions (8 of 9):
 - [OGH 8ObS3/21f](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/05/JJT_20210503_OGH0002_008OBS00003_21F0000_000.md) 2021-05-03: … renz (1,2 Jahre) bzw geringfügigen Beschäftigung (1,18 Jahre), deren Anrechnung für alle Ansprüche aus dem Dienstverhältnis die Arbeitsvertragsparteien einzelvertraglich vereinbart hatten, in die Dienstzeit im Sinne des § 2 Abs 1 Arbeiter-Abfertigungsgesetz in Verbindung mit § 23 AngG dergestalt einzurechnen sind, dass dem Kläger ein Insolvenz-Entgelt für die Abfertigung im Umfang von neun (statt nur sechs) Monatsentgelten zusteht.
 - [OGH 8ObA41/20t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/05/JJT_20200527_OGH0002_008OBA00041_20T0000_000.md) 2020-05-27: … seiner schließlich Mitte Februar 2019 gegenüber der Beklagten abgegebenen Erklärung, nicht mehr arbeiten zu kommen, weil er eine andere Arbeitsstelle gefunden habe, seinen Abfertigungsanspruch gemäß § 23 Abs 7 AngG iVm § 2 Abs 1 Arbeiter-Abfertigungsgesetz verloren.2.2 Davon ausgehend gelangte das Berufungsgericht – wie schon das Erstgericht – zu der Auffassung, dass die Parteien ihre vertragliche Bindung nicht abbrechen, sondern – ungeachtet der gegenüber der Krankenkasse abgegebenen Erklärung (Abmeldegrund „e …
@@ -49,12 +49,12 @@ Decisions (8 of 9):
 ## Art. 1 § 3 Arbeiter-Abfertigungsgesetz
 **Unabdingbarkeit**
 § 3. Die Rechte, die dem Arbeitnehmer auf Grund des § 2 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041158)
 
 ## Art. 1 § 4 Arbeiter-Abfertigungsgesetz
 **Inkrafttreten**
 § 4. § 1 Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
-Version since 1992-12-30 (BGBl. Nr. 833/1992)
+Version since 1992-12-30 (BGBl. Nr. 833/1992), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041159)
 
 ## Art. 7 Arbeiter-Abfertigungsgesetz
 **ARTIKEL VII**
@@ -77,7 +77,7 @@ Version since 1992-12-30 (BGBl. Nr. 833/1992)
 (6) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des Art. IV die Bundesregierung, in Angelegeneheiten jedoch, die nur ein Bundesministerium betreffen, der zuständige Bundesminister.
 - 2. Hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
-Version since 2016-08-02 (BGBl. I Nr. 72/2016)
+Version since 2016-08-02 (BGBl. I Nr. 72/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185943)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

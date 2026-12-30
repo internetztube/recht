@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 320/2007. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Judenburg
 Im Sprengel des Landesgerichtes Leoben wird mit Wirksamkeit vom 1. Februar 2008 eine weitere Notarstelle mit dem Amtssitz in Judenburg errichtet.
-Version since 2007-11-17
+Version since 2007-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40092099)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

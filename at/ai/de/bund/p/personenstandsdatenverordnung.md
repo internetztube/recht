@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 239/2004. [in force today (official)](ht
 ## § 1 Personenstandsdatenverordnung
 **Gegenstand**
 § 1. Diese Verordnung regelt den Umfang und die Art der von den Personenstandsbehörden an die Österreichische Gesundheitskasse nach § 360 Abs. 5 ASVG zu übermittelnden Daten sowie deren Verwendung bei den Versicherungsträgern.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219726)
 
 ## § 2 Personenstandsdatenverordnung
 **Allgemeines**
@@ -15,7 +15,7 @@ Version since 2020-01-01 (BGBl. II Nr. 405/2019)
 - 2. das Beurkundungsdatum.
 (3) Die Staatsangehörigkeit ist mitzuteilen, wenn sie der Personenstandsbehörde bekannt ist.
 (4) Akademische Grade zählen zum Namen im Sinne dieser Verordnung.
-Version since 2004-09-12
+Version since 2004-09-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053193)
 
 ## § 3 Personenstandsdatenverordnung
 **Geburt, Anerkennung der Vaterschaft, Änderung der Abstammung durch gerichtliche Entscheidung (Unehelicherklärung), Legitimation, Annahme an Kindes Statt, Inkognitoadoption**
@@ -77,7 +77,7 @@ Version since 2004-09-12
   - j) Wohnanschrift des/der Annehmenden,
   - k) Vermerk, dass es sich um eine Inkognitoadoption handelt und die Daten der früheren Eltern des/der Angenommenen nur nach Maßgabe des Abs. 2 verwendet werden dürfen.
 (2) Getrennt von der Mitteilung nach Abs. 1 Z 5 sind auf jeweilige konkrete Anfrage der Österreichischen Gesundheitskasse im Einzelfall zur tatsächlichen (physischen) Lösung bestehender Verbindungen zu den leiblichen Eltern (Angehörigeneigenschaft, Hinterbliebenenanwartschaften) Daten der früheren Eltern des/der Angenommenen unter Hinweis auf strengste Geheimhaltungspflicht und nur unter besonderen Sicherheitsvorkehrungen zu übermitteln. Diese Daten dürfen nur zur sofortigen Lösung der genannten Verbindungen verwendet werden und sind sofort danach tatsächlich (physisch) zu vernichten. Das Anbringen eines bloßen technischen Löschungsvermerkes (logische Löschung) reicht in aktuellen Daten dafür nicht aus.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219727)
 
 ## § 4 Personenstandsdatenverordnung
 **Behördliche Namensänderung bzw. namensrechtliche Wirkungen bei Adoption oder Legitimation**
@@ -87,7 +87,7 @@ Version since 2020-01-01 (BGBl. II Nr. 405/2019)
 - 3. Datum der Wirksamkeit der Namensänderung,
 - 4. Tag und Ort der Geburt sowie frühere Namen der von der Namensänderung betroffenen Person,
 - 5. Wohnanschrift der von der Namensänderung betroffenen Person.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219728)
 
 ## § 5 Personenstandsdatenverordnung
 **Eheschließung, Auflösung der Ehe (Tod, Scheidung, Aufhebung oder Nichtigerklärung), Wiederannahme eines früheren Familiennamens**
@@ -116,7 +116,7 @@ Version since 2020-01-01 (BGBl. II Nr. 405/2019)
   - d) Tag und Ort der Geburt sowie frühere Namen des/der Erklärenden,
   - e) Datum der Wirksamkeit der Namensänderung,
   - f) Wohnanschrift des/der Erklärenden.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219729)
 
 ## § 6 Personenstandsdatenverordnung
 **Todesfall**
@@ -130,13 +130,13 @@ Version since 2020-01-01 (BGBl. II Nr. 405/2019)
 - 7. Tag und Ort der Geburt des hinterbliebenen Ehegatten/der hinterbliebenen Ehegattin,
 - 8. Wohnanschrift des hinterbliebenen Ehegatten/der hinterbliebenen Ehegattin,
 - 9. bei Verstorbenen, die verheiratet waren: Eheschließungsdaten.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219730)
 
 ## § 7 Personenstandsdatenverordnung
 **Art der Datenübermittlung**
 § 7. (1) Die Datenübermittlung hat in automationsunterstützter Form über die vom Dachverband der Sozialversicherungsträger (im Folgenden kurz Dachverband) angebotenen Datenübermittlungszugänge (Abs. 2) zu erfolgen. Mitteilungen auf anderen Wegen, insbesondere auf Papier, sind nur dann zulässig, wenn und solange kein automationsunterstützter Weg der Datenübermittlung zur Verfügung steht; solche Mitteilungen sind direkt an die Österreichische Gesundheitskasse zu richten, in deren Zuständigkeitsbereich die Personenstandsbehörde ihren Sitz hat.
 (2) Der Dachverband hat im Rahmen seiner Zuständigkeit nach § 30c Abs. 1 Z 3 ASVG für die automationsunterstützte Datenübermittlung nach Abs. 1 einheitliche EDV-Formulare, Datensätze und Übermittlungswege vorzusehen. Die Automationsunterstützung ist so zu gestalten, dass sie im Regelfall eine vollständige Verarbeitung der Meldungen durch die Personenstandsbehörden und die Sozialversicherungsträger (den Dachverband) ermöglicht. Der Dachverband hat den Personenstandsbehörden die zur Gewährleistung einer sicheren und nachvollziehbaren Datenübermittlung getroffenen Regelungen (zum Beispiel Datensatzbeschreibung, Schnittstellen) im Weg des Internet zur Verfügung zu stellen. Formulare auf Papier sind nicht zur Verfügung zu stellen.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219731)
 
 ## § 8 Personenstandsdatenverordnung
 **Verwendung der Daten bei den Versicherungsträgern**
@@ -144,13 +144,13 @@ Version since 2020-01-01 (BGBl. II Nr. 405/2019)
 (2) Der Dachverband hat im Rahmen der ihm zur Verfügung stehenden Gestaltungsmöglichkeiten (zum Beispiel im Rahmen von Richtlinien) einheitliche Programme und Organisationsbeschreibungen für die Verwendung der von den Personenstandsbehörden mitgeteilten Daten durch die Sozialversicherungsträger zu erstellen.
 (3) Liegt keine zeitlich vorangehende andere Angabe des/der Versicherten vor, so ist das erstmals von der Personenstandsbehörde mitgeteilte Geburtsdatum für die Feststellung des Geburtsdatums im Sinne des § 358 Abs. 3 ASVG heranzuziehen.
 (4) Die von den Personenstandsbehörden mitgeteilten und beim Dachverband gespeicherten Daten sind für die Verfahren der Versicherungsträger im Rahmen der von ihnen zu vollziehenden Bundesgesetze verbindlich (§§ 457 ff. ASVG), solange nicht deren Unrichtigkeit – wie etwa bei Geburtsdaten nach § 358 Abs. 3 ASVG – im Einzelfall bewiesen wird.
-Version since 2020-01-01 (BGBl. II Nr. 405/2019)
+Version since 2020-01-01 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219732)
 
 ## § 9 Personenstandsdatenverordnung
 **In-Kraft-Treten**
 § 9. (1) Diese Verordnung tritt drei Monate nach dem Tag ihrer Kundmachung in Kraft.
 (2) Die §§ 1, 3 Abs. 1 und 2, 4 bis 6, 7 Abs. 1 und 2 sowie 8 Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 405/2019 treten mit 1. Jänner 2020 in Kraft.
-Version since 2019-12-18 (BGBl. II Nr. 405/2019)
+Version since 2019-12-18 (BGBl. II Nr. 405/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219733)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

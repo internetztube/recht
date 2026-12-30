@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Ergänzung der Satzung der Versorgungseinrichtu
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 250/2001"
 source_id: "20001404"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001404"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

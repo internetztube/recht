@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 21/2015. [in force today (official)](https:
 **§ 1**
 **Aufhebung**
 Das Landesgesetz vom 24. Jänner 2013, mit dem Überleitungsregelungen über die Errichtung des Landesverwaltungsgerichtes Burgenland erlassen werden, LGBl. Nr. 6/2013, wird aufgehoben.
-Version since 2015-04-03
+Version since 2015-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017077)
 
 ## § 2 UEBERLEITUNGSREGELUNGEN-UEBER-DIE-ERRICHTUNG-DES
 **§ 2**
 **Inkrafttreten**
 Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2015-04-03
+Version since 2015-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017078)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

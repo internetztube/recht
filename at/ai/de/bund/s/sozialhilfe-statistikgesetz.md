@@ -9,13 +9,13 @@ Federal act, first published BGBl. I Nr. 41/2019. [in force today (official)](ht
 - a. Anzahl der Bezieherinnen und Bezieher nach Geschlecht, Alter und Haushaltsgemeinschaft(skategorie)
 - b. Gesamthöhe der Leistungen nach Dauer-, Einmal-, Sach- und Geldleistungen.
 (4) Die Bundesanstalt Statistik Österreich hat die Daten gemäß der Anlage in die Transparenzdatenbank (Transparenzdatenbankgesetz 2012 – TDBG 2012, BGBl. I Nr. 99/2012, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 37/2018) zu Zwecken der Vollziehung des TDBG 2012 sowie der für den Vollzug beauftragten Bundesministerin zu übermitteln.
-Version since 2022-06-11 (BGBl. I Nr. 78/2022)
+Version since 2022-06-11 (BGBl. I Nr. 78/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244686)
 
 ## § 2 Sozialhilfe-Statistikgesetz
 § 2. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 (2) Dieses Bundesgesetz tritt mit 1. Juni 2019 in Kraft.
 (3) § 1 in der Fassung BGBl. I Nr. 78/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2022-06-11 (BGBl. I Nr. 78/2022)
+Version since 2022-06-11 (BGBl. I Nr. 78/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244687)
 
 ## Anl. 1 Sozialhilfe-Statistikgesetz
 **Anlage zu Art. II**
@@ -78,7 +78,7 @@ Die Länder stellen der Bundesanstalt Statistik Österreich monatlich bis zum 15
   - f) Höhe der Sachleistungen für ergänzenden Wohnungsaufwand
   - g) Höhe der Zahlungen für die Krankenversicherung
   - h) Höhe der Zahlungen für sonstige Krankenhilfe
-Version since 2019-06-01
+Version since 2019-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214613)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

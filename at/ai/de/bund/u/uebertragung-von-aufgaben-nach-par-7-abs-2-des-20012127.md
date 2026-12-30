@@ -12,15 +12,15 @@ Ordinance, first published BGBl. II Nr. 486/2022. [in force today (official)](ht
 - 6. Direktion 6 – IKTCyber,
 - 7. Direktion 7 – Infrastruktur und
 - 8. Direktion 8 – Militärisches Gesundheitswesen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249399)
 
 ## § 2 Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 2. Die haushaltsführenden Stellen bewirtschaften jeweils ein Detailbudget zweiter Ebene und sind dem Bundesministerium für Landesverteidigung in ihrer jeweiligen Funktion als haushaltsführende Stelle sowie dem sachlich in Betracht kommenden Detailbudget erster Ebene nachgeordnet.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249400)
 
 ## § 3 Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 3. Diese Verordnung tritt mit 1. Jänner 2023 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Landesverteidigung betreffend die Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013, BGBl. II Nr. 394/2016, in der Fassung der Verordnung BGBl. II Nr. 76/2018, außer Kraft.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249401)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

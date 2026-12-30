@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 18 Abs. 1 Z 7 der 5. COVID-19-Notmaßnahmenveror
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 306/2022"
 source_id: "20012000"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012000"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

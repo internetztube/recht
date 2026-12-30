@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 92/2008. [in force today (official)](htt
 § 1. Diese Verordnung regelt
 - 1. nähere Bestimmungen über die Ausgestaltung und Durchführung des Lehrganges und der Prüfung, die zur Erlangung eines Befähigungsnachweises gemäß Art. 17 Abs. 2 der Verordnung (EG) Nr. 1/2005 berechtigt, sowie nähere Bestimmungen betreffend die Ausstellung und Evidenthaltung desselben,
 - 2. Bestimmungen über die Ausbildung der Tiertransportinspektoren.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097203)
 
 ## § 2 TT-AusbVO
 **Erforderliche Kenntnisse und Lehrgang**
@@ -16,7 +16,7 @@ Version since 2008-03-15
 - 1. erfolgreichen Abschluss eines Lehrganges, der die Inhalte des Anhangs IV der Verordnung (EG) Nr. 1/2005 vermittelt, im Gesamtausmaß von mindestens acht Stunden sowie
 - 2. Praxis im Umgang mit Tieren gemäß Art. 6 Abs. 5 der Verordnung (EG) Nr. 1/2005 bei Tiertransporten im Ausmaß von mindestens 80 Stunden unter Aufsicht und Anleitung einer Person, die in Besitz eines Befähigungsnachweises ist und die Anwesenheit zu bestätigen hat.
 (2) Personen, die eine mindestens einjährige einschlägige Erfahrung im Umgang mit den in Abs. 1 genannten Tieren insbesondere durch Tätigkeit im Rahmen der Landwirtschaft glaubhaft machen können, haben einen Lehrgang, der die Kenntnisse des Anhangs IV der Verordnung (EG) Nr. 1/2005 vermittelt, im Gesamtausmaß von mindestens vier Stunden erfolgreich zu absolvieren.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097204)
 
 ## § 3 TT-AusbVO
 **Zusatzausbildung für Personen, die lange Beförderungen durchführen**
@@ -25,7 +25,7 @@ Version since 2008-03-15
 - 2. Mindestanforderungen betreffend bestimmte Tierarten bei langen Beförderungen (Anhang I Kapitel VI Z 1.9 der Verordnung (EG) Nr. 1/2005),
 - 3. Zeitabstände für das Füttern und Tränken sowie Beförderungsdauer und Ruhezeiten bei langen Beförderungen,
 - 4. Anforderungen betreffend das Fahrtenbuch, wie insbesondere dessen Handhabung und korrekte Ausstellung.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097205)
 
 ## § 4 TT-AusbVO
 **Abschluss des Lehrgangs und Prüfung**
@@ -40,7 +40,7 @@ Version since 2008-03-15
 - 3. Vor- und Zuname sowie Geburtsdatum der geprüften Person,
 - 4. Ergebnisse der Prüfung.
 (5) Das Prüfungsprotokoll ist von den Mitgliedern der Prüfungskommission zu unterfertigen und von der Ausbildungseinrichtung mindestens fünf Jahre aufzubewahren oder automationsunterstützt zu speichern. Der zuständigen Behörde ist auf Verlangen Einsichtnahme zu gewähren.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097206)
 
 ## § 5 TT-AusbVO
 **Anrechnungen**
@@ -50,7 +50,7 @@ Version since 2008-03-15
 - 3. Personen, die eine nicht in Z 1 oder 2 genannte universitäre Ausbildung oder eine Ausbildung bei einer sonstigen Einrichtung oder Organisation erfolgreich abgeschlossen haben und durch eine Bestätigung der ausbildenden Stelle nachweisen können, dass im Rahmen der Ausbildung die Kenntnisse gemäß Anhang IV der Verordnung (EG) Nr. 1/2005 erworben wurden.
 (2) Ausländische Zeugnisse für Ausbildungen im Sinne des Abs. 1 gelten als Nachweis der erforderlichen Kenntnisse, soweit sie nach den jeweiligen Verwaltungsvorschriften als im Inland gültig anerkannt sind.
 (3) Die in Abs. 1 genannten Personen haben den Befähigungsnachweis bei der Bezirksverwaltungsbehörde zu beantragen.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097207)
 
 ## § 6 TT-AusbVO
 **Ausstellung des Befähigungsnachweises**
@@ -66,13 +66,13 @@ Version since 2008-03-15
 (3) Soweit die erforderlichen Kenntnisse des Anhangs IV der Verordnung (EG) Nr. 1/2005 nur für bestimmte Tiere oder Tierarten nachgewiesen werden, ist die Bestätigung der fachlichen Befähigung auf diese einzuschränken.
 (5) Die ausstellende Behörde oder Stelle hat die Unterlagen über die Ausstellung der Befähigungsnachweise zehn Jahre evident zu halten. Im Falle der Ausstellung durch die gemäß § 12 Abs. 3 TTG 2007 berechtigten Stellen ist zusätzlich an die Bezirksverwaltungsbehörde zu melden, für wen, unter Angabe welcher Nummer, ein Befähigungsnachweis ausgestellt wurde. Stellt eine dieser Stellen die Ausstellung von Befähigungsnachweisen ein, sind alle diesbezüglichen Unterlagen der Bezirksverwaltungsbehörde zu übergeben.
 (6) Zur innerösterreichischen Verwendung kann von der Behörde oder Stelle eine den inhaltlichen Vorgaben des Anhangs III Kapitel III der Verordnung (EG) Nr. 1/2005 entsprechende Bestätigung ausgestellt werden.
-Version since 2012-12-18 (BGBl. II Nr. 451/2011)
+Version since 2012-12-18 (BGBl. II Nr. 451/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145573)
 
 ## § 6a TT-AusbVO
 § 6a. (1) Der Befähigungsnachweis ist unbefristet auszustellen, außer es liegen Gründe für eine Befristung gemäß § 7 vor.
 (2) Für Inhaber von Befähigungsnachweisen, welche vor dem 14. März 2008 ausgestellt wurden, gelten die Ausbildungen gemäß der §§ 2 und 3 als absolviert.
 (3) Liegt der erfolgreiche Abschluss der Ausbildung gemäß § 2 fünf Jahre und länger zurück und wird die Zusatzausbildung gemäß § 3 angestrebt, ist die Ausbildung gemäß der §§ 2 und 3 zu absolvieren, liegt der erfolgreiche Abschluss der Ausbildung gemäß § 2 weniger als fünf Jahre zurück, ist eine Prüfung über die Zusatzausbildung des § 3 abzulegen.
-Version since 2012-12-18 (BGBl. II Nr. 451/2011)
+Version since 2012-12-18 (BGBl. II Nr. 451/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145575)
 
 ## § 7 TT-AusbVO
 **Entzug und Neuausstellung von Befähigungsnachweisen**
@@ -83,7 +83,7 @@ Version since 2012-12-18 (BGBl. II Nr. 451/2011)
 In diesen Fällen ist der Befähigungsnachweis auf maximal fünf Jahre zu befristen.
 (2) Der Entzug oder eine Befristung des Befähigungsnachweises ist unter Angabe der Begründung der Kontaktstelle (§ 8 TTG) und der Zertifizierungsstelle (§ 3) zu melden.
 (3) Sofern keine Gründe für eine neuerliche Befristung vorliegen, ist – nach Ablauf der Befristung gemäß Abs. 1 letzter Satz – auf Antrag des Inhabers des Befähigungsnachweises ein unbefristeter Befähigungsnachweis auszustellen. Die Kontaktstelle (§ 8 TTG) ist in diesen Fällen über die unbefristete Ausstellung zu informieren.
-Version since 2012-12-18 (BGBl. II Nr. 451/2011)
+Version since 2012-12-18 (BGBl. II Nr. 451/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145574)
 
 ## § 8 TT-AusbVO
 **2. ABSCHNITT**
@@ -97,7 +97,7 @@ Version since 2012-12-18 (BGBl. II Nr. 451/2011)
 - 2. die Bezeichnung „Tiertransportinspektor“,
 - 3. das Datum der Ausstellung und
 - 4. der Stempel der ausstellenden Behörde.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097210)
 
 ## § 9 TT-AusbVO
 **3. ABSCHNITT**
@@ -105,7 +105,7 @@ Version since 2008-03-15
 **Inkrafttreten und Übergangsbestimmungen**
 § 9. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Tiertransport-Ausbildungsverordnung, BGBl. Nr. 427/1995, zuletzt geändert durch BGBl. II Nr. 83/2007, außer Kraft.
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097211)
 
 ## Anl. 1 TT-AusbVO
 **ANLAGE**
@@ -216,7 +216,7 @@ Version since 2008-03-15
 803 Dornbirn
 804 Feldkirch
 **9 Wien**
-Version since 2008-03-15
+Version since 2008-03-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

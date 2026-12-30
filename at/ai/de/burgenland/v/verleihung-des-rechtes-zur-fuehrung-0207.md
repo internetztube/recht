@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 24/2003. [in force today (official)](https:
 
 ## Art. 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0207
 Der Gemeinde Schattendorf wird das Recht zur Führung der Bezeichnung „Marktgemeinde" verliehen.
-Version since 2003-05-13
+Version since 2003-05-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003515)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

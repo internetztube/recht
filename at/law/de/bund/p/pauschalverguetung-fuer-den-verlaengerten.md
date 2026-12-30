@@ -4,6 +4,8 @@ short: "Pauschalvergütung für den verlängerten Dienstplan und einer pauschali
 type: "verordnungen"
 first_published: "BGBl. Nr. 628/1995"
 source_id: "10008951"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008951"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

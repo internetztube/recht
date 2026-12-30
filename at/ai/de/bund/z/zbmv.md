@@ -8,12 +8,12 @@ Ordinance, first published BGBl. II Nr. 219/2022. [in force today (official)](ht
 (2) Meldungen gemäß Abs. 1 sind halbjährlich zu den Meldestichtagen 30. Juni und 31. Dezember zu erstatten und spätestens zwei Monate nach dem jeweiligen Meldestichtag ausschließlich an die Oesterreichische Nationalbank (OeNB) zu übermitteln.
 (3) Inhalt und Gliederung der Meldungen gemäß Abs. 1 haben der Anlage zu entsprechen.
 (4) Hat der Zahlungsdienstleister gemäß Abschnitt 5 der Datenmodellverordnung 2018, BGBl. II Nr. 182/2018, in der Fassung der Verordnung BGBl. II Nr. 548/2021, Meldungen zur Zahlungsverkehrsstatistik zu erstatten, wird durch die ordnungsgemäße und vollständige Erstattung dieser Meldung an die OeNB für den jeweiligen Berichtszeitraum auch die Meldepflicht gemäß Abs. 1 erfüllt.
-Version since 2022-06-14
+Version since 2022-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244767)
 
 ## § 2 ZBMV
 **Inkrafttreten**
 § 2. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Meldungen nach dieser Verordnung sind erstmals zum Stichtag 30. Juni 2022 zu erstatten.
-Version since 2022-06-14
+Version since 2022-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244768)
 
 ## Anl. 1 ZBMV
 **Anlage 1**
@@ -334,7 +334,7 @@ Validierung
 ____________________________
 1 Für die Befüllung der Anlage ist in den jeweiligen Meldefeldern die Anzahl der Vorgänge im Meldezeitraum anzugeben. Sofern in der Anlage nicht anders angegeben, sind Beträge in Eurocent und Prozentsätze auf die zweite Kommastelle genau anzugeben. Dabei sind nachfolgende Stellen von eins bis vier abzurunden, von fünf bis neun aufzurunden.
 2 Delegierte Verordnung (EU) 2018/389 zur Ergänzung der Richtlinie (EU) 2015/2366 durch technische Regulierungsstandards für eine starke Kundenauthentifizierung und für sichere offene Standards für die Kommunikation, ABl. Nr. L 69 vom 13.03.2018 S. 23.
-Version since 2022-06-14
+Version since 2022-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244769)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit und die Namen von Einrichtungen und Gemeinden der 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 176/1996"
 source_id: "10010006"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010006"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

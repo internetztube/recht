@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 57/2012. [in force today (official)](https:
 **§ 1**
 **Anwendungsbereich**
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 (Bgld. BSchG 2001).
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013669)
 
 ## § 1a L-GWGÜV
 **§ 1a**
@@ -16,7 +16,7 @@ Version since 2012-08-02
 - 2. in den §§ 2, 3 und 5 VGÜ die Überschriften entfallen,
 - 3. in § 2 Abs. 1 Z 13, § 2 Abs. 2 bis 4 VGÜ an die Stelle der Verweisung auf die §§ 4 und 41 ArbeitnehmerInnenschutzgesetz - ASchG jeweils die Verweisung auf die sinngemäß entsprechenden Bestimmungen der §§ 11 und 39 Abs. 1 und 2 Bgld. BSchG 2001 tritt.
 - (2) § 6 Abs. 7a und 7c VGÜ sind von der Anwendung ausgenommen.
-Version since 2026-02-27 (LGBl. Nr. 21/2026)
+Version since 2026-02-27 (LGBl. Nr. 21/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029175)
 
 ## § 2 L-GWGÜV
 **§ 2**
@@ -67,7 +67,7 @@ in der jeweils grammatikalisch entsprechenden Form tritt.
 (6) Verweise auf die GKV beziehen sich auf die in Abs. 1 angeführte Fassung.
 (7) Soweit in § 25a Abs. 2 Z 8 auf die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ) verwiesen wird, tritt an deren Stelle die Verordnung über die Gesundheitsüberwachung am Arbeitsplatz (VGÜ), BGBl. II Nr. 27/1997, in der Fassung der Verordnung BGBl. II Nr. 339/2025.
 (8) Soweit in § 27 Abs. 2 GKV auf das Abfallwirtschaftsgesetz 2002 und auf die Recycling-Baustoffverordnung verwiesen wird, tritt an deren Stelle das Abfallwirtschaftsgesetz 2002 - AWG 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2024, und die Recycling-Baustoffverordnung - RBV, BGBl. II Nr. 181/2015, in der Fassung der Verordnung BGBl. II Nr. 290/2016.
-Version since 2026-02-27 (LGBl. Nr. 21/2026)
+Version since 2026-02-27 (LGBl. Nr. 21/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029176)
 
 ## § 3 L-GWGÜV
 **§ 3**
@@ -89,7 +89,7 @@ Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgese
 - 14. Richtlinie 2022/431/EU zur Änderung der Richtlinie 2004/37/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Karzinogene oder Mutagene bei der Arbeit, ABl. Nr. L 88 vom 16.03.2022 S. 1;
 - 15. Richtlinie 2023/2668/EU zur Änderung der Richtlinie 2009/148/EG über den Schutz der Arbeitnehmer gegen Gefährdung durch Asbest am Arbeitsplatz, ABl. Nr. L vom 30.11.2023;
 - 16. Richtlinie 2024/869/EU zur Änderung der Richtlinie 2004/37/EG und der Richtlinie 98/24/EG hinsichtlich der Grenzwerte für Blei und seine anorganischen Verbindungen sowie für Diisocyanate, ABl. Nr. L vom 19.03.2024.
-Version since 2026-02-27 (LGBl. Nr. 21/2026)
+Version since 2026-02-27 (LGBl. Nr. 21/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029177)
 
 ## § 4 L-GWGÜV
 **§ 4**
@@ -100,7 +100,7 @@ Version since 2026-02-27 (LGBl. Nr. 21/2026)
 (4) Die Änderungen der §§ 2 und 3 in der Fassung der Verordnung LGBl. Nr. 64/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Der Titel, §§ 1a und 2 Abs. 1 und 3 und § 3 in der Fassung der Verordnung LGBl. Nr. 106/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Der Titel, § 1a Abs. 1, § 2 Abs. 1, 3, 4, 7 und 8 und § 3 in der Fassung der Verordnung LGBl. Nr. 21/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-02-27 (LGBl. Nr. 21/2026)
+Version since 2026-02-27 (LGBl. Nr. 21/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029178)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,13 +7,13 @@ Ordinance, first published BGBl. II Nr. 1/2019. [in force today (official)](http
 § 1. (1) Mit dieser Verordnung werden für die Errichtung eines elektronischen Notariatsakts unter Nutzung einer elektronischen Kommunikationsmöglichkeit (§ 69b NO) Sicherungsmaßnahmen zum Ausgleich des durch die Verwendung eines elektronisch unterstützten Verfahrens zur Prüfung und Feststellung der Identität einer nicht physisch anwesenden Partei potenziell bestehenden erhöhten Risikos der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) getroffen. Sie regelt ferner die Voraussetzungen, unter denen sich der Notar für die Ausführung dieses elektronisch unterstützten Identifikationsverfahrens eines Dienstleisters bedienen kann, und die bei einer solchen Identitätsfeststellung und -prüfung einzuhaltenden Anforderungen an die Datensicherheit, an die Fälschungssicherheit und an die Verlässlichkeit der Personen, die den Identifikationsvorgang konkret durchführen.
 (2) Die vom Notar nach dieser Verordnung zu setzenden Sicherungsmaßnahmen gelten unbeschadet der sonstigen vom Notar nach der Notariatsordnung einzuhaltenden Sorgfaltspflichten zur Verhinderung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB). Ebenso unberührt bleiben weitere Sicherungsmaßnahmen, die vom Notar mit dem Ziel einer weiteren Anhebung des Sicherheitsniveaus gesetzt werden.
 (3) Die Bestimmungen dieser Verordnung gelten unbeschadet der auf das elektronische Identifikationsverfahren anzuwendenden datenschutzrechtlichen Anforderungen. Soweit personenbezogene Daten nach den Bestimmungen dieser Verordnung verarbeitet werden, geschieht dies aufgrund von § 69b Abs. 2 NO zum Zweck der Verhinderung oder Bekämpfung der Geldwäscherei (§ 165 StGB) oder der Terrorismusfinanzierung (§ 278d StGB) nach den Bestimmungen der Notariatsordnung.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211347)
 
 ## § 2 NEIV
 **Organisatorische Sicherungsmaßnahmen**
 § 2. (1) Der Notar darf für das elektronisch unterstützte Identifikationsverfahren nur Mitarbeiter einsetzen, die für dessen Durchführung besonders geschult und zuverlässig sind. Im Rahmen der Schulung sind den Mitarbeitern jedenfalls ausreichende Kenntnisse über den rechtlichen Rahmen des elektronisch unterstützten Identifikationsverfahrens, die technischen Voraussetzungen sowie die praktische Sicherstellung der Identitätsprüfung zu vermitteln.
 (2) Der Notar hat sicherzustellen, dass das elektronisch unterstützte Identifikationsverfahren in seinem Bereich in einem abgetrennten, mit einer Zugangskontrolle ausgestatteten Raum durchgeführt wird. Zur Sicherstellung der Datenintegrität ist organisatorisch und technisch dafür vorzukehren, dass die im Rahmen des elektronisch unterstützten Identifikationsverfahrens verwendeten Anwendungen sowie die übertragenen Daten vor unbefugtem Zugriff und missbräuchlicher Verwendung gesichert werden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211348)
 
 ## § 3 NEIV
 **Verfahrensbezogene Sicherungsmaßnahmen**
@@ -35,7 +35,7 @@ Unter einer Bildschirmkopie im Sinn dieser Verordnung ist dabei eine mittels ele
   - b) des Lichtbildes, des Ausstellungsdatums und des Geburtsdatums im amtlichen Lichtbildausweis zueinander, außerdem
   - c) aller weiterer unter Umständen bereits vorhandener Daten der Partei einerseits und der entsprechenden weiteren Angaben auf dem amtlichen Lichtbildausweis andererseits.
 (4) Die Partei hat während der laufenden Videoübertragung eine eigens für den Zweck des elektronisch unterstützten Identifikationsverfahrens gültige, zentral generierte und an sie per E-Mail oder SMS übermittelte Ziffernfolge unmittelbar einzugeben und an den Mitarbeiter elektronisch zurückzusenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211349)
 
 ## § 4 NEIV
 **Zwingender Abbruch des elektronisch unterstützten Identifikationsverfahrens**
@@ -43,18 +43,18 @@ Version since 2019-01-01
 - 1. eine für die Anfertigung einer Bildschirmkopie geeignete visuelle Überprüfung der Partei oder des amtlichen Lichtbildausweises oder von beiden nicht möglich ist oder
 - 2. sonstige Unstimmigkeiten oder Unsicherheiten vorliegen.
 (2) Bei Vorliegen eines Falles nach § 36b Abs. 1 Z 3 und 4 NO ist das elektronisch unterstütze Identifikationsverfahren zu Ende zu führen, es sein denn es besteht Grund zu der Annahme, dass die Partei dadurch Kenntnis von dem gegen sie bestehenden Verdacht erhalten würde. Jedenfalls ist eine unverzügliche Verdachtsmeldung an den Bundesminister für Inneres (Bundeskriminalamt, Geldwäschemeldestelle gemäß § 4 Abs. 2 Bundeskriminalamt-Gesetz) entsprechend § 36c Abs. 1 erster Satz NO zu erwägen, soweit nicht die Voraussetzungen nach § 36c Abs. 1 dritter Satz NO erfüllt sind; § 36c Abs. 2 NO ist anzuwenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211350)
 
 ## § 5 NEIV
 **Ausführung des elektronisch unterstützten Identifikationsverfahrens durch Dienstleister**
 § 5. Der Notar kann sich für die Ausführung des elektronisch unterstützten Identifikationsverfahrens gemäß dieser Verordnung eines Dienstleisters (Auftragsverarbeiter gemäß Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1) bedienen, wenn er dafür Sorge trägt, dass der Dienstleister Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfangs als auch der Qualität den Anforderungen nach dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Notar, der auf den Dienstleister zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Dienstleister ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und namentlich eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211351)
 
 ## § 6 NEIV
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2019 in Kraft.
 (2) Die Änderung des Verordnungstitels und § 5a treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 185/2020 in Kraft. § 5a tritt mit Ablauf des 30. Juni 2020 außer Kraft.
-Version since 2020-04-30 (BGBl. II Nr. 185/2020)
+Version since 2020-04-30 (BGBl. II Nr. 185/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222971)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

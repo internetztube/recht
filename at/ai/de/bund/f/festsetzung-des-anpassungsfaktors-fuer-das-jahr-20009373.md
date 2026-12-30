@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 392/2015. [in force today (official)](ht
 
 ## Art. 1 Festsetzung des Anpassungsfaktors für das Jahr 2016
 Unter Bedachtnahme auf den Richtwert nach § 108e Abs. 9 Z 1 ASVG wird der Anpassungsfaktor für das Jahr 2016 mit 1,012 festgesetzt.
-Version since 2015-11-28
+Version since 2015-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176392)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

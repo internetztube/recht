@@ -235,17 +235,17 @@ Vorarlberg:
 - 26. Speditionsfachleute
 - 27. Warenhausverkäufer/innen
 - 28. Kellner/innen
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274302)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Fachkräfteverordnung 2026
 § 2. Die Bezeichnung der im § 1 genannten Berufe folgt der Berufssystematik des Arbeitsmarktservice.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274303)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Fachkräfteverordnung 2026
 § 3. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft. Vor Ablauf des 31. Dezember 2026 eingebrachte Anträge gemäß § 20d Abs. 1 Z 2 AuslBG sind nach dieser Verordnung zu erledigen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274304)
 NOTE: in force only until 2026-12-31
 
 ---

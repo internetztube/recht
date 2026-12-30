@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 291/2026. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die einheitliche Berufsausbildung für das Bibliothekspersonal an Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002, in der jeweils geltenden Fassung.
 (2) Die Berufsausbildung des Bibliothekspersonals erfolgt für hoch qualifizierte Tätigkeiten im Universitätslehrgang „Library and Information Studies“ (§ 2) und für mittlere qualifizierte Tätigkeiten im Basislehrgang „Bibliothek, Information und Dokumentation“ (§ 3).
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281028)
 
 ## § 2 UBPAV
 **Universitätslehrgang „Library and Information Studies“**
@@ -14,7 +14,7 @@ Version since 2026-10-03
 (2) Ziel des Universitätslehrgangs ist die Vermittlung von Kenntnissen und deren berufspraktische Anwendung und wissenschaftliche Vertiefung im Bereich des Bibliotheks- und Informationswesens. Personen, die den Universitätslehrgang absolviert haben, sind befähigt, hoch qualifizierte Tätigkeiten in Bibliotheken, Archiven, und Informationseinrichtungen auszuüben.
 (3) Zulassungsvoraussetzung ist die allgemeine Universitätsreife gemäß § 64 UG. Angehörige des Bibliothekspersonals einer Universität können mit Genehmigung des jeweiligen Rektorats nach Rücksprache mit der jeweiligen Bibliotheksleitung zum Universitätslehrgang zugelassen werden. Personen, die nicht dem Bibliothekspersonal einer Universität angehören, können nur auf Vorschlag der jeweiligen Lehrgangsleitung zum Universitätslehrgang zugelassen werden.
 (4) Im Rahmen des Universitätslehrgangs werden Kompetenzen aus den Bereichen Digitalisierung, Bibliotheksmanagement, Informationsorganisation, Metadaten, Recherche, Wissenstransfer und Bibliotheksinformatik erworben sowie Berufspraxis und ein Projekt absolviert. Nähere Regelungen werden im Curriculum des Universitätslehrgangs getroffen.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281029)
 
 ## § 3 UBPAV
 **Basislehrgang „Bibliothek, Information und Dokumentation“**
@@ -25,7 +25,7 @@ Version since 2026-10-03
 (5) Im Rahmen des Basislehrgangs werden Kompetenzen aus den Bereichen Bibliotheks- und Informationsorganisation, Digitalisierung, Medienerschließung und Recherche erworben sowie Berufspraxis absolviert.
 (6) Über den Abschluss des Basislehrgangs wird ein Abschlusszeugnis ausgestellt.
 (7) Soweit in einem Mitgliedstaat der Europäischen Union eine vergleichbare Ausbildung absolviert wurde, ist diese von der jeweiligen Universität anzuerkennen.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281030)
 
 ## § 4 UBPAV
 **Zuschuss zum Ausbildungsbeitrag und zahlenmäßige Festlegung der Ausbildungsplätze**
@@ -35,12 +35,12 @@ Version since 2026-10-03
 - 3. die auszubildende Person eine Ausbildung gemäß den §§ 2 oder 3 besucht.
 (2) Für den Universitätslehrgang gemäß § 2 wird pro Person ein Zuschuss zum Ausbildungsbeitrag in Höhe von 3 600 Euro gewährt; für den Basislehrgang gemäß § 3 beträgt dieser Zuschuss 1 950 Euro.
 (3) Die Universitäten haben der Bundesministerin bzw. dem Bundesminister bis 30. Juni jeden Jahres bekannt zu geben, wie viele auszubildende Personen in den nächsten Universitätslehrgang gemäß § 2 bzw. Basislehrgang gemäß § 3 entsendet werden sollen. Die Festlegung der Anzahl der bezuschussten Ausbildungsplätze erfolgt durch die Bundesministerin oder den Bundesminister.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281031)
 
 ## § 5 UBPAV
 **Lehrberufe**
 § 5. Die erfolgreiche Absolvierung der Lehrabschlussprüfung im Lehrberuf „Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin“ gemäß der Verordnung BGBl. II Nr. 43/2020 in der jeweils geltenden Fassung oder die Vorlage eines ausländischen Prüfungszeugnisses, das gemäß § 27a des Berufsausbildungsgesetzes – BAG, BGBl. Nr. 142/1969, in der jeweils geltenden Fassung, dem Abschluss der Ausbildung in diesem Lehrberuf gleichzuhalten ist, ersetzen die Ausbildung gemäß § 3.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281032)
 
 ## § 6 UBPAV
 **Arbeitsgemeinschaft Bibliothekspersonalausbildung**
@@ -49,12 +49,12 @@ Version since 2026-10-03
 (3) Die Arbeitsgemeinschaft Bibliothekspersonalausbildung erstellt Vorschläge über die inhaltliche Gestaltung und Weiterentwicklung der Berufsausbildung und übermittelt diese an das für die Erlassung des Curriculums gemäß § 2 und die Festlegung der theoretischen Ausbildung des Basislehrgangs gemäß § 3 zuständige Organ der Universität.
 (4) Die internen Geschäftsprozesse der Arbeitsgemeinschaft sind in ihrer Geschäftsordnung festzulegen. Die Sitzungen der Arbeitsgemeinschaft werden von der bzw. dem Vorsitzenden einberufen.
 (5) Die konstituierende Sitzung ist von der bzw. dem Vorsitzenden binnen drei Monaten nach Inkrafttreten dieser Verordnung einzuberufen. In dieser Sitzung ist die Geschäftsordnung mit mindestens zwei Drittel der Stimmen der anwesenden Mitglieder der Arbeitsgemeinschaft zu beschließen. Damit die Geschäftsordnung beschlossen werden kann, muss mindestens die Hälfte der Mitglieder der Arbeitsgemeinschaft anwesend sein.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281033)
 
 ## § 7 UBPAV
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 7. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über die einheitliche Ausbildung für das Bibliothekspersonal der Universitäten (Universitätsbibliothekspersonal-Ausbildungsverordnung), BGBl. II Nr. 377/2014, außer Kraft.
-Version since 2026-10-03
+Version since 2026-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281034)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

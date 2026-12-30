@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 11 Abs. 2 des Marktordnungsgesetzes 1967, § 13 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 122/1992"
 source_id: "10001160"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001160"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

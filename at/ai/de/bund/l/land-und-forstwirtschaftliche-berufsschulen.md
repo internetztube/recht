@@ -5,7 +5,7 @@ Federal act, first published BGBl. Nr. 319/1975. [in force today (official)](htt
 ## Art. 1 Land- und forstwirtschaftliche Berufsschulen
 **Artikel I**
 Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und forstwirtschaftlichen Berufsschulen werden gemäß Art. 14a Abs. 4 lit. a des Bundes-Verfassungsgesetzes in der Fassung von 1929 folgende Grundsätze aufgestellt:
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119956)
 
 ## Art. 1 § 1 Land- und forstwirtschaftliche Berufsschulen
 **Aufgaben der land- und forstwirtschaftlichen Berufsschule**
@@ -13,7 +13,7 @@ Version since 1975-06-13
 - a) den Schülern die schulische Grundausbildung für eine Berufstätigkeit in der Land- und Forstwirtschaft zu vermitteln,
 - b) die Schüler zu demokratischen, heimat- und berufsverbundenen sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden,
 - c) die Allgemeinbildung der Schüler entsprechend ihrer künftigen Berufstätigkeit zu erweitern und zu vertiefen sowie insbesondere auch die Grundlage für die spätere fachliche Weiterbildung des Schülers zu schaffen.
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119957)
 
 ## Art. 1 § 2 Land- und forstwirtschaftliche Berufsschulen
 **Schulpflicht**
@@ -21,22 +21,22 @@ Version since 1975-06-13
 (2) Die Ausführungsgesetze der Länder können bestimmen, unter welchen Voraussetzungen die Möglichkeit zum freiwilligen Berufsschulbesuch besteht.
 (3) Die gesamte Unterrichtszeit hat mindestens 600 Stunden zu umfassen. Die Einrichtung vollschulartiger Lehrgänge ist zulässig.
 (4) Für Personen, die im Rahmen einer integrativen Berufsausbildung gemäß § 11b Abs. 1 bis 3 des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2005, ausgebildet werden, besteht nach Maßgabe des § 11d des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes die Pflicht bzw. das Recht zum Besuch der land- und forstwirtschaftlichen Berufsschule. Abs. 3 findet nicht Anwendung.
-Version since 2005-06-10 (BGBl. I Nr. 47/2005)
+Version since 2005-06-10 (BGBl. I Nr. 47/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064933)
 
 ## Art. 1 § 3 Land- und forstwirtschaftliche Berufsschulen
 **Pflichtgegenstände**
 § 3. Als Pflichtgegenstände sind jedenfalls Religion, Rechnen, Deutsch (einschließlich Schriftverkehr), Politische Bildung, Lebenskunde sowie Bewegung und Sport sowie die im Hinblick auf die künftige Berufstätigkeit erforderlichen naturkundlichen, fachtheoretischen, praktisch-wirtschaftlichen und berufskundlichen Unterrichtgsgegenstände vorzusehen.
-Version since 2005-08-11 (BGBl. I Nr. 91/2005)
+Version since 2005-08-11 (BGBl. I Nr. 91/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067454)
 
 ## Art. 1 § 4 Land- und forstwirtschaftliche Berufsschulen
 **Übertritt von der Schule eines Landes in die Schule eines anderen Landes**
 § 4. Die in der land- und forstwirtschaftlichen Berufsschule eines Landes zurückgelegte Schulzeit ist für die Erfüllung der land- und forstwirtschaftlichen Berufsschulpflicht in einem anderen Bundesland anzurechnen.
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119960)
 
 ## Art. 1 § 5 Land- und forstwirtschaftliche Berufsschulen
 **Schulgeldfreiheit**
 § 5. Der Besuch der land- und forstwirtschaftlichen Berufsschulen ist unentgeltlich. Die Einhebung von höchstens kostendeckenden Lern- und Arbeitsmittelbeiträgen und Unfallversicherungsprämien wird hiedurch nicht berührt.
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119961)
 
 ## Art. 1 § 6 Land- und forstwirtschaftliche Berufsschulen
 **Öffentlichkeitsrecht**
@@ -46,19 +46,19 @@ Version since 1975-06-13
 - b) an der Privatschule können die für die betreffende Schulart vorgesehenen Prüfungen abgehalten werden;
 - c) der Privatschule können Lehramtsanwärter, die sich damit einverstanden erklären, zur Einführung in die Praxis des Lehramtes mit Zustimmung des Schulerhalters zugewiesen werden;
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nichts anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119962)
 
 ## Art. 1 § 7 Land- und forstwirtschaftliche Berufsschulen
 **Frist für die Erlassung der Ausführungsgesetze**
 § 7. (1) Die Ausführungsgesetze zu § 2 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 648/1994 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (2) Die Ausführungsgesetze der Länder zu § 2 Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2005 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 (3) Die Ausführungsgesetze der Länder zu § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2005 sind innerhalb eines Jahres nach der Kundmachung dieses Bundesgesetzes zu erlassen.
-Version since 2013-05-24 (BGBl. I Nr. 74/2013)
+Version since 2013-05-24 (BGBl. I Nr. 74/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40150778)
 
 ## Art. 1 § 8 Land- und forstwirtschaftliche Berufsschulen
 **Wahrnehmung der Rechte des Bundes**
 § 8. Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist der Bundesminister für Unterricht und Kunst betraut.
-Version since 1975-06-13
+Version since 1975-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119964)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

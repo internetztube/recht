@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 264/2019. [in force today (official)](ht
 ## § 1 ÜStAkk-V
 **Allgemeine Bestimmungen**
 § 1. Diese Verordnung regelt in Konkretisierung der Vorgaben des Art. 41 Abs. 2 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung, im Folgenden: DSGVO), ABl. Nr. L 119 vom 4.5.2016 S 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.5.2018 S 2, die Voraussetzungen für die Akkreditierung von Stellen, welche die Überwachung der Einhaltung von Verhaltensregeln gemäß Art. 40 DSGVO durchführen können (Überwachungsstellen).
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217270)
 
 ## § 2 ÜStAkk-V
 **Akkreditierungsvoraussetzungen und Akkreditierungsverfahren**
@@ -22,7 +22,7 @@ Version since 2019-08-31
 - 5. zur Gewährleistung einer fortdauernden Erfüllung der mit der Akkreditierung verbundenen Aufgaben und Befugnisse: Darlegung der finanziellen, personellen und organisatorischen Ausstattung.
 (4) Die Angaben gemäß Abs. 3 sind durch Vorlage geeigneter Dokumente und Urkunden zu bescheinigen, sofern sich deren Verfügbarkeit nicht aus allgemein zugänglichen öffentlichen Registern ergibt.
 (5) Sofern der Antrag auf Akkreditierung nicht in deutscher Sprache erfolgt, sind die Angaben gemäß Abs. 3 durch Vorlage geeigneter Dokumente und Urkunden in beglaubigter Übersetzung zu bescheinigen.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217271)
 
 ## § 3 ÜStAkk-V
 **Unabhängigkeit und Fachwissen**
@@ -39,7 +39,7 @@ Version since 2019-08-31
 - 3. ausgezeichnete Kenntnisse des Datenschutzrechts und seiner Anwendung, einschließlich technischer und organisatorischer Maßnahmen und Verfahren, sowie sektorenspezifisches Wissen.
 (5) In die einschlägige praktische Verwendung nach Abs. 4 Z 2 können auch Zeiten einer gleichwertigen Tätigkeit bei einem Unternehmen mit einem anderen Fachbereich eingerechnet werden.
 (6) Sofern die Antragstellung für eine interne Stelle erfolgt, ist für diese – zusätzlich zu den Bestimmungen des Abs. 3 und 4 – durch Vorlage geeigneter Unterlagen eine Organisationsstruktur nachzuweisen, die es ihr ermöglicht, ihre Aufgaben in finanzieller und organisatorischer Unabhängigkeit sowie ohne äußere Einflussnahme durch den Verband oder die Vereinigung zu erfüllen.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217272)
 
 ## § 4 ÜStAkk-V
 **Maßnahmen zur Verhinderung von Interessenkonflikten**
@@ -49,7 +49,7 @@ Version since 2019-08-31
 - 2. Implementierung von Stellvertreterregelungen im Falle festgestellter Interessenkonflikte,
 - 3. Verschwiegenheitsklauseln oder Geheimhaltungsvereinbarungen, sowie
 - 4. Weisungsfreiheit gegenüber den zu Überwachenden und – sofern der Antrag auf Akkreditierung für eine interne Stelle erfolgt – gegenüber dem Verband oder der Vereinigung.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217273)
 
 ## § 5 ÜStAkk-V
 **Überwachungsverfahren**
@@ -60,7 +60,7 @@ Version since 2019-08-31
   - b) Festlegung der anzuwendenden Methoden und der zu bewertenden Kriterien nach einem Bewertungsraster.
 - 2. Verfahrensrichtlinien, die es der Überwachungsstelle ermöglichen, etwaige Verstöße gegen die Verhaltensregeln zu untersuchen, diesbezügliche Feststellungen zu treffen und im Anlassfall eine geeignete und in den Verhaltensregeln festgelegte Maßnahme vorzusehen.
 (3) Die Eignung des Verfahrens gemäß Abs. 2 ist durch eine konzeptionelle Darstellung des Überwachungsverfahrens nachzuweisen.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217274)
 
 ## § 6 ÜStAkk-V
 **Streitbeilegungsverfahren**
@@ -74,7 +74,7 @@ Version since 2019-08-31
 - 5. Gründe, die der Behandlung einer Beschwerde entgegenstehen.
 (4) Die Verfahrensrichtlinien sind nach erfolgter Akkreditierung der Überwachungsstelle in allgemein zugänglicher Weise zu veröffentlichen.
 (5) Die Überwachungsstelle hat ein Verzeichnis über die bei ihr eingegangenen Beschwerden und die ergriffenen Maßnahmen zu führen und der Datenschutzbehörde jederzeit Zugang zu diesem zu gewähren.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217275)
 
 ## § 7 ÜStAkk-V
 **Maßnahmen der Überwachungsstelle**
@@ -86,35 +86,35 @@ Version since 2019-08-31
 - 4. der vorläufige oder – im Falle der Wiederholung oder bei schwerwiegenden Verstößen – endgültige Ausschluss von den Verhaltensregeln.
 (3) Die ergriffene Maßnahme ist dem Verantwortlichen oder Auftragsverarbeiter schriftlich bekannt zu geben und zu begründen.
 (4) Von der Setzung einer Maßnahme gemäß Abs. 2 kann abgesehen werden, wenn durch den Verantwortlichen oder Auftragsverarbeiter geeignete Maßnahmen gesetzt und der entsprechende Verstoß abgestellt wurde.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217276)
 
 ## § 8 ÜStAkk-V
 **Berichtspflicht**
 § 8. (1) Die Überwachungsstelle hat der Datenschutzbehörde jährlich bis zum 31. März einen Bericht über die im vorangegangenen Jahr erfolgten Tätigkeiten vorzulegen. Die Berichtspflicht nach Art. 41 Abs. 4 letzter Satz DSGVO bleibt davon unberührt. Über schwerwiegende Maßnahmen, wie den vorläufigen oder endgültigen Ausschluss von den Verhaltensregeln, ist die Datenschutzbehörde jedenfalls unverzüglich zu informieren.
 (2) Die Überwachungsstelle hat interne Berichtsmechanismen festzulegen, die eine regelmäßige Berichterstattung an die Datenschutzbehörde, insbesondere über die Ergebnisse von Überwachungsverfahren gemäß § 5, vorsehen.
 (3) Unabhängig von der jährlichen Berichtspflicht gemäß Abs. 1 ist der Datenschutzbehörde jeder Umstand oder jede wesentliche Änderung bekanntzugeben, der oder die es der Überwachungsstelle nicht mehr ermöglicht, ihre Aufgaben wahrzunehmen.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217277)
 
 ## § 9 ÜStAkk-V
 **Verfahren zur Überprüfung der Verhaltensregeln**
 § 9. (1) Die Überwachungsstelle hat geeignete Verfahren vorzusehen, die es ihr ermöglichen, die Verhaltensregeln dahingehend zu überprüfen, ob für diese ein Änderungsbedarf besteht.
 (2) Ein Verfahren ist geeignet, wenn diesem die Ergebnisse der Verfahren gemäß § 5 Abs. 2, die Anzahl der Beschwerdeverfahren und die Beschwerdegründe, sowie die gesetzten Maßnahmen bei Verstößen gegen die Verhaltensregeln zu Grunde gelegt werden.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217278)
 
 ## § 10 ÜStAkk-V
 **Personenbezogene Bezeichnungen**
 § 10. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217279)
 
 ## § 11 ÜStAkk-V
 **Verweisungen**
 § 11. Verweisungen in dieser Verordnung auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217280)
 
 ## § 12 ÜStAkk-V
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2019-08-31
+Version since 2019-08-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217281)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

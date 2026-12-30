@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 279/2006. [in force today (official)](ht
 ## § 1 MeldeVO-Eisb 2006
 **Gegenstand**
 § 1. Diese Verordnung regelt den Umfang und die Form der Meldungen von Unfällen und Störungen, die beim Betrieb einer Haupt- und Nebenbahn (§ 4 Eisenbahngesetz 1957, BGBl. Nr. 60), einer Anschlussbahn (§ 7 Eisenbahngesetz 1957, BGBl. Nr. 60) und einer Straßenbahn, die ausschließlich auf einem eigenen Bahnkörper verkehrt, wie Untergrundbahnen (§ 5 Abs. 1 Z 2, Eisenbahngesetz 1957, BGBl. Nr. 60), sowie beim Betrieb von Schienenfahrzeugen auf solchen Eisenbahnen, auftreten.
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080471)
 
 ## § 2 MeldeVO-Eisb 2006
 **Geltungsbereich**
 § 2. Diese Verordnung gilt für Eisenbahnunternehmen, die im § 1 angeführte Eisenbahnen und Schienenfahrzeuge auf diesen Eisenbahnen betreiben.
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080472)
 
 ## § 3 MeldeVO-Eisb 2006
 **Meldungen**
@@ -18,7 +18,7 @@ Version since 2006-07-28
 (2) Meldungen über Unfälle und Störungen haben zumindest Ort, Zeitpunkt, Hergang und Folgen sowie die jeweils zuständige Ansprechstelle oder Ansprechperson zu beinhalten.
 (3) Alle Veränderungen sowie Erkenntnisse, die das Untersuchungsverfahren bzw. das Untersuchungsergebnis maßgeblich beeinflussen, sind ergänzend zu melden.
 (4) Unfälle und Störungen sind unabhängig von der in den Anlagen 1 bis 3 genannten Meldepflicht auch dann unverzüglich fernmündlich zu melden, wenn aufsehenerregende Auswirkungen, wie insbesondere mediale Berichterstattung, erkennbar sind.
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080473)
 
 ## Anl. 1 MeldeVO-Eisb 2006
 **Anlage 1**
@@ -32,7 +32,7 @@ Version since 2006-07-28
 | Schadensfälle im Zusammenhang mit Gefahrgut | • Unverzüglich fernmündlich, wenn fremde Hilfe in Anspruch genommen wurde • sonst schriftlich am folgenden Werktag |
 | Störungen • Unerlaubte Signalüberfahrung (z. B.: Haupt-, Schutz- oder Verschubsignal; Trapeztafel; Signal „Fahrwegende“; Grenzmarke der Ausfahrweiche) • Fahren ohne Auftrag bzw. Fahrerlaubnis • Unerlaubtes Einlassen von Fahrten in besetzte Gleisabschnitte • Entrollen von Schienenfahrzeugen • Beeinträchtigung des sicheren Betriebes durch Bahnfrevel • Beeinträchtigung des sicheren Betriebes durch schwere Mängel an technischen Einrichtungen und Schienenfahrzeugen (z. B.: Bremsanstand; Zugtrennung; Verladung; Sicherungstechnik; Fahrwegtechnik) | • Unverzüglich fernmündlich, wenn die Fahrt oder andere Fahrten gefährdet wurden • sonst schriftlich am folgenden Werktag |
 | • Gefährdung von Reisenden im Bereich von Bahnsteigen und deren unmittelbaren Zugängen durch Fahrten • Gefährdung von Personen bei Arbeiten im Bereich von Gleisen | • schriftlich am folgenden Werktag |
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080474)
 
 ## Anl. 2 MeldeVO-Eisb 2006
 **Anlage 2**
@@ -44,7 +44,7 @@ Version since 2006-07-28
 | Schadensfälle im Zusammenhang mit Gefahrgut | • Unverzüglich fernmündlich, wenn fremde Hilfe in Anspruch genommen wurde • sonst schriftlich bis spätestens Ende Jänner als Zusammenfassung über das abgelaufene Kalenderjahr |
 | Schwere Verletzungen sowie Tötungen im Zusammenhang mit der Betriebsabwicklung | • Unverzüglich fernmündlich |
 | Störungen • Entrollen von Schienenfahrzeugen | • Unverzüglich fernmündlich, wenn die Fahrt oder andere Fahrten gefährdet wurden • sonst schriftlich bis spätestens Ende Jänner als Zusammenfassung über das abgelaufene Kalenderjahr |
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080475)
 
 ## Anl. 3 MeldeVO-Eisb 2006
 **Anlage 3**
@@ -57,7 +57,7 @@ Version since 2006-07-28
 | Schwere Verletzungen sowie Tötungen im Zusammenhang mit der Betriebsabwicklung | • Unverzüglich fernmündlich |
 | Störungen • Unerlaubte Signalüberfahrung • Unerlaubtes Einlassen von Fahrten in besetzte Gleisabschnitte • Entrollen von Fahrzeugen • Beeinträchtigung des sicheren Betriebes durch Bahnfrevel • Beeinträchtigung des sicheren Betriebes durch schwere Mängel an technischen Einrichtungen und Fahrzeugen (z. B.: Bremsanstand; Zugtrennung; Sicherungstechnik; Fahrwegtechnik) | • Unverzüglich fernmündlich, wenn die Fahrt oder andere Fahrten gefährdet wurden • sonst schriftlich am folgenden Werktag |
 | • Gefährdung von Reisenden durch Fahrten im Bereich von Bahnsteigen • Gefährdung von Personen durch Fahrten bei Arbeiten im Gleisbereich | • schriftlich am folgenden Werktag |
-Version since 2006-07-28
+Version since 2006-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080476)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 234/2023. [in force today (official)](ht
 § 1. (1) Diese Verordnung regelt die Grundausbildung und die Ausgestaltung der Dienstprüfung für alle Bediensteten im Bundesministerium für Finanzen und seinen Dienststellen, die auf Grund des Vertragsbedienstetengesetzes 1948 (VBG) oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind, oder für die gemäß Beamten-Dienstrechtsgesetz 1979 (BDG 1979) der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist. Ausgenommen von dieser Verordnung ist der Anwaltsdienst der Finanzprokuratur, dessen Grundausbildung im Prokuraturgesetz (ProkG), BGBl. I Nr. 110/2008, geregelt ist.
 (2) Bedienstete anderer Ressorts oder ausgegliederter Rechtsträger sowie Personen, die in keinem Dienst- oder Ausbildungsverhältnis zum Bund stehen, können an Ausbildungsmaßnahmen nach Maßgabe freier Plätze und Abwägung der Vertraulichkeit von Inhalten teilnehmen. Im Falle der Teilnahme ist ein Kostenersatz vorgesehen.
 (3) Ebenso können Verwaltungspraktikantinnen und -praktikanten gemäß § 36a VBG der Grundausbildung zugewiesen werden.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255064)
 
 ## § 2 Grundausbildungsverordnung-BMF
 **Ziele der Grundausbildung**
@@ -18,7 +18,7 @@ Version since 2023-08-03
 - 1. die Auseinandersetzung mit den strategischen Zielsetzungen des Ressorts sowie die Vermittlung von Kenntnissen der Organisationsgrundlagen und Kultur einschließlich der Grundsätze des Diversity Managements und den Grundzügen des Dienstrechts;
 - 2. der Erwerb von theoretischem und praxisorientiertem Grund- und Überblickswissen zur Erreichung der für die Arbeitsplätze in den jeweiligen Verwaltungszweigen (Steuer, Zoll, Allgemeiner Dienst, Finanzprokuratur) definierten fachlichen, digitalen und fachunabhängigen Basisanforderungen, der dafür erforderlichen Arbeitstechniken sowie darüber hinaus
 - 3. der Erwerb von Kenntnissen und Fähigkeiten zum Transfer der theoretischen Inhalte in die berufliche Praxis (Umsetzungskompetenz).
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255065)
 
 ## § 3 Grundausbildungsverordnung-BMF
 **Abschnitt II**
@@ -30,14 +30,14 @@ Version since 2023-08-03
 (2) Die Dienstbehörde/Personalstelle hat weiters vor Zuweisung zur Grundausbildung eine Beurteilung hinsichtlich der weiteren dienstlichen Entwicklung der Auszubildenden durchzuführen.
 (3) Die Ausbildungsleitung (vgl. § 12) hat für Auszubildende zeitnah nach Vorliegen der Voraussetzungen im Sinne des Absatzes 1 und 2 einen Ausbildungsplan für die Grundausbildung zu erstellen und diesen den Auszubildenden nachweislich zur Kenntnis zu bringen.
 (4) Die Auszubildenden gelten mit dem Zeitpunkt der Erstellung des Ausbildungsplanes als der Grundausbildung zugewiesen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255066)
 
 ## § 4 Grundausbildungsverordnung-BMF
 **Ausbildungsplan**
 § 4. (1) Die Ausbildungsleitung hat bei Erstellung des Ausbildungsplans die unmittelbare Führungskraft der Auszubildenden, die Ausbildenden sowie die Auszubildenden in geeigneter Form einzubeziehen. Die persönlichen Verhältnisse der Auszubildenden und die dienstlichen Interessen sind bei der Festlegung des Ablaufs der Ausbildung angemessen zu berücksichtigen.
 (2) Im Ausbildungsplan sind die für den jeweiligen Verwaltungszweig und die jeweilige Verwendungs- oder Entlohnungsgruppe vorgesehenen theoretischen Module, einschließlich der jeweils ausgewählten Lernmethode sowie die praktischen Ausbildungsmaßnahmen laut Anlage „Theoretische und praktische Lern- und Lehrinhalte“, aufzunehmen.
 (3) Der Ausbildungsplan ist grundsätzlich so zu gestalten, dass ein Abschluss der Grundausbildung innerhalb von zwei Jahren nach Zuweisung zur Grundausbildung möglich ist. Auszubildenden Vertragsbediensteten ist die Grundausbildung jedenfalls so rechtzeitig zu ermöglichen, dass die Dienstprüfung innerhalb der nach § 67 VBG i.V.m. § 32 Abs. 2 Z 4 lit. a VBG für die jeweilige Entlohnungsgruppe vorgesehenen Zeit abgelegt werden kann. Auf allfällige Sonderregelungen ist Bedacht zu nehmen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255067)
 
 ## § 5 Grundausbildungsverordnung-BMF
 **2. Unterabschnitt**
@@ -46,7 +46,7 @@ Version since 2023-08-03
 § 5. (1) Die Grundausbildung besteht aus theoretischen und praktischen Ausbildungsteilen. Der theoretische Teil der Grundausbildung ist modular aufgebaut. Die festgelegte Reihenfolge der Module ist aufbauend und grundsätzlich einzuhalten.
 (2) Mit der inhaltlichen und zeitlichen Ausgestaltung laut Anlage „Theoretische und praktische Lern- und Lehrinhalte“ und der Spezifika gemäß § 6 werden die anforderungsbasierten Lerninhalte (Lernziele) definiert.
 (3) Lern- und Lehrinhalte leiten sich aus den für den jeweiligen Verwaltungszweig und die jeweiligen Verwendungs-/Entlohnungsgruppen definierten fach- und fachunabhängigen Anforderungen ab. Die Ausprägungsstufen der Anforderungen und damit der Wissensvermittlung und des Wissenserwerbs sind in den Stoffgliederungsplänen festzulegen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255068)
 
 ## § 6 Grundausbildungsverordnung-BMF
 **Praktische Ausbildung**
@@ -54,12 +54,12 @@ Version since 2023-08-03
 (2) Die praktische Ausbildung erfolgt im Verwaltungszweig „Allgemeiner Dienst“ unmittelbar am Arbeitsplatz der Auszubildenden und beginnt grundsätzlich nach Absolvierung des Basismoduls. Zusätzlich sind Rotationsmaßnahmen mit fachlichem Kontext zum Arbeitsplatz im festgelegten Mindestmaß zu absolvieren. Die Dauer der Rotationsmaßnahmen beträgt maximal 25 Arbeitstage.
 (3) Die praktische Ausbildung erfolgt im Verwaltungszweig Steuer sowohl am Arbeitsplatz der Auszubildenden als auch in anderen Organisationseinheiten und beginnt grundsätzlich nach Absolvierung des spezifischen theoretischen Moduls „Grundsätze Steuer“.
 (4) Die praktische Ausbildung erfolgt im Verwaltungszweig Zoll in den Kundenteams Zoll und Verbrauchsteuern und beginnt nach Absolvierung des spezifischen theoretischen Moduls „Grundsätze Zoll“.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255069)
 
 ## § 7 Grundausbildungsverordnung-BMF
 **Anrechnung**
 § 7. Die Anrechnung von Teilen der Grundausbildung obliegt der Dienstbehördenleitung und ist zu dokumentieren. Die kommissionelle Abschlussprüfung ist bei Teilanrechnungen jedenfalls zu absolvieren. Eine Anrechnung der gesamten Grundausbildung kann nur nach Zustimmung durch die Bundesministerin bzw. den Bundesminister für Finanzen erfolgen. Mit der Gesamtanrechnung gilt die Grundausbildung als absolviert. In bestimmten Einzelfällen kann die Gesamtanrechnung mit einer Auflage zur Absolvierung von Ausbildungsteilen verbunden sein.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255070)
 
 ## § 8 Grundausbildungsverordnung-BMF
 **3. Unterabschnitt**
@@ -67,18 +67,18 @@ Version since 2023-08-03
 **Lehrmethoden/Organisiertes Lehrangebot**
 § 8. (1) Lehrmethoden basieren auf wissenschaftlichen Erkenntnissen der Andragogik und Didaktik und stellen den Rahmen für die Tätigkeit der Trainierenden dar. Die Bundesfinanzakademie hat sicherzustellen, dass in der Grundausbildung verschiedene Lehrmethoden unter Nutzung digitaler und innovativer Formen der Wissensvermittlung zum Einsatz kommen.
 (2) Die Auswahl der Lehrmethoden für die in der Anlage „Theoretische und praktische Lern- und Lehrinhalte“ festgelegten theoretischen Unterrichtseinheiten obliegt der Bundesfinanzakademie in Abstimmung mit den Trainierenden. Dies stellt das organisierte Lehrangebot der Bundesfinanzakademie dar.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255071)
 
 ## § 9 Grundausbildungsverordnung-BMF
 **Alternative Lehrkonzepte**
 § 9. Die Ausbildungsleitung kann in begründeten Fällen nach Zustimmung durch die Bundesministerin bzw. den Bundesminister für Finanzen alternative Lehrkonzepte entwickeln, sofern dadurch für die Auszubildenden die Erreichung des Lernzieles und eine angemessene Erfolgskontrolle gewährleistet sind. Die kommissionelle Abschlussprüfung ist jedenfalls zu absolvieren.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255072)
 
 ## § 10 Grundausbildungsverordnung-BMF
 **Selbststudium**
 § 10. (1) Für Auszubildende besteht die Möglichkeit, die definierten Lerninhalte in Form des Selbststudiums zu erarbeiten. Dazu ist die Zustimmung der Ausbildungsleitung erforderlich. Im Falle des Selbststudiums sind die dafür benötigten Lernzeiten einzuräumen. Dabei muss die Erreichung des Lernzieles und eine angemessene Erfolgskontrolle gewährleistet sein. Die kommissionelle Abschlussprüfung ist jedenfalls zu absolvieren.
 (2) Im Falle der Anwendung von § 9 ist eine Wahlmöglichkeit für die Auszubildenden hinsichtlich der Lehrmethode ausgeschlossen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255073)
 
 ## § 11 Grundausbildungsverordnung-BMF
 **Abschnitt III**
@@ -87,7 +87,7 @@ Version since 2023-08-03
 § 11. (1) Die Auszubildenden haben sich unabhängig von der Lehrmethode eigenverantwortlich und kontinuierlich mit den anforderungsbasierten Lerninhalten sowie den definierten Lernzielen auseinanderzusetzen.
 (2) Um das definierte Lernziel eines Moduls zu erreichen, ist bei organisierten Lehrangeboten der Bundesfinanzakademie eine Anwesenheit von mindestens 75 v.H. notwendig. Sollte die notwendige Anwesenheit durch Krankheit oder dienstliche Gründe nicht erreicht werden, hat die Bundesfinanzakademie in Abstimmung mit der Ausbildungsleitung geeignete Maßnahmen zu setzen, um das Erreichen des Lernziels sicherzustellen.
 (3) Die Auszubildenden haben die Anmeldung zu den einzelnen Modulen in dem zur Verfügung gestellten IT-Tool eigenverantwortlich durchzuführen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255074)
 
 ## § 12 Grundausbildungsverordnung-BMF
 **Ausbildungsleitung**
@@ -99,7 +99,7 @@ Version since 2023-08-03
 - 4. Betreuung und Unterstützung der Auszubildenden und der Ausbildenden
 - 5. Setzen von Transfersicherungsmaßnahmen von Bildungsmaßnahmen;
 - 6. Vorbereitung der Entscheidung für die Teil-/Gesamtanrechnungen auf die Grundausbildung (§ 7).
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255075)
 
 ## § 13 Grundausbildungsverordnung-BMF
 **Ausbildende**
@@ -109,14 +109,14 @@ Version since 2023-08-03
 - 3. Anleitung der Auszubildenden bei der Erledigung von übertragenen Aufgaben;
 - 4. Betreuung und Unterstützung der Auszubildenden in fachlicher Hinsicht;
 - 5. Beobachtung, Evaluierung der Leistungen der Auszubildenden.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255076)
 
 ## § 14 Grundausbildungsverordnung-BMF
 **Bundesfinanzakademie**
 § 14. (1) Der Bundesfinanzakademie obliegt das operative Bildungsmanagement mit einer wirkungsorientierten Ausrichtung der Bildungsmaßnahmen innerhalb einer ganzheitlichen und innovativen Lernarchitektur sowie die Evaluierung der eigenen Aktivitäten. Sie ist für die Umsetzung der kompetenzorientierten Lehr- und Lernziele sowie der Lehr- und Lernprozesse der ihr übertragenen Bildungsmaßnahmen verantwortlich.
 (2) Die Bundesfinanzakademie hat basierend auf den strategischen Zielsetzungen des Bundesministeriums für Finanzen eine zeitgerechte Planung von Bildungsmaßnahmen sicherzustellen. Hinsichtlich der Sondermodule der Finanzprokuratur ist mit dieser das Einvernehmen herzustellen.
 (3) Als zentrale Bildungseinrichtung des Finanzressorts fördert die Bundesfinanzakademie eine lebendige und in der Gesamtorganisation verankerte Lernkultur.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255077)
 
 ## § 15 Grundausbildungsverordnung-BMF
 **Trainierende**
@@ -128,7 +128,7 @@ Version since 2023-08-03
 - 3. Förderung selbstorganisierter Lernphasen;
 - 4. Förderung des Wissenstransfers;
 - 5. lernzielorientierter Einsatz von digitalen, teilnehmeraktiven, handlungsorientierten und zielgruppenadäquaten Trainingsmethoden.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255078)
 
 ## § 16 Grundausbildungsverordnung-BMF
 **Abschnitt IV**
@@ -146,7 +146,7 @@ erfolgreich absolviert sind.
 (5) Eine nicht bestandene Teilprüfung und die schriftliche Dienstprüfung kann zweimal wiederholt werden. Die zweite Wiederholung hat vor einem Prüfungssenat stattzufinden.
 Die mündliche Dienstprüfung kann zweimal wiederholt werden.
 (6) Die Organisation der Teilprüfungen sowie der schriftlichen und mündlichen Dienstprüfung obliegt der Bundesfinanzakademie. Hinsichtlich der Sondermodule der Finanzprokuratur ist mit dieser das Einvernehmen herzustellen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255079)
 
 ## § 17 Grundausbildungsverordnung-BMF
 **Teilprüfungen**
@@ -154,7 +154,7 @@ Version since 2023-08-03
 (2) Eine Teilprüfung gilt als bestanden, wenn von den Auszubildenden mindestens 60 v.H. der möglichen Punkteanzahl erreicht wird oder die Prüferin bzw. der Prüfer die Prüfung als bestanden wertet. Eine Teilprüfung gilt als ausgezeichnet bestanden, wenn von den Auszubildenden mindestens 80 v.H. der möglichen Punkteanzahl erreicht wird oder die Prüferin bzw. der Prüferin die Prüfung als ausgezeichnet bestanden wertet.
 (3) Die erfolgreiche Absolvierung von Teilprüfungen ist von der Bundesfinanzakademie zu bestätigen.
 (4) Die Wiederholung nicht bestandener Teilprüfungen ist frühestens nach zwei Wochen möglich.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255080)
 
 ## § 18 Grundausbildungsverordnung-BMF
 **Kommissionelle Dienstprüfung**
@@ -163,7 +163,7 @@ Version since 2023-08-03
 (3) Über die bestandene kommissionelle Dienstprüfung ist von der Bundesfinanzakademie ein Dienstprüfungszeugnis auszustellen und vom Prüfungssenat zu unterfertigen. Ist der Prüfungserfolg als ausgezeichnet zu bewerten, so ist dies im Prüfungszeugnis zu vermerken.
 (4) Mit der Ausstellung des Dienstprüfungszeugnisses gemäß Abs. 3 gilt die Grundausbildung als beendet.
 (5) Die Wiederholung nicht bestandener kommissioneller Dienstprüfungen ist frühestens nach drei Monaten möglich.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255081)
 
 ## § 19 Grundausbildungsverordnung-BMF
 **Dienstprüfungskommission**
@@ -171,7 +171,7 @@ Version since 2023-08-03
 (2) Die Dienstprüfungskommission entscheidet mit Stimmenmehrheit. Bei Stimmengleichheit der Prüfungssenatsmitglieder ist die Stimme der Vorsitzenden bzw. des Vorsitzenden ausschlaggebend.
 (3) Zu Mitgliedern der Dienstprüfungskommission sind geeignete Personen heranzuziehen, die über entsprechende fachliche und pädagogische Qualifikationen verfügen.
 (4) Die Vorsitzenden und die weiteren Mitglieder der Dienstprüfungskommission sind von der Bundesministerin bzw. dem Bundesminister für Finanzen für die Dauer von fünf Jahren zu bestellen.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255082)
 
 ## § 20 Grundausbildungsverordnung-BMF
 **Abschnitt V**
@@ -179,33 +179,33 @@ Version since 2023-08-03
 § 20. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen vom 9. Juli 2020, Bundesgesetz BGBl. II Nr. 315/2020, außer Kraft.
 (2) Grundausbildungen des Bundesministeriums für Finanzen, die vor dem Inkrafttreten dieser Verordnung erfolgreich abgeschlossen wurden, gelten als Grundausbildungen im Sinne dieser Verordnung.
 (3) Grundausbildungen, welche vor dem Inkrafttreten dieser Verordnung begonnen wurden (Zuweisung), sind nach Inkrafttreten der Verordnung nach den Bestimmungen der Verordnung BGBl. II Nr. 315 /2020 abzuschließen, wenn deren Anwendung zur Erreichung des Ausbildungsziels von der Dienstbehörde bzw. Personalstelle für zweckmäßig erachtet wird.
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255083)
 
 ## Anl. 1 Grundausbildungsverordnung-BMF
 **Anlage I**
 **Praktische Qualifizierungsmaßnahmen**
 **Verwaltungszweig Steuer**
 (Anm.: Anlage I als PDF dokumentiert)
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255084)
 
 ## Anl. 2 Grundausbildungsverordnung-BMF
 **Anlage II**
 **Praktische Qualifizierungsmaßnahmen**
 **Verwaltungszweig Zoll**
 (Anm.: Anlage II als PDF dokumentiert)
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255085)
 
 ## Anl. 3 Grundausbildungsverordnung-BMF
 **Anlage III**
 **Praktische Qualifizierungsmaßnahmen**
 **Verwaltungszweig Allgemeiner Dienst**
 (Anm.: Anlage III als PDF dokumentiert)
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255086)
 
 ## Anl. 4 Grundausbildungsverordnung-BMF
 **Anlage „Theoretische und praktische Lern-und Lehrinhalte“**
 (Anm.: Anlage als PDF dokumentiert)
-Version since 2023-08-03
+Version since 2023-08-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255087)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

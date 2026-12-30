@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der Ausdruck „(Pensionisten)'' in § 4 Abs. 3 Z 3
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 249/1999"
 source_id: "10001570"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001570"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

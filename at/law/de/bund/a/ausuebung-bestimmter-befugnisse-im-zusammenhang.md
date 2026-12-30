@@ -4,6 +4,8 @@ short: "Ausübung bestimmter Befugnisse im Zusammenhang mit der Rheinregulierung
 type: "verordnungen"
 first_published: "BGBl. Nr. 357/1991"
 source_id: "10010645"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010645"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

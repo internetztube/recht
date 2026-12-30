@@ -4,6 +4,8 @@ short: "Heimarbeitstarif für das Kuvertieren, Adressieren, Adjustieren oder Ver
 type: "verordnungen"
 first_published: "BGBl. II Nr. 248/2026"
 source_id: "20013278"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013278"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

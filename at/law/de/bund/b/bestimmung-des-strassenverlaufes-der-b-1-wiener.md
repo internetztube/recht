@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 1 Wiener Straße und der B 123 Ma
 type: "verordnungen"
 first_published: "BGBl. II Nr. 112/2001"
 source_id: "20001234"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001234"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

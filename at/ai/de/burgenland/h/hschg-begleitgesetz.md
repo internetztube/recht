@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 27/2022. [in force today (official)](https:
 
 ## Art. 1 Bgld. HSchG Begleitgesetz
 (Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)
-Version since 2022-04-21
+Version since 2022-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029251)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

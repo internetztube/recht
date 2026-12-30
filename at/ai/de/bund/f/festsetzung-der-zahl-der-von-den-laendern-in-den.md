@@ -14,12 +14,12 @@ In den Bundesrat entsenden:
 | Salzburg ……………………………………………………………………………………...4 Mitglieder, |
 | Vorarlberg ……………………………………………………………………………………3 Mitglieder, |
 | Burgenland …………………………………………………………………………………...3 Mitglieder. |
-Version since 2023-06-27
+Version since 2023-06-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253701)
 
 ## Art. 2 Festsetzung der Zahl der von den Ländern in den Bundesrat zu entsendenden Mitglieder
 **Artikel 2**
 Mit dem Inkrafttreten dieser Entschließung tritt die Entschließung des Bundespräsidenten betreffend die Festsetzung der Zahl der von den Ländern in den Bundesrat zu entsendenden Mitglieder, BGBl. II Nr. 237/2013, außer Kraft.
-Version since 2023-06-27
+Version since 2023-06-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253702)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

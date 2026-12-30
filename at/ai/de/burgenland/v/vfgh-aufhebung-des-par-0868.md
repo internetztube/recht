@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 12/2012. [in force today (official)](https:
 
 ## Art. 1 VFGH-AUFHEBUNG-DES-PAR-0868
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 20. September 2011, V 43-45/10-17, in Verbindung mit der Berichtigung vom 29. November 2011, V 43-45/10-20, § 2 Abs. 1 erster Satz der Verordnung des Gemeinderates der Gemeinde Jois vom 22. April 1993 über die Einhebung einer Kanalbenützungsgebühr als gesetzwidrig aufgehoben.
-Version since 2012-02-17
+Version since 2012-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013145)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,11 +13,11 @@ Wahlkreis 4 politischer Bezirk Oberpullendorf 5 Mandate
 Wahlkreis 5 politischer Bezirk Oberwart 7 Mandate
 Wahlkreis 6 politischer Bezirk Güssing 4 Mandate
 Wahlkreis 7 politischer Bezirk Jennersdorf 2 Mandate
-Version since 1996-03-02
+Version since 1996-03-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006233)
 
 ## § 2 MANDATE-FUER-DIE-WAHL-DES
 § 2. Die Verteilung der Mandate gemäß § 1 ist allen Wahlen des Landtages zugrunde zu legen, die vom Wirksamkeitsbeginn der Kundmachung an bis zur Verlautbarung der Kundmachung der Mandatsverteilung auf Grund der jeweils nächsten Ordentlichen oder Außerordentlichen Volkszählung stattfinden.
-Version since 1996-03-02
+Version since 1996-03-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006234)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Errichtung von zwei Notarstellen in Wien-Penzing und Auflassung einer No
 type: "verordnungen"
 first_published: "BGBl. Nr. 145/1977"
 source_id: "20010407"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010407"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -70,25 +70,25 @@ mit Rechtswirksamkeit vom 3. Juni 1947.
 - 22. Hranilnica in posojilnica v Želinjah, registrovana zadruga z neomejeno zavezo
 (Spar- und Darlehenskasse in St. Franzisci, registrierte Genossenschaft mit unbeschränkter Haftung)
 mit Rechtswirksamkeit vom 4. Juni 1947.
-Version since 1949-03-16
+Version since 1949-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208652)
 
 ## § 2 Wiederherstellung von slowenischen Genossenschaften in Kärnten
 § 2. Die wiederhergestellten Genossenschaften sind von Amts wegen mit dem im Zeitpunkte der Verschmelzung in Geltung gestandenen Statut in das Genossenschaftsregister einzutragen.
-Version since 1949-03-16
+Version since 1949-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208653)
 
 ## § 3 Wiederherstellung von slowenischen Genossenschaften in Kärnten
 § 3. (1) Binnen drei Monaten nach Inkrafttreten dieses Bundesgesetzes sind Vorstand und Aufsichtsrat der wiederhergestellten Genossenschaften neu zu wählen.
 (2) Bis dahin stehen vom Tage der Wiederherstellung der Genossenschaften die Befugnisse des Vorstandes jenen Personen zu, die im Zeitpunkte der Verschmelzung Mitglieder des Vorstandes gewesen sind. Dasselbe gilt sinngemäß für die Mitglieder des Aufsichtsrates.
 (3) Wird die Neuwahl nicht fristgerecht durchgeführt, so ist die Genossenschaft von Amts wegen im Genossenschaftsregister zu löschen.
-Version since 1949-03-16
+Version since 1949-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208654)
 
 ## § 4 Wiederherstellung von slowenischen Genossenschaften in Kärnten
 § 4. Alle durch dieses Bundesgesetz veranlaßten Schriften und Amtshandlungen sind von öffentlichen Abgaben befreit.
-Version since 1949-03-16
+Version since 1949-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208655)
 
 ## § 5 Wiederherstellung von slowenischen Genossenschaften in Kärnten
 § 5. Mit der Durchführung dieses Bundesgesetzes ist das Bundesministerium für Inneres betraut.
-Version since 1949-03-16
+Version since 1949-03-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208656)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. Nr. 928/1994. [in force today (official)](https
 - 1. des Leiters der regionalen Geschäftsstelle und
 - 2. des Landesgeschäftsführers,
 umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regionalen Geschäftsstelle (Z 1) und der jeweiligen Landesgeschäftsstelle (Z 2) des Arbeitsmarktservice.
-Version since 2014-01-01 (BGBl. II Nr. 464/2013)
+Version since 2014-01-01 (BGBl. II Nr. 464/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160172)
 
 ## § 2 AMSprV
 § 2. Die Landesgeschäftsstellen (LGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
@@ -20,7 +20,7 @@ Version since 2014-01-01 (BGBl. II Nr. 464/2013)
 - 7. Arbeitsmarktservice Tirol in Innsbruck für das Bundesland Tirol
 - 8. Arbeitsmarktservice Vorarlberg in Bregenz für das Bundesland Vorarlberg
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12109656)
 Decisions (1 of 1):
 - [VwGH 2004/08/0165](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/01/JWT_2004080165_20050126X00.md) 2005-01-26: Rechtsgrundsätze Fristen VwRallg6/5
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AMSprV%20%C2%A72)
@@ -119,7 +119,7 @@ Decisions (1 of 1):
   - b) Arbeitsmarktservice Bregenz in Bregenz für den Verwaltungsbezirk Bregenz
   - c) Arbeitsmarktservice Dornbirn in Dornbirn für den Verwaltungsbezirk Dornbirn
   - d) Arbeitsmarktservice Feldkirch in Feldkirch für den Verwaltungsbezirk Feldkirch
-Version since 2026-09-01 (BGBl. II Nr. 36/2026)
+Version since 2026-09-01 (BGBl. II Nr. 36/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276383)
 
 ## § 4 AMSprV
 § 4. (1) Im Bereich der Landesgeschäftsstelle Wien sind die regionalen Organisationen auch nach fachlichen Gesichtspunkten eingerichtet (§ 19 Abs. 1 letzter Satz AMSG).
@@ -143,65 +143,65 @@ Version since 2026-09-01 (BGBl. II Nr. 36/2026)
 und örtlich für ganz Wien zuständig.
 (4) Das Arbeitsmarktservice Wien Jugendliche II ist eingerichtet für Personen, die zum Zeitpunkt der Antragstellung das 25. Lebensjahr noch nicht vollendet haben, mit den Geburtsmonaten Juli bis Dezember und örtlich für ganz Wien zuständig.
 (5) Für Angelegenheiten und Verfahren nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung, ist das Arbeitsmarktservice Wien Esteplatz (Abs. 2 Z 1) sowohl für Personen als auch für Unternehmen örtlich für ganz Wien zuständig.
-Version since 2026-03-09 (BGBl. II Nr. 36/2026)
+Version since 2026-03-09 (BGBl. II Nr. 36/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276384)
 Decisions (1 of 1):
 - [VwGH 2004/08/0165](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/01/JWT_2004080165_20050126X00.md) 2005-01-26 [before current version]: Rechtsgrundsätze Fristen VwRallg6/5
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AMSprV%20%C2%A74)
 
 ## § 5 AMSprV
 § 5. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12109659)
 
 ## § 6 AMSprV
 § 6. § 4 in der Fassung der Verordnung BGBl. II Nr. 183/1997 tritt mit 1. November 1998 in Kraft.
-Version since 1997-07-09 (BGBl. II Nr. 183/1997)
+Version since 1997-07-09 (BGBl. II Nr. 183/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12114178)
 
 ## § 7 AMSprV
 § 7. § 3 in der Fassung der Verordnung BGBl. II Nr. 431/1999 tritt mit 15. Jänner 2000 in Kraft.
-Version since 1999-11-19 (BGBl. II Nr. 431/1999)
+Version since 1999-11-19 (BGBl. II Nr. 431/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002068)
 
 ## § 8 AMSprV
 § 8. (1) § 4 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Februar 2002 in Kraft.
 (2) § 3 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Juli 2002 in Kraft.
-Version since 2002-01-19 (BGBl. II Nr. 23/2002)
+Version since 2002-01-19 (BGBl. II Nr. 23/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028042)
 
 ## § 9 AMSprV
 § 9. § 3 Z 4 in der Fassung der Verordnung BGBl. II Nr. 183a/2003 tritt mit 17. März 2003 in Kraft.
-Version since 2003-03-15 (BGBl. II Nr. 183a/2003)
+Version since 2003-03-15 (BGBl. II Nr. 183a/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040062)
 
 ## § 10 AMSprV
 § 10. § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 406/2004 tritt mit 25. Oktober 2004 in Kraft.
-Version since 2004-10-29 (BGBl. II Nr. 406/2004)
+Version since 2004-10-29 (BGBl. II Nr. 406/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056975)
 
 ## § 11 AMSprV
 § 11. (1) § 3 Z 6 lit. e und r in der Fassung der Verordnung BGBl. II Nr. 204/2008 tritt mit 1. Juli 2008 in Kraft.
 (2) § 4 Abs. 2 Z 5 in der Fassung der Verordnung BGBl. II Nr. 204/2008 tritt mit 10. November 2008 in Kraft.
-Version since 2008-06-19 (BGBl. II Nr. 204/2004)
+Version since 2008-06-19 (BGBl. II Nr. 204/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099182)
 
 ## § 12 AMSprV
 § 12. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt hinsichtlich des neuen Inhaltes der lit. f und g sowie hinsichtlich der neuen Bezeichnung ab der lit. h mit 11. Oktober 2011 in Kraft.
 (2) § 3 Z 6 lit. j und k in der Fassung der Verordnung BGBl. II Nr. 396/2011 tritt mit 1. Jänner 2012 in Kraft.
 (3) § 3 Z 3 in der Fassung der Verordnung BGBl. II Nr. 319/2011 tritt mit 1. Juni 2012 in Kraft.
-Version since 2011-12-01 (BGBl. II Nr. 396/2011)
+Version since 2011-12-01 (BGBl. II Nr. 396/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133577)
 
 ## § 13 AMSprV
 § 13. (1) § 4 Abs. 2 Z 4, 7 und 7a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 29. Oktober 2012 in Kraft.
 (2) § 4 Abs. 2 Z 1, 3 und 5a in der Fassung der Verordnung BGBl. II Nr. 291/2012 tritt mit 26. November 2012 in Kraft.
-Version since 2012-09-04 (BGBl. II Nr. 291/2012)
+Version since 2012-09-04 (BGBl. II Nr. 291/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142277)
 
 ## § 14 AMSprV
 § 14. § 3 Z 6 lit. a, c, d, i, o und q in der Fassung der Verordnung BGBl. II Nr. 465/2012 tritt mit 1. Jänner 2013 in Kraft.
-Version since 2012-12-21 (BGBl. II Nr. 465/2012)
+Version since 2012-12-21 (BGBl. II Nr. 465/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145602)
 
 ## § 15 AMSprV
 § 15. § 3 Z 6 lit. d, i, j und k in der Fassung der Verordnung BGBl. II Nr. 188/2013 tritt mit 1. Juli 2013 in Kraft.
-Version since 2013-06-29 (BGBl. II Nr. 188/2013)
+Version since 2013-06-29 (BGBl. II Nr. 188/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152780)
 
 ## § 16 AMSprV
 § 16. (1) § 1, § 3 Z 3 lit. a, f und t sowie Z 6 lit. k und § 4 Abs. 2 Z 5a sowie Z 6 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Jänner 2014 in Kraft.
 (2) § 4 Abs. 3 und Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. April 2014 in Kraft.
 (3) § 3 Z 3 lit. r sowie Z 6 lit. c, e, q und s in der Fassung der Verordnung BGBl. II Nr. 464/2013 treten mit 1. Juli 2014 in Kraft.
-Version since 2013-12-20 (BGBl. II Nr. 464/2013)
+Version since 2013-12-20 (BGBl. II Nr. 464/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160175)
 
 ## § 17 AMSprV
 § 17. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 365/2014 tritt, soweit Abs. 2 nicht Abweichendes bestimmt, mit 1. Jänner 2015 in Kraft.
@@ -209,46 +209,46 @@ Version since 2013-12-20 (BGBl. II Nr. 464/2013)
 - 1. Arbeitsmarktservice Fürstenfeld in Fürstenfeld für die Gemeinden Bad Blumau, Burgau, Fürstenfeld, Großsteinbach, Großwilfersdorf, Ilz, Loipersdorf bei Fürstenfeld, Ottendorf an der Rittschein, Söchau
 - 2. Arbeitsmarktservice Gröbming in Gröbming für die Gemeinden Aich, Gröbming, Haus, Michaelerberg-Pruggern, Mitterberg-Sankt Martin, Öblarn, Ramsau am Dachstein, Schladming, Sölk
 - 3. Arbeitsmarktservice Mureck in Mureck für die Gemeinden Bad Radkersburg, Deutsch Goritz, Halbenrain, Klöch, Mettersdorf am Saßbach, Mureck, Murfeld, Sankt Peter am Ottersbach, Straden, Tieschen
-Version since 2014-12-20 (BGBl. II Nr. 365/2014)
+Version since 2014-12-20 (BGBl. II Nr. 365/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167527)
 
 ## § 18 AMSprV
 § 18. § 3 Z 3 lit. c, l und r in der Fassung der Verordnung BGBl. II Nr. 412/2016 tritt mit 1. Jänner 2017 in Kraft.
-Version since 2016-12-22 (BGBl. II Nr. 412/2016)
+Version since 2016-12-22 (BGBl. II Nr. 412/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188889)
 
 ## § 19 AMSprV
 § 19. § 4 Abs. 2 Z 10 in der Fassung der Verordnung BGBl. II Nr. 83/2017 tritt mit 24. April 2017 in Kraft.
-Version since 2017-03-24 (BGBl. II Nr. 83/2017)
+Version since 2017-03-24 (BGBl. II Nr. 83/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191710)
 
 ## § 20 AMSprV
 § 20. (1) § 4 Abs. 2 Z 1 bis 13 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 25. März 2019 in Kraft.
 (2) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 76/2019 tritt mit 1. Juli 2019 in Kraft.
-Version since 2019-03-22 (BGBl. II Nr. 76/2019)
+Version since 2019-03-22 (BGBl. II Nr. 76/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213664)
 
 ## § 21 AMSprV
 § 21. § 4 Abs. 2 Z 2 in der Fassung der Verordnung BGBl. II Nr. 283/2019 tritt mit 28. Oktober 2019 in Kraft.
-Version since 2019-10-01 (BGBl. II Nr. 283/2019)
+Version since 2019-10-01 (BGBl. II Nr. 283/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217677)
 
 ## § 22 AMSprV
 § 22. § 4 Abs. 4 und 4a in der Fassung der Verordnung BGBl. II Nr. 554/2020 tritt mit 18. Jänner 2021 in Kraft.
-Version since 2020-12-11 (BGBl. II Nr. 554/2020)
+Version since 2020-12-11 (BGBl. II Nr. 554/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228307)
 
 ## § 23 AMSprV
 § 23. § 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 183/2022 tritt mit 20. Juni 2022 in Kraft.
-Version since 2022-05-11 (BGBl. II Nr. 183/2022)
+Version since 2022-05-11 (BGBl. II Nr. 183/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244120)
 
 ## § 24 AMSprV
 § 24. § 3 Z 2 bis 4 und § 4 Abs. 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 458/2022 treten mit 1. Jänner 2023 in Kraft.
-Version since 2022-12-15 (BGBl. II Nr. 458/2022)
+Version since 2022-12-15 (BGBl. II Nr. 458/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248982)
 
 ## § 25 AMSprV
 § 25. (1) § 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 1. Jänner 2024 in Kraft.
 (2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 26. Februar 2024 in Kraft.
-Version since 2023-12-19 (BGBl. II Nr. 398/2023)
+Version since 2023-12-19 (BGBl. II Nr. 398/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258235)
 
 ## § 26 AMSprV
 § 26. (1) § 3 Z 6 in der Fassung der Verordnung BGBl. II Nr. 36/2026 tritt mit 1. September 2026 in Kraft.
 (2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 36/2026 tritt mit 9. März 2026 in Kraft.
-Version since 2026-02-28 (BGBl. II Nr. 36/2026)
+Version since 2026-02-28 (BGBl. II Nr. 36/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276385)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

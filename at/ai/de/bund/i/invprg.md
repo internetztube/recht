@@ -9,7 +9,7 @@ Federal act, first published BGBl. I Nr. 88/2020. [in force today (official)](ht
 § 1. (1) Gegenstand des Förderungsprogrammes des Bundes ist die Schaffung eines Anreizes für Unternehmen, in und nach der COVID-19 Krise in das Anlagevermögen zu investieren. Die Förderung wird in Form eines Zuschusses gewährt.
 (2) Mit der Abwicklung des Förderprogramms nach diesem Bundesgesetz wird die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung im Namen und auf Rechnung des Bundes beauftragt.
 (3) Die liquiden Mittel werden der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auf Anforderung bedarfsgerecht zur Verfügung gestellt. Hiefür werden maximal 7,8 Milliarden Euro zur Verfügung gestellt.
-Version since 2021-05-29 (BGBl. I Nr. 95/2021)
+Version since 2021-05-29 (BGBl. I Nr. 95/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40234385)
 NOTE: in force only until 2029-12-30
 
 ## § 2 InvPrG
@@ -19,7 +19,7 @@ NOTE: in force only until 2029-12-30
 (3) Als klimaschädliche Investitionen gelten Investitionen in die Errichtung bzw. die Erweiterung von Anlagen, die der Förderung, dem Transport oder der Speicherung fossiler Energieträger dienen, sowie die Errichtung von Anlagen, die fossile Energieträger direkt nutzen. Die Investitionsprämie für Investitionen in bestehende Anlagen, die fossile Energieträger direkt nutzen, kann nur in Anspruch genommen werden, wenn eine substanzielle Treibhausgasreduktion durch die Investition erzielt wird.
 (4) Als Förderungswerber kommen bestehende und neugegründete Unternehmen aller Branchen und aller Größen mit Sitz oder Betriebsstätte in Österreich in Betracht.
 (5) Die Investitionsprämie beträgt 7 % der Neuinvestitionen gemäß Abs. 1. Bei Neuinvestitionen in den Bereichen Digitalisierung, Ökologisierung und Gesundheit/Life-Science beträgt die Investitionsprämie 14 %.
-Version since 2021-03-26 (BGBl. I Nr. 52/2021)
+Version since 2021-03-26 (BGBl. I Nr. 52/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231562)
 NOTE: in force only until 2029-12-30
 Decisions (1 of 1):
 - [OGH 10Ob60/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_0100OB00060_25H0000_000.md) 2025-12-09: Grundvoraussetzung für eine Förderung ist jedenfalls, dass es sich um ein bestehendes oder neugegründetes Unternehmen mit Sitz oder Betriebsstätte in Österreich handeln muss (§ 2 Abs 4 InvPrG). Bereits der im InvPrG verwendete Wortlaut „Unternehmen“ weist darauf hin, dass der Gesetzgeber an den Unternehmensbegriff des UGB (= Unternehmensgesetzbuch) anknüpfen wollte.
@@ -43,7 +43,7 @@ Decisions (1 of 1):
 - 7. Geltungsdauer,
 - 8. Evaluierung.
 (2) Die Förderungsrichtlinie wird auf der Homepage des Bundesministeriums für Digitalisierung und Wirtschaftsstandort veröffentlicht.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225229)
 NOTE: in force only until 2029-12-30
 Decisions (3 of 3):
 - [OGH 10Ob60/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_0100OB00060_25H0000_000.md) 2025-12-09: 3.3 Schließlich wurde mit § 3 Abs 1 InvPrG die Bundesministerin für Digitalisierung und Wirtschaftsstandort ermächtigt, die F-RL zu erlassen.
@@ -55,7 +55,7 @@ Decisions (3 of 3):
 **Datenübermittlung zur Abwicklung und Kontrolle der COVID-19 Investitionsprämie**
 § 4. (1) Der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung sind zum Zwecke der Abwicklung und Kontrolle von Förderungen nach diesem Bundesgesetz von den Abgabenbehörden die erforderlichen Auskünfte zu erteilen.
 (2) Der Bundesminister für Finanzen hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung – unter Beachtung der datenschutzrechtlichen Regelungen – auf ihre Anfrage unter Verwendung einer elektronischen Schnittstelle soweit verfügbar Daten zu übermitteln, die für die Kontrolle des Zuschusses notwendig sind.
-Version since 2020-07-25
+Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40225230)
 NOTE: in force only until 2029-12-30
 
 ## § 5 InvPrG
@@ -68,7 +68,7 @@ NOTE: in force only until 2029-12-30
 (1e) § 5 Abs. 1, 5 Abs. 1a, § 5 Abs. 1b, § 5 Abc. 1c und 5 Abs. 1d in der Fassung des BGBl. I Nr. 108/2025 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.
 (2) Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogenen Ausdrücke sind geschlechtsneutral zu verstehen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort, hinsichtlich des § 3 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, betraut.
-Version since 2025-12-30 (BGBl. I Nr. 108/2025)
+Version since 2025-12-30 (BGBl. I Nr. 108/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273284)
 NOTE: in force only until 2029-12-30
 
 ---

@@ -4,6 +4,8 @@ short: "Ausstellung von Dienstausweisen, die die Anforderungen des § 60 Abs. 2a
 type: "verordnungen"
 first_published: "BGBl. II Nr. 250/2017"
 source_id: "20009981"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009981"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

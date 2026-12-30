@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 1 der Verordnung für die b
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 200/2018"
 source_id: "20010274"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010274"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

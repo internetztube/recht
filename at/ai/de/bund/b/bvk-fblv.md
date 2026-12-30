@@ -4,16 +4,16 @@ Ordinance, first published BGBl. II Nr. 353/2013. [in force today (official)](ht
 
 ## § 1 BVK-FBlV
 § 1. Die Bilanz sowie die Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse (BV-Kasse) sind entsprechend der Gliederung in der Anlage 1 zu erstellen.
-Version since 2013-11-20
+Version since 2013-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158429)
 
 ## § 2 BVK-FBlV
 § 2. Der Rechenschaftsbericht jeder Veranlagungsgemeinschaft ist entsprechend der Gliederung in der Anlage 2 zu erstellen.
-Version since 2013-11-20
+Version since 2013-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158430)
 
 ## § 3 BVK-FBlV
 § 3. (1) Diese Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2013 enden.
 (2) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 312/2016 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2016 enden.
-Version since 2016-11-15 (BGBl. II Nr. 312/2016)
+Version since 2016-11-15 (BGBl. II Nr. 312/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187551)
 
 ## Anl. 1 BVK-FBlV
 **Anlage 1**
@@ -117,7 +117,7 @@ Formblatt B – Gewinn- und Verlustrechnung der Betrieblichen Vorsorgekasse
   - 14. Bilanzgewinn/-verlust“
 ____________________
 1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im UGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
-Version since 2016-11-15 (BGBl. II Nr. 312/2016)
+Version since 2016-11-15 (BGBl. II Nr. 312/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187552)
 
 ## Anl. 2 BVK-FBlV
 **Anlage 2**
@@ -232,7 +232,7 @@ Version since 2016-11-15 (BGBl. II Nr. 312/2016)
 - VIII. Bestätigung des Bankprüfers
 angepasst. In den Punkten IX. und X. sind Investmentfonds gemäß § 3 Abs. 2 Z 30 InvFG 2011 sowie AIF laut AIFMG umfasst, mit Ausnahme von Immobilienfonds, da diese unter D.XI. und XII. separat auszuweisen sind. In Punkt XV. wird unter „Sonstige Aktiva“ ein eigener Ausweis für „den Unterschiedsbetrag gemäß § 26 Abs. 3 Z 2 BMSVG“ eingeführt.
 In Formblatt B wird in Punkt I. der Posten „Erträge aus unbesicherten Forderungswertpapieren“ mangels Anwendungsbereich ersatzlos gestrichen, ein terminologische Anpassung von „Kapitalanlagefonds“ auf „Investmentfonds“ vorgenommen und ein Unterpunkt „Erträge aus Immobilienfonds“ eingefügt, um den Ausweis der Erträge analog zur Gliederung in der Vermögensaufstellung zu ermöglichen.
-Version since 2013-11-20
+Version since 2013-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158433)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

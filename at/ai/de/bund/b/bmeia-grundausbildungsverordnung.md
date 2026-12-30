@@ -5,29 +5,29 @@ Ordinance, first published BGBl. II Nr. 111/2026. [in force today (official)](ht
 ## § 1 BMEIA-Grundausbildungsverordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für die Bediensteten des Bundesministeriums für europäische und internationale Angelegenheiten, die auf Grund des Vertragsbedienstetengesetzes 1948 oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind oder für die gemäß Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277655)
 
 ## § 2 BMEIA-Grundausbildungsverordnung
 § 2. Voraussetzung für die Aufnahme oder Übernahme in den auswärtigen Dienst ist gemäß § 13 des Bundesgesetzes über Aufgaben und Organisation des auswärtigen Dienstes – Statut, BGBl. I Nr. 129/1999, in der geltenden Fassung, ein kommissionelles Auswahlverfahren („Préalable“) zur Feststellung der persönlichen und fachlichen Eignung.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277656)
 
 ## § 3 BMEIA-Grundausbildungsverordnung
 **Ziel der Grundausbildung**
 § 3. (1) Das Bundesministerium für europäische und internationale Angelegenheiten bekennt sich zu einer zukunftsorientierten, individuell abgestimmten und die Grundsätze des Gender Mainstreaming berücksichtigenden Ausbildung nach den neuesten Erkenntnissen der Wissenschaft und Technik.
 (2) Ziel der Grundausbildung ist es, den Bediensteten Grund- und Übersichtskenntnisse sowie fachliche und methodische Fähigkeiten, die für Arbeitsplätze einer bestimmten Verwendungs- bzw. Entlohnungsgruppe erforderlich sind, die Besonderheiten des Dienstes im Ressortbereich und Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277657)
 
 ## § 4 BMEIA-Grundausbildungsverordnung
 **Ausbildungsleiterin bzw. Ausbildungsleiter, Lehrbeauftragte**
 § 4. (1) Ausbildungsleiterin bzw. Ausbildungsleiter ist jene Person, die die Leitung der für Aus- und Fortbildungsfragen zuständigen Organisationseinheit innehat.
 (2) Als Vortragende (Lehrbeauftragte) in den einzelnen Modulen sind entsprechend qualifizierte Bedienstete heranzuziehen.
 (3) Für Inhalte, die nicht durch Vortragende des Ressorts abgedeckt werden können, sind entsprechende Module der Verwaltungsakademie des Bundes (VAB) oder von anderen geeigneten Einrichtungen heranzuziehen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277658)
 
 ## § 5 BMEIA-Grundausbildungsverordnung
 **Ausbildungsformen**
 § 5. Die Grundausbildung erfolgt in Form von Vorträgen, Seminaren, E-Learnings, Schulungen am Arbeitsplatz, praktischen Verwendungen und Selbststudien. Die Grundausbildung setzt sich aus internen und externen Ausbildungsmodulen zusammen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277659)
 
 ## § 6 BMEIA-Grundausbildungsverordnung
 **Aufbau der Grundausbildung**
@@ -41,7 +41,7 @@ Version since 2026-07-01
 - 3. für Arbeitsplätze der Verwendungs- bzw. Entlohnungsgruppen A2 bzw. v2 im gehobenen auswärtigen Dienst;
 - 4. für Arbeitsplätze der Verwendungs- bzw. Entlohnungsgruppen A2 bzw. v2 in sonstigen, ausschließlich im Inland erfolgenden Verwendungen.
 (3) Die Grundausbildung für Arbeitsplätze der Verwendungs- bzw. Entlohnungsgruppen A3 bis A5 bzw. v3 oder v4 erfolgt nach Verwendungsbedarf.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277660)
 
 ## § 7 BMEIA-Grundausbildungsverordnung
 **Erstorientierung**
@@ -49,7 +49,7 @@ Version since 2026-07-01
 - 1. die Unterweisung durch die Vorgesetzte bzw. den Vorgesetzten über Organisation und Aufgaben des Ressortbereichs sowie die Zurverfügungstellung geeigneter Unterlagen,
 - 2. die Einschulung in die ressortspezifischen EDV-Anwendungen und
 - 3. ein Basispaket zu den Bereichen Dienst- und Besoldungsrecht, Dienstethos und Kommunikation.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277661)
 
 ## § 8 BMEIA-Grundausbildungsverordnung
 **Theoretische Ausbildung**
@@ -58,7 +58,7 @@ Version since 2026-07-01
 - 2. die ressortspezifische theoretische Ausbildung (§ 10).
 (2) Die in Anlage 1 angeführten Module sind aus dem Bildungsprogramm der Verwaltungsakademie des Bundes (VAB) bzw. des Bundesministeriums für europäische und internationale Angelegenheiten oder von anderen geeigneten Einrichtungen zu absolvieren.
 (3) Nach Abschluss eines Ausbildungsmoduls ist den Bediensteten die Möglichkeit zu dessen Bewertung einzuräumen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277662)
 
 ## § 9 BMEIA-Grundausbildungsverordnung
 **Allgemeine theoretische Ausbildung**
@@ -66,12 +66,12 @@ Version since 2026-07-01
 - 1. dem verpflichtenden Basislehrgang an der Verwaltungsakademie des Bundes (VAB) in der aktuellen Fassung für die jeweilige Verwendungs- bzw. Entlohnungsgruppen gemäß Anlage 1 und
 - 2. Wahlpflichtmodulen zum Ausbau und zur Stärkung von Soft Skills.
 (2) Die bzw. der Auszubildende hat die Teilnahme- sowie Prüfungsbestätigungen über die absolvierten Module der Dienstprüfungskommission im Wege der Ausbildungsleiterin bzw. des Ausbildungsleiters vorzulegen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277663)
 
 ## § 10 BMEIA-Grundausbildungsverordnung
 **Ressortspezifische theoretische Ausbildung**
 § 10. Im Rahmen der ressortspezifischen theoretischen Ausbildung werden ressortbezogene Inhalte, die für die jeweilige Verwendungs- bzw. Entlohnungsgruppe relevant sind, vermittelt.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277664)
 
 ## § 11 BMEIA-Grundausbildungsverordnung
 **Praktische Verwendung**
@@ -79,7 +79,7 @@ Version since 2026-07-01
 (2) Für Angehörige der Verwendungs- bzw. Entlohnungsgruppen A1 bzw. v1 und A2 bzw. v2 im höheren bzw. gehobenen auswärtigen Dienst ist zusätzlich eine mehrmonatige praktische Verwendung an einer Dienststelle im Ausland vorzusehen.
 (3) Zur Verwendung auf Rotationsarbeitsplätzen außerhalb der Bundesverwaltung bedarf es der Zustimmung der bzw. des Auszubildenden (§ 39a BDG 1979, § 6b VBG 1948).
 (4) Die praktische Verwendung auf Rotationsarbeitsplätzen und die praktische Verwendung gemäß Abs. 2 ist verpflichtend und gilt als Dienst.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277665)
 
 ## § 12 BMEIA-Grundausbildungsverordnung
 **Ausbildungsplan**
@@ -89,7 +89,7 @@ Version since 2026-07-01
 - 2. gegebenenfalls die anzurechnenden Ausbildungsmodule gemäß § 20, die Begründung hierfür ist zu dokumentieren.
 (3) Mit der Kenntnisnahme des Ausbildungsplanes gilt der bzw. die Auszubildende als zur Grundausbildung zugewiesen.
 (4) Die Teilnahme an Ausbildungsveranstaltungen und die Absolvierung von Prüfungen im Rahmen der Grundausbildung gelten als Dienstzeit. Die Vorgesetzten haben für die Teilnahme der betreffenden Bediensteten Sorge zu tragen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277666)
 
 ## § 13 BMEIA-Grundausbildungsverordnung
 **Prüfungsordnung**
@@ -97,7 +97,7 @@ Version since 2026-07-01
 (2) Über den Verlauf der (Teil-)Prüfung ist ein zu unterfertigendes Protokoll zu erstellen, das der bzw. dem Vorsitzenden der Prüfungskommission zu übermitteln ist. Im Prüfungsprotokoll sind die gestellten Fragen bzw. Aufgaben festzuhalten und anzugeben, ob die Teilprüfung als „bestanden“, „mit Auszeichnung bestanden“ oder „nicht bestanden“ zu qualifizieren ist.
 (3) Eine nicht bestandene Prüfung kann zweimal wiederholt werden. Eine nicht bestandene Teilprüfung ist vor Ablauf von drei Monaten, eine nicht bestandene Gesamtprüfung vor Ablauf von sechs Monaten zu wiederholen.
 (4) Für die Zulassung zur ressortinternen Dienstprüfung gemäß § 14 und § 15 im auswärtigen Dienst ist für die Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A1 bzw. v1, A2 bzw. v2 und v3 die Absolvierung von mindestens 75% der in Anlage 1 für die jeweilige Gruppe angeführten Module Voraussetzung. Eine gesonderte Zulassung zu jeder Teilprüfung ist nicht notwendig.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277667)
 
 ## § 14 BMEIA-Grundausbildungsverordnung
 § 14. (1) Die Dienstprüfung für die Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A1 bzw. v1 im höheren auswärtigen Dienst besteht aus Teilprüfungen über die Inhalte des Basislehrgangs (§ 9 Abs. 1 Z 1) sowie einer schriftlichen und mündlichen ressortinternen kommissionellen Prüfung.
@@ -109,7 +109,7 @@ Version since 2026-07-01
 - 4. Wirtschafts-, Entwicklungs- und internationale Umweltpolitik in englischer Sprache und
 - 5. Konsularwesen.
 (4) Die Dienstprüfung gilt dann als erfolgreich abgelegt, wenn alle in § 14 Abs. 1 genannten Prüfungsteile bestanden wurden.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277668)
 
 ## § 15 BMEIA-Grundausbildungsverordnung
 § 15. (1) Die Dienstprüfung für die Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A2 bzw. v2 im gehobenen auswärtigen Dienst besteht aus Teilprüfungen über die Inhalte des Basislehrgangs (§ 9 Abs. 1 Z 1) sowie einer schriftlichen und mündlichen ressortinternen kommissionellen Prüfung.
@@ -119,21 +119,21 @@ Version since 2026-07-01
 - 2. ressortspezifisches Dienstrecht und
 - 3. Struktur, Organisation und Administration des Bundesministeriums für europäische und internationale Angelegenheiten und seiner nachgeordneten Dienststellen.
 (4) Die Dienstprüfung gilt dann als erfolgreich abgelegt, wenn alle in § 15 Abs. 1 genannten Prüfungsteile bestanden wurden.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277669)
 
 ## § 16 BMEIA-Grundausbildungsverordnung
 § 16. Die Dienstprüfung für die Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A1 bzw. v1 in sonstigen ausschließlich im Inland erfolgenden Verwendungen und A2 bzw. v2 in sonstigen ausschließlich im Inland erfolgenden Verwendungen besteht aus Teilprüfungen über die Inhalte des Basislehrgangs (§ 9 Abs. 1 Z 1) und gilt dann als erfolgreich abgelegt, wenn alle Teilprüfungen bestanden und die in Anlage 1 II. bzw. IV. angeführten Module abgelegt wurden.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277670)
 
 ## § 17 BMEIA-Grundausbildungsverordnung
 § 17. (1) Die Dienstprüfung für die Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A3 bis A5 bzw. v3 oder v4 besteht gemäß des § 6 Abs. 3 aus Teilprüfungen über die Inhalte des Basislehrgangs (§ 9 Abs. 1 Z 1) und einer mündlichen ressortinternen Prüfung. Diese umfasst zumindest zwei Bereiche aus dem Fach Konsularwesen.
 (2) Die Dienstprüfung gilt dann als erfolgreich abgelegt, wenn alle in § 17 Abs. 1 genannten Prüfungsteile bestanden wurden.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277671)
 
 ## § 18 BMEIA-Grundausbildungsverordnung
 **Zeugnis**
 § 18. Über die bestandene Dienstprüfung ist von der bzw. dem Vorsitzenden der Dienstprüfungskommission der bzw. dem Bediensteten ein Zeugnis auszustellen, das der Dienstbehörde vorzulegen ist. Im Zeugnis sind sämtliche Teilprüfungen der Dienstprüfung zu bezeichnen und die jeweilige Beurteilung festzuhalten.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277672)
 
 ## § 19 BMEIA-Grundausbildungsverordnung
 **Dienstprüfungskommission**
@@ -142,19 +142,19 @@ Version since 2026-07-01
 (3) Bei Bedarf kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (4) Die Mitgliedschaft zur Dienstprüfungskommission endet mit dem Ablauf der Bestellungsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe, mit der Versetzung ins Ausland sowie mit dem Ausscheiden aus dem Dienststand, dem Dienstverhältnis oder dem Personalstand des Ressorts. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst bzw. bei einer Außerdienststellung.
 (5) Für Prüfungen über Module nach Anlage 1, die nicht durch Vortragende des Bundesministeriums für europäische und internationale Angelegenheiten abgedeckt werden können (§ 4 Abs. 3), gelten die Prüferinnen und Prüfer der Verwaltungsakademie des Bundes (VAB) oder von anderen geeigneten Einrichtungen als zur Abnahme von Prüfungen berechtigte Mitglieder der Dienstprüfungskommission.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277673)
 
 ## § 20 BMEIA-Grundausbildungsverordnung
 **Anrechnung**
 § 20. (1) Die erfolgreiche Absolvierung von Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes, sowie sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständigen Arbeiten können nach den Grundsätzen des § 30 BDG 1979 auf die Grundausbildung angerechnet werden. Die Anrechnungen sind im Ausbildungsplan und im Dienstprüfungszeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Ausbildungsleiterin bzw. den Ausbildungsleiter zu erfolgen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277674)
 
 ## § 21 BMEIA-Grundausbildungsverordnung
 **Inkrafttreten und Übergangsphase**
 § 21. (1) Diese Verordnung tritt mit dem 1. Juli 2026 in Kraft. Gleichzeitig tritt die Verordnung der Bundesministerin für auswärtige Angelegenheiten über die Grundausbildung für Bedienstete des Bundesministeriums für auswärtige Angelegenheiten (BMaA-Grundausbildungsverordnung), BGBl. II Nr. 113/2004, außer Kraft.
 (2) Grundausbildungen, die nicht bis zum 1. Juli 2026 abgeschlossen wurden, sind nach den Bestimmungen dieser Verordnung abzuschließen.
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277675)
 
 ## Anl. 1 BMEIA-Grundausbildungsverordnung
 Anlage 1: Inhalte und Mindeststundenanzahl der theoretischen Ausbildung gemäß § 8 für das Bundesministerium für europäische und internationale Angelegenheiten
@@ -217,7 +217,7 @@ Anlage 1: Inhalte und Mindeststundenanzahl der theoretischen Ausbildung gemäß 
 | Ressortspezifische Module | 32 |
 | Konsularwesen | 24 |
 | Digitale Kompetenz | 8 |
-Version since 2026-07-01
+Version since 2026-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277676)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -12,7 +12,7 @@ Niederösterreich: gesamtes Landesgebiet
 Oberösterreich: gesamtes Landesgebiet“
 2. In § 10 wird nach Abs. 2 folgender Abs. 3 angefügt:
 „(3) § 2 Abs. 6 in der Fassung BGBl. II Nr. 260/2014, tritt mit Ablauf des 16. November 2014 außer Kraft.“
-Version since 2014-10-18
+Version since 2014-10-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165063)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

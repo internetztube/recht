@@ -31,15 +31,15 @@ Ordinance, first published BGBl. II Nr. 137/2024. [in force today (official)](ht
 - 25. Soziale Zuschüsse;
 - 26. Landwirtschaft;
 - 27. Verkehrsmaßnahmen;
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262295)
 
 ## § 2 Transparenzdatenbank – Förderungsschienenverordnung
 § 2. An den in § 1 festgelegten Förderungsschienen dürfen Gemeinden unter 20 000 Einwohner mit Ausnahme der Landeshauptstädte teilnehmen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262296)
 
 ## § 3 Transparenzdatenbank – Förderungsschienenverordnung
 § 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262297)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

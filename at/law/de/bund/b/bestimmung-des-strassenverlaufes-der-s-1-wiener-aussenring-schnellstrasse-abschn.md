@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraß
 type: "verordnungen"
 first_published: "BGBl. II Nr. 79/2006"
 source_id: "20004592"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004592"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn, der A 21 Wiener 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 134/2002"
 source_id: "20001877"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001877"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

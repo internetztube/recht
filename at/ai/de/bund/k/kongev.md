@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 48/2005. [in force today (official)](htt
 - 2. Fahrerkarten (§ 102a KFG 1967),
 - 3. Unternehmenskarten (§ 103b KFG 1967),
 - 4. Kontrollkarten (§ 123a KFG 1967).
-Version since 2005-02-26
+Version since 2005-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40062285)
 
 ## § 2 KonGeV
 **Fahrerkarte**
@@ -28,7 +28,7 @@ Version since 2005-02-26
 - 5. Niederlassungsnachweis oder
 - 6. Bestätigung über eine Ausnahme vom Ausländerbeschäftigungsgesetz gemäß § 3 Abs. 8 AuslBG.
 (5) Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre.
-Version since 2020-05-29 (BGBl. II Nr. 238/2020)
+Version since 2020-05-29 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223505)
 Decisions (1 of 1):
 - [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas 2007 A4 = ecolex 2007/64 S 133 ecolex 1007,133 = RZ 2007,74  … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen werden wird, wurden durch die 25. KFG-Novelle Bundesgesetzblatt Teil eins, Nr 175 aus 2004,) ges …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KonGeV%20%C2%A72)
@@ -41,14 +41,14 @@ Decisions (1 of 1):
 - 3. Erklärung, dass zumindest ein Fahrzeug mit inländischem Kennzeichen eingesetzt wird, das zwar nicht unter den Anwendungsbereich der Verordnung (EG) Nr. 561/2006 fällt, aber mit einem digitalen Kontrollgerät ausgerüstet ist; in diesem Fall ist die Vorlage des Zulassungsscheines (in Kopie) erforderlich;
 - 4. Begründung, wenn mehrere Unternehmenskarten beantragt werden.
 (2) Die Gültigkeitsdauer der Unternehmenskarte beträgt fünf Jahre.
-Version since 2020-05-29 (BGBl. II Nr. 238/2020)
+Version since 2020-05-29 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223506)
 
 ## § 4 KonGeV
 **Erneuerung der Karten**
 § 4. Wird eine neue Kontrollgerätekarte wegen Beschädigung, Fehlfunktion, Verlust oder Diebstahl einer vorhandenen Karte beantragt, so ist vorzulegen:
 - 1. im Falle der Beschädigung oder Fehlfunktion die zu ersetzende Karte,
 - 2. eine Erklärung über den Verlust oder den Nachweis einer Anzeige bei der dafür zuständigen Stelle im Falle des Diebstahls der Karte.
-Version since 2005-02-26
+Version since 2005-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40062288)
 
 ## § 5 KonGeV
 **Speicherung von Verfahrensdaten**
@@ -71,7 +71,7 @@ Version since 2005-02-26
   - e) bereichspezifische Personenkennzeichen für natürliche Personen oder die Stammzahl für sonstige Betroffene (§ 2 Z 7 und 8 E-GovG),
   - f) ausstellender Mitgliedstaat, Name der ausgebenden Stelle, Ausstellungsdatum,
   - g) Sprache.
-Version since 2005-02-26
+Version since 2005-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40062289)
 
 ## § 6 KonGeV
 **Kostenersatz**
@@ -81,7 +81,7 @@ Version since 2005-02-26
 - 3. Unternehmenskarte 85 Euro,
 - 4. Kontrollkarte 28 Euro.
 (2) Wird in den Fällen des § 4 eine neue Fahrerkarte beantragt (Ersatzkarte), so ist für die Ausstellung der Ersatz-Fahrerkarte ein Kostenersatz von 9 Euro pro angefangenem Jahr der verbleibenden Gültigkeitsdauer zu entrichten.
-Version since 2020-06-01 (BGBl. II Nr. 238/2020)
+Version since 2020-06-01 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223507)
 Decisions (1 of 1):
 - [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas 2007 A4 = ecolex 2007/64 S 133 ecolex 1007,133 = RZ 2007,74  … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen werden wird, wurden durch die 25. KFG-Novelle Bundesgesetzblatt Teil eins, Nr 175 aus 2004,) gesetzliche Bestimmungen über die Ausrüstung von bestimmten Lastkraftwagen und Autobussen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KonGeV%20%C2%A76)
@@ -92,7 +92,7 @@ Decisions (1 of 1):
 (2) § 6 Abs. 1 Z 2 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 37/2015 tritt mit 1. März 2015 in Kraft.
 (3) § 7 samt Überschrift tritt mit 1. August 2017 außer Kraft.
 (4) § 2 Abs. 4 Z 1 sowie § 3 Abs. 1 Z 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 238/2020 treten mit dem auf die Kundmachung der genannten Verordnung folgenden Tag in Kraft. § 6 Abs. 1 Z 4 in der Fassung der genannten Verordnung tritt mit 1. Juni 2020 in Kraft.
-Version since 2020-05-29 (BGBl. II Nr. 238/2020)
+Version since 2020-05-29 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223508)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

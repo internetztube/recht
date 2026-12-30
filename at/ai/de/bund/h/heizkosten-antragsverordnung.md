@@ -4,11 +4,11 @@ Ordinance, first published BGBl. Nr. 581/1994. [in force today (official)](https
 
 ## § 1 Heizkosten-Antragsverordnung
 § 1. Für die Stellung von Anträgen im Verfahren außer Streitsachen gemäß § 25 Abs. 1 des Heizkostenabrechnungsgesetzes können – mit der in § 25 Abs. 7 des Heizkostenabrechnungsgesetzes festgelegten Rechtsfolge – die angeschlossenen Formblätter (Anlagen A und B) verwendet werden.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083342)
 
 ## § 2 Heizkosten-Antragsverordnung
 § 2. Diese Verordnung tritt mit 1. Jänner 1995 in Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083343)
 
 ## Anl. 1 Heizkosten-Antragsverordnung
 **Anlage A/Seite 1**
@@ -56,7 +56,7 @@ Bei Verfahren zur Frage des Vorliegens der überwiegenden Beeinflußbarkeit des 
 8) Wirtschaftliche Einheit ist eine Mehrzahl von Nutzungsobjekten (siehe unten) in einem oder mehreren Gebäuden oder Gebäudeteilen mit gemeinsamer Wärmeversorgung und -abrechnung, unabhängig davon, ob die Gebäude oder Gebäudeteile auf einer Liegenschaft oder auf mehreren Liegenschaften errichtet sind (§ 2 Z 7 HeizKG).
 9) Nutzungsobjekte sind die mit Wärme versorgten und mit geeigneten Meßvorrichtungen ausgestatteten Wohnungen und sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer ausschließlichen Benützung entgegensteht, wie Hausbesorgerwohnung, Hobbyraum und Sauna (§ 2 Z 5 HeizKG).
 10) Hier ist, ausgehend vom Wortlaut des § 25 Abs. l Z l bis 3 und Z 5 bis 10 HeizKG, anzuführen, worauf sich der Antrag richtet.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083344)
 
 ## Anl. 2 Heizkosten-Antragsverordnung
 **Anlage B/Seite l**
@@ -105,7 +105,7 @@ Der Antragsgegner (Wärmeabgeber), die Hausverwaltung bzw. ein von diesen beauft
 7) Nutzungsobjekte sind die mit Wärme versorgten Wohnungen und sonstigen selbständigen Räumlichkeiten (wie Geschäftsräumlichkeiten) einschließlich solcher, die der allgemeinen Benützung dienen, und jener, deren Zweckbestimmung einer ausschließlichen Benützung entgegensteht, wie Hausbesorgerwohnung, Hobbyraum und Sauna (§ 2 Z 5 HeizKG).
 8) Der geforderte Kosten-Nutzen-Vergleich muß von einem Ziviltechniker des hiefür in Betracht kommenden Fachgebiets (insbesondere Maschinenbau, Wirtschaftsingenieurwesen im Maschinenbau, Technische Chemie) oder von einem allgemein beeideten gerichtlichen Sachverständigen für Gas-, Heizund Feuerungstechnik oder von einem einschlägigen Technischen Büro im Sinne der Gewerbeordnung 1994 erstellt sein. Die Stellung des Antrages ohne Vorlage eines Kosten-Nutzen-Vergleiches ist unzulässig.
 Der Kosten-Nutzen-Vergleich muß die Wirtschaftlichkeit der nachträglichen Ausstattung des Gebäudes mit Meßvorrichtungen belegen; diese ist dann gegeben, wenn durch den Einbau der Meßvorrichtungen in Zukunft mit einer Einsparung an Energiekosten von mindestens 10 Prozent zu rechnen ist und diese Einsparung höher ist als die Kosten der Ausstattung und der Aufwendungen für die Ermittlung der Verbrauchsanteile — bezogen auf die übliche Nutzungsdauer (§ 6 Abs. l und 2 HeizKG).
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12083345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

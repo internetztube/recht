@@ -13,12 +13,12 @@ Caesium 137 plus Caesium 134 5 nci pro 1 kg
 Caesium 137 plus Caesium 134 16 nci pro 1 kg
 - 5. Frischkäse einschließlich Topfen
 Caesium 137 5 nci pro 1 kg
-Version since 1986-06-09
+Version since 1986-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002969)
 
 ## § 2 NEUE-GRENZWERTE-FUER-FLEISCH-FRISCHKAESE
 **§ 2**
 Diese Verordnung tritt mit 9. Juni 1986 in Kraft.
-Version since 1986-06-09
+Version since 1986-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002970)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

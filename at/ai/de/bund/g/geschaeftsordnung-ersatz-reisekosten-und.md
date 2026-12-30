@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 11/2007. [in force today (official)](htt
 **Zusammensetzung**
 § 1. (1) Die Schlichtungskommission besteht aus einer Richterin oder einem Richter des Aktivstandes als Vorsitzender oder Vorsitzendem und vier Beisitzerinnen oder Beisitzern.
 (2) Im Fall der Verhinderung der oder des Vorsitzenden tritt an ihre oder seine Stelle ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter. Die Stellvertreterin oder der Stellvertreter ist auch im Nicht-Vertretungsfall zu den Sitzungen und allfälligen mündlichen Verhandlungen einzuladen und nimmt an diesen ohne Stimme teil.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086217)
 
 ## § 2 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Geschäftsstelle**
@@ -16,7 +16,7 @@ Version since 2007-01-10
 - 2. die Durchführung des erforderlichen Schriftverkehrs mit den Parteien und sonstigen am Verfahren beteiligten Personen und Einrichtungen;
 - 3. die Gewährung der Akteneinsicht;
 - 4. die Wahrnehmung sonstiger sich aus dieser Geschäftsordnung ergebender Aufgaben.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086218)
 
 ## § 3 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Einleitung des Verfahrens**
@@ -26,20 +26,20 @@ Version since 2007-01-10
 (4) Die oder der Vorsitzende hat die Zustellung einer Abschrift des Antrages an den Antragsgegner zu verfügen. Gleichzeitig hat die oder der Vorsitzende beide Parteien aufzufordern, binnen zwei Wochen je zwei Beisitzerinnen oder Beisitzer zu nominieren.
 (5) Dem Antragsgegner steht es frei, innerhalb einer Frist von zwei Wochen eine Gegenschrift bei der Geschäftsstelle einzubringen. Die Geschäftsstelle hat dem Antragsteller eine Abschrift der Gegenschrift zu übermitteln.
 (6) Die Geschäftsstelle hat Abschriften des Antrages und der Gegenschrift der oder dem Vorsitzenden sowie den Beisitzerinnen und Beisitzern zur Verfügung zu stellen.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086219)
 
 ## § 4 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Einladung zu den Sitzungen der Schlichtungskommission**
 § 4. (1) Die Sitzungen der Schlichtungskommission werden von der oder dem Vorsitzenden anberaumt.
 (2) Zu den Sitzungen lädt die Geschäftsstelle im Auftrag der oder des Vorsitzenden schriftlich ein. Die Ladung mit Ort, Tag, Stunde, Tagesordnung und den Gegenstand der Beratung bildenden Unterlagen soll an die Mitglieder mindestens 10 Tage vor dem Sitzungstermin abgesendet werden. In dringenden Fällen darf innerhalb einer kürzeren Frist und ausnahmsweise auch mündlich oder telefonisch, mit Telefax, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingeladen werden.
 (3) Die Sitzungen sind bei Bedarf anzuberaumen. Auf schriftlichen Antrag von mindestens drei Mitgliedern hat die oder der Vorsitzende zu einer Sitzung einzuberufen.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086220)
 
 ## § 5 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Teilnahme an Sitzungen**
 § 5. (1) Die Mitglieder der Schlichtungskommission sind zur Teilnahme an den Sitzungen verpflichtet. Im Verhinderungsfall haben sie die Geschäftsstelle zu informieren.
 (2) Die Teilnahme an den Sitzungen wird im Protokoll festgehalten, wobei die Anwesenheitsliste einen Teil des Sitzungsprotokolls bildet.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086221)
 
 ## § 6 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Mündliche Verhandlung**
@@ -47,7 +47,7 @@ Version since 2007-01-10
 (2) Die oder der Vorsitzende hat eine mündliche Verhandlung anzuberaumen, wenn die Schlichtungskommission dies beschließt.
 (3) Findet eine mündliche Verhandlung statt, so sind die Parteien und allfällige sonstige Beteiligte so rechtzeitig zur Verhandlung zu laden, dass ihnen tunlichst eine vierzehntägige Frist zur Vorbereitung zur Verfügung steht.
 (4) Die Schlichtungskommission kann beschließen, Auskunftspersonen, Zeugen und Sachverständige zu hören.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086222)
 
 ## § 7 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Sitzungs- bzw. Verhandlungsführung**
@@ -56,21 +56,21 @@ Version since 2007-01-10
 (3) Die oder der Vorsitzende eröffnet, leitet und schließt die Sitzungen und Verhandlungen. Sie oder er hat für die ordnungsgemäße und rasche Führung der Geschäfte zu sorgen.
 (4) Die Verhandlung beginnt mit dem Vortrag über die Schlichtungsangelegenheit. Dieser Vortrag hat den sich aus den Akten ergebenden Sachverhalt, die Anträge der Parteien und das Ergebnis der durchgeführten Erhebungen zu enthalten.
 (5) Die Schlichtungskommission hat zunächst zu versuchen, den Streitfall zu schlichten.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086223)
 
 ## § 8 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Protokolle**
 § 8. (1) Über die Sitzungen und Beratungen wird von der Geschäftsstelle unter Anleitung der oder des Vorsitzenden ein Resumeeprotokoll geführt. Für mündliche Verhandlungen gelten die §§ 14 und 15 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 10/2004.
 (2) Jedes Mitglied kann seine Darlegungen in schriftlicher Form vorlegen und anregen, dass diese dem Protokoll angeschlossen werden.
 (3) Das Protokoll wird allen Mitgliedern zugesandt. Diese können binnen 14 Tagen Einwendungen erheben.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086224)
 
 ## § 9 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Beschlüsse, Beratung und Abstimmung der Schlichtungskommission**
 § 9. (1) Die Beschlüsse der Schlichtungskommission bedürfen der Anwesenheit aller Mitglieder. Eine Stimmenthaltung ist unzulässig.
 (2) Die Schlichtungskommission fasst ihre Beschlüsse mit Stimmenmehrheit. Abstimmungen erfolgen namentlich und in alphabetischer Reihenfolge, wenn nicht Stimmeneinhelligkeit offenkundig ist.
 (3) Auf Verlangen eines Mitgliedes ist nicht nur über den Spruch, sondern auch über die Begründung des Bescheides gesondert abzustimmen. Ein darauf abzielendes Verlangen muss jedoch sofort nach der Abstimmung über den Spruch gestellt werden.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086225)
 
 ## § 10 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Aufgaben der oder des Vorsitzenden**
@@ -80,7 +80,7 @@ Version since 2007-01-10
 - 3. die Fertigung der von der Schlichtungskommission gefassten Beschlüsse für die Schlichtungskommission sowie der Sitzungsprotokolle bzw. der Abstimmungsvermerke;
 - 4. die Vertretung der Schlichtungskommission nach außen, sofern nicht im Einzelfall anderes bestimmt wird;
 - 5. die Wahrnehmung sonstiger sich aus dieser Geschäftsordnung ergebender Aufgaben.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086226)
 
 ## § 11 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Ersatz der Reisekosten und Barauslagen, Vergütung des Zeit- und Arbeitsaufwandes**
@@ -88,7 +88,7 @@ Version since 2007-01-10
 (2) Der oder dem Vorsitzenden, im Falle der Vertretung deren oder dessen Stellvertreterin oder Stellvertreter, gebührt für eine Sitzung oder mündliche Verhandlung eine Vergütung von 1.000,-- EUR. Ab einer Sitzungs- oder Verhandlungsdauer von vier Stunden gebührt zusätzlich eine Vergütung von 100,-- EUR für jede angefangene halbe Stunde.
 (3) Den Beisitzerinnen und Beisitzern sowie der Stellvertreterin oder dem Stellvertreter der oder des Vorsitzenden, die oder der im Nicht-Vertretungsfall an den Sitzungen und mündlichen Verhandlungen teilnimmt (siehe § 1 Abs. 2), gebührt für die Teilnahme an einer Sitzung oder mündlichen Verhandlung eine Vergütung von 500,-- EUR. Ab einer Sitzungs- oder Verhandlungsdauer von vier Stunden gebührt diesen Mitgliedern zusätzlich ein Sitzungsgeld von 50,-- EUR für jede angefangene halbe Stunde.
 (4) Durch die Vergütung gemäß Abs. 2 und 3 wird sämtlicher Zeit- und Arbeitsaufwand abgegolten.
-Version since 2007-01-10
+Version since 2007-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086227)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

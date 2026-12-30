@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 225/2008. [in force today (official)](ht
 (2) Es können folgende Tätigkeiten und Ausbildungen geltend gemacht werden:
 - 1. Tätigkeiten und Ausbildungen aus einem Mitgliedstaat der EU, einem Vertragsstaat des EWR oder der Schweizerischen Eidgenossenschaft,
 - 2. in einem Drittland ausgestellte Ausbildungsnachweise, sofern deren Inhaber in dem betreffenden Beruf drei Jahre Berufserfahrung im Hoheitsgebiet des Mitgliedstaats der Europäischen Union, der diesen Ausbildungsnachweis anerkannt hat, besitzt und dieser Mitgliedstaat diese Berufserfahrung bescheinigt.
-Version since 2023-03-04 (BGBl. II Nr. 59/2023)
+Version since 2023-03-04 (BGBl. II Nr. 59/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251264)
 
 ## § 2 EU/EWR – Anerkennungsverordnung
 **Gewerbe gemäß Artikel 17 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.9.2005 S. 22, zuletzt geändert durch den Delegierten Beschluss (EU) 2021/2183 der Kommission vom 25. August 2021 zur Änderung des Anhangs V der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates hinsichtlich von Ausbildungsnachweisen und den Titeln von Ausbildungsgängen, ABl. Nr. L 144 vom 10.12.2021**
@@ -71,7 +71,7 @@ Version since 2023-03-04 (BGBl. II Nr. 59/2023)
 - 1. als Leiter des Unternehmens oder einer Zweigniederlassung oder
 - 2. als Stellvertreter des Unternehmers oder des Leiters des Unternehmens, wenn mit dieser Stellung eine Verantwortung verbunden ist, die der des vertretenen Unternehmers oder Leiters entspricht, oder
 - 3. in leitender Stellung mit kaufmännischen und/oder technischen Aufgaben und mit der Verantwortung für eine oder mehrere Abteilungen des Unternehmens tätig war.
-Version since 2023-03-04 (BGBl. II Nr. 59/2023)
+Version since 2023-03-04 (BGBl. II Nr. 59/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251265)
 
 ## § 3 EU/EWR – Anerkennungsverordnung
 **Gewerbe gemäß Artikel 18 der Richtlinie 2005/36/EG**
@@ -92,7 +92,7 @@ Version since 2023-03-04 (BGBl. II Nr. 59/2023)
 - 1. als Leiter des Unternehmens oder einer Zweigniederlassung oder
 - 2. als Stellvertreter des Unternehmers oder des Leiters des Unternehmens, wenn mit dieser Stellung eine Verantwortung verbunden ist, die der des vertretenen Unternehmers oder Leiters entspricht, oder
 - 3. in leitender Stellung mit kaufmännischen und/oder technischen Aufgaben und mit der Verantwortung für eine oder mehrere Abteilungen des Unternehmens tätig war.
-Version since 2023-03-04 (BGBl. II Nr. 59/2023)
+Version since 2023-03-04 (BGBl. II Nr. 59/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251266)
 
 ## § 4 EU/EWR – Anerkennungsverordnung
 **Gewerbe gemäß Artikel 19 der Richtlinie 2005/36/EG**
@@ -114,7 +114,7 @@ Version since 2023-03-04 (BGBl. II Nr. 59/2023)
 - 1. als Leiter des Unternehmens oder einer Zweigniederlassung oder
 - 2. als Stellvertreter des Unternehmers oder des Leiters des Unternehmens, wenn mit dieser Stellung eine Verantwortung verbunden ist, die der des vertretenen Unternehmers oder Leiters entspricht, oder
 - 3. in leitender Stellung mit kaufmännischen und/oder technischen Aufgaben und mit der Verantwortung für eine oder mehrere Abteilungen des Unternehmens tätig war.
-Version since 2023-03-04 (BGBl. II Nr. 59/2023)
+Version since 2023-03-04 (BGBl. II Nr. 59/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251267)
 
 ## § 5 EU/EWR – Anerkennungsverordnung
 **Großhandel mit Giften (RL 74/556/EWG)**
@@ -129,18 +129,18 @@ Version since 2023-03-04 (BGBl. II Nr. 59/2023)
 - 1. als Leiter des Unternehmens oder einer Zweigniederlassung oder
 - 2. als Stellvertreter des Unternehmers oder des Leiters des Unternehmens, wenn mit dieser Stellung eine Verantwortung verbunden ist, die der des vertretenen Unternehmers oder Leiters entspricht, oder
 - 3. in leitender Stellung beauftragt mit Handel und mit der Verteilung von Giftstoffen und für mindestens eine Abteilung des Unternehmens verantwortlich oder in leitender Stellung für die Verwendung der genannten Stoffe verantwortlich tätig war.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099637)
 
 ## § 6 EU/EWR – Anerkennungsverordnung
 **Inkrafttreten; Außerkrafttreten**
 § 6. (1) Gleichzeitig mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Wirtschaft und Arbeit über die Anerkennung von Befähigungsnachweisen aus einem anderen Mitgliedstaat der EU oder des EWR (EU/EWR Anerkennungsverordnung), BGBl. II Nr. 255/2003, außer Kraft.
 (2) § 1 samt Überschrift, die Überschrift zu § 2, § 2, § 3 Abs. 1 Z 2, 3, 5 und 6, § 3 Abs. 2 und 3, § 4 Abs. 1 Z 2 und 4, § 4 Abs. 2 Z 2 und 5 und § 4 Abs. 3 in der Fassung der Verordnung BGBI. II Nr. 59/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2023-03-04 (BGBl. II Nr. 59/2023)
+Version since 2023-03-04 (BGBl. II Nr. 59/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251268)
 
 ## § 7 EU/EWR – Anerkennungsverordnung
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2008-07-01
+Version since 2008-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099640)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Geschäftsordnung für den Fachbeirat für Sicherheit in elektronischen 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 393/2022"
 source_id: "20012044"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012044"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

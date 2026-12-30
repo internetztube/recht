@@ -10,7 +10,7 @@ Notice, first published BGBl. II Nr. 30/2026. [in force today (official)](https:
 - 5. Die Bezeichnung der Diakonie Burgenland wurde mit Wirkung vom 13. Januar 2026 geändert auf: Diakonie im Burgenland.
 - 6. Die Evangelische Pfarrgemeinde A.B. Wien-Hetzendorf und die Evangelische Pfarrgemeinde A.B. Wien-Hietzing wurden mit Wirkung vom 02. Februar 2026 zusammengeführt. Der Name der neuen Pfarrgemeinde lautet: Evangelische Pfarrgemeinde A.B. Wien-Hietzing-Hetzendorf. Die Adresse ihres Sitzes ist: Cumberlandstraße 48, 1140 Wien. Gemäß § 5 leg. cit. genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.
 - 7. Die Evangelische Pfarrgemeinde A.B. Wien-Favoriten-Christuskirche und die Evangelische Pfarrgemeinde A.B. Wien-Favoriten-Thomaskirche wurden mit Wirkung vom 02. Februar 2026 zusammengeführt. Der Name der neuen Pfarrgemeinde lautet: Evangelische Pfarrgemeinde A.B. Wien-Favoriten. Die Adresse ihres Sitzes ist: Triester Straße 1, 1100 Wien. Gemäß § 5 leg. cit. genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.
-Version since 2026-02-20
+Version since 2026-02-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276315)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

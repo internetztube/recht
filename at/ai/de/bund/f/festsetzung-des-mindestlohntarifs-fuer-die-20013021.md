@@ -15,20 +15,20 @@ Ordinance, first published BGBl. II Nr. 259/2025. [in force today (official)](ht
   - a) die in ihrer Eigenschaft als Hausbesitzerinnen und Hausbesitzer nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird;
 - 3. fachlich: nur für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit Wohnungen und sonstigen Räumlichkeiten) durch die unter Z 2 genannten Personen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272954)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
 **Betreuung von Aufzügen**
 § 2. Die unter § 1 Z 2 genannten Personen erhalten, falls sie mit der Betreuung eines Aufzuges beauftragt wurden, monatlich von der Auftraggeberin bzw. vom Auftraggeber einen Pauschalbetrag von 132,56 €. Dieser Betrag erhöht sich in Häusern mit mehr als sieben Geschossen je weiteres Geschoß um 17,14 €. Unter Betreuung eines Aufzuges ist die tägliche Überprüfung eines Aufzuges sowie die allfällige notwendige Reinigung der Aufzugskabinen und des Maschinenraumes zu verstehen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272955)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
 **Freizeiteinrichtungen**
 § 3. (1) Für die Betreuung und Pflege von Terrassenbädern, Hallenbädern und Saunas gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 20,47 € zu errechnen ist (an Sonn- und Feiertagen das Zweifache des Entgelts).
 (2) Für die Betreuung von Hobbyräumen, Spielplätzen und ähnlichen Einrichtungen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 13,12 € zu errechnen ist. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272956)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
@@ -36,7 +36,7 @@ NOTE: in force only until 2026-12-31
 § 4. (1) Für das Reinigen (z. B. Entfernen von Papierabfällen) gebühren 0,4684 €, für das Bewässern 0,4855 € und für das maschinelle Mähen samt Entfernen des Grases 0,8030 € je Quadratmeter Grünfläche jährlich, aufgeteilt auf zwölf Monatsbeträge.
 (2) Für das Betreuen von Bäumen und Sträuchern, Blumenbeeten usw. sowie das Entfernen von Laub und Ästen und ähnliche Arbeiten gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 15,15 € zu errechnen ist.
 (3) Die sich aus Abs. 1 ergebende Summe ist kaufmännisch auf Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272957)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
@@ -49,13 +49,13 @@ NOTE: in force only until 2026-12-31
 (6) Der Betreuerin bzw. dem Betreuer von Anlagen nach Abs. 1 bis 4 gebührt eine Schmutzzulage von 15% des jeweiligen Entgeltes, wenn die Anlage mit festen Brennstoffen betrieben wird, in allen übrigen Fällen nur dann, wenn keine auf Kosten der Hausinhabung betriebene Badeanlage zur Verfügung steht.
 (7) Für die Betreuung von Warmwasser- oder Zentralheizungsanlagen, die durch ein Fernheizwerk gespeist werden, gebührt während der tatsächlichen Betriebsdauer ein Betrag von 272,12 € monatlich; pro jede weitere Anlage oder Umformer gebührt während der tatsächlichen Betriebsdauer ein weiterer Betrag von 77,95 € monatlich.
 (8) Für Hausbetreuerverträge, die nach dem 31. Dezember 1997 begründet werden, gilt abweichend von Abs. 7 Folgendes: für die Betreuung von Warmwasser- oder Zentralheizungsanlagen, die durch ein Fernheizwerk gespeist werden, gebührt für vereinbarte Betreuungsarbeiten für jede Arbeitsstunde ein Betrag von 17,10 €.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272958)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
 **Tief- und Palettengaragen**
 § 6. Für die Reinigung der Tief- und Palettengaragen einschließlich der (allenfalls) notwendigen Wartung und Beaufsichtigung der in diesen Anlagen vorhandenen technischen Einrichtungen gebührt pro Quadratmeter der zu reinigenden Boden(Nutz)fläche monatlich ein Entgelt in der in § 2 Abs. 1 Z 2 des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger, M 4/2025/XXVI/99/4, festgesetzten Höhe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272959)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
@@ -66,7 +66,7 @@ NOTE: in force only until 2026-12-31
 (2) Für eine vereinbarte Reinigung von ekelerregenden Verschmutzungen (insbesondere Blut, Urin, Kot, Erbrochenes) in allgemein zugänglichen Räumen gebührt pro Beseitigung ein Pauschalbetrag von 83,65 €. Für eine vereinbarte Reinigung von ekelerregenden Verschmutzungen in allgemein zugänglichen Außenanlagen (Rasenfläche, Gehsteig, etc.) gebührt pro Reinigung ein Pauschalbetrag in Höhe von 50% des vorstehenden Pauschalbetrages.
 (3) Für Arbeiten an Sonn- und Feiertagen und während der Nachtstunden gebührt ein Zuschlag von 100%.
 (4) Wird eine Arbeitsbereitschaft vereinbart, gebühren pro Stunde 50% des jeweiligen Stundenlohnes.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272960)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
@@ -74,19 +74,19 @@ NOTE: in force only until 2026-12-31
 § 8. (1) Den unter § 1 Z 2 genannten Personen gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272961)
 NOTE: in force only until 2026-12-31
 
 ## § 9 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
 **Begünstigungsklausel**
 § 9. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272962)
 NOTE: in force only until 2026-12-31
 
 ## § 10 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Niederösterreich
 **Geltungstermin**
 § 10. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 5/2024/XXVI/99/5, BGBl. II Nr. 344/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272963)
 NOTE: in force only until 2026-12-31
 
 ---

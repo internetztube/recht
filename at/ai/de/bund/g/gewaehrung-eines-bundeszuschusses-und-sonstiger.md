@@ -4,17 +4,17 @@ Federal act, first published BGBl. I Nr. 48/2011. [in force today (official)](ht
 
 ## § 1 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 1. Der Bund gewährt aus Anlass der 90. Wiederkehr des Jahrestages der Volksabstimmung, bei der sich die im Abstimmungsgebiet ansässige Wohnbevölkerung für den Verbleib bei der Republik Österreich entschieden hat, in den Jahren 2011 bis 2015 insgesamt vier Millionen Euro zur Förderung der slowenischsprachigen Bevölkerung, zur Unterstützung von Projekten, die dem harmonischen Zusammenleben und vertrauensbildenden Maßnahmen dienlich sind, für Projekte zur Förderung des Gemeindelebens sowie der wirtschaftlichen und kulturellen Entwicklung in den Gemeinden.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130329)
 
 ## § 2 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 2. Der Betrag ist wie folgt zu verwenden:
 - 1. 2 000 000 Euro gebühren im Jahr 2011 den Gemeinden im Abstimmungsgebiet gemäß Anlage 1 im Verhältnis ihrer Bevölkerungszahl gemäß dem Ergebnis der Volkszählung 2001.
 - 2. Der restliche Betrag ist gemäß Anlage 2 zu verwenden.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130330)
 
 ## § 3 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 3. Ansuchen um Förderungen gemäß § 2 Z 2 sind bis spätestens 30. November 2011 an das Bundeskanzleramt zu stellen. Die Verwendung entsprechend der Zweckwidmung ist unter Vorlage der Abrechnungsunterlagen bis spätestens 31. Mai 2016 dem Bundeskanzleramt nachzuweisen. § 11 des Volksgruppengesetzes, BGBl. Nr. 396/1976, in der jeweils geltenden Fassung, ist mit der Maßgabe anzuwenden, dass an die Stelle des zuständigen Volksgruppenbeirates der Beirat gemäß § 4 tritt.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130331)
 
 ## § 4 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 4. (1) Zur Beratung des Bundeskanzlers über die Vergabe der Förderungen gemäß § 2 Z 2 wird ein Beirat eingerichtet, dem je eine Vertreterin bzw. ein Vertreter
@@ -24,18 +24,18 @@ Version since 2011-07-27
 - 4. des Bundesministeriums für europäische und internationale Angelegenheiten
 angehören. Den Vorsitz führt der Vertreter bzw. die Vertreterin des Bundeskanzleramtes.
 (2) Der Beirat beschließt mit einfacher Mehrheit. Bei Stimmengleichheit gibt die Stimme des bzw. der Vorsitzenden den Ausschlag.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130332)
 
 ## § 5 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 5. Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung seiner Zweckzuschüsse bzw. Förderungen zu überprüfen und diese bei widmungswidriger Verwendung zurückzufordern.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130333)
 
 ## § 6 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. hinsichtlich des § 2 Z 1 und § 5 bezüglich der Zweckzuschüsse die Bundesministerin für Finanzen und
 - 2. im Übrigen der Bundeskanzler
 betraut.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130334)
 
 ## Anl. 1 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 **Anlage 1**
@@ -76,7 +76,7 @@ Der Betrag gemäß § 2 Z 1 ist auf folgende Gemeinden, die im ehemaligen Abstim
 - 34. Völkermarkt;
 - 35. Lavamünd, wobei die Ortsteile Achalm, Hart, Lavamünd, Lorenzenberg, Magdalensberg, Pfarrdorf, Plestätten, Rabenstein, Rabensteingreuth, Unterbergen, Witternig, Wunderstätten und Zeil zu berücksichtigen sind;
 - 36. St. Andrä, wobei die Ortsteile Lamm, Pustriz, Schönweg-Pustritz, Streitberg und Tschrietes zu berücksichtigen sind.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130335)
 
 ## Anl. 2 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 **Anlage 2**
@@ -89,7 +89,7 @@ Der Betrag gemäß § 2 Z 2 ist wie folgt auf Förderungswerber aufzuteilen, die
 - 5. Organisationen, die der Förderung wirtschaftlicher Belange und der grenzüberschreitenden Kooperation dienen 50 000 Euro;
 - 6. Medien- und Kulturprojekte oder Kultureinrichtungen der slowenischsprachigen Bevölkerung 350 000 Euro;
 - 7. Organisationen, die sich der Kultur der deutschsprachigen Altösterreicher in der Republik Slowenien sowie der Vermittlung ihrer Anliegen widmen 30 000 Euro.
-Version since 2011-07-27
+Version since 2011-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130336)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -47,7 +47,7 @@ Notice, first published BGBl. II Nr. 187/2026. [in force today (official)](https
 | C | V | 1 | 100,0 | 1 |
 | MBO1 | 2 | 1 | 100 | 1 |
 | gesamt | 160 | 52,1 | 147 | 47,9 | 307 |
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279291)
 
 ## § 2 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Verwendung im Prüfdienst**
@@ -72,7 +72,7 @@ Die nachstehende Übersicht zeigt die Entwicklung der Frauenquote im Prüfdienst
 | 2024/2025 | 121 | 47,6 | 133 | 52,4 | 254 |
 | 2026/2027 | 123 | 48,4 | 131 | 51,6 | 254 |
 Von den 160 im Rechnungshof beschäftigten Frauen waren zum Stichtag 31. Dezember 2025 123 und damit 76,9 % im Prüfdienst tätig; von den 147 im Rechnungshof beschäftigten Männern waren es 131, also 89,1 % (Frauenförderungsplan 2024/2025 mit Stichtag 31. Dezember 2023: 77,5 % bzw. 89,9 %).
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279292)
 
 ## § 3 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Darstellung der Leitungsfunktionen im Rechnungshof unter Berücksichtigung des Frauenanteils**
@@ -94,7 +94,7 @@ Bei den Abteilungsleitungen ging der Frauenanteil von 37,5 % zum 31.12.2023 um 4
 | Abteilungsleitung-Stellvertretung | 35,3 | 38 | 37,9 |
 __________________________
 1 Keine Unterrepräsentation, daher keine Zielvorgabe erforderlich
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279293)
 
 ## § 5 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Aus- und Weiterbildung**
@@ -110,23 +110,23 @@ Version since 2026-07-11
 1 Anzahl der Personen, die an mindestens einer Kursart teilgenommen haben. Die Gesamtanzahl ist daher nicht deckungsgleich mit der Summe der einzelnen Kategorien.
 2 gerundet auf ganze Tage
 Dies ergibt eine durchschnittliche Anzahl an Seminartagen je Teilnehmerin für 2024 von 5,5 Tagen und für 2025 von 4,8 Tagen sowie je Teilnehmer für 2024 von 4,3 Tagen und für 2025 von 3,9 Tagen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279294)
 
 ## § 6 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Neuaufnahmen**
 § 6. Im Zeitraum vom 1. Jänner 2024 bis 31. Dezember 2025 wurden 8 Frauen und 10 Männer für den Prüfdienst und 5 Frauen und 2 Männer für den Unterstützungsdienst aufgenommen. Von den neu aufgenommenen Bediensteten waren daher 52,0 % Frauen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279295)
 
 ## § 7 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Arbeitszeitregelung**
 § 7. (1) Die rechtliche Möglichkeit zur flexiblen Arbeitszeitregelung inklusive Telearbeit und Teilzeit wird im Rechnungshof umgesetzt und auch in Anspruch genommen. Zum Stichtag 31. Dezember 2025 waren 35 Frauen und 6 Männer in Teilzeit. Dadurch wird die Vereinbarkeit von Familie und Beruf gefördert.
 (2) In den Jahren 2024 und 2025 nahmen 14 Mitarbeiterinnen Karenz nach dem Mutterschutzgesetz (BGBl. Nr. 221/1979) und 8 Mitarbeiter Karenz nach dem Väter-Karenzgesetz (BGBl. Nr. 651/1989) in Anspruch, 5 Mitarbeiter den Frühkarenzurlaub („Papamonat“).
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279296)
 
 ## § 8 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Unterrepräsentation**
 § 8. Die Bemühungen, Frauen für den Rechnungshof zu gewinnen, zeigen Erfolg: Zum Stichtag 31. Dezember 2025 weist der Rechnungshof insgesamt eine Frauenquote von 52,12 % auf. Im Prüfdienst sind Frauen – mit einem Anteil von 48,4 % (123 weibliche Prüferinnen und 131 männliche Prüfer) zum selben Stichtag – aber nach wie vor unterrepräsentiert (§ 11 Abs. 2 B-GlBG). Aber auch die Frauenquote im Prüfdienst steigt stetig (von 46,2 % zum 31. Dezember 2021 auf 48,4 % zum 31. Dezember 2025) und nähert sich sukzessive dem angestrebten Anteil von 50 % an.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279297)
 
 ## § 9 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Kommissionen und Arbeitsgruppen**
@@ -135,14 +135,14 @@ Frauen und Männer sind zum Stichtag 31. Dezember 2025 in Kommissionen im Rechnu
     - – Aufnahmekommission: 3 Frauen, 2 Männer
     - – Leistungsfeststellungskommission: 3 Frauen, 1 Mann
     - – Dienstprüfungskommission: 3 Frauen, 5 Männer
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279298)
 
 ## § 10 Frauenförderungsplan des Rechnungshofes 2026/2027
 **2. Abschnitt**
 **Darstellung des Soll-Zustandes (längerfristig) zur Beseitigung der Unterrepräsentation von Frauen**
 § 10. (1) Frauenquote im Prüfdienst: Im Prüfdienst sind Frauen trotz eines steten Anstiegs des Anteils (zuletzt von 47,6 % zum Stichtag 31. Dezember 2023 auf 48,4 % zum Stichtag 31. Dezember 2025) nach wie vor unterrepräsentiert. Der angestrebte Frauenanteil von 50 % wäre bei einer Nachbesetzung der 22 bis Ende des Jahres 2029 durch prognostizierte Abgänge im Prüfdienst (siehe unten im 3. Abschnitt) freiwerdenden Stellen mit 11 Frauen und 11 Männern erreicht.
 (2) Frauenanteil bei Leitungsfunktionen: In den Funktionen Sektionsleitung, Sektionsleitung-Stellvertretung, Bereichsleitung und Stabsstellenleitung ist bereits ein Frauenanteil von zumindest 50 % erfüllt. Dies bei allen Leitungsfunktionen zu erreichen, ist nur langfristig möglich; dazu müssten von 30 zu besetzenden Abteilungsleitungen bzw. 29 Abteilungsleitung-Stellvertretungen jeweils 15 Frauen diese Funktionen ausüben.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279299)
 
 ## § 11 Frauenförderungsplan des Rechnungshofes 2026/2027
 **3. Abschnitt**
@@ -160,7 +160,7 @@ Vom 1. Jänner 2024 bis 31. Dezember 2025 ausgeschiedene Bedienstete:
 | davon Prüfdienst | 7 | 12 | 19 |
 (2) Bis Ende des Jahres 2029 ist jedenfalls mit weiteren Abgängen von 15 Frauen (davon 7 im Prüfdienst) und 16 Männern (davon 15 im Prüfdienst), bedingt durch Erreichung des gesetzlichen Pensionsalters, zu rechnen.
 (3) Der Rechnungshof ist bei der Stellenausschreibung an einer vermehrten Bewerbung von Frauen interessiert und bringt dies dadurch zum Ausdruck, dass er in seinen Ausschreibungen Frauen besonders einlädt, sich zu bewerben.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279300)
 
 ## § 12 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Zielvorgaben des Rechnungshofes zur Erhöhung des Frauenanteils im Prüfdienst und in bestimmten Funktionen bis 31. Dezember 2027 gemäß § 11a Abs. 3 B-GlBG**
@@ -184,7 +184,7 @@ Diese verbindlichen Vorgaben beziehen sich auf Frauen, die zumindest gleich geei
 | Leitung Stabsstelle | 1 | - | 1 | 100,0 | –*) |
 *) keine Unterrepräsentation, daher keine Zielvorgabe erforderlich
 **) nur eine einzelne Funktion
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279301)
 
 ## § 13 Frauenförderungsplan des Rechnungshofes 2026/2027
 **4. Abschnitt**
@@ -200,7 +200,7 @@ Mit der Umsetzung dieses Frauenförderungsplanes werden insbesondere folgende Zi
 - 6. die Verbesserung der Vereinbarkeit von Beruf und Privatleben für Frauen und Männer;
 - 7. die Festlegung von geeigneten Maßnahmen und Vorgaben zur Erreichung eines Anteils von mindestens 50 % an weiblichen Bediensteten gemäß 2. Abschnitt des gegenständlichen Frauenförderungsplans (Darstellung des Soll-Zustands);
 - 8. die Förderung der Inanspruchnahme von Väterkarenz und Teilzeitbeschäftigung durch Männer mittels geeigneter Maßnahmen und deren Akzeptanz bei allen Mitarbeiterinnen und Mitarbeitern.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279302)
 
 ## § 14 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Organisation**
@@ -224,7 +224,7 @@ Version since 2026-07-11
   - – Gewährung von Karenzurlauben und Verwendungsänderungen,
   - – Ausschreibung von Fortbildungsseminaren und
   - – allgemeine Personalentscheidungen im Hinblick auf die Einhaltung des B-GlBG.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279303)
 
 ## § 15 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Aufnahme und beruflicher Aufstieg**
@@ -232,7 +232,7 @@ Version since 2026-07-11
 (2) Nach der Aufnahme sind die Bediensteten im Zuge von Welcome Days unter Mitwirkung der Gleichbehandlungsbeauftragten in die Organisation des Rechnungshofes einzuführen.
 (3) Der berufliche Aufstieg von Mitarbeiterinnen ist durch vorrangige Zulassung zu externen Bildungsveranstaltungen, insbesondere zur Führungskräfteausbildung, zu fördern.
 (4) Frauenförderung soll auf allen organisatorischen und hierarchischen Ebenen ansetzen. Frauen sollen gezielt, unter anderem bei Projekt- und Prüfungsleitungen und Arbeit in Eigenverantwortung, gefördert bzw. zur Übernahme von Führungspositionen motiviert werden.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279304)
 
 ## § 16 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Aus- und Fortbildung**
@@ -240,7 +240,7 @@ Version since 2026-07-11
 (2) Der Rechnungshof nimmt regelmäßig am Cross Mentoring Programm des Bundes teil: Im Programmjahr 2024/25 mit einer Mentorin; im Programmjahr 2025/26 mit einer Mentorin und drei Mentees. Unmittelbare Vorgesetzte haben die Möglichkeit, eine Teilnahme am Cross Mentoring Programm des Bundes im Rahmen des jährlichen Mitarbeitendengesprächs zu thematisieren.
 (3) Führungskräfteschulungen (Aus- und Weiterbildung) sollen auch Themen wie Frauenförderung und Bundes-Gleichbehandlungsgesetz beinhalten; darauf ist in den jeweiligen Mitarbeitendengesprächen – bei der Vereinbarung des Besuchs von Bildungsveranstaltungen – zu achten.
 (4) Für Frauen in Führungspositionen, insbesondere unmittelbar nach Übernahme einer solchen Funktion, soll die Teilnahme an Einzelsupervisionen bzw. Coachings ermöglicht werden.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279305)
 
 ## § 17 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Wiedereinstieg für die nach Mutterschutzgesetz und Väter-Karenzgesetz karenzierten Bediensteten**
@@ -248,24 +248,24 @@ Version since 2026-07-11
 (2) Nach Möglichkeit ist den karenzierten Bediensteten auf freiwilliger Basis in der Freizeit die Teilnahme an Dienstbesprechungen oder Schulungen zu gestatten.
 (3) Karenzierte Bedienstete sind über wesentliche Angelegenheiten (insbesondere Organisationsänderungen, Änderungen im Tätigkeitsbereich oder Funktionsausschreibungen) und über Aus- und Weiterbildungsmöglichkeiten zu informieren.
 (4) Den aus dem Karenzurlaub zurückkehrenden Bediensteten ist von Seiten ihrer unmittelbaren Vorgesetzten beim Dienstantritt ein Gespräch über die künftige Verwendung (Tätigkeiten und Entwicklungsmöglichkeiten) anzubieten; zuständige Sektionsleitungen sind beizuziehen. Die darin besprochenen Inhalte sind von den unmittelbaren Vorgesetzten in den darauf folgenden jährlichen Mitarbeitendengesprächen aufzugreifen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279306)
 
 ## § 18 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Teilzeitbeschäftigung und/oder Betreuungspflichten**
 § 18. (1) Vorgesetzte haben im Rahmen der Arbeitsplanung einer Organisationseinheit darauf zu achten, dass eine entsprechende Reduzierung der Aufgabenbereiche bei einem Umstieg auf Teilzeitbeschäftigung erfolgt.
 (2) Bei der Festlegung von dienstlichen Terminen ist nach Möglichkeit auf die Arbeitszeit von Teilzeitbeschäftigten und Personen mit (Kinder-)Betreuungspflichten Rücksicht zu nehmen.
 (3) Teilzeitbeschäftigung stellt per se keinen Hinderungsgrund für die Übernahme von Leitungsfunktionen dar.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279307)
 
 ## § 19 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Unterstützung der Gleichbehandlungsbeauftragten**
 § 19. Die Gleichbehandlungsbeauftragte, deren Stellvertretungen und die Kontaktfrau sind zur Wahrnehmung ihrer Aufgaben nach dem B-GlBG zu unterstützen. Die erforderlichen Ressourcen und Informationen sind ihnen zur Verfügung zu stellen.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279308)
 
 ## § 20 Frauenförderungsplan des Rechnungshofes 2026/2027
 **Sprachliche Gleichbehandlung**
 § 20. Als Maßnahme zur Bewusstseinsschärfung für die Gleichstellung der Geschlechter und für Frauenförderung haben gemäß § 10a B-GlBG alle an die Bediensteten adressierten Schriftstücke des Rechnungshofes Personenbezeichnungen in geschlechtsneutraler bzw. – wo dies nicht möglich ist – in weiblicher und männlicher Form zu enthalten.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279309)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

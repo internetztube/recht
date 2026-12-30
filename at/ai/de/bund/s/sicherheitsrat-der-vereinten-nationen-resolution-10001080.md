@@ -21,7 +21,7 @@ TÄTIG WERDEND nach Kapitel VII der Charta der Vereinten Nationen,
 - 6. WEIST den Ausschuß AN, bei der Abfassung seiner Beschlüsse zu bedenken, daß die Nahrungsmittel über die Vereinten Nationen in Zusammenarbeit mit dem Internationalen Komitee vom Roten Kreuz oder anderen geeigneten humanitären Organisationen bereitgestellt und von diesen oder unter ihrer Aufsicht verteilt werden sollten, um sicherzustellen, daß sie zu denjenigen gelangen, für die sie bestimmt sind;
 - 7. ERSUCHT den Generalsekretär, seine Guten Dienste einzusetzen, um die Lieferung und Verteilung von Nahrungsmitteln an Kuwait und Irak im Einklang mit den Bestimmungen dieser und anderer einschlägiger Resolutionen zu erleichtern;
 - 8. ERINNERT DARAN, daß die Resolution 661 (1990) keine Anwendung auf Lieferungen findet, die für rein medizinische Zwecke vorgesehen sind, empfiehlt jedoch in diesem Zusammenhang, daß medizinische Lieferungen unter der strengen Aufsicht der Regierung des Ausfuhrstaates oder geeigneter humanitärer Organisationen ausgeführt werden sollten.
-Version since 1990-10-10
+Version since 1990-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013375)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

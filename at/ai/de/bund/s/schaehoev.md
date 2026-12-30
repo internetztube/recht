@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 441/2002. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev/1.md)
-- [Anl. 1A to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev/2.md): Anlage 1A · Anlage 1B · Anlage 2
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev/1.md)
+- [§ 12 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev/2.md): Anlage 1A · Anlage 1B · Anlage 2
 - [Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev/3.md): Anlage 3
 
 ---

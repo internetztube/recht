@@ -4,6 +4,8 @@ short: "Auflassung eines für den Durchzugsverkehr entbehrlich gewordenen Abschn
 type: "verordnungen"
 first_published: "BGBl. II Nr. 272/2001"
 source_id: "20001448"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001448"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

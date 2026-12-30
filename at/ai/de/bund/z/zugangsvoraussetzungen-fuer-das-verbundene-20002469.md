@@ -18,7 +18,7 @@ Ordinance, first published BGBl. II Nr. 65/2003. [in force today (official)](htt
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Kürschner oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102636)
 
 ## § 2 Zugangsvoraussetzungen für das verbundene Handwerk der Kürschner und der Säckler (Lederbekleidungserzeugung)
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Säckler (Lederbekleidungserzeugung) (§ 94 Z 44 GewO 1994) als erfüllt anzusehen:
@@ -36,7 +36,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Säckler (Lederbekleidungserzeugung) oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102637)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Ermächtigung zur Veräußerung und Belastung von unbeweglichem Bundesve
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 125/2015"
 source_id: "20009323"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009323"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

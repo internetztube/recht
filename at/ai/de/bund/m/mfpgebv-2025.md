@@ -16,7 +16,7 @@ Ordinance, first published BGBl. II Nr. 174/2025. [in force today (official)](ht
 (6) Als Bemessungsgrundlage für die in Betracht kommenden Gebühren hinsichtlich der Abs. 2 bis 5 gilt das höchstzulässige Abfluggewicht nach den jeweiligen Luftfahrzeugzulassungsdokumenten („Maximum Take-off-weight“ – MTOW).
 (7) Sofern in allfälligen bestehenden privatrechtlichen Vereinbarungen und Verwaltungsübereinkommen Leistungen nach den Abs. 2, 4 und 5 bereits Berücksichtigung finden, ist die jeweilige Gebühr nicht zu entrichten.
 (8) Erfordert eine Benützung nach Abs. 1 einen erhöhten Personal- oder Sachaufwand, so ist ein Zuschlag in der Höhe von 100% der jeweils in Betracht kommenden Gebühr zu entrichten. Dies gilt nicht für die Hangarierungsgebühr.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271349)
 
 ## § 2 MFPGebV 2025
 **Militärflugplatz Aigen/Ennstal**
@@ -32,7 +32,7 @@ Version since 2025-08-01
 - 1. Die Landegebühr beträgt einheitlich 2,40 €.
 - 2. Eine Flugleitungsan- und -abfluggebühr ist nicht zu entrichten.
 (3) Die Parkgebühr und die Hangarierungsgebühr fallen jeweils mit dem Abstellen des in Frage kommenden Luftfahrzeuges über Nacht an.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271350)
 
 ## § 3 MFPGebV 2025
 **Militärflugplatz Wr. Neustadt/West**
@@ -45,7 +45,7 @@ Version since 2025-08-01
 - 3. eine Parkgebühr von 11,40 € pro Tag.
 (2) Für Segelflugzeuge ist § 2 Abs. 2 anzuwenden.
 (3) Die Parkgebühr fällt jeweils mit dem Abstellen des in Frage kommenden Luftfahrzeuges über Nacht an.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271351)
 
 ## § 4 MFPGebV 2025
 **Militärflugplatz Zeltweg**
@@ -89,7 +89,7 @@ Bei der Anwendung der vorstehenden Formel ist das MTOW (in Tonnen) auf volle Zeh
   - b) für Betonpisten 3,10 €.
 - 2. Eine Flugleitungsan- und -abfluggebühr ist nicht zu entrichten.
 (3) Nach Ablauf der parktariffreien Zeit von vier Stunden fällt die Parkgebühr jeweils für je angefangene 24 Stunden nach Abstellen des Luftfahrzeuges auf der zugewiesenen Parkposition an.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271352)
 
 ## § 5 MFPGebV 2025
 **Militärflugplatz Langenlebarn**
@@ -128,18 +128,18 @@ Bei der Anwendung der vorstehenden Formel ist das MTOW (in Tonnen) auf volle Zeh
 | je angefangene Tonne und je angefangene 24-Stunden-Periode, jedoch nicht weniger als die Gebühr bis 5 700 kg. |
 (2) Für Segelflugzeuge ist § 4 Abs. 2 anzuwenden.
 (3) Nach Ablauf der parktariffreien Zeit von vier Stunden fällt die Parkgebühr jeweils für je angefangene 24 Stunden nach Abstellen des Luftfahrzeuges auf der zugewiesenen Parkposition an.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271353)
 
 ## § 6 MFPGebV 2025
 **Kundmachung**
 § 6. Diese Verordnung ist auch in luftfahrtüblicher Weise kundzumachen.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271354)
 
 ## § 7 MFPGebV 2025
 **In- und Außerkrafttreten**
 § 7. (1) Diese Verordnung tritt mit 1. August 2025 in Kraft.
 (2) Mit Ablauf des 31. Juli 2025 tritt die Verordnung des Bundesministers für Landesverteidigung über die Gebühren bei der Benützung von Militärflugplätzen, BGBl. II Nr. 127/2008, außer Kraft.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271355)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

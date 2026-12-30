@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 15/2025. [in force today (official)](https:
 - 3. Pflege und Soziale Dienste (§ 4).
 (2) Das zur Berechnung des Kostenbeitrags des Hilfesuchenden maßgebliche Einkommen bemisst sich entsprechend den Bestimmungen des § 7 Abs. 3 Bgld. SHG 2024.
 (3) Das zur Berechnung des Kostenbeitrags der zum Unterhalt verpflichteten Angehörigen maßgebliche Einkommen bemisst sich entsprechend den Bestimmungen des § 8 Bgld. SHG 2024.
-Version since 2024-10-01
+Version since 2024-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027830)
 
 ## § 2 SOZIALHILFE-KOSTENBEITRAGSVERORDNUNG
 **§ 2**
@@ -25,7 +25,7 @@ Version since 2024-10-01
 - 1. Verfügt der Hilfesuchende über kein Einkommen, hat der gesetzlich zum Unterhalt verpflichtete Dritte unter Berücksichtigung allfälliger weiterer Unterhaltsverpflichtungen bis zu 33% seines monatlichen Durchschnitts-Nettoeinkommen als Unterhaltsleistung zu erbringen, wovon 80% als Kostenbeitrag zu leisten sind.
 - 2. Verfügen sowohl der Hilfesuchende als auch der Dritte über ein eigenes Einkommen, sind von der Summe der monatlichen Durchschnitts-Nettoeinkommen beider Personen, unter Berücksichtigung allfälliger weiterer Unterhaltsverpflichtungen, 40% als Bemessungsgrundlage heranzuziehen. Von dieser Bemessungsgrundlage ist das geringere monatliche Durchschnitts-Nettoeinkommen des Hilfesuchenden abzuziehen und von dem sich errechneten Restbetrag ein Kostenbeitrag in Höhe von 80% zu leisten.
 - 3. Verfügt der Dritte über kein Einkommen und besteht eine Unterhaltsverpflichtung des Hilfesuchenden gegenüber dem Dritten, gelten die Bestimmungen des Abs. 2 und 3 sinngemäß.
-Version since 2024-10-01
+Version since 2024-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027831)
 
 ## § 3 SOZIALHILFE-KOSTENBEITRAGSVERORDNUNG
 **§ 3**
@@ -38,7 +38,7 @@ Version since 2024-10-01
 - 2. Verfügen sowohl der Hilfesuchende als auch der Ehepartner oder eingetragene Partner über ein eigenes Einkommen, sind von der Summe der monatlichen Durchschnitts-Nettoeinkommen beider Personen, unter Berücksichtigung allfälliger weiterer Unterhaltsverpflichtungen, 40% als Bemessungsgrundlage heranzuziehen. Von dieser Bemessungsgrundlage ist das geringere monatliche Durchschnitts-Nettoeinkommen des Hilfesuchenden abzuziehen. Von dem sich errechneten Restbetrag ist ein Kostenbeitrag in Höhe von 80% zu leisten.
 - 3. Ist das Einkommen des Hilfesuchenden, welcher sich in einer Einrichtung befindet, höher als das Einkommen des Ehepartners oder des eingetragenen Partners gelten die Bestimmungen des § 2 Abs. 2 und 3 sinngemäß.
 - 4. Sonstige Personen, die zum Unterhalt gegenüber dem Hilfesuchenden verpflichtet sind, haben einen Kostenbeitrag in Höhe von 80% des gesetzlich errechneten und festgesetzten Unterhaltbetrages zu leisten.
-Version since 2024-10-01
+Version since 2024-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027832)
 
 ## § 4 SOZIALHILFE-KOSTENBEITRAGSVERORDNUNG
 **§ 4**
@@ -63,13 +63,13 @@ Version since 2024-10-01
 - 3. Diplomiertes Gesundheits- und Krankenpflegepersonal gemäß § 27 GuKG sowie Pflegeassistenz gemäß § 85 GuKG sowie Heimhilfe gemäß § 5 Bgld. SBBG oder mit einer gleichwertig anerkannten Ausbildung in einem anderen Bundesland maximal 80 Einsatzstunden;
 - 4. Ohne Pflegegeldbezug ist die Dauer der Unterstützung auf sechs Monate beschränkt.
 (6) Die Kosten der darüberhinausgehenden Einsatzstunden werden dem zumutbaren Kostenbeitrag gemäß Abs. 3 hinzugerechnet und sind jedenfalls von der hilfesuchenden Person selbst zu tragen.
-Version since 2024-10-01
+Version since 2024-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027833)
 
 ## § 5 SOZIALHILFE-KOSTENBEITRAGSVERORDNUNG
 **§ 5**
 **Inkrafttreten**
 Diese Verordnung tritt mit 1. Oktober 2024 in Kraft.
-Version since 2024-10-01
+Version since 2024-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027834)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

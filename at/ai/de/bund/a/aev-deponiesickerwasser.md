@@ -38,17 +38,17 @@ gebildet wird.
 - 3. Einsatz von Speichereinrichtungen zur Abminderung von Sickerwassermengen- und Schmutzfrachtspitzen;
 - 4. Einsatz physikalischer, physikalisch-chemischer oder chemischer Sickerwasserreinigungsverfahren (zB Sedimentation, Neutralisation, Filtration, Oxidation/Reduktion, Fällung/Flockung, Membrantechnik, Strippung, Adsorption, Biologie mit Nitrifikation und Entfernung der Stickstoffverbindungen) oder deren Kombinationen;
 - 5. vom Sickerwasser gesonderte Erfassung und Verwertung der bei der Sickerwasserreinigung anfallenden Rückstände oder deren externe Entsorgung (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102).
-Version since 2023-04-04 (BGBl. II Nr. 89/2023)
+Version since 2023-04-04 (BGBl. II Nr. 89/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252013)
 
 ## § 2 AEV Deponiesickerwasser
 § 2. (1) Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Sickerwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Kupfer (Nr. 8), Nickel (Nr. 9), Quecksilber (Nr. 10), Zink (Nr. 11), Ammonium (Nr. 12), Ammoniak (Nr. 13), Nitrit (Nr. 16), Sulfid (Nr. 17), TOC (Nr. 18), CSB (Nr. 19), AOX (Nr. 21), Kohlenwasserstoff-Index (Nr. 22) und BTXE (Nr. 23).
 (2) Für eine Einleitung gemäß § 1 Abs. 3 gilt § 5 AAEV.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214798)
 
 ## § 3 AEV Deponiesickerwasser
 § 3. Eine Einleitung gemäß § 1 Abs. 2 oder 3 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Sickerwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2004-05-28
+Version since 2004-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041284)
 
 ## § 4 AEV Deponiesickerwasser
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -60,14 +60,14 @@ Version since 2004-05-28
 - 2. Für den Parameter pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 (5) Für eine Einleitung gemäß § 1 Abs. 3 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214799)
 
 ## § 5 AEV Deponiesickerwasser
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 oder 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Sickerwasseremissionen aus Abfalldeponien, BGBl. Nr. 613/1992, sowie Abschnitt X der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 2 Abs. 1, § 4 Abs. 4, Anhang A Pkt. 1.4, Pkt. 22, Anhang A Fußnoten b), e) und i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
 (4) § 1 Abs. 4 Z 6 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2023-04-04 (BGBl. II Nr. 89/2023)
+Version since 2023-04-04 (BGBl. II Nr. 89/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252014)
 
 ## Anl. 1 AEV Deponiesickerwasser
 **Anhang A**
@@ -145,7 +145,7 @@ Version since 2023-04-04 (BGBl. II Nr. 89/2023)
 - h) Für die Überwachung der Sickerwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
 - i) Die Einleitung von Sickerwasser gemäß § 1 Abs. 2 ist nur zulässig, wenn für die Gesamtheit der Inhaltsstoffe des Sickerwassers ein biologischer Abbaugrad von zumindest 75% (65% bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 oder 3) im Abbautest nachgewiesen wird. Die Anforderung für den biologischen Abbaugrad gilt nicht, wenn das Sickerwasser vor der Einleitung in die öffentliche Kanalisation einer Reinigung unterzogen wird, sodass es danach einen TOC-Gehalt von nicht größer als 120 mg/l und einen CSB-Gehalt von nicht größer als 300 mg/l aufweist. Die Bestimmung der aeroben biologischen Abbaubarkeit hat mit der Methode betreffend „Abbaubarkeit – Zahn-Wellens-Verfahren“ gemäß Anlage A Abschnitt II der MVW zu erfolgen.
 - j) Die Vorschreibung der Emissionsbegrenzung ist bei Sickerwasser aus Deponien gemäß § 1 Abs. 2 Z 2 und 3 nicht erforderlich.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214801)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

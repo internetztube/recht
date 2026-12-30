@@ -8,7 +8,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 11. Juni 2013, G 31-33/2013-9,
 - 2. der Abschnitt „B. RECHTSANWALTSANWÄRTER“ in § 1 sowie § 3 Z 2 und die Wortfolge „und der Beitrag für Rechtsanwaltsanwärter gemäß § 1 B. P. 1 lit. a)“ in § 4 Z 2 der Beitragsordnung 2011 der Rechtsanwaltskammer Wien, beschlossen in der Plenarversammlung am 29. April 2010, kundgemacht auf der Internetseite der Rechtsanwaltskammer Wien am 30. Juni 2010, sowie
 - 3. § 5 Abs. 3 und § 9 Abs. 1 zweiter Satz der Geschäftsordnung der Rechtsanwaltskammer Wien und deren Ausschuss 2008, beschlossen in der Plenarversammlung am 24. April 2008, kundgemacht auf der Internetseite der Rechtsanwaltskammer Wien am 16. Mai 2008,
 gesetzwidrig waren.
-Version since 2013-08-14
+Version since 2013-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155308)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

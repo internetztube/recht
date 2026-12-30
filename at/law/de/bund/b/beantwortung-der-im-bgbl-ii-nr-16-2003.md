@@ -4,6 +4,8 @@ short: "Beantwortung der im BGBl. II Nr. 16/2003 kundgemachten Rechtsfrage gemä
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 104/2004"
 source_id: "20003234"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003234"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

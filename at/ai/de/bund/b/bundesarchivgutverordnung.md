@@ -7,13 +7,13 @@ Ordinance, first published BGBl. II Nr. 367/2002. [in force today (official)](ht
 § 1. (1) Diese Verordnung gilt für Schriftgut gemäß § 2 Z 2 des Bundesarchivgesetzes, das bei Bundesdienststellen oder bei einer ihrer Vorgängereinrichtungen in Erfüllung ihrer Aufgaben angefallen ist und sich bei einer Bundesdienststelle oder beim Österreichischen Staatsarchiv befindet.
 (2) Für Schriftgut, das bei Dienststellen angefallen ist, die gemäß § 3 Abs. 2 des Bundesarchivgesetzes eigene Archive führen, gelten nur § 2 Abs. 1 sowie die §§ 7 und 8.
 (3) Vom Geltungsbereich dieser Verordnung ist Schriftgut ausgenommen, das im Zuge gerichtlicher Verfahren bei Zivil- und Strafgerichten angefallen ist.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035898)
 
 ## § 2 Bundesarchivgutverordnung
 **Archivwürdigkeit von Schriftgut**
 § 2. (1) Das in der Anlage angeführte Schriftgut gilt grundsätzlich mit der Entstehung als Archivgut gemäß § 2 Z 3 des Bundesarchivgesetzes. Befindet sich in einem Akt (die Gesamtheit des Schriftgutes, das im Einzelfall sachlich eine Einheit bildet) solches Schriftgut, so gilt der gesamte Akt als Archivgut.
 (2) Schriftgut, das weder in der Anlage noch in der Verordnung der Bundesregierung über nicht archivwürdiges Schriftgut des Bundes, BGBl. II Nr. 366/2002, angeführt ist, gilt als Archivgut, wenn es vom Österreichischen Staatsarchiv innerhalb eines Jahres nach Anbietung (§ 4) als solches qualifiziert und im Sinne des § 3 Abs. 1 Z 1 gekennzeichnet wurde. Aus dem Vermerk muss erkennbar sein, welcher Bedienstete des Österreichischen Staatsarchivs diese Feststellung getroffen hat.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035899)
 
 ## § 3 Bundesarchivgutverordnung
 **Kennzeichnung von Schriftgut**
@@ -25,7 +25,7 @@ Version since 2002-10-01
 - 4. Schriftgut gemäß § 6 Abs. 3 des Bundesarchivgesetzes mit „unter Verschluss ins Archiv“ oder „V“.
 (2) Schriftgut gemäß Anlage zu § 2 Abs. 1, welches vor dem In-Kraft-Treten dieser Verordnung angefallen ist und sich noch bei den Bundesdienststellen befindet, ist von diesen nachträglich – spätestens bei seiner Anbietung (§ 4) – in allgemeiner Weise oder auf den jeweiligen Konvoluten oder Aktenstücken mit dem Vermerk „archivwürdig“ zu kennzeichnen.
 (3) Bei elektronischen Aktenführungssystemen ist vorzusorgen, dass die Kennzeichnung und Aussonderung des Schriftgutes nach den Kriterien gemäß Abs. 1 automationsunterstützt möglich ist.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035900)
 
 ## § 4 Bundesarchivgutverordnung
 **Anbieten und Übernahme von Schriftgut**
@@ -41,7 +41,7 @@ Version since 2002-10-01
 (5) Bei Schriftgut mit Daten, die nach dem Datenschutzgesetz zu löschen wären, weil sie zur Erreichung der Zwecke, für die sie ermittelt wurden, nicht mehr erforderlich sind (§ 5 Abs. 3 des Bundesarchivgesetzes), ist wie folgt vorzugehen:
 - 1. Schriftgut gemäß Anlage zu § 2 Abs. 1 ist ohne Löschung (Vernichtung) der Daten dem Österreichischen Staatsarchiv entsprechend § 5 Abs. 3 des Bundesarchivgesetzes zu übergeben;
 - 2. Schriftgut, das nicht unter § 3 Abs. 1 Z 2 fällt, ist vor Löschung (Vernichtung) der Daten dem Österreichischen Staatsarchiv zur Übernahme anzubieten. Bei Schriftgut, welches das Österreichische Staatsarchiv als Archivgut qualifiziert, ist entsprechend Z 1 vorzugehen; beim übrigen Schriftgut sind die Daten zu löschen (vernichten).
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035901)
 
 ## § 5 Bundesarchivgutverordnung
 **Skartierung von Schriftgut**
@@ -57,23 +57,23 @@ Version since 2002-10-01
 - 2. die Voraussetzungen gemäß Abs. 1 Z 2 und 3 vorliegen.
 (4) Zur Skartierung gemäß Abs. 1 bis 3 ist jene Bundesdienststelle verpflichtet, bei der sich das betreffende Schriftgut bei Eintreten der Voraussetzungen hierfür befindet. Schriftgut auf elektronischen Datenträgern ist von dieser bei Vorliegen der Skartierungsvoraussetzungen zu löschen.
 (5) Ist eine Frist gemäß Abs. 1 nicht vorgesehen, gilt die Aufbewahrungsfrist von sieben Jahren; bei Personalakten (Gesamtheit des Schriftgutes, welches das Dienstverhältnis einer bestimmten Person betrifft) beträgt die Aufbewahrungsfrist höchstens 120 Jahre nach der Geburt des Betroffenen.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035902)
 
 ## § 6 Bundesarchivgutverordnung
 **Anbietung von Archivgut an Landesarchive**
 § 6. (1) Das Österreichische Staatsarchiv ist ermächtigt, bei Vorliegen der Voraussetzungen gemäß § 3 Abs. 6 des Bundesarchivgesetzes Archivgut dem jeweiligen Landesarchiv unentgeltlich zu übertragen, anstatt es in den eigenen Bestand zu übernehmen, wenn die kostenfreie Nutzung dieses Archivgutes für den Bund sichergestellt ist.
 (2) Das Österreichische Staatsarchiv hat Verzeichnisse zu führen, aus denen ersichtlich ist, welches Archivgut von welchem Landesarchiv übernommen worden ist.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035903)
 
 ## § 7 Bundesarchivgutverordnung
 **Verweisungen**
 § 7. Soweit in dieser Verordnung auf Bestimmungen des Bundesarchivgesetzes und des Informationssicherheitsgesetzes verwiesen wird, sind diese in der Stammfassung anzuwenden.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035904)
 
 ## § 8 Bundesarchivgutverordnung
 **In-Kraft-Treten**
 § 8. Diese Verordnung tritt mit 1. Oktober 2002 in Kraft.
-Version since 2002-10-01
+Version since 2002-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40035905)
 
 ## Anl. 1 Bundesarchivgutverordnung
 **Anlage**
@@ -96,7 +96,7 @@ Version since 2002-10-01
 - 16. Schriftgut zu Restitutions- und Entschädigungsangelegenheiten (insbesondere das der Historikerkommission und Provenienzenforschungskommission);
 - 17. Schriftgut des Ergänzungswesens des Bundesministeriums für Landesverteidigung;
 - 18. Digital übermitteltes Schriftgut im Rahmen der Pilotphase des Digitalen Langzeitarchives.
-Version since 2017-11-09 (BGBl. II Nr. 305/2017)
+Version since 2017-11-09 (BGBl. II Nr. 305/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198844)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

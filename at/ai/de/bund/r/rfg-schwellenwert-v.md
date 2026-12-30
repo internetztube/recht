@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 55/2019. [in force today (official)](htt
 ## § 1 RfG Schwellenwert-V
 **Regelungsgegenstand**
 § 1. In dieser Verordnung werden die Schwellenwerte für Stromerzeugungsanlagen des Typs B, C und D gemäß Art 5 der Verordnung (EU) 2016/631 festgelegt.
-Version since 2019-04-27
+Version since 2019-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213327)
 NOTE: in force only until 2028-09-30
 
 ## § 2 RfG Schwellenwert-V
@@ -15,14 +15,14 @@ NOTE: in force only until 2028-09-30
 § 2. Die Schwellenwerte für die Maximalkapazität von Stromerzeugungsanlagen des Typs B, C und D im Sinne des Art. 5 Abs. 2 der Verordnung (EU) 2016/631 werden wie folgt festgesetzt:
 | Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs B | Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs C | Schwellenwert der Maximalkapazität von Stromerzeugungsanlagen des Typs D |
 | 0,25 MW | 35 MW | 50 MW |
-Version since 2019-04-27
+Version since 2019-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213328)
 NOTE: in force only until 2028-09-30
 
 ## § 3 RfG Schwellenwert-V
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 27. April 2019 in Kraft.
 (2) Diese Verordnung tritt mit dem Ablauf des 30. September 2028 außer Kraft.
-Version since 2024-04-03 (BGBl. II Nr. 96/2024)
+Version since 2024-04-03 (BGBl. II Nr. 96/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261269)
 NOTE: in force only until 2028-09-30
 
 ---

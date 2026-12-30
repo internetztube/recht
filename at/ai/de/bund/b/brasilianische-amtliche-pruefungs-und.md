@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 460/1981. [in force today (official)](https://
 
 ## § 0 Brasilianische amtliche Prüfungs- und Gewährzeichen für Edelmetalle
 *No text in this corpus, open it in RIS.*
-Version since 1981-10-17
+Version since 1981-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR11002538)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

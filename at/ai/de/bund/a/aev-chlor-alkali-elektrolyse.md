@@ -48,16 +48,16 @@ Abwasser aus Betrieben oder Anlagen mit Tätigkeiten gemäß Z 1 bis 3 darf nich
   - a) monatlich in der Soleausschleusung: Chlorat und Chlorid,
   - b) jährlich in der Soleausschleusung: Halogenierte organische Verbindungen (AOX), Sulfat, Eisen, Nickel,
   - c) kontinuierlich nahe am Entstehungsort: Freies Chlor (Redoxpotential).
-Version since 2017-03-04 (BGBl. II Nr. 59/2017)
+Version since 2017-03-04 (BGBl. II Nr. 59/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191461)
 
 ## § 2 AEV Chlor-Alkali-Elektrolyse
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33b Abs. 2 und 11 des Wasserrechtsgesetzes 1959 (WRG), BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2013, erfasst: Toxizität, Nickel, Freies Chlor, Ammonium und AOX.
-Version since 2017-03-04 (BGBl. II Nr. 59/2017)
+Version since 2017-03-04 (BGBl. II Nr. 59/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191462)
 
 ## § 3 AEV Chlor-Alkali-Elektrolyse
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Für einen Abwasserinhaltsstoff, dessen Emissionsbegrenzung in Anlage A als produktionsspezifische Fracht festgelegt ist, ergibt sich die höchstzulässige Tagesfracht aus der Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität für Chlorgas einer Anlage gemäß § 1 Abs. 1 (ausgedrückt in Tonnen Cl2 pro Tag).
-Version since 2017-03-04 (BGBl. II Nr. 59/2017)
+Version since 2017-03-04 (BGBl. II Nr. 59/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191463)
 
 ## § 4 AEV Chlor-Alkali-Elektrolyse
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -71,7 +71,7 @@ Version since 2017-03-04 (BGBl. II Nr. 59/2017)
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Abweichend von § 7 Abs. 8 Z 1 AAEV wird folgende Mindesthäufigkeit für einen maßgeblichen Abwasserinhaltsstoff gemäß § 4 Abs. 1 erster und zweiter Satz AAEV festgelegt: Der Parameter Freies Chlor ist im Rahmen der Eigenüberwachung mindestens einmal pro Monat zu messen.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwagemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214792)
 
 ## § 5 AEV Chlor-Alkali-Elektrolyse
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen des § 1 Abs. 1 hinsichtlich Quecksilber und Asbest sowie den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -81,13 +81,13 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - 1. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich nicht um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat sie gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von fünf Jahren nach Inkrafttreten der Verordnung den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Wurde für die Einleitung noch nie eine erstmalige generelle Anpassung gemäß § 33c WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 innerhalb von vier Jahren nach der Veröffentlichung des Durchführungsbeschlusses der Kommission über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung) (im Folgenden: IE-Richtlinie), ABl. Nr. L 334 vom 17. Dezember 2010 S 17, in der Fassung der Berichtigung ABl. Nr. L 158 vom 19. Juni 2012 S 25, in Bezug auf die Chloralkaliindustrie (ABl. L 332 vom 11. Dezember 2013, S 34) den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 - 2. Wurde für die Einleitung bereits einmal eine generelle Anpassungspflicht gemäß § 33c Abs. 1 WRG 1959 ausgelöst und handelt es sich um eine Anlage gemäß § 33c Abs. 6 Z 1 WRG 1959, so hat die Einleitung gemäß § 33c Abs. 1 WRG 1959 nach Maßgabe des § 33c Abs. 6 WRG 1959 bis spätestens 11. Dezember 2017 den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (5) § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 128/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214793)
 
 ## § 6 AEV Chlor-Alkali-Elektrolyse
 § 6. Durch diese Verordnung werden die Vorgaben folgender Rechtsakte der Europäischen Union hinsichtlich Industrieemissionen umgesetzt:
 - 1. Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates vom 24. November 2010 über Industrieemissionen (integrierte Vermeidung und Verminderung der Umweltverschmutzung),
 - 2. Durchführungsbeschluss der Kommission vom 9. Dezember 2013 über Schlussfolgerungen zu den besten verfügbaren Techniken (BVT) gemäß der Richtlinie 2010/75/EU des Europäischen Parlaments und des Rates über Industrieemissionen in Bezug auf die Chloralkaliindustrie (2013/732/EU), kundgemacht am 11. Dezember 2013 im Amtsblatt der Europäischen Union, ABl. Nr. L 332.
-Version since 2017-03-04 (BGBl. II Nr. 59/2017)
+Version since 2017-03-04 (BGBl. II Nr. 59/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191467)
 
 ## Anl. 1 AEV Chlor-Alkali-Elektrolyse
 **Anlage A**
@@ -117,7 +117,7 @@ Version since 2017-03-04 (BGBl. II Nr. 59/2017)
 - d) Die Vorschreibung ist nur bei Einsatz von Ammoniak als Extraktionsmittel für die Zellenlauge erforderlich.
 - e) Die Emissionsbegrenzung bezieht sich auf die Tonne installiertes Chlorgas – Produktionskapazität (ber. als Cl2).
 - f) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter Biochemischer Sauerstoffbedarf. Für die Überwachung der Abwasserbeschaffenheit kann entweder der Parameter TOC oder der Parameter CSB eingesetzt werden.
-Version since 2017-03-04 (BGBl. II Nr. 59/2017)
+Version since 2017-03-04 (BGBl. II Nr. 59/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191466)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

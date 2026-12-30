@@ -8,13 +8,13 @@ Ordinance, first published BGBl. II Nr. 67/2024. [in force today (official)](htt
 (2) Eine Berufspraxis kann im Rahmen eines (freien) Dienstverhältnisses oder einer selbstständigen Erwerbstätigkeit erworben werden.
 (3) Eine nützliche Berufstätigkeit liegt stets dann vor, wenn diese ihrem Inhalt nach einschlägig in Bezug auf den überwiegenden Teil der vorgesehenen Verwendung ist.
 (4) Berufstätigkeiten sind im vollen Umfang anrechenbar, wenn sie im Ausmaß einer Vollbeschäftigung zurückgelegt worden sind.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260567)
 
 ## § 2 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer vorgeschriebenen Berufspraxis**
 § 2. (1) Die gemäß § 38 Abs. 2b, 2c, 3 und 3a VBG und § 3 Abs. 2b, 3 und 3a Landesvertragslehrpersonengesetz 1966 – LVG, BGBl. Nr. 172/1966, sowie durch Verordnung gemäß § 38 Abs. 14 VBG und § 3 Abs. 14 LVG vorgeschriebenen Berufspraxiszeiten sind abweichend von § 1 bereits dann als Vordienstzeiten anzurechnen, wenn die der Berufspraxis vorangegangene abgeschlossene Hochschulbildung eine geeignete Qualifikation für die wahrgenommene berufliche Tätigkeit dargestellt hat.
 (2) Für die die Zuordnungserfordernisse für das Entlohnungsschema pd gemäß § 38 Abs. 7 VBG erfüllenden Lehrpersonen sind die nach der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 – BDG 1979, BGBl. Nr. 333/1979, als Ernennungserfordernis vorgeschriebenen Berufspraxiszeiten als Vordienstzeiten anzurechnen.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260568)
 
 ## § 3 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer zusätzlichen Berufspraxis für die Verwendung in fachtheoretischen oder fachpraktischen Unterrichtsgegenständen an berufsbildenden mittleren und höheren Schulen sowie an Berufsschulen und in allgemein bildenden Unterrichtsgegenständen (Quereinsteigerinnen und Quereinsteiger)**
@@ -39,7 +39,7 @@ Version since 2024-02-28
 - 7. Verwendung im Unterrichtsgegenstand Geschichte und Sozialkunde/Politische Bildung: Tätigkeit in einem Archiv oder Museum, Bibliotheks- oder Dokumentationsdienst;
 - 8. Verwendung im Unterrichtsgegenstand Geografie und Wirtschaftskunde: Tätigkeit in der Wirtschaftswissenschaft, Raumplanung, Geodynamik oder Meteorologie;
 - 9. Verwendung im Unterrichtsgegenstand Bildnerische Erziehung oder im technischen und textilen Werkunterricht: Tätigkeit als freischaffende Künstlerin oder als freischaffender Künstler.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260569)
 
 ## § 4 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Berufspraxiszeiten für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Allgemeinbildung (§ 38 Abs. 2 und 7 VBG, § 3 Abs. 2 und 7 LVG)**
@@ -52,7 +52,7 @@ Version since 2024-02-28
 - 4. für im Unterrichtsgegenstand Bewegung und Sport ausgebildete Lehrpersonen: Tätigkeiten als Trainer/in im sportlichen Bereich, Fitnesstrainerin oder Fitnesstrainer;
 - 5. für im Unterrichtsgegenstand Bildnerische Erziehung oder im technischen und textilen Werkunterricht ausgebildete Lehrpersonen: Tätigkeit als freischaffende Künstlerin oder als freischaffender Künstler,
 - 6. eine berufliche Tätigkeit in der Jugendwohlfahrt mit dem Schwerpunkt Betreuung von Kindern und Jugendlichen.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260570)
 
 ## § 5 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer Unterrichts- bzw. Lehrtätigkeit**
@@ -62,18 +62,18 @@ Version since 2024-02-28
 sind im Ausmaß von bis zu zwölf Jahren als Vordienstzeit anzurechnen.
 (2) Zeiten einer Lehrtätigkeit an einer Universität oder Fachhochschule sind im Ausmaß von bis zu acht Jahren als Vordienstzeit anzurechnen.
 (3) Zeiten einer Unterrichtstätigkeit im Rahmen der Erwachsenenbildung sind im Ausmaß von bis zu sechs Jahren, davon Zeiten außerhalb des zu unterrichtenden Fachgebietes im Umfang von bis zu drei Jahren, als Vordienstzeit anzurechnen.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260571)
 
 ## § 6 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung zusätzlicher Vordienstzeiten**
 § 6. Berufspraxiszeiten, die über die in den §§ 3 bis 5 festgelegten Höchstgrenzen hinausgehen, können im Rahmen der Obergrenze von zwölf Jahren dann angerechnet werden, wenn diese zusätzlichen Zeiten zu einer weiteren erheblichen Verbesserung des Arbeitserfolges führen.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260572)
 
 ## § 7 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Sie ist auf Lehrpersonen anzuwenden, für die die Vordienstzeiten mit Wirksamkeit des Beginns des Schuljahres 2023/2024 oder danach festzustellen sind.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. II Nr. 283/2015 außer Kraft. Die Verordnung BGBl. II Nr. 283/2015 ist auf Lehrpersonen, die nicht von Abs. 1 zweiter Satz erfasst sind, anzuwenden.
-Version since 2024-02-28
+Version since 2024-02-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260573)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

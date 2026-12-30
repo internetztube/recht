@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 12/1998. [in force today (official)](https:
 (1) Dem Landeshauptmann, dem Landeshauptmannstellvertreter, den Mitgliedern der Burgenländischen Landesregierung und des Burgenländischen Landtages sowie dem Direktor des Burgenländischen Landes-Rechnungshofes gebühren Bezüge nach diesem Gesetz. Mitglieder des Burgenländischen Landtages, die sich in Karenzurlaub befinden (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 der Geschäftsordnung des Burgenländischen Landtages), haben für diese Zeit keinen Anspruch auf Bezüge und sonstige Leistungen nach diesem Gesetz.
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe” bezeichnet.
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
-Version since 2022-03-02 (LGBl. Nr. 12/2022)
+Version since 2022-03-02 (LGBl. Nr. 12/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024507)
 
 ## § 2 Bgld. LBG
 **2. Abschnitt**
@@ -19,7 +19,7 @@ Version since 2022-03-02 (LGBl. Nr. 12/2022)
 (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 9 872,57 Euro.
 (2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 11 634,27 Euro.
 (3) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
-Version since 2026-01-01 (LGBl. Nr. 16/2026)
+Version since 2026-01-01 (LGBl. Nr. 16/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029099)
 
 ## § 3 Bgld. LBG
 **§ 3**
@@ -39,7 +39,7 @@ des Ausgangsbetrages nach § 2 Abs. 1.
 (3) Neben der Funktion des Präsidenten des Landtages und des Klubobmannes im Landtag darf - abgesehen von den ersten drei Monaten nach der Bestellung - kein Beruf mit Erwerbsabsicht ausgeübt werden.
 (4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
 (5) Organe, die nach Abs. 3 oder § 2 des Unvereinbarkeits- und Transparenz-Gesetzes keinen anderen Beruf ausüben dürfen, üben ihre Funktion hauptberuflich im Sinne dieses Landesgesetzes aus. Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, sowie die Funktion eines nebenberuflichen Bürgermeisters gelten nicht als Ausübung eines Berufes mit Erwerbsabsicht.
-Version since 2025-07-17 (LGBl. Nr. 55/2025)
+Version since 2025-07-17 (LGBl. Nr. 55/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028238)
 
 ## § 4 Bgld. LBG
 **§ 4**
@@ -47,13 +47,13 @@ Version since 2025-07-17 (LGBl. Nr. 55/2025)
 (1) Der Anspruch auf Bezüge beginnt mit dem Tag der Angelobung und endet mit dem Tag des Ausscheidens aus der Funktion.
 (2) Wird außer im Fall des Abs. 3 die Funktion nicht während des ganzen Monats ausgeübt, gebührt in diesem Monat für jeden Tag der Funktionsausübung nur ein Dreißigstel des Bezuges.
 (3) Scheidet ein Organ durch Tod aus seiner Funktion aus, gebührt der Bezug bis zum Ende des betreffenden Monats.
-Version since 2022-03-02 (LGBl. Nr. 12/2022)
+Version since 2022-03-02 (LGBl. Nr. 12/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024509)
 
 ## § 5 Bgld. LBG
 **§ 5**
 **Sonderzahlung**
 Außer den Bezügen gebührt dem Organ für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von einem Sechstel der Summe der Bezüge, die ihm nach diesem Gesetz für das betreffende Kalendervierteljahr tatsächlich zustehen (13. und 14. Monatsbezug).
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007106)
 
 ## § 6 Bgld. LBG
 **§ 6**
@@ -73,7 +73,7 @@ besteht.
 - 2. ein Anspruch auf Pension deswegen nicht besteht, weil das Organ einen hierfür erforderlichen Antrag nicht gestellt hat.
 (5) Hat ein Anspruchsberechtigter auf Grund einer früheren Tätigkeit eine dem Abs. 1 vergleichbare Leistung nach diesem Gesetz, nach bundesrechtlichen Vorschriften, nach anderen landesrechtlichen Vorschriften oder nach Vorschriften der Europäischen Gemeinschaften erhalten, ist diese auf den nunmehr gebührenden Anspruch anzurechnen.
 (6) Im übrigen gelten die Bestimmungen dieses Gesetzes über die Bezüge auch für die Bezugsfortzahlung.
-Version since 2012-07-01 (LGBl. Nr. 7/2013)
+Version since 2012-07-01 (LGBl. Nr. 7/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014143)
 
 ## § 7 Bgld. LBG
 **§ 7**
@@ -81,7 +81,7 @@ Version since 2012-07-01 (LGBl. Nr. 7/2013)
 (1) Die Bezüge sind im voraus am Anfang eines jeden Monates auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlungen am vorhergehenden Arbeitstag auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
 (3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ergeben sich bei Berechnung des demgemäß gebührenden Nettobetrags Centbeträge, so sind diese Beträge auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
-Version since 2002-01-01 (LGBl. Nr. 32/2001)
+Version since 2002-01-01 (LGBl. Nr. 32/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002072)
 
 ## § 8 Bgld. LBG
 **3. Abschnitt**
@@ -90,7 +90,7 @@ Version since 2002-01-01 (LGBl. Nr. 32/2001)
 **Dienstwagen**
 (1) Dem Präsidenten des Burgenländischen Landtages und den Mitgliedern der Burgenländischen Landesregierung gebührt ein Dienstwagen.
 (2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 6,86% des Ausgangsbetrages nach § 2 Abs. 2 zu leisten.
-Version since 2024-01-01 (LGBl. Nr. 34/2024)
+Version since 2024-01-01 (LGBl. Nr. 34/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026623)
 
 ## § 9 Bgld. LBG
 **§ 9**
@@ -101,7 +101,7 @@ Version since 2024-01-01 (LGBl. Nr. 34/2024)
 (4) Der Ermittlung der Anreisedauer ist das für das Mitglied zeitlich günstigste Verkehrsmittel zugrunde zu legen.
 (5) Die Aufwendungen im Sinne des Abs. 1 sind bei der Landtagsdirektion spätestens drei Monate nach Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Burgenländischen Landtages für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
 (6) Ändern sich die für die Berechnung maßgebenden Verhältnisse wesentlich und auf Dauer, ist eine Neuberechnung durchzuführen. Das Mitglied des Burgenländischen Landtages hat derartige Änderungen anzuzeigen.
-Version since 2024-01-01 (LGBl. Nr. 34/2024)
+Version since 2024-01-01 (LGBl. Nr. 34/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026624)
 
 ## § 10 Bgld. LBG
 **§ 10**
@@ -113,7 +113,7 @@ Version since 2024-01-01 (LGBl. Nr. 34/2024)
 sind nach den nach den Bestimmungen des 3. Hauptstücks des Landesbeamten-Besoldungsrechtsgesetzes 2001 - LBBG 2001, LGBl. Nr. 67, in der für die Landesbeamtinnen und Landesbeamten jeweils geltenden Fassung abzugelten, soweit in Abs. 2 nicht anderes bestimmt wird.
 (2) Für die im Abs. 1 Z 1 angeführten Organe ist die Nächtigungsgebühr in der Höhe der tatsächlichen Kosten festzusetzen. Diesen Organen gebührt für Reisen im Inland keine Tagesgebühr.
 (3) Die Abs. 1 und 2 sind auf Dienstreisen insoweit nicht anzuwenden, als ihre Kosten vom Land unmittelbar getragen werden (Staatsreisen).
-Version since 2022-03-02 (LGBl. Nr. 12/2022)
+Version since 2022-03-02 (LGBl. Nr. 12/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024510)
 
 ## § 11 Bgld. LBG
 **4. Abschnitt**
@@ -155,7 +155,7 @@ ab 1985 10,35%
 - 1956 11,77%
 - 1955 11,82%
 (2) Abs. 1 und 1a und die §§ 12 und 13 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
-Version since 2015-07-09 (LGBl. Nr. 64/2014)
+Version since 2015-07-09 (LGBl. Nr. 64/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016850)
 
 ## § 12 Bgld. LBG
 **§ 12**
@@ -167,13 +167,13 @@ Version since 2015-07-09 (LGBl. Nr. 64/2014)
 - 2. für alle übrigen Organe 23,6%
 der Beitragsgrundlage gemäß § 11 für jeden Monat des Anspruchs auf Bezug oder auf Bezugsfortzahlung. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen. Für jene Kalendermonate, für die von dem Organ ein Pensionsversicherungsbeitrag in der Höhe von 11,75 % des Bezuges oder der Bezugsfortzahlung an das Land geleistet wurde, beträgt der Anrechnungsbetrag 22,8 % der Beitragsgrundlage gemäß § 11.
 (4) Der Anrechnungsbetrag ist jeweils für einen Kalendermonat, ein Kalenderhalbjahr oder ein Kalenderjahr zu leisten, und zwar spätestens am letzten Tag des Kalendermonats, Kalenderhalbjahres oder Kalenderjahres. Endet der Anspruch auf Bezüge oder auf Bezugsfortzahlung nach diesem Gesetz, so ist der Anrechnungsbetrag bei monatlicher Leistung innerhalb eines Monats, ansonsten innerhalb von drei Monaten nach dem Beendigungszeitpunkt zu leisten.
-Version since 2013-01-01 (LGBl. Nr. 7/2013)
+Version since 2013-01-01 (LGBl. Nr. 7/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014146)
 
 ## § 13 Bgld. LBG
 **§ 13**
 **Anrechnung**
 Die gemäß § 12 Abs. 3 berücksichtigten vollen Monate gelten als Beitragsmonate der Pflichtversicherung im Sinne der vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007114)
 
 ## § 14 Bgld. LBG
 **5. Abschnitt**
@@ -186,7 +186,7 @@ in die vom jeweiligen Organ ausgewählte Pensionskasse oder an ein von ihm ausge
 (2) Die übrigen, von Abs. 1 nicht erfaßten Organe können sich durch Erklärung zur Leistung eines Beitrages in eine von ihnen ausgewählte Pensionskasse verpflichten. Bei Abgabe einer solchen Erklärung durch das Organ
 - 1. verringern sich die ihm nach den §§ 3 und 4 gebührenden Bezüge auf zehn Elftel und
 - 2. ist für das Organ ein Beitrag von 10% der gemäß Z 1 verringerten Bezüge und Sonderzahlungen an die Pensionskasse zu leisten.
-Version since 2022-03-02 (LGBl. Nr. 12/2022)
+Version since 2022-03-02 (LGBl. Nr. 12/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024511)
 
 ## § 15 Bgld. LBG
 **6. Abschnitt**
@@ -194,13 +194,13 @@ Version since 2022-03-02 (LGBl. Nr. 12/2022)
 **§ 15**
 **Verzichtsverbot**
 Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
-Version since 2012-07-01 (LGBl. Nr. 7/2013)
+Version since 2012-07-01 (LGBl. Nr. 7/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014147)
 
 ## § 16 Bgld. LBG
 **§ 16**
 **Verfahren**
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
-Version since 1998-07-01
+Version since 1998-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007117)
 
 ## § 17 Bgld. LBG
 **§ 17**
@@ -211,7 +211,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 3. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre (BezBegrBVG), BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2017,
 - 4. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2024,
 - 5. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021.
-Version since 2025-01-01 (LGBl. Nr. 35/2025)
+Version since 2025-01-01 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028141)
 
 ## § 18 Bgld. LBG
 **§ 18**
@@ -238,14 +238,14 @@ Version since 2025-01-01 (LGBl. Nr. 35/2025)
 (18) § 3 Abs. 1, 3 und 5 in der Fassung des Gesetzes LGBl. Nr. 55/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (19) Die in § 2 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 16/2026 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 Abs. 1 und 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre (BezBegrBVG) entfällt bis 31. Dezember 2026.
 (20) § 2 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 16/2026 tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01 (LGBl. Nr. 16/2026)
+Version since 2026-01-01 (LGBl. Nr. 16/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029100)
 
 ## § 19 Bgld. LBG
 **§ 19**
 **Übergangsbestimmungen zur Novelle LGBl. Nr. 7/2013**
 (1) Abweichend von § 12 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist der Bemessung des Anrechnungsbetrags für Kalendermonate vor dem 1. Jänner 2013 § 12 Abs. 3 in der bis zum Ablauf des 31. Dezember 2012 geltenden Fassung zugrunde zu legen.
 (2) Abweichend von § 12 Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 7/2013 ist bis zum 31. März 2014 ein Anrechnungsbetrag für alle Kalendermonate vor dem 1. Juli 2012 zu leisten, wenn in diesen Monaten Pensionsversicherungsbeiträge nach § 12 Abs. 1 entrichtet worden sind und für diese Zeiten noch kein Anrechnungsbetrag nach § 12 Abs. 3 geleistet wurde.
-Version since 2013-11-30 (LGBl. Nr. 66/2013)
+Version since 2013-11-30 (LGBl. Nr. 66/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015016)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

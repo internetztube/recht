@@ -4,6 +4,8 @@ short: "Übergang einer ERP-Verbindlichkeit der indischen Regierung auf den Bund
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 317/1979"
 source_id: "10004303"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004303"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

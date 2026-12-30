@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 150/2002. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/smsg/1.md): Bundesamt für Soziales und Behindertenwesen · Unmittelbare Bundesverwaltung · Aufgaben · Kontaktdatenbank (KDB) · Leitung · Aufgaben des Amtsleiters bzw. der Amtsleiterin · Aufgaben des Landesstellenleiters bzw. der Landesstellenleiterin · Geschäftsordnung und …
-- [§ 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/smsg/2.md): Vollziehung
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/smsg/1.md): Bundesamt für Soziales und Behindertenwesen · Unmittelbare Bundesverwaltung · Aufgaben · Kontaktdatenbank (KDB) · Leitung · Aufgaben des Amtsleiters bzw. der Amtsleiterin · Aufgaben des Landesstellenleiters bzw. der Landesstellenleiterin · Geschäftsordnung und …
+- [§ 11 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/smsg/2.md): In-Kraft-Treten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

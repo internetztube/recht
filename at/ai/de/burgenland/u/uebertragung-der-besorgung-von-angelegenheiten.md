@@ -12,7 +12,7 @@ Angelegenheiten der Gemeinde Weichselbaum
 auf die Bezirkshauptmannschaft Jennersdorf;
   - b) Bezirkshauptmannschaft Oberwart
 Angelegenheiten der Gemeinden Rechnitz und Unterkohlstätten auf die Bezirkshauptmannschaft Oberwart.
-Version since 1992-04-30
+Version since 1992-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004551)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

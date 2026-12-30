@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 1/2006. [in force today (official)](http
 - 1. fachlich-methodische Kompetenzen gemäß der Anlage 1,
 - 2. sozialkommunikative Kompetenzen und Selbstkompetenzen gemäß der Anlage 2 und
 - 3. wissenschaftliche Kompetenzen gemäß der Anlage 3.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073694)
 
 ## § 2 FH-Heb-AV
 **Mindestanforderungen an die Hebammenausbildung**
@@ -24,7 +24,7 @@ berücksichtigt.
 - 1. Anhangs „Studienprogramm für Hebammen“ Teil B der Richtlinie 80/155/EWG und
 - 2. Anhangs V Nummer 5.5.1. „Ausbildungsprogramm für Hebammen“ Bereich B der Richtlinie 2005/36/EG
 berücksichtigt.
-Version since 2016-01-18 (BGBl. II Nr. 11/2016)
+Version since 2016-01-18 (BGBl. II Nr. 11/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178911)
 
 ## § 3 FH-Heb-AV
 **Gestaltung der Hebammenausbildung**
@@ -43,32 +43,32 @@ Version since 2016-01-18 (BGBl. II Nr. 11/2016)
 - 8. Die Eignung einer Praktikumsstelle ist gegeben, wenn die erforderliche Personal- und Sachausstattung sowie die Durchführung der in der Anlage 5 vorgesehenen Praktikumsbereiche sichergestellt sind.
 - 9. Die Anleitung im Rahmen der Hebammenausbildung an den Praktikumsstellen erfolgt im Einvernehmen und unter kontinuierlicher Rückkoppelung mit den jeweiligen Lehrenden des Fachhochschul-Bakkalaureatsstudiengangs.
 - 10. An den Praktikumsstellen ist sichergestellt, dass eine fachkompetente Person gemäß § 5 höchstens zwei Studierende gleichzeitig anleitet und kontinuierlich betreut (Ausbildungsschlüssel 1:2).
-Version since 2016-01-18 (BGBl. II Nr. 11/2016)
+Version since 2016-01-18 (BGBl. II Nr. 11/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178912)
 
 ## § 4 FH-Heb-AV
 **2. Abschnitt**
 **Mindestanforderungen an die Studierenden, die Lehrenden und die Praktikumsanleitung**
 **Mindestanforderungen an die Studierenden**
 § 4. Als Voraussetzung für die Aufnahme in einen Fachhochschul-Bakkalaureatsstudiengang für die Hebammenausbildung ist festzulegen, dass die für die Ausübung des Hebammenberufs erforderliche berufsspezifische und gesundheitliche Eignung vorzuliegen hat. In einem Aufnahmeverfahren ist das Vorliegen dieser Voraussetzung zu prüfen.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073697)
 
 ## § 5 FH-Heb-AV
 **Mindestanforderungen an die Lehrenden der fachspezifischen und medizinischen Inhalte**
 § 5. (1) Die Lehrenden der fachspezifischen Inhalte in einem Fachhochschul-Bakkalaureatsstudiengang für die Hebammenausbildung müssen eine Hebammenausbildung abgeschlossen haben.
 (2) Die Lehrenden der medizinischen Inhalte in einem Fachhochschul-Bakkalaureatsstudiengang für die Hebammenausbildung müssen die Ausbildung als Arzt/Ärztin abgeschlossen haben.
 (3) Darüber hinaus können für fachspezifische und medizinische Inhalte Personen herangezogen werden, die auf Grund ihrer einschlägigen Qualifikation und Berufserfahrung besonders für die Vermittlung spezieller Lehrinhalte geeignet sind.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073698)
 
 ## § 6 FH-Heb-AV
 **Mindestanforderungen an die Praktikumsanleitung**
 § 6. Die Praktikumsanleitung für die Hebammenausbildung an den Praktikumsstellen gemäß der Anlage 5 hat durch fachkompetente Personen zu erfolgen, die
 - 1. über eine mindestens einjährige facheinschlägige Berufserfahrung in einem für das jeweilige Praktikum relevanten Berufsfeld verfügen und
 - 2. pädagogisch geeignet sind.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073699)
 
 ## § 7 FH-Heb-AV
 § 7. § 2 Abs. 1a und § 3 Abs. 3 Z 3 in der Fassung der Verordnung BGBl. II Nr. 11/2016 treten mit 18. Jänner 2016 in Kraft.
-Version since 2016-01-16 (BGBl. II Nr. 11/2016)
+Version since 2016-01-16 (BGBl. II Nr. 11/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178913)
 
 ## Anl. 1 FH-Heb-AV
 **Anlage 1**
@@ -91,7 +91,7 @@ Sie haben gelernt, berufsspezifische und medizinische Kenntnisse sowie Kenntniss
 - 13. entsprechend den ethischen Prinzipien und berufsspezifischen rechtlichen Grundlagen handeln;
 - 14. lebensbedrohende Zustände erkennen und entsprechende lebensrettende Sofortmaßnahmen einleiten oder durchführen;
 - 15. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073700)
 
 ## Anl. 2 FH-Heb-AV
 **Anlage 2**
@@ -106,7 +106,7 @@ Die Absolventinnen/Absolventen haben sozialkommunikative Kompetenzen und Selbstk
 - 6. nach berufsrechtlichen, ökonomischen und ökologischen Grundsätzen arbeiten;
 - 7. den Anforderungen des lebenslangen Lernens und der Fortbildungsverpflichtung unter dem Aspekt einer kontinuierlichen Anpassung an medizinisch-wissenschaftliche Erkenntnisse gerecht werden, um die Qualität der Berufsausübung zu gewährleisten;
 - 8. zur Weiterentwicklung des Hebammenberufs beitragen.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073701)
 
 ## Anl. 3 FH-Heb-AV
 **Anlage 3**
@@ -117,7 +117,7 @@ Die Absolventinnen/Absolventen haben wissenschaftliche Kompetenzen erworben, um 
 - 2. forschungsrelevante Fragestellungen aus dem berufsspezifischen Bereich formulieren;
 - 3. relevante wissenschaftliche Forschungsmethoden auswählen und anwenden sowie die erhobenen Daten für die Beantwortung der Fragestellungen aufbereiten;
 - 4. wissenschaftliche Erkenntnisse und Phänomene zur beruflichen und wissenschaftlichen Weiterentwicklung nutzbar machen.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073702)
 
 ## Anl. 4 FH-Heb-AV
 **Anlage 4**
@@ -151,7 +151,7 @@ Berufsspezifische Grundlagen und Disziplinen einschließlich Bezugswissenschafte
 - o. angewandte Forschung und Entwicklung;
 - p. Grundlagen der Betriebswirtschaftslehre und Betriebsmanagement;
 - q. Qualitätssicherung.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073703)
 
 ## Anl. 5 FH-Heb-AV
 **Anlage 5**
@@ -167,7 +167,7 @@ Die Hebammenausbildung an den Praktikumsstellen hat mindestens folgende Tätigke
 - 8. Beobachtung und Pflege von Neugeborenen einschließlich Frühgeborene, Spätgeborene sowie untergewichtige oder kranke Neugeborene, die eine besondere Pflege benötigen;
 - 9. Pflege von Patientinnen mit Erkrankungen im Bereich der Gynäkologie und Geburtshilfe;
 - 10. Einführung in die Pflegemaßnahmen auf dem Gebiet der konservativen und operativen Medizin.
-Version since 2006-01-06
+Version since 2006-01-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073704)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

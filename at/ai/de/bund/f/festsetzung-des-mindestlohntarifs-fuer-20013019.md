@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 257/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272934)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
@@ -26,7 +26,7 @@ NOTE: in force only until 2026-12-31
 (2) Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß § 4 Abs. 1 Z 1 lit. a bis d des Hausbesorgergesetzes erforderlichen Materialien gebührt der Hausbesorgerin bzw. dem Hausbesorger ein monatlicher Zuschlag zum Entgelt in der Höhe von 20% der im § 2 Abs. 1 Z 1 und 2 festgesetzten Beträge. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
 (3) Wer in der vorgeschriebenen Sperrzeit die Dienste der Hausbesorgerin bzw. des Hausbesorgers oder der bestellten Vertretung zum Öffnen des Tores in Anspruch nimmt, hat hierfür an die Hausbesorgerin oder den Hausbesorger bzw. deren oder dessen Vertretung ein Sperrgeld zu entrichten, das bei Öffnen des Tores vor Mitternacht 6,23 €, nach Mitternacht 7,27 € zu betragen hat.
 (4) Der sich aus Abs. 1 und 2 ergebende Auszahlungsbetrag ist kaufmännisch auf 10 Cent zu runden und von der Hauseigentümerin bzw. vom Hauseigentümer monatlich im Nachhinein zu leisten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272935)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
@@ -49,13 +49,13 @@ NOTE: in force only until 2026-12-31
 (7) Für vereinbarte Anwesenheitspflicht zur Verrichtung anderer als der in § 4 Abs. 1 und 3 des Hausbesorgergesetzes genannten Dienstleistungen gebührt ein Stundenlohn von 9,86 €. An Sonn- und Feiertagen erhöht sich dieser Stundenlohn um 100%.
 (8) Für die Betreuung von maschinellen Waschküchen gebühren je Waschmaschine samt allfälligen Zusatzgeräten 26,68 € monatlich. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 (9) Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Mülltonnenabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272936)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
 **Gehsteigbetreuung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteigfläche die gemäß § 2 Abs. 1 Z 3 dazu festgesetzte Entlohnung.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272937)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
@@ -63,19 +63,19 @@ NOTE: in force only until 2026-12-31
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr außerdem ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für den Juni zustehenden Lohnes auszuzahlen. Die Weihnachtsremuneration ist spätestens mit der Auszahlung des für den November zustehenden Lohnes auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272938)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272939)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 6/2024/XXVI/99/6, BGBl. II Nr. 345/2024 , und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272940)
 NOTE: in force only until 2026-12-31
 
 ---

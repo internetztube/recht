@@ -4,6 +4,8 @@ short: "Lehrplan der Polytechnischen Schule und Lehrplan für das Berufsvorberei
 type: "verordnungen"
 first_published: "BGBl. II Nr. 236/1997"
 source_id: "10010046"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010046"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

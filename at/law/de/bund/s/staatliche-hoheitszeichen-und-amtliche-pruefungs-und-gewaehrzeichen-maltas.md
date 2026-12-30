@@ -4,6 +4,8 @@ short: "Staatliche Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen Mal
 type: "kundmachungen"
 first_published: "BGBl. Nr. 482/1991"
 source_id: "10002990"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002990"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

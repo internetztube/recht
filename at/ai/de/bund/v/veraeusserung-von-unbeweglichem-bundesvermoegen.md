@@ -9,11 +9,11 @@ Verfügungen über unbewegliches Bundesvermögen ermächtigt:
 **Verkauf**
 | zu Schilling |
 | Grundstück Nr. 246/1 Wald, inneliegend in EZ 379, sowie Grundstücke Nr. 247 Baufläche, Garten, Sonstige, Nr. .249 Baufläche und Nr. .1247 Baufläche, inneliegend in EZ 69, je Grundbuch 72195 Waidmannsdorf | 64 900 000 |
-Version since 2000-11-04
+Version since 2000-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012526)
 
 ## § 2 Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2000-11-04
+Version since 2000-11-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012527)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 400/2002. [in force today (official)](https
 
 ## § 0 Name, Abkürzung und Emblem - Organisation for Joint Armament Co-operation
 *No text in this corpus, open it in RIS.*
-Version since 2002-11-06
+Version since 2002-11-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR30002507)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,15 +20,15 @@ Ordinance, first published BGBl. II Nr. 43/2019. [in force today (official)](htt
 - 5. Berufsoffiziere auf Planstellen
   - a) der Dienstklassen III bis VI der Verwendungsgruppe H 2,
   - b) der Dienstklassen III bis VII der Verwendungsgruppe H 1.
-Version since 2019-04-01
+Version since 2019-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213210)
 
 ## § 2 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von nachgeordneten Dienstbehörden
 § 2. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter.
-Version since 2019-04-01
+Version since 2019-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213211)
 
 ## § 3 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von nachgeordneten Dienstbehörden
 § 3. Diese Verordnung tritt mit 1. April 2019 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Landesverteidigung betreffend die Ausübung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz, BGBl. II Nr. 576/2003, außer Kraft.
-Version since 2019-04-01
+Version since 2019-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

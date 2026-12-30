@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 56/2012. [in force today (official)](https:
 **§ 1**
 **Anwendungsbereich**
 Diese Richtlinien gelten für sämtliche Veröffentlichungen gemäß § 2 Abs. 1 Z 1 und 2 Medienkooperations- und -förderungs-Transparenzgesetz - MedKF-TG, BGBl. I Nr. 125/2011, (im Folgenden „Veröffentlichungen“), die von Organen des Landes oder der Gemeinden mit mindestens 10.000 Einwohnern in Auftrag gegeben werden.
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013650)
 
 ## § 2 AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN
 **§ 2**
@@ -14,13 +14,13 @@ Version since 2012-08-02
 (1) Bei der Beauftragung einer Veröffentlichung ist der Auftragnehmer vertraglich dazu zu verpflichten, eine eindeutige Kennzeichnung vorzunehmen.
 (2) Veröffentlichungen in Radio- und Fernsehprogrammen sowie in Sendungen von Abrufdiensten sind mit den Worten „entgeltliche Einschaltung des/der“ oder „Eine entgeltliche Information des/der“ oder „bezahlte Anzeige des/der“ jeweils unter Beifügung der Bezeichnung des Organs des betreffenden Rechtsträgers oder eines diesen eindeutig identifizierbaren Logos zu kennzeichnen. Veröffentlichungen in einem periodischen Druckwerk, einem wiederkehrenden elektronischen Medium oder auf einer Website sind die Worte „entgeltliche Einschaltung“ oder „bezahlte Anzeige“ deutlich sichtbar beizufügen.
 (3) Veröffentlichungen gemäß § 2 Abs. 1 Z 2 MedKF-TG sind so zu gestalten, dass eine Verwechslung mit dem redaktionellen Teil des Mediums ausgeschlossen ist.
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013651)
 
 ## § 3 AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN
 **§ 3**
 **Eindeutiger inhaltlicher Bezug zur Tätigkeit**
 Im Sinne von § 3a Abs. 1 erster Satz iVm Abs. 2 Z 2 MedKF-TG muss bei einer Veröffentlichung der inhaltliche Zusammenhang mit dem Wirkungsbereich eines Rechtsträgers oder der Bezug zur Tätigkeit dieses Rechtsträgers eindeutig gegeben sein. Zu diesem Zweck dürfen Veröffentlichungen ausschließlich jene Aufgaben thematisieren, die zum Aufgabenbereich des Rechtsträgers zählen. Dazu zählen auch Tätigkeiten, die erst nach abgeschlossenem Gesetzgebungsverfahren zu einem späteren Zeitpunkt in Wirksamkeit treten, wie etwa Informationen über den Inhalt von Begutachtungsentwürfen und Regierungsvorlagen.
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013652)
 
 ## § 4 AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN
 **§ 4**
@@ -36,13 +36,13 @@ Version since 2012-08-02
 - 6. barrierefreie Zugänge zu den Angeboten des Rechtsträgers,
 - 7. Hilfestellungen für Bürgerinnen und Bürger in bestimmten Lebenslagen,
 - 8. Informationen, die im öffentlichen Interesse stehen, innerhalb des Wirkungsbereichs eines Rechtsträgers.
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013653)
 
 ## § 5 AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN
 **§ 5**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und gilt für sämtliche nach diesem Zeitpunkt verbreiteten Veröffentlichungen.
-Version since 2012-08-02
+Version since 2012-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013654)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

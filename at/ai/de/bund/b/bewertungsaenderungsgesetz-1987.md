@@ -24,7 +24,7 @@ Der Hektarsatz für die Betriebszahl 100 gemäß § 38 Abs. 1 in Verbindung mit 
 **ABSCHNITT VI**
 **Vollziehung**
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2001-06-27 (BGBl. I Nr. 59/2001)
+Version since 2001-06-27 (BGBl. I Nr. 59/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019026)
 
 ## Art. 4 Bewertungsänderungsgesetz 1987
 **Artikel IV**
@@ -37,7 +37,7 @@ Version since 2001-06-27 (BGBl. I Nr. 59/2001)
 - 5. Die nächste Hauptveranlagung der Vermögensteuer ist zum 1. Jänner 1993 durchzuführen.
 (Anm.: Z 6 Änderung des Pensionskassengesetzes, BGBl. Nr. 281/1990).
 - 7. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1991-12-31
+Version since 1991-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160642)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Der Verlauf einer zusätzlichen Abfahrtsrampe der Anschlußstelle Velden/West de
 Die neu herzustellende Abfahrtsrampe beginnt bei km 0,306 des bestehenden Zubringers und stellt die Verbindung zur B 83 Kärntner Straße her.
 Im einzelnen ist der Verlauf der neu herzustellenden Abfahrtsrampe aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei der Marktgemeinde Velden am Wörther See aufliegenden Planunterlagen im Maßstab 1:500 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1992-03-14
+Version since 1992-03-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152952)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

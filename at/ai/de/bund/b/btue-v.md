@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 158/2007. [in force today (official)](ht
 **Allgemeines**
 **Anwendungsbereich**
 § 1. Diese Verordnung ist auf Wiederkäuer (Nutztiere und Gatterwild) anzuwenden, die in Tierhaltungsbetrieben gemäß § 1 Abs. 2 TGG gezüchtet oder gehalten werden.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088578)
 
 ## § 2 BTÜ-V
 **Begriffsbestimmungen und Verweisungen**
@@ -23,7 +23,7 @@ Version since 2007-07-15
 - 9. Vektor(en): Insekten vorwiegend der Gattung „Culicoides“ oder andere blutsaugende Insekten, die das Bluetongue-Virus übertragen können;
 - 10. Vektorfallen: Fangvorrichtungen für Insekten der Gattung „Culicoides“.
 (2) Soweit in dieser Verordnung auf Bestimmungen in anderen Verordnungen der Bundesministerin für Gesundheit, Familie und Jugend verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114883)
 
 ## § 3 BTÜ-V
 **2. Abschnitt**
@@ -40,25 +40,25 @@ Version since 2010-01-21 (BGBl. II Nr. 24/2010)
 (6) Die Durchführung des Überwachungsprogrammes – einschließlich eines allfälligen Einsatzes von Sentineltieren – obliegt gemäß § 2 Abs. 4 TGG den Bezirksverwaltungsbehörden und ist vom jeweiligen Landeshauptmann zu koordinieren.
 (7) Als Blutproben im Sinne von § 4 und § 5 Abs. 1 können auch Blutproben verwendet werden, die im Rahmen von periodischen Untersuchungen, anderen staatlichen Überwachungsprogrammen oder anlässlich der Schlachtung genommen werden.
 (8) Die gemäß den §§ 4 und 5 zu untersuchenden Tiere müssen, sofern sie in Tierhaltungsbetrieben gemäß § 1 Abs. 2 TGG gehalten werden, auf Grund ihrer Ohrmarkennummer gemäß Tierkennzeichnungs- und Registrierungsverordnung 2009, BGBl. II Nr. 291 oder Rinderkennzeichnungs-Verordnung 2008, BGBl. II Nr. 201, eindeutig identifizierbar sein. Sollte eine derartige Einzeltierkennzeichnung noch nicht vorhanden sein, so ist sie im Rahmen der Probennahme unverzüglich vorzunehmen.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114884)
 
 ## § 4 BTÜ-V
 **Probenahme und Untersuchung gemäß Stichprobenplan**
 § 4. Nach Maßgabe des Stichprobenplans gemäß § 3 sind durch die amtlichen Tierärzte Blutproben von empfänglichen Tieren zu entnehmen und zur Untersuchung auf Bluetongue (bei Sentineltieren Antikörperuntersuchung, ansonsten Antigen-Untersuchung) an das nationale Referenzlabor einzusenden.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114885)
 
 ## § 5 BTÜ-V
 **Probenahme und Untersuchung von Sentineltieren**
 § 5. (1) Sofern die Seuchenlage dies erfordert, spätestens aber ab dem Zeitpunkt der Einrichtung von Bluetongue-Schutz- oder Überwachungszonen im Bundesgebiet, sind im Rahmen des Überwachungsprogrammes gemäß § 3 auch Sentineltiere durch Entnahme von Proben in regelmäßigen Abständen auf das Vorhandensein von spezifischen Bluetongue-Antikörpern zu untersuchen.
 (2) Der Einsatz und die Auswahl der Sentineltiere haben hierbei auf der Grundlage veterinärfachlicher Gesichtspunkte nach Maßgabe des Einsatzplans für Sentineltiere (§ 3) durch die Bezirksverwaltungsbehörden zu erfolgen und sind vom jeweiligen Landeshauptmann zu koordinieren.
 (3) Die Sentineltiere sind – zusätzlich zur Ohrmarkennummer – dauerhaft als solche zu kennzeichnen und vom amtlichen Tierarzt zu registrieren. Verbringungen, Verenden, Töten oder Schlachten von Sentineltieren sind vom Betriebsinhaber bzw. Tierbesitzer unverzüglich der zuständigen Bezirksverwaltungsbehörde zu melden. Die Bezirksverwaltungsbehörde hat in diesen Fällen unverzüglich andere, als Sentineltiere geeignete, Tiere als Ersatz auszuwählen. Als Sentineltiere sind bevorzugt solche Tiere auszuwählen, deren Verbleib im Betrieb über einen längeren Zeitraum vorgesehen ist.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114886)
 
 ## § 6 BTÜ-V
 **Überwachung des Vorhandenseins von Vektoren**
 § 6. (1) Im Rahmen des von der Bundesministerin für Gesundheit, Familie und Jugend zu erstellenden Überwachungsprogramms (§ 3) sind an geeigneten Stellen Vektorfallen aufzustellen. Das Fanggut ist von amtlichen Tierärzten oder anderen geeigneten Personen gemäß § 2 Abs. 6 TGG zumindest einmal pro Woche den Fallen zu entnehmen und an das nationale Referenzlabor einzusenden.
 (2) Nach Einlangen der Fanggut-Sendungen beim nationalen Referenzlabor hat dieses deren entomologische Auswertung und Bestimmung mit dem Ziel zu veranlassen, dass allenfalls darin vorhandene Mücken der Gattung Culicoides nach Art und Geschlecht identifiziert, zahlenmäßig erfasst und für allfällige weitere Untersuchungen selektiert und aufbereitet werden.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088583)
 
 ## § 7 BTÜ-V
 **Pflichten des Betriebsinhabers bzw. Tierbesitzers**
@@ -68,23 +68,23 @@ Version since 2007-07-15
 - 3. Verbringungen, Verenden, Töten oder Schlachten von Sentineltieren unverzüglich der zuständigen Bezirksverwaltungsbehörde zu melden (§ 5 Abs. 3),
 - 4. die Aufstellung von Vektorfallen (§ 6 Abs. 1) zu dulden und den behördlichen Organen bei der Aufstellung und dem Betrieb dieser Fallen die nötige Hilfestellung zu leisten, sowie
 - 5. die zu untersuchenden Tiere bei angekündigten Untersuchungen so bereitzuhalten, dass eine Probennahme durch den amtlichen Tierarzt bei fünf Tieren längstens binnen einer halben Stunde möglich ist.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114887)
 
 ## § 8 BTÜ-V
 **Nationales Referenzlabor**
 § 8. (1) Das nationale Referenzlabor hat die erforderlichen Untersuchungen, der gemäß den §§ 4 und 5 genommenen Proben, auf Bluetongue-Antikörper bzw. -Antigen durchzuführen. Als Untersuchungsmethoden sind hierbei entsprechend validierte und wissenschaftlich anerkannte Untersuchungsverfahren zulässig, die von der EU oder dem OIE vorgesehen sind.
 (2) Das nationale Referenzlabor hat den Bundesminister für Gesundheit und den jeweiligen Landeshauptmann über Ergebnisse der in Abs. 1 genannten Untersuchungen einmal pro Monat schriftlich zu informieren. Falls Hinweise auf das Vorhandensein von Bluetongue festgestellt werden, so hat die Mitteilung dieser Ergebnisse sofort, gegebenenfalls zusätzlich auch mündlich oder fernmündlich zu erfolgen.
-Version since 2010-01-21 (BGBl. II Nr. 24/2010)
+Version since 2010-01-21 (BGBl. II Nr. 24/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114888)
 
 ## § 9 BTÜ-V
 **Vorgangsweise nach Feststellung von Hinweisen auf das Vorhandensein des Bluetongue-Virus in Vektoren**
 § 9. Werden im Rahmen der vorgenannten Untersuchungen Hinweise auf das Vorhandensein des Bluetongue-Virus in Vektoren festgestellt, so kann die Bundesministerin für Gesundheit, Familie und Jugend, sofern dies aus epidemiologischer Sicht erforderlich ist, genauere epidemiologische Untersuchungen, anordnen. Die Durchführung dieser Untersuchungen obliegt gemäß § 2 Abs. 4 TGG den Bezirksverwaltungsbehörden und ist vom jeweiligen Landeshauptmann zu koordinieren.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088586)
 
 ## § 10 BTÜ-V
 **Vorgangsweise bei Verdacht oder Ausbruch von Bluetongue**
 § 10. Wird bei Tieren empfänglicher Arten ein Verdacht auf Bluetongue festgestellt oder ein Bluetongue-Ausbruch bestätigt, so ist gemäß den Bestimmungen der Bluetongue-Bekämpfungsverordnung, BGBl. II Nr. 515/2006, vorzugehen.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088587)
 
 ## § 11 BTÜ-V
 **3. Abschnitt**
@@ -95,17 +95,17 @@ Version since 2007-07-15
 - 2. die Anschaffung und den Betrieb der Vektorfallen gemäß § 6 Abs. 1 (Materialkosten; erforderlichenfalls auch Stromkosten),
 - 3. die Auswertungen, Bestimmungen und Untersuchungen gemäß § 6 Abs. 2, § 8 und § 9,
 sind gemäß § 7 Abs. 2 TGG vom Bund zu tragen.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088588)
 
 ## § 12 BTÜ-V
 **Personenbezogene Bezeichnungen**
 § 12. Bei allen in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088589)
 
 ## § 13 BTÜ-V
 **In-Kraft-Treten**
 § 13. Diese Verordnung tritt mit 15. Juli 2007 in Kraft.
-Version since 2007-07-15
+Version since 2007-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088590)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

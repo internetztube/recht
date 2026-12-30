@@ -4,6 +4,8 @@ short: "Europäisches Patentübereinkommen – Kundmachung einer Änderung der A
 type: "verordnungen"
 first_published: "BGBl. Nr. 603/1995"
 source_id: "20010460"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010460"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

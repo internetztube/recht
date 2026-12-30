@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 67/2006. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 § 1. (1) Der „Auslandsösterreicher-Fonds“ (in der Folge als „AÖF“ bezeichnet) dient der Unterstützung bedürftiger österreichischer Staatsbürger im Ausland.
 (2) Der AÖF besitzt eigene Rechtspersönlichkeit und hat seinen Sitz und Gerichtsstand in Wien.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077601)
 
 ## § 2 AÖF-G
 **Aufgaben des AÖF**
@@ -14,7 +14,7 @@ Version since 2007-01-01
 (2) In besonderen Härtefällen können auch frühere österreichische Staatsbürger und Kinder österreichischer Staatsbürger, die ihren Hauptwohnsitz im Ausland haben, Zuwendungen zur Linderung außerordentlicher materieller Not erhalten, sofern dem AÖF über die Aufgabenerfüllung gemäß Abs. 1 hinaus Mittel zur Verfügung stehen.
 (3) Die Leistungen des AÖF erfolgen im Rahmen der Privatwirtschaftsverwaltung.
 (4) Ein Rechtsanspruch auf eine Zuwendung besteht nicht.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077602)
 
 ## § 3 AÖF-G
 **Mittel des AÖF**
@@ -23,12 +23,12 @@ Version since 2007-01-01
 - 2. durch Zuwendungen sonstiger Gebietskörperschaften,
 - 3. durch Zuwendungen Dritter.
 (2) Der AÖF ist von allen bundesgesetzlichen Abgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit. Unentgeltliche Zuwendungen an den AÖF sowie unentgeltliche Zuwendungen des AÖF sind von der Erbschafts- und Schenkungssteuer befreit.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077603)
 
 ## § 4 AÖF-G
 **Verarbeitung personenbezogener Daten**
 § 4. Zum Zweck der Gewährung von Fondsmitteln haben die Antragsteller ihren Namen, ihr Geburtsdatum, gegebenenfalls ihre Kontonummer, und den Grund des Ansuchens dem AÖF zu übermitteln.
-Version since 2018-05-25 (BGBl. I Nr. 37/2018)
+Version since 2018-05-25 (BGBl. I Nr. 37/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40203305)
 
 ## § 5 AÖF-G
 **Wechselseitige Hilfeleistungspflichten**
@@ -37,7 +37,7 @@ Version since 2018-05-25 (BGBl. I Nr. 37/2018)
 (2) Insbesondere haben die österreichischen Vertretungsbehörden im Ausland bei der Erfüllung der Aufgaben des AÖF mitzuwirken.
 (3) Der AÖF ist zu einem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften verpflichtet.
 (4) Alle mit den Aufgaben des AÖF betrauten Organe des AÖF sowie sonstige von diesem zur Erfüllung seiner Aufgaben herangezogene Personen sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Tätigkeit im Rahmen des AÖF bekannt gewordenen Tatsachen verpflichtet, soweit gesetzlich nicht anderes bestimmt ist oder der mit der Unterstützung aus dem AÖF bedachte Staatsbürger zu einer Übermittlung der ihn betreffenden personenbezogenen Daten ausdrücklich eingewilligt hat.
-Version since 2018-05-25 (BGBl. I Nr. 37/2018)
+Version since 2018-05-25 (BGBl. I Nr. 37/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40203306)
 
 ## § 6 AÖF-G
 **Organe**
@@ -45,7 +45,7 @@ Version since 2018-05-25 (BGBl. I Nr. 37/2018)
 - - das Kuratorium,
 - - der Geschäftsführer.
 (2) Das Bundesministerium für auswärtige Angelegenheiten leistet dem AÖF technische und administrative Unterstützung und stellt das erforderliche Personal zur Verfügung.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077606)
 
 ## § 7 AÖF-G
 **Kuratorium**
@@ -53,7 +53,7 @@ Version since 2007-01-01
 (2) Der Vorsitzende, die Mitglieder und die Ersatzmitglieder werden auf Grund eines Vorschlags des Bundesministers für auswärtige Angelegenheiten von der Bundesregierung auf die Dauer von fünf Jahren bestellt. Ihre Namen sind auf geeignete Weise zu veröffentlichen. Eine wiederholte Bestellung ist zulässig. Der Vorschlag hat auch Vertreter der Bundesländer zu enthalten.
 (3) Die Bundesregierung hat ein Mitglied vor Ablauf seiner Funktionsperiode abzuberufen, wenn es seine Funktion zurücklegt oder Umstände eintreten, die es für die weitere Ausübung seiner Funktion ungeeignet erscheinen lassen.
 (4) Die Mitglieder des Kuratoriums üben ihr Amt ehrenamtlich aus. Zur Ausübung ihrer Funktion erforderliche Auslagen, wie etwa Reisekosten, werden ihnen aus Fondsmitteln unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes ersetzt.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077607)
 
 ## § 8 AÖF-G
 **Aufgaben des Kuratoriums**
@@ -70,14 +70,14 @@ Version since 2007-01-01
 (4) Das Kuratorium kann die Genehmigung von Zuwendungen gemäß Abs. 1 Z 5, die den Betrag von jährlich 1 500 € insgesamt pro Begünstigten nicht übersteigen, je zwei Kuratoriumsmitgliedern gemeinsam - über Vorschlag des Geschäftsführers im betreffenden Zuwendungsfall - übertragen. Kommt kein einstimmiger Beschluss der beiden Kuratoriumsmitglieder zustande, so hat das Kuratorium über das betreffende Ersuchen zu entscheiden.
 (5) Das Kuratorium hat jährlich einen Finanzplan zu erstellen, der sich an den voraussichtlich zur Verfügung stehenden Mitteln zu orientieren hat und dem Bundesminister für auswärtige Angelegenheiten bis zum 15. Dezember des vorangehenden Jahres zur Genehmigung vorzulegen ist.
 (6) Das Kuratorium hat für jedes abgelaufene Kalenderjahr einen Geschäftsbericht samt Rechnungsabschluss zu erstellen und dem Bundesminister für auswärtige Angelegenheiten bis zum 31. März des Folgejahres vorzulegen. Dieser hat eine Information über die Finanzgebarung (Reinvermögen, Bestands- und Erfolgsrechnung) zu enthalten.
-Version since 2020-07-25 (BGBl. I Nr. 83/2020)
+Version since 2020-07-25 (BGBl. I Nr. 83/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224707)
 
 ## § 9 AÖF-G
 **Sitzungen und Beschlussfassung**
 § 9. (1) Die Sitzungen des Kuratoriums werden vom Vorsitzenden, bei dessen Verhinderung von dessen Stellvertreter einberufen. Ein Vertreter des Bundesministeriums für auswärtige Angelegenheiten nimmt ohne Stimmrecht an den Kuratoriumssitzungen teil. Der Geschäftsführer und/oder der stellvertretende Geschäftführer kann zu den Sitzungen beigezogen werden. Auf Verlangen von drei Mitgliedern des Kuratoriums oder des Bundesministers für auswärtige Angelegenheiten hat der Vorsitzende zu einer Sitzung innerhalb eines Monats einzuladen.
 (2) Zu einer Beschlussfassung des Kuratoriums ist die Anwesenheit von vier Mitgliedern einschließlich des Vorsitzenden erforderlich. Eine Beschlussfassung kann vom Vorsitzenden auch im Schriftwege herbeigeführt werden; sie hat jedoch in einer Sitzung zu erfolgen, wenn mindestens drei Mitglieder des Kuratoriums dies verlangen.
 (3) Das Kuratorium fasst seine Beschlüsse mit einfacher Mehrheit der Anwesenden oder bei schriftlicher Abstimmung mit einfacher Mehrheit der Mitglieder des Kuratoriums. Beschlüsse über die Bestellung des Geschäftsführers gemäß § 8 Abs. 1 Z 3 und über Richtlinien gemäß § 8 Abs. 1 Z 4 bedürfen sowohl einer vorherigen schriftlichen Ankündigung an alle Mitglieder als auch einer Zweidrittelmehrheit der sich an der Abstimmung beteiligenden Mitglieder.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077609)
 
 ## § 10 AÖF-G
 **Geschäftsführer**
@@ -86,7 +86,7 @@ Version since 2007-01-01
 (3) Das Kuratorium stellt dem Geschäftsführer zur Erfüllung seiner Aufgaben eine entsprechende Infrastruktur zur Verfügung. Insoweit der Geschäftsführer nicht ohnehin ehrenamtlich tätig ist, ist er entsprechend seiner für die Funktion erforderlichen Kenntnisse und den für die Tätigkeit notwendigen Zeitaufwand zu entlohnen. Zur Ausübung seiner Funktion erforderliche Auslagen, wie etwa Reisekosten, werden ihm aus Fondsmitteln unter sinngemäßer Anwendung der Reisegebührenvorschrift des Bundes ersetzt.
 (4) Der Geschäftsführer hat die laufenden Geschäfte des AÖF nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen. Zu seinen Aufgaben zählen unter anderem auch die Vorbereitung der Beschlüsse des Kuratoriums und der Entscheidungen über Zuwendungen im Sinn des § 8 Abs. 4 sowie die Dokumentation und Archivierung. Er hat eine rasche Erledigung der an den AÖF gerichteten Anträge sicher zu stellen.
 (5) Der Geschäftsführer haftet in Ausübung seiner Aufgaben für die Sorgfalt eines ordentlichen Unternehmers.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077610)
 
 ## § 11 AÖF-G
 **Aufsicht und Gebarungskontrolle**
@@ -94,7 +94,7 @@ Version since 2007-01-01
 (2) Der Bundesminister für auswärtige Angelegenheiten genehmigt den für jeweils ein Kalenderjahr zu erstellenden Finanzplan und den Rechnungsabschluss, sofern die hiefür maßgeblichen gesetzlichen Bestimmungen eingehalten sind.
 (3) Der Bundesminister für auswärtige Angelegenheiten ist berechtigt, Überprüfungen vorzunehmen und die von ihm angeforderten Unterlagen einzusehen. Die Organe des AÖF sind in diesem Zusammenhang verpflichtet, alle zweckdienlichen Auskünfte zu erteilen und Geschäftsstücke vorzulegen. In Erfüllung des Aufsichtsrechts erforderliche Weisungen sind in schriftlicher Form zu erteilen.
 (4) Die Gebarung des AÖF unterliegt der Prüfung des Rechnungshofes.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077611)
 
 ## § 12 AÖF-G
 **Auflösung**
@@ -102,12 +102,12 @@ Version since 2007-01-01
 (2) Die Auflösung des AÖF ist in geeigneter Form zu verlautbaren.
 (3) Bei Auflösung des AÖF gehen allenfalls vorhandene Restmittel anteilsmäßig auf den Bund sowie die Bundesländer über; sie sind für die in § 2 dieses Gesetzes umschriebenen Zwecke zu verwenden.
 (4) Das gesamte Aktenmaterial des AÖF ist nach dessen Auflösung vom Staatsarchiv zu verwahren. Für Art und Dauer der Verwahrung gelten die bestehenden Bundesvorschriften.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077612)
 
 ## § 13 AÖF-G
 **Schlussbestimmungen**
 § 13. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sich diese auf Frauen und Männer in gleicher Weise.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077613)
 
 ## § 14 AÖF-G
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2007 in Kraft.
@@ -116,14 +116,14 @@ Version since 2007-01-01
 (4) Die von der Bundesregierung vor In-Kraft-Treten dieses Gesetzes bestellten Mitglieder und Ersatzmitglieder des Kuratoriums üben ihre Funktion bis zu deren vorgesehenem Ende aus.
 (5) § 5 Abs. 4 sowie die Überschrift zu § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 treten mit 25. Mai 2018 in Kraft.
 (6) § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2020-07-25 (BGBl. I Nr. 83/2020)
+Version since 2020-07-25 (BGBl. I Nr. 83/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224708)
 
 ## § 15 AÖF-G
 § 15. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 3 Abs. 2 der Bundesminister für Finanzen,
 - 2. hinsichtlich des § 5 sowie § 7 Abs. 3 die Bundesregierung, und
 - 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für auswärtige Angelegenheiten.
-Version since 2007-01-01
+Version since 2007-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077615)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

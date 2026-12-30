@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 36/1987. [in force today (official)](https:
 - a) die Teilnahme der im Burgenland wohnhaften Arbeitnehmer an der fortschreitenden Entwicklung der österreichischen Volkswirtschaft zu sichern,
 - b) die Mobilität der Arbeitnehmer in beruflicher und örtlicher Hinsicht zu erhöhen.
 (2) Das Land wird als Träger von Privatrechten Einrichtungen und Maßnahmen fördern, die den Zielsetzungen des Abs. 1 dienen und im Interesse des Landes gelegen sind, um dabei durch die Arbeitsmarktstruktur und sonstige Ursachen bedingte Nachteile und Belastungen der Arbeitnehmer auszugleichen oder zu vermeiden.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003137)
 
 ## § 2 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 2**
@@ -24,7 +24,7 @@ Version since 1988-01-01
 - e) Förderung der Umschulung und Weiterbildung von Arbeitnehmern, insbesondere dann, wenn der Teilnehmer an solchen berufsbildenden und berufsfortbildenden Veranstaltungen aus diesem Grunde Einkommensverluste hinnehmen muß und eine erhebliche Qualifikationsverbesserung erreicht wird (Qualifikationsförderung);
 - f) Zuschüsse für die Weiterbildung von Frauen, die nach den Jahren der Haushaltsführung und Kindererziehung wieder ins Berufsleben eintreten wollen, deren Qualifikation sich jedoch aufgrund der technischen und wirtschaftlichen Entwicklung verändert hat (Wiedereingliederungsförderung);
 - g) Beihilfen für Arbeitnehmer, denen unverhältnismäßig hohe Aufwendungen zur Bewältigung der Entfernung zwischen Wohnort und Arbeitsplatz entstehen.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003138)
 
 ## § 3 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 3**
@@ -39,7 +39,7 @@ Version since 1988-01-01
 Förderungsmitteln;
 - g) die Verpflichtung zur Rückerstattung von nicht widmungsgemäß verwendeten Förderungsmitteln.
 (2) Vor der Erlassung und Änderung der Förderungsrichtlinien ist der Arbeitnehmerförderungsbeirat (§ 7) zu hören.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003139)
 
 ## § 4 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 4**
@@ -52,7 +52,7 @@ umschriebenen Ziele möglichst nachhaltig erreicht werden;
 - d) auf Unterstützungen und Förderungen, die von anderen Seiten gewährt werden, ist Bedacht zu nehmen.
 (2) Förderungsmaßnahmen dürfen nur gesetzt werden, wenn die in den Förderungsrichtlinien festgesetzten Voraussetzungen erfüllt sind.
 (3) Auf eine Gewährung von Förderungsmitteln auf Grund dieses Gesetzes besteht kein Rechtsanspruch.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003140)
 
 ## § 5 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 5**
@@ -63,13 +63,13 @@ Eine Förderung auf Grund dieses Gesetzes kann erfolgen durch:
 Kreditkostenzuschüsse;
 - c) nicht rückzahlbare Geldzuschüsse;
 - d) Dienst- und Sachleistungen.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003141)
 
 ## § 6 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 6**
 **Anträge**
 Förderungsanträge sind beim Amt der Landesregierung unter Anschluß der Unterlagen, die zum Nachweis der Förderungswürdigkeit erforderlich sind, einzubringen.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003142)
 
 ## § 7 ARBEITNEHMERFOERDERUNGSGESETZ
 **II. Abschnitt**
@@ -78,7 +78,7 @@ Version since 1988-01-01
 (1) Beim Amt der Landesregierung ist ein Arbeitnehmerförderungsbeirat - im folgenden Beirat genannt - einzurichten.
 (2) Dem Beirat obliegt die Beratung der Landesregierung in den Angelegenheiten der Arbeitnehmerförderung und sonstigen Fragen der Arbeitnehmerpolitik des Landes, soweit sie von grundsätzlicher Bedeutung sind; jedenfalls obliegt dem Beirat die Beratung der Landesregierung vor Erlassung oder Änderung der Förderungsrichtlinien.
 (3) Die Mitgliedschaft zum Beirat ist ein Ehrenamt.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003143)
 
 ## § 8 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 8**
@@ -90,7 +90,7 @@ Version since 1988-01-01
 - a) Für 3 Mitglieder die in der Landesregierung vertretenen Parteien nach deren Stärkeverhältnis in der Landesregierung;
 - b) für je 1 Mitglied die Kammer für Arbeiter und Angestellte, die Kammer der gewerblichen Wirtschaft, die Landeslandwirtschaftskammer und der Österreichische Gewerkschaftsbund - Landesexekutive Burgenland.
 (5) Für jedes Mitglied ist ein Ersatzmitglied vorzuschlagen, das das Mitglied bei dessen Verhinderung zu vertreten hat. Scheidet ein Mitglied (Ersatzmitglied) vor Ablauf der Amtszeit aus dem Amte, so ist binnen zwei Wochen ein neues Mitglied (Ersatzmitglied) vorzuschlagen.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003144)
 
 ## § 9 ARBEITNEHMERFOERDERUNGSGESETZ
 **§ 9**
@@ -104,7 +104,7 @@ Version since 1988-01-01
 (6) Der Beirat kann weiters beschließen, daß den Sitzungen ein Vertreter des Landesarbeitsamtes und weitere Sachverständige mit beratender Stimme beigezogen werden.
 (6a) In dringenden Fällen kann der Obmann eine Beschlussfassung auf schriftlichem Weg veranlassen (Umlaufbeschluss). Zur Beschlussfassung bedarf es der nachweislichen Verständigung sämtlicher Mitglieder. Die Zustimmung hat durch Beisetzung der Unterschrift auf dem Geschäftsstück oder auf geeignete elektronische Weise zu erfolgen. Im Übrigen gelten für die Beschlussfassung im Umlaufweg die Bestimmungen über Präsenzsitzungen sinngemäß. Der Obmann hat das Ergebnis der Beschlussfassung schriftlich festzuhalten und darüber in der nächsten Sitzung des Arbeitnehmerförderungsbeirates zu berichten.
 (7) Nähere Bestimmungen über die Tätigkeit des Beirates werden in eine Geschäftsordnung, die sich der Beirat selbst gibt, aufgenommen. Die Geschäftsordnung ist von der Landesregierung zu genehmigen.
-Version since 2025-09-01 (LGBl. Nr. 58/2025)
+Version since 2025-09-01 (LGBl. Nr. 58/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028341)
 
 ## § 10 ARBEITNEHMERFOERDERUNGSGESETZ
 **III. Abschnitt**
@@ -115,7 +115,7 @@ Version since 2025-09-01 (LGBl. Nr. 58/2025)
 (3) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (4) § 9 Abs. 5a und 6a in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft.
 (5) § 9 Abs. 3 und die Überschrift zu § 10 in der Fassung des Gesetzes LGBl. Nr. 58/2025 treten mit 1. September 2025 in Kraft.
-Version since 2025-09-01 (LGBl. Nr. 58/2025)
+Version since 2025-09-01 (LGBl. Nr. 58/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028342)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

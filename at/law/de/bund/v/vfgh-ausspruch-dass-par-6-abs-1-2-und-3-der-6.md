@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 Abs. 1, 2 und 3 der 6. COVID-19-Schutzmaßnahm
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 307/2022"
 source_id: "20012001"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012001"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 42/2022. [in force today (official)](https:
 
 ## Art. 1 Bgld. EbBG
 (Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)
-Version since 2025-09-01
+Version since 2025-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029252)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

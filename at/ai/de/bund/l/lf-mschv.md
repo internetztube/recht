@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 286/2021. [in force today (official)](ht
 **Allgemeines**
 § 1. (1) Diese Verordnung regelt die Ausstellung von Freistellungszeugnissen durch Fachärztinnen und Fachärzte gemäß § 170 Abs. 2 LAG. Sie ist nicht auf Freistellungen auf Grund eines Zeugnisses einer Amtsärztin bzw. eines Amtsarztes anwendbar.
 (2) Fachärztliche Zeugnisse (Freistellungszeugnisse) gemäß § 170 Abs. 2 LAG dürfen nur auf Grund von in dieser Verordnung geregelten medizinischen Indikationen ausgestellt werden.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235646)
 
 ## § 2 LF-MSchV
 **Medizinische Indikationen**
@@ -29,12 +29,12 @@ Version since 2021-07-01
 - 16. Wachstumsretardierung mit nachgewiesener Mangelversorgung des Feten;
 - 17. Zervixinsuffizienz: Zervixlänge unter 25 mm Länge und/oder Cerclage in laufender Schwangerschaft.
 (2) Auch bei Vorliegen von in Abs. 1 genannten medizinischen Indikationen ist die Ausstellung eines Freistellungszeugnisses vor Ablauf der 15. Schwangerschaftswoche nur zulässig, wenn besondere Umstände vorliegen, die eine frühere Freistellung zwingend erforderlich machen. Dies ist von der bzw. dem das Freistellungszeugnis ausstellenden Fachärztin bzw. Facharzt im Freistellungszeugnis zu begründen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235647)
 
 ## § 3 LF-MSchV
 **Berechtigung zur Ausstellung fachärztlicher Freistellungszeugnisse**
 § 3. Nur Fachärztinnen und Fachärzte für Frauenheilkunde und Fachärztinnen und Fachärzte für Innere Medizin dürfen fachärztliche Freistellungszeugnisse ausstellen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235648)
 
 ## § 4 LF-MSchV
 **Ausstellung, Form und Inhalt des Freistellungszeugnisses**
@@ -42,17 +42,17 @@ Version since 2021-07-01
 (2) Für das Freistellungszeugnis sind das Formular 1 (zur Vorlage beim Sozialversicherungsträger) und das Formular 2 (zur Vorlage bei der Arbeitgeberin bzw. beim Arbeitgeber), die in der Anlage enthalten sind, zu verwenden.
 (3) Aus der zur Vorlage beim Sozialversicherungsträger bestimmten Fassung des Freistellungszeugnisses (Formular 1) hat sich eindeutig und nachvollziehbar das Vorliegen einer oder mehrerer der in dieser Verordnung genannten medizinischen Indikationen zu ergeben, im Fall einer Ausstellung vor Ablauf der 15. Schwangerschaftswoche auch die Begründung der besonderen Umstände gemäß § 2 Abs. 2.
 (4) Werden an Stelle der in der Anlage enthaltenen Formulare die Formulare entsprechend der Anlage zur Mutterschutzverordnung, BGBl. II Nr. 310/2017, in der jeweils geltenden Fassung, verwendet, sind diese vom Sozialversicherungsträger und von der Arbeitgeberin bzw. vom Arbeitgeber zu akzeptieren.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235649)
 
 ## § 5 LF-MSchV
 **Übergangsbestimmung**
 § 5. Diese Verordnung berührt nicht die Gültigkeit von vor dem 1. Juli 2021 auf Grund der Rechtslage vor Inkrafttreten des Landarbeitsgesetzes 2021 ausgestellten Zeugnissen.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235650)
 
 ## § 6 LF-MSchV
 **Inkrafttreten**
 § 6. Diese Verordnung tritt am 1. Juli 2021 in Kraft.
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235651)
 
 ## Anl. 1 LF-MSchV
 **Anlage**
@@ -77,7 +77,7 @@ Formular 2
 | O* Dieses Zeugnis gilt bis zum Ablauf von …….. Wochen ab Ausstellung. |
 | O* Dieses Zeugnis gilt bis zum Beginn der Schutzfrist gemäß § 170 Abs. 1 LAG. |
 | Ort, Datum Unterschrift Fachärztin bzw. Facharzt * Zutreffendes bitte ankreuzen |
-Version since 2021-07-01
+Version since 2021-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235652)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

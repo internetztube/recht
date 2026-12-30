@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 604/2020. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung regelt in Durchführung des unmittelbar anwendbaren Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft, ABl. L Nr. 29 vom 31.01.2020 S. 7 (Austrittsabkommen), den Aufenthalt von Fremden, die nach Teil Zwei Titel I und Titel II Kapitel 1 des Austrittsabkommens berechtigt sind, sich im Bundesgebiet aufzuhalten oder einen Aufenthalt im Bundesgebiet zu begründen, sowie die Beendigung ihres Aufenthaltes.
 (2) Es gelten die Bestimmungen des Niederlassungs- und Aufenthaltsgesetzes – NAG, BGBl. I Nr. 100/2005, des Fremdenpolizeigesetzes 2005 – FPG, BGBl. I Nr. 100/2005, und des BFAVerfahrensgesetzes – BFAVG, BGBl. I Nr. 87/2012, sofern das Austrittsabkommen und diese Verordnung keine besonderen Bestimmungen vorsehen.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229323)
 
 ## § 2 Brexit-DV
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2021-01-01
 - 2. Durchführungsbeschluss der Kommission: der Durchführungsbeschluss der Kommission vom 21.02.2020 über Dokumente, die von den Mitgliedstaaten nach Artikel 18 Absätze 1 und 4 und Artikel 26 des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft auszustellen sind, C (2020) 1114 final vom 21.02.2020;
 - 3. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77, in der Fassung der Verordnung (EU) Nr. 492/2011 über die Freizügigkeit der Arbeitnehmer, ABl. Nr. L 141 vom 27.05.2011 S. 1;
 - 4. NAG-DV: die Verordnung der Bundesministerin für Inneres zur Durchführung des Niederlassungs- und Aufenthaltsgesetzes, BGBl. II Nr. 451/2005 in ihrer jeweils geltenden Fassung.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229324)
 
 ## § 3 Brexit-DV
 **Antrag auf Erteilung eines Aufenthaltstitels „Artikel 50 EUV“**
@@ -23,18 +23,18 @@ Version since 2021-01-01
 (2) Für Fremde nach Abs. 1, die sich bereits vor Ablauf des Übergangszeitraums am 31. Dezember 2020 (Art. 126 des Austrittsabkommens) im Bundesgebiet aufgehalten haben, endet die Antragsfrist am 31. Dezember 2021.
 (3) Für Fremde, die erst nach Ablauf des 31. Dezember 2020 ihren Aufenthalt im Bundesgebiet begründen oder erst nach Ablauf des 31. Dezember 2020 geboren oder adoptiert werden, sofern sie jeweils auf Grund des Austrittsabkommens das Recht haben, nach diesem Zeitpunkt einen Aufenthalt im Bundesgebiet zu begründen, endet die Antragsfrist am 31. Dezember 2021 oder nach Ablauf von drei Monaten nach ihrer Ankunft im Bundesgebiet, je nachdem, welcher dieser Zeitpunkte später eintritt.
 (4) Erfüllt ein nicht fristgerecht gestellter Antrag auf Erteilung eines Aufenthaltstitels „Artikel 50 EUV“ die Voraussetzungen nach Art. 18 Abs. 1 lit. d des Austrittsabkommens, so gilt der Aufenthalt des Fremden ab dem Ablauf der Antragsfrist bis zur Stellung des Antrags als rechtmäßig.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229325)
 
 ## § 4 Brexit-DV
 **Strafregister- und Sicherheitsüberprüfung gemäß Art. 18 Abs. 1 lit. p des Austrittsabkommens**
 § 4. Bei einem Fremden gemäß Art. 10 Abs. 1 bis 3 des Austrittsabkommens, der einen Antrag auf Erteilung eines Aufenthaltstitels „Artikel 50 EUV“ gestellt hat, kann zwecks Prüfung des Vorliegens einer Gefährdung der öffentlichen Ordnung oder Sicherheit eine Strafregister- und Sicherheitsüberprüfung gemäß Art. 18 Abs. 1 lit. p des Austrittsabkommens vorgenommen werden. Bei Vornahme einer solchen Prüfung hat der Antragsteller auch strafgerichtliche Verurteilungen anzugeben, die nach dem Recht des Urteilsstaats zum Zeitpunkt der Antragstellung in seinem Strafregisterauszug aufscheinen.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229326)
 
 ## § 5 Brexit-DV
 **Form und Inhalt der Bestätigung über die Antragstellung**
 § 5. (1) Bestätigungen über die fristgerechte Antragstellung gemäß Art. 18 Abs. 1 lit. b des Austrittsabkommens sind bis zum Ablauf des 28. Februar 2021 nach dem Muster der Anlage B, ab dem 1. März 2021 nach dem Muster der Anlage A auszustellen.
 (2) Für die Ausfertigung der in Abs. 1 genannten Bestätigungen dürfen nur von einem Dienstleister hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H der NAG-DV verwendet werden. Die Vordrucke sind von den Behörden streng zu verrechnen.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229327)
 
 ## § 6 Brexit-DV
 **Form, Inhalt und Gültigkeitsdauer des Aufenthaltstitels „Artikel 50 EUV“**
@@ -42,7 +42,7 @@ Version since 2021-01-01
 (2) Gegebenenfalls ist eine Information über den Status als Familienangehöriger sowie das Recht auf Daueraufenthalt beizufügen.
 (3) Der Bezeichnung des Aufenthaltstitels ist eine Information über den Zugang zum Arbeitsmarkt gemäß Art. 22 des Austrittsabkommens beizufügen.
 (4) Der Aufenthaltstitel wird mit einer Gültigkeitsdauer von fünf Jahren ausgestellt. Hat der Fremde bereits das Recht auf Daueraufenthalt (Art. 15 des Austrittsabkommens) erworben, wird der Aufenthaltstitel mit einer Gültigkeitsdauer von zehn Jahren ausgestellt.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229328)
 
 ## § 7 Brexit-DV
 **Urkunden und Nachweise für den Aufenthaltstitel „Artikel 50 EUV“**
@@ -68,13 +68,13 @@ Version since 2021-01-01
 - 7. bei Angehörigen gemäß Art. 10 Abs. 2 oder 3 des Austrittsabkommens, die britische Staatsangehörige sind: Anmeldebescheinigung oder sonstiger Nachweis, dass sie vor Ablauf des 31. Dezember 2020 aufgrund der Freizügigkeitsrichtlinie für mehr als drei Monate aufenthaltsberechtigt waren.
 (2) Die nach Art. 18 Abs. 1 des Austrittsabkommens bei der Antragstellung erforderlichen Urkunden und Nachweise, die nicht in deutscher Sprache verfasst sind, sind auf Verlangen der Behörde zusätzlich in einer Übersetzung ins Deutsche vorzulegen.
 (3) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229329)
 
 ## § 8 Brexit-DV
 **Nachzug von Angehörigen nach Art. 10 Abs. 3 und 4 des Austrittsabkommens**
 § 8. (1) Angehörigen nach Art. 10 Abs. 3 des Austrittsabkommens, über deren Erstantrag auf Erteilung eines Aufenthaltstitels „Niederlassungsbewilligung – Angehöriger“ mit Ablauf des 31. Dezember 2020 noch nicht rechtskräftig entschieden wurde, ist bei Vorliegen der Voraussetzungen des § 56 Abs. 1 NAG ein Aufenthaltstitel „Artikel 50 EUV“ zu erteilen. § 56 Abs. 2 NAG gilt sinngemäß.
 (2) Für Lebenspartner nach Art. 10 Abs. 4 des Austrittsabkommens gilt § 56 NAG sinngemäß, sofern die dauerhafte Beziehung zum nach Art. 10 Abs. 1 lit. b des Austrittsabkommens aufenthaltsberechtigten britischen Staatsangehörigen bereits vor Ablauf des 31. Dezember 2020 bestanden hat und zum Zeitpunkt der Antragstellung weiterbesteht.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229330)
 
 ## § 9 Brexit-DV
 **Nichtbestehen, Fortbestand und Überprüfung des Aufenthaltsrechts**
@@ -82,7 +82,7 @@ Version since 2021-01-01
 (2) Liegt eine Gefährdung aus Gründen der öffentlichen Ordnung oder Sicherheit vor oder sind andere Voraussetzungen für das Aufenthaltsrecht nach den Art. 10 Abs. 2 oder 3, 13 oder 15 des Austrittsabkommens nicht oder nicht mehr erfüllt, hat die Behörde den Betroffenen hiervon schriftlich in Kenntnis zu setzen und ihm mitzuteilen, dass das Bundesamt für Fremdenwesen und Asyl hinsichtlich einer möglichen Aufenthaltsbeendigung befasst wurde. Das Bundesamt für Fremdenwesen und Asyl ist unverzüglich, spätestens jedoch gleichzeitig mit der Mitteilung an den Antragsteller, zu befassen. Während eines Verfahrens zur Aufenthaltsbeendigung ist der Ablauf der Frist gemäß § 8 des Verwaltungsgerichtsverfahrensgesetzes (VwGVG), BGBl. I Nr. 33/2013, gehemmt.
 (3) Unterbleibt eine Aufenthaltsbeendigung (§ 9 BFA-VG), hat das Bundesamt für Fremdenwesen und Asyl dies der Behörde mitzuteilen. Diesfalls hat die Behörde einen Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ quotenfrei zu erteilen.
 (4) Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist ein nach dieser Verordnung anhängiges Verfahren einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229331)
 Decisions (1 of 1):
 - [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung EURallg5 Maßgebende Rechtslage maßgebender Sachverhalt | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 aus 2020,) aus Teil Zwei Titel römisch eins und Ti …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Brexit-DV%20%C2%A79)
@@ -90,7 +90,7 @@ Decisions (1 of 1):
 ## § 10 Brexit-DV
 **Aufenthaltsbeendende Maßnahmen**
 § 10. Für Fremde, die aus Teil Zwei Titel I und Titel II Kapitel 1 des Austrittsabkommens Rechte ableiten können, gelten der 4. und der 5. Abschnitt des 8. Hauptstückes des FPG sowie § 18 Abs. 3 BFA-VG sinngemäß. Dabei ist § 66 Abs. 1 FPG mit der Maßgabe anzuwenden, dass die Ausweisung des Fremden zulässig ist, wenn die Voraussetzungen für das Aufenthaltsrecht nach Teil Zwei Titel I und Titel II Kapitel 1 des Austrittsabkommens nicht oder nicht mehr erfüllt sind (§ 9 Abs. 2), es sei denn, dass er bereits das Recht auf Daueraufenthalt (Art. 15 des Austrittsabkommens) erworben hat; im letzteren Fall ist seine Ausweisung nur zulässig, wenn sein Aufenthalt eine schwerwiegende Gefahr für die öffentliche Ordnung oder Sicherheit darstellt.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229332)
 Decisions (1 of 1):
 - [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung EURallg5 Maßgebende Rechtslage maßgebender Sachverhalt | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 aus 2020,) aus Teil Zwei Titel römisch eins und Ti …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Brexit-DV%20%C2%A710)
@@ -98,17 +98,17 @@ Decisions (1 of 1):
 ## § 11 Brexit-DV
 **Sprachliche Gleichbehandlung**
 § 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229333)
 
 ## § 12 Brexit-DV
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit 1. Jänner 2021 in Kraft. Die Anlage B tritt mit Ablauf des 28. Februar 2021 außer Kraft.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229334)
 
 ## Anl. 1 Brexit-DV
 **Anlage A – Bestätigung über die Antragstellung**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229335)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

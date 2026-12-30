@@ -31,17 +31,17 @@ Ordinance, first published BGBl. II Nr. 390/2019. [in force today (official)](ht
   - d) eine eindeutige Identifizierung von natürlichen und juristischen Personen innerhalb der XML-Datei, die bei Erstellung der XML-Datei neu vergeben wird;
   - e) die anteiligen Kosten des Auszuges basierend auf dem aktuellen jährlichen pauschalen Nutzungsentgelt;
   - f) den Hinweis, dass keine Gewähr für die Richtigkeit und Vollständigkeit der Daten übernommen werden kann.
-Version since 2020-12-18 (BGBl. II Nr. 571/2020)
+Version since 2020-12-18 (BGBl. II Nr. 571/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228857)
 
 ## § 2 WiEReG-EinsichtsV
 § 2. § 1 Abs. 2 ist sinngemäß für die Übermittlung von Auszugsdaten in einer XML-Datei über das Webservice zur Einbindung der Geldwäschemeldestelle und des Bundesamtes für Verfassungsschutz und Terrorismusbekämpfung (§ 1 Abs. 3 Polizeiliches Staatsschutzgesetz (PStSG), BGBl. I Nr. 5/2016 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018) anzuwenden.
-Version since 2020-03-11
+Version since 2020-03-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219606)
 
 ## § 3 WiEReG-EinsichtsV
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 11. März 2020 in Kraft.
 (2) § 1 Abs. 2 Z 1 und 5 bis 7 in der Fassung der Verordnung BGB1. II Nr. 571/2020 tritt mit l8. Dezember 2020 in Kraft.
-Version since 2020-12-18 (BGBl. II Nr. 571/2020)
+Version since 2020-12-18 (BGBl. II Nr. 571/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228858)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

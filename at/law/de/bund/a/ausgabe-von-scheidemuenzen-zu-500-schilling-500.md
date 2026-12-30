@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oester
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 185/1982"
 source_id: "10004364"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004364"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

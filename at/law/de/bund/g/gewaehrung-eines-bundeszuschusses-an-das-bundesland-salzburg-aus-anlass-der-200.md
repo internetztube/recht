@@ -4,6 +4,8 @@ short: "Gewährung eines Bundeszuschusses an das Bundesland Salzburg aus Anlass 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 144/2015"
 source_id: "20009388"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009388"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

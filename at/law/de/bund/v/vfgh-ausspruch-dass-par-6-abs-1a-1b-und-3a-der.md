@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 6 Abs. 1a, 1b und 3a der COVID-19-Maßnahmenvero
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 11/2022"
 source_id: "20011786"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011786"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

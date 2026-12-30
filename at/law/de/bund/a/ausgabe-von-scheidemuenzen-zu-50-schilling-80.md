@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 50 Schilling „80. Geburtstag von Bundesk
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 215/1971"
 source_id: "10004099"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004099"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

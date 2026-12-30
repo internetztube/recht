@@ -9,13 +9,13 @@ State law, first published LGBl. Nr. 83/2011. [in force today (official)](https:
 (2) Die gegenständliche Vereinbarung ist durch das gemeinsame Bestreben des Bundes und der Länder getragen, die Betreuungsquote der Unter-Drei-Jährigen zu erhöhen, wobei die mit einer Vollbeschäftigung der Eltern zu vereinbarende elementare Kinderbildung und -betreuung besonders zu berücksichtigen ist.
 (3) Drei- bis Sechs-Jährige sollen zur Beseitigung regionaler Defizite Anreize für die qualifizierte Ganztagesbetreuung, die mit einer Vollbeschäftigung der Eltern vereinbar ist, geschaffen werden.
 (4) Die Bildungs- und Betreuungsqualität für Kinder bis zum Schuleintritt soll weiterentwickelt werden.
-Version since 2013-09-01 (LGBl. Nr. 60/2014)
+Version since 2013-09-01 (LGBl. Nr. 60/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016865)
 
 ## Art. 2 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 2**
 **Ausbau des Kinderbildungs- und -betreuungsangebots**
 Die Vertragsparteien kommen überein, im jeweiligen Zuständigkeitsbereich die geeigneten Maßnahmen zu treffen, um das Barcelona-Ziel der Europäischen Union für die Kinderbetreuung anzustreben, wobei ganztägige und mit der Vollbeschäftigung der Eltern zu vereinbarende, flexible elementare Kinderbildung und -betreuung besonders gefördert wird. Als Schwerpunkt gilt der Ausbau des elementaren Kinderbildungs- und -betreuungsangebots für die Unter-Drei-Jährigen, wobei die Betreuung durch die Tagesmütter und -väter im Sinne des Art. 4 Z 2 in besonderem Maße unterstützt werden soll.
-Version since 2013-09-01 (LGBl. Nr. 60/2014)
+Version since 2013-09-01 (LGBl. Nr. 60/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016866)
 
 ## Art. 3 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 3**
@@ -58,7 +58,7 @@ Version since 2013-09-01 (LGBl. Nr. 60/2014)
 - 5. im Jahr 2018 in der Höhe von 35 % des verwendeten Zweckzuschusses des Bundes.
 (5) Die Kofinanzierung erfolgt in dem Kalenderjahr, in dem der Zweckzuschuss des Bundes verwendet wird. Finanzmittel der Gemeinden, die zusätzlich für diese Maßnahmen zur Verfügung gestellt werden, und die Hälfte der Finanzmittel, die von privaten Erhaltern von Kinderbildungs- und -betreuungseinrichtungen für Zwecke gemäß Art. 5 eingesetzt werden, sind bei der Kofinanzierung des jeweiligen Landes einzurechnen.
 (6) Tritt die Vereinbarung für ein Land oder mehrere Länder in einem Kalenderjahr nicht in Kraft, so erhöht sich für die übrigen Länder ihr Anteil am Zweckzuschuss des Bundes unter Neuberechnung des Verteilungsschlüssels im Sinne des Abs. 1 und 2 entsprechend.
-Version since 2018-01-01 (LGBl. Nr. 8/2018)
+Version since 2018-01-01 (LGBl. Nr. 8/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019802)
 
 ## Art. 4 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 4**
@@ -101,7 +101,7 @@ Ein institutionelles Angebot der elementaren Kinderbildung und -betreuung, welch
 Anhebung der Wochenöffnungszeit in elementaren Kinderbildungs- und -betreuungseinrichtungen um mindestens 5 Stunden auf mindestens 38 Stunden werktags von Montag bis Freitag, an vier Tagen wöchentlich mindestens 9 ½ Stunden mit Angebot von Mittagessen, mindestens 45 Wochen im Kindergartenjahr;
 - 10. Gemeindeübergreifende elementare Kinderbildung und -betreuung:
 Ein institutionelles Angebot der elementaren Kinderbildung und -betreuung durch qualifiziertes Personal, an dem sich mindestens zwei Gemeinden beteiligen;
-Version since 2013-09-01 (LGBl. Nr. 60/2014)
+Version since 2013-09-01 (LGBl. Nr. 60/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016868)
 
 ## Art. 5 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 5**
@@ -137,7 +137,7 @@ Version since 2013-09-01 (LGBl. Nr. 60/2014)
 - 2. Zuschüsse zum Administrativaufwand von maximal 5.000 Euro pro Tagesmutter oder -vater und Jahr.
 (10) Zuschüsse gemäß Abs. 1 Z 8 können bis zu 50.000 Euro pro Bundesland und Kalenderjahr verwendet werden.
 (11) Das jeweilige Land kann für die Schaffung von Betreuungsplätzen für Drei- bis Sechsjährige bis zu 35 % des Zweckzuschusses des Bundes und für die Zwecke gemäß Abs. 1 Z 5 bis Z 7 bis zu 40 % des Zweckzuschusses des Bundes verwenden.
-Version since 2013-09-01 (LGBl. Nr. 60/2014)
+Version since 2013-09-01 (LGBl. Nr. 60/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016869)
 
 ## Art. 6 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 6**
@@ -149,32 +149,32 @@ Version since 2013-09-01 (LGBl. Nr. 60/2014)
 - 2. das Land nicht die in Art. 3 Abs. 3 vorgesehenen Mittel für Zwecke gemäß Art. 5 gewährt hat.
 (4) Auf Seiten des Bundes sind zur Entscheidung über die Abrechnung das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Familien und Jugend und dem Bundesministerium für Bildung und Frauen berufen.
 (5) Das vom Bundesministerium für Familien und Jugend aufgelegte Formular für den Nachweis der widmungsgemäßen Verwendung der Zweckzuschüsse des Bundes ist zu verwenden.
-Version since 2018-01-01 (LGBl. Nr. 8/2018)
+Version since 2018-01-01 (LGBl. Nr. 8/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019803)
 
 ## Art. 7 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 7**
 **Anpassung von Gesetzen**
 Die zur Durchführung dieser Vereinbarung allenfalls notwendigen bundes- und landesgesetzlichen Regelungen sind rückwirkend mit 1. Jänner 2014 in Kraft zu setzen. Die Länder werden im Hinblick auf Maßnahmen des Ausbaus der elementaren Kinderbildungs- und -betreuungseinrichtungen die in den landesgesetzlichen Regelungen vorgesehene Höchstanzahl an Kindern in Kinderbildungs- und -betreuungseinrichtungen nicht erhöhen und die Mindestanzahl an Betreuungspersonen für Kinderbildungs- und -betreuungseinrichtungen nicht reduzieren.
-Version since 2013-09-01 (LGBl. Nr. 60/2014)
+Version since 2013-09-01 (LGBl. Nr. 60/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016871)
 
 ## Art. 8 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 8**
 **Zahlungen des Bundes**
 (1) Die Auszahlung des Zweckzuschusses des Bundes gemäß Art. 3 Abs. 1 erfolgt im Dezember 2014 auf das vom Land bekannt gegebene Konto. Die Auszahlung des Zweckzuschusses des Bundes gemäß Art. 3 Abs. 2 und 3 erfolgt in zwei gleich großen Raten, jeweils im Juni und im Dezember des jeweiligen Kalenderjahres auf das vom Land bekannt gegebene Konto.
 (2) Die Auszahlung erfolgt durch das Bundesministerium für Finanzen. Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen (Art. 6 Abs. 3) aufgerechnet werden.
-Version since 2018-01-01 (LGBl. Nr. 8/2018)
+Version since 2018-01-01 (LGBl. Nr. 8/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019804)
 
 ## Art. 9 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 9**
 **Evaluierung und Controlling**
 Der Einsatz der Zweckzuschussmittel sowie die Auswirkung der Förderung werden im Einvernehmen zwischen den Vertragspartnern einer Evaluierung unterzogen. Der Bund hat das Recht, die widmungsgemäße Verwendung der Zweckzuschussmittel sowie die Aufbringung zusätzlicher Mittel durch die Länder jederzeit zu überprüfen.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012999)
 
 ## Art. 10 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 10**
 **Weiterentwicklung der Kinderbildung und -betreuung**
 Die Vertragsparteien kommen überein, über die Weiterentwicklung der Qualität der elementaren Kinderbildungs- und Kinderbetreuungseinrichtungen (bundeseinheitlicher Qualitätsrahmen) zu beraten und bis längstens 31. März 2018 eine Einigung anzustreben. Die Vertragsparteien kommen außerdem überein, über die Fortführung der Kostenbeteiligung des Bundes für den weiteren Ausbau der Kinderbildungs- und Kinderbetreuungseinrichtungen und die Ausweitung des kostenlosen und verpflichtenden Kindergartenbesuchs bis längstens 31. August 2018 eine Einigung anzustreben.
-Version since 2018-01-01 (LGBl. Nr. 8/2018)
+Version since 2018-01-01 (LGBl. Nr. 8/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019805)
 
 ## Art. 11 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 11**
@@ -189,13 +189,13 @@ Version since 2018-01-01 (LGBl. Nr. 8/2018)
 - d) von Art. 8 Abs. 1 der entsprechende Termin für die erstmalige Auszahlung.
 (5) Das Bundeskanzleramt wird den Ländern die Erfüllung der Voraussetzungen nach Abs. 1, 2 oder 3 mitteilen.
 (6) Nach dem 31. Dezember 2012 können die Voraussetzungen für die Vereinbarung nicht mehr erstmalig erfüllt werden.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013001)
 
 ## Art. 12 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 12**
 **Geltungsdauer**
 Diese Vereinbarung tritt gegenüber dem jeweiligen Land mit der gemäß Art. 6 erfolgten Abrechnung des ihm insgesamt gewährten Bundeszuschusses außer Kraft.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013002)
 
 ## Art. 13 AUSBAU-DES-INSTITUTIONELLEN-KINDERBETREUUNGSANGE
 **Artikel 13**
@@ -203,7 +203,7 @@ Version since 2011-01-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragspartnern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG über den Ausbau des institutionellen Kinderbetreuungsangebots am 17. November 2011 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 11 Abs. 1 mit 1. Jänner 2011 in Kraft.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013003)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

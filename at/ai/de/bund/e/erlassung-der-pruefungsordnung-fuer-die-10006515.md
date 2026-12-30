@@ -16,7 +16,7 @@ Ordinance, first published BGBl. Nr. 462/1976. [in force today (official)](https
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071363)
 NOTE: in force only until 2027-06-30
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
@@ -31,7 +31,7 @@ NOTE: in force only until 2027-06-30
 Maßhaltigkeit und Sauberkeit,
 fachgerechte Ausführung,
 Verwenden der richtigen Werkzeuge und Geräte bei der Ausführung der Prüfarbeit.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071364)
 NOTE: in force only until 2027-06-30
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
@@ -53,7 +53,7 @@ Auch die Anwendung eines programmierten Prüfungssystems ist zulässig.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat das Anfertigen einer Werkzeichnung nach Angabe zu umfassen.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071365)
 NOTE: in force only until 2027-06-30
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
@@ -61,21 +61,21 @@ NOTE: in force only until 2027-06-30
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071366)
 NOTE: in force only until 2027-06-30
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Glaser, Glasgraveur, Glasschleifer und Glasbeleger oder Hohlglasfeinschleifer (Kugler) kann eine Zusatzprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (2) Für die Zusatzprüfung gilt § 2 sinngemäß.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071367)
 NOTE: in force only until 2027-06-30
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. September 1976 in Kraft.
-Version since 1976-09-01
+Version since 1976-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071368)
 NOTE: in force only until 2027-06-30
 
 ---

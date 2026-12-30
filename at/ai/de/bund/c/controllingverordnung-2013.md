@@ -8,14 +8,14 @@ Ordinance, first published BGBl. II Nr. 500/2012. [in force today (official)](ht
 - 1. das Controlling der Finanzierungsrechnung,
 - 2. das Controlling der Ergebnisrechnung und
 - 3. die Darstellung der Vermögensrechnung.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145850)
 
 ## § 2 Controllingverordnung 2013
 **Ziele und Aufgaben**
 § 2. (1) Zur Erreichung der Ziele der Haushaltsführung gemäß § 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, und der Einhaltung des jeweiligen Bundesfinanzrahmengesetzes und des Bundesvoranschlages ist ein Budgetcontrolling einzurichten und durchzuführen, das die Steuerung des Ressourceneinsatzes (Personal- und Sachmittel) unterstützt. Durch das Budgetcontrolling sollen möglichst frühzeitig die finanziellen Auswirkungen von Planungs-, Entscheidungs- und Vollzugsprozessen sowie wesentliche Änderungen der Entwicklung der veranschlagten Erträge, Aufwendungen, Einzahlungen und Auszahlungen erkennbar und Vorschläge für die erforderlichen Steuerungsmaßnahmen ausgearbeitet werden.
 (2) Das Budgetcontrolling hat insbesondere die Ergebnisse der Haushaltsverrechnung und der Personalinformationssysteme laufend zu beobachten und zu analysieren. Dabei ist insbesondere zu berücksichtigen, dass Daten aus der Ergebnis-, Vermögens- und Finanzierungsrechnung gemäß den §§ 95 und 96 BHG 2013 mit den Daten des Budgetcontrolling zusammengeführt und Kennzahlen für zeitliche, interne und externe Vergleiche erstellt werden, um die Steuerung des Ressourceneinsatzes zu unterstützen.
 (3) Im Rahmen des Budgetcontrolling sind regelmäßig Berichte gemäß § 8 zu erstatten.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145851)
 
 ## § 3 Controllingverordnung 2013
 **Organisation und Durchführung**
@@ -24,7 +24,7 @@ Version since 2013-01-01
 (3) Für die Durchführung des Budgetcontrolling ist die jeweils zur Verfügung stehende Informationstechnologie zu nutzen. Die erforderlichen Daten für das Budgetcontrolling sind insbesondere den Haushaltsinformationssystemen, den Personalinformationssystemen oder anderen Systemen zu entnehmen.
 (4) Allfällige im Vergleich zu den §§ 4, 5 und 6 Abs. 3 weitere oder tiefer gegliederte Inhalte des Budgetcontrolling sind von den haushaltsleitenden Organen zu koordinieren.
 (5) Alle weiteren bekannten Abweichungen, die wegen nicht überwiegender Eintrittswahrscheinlichkeit in den Übersichten laut Anlagen 1 und 2 nicht erfasst sind, sind als Risiken oder als Chance zu melden und deren geschätzte Eintrittswahrscheinlichkeit und betragliche Höhe der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen bekanntzugeben. Für die elektronische Erfassung von Risiken und Chancen werden von der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen die entsprechenden elektronischen Vorlagen bereitgestellt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145852)
 
 ## § 4 Controllingverordnung 2013
 **Controlling der Finanzierungsrechnung**
@@ -47,7 +47,7 @@ bedeckt werden oder Rücklagen gebildet werden.
 - 3. Kreditoperationen gemäß § 54 Abs. 6 BHG 2013
 bedeckt werden oder Rücklagen gebildet werden.
 (8) Es ist gemäß Übersicht 1.5 der Anlage 1 nach Detailbudgets erster Ebene darzustellen, ob und in welcher Höhe die Abweichungen in den Einzahlungen aus Mindereinzahlungen oder Mehreinzahlungen resultieren.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145853)
 
 ## § 5 Controllingverordnung 2013
 **Controlling der Ergebnisrechnung**
@@ -71,7 +71,7 @@ ausgeglichen werden.
 - 3. Überschreitungen gemäß § 54 Abs. 9 BHG 2013
 ausgeglichen werden.
 (8) Es ist gemäß Übersicht 2.5 der Anlage 2 nach Detailbudgets erster Ebene darzustellen, ob und in welcher Höhe die Abweichungen in den Erträgen aus Mindererträgen oder Mehrerträgen resultieren.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145854)
 
 ## § 6 Controllingverordnung 2013
 **Vermögensrechnung**
@@ -85,7 +85,7 @@ Version since 2013-01-01
 - 4. den voraussichtlichen Stand der Bundestitel im eigenen Bestand.
 (3) Der Stand der Verfügungen gemäß den §§ 73 bis 76 BHG 2013 ist quartalsweise jeweils bis zum 15. des Folgemonats an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen zu berichten. Es ist gemäß Anlage 3 nach Untergliederung darzustellen, ob und in welcher Höhe Verfügungen gemäß den §§ 73 bis 76 BHG 2013 im jeweiligen Finanzjahr getroffen wurden.
 (4) Über den Stand der Verbindlichkeiten ist nach Maßgabe der Bestimmungen der Verordnung über das Verfahren bei Mittelverwendungsüberschreitungen (MVÜ-VO), BGBl. II Nr. 442/2012, zu berichten.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145855)
 
 ## § 7 Controllingverordnung 2013
 **Budgetcontrolling von Maßnahmen**
@@ -94,7 +94,7 @@ Version since 2013-01-01
 - 1. außer- oder überplanmäßige Mittelverwendungen oder
 - 2. Vorbelastungen, welche die Obergrenzen des Bundesfinanzrahmengesetzes überschreiten,
 zu erwarten sind, sind diese in den Erläuterungen zur voraussichtlichen Entwicklung gemäß § 8 Abs. 3 und 4 unter Angabe von Mengendaten darzustellen. Darüber hinaus ist darzustellen, welche Steuerungsmaßnahmen ergriffen werden, um die Obergrenzen des Bundesfinanzrahmengesetzes einzuhalten.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145856)
 
 ## § 8 Controllingverordnung 2013
 **Berichtswesen und Berichterstattung**
@@ -106,7 +106,7 @@ Version since 2013-01-01
 (6) Die haushaltsleitenden Organe haben die Berichte nach Detailbudgets erster Ebene und nach Untergliederungen zusammengefasst, die Berichte über die Verfügungen gemäß § 6 Abs. 3 nach Untergliederungen, an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen auf elektronischem Weg mittels des Planungs-, Budgetierungs- und Controllingtools des Bundes weiterzuleiten. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat die dafür notwendigen Erfassungsblätter in elektronischer Form zur Verfügung zu stellen.
 (7) Der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen sind bei erwarteten Abweichungen vom Bundesvoranschlag auf Anforderung weitere Auskünfte und Unterlagen zu den Ursachen dieser Abweichungen zur Verfügung zu stellen.
 (8) Sofern zum Zeitpunkt der Erstellung der Berichte gemäß § 4 Abs. 2 und § 5 Abs. 2 für das Finanzjahr vom Nationalrat kein Bundesfinanzgesetz beschlossen und auch keine vorläufige Vorsorge durch Bundesgesetz gemäß Art. 51a Abs. 4 B-VG getroffen wurde, so ist das zuletzt beschlossene Bundesfinanzgesetz den Controllingberichten zu Grunde zu legen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145857)
 
 ## § 9 Controllingverordnung 2013
 **Spezifische Controllingkonzepte**
@@ -118,37 +118,37 @@ Version since 2013-01-01
 - 4. was über die Berichtsinhalte gemäß § 3 Abs. 6 und den §§ 4 bis 7 hinaus zu berichten ist und
 - 5. welche Kennzahlen zu ermitteln und an wen diese zu berichten sind.
 (3) Nach wesentlichen, die Struktur- und die Zuständigkeitsbereiche der Bundesministerien betreffenden Änderungen des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung oder wesentlichen Organisationsänderungen des haushaltsleitenden Organs sind innerhalb von drei Monaten Anpassungen der spezifischen Controllingkonzepte vorzunehmen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145858)
 
 ## § 10 Controllingverordnung 2013
 **Inkrafttreten**
 § 10. (1) Diese Verordnung samt Anlagen 1 bis 4 tritt mit 1. Jänner 2013 in Kraft.
 (2) Die Controllingverordnung, BGBl. II Nr. 16/2009, tritt mit Ablauf des 31. Dezember 2012 außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145859)
 
 ## Anl. 1 Controllingverordnung 2013
 **Anlage 1**
 **Controlling der Finanzierungsrechnung**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145861)
 
 ## Anl. 2 Controllingverordnung 2013
 **Anlage 2**
 **Controlling der Ergebnisrechnung**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145862)
 
 ## Anl. 3 Controllingverordnung 2013
 **Anlage 3**
 **Stand der Verfügungen gemäß den §§ 73 bis 76 BHG 2013**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145863)
 
 ## Anl. 4 Controllingverordnung 2013
 **Anlage 4**
 **Abkürzungsverzeichnis**
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145864)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Geschäftsordnung des ständigen gemeinsamen Ausschusses des Nationalrat
 type: "sonstige"
 first_published: "BGBl. II Nr. 523/2012"
 source_id: "20008184"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008184"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,21 +8,21 @@ State law, first published LGBl. Nr. 106/2022. [in force today (official)](https
 **Änderung der Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens**
 Die Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens, BGBl. I Nr. 98/2017, wird wie folgt geändert:
 (Anm.: Änderungen wurden im LGBl. Nr. 51/2017 eingearbeitet.)
-Version since 2022-12-07
+Version since 2022-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025277)
 
 ## Art. 2 VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN
 **Artikel II**
 **Änderung der Vereinbarung gemäß Art. 15a BVG Zielsteuerung-Gesundheit**
 Die Vereinbarung gemäß Art. 15a BVG Zielsteuerung-Gesundheit, BGBl. I Nr. 97/2017, wird wie folgt geändert:
 (Anm.: Änderungen wurden im LGBl. Nr. 50/2017 eingearbeitet.)
-Version since 2022-12-07
+Version since 2022-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025278)
 
 ## Art. 3 VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN
 **Artikel III**
 **Änderung der Vereinbarung gemäß Art. 15a BVG über die Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses für die Jahre 2018 bis 2021**
 Die Vereinbarung gemäß Art. 15a B VG zwischen dem Bund und den Ländern über die Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses für die Jahre 2018 bis 2021, BGBl. I Nr. 160/2017, wird wie folgt geändert:
 (Anm.: Änderungen wurden im LGBl. Nr. 69/2017 eingearbeitet.)
-Version since 2022-12-07
+Version since 2022-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025279)
 
 ## Art. 4 VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN
 **Abschnitt II**
@@ -32,7 +32,7 @@ Version since 2022-12-07
 - 1. die nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und beim Bundeskanzleramt die Mitteilungen der Länder darüber vorliegen sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen erfüllt sind.
 (2) Das Bundeskanzleramt hat die Vertragsparteien über die Mitteilungen nach Abs. 1 unverzüglich in Kenntnis zu setzen.
-Version since 2022-12-07
+Version since 2022-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025274)
 
 ## Art. 5 VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN
 **Artikel V**
@@ -40,7 +40,7 @@ Version since 2022-12-07
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern im Zusammenhang mit der Verlängerung der Finanzausgleichsperiode bis Ende des Jahres 2023, am 24. Februar 2022 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. IV Abs. 1 mit 7. Dezember 2022 in Kraft.
-Version since 2022-12-07
+Version since 2022-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025275)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

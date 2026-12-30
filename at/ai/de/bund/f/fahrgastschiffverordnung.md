@@ -21,7 +21,7 @@ Ordinance, first published BGBl. II Nr. 150/2000. [in force today (official)](ht
   - a) Kriegs- oder Truppentransportfahrzeuge,
   - b) Sportfahrzeuge, sofern sie nicht über eine Besatzung verfügen oder verfügen sollen und zu kommerziellen Zwecken mehr als 12 Fahrgäste befördern,
   - c) Fahrzeuge, die ausschließlich in Hafengebieten eingesetzt sind.
-Version since 2000-05-31
+Version since 2000-05-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007883)
 
 ## § 2 Fahrgastschiffverordnung
 **Begriffsbestimmungen**
@@ -56,7 +56,7 @@ Version since 2000-05-31
 - 22. „anerkannte Organisation“: Organisation, die gemäß der Klassen-Richtlinie (§ 1 Z 1 Klassen-Verordnung, BGBl. II Nr. 34/2004 in der jeweils geltenden Fassung) anerkannt ist;
 - 23. „eine Seemeile“: 1 852 Meter;
 - 24. „signifikante Wellenhöhe“: Durchschnittliche Höhe des obersten Drittels der während eines bestimmten Zeitraums beobachteten Wellenhöhen.
-Version since 2011-09-14 (BGBl. II Nr. 306/2011)
+Version since 2011-09-14 (BGBl. II Nr. 306/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131828)
 
 ## § 3 Fahrgastschiffverordnung
 **Fahrgastschiffsklassen**
@@ -70,13 +70,13 @@ Fahrgastschiffe, die nur in der Inlandfahrt eingesetzt werden, in der sie sich z
 - 4. „Klasse D“:
 Fahrgastschiffe, die nur in der Inlandfahrt eingesetzt werden, in der sie sich zu keinem Zeitpunkt mehr als 6 Seemeilen bei mittlerem Hochwasser von einem Zufluchtsort und mehr als drei Seemeilen bei mittlerem Hochwasser von der Küstenlinie entfernen, wo Schiffbrüchige anlanden können, und zwar in Seegebieten, in denen die Wahrscheinlichkeit, eine 1,5 m überschreitende signifikante Wellenhöhe anzutreffen, unter 10 vH liegt, gerechnet über einen Zeitraum von einem Jahr bei ganzjährigem Einsatz ausschließlich während dieses Zeitraums (zB Sommerbetrieb).
 (2) Für Fahrgast-Hochgeschwindigkeitsfahrzeuge gelten die in Kapitel 1 Abschnitt 1.4.10. und 1.4.11 des Internationalen Codes 1994 für die Sicherheit von Hochgeschwindigkeitsfahrzeugen oder in Kapitel 1 Abschnitte 1.4.12. und 1.4.13. des Internationalen Codes 2000 für die Sicherheit von Hochgeschwindigkeitsfahrzeugen festgelegten Kategorien.
-Version since 2011-09-14 (BGBl. II Nr. 306/2011)
+Version since 2011-09-14 (BGBl. II Nr. 306/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131829)
 
 ## § 4 Fahrgastschiffverordnung
 **Grundsätzliche Sicherheitsanforderungen**
 § 4. (1) Neue und vorhandene Fahrgastschiffe und Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt eingesetzt sind, müssen den Vorschriften dieser Verordnung sowie den Vorschriften des Anhanges I der Fahrgastschiff-Richtlinie entsprechen.
 (2) Alle an Bord eines Fahrzeuges befindlichen Schiffsausrüstungen gemäß Schiffsausrüstungsverordnung, BGBl. II Nr. 139/1999 in der jeweils geltenden Fassung, gelten als mit dieser Verordnung konform.
-Version since 2005-08-13 (BGBl. II Nr. 252/2005)
+Version since 2005-08-13 (BGBl. II Nr. 252/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067413)
 
 ## § 5 Fahrgastschiffverordnung
 **Spezielle Sicherheitsanforderungen**
@@ -121,7 +121,7 @@ oder nach dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in 
 (6) Für Fahrgastschiffe gelten hinsichtlich Personen mit eingeschränkter Mobilität folgende Sicherheitsanforderungen:
 - 1. Auf Fahrgastschiffen der Klassen A, B, C und D sowie Fahrgast-Hochgeschwindigkeitsfahrzeugen, deren Kiel am oder nach dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befanden, ist durch geeignete, auf Grundlage der Leitlinien des Anhanges III der Fahrgastschiff-Richtlinie vorgeschriebene Maßnahmen sicherzustellen, dass Personen mit eingeschränkter Mobilität sicheren Zugang haben, soweit diese Maßnahmen durchführbar sind.
 - 2. Beim Umbau von Fahrgastschiffen der Klassen A, B, C und D sowie Fahrgast-Hochgeschwindigkeitsfahrzeugen, deren Kiel vor dem 1. Oktober 2004 gelegt wurde oder die sich zu diesem Zeitpunkt in einem entsprechenden Bauzustand (§ 2 Z 9) befanden, sind die Leitlinien des Anhanges III der Fahrgastschiff-Richtlinie anzuwenden, soweit dies wirtschaftlich vertretbar und durchführbar ist.
-Version since 2011-09-14 (BGBl. II Nr. 306/2011)
+Version since 2011-09-14 (BGBl. II Nr. 306/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131830)
 
 ## § 6 Fahrgastschiffverordnung
 **Besichtigungen**
@@ -136,14 +136,14 @@ Version since 2011-09-14 (BGBl. II Nr. 306/2011)
 (3) Jedes Fahrgast-Hochgeschwindigkeitsfahrzeug, das gemäß § 5 Abs. 4 den Anforderungen des Codes für Hochgeschwindigkeitsfahrzeuge entsprechen muss, wird den in diesem Code vorgeschriebenen Besichtigungen unterzogen. Fahrgast-Hochgeschwindigkeitsfahrzeuge, die gemäß § 5 Abs. 4 den Anforderungen des Codes für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb entsprechen müssen, werden den in diesem Code vorgeschriebenen Besichtigungen unterzogen.
 (4) Die Besichtigung erfolgt nach den in der MO-Entschließung A.997(25) vom 29. November 2007 über ein harmonisiertes System der Besichtigung und Zeugniserteilung festgelegten Verfahren und Leitlinien für Besichtigungen, die für das Sicherheitssystem für Fahrgastschiffe erforderlich sind, oder nach Verfahren, die dem selben Ziel dienen.
 (5) Die Besichtigungen gemäß Abs. 1 bis 3 können von Besichtigern der Behörde, Besichtigern einer gemäß § 5 Abs. 1 Z 1 anerkannten Organisation oder Besichtigern eines Mitgliedstaates der Europäischen Union, der von der Behörde eine Genehmigung zur Durchführung von Besichtigungen erhalten hat, durchgeführt werden.
-Version since 2011-09-14 (BGBl. II Nr. 306/2011)
+Version since 2011-09-14 (BGBl. II Nr. 306/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131831)
 
 ## § 7 Fahrgastschiffverordnung
 **Zeugnisse**
 § 7. (1) Alle neuen und vorhandenen Fahrgastschiffe müssen ein Sicherheitszeugnis für Fahrgastschiffe gemäß dieser Verordnung mit sich führen. Das Zeugnis muss die in Anhang II der Fahrgastschiff-Richtlinie festgelegte Form haben. Das Zeugnis wird von der Behörde nach der Erstbesichtigung gemäß § 6 Abs. 1 Z 1 bzw. § 6 Abs. 2 Z 1 ausgestellt.
 (2) Das Sicherheitszeugnis für Fahrgastschiffe wird für höchstens zwölf Monate ausgestellt. Die Geltungsdauer des Zeugnisses kann um bis zu einen Monat ab dem darin angegebenen Ablaufdatum verlängert werden. Wird eine Verlängerung gewährt, so beginnt die neue Geltungsdauer des Zeugnisses mit dem Ablaufdatum des Zeugnisses vor der Verlängerung. Das Sicherheitszeugnis für Fahrgastschiffe wird nach einer regelmäßigen Besichtigung gemäß § 6 Abs. 1 Z 2 bzw. § 6 Abs. 2 Z 2 erneuert.
 (3) Für Fahrgast-Hochgeschwindigkeitsfahrzeuge, die den Anforderungen des Codes für Hochgeschwindigkeitsfahrzeuge genügen, werden nach diesem Code ein Sicherheitszeugnis für Hochgeschwindigkeitsfahrzeuge und ein Fahrterlaubnisschein für Hochgeschwindigkeitsfahrzeuge ausgestellt. Für Fahrgast-Hochgeschwindigkeitsfahrzeuge, die den Anforderungen des Codes für die Sicherheit von Fahrzeugen mit dynamischem Auftrieb genügen, werden gemäß den Bestimmungen dieses Codes ein Konstruktions- und Ausrüstungszeugnis für Fahrzeuge mit dynamischem Auftrieb und ein Fahrterlaubnisschein für Fahrzeuge mit dynamischem Auftrieb ausgestellt. Vor Ausstellung des Fahrterlaubnisscheins für Fahrgast-Hochgeschwindigkeitsfahrzeuge, die in der Inlandfahrt in einem Aufnahmestaat eingesetzt werden, ist mit dem Aufnahmestaat das Einvernehmen über allfällige Fahrbedingungen im Zusammenhang mit dem Einsatz des Fahrzeugs in diesem Staat herzustellen; diese Bedingungen sind im Fahrterlaubnisschein anzugeben.
-Version since 2000-05-31
+Version since 2000-05-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007889)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

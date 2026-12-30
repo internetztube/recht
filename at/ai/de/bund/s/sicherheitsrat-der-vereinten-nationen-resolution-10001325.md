@@ -25,7 +25,7 @@ FESTSTELLEND, daß Ziffer 11 der Resolution 917 (1994) in Kraft bleibt,
 7. BESCHLIESST, aktiv mit der Angelegenheit befaßt zu bleiben.
 ______________________
 *) Kundgemacht in BGBl. Nr. 444/1994
-Version since 1994-11-05
+Version since 1994-11-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014891)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 267/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273035)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
@@ -26,7 +26,7 @@ NOTE: in force only until 2026-12-31
 (2) Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß § 4 Abs. 1 Z 1 lit. a bis d des Hausbesorgergesetzes erforderlichen Materialien wird als Vergütung (Materialkostenersatz) ein monatlicher Zuschlag zu dem Entgelt gemäß Abs. 1 Z 1 und 2 im Ausmaß von 20 v.H. festgesetzt. Der monatliche Zuschlag ist auf volle Cent aufzurunden.
 (3) Das Ausmaß des Sperrgeldes wird, wenn die Dienste der Hausbesorgerin bzw. des Hausbesorgers vor 24 Uhr in Anspruch genommen werden, mit 6 € und, wenn die Dienste der Hausbesorgerin bzw. des Hausbesorgers nach 24 Uhr in Anspruch genommen werden, mit 7 € festgesetzt.
 (4) Die sich aus Abs. 1 und 2 ergebende Gesamtsumme ist auf den nächsthöheren vollen Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273036)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
@@ -50,13 +50,13 @@ NOTE: in force only until 2026-12-31
 (7) Müssen die außerordentlichen Reinigungsarbeiten nach Abs. 1 bis 3 aus besonderen Gründen an einem Sonn- oder Feiertag durchgeführt werden, gebührt hiefür ein zusätzliches Entgelt von 13,57 € pro Stunde.
 (8) Für vereinbarte über die im § 4 Abs. 4 Hausbesorgergesetz hinausgehende Anwesenheitspflicht gebührt ein Stundenlohn von 9,37 €. An Sonn- und Feiertagen erhöht sich dieser Lohn auf 18,74 €.
 (9) Für die Betreuung einer maschinellen Waschküche mit bis zu vier Maschinen (Waschmaschinen, Trockenmaschinen, Bügelmaschinen u.ä.) gebühren pro Waschküche 76,40 € monatlich; dasselbe Entgelt gebührt sinngemäß für Räume, in denen nur Trocken- oder Bügelmaschinen u.ä. installiert sind. Für die Betreuung einer maschinellen Waschküche mit mehr als vier Maschinen gebührt das doppelte Entgelt. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benutzung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273037)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
 **Gehsteigbetreuung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273038)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
@@ -64,19 +64,19 @@ NOTE: in force only until 2026-12-31
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273039)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273040)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 3. Dezember 2024, M 14/2024/XXVI/99/14, BGBl. II Nr. 341/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273041)
 NOTE: in force only until 2026-12-31
 
 ---

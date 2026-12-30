@@ -9,32 +9,32 @@ Federal act, first published dRGBl. I S 5/1944. [in force today (official)](http
 - b) im Ortslinienverkehr mit Kraftomnibussen.
 (Anm.: lit. c gegenstandslos).
 (Anm.: Abs. 2 gegenstandslos).
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092730)
 
 ## § 2 Kriegsbeschädigte im öffentlichen Personenverkehr
 **§ 2**
 (Anm.: gegenstandslos)
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092731)
 
 ## § 3 Kriegsbeschädigte im öffentlichen Personenverkehr
 **§ 3**
 Die unentgeltliche Beförderung nach § 1 erstreckt sich bei den Kriegsbeschädigten und Gleichstehenden, die einer ständigen Begleitung bedürfen, auch auf den Begleiter oder den Führhund.
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092732)
 
 ## § 4 Kriegsbeschädigte im öffentlichen Personenverkehr
 **§ 4**
 (Anm.: gegenstandslos).
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092733)
 
 ## § 5 Kriegsbeschädigte im öffentlichen Personenverkehr
 **§ 5**
 (Anm.: gegenstandslos).
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092734)
 
 ## § 6 Kriegsbeschädigte im öffentlichen Personenverkehr
 **§ 6**
 Diese Verordnung tritt am 1. April 1944 in Kraft. ..... (Anm.: gegenstandslos).
-Version since 1944-04-01
+Version since 1944-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092735)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

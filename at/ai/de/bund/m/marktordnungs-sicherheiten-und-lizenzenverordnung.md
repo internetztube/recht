@@ -24,51 +24,51 @@ Ordinance, first published BGBl. II Nr. 375/2018. [in force today (official)](ht
 - 7. der Verordnung (EG) Nr. 1488/2001 über Durchführungsvorschriften zur Verordnung (EG) Nr. 3448/93 für die Überführung bestimmter Mengen bestimmter unter Anhang I des Vertrages fallender Grunderzeugnisse in das Verfahren der aktiven Veredelung ohne vorherige Prüfung der wirtschaftlichen Voraussetzungen, ABl. Nr. L 196 vom 20.07.2001 S. 9,
 - 8. der Verordnung (EG) Nr. 578/2010 zur Durchführung der Verordnung (EG) Nr. 1216/2009 im Hinblick auf die Gewährung von Ausfuhrerstattungen und die Kriterien zur Festsetzung des Erstattungsbetrags für bestimmte landwirtschaftliche Erzeugnisse, die in Form von nicht unter Anhang I des Vertrages fallenden Waren ausgeführt werden, ABl. Nr. L 171 vom 06.07.2010 S. 1 und
 - 9. sonstiger Rechtsakte des Rates der Europäischen Union und der Europäischen Kommission, die im Rahmen der gemeinsamen Marktorganisationen und Handelsregelungen hinsichtlich der für Marktordnungswaren zu erteilenden Lizenzen, Bescheinigungen und Überwachungsdokumenten erlassen worden sind.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210537)
 
 ## § 2 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Zuständige Stelle**
 § 2. Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist die Agrarmarkt Austria (AMA) zuständig.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210538)
 
 ## § 3 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **2. Abschnitt**
 **Vorschriften für Sicherheiten**
 **Arten der Sicherheit**
 § 3. Die AMA kann abweichend von Art. 51 Abs. 1 der Durchführungsverordnung (EU) Nr. 908/2014 andere Arten von Sicherheiten im Sinne des Art. 51 Abs. 2 der Durchführungsverordnung (EU) Nr. 908/2014 zulassen, wenn andernfalls die wirtschaftliche Existenz des Verpflichteten gefährdet wäre.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210539)
 
 ## § 4 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Höhe der Sicherheit bei Vorschusszahlungen**
 § 4. Soweit in den in § 1 genannten Rechtsakten nichts anderes über die Höhe der Vorschusssicherheit vorgeschrieben ist, beträgt diese Vorschusssicherheit 110% des Vorschussbetrages.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210540)
 
 ## § 5 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Verzicht auf die Sicherheitsleistung**
 § 5. Soweit in den in § 1 genannten Rechtsakten nichts anderes vorgeschrieben ist, kann die AMA auf die Leistung einer Sicherheit verzichten, wenn der Betrag der Sicherheitsleistung weniger als 500 Euro beträgt und das Zahlungsversprechen nach Art. 18 Abs. 2 der delegierten Verordnung (EU) Nr. 907/2014 abgegeben wird.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210541)
 
 ## § 6 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Befreiung von der Sicherheitsleistung**
 § 6. (1) Behörden, die in Ausübung hoheitlicher Gewalt tätig werden, sind von der Leistung einer Sicherheit befreit.
 (2) Bei juristischen Personen des privaten Rechts (privatrechtliche Institutionen), die unter staatlicher Aufsicht in Ausübung hoheitlicher Gewalt tätig werden, kann die AMA von der Leistung der Sicherheit absehen, wenn auf Grund der aufsichtsrechtlichen Möglichkeiten gegenüber der juristischen Person des privaten Rechts eine Sicherheitsleistung nicht notwendig ist.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210542)
 
 ## § 7 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Verfallene Sicherheiten**
 § 7. (1) Sofern in den in § 1 genannten Rechtsakten nicht anderes vorgeschrieben ist, verfallen die Sicherheiten sowie etwaige Zinsen zugunsten des Bundes.
 (2) Die AMA kann unter Anwendung des Art. 25 Abs. 2 der delegierten Verordnung (EU) Nr. 907/2014 vom Verfall eines Betrages von weniger als 100 Euro Abstand nehmen, wenn der behördliche Verwaltungsaufwand außer Verhältnis zur Höhe des verfallenen Betrages steht.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210543)
 
 ## § 8 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Zu Unrecht freigegebene Sicherheiten**
 § 8. Vorbehaltlich einer anderen Regelung in den in § 1 genannten Rechtsakten ist eine zu Unrecht freigegebene Sicherheit erneut zu leisten, wenn der Sicherungszweck noch besteht.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210544)
 
 ## § 9 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Zinsen**
 § 9. Im Falle des Art. 55 Abs. 2 der Durchführungsverordnung (EU) Nr. 908/2014 sind verfallene Beträge für einen Zeitraum, der 30 Tage nach dem Tag des Zugangs der Zahlungsaufforderung beginnt und am Tag vor der Zahlung des tatsächlich verfallenen Betrages endet, mit 3 vH über dem jeweils geltenden Basiszinssatz pro Jahr zu verzinsen. Im Fall der nachträglichen Herabsetzung des verfallenen Betrages hat die Berechnung der Zinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210545)
 
 ## § 10 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **3. Abschnitt**
@@ -82,18 +82,18 @@ lediglich den Antrag bei der AMA einzureichen.
 (2) Der antragstellenden Person wird gestattet, die Anträge von Hand mit Tinte oder Kugelschreiber und in Großbuchstaben auszufüllen.
 (3) Die AMA kann bei den in Abs. 1 genannten Anträgen eine Möglichkeit zur elektronischen Beantragung vorsehen, die Lizenzdaten elektronisch verwalten und den Zollbehörden zum Zwecke der Zollanmeldung elektronisch übermitteln.
 (4) Die antragstellende Person hat bei der Beantragung bekannt zu geben, ob sie beabsichtigt, die Zollanmeldung bei einer österreichischen Zollstelle durchzuführen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210546)
 
 ## § 11 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Abschreibungen auf Lizenzen, Bescheinigungen und Überwachungsdokumenten**
 § 11. (1) Die Abschreibungen auf Lizenzen, Bescheinigungen und Überwachungsdokumenten, mit Ausnahme der Erstattungsbescheinigungen, hat die beteiligte Person im Sinne des Zollrechts vorzunehmen. Diese Abschreibungen sind von der Zollstelle zu prüfen und zu bestätigen.
 (2) Im Rahmen von elektronisch verwalteten Lizenzen erfolgen die Abschreibungen der Lizenzen durch die Zollbehörden und die Rückübermittlung der Daten an die AMA ebenfalls auf elektronischem Weg.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210547)
 
 ## § 12 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Aufbewahrung**
 § 12. Die Lizenz kann gemäß Art. 12 Abs. 1 der Durchführungsverordnung (EU) 2016/1239 in den IT-Anwendungen der AMA bereitgehalten werden.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210548)
 
 ## § 13 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **4. Abschnitt**
@@ -110,28 +110,28 @@ Version since 2018-12-29
 - 5. Verpflichtungserklärung der für die Einfuhr verantwortlichen Person zur ordnungsgemäßen Durchführung der in dieser Verordnung genannten Bedingungen.
 Die AMA ist berechtigt, zusätzliche Nachweise über die Tätigkeiten gemäß Abs. 1 zu verlangen.
 (3) Die Zulassung erfolgt mittels Bescheid der AMA und ist auf drei Jahre befristet. Sie ist auf Antrag jeweils um drei Jahre zu verlängern.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210549)
 
 ## § 14 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Einfuhrlizenz**
 § 14. (1) Die Einfuhrlizenz gemäß Art. 9 Abs. 2 der delegierten Verordnung (EU) 2016/1237 ist mittels Formblatt der AMA zu beantragen. Im Falle der Einfuhr von nicht zur Aussaat bestimmten Hanfsamen verpflichtet sich die antragstellende Person darin, die Bescheinigung über die Behandlung der eingeführten Hanfsamen gemäß § 15 an die AMA zu übermitteln.
 (2) Die Einfuhrlizenz gilt vom Tag ihrer Ausstellung bis zum Ende des dritten Monats nach dem Ende des Monats der Lizenzerteilung.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210550)
 
 ## § 15 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Bescheinigung**
 § 15. Nach § 13 zugelassene Personen haben der AMA innerhalb von zwei Wochen nach der Behandlung der Hanfsamen eine Bescheinigung gemäß Art. 9 Abs. 4 der delegierten Verordnung (EU) 2016/1237 vorzulegen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210551)
 
 ## § 16 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Behandlung**
 § 16. Auf begründeten Antrag der nach § 13 zugelassenen Personen kann die Frist zur Behandlung der eingeführten Hanfsamen von der AMA zweimal um jeweils sechs Monate verlängert werden.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210552)
 
 ## § 17 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Bestandsbuchführung**
 § 17. Nach § 13 zugelassene Personen haben ordnungsgemäß Bücher zu führen und die bei ihnen verbleibenden Antragsunterlagen und die sonstigen maßgeblichen geschäftlichen Unterlagen vier Jahre vom Ende des Kalenderjahres an, auf das sie sich beziehen, vollständig, sicher und geordnet aufzubewahren. Längere Aufbewahrungspflichten nach anderen Vorschriften bleiben unberührt.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210553)
 
 ## § 18 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Duldungs- und Mitwirkungspflichten**
@@ -140,17 +140,17 @@ Version since 2018-12-29
 (3) Nach § 13 zugelassene Personen sind verpflichtet, die Anwesenheit einer geeigneten und informierten Auskunftsperson bei der Prüfung zu veranlassen. Diese Auskunftsperson hat die in Abs. 2 genannten Unterlagen auf Verlangen der Prüforgane zu deren Einsicht vorzulegen, Auskunft zu erteilen und die von den Prüforganen verlangte Unterstützung bei der Prüfung zu gewähren. Die Auskunftspflicht umfasst insbesondere die Angabe, an welchem Ort sich die eingeführte Ware befindet und verarbeitet wird.
 (4) Die Prüforgane können die zeitweilige Überlassung von Aufzeichnungen und Unterlagen verlangen und haben in diesem Fall deren Aushändigung schriftlich zu bestätigen.
 (5) Im Falle automationsunterstützter Buchführung haben die nach § 13 zugelassenen Personen auf ihre Kosten den Prüforganen auf Verlangen Ausdrucke mit den geforderten Angaben zu erstellen. Kopien der Unterlagen sind auf Verlangen der Prüforgane im unbedingt erforderlichen Ausmaß unentgeltlich zur Verfügung zu stellen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210554)
 
 ## § 19 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Beteiligte Personen**
 § 19. Die Vorschriften dieser Verordnung betreffend Bestandsbuchführung, Duldungs- und Mitwirkungspflichten sowie Kontrollen gelten auch für beteiligte natürliche und juristische Personen, die den eingeführten Hanf lagern, verarbeiten oder ausführen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210555)
 
 ## § 20 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Kontrollen**
 § 20. Die Kontrollen erstrecken sich auf die Einhaltung der Zulassungsbedingungen, die ordnungsgemäße Lagerung und Behandlung der eingeführten Ware, die vorgelegten Bescheinigungen sowie auf die Bestandsbuchführung. Die Kontrollen erfassen mindestens 20 % der Transaktionen und Behandlungsvorgänge eines Betriebes innerhalb eines Kalenderjahres.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210556)
 
 ## § 21 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **Sanktionen**
@@ -160,7 +160,7 @@ Version since 2018-12-29
 - 3. die Bescheinigung gemäß § 15 nicht rechtzeitig übermittelt oder
 - 4. nicht zur Aussaat bestimmte Hanfsamen einer verordnungswidrigen Verwendung zuführt.
 (2) Bei wiederholten Zuwiderhandlungen gemäß Abs. 1 hat die AMA die Zulassung nach § 13 zu entziehen.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210557)
 
 ## § 22 Marktordnungs-Sicherheiten- und Lizenzenverordnung
 **5. Abschnitt**
@@ -171,7 +171,7 @@ Version since 2018-12-29
 - 2. die Marktordnungs-Lizenzenverordnung 2008, BGBl. II Nr. 36/2008 und
 - 3. die Verordnung über die Einfuhr von Hanf aus Drittstaaten, BGBl. II Nr. 414/2008
 außer Kraft.
-Version since 2018-12-29
+Version since 2018-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210558)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

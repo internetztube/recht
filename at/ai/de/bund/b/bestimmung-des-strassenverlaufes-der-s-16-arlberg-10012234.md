@@ -7,7 +7,7 @@ Die Halbanschlußstelle Dalaas/West der S 16 Arlberg Schnellstraße wird im Bere
 Die neu herzustellende Halbanschlußstelle liegt bei km 43,270 und stellt über ihre Zu- und Abfahrtsrampe die Verbindung zur Landesstraße L 97 Klostertaler Straße her.
 Im einzelnen ist der Verlauf der neu herzustellenden Straßenrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Vorarlberger Landesregierung sowie bei den Gemeinden Dalaas und Innerbraz aufliegenden Planunterlagen (Plan Nr. BS-9315/10 im Maßstab 1:1000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1993-12-31
+Version since 1993-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153663)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

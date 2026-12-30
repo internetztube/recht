@@ -8,24 +8,24 @@ Ordinance, first published BGBl. II Nr. 111/2023. [in force today (official)](ht
 (2) Vertragsbedienstete im Erzieherdienst an den höheren land- und forstwirtschaftlichen Bundeslehranstalten sind vom Anwendungsbereich dieser Verordnung mit Ausnahme der verpflichtenden Teilnahme an dem ressortinternen Basismodul (§ 7) sowie der Absolvierung des Basislehrganges an der Verwaltungsakademie des Bundes (§ 10) ausgenommen.
 (3) Diese Verordnung gilt nicht für Bedienstete in handwerklicher Verwendung der Entlohnungsgruppen h2 bis h5.
 (4) Bedienstete, deren Dienstverhältnis auf bestimmte Zeit eingegangen wurde, können nach Ablauf des Überprüfungsverfahrens nach dem Ausschreibungsgesetz 1989 – AusG nach Maßgabe freier Ausbildungskapazitäten zur Grundausbildung zugelassen werden.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252360)
 
 ## § 2 Grundausbildungsverordnung-BML
 **Ziele der Grundausbildung**
 § 2. Ziel der Grundausbildung ist es, den Bediensteten Grund- und Übersichtskenntnisse sowie fachliche, soziale und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, zu vermitteln. Das Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft bekennt sich auch zu einer zukunftsorientierten, individuell abgestimmten Ausbildung seiner Bediensteten nach den neuesten Erkenntnissen. Im Rahmen der Grundausbildung sind die Bediensteten auch mit den Besonderheiten des Dienstes im Ressortbereich vertraut zu machen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252361)
 
 ## § 3 Grundausbildungsverordnung-BML
 **Ausbildungsleiterin/Ausbildungsleiter und Ausbildungsbeauftragte**
 § 3. (1) Ausbildungsleiterin/Ausbildungsleiter ist die Leiterin/der Leiter der für die Grundausbildung zuständigen Abteilung im Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft.
 (2) Für die Dienststellen können im Bedarfsfall von der Ausbildungsleiterin/dem Ausbildungsleiter Ausbildungsbeauftragte bestellt werden. Mit dieser Funktion können geeignete Bedienstete entweder direkt in den Dienststellen oder in den übergeordneten, fachlich zuständigen Abteilungen in der Zentralstelle betraut werden. Die/Der Ausbildungsbeauftragte hat die Auszubildenden in Angelegenheiten der Grundausbildung in Abstimmung mit der Ausbildungsleiterin/dem Ausbildungsleiter zu unterstützen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252362)
 
 ## § 4 Grundausbildungsverordnung-BML
 **Ausbildungsformen**
 § 4. (1) Die Grundausbildung bzw. Teile davon können in Form von Seminaren, Traineeprogrammen, Facharbeiten, Rotationsarbeitsplätzen, e-learning/mobile learning oder Selbststudium gestaltet werden. Die Grundausbildung setzt sich aus internen und externen Ausbildungsmodulen zusammen.
 (2) Bei der Zuweisung zu einer der genannten Ausbildungsformen ist auf die familiären und persönlichen Verhältnisse der Auszubildenden Rücksicht zu nehmen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252363)
 
 ## § 5 Grundausbildungsverordnung-BML
 **Aufbau der Grundausbildung**
@@ -37,24 +37,24 @@ Version since 2023-04-22
 - 5. allgemeine theoretische Ausbildung bestehend aus einem Basislehrgang an der Verwaltungsakademie des Bundes,
 - 6. ressortspezifische theoretische Ausbildung und
 - 7. individuelle theoretische Ausbildung.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252364)
 
 ## § 6 Grundausbildungsverordnung-BML
 **Erstorientierung**
 § 6. Die Erstorientierung beginnt mit dem Dienstantritt und umfasst die Vermittlung von Kenntnissen, die für den Dienst, wie etwa Dienst- und Besoldungsrecht, ressortspezifische Anwendungen der elektronischen Datenverarbeitung, unmittelbar notwendig sind. Eine strukturierte Einarbeitung innerhalb der ersten Monate nach dem Dienstantritt soll eine rasche Integration der neuen Mitarbeiterin/des neuen Mitarbeiters in den Arbeitsprozess gewährleisten.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252365)
 
 ## § 7 Grundausbildungsverordnung-BML
 **Ressortinternes Basismodul**
 § 7. In einem Basismodul werden beispielsweise die Grundlagen wertschätzender Kommunikation sowie vertiefendes Wissen über Korruptionsprävention, Compliance, Integrität, über Gender Mainstreaming und Gleichstellung sowie über die gesetzliche Interessensvertretung der Bediensteten vermittelt. Die Teilnahme an diesem Basismodul ist für alle Bediensteten des Ressorts, die dem Geltungsbereich der Verordnung unterliegen, verpflichtend.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252366)
 
 ## § 8 Grundausbildungsverordnung-BML
 **Praktische Ausbildung**
 § 8. (1) Im Rahmen der praktischen Ausbildung ist von Bediensteten der Verwendungs-/ Entlohnungsgruppe A1/v1 eine Facharbeit zu verfassen. Das Thema hat in einem inhaltlichen Zusammenhang mit der dienstlichen Tätigkeit der/des Auszubildenden zu stehen und ist in Abstimmung mit der/dem unmittelbaren Fachvorgesetzten zu wählen.
 (2) Der Umfang der Facharbeit sollte mindestens 15 und maximal 30 Seiten betragen. Die Facharbeit ist der Ausbildungsleiterin/dem Ausbildungsleiter vorzulegen. Die Facharbeit wird von einem Prüfungssenat in einer mündlichen Prüfung gemäß § 15 Abs. 3 bewertet.
 (3) Die Abs. 1 und 2 finden auf Bedienstete der Wildbach-und Lawinenverbauung keine Anwendung.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252367)
 
 ## § 9 Grundausbildungsverordnung-BML
 **Jobrotation**
@@ -62,7 +62,7 @@ Version since 2023-04-22
 (2) Zur Verwendung auf einem Rotationsarbeitsplatz außerhalb der Bundesverwaltung bedarf es gemäß § 39a BDG 1979 und gemäß § 6b VBG 1948 der Zustimmung der/des Auszubildenden.
 (3) Die Jobrotation ist für Bedienstete der Zentralstelle obligatorisch und für Bedienstete an den Dienststellen nach Maßgabe der organisatorischen Möglichkeiten durchzuführen.
 (4) Die Jobrotation wird für Bedienstete der Verwendungs-/Entlohnungsgruppe A2/v2 mit einer schriftlichen Arbeit über ein Fachthema aus dem Aufgabenbereich der jeweils zur Rotation zugeteilten Organisationseinheit abgeschlossen. Der Mindestumfang der schriftlichen Arbeit sollte sieben Seiten betragen. Die für das Fachthema ressortintern zuständige Führungskraft hat schriftlich zu bestätigen, ob die Arbeit fachlich korrekt und in sich schlüssig ist. Die schriftliche Arbeit und die Bestätigung sind der Ausbildungsleiterin/dem Ausbildungsleiter vorzulegen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252368)
 
 ## § 10 Grundausbildungsverordnung-BML
 **Basislehrgang an der Verwaltungsakademie des Bundes**
@@ -73,14 +73,14 @@ Version since 2023-04-22
 - 3. A3/v3 und A4/v4.
 Für Bedienstete der Verwendungs-/Entlohnungsgruppen A1/v1/A2/v2 sind 80 Unterrichtseinheiten (10 Tage), für Bedienstete der Verwendungs-/Entlohnungsgruppen A3/v3/A4/v4 sind 64 Unterrichtseinheiten (8 Tage) vorgesehen.
 (3) Für die nähere Ausgestaltung und Bereitstellung des Basislehrganges sowie für die Durchführung der Prüfung ist die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlicher Dienst und Sport zuständig.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252369)
 
 ## § 11 Grundausbildungsverordnung-BML
 **Ressortspezifische theoretische Ausbildung**
 § 11. (1) Im Rahmen der ressortspezifischen theoretischen Ausbildung werden einerseits spezielle ressortspezifische Kenntnisse über EU und internationale Agenden sowie andererseits ressortbezogene Inhalte über die Wirkungsorientierte Steuerung vermittelt. Die Teilnahme an diesen Seminaren ist für alle Bediensteten der Verwendungs-/Entlohnungsgruppen A1/v1/A2/v2 verpflichtend.
 (2) Ein intern organisiertes Seminar gibt einen Überblick über die wesentlichen Rechtsmaterien des Ressorts. Über das „Ressortrecht“ ist von allen Bediensteten der Verwendungs-/Entlohnungsgruppen A1/v1/A2/v2 eine mündliche Prüfung abzulegen. Die Vorbereitung für die Prüfung kann auch im Selbststudium erfolgen, eine entsprechende Lernunterlage steht den Auszubildenden zur Verfügung.
 (3) Für Bedienstete der Wildbach- und Lawinenverbauung finden die Abs. 1 und 2 keine Anwendung. Die übergeordnete Fachabteilung im Ressort organisiert eigenverantwortlich Lernformate zur Vermittlung von Kenntnissen und Wissen über relevante Rechtsmaterien sowie Steuerungsinstrumente und -prozesse für Bedienstete der Verwendungs-/Entlohnungsgruppen A1/v1/A2/v2. Der Ausbildungsleiterin/dem Ausbildungsleiter ist eine Bestätigung über die erfolgreiche Teilnahme an Seminaren oder Ähnlichem vorzulegen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252370)
 
 ## § 12 Grundausbildungsverordnung-BML
 **Individuelle theoretische Ausbildung**
@@ -90,7 +90,7 @@ Version since 2023-04-22
 A1/v1/A2/v2 mindestens 48 Unterrichtseinheiten (sechs Tage)
 A3/v3 mindestens 24 Unterrichtseinheiten (drei Tage)
 A4/v4 mindestens 16 Unterrichtseinheiten (zwei Tage)
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252371)
 
 ## § 13 Grundausbildungsverordnung-BML
 **Ausbildungsplan**
@@ -98,7 +98,7 @@ Version since 2023-04-22
 (2) In den Ausbildungsplan sind jene Ausbildungsabschnitte der Grundausbildung aufzunehmen, die von der/dem Bediensteten zu absolvieren sind. Der Ausbildungsplan hat auch die Jobrotation für Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1/v1/A2/v2 zu dokumentieren.
 (3) Mit der Kenntnisnahme des Ausbildungsplans gilt die/der Bedienstete der Grundausbildung zugewiesen.
 (4) Die Teilnahme an Veranstaltungen im Rahmen der Grundausbildung gilt als Dienst.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252372)
 
 ## § 14 Grundausbildungsverordnung-BML
 **Prüfungsorgane**
@@ -108,7 +108,7 @@ Version since 2023-04-22
 (4) Die/Der Vorsitzende und die weiteren Mitglieder der Prüfungskommission sind von der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft für die Dauer von fünf Jahren zu bestellen. Bei Bedarf kann die Prüfungskommission durch die Bundesministerin/den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (5) Die Zugehörigkeit zur Prüfungskommission endet in den Fällen des § 29 Abs. 4 und 5 BDG 1979. Sie ruht in den Fällen des § 29 Abs. 3 BDG 1979 oder auf Verlangen des bestellten Mitglieds bei Vorliegen von sachlich gerechtfertigten Gründen.
 (6) Die Mitglieder der Prüfungskommission sind in Ausübung dieses Amtes selbstständig und unabhängig.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252373)
 
 ## § 15 Grundausbildungsverordnung-BML
 **Prüfungsordnung**
@@ -121,19 +121,19 @@ Version since 2023-04-22
 (7) Absolvierte Ausbildungen sind durch Vorlage von Teilnahme- und Prüfungsbestätigungen sowie einer Bestätigung über die schriftliche Arbeit zu belegen.
 (8) Die Grundausbildung ist innerhalb der vorgeschriebenen oder dienstvertraglich festgesetzten Frist positiv zu absolvieren.
 (9) Nach Abschluss der Grundausbildung wird von der Ausbildungsleiterin/dem Ausbildungsleiter ein Dienstprüfungszeugnis ausgestellt.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252374)
 
 ## § 16 Grundausbildungsverordnung-BML
 **Anrechnung**
 § 16. (1) Die erfolgreiche Absolvierung von arbeitsplatzrelevanten Ausbildungen bzw. der Nachweis von praktischen beruflichen Erfahrungen kann auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden. Anrechnungen sind im Ausbildungsplan und im Dienstprüfungszeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Ausbildungsleiterin/den Ausbildungsleiter zu erfolgen.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252375)
 
 ## § 17 Grundausbildungsverordnung-BML
 **Inkrafttreten und Übergangsbestimmungen**
 § 17. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Grundausbildung im BMLFUW vom 19. Jänner 2017, BGBl. II Nr. 27/2017, außer Kraft.
 (2) Auszubildende, die gemäß der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vom 19. Jänner 2017, BGBl. II Nr. 27/2017, zur Grundausbildung zugewiesen wurden, müssen nach diesen Bestimmungen die Grundausbildung abschließen. Anpassungen von genehmigten Ausbildungsplänen sind einvernehmlich im Einzelfall zulässig, sofern dies mit den in der Verordnung festgelegten Zielen (§2) möglich ist.
-Version since 2023-04-22
+Version since 2023-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252376)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Die Vereinbarung zwischen, dem Bundesminister für Verkehr der Republik Österre
 Die für das ADR zuständige Behörde Norwegens hat am 17. September 1990 dem Widerruf zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 464/1981
-Version since 1990-11-17
+Version since 1990-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152491)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

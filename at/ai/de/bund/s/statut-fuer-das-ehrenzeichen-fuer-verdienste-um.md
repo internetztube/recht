@@ -64,7 +64,7 @@ Band: Rot, 45 Millimeter breit, mit einem beiderseits je einen Millimeter breite
 **Inkrafttreten und Außerkrafttreten**
 (1) Diese Verordnung tritt mit 1. Jänner 2024 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesregierung vom 13. Mai 1953, betreffend das Statut für das Ehrenzeichen für Verdienste um die Republik Österreich, BGBl. Nr. 54/1953, außer Kraft.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257700)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

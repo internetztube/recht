@@ -6,16 +6,16 @@ Ordinance, first published BGBl. Nr. 183/1993. [in force today (official)](https
 **I. Allgemeine Bestimmungen.**
 § 1. (1) In das Eisenbahnbuch sind alle Eisenbahngrundstücke, das sind die im Besitz einer der im § 1 EAG. bezeichneten Eisenbahnunternehmungen mit Ausnahme der Tramwayunternehmungen stehenden Grundstücke einzutragen, welche zum Betriebe der Eisenbahn zu dienen haben (§ 2 EAG., § 47 des Gesetzes vom 18. Februar 1878, R. G. Bl. Nr. 30).
 (2) Für die Führung des Eisenbahnbuches gelten die für Grundbücher im allgemeinen bestehenden Vorschriften, soweit im folgenden nichts Abweichendes verfügt wird.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002323)
 
 ## § 2 EisBV
 § 2. Das Eisenbahnbuch besteht aus den Eisenbahneinlagen und einer Urkundensammlung (§ 3 EAG.). Außerdem ist zum Eisenbahnbuch eine Mappe zu führen, auf welche die für die Grundbuchsmappe geltenden Vorschriften sinngemäß anzuwenden sind.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002324)
 
 ## § 3 EisBV
 § 3. Für jede Eisenbahn oder für jeden Teil einer Eisenbahn, der den Gläubigern gegenüber als Ganzes haftet (eisenbahnbücherliche Einheit, Eisenbahnbuchkörper), ist eine Einlage zu errichten. Bei Eisenbahnen, die in das Ausland führen, ist für die inländische Strecke eine besondere Einlage zu errichten (§ 4 EAG.).
 (2) Im übrigen soll nach Möglichkeit (§ 44 Abs. 2 EAG) für jeden in einem Bundesland gelegenen Teil einer Bahn eine besondere Einlage errichtet werden. Diese Einlagen sollen nicht mehr als 99 Teileinlagen (§ 3a) aufweisen; für die weiteren Teileinlagen ist ebenfalls eine besondere Einlage zu errichten.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014390)
 Decisions (1 of 1):
 - [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A73)
@@ -23,11 +23,11 @@ Decisions (1 of 1):
 ## § 3a EisBV
 § 3a. (1) Die Eisenbahneinlage (Gesamteinlage) besteht aus der Grundeinlage und den Teileinlagen. Für jede Katastralgemeinde, in der zur bücherlichen Einheit gehörende Eisenbahngrundstücke liegen, ist eine eigene Teileinlage zu errichten. Wenn in einer Katastralgemeinde Grundstücke liegen, die zu mehreren Linien gehören, so ist auch für jede dieser Linien eine eigene Teileinlage zu errichten.
 (2) Nach Maßgabe der folgenden Bestimmungen sind Eintragungen, die sich auf die ganze bücherliche Einheit beziehen, nur in der Grundeinlage vorzunehmen, solche, die sich auf einzelne Eisenbahngrundstücke beziehen, nur in den Teileinlagen.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014391)
 
 ## § 4 EisBV
 § 4. Die Grundeinlage und die Teileinlagen bestehen aus dem Bahnbestandblatt (A-Blatt), dem Eigentumsblatt (B-Blatt) und dem Lastenblatt (C-Blatt; § 8 Abs. 1 EAG).
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014392)
 Decisions (1 of 1):
 - [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A74)
@@ -38,60 +38,60 @@ Decisions (1 of 1):
 (3) Die Aufschrift der Grundeinlage und der Teileinlagen hat den Namen und die Richtung der Bahn anzugeben. Als Name gilt die im Verkehr angenommene Benennung des in die Einlage aufzunehmenden Eisenbahnbuchkörpers. Die Richtung der Bahn ist durch Angabe der Anfangs- und Endpunkte, und zwar sowohl der Hauptlinie als auch der zu demselben Eisenbahnbuchkörper gehörigen Nebenlinien zu bezeichnen. In der Aufschrift ist überdies die Eigenschaft als Grund- oder Teileinlage anzugeben; in der Grundeinlage ist auf die Einlagezahl aller Teileinlagen, in den Teileinlagen auf die Einlagezahl der Grundeinlage hinzuweisen. Wenn eine bücherliche Einlage aus Haupt- und Nebenlinien besteht, so ist in den Teileinlagen auch darauf hinzuweisen, zu welcher Linie die Einlage gehört. Im Fall des § 3 Abs. 2 letzter Satz ist in den Grundeinlagen auch auf die Einlagezahl der jeweils anderen Grundeinlage hinzuweisen („Fortsetzung in EZ ..“; „FORTSETZUNG AUS EZ ...“).
 (4) In den Teileinlagen ist die erste Abteilung des Bahnbestandblatts zur Aufnahme der einzelnen Eisenbahngrundstücke, und zwar auch jener bestimmt, die im geteilten Eigentum oder im Miteigentum stehen. In der Grundeinlage ist in der ersten Abteilung des Bahnbestandblatts nur der Hinweis aufzunehmen, daß die Eisenbahngrundstücke in den Teileinlagen eingetragen sind.
 (5) In der Grundeinlage ist die zweite Abteilung des Bahnbestandblatts zur Aufnahme der mit dem Besitz der Bahn, in den Teileinlagen der mit dem Besitz einzelner Eisenbahngrundstücke verbundenen dinglichen Rechte an fremden Grundstücken bestimmt.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014393)
 
 ## § 6 EisBV
 § 6. In der Grundeinlage hat das Eigentumsblatt die Firma und den Sitz der Unternehmung, die ihr auf die ganze bücherliche Einheit zustehenden Rechte sowie die Beschränkungen dieser Rechte zu enthalten, zu denen insbesondere das Einlösungs- oder Heimfallsrecht des Bundes gehört (§ 8 Abs. 3 EAG). In den Teileinlagen ist nur der Hinweis aufzunehmen, daß die Eintragungen des Eigentumsblatts nur in der Grundeinlage vorgenommen werden. Überdies ist die in der Grundeinlage enthaltene Eintragung des Eigentümers einschließlich des Anteils und dessen LNR ersichtlich zu machen; im Fall der Österreichischen Bundesbahnen ist hiebei die für die Verwaltung der jeweiligen Eisenbahngrundstücke zuständige Bundesbahndirektion anzugeben.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014394)
 
 ## § 7 EisBV
 § 7. Das Lastenblatt der Grundeinlage gilt als erste Abteilung nach § 8 Abs. 4 EAG, das der Teileinlagen als zweite Abteilung nach der angeführten Bestimmung. In der Grundeinlage sind daher die Lasten, welche die ganze bücherliche Einheit betreffen, in den Teileinlagen die Lasten, welche sich auf die einzelnen Eisenbahngrundstücke beziehen, ferner die in Ansehung solcher Grundstücke dritten Personen aus dem geteilten Eigentum oder Miteigentum zustehenden Rechte einzutragen. In der Grundeinlage und in der Teileinlage ist vor der ersten Eintragung ein Hinweis auf diese Regelung aufzunehmen.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014395)
 
 ## § 9 EisBV
 § 9. Die Urkundensammlung kann entweder nach Maßgabe der Tagebuchzahlen oder für jede bücherliche Einheit abgesondert und, wenn eine Unternehmung mehrere bücherliche Einheiten besitzt, für diese gemeinschaftlich geführt werden.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002331)
 
 ## § 10 EisBV
 § 10. Von jedem Bescheide, mit dem die Errichtung einer vorläufigen Einlage oder die Umwandlung in eine definitive, eine Abschreibung von einem Eisenbahnbuchkörper oder eine Belastung des ganzen Eisenbahnbuchkörpers oder eines Teiles bewilligt wird, ist eine Ausfertigung unmittelbar dem Bundesministerium für Handel und Verkehr zuzustellen.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002332)
 
 ## § 11 EisBV
 § 11. Grundbuchsabschriften über die Grundeinlage und die zugehörigen Teileinlagen gelten als Abschrift über eine einzige Einlage.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014396)
 
 ## § 12 EisBV
 § 12. Das Aktenlager kann für das Eisenbahnbuch abgesondert angelegt werden.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014397)
 
 ## § 13 EisBV
 **II. Eröffnung einer vorläufigen Einlage; Ermittlungsverfahren.**
 § 13. (1) Bei der Eröffnung einer vorläufigen Einlage sind die Eintragungen, die sich aus den nach § 19 EAG vorzulegenden Verzeichnissen ergeben, sowie Änderungen, die infolge der Erhebungen notwendig werden, nach den für Eintragungen im Eisenbahnbuch geltenden Vorschriften vorzunehmen.
 (2) Die Grundeinlage und die Teileinlagen sind in der Aufschrift als vorläufige Einlagen zu bezeichnen.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014398)
 
 ## § 14 EisBV
 § 14. Die gemäß § 19 EAG. anzulegenden Verzeichnisse und Mappen müssen mit der Bestätigung des Regierungskommissärs über seine Einsichtnahme versehen sein.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002336)
 
 ## § 15 EisBV
 § 15. Die Verzeichnisse der Eisenbahngrundstücke haben die Katastralbezeichnungen der einzelnen Grundstücke zur Zeit der Erwerbung durch die Unternehmung und zur Zeit der überreichung des Gesuches sowie die Besitzvorgänger der Unternehmung anzugeben.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002337)
 
 ## § 16 EisBV
 § 16. (1) Als Mappen sind Abdrücke der Katastralmappe anzuschließen, die hinsichtlich der Eisenbahngrundstücke, der Grenzabstöße der benachbarten, ferner derjenigen sonstigen Grundstücke, die gegenüber einem Eisenbahngrundstück als herrschendes oder dienendes Gut in Betracht kommen, den letzten Stand darstellen. Dies ist auf dem Plane von der Vermessungsbehörde oder einer gemäß § 1 LiegTeilG. dazu berechtigten Person oder Stelle zu bestätigen.
 (2) Bestehen hinsichtlich von Teilen einzelner Grundstücke Rechtsverhältnisse, die den Gegenstand einer Eintragung in der zweiten Abteilung des Bahnbestandblattes oder in der zweiten Abteilung des Lastenblattes zu bilden haben, so sind diese auf der Mappe durch lichtblaue Linien abzugrenzen und durch fortlaufende Zahlen in lichtblauer Farbe, von 1 angefangen, zu bezeichnen.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002338)
 
 ## § 18 EisBV
 § 18. (1) Änderungen in der Mappe, die infolge der Erhebungen notwendig werden, sind durch eine nach § 1 LiegTeilG dazu berechtigte Person oder Stelle vorzunehmen.
 (2) Soweit solche Änderungen die im Grundkataster enthaltenen Angaben oder die Darstellung auf der Mappe betreffen, ist stets das Einvernehmen mit dem Vermessungsamt herzustellen, um die Übereinstimmung zwischen dem Eisenbahnbuch und dem Grundkataster zu sichern.
 (3) Wenn die Änderungen die Deutlichkeit beeinträchtigen, so kann der Unternehmung die Vorlage neuer Verzeichnisse oder Mappen aufgetragen werden.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014399)
 
 ## § 22 EisBV
 § 22. Auf Ab- und Zuschreibungen zwischen dem Eisenbahnbuch und anderen öffentlichen Büchern sind die Bestimmungen des LiegTeilG. nur dann anzuwenden, wenn in dem betreffenden Gerichtssprengel die Erhebungen zur Ermittlung der Eisenbahngrundstücke schon beendet (§ 40 EAG.), das heißt die in das Eisenbahnbuch aufzunehmenden Liegenschaften gemäß § 31 EAG. abgeschrieben worden sind.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002344)
 Decisions (1 of 1):
 - [OGH 5Ob218/02y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/09/JJT_20020912_OGH0002_0050OB00218_02Y0000_000.md) 2002-09-12: Dies ergibt sich aus § 9 Abs 2, § 40 Abs 2 EAG sowie - noch deutlicher - aus § 22 EisBV. Da das EAG kein Veräußerungsverbot für im Eisenbahnbuch eingetragene Grundstücke kennt, besteht auch kein Anlass für die angeregte Anfechtung von Bestimmungen des EAG beim Verfassungsgerichtshof.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A722)
@@ -101,24 +101,24 @@ Decisions (1 of 1):
 1. Die persönliche Aufforderung der Belastungsberechtigten (§ 22, Absatz 6, EAG.) sowie die Vorlage entsprechender Halbschriften entfällt.
 2. Die Vorlage der ersten und zweiten Abteilung des Bahnbestandblattes sowie der zweiten Abteilung des Lastenblattes entfällt. Im Gesuch ist nur anzugeben, mit welchem Eisenbahngrundstücke die erworbene Liegenschaft vereinigt werden soll. Kommen Rechte oder Lasten in Betracht, die in die Eisenbahneinlage eingetragen werden sollen (§ 19, Absatz 2, Z 1, EAG.), so sind Entwürfe der zweiten Abteilung des Bahnbestandblattes oder der zweiten Abteilung des Lastenblattes vorzulegen; der Inhalt der Entwürfe ist nach Abschluß des Verfahrens in die Eisenbahneinlage einzutragen.
 3. An Stelle der Mappe ist ein Plan vorzulegen, der auch durch eine gemäß § 2, Absatz 2, LiegTeilG. beglaubigte Planpause ersetzt werden kann. Plan oder Planpause haben in ihrer Ausführung den für die Mappe geltenden Bestimmungen zu entsprechen.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002345)
 
 ## § 23a EisBV
 § 23a. (1) Bei der Umstellung des Eisenbahnbuchs nach dem Grundbuchsumstellungsgesetz, BGBl. Nr. 550/1980, sind unter sinngemäßer Anwendung der §§ 44 Abs. 2 bis 4 EAG und des § 3 Abs. 2 Eisenbahneinlagen gegebenenfalls in mehrere bücherliche Einheiten zu teilen.
 (2) Im Falle einer Teilung nach Abs. 1 ist in der Aufschrift der Grundeinlage anzugeben, in welcher Einlage die Bahn vor der Umstellung eingetragen war.
-Version since 1993-03-13 (BGBl. Nr. 183/1993)
+Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014400)
 
 ## § 24 EisBV
 § 24. (1) Diese Verordnung tritt am 8. April 1930 in Kraft. Mit dem gleichen Tage wird die Verordnung vom 31. Mai 1874, R. G. Bl. Nr. 87, aufgehoben.
 (2) Die Vorschriften über die Anlegung des Eisenbahnbuches für das Burgenland sowie über die Wiederherstellung der beim Brand im Wiener Justizpalast vernichteten Eisenbahnbücher bleiben unberührt.
-Version since 1930-04-08
+Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002346)
 
 ## Art. 2 EisBV
 **Artikel II**
 **Geltungsbereich**
 **(Anm.: aus BGBl. Nr. 183/1993, zu den §§ 3 bis 8, 11 bis 13, 17 bis 21 und 23a, BGBl. Nr. 77/1930)**
 Art. I gilt nur für das umgestellte Grundbuch (§ 1 Abs. 2 Grundbuchsumstellungsgesetz).
-Version since 1993-03-13
+Version since 1993-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160086)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

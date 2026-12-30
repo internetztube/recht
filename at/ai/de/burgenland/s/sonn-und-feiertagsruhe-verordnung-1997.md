@@ -30,12 +30,12 @@ dürfen in der Zeit vom 1. Mai bis 30. September während der Sonn- und Feiertag
   - 19. im Bereich des Kirchenplatzes der Gemeinde Frauenkirchen.
 Gleiches gilt für die Grenzübertrittstellen Nickelsdorf, Klingenbach und Heiligenkreuz.
 (2) Arbeiten, die im unmittelbaren Zusammenhang mit den zugelassenen Arbeiten stehen und ohne diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Sonn- und Feiertagsruhe vorgenommen werden können.
-Version since 1997-05-01
+Version since 1997-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006310)
 
 ## § 2 SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997
 **§ 2**
 Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 6. März 1996, mit der Ausnahmen von der Sonntagsruhe und von der Feiertagsruhe festgelegt werden, LGBl. Nr. 28, außer Kraft.
-Version since 1997-05-01
+Version since 1997-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006311)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

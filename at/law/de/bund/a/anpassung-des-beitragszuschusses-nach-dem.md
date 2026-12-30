@@ -4,6 +4,8 @@ short: "Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsf
 type: "verordnungen"
 first_published: "BGBl. II Nr. 446/2012"
 source_id: "20008136"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008136"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Aufhebung von Rechtsvorschriften der Österreichischen Notariatskammer u
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 72/2008"
 source_id: "20005713"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005713"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

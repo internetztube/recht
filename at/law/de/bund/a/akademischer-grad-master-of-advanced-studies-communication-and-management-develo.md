@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Advanced Studies (Communication and Manag
 type: "verordnungen"
 first_published: "BGBl. II Nr. 275/2001"
 source_id: "20001460"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001460"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

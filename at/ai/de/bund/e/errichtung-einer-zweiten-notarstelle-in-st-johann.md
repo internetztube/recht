@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 153/1997. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in St. Johann im Pongau
 Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. Jänner 1998 eine weitere Notarstelle mit dem Amtssitz in St. Johann im Pongau errichtet.
-Version since 1997-06-13
+Version since 1997-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039988)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

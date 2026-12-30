@@ -23,15 +23,15 @@ Ordinance, first published BGBl. Nr. 92/1996. [in force today (official)](https:
 - 5. Einsatz physikalischer oder physikalisch-chemischer Abwasserreinigungsverfahren (Neutralisation, Feststoffabscheidung); Einsatz von Rauchgas zur Abwasserneutralisation;
 - 6. Weiterverwendung von Rückständen aus der Sodaproduktion (zB als Zuschlagsstoffe, Auftaumittel, Bodenverbesserungsmittel);
 - 7. Rückführung von Wässern mit hohem Natriumchloridgehalt, welche bei der Erzeugung von Nebenprodukten oder der Weiterverarbeitung von Rückständen anfallen, in den Sodaprozeß.
-Version since 1997-03-01
+Version since 1997-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139342)
 
 ## § 2 AEV Soda
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Blei (Nr. 5), Cadmium (Nr. 6), Chrom-Gesamt (Nr. 7), Chrom-VI (Nr. 8), Kupfer (Nr. 9), Nickel (Nr. 10), Quecksilber (Nr. 11) und Ammonium (Nr. 12) der Anlage A sowie für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff der Anlage B der AAEV gesondert zu begrenzen; die Frist hat 10 Jahre zu betragen.
-Version since 1997-03-01
+Version since 1997-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139343)
 
 ## § 3 AEV Soda
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV). Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes ergibt sich aus der Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 2 (ausgedrückt in Tonnen Soda pro Tag).
-Version since 1997-03-01
+Version since 1997-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139344)
 
 ## § 4 AEV Soda
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -46,13 +46,13 @@ Version since 1997-03-01
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 - 3. Beim Parameter Abfiltrierbare Stoffe gilt der Emissionswert als eingehalten, wenn bei 5 zeitlich aufeinanderfolgenden Messungen das arithmetische Mittel der Meßwerte nicht größer ist als der Emissionswert und kein Meßwert größer ist als das 1,5fache des Emissionswertes. Meßwerte, die – gerechnet vom Probenahmetag – älter sind als ein Jahr, bleiben unberücksichtigt.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß § 7 Abs. 4 AAEV sowie gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215025)
 
 ## § 5 AEV Soda
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von 7 Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 4 Abs. 4 und Anlage A Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215026)
 
 ## Anl. 1 AEV Soda
 **Anlage A**
@@ -97,7 +97,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - b) Im Rahmen der Fremdüberwachung gemäß § 4 Abs. 3 bei begründetem Verdacht oder konkretem Hinweis der fließgewässerschädigenden Wirkung einer Abwassereinleitung, nicht jedoch im Rahmen der Eigenüberwachung gemäß § 4 Abs. 2 einzusetzen.
 - c) Die Festlegung für den Parameter Abfiltrierbare Stoffe erübrigt eine Festlegung für den Parameter Absetzbare Stoffe.
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215027)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

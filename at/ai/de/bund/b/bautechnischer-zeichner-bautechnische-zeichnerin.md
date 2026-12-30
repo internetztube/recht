@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 191/2007. [in force today (official)](ht
 Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin
 § 1. (1) Der Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bautechnischer Zeichner bzw. Bautechnische Zeichnerin) zu bezeichnen.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090482)
 
 ## § 2 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Berufsprofil
@@ -19,7 +19,7 @@ Berufsprofil
 - 6. Anwenden von Informationstechnologien wie CAD, Netzwerke, Internet, Intranet, Datenbanken,
 - 7. Archivieren und Sichern von Zeichnungen und den dazugehörigen Dokumenten,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Normen und Qualitätsstandards.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090483)
 
 ## § 3 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Berufsbild
@@ -158,7 +158,7 @@ _____________________________________________________________
 Vorschriften
 _____________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090484)
 
 ## § 4 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -167,7 +167,7 @@ Gliederung
 (2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090485)
 
 ## § 5 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Theoretische Prüfung
@@ -176,7 +176,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090486)
 
 ## § 6 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Bautechnik
@@ -189,7 +189,7 @@ Bautechnik
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich zehn Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 80 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 100 Minuten zu beenden.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090487)
 
 ## § 7 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Angewandte Mathematik
@@ -202,7 +202,7 @@ Angewandte Mathematik
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090488)
 
 ## § 8 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Praktische Prüfung
@@ -218,7 +218,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind händisch oder rechn
 - 2. Anordnung der Maß- und Hilfslinien,
 - 3. fachgerechte Ausführung der Beschriftung, Schraffuren und Linien,
 - 4. fachgerechte Arbeitsweise.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090489)
 
 ## § 9 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Fachgespräch
@@ -226,19 +226,19 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Der Prüfling hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüflings zu entsprechen. Hierbei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090490)
 
 ## § 10 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Wiederholungsprüfung
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090491)
 
 ## § 11 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Eingeschränkte Zusatzprüfung
 § 11. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Technischer Zeichner/Technische Zeichnerin kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gelten die §§ 9 und 10 sinngemäß.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090492)
 
 ## § 12 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Schlussbestimmungen und In-Kraft-Treten
@@ -247,7 +247,7 @@ Schlussbestimmungen und In-Kraft-Treten
 (3) Lehrlinge, die am 30. Juni 2007 im Lehrberuf Bautechnischer Zeichner ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können innerhalb eines Jahres nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den darin angeführten Prüfungsbestimmungen antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Bautechnischer Zeichner zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin gemäß dieser Verordnung voll anzurechnen.
 (5) Eine erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Bautechnischer Zeichner gemäß Abs. 2 ersetzt die Lehrabschlussprüfung im Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin gemäß dieser Verordnung.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090493)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

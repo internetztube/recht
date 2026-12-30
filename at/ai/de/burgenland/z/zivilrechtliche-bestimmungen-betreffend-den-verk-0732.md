@@ -11,7 +11,7 @@ Die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über 
 2. Art. 10 lautet:
 **„Artikel 10**
 Der Abschnitt IV ist auf die freiwillige Feilbietung einer Liegenschaft (§§ 191 ff Außerstreitgesetz) und die Versteigerung einer gemeinschaftlichen Liegenschaft (§ 352 EO) entsprechend anzuwenden.“
-Version since 2009-01-24
+Version since 2009-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009297)
 
 ## Art. 2 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK-0732
 **Artikel II**
@@ -20,7 +20,7 @@ Version since 2009-01-24
 - 1. die nach den jeweiligen Landesverfassungen erforderlichen Voraussetzungen für das In-Kraft-Treten erfüllt sind und beim Bundeskanzleramt die Mitteilungen aller Länder darüber vorliegen, sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen für das In-Kraft-Treten erfüllt sind.
 (2) Das Bundeskanzleramt wird den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Tag des In-Kraft-Tretens der Vereinbarung mitteilen.
-Version since 2009-01-24
+Version since 2009-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009298)
 
 ## Art. 3 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK-0732
 **Artikel III**
@@ -28,7 +28,7 @@ Version since 2009-01-24
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragspartnern sowie der Verbindungsstelle der Bundesländer beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG, mit der die Vereinbarung über zivilrechtliche Bestimmungen betreffend den Verkehr mit Baugrundstücken geändert wird, am 30. Oktober 2008 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. II Abs. 1 am 24. Jänner 2009 in Kraft.
-Version since 2009-01-24
+Version since 2009-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

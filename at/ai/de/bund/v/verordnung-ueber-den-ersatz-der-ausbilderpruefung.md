@@ -18,11 +18,11 @@ Ordinance, first published BGBl. Nr. 253/1979. [in force today (official)](https
 12. Die bei den Österreichischen Bundesbahnen gemäß der Dienstvorschrift für das Unterrichts- und Prüfungswesen (DVA 12) für Bedienstete der Dienstposten der Ordnungsnummern 529, 601, 676 und 776 als Verleihungsvoraussetzung vorgeschriebenen eisenbahndienstlichen Prüfungen (Ablegung des Besonderen Befähigungsnachweises gemäß Abschnitt C des Anhanges VIII zur DVA 12).
 13. Die an einer Berufspädagogischen Akademie abgelegten Lehramtsprüfungen für Berufsschulen, die sich auf Unterrichtsgegenstände der Fachgruppe II oder III (§ 2 Abs. 1 lit. b und lit. c der Verordnung des Bundesministers für Unterricht und Kunst vom 9. September 1976, BGBl. Nr. 541) erstreckt haben sowie die vor der Errichtung der Berufspädagogischen Akademien abgelegten gleichartigen Prüfungen.
 14. Die an einer Berufspädagogischen Akademie abgelegten Lehramtsprüfungen für den gewerblichen Fachunterricht, die sich auf Unterrichtsgegenstände der Fachgruppe A oder B einschließlich der Fachrichtungen Bekleidungsgewerbe (§ 3 Abs. 1 der Verordnung des Bundesministers für Unterricht und Kunst vom 9. September 1976, BGBl. Nr. 541) erstreckt haben sowie die vor der Errichtung der Berufspädagogischen Akademien abgelegten gleichartigen Prüfungen.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072442)
 
 ## § 2 Verordnung über den Ersatz der Ausbilderprüfung durch andere Prüfungen
 § 2. Diese Verordnung tritt mit 1. Juli 1979 in Kraft.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072443)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

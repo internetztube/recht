@@ -4,6 +4,8 @@ short: "Einbeziehung freiberuflich selbständig Erwerbstätiger in die gesetzlic
 type: "verordnungen"
 first_published: "BGBl. Nr. 662/1978"
 source_id: "10008424"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008424"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

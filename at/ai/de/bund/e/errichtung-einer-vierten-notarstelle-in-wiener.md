@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 77/1994. [in force today (official)](https:
 
 ## Art. 1 Errichtung einer vierten Notarstelle in Wiener Neustadt
 Im Sprengel des Landesgerichtes Wiener Neustadt wird mit Wirksamkeit vom 1. Juli 1994 eine weitere Notarstelle mit dem Amtssitz in Wiener Neustadt errichtet.
-Version since 1994-01-29
+Version since 1994-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12037380)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

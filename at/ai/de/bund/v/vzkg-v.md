@@ -22,15 +22,15 @@ Ordinance, first published BGBl. II Nr. 255/2016. [in force today (official)](ht
   - c) eine Leistung aus einer gesetzlichen Arbeitslosenversicherung erhalten, deren Höhe unter dem in diesem Mitgliedstaat für eine Leistung gemäß lit. b maßgeblichen Richtwert liegen,
   - d) von einem mit einem Schuldenregulierungsverfahren vergleichbaren Insolvenzverfahren betroffen sind, oder
   - e) eine staatliche Studienbeihilfe beziehen, die an die soziale Bedürftigkeit des Studierenden gebunden ist.
-Version since 2016-09-18
+Version since 2016-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186751)
 
 ## § 2 VZKG-V
 § 2. Soweit in dieser Verordnung auf Bestimmungen in Bundesgesetzen Bezug genommen wird, sind diese, wenn nichts anderes bestimmt wird, in der jeweils geltenden Fassung anzuwenden.
-Version since 2016-09-18
+Version since 2016-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186752)
 
 ## § 3 VZKG-V
 § 3. Diese Verordnung tritt mit 18. September 2016 in Kraft.
-Version since 2016-09-18
+Version since 2016-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186753)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

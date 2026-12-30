@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung über die Festsetzung des Hundertsat
 type: "kundmachungen"
 first_published: "BGBl. Nr. 130/1992"
 source_id: "10001166"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001166"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

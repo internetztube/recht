@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 317/2006. [in force today (official)](ht
 ## § 1 Aufnahmsverfahrensverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Aufnahme in die 1. Stufe der durch § 1 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, erfassten Schularten mit Ausnahme der Volksschule, der Sonderschule und der Berufsschule, sowie weiters für die Aufnahme in die 5. Klasse der allgemein bildenden höheren Schule.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192116)
 
 ## § 2 Aufnahmsverfahrensverordnung
 **Information zur Schulwahl**
 § 2. Zeitgerecht vor Ende der Anmeldefrist (§ 3 Abs. 1) sind in den Schulen auf geeignete Weise Informationen über die jeweilige Schule sowie über das Verfahren zur Aufnahme (insbesondere das Ende der Anmeldefrist) bereitzustellen und zugänglich zu machen.
-Version since 2006-08-25
+Version since 2006-08-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081582)
 
 ## § 3 Aufnahmsverfahrensverordnung
 **Verfahren zur Aufnahme in die 1. Klasse, der Mittelschule und der Allgemein bildenden höheren Schule**
@@ -35,7 +35,7 @@ Ein vorläufig zugewiesener Schulplatz gilt unter der Bedingung, dass zum Zeitpu
 - 3. unter Bedachtnahme auf die für die Reihung ausschlaggebenden Kriterien und
 - 4. unter besonderer Beachtung allfälliger landesgrenzenüberschreitender Aufnahmsanträge
 bis spätestens Donnerstag oder Freitag der letzten Woche des Unterrichtsjahres einen Schulplatz vorläufig zuzuweisen. Diejenigen Aufnahmsbewerberinnen und Aufnahmsbewerber, denen kein Schulplatz vorläufig zugewiesen werden konnte, sind – unter Hinweis auf die für sie jeweils in Betracht kommende öffentliche Pflichtschule – darüber zu informieren.
-Version since 2020-09-01 (BGBl. II Nr. 12/2019)
+Version since 2020-09-01 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211887)
 
 ## § 3a Aufnahmsverfahrensverordnung
 **Verfahren zur Aufnahme in die Polytechnische Schule, in die 5. Klasse der Allgemein bildenden höheren Schule sowie in die 1. Stufe von berufsbildenden mittleren und höheren Schulen**
@@ -57,12 +57,12 @@ Der Antrag auf Aufnahme ist am Original der Schulnachricht der zum Zeitpunkt der
 - 3. unter Bedachtnahme auf die für die Reihung ausschlaggebenden Kriterien und
 - 4. unter besonderer Beachtung allfälliger landesgrenzenüberschreitender Aufnahmsanträge
 bis spätestens Donnerstag oder Freitag der letzten Woche des Unterrichtsjahres einen Schulplatz vorläufig zuzuweisen. Diejenigen Aufnahmsbewerberinnen und Aufnahmsbewerber, denen kein Schulplatz vorläufig zugewiesen werden konnte, sind – im Falle der aufrechten Schulpflicht unter Hinweis auf die für sie jeweils in Betracht kommende öffentliche Polytechnische Schule – darüber zu informieren. Gleichzeitig mit der vorläufigen Zuweisung eines Schulplatzes gemäß den Bestimmungen dieses Absatzes ist die zu diesem Zeitpunkt allenfalls besuchte Allgemein bildende höhere Schule zu informieren.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211880)
 
 ## § 4 Aufnahmsverfahrensverordnung
 **Ergänzende Bestimmungen für das Verfahren zur Aufnahme in die 1. Stufe von Schulen mit Semestergliederung**
 § 4. Die §§ 2 und 3a finden sinngemäß Anwendung. Für Aufnahmen im Sommersemester sind die Anmeldefristen durch die Schulleitung der jeweiligen Schule festzulegen. Die allenfalls durch die zuständige Schulbehörde vorzunehmenden vorläufigen Schulplatzzuweisungen haben statt bis Donnerstag oder Freitag der letzten Woche des Unterrichtsjahres jeweils frühestmöglich zu erfolgen.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211881)
 
 ## § 5 Aufnahmsverfahrensverordnung
 **Reihungskriterien**
@@ -70,37 +70,37 @@ Version since 2019-01-10 (BGBl. II Nr. 12/2019)
 (2) Für die Bewertung der Eignung sind die bisher erbrachten Leistungen sowie im Rahmen von Aufnahms- und Eignungsprüfungen erbrachte Leistungen zu berücksichtigen. Dabei sind für die Aufnahme in die 1. Klasse der allgemein bildenden höheren Schule jedenfalls die Leistungsbeurteilungen in den Pflichtgegenständen „Deutsch, Lesen, Schreiben“ und „Mathematik“, im Übrigen jedenfalls die Leistungsbeurteilungen in den Pflichtgegenständen „Deutsch“, „Mathematik“ und „Lebende Fremdsprache“ entsprechend der Beurteilung in der Schulnachricht zu berücksichtigen. Sonstige Leistungen, wie zB die Leistungen in anderen Unterrichtsgegenständen, in vorangehenden Schulstufen erbrachte Leistungen und die Leistungsentwicklung, sind nach Maßgabe allfälliger schulautonomer Reihungskriterien zu berücksichtigen.
 (3) Für die Bewertung der Wohnortnähe ist jedenfalls die Erreichbarkeit einer anderen Schule gleicher Schulart (Schulform, Fachrichtung) zu berücksichtigen (zB kürzerer und/oder weniger gefährlicher Schulweg, Verkehrsanbindung, sonstige Infrastruktur), wobei auch die jeweilige Altersstufe mit einzubeziehen ist.
 (4) Für die Bewertung des Besuches der Schule durch mindestens eine Schwester oder einen Bruder der Aufnahmsbewerberin bzw. des Aufnahmsbewerbers sind ebenfalls die Wohnortnähe (im Sinne des Abs. 3, insbesondere jedoch die Verkehrsinfrastruktur) und die Altersstufe zu berücksichtigen.
-Version since 2007-10-31 (BGBl. II Nr. 297/2007)
+Version since 2007-10-31 (BGBl. II Nr. 297/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091713)
 
 ## § 6 Aufnahmsverfahrensverordnung
 **Bewertung der Reihungskriterien**
 § 6. (1) Die Reihung gemäß § 3 Abs. 3 und 6 Z 3 sowie § 3a Abs. 3 und 6 Z 3 hat nach den im § 5 genannten Kriterien in einem regional sinnvollen Verhältnis dieser zueinander und nachvollziehbar zu erfolgen, wobei die Reihungskriterien der Wohnortnähe (§ 5 Abs. 3) und des Besuches der Schule durch mindestens eine Schwester oder einen Bruder (§ 5 Abs. 4) im Verfahren zur Aufnahme in die 9. Schulstufe dem Reihungskriterium der Eignung (§ 5 Abs. 2) gegenüber nachzustellen sind. Die Bildungsdirektionen haben, wenn es im Hinblick auf den Einzugsbereich der Schulen und die regionalen Gegebenheiten erforderlich ist, für ihren Zuständigkeitsbereich ein regionales Konzept zu erstellen und dieses bei Bedarf (nach Häufigkeit von landesgrenzenüberschreitendem Schulbesuch) untereinander sowie hinsichtlich der Zentrallehranstalten mit dem Bundesministerium für Bildung, Wissenschaft und Forschung abzustimmen. Das regionale Konzept ist bei der Beratung und Beschlussfassung über schulautonome Reihungskriterien zu Grunde zu legen.
 (2) Erfolgt keine Festlegung von schulautonomen Reihungskriterien und können an Schulen, für die kein Schulsprengel besteht, aus Platzgründen nicht alle Aufnahmsbewerberinnen bzw. Aufnahmsbewerber aufgenommen werden, so sind jene abzuweisen, deren Schulweg zu einer anderen Schule gleicher Schulart (Schulform, Fachrichtung) kürzer oder weniger gefährlich und deren Aufnahme in diese Schule möglich ist. Diese Gründe für eine Abweisung sind jedoch nicht anzuwenden, wenn mindestens ein Bruder oder eine Schwester der Aufnahmsbewerberin bzw. des Aufnahmsbewerbers bereits Schüler bzw. Schülerin der betreffenden Schule ist.
 (3) Wenn unter Bedachtnahme auf Abs. 2 nicht alle Aufnahmsbewerberinnen bzw. Aufnahmsbewerber in eine Schule, für die kein Schulsprengel besteht, aufgenommen werden können, sind alle Aufnahmsbewerberinnen bzw. Aufnahmsbewerber nach ihrer Eignung (§ 5 Abs. 2) zu reihen.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211888)
 
 ## § 7 Aufnahmsverfahrensverordnung
 **Schulautonome Reihungskriterien**
 § 7. Für Schulen, für die kein Schulsprengel besteht, kann der Schulleiter, unter Bedachtnahme auf die Aufgabe der betreffenden Schulart (Schulform, Fachrichtung) sowie weiters unter Zugrundelegung eines allfälligen regionalen Konzeptes (§ 6 Abs. 1) und allenfalls bestehender Schulprogramme, schulautonomer Schwerpunktsetzungen und Profilbildungen oder Schulkooperationen nähere Bestimmungen über die Reihung festlegen.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211883)
 
 ## § 8 Aufnahmsverfahrensverordnung
 **Termine, Fristen**
 § 8. (1) Die in den §§ 3 und 3a genannten Termine und Fristen beziehen sich auf das der Aufnahme unmittelbar vorangehende Schuljahr. Fällt das Ende einer Frist auf einen schulfreien Tag (ausgenommen schulfreie Tage im Sinne der §§ 2 Abs. 5 sowie 8 Abs. 5 des Schulzeitgesetzes 1985) gemäß dem Schulzeitgesetz 1985, BGBl. Nr. 77/1985, so ist der nächste Schultag als letzter Tag der Frist anzusehen.
 (2) Wenn es wegen der zu erwartenden Zahl von Anträgen auf Aufnahme von Aufnahmsbewerberinnen und Aufnahmsbewerbern aus anderen Bundesländern oder im Hinblick auf die bundesländerweise unterschiedliche Terminisierung der Semesterferien erforderlich ist, kann die zuständige Schulbehörde für einzelne Schulen oder für das gesamte Bundesland von § 3 und § 3a abweichende Termine und Fristen festlegen.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211884)
 
 ## § 9 Aufnahmsverfahrensverordnung
 **Prüfungstermine für die Aufnahms- und Eignungsprüfungen**
 § 9. (1) Die Prüfungstermine für die Eignungsprüfungen sind durch die zuständige Schulbehördefestzulegen.
 (2) Aufnahmsprüfungen haben am Dienstag und Mittwoch in der letzten Woche des Unterrichtsjahres stattzufinden.
 (3) Wenn die Aufnahmsbewerberin bzw. der Aufnahmsbewerber an dem gemäß Abs. 1 festgelegten bzw. an dem in Abs. 2 genannten Termin aus wichtigen Gründen nicht zur Prüfung antreten kann bzw. diese nicht ablegen kann, hat die Schulleiterin bzw. der Schulleiter auf Ansuchen der Aufnahmsbewerberin bzw. des Aufnahmsbewerbers einen abweichenden, auf den Grund der Verhinderung Bedacht nehmenden Termin festzulegen.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192121)
 
 ## § 9a Aufnahmsverfahrensverordnung
 **Schlussbestimmung**
 § 9a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211885)
 
 ## § 10 Aufnahmsverfahrensverordnung
 **Inkrafttreten, Außerkrafttreten**
@@ -112,7 +112,7 @@ Version since 2019-01-10 (BGBl. II Nr. 12/2019)
 - 1. Die Überschrift des § 3 in der Fassung der Z 1, § 3 Abs. 4 letzter Satz, Abs. 5 Z 2 und Abs. 6 erster Satz, § 3a Abs. 4 letzter Satz, Abs. 5 Z 2 und Abs. 6 erster Satz, § 4, § 6 Abs. 1 in der Fassung der Z 6, § 7, § 8 Abs. 1, § 9a sowie die Überschrift des § 10 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Gleichzeitig tritt § 9a samt Überschrift in der Fassung vor der genannten Verordnung mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft,
 - 2. § 6 Abs. 1 in der Fassung der Z 5 tritt mit 1. Jänner 2019 in Kraft,
 - 3. die Überschrift des § 3 in der Fassung der Z 2 tritt mit 1. September 2020 in Kraft.
-Version since 2019-01-10 (BGBl. II Nr. 12/2019)
+Version since 2019-01-10 (BGBl. II Nr. 12/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211886)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 54/2011. [in force today (official)](https:
 **§ 1**
 **Anwendungsbereich, Umsetzungshinweis**
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 (Bgld. BSchG 2001). Durch diese Verordnung wird die Richtlinie 2006/25/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (künstliche optische Strahlung) (19. Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG), ABl. Nr. L 114 vom 27.04.2006 S. 38, umgesetzt.
-Version since 2011-07-19
+Version since 2011-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012231)
 
 ## § 2 L-VOPST
 **§ 2**
@@ -25,7 +25,7 @@ Version since 2011-07-19
 | VOPST | des ArbeitnehmerInnenschutzgesetzes (ASchG) verwiesen wird, | Bgld. BSchG 2001 zu verstehen sind und |
 - 3. an die Stelle des Begriffes „Arbeitnehmer/innen“ der Begriff „Bedienstete“ und an die Stelle des Begriffes „Arbeitgeber/innen“ der Begriff „Dienstgeber“ in der jeweils richtigen grammatikalischen Form tritt.
 (2) Verweise auf die VOPST beziehen sich auf die im Abs. 1 angeführte Fassung.
-Version since 2011-07-19
+Version since 2011-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012232)
 
 ## § 3 L-VOPST
 **§ 3**
@@ -37,13 +37,13 @@ Version since 2011-07-19
 - 1. die betroffenen Bediensteten durch die untersuchende Person über die sie persönlich betreffenden Ergebnisse unterrichtet werden und sie Informationen und Beratung über Gesundheitsüberwachungsmaßnahmen, denen sie sich nach Abschluss der Exposition unterziehen sollten, erhalten, und
 - 2. der Dienstgeber über alle wichtigen Erkenntnisse der Gesundheitsüberwachung unterrichtet wird, wobei die möglichen Grade der ärztlichen Vertraulichkeit zu berücksichtigen sind.
 Der Dienstgeber hat überdies alle anderen in ähnlicher Weise exponierten Bediensteten verstärkt über die Möglichkeit einer solchen Untersuchung zu informieren.
-Version since 2011-07-19
+Version since 2011-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012233)
 
 ## § 4 L-VOPST
 **§ 4**
 **Abweichungen von Bestimmungen der Verordnung**
 Es wird festgestellt, dass Abweichungen gemäß § 95 Abs. 2 Bgld. BSchG 2001 von den Bestimmungen der gegenständlichen Verordnung nicht zulässig sind.
-Version since 2011-07-19
+Version since 2011-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012234)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Aufteilungsschlüssel in der Krankenversicherung der Pensionisten (Kalen
 type: "verordnungen"
 first_published: "BGBl. II Nr. 508/2003"
 source_id: "20002974"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002974"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

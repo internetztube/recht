@@ -4,6 +4,8 @@ short: "Meldeverordnung ZABIL 1/2022 der Oesterreichischen Nationalbank betreffe
 type: "verordnungen"
 first_published: "BGBl. II Nr. 573/2020"
 source_id: "20011407"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011407"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

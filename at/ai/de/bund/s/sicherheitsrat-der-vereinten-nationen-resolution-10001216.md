@@ -36,7 +36,7 @@ TÄTIG WERDEND nach Kapitel VII der Charta der Vereinten Nationen,
 - 12. BESCHLIESST, daß für die Zwecke dieser und anderer einschlägiger Resolutionen der Begriff „Erdölprodukte“ petrochemische Derivate nicht einschließt;
 - 13. FORDERT alle Staaten AUF, bei der Durchführung dieser Resolution uneingeschränkt zusammenzuarbeiten;
 - 14. BESCHLIESST, mit der Angelegenheit befaßt zu bleiben.
-Version since 1992-11-20
+Version since 1992-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014116)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

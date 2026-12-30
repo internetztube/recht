@@ -25,11 +25,11 @@ Ordinance, first published BGBl. II Nr. 370/2004. [in force today (official)](ht
 - 19. die Universität für Musik und darstellende Kunst Graz 1,
 - 20. die Universität für künstlerische und industrielle Gestaltung Linz 1,
 - 21. die Akademie der bildenden Künste Wien 1.
-Version since 2004-10-01
+Version since 2004-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055965)
 
 ## § 2 FWF-Stimmgewichtungsverordnung
 § 2. Diese Verordnung tritt mit 1. Okober 2004 in Kraft.
-Version since 2004-10-01
+Version since 2004-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

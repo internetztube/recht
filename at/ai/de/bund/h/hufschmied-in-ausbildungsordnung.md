@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 186/2010. [in force today (official)](ht
 **Lehrberuf Hufschmied/in**
 § 1. (1) Der Lehrberuf Hufschmied/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
-Version since 2015-07-01 (BGBl. II Nr. 117/2015)
+Version since 2015-07-01 (BGBl. II Nr. 117/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170536)
 
 ## § 2 Hufschmied/in-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2015-07-01 (BGBl. II Nr. 117/2015)
 - 6. Auswählen der Nägel für Huf und Hufeisen, Aufnageln und Vernieten der Hufeisen sowie Endbearbeiten,
 - 7. Prüfen des frisch beschlagenen Pferdes im statischen und dynamischen Zustand,
 - 8. Beraten und Informieren von Kunden in Fragen zB der Hufpflege, des Hufbeschlages und der Pferdehaltung
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118969)
 
 ## § 3 Hufschmied/in-Ausbildungsordnung
 **Berufsbild**
@@ -82,7 +82,7 @@ Version since 2010-07-01
 | 55. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 56. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist – unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben – auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118970)
 
 ## § 4 Hufschmied/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -91,7 +91,7 @@ Version since 2010-07-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118971)
 
 ## § 5 Hufschmied/in-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -100,7 +100,7 @@ Version since 2010-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118972)
 
 ## § 6 Hufschmied/in-Ausbildungsordnung
 **Fachkunde**
@@ -113,7 +113,7 @@ Version since 2010-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je fünf Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118973)
 
 ## § 7 Hufschmied/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -126,14 +126,14 @@ Version since 2010-07-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118974)
 
 ## § 8 Hufschmied/in-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer Hufskizze und Beschlagsskizze nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 45 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118975)
 
 ## § 9 Hufschmied/in-Ausbildungsordnung
 **Praktische Prüfung**
@@ -146,7 +146,7 @@ Version since 2010-07-01
 - 2. Paßgenauigkeit und Sauberkeit,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen,
 - 4. richtiger Einsatz von Materialien.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118976)
 
 ## § 10 Hufschmied/in-Ausbildungsordnung
 **Fachgespräch**
@@ -154,19 +154,19 @@ Version since 2010-07-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Im Fachgespräch soll der/die Prüfungskandidat/in zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Werkzeuge, Demonstrationsobjekte oder Arbeitsbehelfe heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfall-verhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118977)
 
 ## § 11 Hufschmied/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungs-prüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118978)
 
 ## § 13 Hufschmied/in-Ausbildungsordnung
 **Schlussbestimmungen**
 § 12. Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
-Version since 2015-07-01 (BGBl. II Nr. 117/2015)
+Version since 2015-07-01 (BGBl. II Nr. 117/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170537)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

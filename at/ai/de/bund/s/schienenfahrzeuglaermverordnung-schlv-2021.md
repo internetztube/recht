@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 525/2021. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für alle Schienenfahrzeuge, die auf Haupt-, Neben-, Straßen-, oder Anschlussbahnen (gemäß §§ 4, 5 und 7 des Eisenbahngesetzes 1957) betrieben werden.
 (2) Diese Verordnung gilt nicht für Schienenfahrzeuge, die den Bestimmungen der Verordnung (EU) Nr. 1304/2014 über die technische Spezifikation für die Interoperabilität des Teilsystems "Fahrzeuge – Lärm" sowie zur Änderung der Entscheidung 2008/232 und Aufhebung des Beschlusses 2011/229/EU, ABl. Nr. L 356 vom 12.12.2014 S. 421, in der Fassung der Durchführungsverordnung (EU) 2019/774, ABl. Nr. L 139I vom 27.05.2019, S. 89, unterliegen.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239750)
 
 ## § 2 Schienenfahrzeuglärmverordnung – SchLV 2021
 **2. Abschnitt**
@@ -22,12 +22,12 @@ Lokomotiven dienen ausschließlich der Traktion. Triebwagen dienen überdies der
 - 2. Triebfahrzeuge mit Verbrennungskraftmotoren,
 - 3. Hybridtriebfahrzeuge (mit einer alternativen oder gleichzeitigen Energiezufuhr gemäß Z 1 und 2) sowie
 - 4. Sonstige Fahrzeuge (zB Dampftriebfahrzeuge).
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239751)
 
 ## § 3 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Nebenfahrzeuge**
 § 3. Nebenfahrzeuge im Sinne dieser Verordnung sind Schienenfahrzeuge mit oder ohne Eigenantrieb, die ausschließlich der Bahnerhaltung dienen. Der Eigenantrieb dient im Wesentlichen der eigenen Fortbewegung für Arbeits-, Überstell- und Verschubfahrten. Zu dieser Kategorie zählen auch Gleisbaumaschinen; diese werden in Kapitel 2 des Anhangs der Verordnung (EU) Nr. 1302/2014 über eine technische Spezifikation für die Interoperabilität des Teilsystems „Fahrzeuge — Lokomotiven und Personenwagen“ des Eisenbahnsystems in der Europäischen Union, ABl. Nr. L 356 vom 12.12.2014 S. 228, zuletzt geändert durch die Durchführungsverordnung (EU) 2020/387, ABl. Nr. L 73 vom 10.03.2020, S. 6, näher bestimmt.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239752)
 
 ## § 4 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Wagen**
@@ -35,12 +35,12 @@ Version since 2021-12-04
 - 1. Reisezugwagen,
 - 2. Güterwagen und
 - 3. Bahndienstwagen.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239753)
 
 ## § 5 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Straßenbahnfahrzeuge**
 § 5. Straßenbahnfahrzeuge im Sinne dieser Verordnung sind Schienenfahrzeuge, die ausschließlich auf Straßenbahnen (§ 5 EisbG) betrieben werden.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239754)
 
 ## § 6 Schienenfahrzeuglärmverordnung – SchLV 2021
 **3. Abschnitt**
@@ -55,7 +55,7 @@ Version since 2021-12-04
 durchgeführt werden. Bei allen anderen Umbauten von Schienenfahrzeugen sind keine Messungen erforderlich, sofern solche nicht im Einzelfall von der Behörde angeordnet werden.
 (5) Für Schienenfahrzeugserien oder Schienenfahrzeuge, deren Konstruktion in schalltechnischer Hinsicht identisch ist mit im Sinne dieser Verordnung bereits überprüften Schienenfahrzeugserien oder Schienenfahrzeugen, wird vorbehaltlich einer Nachprüfung der Lärmzulässigkeit keine Messung der Schallemission angeordnet.
 (6) Bei Inverkehrbringen eines Schienenfahrzeuges, das sich von einem bereits zugelassenen Schienenfahrzeug akustisch nur geringfügig unterscheidet, kann der Nachweis der Einhaltung der Grenzwerte auch über Plausibilität, einen rechnerischen Nachweis oder einer Messung auf Komponentenebene erfolgen.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239755)
 
 ## § 7 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Messarten**
@@ -70,24 +70,24 @@ Version since 2021-12-04
 - 3. Bei Schienenfahrzeugen mit einer zulässigen Betriebsgeschwindigkeit von über 80 km/h und weniger als 90 km/h haben die Fahrversuche ausschließlich mit 80 km/h zu erfolgen;
 - 4. Bei Straßenbahnfahrzeugen, bei denen eine Messung vor Ort mit maximaler Betriebsgeschwindigkeit nicht möglich ist, darf die Messung anstelle der maximalen Betriebsgeschwindigkeit mit 60 km/h erfolgen.
 (3) Die Schallmessungen (Akustikgutachten) sind von den gemäß § 32a Abs. 6 EisbG berechtigten Stellen durchzuführen.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239756)
 
 ## § 8 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Nachprüfung der Lärmzulässigkeit**
 § 8. (1) Das Eisenbahnunternehmen ist für den Zustand der Schienenfahrzeuge, die es betreibt, verantwortlich und hat auf die Einhaltung der Schalldruckpegel-Grenzwerte zu achten, wobei der Behörde die Überprüfung der Lärmzulässigkeit vorbehalten bleibt.
 (2) Ergibt die Nachprüfung der Lärmzulässigkeit, dass die Einhaltung der Schalldruckpegel-Grenzwerte der Anlage 2, I nicht nachgewiesen werden kann, so ist gemäß § 6 Abs. 3 zu verfahren.
 (3) Für Schienenfahrzeuge, für die vor dem Inkrafttreten dieser Verordnung eine Betriebsbewilligung erteilt wurde, gilt Abs. 2 mit der Maßgabe, dass diesen die Schalldruck-Grenzwerte des § 7 der Schienenfahrzeug-Lärmzulässigkeitsverordnung, BGBl. Nr. 414/1993 zu Grunde zu legen sind. Dies gilt insoweit, als die Schienenfahrzeuge nach Inkrafttreten dieser Verordnung noch keiner Überprüfung gemäß § 6 Abs. 4 iVm Abs. 1 bis 3 unterzogen worden sind.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239757)
 
 ## § 9 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Schallemissions-Messbericht**
 § 9. Die Ergebnisse der gemäß Anlage 1 durchgeführten Messungen sind in einem Messbericht gemäß Anlage 3 darzulegen, wobei alle gemessenen Pegel auf eine Nachkommastelle zu runden sind. Zum Vergleich mit den Grenzwerten werden die Ergebnisse auf die nächste ganze Dezibelzahl gerundet. Besonderheiten der Messung, vor allem hinsichtlich der verwendeten Messeinrichtungen und der Umgebungsbedingungen, sind zu vermerken.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239758)
 
 ## § 10 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Ausländische Schienenfahrzeuge**
 § 10. Beim Einsatz von Schienenfahrzeugen, die außerhalb der Europäischen Union, des Gebietes des Europäischen Wirtschaftsraumes sowie der Schweizerischen Eidgenossenschaft zugelassen worden sind und welche die Bedingungen der VO (EU) Nr. 1304/2014 erfüllen, ist keine Schalldruckpegelmessung nach dieser Verordnung vorzunehmen.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239759)
 
 ## § 11 Schienenfahrzeuglärmverordnung – SchLV 2021
 **4. Abschnitt**
@@ -95,7 +95,7 @@ Version since 2021-12-04
 § 11. (1) Schienenfahrzeuge, für die vor Inkrafttreten dieser Verordnung eine Betriebsbewilligung nach §§ 34 Abs. 2 und 35 Abs. 2 EisbG erteilt wurde, sind vorbehaltlich der Anwendung des § 8 Abs. 3 sowie eines Verfahrens gemäß § 6 Abs. 4 iVm Abs. 1 bis 3, keiner weiteren Lärmzulässigkeitsüberprüfung zu unterziehen.
 (2) Schienenfahrzeuge, für die vor Inkrafttreten dieser Verordnung ein Antrag auf Bauartgenehmigung nach § 32 EisbG bzw. ein Antrag auf Betriebsbewilligung nach § 34 EisbG bei der Behörde gestellt wurde, eine solche Genehmigung zum Zeitpunkt des Inkrafttretens dieser Verordnung jedoch noch nicht erteilt wurde, sind gemäß § 6 Abs. 1 bis 4 mit der Maßgabe zu behandeln, dass diesen die Schalldruck-Grenzwerte des § 7 der Schienenfahrzeug-Lärmzulässigkeitsverordnung, BGBl. Nr. 414/1993 zu Grunde zu legen sind, zu behandeln.
 (3) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über die Lärmzulässigkeit von Schienenfahrzeugen (Schienenfahrzeug-Lärmzulässigkeitsverordnung – SchLV), BGBl. Nr. 414/1993, mit Ausnahme des § 7 leg cit, außer Kraft.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239760)
 
 ## Anl. 1 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Anlage 1**
@@ -139,7 +139,7 @@ Warneinrichtungen sind nicht zu messen bzw. dürfen während der Messung nicht b
 **Versuchsablauf beim Fahrversuch**
 - 1. Die Messungen an Lokomotiven und Nebenfahrzeugen mit Eigenantrieb sind in Alleinfahrt vorzunehmen.
 - 2. Die Messungen an Triebwagen und Triebzügen sind in jener Zusammensetzung durchzuführen, die bei Normalbetrieb einer Grundeinheit entspricht.
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239761)
 
 ## Anl. 2 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Anlage 2**
@@ -193,7 +193,7 @@ Formel Z = 30 lg(V[km/h]/80) dB (A)
 **III.**
 **ApL-Korrektur**
 Es gelten die in der Verordnung (EU) Nr. 1304/2014 in Abschnitt 6.2.2.3.2.2 festgelegten Zu- bzw. Abschläge: LpAeq,T(ApLref) = LpAeq,T(test) – 10 * log(ApLwag/0,225m-1)
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239762)
 
 ## Anl. 3 Schienenfahrzeuglärmverordnung – SchLV 2021
 **Anlage 3**
@@ -252,7 +252,7 @@ Lage der Messpunkte:
 Fahrversuch (innen) gemäß § 7 Abs. 1 Z 4
 /Dokumente/Bundesnormen/NOR40239763/image001.png
 Lage der Messpunkte:
-Version since 2021-12-04
+Version since 2021-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239763)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

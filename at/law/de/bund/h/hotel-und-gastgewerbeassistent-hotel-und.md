@@ -4,6 +4,8 @@ short: "Hotel- und Gastgewerbeassistent/Hotel- und Gastgewerbeassistentin-Ausbil
 type: "verordnungen"
 first_published: "BGBl. II Nr. 58/2020"
 source_id: "20011055"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011055"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

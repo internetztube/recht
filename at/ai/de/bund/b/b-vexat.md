@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 156/2005. [in force today (official)](ht
 ## § 1 B-VEXAT
 **Anwendungsbereich, Beziehung zu Richtlinien der EU**
 § 1. Diese Verordnung gilt für den Anwendungsbereich des Bundes-Bedienstetenschutzgesetzes (B-BSG). Durch diese Verordnung wird die Richtlinie 1999/92/EG vom 16.12.1999, ABl. Nr. L 23 vom 28.1.2000, berichtigt durch ABl. Nr. L 134 vom 7.6.2000, über Mindestvorschriften zur Verbesserung des Gesundheitsschutzes und der Sicherheit der Arbeitnehmer, die durch explosionsfähige Atmosphären gefährdet werden können, umgesetzt.
-Version since 2005-07-01
+Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065063)
 
 ## § 2 B-VEXAT
 **Anwendung von Bestimmungen der VEXAT**
@@ -15,7 +15,7 @@ Version since 2005-07-01
 - 3. an die Stelle des Begriffes „Arbeitnehmer/innen“ der Begriff „Bedienstete“ und an die Stelle des Begriffes „Arbeitgeber/innen“ der Begriff „Dienstgeber“ in der jeweils richtigen grammatikalischen Form
 tritt.
 (2) Verweise auf die VEXAT beziehen sich auf die in Abs. 1 angeführte Fassung.
-Version since 2016-04-27 (BGBl. II Nr. 94/2016)
+Version since 2016-04-27 (BGBl. II Nr. 94/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180677)
 
 ## § 3 B-VEXAT
 **Ausnahmen und Schlussbestimmungen**
@@ -31,7 +31,7 @@ Bestimmungen der AAV: § 59 Abs. 8 letzter Satz, in § 59 Abs. 13 die Wortfolge 
 - 3. der gemäß § 101 Abs. 5 Z 7 B-BSG als Bundesgesetz geltende § 73 Abs. 2 zweiter Satz AAV.
 (6) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (7) § 2 in der Fassung der Verordnung BGBl. II Nr. 94/2016 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2016-04-27 (BGBl. II Nr. 94/2016)
+Version since 2016-04-27 (BGBl. II Nr. 94/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180678)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

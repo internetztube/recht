@@ -4,6 +4,8 @@ short: "Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrber
 type: "verordnungen"
 first_published: "BGBl. Nr. 214/1976"
 source_id: "10006505"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006505"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

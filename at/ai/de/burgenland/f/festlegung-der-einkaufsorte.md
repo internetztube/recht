@@ -20,14 +20,14 @@ Kemeten
 Stoob
 Steinbrunn
 Horitschon
-Version since 2017-12-28 (LGBl. Nr. 78/2017)
+Version since 2017-12-28 (LGBl. Nr. 78/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019733)
 
 ## § 2 FESTLEGUNG-DER-EINKAUFSORTE
 **§ 2**
 (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung, mit der Einkaufsorte festgelegt werden, LGBl. Nr. 89/2002, außer Kraft.
 (2) § 1 in der Fassung der Verordnung LGBl. Nr. 1/2011 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 1 in der Fassung der Verordnung LGBl. Nr. 78/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2017-12-28 (LGBl. Nr. 78/2017)
+Version since 2017-12-28 (LGBl. Nr. 78/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019734)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

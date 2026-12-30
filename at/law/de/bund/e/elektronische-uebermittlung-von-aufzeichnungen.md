@@ -4,6 +4,8 @@ short: "Elektronische Übermittlung von Aufzeichnungen gemäß § 18 Abs. 12 des
 type: "verordnungen"
 first_published: "BGBl. II Nr. 377/2019"
 source_id: "20010832"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010832"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,19 +4,19 @@ Federal constitutional act, first published StGBl. Nr. 1/1945. [in force today (
 
 ## Art. 1 Unabhängigkeitserklärung
 Art. I: Die demokratische Republik Österreich ist wiederhergestellt und im Geiste der Verfassung von 1920 einzurichten.
-Version since 1945-05-02
+Version since 1945-05-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003361)
 
 ## Art. 2 Unabhängigkeitserklärung
 Art. II: Der im Jahre 1938 dem österreichischen Volke aufgezwungene Anschluß ist null und nichtig.
-Version since 1945-05-02
+Version since 1945-05-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003362)
 
 ## Art. 3 Unabhängigkeitserklärung
 Art. III: Zur Durchführung dieser Erklärung wird unter Teilnahme aller antifaschistischen Parteirichtungen eine Provisorische Staatsregierung eingesetzt und vorbehaltlich der Rechte der besetzenden Mächte mit der vollen Gesetzgebungs- und Vollzugsgewalt betraut.
-Version since 1945-05-02
+Version since 1945-05-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003363)
 
 ## Art. 4 Unabhängigkeitserklärung
 Art. IV: Vom Tage der Kundmachung dieser Unabhängigkeitserklärung sind alle von Österreichern dem Deutschen Reiche und seiner Führung geleisteten militärischen, dienstlichen oder persönlichen Gelöbnisse nichtig und unverbindlich.
-Version since 1945-05-02
+Version since 1945-05-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003364)
 
 ## Art. 5 Unabhängigkeitserklärung
 Art. V: Von diesem Tage (Anm.: das ist der 1. 5. 1945) an stehen alle Österreicher wieder im staatsbürgerlichen Pflicht- und Treueverhältnis zur Republik Österreich.
@@ -33,7 +33,7 @@ Für den Vorstand der Christlichsozialen Volkspartei bzw. nunmehr
 | Leopold Kunschak m. p. |
 Für die Kommunistische Partei Österreichs:
 | Johann Koplenig m. p. |
-Version since 1945-05-02
+Version since 1945-05-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003365)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

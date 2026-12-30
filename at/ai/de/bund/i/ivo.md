@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 7/2019. [in force today (official)](http
 ## § 1 IVO
 **Geltungs- und Anwendungsbereich**
 § 1. Mit dieser Verordnung werden die zur Erhebung der Identität des aktuellen oder zukünftigen Teilnehmers geeigneten Identifizierungsverfahren festgelegt. Sie ist anzuwenden vor Durchführung des Vertrages sowie vor der erstmaligen Wiederaufladung nach dem 1. September 2019.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211368)
 
 ## § 2 IVO
 **Erhebung der Identität des Teilnehmers gemäß § 97 Abs. 1a TKG 2003**
 § 2. Zur Erhebung der Identität des Teilnehmers gemäß § 97 Abs. 1a TKG 2003 geeignet und ausreichend ist die Anwendung eines der in §§ 3 bis 5 genannten Verfahren. Andere Verfahren können angewendet werden, soferne sie im Hinblick auf die Erfassungsgenauigkeit den in §§ 3 bis 5 genannten Verfahren zumindest gleichwertig sind. Für diese anderen Verfahren gebührt kein Kostenersatz.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211369)
 Decisions (1 of 1):
 - [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: Durch die Informationspflicht nach §§ 2, 3 IVO sollen dem Kunden derartige eigenständige weitere Erkundungen ja gerade erspart werden.4.2. Das Berufungsgericht hat zutreffend erkannt, dass das als Reisevermittler auftretende Reisebüro die ihm obliegenden Informationspflichten nicht erfüllt hat.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IVO%20%C2%A72)
@@ -18,7 +18,7 @@ Decisions (1 of 1):
 ## § 3 IVO
 **Vorlage eines amtlichen Lichtbildausweises**
 § 3. Ist der Teilnehmer eine natürliche Person hat die Erhebung der Identität durch die persönliche Vorlage eines amtlichen Lichtbildausweises, der den in § 6 Abs. 2 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016 in der Fassung BGBl. I Nr. 37/2018, niedergelegten Kriterien entspricht, zu erfolgen.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211370)
 Decisions (1 of 1):
 - [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: 3.2. Nach § 3 IVO sind Gewerbetreibende, die Buchungen entgegennehmen, verpflichtet, den Reisenden, bevor dieser seine auf den Vertragsabschluss gerichtete Willenserklärung (Buchung) abgibt, schriftlich oder in einer anderen geeigneten Form ua über 1. Pass- und Visumerforderni …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IVO%20%C2%A73)
@@ -26,7 +26,7 @@ Decisions (1 of 1):
 ## § 4 IVO
 **Bestätigung durch ein Kredit- oder Finanzinstitut**
 § 4. Die persönliche Vorlage des amtlichen Lichtbildausweises kann bei Geschäftsbeziehungen oder Transaktionen ohne persönliche Kontakte ersetzt werden durch die elektronische Bestätigung der Identität des Teilnehmers durch ein Kredit- oder Finanzinstitut, das die Identität des Teilnehmers gemäß § 6 FM-GwG festgestellt hat.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211371)
 Decisions (1 of 1):
 - [OGH 1Ob80/11p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2011/05/JJT_20110524_OGH0002_0010OB00080_11P0000_000.md) 2011-05-24 [before current version]: Nach § 4 Abs 1 IVO sind Gewerbetreibende, die Buchungen entgegennehmen, verpflichtet, dem Reisenden bei oder unverzüglich nach Vertragsabschluss eine Bestätigung über den Reisevertrag (Reisebestätigung) zu übermitteln.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IVO%20%C2%A74)
@@ -55,22 +55,22 @@ Sofern der Lichtbildausweis einen maschinenlesbaren Bereich enthält, ist dessen
 5. bei Vorliegen sonstiger Unsicherheiten.
 (12) Bei Abbruch des Verfahrens hat der Anbieter den Grund dafür zu protokollieren und für Zwecke eines Schlichtungsverfahrens drei Monate aufzubewahren.
 (13) Der Anbieter hat sicherzustellen, dass die im Rahmen des Photoident-Verfahrens herangezogenen Anwendungen zu keinen anderen Zwecken als zur Identifizierung des Teilnehmers herangezogen werden und die Anwendungen sowie die Daten vor einem unbefugten Zugriff geschützt sind. Er hat die biometrischen Daten unmittelbar nach Abschluss des Verfahrens zu löschen.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211372)
 
 ## § 6 IVO
 **Juristische Personen als Teilnehmer**
 § 6. Ist der Teilnehmer eine juristische Person hat die Erhebung der Identität durch Registerauszüge, die jedenfalls den aufrechten Bestand, den Namen, die Rechtsform und die Vertretungsbefugnis darlegen, zu erfolgen. Weiters hat die Erhebung der Identität der sich gegenüber dem Anbieter als vertretungsbefugt ausgebenden Person gemäß §§ 3, 4 oder 5 zu erfolgen.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211373)
 
 ## § 7 IVO
 **Ausführung des Verfahrens durch Auftragsverarbeiter**
 § 7. Bedient sich der Anbieter eines Auftragverarbeiters, hat er dafür Sorge zu tragen, dass der Auftragsverarbeiter Sicherungsmaßnahmen ergreift, die sowohl hinsichtlich des Umfanges als auch der Qualität den Anforderungen dieser Verordnung entsprechen. Die endgültige Verantwortung für die Erfüllung dieser Anforderungen verbleibt jedoch beim Anbieter, der auf den Auftragsverarbeiter zurückgreift. Bei Abschluss, Durchführung und Kündigung der Vereinbarung mit einem Auftragsverarbeiter ist mit der gebotenen Professionalität und Sorgfalt zu verfahren und eine klare Aufteilung der Rechte und Pflichten schriftlich zu vereinbaren.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211374)
 
 ## § 8 IVO
 **Datenschutzrechtliche Anforderungen**
 § 8. Die Bestimmungen dieser Verordnung gelten unbeschadet der anzuwendenden datenschutzrechtlichen Anforderungen.
-Version since 2019-01-04
+Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211375)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

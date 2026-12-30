@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 42/2021. [in force today (official)](https:
 ## Art. 1 AUFHEBUNG-EINER-VERORDNUNG-DES-BUERGERMEISTERS-1324
 Die Verordnung des Bürgermeisters der Gemeinde Weiden bei Rechnitz vom 06.05.2021, ohne Zahl, mit der aufgrund von Bauarbeiten Verkehrsbeschränkungen auf Güterwegen verfügt werden, wird als gesetzwidrig aufgehoben.
 Die Verordnung tritt mit dem auf die Kundmachung im Landesgesetzblatt folgenden Tag in Kraft.
-Version since 2021-07-08
+Version since 2021-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023674)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

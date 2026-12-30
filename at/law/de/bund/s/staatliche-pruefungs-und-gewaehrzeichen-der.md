@@ -4,6 +4,8 @@ short: "Staatliche Prüfungs- und Gewährzeichen der Republik Estland für Edelm
 type: "kundmachungen"
 first_published: "BGBl. Nr. 428/1995"
 source_id: "10003338"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003338"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs.
 type: "verordnungen"
 first_published: "BGBl. II Nr. 218/2024"
 source_id: "20012665"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012665"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

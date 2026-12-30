@@ -15,7 +15,7 @@ Ordinance, first published BGBl. Nr. 249/1987. [in force today (official)](https
 - f) die Bordfunkausrüstung und die verfügbaren Frequenzen;
 - g) die Versicherung gegen die Haftung für Schäden, die sich aus dem Betrieb des Luftfahrzeuges ergeben können.
 (3) Eine Bewilligung gemäß Abs. 1 ist zu erteilen, wenn und insoweit öffentliche Interessen nicht entgegenstehen.
-Version since 2014-03-04 (BGBl. II Nr. 43/2014)
+Version since 2014-03-04 (BGBl. II Nr. 43/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161429)
 
 ## § 2 GÜV
 **Einflug, Ausflug und landungsloser Überflug ausländischer Staatsluftfahrzeuge**
@@ -30,7 +30,7 @@ Version since 2014-03-04 (BGBl. II Nr. 43/2014)
 - g) der Zweck des Fluges;
 - h) die Bordfunkausrüstung und die verfügbaren Frequenzen.
 (3) Eine Bewilligung gemäß Abs. 1 ist zu erteilen, wenn und insoweit öffentliche Interessen nicht entgegenstehen.
-Version since 2014-03-04 (BGBl. II Nr. 43/2014)
+Version since 2014-03-04 (BGBl. II Nr. 43/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161430)
 
 ## § 3 GÜV
 **Bewilligungen gemäß § 8 Abs. 2 des Luftfahrtgesetzes**
@@ -43,13 +43,13 @@ Version since 2014-03-04 (BGBl. II Nr. 43/2014)
 (2) Bewilligungen gemäß Abs. 1 sind nur zulässig, wenn dadurch weder die Sicherheit der Luftfahrt noch sonstige öffentliche Interessen beeinträchtigt werden. Sie sind insoweit mit Befristungen, Bedingungen, Auflagen und Widerrufsvorbehalten zu erteilen, als dies zur Wahrung dieser Interessen erforderlich ist.
 (3) Die Austro Control GmbH hat vor Erteilung von Bewilligungen gemäß Abs. 1 lit. a bis c die Zustimmung der örtlich zuständigen Landespolizeidirektion und für unmittelbare Einflüge in das Bundesgebiet und Ausflüge aus demselben von und nach Staaten, die nicht der Europäischen Union angehören, des örtlich zuständigen Zollamtes einzuholen und diese von der Erteilung von Bewilligungen unverzüglich in Kenntnis zu setzen.
 (4) Bewilligungen gemäß Abs. 1 sind zu widerrufen, wenn sie zur Umgehung der Vorschriften über den Grenzübertritt erwirkt wurden.
-Version since 2014-03-04 (BGBl. II Nr. 43/2014)
+Version since 2014-03-04 (BGBl. II Nr. 43/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161431)
 
 ## § 4 GÜV
 **In- und Außerkrafttreten**
 § 4. (1) Mit dem Inkrafttreten dieser Verordnung tritt die Grenzüberflugsverordnung, BGBl. Nr. 111/1958, in der Fassung BGBl. Nr. 518/1985 außer Kraft.
 (2) Die Promulgationsklausel, § 1 Abs. 1, § 2 Abs. 1, § 2 Abs. 2, § 3 Abs. 1, § 3 Abs. 1a, § 3 Abs. 2, § 3 Abs. 3 und § 3 Abs. 4 sowie die Überschriften zu § 3 und § 4, in der Fassung der Verordnung BGBl. II Nr. 43/2014 treten mit dem der Kundmachung folgenden Tag in Kraft. Der § 1 Abs. 1a in der Fassung vor der Verordnung BGBl. II Nr. 43/2014 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
-Version since 2014-03-04 (BGBl. II Nr. 43/2014)
+Version since 2014-03-04 (BGBl. II Nr. 43/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161432)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

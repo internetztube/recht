@@ -20,31 +20,31 @@ Ordinance, first published BGBl. II Nr. 273/2017. [in force today (official)](ht
 - 14. Die Angabe des Erntejahres ist verpflichtend.
 - 15. Der vorhandene Alkoholgehalt ist am Etikett bei Kremstal DAC und Kremstal DAC mit Ortsangabe gem. Anhang mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe gem. Anhang und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben. Ab dem Jahrgang 2023 ist der vorhandene Alkoholgehalt am Etikett bei Kremstal DAC mit mindestens 11,5 % vol., bei Kremstal DAC mit Ortsangabe mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben.
 - 16. Die Verwendung der Zusatzbezeichnung „Reserve“ ist unter folgenden Bedingungen möglich: die Bezeichnung „Reserve“ ist auf dem Etikett in unmittelbarem Zusammenhang mit „Kremstal“ und in Schriftzeichen anzugeben, die gleich groß oder kleiner sind als die für die Angabe „Kremstal“ verwendeten; die Bezeichnung „Kremstal Reserve“ ist auf dem Vorderetikett anzuführen; allenfalls auch ohne den Zusatz „DAC“.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265212)
 
 ## § 2 DAC-Verordnung „Kremstal“
 § 2. Wein mit der Verkehrsbezeichnung „Kremstal DAC“ ist im Weinbaugebiet Kremstal herzustellen und abzufüllen. Die Herstellung und Abfüllung außerhalb des Gebietes darf nur nach Meldung an das Regionale Weinkomitee Kremstal erfolgen. Wein mit der Verkehrsbezeichnung „Kremstal DAC“ darf ausschließlich mit einer Banderole in Verkehr gesetzt werden. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren muss die Herkunft Kremstal ersichtlich sein.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198124)
 
 ## § 3 DAC-Verordnung „Kremstal“
 § 3. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Kremstal DAC“ zu erlangen, hat dies dem Regionalen Weinkomitee Kremstal schriftlich, per E-Mail oder Fax mitzuteilen.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198125)
 
 ## § 4 DAC-Verordnung „Kremstal“
 § 4. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198126)
 
 ## § 5 DAC-Verordnung „Kremstal“
 § 5. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Kremstal DAC“ wird das Regionale Weinkomitee Kremstal ermächtigt, Beiträge einzuheben. Die Art und Höhe der Beiträge ist vom Regionalen Weinkomitee Kremstal festzusetzen.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198127)
 
 ## § 6 DAC-Verordnung „Kremstal“
 § 6. Kremstal DAC bis einschließlich des Jahrgangs 2016 darf weiterhin unter Einhaltung der bisherigen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198128)
 
 ## § 7 DAC-Verordnung „Kremstal“
 § 7. Die DAC-Verordnung „Kremstal“, BGBl. II Nr. 322/2010, wird aufgehoben.
-Version since 2017-10-12
+Version since 2017-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198129)
 
 ## Anl. 1 DAC-Verordnung „Kremstal“
 **Anhang**
@@ -67,7 +67,7 @@ Höbenbach:
 Die Katastralgemeinden Höbenbach, Eggendorf, Paudorf, Meidling und Hörfahrt
 Krustetten:
 Die Katastralgemeinden Krustetten und Tiefenfucha.
-Version since 2022-01-27 (BGBl. II Nr. 30/2022)
+Version since 2022-01-27 (BGBl. II Nr. 30/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241629)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

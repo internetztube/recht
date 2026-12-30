@@ -4,6 +4,8 @@ short: "Lehrpläne für Minderheiten-Volksschulen und für den Unterricht in Min
 type: "verordnungen"
 first_published: "BGBl. Nr. 118/1966"
 source_id: "10009286"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009286"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

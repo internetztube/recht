@@ -12,7 +12,7 @@ Notice, first published BGBl. II Nr. 65/2019. [in force today (official)](https:
 - 7. Die Evangelische Pfarrgemeinde A.B. Stainach-Irdning und die Evangelische Pfarrgemeinde A.B. Bad Aussee wurden per Bescheid mit Wirkung vom 13. August 2018 vereinigt. Der Name der neuen Pfarrgemeinde lautet nun: Evangelische Pfarrgemeinde A.B. Bad Aussee – Stainach-Irdning. Gemäß § 5 leg.cit. genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.
 - 8. Das „Evangelische Werk für Diakonie und Bildung“ wurde mit Wirkung vom 9. März 2018 als Einrichtung der Evangelischen Kirche A.B. errichtet. Gemäß § 4 Abs. 1 leg.cit. genießt es die Stellung einer Körperschaft des öffentlichen Rechts.
 - 9. Der Verband der Evangelischen Pfarrgemeinden A. und H.B. in Vorarlberg mit Sitz im Pfarramt der Evangelischen Pfarrgemeinde A. und H.B. Bludenz, Oberfeldweg 13, 6700 Bludenz, wurde gemäß § 4 Abs. 1 leg.cit. mit Wirkung vom 2. Mai 2018 errichtet und genießt die Stellung einer Körperschaft des öffentlichen Rechts.
-Version since 2019-03-06
+Version since 2019-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40213442)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

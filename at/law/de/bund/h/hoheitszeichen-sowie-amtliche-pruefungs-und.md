@@ -4,6 +4,8 @@ short: "Hoheitszeichen sowie amtliche Prüfungs- und Gewährzeichen der Sozialis
 type: "kundmachungen"
 first_published: "BGBl. Nr. 312/1968"
 source_id: "10002111"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002111"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

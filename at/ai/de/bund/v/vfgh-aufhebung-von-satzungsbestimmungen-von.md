@@ -11,7 +11,7 @@ I. Die folgenden Bestimmungen werden als verfassungswidrig aufgehoben:
 - 4. §§ 1 und 2 des Satzungsteils „Studienbeitrag“ der Universität Graz in der Fassung Mitteilungsblatt der Universität Graz vom 6. Juni 2012, 35.a Stück, 38. Sondernummer;
 - 5. §§ 31 und 31a des Satzungsteils „Studienrecht“ der Satzung der Technischen Universität Graz in der Fassung Mitteilungsblatt der Technischen Universität Graz vom 6. Juni 2012, 17. Stück, Nr. 167.
 II. Die aufgehobenen Bestimmungen sind nicht mehr anzuwenden.
-Version since 2013-11-16
+Version since 2013-11-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158384)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

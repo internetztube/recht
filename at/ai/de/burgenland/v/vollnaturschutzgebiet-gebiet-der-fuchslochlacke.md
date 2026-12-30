@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 12/1965. [in force today (official)](https:
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 1**
 Das Gebiet der Fuchslocklacke in der KG Apelton wird zum Naturschutzgebiet (Vollnaturschutzgebiet) erklärt. Das Naturschutzgebiet umfaßt die Parzellen Nr. 1426, 1427, 1428, 1429, 1430, 1431/3, 1431/4, 1456 und 1462 zur Gänze und die Parzellen Nr. 1431/1 und 1463 teilweise. Die Grenzen des Naturschutzgebietes sind in der Anlage festgelegt.
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006898)
 
 ## § 2 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 2**
@@ -24,26 +24,26 @@ Insbesondere ist verboten:
 - k) freilebenden Tieren nachzustellen, sie zu beunruhigen, zu ihrem Fang geeignete Vorrichtungen anzubringen, sie zu fangen oder zu töten, sowie Larven, Puppen, Eier oder Nester und sonstige Brut- und Wohnstätten solcher Tiere aufzusuchen, fortzunehmen oder zu beschädigen, unbeschadet der auf Grund des Kulturpflanzenschutzgesetzes angeordneten Abwehrmaßnahmen gegen Schädlinge;
 - l) während der Ankunft und Brutzeit der Wasservögel, d.i. vom 1. März bis 15. Juli jeden Jahres, zu mähen oder andere das Brüten der Vögel störende Tätigkeiten auszuüben,
 - m) störenden Lärm zu erregen.
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006899)
 
 ## § 3 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 3**
 Die bisher übliche land- und forstwirtschaftliche Nutzung ist mit den sich aus § 2 Abs. 2 lit. a, c, j, l ergebenden Beschränkungen erlaubt. Die rechtmäßige Ausübung der Jagd und der Fischerei ist nur mit Zustimmung der Landesregierung gestattet. Die Zustimmung darf nur verweigert werden, wenn die Ausübung der Jagd und der Fischerei dem Zweck der Schutzmaßnahmen widersprechen würde.
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006900)
 
 ## § 4 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 4**
 Die Landesregierung kann im Einzelfall für wissenschaftliche oder Heilzwecke sowie aus wichtigen volkswirtschaftlichen Interessen Ausnahmen von den Bestimmungen des § 2 bewilligen.
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006901)
 
 ## § 5 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 5**
 Übertretungen der in den §§ 2 und 3 enthaltenen Bestimmungen werden gemäß § 29 des Naturschutzgesetzes geahndet.
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006902)
 
 ## Anl. 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **Anlage**
-Version since 1965-03-06
+Version since 1965-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006903)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

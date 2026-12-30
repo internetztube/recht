@@ -5,8 +5,8 @@ Ordinance, first published BGBl. II Nr. 304/2001. [in force today (official)](ht
 Open the part you need:
 
 - [§ 1 to § 5a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/1.md): Geltungsbereich · Definitionen · Anforderungen · Eigenkontrolle · Risikobewertung und Risikomanagement
-- [§ 5b to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/2.md): Risikobewertung und Risikomanagement der Einzugsgebiete von Entnahmestellen von Wasser für den menschlichen Gebrauch · Information · Überwachung · Ausnahmen · Schlussbestimmungen
-- [§ 11 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/3.md): Anhang I
+- [§ 5b to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/2.md): Risikobewertung und Risikomanagement der Einzugsgebiete von Entnahmestellen von Wasser für den menschlichen Gebrauch · Information · Überwachung · Ausnahmen
+- [§ 10 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/3.md): Schlussbestimmungen · Anhang I
 - [Anl. 2 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/twv/4.md): Anhang II · Anhang III
 
 ---

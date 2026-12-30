@@ -4,6 +4,8 @@ short: "Pauschalierung einer Aufwandsentschädigung für Betriebsprüfer-Zoll un
 type: "verordnungen"
 first_published: "BGBl. Nr. 403/1989"
 source_id: "10008671"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008671"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,7 +8,7 @@ Der Bundesminister für Finanzen ist gemäß Artikel 5, § 6 Abs. 5 in Verbindun
 | S | 2837 | 2166/1 | 56528 Liefering II |
 | S | 2838 | 2062/2, 2062/3, 2062/4, 2062/10; | 56528 Liefering II |
 | S | 2061 | 2673/2 (Teilung) | 56546 Wals I |
-Version since 2014-10-31
+Version since 2014-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165361)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

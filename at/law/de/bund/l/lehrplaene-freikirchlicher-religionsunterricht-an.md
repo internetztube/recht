@@ -4,6 +4,8 @@ short: "Lehrpläne - freikirchlicher Religionsunterricht an Pflichtschulen sowie
 type: "verordnungen"
 first_published: "BGBl. II Nr. 194/2014"
 source_id: "20008912"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008912"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

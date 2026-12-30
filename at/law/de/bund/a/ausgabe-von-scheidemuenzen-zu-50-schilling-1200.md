@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 50 Schilling „1200 Jahre Dom zu Salzburg
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 362/1974"
 source_id: "10004186"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004186"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

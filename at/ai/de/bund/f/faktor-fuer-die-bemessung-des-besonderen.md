@@ -62,7 +62,7 @@ der zweite Faktor bezieht sich auf das Jahr der Bemessung des besonderen Höherv
 - – im Kalenderjahr 2032: 0,89007,
 - – im Kalenderjahr 2033: 0,88672,
 - – im Kalenderjahr 2034: 0,88342.
-Version since 2004-12-29
+Version since 2004-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40061018)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

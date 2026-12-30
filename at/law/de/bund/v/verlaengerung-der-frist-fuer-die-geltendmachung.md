@@ -4,6 +4,8 @@ short: "Verlängerung der Frist für die Geltendmachung von Ansprüchen nach dem
 type: "verordnungen"
 first_published: "BGBl. Nr. 180/1953"
 source_id: "10000247"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000247"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

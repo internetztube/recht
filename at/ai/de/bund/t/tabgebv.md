@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 43/2017. [in force today (official)](htt
 ## § 1 TabGebV
 **Geltungsbereich**
 § 1. Diese Verordnung regelt gemäß § 9 Abs. 9 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetzes (TNRSG), BGBl. Nr. 431/1995, die Festlegung einer kostendeckenden Jahresgebühr, die angemessen und marktkonform auf Basis der Verkaufszahlen des vorangegangenen Wirtschaftsjahres von Tabakerzeugnissen und verwandten Erzeugnissen gemäß § 1 TNRSG unter Berücksichtigung des tatsächlichen finanziellen Aufwands für Kontrolltätigkeiten aus dem Vorjahr und des voraussichtlichen finanziellen Aufwands des laufenden Finanzjahres zu entrichten ist, sowie nähere Bestimmungen über kostendeckende Gebühren für das Zulassungsverfahren von neuartigen Tabakerzeugnissen gemäß § 10a Abs. 7 Z 1 TNRSG.
-Version since 2017-02-03
+Version since 2017-02-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191174)
 
 ## § 2 TabGebV
 **Pauschalierte Jahresgebühr**
@@ -22,7 +22,7 @@ Version since 2017-02-03
 (9) Von der pauschalierten Jahresgebühr nicht umfasst sind Kosten für:
 - 1. Zulassungen gemäß § 10a TNRSG;
 - 2. zusätzliche amtliche Kontrollen und Untersuchungen, die aufgrund von Verstößen gegen Bestimmungen des TNRSG notwendig werden. Diese sind nach tatsächlichem Aufwand zu verrechnen.
-Version since 2022-10-21 (BGBl. II Nr. 388/2022)
+Version since 2022-10-21 (BGBl. II Nr. 388/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247667)
 Decisions (1 of 1):
 - [VfGH E248/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2020/06/JFT_20200626_19E00248_00.md) 2020-06-26 [before current version]: Keine Verletzung in verfassungsgesetzlich gewährleisteten Rechten durch die Vorschreibung einer pauschalierten Jahresgebühr für die Überwachung von Tabakund verwandten Erzeugnissen; keine unsachliche Aufteilung der individuellen Kosten durc … | cites: 2.6. Verfassungsrechtliche Bedenken in Bezug auf die Anwendung des §9 Abs9 TNRSG bzw des §2 TabGebV und hinsichtlich des Grades der Bestimmtheit der angewendeten Bestimmungen könnten insgesamt nicht erkannt werden.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=TabGebV%20%C2%A72)
@@ -34,14 +34,14 @@ Decisions (1 of 1):
 (3) Die Zulassungsgebühr gemäß Abs. 1 ist spätestens vier Wochen nach Antragstellung an die Österreichische Agentur für Ernährungssicherheit GmbH zu entrichten. Die Kosten für außergewöhnliche Aufwendungen gemäß § 3 Abs. 2 sind von der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH unmittelbar nach deren Entstehung von der Zulassungswerberin unter Setzung einer angemessenen Zahlungsfrist einzufordern. § 3 Abs. 5 ist für die Hereinbringung außergewöhnlicher Aufwendungen sinngemäß anzuwenden.
 (4) Wird ein Antrag auf Zulassung noch innerhalb von vier Wochen ab Antragstellung zurückgezogen oder kommt die Zulassungswerberin bzw. der Zulassungswerber einem allfälligen Verbesserungsauftrag nicht oder nicht fristgerecht nach und ist der Antrag daher ab- oder zurückzuweisen, so sind 10 % der Zulassungsgebühr gemäß Abs. 1 zu entrichten. Erfolgt eine Zurückziehung des Antrages erst nach Ablauf von vier Wochen nach Antragstellung oder wird ein Zulassungsantrag ab- oder zurückgewiesen, so ist die gesamte Zulassungsgebühr gemäß Abs. 1 zu entrichten.
 (5) Wird die Zulassungsgebühr auch nach einmaliger Mahnung nicht entrichtet, ist sie der Herstellerin bzw. dem Hersteller oder der Importeurin bzw. dem Importeur von der Bundesministerin bzw. dem Bundesminister für Gesundheit und Frauen vorzuschreiben. Die nicht oder nur zum Teil entrichtete Zulassungsgebühr ist in Bezug auf den noch aushaftenden Fehlbetrag durch die Bundesministerin bzw. den Bundesminister für Gesundheit und Frauen im Verwaltungsweg einzubringen.
-Version since 2022-10-21 (BGBl. II Nr. 388/2022)
+Version since 2022-10-21 (BGBl. II Nr. 388/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247668)
 
 ## § 4 TabGebV
 **Übergangs- und Schlussbestimmungen**
 (1) § 2 Abs. 1, 2 und 8 Z 1, § 3 Abs. 1 bis 4, § 4 samt Überschrift, sowie die Anlage, in der Fassung der Verordnung BGBl. II Nr. 388/2022, treten mit Ablauf der Freigabe zur Abfrage im BGBl in Kraft.
 (2) Erstmals ist die Jahresgebühr nach den Gebührensätzen gemäß Anlage in der Fassung der Verordnung BGBl. II Nr. 388/2022, für das Jahr 2023 auf Basis der Verkaufsmengendaten des Jahres 2022, welche bis 31. Mai 2023 zu melden sind, bis spätestens 30. Juni 2023 zu entrichten.
 (3) § 3 Abs. 1 bis 4 in der Fassung der Verordnung BGBl. II Nr. 388/2022 ist für Zulassungsanträge, die vor Inkrafttreten dieser Verordnung, bei der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH eingelangt sind, nicht anzuwenden.
-Version since 2022-10-21 (BGBl. II Nr. 388/2022)
+Version since 2022-10-21 (BGBl. II Nr. 388/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247669)
 
 ## Anl. 1 TabGebV
 **Anlage**
@@ -62,7 +62,7 @@ Die pauschalierte Jahresgebühr beträgt für die einzelnen Erzeugnisse:
 | 12. | Elektronische Zigaretten – nachfüllbar oder nachladbar | Stück | je 1 Stück | 20 Cent |
 | 13. | Pflanzliche Raucherzeugnisse ohne Hanf | kg | je angefangenen 30 g | 7 Cent |
 | 14. | Pflanzliche Raucherzeugnisse, die ganz oder teilweise aus Hanf bestehen | kg | je angefangenen 3 g | 7 Cent |
-Version since 2022-10-21 (BGBl. II Nr. 388/2022)
+Version since 2022-10-21 (BGBl. II Nr. 388/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247670)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

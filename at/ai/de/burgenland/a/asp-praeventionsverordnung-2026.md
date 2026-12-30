@@ -8,14 +8,14 @@ State law, first published LGBl. Nr. 96/2025. [in force today (official)](https:
 **§ 1**
 **Maßnahmen**
 Die Jagd auf Schwarzwild zur Vorbeugung und Bekämpfung der Afrikanischen Schweinepest ist mit elektronischen Zieleinrichtungen, wie Restlichtverstärkern, Thermalzielfernrohren oder Wärmebildkameras erlaubt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028838)
 NOTE: in force only until 2026-12-31
 
 ## § 2 ASP-PRAEVENTIONSVERORDNUNG-2026
 **§ 2**
 **Inkrafttreten, Außerkrafttreten**
 Die Verordnung tritt am 1. Jänner 2026 in Kraft und am 31. Dezember 2026 außer Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028839)
 NOTE: in force only until 2026-12-31
 
 ---

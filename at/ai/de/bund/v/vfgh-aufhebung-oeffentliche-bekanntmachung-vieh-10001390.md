@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 341/1995. [in force today (official)](https://
 
 ## Art. 1 VfGH-Aufhebung öffentliche Bekanntmachung Vieh- und Fleischkommission
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 3. März 1995, V 133/94-6, dem Bundesminister für Land- und Forstwirtschaft zugestellt am 10. April 1995, Punkt 3.8. der 59. Öffentlichen Bekanntmachung der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft betreffend die Ausfuhr von Rindfleisch ohne Knochen in Länder außerhalb der EG Zl. 37.360/28-III B 7/92, kundgemacht im Verlautbarungsblatt dieser Kommission vom 9. Juni 1992, 59. Stück, als gesetzwidrig aufgehoben.
-Version since 1995-05-20
+Version since 1995-05-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015447)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

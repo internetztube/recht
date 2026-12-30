@@ -17,11 +17,11 @@ Ordinance, first published BGBl. Nr. 347/1975. [in force today (official)](https
 - 11. für den Lehrberuf Textilveredler in der Anlage 11 (Anm.: durch V, BGBl. II Nr. 194/2000, mit Ablauf des 30. Juni 2000 aufgehoben);
 - 12. für den Lehrberuf Tierpfleger in der Anlage 12 (Anm.: durch V, BGBl. II Nr. 64/1997, mit Ablauf des 30.6.1997 aufgehoben);
 - 13. für den Lehrberuf Universalschweißer in der Anlage 13 (Anm.: durch V, BGBl. II Nr. 148/2011, mit Ablauf des 31.5.2011 aufgehoben);
-Version since 2020-02-29 (BGBl. II Nr. 42/2020)
+Version since 2020-02-29 (BGBl. II Nr. 42/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221016)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Diese Verordnung tritt mit 30. Juni 1975 in Kraft.
-Version since 1975-06-30
+Version since 1975-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12070660)
 
 ## Anl. 5 Ausbildungsvorschriften für Lehrberufe
 **Anlage 5**
@@ -50,7 +50,7 @@ Version since 1975-06-30
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065336)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

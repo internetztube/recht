@@ -4,6 +4,8 @@ short: "Bestimmung des Trassenverlaufes der Verbindungsstrecke zwischen West-, S
 type: "verordnungen"
 first_published: "BGBl. Nr. 824/1993"
 source_id: "10007458"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007458"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -13,7 +13,7 @@ Die Werte für den gemäß § 24 Abs. 3 des Emissionszertifikategesetzes 2011 be
 | 2018 | 0,85903685 |
 | 2019 | 0,84173950 |
 | 2020 | 0,82438204 |
-Version since 2013-11-28
+Version since 2013-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158638)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

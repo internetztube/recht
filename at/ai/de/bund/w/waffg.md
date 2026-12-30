@@ -20,8 +20,8 @@ Open the part you need:
 - [§ 42 to § 43](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/12.md): Finden von Waffen oder Kriegsmaterial · Vernichten von Waffen oder Kriegsmaterial · Deaktivierung von Schusswaffen oder Kriegsmaterial · Erbschaft oder Vermächtnis
 - [§ 44 to § 46](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/13.md): Bestimmung von Schußwaffen · Verdächtige Transaktionen · Gestaltung von Waffenbesitzkarten und Waffenpässen · Gültigkeitsdauer von Waffenbesitzkarten und Waffenpässen · 8. Abschnitt · Ausnahmebestimmungen für bestimmte Zwecke
 - [§ 47 to § 50](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/14.md): Ausnahmebestimmungen für bestimmte Personen · 9. Abschnitt · Beschwerden · 10. Abschnitt
-- [§ 51 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/15.md): Verwaltungsübertretungen · Verfall · Durchsuchungsermächtigung · 11. Abschnitt · Zentrale Informationssammlung · Waffenregisterbescheinigung · Information über das Verbot Waffen zu überlassen
-- [§ 56a to § 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/16.md): Übermittlung personenbezogener Daten · Verständigungspflichten · 12. Abschnitt
+- [§ 51 to § 55a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/15.md): Verwaltungsübertretungen · Verfall · Durchsuchungsermächtigung · 11. Abschnitt · Zentrale Informationssammlung · Waffenregisterbescheinigung
+- [§ 56 to § 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/16.md): Information über das Verbot Waffen zu überlassen · Übermittlung personenbezogener Daten · Verständigungspflichten · 12. Abschnitt
 - [§ 58](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/17.md): Übergangsbestimmungen
 - [§ 58a to Art. 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffg/18.md): Sprachliche Gleichbehandlung · Verhältnis zu anderen Bundesgesetzen · Verweisungen · Vollziehung · Inkrafttreten und Außerkrafttreten · Artikel X
 

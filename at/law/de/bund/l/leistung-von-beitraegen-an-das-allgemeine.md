@@ -4,6 +4,8 @@ short: "Leistung von Beiträgen an das allgemeine Subventionskonto des Treuhandf
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 102/2013"
 source_id: "20008463"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008463"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

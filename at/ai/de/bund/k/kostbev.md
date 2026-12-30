@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 45/2012. [in force today (official)](htt
 ## § 1 KostbeV
 **Zweck**
 § 1. Mit dieser Verordnung werden gemäß § 25a TKG 2003 Einrichtungen zur Kostenkontrolle und Kostenbeschränkung für Teilnehmer bei Nutzung von bestimmten Telekommunikationsdiensten festgelegt, um eine transparente Nutzung von Kommunikationsdiensten zu ermöglichen und die Teilnehmer vor überraschend hohen Rechnungen für Telekommunikationsdienste zu schützen.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136560)
 
 ## § 2 KostbeV
 **Anwendungsbereich**
@@ -17,7 +17,7 @@ Version since 2012-05-01
 - 4. Roamingdienste in ausländischen Mobilfunknetzen,
 - 5. öffentliche Telefondienste, die unabhängig vom Zugangsnetz angeboten werden.
 (3) Weiters findet diese Verordnung keine Anwendung auf Teilnehmerverhältnisse, die mit Unternehmern iSd. § 1 KSchG abgeschlossen wurden, außer der Teilnehmer verlangt in Textform vom Betreiber deren zukünftige Anwendung für bestimmte oder alle seine Anschlüsse. Im Streitfall hat der Betreiber in Entsprechung seiner Dokumentationspflicht nach § 6 Abs. 2 den Nachweis zu erbringen, dass das Teilnehmerverhältnis vom Teilnehmer in Unternehmereigenschaft abgeschlossen wurde. Kann dieser Nachweis nicht erbracht werden, so ist der Teilnehmer im Anwendungsbereich dieser Verordnung als Verbraucher zu behandeln.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136561)
 
 ## § 3 KostbeV
 **Begriffsbestimmungen und Verhaltensvorschriften**
@@ -34,47 +34,47 @@ Version since 2012-05-01
 (2) Hinsichtlich der Einrichtungen des Abs. 1 Z 2 und 9 sind folgende Verhaltensvorschriften maßgeblich:
 - 1. Bei automatischen Sperren nach Abs. 1 Z 2 steht es dem Betreiber frei, den Anschluss bei Erreichen des angeordneten Sperrwertes zu sperren oder die weitere unentgeltliche Nutzung ohne oder mit Bandbreitenbeschränkung auf zumindest 128 kbit/s bis zum Ende des laufenden Abrechnungszeitraumes zuzulassen. Der Teilnehmer ist von einer Sperre oder Bandbreitenbeschränkung unverzüglich auf geeignete Art und Weise zu verständigen; Z 2 ist sinngemäß anzuwenden. Dem Teilnehmer ist kostenlos die Möglichkeit einzuräumen, die kostenpflichtige Dienstenutzung nach einer Sperre oder einer Bandbreitenbeschränkung fortzusetzen, wenn er hierzu auf geeignete Art und Weise seine ausdrückliche Zustimmung erteilt hat. Diesfalls sind die Kosten der fortgesetzten kostenpflichtigen Dienstenutzung transparent darzustellen. Der Betreiber hat sicherzustellen, dass der Teilnehmer sich zuvor authentifiziert hat.
 - 2. Warnungen iSd. Abs. 1 Z 9 dürfen keine Werbung enthalten und in diesen darf nicht aktiv zum Verzicht auf die Einrichtungen dieser Verordnung, zur fortgesetzten kostenpflichtigen Dienstenutzung gemäß Z 1 oder zu einem Widerspruch nach § 5 Abs. 2 aufgefordert werden.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136562)
 
 ## § 4 KostbeV
 **Datendienste**
 § 4. Ein Betreiber, der einen mobilen Datendienst erbringt, hat folgende Einrichtungen zur Verfügung zu stellen:
 - 1. Warneinrichtungen, bei denen nach Wahl des Betreibers und nach Maßgabe der technischen Möglichkeiten sichergestellt ist, dass der Nutzer entweder vor Aufbrauch des bei beschränkten Pauschaltarifen inkludierten Datenvolumens gewarnt wird oder der Nutzer bei Erreichen eines Entgeltstandes, der nicht höher als 30,- Euro sein darf, gewarnt wird,
 - 2. eine automatische Sperre, sobald bei verbrauchsabhängiger Verrechnung oder nach Verbrauch inkludierter Pauschalvolumina (§ 3 Abs. 1 Z 3) ein Entgeltstand von 60,- Euro erreicht wird.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136563)
 
 ## § 5 KostbeV
 **Datendienste Bandbreitenbeschränkung**
 § 5. (1) Ein Betreiber, der einen mobilen Datendienst erbringt, hat die Wahl, an Stelle der Bestimmungen in § 4 eine Bandbreitenbeschränkungseinrichtung bereitzustellen. Diese umfasst eine Reduktion der maximal verfügbaren Datenrate für einen Anschluss bis zum Ende des laufenden Abrechnungszeitraumes auf zumindest 128 kbit/s. Der Betreiber hat hierbei sicherzustellen, dass keine verbrauchsabhängige Verrechnung gegenüber dem Teilnehmer erfolgt. Die Bandbreitenbeschränkung ist ab dem Zeitpunkt der an sich vereinbarten beginnenden verbrauchsabhängigen Verrechnung einzurichten.
 (2) Entscheidet sich ein Betreiber für die Einrichtung einer Bandbreitenbeschränkung iSd. Abs. 1, sind alle betroffenen Teilnehmer schriftlich zu informieren; auf die Möglichkeit zum Widerspruch ist hinzuweisen. Der Teilnehmer hat das Recht, der Bandbreitenbeschränkung iSd. Abs. 1 für seinen Anschluss zu widersprechen. In diesem Fall hat der Betreiber § 4 anzuwenden. Auf Widersprüche ist § 7 sinngemäß anzuwenden.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136564)
 
 ## § 6 KostbeV
 **Dokumentationspflichten**
 § 6. (1) Betreiber haben die ordnungsgemäße Einrichtung der Sperreinrichtungen nachvollziehbar zu dokumentieren. Die Übermittlung von Warnungen sowie die automatische Sperre der Dienstenutzung sind jeweils mit Zeitstempel und Stand der verbrauchsabhängigen Entgelte nachvollziehbar elektronisch zu dokumentieren und auf Verlangen dem Teilnehmer unentgeltlich nachzuweisen. Auf gleiche Weise sind eine Zustimmung des Teilnehmers zur fortgesetzten kostenpflichtigen Dienstenutzung sowie ein Widerspruch nach § 5 Abs. 2 zu dokumentieren.
 (2) Unabhängig von der Bezeichnung oder der Sparte des vom Teilnehmer gewählten Tarifes hat der Betreiber nachvollziehbar und schriftlich zu dokumentieren, ob das Teilnehmerverhältnis mit dem Teilnehmer in dessen Eigenschaft als Verbraucher oder Unternehmer iSd. § 1 KSchG abgeschlossen wurde.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136565)
 
 ## § 7 KostbeV
 **Verzicht**
 § 7. (1) Teilnehmer haben einmal pro Kalenderjahr das Recht, für ihren Anschluss auf die Anwendung dieser Verordnung zu verzichten. Die Wiedereinrichtung ist jedenfalls kostenlos zu gewähren. Der Verzicht kann nur auf ausdrücklichen Wunsch des Teilnehmers und in Schriftform erfolgen, wobei der Teilnehmer auf die Möglichkeit zur kostenlosen Wiedereinrichtung hinzuweisen ist. Der Verzicht kann auf ausdrücklichen Wunsch des Teilnehmers für alle bestehenden und zukünftigen Anschlüsse des Teilnehmers erklärt werden. Ein vom Teilnehmer abgegebener Verzicht ist vom Betreiber nachvollziehbar elektronisch zu dokumentieren.
 (2) Für die Einräumung eines Verzichts darf dem Teilnehmer keine Kostenreduktion oder ein anderer Vorteil angeboten werden.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136566)
 
 ## § 8 KostbeV
 **Tarifwechsel**
 § 8. Führt ein Teilnehmer einen Tarifwechsel durch, der sofort oder noch im laufenden Rechnungszeitraum aktiv wird, so ist mit Wirksamwerden des Tarifwechsels eine gesetzte automatische Sperre aufzuheben und die Entgeltstände für Einrichtungen gemäß dieser Verordnung beginnen neu zu laufen.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136567)
 
 ## § 9 KostbeV
 **Entgelte**
 § 9. Alle in dieser Verordnung genannten Euro-Beträge verstehen sich inklusive der gesetzlichen Umsatzsteuer. Die in § 4 genannten Euro-Beträge entsprechen den verbrauchsabhängigen Entgelten für mobile Datendienste.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136568)
 
 ## § 10 KostbeV
 **Inkrafttreten**
 § 10. Diese Verordnung tritt am 1. Mai 2012 in Kraft.
-Version since 2012-05-01
+Version since 2012-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136569)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

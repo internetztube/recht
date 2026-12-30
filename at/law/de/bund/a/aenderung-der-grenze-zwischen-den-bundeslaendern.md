@@ -4,6 +4,8 @@ short: "Änderung der Grenze zwischen den Bundesländern Niederösterreich und O
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 291/1958"
 source_id: "10000313"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000313"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 69/2011. [in force today (official)](https:
 - - die Chancengleichheit der Schülerinnen und Schüler hinsichtlich der Bildungslaufbahnen fördern und
 - - eine Verbesserung der schulischen Infrastruktur durch Unterstützungsleistungen des Bundes mit sich bringen.
 (2) In der Freizeit an ganztägigen Schulformen sollen auch Erzieherinnen und Erzieher für die Freizeit an ganztägigen Schulformen (im Folgenden „Freizeitpädagoginnen und -pädagogen“ genannt) zum Einsatz kommen, deren Ausbildung an den Pädagogischen Hochschulen eingerichtet werden soll.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012980)
 
 ## Art. 2 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 2**
@@ -20,7 +20,7 @@ Die Tagesbetreuung an öffentlichen allgemein bildenden Pflichtschulen, die als 
 - - an Schultagen jedenfalls bis 16:00 Uhr angeboten werden,
 - - nötigenfalls durch schulübergreifende oder durch schulartenübergreifende Führung sichergestellt werden und
 - - (bei Bedarf) auch in der verschränkten Form geführt werden.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012981)
 
 ## Art. 3 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 3**
@@ -42,7 +42,7 @@ Version since 2011-09-01
 sowie weiters dafür einzutreten, dass
 - 8. in schul- und unterrichtsfreien Zeiten (mit Ausnahme der Sonn- und Feiertage) bedarfsgerechte außerschulische Betreuungsangebote bereitgestellt werden und die Erziehungsberechtigten entsprechend darüber informiert werden und
 - 9. die bestehende außerschulische Betreuung nur in begründeten Ausnahmefällen (zB bei Einführung der verschränkten Form der schulischen Tagesbetreuung) zugunsten der schulischen Tagesbetreuung eingeschränkt oder eingestellt wird.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012982)
 
 ## Art. 4 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 4**
@@ -74,14 +74,14 @@ Anderenfalls ist dieser Zweckzuschuss in den Jahren 2011 bis 2014 als Anschubfin
 Sämtliche Meldungen haben ohne Personenbezug zu erfolgen. Die Länder weisen den Schulerhaltern die Ressourcen gemäß den ihrerseits geschlossenen Vereinbarungen zu.
 (4) Die Geldmittel des Bundes werden halbjährlich durch das Bundesministerium für Unterricht, Kunst und Kultur an die Länder ausgezahlt. Die Zahlungen des Bundes erfolgen jeweils im November und im April. Die erstmalige Auszahlung der Gelder setzt das zwischen den Vertragsparteien abgestimmte Fördermodell gem. in Abs. 3 Z 1 voraus.
 (5) Werden Anschubfinanzierungsmittel des Bundes in einem Jahr von einem Land nicht zur Gänze ausgeschöpft, können diese von den Ländern unter Beibehaltung der Zweckwidmung bis spätestens Ende des Unterrichtsjahres 2018/2019 in die nächsten Jahre übertragen werden. Am Ende der Laufzeit nicht verbrauchte Mittel sind an den Bund zurückzuzahlen.
-Version since 2015-01-01 (LGBl. Nr. 71/2014)
+Version since 2015-01-01 (LGBl. Nr. 71/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016901)
 
 ## Art. 5 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 5**
 **Publizitätsbestimmungen**
 (1) Die Vertragsparteien verpflichten sich, im Rahmen ihrer Öffentlichkeitsarbeit die gemeinsamen Anstrengungen hinsichtlich des quantitativen und qualitativen Ausbaus der schulischen Tagesbetreuung zum Ausdruck zu bringen.
 (2) In sämtlichen Print- und Online-Produkten ist neben dem entsprechenden sprachlichen Hinweis stets auch neben einem etwaigen einvernehmlich festgelegten Logo der Länder-Bund-Ausbauinitiative das Logo des Bundesministeriums für Unterricht, Kunst und Kultur an gut sichtbarer Stelle und in angemessener Größe zu platzieren.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012984)
 
 ## Art. 6 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 6**
@@ -90,7 +90,7 @@ Version since 2011-09-01
 (2) Die Länder verpflichten sich, den Nachweis der Auszahlung der Gelder an den Schulerhalter sowie die widmungsgemäße Verwendung der Mittel durch die Schulerhalter im Rahmen der schulischen Tagesbetreuung nach Maßgabe der Qualitätskriterien gemäß Art. 4 Abs. 3 Z 1 zu überprüfen und dem Bund etwaige festgestellte Verstöße zu melden, an die sich die Verpflichtung zur Rückzahlung der Mittel zu knüpfen hat.
 (3) Der Bund behält sich das Recht vor, Einzelfallüberprüfungen an Schulen vorzunehmen und die eingesetzten Mittel bei etwaigen Verstößen zurückzufordern.
 (4) Nach drei Jahren ist eine Evaluierung durch den Bund durchzuführen, die aufbauend auf den Berichten der Länder gemäß Art. 3 Abs. 3 Z 6 eine zusammenfassende Darstellung der Maßnahme zu umfassen hat.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012985)
 
 ## Art. 7 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 7**
@@ -99,19 +99,19 @@ Version since 2011-09-01
 (2) Liegen bis zum Ablauf des 25. November 2011 die Voraussetzungen für das Inkrafttreten nach der Bundesverfassung nicht vor oder erfüllt kein Land die Voraussetzungen gemäß Abs. 1, wird diese Vereinbarung mit nächstfolgendem 1. September jenes Jahres wirksam, in dem die Voraussetzungen erfüllt sind.
 (3) Das Bundeskanzleramt wird dem Bundesministerium für Unterricht, Kunst und Kultur und den Ländern die Erfüllung der Voraussetzungen nach Abs. 1, 2 oder nach Artikel 8 mitteilen.
 (4) Die Vertragsparteien werden rechtzeitig vor dem Auslaufen der Vereinbarung Verhandlungen über die Weiterführung der schulischen Tagesbetreuung sowie eine allfällige Berücksichtigung in der nächsten Finanzausgleichsperiode aufnehmen.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012986)
 
 ## Art. 8 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 8**
 **Beitritt**
 Diese Vereinbarung steht den Ländern, die sie am 25. November 2011 gemäß § 8 Abs. 1 noch nicht unterzeichnet haben, zum Beitritt offen. Sie wird diesen gegenüber jeweils mit 1. September jenes Jahres wirksam, in dem bis zum Ablauf des 15. August die Voraussetzungen gemäß Abs. 1 erfüllt sind und die Mitteilungen dieser Länder darüber beim Bundeskanzleramt vorliegen.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012987)
 
 ## Art. 9 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 9**
 **Geltungsdauer**
 Diese Vereinbarung gilt bis Ende des Schuljahres 2014/15.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012988)
 
 ## Art. 10 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 10**
@@ -119,7 +119,7 @@ Version since 2011-09-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern als gegenbeteiligten Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG über den Ausbau der ganztägigen Schulformen am 29. September 2011 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 7 Abs. 1 mit 1. September 2011 in Kraft.
-Version since 2011-09-01
+Version since 2011-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012989)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

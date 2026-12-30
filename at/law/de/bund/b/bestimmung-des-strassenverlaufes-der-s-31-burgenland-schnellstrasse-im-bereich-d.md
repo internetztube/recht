@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße im B
 type: "verordnungen"
 first_published: "BGBl. Nr. 249/1989"
 source_id: "10011895"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011895"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

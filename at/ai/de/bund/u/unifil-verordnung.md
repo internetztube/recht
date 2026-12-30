@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 189/2012. [in force today (official)](ht
 - 2. die Unterstützung der Regierung des Libanon zur Wiedererlangung der effektiven Kontrolle,
 - 3. die Überwachung der Einstellung von Feindseligkeiten bzw. Kampfhandlungen und die Verhinderung der Wiederaufnahme der bewaffneten Auseinandersetzungen zwischen Israel und dem Libanon und
 - 4. die Ausweitung der Unterstützung des Zugangs zu humanitärer Hilfe für die Zivilbevölkerung und für die freiwillige und sichere Rückkehr von Vertriebenen.
-Version since 2012-06-02
+Version since 2012-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140211)
 
 ## § 2 UNIFIL-Verordnung
 **Befugnisse und Mittel**
@@ -27,7 +27,7 @@ Version since 2012-06-02
 - 7. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen, gegen UNIFIL oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 8. Maßnahmen zum Schutz und zur Sicherung von UNIFIL oder anderen im Rahmen des Einsatzes zu schützenden Rechtsgütern, einschließlich der zu diesem Zweck notwendigen vorbereitenden Maßnahmen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 8 angewendet werden.
-Version since 2012-06-02
+Version since 2012-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

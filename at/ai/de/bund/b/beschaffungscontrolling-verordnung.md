@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 398/2003. [in force today (official)](ht
 - 3. frühzeitige Erkennung von Abweichungen, Chancen und Risiken durch laufende Soll-Ist-Vergleiche,
 - 4. systematische Suche und Feststellung von Abweichungsursachen und Anregung von Gegensteuerungsmaßnahmen sowie
 - 5. Erstellung regelmäßiger Berichte.
-Version since 2003-10-01
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044717)
 
 ## § 2 Beschaffungscontrolling-Verordnung
 **Begriffsbestimmungen**
@@ -25,7 +25,7 @@ Version since 2003-10-01
   - 7. Kleine und mittlere Unternehmen:
     - a) KMU-Definition: Anhang zur Empfehlung der Kommission Nr.2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr.L124 vom 20.5.2003S. 36.
     - b) KMU: Größenklasse der Unternehmen gemäß Artikel2, Z1 des Anhanges zur Empfehlung der Kommission Nr.2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr.L124 vom 20.5.2003S. 36.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101899)
 
 ## § 3 Beschaffungscontrolling-Verordnung
 **Organisation und Durchführung**
@@ -35,7 +35,7 @@ Version since 2008-10-10 (BGBl. II Nr. 359/2008)
 (3a) Bei Vorliegen der technischen und organisatorischen Voraussetzungen haben die Dienststellen des Bundes die Beschaffung von Gütern und Dienstleistungen über von der BB-GmbH eingerichtete elektronische Katalog- und Bestellsysteme durchzuführen.
 (4) Die abrufenden Stellen haben Leistungsstörungen der BB-GmbH zu melden. Die Auftragnehmer sind verpflichtet, der BB-GmbH die Abrufwerte nach den Festlegungen im Leistungsvertrag zu übermitteln.
 (5) Der Bundesminister für Finanzen ist berechtigt, die für Zwecke des Beschaffungscontrollings erforderlichen Daten aus der Haushaltsverrechnung des Bundes der BB-GmbH zur Verfügung zu stellen oder solche Daten aus spezifischen Beschaffungsverfahren der haushaltsleitenden Organe einzufordern und der BB-GmbH zur Verfügung zu stellen.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101900)
 
 ## § 4 Beschaffungscontrolling-Verordnung
 **Umfang**
@@ -45,7 +45,7 @@ Version since 2008-10-10 (BGBl. II Nr. 359/2008)
 - 2. Prozesse im Beschaffungsablauf (§6),
 - 3. Kundenzufriedenheit (§7) sowie
 - 4. Innovationen und Lieferantenstruktur (§8).
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101901)
 
 ## § 5 Beschaffungscontrolling-Verordnung
 **Entwicklung der Beschaffungsgruppen**
@@ -60,7 +60,7 @@ Version since 2008-10-10 (BGBl. II Nr. 359/2008)
 - 3. Auftragssummen bei Aufträgen gemäß §2 Abs.2 Z3 BB-GmbH-Gesetz.
 (3) Das Beschaffungsvolumen nach Abs.2 ist jeweils für die Quartale des laufenden Finanzjahres kumuliert und im Vergleich zur Vorjahresperiode, für das gesamte Vorjahr im Vergleich zu den geplanten Werten sowie eine voraussichtliche Entwicklung (Prognose) für das laufende Finanzjahr darzustellen (Muster laut Anlage).
 (4) Die BB-GmbH hat die Einsparungen bei den Einkaufspreisen, die durch Abrufe aus den von ihr abgeschlossenen Verträgen erzielt wurden, untergliedert nach Beschaffungsgruppen und nach haushaltsleitenden Organen darzustellen (Muster laut Anlage). Die Berechnung der Einsparungen hat anhand sachkundig zu ermittelnder Referenzpreise zu erfolgen.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101902)
 
 ## § 6 Beschaffungscontrolling-Verordnung
 **Messung der Prozesse**
@@ -71,24 +71,24 @@ Version since 2008-10-10 (BGBl. II Nr. 359/2008)
   - 3. Anzahl der von der BB-GmbH durchgeführten Ausschreibungen insgesamt und je Beschaffungsgruppe unter Angabe der Verfahrensart,
   - 4. Anzahl der anhängigen Vergabe-Rechtsmittelverfahren einschließlich der Geltendmachung daraus resultierender zivilrechtlicher Ansprüche und deren rechtskräftige Verfahrensergebnisse sowie
   - 5. Anzahl der Leistungsstörungen sowie die sich aus solchen ergebenden Zivilverfahren und deren rechtskräftige Verfahrensergebnisse.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101903)
 
 ## § 7 Beschaffungscontrolling-Verordnung
 **Kundenzufriedenheit**
 §7. Die Ermittlung der Kundenzufriedenheit hat in Form von jährlichen Umfragen bei den Dienststellen des Bundes zu erfolgen. Hiezu ist von der BB-GmbH ein Fragebogen auszuarbeiten, der der Genehmigung des Aufsichtsrates der Gesellschaft bedarf.
-Version since 2003-10-01
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044723)
 
 ## § 8 Beschaffungscontrolling-Verordnung
 **Innovationen, Nachhaltigkeit und Lieferantenstruktur**
 §8. Die BB-GmbH hat innovative Veränderungen allgemeiner Art und bezogen auf einzelne Beschaffungsgruppen, Maßnahmen der nachhaltigen Beschaffung und qualitative Merkmale hinsichtlich der Lieferantenstruktur zu dokumentieren.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101904)
 
 ## § 9 Beschaffungscontrolling-Verordnung
 **Berichtswesen und Berichterstattung**
 §9. (1) Die BB-GmbH hat dem Bundesminister für Finanzen Berichte in elektronischer Form zu übermitteln. Über Angelegenheiten gemäß §5 Abs.1 Z1, 2 und 4 sowie §6 Z4 ist quartalsweise bis zum 30. des auf das jeweilige Quartal folgenden Monats zu berichten. Der Bericht über Angelegenheiten des §5 Abs.1 Z3, des §6 Z1 bis 3 und 5 sowie der §§7 und 8 ist zumindest jährlich, zusammen mit dem 4. Quartalsbericht über Angelegenheiten nach dem zweiten Satz dieses Absatzes bis 15.Februar des Folgejahres zu erstatten (Jahresbericht).
 (2) Die Berichte haben neben der zahlenmäßigen und prozentuellen Darstellung eine Abweichungsanalyse, Erläuterungen zur voraussichtlichen Entwicklung (Prognose) sowie bei Abweichungen von den Zielvorgaben Vorschläge über Gegensteuerungsmaßnahmen zu enthalten. Beträge sind in TausendEuro anzuführen. Die Berichte haben, soweit dies aus Gründen einer übersichtlicheren Darstellung erforderlich ist, Aggregatsübersichten zu enthalten.
 (3) Die Berichte sind den haushaltsleitenden Organen (§5 Abs.1 des Bundeshaushaltsgesetzes, BGBl.I Nr.213/1986, in der Fassung BGBl.I Nr.98/2002) zu übermitteln.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101905)
 
 ## § 10 Beschaffungscontrolling-Verordnung
 **Instrumente**
@@ -100,13 +100,13 @@ Version since 2008-10-10 (BGBl. II Nr. 359/2008)
   - 5. Leistungsstatistiken,
   - 6. Kennzahlen zur Darstellung der Wirtschaftlichkeit von Leistungen und der Qualität von Leistungen sowie
   - 7. sofern entsprechende Daten vorhanden sind, Vergleiche mit Beschaffungsabteilungen der Bundesverwaltung und ausländischen öffentlichen Beschaffungsorganisationen.
-Version since 2003-10-01
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40044726)
 
 ## § 11 Beschaffungscontrolling-Verordnung
 **In-Kraft-Treten**
 §11. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (2) §2 Z2 bis 5 und 7, §3 Abs.3, 3. und 4. Satz, §3 Abs.3a, §4 Abs.2 Z4, §5 Abs.1 Z3, §5 Abs.2 Z1 und 2, §5 Abs.4, §6 Z2 bis 3, §8, §9 Abs.2 und die Anlage in der Fassung der Verordnung BGBl.II Nr.359/2008 treten mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Der dem Inkrafttreten dieser Verordnung folgende Quartals- und Jahresbericht ist unter Zugrundelegung der Bestimmungen dieser Verordnung zu erstatten.
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101906)
 
 ## Anl. 1 Beschaffungscontrolling-Verordnung
 **Anlage**
@@ -122,7 +122,7 @@ Musterformular für die Übersichtstabelle gemäß §5
 | BG 2 |
 | … |
 | Summen | “ |
-Version since 2008-10-10 (BGBl. II Nr. 359/2008)
+Version since 2008-10-10 (BGBl. II Nr. 359/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101907)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

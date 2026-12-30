@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes bezüglich der A 21 Wiener Außenring A
 type: "verordnungen"
 first_published: "BGBl. Nr. 780/1994"
 source_id: "10012433"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012433"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

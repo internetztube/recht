@@ -4,6 +4,8 @@ short: "Aufhebung diverser Bestimmungen von Verordnungen über den Importausglei
 type: "kundmachungen"
 first_published: "BGBl. Nr. 819/1995"
 source_id: "10001405"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001405"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

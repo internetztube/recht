@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 22 Donauufer Autobahn – Anschlu
 type: "verordnungen"
 first_published: "BGBl. II Nr. 159/1997"
 source_id: "10012772"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012772"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 42/1988. [in force today (official)](https:
 **Artikel 1**
 **Einrichtung der Kommission**
 Zur Begutachtung von Schulbüchern für land- und forstwirtschaftliche Berufs- und Fachschulen wir die “Schulbuchkommission der Länder (SchBK)” eingerichtet. Sie wird im folgenden Kommission genannt.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003343)
 
 ## Art. 2 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 2**
 **Aufgaben der Kommission**
 (1) Die Kommission hat Gutachten darüber zu erstatten, ob Schulbücher für land- und forstwirtschaftliche Berufs- und Fachschulen nach Inhalt und Form den Lehrplänen der betreffenden Schulart und Schulstufe entsprechen sowie nach Material, Darstellung und sonstiger Ausstattung zweckmäßig und für die Schüler der betreffenden Schulart und Schulstufe geeignet sind.
 (2) Die Kommission kann allgemeine Vorschläge für die Entwicklung, den Aufbau und die Gestaltung von Unterrichtsmitteln erstatten.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003344)
 
 ## Art. 3 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 3**
@@ -21,7 +21,7 @@ Version since 1988-04-17
 (1) Jede Vertragspartei bestellt für die Dauer von 3 Jahren ein Mitgied sowie ein Ersatzmitglied für die Kommission.
 (2) Die Mitglieder (Ersatzmitglieder) der Kommission sind zum Stillschweigen über den Inhalt und das Ergebnis der Beratungen und Abstimmungen verpflichtet.
 (3) Ist ein Kommissionsmitglied (Ersatzmitglied) im Sinne des § 7 AVG 1950 befangen, ist es von der Begutachtung eines Schulbuches ausgeschlossen. Das betreffende Mitglied (Ersatzmitglied) hat seine Befangenheit der Geschäftsstelle (Art. 10) anzuzeigen.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003345)
 
 ## Art. 4 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 4**
@@ -38,21 +38,21 @@ Version since 1988-04-17
 - b) unter der Auflage von Änderungen geeignet oder
 - c) nicht geeignet ist.
 (4) Die Kommission kann Sachverständige mit der Ausarbeitung eines Gutachtensentwurfes beauftragen und und ihnen hiefür eine angemessene Entschädigung gewähren.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003354)
 
 ## Art. 5 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 5**
 **Verfahren zur Eignungserklärung**
 (1) Die Vertragsparteien nehmen bei der Eignungserklärung von Schulbüchern auf das Gutachten der Kommission Bedacht.
 (2) Jene Vertragspartei, die den Antrag auf Begutachtung bei der Kommission gestellt hat, hat für die Hereinbringung der Entschädigung der Sachverständigen (Art. 4 Abs. 4) im Wege des Verfahrens zur Eignungserklärung von Schulbüchern zu sorgen (Barauslagenersatz) und diese an die Kommission zu überweisen.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003346)
 
 ## Art. 6 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 6**
 **Vorsitz**
 (1) Den Vorsitz in der Kommission führt auf die Dauer eines Kalenderjahres in der alphabetischen Reihenfolge der Länder das vom jeweiligen Land entsandte Mitglied (Ersatzmitglied). Nimmt dieses an der Sitzung nicht teil, übernimmt für die Dauer dieser Sitzung das von der in der Reihe nächstfolgenden Vertragspartei bestellte Mitglied den Vorsitz.
 (2) Der Vorsitzende hat die Tagesordnung für die Sitzungen der Kommission festzulegen, die Sitzungen einzuberufen, in diesen den Vorsitz zu führen und die Niederschriften zu unterfertigen.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003347)
 
 ## Art. 7 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 7**
@@ -60,27 +60,27 @@ Version since 1988-04-17
 (1) Die Kommission ist nach Bedarf und in der Regel in jenes Land einzuberufen, aus dem der Vorsitzende kommt.
 (2) Die Mitglieder sind mindestens drei Wochen vor der Sitzung unter Bekanntgabe der Tagesordnung und Beischluß der erforderlichen Unterlagen schriftlich einzuladen.
 (3) Nach Maßgabe der zu behandelnden Angelegenheiten können erforderlichenfalls zur Auskunftserteilung auch Nichtmitglieder, insbesondere Autoren, Herausgeber, Verleger oder Hersteller von Unterrichtsmitteln und Sachverständige (Art. 4 Abs. 4) beigezogen werden.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003348)
 
 ## Art. 8 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 8**
 **Beschlußfähigkeit und Stimmrecht**
 (1) Die Kommission ist bei ordnungsgemäßer Einberufung aller Mitglieder beschlußfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind. Mängel in der Einberufung gelten bei rechtzeitigem Erscheinen als behoben.
 (2) Beschlüsse der Kommission gemäß Art. 2 bedürfen der einfachen Mehrheit der abgegebenen Stimmen; Beschlüsse über die Geschäftsordnung (Art. 9) bzw. deren Änderung bedürfen der Zustimmung aller anwesenden Mitglieder.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003349)
 
 ## Art. 9 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 9**
 **Geschäftsordnung**
 (1) Die Kommission hat eine Geschäftsordnung zu erlassen, in der nähere Bestimmungen über die Tätigkeit der Kommission und die Besorgung ihrer Geschäfte getroffen werden.
 (2) Die Geschäftsordnung hat insbesondere Bestimmungen über die Bestellung, Befassung und Entschädigung von Sachverständigen, über die Behandlung der einzelnen Beratungsgegenstände und über die Führung der Niederschrift zu enthalten. In der Niederschrift sind jedenfalls die Stellungnahmen der einzelnen Ländervertreter zu den behandelten Beratungsgegenständen festzuhalten.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003350)
 
 ## Art. 10 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 10**
 **Geschäftsstelle**
 Die Geschäfte der Kommission werden durch die Verbindungsstelle der Bundesländer beim Amte der Niederösterreichischen Landesregierung besorgt. Die Geschäftsstelle obliegt insbesondere die Entgegennahme der Anträge auf Begutachatung von Schulbüchern sowie im Einvernehmen mit dem Vorsitzenden die Vorbereitung der Begutachtungen, die Protokollführung, die Weiterleitung der Begutachtungsergebnisse und der sonstige damit in Zusammenhang stehende Schriftverkehr einschließlich der Bekanntgabe der Höhe der Entschädigungen der Sachverständigen an die antragstellende Vertragspartei und die Auszahlung der Entschädigung an die Sachverständigen.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003351)
 
 ## Art. 11 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 11**
@@ -88,13 +88,13 @@ Version since 1988-04-17
 (1) Diese Vereinbarung steht allen Ländern zur Unterzeichnung offen.
 (2) Diese Vereinbarung tritt einen Monat nach dem Tag in Kraft, an dem drei Länder schriftlich mitgeteilt haben, daß ihre verfassungsrechtlichen Voraussetzungen für das Inkrafttreten der Vereinbarung erfüllt sind.
 (3) Für Länder, die die Vereinbarung unterzeichnet, aber erst nach dem Inkrafttreten der Vereinbarung gemäß Abs. 2 mitgeteilt haben, daß ihre verfassungsrechtlichen Voraussetzungen für das Inkrafttreten der Vereinbarung erfüllt sind, tritt die Vereinbarung einen Monat nach dieser Mitteilung in Kraft.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003352)
 
 ## Art. 12 EINRICHTUNG-EINER-GEMEINSAMEN-KOMMISSION-ZUR
 **Artikel 12**
 **Beitritt**
 Diese Vereinbarung steht Ländern, die sie im Zeitpunkt ihres Inkrafttretens noch nicht unterzeichnet haben, zum Beitritt offen. Der Beitritt wird einen Monat nach seiner schriftlichen Mitteilung wirksam.
-Version since 1988-04-17
+Version since 1988-04-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003353)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

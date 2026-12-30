@@ -8,7 +8,7 @@ Federal act, first published BGBl. Nr. 350/1995. [in force today (official)](htt
 - 1. wenn die strafbare Handlung vor dem 27. April 1970 begangen worden ist und keine strengere Strafe als zehn Jahre Freiheitsstrafe angedroht ist;
 - 2. wenn die strafbare Handlung vor dem 27. April 1975 begangen worden ist und keine strengere Strafe als fünf Jahre Freiheitsstrafe angedroht ist;
 - 3. wenn die strafbare Handlung vor dem 27. April 1980 begangen worden ist und keine strengere Strafe als drei Jahre Freiheitsstrafe angedroht ist.
-Version since 1995-06-01
+Version since 1995-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038011)
 
 ## § 2 Amnestie 1995
 **Strafnachsicht**
@@ -17,7 +17,7 @@ Version since 1995-06-01
 - 2. wenn die Verurteilung spätestens am 27. April 1975 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen drei Jahre nicht übersteigt;
 - 3. wenn die Verurteilung spätestens am 27. April 1985 in Rechtskraft erwachsen ist und die Freiheitsstrafe oder Ersatzfreiheitsstrafe oder die Summe dieser Strafen ein Jahr nicht übersteigt.
 (2) Sind gegen eine Person mehrere Verurteilungen der im Abs. 1 bezeichneten Art ergangen, so findet eine Zusammenrechnung der Strafen nicht statt.
-Version since 1995-06-01
+Version since 1995-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038012)
 
 ## § 3 Amnestie 1995
 **Bedingte Nachsicht eines Teiles der Strafe**
@@ -29,7 +29,7 @@ Version since 1995-06-01
 - 2. eine bedingt nachgesehene Freiheitsstrafe sowie der bedingt nachgesehene Strafteil oder Strafrest einer solchen, wenn der Widerruf der bedingten Nachsicht oder der bedingten Entlassung spätestens am 27. April 1995 in Rechtskraft erwachsen ist.
 (3) Eine bedingte Nachsicht nach Abs. 1 oder 2 steht einer bedingten Entlassung gleich. Die Probezeit ist mit einem Jahr, im Falle des Abs. 2 Z 1 jedoch derart festzusetzen, daß sie mit dem Ablauf der Probezeit des im Urteil bedingt nachgesehenen Strafteiles endet.
 (4) Sind gegen einen Verurteilten mehrere Straferkenntnisse oder Widerrufsbeschlüsse der in den Abs. 1 oder 2 bezeichneten Art ergangen, so sind die darin verhängten Freiheitsstrafen, Strafteile, Strafreste und Ersatzfreiheitsstrafen zusammenzurechnen, ausgenommen jene, die vor dem Wirksamwerden dieser Amnestie ganz vollstreckt worden sind.
-Version since 1995-07-04
+Version since 1995-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038013)
 
 ## § 4 Amnestie 1995
 **Verfahren bei Einstellung von Strafverfahren**
@@ -41,7 +41,7 @@ Version since 1995-07-04
 - 4. eine Berufung oder Nichtigkeitsbeschwerde gegen das Urteil angemeldet oder eingebracht worden ist.
 (3) Ist in den Fällen des § 1 ein gerichtliches Verfahren noch nicht eingeleitet worden, so tritt an die Stelle der Verfahrenseinstellung die Zurücklegung der Anzeige durch den Staatsanwalt. Die Zurücklegung kann jederzeit auf Begehren des Angezeigten geschehen; von Amts wegen erfolgt sie nur dann, wenn der Staatsanwalt sonst in der Sache eine Amtshandlung vorzunehmen hätte.
 (4) Gegen die Entscheidung des Gerichtes erster Instanz steht dem Beschuldigten (Angeklagten) und dem öffentlichen Ankläger die Beschwerde an den übergeordneten Gerichtshof offen; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
-Version since 1995-06-01
+Version since 1995-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038014)
 
 ## § 5 Amnestie 1995
 **Verfahren bei Strafnachsicht**
@@ -50,23 +50,23 @@ Version since 1995-06-01
 (3) Das Gericht entscheidet über Anträge nach Abs. 1 und 2 mit Beschluß. Gegen einen solchen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof zu; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
 (4) Wird eine der im § 2 bezeichneten Strafen zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes vollzogen oder hat das Gericht Maßnahmen zu setzen, die auf die Einleitung oder Fortsetzung des Vollzuges der Strafe abzielen, so ist der Beschluß nach Abs. 3 von Amts wegen zu fassen. Eine bereits erfolgte Anordnung des Vollzuges der Freiheitsstrafe oder eine Erlassung des Zahlungsauftrages ist zugleich mit dem Beschluß zu widerrufen und erforderlichenfalls die Enthaftung des Verurteilten anzuordnen.
 (5) Von der Entscheidung nach Abs. 3 und 4 ist nach Rechtskraft das Strafregisteramt der Landespolizeidirektion Wien zu verständigen.
-Version since 2012-09-01 (BGBl. I Nr. 50/2012)
+Version since 2012-09-01 (BGBl. I Nr. 50/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138718)
 
 ## § 6 Amnestie 1995
 § 6. (1) Die Landespolizeidirektion Wien (Strafregisteramt) hat jene Verurteilungen zu erfassen auf die § 2 zur Anwendung kommt und bei denen noch keine Entscheidung des Gerichtes nach § 5 ergangen ist, ihnen im Strafregister den Tag des Inkrafttretens dieses Bundesgesetzes als Beginn der Tilgungsfrist zuzuordnen und sie dem Gericht, das in erster Instanz erkannt hat, spätestens bis zum 1. Juni 1996 unter Angabe der Personaldaten des Verurteilten mitzuteilen.
 (2) Das Gericht hat nach Anhörung des öffentlichen Anklägers den Verurteilten nach Möglichkeit von der Strafnachsicht in Kenntnis zu setzen, sofern § 2 anzuwenden ist. Andernfalls hat das Gericht das Strafregisteramt davon zu verständigen, daß die Voraussetzungen nach § 2 nicht vorliegen, und die Berichtigung des Strafregisters zu veranlassen.
-Version since 2012-09-01 (BGBl. I Nr. 50/2012)
+Version since 2012-09-01 (BGBl. I Nr. 50/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138719)
 
 ## § 7 Amnestie 1995
 **Verfahren bei bedingter Nachsicht eines Teiles der Strafe**
 § 7. (1) Die Entscheidung über die bedingte Nachsicht eines Teiles der Strafe obliegt dem Vollzugsgericht (§ 16 Abs. 1 des Strafvollzugsgesetzes); sie steht dem Einzelrichter zu.
 (2) Für die Entscheidung ist jedoch der Vorsitzende (Einzelrichter) des erkennenden Gerichtes zuständig, wenn ein Vollzug der Strafe, insbesondere wegen Anrechnung einer Vorhaft, im Hinblick auf § 3 zu unterbleiben hat. Verbliebe hiebei eine zu vollziehende Strafzeit von nicht mehr als vierzehn Tagen, so hat das erkennende Gericht auch diesen Zeitraum bedingt nachzusehen.
 (3) Das Gericht entscheidet von Amts wegen oder auf Antrag des öffentlichen Anklägers oder des Verurteilten mit Beschluß. Gegen einen solchen Beschluß steht dem öffentlichen Ankläger und dem Verurteilten die Beschwerde an den übergeordneten Gerichtshof zu; sie ist binnen vierzehn Tagen einzubringen und hat keine aufschiebende Wirkung.
-Version since 1995-06-01
+Version since 1995-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038017)
 
 ## § 8 Amnestie 1995
 § 8. Die Anstalten zum Vollzug von Freiheitsstrafen (Justizanstalten) haben jene Verurteilungen, die für eine bedingte Nachsicht eines Teiles der Strafe nach § 3 in Betracht kommen, auf Grund der Vollzugsanordnungen zu erfassen und dem nach § 7 zuständigen Gericht mitzuteilen. Das nach § 7 Abs. 2 zuständige Gericht hat, sofern es im Sinne des § 3 Beschluß faßt, die Strafvollzugsanordnung und die Aufforderung zum Strafantritt zu widerrufen.
-Version since 1995-06-01
+Version since 1995-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038018)
 
 ## § 9 Amnestie 1995
 **Inkrafttreten, Wirksamwerden und Vollziehung**
@@ -75,7 +75,7 @@ Version since 1995-06-01
 (3) Vor diesen Zeitpunkten dürfen jedoch alle Verfahrenshandlungen vorgenommen werden, durch welche die Amnestie nach § 3 vorbereitet wird, insbesondere dürfen Beschlüsse nach § 7 gefaßt werden.
 (4) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz und Inneres, je nach ihrem Wirkungskreis, betraut.
 (5) § 5 Abs. 5 und § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 treten mit 1. September 2012 in Kraft.
-Version since 2012-05-24 (BGBl. I Nr. 50/2012)
+Version since 2012-05-24 (BGBl. I Nr. 50/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138720)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

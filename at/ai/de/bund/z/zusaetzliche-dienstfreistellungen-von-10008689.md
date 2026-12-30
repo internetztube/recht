@@ -10,7 +10,7 @@ In den Bereichen folgender Zentralausschußbereiche können von der zuständigen
 - 5. im Bereich des Zentralausschusses für die Bundeslehrer an allgemeinbildenden höheren Schulen, Pädagogischen Akademien und Pädagogischen Instituten sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, ein Bediensteter,
 - 6. im Bereich des Zentralausschusses für die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung (mit Ausnahme der Pädagogischen Akademien und Pädagogischen Institute) sowie die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind, ein Bediensteter,
 - 7. im Bereich des Zentralausschusses für die sonstigen Bediensteten beim Bundesministerium für Wissenschaft und Forschung ein Bediensteter.
-Version since 2006-10-31 (BGBl. II Nr. 407/2006)
+Version since 2006-10-31 (BGBl. II Nr. 407/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40083805)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Scheidemünzen zu 25 Schilling „150 Jahre Technische Hochschule Wien�
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 60/1965"
 source_id: "10003994"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003994"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

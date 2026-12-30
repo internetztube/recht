@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 30/1979. [in force today (official)](https:
 **§ 1**
 (1) Die Thenau in der KG. Breitenbrunn wird in dem im Abs. 2 genannten Umfang zum Vollnaturschutzgebiet erklärt.
 (2) Das Vollnaturschutzgebiet umfaßt die Grundstücke Nr. 1946, 1947, 1948, 1967, 1970 und 1971 der KG. Breitenbrunn zur Gänze und das Grundstück Nr. 1949/1 der KG. Breitenbrunn teilweise. Die Grenzen des Schutzgebietes sind in den Anlagen festgelegt.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006865)
 
 ## § 2 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 2**
@@ -21,34 +21,34 @@ Version since 1979-03-27
 - g) standortfremde Pflanzen und Tiere auszusetzen;
 - h) störenden Lärm zu erregen;
 - i) das Gebiet mit Fahrzeugen aller Art zu befahren, außer zum Zwecke der land- und forstwirtschaftlichen Nutzung.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006866)
 
 ## § 3 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 3**
 (1) Die bisher übliche land- und forstwirtschaftliche Nutzung ist erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd wird durch diese Verordnung nicht berührt, die Anlage von Wildäckern und das Aufstellen von Hochständen ist jedoch verboten.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006867)
 
 ## § 4 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 4**
 Die Landesregierung kann im Einzelfall Ausnahmen von den in den §§ 2 und 3angeordneten Verboten und Beschränkungen bewilligen, wenn der Eingriff aus Gründen naturwissenschaftlicher Forschung erforderlich ist.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006868)
 
 ## § 5 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 5**
 Übertretungen der in den §§ 2, 3 und 4 enthaltenen Bestimmungen werden gemäß § 29 des Naturschutzgesetzes geahndet.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006869)
 
 ## § 6 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 6**
 (1) Unabhängig von einer Bestrafung hat die Landesregierung Personen, die entgegen den Bestimmungen dieser Verordnung oder den auf Grund dieser Verordnung erlassenen Bescheiden verbotene Eingriffe ohne Genehmigung vorgenommen haben, aufzutragen, binnen einer angemessenen Frist die vorgenommenen Veränderungen oder Anlagen zu beseitigen oder den früheren Zustand wiederherzustellen, soweit es die geschützten Interessen erfordern.
 (2) Die bei einem Auftrag gem. Abs. 1 entstandenen Kosten hat der Verpflichtete zu tragen. Der Grundeigentümer hat die zur Erfüllung dieser Verpflichtung erforderlichen Maßnahmen zu dulden.
 (3) Ein Auftrag gemäß Abs. 1 ist nicht mehr zulässig, wenn nach Beendigung der rechtswidrigen Handlung mehr als drei Jahre verstrichen sind.
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006870)
 
 ## Anl. 1 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **Anlage**
-Version since 1979-03-27
+Version since 1979-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006871)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

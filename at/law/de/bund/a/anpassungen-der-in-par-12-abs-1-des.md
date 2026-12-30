@@ -4,6 +4,8 @@ short: "Anpassungen der in § 12 Abs. 1 des Wählerevidenzgesetzes 1973 u.a. Bun
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 103/2013"
 source_id: "20009939"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009939"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

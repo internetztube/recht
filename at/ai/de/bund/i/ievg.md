@@ -5,23 +5,23 @@ Federal act, first published BGBl. I Nr. 33/2023. [in force today (official)](ht
 ## § 1 IEVG
 **Zweck dieses Gesetzes**
 § 1. Dieses Bundesgesetz dient dem Wirksamwerden der Verordnung (EU) 2015/751.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252289)
 
 ## § 2 IEVG
 **Zuständige Behörde**
 § 2. Die Bundeswettbewerbsbehörde ist für Österreich die zuständige Behörde gemäß Art. 13 der Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge. Die Bundeswettbewerbsbehörde nimmt unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die einer zuständigen Behörde gemäß der Verordnung (EU) 2015/751 zukommenden Aufgaben und Befugnisse wahr und hat die Einhaltung der Vorschriften der Verordnung (EU) 2015/751 zu überwachen.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252290)
 
 ## § 3 IEVG
 **Zusammenarbeit mit anderen zuständigen Behörden**
 § 3. Die Bundeswettbewerbsbehörde kann unter Anwendung von § 10 Abs. 1 des Wettbewerbsgesetzes – WettbG, BGBl. I Nr. 62/2002, mit Behörden und Zentralbanken aus EUMitgliedstaaten zusammenarbeiten, die eine Aufgabe wahrnehmen, die derjenigen einer zuständigen Behörde gemäß Art. 13 Abs. 1 der Verordnung (EU) 2015/751 entspricht. Diese Zusammenarbeit ist zulässig, soweit sie zur Erfüllung einer in § 2 bezeichneten Aufgabe erforderlich ist.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252291)
 
 ## § 4 IEVG
 **Verfahrensvorschriften**
 § 4. (1) Für Verfahren, die von der Bundeswettbewerbsbehörde aufgrund dieses Bundesgesetzes oder der Verordnung (EU) 2015/751 geführt werden, sind die §§ 11, 11a und 13 WettbG mit der Maßgabe anzuwenden, dass anstelle der in § 11a Abs. 5 WettbG vorgesehenen Höchstbeträge, Geldstrafen bis zu 75 000 Euro zu verhängen sind. Gegen Bescheide der Bundeswettbewerbsbehörde ist das Rechtsmittel der Beschwerde an das Bundesverwaltungsgericht zulässig.
 (2) Die Bundeswettbewerbsbehörde ist zur Vollstreckung der von ihr erlassenen Bescheide, mit Ausnahme der Verwaltungsstrafbescheide, zuständig. Für die Vollstreckung eines Bescheides gemäß diesem Bundesgesetz oder der Verordnung (EU) 2015/751 tritt an die Stelle des in § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991 – VVG, BGBl. Nr. 53/1991, vorgesehenen Betrages der Betrag von 75 000 Euro.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252292)
 
 ## § 5 IEVG
 **Strafbestimmungen**
@@ -44,24 +44,24 @@ innehat.
 (3) Juristische Personen können wegen Verstößen gemäß Abs. 1 ebenso verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 2 genannte Person die Begehung eines in Abs. 1 genannten Verstoßes zugunsten der juristischen Person durch eine für sie tätige Person ermöglicht hat.
 (4) Bei der Berechnung des weltweiten Gesamtumsatzes ist § 22 des Kartellgesetzes 2005 –KartG 2005, BGBl. I Nr. 61/2005, sinngemäß anzuwenden.
 (5) Die von der Bundeswettbewerbsbehörde gemäß § 5 Abs. 1 verhängten Geldstrafen fließen dem Bund zu.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252293)
 
 ## § 6 IEVG
 **Sprachliche Gleichbehandlung**
 § 6. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252294)
 
 ## § 7 IEVG
 **Verweise**
 § 7. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich Anderes angeordnet.
 (2) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2015/751 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge, ABl. Nr. L 123 vom 19.05.2015 S. 1, anzuwenden.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252295)
 
 ## § 8 IEVG
 **Vollziehung**
 § 8. (1) Mit der Vollziehung dieses Bundesgesetzes sind der Bundesminister für Arbeit und Wirtschaft für die Bestimmungen betreffend die Aufgaben der Bundeswettbewerbsbehörde und für die übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 (2) Vom Unionsrecht vorgesehene Mitwirkungsbefugnisse der Mitgliedstaaten an der Erlassung von Verordnungen, Richtlinien oder anderen generell-abstrakten Akten im Zusammenhang mit der Verordnung (EU) 2015/751 sind vom Bundesminister für Finanzen und vom Bundesminister für Arbeit und Wirtschaft gemeinsam wahrzunehmen.
-Version since 2023-04-21
+Version since 2023-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252296)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

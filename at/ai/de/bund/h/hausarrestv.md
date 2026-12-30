@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 279/2010. [in force today (official)](ht
 ## § 1 HausarrestV
 **Justizanstalten mit Einrichtungen zur elektronischen Aufsicht**
 §1. Als jene Justizanstalten, die über Einrichtungen zur elektronischen Aufsicht zu verfügen haben, werden die landesgerichtlichen Gefangenenhäuser bestimmt, in Wien die Justizanstalt Wien-Simmering.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121494)
 Decisions (1 of 1):
 - [VwGH 2011/01/0233](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/01/JWT_2011010233_20120126X00.md) 2012-01-26
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HausarrestV%20%C2%A71)
@@ -18,7 +18,7 @@ Decisions (1 of 1):
 (4) Die tatsächlichen An- und Abwesenheitsdaten sind mit den nach dem Aufsichtsprofil (§4) in der Unterkunft zu verbringenden Zeiten sowie den erlaubten Abwesenheitszeiten abzugleichen. Das System hat Abweichungen unverzüglich an die Überwachungszentrale zu melden.
 (5) Die Überwachungszentrale hat eingehende Abweichungsmeldungen zu prüfen und die notwendigen weiteren Schritte in die Wege zu leiten. .
 (6) Besteht der begründete Verdacht, dass eine elektronisch überwachte Person sich dem Strafvollzug zu entziehen versucht oder entzogen hat oder dass andere Umstände vorliegen, die einen Widerruf der Anhaltung im elektronisch überwachten Hausarrest erforderlich machen könnten (§ 156c Abs. 2 StVG), so ist umgehend der Anstaltsleiter zu verständigen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121495)
 
 ## § 3 HausarrestV
 **Gestaltung der Bedingungen der Lebensführung außerhalb der Anstalt**
@@ -35,7 +35,7 @@ Version since 2010-09-01
 - 10. Gewährleistung der jederzeitigen Erreichbarkeit im Wege eines von der überwachten Person zu betreibenden Mobiltelefons;
 - 11. besondere Verhaltenspflichten, insbesondere Kontaktverbote oder Verbote, sich an bestimmten Orten aufzuhalten;
 - 12. Zustimmung der überwachten Person zur automationsunterstützten Verarbeitung der sie betreffenden personenbezogenen Daten zum Zweck der Durchführung des elektronisch überwachten Hausarrests.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121496)
 Decisions (1 of 1):
 - [VwGH 2012/01/0123](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/10/JWT_2012010123_20121011X00.md) 2012-10-11: Dem Antragsteller wird gemäß §§ 156b Abs 2, 156d Abs 2 StVG iVm § 3 Z 11 HausarrestV aufgetragen, sich einer psychotherapeutischen Behandlung zu unterziehen und dem Anstaltsleiter monatlich über den Verlauf derselben eine Bescheinigung vorzulegen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HausarrestV%20%C2%A73)
@@ -44,24 +44,24 @@ Decisions (1 of 1):
 **Aufsichtsprofil**
 §4. (1) Das Aufsichtsprofil legt nach den Bedingungen der Lebensführung (§ 3) die konkreten zeitlichen und örtlichen Komponenten des Tagesablaufes fest und wird von der Überwachungszentrale der elektronischen Aufsicht zugrundegelegt.
 (2) Die elektronisch überwachte Person hat jeden Umstand, der die Einhaltung des Aufsichtsprofils, insbesondere die Einhaltung der Zeiten verpflichtender Anwesenheit in der Unterkunft, betrifft oder dessen Änderung erfordert, unverzüglich bekanntzugeben. Der Änderungsbedarf ist vom Anstaltsleiter zu prüfen und gegebenenfalls der Überwachungszentrale mitzuteilen, die die Anpassung des Aufsichtsprofils durchführt. Die elektronisch überwachte Person ist von der durchgeführten Änderung in Kenntnis zu setzen. Treten Umstände ein, die eine innerhalb der nächsten 24 Stunden bevorstehende Nichteinhaltung der Zeiten verpflichtender Anwesenheit in der Unterkunft unvermeidlich scheinen lassen, hat die überwachte Person sofort mit der Überwachungszentrale Kontakt aufzunehmen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121497)
 
 ## § 5 HausarrestV
 **Kosten des elektronisch überwachten Hausarrestes**
 §5. (1) Die Kosten des elektronisch überwachten Hausarrests werden mit 22 Euro für jeden angefangenen Kalendertag festgesetzt, an dem Strafzeit durch elektronisch überwachten Hausarrest verbüßt wird.
 (2) Die zu überwachende Person hat die Ermächtigung zu erteilen, dass fällige Beträge von einem Konto bei einem inländischen Kreditinstitut mittels Lastschrift eingezogen werden (Einziehungsermächtigung), es sei denn, dass die Einbringung der Kosten auf andere Weise zweckentsprechender sichergestellt werden kann.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121498)
 
 ## § 6 HausarrestV
 **Untersuchungshaft**
 §6. (1) Die Bestimmungen der §§ 1 und 2 Abs. 1 bis 5 sind auch auf den Vollzug der Untersuchungshaft durch elektronisch überwachten Hausarrest anzuwenden.
 (2) Besteht der begründete Verdacht, dass eine elektronisch überwachte Person sich dem Vollzug der Untersuchungshaft zu entziehen versucht oder entzogen hat oder dass andere Umstände vorliegen, die einen Widerruf der Anhaltung im elektronisch überwachten Hausarrest erforderlich machen könnten (§ 173a Abs. 4 StPO), ist umgehend die Staatsanwaltschaft zu verständigen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121499)
 
 ## § 7 HausarrestV
 **Inkrafttreten**
 §7. (1) Diese Verordnung tritt mit 1. September 2010 in Kraft.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121500)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

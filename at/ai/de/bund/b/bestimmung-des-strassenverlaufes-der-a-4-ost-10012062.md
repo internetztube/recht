@@ -7,7 +7,7 @@ Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der G
 Die neu herzustellende Straßentrasse beginnt bei km 43,500 im Anschluß an den bereits mit BGBl. Nr. 326/1989 verordneten Abschnitt der A 4 Ost Autobahn, führt über die Anschlußstellen Gols/Weiden mit Zu- und Abfahrtsstraßen zur B 51 Neusiedler Straße, Mönchhof und Nickelsdorf und endet bei km 65,145 an der Staatsgrenze mit Ungarn.
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Anschlußstellen Gols/Weiden, Mönchhof und Nickelsdorf mit ihren Zu- und Abfahrtsstraßen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Burgenländischen Landesregierung sowie bei den Gemeinden Parndorf, Neusiedl am See, Zurndorf, Weiden am See, Gols, Mönchhof und Nickelsdorf aufliegenden Planunterlagen (Plan Nr. 10.42/1 und 10.42/2 jeweils im Maßstab 1 : 2 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1991-06-06
+Version since 1991-06-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152705)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

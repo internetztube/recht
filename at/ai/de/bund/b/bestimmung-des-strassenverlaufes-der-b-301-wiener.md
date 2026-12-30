@@ -14,7 +14,7 @@ Die vorgenannten Planunterlagen, Projektsunterlagen sowie die Beilagen 1 und 2 z
 - 5. Stock, Zimmer 81, beim Amt der Niederösterreichischen
 Landesregierung sowie in der Stadtgemeinde Schwechat zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Der in dessen Absatz 2 angeführte Geländestreifen beträgt 15 m beiderseits der Achsen der Rampen bzw. der Straßenabschnitte.
-Version since 2002-03-30
+Version since 2002-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40029107)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 14/2007. [in force today (official)](ht
 ## § 1 SRLG
 **Ziel**
 § 1. Ziel dieses Bundesgesetzes ist es, die Transparenz der finanziellen Beziehungen zwischen Stellen der öffentlichen Hand und Unternehmen, die unter dieses Bundesgesetz fallen sowie die finanzielle Transparenz innerhalb dieser Unternehmen zu gewährleisten und dadurch Wettbewerbsverzerrungen in Form von Quersubventionierungen verfolgen zu können.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087139)
 
 ## § 2 SRLG
 **Geltungsbereich**
@@ -15,7 +15,7 @@ Version since 2007-04-21
   - a) denen zur Ausübung bestimmter Tätigkeiten besondere oder ausschließliche Rechte im Sinne von § 4 Z 3 und 4 gewährt werden, oder
   - b) die mit Dienstleistungen von allgemeinem wirtschaftlichem Interesse im Sinne von § 4 Z 5 betraut sind,
 und die hierfür öffentliche Leistungen in unterschiedlicher Form (einschließlich staatliche Beihilfen, Abgeltungen und Ausgleichszahlungen) erhalten, die nicht für einen angemessenen Zeitraum im Rahmen eines offenen, transparenten und nicht diskriminierenden Verfahrens festgesetzt wurden.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087140)
 
 ## § 3 SRLG
 **Ausnahmen vom Geltungsbereich**
@@ -23,7 +23,7 @@ Version since 2007-04-21
 (2) Dieses Bundesgesetz gilt weder für öffentliche noch private Unternehmen,
 - 1. deren Tätigkeit nach Art und Umfang nicht geeignet ist, den Handel zwischen den Mitgliedstaaten der Europäischen Union merklich zu beeinträchtigen, oder
 - 2. die in den letzten beiden abgeschlossenen Geschäftsjahren Umsatzerlöse im Sinne des § 232 Abs. 1 Unternehmensgesetzbuch, dR GBl. S. 219/1897, in der jeweils geltenden Fassung, von jeweils weniger als 40 Millionen Euro erzielt haben. Bei Kreditinstituten tritt an die Stelle der Umsatzerlöse eine Bilanzsumme von 800 Millionen Euro.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087141)
 
 ## § 4 SRLG
 **Begriffsbestimmungen**
@@ -46,19 +46,19 @@ Version since 2007-04-21
   - b) Vorteile, die einem oder mehreren Unternehmen nach anderen als solchen Kriterien durch Rechts- oder Verwaltungsvorschriften eingeräumt werden und die Fähigkeit anderer Unternehmen, die gleiche Tätigkeit in demselben Gebiet unter im Wesentlichen gleichen Bedingungen zu leisten, wesentlich beeinträchtigen;
 - 5. Dienstleistungen von allgemeinem wirtschaftlichen Interesse:
 marktbezogene, wirtschaftliche Tätigkeiten, die im Interesse der Allgemeinheit erbracht und mit besonderen Gemeinwohlverpflichtungen verbunden werden.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087142)
 
 ## § 5 SRLG
 **Kontenführung**
 § 5. (1) Die Unternehmen sind verpflichtet, intern getrennte Konten zur Erfassung der Kosten und Erlöse einerseits für alle Geschäftsbereiche im Sinne des § 2 und andererseits für jeden weiteren Geschäftsbereich zu führen. Alle Kosten und Erlöse sind den jeweiligen Bereichen nach objektiv gerechtfertigten und einheitlich angewandten Kostenrechnungsgrundsätzen korrekt zuzuordnen. Die zugrunde gelegten Kostenrechnungsgrundsätze müssen eindeutig bestimmt sein.
 (2) Die Kontenführung muss so beschaffen sein, dass sie einem sachverständigen Dritten innerhalb angemessener Zeit einen Überblick über die Geschäftsvorfälle und über die Lage des Unternehmens vermitteln kann. Die Geschäftsvorfälle müssen sich in ihrer Entstehung und Abwicklung verfolgen lassen und Aufschluss über Herkunft und Verwendung öffentlicher Mittel geben.
 (3) Die Kontenführung von öffentlichen Unternehmen mit nur einer Geschäftstätigkeit muss den in Abs. 2 genannten Kriterien entsprechen.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087143)
 
 ## § 6 SRLG
 **Aufbewahrungspflichten**
 § 6. Die Unternehmen haben die Konten und sonstigen Aufzeichnungen nach § 5 Abs. 1 sieben Jahre geordnet aufzubewahren. Die Aufbewahrungsfrist beginnt mit dem Ende des Geschäftsjahres, auf das sich die Angaben beziehen.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087144)
 
 ## § 7 SRLG
 **Auskunftsverlangen und Unterlagenvorlage**
@@ -69,11 +69,11 @@ Version since 2007-04-21
 - 3. vor Ort alle für die Durchführung von Ermittlungshandlungen erforderlichen Auskünfte zu verlangen.
 (3) Das Unternehmen ist verpflichtet, die verlangten Auskünfte (Abs. 2 Z 1 und 3) binnen drei Wochen ab Einlangen des Auskunftsbegehrens beim Unternehmen zu erteilen, die geschäftlichen Unterlagen vorzulegen und ihre Prüfung sowie das Anfertigen von Kopien und Abschriften aus diesen Unterlagen (Abs. 2 Z 2) zu ermöglichen.
 (4) Sofern eine zuständige Stelle der öffentlichen Hand im Sinne von § 7 Abs. 1 nicht existiert, erfolgt die Einholung der Auskünfte beim betreffenden Unternehmen direkt durch das Bundesministerium für Wirtschaft und Arbeit.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087145)
 
 ## § 8 SRLG
 § 8. Rechnungs-, Buchführungs-, Aufzeichnungs-, Aufbewahrungs-, Vorlage- und Auskunftspflichten nach anderen Vorschriften bleiben unberührt.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087146)
 
 ## § 9 SRLG
 **Vollziehung**
@@ -81,17 +81,17 @@ Version since 2007-04-21
 - 1. hinsichtlich des § 7 Abs. 1 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem jeweils sachlich zuständigen Bundesminister,
 - 2. hinsichtlich des § 7 Abs. 4 der Bundesminister für Wirtschaft und Arbeit
 - 3. im Übrigen der jeweils sachlich zuständige Bundesminister.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087147)
 
 ## § 10 SRLG
 **In-Kraft-Treten**
 § 10. Getrennte Konten zur Erfassung der Kosten und Erlöse verschiedener Geschäftsbereiche (§ 5) sind erstmals in dem Geschäftsjahr zu führen, das nach dem In-Kraft-Treten dieses Bundesgesetzes beginnt.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087148)
 
 ## § 11 SRLG
 **Umsetzungshinweis**
 § 11. Durch dieses Bundesgesetz wird die Richtlinie 80/723/EWG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen, ABl. Nr. L195 vom 29.07.1980 S. 35, zuletzt geändert durch die Richtlinie 2005/81/EG zur Änderung der Richtlinie 80/723/EWG über die Transparenz der finanziellen Beziehungen zwischen den Mitgliedstaaten und den öffentlichen Unternehmen sowie über die finanzielle Transparenz innerhalb bestimmter Unternehmen, ABl. Nr. L 312 vom 29.11.2005 S. 47, umgesetzt.
-Version since 2007-04-21
+Version since 2007-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087149)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 52/2024. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt in Arbeitsstätten und an auswärtige Arbeitsstellen im Sinne des § 202 Abs. 1 und 2 LAG für Tätigkeiten, bei denen die Arbeitnehmerinnen und Arbeitnehmer während ihrer Arbeit einer Einwirkung durch optische Strahlung ausgesetzt sind oder ausgesetzt sein können.
 (2) Die Anhänge A und B der Verordnung optische Strahlung – VOPST, BGBl. II Nr. 221/2010, in der jeweils geltenden Fassung, sind anzuwenden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260477)
 
 ## § 2 LF-VOPST
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2024-06-01
 (4) Infrarotstrahlung ist optische Strahlung im Wellenlängenbereich von 780 nm bis 1 mm. Der Bereich der Infrarotstrahlung wird unterteilt in IR-A-Strahlung (780 nm bis 1400 nm), IR-B-Strahlung (1400 nm bis 3000 nm) und IR-C-Strahlung (3000 nm bis 1 mm).
 (5) Expositionsgrenzwerte sind Grenzwerte für die Exposition gegenüber optischer Strahlung, die unmittelbar auf nachgewiesenen gesundheitlichen Auswirkungen und biologischen Erwägungen beruhen. Durch die Einhaltung dieser Grenzwerte wird sichergestellt, dass Arbeitnehmerinnen und Arbeitnehmer, die künstlichen Quellen optischer Strahlung ausgesetzt sind, vor allen bekannten gesundheitsschädlichen Auswirkungen geschützt sind.
 (6) Ausmaß ist die kombinierte Wirkung von Bestrahlungsstärke, Bestrahlung und Strahldichte, der Arbeitnehmerinnen und Arbeitnehmer ausgesetzt sind.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260478)
 
 ## § 3 LF-VOPST
 **Expositionsgrenzwerte**
@@ -24,7 +24,7 @@ Version since 2024-06-01
 - 1. Für inkohärente künstliche optische Strahlung: die Expositionsgrenzwerte gemäß Anhang A, Tabelle A.3, der VOPST, unter Berücksichtigung der Definitionen gemäß Anhang A der VOPST,
 - 2. Für kohärente optische Strahlung (z. B. Laser): die Expositionsgrenzwerte gemäß Anhang B, Tabellen B.4a, B.4b, B.4c, B.4d und B.4e, der VOPST, unter Berücksichtigung der Definitionen gemäß Anhang B der VOPST.
 (2) Wenn die Bewertung gemäß § 4 ergibt, dass die Exposition der Arbeitnehmerinnen und Arbeitnehmer einen der Expositionsgrenzwerte für künstliche optische Strahlung nach Abs. 1 überschreitet, sind § 6, § 7 Abs. 3, § 8 und § 9 anzuwenden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260479)
 
 ## § 4 LF-VOPST
 **Bewertungen und Messungen**
@@ -39,7 +39,7 @@ Version since 2024-06-01
 - 3. so dokumentiert werden (§ 188 LAG), dass die Ergebnisse eindeutig und nachvollziehbar sind.
 (5) Bewertungen oder Messungen dürfen nur von fachkundigen Personen oder Diensten durchgeführt werden. Diese müssen die erforderlichen Fachkenntnisse und Berufserfahrungen besitzen und die Gewähr für die gewissenhafte und repräsentative Durchführung der Bewertungen und Messungen nach dem Stand der Technik bieten. Als Fachkundige können auch Betriebsangehörige eingesetzt werden.
 (6) Fachkundige Personen oder Dienste müssen über die je nach Art der Aufgabenstellung notwendigen und geeigneten Einrichtungen verfügen (zB Software für Berechnungen, Messgeräte, die den vorherrschenden Bedingungen insbesondere unter Berücksichtigung der Merkmale der zu messenden physikalischen Größe angepasst sind, oder aus denen die physikalische Größe eindeutig und repräsentativ abgeleitet werden kann, Vergleichsdaten, einschlägige technische Normen).
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260480)
 
 ## § 5 LF-VOPST
 **Ermittlung und Beurteilung der Gefahren**
@@ -64,7 +64,7 @@ Version since 2024-06-01
 - 4. die Möglichkeit zur Verringerung der Einwirkung von optischer Strahlung durch Verriegelungseinrichtungen, Abschirmungen oder vergleichbare Schutzvorrichtungen,
 - 5. die Durchführung von unverzüglichen Maßnahmen zur Unterschreitung von Expositionsgrenzwerten.
 (5) Die Ermittlung und Beurteilung der Gefahren ist regelmäßig zu aktualisieren. Eine Überprüfung und erforderlichenfalls eine Anpassung gemäß § 187 Abs. 6 und 7 LAG hat insbesondere auch zu erfolgen, wenn die Ermittlung und Beurteilung der Gefahren auf Grund bedeutsamer Veränderungen veraltet sein könnte, oder wenn es sich auf Grund der Ergebnisse einer Bewertung oder Messung oder auf Grund der Ergebnisse der Gesundheitsüberwachung als erforderlich erweist.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260481)
 
 ## § 6 LF-VOPST
 **Information, Unterweisung, Anhörung und Beteiligung der Arbeitnehmerinnen und Arbeitnehmer**
@@ -80,14 +80,14 @@ Version since 2024-06-01
 - 1. Die Ergebnisse der Ermittlung und Beurteilung der Gefahren,
 - 2. die Maßnahmen gemäß § 8,
 - 3. die Auswahl von persönlicher Schutzausrüstung, Schutzmittel und Arbeitskleidung.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260482)
 
 ## § 7 LF-VOPST
 **Maßnahmen und Maßnahmenprogramm**
 § 7. (1) Gefahren durch künstliche optische Strahlung müssen am Entstehungsort ausgeschlossen oder so weit verringert werden, als dies nach dem Stand der Technik und der Verfügbarkeit von geeigneten technischen Mitteln möglich ist.
 (2) Um die Einwirkung von künstlicher optischer Strahlung auf das niedrigste in der Praxis vertretbare Niveau zu senken, müssen Arbeitgeberinnen und Arbeitgeber unter Beachtung der Grundsätze der Gefahrenverhütung (§ 190 LAG) geeignete Maßnahmen setzen. Dies sind insbesondere Maßnahmen gemäß § 8.
 (3) Wenn die Expositionsgrenzwerte für künstliche optische Strahlung überschritten werden, müssen Arbeitgeberinnen und Arbeitgeber bei der Festlegung von Maßnahmen gemäß § 187 Abs. 5 LAG auch ein Programm mit Maßnahmen gemäß § 8 festlegen und durchführen, mit dem Ziel, diese zu unterschreiten.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260483)
 
 ## § 8 LF-VOPST
 **Inhalt des Maßnahmenprogramms**
@@ -105,7 +105,7 @@ Version since 2024-06-01
   - a) Abstandsvergrößerung zur Strahlenquelle, insbesondere für Arbeitnehmerinnen und Arbeitnehmer, die nicht an diesen Arbeitsmitteln oder bei diesen Arbeitsvorgängen tätig sind oder sichere Arbeitsverfahren, sowie korrekte Handhabung der Arbeitsmittel und Verhaltensweisen zur Minimierung des Ausmaßes der Exposition der Arbeitnehmerinnen und Arbeitnehmer,
   - b) Begrenzen der Dauer der Exposition durch geeignete organisatorische Maßnahmen, wie eine Beschränkung der Beschäftigungsdauer, Arbeitsunterbrechungen oder die Einhaltung von Erholzeiten.
 (2) Bei Erstellung des Maßnahmenprogramms sind schutzbedürftige Arbeitnehmerinnen und Arbeitnehmer besonders zu berücksichtigen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260484)
 
 ## § 9 LF-VOPST
 **Persönliche Schutzausrüstung, Arbeitskleidung, Kennzeichnung**
@@ -117,18 +117,18 @@ Version since 2024-06-01
 (3) Die Überschreitung von Expositionsgrenzwerten nach Abs. 1 und 2 ist zu beurteilen
 - 1. ortsbezogen oder
 - 2. personenbezogen, sofern Ausmaß, Lage und Organisation der Aufenthaltsdauer der betroffenen Arbeitnehmerinnen und Arbeitnehmer im Sicherheits- und Gesundheitsschutzdokument festgelegt sind.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260485)
 
 ## § 10 LF-VOPST
 **Natürliche optische Strahlung**
 § 10. (1) Der Schutz von Arbeitnehmerinnen und Arbeitnehmer vor Gefahren durch natürliche optische Strahlung ist gemäß §§ 187, 188, 195 bis 198, 217 Abs. 8, 235 und 237 LAG durchzuführen.
 (2) Der Vorrang des kollektiven Gefahrenschutzes vor individuellem Gefahrenschutz ist einzuhalten. Als Schutzmaßnahmen kommen insbesondere in Betracht: Abschattung, organisatorische Maßnahmen wie zum Beispiel Tätigkeitswechsel oder Pausen, geeignete Arbeitskleidung mit UV-Schutzfunktion zur Bedeckung der Haut. Es ist persönliche Schutzausrüstung, insbesondere Augenschutz und Hautschutz, zur Verfügung zu stellen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260486)
 
 ## § 11 LF-VOPST
 **Ausnahmen**
 § 11. Gemäß § 431 Abs. 3 LAG wird festgestellt, dass die Bezirksverwaltungsbehörde von den Bestimmungen dieser Verordnung keine Ausnahme zulassen darf.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260487)
 
 ## § 12 LF-VOPST
 **Schlussbestimmungen**
@@ -143,7 +143,7 @@ Version since 2024-06-01
 - 7. Tirol: § 1 lit. s der Verordnung der Landesregierung vom 23. Oktober 2001 über den Sicherheits- und Gesundheitsschutz bei der Arbeit in der Land- und Forstwirtschaft (Land- und forstwirtschaftliche Sicherheits- und Gesundheitsschutz-Verordnung – LFSG-VO), LGBl. Nr. 96/2001;
 - 8. Vorarlberg: Verordnung der Agrarbezirksbehörde Bregenz über den Schutz der land- und forstwirtschaftlichen Dienstnehmer vor der Gefährdung durch künstliche optische Strahlung, ABl.Nr. 19/2011;
 - 9. Wien: Verordnung der Wiener Landesregierung über den Schutz der Dienstnehmerinnen und Dienstnehmer in land- und forstwirtschaftlichen Betrieben vor der Einwirkung durch optische Strahlung (Wiener Verordnung optische Strahlung in der Land- und Forstwirtschaft – Wr. VOPST Land- und Forstwirtschaft); LGBl. Nr. 14/2011.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260488)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

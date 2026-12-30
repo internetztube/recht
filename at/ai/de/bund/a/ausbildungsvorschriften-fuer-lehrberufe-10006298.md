@@ -20,29 +20,29 @@ Ordinance, first published BGBl. Nr. 116/1972. [in force today (official)](https
 - 10. für den Lehrberuf Verpackungsmittelmechaniker in der Anlage 10;
 (Anm.: durch Verordnung BGBl. II Nr. 244/2004 per 30. Juni 2004 aufgehoben);
 - 11. für den Lehrberuf Waffenmechaniker in der Anlage 11.
-Version since 1979-07-01 (BGBl. Nr. 291/1979)
+Version since 1979-07-01 (BGBl. Nr. 291/1979), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072364)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Diese Verordnung tritt am 1. Mai 1972 in Kraft.
-Version since 1972-05-01
+Version since 1972-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069485)
 
 ## Art. 3 Ausbildungsvorschriften für Lehrberufe
 **Artikel III**
 **(Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 116/1972)**
 Die Bestimmungen der Art. I und II sind auf Lehrlinge, deren Ausbildung vor dem 1. Juli 1985 begonnen hat, nicht anzuwenden. Auf diese Lehrlinge finden die Bestimmungen über das Berufsbild im Lehrberuf Elektromechaniker für Schwachstrom gemäß der Verordnung BGBl. Nr. 291/1979 (Art. IV Z 1) bis 31. Dezember 1988 weiterhin Anwendung.
-Version since 1986-01-25
+Version since 1986-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161934)
 
 ## Art. 16 Ausbildungsvorschriften für Lehrberufe
 Artikel XVI
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 116/1972)
 Die Bestimmungen der Artikel I bis XV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 277/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1980-07-01
+Version since 1980-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161853)
 
 ## Art. 17 Ausbildungsvorschriften für Lehrberufe
 Artikel XVII
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 116/1972)
 Die Bestimmungen der Artikel I bis XVI (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 291/1979 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161834)
 
 ## Anl. 11 Ausbildungsvorschriften für Lehrberufe
 Anlage 11
@@ -144,7 +144,7 @@ Vorschriften
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 Verhältniszahlen
 (Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064701)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

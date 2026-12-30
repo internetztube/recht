@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 431/2020. [in force today (official)](ht
 
 ## § 1 DAC-Verordnung „Neusiedlersee“
 § 1. Der politische Bezirk Neusiedl am See, mit Ausnahme der Gemeinden Winden und Jois, bildet das Weinbaugebiet Neusiedlersee.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226845)
 
 ## § 2 DAC-Verordnung „Neusiedlersee“
 § 2. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Neusiedlersee in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein bestimmter Anbaugebiete sowie folgenden Anforderungen entspricht:
@@ -48,23 +48,23 @@ Version since 2020-10-08
 - 6. Das Datum für das Inverkehrbringen und für den Antrag zur Erlangung der staatlichen Prüfnummer dürfen aufgrund von speziellen Bedingungen des Jahrganges bzw. aufgrund der Marktlage durch das Regionale Weinkomitee Burgenland geändert werden. Das Nationale Weinkomitee ist umgehend darüber zu informieren.
 - 7. Die für einen Wein mit der Verkehrsbezeichnung „Neusiedlersee DAC“ erteilte staatliche Prüfnummer darf ausschließlich für das Inverkehrbringen des geprüften Weines unter der Bezeichnung „Neusiedlersee DAC“ verwendet werden.
 - 8. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Neusiedlersee DAC“ hat im Bundesamt für Weinbau zu erfolgen. Sämtliche Koster der amtlichen Kostkommission müssen vom Regionalen Weinkomitee Burgenland hinsichtlich der Beurteilung des typischen Geschmacksprofils von „Neusiedlersee DAC“ geschult worden sein.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226846)
 
 ## § 3 DAC-Verordnung „Neusiedlersee“
 § 3. Weine mit der Verkehrsbezeichnung „Neusiedlersee DAC“ sind im Weinbaugebiet Neusiedlersee herzustellen und abzufüllen. Eine Herstellung bzw. Abfüllung außerhalb des Gebietes darf nur mit Genehmigung des Regionalen Weinkomitees Burgenland erfolgen. Eine solche Genehmigung kann insbesondere dann erteilt werden, wenn die Weingärten des Herstellers im Gebiet Neusiedlersee gelegen sind und die Herstellung des Weines auf einem Betrieb des Herstellers außerhalb des Gebietes erfolgt oder wenn Flächenverträge zwischen einem Hersteller mit einem Betrieb außerhalb des Neusiedlersees und Besitzern von Weingärten im Gebiet Neusiedlersee bestehen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren sind der Herkunftsort, Grundstücksnummer(n) und Fläche(n) anzuführen.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226847)
 
 ## § 4 DAC-Verordnung „Neusiedlersee“
 § 4. Wer beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Verkehrsbezeichnung „Neusiedlersee DAC“ zu stellen, hat dies jährlich dem Regionalen Weinkomitee Burgenland schriftlich (auch E-Mail oder Fax) mitzuteilen.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226848)
 
 ## § 5 DAC-Verordnung „Neusiedlersee“
 § 5. Wein mit der Verkehrsbezeichnung „Neusiedlersee DAC“ darf nur abgegeben werden, wenn die Flasche mit einer spezifischen Kennzeichnung versehen ist, deren Aussehen und Form das Regionale Weinkomitee Burgenland festlegt und in einer in den Verkehrskreisen verbreiteten Fachpublikation veröffentlicht. Diese Kennzeichnung kann lediglich mit einer entsprechenden Ermächtigung des Regionalen Weinkomitees Burgenland bezogen werden. Dieses Komitee hat die Höhe des Betrags festzusetzen, der von ihm im Rahmen der Ermächtigungserteilung einzuheben ist, und die Veröffentlichung der Höhe des Betrages in einer dafür geeigneten und in den Verkehrskreisen verbreiteten Fachpublikation zu veranlassen. Die dadurch erworbenen Mittel sind – nach Abzug der Verwaltungskosten – für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Neusiedlersee DAC“ zu verwenden.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226849)
 
 ## § 6 DAC-Verordnung „Neusiedlersee“
 § 6. Qualitätswein bis einschließlich des Jahrgangs 2011 darf weiterhin unter Einhaltung der bisherigen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2020-10-08
+Version since 2020-10-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226850)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

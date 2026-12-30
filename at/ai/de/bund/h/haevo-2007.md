@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 155/2007. [in force today (official)](ht
 ## § 1 HäVO 2007
 **Geltungsbereich**
 § 1. Diese Verordnung findet Anwendung auf Meldungen ernster unerwünschter Reaktionen oder ernster Zwischenfälle im Zusammenhang mit der Gewinnung, Testung, Transfusion, Verarbeitung, Lagerung oder Verteilung von Blut oder Blutbestandteilen oder im Zusammenhang mit produktbezogenen Mängeln bei Blut oder Blutbestandteilen, nicht jedoch auf die Gewinnung und Testung von Blut oder Blutbestandteilen von Personen, denen Blut oder Blutbestandteile zu diagnostischen Zwecken im Rahmen ihrer ärztlichen Behandlung entnommen werden.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152101)
 
 ## § 2 HäVO 2007
 **Begriffsbestimmungen**
@@ -42,7 +42,7 @@ Version since 2013-06-19 (BGBl. II Nr. 173/2013)
 (5) Eine „Fehltransfusion“ ist jedes unerwünschte Ereignis, bei dem der Empfänger/die Empfängerin nicht das für ihn/sie vorgesehene Blut oder die vorgesehenen Blutbestandteile oder Teile davon verabreicht bekommt.
 (6) Eine „Blutspendeeinrichtung“ ist jede Organisationseinheit zur Gewinnung von Blut oder Blutbestandteilen gemäß § 5 Blutsicherheitsgesetz 1999, BGBl. I Nr. 44, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 107/2005 und BGBl. I Nr. 6/2007.
 (7) Ein „Krankenhausblutdepot“ ist ein Blutdepot gemäß § 8f des Bundesgesetzes über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 122/2006 und BGBl. I Nr. 6/2007, sowie den jeweils dazu ergangenen Ausführungsbestimmungen.
-Version since 2008-07-01 (BGBl. II Nr. 219/2008)
+Version since 2008-07-01 (BGBl. II Nr. 219/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099341)
 
 ## § 3 HäVO 2007
 **Meldungen ernster unerwünschter Reaktionen**
@@ -62,12 +62,12 @@ zu melden.
 zu melden. Gleichzeitig hat der Meldepflichtige in den Fällen der Z 1 und 2 die verantwortliche Person des Betriebes, der das zur Transfusion bestimmte Blut oder die Blutbestandteile verarbeitet, lagert oder verteilt hat, und den ärztlichen Leiter/die ärztliche Leiterin der Blutspendeeinrichtung zu informieren.
 (5) Nach Aufklärung der Verdachtsfälle gemäß Abs. 4 Z 1 und 2 hat der Meldepflichtige gemäß Abs. 4 dem Bundesamt für Sicherheit im Gesundheitswesen eine Bestätigungsmeldung zu übermitteln.
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152102)
 
 ## § 4 HäVO 2007
 **Jahresmeldungen ernster unerwünschter Reaktionen und Fehltransfusionen**
 § 4. Die Meldepflichtigen gemäß § 3 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und über alle Fehltransfusionen des vorangegangenen Jahres in ihrem Bereich zu übermitteln. Die Jahresmeldung hat die in Anhang II Teil D der Richtlinie 2005/61/EG zur Durchführung der Richtlinie 2002/98/EG des Europäischen Parlaments und des Rates in Bezug auf die Anforderungen an die Rückverfolgbarkeit und die Meldung ernster Zwischenfälle und ernster unerwünschter Reaktionen, ABl. Nr. L 256 vom 01.10.2005 S. 32, vorgesehenen Inhalte zu umfassen. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten unerwünschten Reaktionen gemäß § 2 Abs. 3 und aller Fehltransfusionen des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152103)
 
 ## § 5 HäVO 2007
 **Meldungen ernster Zwischenfälle**
@@ -81,18 +81,18 @@ Version since 2013-06-19 (BGBl. II Nr. 173/2013)
 (4) Die Meldepflichtigen haben produktbezogene Mängel bei Blut oder Blutbestandteilen, die möglicherweise auf einen ernsten Zwischenfall auf Grund einer fehlerhaften Ausrüstung, menschlichen Versagens oder auf spenderbezogene Ursachen oder andere Ursachen zurückzuführen sind, unverzüglich dem Bundesamt für Sicherheit im Gesundheitswesen zu melden. Gleichzeitig hat der Meldepflichtige gemäß Abs. 1 Z 3 die verantwortliche Person des Betriebes, der das zur Transfusion bestimmte Blut oder die Blutbestandteile verarbeitet, lagert oder verteilt hat, und den ärztlichen Leiter/die ärztliche Leiterin der Blutspendeeinrichtung zu informieren.
 (5) Nach Aufklärung der Verdachtsfälle gemäß Abs. 2 bis 4 haben die Meldepflichtigen dem Bundesamt für Sicherheit im Gesundheitswesen eine Bestätigungsmeldung zu übermitteln.
 (6) Im Falle einer Abwesenheit der in Abs. 1 genannten Personen trifft die jeweilige Meldepflicht denjenigen/diejenige, der/die mit der Ausübung der jeweiligen Funktion betraut ist.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152104)
 
 ## § 6 HäVO 2007
 **Jahresmeldungen ernster Zwischenfälle**
 § 6. Die Meldepflichtigen gemäß § 5 Abs. 1 haben bis spätestens 30. April des Folgejahres dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle in ihrem Bereich im vorangegangenen Jahr aufgetretenen ernsten Zwischenfälle, die die Qualität oder Sicherheit von Blut und Blutbestandteilen beeinträchtigt haben, zu übermitteln. Die Jahresmeldung hat die in Anhang III Teil C der Richtlinie 2005/61/EG vorgesehenen Inhalte zu umfassen. Das Bundesamt für Sicherheit im Gesundheitswesen hat jährlich bis spätestens 1. September einen zusammenfassenden Bericht aller gemeldeten ernsten Zwischenfälle des vorangegangenen Jahres auf seiner Website zu veröffentlichen.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152105)
 
 ## § 7 HäVO 2007
 **Form der Meldungen**
 § 7. (1) Meldungen gemäß dieser Verordnung haben mittels Meldeformularen zu erfolgen, die auf der Website des Bundesamtes für Sicherheit im Gesundheitswesen veröffentlicht sind.
 (2) In den Meldeformularen gemäß Abs. 1 dürfen personenbezogene Daten nicht enthalten sein. Dies gilt nicht für Angaben über meldende Personen oder Institutionen.
-Version since 2008-07-01 (BGBl. II Nr. 219/2008)
+Version since 2008-07-01 (BGBl. II Nr. 219/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099346)
 
 ## § 7a HäVO 2007
 **Tätigkeitsbericht der Blutspendeeinrichtung**
@@ -105,18 +105,18 @@ Version since 2008-07-01 (BGBl. II Nr. 219/2008)
 - 6. Inzidenz und Prävalenz von durch Transfusionen übertragbaren Infektionsmarkern in Blut oder Blutbestandteilen,
 - 7. die Anzahl von Produktrückrufen und
 - 8. die Anzahl der gemeldeten ernsten Zwischenfälle und unerwünschten Reaktionen.
-Version since 2012-01-10 (BGBl. II Nr. 6/2012)
+Version since 2012-01-10 (BGBl. II Nr. 6/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135297)
 
 ## § 8 HäVO 2007
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 8. Durch diese Verordnung wird die Richtlinie 2005/61/EG umgesetzt.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152106)
 
 ## § 9 HäVO 2007
 **Inkrafttreten**
 § 9. (1) § 2 Abs. 3 Z 17 und 18, § 3 Abs. 2 bis 5, § 3 Abs. 4 Z 2 und 3, § 4 samt Überschrift, § 5 Abs. 2 bis 5, § 6 und § 7 Abs. 1 in der Fassung der Verordnung, BGBl. II Nr. 219/2008, treten mit 1. Juli 2008 in Kraft.
 (2) Die Jahresmeldungen nach den §§ 4 und 6 haben erstmals für das Jahr 2012 den Anforderungen der §§ 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 173/2013 zu entsprechen.
-Version since 2013-06-19 (BGBl. II Nr. 173/2013)
+Version since 2013-06-19 (BGBl. II Nr. 173/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152107)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

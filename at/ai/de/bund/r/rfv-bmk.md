@@ -7,22 +7,22 @@ Ordinance, first published BGBl. II Nr. 241/2024. [in force today (official)](ht
 § 1. Gegenstand dieser Verordnung ist die Festlegung
 - 1. der bundesgesetzlich vorgesehenen Register, zu denen die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 FOG den Zielsetzungen des Art. 23 Abs. 1 Buchstabe a bis j der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, nicht zuwiderläuft („registerforschungstaugliche Register“) sowie
 - 2. des für die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 FOG anfallenden Kostenersatzes.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264935)
 
 ## § 2 RFV-BMK
 **Registerforschungstaugliche Register**
 § 2. Die registerforschungstauglichen Register sind in der Anlage angeführt.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264936)
 
 ## § 3 RFV-BMK
 **Kosten**
 § 3. Für die Gewährung des Zugangs gemäß § 2d Abs. 2 Z 3 FOG zu den Registern gemäß der Anlage sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie keine Kosten zu ersetzen.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264937)
 
 ## § 4 RFV-BMK
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. September 2024 in Kraft.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264938)
 
 ## Anl. 1 RFV-BMK
 **Anlage zu § 2**
@@ -38,7 +38,7 @@ Die registerforschungstauglichen Register im Wirkungsbereich des Bundesministeri
 | 8. | Verzeichnis der Befähigungsausweise | § 153 Abs. 1 SchFG | Verzeichnis der vom BMK ausgestellten Befähigungs-ausweise. |
 | 9. | Register für Unionsbefähigungszeugnisse | § 138 Abs. 1 SchFG | Enthält die vom BMK ausgestellten Unionsbefähigungs-zeugnisse, Schifferdienstbücher, Bordbücher und gegebenenfalls auch die Urkunden, deren Gültigkeit verlängert wurde, die ausgesetzt oder entzogen oder die als verloren, gestohlen oder zerstört gemeldet wurden. |
 | 10. | Eichverzeichnis für Schiffseichungen | § 93 Abs. 4 SchFG | Das Verzeichnis enthält eine Übersicht der in Österreich ausgestellten Eichscheine für Binnenschiffe. |
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264939)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

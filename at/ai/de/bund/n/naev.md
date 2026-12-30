@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 387/1997. [in force today (official)](ht
 - 3. den Familiennamen und die Vornamen, deren Bewilligung beantragt wird, gegebenenfalls auch die Vornamen, die entfallen sollen oder deren Reihenfolge geändert werden soll;
 - 4. die Unterschrift des Antragstellers, des Erziehungsberechtigten oder des gesetzlichen Vertreters, insoweit der Antragsteller nicht entscheidungsfähig ist.
 (2) Soweit der Antragsteller dazu in der Lage ist, soll der Antrag auch die Familiennamen, die Vornamen und die Wohnanschrift von Parteien im Sinne des § 8 Abs. 1 Z 2 NÄG enthalten.
-Version since 2018-08-17 (BGBl. II Nr. 209/2018)
+Version since 2018-08-17 (BGBl. II Nr. 209/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206272)
 
 ## § 2 NÄV
 **Beilagen zum Antrag**
@@ -21,7 +21,7 @@ Version since 2018-08-17 (BGBl. II Nr. 209/2018)
 - 4. der Nachweis des Hauptwohnsitzes bei Wohnsitz im Ausland;
 - 5. der Nachweis der Vertretungsbefugnis, wenn der Antrag durch den gesetzlichen Vertreter eingebracht wird.
 (2) Die Behörde hat die Vorlage weiterer Nachweise zu verlangen, wenn dies zur Feststellung des maßgebenden Sachverhaltes erforderlich ist. Von der Vorlage von Nachweisen ist abzusehen, wenn diese durch Einschau in der Behörde zur Verfügung stehende Register erzielt werden können.
-Version since 2024-09-01 (BGBl. II Nr. 417/2023)
+Version since 2024-09-01 (BGBl. II Nr. 417/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258477)
 
 ## § 3 NÄV
 **Mitteilungen**
@@ -36,7 +36,7 @@ Version since 2024-09-01 (BGBl. II Nr. 417/2023)
 - 3. das Datum, den Ort und die Eintragung der Geburt, gegebenenfalls auch der Eheschließung oder der Begründung der eingetragenen Partnerschaft;
 - 4. die Staatsangehörigkeit (Staatenlosigkeit oder ungeklärte Staatsangehörigkeit, Rechtsstellung eines Flüchtlings), den Nachweis und die Evidenzgemeinde;
 - 5. die Behörde, die den Bescheid erlassen hat, den Tag und die Geschäftszahl sowie den Tag der Wirksamkeit der Entscheidung.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191891)
 
 ## § 4 NÄV
 **Inkrafttreten**
@@ -47,7 +47,7 @@ Version since 2017-04-01 (BGBl. II Nr. 87/2017)
 (5) § 1 sowie § 3 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 (6) § 1 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (7) § 2 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 417/2023 tritt gleichzeitig mit dem Inkrafttreten der Änderung des Namensänderungsgesetzes durch das Bundesgesetz, mit dem das Meldegesetz 1991, das Personenstandsgesetz 2013 und das Namensänderungsgesetz geändert werden, BGBl. I Nr. 160/2023, in Kraft.
-Version since 2023-12-23 (BGBl. II Nr. 417/2023)
+Version since 2023-12-23 (BGBl. II Nr. 417/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258478)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

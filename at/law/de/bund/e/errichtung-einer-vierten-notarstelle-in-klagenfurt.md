@@ -4,6 +4,8 @@ short: "Errichtung einer vierten Notarstelle in Klagenfurt und Verlegung des Amt
 type: "verordnungen"
 first_published: "BGBl. Nr. 38/1962"
 source_id: "20010386"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010386"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

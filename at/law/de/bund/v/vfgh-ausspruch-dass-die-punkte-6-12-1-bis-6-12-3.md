@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Punkte 6.12.1 bis 6.12.3 und 6.14.1 bis 6.14.4 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 275/2024"
 source_id: "20012706"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012706"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

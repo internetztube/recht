@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 596/1987. [in force today (official)](https
 
 ## Art. 1 Errichtung einer Notarstelle in Schruns
 Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. Jänner 1988 eine weitere Notarstelle mit dem Amtssitz in Schruns errichtet.
-Version since 1987-12-16
+Version since 1987-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034182)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

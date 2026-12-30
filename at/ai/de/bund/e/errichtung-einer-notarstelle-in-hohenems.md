@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 550/2003. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer Notarstelle in Hohenems
 Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. Jänner 2005 eine weitere Notarstelle mit dem Amtssitz in Hohenems errichtet.
-Version since 2003-11-29
+Version since 2003-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046857)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

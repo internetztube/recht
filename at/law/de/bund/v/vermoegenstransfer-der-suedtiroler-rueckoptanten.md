@@ -4,6 +4,8 @@ short: "Vermögenstransfer der Südtiroler Rückoptanten, die nicht nach Österr
 type: "kundmachungen"
 first_published: "BGBl. Nr. 204/1952"
 source_id: "20011159"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011159"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

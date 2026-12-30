@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 26/1998. [in force today (official)](ht
 ## § 1 Stellenbesetzungsgesetz
 **Geltungsbereich**
 § 1. Die Bestellung von Mitgliedern des Leitungsorgans (Vorstandsmitglieder, Geschäftsführer) von Unternehmungen mit eigener Rechtspersönlichkeit, die der Kontrolle des Rechnungshofes unterliegen, hat nach den Vorschriften dieses Bundesgesetzes zu erfolgen.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090327)
 
 ## § 2 Stellenbesetzungsgesetz
 **Ausschreibung**
@@ -14,33 +14,33 @@ Version since 1998-03-01
 (3) Die Ausschreibung hat jene besonderen Kenntnisse und Fähigkeiten zu enthalten, die im Hinblick auf die Erfüllung der mit der ausgeschriebenen Stelle verbundenen Aufgaben von den Bewerbern erwartet werden. Sie hat darüber hinaus über die Aufgaben des Inhabers der ausgeschriebenen Stelle Aufschluß zu geben.
 (4) Die Ausschreibung ist im „Amtsblatt zur Wiener Zeitung“ und zumindest einer weiteren bundesweit verbreiteten Tageszeitung zu veröffentlichen.
 (5) Für die Überreichung der Bewerbungen ist eine Frist zu setzen, die nicht weniger als einen Monat betragen darf.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090328)
 
 ## § 3 Stellenbesetzungsgesetz
 **Bewerbung**
 § 3. (1) Bewerber um eine nach diesem Bundesgesetz ausgeschriebene Stelle haben in ihrer Bewerbung die Gründe dafür anzuführen, die sie für die Besetzung dieser Stelle als geeignet erscheinen lassen.
 (2) Die Bewerbungen sind unmittelbar an das zur Bestellung zuständige Organ zu richten.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090329)
 
 ## § 4 Stellenbesetzungsgesetz
 **Besetzung**
 § 4. (1) Das für die Besetzung zuständige Organ hat die Stelle ausschließlich auf Grund der Eignung der Bewerber zu besetzen.
 (2) Die Eignung ist insbesondere auf Grund fachlicher Vorbildung und bisheriger Berufserfahrung der Bewerber, ihrer Fähigkeit zur Menschenführung, ihrer organisatorischen Fähigkeiten und ihrer persönlichen Zuverlässigkeit festzustellen. Wenn internationale Erfahrungen für die betreffende Stelle erforderlich sind, ist darauf besonders Bedacht zu nehmen.
 (3) Das für die Besetzung zuständige Organ kann für die Suche nach geeigneten Personen und die Feststellung der Eignung der Bewerber auch Einrichtungen oder Unternehmungen heranziehen, deren Aufgabe oder Unternehmensziel die Abgabe derartiger Beurteilungen ist.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090330)
 
 ## § 5 Stellenbesetzungsgesetz
 **Veröffentlichung**
 § 5. (1) Das für die Besetzung zuständige Organ hat den Namen der Person, mit der die Stelle besetzt worden ist, und die Namen aller Personen, die an der Entscheidung über die Besetzung mitgewirkt haben, zu veröffentlichen.
 (2) Die Veröffentlichung hat im „Amtsblatt zur Wiener Zeitung“ und zumindest einer weiteren bundesweit verbreiteten Tageszeitung zu erfolgen.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090331)
 
 ## § 6 Stellenbesetzungsgesetz
 **Vertragsschablonen**
 § 6. (1) Die Bundesregierung hat Vertragsschablonen zu beschließen, die von Unternehmungen im Sinne des § 1, bei denen die finanzielle Beteiligung des Bundes gleich oder größer ist als die Summe der Beteiligung anderer Gebietskörperschaften, beim Abschluß von Verträgen zur Bestellung von Mitgliedern des Leitungsorgans anzuwenden sind. Im Falle von Unternehmungen weiterer Stufen im Sinne des Art. 126b Abs. 2 letzter Satz Bundes-Verfassungsgesetz ist das Vorliegen der Voraussetzungen des ersten Satzes für jede Stufe gesondert zu beurteilen.
 (2) Die Vertragsschablonen haben alle Elemente vorzusehen, die in Verträge zur Besetzung von Mitgliedern des Leitungsorgans aufgenommen werden dürfen. Sie haben einen Gesamtjahresbezug vorzusehen, neben dem nur erfolgsabhängige sonstige Leistungen zulässig sind.
 (3) Eine allfällige Pensionsregelung in den Vertragsschablonen hat sich an § 15 Bundesbezügegesetz, BGBl. I Nr. 64/1997, zu orientieren.
-Version since 2012-04-25 (BGBl. I Nr. 35/2012)
+Version since 2012-04-25 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137562)
 
 ## § 7 Stellenbesetzungsgesetz
 **Vertrag**
@@ -55,23 +55,23 @@ ist der Gesamtjahresbezug der Mitglieder des Leitungsorgans in Anlehnung an die 
   - c) die wirtschaftliche Lage, der nachhaltige Erfolg und die Zukunftsaussichten des Unternehmens.
 (2) Leistungs- und erfolgsorientierte Komponenten zum Gesamtjahresbezug haben sich an der wirtschaftlichen Entwicklung des Unternehmens und den notwendigen Ressourcen der öffentlichen Hand zu orientieren.
 (3) Näheres zu Abs. 1 und 2 ist in der Vertragsschablonenverordnung zu regeln.
-Version since 2012-04-25 (BGBl. I Nr. 35/2012)
+Version since 2012-04-25 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137563)
 
 ## § 8 Stellenbesetzungsgesetz
 **Ermächtigung für die Landesgesetzgebung**
 § 8. (Verfassungsbestimmung) Die Landesgesetzgebung ist befugt, gleichartige Regelungen auf dem Gebiet des Zivilrechtes, wie sie in § 6 enthalten sind, für Unternehmungen gemäß § 1, soweit sie nicht unter § 6 fallen, zu erlassen.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090334)
 
 ## § 9 Stellenbesetzungsgesetz
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. März 1998 in Kraft.
 (2) §§ 6 und 7 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, sind auf alle bei Unternehmen gemäß § 6 Abs. 1 nach dem Inkrafttreten des genannten Bundesgesetzes vorgenommenen Betrauungen (Wiederbetrauungen) mit einer Geschäftsführungsfunktion anzuwenden.
-Version since 2012-04-25 (BGBl. I Nr. 35/2012)
+Version since 2012-04-25 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137564)
 
 ## § 10 Stellenbesetzungsgesetz
 **Aufhebung eines Bundesgesetzes**
 § 10. Das Bundesgesetz vom 8. Oktober 1982, BGBl. Nr. 521, über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, wird mit Inkrafttreten dieses Bundesgesetzes aufgehoben.
-Version since 1998-03-01
+Version since 1998-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090336)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

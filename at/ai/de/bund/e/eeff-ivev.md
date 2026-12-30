@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 321/2023. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Regelungsgegenstand**
 § 1. Diese Verordnung konkretisiert die technische Machbarkeit und die kosteneffiziente Durchführbarkeit bei der individuellen Verbrauchserfassung und Fernablesbarkeit für die Zwecke des Bundes-Energieeffizienzgesetzes (EEffG), BGBl. I Nr. 72/2014, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2023.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256878)
 
 ## § 2 EEff-IVEV
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2023-11-10
 - 1. „Abrechnung“ eine Aufstellung der tatsächlich angefallenen Energieverbräuche und -kosten bezogen auf einen angegebenen Zeitraum;
 - 2. „Bauteilaktivierung“ die Temperierung der massiven Gebäudekonstruktion zum Heizen oder Kühlen von Innenräumen;
 - 3. „Nutzungseinheit“ einen baulich abgeschlossenen Teil eines Gebäudes, der zu Wohnzwecken oder zu anderen Zwecken dient.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256879)
 
 ## § 3 EEff-IVEV
 **2. Abschnitt**
@@ -33,13 +33,13 @@ Version since 2023-11-10
 - 2. Kühlung über eine zentrale Lüftungsanlage;
 - 3. Kühlkreise, die mehr als eine Nutzungseinheit versorgen, und
 - 4. Kühlung über das Wärmeabgabesystem des Heizkreises (Change-Over-Systeme).
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256880)
 
 ## § 4 EEff-IVEV
 **Beurteilung der Kosteneffizienz**
 § 4. (1) Eine individuelle Verbrauchserfassung bzw. Fernablesbarkeit ist kosteneffizient gemäß §§ 54 und 55 EEffG, wenn die erzielbaren Energiekosteneinsparungen gemäß § 5 die anfallenden Mehrkosten gemäß § 6 übersteigen.
 (2) Die erzielbaren Energiekosteneinsparungen und anfallenden Mehrkosten sind auf einen Zeitraum von fünf Jahren, die dem Beurteilungszeitpunkt folgen, zu berechnen.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256881)
 
 ## § 5 EEff-IVEV
 **Energiekosteneinsparung durch individuelle Verbrauchserfassung und Fernablesbarkeit**
@@ -55,7 +55,7 @@ Version since 2023-11-10
 - 3. 3,75% bei Austausch eines Trinkwarmwasserzählers ohne Fernablesung gegen einen Trinkwarmwasserzähler mit Fernablesung.
 (4) In bestehenden Gebäuden wird der Energieverbrauch auf Basis von Abrechnungen ermittelt, wobei ein Durchschnitt der drei vorangegangenen Jahre heranzuziehen ist. Bei Gebäuden, die innerhalb der drei vorangegangenen Jahre einer größeren Renovierung unterzogen wurden, sowie bei neuerrichteten Gebäuden ist der Heiz- bzw. Kühlenergiebedarf gemäß Energieausweis heranzuziehen.
 (5) Der verbrauchsbezogene Energiepreis ist sachlich und angemessen auf Basis tatsächlicher bzw. aktueller Preise zu berechnen.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256882)
 
 ## § 6 EEff-IVEV
 **Mehrkosten durch individuelle Verbrauchserfassung und Fernablesbarkeit**
@@ -64,19 +64,19 @@ Version since 2023-11-10
 - 2. Mietkosten für die Nutzung der individuellen Verbrauchserfassungsgeräte im Vergleich zur bestehenden Verbrauchserfassung;
 - 3. Regelmäßige Kosten für den Betrieb, die Überprüfung, die Wartung, den Tausch und die Eichung der individuellen Verbrauchserfassungsgeräte im Vergleich zur bestehenden Verbrauchserfassung und
 - 4. Regelmäßige Kosten für die Ablesung, Datenverarbeitung, Verbrauchsinformation und Abrechnung im Vergleich zur bestehenden Verbrauchserfassung.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256883)
 
 ## § 7 EEff-IVEV
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung personenbezogene Bezeichnungen in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf alle Geschlechter.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256884)
 
 ## § 8 EEff-IVEV
 **Inkrafttreten**
 § 8. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-11-10
+Version since 2023-11-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256885)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

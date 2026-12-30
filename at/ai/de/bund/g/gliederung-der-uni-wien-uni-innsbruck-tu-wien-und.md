@@ -32,11 +32,11 @@ Ordinance, first published BGBl. II Nr. 373/2000. [in force today (official)](ht
 - c) Fakultät für Maschinenbau;
 - d) Fakultät für Elektrotechnik und Informationstechnik;
 - e) Technisch-Naturwissenschaftliche Fakultät.
-Version since 2000-10-01
+Version since 2000-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012745)
 
 ## § 2 Gliederung der Uni Wien, Uni Innsbruck, TU Wien und TU Graz in Fakultäten
 § 2. Diese Verordnung tritt mit 1. Oktober 2000 in Kraft.
-Version since 2000-10-01
+Version since 2000-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012746)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

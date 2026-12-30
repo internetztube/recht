@@ -5,17 +5,17 @@ Ordinance, first published BGBl. II Nr. 450/2020. [in force today (official)](ht
 ## § 1 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Ampelphase „Gelb“**
 § 1. Für die in der Anlage A genannten Schulen wird die Anwendung des 2. Abschnitts des 2. Teils der COVID-19-Schulverordnung 2020/21 angeordnet.
-Version since 2020-10-19
+Version since 2020-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226963)
 
 ## § 2 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Ampelphase „Orange“**
 § 2. Für die in der Anlage B genannten Schulen wird die Anwendung des 3. Abschnitts des 2. Teils der COVID-19-Schulverordnung 2020/21 angeordnet.
-Version since 2020-10-19
+Version since 2020-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226964)
 
 ## § 3 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Inkrafttreten**
 § 3. Diese Verordnung sowie die einen Teil dieser Verordnung bildenden Anlagen A und B treten mit 19. Oktober 2020 in Kraft.
-Version since 2020-10-19
+Version since 2020-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226965)
 
 ## Anl. 1 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Anlage A**
@@ -54,7 +54,7 @@ Die Bestimmungen des 2. Abschnitts des 2. Teils, Bestimmungen über die Ampelpha
   - j) Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau, 3400 Klosterneuburg, Wiener Straße 74, SKZ 321720,
   - k) Höhere Bundeslehranstalt für Landwirtschaft und Ernährung Sitzenberg, 3454 Sitzenberg-Reidling, Schlossbergstraße 4, SKZ 321730,
   - l) Höhere Bundeslehranstalt für Landwirtschaft und Ernährung Pitzelstätten, 9061 Klagenfurt-Wölfnitz, Glantalstraße 59, SKZ 201760.
-Version since 2020-10-19
+Version since 2020-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226966)
 
 ## Anl. 2 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Anlage B**
@@ -69,7 +69,7 @@ Die Bestimmungen des 3. Abschnitts des 2. Teils, Bestimmungen über die Ampelpha
 - 2. die folgenden höheren land- und forstwirtschaftlichen Lehranstalten:
   - a) Höhere Bundeslehranstalt für Landwirtschaft Ursprung, 5161 Elixhausen, Ursprungstraße 4, SKZ 503730,
   - b) Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie Tirol, 6200 Strass im Zillertal, Rotholz 50, SKZ 709760.
-Version since 2020-10-19
+Version since 2020-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226967)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

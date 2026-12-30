@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 129/2003. [in force today (official)](ht
 - 6. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn der Gewerbeanmelder für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachweist, oder
 - 7. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn der Gewerbeanmelder für die betreffende Tätigkeit den erfolgreichen vorherigen Abschluss einer schwerpunktmäßig den Ausbildungen nach Z 2a vergleichbaren, mindestens dreijährigen staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung nachweist.
 (3) Die im Abs. 2 Z 3 und 6 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102625)
 
 ## § 2 Medizinprodukteverordnung
 § 2. (1) Die fachliche Qualifikation zum auf den Handel mit sowie die Vermietung von Medizinprodukten eingeschränkten Gewerbe gemäß § 94 Z 33 GewO 1994 ist durch die im Folgenden angeführten Belege als erfüllt anzusehen:
@@ -29,7 +29,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 1. durch Personen, die den Befähigungsnachweis gemäß § 1 Abs. 2 erbringen,
 - 2. bei zum Gewerbe der Drogisten befähigten Personen durch die erfolgreiche Ablegung der Zusatzprüfung für Drogisten.
 (3) Die im Abs. 1 Z 4 und 6 geregelten Tätigkeiten dürfen vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet nicht vor mehr als zehn Jahren beendet worden sein.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102626)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

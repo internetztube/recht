@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 99/1993. [in force today (official)](https:
 | Kohfidisch | IV |
 | Neckenmarkt | IV |
 | Schattendorf | IV |
-Version since 1993-12-23
+Version since 1993-12-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004877)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

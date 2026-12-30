@@ -46,13 +46,13 @@ Ordinance, first published BGBl. II Nr. 208/2001. [in force today (official)](ht
 - 25. Facility Management, Instandhaltung von Förderanlagen und Maschinen,
 - 26. Metallprodukte, Maschinen, Werkzeug, Werkstattausrüstung,
 - 27. Elektrogeräte und -komponenten, Elektronikgeräte und -komponenten sowie deren Instandhaltung.
-Version since 2005-07-14 (BGBl. II Nr. 213/2005)
+Version since 2005-07-14 (BGBl. II Nr. 213/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066391)
 
 ## § 2 Bestimmung jener Güter und Dienstleistungen, die nach dem BG über die Errichtung einer BB-GmbH zu beschaffen sind
 § 2. (1) Diese Verordnung tritt mit 1. Juni 2001 in Kraft.
 (2) § 1 Z 9 bis 27 in der Fassung der Verordnung BGBl. II Nr. 312/2002 tritt am Tag nach der Kundmachung in Kraft.
 (3) § 1 Z 16 in der Fassung der Verordnung BGBl. II Nr. 213/2005 tritt am Tag nach der Kundmachung in Kraft.
-Version since 2005-07-14 (BGBl. II Nr. 213/2005)
+Version since 2005-07-14 (BGBl. II Nr. 213/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066392)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

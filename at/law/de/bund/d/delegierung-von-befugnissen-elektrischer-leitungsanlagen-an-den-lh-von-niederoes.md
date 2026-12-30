@@ -4,6 +4,8 @@ short: "Delegierung von Befugnissen elektrischer Leitungsanlagen an den LH von N
 type: "verordnungen"
 first_published: "BGBl. Nr. 178/1989"
 source_id: "10006998"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006998"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,23 +6,23 @@ Ordinance, first published BGBl. II Nr. 493/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der Auswirkungen auf die Umwelt im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 auf die Umwelt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146100)
 
 ## § 2 WFA-UV
 **Vereinfachte Abschätzung**
 § 2. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben der Anlage 1 zu prüfen, ob die Wirkungsdimension Umwelt voraussichtlich wesentlich betroffen ist.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146101)
 
 ## § 3 WFA-UV
 **Vertiefende Abschätzung**
 § 3. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen Auswirkungen auf die Umwelt nach den Vorgaben der Anlage 2 zu prüfen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146102)
 
 ## § 4 WFA-UV
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) Der Titel, die Anlage 1 zu § 2 und die Anlage 2 zu § 3 in der Fassung der Verordnung BGBl. II Nr. 43/2026 treten mit 1. Jänner 2026 in Kraft.
-Version since 2026-03-05 (BGBl. II Nr. 43/2026)
+Version since 2026-03-05 (BGBl. II Nr. 43/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276498)
 
 ## Anl. 1 WFA-UV
 **Anlage 1 zu § 2**
@@ -33,7 +33,7 @@ Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Wasser | Hat das Vorhaben Auswirkungen auf Seen, Fließgewässer oder das Grundwasser? |
 | Ökosysteme, Tiere, Pflanzen oder Boden | Hat das Vorhaben Auswirkungen auf Ökosysteme, Tiere, Pflanzen oder den Boden? |
 | Energie oder Abfall | Hat das Vorhaben Auswirkungen auf Energieverbrauch oder Abfallaufkommen? |
-Version since 2026-01-01 (BGBl. II Nr. 43/2026)
+Version since 2026-01-01 (BGBl. II Nr. 43/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276499)
 
 ## Anl. 2 WFA-UV
 **Anlage 2 zu § 3**
@@ -61,7 +61,7 @@ Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
 4.2. Welche Energieträger werden eingesetzt?
 4.3. Welche gefährlichen Abfälle entstehen? Welche Größenordnung hat die entstehende Menge?
 4.4. Welche nicht gefährlichen Abfälle, die einer Deponierung zuzuführen sind, entstehen? Welche Größenordnung hat die entstehende Menge?
-Version since 2026-01-01 (BGBl. II Nr. 43/2026)
+Version since 2026-01-01 (BGBl. II Nr. 43/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276500)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

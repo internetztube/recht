@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit des Evangelischen Vereins für Innere Mission in K
 type: "kundmachungen"
 first_published: "BGBl. Nr. 4/1968"
 source_id: "10009295"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009295"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

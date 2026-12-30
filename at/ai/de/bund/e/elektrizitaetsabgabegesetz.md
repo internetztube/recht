@@ -9,7 +9,7 @@ Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](htt
 - 2. der Verbrauch von elektrischer Energie durch Elektrizitätsunternehmen sowie der Verbrauch von selbst hergestellter oder in das Steuergebiet verbrachter elektrischer Energie im Steuergebiet.
 (2) Die Lieferung im Sinne des Abs. 1 Z 1 erfolgt an dem Ort, an dem der Empfänger über die elektrische Energie verfügen kann.
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
-Version since 2022-02-15 (BGBl. I Nr. 10/2022)
+Version since 2022-02-15 (BGBl. I Nr. 10/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241795)
 
 ## § 2 Elektrizitätsabgabegesetz
 **Steuerbefreiungen**
@@ -21,7 +21,7 @@ Version since 2022-02-15 (BGBl. I Nr. 10/2022)
 - 5. aus erneuerbaren Energieträgern von Eisenbahnunternehmen selbst erzeugter Bahnstrom, soweit dieser nachweislich von ihnen selbst oder von anderen Eisenbahnunternehmen zum Antrieb und Betrieb von Schienenfahrzeugen verwendet wird. Eisenbahnunternehmen im Sinne dieses Bundesgesetzes sind Betreiber von öffentlichen Eisenbahnen nach § 1 Z 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957, einschließlich Eisenbahnunternehmen, die Eisenbahnverkehrsdienste auf solchen Bahnen erbringen. Bahnstrom ist elektrische Energie, soweit diese von Eisenbahnunternehmen zum Antrieb und Betrieb von Schienenfahrzeugen verwendet wird. Als selbst erzeugt gelten auch jene Mengen von Bahnstrom, die innerhalb eines Unternehmens im Sinne des § 3 Abs. 4 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993, oder eines vergleichbaren Unternehmens erzeugt und an andere Konzerngesellschaften geliefert werden.
 (2) Die Befreiung nach Abs. 1 Z 2 erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Die Befreiung nach Abs. 1 Z 1 kann auf Antrag im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet, gewährt werden.
 (3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie das Verfahren für die Inanspruchnahme der Steuerbefreiung nach Abs. 1 Z 4 näher zu regeln.
-Version since 2022-07-20 (BGBl. I Nr. 108/2022)
+Version since 2022-07-20 (BGBl. I Nr. 108/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246252)
 
 ## § 3 Elektrizitätsabgabegesetz
 **Abgabenschuldner**
@@ -29,7 +29,7 @@ Version since 2022-07-20 (BGBl. I Nr. 108/2022)
 - 1. im Falle des § 1 Abs. 1 Z 1 der Lieferer der elektrischen Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 derjenige, der die elektrische Energie verbraucht.
 (2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1), beim Verbrauch von selbst hergestellter elektrischer Energie oder bei der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Abs. 1 Z 51 ElWOG 2010 gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
-Version since 2014-08-12 (BGBl. I Nr. 64/2014)
+Version since 2014-08-12 (BGBl. I Nr. 64/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163388)
 
 ## § 4 Elektrizitätsabgabegesetz
 **Bemessungsgrundlage und Höhe der Abgabe**
@@ -48,7 +48,7 @@ Abweichend von § 4 Abs. 2 beträgt die Abgabe für Vorgänge nach dem 31. Dezem
 - 1. 0,001 Euro je kWh für die Lieferung von elektrischer Energie an natürliche Personen, die nach dem 31. Dezember 2025 die Voraussetzungen gemäß § 4 Abs. 1 Stromkostenzuschussgesetz, BGBl. I Nr. 156/2022 in der Fassung BGBl. I Nr. 199/2023 (SKZG) erfüllen,
 - 2. 0,0082 Euro je kWh für sonstige Lieferungen von elektrischer Energie sowie den Verbrauch von elektrischer Energie gemäß § 1 Abs. 1 Z 2.
 Für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 beträgt der Vergütungsbetrag abweichend von § 4 Abs. 3 zweiter Satz 0,0064 Euro je kWh. Für Vorgänge nach dem 31. Dezember 2024 und vor dem im ersten Satz genannten Zeitraum bleibt der Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz für zum Steuersatz von 0,015 Euro je kWh (§ 4 Abs. 2) versteuerten Bahnstrom aufrecht.)
-Version since 2022-07-20 (BGBl. I Nr. 108/2022)
+Version since 2022-07-20 (BGBl. I Nr. 108/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246253)
 
 ## § 5 Elektrizitätsabgabegesetz
 **Erhebung der Abgabe**
@@ -64,7 +64,7 @@ Version since 2022-07-20 (BGBl. I Nr. 108/2022)
 (7) Ist die gesamte Steuerschuld eines Jahres nicht höher als 50 Euro, so wird die Abgabe nicht erhoben.
 (8) Anträge auf Vergütung nach § 2 Abs. 1 Z 1 und 2 sowie § 4 Abs. 3 sind nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahrs bei dem nach Abs. 5 zuständigen Finanzamt zu stellen.
 (9) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren für die Inanspruchnahme der Steuerbegünstigungen nach § 2 Abs. 1 Z 1, Z 2, Z 3 und Z 5 sowie nach § 4 Abs. 3 insbesondere betreffend Antragstellung und Nachweise näher zu regeln und zur Vermeidung von entbehrlichem Verwaltungsaufwand Vereinfachungen zuzulassen oder Ausnahmen von Erklärungspflichten oder von Aufzeichnungspflichten nach § 6 zu ermöglichen, soweit Steuerbelange dadurch nicht beeinträchtigt werden.
-Version since 2024-01-01 (BGBl. I Nr. 201/2023)
+Version since 2024-01-01 (BGBl. I Nr. 201/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258734)
 
 ## § 6 Elektrizitätsabgabegesetz
 **Aufzeichnungspflichten und Rechnungslegungspflichten**
@@ -72,11 +72,11 @@ Version since 2024-01-01 (BGBl. I Nr. 201/2023)
 (2) Der Abgabenschuldner sowie der Netzbetreiber sind verpflichtet, im Falle der Lieferung bzw. Weiterleitung elektrischer Energie dem Empfänger spätestens in der Jahresabrechung die Elektrizitätsabgabe offen auszuweisen.
 (3) Der Empfänger der Lieferung der elektrischen Energie hat dem Abgabenschuldner sowie dem Netzbetreiber die weiterverrechnete Elektrizitätsabgabe zu ersetzen. Zahlt der Empfänger der elektrischen Energie an den Netzbetreiber das Netznutzungsentgelt und die Elektrizitätsabgabe, so gelten die Zahlungen als im entsprechenden Verhältnis geleistet. Für nicht vollständig gezahlte Elektrizitätsabgabe besteht keine Haftung des Netzbetreibers, wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
-Version since 2004-01-01 (BGBl. I Nr. 71/2003)
+Version since 2004-01-01 (BGBl. I Nr. 71/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40043791)
 
 ## § 6a Elektrizitätsabgabegesetz
 § 6a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2022-02-15 (BGBl. I Nr. 10/2022)
+Version since 2022-02-15 (BGBl. I Nr. 10/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241799)
 
 ## § 7 Elektrizitätsabgabegesetz
 **Inkrafttreten**
@@ -103,12 +103,12 @@ Soweit für nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 1
 - 1. 0,001 Euro je kWh für die Lieferung von elektrischer Energie an natürliche Personen, die nach dem 31. Dezember 2025 die Voraussetzungen gemäß § 4 Abs. 1 Stromkostenzuschussgesetz, BGBl. I Nr. 156/2022 in der Fassung BGBl. I Nr. 199/2023 (SKZG) erfüllen,
 - 2. 0,0082 Euro je kWh für sonstige Lieferungen von elektrischer Energie sowie den Verbrauch von elektrischer Energie gemäß § 1 Abs. 1 Z 2.
 (17) Für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 beträgt der Vergütungsbetrag abweichend von § 4 Abs. 3 zweiter Satz 0,0064 Euro je kWh. Für Vorgänge nach dem 31. Dezember 2024 und vor dem im ersten Satz genannten Zeitraum bleibt der Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz für zum Steuersatz von 0,015 Euro je kWh (§ 4 Abs. 2) versteuerten Bahnstrom aufrecht.
-Version since 2025-12-24 (BGBl. I Nr. 95/2025)
+Version since 2025-12-24 (BGBl. I Nr. 95/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273847)
 
 ## § 8 Elektrizitätsabgabegesetz
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 6 Abs. 2 und 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz betraut.
-Version since 1996-06-01
+Version since 1996-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054997)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

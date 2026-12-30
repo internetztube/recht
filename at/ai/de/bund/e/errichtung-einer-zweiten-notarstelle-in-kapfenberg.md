@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 442/2001. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Kapfenberg
 Im Sprengel des Landesgerichtes Leoben wird mit Wirksamkeit vom 1. Februar 2002 eine weitere Notarstelle mit dem Amtssitz in Kapfenberg errichtet.
-Version since 2001-12-15
+Version since 2001-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025452)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

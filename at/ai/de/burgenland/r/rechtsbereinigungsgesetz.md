@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 64/1996. [in force today (official)](https:
 **Außerkrafttreten von landesgesetzlichen Rechtsvorschriften**
 **§1**
 Auf der Stufe von Landesverfassungsgesetzen oder einfachen Landesgesetzen in Geltung stehende Rechtsvorschriften, die vor dem 1.Jänner 1965 in Kraft getreten sind, werden, soweit in §2 nicht anderes bestimmt wird, mit 1.Juni 1996 aufgehoben. Die Aufhebung umfaßt diese Rechtsvorschriften in der zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden Fassung.
-Version since 1996-06-21
+Version since 1996-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006030)
 
 ## § 2 RECHTSBEREINIGUNGSGESETZ
 **Ausnahme**
 **§2**
 Die Bestimmungen des §1 finden keine Anwendung auf. Rechtsvorschriften, die nach dem 31.Dezember 1964 wiederverlautbart wurden;
 Rechtsvorschriften, die in der Anlage angeführt sind.
-Version since 1996-06-21
+Version since 1996-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006031)
 
 ## Anl. 1 RECHTSBEREINIGUNGSGESETZ
 **Anlage zu §2 Z2**
@@ -68,7 +68,7 @@ BGBl. Nr.215/1959, in der Fassung BGBl. Nr.207/1969, 36/1970, 50/1974, 390/1983,
 - 38. §1 Abs.2 lit.b und c des Gesetzes vom 20.Juli 1945 über die Wiedererrichtung der Kammern für Arbeiter und Angestellte (Arbeiterkammergesetz), StGBl. Nr.95/1945
 - 39. Gesetz vom 16.5.1950, betreffend die Sicherung des Hebammenbeistandes durch öffentlich bestellte Hebammen und die Gewährleistung eines Mindesteinkommens (Sprengelhebammengesetz), LGBl. Nr.13/1950 in der Fassung 25/1970
 - 40. Gesetz vom 17.10.1950, über die in Krankenanstalten im Burgenland in Ausbildung stehenden Ärzte, LGBl. Nr.15/1951 in der Fassung LGBl. Nr.17/1956
-Version since 1996-06-21
+Version since 1996-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006032)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

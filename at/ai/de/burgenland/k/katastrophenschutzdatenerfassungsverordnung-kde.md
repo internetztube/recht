@@ -33,7 +33,7 @@ Behördenleiterinnen oder Behördenleiter und deren Stellvertreterinnen oder Ste
 Mannschaftsstand, technische Ausrüstung und sonstige Ressourcen sowie vorhandene Spezialeinheiten.
 (2) Sofern ein Objekt gemäß Abs. 1 Z 1 bis 4 mehrfach zu erfassen wäre, sind alle Daten möglichst in einem Datensatz zusammenzufassen.
 (3) Sofern eine Person gemäß Abs. 1 Z 5 bis 7 mehrfach zu erfassen wäre, sind alle Daten möglichst in einem Datensatz zusammenzufassen.
-Version since 2014-07-16
+Version since 2014-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016208)
 
 ## § 2 KATASTROPHENSCHUTZDATENERFASSUNGSVERORDNUNG-KDE
 **§ 2**
@@ -62,7 +62,7 @@ Version since 2014-07-16
 (6) Bei Objekten gemäß § 1 Abs. 1 Z 3 lit. d ist zusätzlich anzugeben, wie viele Leichen in das Objekt verbracht werden können.
 (7) Bei Objekten gemäß § 1 Abs. 1 Z 4 lit. b ist zusätzlich anzugeben, welche allenfalls notwendigen Materialien, in welchen Umfang, in der Regel durchschnittlich gelagert werden. Bei Treibstofflagern sind zudem Art und Menge der gelagerten Treibstoffe zu erfassen. Stehen diesbezügliche Daten nicht zur Verfügung, ist die Versorgungskapazität, wenn möglich, abzuschätzen.
 (8) Bei Objekten gemäß § 1 Abs. 1 Z 4 lit. c ist zusätzlich anzugeben, welche Fahrzeuge und Geräte, in welcher Ausstattung und Leistungskapazität, grundsätzlich vorhanden sind. Stehen diesbezügliche Daten nicht zur Verfügung, sind die Verfügbarkeit, die Ausstattung oder die Leistungskapazität, wenn möglich, abzuschätzen.
-Version since 2014-07-16
+Version since 2014-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016209)
 
 ## § 3 KATASTROPHENSCHUTZDATENERFASSUNGSVERORDNUNG-KDE
 **§ 3**
@@ -75,7 +75,7 @@ Version since 2014-07-16
 (2) Kann einem Objekt gemäß § 1 Abs. 1 Z 1 bis 4 keine Person zugeordnet werden, ist anzugeben, an wen Not- und Störfälle in der Regel zu melden sind.
 (3) Bei Personen gemäß § 1 Abs. 1 Z 5 ist zusätzlich die genaue Funktion im Katastrophenfall anzugeben.
 (4) Bei Personen gemäß § 1 Abs. 1 Z 6 ist zusätzlich anzugeben, welche speziellen Kenntnisse oder welche besondere Ausbildung diese besitzen und welche besonderen Hilfeleistungen erwartet werden können.
-Version since 2014-07-16
+Version since 2014-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016210)
 
 ## § 4 KATASTROPHENSCHUTZDATENERFASSUNGSVERORDNUNG-KDE
 **§ 4**
@@ -95,7 +95,7 @@ Version since 2014-07-16
   - d) Transportmöglichkeiten;
   - e) Angaben über Hilfsmittel gemäß Abs. 2 Z 2 bis 4, die auf Gemeindeebene nicht erfasst wurden.
 - 2. Angaben über die Verfügbarkeit von Spezialeinheiten unter Angabe der Ausrüstung und Mannschaftsstärke. Dazu zählen insbesondere Taucherinnen oder Taucher, Strahlenspürtrupps, ABC Abwehr- und Bekämpfungseinheiten, Einheiten mit Rettungs- oder Suchhunden sowie mobile Dekontaminationseinheiten.
-Version since 2014-07-16
+Version since 2014-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016211)
 
 ## § 5 KATASTROPHENSCHUTZDATENERFASSUNGSVERORDNUNG-KDE
 **§ 5**
@@ -105,7 +105,7 @@ Version since 2014-07-16
 (3) Die Bezirksverwaltungsbehörde kann die von den Gemeinden erfassten Daten ergänzen, falls dies erforderlich erscheint. Die Bezirksverwaltungsbehörde kann zudem bei Bedarf weitere Objekte und Personen unter sinngemäßer Anwendung der §§ 2 und 3 erfassen. Die davon betroffenen Gemeinden sind hierüber zu verständigen.
 (4) Das Land kann die von den Bezirksverwaltungsbehörden und Gemeinden erfassten Daten ergänzen, falls dies erforderlich erscheint. Das Land kann zudem bei Bedarf weitere Objekte und Personen unter sinngemäßer Anwendung der §§ 2 und 3 erfassen. Die davon betroffenen Bezirksverwaltungsbehörden und Gemeinden sind hierüber zu verständigen.
 (5) Die Erfassung aller Daten hat in digitaler Form zu erfolgen und diese müssen an einer zentralen Stelle bereitgestellt werden. Zu diesem Zweck stellt das Land eine digitale Datenbank zur Verfügung. Alle datenerfassenden Stellen haben sich bei der Datenerfassung dieser Datenbank zu bedienen oder die erfassten Daten so bereitzustellen, dass diese ohne weitere technische Vorkehrungen in die zentrale Datenbank übernommen werden können.
-Version since 2014-07-16
+Version since 2014-07-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

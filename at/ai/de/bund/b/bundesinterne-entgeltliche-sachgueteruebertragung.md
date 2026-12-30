@@ -9,18 +9,18 @@ Ordinance, first published BGBl. II Nr. 26/2011. [in force today (official)](htt
 § 1. (1) Gegenstand dieser Verordnung ist die entgeltliche Übertragung von nicht benötigten Bestandteilen des beweglichen Bundesvermögens von einem Organ des Bundes an ein anderes Organ des Bundes, im Folgenden kurz als Sachgüterübertragung (SGÜ) bezeichnet.
 (2) Diese Verordnung gilt für alle Organe des Bundes, die als haushaltsführende Stellen nach § 7 Abs. 1 Z 1 und Z 2 BHG 2013 an der Führung des Bundeshaushaltes beteiligt sind und für Stellen, die mit der Inventar-, Vorrats- und Anlagenverwaltung durch das haushaltsleitende Organ beauftragt sind.
 (3) Soweit im Folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Männer und Frauen in gleicher Weise, es sei denn, dass ausdrücklich anderes angeordnet ist. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125976)
 
 ## § 2 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Zweck der Sachgüterübertragung**
 § 2. (1) Zweck der SGÜ ist es, brauchbare Bestandteile des beweglichen Bundesvermögens, die von einem Organ des Bundes für die Erfüllung seiner Aufgaben nicht mehr oder in absehbarer Zeit nicht mehr benötigt werden, anderen Organen des Bundes, bei denen ein entsprechender Bedarf besteht, gegen Entgelt zur Übernahme anzubieten und in Folge zur weiteren Verwendung zu übergeben.
 (2) Die SGÜ stellt eine Maßnahme zur sparsamen Wirtschaftsführung dar, welche einerseits eine unwirtschaftliche Vorratshaltung und Lagerung von bei einem Organ des Bundes nicht mehr benötigten Sachgütern vermeidet und andererseits gleichzeitig den Bedarf anderer Organe des Bundes an derartigen Sachgütern in kostensparender Weise befriedigt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125977)
 
 ## § 3 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Entgelt**
 § 3. Für das übertragene Sachgut ist vom übernehmenden Organ ein Entgelt an das abgebende Organ zu leisten, das zumindest dem Buchwert des Sachgutes zum Zeitpunkt der Überlassung entspricht.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125978)
 
 ## § 4 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Aufnahme in die Sachgüterübertragung**
@@ -28,7 +28,7 @@ Version since 2013-01-01
 - 1. dem Verwaltungs- oder Betriebszweck des anbietenden Organs des Bundes nicht mehr entsprechen,
 - 2. auf Grund ihres Zustandes, ihres Alters bzw. ihrer möglichen Restnutzungsdauer, ihrer (sicherheits)technischen Ausstattung oder ihrer Eigenart bei einem anderen Organ des Bundes in wirtschaftlicher und zweckmäßiger Weise noch Verwendung finden können und
 - 3. nicht von der SGÜ nach § 5 Abs. 1 Z 1 bis 5 ausgenommen sind.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125979)
 
 ## § 5 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Ausnahmen von der Sachgüterübertragung**
@@ -40,7 +40,7 @@ Version since 2013-01-01
 - 5. die aus anderen Gründen von einer entsprechenden Weiterverwendung ausgeschlossen sind.
 (2) Die Feststellung über die Nichtaufnahme von Sachgütern in die SGÜ hat das jeweilige Organ des Bundes zu treffen.
 (3) Über Sachgüter, die für die Aufnahme in die SGÜ nicht vorgesehen sind, kann sofort anderweitig verfügt werden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125980)
 
 ## § 6 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **2. Abschnitt**
@@ -49,18 +49,18 @@ Version since 2013-01-01
 § 6. (1) Organe des Bundes, die im Sinne der vorgenannten Bestimmungen nicht mehr benötigte Sachgüter abgeben wollen, treten im Rahmen der Abwicklung der SGÜ als anbietende Organe auf.
 (2) Die anbietenden Organe haben die nicht mehr benötigten Sachgüter im Sinne der Bestimmungen der §§ 4 und 9 dem Bundesminister für Finanzen bzw. den anderen vermittelnden Organen nach § 8 bekanntzugeben.
 (3) Die Bundesminister können zur Beschleunigung des Verfahrens der SGÜ bzw. aus Gründen der Verwaltungsvereinfachung die Leiter von haushaltsführenden Stellen in ihrem Wirkungsbereich beauftragen, nicht benötigte Sachgüter direkt dem Bundesminister für Finanzen und nicht im Wege des eigenen Bundesministers bekanntzugeben.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125981)
 
 ## § 7 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Übernehmende Organe**
 § 7. (1) Organe des Bundes, an die Sachgüter im Rahmen der SGÜ abgegeben werden, treten als übernehmende Organe auf.
 (2) Organe des Bundes haben nach § 10 Abs. 1 direkt mit dem anbietenden Organ Kontakt aufzunehmen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125982)
 
 ## § 8 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Clearingstelle**
 § 8. Der Bundesminister für Finanzen bzw. anderen vermittelnden Organen obliegt nach § 9 die Funktion einer Clearingstelle zwischen den anbietenden und den übernehmenden Organen. In dieser Funktion haben sie Meldungen der anbietenden Organe zu sammeln und in zusammengefasster Form an die potentiellen übernehmenden Organe nach § 9 Abs. 4 und 5 weiterzuleiten. Eine Kontaktaufnahme durch die potentiellen übernehmenden Organe mit dem Bundesminister für Finanzen bzw. den anderen vermittelnden Organen in ihrer Funktion als Clearingstelle hat zu unterbleiben.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125983)
 
 ## § 9 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **3. Abschnitt**
@@ -77,14 +77,14 @@ Version since 2013-01-01
 können von den anbietenden Stellen im Fall der Z 2 unmittelbar und im Fall der Z 1, Z 3 und Z 4 im Wege der Clearingstelle (§ 8) unter sinngemäßer Berücksichtigung der Bestimmungen der §§ 1 bis 8 und des § 10 abgegeben werden.
 (5) In den Fällen des Abs. 4 Z 3 kommt den jeweiligen Bundesministerien und in den Fällen des Abs. 4 Z 1 und 4 kommt den jeweiligen haushaltsführenden Stellen die Funktion einer Clearingstelle zu. Die zuständige Clearingstelle (§ 8) hat in diesen Fällen die jeweiligen Anbotslisten der abzugebenden Sachgüter den an der SGÜ beteiligten Stellen zu übermitteln.
 (6) Konnten für Sachgüter nach Abs. 4 keine Übernehmer gefunden werden, haben die anbietenden Organe dies dem Bundesminister für Finanzen bekanntzugeben. Der Bundesminister für Finanzen hat diese Sachgüter in die Gesamtanbotsliste nach Abs. 2 aufzunehmen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125984)
 
 ## § 10 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Übernahme der angebotenen Sachgüter**
 § 10. (1) Organe des Bundes, die an der Übernahme von den in der SGÜ angebotenen Sachgütern Interesse haben, können mit den zuständigen Bediensteten der anbietenden Organe direkt Kontakt aufnehmen.
 (2) Möchte das meistbietende interessierte Organ des Bundes das in der SGÜ angebotene Sachgut übernehmen, sind die entsprechenden Modalitäten für die Sachgüterübertragung zwischen den beteiligten Organen festzulegen. Über die Übergabe der Sache ist vom übernehmenden Organ ein Übernahmeschein und vom anbietenden Organ ein Übergabeschein jeweils in doppelter Ausfertigung auszustellen, wobei je eine Ausfertigung zwischen den beteiligten Organen auszutauschen ist.
 (3) Ist die Übernahme von systemisierungspflichtigen Sachgütern beabsichtigt, so ist dafür Sorge zu tragen, dass die erforderliche Systemisierung vorliegt oder nachträglich eingeholt werden kann.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125985)
 
 ## § 11 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **Veräußerung bzw. Verwertung nicht übernommener Sachgüter**
@@ -95,7 +95,7 @@ Version since 2013-01-01
 - 2. den eigenen Bediensteten oder
 - 3. einem anderen sonstigen Rechtsträger
 unentgeltlich überlassen werden oder sie sind der Entsorgung bzw. Vernichtung zuzuführen. Diese Bestimmungen gelten grundsätzlich auch für nicht in die SGÜ zu übernehmende Sachgüter nach § 5 Abs. 1 Z 1 bis Z 5. Für militärische Sachgüter nach § 5 Abs. 1 Z 2 ist jedoch nur die Altmaterialverwertung zulässig.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125986)
 
 ## § 12 Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundesvermögen
 **4. Abschnitt**
@@ -103,7 +103,7 @@ Version since 2013-01-01
 **Inkrafttreten und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) Die Richtlinien des Bundesministers für Finanzen zum Sachgüteraustausch treten mit Ablauf des 31. Dezember 2012 außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40125987)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

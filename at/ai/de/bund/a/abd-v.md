@@ -10,7 +10,7 @@ Federal act, first published BGBl. II Nr. 147/2012. [in force today (official)](
 - 3. die Anforderungen an die Wasserqualität von Speise- und Kesselwasser von Dampfkesseln.
 (2) Für Dampfkessel mit niedrigem Gefahrenpotenzial gemäß § 5 Abs. 1 der Druckgeräteüberwachungsverordnung – DGÜWV, BGBl. II Nr. 420/2004, gelten nur die Bestimmungen der §§ 2, 3 Abs. 1 Z 6, 3 Abs. 2, 5 und 8 sowie 6 Abs. 1.
 (3) Diese Verordnung gilt nicht für Dampfkessel mit niedrigem Gefahrenpotenzial gemäß § 5 Abs. 8 DGÜWV, bei denen die Sicherheit des Gerätes im Betrieb aufgrund seiner Auslegung für den vorgesehenen Betrieb und der Betriebsweise auf Dauer gegeben ist.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178041)
 
 ## § 2 ABD-V
 **Begriffsbestimmungen**
@@ -18,7 +18,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 (2) Fernüberwachung: Der Betrieb mittels Fernüberwachung ist eine Betriebsweise, bei der sich der Dampfkesselwärter ständig an einem definierten Ort aufhält, der vom Aufstellungsort des Dampfkessels getrennt ist; dem Dampfkesselwärter das Eingreifen in die Betriebsweise des Dampfkessels jedoch jederzeit ermöglicht ist, um die Überwachung des Kesselbetriebes und das Bewahren des sicheren Zustandes zu gewährleisten.
 (3) Kesselschutzsystem: Alle Einrichtungen, Geräte und sicherheitsbezogenen elektrische, elektronische und programmierbare elektronische Systeme, die den Dampfkessel innerhalb zulässiger Grenzen halten.
 (4) Sachkundige: Personen, die auf Grund ihrer Ausbildung und Erfahrung in der Lage sind, die Funktionssicherheit des Kesselschutzsystems oder der Wasseraufbereitung zu beurteilen und mit den für das Kesselschutzsystem oder der Wasseraufbereitung relevanten Vorschriften, Regeln der Technik und Herstellerangaben für Montage, Wartung und Betrieb vertraut sind.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178042)
 
 ## § 3 ABD-V
 **Betrieb von Dampfkesseln ohne ständige Beaufsichtigung (BosB)**
@@ -46,13 +46,13 @@ zu erbringen. Erfolgte ein 72 Stunden dauernder, durchgehender Betrieb ohne Kont
 (8) Änderungen an der Einstellung der Sicherheitseinrichtungen nach der Inbetriebnahme sind für Dampfkessel, ausgenommen solche gemäß § 1 Abs. 2, nach vorhergehender nachweislicher Abstimmung mit einer benannten Stelle nach § 20 Abs. 1 DGVO mit entsprechendem Akkreditierungsumfang zulässig; für Dampfkessel gemäß § 1 Abs. 2 ist dies nach vorhergehender nachweislicher Abstimmung mit dem Hersteller zulässig. Die Sicherheitseinrichtungen sind gegen unbefugte Änderungen zu schützen.
 (9) Die Ausrüstung des Aufstellungsraumes muss den Anforderungen der Anlage 1 Z 2 entsprechen.
 (10) Nähere Bestimmungen über den Betrieb von Dampfkesseln ohne ständige Beaufsichtigung sind in Anlage 1 Z 3 festgelegt.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178043)
 
 ## § 4 ABD-V
 **Betrieb von Dampfkesseln mit Fernüberwachung**
 § 4. (1) Die Fernüberwachung von Dampfkesseln hat gemäß Anlage 2 zu erfolgen.
 (2) Die hierbei eingesetzten Ausrüstungsteile mit Sicherheitsfunktion und die druckhaltenden Ausrüstungsteile sowie die damit gebildeten Baugruppen haben der DGVO zu entsprechen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178044)
 
 ## § 5 ABD-V
 **Betriebsbuch**
@@ -62,24 +62,24 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 - 3. alle Störungen sowie besondere Feststellungen anlässlich der Prüfungs- und Wartungsarbeiten.
 (2) Das Betriebsbuch ist dem Kesselprüfer bei den wiederkehrenden Untersuchungen vorzulegen.
 (3) Die Führung des Betriebsbuches kann in jeder zweckmäßigen reproduzierbaren, manipulationssicheren Form erfolgen. Bei elektronischer Führung des Betriebsbuches sind elektronisch gesicherte Unterschriften zu verwenden.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178045)
 
 ## § 6 ABD-V
 **Speise- und Kesselwasser**
 § 6. (1) Dampfkessel dürfen nur mit einem je nach Kesselbauart, dem festgesetzten höchsten Betriebsdruck und den Betriebsbedingungen geeignet aufbereiteten Speise- und Kesselwasser betrieben werden.
 (2) Das Speise- und Kesselwasser ist von einem Sachkundigen mindestens halbjährlich zu überprüfen und zu beurteilen. Die darüber anzulegenden Aufzeichnungen sind von der Kessel- oder Werksprüfstelle im Rahmen der wiederkehrenden äußeren Untersuchungen zu überprüfen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178046)
 
 ## § 7 ABD-V
 **Sprachliche Gleichbehandlung**
 § 7. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen (Dampfkesselwärter, Sachkundige, Kesselprüfer) schließen jeweils die männliche und weibliche Form gleichermaßen ein.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178047)
 
 ## § 8 ABD-V
 **Übergangsbestimmungen**
 § 8. (1) Vor Inkrafttreten dieser Verordnung rechtmäßig in Betrieb genommene Dampfkessel, welche der DGVO entsprechen, dürfen wahlweise nach den Bestimmungen der gegenständlichen Verordnung oder der Verordnung über die Aufstellung und den Betrieb von Dampfkesseln ABV, BGBl. Nr. 353/1995, weiter betrieben werden. Die Wahl der weiteren Betriebsweise ist in das Betriebsbuch einzutragen.
 (2) Dampfkessel, welche gemäß § 25 DGVO rechtmäßig in Betrieb genommen wurden, dürfen nach den Bestimmungen der ABV weiter betrieben werden. Wird für solche Dampfkessel nachgewiesen, dass deren Kesselschutzsysteme die gleiche Sicherheit aufweisen wie jene nach dieser Verordnung, dürfen diese Dampfkessel nach den Bestimmungen dieser Verordnung weiter betrieben werden. Die Erfüllung der Anforderung nach gleicher Sicherheit ist von einer benannten Stelle mit einschlägiger Akkreditierung zu bewerten. Diese Bewertung und die Wahl der weiteren Betriebsweise sind in das Betriebsbuch einzutragen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178048)
 
 ## Anl. 1 ABD-V
 **Anlage 1**
@@ -103,7 +103,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
   - f) Während des Anfahrens und während des Anfahrens nach einer Sicherheitsabschaltung muss der Dampfkesselwärter den Dampfkessel vor Ort beobachten und gegebenenfalls bedienen. Als Anfahren gilt der Zeitraum bis zum Erreichen des Betriebszustandes, bei dem das ordnungsgemäße Arbeiten aller Überwachungsgeräte überprüft bzw. beobachtet werden kann. Selbsttätiger Wiederanlauf nach Regelabschaltung gilt nicht als Anfahren. Das Einschalten der Beheizung darf nur am Dampfkessel selbst oder in unmittelbarer Nähe möglich sein. Während des Betriebes des Dampfkessels muss sich der Dampfkesselwärter an Orten aufhalten, an denen er jederzeit verfügbar und über eine Rufanlage erreichbar ist und bei mit gasförmigen und flüssigen Brennstoffen befeuerten Dampfkesseln innerhalb von zwei Stunden, bei Feststofffeuerungen innerhalb von 10 Minuten, den Aufstellungsraum erreichen kann. Das Eintreffen des Dampfkesselwärters vor Ort bei Feststofffeuerungen kann abhängig von der Art der Feuerung und den Herstellerangaben im Einvernehmen mit der befassten Kesselprüfstelle bis zu einer Stunde verlängert werden. Die Nebenarbeit des Dampfkesselwärters darf die erforderlichen Beaufsichtigungs- und Wartungsarbeiten am Dampfkessel nicht beeinträchtigen und muss jederzeit unterbrochen werden können, ohne dass dadurch eine anderweitige Gefahr entsteht.
   - g) Während des Betriebes muss sich der Dampfkesselwärter längstens alle 72 Stunden persönlich vom ordnungsgemäßen Zustand der Dampfkessel im Rahmen eines Kontrollganges überzeugen.
   - h) Die Bedienung und Beaufsichtigung des Dampfkessels, seiner Regel- und Sicherheitseinrichtungen sowie die Anforderungen an das Kessel- und Speisewasser müssen in verständlichen Betriebsanweisungen festgelegt sein, die dem Kesselwärter zur Verfügung zu stellen sind und jedenfalls auch im Aufstellungsraum aufliegen müssen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178049)
 
 ## Anl. 2 ABD-V
 **Anlage 2**
@@ -125,7 +125,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
   - a) Bestätigungsvermerk durch den Dampfkesselwärter mit Unterschrift über die 12stündlichen Kontrollgänge,
   - b) Bestätigungsvermerk eines Sachkundigen über die erforderlichen Wartungs- und Prüfungsarbeiten an den Begrenzungseinrichtungen und an den Geräten der Fernüberwachung und
   - c) das Ergebnis der regelmäßigen betrieblichen Wasseruntersuchungen nach Z 13.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178050)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

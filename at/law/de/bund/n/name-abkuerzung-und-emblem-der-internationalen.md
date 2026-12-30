@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem der Internationalen Entwicklungsrechtsorgani
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 181/2007"
 source_id: "20005405"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005405"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

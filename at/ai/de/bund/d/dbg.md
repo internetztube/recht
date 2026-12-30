@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 69/2010. [in force today (official)](ht
 § 1. (1) Der Bundesminister für Finanzen kann im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten zur Vermeidung einer Doppelbesteuerung im Verhältnis zu einem ausländischen Gebiet, dem keine Völkerrechtssubjektivität zukommt, mit Zustimmung des Hauptausschusses des Nationalrats durch Verordnung anordnen, dass bei in Österreich ansässigen Personen bestimmte Gegenstände der Steuererhebung von der österreichischen Steuerpflicht ausgenommen sind oder dass auf solche Gegenstände entfallende ausländische Steuern ganz oder teilweise auf die inländischen Steuern anzurechnen sind. Der Inhalt und die Durchführung dieser Verordnung richten sich auf der Grundlage der Gegenseitigkeit nach den Grundsätzen des internationalen Steuerrechts.
 (2) Die in Abs. 1 vorgesehene Steuerentlastung kann auch zu Gunsten von Personen, die im ausländischen Gebiet ansässig sind, angeordnet werden.
 (3) Der Bundesminister für Finanzen oder ein von ihm bevollmächtigter Vertreter ist ermächtigt, als zuständige Behörde der Republik Österreich unmittelbar mit der obersten Abgabenbehörde des ausländischen Gebiets oder einem von dieser Behörde bevollmächtigten Vertreter als zuständiger Behörde des ausländischen Gebiets nach Maßgabe der §§ 2 und 3 zu verkehren.
-Version since 2010-08-19
+Version since 2010-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120292)
 
 ## § 2 DBG
 **Verständigungsverfahren**
@@ -15,7 +15,7 @@ Version since 2010-08-19
 (2) Hält die zuständige Behörde der Republik Österreich die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der jeweils anderen zuständigen Behörde des ausländischen Gebiets so zu regeln, dass eine der Verordnung nicht entsprechende Besteuerung vermieden wird. Die Verständigungsregelung ist ungeachtet der Fristen des innerstaatlichen Rechts durchzuführen.
 (3) Die zuständige Behörde der Republik Österreich wird sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung einer Verordnung im Sinne des § 1 Abs. 1 entstehen, im Einvernehmen mit der zuständigen Behörde des ausländischen Gebiets zu beseitigen. Sie kann auch gemeinsam darüber beraten, wie eine Doppelbesteuerung in Fällen vermieden werden kann, die in der Verordnung nicht behandelt sind.
 (4) Die zuständige Behörde der Republik Österreich kann zur Herbeiführung einer Einigung im Sinne der Abs. 1 bis 3 unmittelbar mit der zuständigen Behörde des ausländischen Gebiets verkehren, gegebenenfalls auch durch eine aus ihr oder ihren Vertretern bestehende gemeinsame Kommission.
-Version since 2010-08-19
+Version since 2010-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120293)
 
 ## § 3 DBG
 **Informationsaustausch**
@@ -27,12 +27,12 @@ Version since 2010-08-19
 - c) Informationen zu erteilen, die ein Handels-, Industrie-, Gewerbe- oder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder deren Erteilung dem Ordre public widerspräche.
 (4) Ersucht ein ausländisches Gebiet gemäß § 3 um Informationen, so nutzt die Republik Österreich die ihr zu Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn die Republik Österreich diese Informationen für ihre eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei diese jedoch nicht so auszulegen sind, dass die Republik Österreich die Erteilung von Informationen nur deshalb ablehnen kann, weil sie kein innerstaatliches steuerliches Interesse an solchen Informationen hat.
 (5) Absatz 3 ist in keinem Fall so auszulegen, als könne die Republik Österreich die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer Bank, einem sonstigen Kreditinstitut, einem Bevollmächtigten, Vertreter oder Treuhänder befinden oder weil sie sich auf das Eigentum an einer Person beziehen.
-Version since 2010-08-19
+Version since 2010-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120294)
 
 ## § 4 DBG
 **Vollzugsklausel**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen und hinsichtlich § 1 Abs. 1 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut.
-Version since 2010-08-19
+Version since 2010-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120295)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

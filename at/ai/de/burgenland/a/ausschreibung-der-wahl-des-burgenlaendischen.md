@@ -5,17 +5,17 @@ State law, first published LGBl. Nr. 34/1996. [in force today (official)](https:
 ## § 1 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN
 **§ 1**
 Die Wahl des Burgenländischen Landtages wird ausgeschrieben.
-Version since 1996-03-27
+Version since 1996-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006230)
 
 ## § 2 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN
 **§ 2**
 Als Wahltag wird der 2. Juni 1996 festgesetzt.
-Version since 1996-03-27
+Version since 1996-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006231)
 
 ## § 3 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN
 **§ 3**
 Als Stichtag wird der 26. Mai 1996 bestimmt.
-Version since 1996-03-27
+Version since 1996-03-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006232)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

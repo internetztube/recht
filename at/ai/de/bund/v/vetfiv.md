@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 10/2025. [in force today (official)](htt
 § 1. (1) Diese Verordnung findet auf die Fachinformation für Tierarzneimittel im Sinne des Art. 35 der Verordnung (EU) 2019/6 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG, ABl. Nr. L 4 vom 07.01.2019 S. 43, sowie des § 20 des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, Anwendung.
 (2) Es erfolgen nähere Festlegungen hinsichtlich einzelner Begrifflichkeiten der Verordnung (EU) 2019/6, wo dies erforderlich ist.
 (3) Bei der Gestaltung der Fachinformation sind die Vorlagen zu verwenden, die im Internet auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen zu veröffentlichen sind. Sofern dies aus Gründen der Arzneimittelsicherheit oder der Einhaltung des Standes der Wissenschaften notwendig ist, kann im Einzelfall auch von der Vorlage abgewichen werden. Eine derartige Abweichung ist stets zu begründen.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268176)
 
 ## § 2 VetFIV
 **Austria Codex-Fachinformation**
@@ -15,7 +15,7 @@ Version since 2025-01-29
 (2) In die „Austria Codex-Fachinformation“ können mit Zustimmung der Bundesministerin bzw. des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz neben den Fachinformationen weitere generelle und wettbewerbsneutrale Informationen über Tierarzneimittel aufgenommen werden, deren Kenntnis für die Benutzerinnen bzw. Benutzer von wesentlicher Bedeutung ist. Bei diesen Zusatzinformationen muss deutlich kenntlich gemacht werden, dass sie keinen Teil der Fachinformation gemäß Art. 35 der Verordnung (EU) 2019/6 sowie des § 20 TAMG darstellen.
 (3) Die „Austria Codex-Fachinformation“ darf keine Werbung für Tierarzneimittel enthalten, die nach der allgemeinen Verkehrsauffassung dazu dienen oder nach Art und Form des Inverkehrbringens dazu bestimmt sind, die Beschaffenheit, den Zustand oder die Funktionen des tierischen Körpers zu beeinflussen.
 (4) Die gemäß § 49 TAMG zur Abgabe Berechtigten haben dafür zu sorgen, dass ihnen die für ihre Berufsausübung wesentlichen Teile der „Austria Codex-Fachinformation“ in der letztgültigen Fassung in Papier oder elektronisch ständig zur Verfügung stehen. Die elektronische Zurverfügungstellung kann auch durch Nutzung des Registers gemäß § 27 Arzneimittelgesetz (AMG), BGBl. Nr. 185/1983, erfolgen.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268177)
 
 ## § 3 VetFIV
 **Bezeichnung der Veterinärarzneispezialität**
@@ -25,7 +25,7 @@ Version since 2025-01-29
 (4) Die Stärke der Veterinärarzneispezialität im Sinne des Art. 35 Abs. 1 lit. a der Verordnung (EU) 2019/6 ist je nach Darreichungsform der Wirkstoffanteil pro Dosierungs-, Volumens- oder Gewichtseinheit.
 (5) Unter Darreichungsform versteht man jene Arzneiform (Zubereitung), in welcher der Wirkstoff oder die Wirkstoffe in Verkehr gebracht wird bzw. werden.
 (6) Bei der Angabe der Darreichungsform gemäß Art. 35 Abs. 1 lit. a der Verordnung (EU) 2019/6 sind die vom Europarat veröffentlichten Standardbezeichnungen zu verwenden, gegebenenfalls unter Angabe zweckdienlicher und verständlicher Hinweise.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268178)
 
 ## § 4 VetFIV
 **Qualitative und quantitative Zusammensetzung**
@@ -43,7 +43,7 @@ anzugeben.
 - 3. sofern keine Normen nach Z 1 oder Z 2 bestehen, international anerkannt und gebräuchlich sind,
 entsprechen.
 (3) Die Fachinformation hat die visuelle Beschreibung der Darreichungsform, in der die Veterinärarzneispezialität in Verkehr gebracht wird, zu enthalten. Bei Veterinärarzneispezialitäten, die zur Rekonstitution bestimmt sind, ist das Aussehen der Komponenten sowie der gebrauchsfertigen Lösung anzugeben.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268179)
 
 ## § 5 VetFIV
 **Zieltierarten und Anwendungsgebiete**
@@ -56,12 +56,12 @@ Version since 2025-01-29
 - 3. die zu beachten sind, um das mit dem Umgang der Veterinärarzneispezialität verbundene Risiko für die Umwelt zu minimieren, sowie
 - 4. sonstige weiterer Vorsichtsmaßnahmen, die im Zusammenhang mit der Anwendung der Veterinärarzneispezialitäten stehen.
 (5) Homöopathische Veterinärarzneispezialitäten haben einen Hinweis zu enthalten, dass die Anwendung dieser Veterinärarzneispezialität in den genannten Anwendungsgebieten ausschließlich auf homöopathischer Erfahrung beruht.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268180)
 
 ## § 6 VetFIV
 **Gegenanzeigen**
 § 6. Bei den Gegenanzeigen gemäß Art. 35 Abs. 1 lit. c sublit. iii der Verordnung (EU) 2019/6 sind insbesondere bestimmte Subgruppen der Zieltierarten, besondere Zustände oder Funktionsstörungen der Zieltierarten sowie andere therapeutische, diagnostische oder prophylaktische Maßnahmen zu berücksichtigen.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268181)
 
 ## § 7 VetFIV
 **Nebenwirkungen**
@@ -70,7 +70,7 @@ Version since 2025-01-29
 - 2. die Häufigkeit des Auftretens der Nebenwirkung
 zu enthalten.
 (2) Sofern zutreffend sind zusätzliche Informationen wie die Abhängigkeit der Nebenwirkung von der Dosierung, die Dauer und Auswirkungen der Nebenwirkung oder entsprechende Behandlungsmöglichkeiten anzugeben.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268182)
 
 ## § 8 VetFIV
 **Anwendung während der Trächtigkeit, Laktation oder Legeperiode**
@@ -78,12 +78,12 @@ Version since 2025-01-29
 - 1. die Schlussfolgerungen aus nichtklinischen Reproduktions- und Fertilitätsstudien sowie entsprechende klinische Erfahrungen,
 - 2. das Risiko in bestimmten Zeiten der Trächtigkeit unter Bezugnahme auf eine Bewertung im Sinne der Z 1, und
 - 3. die Möglichkeit der Anwendung der Veterinärarzneispezialität an weiblichen reproduktionsfähigen und trächtigen Tieren und Tieren während der Laktation bzw. Legeperiode.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268183)
 
 ## § 9 VetFIV
 **Wechselwirkungen**
 § 9. Die Fachinformation hat gemäß Art. 35 Abs. 1 lit. c sublit. viii der Verordnung (EU) 2019/6 zutreffendenfalls Wechselwirkungen mit anderen Tierarzneimitteln, Arzneimitteln, Futtermitteln sowie anderen therapeutischen, diagnostischen oder prophylaktischen Maßnahmen anzugeben, wobei auf die Art und Bedeutung dieser Wechselwirkungen, wie insbesondere Verstärkung, Abschwächung, Verlängerung, Verkürzung, oder sonstiger Veränderungen erwünschter oder unerwünschter Wirkungen der Veterinärarzneispezialität, anderer Arzneimittel oder anderer medizinischer Maßnahmen, sowie auf Vorsichtsgebote und -maßnahmen zur Vermeidung von Schädigungen und Gefährdungen des Lebens oder der Gesundheit des Tieres hinzuweisen ist.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268184)
 
 ## § 10 VetFIV
 **Dosierung, Art und Dauer der Anwendung**
@@ -93,12 +93,12 @@ Version since 2025-01-29
 - 3. zutreffendenfalls Angaben über Besonderheiten der Dosierung für bestimmte Zieltierarten sowie bei besonderen Zuständen oder Funktionsstörungen der Zieltierart,
 - 4. Angaben über die Anwendungsdauer, wenn diese begrenzt werden muss; zutreffendenfalls auch Angaben über die vorgesehene längste Anwendungsdauer, die erfahrungsgemäß erforderliche kürzeste Anwendungsdauer und die Dauer anwendungsfreier Intervalle,
 - 5. falls zutreffend Mischungsanweisungen für Arzneifuttermittel.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268185)
 
 ## § 11 VetFIV
 **Überdosierung**
 § 11. Die Fachinformation hat gemäß Art. 35 Abs. 1 lit. c sublit. x der Verordnung (EU) 2019/6 zutreffendenfalls Angaben über mögliche Schädigungen oder Gefährdungen des Lebens oder der Gesundheit des Tieres im Zusammenhang mit der Überdosierung sowie über entsprechende Vorsichtsgebote und Notfallmaßnahmen zu enthalten.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268186)
 
 ## § 12 VetFIV
 **Wartezeit**
@@ -107,7 +107,7 @@ Version since 2025-01-29
 - 2. Wartezeiten für tierisches Gewebe und tierische Produkte wie Milch, Eier oder Honig
 gesondert anzugeben.
 (2) Bei Veterinärarzneispezialitäten, die ausschließlich bei nicht der Lebensmittelgewinnung dienenden Tierarten angewendet werden dürfen, hat die Fachinformation einen entsprechenden Hinweis zu enthalten.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268187)
 
 ## § 13 VetFIV
 **Pharmakologischebzw. Immunologische Angaben**
@@ -123,12 +123,12 @@ Version since 2025-01-29
   - e) die Merkmale der Zieltierart, für die die Veterinärarzneispezialität bestimmt ist, über Besonderheiten im Zusammenhang mit bestimmten Begleitumständen der Anwendung sowie über jeden bekannten Zusammenhang zwischen Plasma/Blutkonzentration und therapeutischer Wirkung und Nebenwirkung,
   - f) falls zutreffend, sind hier Angaben zur Umweltverträglichkeit, die für die Umwelt von besonderer Bedeutung sind, anzuführen.
 (2) Bei immunologischen Veterinärarzneispezialitäten sind anstelle Abs. 1 Z 2 und Z 3 immunologische Angaben zu machen.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268188)
 
 ## § 14 VetFIV
 **Hauptinkompatibilitäten**
 § 14. Die in Art. 35 Abs. 1 lit. e sublit. i der Verordnung (EU) 2019/6 geforderte Angabe hat, falls zutreffend, physikalische und chemische Inkompatibilitäten zu enthalten, die bei Mischung oder gleichzeitiger Anwendung mit anderen Tierarzneimitteln oder Arzneimitteln auftreten können, sowie außergewöhnliche Erscheinungen, die durch Kontakt mit bestimmten Materialien auftreten, zu enthalten. Wichtige Inkompatibilitäten, die bei Kompatibilitätsstudien beobachtet werden, sind hier anzugeben.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268189)
 
 ## § 15 VetFIV
 **Haltbarkeitsdauer und Lagerungshinweise**
@@ -137,36 +137,36 @@ Version since 2025-01-29
 - 2. die Dauer der Haltbarkeit nach Gebrauchsfertigmachung der Veterinärarzneispezialität gemäß den Anweisungen, und
 - 3. sofern dies erforderlich ist, die Dauer der Haltbarkeit nach erstmaligem Öffnen der Primärverpackung.
 (2) Die Fachinformation hat die Hinweise auf die Lagerungsbedingungen gemäß Art. 35 Abs. 1 lit. e sublit. iii der Verordnung (EU) 2019/6 zu enthalten, welche für die in Z 1 angegebene Dauer der Haltbarkeit Voraussetzung sind.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268190)
 
 ## § 16 VetFIV
 **Art und Beschaffenheit des Behältnisses**
 § 16. (1) Die Inhaltsmenge der Handelspackung, in der die Veterinärarzneispezialität in Verkehr gebracht wird, ist nach Stückzahl, Rauminhalt (Nennvolumen) oder Gewicht anzugeben. Hierbei ist jene Angabe zu wählen, die für die jeweilige Veterinärarzneispezialität den höchsten Aussagewert hat. Eine andere Art der Mengenangabe darf gewählt werden, wenn diese auf Grund der besonderen Art der Veterinärarzneispezialität einen höheren Aussagewert hat.
 (2) Informationen zur Beschaffenheit der Primärverpackung und der äußeren Umhüllung, sowie falls vorhanden, zu mitgelieferten Hilfsmitteln wie Messvorrichtungen oder Dosierhilfen, sind anzugeben.
 (3) Die Fachinformation hat Angaben aller in Österreich zugelassenen Packungsgrößen der Veterinärarzneispezialität zu enthalten.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268191)
 
 ## § 17 VetFIV
 **Angaben zur Zulassung**
 § 17. Die Zulassungsnummer gemäß Art. 35 Abs. 1 lit. g der Verordnung (EU) 2019/6 ist die Bezeichnung „Z. Nr.“ oder „Zul. Nr.“ voranzustellen. Weitere geeignete Abkürzungen wie „Z.-Nr.“ sind zulässig.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268192)
 
 ## § 18 VetFIV
 **Stand der Information**
 § 18. Die Fachinformation hat im Sinne des Art. 35 Abs. 1 lit. i der Verordnung (EU) 2019/6 das Datum der Erstellung der Fachinformation nach Monat und Jahr, im Falle einer Änderung das Datum der letzten Änderung nach Monat und Jahr zu enthalten, wobei die Angabe der Jahreszahl vierstellig zu erfolgen hat.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268193)
 
 ## § 19 VetFIV
 **Einstufung**
 § 19. (1) Gemäß Art. 35 Abs. 1 lit. l der Verordnung (EU) 2019/6 ist die Einstufung der Veterinärarzneispezialität hinsichtlich der Verschreibungspflicht anzugeben. Dabei ist ein Hinweis auf den Rezeptpflicht- bzw. Suchtgiftstatus der Veterinärarzneispezialität aufgrund des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, bzw. des Suchtmittelgesetzes, BGBl. I Nr.112/1997, dessen Einstufung gemäß Art. 34 der Verordnung (EU) 2019/6 zu erfolgen hat, anzubringen.
 (2) Bei Veterinärarzneispezialitäten, die im Kleinen nur in Apotheken abgegeben werden dürfen, ist der Hinweis „apothekenpflichtig“ anzubringen.
 (3) Bei Veterinärarzneispezialitäten, bei denen die Abgabe im Kleinen gemäß § 49 TAMG nicht den Apotheken vorbehalten ist, hat ein Hinweis auf die Abgabe im Kleinen zu erfolgen.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268194)
 
 ## § 20 VetFIV
 **Inkrafttreten**
 § 20. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-01-29
+Version since 2025-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268195)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

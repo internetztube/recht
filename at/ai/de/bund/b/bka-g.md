@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 22/2002. [in force today (official)](ht
 ## § 1 BKA-G
 **Einrichtung des Bundeskriminalamtes**
 § 1. Für Zwecke einer wirksamen bundesweiten Bekämpfung gerichtlich strafbarer Handlungen und zur Wahrnehmung zentraler Funktionen im Bereich der internationalen polizeilichen Kooperation besteht das Bundeskriminalamt als Organisationseinheit der Generaldirektion für die öffentliche Sicherheit (§ 6 Abs. 1 Sicherheitspolizeigesetz).
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027526)
 Decisions (1 of 1):
 - [VwGH 2008/01/0394](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/09/JWT_2008010394_20110920X00.md) 2011-09-20
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BKA-G%20%C2%A71)
@@ -16,12 +16,12 @@ Decisions (1 of 1):
 (2) Der Direktor bestimmt unter Bedachtnahme auf die Wirtschaftlichkeit und Zweckmäßigkeit der Aufgabenerfüllung die organisatorische Gliederung des Bundeskriminalamtes.
 (3) Der Direktor hat im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung die dem Bundeskriminalamt gemäß § 4 und sonst nach der Geschäftseinteilung des Bundesministeriums für Inneres übertragenen Angelegenheiten auf die Organisationseinheiten des Bundeskriminalamtes aufzuteilen (Geschäftseinteilung).
 (4) Auf Grund der Geschäftseinteilung kann niemand ein Recht geltend machen.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027527)
 
 ## § 3 BKA-G
 **Geschäftsordnung des Bundeskriminalamtes**
 § 3. Der Direktor des Bundeskriminalamtes hat festzulegen, wem die Genehmigung von Entscheidungen für den Bundesminister für Inneres im Rahmen der Geschäftseinteilung zukommt, in welchen Angelegenheiten ihm die Genehmigung vorbehalten ist und wem die Genehmigung im Fall der Verhinderung obliegt (Geschäftsordnung). Hiebei kann im Interesse einer raschen Geschäftsbehandlung auch vorgesehen werden, dass der von der Geschäftsordnung Ermächtigte andere besonders geeignete Bedienstete des Bundeskriminalamtes mit der Genehmigung bestimmter Angelegenheiten betrauen kann.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027528)
 
 ## § 4 BKA-G
 **Zentralstellenaufgaben des Bundeskriminalamtes**
@@ -35,7 +35,7 @@ Version since 2002-01-01
 - 4. durch die Meldestelle für Ausgangsstoffe von Explosivstoffen die Entgegennahme, Analyse und Weiterleitung von Meldungen nach Art. 9 der Verordnung (EU) 2019/1148 über die Vermarktung und Verwendung von Ausgangsstoffen für Explosivstoffe, zur Änderung der Verordnung (EG) Nr. 1907/2006 und zur Aufhebung der Verordnung (EU) Nr. 98/2013, ABl. Nr. L 186 vom 11.07.2019 S. 1.
 (2a) Analyseergebnisse und Informationen, die gemäß Abs. 2 Z 1 durch die Geldwäschemeldestelle weitergeleitet wurden, dürfen nur mit vorheriger Zustimmung der Geldwäschemeldestelle zu anderen als den der Weiterleitung zugrundeliegenden Zwecken verarbeitet werden.
 (3) Sofern sich der Bundesminister für Inneres Angelegenheiten der Sicherheits- oder Kriminalpolizei vorbehält, obliegt deren Besorgung dem Bundeskriminalamt, es sei denn, der Bundesminister für Inneres betraut in der Geschäftseinteilung des Bundesministeriums für Inneres eine andere Organisationseinheit mit deren Wahrnehmung.
-Version since 2021-08-01 (BGBl. I Nr. 123/2021)
+Version since 2021-08-01 (BGBl. I Nr. 123/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235245)
 Decisions (1 of 1):
 - [VwGH Ro 2016/01/0013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/04/JWT_2016010013_20180430J00.md) 2018-04-30 [before current version]: … zlich die Möglichkeit, dass das Bundeskriminalamt für den Innenminister auch Aufgaben der Sicherheitspolizei - und sohin der Sicherheitsverwaltung - wahrnimmt (vgl. auch die Gesetzesmaterialien, RV 806 BlgNR, 21. GP, zu § 4 BKA-G, wonach „Abs. 2 ... für bestimmte kriminal- und sicherheitspolizeiliche Tätigkeiten im nationalen Bereich vor[sieht], dass diese kraft Gesetzes vom Bundeskriminalamt wahrzunehmen sind“). Im vorliegenden Fall ist aber weder dem Vorbringen in der Verhaltensbesc …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BKA-G%20%C2%A74)
@@ -44,19 +44,19 @@ Decisions (1 of 1):
 **Vorbehalt der Erfüllung kriminalpolizeilicher Aufgaben**
 § 5. (1) Sofern dies im Interesse der Wirtschaftlichkeit und Zweckmäßigkeit gelegen ist, kann sich der Bundesminister für Inneres bestimmte Angelegenheiten der Kriminalpolizei (Abs. 2), insbesondere wenn für das kriminalpolizeiliche Einschreiten besondere Ausbildung oder Sachmittel erforderlich sind oder die Tatbegehung regelmäßig Anknüpfungspunkte in mehreren Bundesländern bietet, zur Besorgung vorbehalten.
 (2) Kriminalpolizei im Sinne dieses Bundesgesetzes ist die Wahrnehmung von Aufgaben im Dienste der Strafrechtspflege, insbesondere die Aufklärung strafbarer Handlungen nach den Bestimmungen der Strafprozessordnung 1975.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027530)
 
 ## § 6 BKA-G
 **Anhörungsrecht des Bundeskriminalamtes**
 § 6. Der Direktor des Bundeskriminalamtes ist zu hören:
 - 1. in Angelegenheiten des kriminaltechnischen und erkennungsdienstlichen Sachaufwandes, die für die Besorgung des kriminalpolizeilichen Exekutivdienstes von grundsätzlicher Bedeutung sind,
 - 2. in grundsätzlichen, die Organisation und Führung der Kriminalpolizei betreffenden Angelegenheiten.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027531)
 
 ## § 7 BKA-G
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027532)
 
 ## § 8 BKA-G
 **In-Kraft-Treten**
@@ -67,27 +67,27 @@ Version since 2002-01-01
 (5) § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 tritt mit 1. Jänner 2017 in Kraft.
 (6) § 4 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 tritt mit 1. Februar 2021 in Kraft.
 (7) § 4 Abs. 2 Z 1 und 2 sowie Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 tritt mit 1. August 2021 in Kraft.
-Version since 2021-07-07 (BGBl. I Nr. 123/2021)
+Version since 2021-07-07 (BGBl. I Nr. 123/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235246)
 
 ## § 9 BKA-G
 **Verordnungen**
 § 9. Verordnungen können auf Grund dieses Bundesgesetzes bereits nach seiner Kundmachung erlassen werden, dürfen jedoch nicht vor diesem in Kraft treten.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027534)
 
 ## § 10 BKA-G
 **Verweisungen**
 § 10. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027535)
 
 ## § 11 BKA-G
 **Vollziehung**
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
-Version since 2002-01-01
+Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027536)
 
 ## § 12 BKA-G
 **Schluss- und Übergangsbestimmungen**
 § 12. Mit 1. Jänner 2013 gehen die für die Besorgung der Aufgaben des Entminungsdienstes vorgesehenen Planstellen des Bundesministeriums für Inneres in den Planstellenbereich des Bundesministeriums für Landesverteidigung und Sport über. Bedienstete, die ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des Bundesministeriums für Landesverteidigung und Sport fallen, werden in dessen Planstellenbereich übernommen. Die Bundesministerin oder der Bundesminister für Inneres stellt nach Anhörung des zuständigen Dienststellenausschusses mit Bescheid fest, welche Beamten des Bundesministeriums für Inneres ausschließlich oder überwiegend Aufgaben besorgen, die nunmehr in den Wirkungsbereich des Bundesministeriums für Landesverteidigung und Sport fallen. Für Vertragsbedienstete gilt das Gleiche mit der Maßgabe, dass anstelle eines Bescheides eine Dienstgebererklärung tritt. Den auf eine Planstelle des Bundesministeriums für Landesverteidigung und Sport übernommenen Bediensteten ist eine der bisherigen Verwendung zumindest gleichwertige Verwendung zuzuweisen, sofern nicht wichtige dienstliche Interessen entgegenstehen. Der Bestand, die Zusammensetzung und die Funktionsperiode der beim Bundesministerium für Inneres und beim Bundesministerium für Landesverteidigung und Sport eingerichteten Personalvertretungsorgane werden von der Übernahme von Bediensteten nach diesem Absatz nicht berührt.
-Version since 2013-01-01 (BGBl. I Nr. 35/2012)
+Version since 2013-01-01 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137891)
 
 ## Art. 1 BKA-G
 **Artikel 1**
@@ -96,7 +96,7 @@ Version since 2013-01-01 (BGBl. I Nr. 35/2012)
 Durch dieses Bundesgesetz werden
 - 1. die Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, umgesetzt und
 - 2. die erforderlichen Maßnahmen zur Durchsetzung der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers und zur Aufhebung der Verordnung (EU) Nr. 1781/2006, ABl. Nr. L 141 vom 05.06.2015 S. 1, geschaffen.
-Version since 2016-12-31
+Version since 2016-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189884)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

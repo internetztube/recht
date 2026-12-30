@@ -13,8 +13,8 @@ Open the part you need:
 - [§ 19 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/7.md): Werbung, Sponsoring · Werbung für Arzneimittel · Unabhängigkeit der redaktionellen Mitarbeiter · Sonstige Pflichten des Hörfunkveranstalters · 6. Abschnitt · 7. Abschnitt
 - [§ 25 to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/8.md): Beschwerden · Entscheidung · Verwaltungsstrafbestimmungen · Verfahren zum Entzug und zur Untersagung
 - [§ 28a to § 28c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/9.md): Änderung des Programmcharakters · 8. Abschnitt · Voraussetzungen für die Erteilung einer bundesweiten Zulassung
-- [§ 28d to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/10.md): Sonderregelungen für bundesweite Zulassungen · 8a. Abschnitt · Formelle und materielle Voraussetzungen für die Erteilung der Zulassung · Sonderbestimmungen für zusammengefasste Zulassungen · 9. Abschnitt · Anwendung des AVG und des VStG · Vollziehung · Übergan …
-- [§ 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/11.md): Inkrafttreten
+- [§ 28d to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/10.md): Sonderregelungen für bundesweite Zulassungen · 8a. Abschnitt · Formelle und materielle Voraussetzungen für die Erteilung der Zulassung · Sonderbestimmungen für zusammengefasste Zulassungen · 9. Abschnitt · Anwendung des AVG und des VStG · Vollziehung
+- [§ 32 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prr-g/11.md): Übergangsbestimmungen · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

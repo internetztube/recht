@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 132/2007. [in force today (official)](ht
 ## § 1 KKV
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die gewerbsmäßige Beförderung von Gütern, deren Be- und Entladeort innerhalb Österreichs liegt, durch Güterkraftverkehrsunternehmer mit Sitz im Ausland (Kabotage) gemäß der Verordnung (EWG) Nr. 3118/93 des Rates vom 25. Oktober 1993 zur Festlegung der Bedingungen für die Zulassung von Verkehrsunternehmen zum Güterkraftverkehr innerhalb eines Mitgliedstaats, in dem sie nicht ansässig sind, ABl. L Nr. 279 vom 12.11.1993, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 484/2002 des Europäischen Parlaments und des Rates vom 1. März 2002, ABl. L Nr. 76 vom 19.03.2002, S. 1.
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087863)
 
 ## § 2 KKV
 **Verfahren zur Ausgabe der Kontrollblätter**
@@ -16,7 +16,7 @@ Version since 2007-07-18
 - 4. die Anzahl der benötigten Kontrollblätter.
 (2) Die Kontrollblätter sind für einen Gültigkeitszeitraum von 60 Tagen pro Kalenderjahr auszustellen.
 (3) Sollte innerhalb der Gültigkeitsdauer der Kontrollblätter keine Kabotagetätigkeit durchgeführt werden, dürfen neue Kontrollblätter für einen anderen Zeitraum nur ausgegeben werden, wenn die leeren, ungenützten Kontrollblätter an die Ausgabebehörde retourniert wurden.
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087864)
 
 ## § 3 KKV
 **Handhabung der Kontrollblätter**
@@ -29,7 +29,7 @@ Version since 2007-07-18
 - 5. der jeweilige Entladeort;
 - 6. das Datum der Ausreise des Fahrzeuges aus Österreich.
 (3) Die Kontrollblätter sind nur gültig in Verbindung mit einer Gemeinschaftslizenz gemäß der Verordnung (EWG) Nr. 881/92 des Rates vom 26. März 1992 über den Zugang zum Güterkraftverkehrsmarkt in der Gemeinschaft für Beförderungen aus oder nach einem Mitgliedstaat oder durch einen oder mehrere Mitgliedstaaten, ABl. L 95 vom 09.04.1992, S. 1, geändert durch die Verordnung (EG) Nr. 484/2002 des Europäischen Parlaments und des Rates vom 01.03.2002, ABl. L 76 vom 19.3.2002, S. 1, die Beitrittsakte Österreichs, Finnlands und Schwedens, angepasst durch den Beschluss 95/1/EG, Euratom, EGKS des Rates, ABl. L 1 vom 01.01.1995, S.1, ABl. C 241 vom 29.8.1994, S.21, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. L 236 vom 23.09.2003, S. 33.
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087865)
 Decisions (1 of 1):
 - [OGH 4Ob139/04a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/07/JJT_20040706_OGH0002_0040OB00139_04A0000_000.md) 2004-07-06 [before current version]: … hrer Verpackung nur dann zulässig ist, wenn die Angaben gemäß § 4 Abs 1 Z 9 KKV aus Gründen des Umfangs oder der Form weder auf der Ware noch auf ihr beigefügten Packungsbeilagen, Aufkleber etc angebracht werden können (§ 3 Abs 5 KKV). Im Einklang damit wird der Beklagten verboten, Kosmetikprodukte feilzuhalten und in Verkehr zu setzen, die nicht entsprechend der Kosmetikkennzeichnungsverordnung gekennzeichnet sind, indem die Angabe der Bestandteile und/oder die deutschsprachige Angabe de …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KKV%20%C2%A73)
@@ -37,7 +37,7 @@ Decisions (1 of 1):
 ## § 4 KKV
 **In-Kraft-Treten**
 § 4. Die Verordnung tritt ein Monat nach ihrer Kundmachung in Kraft.
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087866)
 Decisions (1 of 1):
 - [OGH 4Ob139/04a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/07/JJT_20040706_OGH0002_0040OB00139_04A0000_000.md) 2004-07-06 [before current version]: Sie habe damit gegen § 4 Abs 3 KKV und gegen § 1 UWG verstoßen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KKV%20%C2%A74)
@@ -49,7 +49,7 @@ Vorderseite
 /Dokumente/Bundesnormen/NOR40087867/image001.png
 Rückseite
 /Dokumente/Bundesnormen/NOR40087867/image002.png
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087867)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

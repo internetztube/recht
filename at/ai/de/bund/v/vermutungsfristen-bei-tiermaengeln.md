@@ -4,12 +4,12 @@ Ordinance, first published BGBl. Nr. 472/1972. [in force today (official)](https
 
 ## § 1 Vermutungsfristen bei Tiermängeln
 § 1. Die Vermutung, daß ein Tier schon vor der Übergabe krank gewesen ist, tritt bei den in der Anlage angeführten Tierarten ein, wenn die dort angeführten Krankheiten und Mängel innerhalb der bei der betreffenden Krankheit oder dem betreffenden Mangel angeführten Frist hervorkommen.
-Version since 1973-01-01
+Version since 1973-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028964)
 
 ## § 2 Vermutungsfristen bei Tiermängeln
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 1973 in Kraft; mit Ablauf des 31. Dezember 1972 verliert die Verordnung des Justizministers im Einvernehmen mit dem Ackerbauminister vom 10. November 1916, RGBl. Nr. 384, über die Vermutungsfristen bei Viehmängel ihre Wirksamkeit.
 (2) Diese Verordnung gilt nicht, wenn ein Tier schon vor dem 1. Jänner 1973 übergeben worden ist. In diesem Fall richtet sich die Frist nach der Verordnung des Justizministers im Einvernehmen mit dem Ackerbauminister vom 10. November 1916, RGBl. Nr. 384.
-Version since 1973-01-01
+Version since 1973-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028965)
 
 ## Anl. 1 Vermutungsfristen bei Tiermängeln
 **Anlage**
@@ -46,7 +46,7 @@ Version since 1973-01-01
 | 3. Zitterkrankheit (Aviäre Encephalomyelitis) | 10 Tage |
 | 4. Geflügelpocken (Pockendiphteroid) | 7 Tage |
 | 5. Atypische Geflügelpest (Newcastle Krankheit) | 5 Tage |
-Version since 1973-01-01
+Version since 1973-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

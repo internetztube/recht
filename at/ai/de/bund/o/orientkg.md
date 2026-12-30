@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 20/2003. [in force today (official)](ht
 **Gesetzlich anerkannte orientalisch-orthodoxe Kirchen**
 § 1. (1) Die Armenisch-apostolische Kirche in Österreich und die Syrisch-orthodoxe Kirche in Österreich, welche im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes jeweils anerkannte Kirchen im Sinne des Artikels 15 des Staatsgrundgesetzes, RGBl. Nr. 142/1867, über die allgemeinen Rechte der Staatsbürger sind, haben die Stellung von Körperschaften des öffentlichen Rechts.
 (2) Die Koptisch-orthodoxe Kirche in Österreich ist eine anerkannte Kirche im Sinne des Artikels 15 des Staatsgrundgesetzes, RGBl. Nr. 142/1867, über die allgemeinen Rechte der Staatsbürger; es kommt ihr die Stellung einer Körperschaft des öffentlichen Rechts zu.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040441)
 
 ## § 2 OrientKG
 **Orientalisch-orthodoxe Kirchenkommission**
@@ -16,7 +16,7 @@ Version since 2003-04-26
 - 2. das kirchliche Begutachtungsrecht im Sinne des § 14 des Bundesgesetzes, BGBl. Nr. 182/1961, über äußere Rechtsverhältnisse der Evangelischen Kirche, unbeschadet des Begutachtungsrechts jeder einzelnen Kirche,
 - 3. Abgabe einer Stellungnahme gegenüber der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Kultur vor der Anerkennung einer anderen orientalisch-orthodoxen Kirche.
 (3) Die orientalisch-orthodoxe Kirchenkommission hat ihre Beschlüsse einstimmig zu fassen.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040442)
 Decisions (1 of 1):
 - [VfGH B516/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/12/JFT_09908784_09B00516_00.md) 2009-12-16: Keine Bedenken gegen das Erfordernis einer Mindestanzahl von 2 Promille der Bevölkerung an Angehörigen einer Religionsgemeinschaft für die gesetzliche Anerkennung als Kirche oder Religionsgesellschaft im Hinblick auf das Gleichheitsrecht an … | cites: … e Armenisch-apostolische Kirche, ihre Anerkennung bereits durch ein Allerhöchstes Handschreiben vom 19. Juni 1783 erlangt hat, war dies beispielsweise für die Einrichtung einer orientalisch-orthodoxen Kirchenkommission (§2 OrientKG), die unter anderem für den Religionsunterricht zuständig ist und ihre Beschlüsse einstimmig zu fassen hat, zwingend notwendig.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=OrientKG%20%C2%A72)
@@ -31,7 +31,7 @@ Decisions (1 of 1):
 die §§ 17 bis 19 über Militärseelsorge, Krankenseelsorge und Gefangenenseelsorge.
 (2) Bei der Anwendung der im Abs. 1 genannten Bestimmungen ist auf die besondere Struktur, die Mitgliederzahl und den Amtsbereich der anerkannten orientalisch-orthodoxen Kirchen in Österreich Bedacht zu nehmen.
 (3) Den anerkannten orientalisch-orthodoxen Kirchen in Österreich steht das Recht zu, nach Maßgabe der innerkirchlichen Vorschriften von ihren jeweiligen Angehörigen Beiträge innerkirchlich einzuheben und über diese bzw. deren Erträgnisse im Rahmen der Ordnung und Verwaltung der inneren Angelegenheiten frei zu verfügen.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040443)
 
 ## § 4 OrientKG
 **Verfassung in Bezug auf äußere Angelegenheiten**
@@ -50,7 +50,7 @@ Version since 2003-04-26
 - 5. die Art der Aufbringung der für die ökonomischen Bedürfnisse der Kirchengemeinde erforderlichen Mittel;
 - 6. das Verfahren bei Änderung der Satzung der Kirchengemeinde.
 Die Verfassung einer anerkannten orientalisch-orthodoxen Kirche und die Satzung einer Kirchengemeinde unterliegen der Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Kultur.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040444)
 
 ## § 5 OrientKG
 **Anzeigepflichten**
@@ -62,7 +62,7 @@ Version since 2003-04-26
 (3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat das Einlangen der Anzeige bei Erfüllung der gesetzlichen Voraussetzungen zu beurkunden.
 (4) Die Bestellung der vertretungsbefugten Organe wird für den staatlichen Bereich mit Beginn des auf den Tag des Einlangens der Anzeige (Abs. 1 Z 1und 2) folgenden Tages wirksam.
 (5) Entspricht die Anzeige nicht den gesetzlichen Voraussetzungen oder weist die Bestellung infolge Verstoßes gegen innerkirchliche Vorschriften schwer wiegende Mängel auf, so hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur unter Setzung einer angemessenen Nachfrist zur Behebung der Mängel aufzufordern; bei fruchtlosem Verstreichen der gesetzten Frist oder bei offenbarer Aussichtslosigkeit einer solchen Aufforderung ist die Entgegennahme der Anzeige mit Bescheid abzulehnen. Ein schwer wiegender Mangel liegt dann vor, wenn die Einhaltung der innerkirchlichen Vorschriften die Bestellung einer anderen Person zur Folge gehabt hätte oder doch zur Folge haben hätte können.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040445)
 
 ## § 6 OrientKG
 **Rechtspersönlichkeit der Gemeinden**
@@ -70,17 +70,17 @@ Version since 2003-04-26
 (2) Künftig zu errichtende Kirchengemeinden erlangen für den staatlichen Bereich ebenfalls Rechtspersönlichkeit des öffentlichen Rechts mit dem Tag des Einlangens der vom vertretungsbefugten Organ der Kirche ausgefertigten Anzeige beim Bundesministerium für Bildung, Wissenschaft und Kultur, welches das Einlangen schriftlich zu bestätigen hat. Dieser Anzeige ist die Satzung der Kirchengemeinde gemäß § 4 Abs. 2 anzuschließen.
 (3) Änderungen in der Person des oder der Vertretungsberechtigten sind ebenfalls dem Bundesministerium für Bildung, Wissenschaft und Kultur anzuzeigen.
 (4) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat die im Abs. 1 genannten Kirchengemeinden nach Anhören des vertretungsbefugten Organs der Kirche binnen drei Monaten nach In-Kraft-Treten dieses Bundesgesetzes durch Kundmachung im Bundesgesetzblatt zu bezeichnen. Ebenso sind die gemäß Abs. 2 errichteten Kirchengemeinden im Bundesgesetzblatt zu bezeichnen.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040446)
 
 ## § 7 OrientKG
 **Mitteilungspflicht**
 § 7. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur hat jedermann Auskunft über die Anschrift einer anerkannten Kirche (Kirchengemeinde) und über deren nach außen vertretungsbefugte Organe zu erteilen. Ferner ist auf Antrag einer anerkannten Kirche (Kirchengemeinde) oder auch sonst von Personen oder Institutionen, die ein berechtigtes Interesse glaubhaft machen, eine Bestätigung darüber auszustellen, wer zur Vertretung nach außen befugt ist.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040447)
 
 ## § 8 OrientKG
 **Schlussbestimmung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Kultur betraut. Die Zuständigkeit anderer Bundesminister zur Vollziehung der im § 3 genannten Vorschriften bleibt unberührt.
-Version since 2003-04-26
+Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040448)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

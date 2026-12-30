@@ -4,17 +4,17 @@ Ordinance, first published BGBl. Nr. 157/1979. [in force today (official)](https
 
 ## § 1 Ausübungsvorschriften für Adressenbüros
 § 1. Diese Verordnung gilt für Gewerbetreibende, die die Tätigkeiten eines Adressenbüros ausüben. Die Tätigkeiten eines Adressenbüros im Sinne dieser Verordnung sind das Sammeln und die Bekanntgabe von Adressen von bebauten und unbebauten Grundstücken, Wohnungen, Geschäftsräumen und Unternehmen, wobei die Bekanntgabe dieser Adressen den Hinweis einschließt, daß der über die an diesen Adressen befindlichen bebauten und unbebauten Grundstücke, Wohnungen, Geschäftsräume und Unternehmen Verfügungsberechtigte die Schließung eines Kauf-, Tausch-, Bestand- oder eines sonstigen den Gebrauch oder die Nutzung betreffenden Vertrages beabsichtigt.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072426)
 
 ## § 2 Ausübungsvorschriften für Adressenbüros
 § 2. (1) Bei der Gewerbeausübung, insbesondere bei Ankündigungen, haben die Gewerbetreibenden unmißverständlich darauf hinzuweisen, daß sie die Tätigkeiten eines Adressenbüros ausüben.
 (2) Bei einer Mehrzahl von die Gewerbeausübung betreffenden Inseraten von Adressenbüros in periodischen Druckschriften muß nicht jedes Inserat den Hinweis gemäß Abs. 1 enthalten; solche Inserate müssen jedoch erkennen lassen, daß sie von Adressenbüros stammen.
 (3) In den für den Verkehr mit Kunden bestimmten Geschäftsräumen von Adressenbüros ist ersichtlich zu machen, daß sich der Kunde in einem Adressenbüro befindet und daher keine Vermittlung von Kauf-, Tausch-, Bestand- oder sonstigen den Gebrauch oder die Nutzung betreffenden Verträgen hinsichtlich der an den bekanntgegebenen Adressen befindlichen Objekte erfolgen darf; weiters ist ersichtlich zu machen, daß keine Bekanntgabe von Adressen von freien Hausbesorgerwohnungen (Hausbesorgerposten) erfolgen darf.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072427)
 
 ## § 3 Ausübungsvorschriften für Adressenbüros
 § 3. Die Tätigkeiten gemäß § 1 sind Dienstleistungen, hinsichtlich der das Aufsuchen von Privatpersonen und die Entgegennahme von Bestellungen bei Privatpersonen außerhalb der Betriebsstätte oder Wohnung des Gewerbetreibenden verboten sind.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072428)
 
 ## § 4 Ausübungsvorschriften für Adressenbüros
 § 4. (1) Eine Adresse darf der Gewerbetreibende nur unter der Voraussetzung bekanntgeben, daß er mit dem Verfügungsberechtigten über das an der betreffenden Adresse befindliche Objekt eine schriftliche Vereinbarung über die Bekanntgabe dieser Adresse geschlossen hat, in der dieser erklärt,
@@ -25,7 +25,7 @@ Version since 1979-07-01
 - 5. für welchen Zeitraum diese Vereinbarung gilt.
 (2) Dem Gewerbetreibenden ist es untersagt, eine Vereinbarung (Abs. 1) zu schließen, deren Dauer (Abs. 1 Z 5) mehr als drei Monate beträgt. Die Mitteilung, daß die Vereinbarung weiterhin aufrecht bleibt (§ 6 Z 2), darf nur entgegengenommen werden, wenn darin keine Verlängerung des Zeitraumes, für den die Vereinbarung gilt (Abs. 1 Z 5), enthalten ist.
 (3) Der Gewerbetreibende hat die Vereinbarung (Abs. 1) sowie allfällige Mitteilungen, daß diese Vereinbarung weiterhin aufrecht bleibt (§ 6 Z 2), durch mindestens ein Jahr ab der Schließung der Vereinbarung aufzubewahren.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072429)
 
 ## § 5 Ausübungsvorschriften für Adressenbüros
 § 5. (1) Bei der Bekanntgabe einer Adresse hat der Gewerbetreibende dem Kunden nachweislich schriftlich zur Kenntnis zu bringen:
@@ -38,21 +38,21 @@ Er hat dem Kunden hierüber ein Duplikat auszuhändigen; außerdem hat er dem Ku
 (3) Dem Gewerbetreibenden ist es untersagt, das Entgelt für noch nicht dem Kunden bekanntgegebene Adressen entgegenzunehmen. Er darf jeweils das Entgelt nur Zug um Zug mit der Bekanntgabe einer Adresse für die bekanntgegebene Adresse entgegennehmen.
 (4) Dem Gewerbetreibenden ist es untersagt, Vereinbarungen zu schließen, die über die gemäß Abs. 2 zulässige Bekanntgabe einer Adresse hinaus die zukünftige Bekanntgabe weiterer Adressen an den Kunden betreffen.
 (5) Dem Gewerbetreibenden ist es untersagt, einem Kunden entgeltlich ein anderes Adressenbüro oder einen Immobilienmakler bekanntzugeben.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072430)
 
 ## § 6 Ausübungsvorschriften für Adressenbüros
 § 6. Wurde eine Adresse bereits bekanntgegeben, so darf dieselbe Adresse einem anderen Kunden nur dann bekanntgegeben werden,
 - 1. wenn seit der vorherigen Bekanntgabe der Adresse mindestens eine Woche verstrichen ist und
 - 2. wenn der über das an der betreffenden Adresse befindliche Objekt Verfügungsberechtigte dem Gewerbetreibenden nach Ablauf der unter Z 1 angeführten Frist schriftlich mitgeteilt hat, daß die Vereinbarung (§ 4) weiterhin aufrecht bleibt.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072431)
 
 ## § 7 Ausübungsvorschriften für Adressenbüros
 § 7. Die Gewerbetreibenden haben denjenigen, mit denen eine Vereinbarung gemäß § 4 besteht, die Einstellung oder das Ruhen der Gewerbeausübung rechtzeitig, spätestens aber drei Wochen vorher, anzuzeigen.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072432)
 
 ## § 8 Ausübungsvorschriften für Adressenbüros
 § 8. Diese Verordnung tritt mit 1. Juli 1979 in Kraft.
-Version since 1979-07-01
+Version since 1979-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072433)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

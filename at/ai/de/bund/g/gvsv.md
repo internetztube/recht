@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 151/2023. [in force today (official)](ht
 ## § 1 GVSV
 **Regelungsgegenstand**
 § 1. Diese Verordnung regelt nähere Bestimmungen zur Durchführung der Überprüfung des Gasversorgungsstandards, zu den Erhebungsmodalitäten und zur Art der erforderlichen Nachweise gemäß § 121 Abs. 5 Gaswirtschaftsgesetz 2011 (GWG 2011), BGBl. I Nr. 107/2011. Weiters werden nähere Bestimmungen zur Vorhaltung von Gasmengen für Stromerzeugungsanlagen gemäß § 75 Elektrizitätswirtschaftsgesetz (ElWG), BGBl. I Nr. 91/2025, erlassen.
-Version since 2026-07-03 (BGBl. II Nr. 163/2026)
+Version since 2026-07-03 (BGBl. II Nr. 163/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278976)
 NOTE: in force only until 2027-04-01
 NOTE: new version from 2027-04-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278977)
 
@@ -20,7 +20,7 @@ NOTE: new version from 2027-04-01: [future text](https://www.ris.bka.gv.at/Dokum
 - 4. „mittlere Unternehmen“ Unternehmen mit höchstens 249 Beschäftigten und mit einem Umsatz von höchstens 50 Millionen Euro oder einer Bilanzsumme von höchstens 43 Millionen Euro, soweit sie nicht kleine Unternehmen sind.
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 Abs. 1 und Abs. 4 GWG 2011.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
-Version since 2023-08-01
+Version since 2023-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253017)
 
 ## § 3 GVSV
 **Überprüfung der Einhaltung der Standards**
@@ -30,7 +30,7 @@ Version since 2023-08-01
 (2) Zur Überprüfung der Einhaltung der gemäß § 75 ElWG normierten Standards sind von Betreibern von Erzeugungsanlagen mit einer Engpassleistung von 50 MW oder mehr jährlich zum 31. August für den folgenden Winter (Erhebungszeitraum von 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr) an die Regulierungsbehörde folgende Daten zu übermitteln:
 - 1. der Gasbezug der letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr, aus dem öffentlichen Netz;
 - 2. die gesamte Brutto-Stromerzeugung der letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr, sowie bei Anlagen mit Kraft-Wärme-Kopplung darüber hinaus die Netto-Wärmeerzeugung und die Wärmeabgabe sowie der jeweils hierfür notwendige Gaseinsatz, jeweils getrennt nach Kraftwerksblöcken und Primärenergieträgern für die letzten drei Jahre, jeweils im Zeitraum 1. Oktober, 6 Uhr, bis 1. März, 6 Uhr.
-Version since 2026-07-03 (BGBl. II Nr. 163/2026)
+Version since 2026-07-03 (BGBl. II Nr. 163/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278978)
 NOTE: in force only until 2027-04-01
 NOTE: new version from 2027-04-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278979)
 
@@ -46,13 +46,13 @@ NOTE: new version from 2027-04-01: [future text](https://www.ris.bka.gv.at/Dokum
 (3) Im Falle von Verträgen mit Erfüllungsort im Ausland und bei Nutzung ausländischer Speicher sind die Transportverträge anzugeben, über welche die entsprechende Menge und Leistung nach Österreich transportiert wird.
 (4) Nachweise gemäß § 4 Abs. 1 und § 75 Abs. 3 ElWG können auch durch den jeweiligen Vorlieferanten erbracht werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 163/2026)
-Version since 2026-07-03 (BGBl. II Nr. 163/2026)
+Version since 2026-07-03 (BGBl. II Nr. 163/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278980)
 
 ## § 5 GVSV
 **Datenübermittlung**
 § 5. (1) Die Daten gemäß § 3 müssen über ein von der E-Control zur Verfügung gestelltes Formular bis 31. August gemeldet werden.
 (2) Sämtliche Daten, die zur Berechnung der in Abs. 1 in Verbindung mit § 3 aufgelisteten Kennzahlen notwendig sind, hat der Versorger für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
-Version since 2023-08-01
+Version since 2023-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253020)
 
 ## § 6 GVSV
 **Inkrafttreten**
@@ -60,7 +60,7 @@ Version since 2023-08-01
 (2) § 3 Abs. 2 und § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 269/2024 treten mit dem der Kundmachung folgenden Tag in Kraft. Nachweise gemäß § 4 Abs. 5 haben für den Erhebungszeitraum 1. Oktober 2024, 6 Uhr, bis 1. März 2025, 6 Uhr, binnen fünf Arbeitstagen nach Inkrafttreten dieser Bestimmung zu erfolgen.
 (3) § 4 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 210/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1, § 3, § 4 und § 6 in der Fassung der Verordnung BGBl. II Nr. 163/2026 treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 zweiter Satz und § 3 Abs. 2 treten am 1. April 2027, 6 Uhr, außer Kraft.
-Version since 2026-07-03 (BGBl. II Nr. 163/2026)
+Version since 2026-07-03 (BGBl. II Nr. 163/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278981)
 
 ## Anl. 1 GVSV
 **Anlage 1**
@@ -81,7 +81,7 @@ Version since 2026-07-03 (BGBl. II Nr. 163/2026)
 | 88.10 | Soziale Betreuung älterer Menschen und Behinderter |
 | 88.91 | Tagesbetreuung von Kindern |
 | 88.99 | Sonstiges Sozialwesen a.n.g. |
-Version since 2023-08-01
+Version since 2023-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253022)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

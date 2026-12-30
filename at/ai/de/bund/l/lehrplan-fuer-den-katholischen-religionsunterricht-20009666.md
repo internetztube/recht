@@ -4,13 +4,13 @@ Notice, first published BGBl. II Nr. 299/2016. [in force today (official)](https
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Kollegs für Elementarpädagogik
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Kollegs für Elementarpädagogik wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten hinsichtlich der 1. Semester mit Wirksamkeit vom 1. September 2016, hinsichtlich der 2. Semester mit Wirksamkeit vom 1. Februar 2017 und hinsichtlich der weiteren Semester jeweils mit Wirksamkeit vom 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend an die Stelle der Bekanntmachung BGBl. Nr. 130/1995.
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187301)
 
 ## § 2 Lehrplan für den katholischen Religionsunterricht an Kollegs für Elementarpädagogik
 § 2. In der Anlage (Lehrplan des Kollegs für Kindergartenpädagogik [einschließlich des Kollegs für Berufstätige]) zur Verordnung des Bundesministers für Unterricht und Kunst über den Lehrplan des Kollegs für Kindergartenpädagogik, BGBl. Nr. 906/1994, zuletzt geändert durch die Verordnung BGBl II Nr. 173/2007, lautet in Abschnitt VI (Lehrpläne für den Religionsunterricht) die Z 1 (Katholischer Religionsunterricht):
   - „1. Katholischer Religionsunterricht:
 Siehe die Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.“
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187302)
 
 ## Anl. 1 Lehrplan für den katholischen Religionsunterricht an Kollegs für Elementarpädagogik
 **Anlage**
@@ -106,7 +106,7 @@ Die Schülerinnen und Schüler können zentrale Anliegen religiöser Erziehung b
 - – Religiöse Familienkulturen in ihrer Vielfalt und Heterogenität
 - – Elternarbeit zu religiöser Erziehung und interreligiöser Begegnung
 - – Zusammenarbeit mit dem Kindergartenerhalter und der Pfarre
-Version since 2016-09-01
+Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187303)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

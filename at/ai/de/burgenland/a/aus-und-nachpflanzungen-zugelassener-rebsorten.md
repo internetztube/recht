@@ -35,7 +35,7 @@ Tafeltrauben:
 - 2. Königin der Weingarten
 - 3. Gutedel
 - 4. Kardinal
-Version since 1979-07-28
+Version since 1979-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002302)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

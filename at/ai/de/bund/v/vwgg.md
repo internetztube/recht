@@ -19,11 +19,11 @@ Open the part you need:
 - [§ 43 to § 46](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/13.md): Wiederaufnahme des Verfahrens · Wiedereinsetzung in den vorigen Stand
 - [§ 47 to § 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/14.md): Aufwandersatz
 - [§ 50 to § 53](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/15.md)
-- [§ 54 to § 58](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/16.md)
-- [§ 59 to § 63](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/17.md): Verfahrenshilfe · Anzuwendendes Recht · Vollstreckung
-- [§ 64 to § 67](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/18.md): 2. Unterabschnitt · Einleitung des Verfahrens · Verhandlung · Erkenntnis
-- [§ 68 to § 72](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/19.md): Kosten · Verfahrenshilfe · Ergänzende Bestimmungen · 3. Unterabschnitt · 4. Unterabschnitt
-- [§ 73 to § 78](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/20.md): 5. Unterabschnitt · III. ABSCHNITT · Vollziehung
+- [§ 54 to § 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/16.md)
+- [§ 58 to § 62](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/17.md): Verfahrenshilfe · Anzuwendendes Recht
+- [§ 63 to § 66](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/18.md): Vollstreckung · 2. Unterabschnitt · Einleitung des Verfahrens · Verhandlung
+- [§ 67 to § 71](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/19.md): Erkenntnis · Kosten · Verfahrenshilfe · Ergänzende Bestimmungen · 3. Unterabschnitt
+- [§ 72 to § 78](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/20.md): 4. Unterabschnitt · 5. Unterabschnitt · III. ABSCHNITT · Vollziehung
 - [§ 79 to Art. 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgg/21.md): Inkrafttreten · Verweisungen · Artikel 25
 
 ---

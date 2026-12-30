@@ -7,7 +7,7 @@ Federal act, first published BGBl. Nr. 113/1930. [in force today (official)](htt
 - a) bewirken sollen, daß in einem Betrieb nur Angehörige einer bestimmten Berufsvereinigung oder anderen freiwilligen Vereinigungen beschäftigt werden;
 - b) verhindern sollen, daß in einem Betrieb Personen beschäftigt werden, die keiner Berufsvereinigung oder die einer bestimmten Berufsvereinigung oder anderen freiwilligen Vereinigung angehören.
 (2) Die Bestimmung des Absatzes 1 findet auf Vereinbarungen, die sich auf land- und forstwirtschaftliche Arbeiter beziehen, nicht unmittelbar Anwendung, gilt aber als grundsätzliche Vorschrift, deren Ausführung der Landesgesetzgebung obliegt (Artikel 12, Absatz 1, Z 4, des Bundesverfassungsgesetzes in der Fassung von 1929), auch für solche Vereinbarungen.
-Version since 1930-04-22
+Version since 1930-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092665)
 
 ## § 2 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 § 2. (1) Dem Arbeitgeber ist es untersagt, Vereins- oder Parteibeiträge von dem dem Arbeitnehmer gebührenden Entgelt abzuziehen oder bei der Auszahlung des Entgeltes in Empfang zu nehmen. Diesem Verbot unterliegen nicht Beiträge für kollektivvertragsfähige Berufsvereinigungen, Beiträge und Spenden für Wohlfahrtseinrichtungen in einem Betrieb, die Zwecken der Versorgung, der Hilfeleistung in Notfällen und Notständen, der Beihilfe für Urlaub und der Entschädigung für den Verdienstentgang an arbeitsfreien Tagen gewidmet und ausschließlich für Personen, die dem Betrieb angehören oder angehört haben oder für deren Familienmitglieder bestimmt sind, sofern die Leistungen dieser Wohlfahrtseinrichtungen den angeführten Personen ohne Unterschied ihrer Zugehörigkeit zu einer bestimmten politischen Partei oder Berufsvereinigung nach gleichen Grundsätzen gewährt werden. Sofern es sich nicht um satzungsgemäß geregelte Wohlfahrtseinrichtungen oder um Beiträge an kollektivvertragsfähige Berufsvereinigungen handelt, hat jeder Betriebsangehörige das Recht, in die Verwaltung oder Verrechnung dieser Abzüge und Spenden Einsicht zu nehmen.
@@ -16,45 +16,45 @@ Version since 1930-04-22
 (4) Die in den Abs. 1 und 2 genannten, vom Arbeitgeber abgezogenen oder in Empfang genommenen Beiträge und Spenden stellen ein ihm anvertrautes Gut dar.
 (5) Als Arbeitnehmer im Sinne des Abs. 1 sind auch die Angestellten des Bundes sowie die im § 2 lit. b des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr. 88/1948, genannten Lehrer anzusehen, selbst wenn sie mit behördlichen Aufgaben betraut sind.
 (6) Gemäß Artikel 12 Absatz 1 Ziffer 4 und Artikel 12 Absatz 1 Ziffer 9 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gelten die Bestimmungen der Abs. 1, 2 und 3 als grundsätzliche Vorschriften, deren Ausführung der Landesgesetzgebung obliegt, für land- und forstwirtschaftliche Arbeiter und für Angestellte der Länder, die behördliche Aufgaben zu besorgen haben.
-Version since 1954-08-28 (BGBl. Nr. 196/1954)
+Version since 1954-08-28 (BGBl. Nr. 196/1954), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092666)
 
 ## § 3 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 (Anm.: § 3 Änderung des Gesetzes über die Errichtung von Einigungsämtern und über kollektive Arbeitsverträge, StGBl. Nr. 16/1920)
-Version since 1930-04-22
+Version since 1930-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092667)
 
 ## § 4 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 § 4. (1) Wer in der Absicht, zu bewirken, daß in einem Betrieb nur Angehörige einer bestimmten Berufsvereinigung oder anderen freiwilligen Vereinigung oder nur Arbeitnehmer, die keiner Berufsvereinigung angehören, beschäftigt werden, oder in der Absicht zu verhindern, daß in einem Betrieb Personen beschäftigt werden, die keiner Berufsvereinigung oder die einer bestimmten Berufsvereinigung oder anderen freiwilligen Vereinigung angehören, Arbeitgeber oder Arbeitnehmer, an der Ausführung ihres freien Entschlusses, Arbeit zu geben oder zu nehmen, durch Mittel der Einschüchterung oder Gewalt hindert, wird, sofern die Handlung nicht nach einer anderen Bestimmung strenger strafbar ist, wegen gerichtlich strafbarer Handlungen, die mit mehr als sechsmonatiger Freiheitsstrafe bedroht sind, mit Ausnahme jener strafbaren Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen bestraft.
 (2) Ebenso wird bestraft, wer einen Arbeitnehmer durch Mittel der Einschüchterung oder Gewalt nötigt, einer Berufsvereinigung oder anderen freiwilligen Vereinigung beizutreten oder aus einer solchen auszutreten.
-Version since 1975-01-01 (BGBl. Nr. 422/1974)
+Version since 1975-01-01 (BGBl. Nr. 422/1974), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092668)
 
 ## § 6 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 (Anm.: § 6 Änderung des Gesetzes betreffend strafrechtliche Bestimmungen zum Schutze der Wahl- und Versammlungsfreiheit, RGBl. Nr. 17/1907)
-Version since 1930-04-22
+Version since 1930-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092670)
 
 ## § 7 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 § 7. (1) Die Bestimmungen des § 2, Absatz 1 und 2, treten, soweit sie unmittelbar anwendbar sind, am 1. August 1930, die übrigen unmittelbar anwendbaren Vorschriften dieses Gesetzes am achten der Kundmachung des Gesetzes folgenden Tage in Kraft.
 (2) Die Frist für die Erlassung der Ausführungsgesetze der Länder zu § 1, Absatz 2, und § 2, Absatz 3 und 4, dieses Gesetzes wird mit sechs Monaten festgesetzt. Der Beginn der Wirksamkeit der Ausführungsgesetze ist in allen Bundesländern mit 1. Jänner 1931 festzusetzen.
 (3) Die Bestimmungen des § 1 und des § 2, Absatz 2, sind auch auf Vereinbarungen anzuwenden, die vor Beginn der Wirksamkeit der angeführten Bestimmungen oder – soweit sie nur als grundsätzliche Vorschriften gelten – vor Beginn der Wirksamkeit der Ausführungsgesetze abgeschlossen worden sind.
 (Anm.: Abs. 4 betrifft StGBl. Nr. 16/1920)
-Version since 1930-04-22
+Version since 1930-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092671)
 
 ## § 8 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 § 8. Mit der Vollziehung der unmittelbar anwendbaren Vorschriften dieses Bundesgesetzes und mit der Wahrnehmung der Rechte des Bundes (Artikel 15 Absatz 8 des Bundes-Verfassungsgesetzes in der Fassung von 1929) in den Angelegenheiten des § 1 Abs. 2 und des § 2 Abs. 6 dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 1954-08-28 (BGBl. Nr. 196/1954)
+Version since 1954-08-28 (BGBl. Nr. 196/1954), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092672)
 
 ## Art. 2 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 **Artikel II.**
 **(Anm.: aus BGBl. Nr. 196/1954, zu § 2, BGBl. Nr. 113/1930)**
 (1) Bisher eingehaltene Beiträge für kollektivvertragsfähige Berufsvereinigungen gelten als zu Recht abgezogen oder in Empfang genommen.
 (2) Die Bestimmungen des Abs. 1 gelten für die in Art. I Z 1 (§ 2 Abs. 6) genannten Dienstnehmer als grundsätzliche Vorschriften, deren Ausführung der Landesgesetzgebung obliegt (Artikel 12 Absatz 1 Ziffer 4 und Ziffer 9 des Bundes-Verfassungsgesetzes in der Fassung von 1929).
-Version since 1954-08-28
+Version since 1954-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160961)
 
 ## Art. 3 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 **Artikel III.**
 **(Anm.: aus BGBl. Nr. 196/1954, zu § 2, BGBl. Nr. 113/1930)**
 (1) Die Frist für die Erlassung der Ausführungsgesetze der Länder zu Art. I Z 1, soweit er sich auf land- und forstwirtschaftliche Arbeiter und auf Angestellte der Länder, die behördliche Aufgaben zu besorgen haben, bezieht und zu Art. II Abs. 2 dieses Bundesgesetzes wird mit sechs Monaten festgesetzt.
 (Anm.: Abs. 2 Vollziehung)
-Version since 1954-08-28
+Version since 1954-08-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160962)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

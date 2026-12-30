@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und 
 type: "verordnungen"
 first_published: "BGBl. Nr. 445/1991"
 source_id: "10012077"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012077"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

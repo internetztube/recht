@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 390/1997. [in force today (official)](ht
 ## § 1 Sitz der Eichämter und Umfang ihrer fachlichen Befugnisse
 § 1. Der Sitz der Eichämter wird wie folgt bestimmt:
 Bregenz, Eisenstadt, Graz, Innsbruck, Klagenfurt, Krems an der Donau, Linz, Salzburg, Wien
-Version since 1998-01-01
+Version since 1998-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157572)
 
 ## § 2 Sitz der Eichämter und Umfang ihrer fachlichen Befugnisse
 § 2. Die fachlichen Befugnisse der Eichämter umfassen
@@ -17,13 +17,13 @@ Version since 1998-01-01
 - 4. die eichpolizeiliche Revision (§ 51, mit Ausnahme von Abs. 2 erster Gedankenstrich, sowie §§ 52, 54 und 55 MEG),
 - 5. die Zulassung von öffentlichen Wägeanstalten (§ 62a Abs. 1 MEG) und
 - 6. die Prüfung und Vereidigung der Wäger öffentlicher Wägeanstalten (§ 62a Abs. 5 MEG).
-Version since 2023-12-06 (BGBl. II Nr. 355/2023)
+Version since 2023-12-06 (BGBl. II Nr. 355/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257372)
 
 ## § 3 Sitz der Eichämter und Umfang ihrer fachlichen Befugnisse
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Sitz der Eichämter und den Umfang ihrer fachlichen Befugnisse, BGBl. Nr. 320/1990, zuletzt geändert durch die Verordnung BGBl. Nr. 423/1995, außer Kraft.
 (3) § 2 in der Fassung der Verordnung BGBl. II Nr. 355/2023 tritt an dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2023-12-06 (BGBl. II Nr. 355/2023)
+Version since 2023-12-06 (BGBl. II Nr. 355/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257373)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,14 +10,14 @@ Der Schwerkriegsbeschädigtenausweis gilt für folgende Vergünstigungen, soweit
 - c) die Benutzung der 2. Wagenklasse mit Fahrausweis 3. Klasse bei Eisenbahnfahrten,
 - d) die unentgeltliche Beförderung des ständigen Begleiters oder Führhundes bei Eisenbahnfahrten, Fahrten mit Kraftposten, im Straßenbahnverkehr, im Ortslinienverkehr mit Kraftomnibussen und im S-Bahnverkehr in Berlin und Hamburg sowie die Eintrittspreisermäßigung für den ständigen Begleiter bei kulturellen Veranstaltungen,
 - e) die unentgeltliche Beförderung im Straßenbahnverkehr, im Ortslinienverkehr mit Kraftomnibussen und im S-Bahnverkehr in Berlin und Hamburg.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056562)
 
 ## Art. 2 Schwerkriegsbeschädigtenausweis
 **II. Personenkreis.**
 (1) Den Schwerkriegsbeschädigtenausweis erhalten die in den §§ 1, 2 der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr vom 23. Dezember 1943 (Reichsgesetzbl. 1944 I S. 5) und den Durchführungsbestimmungen dazu vom 19. Januar 1944 (RArbBl. Nr. 3 Teil I, Reichsversorgungsbkl. S. 2) näher bezeichneten ... (Anm.: gegenstandslos), sofern sie eine Beschädigung mit einer Minderung der Erwerbsfähigkeit von mindestens 50 v. H. erlitten haben oder ein Versehrtengeld mindestens der Stufe II erhalten.
 (2) Welche der im Abschnitt I genannten Vergünstigungen dem Inhaber des Ausweises zustehen, richtet sich nach den für die Bewilligung der einzelnen Vergünstigungen geltenden Bestimmungen.
 (3) Der Ausweis gilt auch für die durch die im Abs. 1 genannte Verordnung neu einbezogenen Schwerbeschädigten bei der Benutzung der deutschen Eisenbahnen.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056563)
 
 ## Art. 3 Schwerkriegsbeschädigtenausweis
 **III. Art des Ausweises.**
@@ -35,7 +35,7 @@ das Muster C (orangefarbig) für die Vergünstigungen zu I a), b), c), d) und e)
 (9) Für die unentgeltliche Beförderung des alleinreisenden Begleiters, der den Schwerkriegsbeschädigten zum Bestimmungsort begleitet hat oder von dort abholt, hat die ... (Anm.: gegenstandslos) für Eisenbahnfahrten einen besonderen Fahrausweis vorgschrieben.
 ________________
 1) Siehe S. 6 bis 8 (Anm.: Muster nicht darstellbar).
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056564)
 
 ## Art. 4 Schwerkriegsbeschädigtenausweis
 **IV. Ausstellung des Ausweises.**
@@ -59,7 +59,7 @@ Version since 1944-01-26
 | c) d) e) f) | Zuname (bei Frauen auch Geburtsname) Vorname (Rufname) Geburtstag und -ort und Kreis Wohnort, Straße und Kreis | /Dokumente/Bundesnormen/NOR40056565/hauptdokument.img1is.png | des Ausweisinhabers |
 | g) | Empfangsbestätigung des Ausweisinhabers (bei Übersendung durch die Post: Bescheinigung des ausstellenden Beamten), |
 | h) | Bemerkungen (Verlängerung der Gültigkeitsdauer, Einziehung oder Entziehung des Ausweises usw.). |
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056565)
 
 ## Art. 5 Schwerkriegsbeschädigtenausweis
 **V. Entscheidung über Beschwerden.**
@@ -71,12 +71,12 @@ Version since 1944-01-26
 - e) ... (Anm.: gegenstandslos);
 - f) ... (Anm.: gegenstandslos).
 Die Entscheidungen sind endgültig.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056566)
 
 ## Art. 6 Schwerkriegsbeschädigtenausweis
 **VI. Benutzung der Abteile für Schwerkriegsbeschädigte im Eisenbahnverkehr.**
 Die Inhaber der Schwerkriegsbeschädigtenausweise sind auf Grund des Ausweises im Eisenbahnverkehr auch berechtigt, die Abteile für Schwerkriegsbeschädigte nach den geltenden Vorschriften zu benutzen. Die gleiche Berechtigung haben andere Kriegsbeschädigte und Gleichstehende, die den rotumrandeten Ausweis zur Benutzung der Abteile für Schwerkriegsbeschädigte besitzen (siehe Bestimmungen über die Abteile für Schwerkriegsbeschädigte im Eisenbahnverkehr, vom 19. Januar 1944 – Reichsversorgungsbl. S. 14 – Nr. 2 Abs. 2 Buchst. a und b).
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056567)
 
 ## Art. 7 Schwerkriegsbeschädigtenausweis
 **VII. Ausweisvordrucke.**
@@ -95,7 +95,7 @@ Version since 1944-01-26
 - e) Bemerkungen.
 (4) Um einer Entwendung von Vordrucken vorzubeugen, sind sie bei persönlicher Verantwortung des zuständigen Beamten ständig unter Verschluß zu halten. Der Bestand ist auf Grund der Bestandslisten und Ausgabelisten von Zeit zu Zeit nachzuprüfen.
 (5) Vordrucke zu dem Fahrausweis zur unentgeltlichen Beförderung des alleinreisenden Begleiters bei Eisenbahnfahrten sind bei den größeren Fahrkartenausgabestellen erhältlich.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056568)
 
 ## Art. 8 Schwerkriegsbeschädigtenausweis
 **VIII. Übergangsbestimmungen.**
@@ -105,7 +105,7 @@ Version since 1944-01-26
 (4) Damit die Umstellung von den alten auf die neuen Ausweise sich reibungslos vollzieht, ist in den Amtsblättern und in der Tagespresse auf die Ausstellung der neuen Ausweise mit entsprechenden Ausführungen hinzuweisen.
 (5) Zur Vereinfachung der Verwaltung und zur Entlastung der beamteten Ärzte wird der ... (Anm.: gegenstandslos) anweisen, der für ihren Sitz zuständigen Hauptfürsorgestelle (in den ... (Anm.: gegenstandslos) dem Hauptversorgungsamt Wien) mit größter Beschleunigung ein Verzeichnis der von ihnen ausgestellten Begleiterausweise mit den dort vorliegenden ärztlichen Zeugnissen zu übersenden, und zwar getrennt nach Kriegsbeschädigten, bei denen der Arzt die Notwendigkeit eines ständigen Begleiters für Lebenszeit bescheinigt hat und daher eine ärztliche Nachprüfung entfällt, und Kriegsbeschädigten, bei denen eine ärztliche Nachprüfung in Frage kommt. Die Hauptfürsorgestelle (Hauptversorgungsamt Wien) teilt den zuständigen Fürsorgestellen für Kriegsbeschädigte ihres Bereichs (das Hauptversorgungsamt Wien den Versorgungsämtern) alsbald Auszüge aus dem Verzeichnis unter Beifügung der ärztlichen Zeugnisse mit. Da der Bezirk der Hauptfürsorgestelle sich mit dem Bezirk der ... (Anm.: gegenstandslos) nicht immer deckt und nicht selten Teilgebiete mehrerer Hauptfürsorgestellen zu einem ... (Anm.: gegenstandslos) gehören, werden in dem an die Hauptfürsorgestelle des Sitzes der ... (Anm.: gegenstandslos) zu übersendenden Verzeichnis auch Kriegsbeschädigte anderer Hauptfürsorgestellen enthalten sein. In diesem Falle hat die Hauptfürsorgestelle den anderen beteiligten Hauptfürsorgestellen zur Weitergabe an ihre Fürsorgestellen Auszüge aus dem Verzeichnis mit den dazugehörigen ärztlichen Zeugnissen zu übersenden. Entsprechendes gilt, wenn für die Ausstellung der neuen Ausweise nicht die Fürsorgestellen für Kriegsbeschädigte, sondern andere Behörden zuständig sind.
 (6) Bei der erstmaligen Ausstellung der neuen Ausweise für Beschädigte, denen schon bisher die Vergünstigungen der unentgeltlichen Beförderung des ständigen Begleiters und der Benutzung der 2. Wagenklasse mit Fahrausweis 3. Klasse oder eine der beiden Vergünstigungen zustanden, soll von der Beibringung eines ärztlichen Zeugnisses abgesehen werden, wenn nach pflichtmäßigem Ermessen der ausfertigenden Behörde die Voraussetzungen für die Vergünstigungen nach wie vor gegeben sind. Bei späterer Verlängerung der Gültigkeitsdauer ist in diesen Fällen aber ein ärztliches Zeugnis zu fordern, soweit nicht der Arzt bereits die Notwendigkeit eines ständigen Begleiters für Lebenszeit bescheinigt hat.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056569)
 
 ## Anl. 1 Schwerkriegsbeschädigtenausweis
 **Anlage**
@@ -114,7 +114,7 @@ Muster A, Farbe: gelb
 Anlage
 Muster A, Farbe: gelb
 (Anm.: Muster nicht darstellbar, es wird auf die gedruckte Form des Reichsversorgungsblattes verwiesen.)
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056570)
 
 ## Anl. 2 Schwerkriegsbeschädigtenausweis
 **Anlage**
@@ -123,7 +123,7 @@ Muster B, Farbe: grau
 Anlage
 Muster B, Farbe: grau
 (Anm.: Muster nicht darstellbar, es wird auf die gedruckte Form des Reichsversorgungsblattes verwiesen.)
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056571)
 
 ## Anl. 3 Schwerkriegsbeschädigtenausweis
 **Anlage**
@@ -132,7 +132,7 @@ Muster C, Farbe: orangefarbig
 Anlage
 Muster C, Farbe: orangefarbig
 (Anm.: Muster nicht darstellbar, es wird auf die gedruckte Form des Reichsversorgungsblattes verwiesen.)
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056572)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

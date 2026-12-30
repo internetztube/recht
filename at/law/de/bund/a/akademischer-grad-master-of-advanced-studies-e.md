@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Advanced Studies (e-government)“, Unive
 type: "verordnungen"
 first_published: "BGBl. II Nr. 121/2003"
 source_id: "20002549"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002549"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

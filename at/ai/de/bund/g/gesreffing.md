@@ -16,7 +16,7 @@ Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](h
 (2) Der Bundesminister für Soziales, Gesundheit, Pflege und Kosumentenschutz legt nach Anhörung des Dachverbandes der Sozialversicherungsträger (im Folgenden kurz Dachverband genannt) durch Verordnung die Verteilung der Vertragsstellen nach Abs. 1 auf die Bundesländer entsprechend dem Bevölkerungsschlüssel fest.
 (3) Zur Besetzung der Vertragsstellen entsprechend den Vorgaben der Verordnung nach Abs. 1 schließen die Träger der Krankenversicherung Einzelverträge mit Ärztinnen und Ärzten sowie Gruppenpraxen und Primärversorgungsverträge ab. Die Verträge sind durch alle Träger der Krankenversicherung abzuschließen. Für die Besetzung von Vertragsstellen mit Gruppenpraxen und Primärversorgungseinheiten können zusätzlich Stellen nach § 342 Abs. 1 Z 1 herangezogen werden. Die Ausschreibung der Vertragsstellen erfolgt durch die Träger der Krankenversicherung, die Auswahl der Vertragspartner und Vertragspartnerinnen erfolgt im Einvernehmen mit der zuständigen Ärztekammer unter Anwendung der Reihungskriterien nach § 343 Abs. 1a ASVG. Abweichend davon sind für die Auschreibung von Primärversorgungseinheiten §§ 14 und 14a PrimVG anzuwenden.
 (4) Eine nach Abs. 1 geschaffene Stelle kann auch durch die Anstellung eines Arztes bzw. einer Ärztin bei einem Vertragsarzt bzw. einer Vertragsärztin, in einer Vertragsgruppenpraxis oder einer Primärversorgungseinheit besetzt werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258134)
 
 ## § 2 GesRefFinG
 **Startbonus**
@@ -26,7 +26,7 @@ Version since 2024-01-01
 abgeschlossen wurde bzw. wird, sofern es sich um eine Stelle der Fachgebiete Allgemeinmedizin, Kinder- und Jugendheilkunde oder Frauenheilkunde und Geburtshilfe handelt. Voraussetzung für die Gewährung ist der Abschluss des jeweiligen Einzel- bzw. Primärversorgungsvertrages mit allen Trägern der Krankenversicherung sowie ein Kündigungsverzicht für fünf Jahre ab Vertragsabschluss. Wird einer der Einzel- bzw. Primärversorgungsverträge vor Ablauf der fünf Jahre gekündigt, so ist der Startbonus abhängig von der Laufzeit des Vertragsverhältnisses aliquot zurückzuerstatten.
 (2) Die Gewährung eines Startbonus ist ausgeschlossen, sofern es sich um die Besetzung von Gruppenpraxen oder Primärversorgungseinheiten handelt, die Mittel im Rahmen des Vorhabens 4.A.2 (Förderungen von Projekten für die Primärversorgung) des durch die Europäische Union (RRF) finanzierten Österreichischen Aufbau- und Resilienzplans 20202026 erhalten.
 (3) Der Dachverband hat die einheitlichen Vorgaben im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258135)
 
 ## § 2a GesRefFinG
 **HIV-Präexpositionsprophylaxe**
@@ -34,7 +34,7 @@ Version since 2024-01-01
 - 1. einen Zuschuss zu den Kosten für den Monatsbedarf an antiviralen Medikamenten in Höhe der tatsächlichen Kosten, maximal aber 60 €, wobei als Monat einheitlich ein Zeitraum von 30 Tagen angenommen wird; wurde eine Packungsgröße bezogen, die den Monatsbedarf unterschreitet oder übersteigt, so verringert bzw. erhöht sich der Maximalbetrag aliquot;
 - 2. ein Mal im Quartal einen Zuschuss zu den Kosten für eine ärztliche Beratung in Höhe der tatsächlichen Kosten, maximal aber 25 €.
 Die Zuschüsse sind zu leisten, solange ausreichende Mittel nach § 3 Abs. 3 Z 2a, Abs. 4 Z 2 oder Abs. 5 Z 2 zur Verfügung stehen.
-Version since 2024-04-01 (BGBl. I Nr. 23/2024)
+Version since 2024-04-01 (BGBl. I Nr. 23/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260614)
 
 ## § 3 GesRefFinG
 **Gesundheitsreformmaßnahmenfonds**
@@ -68,7 +68,7 @@ Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Dachverbande
 - 5. Verbleibende Mittel nach Abs. 3 Z 3 und Abs. 4 Z 3 sind einer Rücklage zuzuführen und in den Folgejahren für die klinisch-psychologische Behandlung nach § 135 Abs. 1 Z 2 ASVG, § 91 Abs. 1 Z 2 GSVG, § 85 Abs. 1 Z 2 BSVG und § 63 Abs. 1 Z 2 B-KUVG zu verwenden.
 (7) Der Dachverband hat die Mittel nach Abs. 2 unter Bedachtnahme auf die Aufwendungen für die in Abs. 1 genannten Maßnahmen angemessen auf die Österreichische Gesundheitskasse, die Sozialversicherungsanstalt der Selbständigen und die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau als Träger der Krankenversicherung aufzuteilen.
 (8) Die Überweisung an die im Abs. 7 genannten Träger erfolgt jedenfalls halbjährlich durch Beschluss der Konferenz.
-Version since 2024-04-01 (BGBl. I Nr. 23/2024)
+Version since 2024-04-01 (BGBl. I Nr. 23/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260611)
 
 ## § 4 GesRefFinG
 **Beitrag des Bundes zu den Gesundheitsreformmaßnahmen**
@@ -78,14 +78,14 @@ Version since 2024-04-01 (BGBl. I Nr. 23/2024)
 - 2a. bis zum 30. Juni eines jeden Jahres 5 Mio. € für die HIV-Präexpositionsprophylaxe;
 - 3. bis zum 31. Jänner 2024 50 Mio. € und bis 31. Jänner 2025 25 Mio. € für klinisch-psychologische Behandlungen nach § 135 Abs. 1 Z 2 lit. b ASVG, § 91 Abs. 1 Z 2 lit. b GSVG, § 85 Abs. 1 Z 2 lit. b BSVG und § 63 Abs. 1 Z 2 lit. b B-KUVG.
 (2) An die Stelle des jeweiligen Betrages nach Abs. 1 Z 1 tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2025 der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-Version since 2024-04-01 (BGBl. I Nr. 23/2024)
+Version since 2024-04-01 (BGBl. I Nr. 23/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260612)
 
 ## § 5 GesRefFinG
 **Inkrafttreten und Schlussbestimmung**
 § 5. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2024 in Kraft.
 (2) Bei einer gesetzlichen Änderung des vom Bund nach § 4 Abs. 1 Z 1 an den Gesundheitsreformmaßnahmenfonds zu überweisenden Beitrages sind allfällige nicht bedeckte Aufwendungen für die zusätzlichen ärztlichen Vertragsstellen nach § 1 von den Trägern der Krankenversicherung zu tragen.
 (3) Die §§ 2a, 3 Abs. 1 Z 2a, Abs. 3 Z 2a, Abs. 4, Abs. 5 und Abs. 6 Z 2 bis 5 sowie 4 Abs. 1 in der Fassung des BGBl I Nr. 23/2024 treten mit 1. April 2024 in Kraft. Der Kostenzuschuss nach § 2a wird für ab 1. April 2024 bezogene Medikamente und ab diesem Zeitpunkt erfolgte ärztliche Beratungen geleistet.
-Version since 2024-03-29 (BGBl. I Nr. 23/2024)
+Version since 2024-03-29 (BGBl. I Nr. 23/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260613)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 26/1999. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzg/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Arten von Funker-Zeugnissen · Umfang der Berechtigung · 3. Abschnitt · Ausstellung des Funker-Zeugnisses · Anerkennung ausländischer Funker-Zeugnisse · Antrag auf Ausstellung · Zweitausfertigung · Abweisung  …
-- [§ 19 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzg/2.md): 7. Abschnitt · Verwaltungsstrafbestimmungen · 8. Abschnitt · Übergangsbestimmungen · Vollziehung · Inkrafttreten
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzg/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Arten von Funker-Zeugnissen · Umfang der Berechtigung · 3. Abschnitt · Ausstellung des Funker-Zeugnisses · Anerkennung ausländischer Funker-Zeugnisse · Antrag auf Ausstellung · Zweitausfertigung · Abweisung  …
+- [§ 16 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzg/2.md): 5. Abschnitt · 6. Abschnitt · Vergütungen · 7. Abschnitt · Verwaltungsstrafbestimmungen · 8. Abschnitt · Übergangsbestimmungen · Vollziehung · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ Notice, first published BGBl. II Nr. 142/2007. [in force today (official)](https
 - 4. Inverkehrbringer in Österreich haben im Wege ihres Vertriebsnetzes Maßnahmen zu setzen, um eine entsprechende Nachrüstung bereits ausgelieferter derartiger Maschinen zu ermöglichen, um die Übereinstimmung mit den angeführten grundlegenden Sicherheitsanforderungen herzustellen. Nachrüstungen müssen für den Verwender der Maschine kostenlos erfolgen. Ist eine Nachrüstung aus wirtschaftlichen Gründen nicht möglich, so sind die Maschinen, soweit greifbar, zurückzunehmen.
 - 5. Die Marktüberwachungsbehörden haben zur Umsetzung dieser Kundmachung entsprechende behördliche Maßnahmen zu setzen.
 - 6. Die österreichischen Interessenverbände der einschlägigen Inverkehrbringer, Vertreiber und Verwender werden aufgefordert, bei der Herstellung des Rechtszustandes mitzuwirken.
-Version since 2007-06-23
+Version since 2007-06-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087931)
 
 ## Anl. 1 Verbot des Inverkehrbringens einer Maschine
 **Anlage**
@@ -69,7 +69,7 @@ Brüssel, den 01/VI/2007
 Für die Kommission
 Günter VERHEUGEN
 Vize-Präsident der Kommission
-Version since 2007-06-23
+Version since 2007-06-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087932)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

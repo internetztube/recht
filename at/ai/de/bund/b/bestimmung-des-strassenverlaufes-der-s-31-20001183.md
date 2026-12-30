@@ -11,7 +11,7 @@ Die neu herzustellende Straßentrasse führt von km 94,050 über eine Kreisverke
 Die vorgenannten Planunterlagen, Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. 313.431/2-III-ALG/00 vom 18. Jänner 2001, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung und der daraus resultierenden Auflagen - soweit sie nicht in die Zuständigkeit der “mitwirkenden” Behörden im Sinne des UVP-G fallen - enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, Abteilung 6, im Regierungsgebäude, 1010 Wien, Stubenring 1, 5. Stock, Zimmer 81, beim Amt der Burgenländischen Landesregierung sowie bei den Gemeinden Neutal, Oberpullendorf, Steinberg-Dörfl und Stoob zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung BGBl. Nr. 45/1991 (Anm.: richtig: BGBl. Nr. 445/1991) von km 76,750 bis km 77,000 abgeändert.
-Version since 2001-02-17
+Version since 2001-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016587)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

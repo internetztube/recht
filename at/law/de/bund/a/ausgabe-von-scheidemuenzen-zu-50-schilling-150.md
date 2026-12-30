@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 50 Schilling „150. Todestag von Franz Sc
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 359/1978"
 source_id: "10004279"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004279"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

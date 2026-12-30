@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn-Anschlußstell
 type: "verordnungen"
 first_published: "BGBl. II Nr. 372/1997"
 source_id: "10012692"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012692"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

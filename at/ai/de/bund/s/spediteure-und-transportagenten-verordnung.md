@@ -13,7 +13,7 @@ Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum A
   - d) ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger oder als Betriebsleiter, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
   - e) ununterbrochene fünfjährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine mindestens dreijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, oder
   - f) ununterbrochene sechsjährige einschlägige Tätigkeit als Unselbstständiger, wenn für die betreffende Tätigkeit eine mindestens zweijährige vorherige Ausbildung nachgewiesen wird, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102671)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 57/2010. [in force today (official)](https:
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes2001 (Bgld. BSchG2001). Durch diese Verordnung werden folgende Rechtsakte der Europäischen Union umgesetzt:
 - 1. Richtlinie 2003/10/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (Lärm), ABl. Nr.L42 vom 15.02.2003S.38, in der Fassung der Richtlinie 2007/30/EG, ABl. Nr. L165 vom 27.06.2007 S.21, und
 - 2. Richtlinie 2002/44/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (Vibrationen), ABl. Nr.L177 vom 06.07.2002S.13, in der Fassung der Richtlinie 2007/30/EG, ABl. Nr.L165 vom 27.06.2007S.21.
-Version since 2010-10-30
+Version since 2010-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010680)
 
 ## § 2 (L-VOLV 2010)
 **§2**
@@ -28,7 +28,7 @@ Version since 2010-10-30
 - 3. an die Stelle des Begriffs „Arbeitnehmer/innen“ der Begriff „Bedienstete“ und an die Stelle des Begriffs „Arbeitgeber/innen“ der Begriff „Dienstgeber“ in der jeweils richtigen grammatikalischen Form
 tritt.
 (2) Verweise auf die VOLV beziehen sich auf die im Abs.1 angeführte Fassung.
-Version since 2010-10-30
+Version since 2010-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010681)
 
 ## § 3 (L-VOLV 2010)
 **§3**
@@ -41,7 +41,7 @@ Version since 2010-10-30
 (4) Wurde im Rahmen der Gesundheitsüberwachung nach Abs.1 und 2 ärztlich festgestellt, dass eine Bedienstete oder ein Bediensteter an einer bestimmbaren Gehörschädigung auf Grund der Einwirkung von Lärm bei der Arbeit oder an einer bestimmbaren Krankheit oder sonst die Gesundheit schädigenden Auswirkung auf Grund der Einwirkung von Vibrationen bei der Arbeit leidet, gilt Folgendes:
 - 1. Die oder der Bedienstete wird von der untersuchenden Person über die sie oder ihn persönlich betreffenden Ergebnisse unterrichtet.
 - 2. Der Dienstgeber überprüft die nach §6 VOLV vorgenommene Bewertung sowie die Maßnahmen zur Vermeidung oder Verringerung der Gefährdung und führt die erforderlichen Änderungen durch, wozu auch die Möglichkeit zählt, der oder dem Bediensteten eine andere Tätigkeit zuzuweisen, bei der kein Risiko einer weiteren Exposition besteht. Er trifft auch Vorkehrungen für eine systematische Gesundheitsüberwachung und sorgt für eine Überprüfung des Gesundheitszustands aller anderen Bediensteten, die in ähnlicher Weise exponiert waren.
-Version since 2010-10-30
+Version since 2010-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010682)
 
 ## § 4 (L-VOLV 2010)
 **§4**
@@ -49,7 +49,7 @@ Version since 2010-10-30
 (1) Ausnahmen gemäß §95 Abs.2 Bgld. BSchG2001 von den Bestimmungen der VOLV sind nur im Falle der §§5, 9 Abs.3 Z3, §10 Abs.2 VOLV und im Falle des §3 Abs.1 VOLV hinsichtlich der Expositionsgrenzwerte für Vibrationen zuzulassen, wenn die Bediensteten Vibrationen ausgesetzt sind, die in der Regel unter den Auslösewerten liegen, aber von einem Arbeitstag zum anderen erheblich schwanken und gelegentlich den Expositionsgrenzwert überschreiten können. §15 Abs.3 und 4 VOLV sind sinngemäß anzuwenden.
 (2) §15 Abs.1 und 2, §§16 und 17 Abs.1 bis 4 und 8 bis 10 VOLV sind nicht anzuwenden.
 (3) Mit dem Zeitpunkt des Inkrafttretens dieser Verordnung tritt die Verordnung über den Schutz der Bediensteten vor der Gefährdung durch Lärm und Vibrationen (L-VOLV), LGBl. Nr.48/2006, außer Kraft.
-Version since 2010-10-30
+Version since 2010-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010683)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

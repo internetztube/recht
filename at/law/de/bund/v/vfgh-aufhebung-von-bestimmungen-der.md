@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung von Bestimmungen der Systemnutzungstarife-Verordnung 2003
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 472/2008"
 source_id: "20006139"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006139"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

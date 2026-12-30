@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 662/1974. [in force today (official)](https
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069903)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Durchführung der praktischen Prüfung**
@@ -28,7 +28,7 @@ Version since 1975-01-01
 Einhaltung des Dekors,
 Einhaltung der Farben,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069904)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Durchführung der theoretischen Prüfung**
@@ -50,26 +50,26 @@ Werkzeuge und Spritzapparate.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat das Zeichnen eines Blumendekors und einer ornamentalen Darstellung nach einer stilgerechten Vorlage zu umfassen. Dabei haben die richtige und vollständige Darstellung sowie die richtige Farbenwahl als Bewertungskriterien zu gelten.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069905)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069906)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Glasmaler oder Porzellanmaler kann eine Zusatzprüfung im Lehrberuf Kerammaler abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (2) Für die Zusatzprüfung gilt § 2 sinngemäß.
-Version since 1976-07-21 (BGBl. Nr. 355/1976)
+Version since 1976-07-21 (BGBl. Nr. 355/1976), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071123)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Kerammaler ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Jänner 1975 in Kraft.
-Version since 1975-01-01
+Version since 1975-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069907)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

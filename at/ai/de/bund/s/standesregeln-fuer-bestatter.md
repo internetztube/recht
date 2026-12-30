@@ -25,16 +25,16 @@ Ordinance, first published BGBl. II Nr. 476/2004. [in force today (official)](ht
 - 5. die Aufgabe von Zeitungsanzeigen;
 - 6. die Besorgung der Parten;
 - 7. die Besorgung bzw. Vermittlung von Blumenspenden.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058891)
 
 ## § 2 Standesregeln für Bestatter
 **Standesgemäßes Verhalten**
 § 2. Die Bestatter haben ihren Beruf gewissenhaft mit der Sorgfalt eines ordentlichen Kaufmanns auszuüben. Sie sind verpflichtet, jedes standeswidrige Verhalten zu unterlassen.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058892)
 
 ## § 3 Standesregeln für Bestatter
 § 3. Standeswidrig ist ein Verhalten im Geschäftsverkehr mit den Auftraggebern oder ein Verhalten anderen Berufsangehörigen gegenüber, das geeignet ist, das Ansehen des Berufsstandes zu beeinträchtigen oder gemeinsame Interessen des Berufsstandes zu schädigen.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058893)
 
 ## § 4 Standesregeln für Bestatter
 § 4. Die Bestatter verhalten sich im Geschäftsverkehr mit Auftraggebern insbesondere dann standeswidrig, wenn sie
@@ -50,7 +50,7 @@ Version since 2004-12-11
 - 10. behördliche Anordnungen zum Anlass nehmen, über diese Anordnungen hinausgehende Leistungen zu erbringen;
 - 11. Rechnungen legen ohne entsprechende Aufschlüsselung gemäß Z 3;
 - 12. die Annahme eines behördlich angeordneten Auftrages gegen Ersatz der Kosten verweigern.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058894)
 
 ## § 5 Standesregeln für Bestatter
 § 5. Die Bestatter verhalten sich bei Ausübung ihres Gewerbes anderen Berufsangehörigen gegenüber insbesondere dann standeswidrig, wenn sie
@@ -60,7 +60,7 @@ Version since 2004-12-11
 - 4. einen Bestattungsauftrag annehmen, obwohl sie wissen oder bei Anwendung der Sorgfalt eines ordentlichen Bestatters wissen müssten, dass der einem anderen befugten Bestatter erteilte Auftrag noch aufrecht ist;
 - 5. die Übergabe eines Leichnams an einen beauftragten Bestatter verweigern;
 - 6. keine Vorsorge treffen, um den ihnen anvertrauten Leichnam ordnungsgemäß zu übernehmen.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058895)
 
 ## § 6 Standesregeln für Bestatter
 § 6. Die Bestatter verhalten sich bei Ausübung ihres Gewerbes auch standeswidrig, wenn sie
@@ -70,22 +70,22 @@ Version since 2004-12-11
 - 4. nicht an der ordnungsgemäßen Personenstandsführung, vor allem durch zweckentsprechende Information der Hinterbliebenen, mitwirken;
 - 5. nicht auf ein den Erfordernissen der Pietät entsprechendes Verhalten des Personals achten;
 - 6. Wahrnehmungen, die das Ergebnis der Totenbeschau beeinflussen, nicht dem Totenbeschauer oder der Behörde melden.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058896)
 
 ## § 7 Standesregeln für Bestatter
 **Verschwiegenheitspflicht**
 § 7. Die Bestatter sind zur Verschwiegenheit über alle ihnen im Rahmen ihrer Berufsausübung bekannt gewordenen Tatsachen (zB Todesursachen, Familienverhältnisse) verpflichtet. Sie haben auch ihre Arbeitnehmer sowie sonst in Pflicht Genommene zu dieser Verschwiegenheit zu verpflichten.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058897)
 
 ## § 8 Standesregeln für Bestatter
 **Weiterbildung**
 § 8. Es ist die Pflicht jedes Bestatters darauf zu achten, dass er sein Fachwissen und das seiner Mitarbeiter stets auf dem neuesten Stand hält und seine Berufsausübung danach ausrichtet.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058898)
 
 ## § 9 Standesregeln für Bestatter
 **Werbung**
 § 9. Jegliche Werbung hat den Erfordernissen der Pietät sowie den allgemeinen Anstandserwartungen zu entsprechen. In der Bevölkerung als besonders sensibel geltende Bereiche oder Lebenssituationen sind zu berücksichtigen. In Krankenanstalten, Pflege- und Altenheimen sind nur ausschließlich Informationszwecken dienende Maßnahmen zulässig (zB Ratgeber im Trauerfall).
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058899)
 
 ## § 10 Standesregeln für Bestatter
 **Betriebsvorschriften**
@@ -96,12 +96,12 @@ Version since 2004-12-11
 - 3. das Bereithalten der erforderlichen Schutzkleidung und der notwendigen Gerätschaften und Hilfsmittel für das Versorgen von Verstorbenen;
 - 4. das Vorhandensein einer geeigneten Räumlichkeit zwecks Präsentation von Trauerwaren, Särgen, Urnen usw.;
 - 5. ein dem Geschäftsumfang entsprechender Bestand an Sanitätssärgen, zumindest jedoch zwei.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058900)
 
 ## § 11 Standesregeln für Bestatter
 **Schlussbestimmung**
 § 11. Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 2. Mai 1990 über Standesregeln für Bestatter, BGBl. Nr. 247/1990, zuletzt geändert durch die Verordnung BGBl. Nr. 606/1990, tritt gleichzeitig mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
-Version since 2004-12-11
+Version since 2004-12-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058901)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

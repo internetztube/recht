@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 450/1998. [in force today (official)](ht
 § 1. (1) Die fachliche Leitung des sicherheitstechnischen Zentrums muß einer Sicherheitsfachkraft im Sinne des § 74 Abs. 1 ASchG übertragen werden, die die sicherheitstechnische Betreuung hauptberuflich, mindestens aber im Ausmaß von regelmäßig 20 Stunden wöchentlich, ausübt.
 (2) Im sicherheitstechnischen Zentrum müssen weitere Sicherheitsfachkräfte im Sinne des § 74 Abs. 1 ASchG beschäftigt werden, sodaß das Zentrum eine regelmäßige sicherheitstechnische Betreuung im Ausmaß von mindestens 70 Stunden wöchentlich ausüben kann, wobei auf dieses Ausmaß nur die Einsatzzeit von Sicherheitsfachkräften anzurechnen ist, die regelmäßig mindestens acht Stunden wöchentlich beschäftigt werden.
 (3) Zur sicherheitstechnischen Betreuung im Sinne des Abs. 1 zählen die Beratung von Arbeitgebern, Arbeitnehmern, Sicherheitsvertrauenspersonen und Belegschaftsorganen auf dem Gebiet der Arbeitssicherheit und der menschengerechten Arbeitsgestaltung, die Unterstützung der Arbeitgeber bei der Erfüllung ihrer Pflichten auf diesem Gebiet sowie die für die fachliche Leitung des Zentrums notwendigen Koordinations- und Leitungstätigkeiten.
-Version since 2013-08-01 (BGBl. II Nr. 210/2013)
+Version since 2013-08-01 (BGBl. II Nr. 210/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153543)
 
 ## § 2 STZ-VO
 **Fachpersonal**
@@ -20,14 +20,14 @@ Version since 2013-08-01 (BGBl. II Nr. 210/2013)
 - 2. eine mindestens dreijährige, dieser Ausbildung entsprechende betriebliche Tätigkeit ausgeübt haben.
 (4) Als Fachpersonal können auch Personen beschäftigt werden, die nachweislich mindestens ein Drittel einer gemäß § 6 der Verordnung über die Fachausbildung der Sicherheitsfachkräfte (SFK-VO), BGBl. Nr. 277/1995, anerkannten Ausbildung absolviert haben.
 (5) Fachpersonal ist in dem zur Unterstützung der Sicherheitsfachkräfte notwendigen Ausmaß zu beschäftigen. Als Mindestausmaß für die Beschäftigung des Fachpersonals gilt die Hälfte der Summe der Normalarbeitszeit der Sicherheitsfachkräfte, mindestens aber insgesamt ein Ausmaß von regelmäßig 38 Stunden wöchentlich.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115248)
 
 ## § 3 STZ-VO
 **Hilfspersonal**
 § 3. (1) Im sicherheitstechnischen Zentrum muß geeignetes Hilfspersonal im erforderlichen Ausmaß beschäftigt werden.
 (2) Zum Hilfspersonal zählen Personen, die Sekretariatsarbeiten und Tätigkeiten wie Schriftverkehr, Telefondienst oder Ablage verrichten.
 (3) Hilfspersonal ist in dem zur Unterstützung der Sicherheitsfachkräfte und des Fachpersonals notwendigen Ausmaß zu beschäftigen, mindestens aber insgesamt im Ausmaß von regelmäßig 38 Stunden wöchentlich.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115250)
 
 ## § 4 STZ-VO
 **Räumlichkeiten**
@@ -35,7 +35,7 @@ Version since 1999-01-01
 (2) Sofern nicht jeder Sicherheitsfachkraft ein eigener Arbeitsraum zur Verfügung steht, muß im Zentrum ein geeignetes Besprechungszimmer vorhanden sein.
 (3) Durch entsprechende versperrbare Einrichtungen wie ein Archiv oder eine Ablage muß gewährleistet sein, daß betriebsbezogene und arbeitnehmerbezogene Unterlagen Unbefugten nicht zugänglich sind.
 (4) Daten, die zu Zwecken der sicherheitstechnischen Betreuung verarbeitet werden, müssen vor dem Zugriff Unbefugter in geeigneter Weise geschützt werden.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115252)
 
 ## § 5 STZ-VO
 **Ausstattung und Mittel**
@@ -45,7 +45,7 @@ Version since 1999-01-01
 - 2. Geräte oder kombiniertes Gerät, geeignet für die Messung der Behaglichkeitsbedingungen von Luftfeuchte, Lufttemperatur und Luftgeschwindigkeit,
 - 3. Schallpegelmesser mit Prüfschallquelle, geeignet für die Messung des A-bewerteten energieäquivalenten Dauerschallpegels,
 - 4. Prüfröhrchenpumpe mit Prüfröhrchenöffner für Prüfröhrchen zur Kurzzeitmessung.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115254)
 
 ## § 6 STZ-VO
 **2. Abschnitt**
@@ -58,14 +58,14 @@ Version since 1999-01-01
 - 1. Den im Zentrum beschäftigten Personen müssen entsprechende Arbeitsräume zur Verfügung stehen.
 - 2. Sofern nicht jeder Präventivfachkraft ein eigener Arbeitsraum zur Verfügung steht, muß ein geeignetes Besprechungszimmer vorhanden sein.
 - 3. Das Zentrum muß weiters über die in § 4 Abs. 2, 3, 5 und 6 AMZ VO und § 4 Abs. 4 dieser Verordnung genannten Räume und Einrichtungen verfügen.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115256)
 
 ## § 7 STZ-VO
 **3. Abschnitt**
 **Schlußbestimmungen**
 § 7. (1) Die Verordnung tritt mit 1. Jänner 1999 in Kraft.
 (2) § 1 Abs. 1 in der Fassung BGBl. II Nr. 210/2013 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2013-07-16 (BGBl. II Nr. 210/2013)
+Version since 2013-07-16 (BGBl. II Nr. 210/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153544)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

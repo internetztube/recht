@@ -4,6 +4,8 @@ short: "Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschif
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 36/2013"
 source_id: "20008273"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008273"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

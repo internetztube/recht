@@ -4,6 +4,8 @@ short: "Auflösung der gesonderten Abteilungen des Hauptbuchs in den Katastralge
 type: "verordnungen"
 first_published: "BGBl. II Nr. 471/2009"
 source_id: "20006624"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006624"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

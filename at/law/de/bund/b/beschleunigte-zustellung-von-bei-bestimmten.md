@@ -4,6 +4,8 @@ short: "Beschleunigte Zustellung von bei bestimmten Vertretungsbehörden im Ausl
 type: "verordnungen"
 first_published: "BGBl. II Nr. 98/2017"
 source_id: "20009845"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009845"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

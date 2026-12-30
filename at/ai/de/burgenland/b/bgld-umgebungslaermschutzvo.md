@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 22/2019. [in force today (official)](https:
 **§ 1**
 **Allgemeines**
 Diese Verordnung gilt für die Ausarbeitung von strategischen Lärmkarten gemäß § 37b und Aktionsplänen gemäß § 37c des Burgenländischen Straßengesetzes 2005 in der jeweils geltenden Fassung.
-Version since 2019-04-03
+Version since 2019-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020710)
 
 ## § 2 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 2**
 **Begriffsbestimmungen**
 Für die Begriffsbestimmungen gilt Abschnitt 4 der ÖAL-Richtlinie Nr. 36 - Blatt 2, Ausgabe 1. Jänner 2010.
-Version since 2019-04-03
+Version since 2019-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020711)
 
 ## § 3 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 3**
@@ -33,7 +33,7 @@ Version since 2019-04-03
 - 2. Für die Berechnung der Schallausbreitung von Straßenverkehr und die Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden die ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Oktober 2021.
 (4) Zur Bewertung der gesundheitsschädlichen Auswirkungen sind die in der Anlage 1 dieser Verordnung genannten Methoden heranzuziehen.
 (5) Die Pegelbereiche sind in der strategischen Umgebungslärmkarte mittels Farbdarstellung gemäß den Festlegungen in Anlage 2 ersichtlich zu machen.
-Version since 2022-02-24 (LGBl. Nr. 9/2022)
+Version since 2022-02-24 (LGBl. Nr. 9/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024494)
 
 ## § 4 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 4**
@@ -41,7 +41,7 @@ Version since 2022-02-24 (LGBl. Nr. 9/2022)
 (1) Als Mindestanforderungen für die Ausarbeitung von strategischen Lärmkarten, Konfliktzonenplänen und Aktionsplänen gelten die Bestimmungen der ÖAL-Richtlinie Nr. 36 - Blatt 2, Ausgabe 1. Jänner 2010.
 (2) Konfliktzonenpläne bilden einen Bestandteil der (strategischen) Lärmkarten. Sie weisen jene geografischen Bereiche aus, in denen die Schwellenwerte überschritten werden.
 (3) Grundsätzlich gilt für den durch Verkehr auf Hauptverkehrsstraßen verursachten Lärm ein Schwellenwert von Lden von 60 dB und ein Lnight von 50 dB.
-Version since 2019-04-03
+Version since 2019-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020713)
 
 ## § 5 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 5**
@@ -49,7 +49,7 @@ Version since 2019-04-03
 (1) Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002S. 12 in der Fassung der Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, und der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35, umgesetzt.
 (2) Durch die Änderungen in der Fassung der Verordnung LGBl. Nr. 85/2021 wird die Richtlinie 2020/367/EU zur Änderung des Anhangs III der Richtlinie 2002/49/EG im Hinblick auf die Festlegung von Methoden zur Bewertung der gesundheitsschädlichen Auswirkungen von Umgebungslärm, ABl. Nr. L 67 vom 05.03.2020 S. 132, umgesetzt.
 (3) Durch die Änderungen in der Fassung der Verordnung LGBl. Nr. 9/2022 wird die Delegierte Richtlinie 2021/1226/EU der Kommission vom 21. Dezember 2020 zur Änderung des Anhangs II der Richtlinie 2002/49/EG des Europäischen Parlaments und des Rates hinsichtlich gemeinsamer Methoden zur Lärmbewertung zwecks Anpassung an den wissenschaftlichen und technischen Fortschritt, ABl. Nr. L 269 vom 28.07.2021 S. 65, umgesetzt.
-Version since 2022-02-24 (LGBl. Nr. 9/2022)
+Version since 2022-02-24 (LGBl. Nr. 9/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024495)
 
 ## § 6 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 6**
@@ -58,7 +58,7 @@ Die erwähnten Normen und Richtlinien können bei folgenden Stellen bezogen werd
 - 1. RVS - Richtlinie: Österreichische Forschungsgemeinschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach § 3 rechtsverbindlichen Kapitel und Verkauf unter www.fsv.at,
 - 3. ÖAL - Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Spittelauer Lände 5, 1090 Wien. Kostenfreier Download unter www.oal.at,
 - 4. ISO - ÖNORM: Austrian Standards plus GmbH, Heinestraße 38, 1020 Wien.
-Version since 2019-04-03
+Version since 2019-04-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020715)
 
 ## § 7 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 7**
@@ -67,15 +67,15 @@ Version since 2019-04-03
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über die Erstellung von strategischen Lärmkarten und Aktionsplänen betreffend den Umgebungslärm (Bgld. Umgebungslärmschutzverordnung), LGBl. Nr. 71/2007, außer Kraft.
 (3) § 3 Abs. 4, § 5 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 85/2021 treten mit dem der Kundmachung im Landesgesetzblatt für das Burgenland folgenden Tag in Kraft.
 (4) § 3 Abs. 1, 3 und 5, § 5 Abs. 3 und Anlage 2 in der Fassung der Verordnung LGBl. Nr. 9/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-02-24 (LGBl. Nr. 9/2022)
+Version since 2022-02-24 (LGBl. Nr. 9/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024496)
 
 ## Anl. 1 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **Anlage 1**
-Version since 2021-12-08 (LGBl. Nr. 85/2021)
+Version since 2021-12-08 (LGBl. Nr. 85/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024195)
 
 ## Anl. 2 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **Anlage 2**
-Version since 2022-02-24 (LGBl. Nr. 9/2022)
+Version since 2022-02-24 (LGBl. Nr. 9/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024497)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -16,7 +16,7 @@ V 78-82/94-8, V 83/94-7 und V 89, 90/94-6, dem Bundesminister für Land- und For
 - i) § 1 ZTNr. 0207 39 B3 a2, ZTNr. 0207 41 A, ZTNr. 0207 42 A1, ZTNr. 0207 42 A2 und ZTNr. 1602 39 der Verordnung vom 25. Jänner 1993, Zl. 39.001/01-III/B/7c/93, ABl. Nr. 25 vom 31. Jänner 1993,
 - j) § 1 ZTNr. 0207 42 A1, ZTNr. 0207 42 A2 und ZTNr. 0207 23 B2 der Verordnung vom 22. April 1993, Zl. 39.001/02-III/B/7c/93, ABl. Nr. 100 vom 30. April 1993, und
 - k) § 1 ZTNr. 0207 42 A2 der Verordnung vom 20. Juli 1993, Zl. 63.601/01-VI/A/3b/93, ABl. Nr. 174 vom 30. Juli 1993.
-Version since 1995-01-18
+Version since 1995-01-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015356)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

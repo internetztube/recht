@@ -4,6 +4,8 @@ short: "Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes fü
 type: "verordnungen"
 first_published: "BGBl. II Nr. 484/1999"
 source_id: "20000259"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000259"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

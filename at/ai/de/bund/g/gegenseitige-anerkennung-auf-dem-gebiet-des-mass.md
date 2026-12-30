@@ -4,11 +4,11 @@ Ordinance, first published BGBl. Nr. 858/1993. [in force today (official)](https
 
 ## § 1 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 1. Die Gegenseitigkeit und Gleichwertigkeit betreffend Bestimmungen über Flaschen als Maßbehältnisse wird, sofern sie auf der Richtlinie 75/107/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Flaschen als Maßbehältnisse, ABl. Nr. L 42 vom 15.2.1975 S. 14, beruhen, für die in der Anlage angegebenen Staaten festgestellt.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179594)
 
 ## § 2 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 2. Die Gegenseitigkeit und Gleichwertigkeit betreffend die durchgeführten Füllmengenkontrollen von Fertigpackungen wird, sofern sie auf der Richtlinie 76/211/EWG des Rates vom 20. Jänner 1976 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter Erzeugnisse nach Gewicht oder Volumen in Fertigpackungen (ABl. Nr. L 46 vom 21. Februar 1976, S. 1; Anhang II, IX. Messgeräte, Pkt. 15 des EWR-Abkommens), geändert durch Richtlinie 78/891/EWG (ABl. Nr. L 311 vom 4. November 1978, S. 21), geändert durch die Richtlinie 2007/45 zur Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Aufhebung der Richtlinien 75/106/EWG und 80/232/EWG des Rates und zur Änderung der Richtlinie 76/211/EWG des Rates, ABl. Nr. L 247 vom 21.09.2007 S 17, für die in der Anlage angegebenen Staaten festgestellt.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179595)
 
 ## § 3 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 3. Die Gegenseitigkeit und Gleichwertigkeit betreffend die EG-Zulassung und die EG-Ersteichung wird, sofern sie auf der Richtlinie 2009/34/EG betreffend gemeinsame Vorschriften über Messgeräte sowie über Mess- und Prüfverfahren (Neufassung), ABl. Nr. L 106 vom 28.04.2009 S 7, beruhen, für die in der Anlage angegebenen Staaten für folgende Richtlinien festgestellt:
@@ -53,7 +53,7 @@ Richtlinie 79/830/EWG des Rates vom 11. September 1979 zur Angleichung der Recht
 Anhang II, IX. Meßgeräte, Pkt. 23 des EWR-Abkommens);
 - 18. Luftdruckmeßgeräte für Kraftfahrzeugreifen:
 Richtlinie 86/217/EWG des Rates vom 26. Mai 1986 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Luftdruckmeßgeräte für Kraftfahrzeugreifen (ABl. Nr. L 152 vom 6. Juni 1986, S. 48; Anhang II, IX. Meßgeräte, Pkt. 26 des EWR-Abkommens).
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179596)
 
 ## § 4 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 4. (1) Die Anerkennung der Zulassungen gemäß § 3 und damit verbundene Z 1, 4, 9, 12 und 18 wird mit 30. November 2015 aufgehoben.
@@ -64,19 +64,19 @@ Version since 2016-01-30 (BGBl. II Nr. 31/2016)
 (6) Für die Nacheichung bzw. Neueichung sind die entsprechenden Anforderungen, die in den Eichvorschriften festgelegt sind, zu erfüllen.
 (7) Die Anerkennung der Zulassung gemäß § 3 und damit verbundene Z 6 wird aufgehoben.
 (8) Für Messgeräte gemäß Abs. 1 und 4 gelten die zum 30. November 2015 ausgestellten EG-Zulassungen bis zum Ablauf ihrer Gültigkeit weiter.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179597)
 
 ## § 5 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 5. (1) Diese Verordnung tritt mit dem Inkrafttreten des Übereinkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen *) in Kraft.
 (2) § 3 Z 7, § 4, und die Anlage in der Fassung der Verordnung BGBl. II Nr. 274/2006 sowie die Aufhebung des § 3 Z 12 treten mit 30. Oktober 2006 in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttreten wird zu einem späteren Zeitpunkt erfolgen.
-Version since 2006-10-30 (BGBl. II Nr. 274/2006)
+Version since 2006-10-30 (BGBl. II Nr. 274/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080394)
 
 ## Anl. 1 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 **Anlage**
 Mitgliedstaaten der Europäischen Union, Vertragsstaaten des EWR, die Schweiz und die Türkei
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179598)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

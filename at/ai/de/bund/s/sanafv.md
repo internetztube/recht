@@ -16,14 +16,14 @@ Ordinance, first published BGBl. II Nr. 421/2003. [in force today (official)](ht
 (3) Die Rechtsträger der Einrichtungen haben jeden Sanitäterausweis mit einer Ordnungsnummer (Personalnummer) zu versehen. Sie haben sicherzustellen, dass die Nummern eindeutig identifizierbar und zuordenbar sind.
 (4) Jeder Sanitäterausweis ist mit einer Berechtigungsmarke, die dem Muster der Anlage 3 entspricht, und dem Datum der Gültigkeit zu versehen. Auf der Berechtigungsmarke ist die Abkürzung der Berufs- bzw. Tätigkeitsbezeichnung sowie die Gültigkeitsdauer des Ausweises zu vermerken. An Stelle der Berechtigungsmarke kann die Abkürzung der Berufs- bzw. Tätigkeitsbezeichnung sowie die Gültigkeitsdauer des Ausweises direkt am Sanitäterausweis durch Aufdruck vermerkt werden.
 (5) Änderungen gemäß Abs. 2 Z 2 und 5 sind vom Rechtsträger der Einrichtung, bei der der Sanitäter tätig ist, im Sanitäterausweis zu vermerken bzw. es ist ein neuer Sanitäterausweis auszustellen.
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045040)
 
 ## § 2 SanAFV
 **Sanitäterausweis für Soldaten im Bundesheer**
 § 2. (1) Für im Bereich des Bundesheeres tätige Sanitäter kann von den Formerfordernissen der Muster der Anlagen 1 und 2 abgewichen werden. In diesem Fall gelten diese Sanitäterausweise nur für den Bereich des Bundesheeres.
 (2) Die im Bereich des Bundesheeres ausgestellten Sanitäterausweise haben einheitlich zu sein und insbesondere die Daten gemäß § 1 Abs. 2 Z 1 bis 7 zu beinhalten. Sie sind mit einer Ordnungsnummer zu versehen, die eindeutig identifizierbar und zuordenbar ist.
 (3) Änderungen gemäß § 1 Abs. 2 Z 2 und 5 sind direkt im Sanitäterausweis zu vermerken.
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045041)
 
 ## § 3 SanAFV
 **Fortbildungspass**
@@ -38,28 +38,28 @@ Version since 2003-09-13
 - 1. eine Fortbildung gemäß § 50 SanG oder
 - 2. die Rezertifizierung gemäß § 51 SanG
 erfolgreich absolviert hat, gegen Kostenersatz ein Fortbildungspass gemäß Abs. 1 auszustellen.
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045042)
 
 ## Anl. 1 SanAFV
 **Anlage 1**
 (zu § 1)
 **Muster des Berufs- bzw. Tätigkeitsausweises**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045043)
 
 ## Anl. 2 SanAFV
 **Anlage 2**
 (zu § 1)
 **Muster des Berufs- bzw. Tätigkeitsausweises**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045044)
 
 ## Anl. 3 SanAFV
 **Anlage 3**
 (zu § 1)
 **Muster der Berechtigungsmarke**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2003-09-13
+Version since 2003-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045045)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

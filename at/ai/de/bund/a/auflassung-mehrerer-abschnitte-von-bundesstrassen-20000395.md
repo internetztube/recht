@@ -24,7 +24,7 @@ Der Straßenteil
 - 18. der B 145 Salzkammergut Straße von km 89,00 bis km 89,80 wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung BGBl. Nr. 489/1982 bestimmten - Abschnitt "Kainisch" und
 - 19. der B 308 Ennstal Ersatzstraße (seit 20. 8. 1999: B 320 Ennstal Straße) von km 59,20 bis km 61,58 wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung BGBl. Nr. 334/1976 bestimmten - Abschnitt "Umfahrung Gröbming"
 für den Durchzugsverkehr entbehrlich wurde, als Bundesstraße aufgelassen.
-Version since 2000-02-18
+Version since 2000-02-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40004056)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

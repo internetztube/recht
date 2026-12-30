@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Superintendenzen der Evangelischen Kirche A. B
 type: "kundmachungen"
 first_published: "BGBl. Nr. 81/1966"
 source_id: "10009284"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009284"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

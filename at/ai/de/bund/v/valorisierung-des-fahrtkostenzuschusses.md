@@ -14,7 +14,7 @@ Auf Grund der Verlautbarung der Bundesanstalt Statistik Österreich vom 18. Juni
   - c) 40 km bis 60 km von 95,43 Euro auf 100,30 Euro,
   - d) über 60 km von 136,28 Euro auf 143,24 Euro.
 Die Änderung der Beträge wird mit 1. August 2025 wirksam.
-Version since 2025-08-01
+Version since 2025-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271400)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

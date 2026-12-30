@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 466/2003. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer fünften Notarstelle in Villach
 Im Sprengel des Landesgerichtes Klagenfurt wird mit Wirksamkeit vom 1. Juli 2004 eine weitere Notarstelle mit dem Amtssitz in Villach errichtet.
-Version since 2003-10-04
+Version since 2003-10-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045306)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

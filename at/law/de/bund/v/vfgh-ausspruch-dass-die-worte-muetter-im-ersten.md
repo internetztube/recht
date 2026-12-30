@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Worte „Mütter'' im ersten Satz des § 4a Abs
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 48/1998"
 source_id: "10001544"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001544"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

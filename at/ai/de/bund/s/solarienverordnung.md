@@ -6,11 +6,11 @@ Ordinance, first published BGBl. Nr. 147/1995. [in force today (official)](https
 § 1. Im Sinne dieser Verordnung sind
 - 1. Solarien Einrichtungen für künstliche Sonnenbäder unter Verwendung von UV-Bestrahlungsgeräten (Z 2);
 - 2. UV-Bestrahlungsgeräte Hautbestrahlungsgeräte mit Ultraviolettstrahlen für nicht-medizinische Zwecke.
-Version since 1995-03-01
+Version since 1995-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086304)
 
 ## § 2 Solarienverordnung
 § 2. Die Verwendung von Solarien, die den in der Anlage angeführten Anforderungen entsprechen und für deren Verwendung die in der Anlage getroffenen Schutzmaßnahmen erfüllt sind, begründet für sich allein nicht die Genehmigungspflicht einer gewerblichen Betriebsanlage.
-Version since 1995-03-01
+Version since 1995-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086305)
 
 ## Anl. 1 Solarienverordnung
 **Anlage**
@@ -96,7 +96,7 @@ Für den Schutz vor UV-Strahlung zuständig:“
 Das Prüfbuch muß zur Einsichtnahme durch Organe der Behörden bis zum Ablauf von drei Jahren nach der letzten Eintragung im Betrieb aufbewahrt werden.
 - 3.7 Blockkarten dürfen im Vorverkauf nur dann abgegeben werden, wenn eine Verrechnung entsprechend der Bestrahlungsdauer (beim kürzesten der empfohlenen Bestrahlungsabstände) für 250 J/m2, bewertet nach der in Z 1.2 angeführten Norm, und eine Rückerstattung möglich sind.
 - 3.8 Der Betreiber hat dafür zu sorgen, daß während der Betriebszeiten eine Person anwesend ist, die nachweislich Kenntnisse über die bei der Anwendung von UV-Bestrahlungsgeräten und bei mangelnder Hygiene auftretenden Gefahren aufweist.
-Version since 1995-03-01
+Version since 1995-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086306)
 
 ## Anl. 2 Solarienverordnung
 **Anhang 1**
@@ -114,7 +114,7 @@ Für die Einteilung der Geräte nach der Nutzfläche gilt folgende Tabelle:
 | Ganzkörperbestrahlungsgerät zur einseitigen Bestrahlung ............ | 1,6 | 0,5 |
 | Ganzkörperbestrahlungsgerät zur mehrseitigen Bestrahlung ........... | 1,6 | 0,5 |
 Sofern ein UV-Bestrahlungsgerät mehreren Gerätearten nach der Tabelle zugeordnet werden kann, ist die Kennzeichung für jede Nutzfläche getrennt vorzunehmen.
-Version since 1995-03-01
+Version since 1995-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086307)
 
 ## Anl. 3 Solarienverordnung
 **Anhang 2**
@@ -148,7 +148,7 @@ Hauttyp III
 Haut hell bis hellbraun; keine Sommersprossen; gute Bräunung; ziemlich geringe Sonnenbrandneigung
 Hauttyp IV
 Haut hellbraun bis oliv; keine Sommersprossen; sehr gute Bräunung; kaum Sonnenbrandneigung
-Version since 1995-03-01
+Version since 1995-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086308)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

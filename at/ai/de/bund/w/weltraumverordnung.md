@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 36/2015. [in force today (official)](htt
 ## § 1 Weltraumverordnung
 **Geltungsbereich**
 § 1. Mit dieser Verordnung werden die im Sinne des § 12 Weltraumgesetzes notwendigen Ausführungen getroffen.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169383)
 
 ## § 2 Weltraumverordnung
 **Genehmigungsantrag**
@@ -35,7 +35,7 @@ Version since 2015-02-27
 (5) Zum Nachweis, dass der Weltraumgegenstand keine gefährlichen oder gesundheitsschädlichen Substanzen enthält, die zu einer schädlichen Verunreinigung des Weltraums oder schädlichen Veränderung der Umwelt führen können (§ 4 Abs. 1 Z 5 des Weltraumgesetzes ), sind vom Betreiber geeignete Unterlagen beizulegen.
 (6) Zum Nachweis, dass die für den Funkbetrieb des Weltraumobjektes erforderlichen Frequenzen und Orbitalpositionen rechtmäßig genutzt werden dürfen, sind vom Betreiber geeignete Bewilligungen, oder die für eine Frequenzkoordination mit der Internationale Fernmeldeunion (ITU) erforderlichen Unterlagen (§ 4 Abs. 1 Z 6 des Weltraumgesetzes) beizulegen.
 (7) Zum Nachweis über den Abschluss einer Haftpflichtversicherung im Sinne des § 4 Abs. 4 des Weltraumgesetzes, sind vom Betreiber geeignete Unterlagen beizulegen, wenn er nicht nach § 3 eine Befreiung von der Versicherungspflicht oder Herabsetzung der Versicherungssumme beantragt oder der Bund selbst Betreiber der Weltraumaktivität ist.
-Version since 2018-05-25 (BGBl. II Nr. 90/2018)
+Version since 2018-05-25 (BGBl. II Nr. 90/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201580)
 
 ## § 3 Weltraumverordnung
 **Antrag auf Befreiung von der Versicherungspflicht oder Herabsetzung der Versicherungssumme**
@@ -43,7 +43,7 @@ Version since 2018-05-25 (BGBl. II Nr. 90/2018)
 - 1. inwiefern die Weltraumaktivität der Wissenschaft, Forschung oder Ausbildung dient,
 - 2. welches Risiko von der Weltraumaktivität ausgeht und
 - 3. inwiefern er in der Lage ist, seiner Haftpflicht für Personen- oder Sachschaden finanziell nachzukommen.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169385)
 
 ## § 4 Weltraumverordnung
 **Verfahren**
@@ -53,7 +53,7 @@ Version since 2015-02-27
 (4) Fehlen im Genehmigungsantrag Unterlagen gemäß Abs. 2 oder sind die Angaben im Genehmigungsantrag unvollständig, so hat die Behörde, auch wenn sich dies erst im Zuge des Verfahrens ergibt, dem Betreiber die Ergänzung des Genehmigungsantrages aufzutragen.
 (5) Der Genehmigungsantrag ist in jeder Lage des Verfahrens abzuweisen, wenn sich im Zuge des Verfahrens auf unzweifelhafte Weise ergibt, dass das Vorhaben bestimmten Genehmigungsvoraussetzungen in einem Maße zuwiderläuft, dass diese Mängel durch Auflagen oder Bedingungen nicht behoben werden können.
 (6) Ist die Vorlage der Unterlagen nach § 2 Abs. 1 Z 5 und § 2 Abs. 2 Z 2 zum Zeitpunkt der Antragstellung über den Genehmigungsantrag nicht möglich, ist dieser Umstand vom Betreiber im Antrag anzuführen und zu begründen. Der nach § 2 Abs. 1 Z 5 in Aussicht genommene Startanbieter ist spätestens zum Zeitpunkt der Entscheidung über den Genehmigungsantrag anzugeben. Die Nachreichung der Unterlagen nach § 2 Abs. 1 Z 5 und § 2 Abs. 2 Z 2 ist dem Betreiber mittels Auflagen oder Bedingungen aufzutragen.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169386)
 
 ## § 5 Weltraumverordnung
 **Überprüfung der Genehmigungsvoraussetzungen**
@@ -61,7 +61,7 @@ Version since 2015-02-27
 (2) Erfordert es die Art, der Umfang oder die Komplexität des Antrages, kann die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie zusätzlich geeignete sachverständige Personen bestellen. Auf eine Bestellung zum Sachverständigen besteht kein Rechtsanspruch.
 (3) Im Hinblick auf die Überprüfung nach Abs. 1 kann die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie insbesondere die Österreichische Forschungsförderungsgesellschaft (FFG) und/oder die European Space Agency (ESA) um Stellungnahme ersuchen.
 (4) Die weiterführende Kontrolle und Aufsicht der Weltraumaktivität nach § 7 und § 13 Abs. 1 des Weltraumgesetzes ist von der Bundesministerin/dem Bundesminister für Verkehr, Innovation und Technologie durchzuführen.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169387)
 
 ## § 6 Weltraumverordnung
 **Registrierung**
@@ -81,33 +81,33 @@ Version since 2015-02-27
 - 4. allfällige neue Funktion des Weltraumgegenstandes.
 (4) Über die Eintragung ist dem Antragsteller eine Bescheinigung auszustellen.
 (5) Die Einsichtnahme in das Register steht jedermann frei, soweit ein berechtigtes Interesse dargelegt wird.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169388)
 
 ## § 7 Weltraumverordnung
 **Kosten der Überprüfung**
 § 7. (1) Die Kosten für die Überprüfung der Zuverlässigkeit nach § 2 Abs. 1 Z 1 trägt der Betreiber. Sie richten sich nach § 5 der Sicherheitsgebühren-Verordnung, BGBl. Nr. 389/1996, in der jeweils geltenden Fassung.
 (2) Die Kosten für die Überprüfung durch sachverständige Personen nach § 5 Abs. 2 trägt der Betreiber.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169389)
 
 ## § 8 Weltraumverordnung
 **Gebühren**
 § 8. Die Gebühren für das Genehmigungs- und Registrierungsverfahren betragen 6 500 Euro.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169390)
 
 ## § 9 Weltraumverordnung
 **Behördenzuständigkeit**
 § 9. Die zuständige Behörde für die Durchführung des Genehmigungsverfahrens und die Führung des Registers ist die Bundesministerin/der Bundesminister für Verkehr, Innovation und Technologie unbeschadet der im § 17 des Weltraumgesetzes vorgesehenen Einvernehmensherstellungen.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169391)
 
 ## § 10 Weltraumverordnung
 **Personenbezogene Bezeichnungen**
 § 10. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2015-02-27
+Version since 2015-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169392)
 
 ## § 11 Weltraumverordnung
 **Inkrafttreten**
 § 11. § 2 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 90/2018 tritt mit 25. Mai 2018 in Kraft.
-Version since 2018-05-25 (BGBl. II Nr. 90/2018)
+Version since 2018-05-25 (BGBl. II Nr. 90/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201581)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

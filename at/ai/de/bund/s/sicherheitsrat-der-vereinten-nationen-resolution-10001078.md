@@ -17,7 +17,7 @@ IN HÖCHSTEM MASSE BEUNRUHIGT darüber, daß Irak sich nach wie vor weigert, den
 3. ERSUCHT alle Staaten, in Übereinstimmung mit der Charta den in Ziffer 1 dieser Resolution erwähnten Staaten die erforderliche Unterstützung zu gewähren;
 4. ERSUCHT FERNER die betreffenden Staaten, ihre Maßnahmen in Befolgung der vorstehenden Ziffern dieser Resolution zu koordinieren und dabei nach Bedarf auf das Instrumentarium des Generalstabsausschusses zurückzugreifen und im Benehmen mit dem Generalsekretär dem Sicherheitsrat und seinem gemäß Resolution 661 (1990) eingesetzten Ausschuß Berichte vorzulegen, um die Überwachung der Durchführung dieser Resolution zu erleichtern;
 5. BESCHLIESST, mit dieser Angelegenheit aktiv befaßt zu bleiben.
-Version since 1990-09-04
+Version since 1990-09-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013359)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 362/2019. [in force today (official)](ht
 ## § 1 Gütesiegel für reglementierte Gewerbe, die keine Handwerke sind
 **Gütesiegel**
 § 1. Das Gütesiegel gemäß § 22 Abs. 3 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung BGBl. I Nr. 94/2017, entspricht den in der Anlage abgebildeten Mustern. Bei der Verwendung sind die vorgegebenen Relationen einzuhalten. Die Farbgebung hat grundsätzlich dem Muster zu entsprechen. Die in Rot dargestellten Teile des Musters dürfen auch in Schwarz wiedergegeben werden.
-Version since 2019-11-30
+Version since 2019-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219391)
 
 ## § 2 Gütesiegel für reglementierte Gewerbe, die keine Handwerke sind
 **Art der Verwendung**
 § 2. Das Gütesiegel darf bei der Namensführung, bei der Bezeichnung der Betriebsstätte sowie insbesondere in der Geschäftskorrespondenz, im Internetauftritt und bei PRAktivitäten verwendet werden. Es darf auf Betriebsmitteln (zB Kraftfahrzeugen) angebracht werden. Auf den in Verkehr zu bringenden Waren darf das Gütesiegel nicht angebracht werden.
-Version since 2019-11-30
+Version since 2019-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219392)
 
 ## Anl. 1 Gütesiegel für reglementierte Gewerbe, die keine Handwerke sind
 **Anlage**
@@ -67,7 +67,7 @@ Version since 2019-11-30
 /Dokumente/Bundesnormen/NOR40253038/hauptdokument.img51is.jpg
 /Dokumente/Bundesnormen/NOR40253038/hauptdokument.img52is.jpg
 /Dokumente/Bundesnormen/NOR40253038/hauptdokument.img53is.jpg
-Version since 2023-05-23 (BGBl. II Nr. 153/2023)
+Version since 2023-05-23 (BGBl. II Nr. 153/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253038)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

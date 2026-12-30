@@ -4,6 +4,8 @@ short: "Aufhebung der Volksgerichte und Ahndung der bisher diesen Gerichten zur 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 285/1955"
 source_id: "10001933"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001933"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

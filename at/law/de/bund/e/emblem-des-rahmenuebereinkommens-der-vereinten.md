@@ -4,6 +4,8 @@ short: "Emblem des Rahmenübereinkommens der Vereinten Nationen über Klimaände
 type: "verordnungen"
 first_published: "BGBl. II Nr. 13/2013"
 source_id: "20008194"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008194"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

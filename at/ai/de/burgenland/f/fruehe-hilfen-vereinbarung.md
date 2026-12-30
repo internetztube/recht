@@ -8,21 +8,21 @@ State law, first published LGBl. Nr. 32/2024. [in force today (official)](https:
 (1) Gegenstand der Vereinbarung ist die nachhaltige Bereitstellung und Finanzierung eines flächendeckenden und bedarfsgerechten Angebots der Frühen Hilfen.
 (2) Unter Frühen Hilfen werden im Rahmen dieser Vereinbarung Maßnahmen zur Gesundheitsförderung bzw. gezielten Frühintervention in Schwangerschaft und früher Kindheit bis zur Vollendung des dritten Lebensjahrs verstanden, die die Ressourcen und Belastungen von Familien in spezifischen Lebenslagen berücksichtigten. Ein zentrales Element von Frühen Hilfen ist die bereichs- und berufsgruppenübergreifende Vernetzung von vielfältigen Angeboten, Strukturen sowie Akteurinnen und Akteuren in allen relevanten Politik- und Praxisfeldern.
 (3) Die gesetzlichen Zuständigkeiten der Organe von Bund, Ländern und Kranken- und Pensionsversicherungsträgern bleiben von dieser Vereinbarung unberührt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026552)
 
 ## Art. 2 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 2**
 **Zielsetzungen**
 (1) Die gegenständliche Vereinbarung ist vom gemeinsamen Bestreben getragen, durch die nachhaltige Verankerung von Frühen Hilfen einen wesentlichen Beitrag für gesundheitliche Chancengerechtigkeit sicherzustellen.
 (2) Als gleichberechtigte Finanzierungspartner sind neben Bund und Ländern auch die Kranken- und Pensionsversicherungsträger in die nationale Koordinierungsgruppe gemäß Art. 4 Abs. 1 und in die regionalen Koordinierungsgruppen gemäß Art. 4 Abs. 2 sowie in alle aus dieser Vereinbarung resultierenden weiterführenden Entscheidungen und Verpflichtungen eingebunden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026553)
 
 ## Art. 3 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 3**
 **Flächendeckendes und bedarfsgerechtes Angebot an Frühen Hilfen**
 (1) Die Vertragsparteien kommen überein, in Kooperation mit den Kranken- und Pensionsversicherungsträgern im jeweiligen Zuständigkeitsbereich die geeigneten Maßnahmen zu treffen, um ein flächendeckendes, bedarfsgerechtes und auf den - von der Gesundheit Österreich GmbH veröffentlichten - Qualitätsstandards Frühe Hilfen basierendes Angebot an Frühen Hilfen für schwangere Frauen und Familien mit Kleinkindern bis zur Vollendung des dritten Lebensjahres sicherzustellen.
 (2) Ein flächendeckendes und bedarfsgerechtes Angebot an Frühen Hilfen umfasst die Bereitstellung von regionalen Frühe-Hilfen-Netzwerken nach dem österreichischen Modell im Sinne von Anlage 1. Darüber hinaus beinhaltet es auch begleitende Strukturen und Maßnahmen wie ein Nationales Zentrum Frühe Hilfen und regionale Frühe-Hilfen-Koordinationen, die parallel zu den regionalen Frühe-Hilfen- Netzwerken schrittweise ausgebaut werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026554)
 
 ## Art. 4 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 4**
@@ -37,7 +37,7 @@ Version since 2024-01-01
 - 3. verantwortliche Verwaltungseinheit für die operative Umsetzung und die Verwaltung der Finanzmittel gemäß Art. 7 Abs. 2.
 (3) In jedem Bundesland wird unter Berücksichtigung eines Vorschlags der regionalen Koordinierungsgruppe eine regionale Frühe-Hilfen-Koordination zur Sicherstellung der Gesamtabstimmung der Umsetzung der Frühen Hilfen auf Ebene eines Bundeslands eingerichtet. Sie unterstützt die Wahrnehmung der operativen Aufgaben auf Bundeslandebene und ist verantwortlich für den überregionalen Austausch mit dem NZFH und anderen Bundesländern. Dies umfasst insbesondere die Organisation der regionalen Koordinierungsgruppe gemäß Abs. 2, den Austausch mit den Verantwortlichen auf regionaler Ebene, das Sicherstellen von überregionalen, bundeslandspezifischen Qualitätssicherungsmaßnahmen (z. B. bundeslandspezifische Fortbildungen) sowie das Monitoring der regionalen Umsetzung einschließlich Berichtslegung. Beim Vorschlag für die Wahrnehmung der Frühe- Hilfen-Koordination werden bestehende Strukturen berücksichtigt.
 (4) Auf Bundesebene steht für die bundesweite Koordination, die Qualitätssicherung, die überregionale Vernetzung, die fachliche Weiterentwicklung, den Wissenstransfer und die Beratung bei der Umsetzung regionaler Netzwerke das NZFH als Servicestelle zur Verfügung.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026555)
 
 ## Art. 5 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 5**
@@ -58,7 +58,7 @@ Version since 2024-01-01
 (5) Die Länder bringen ihrerseits Mittel in Höhe des Finanzierungsanteils der Kranken- und Pensionsversicherungsträger gemäß Abs. 4 ein.
 (6) Die Festlegung der von den einzelnen Kranken- und Pensionsversicherungsträger aufzubringenden Mittel erfolgt durch Beschluss der Konferenz der Sozialversicherungsträger (§ 441a Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955).
 (7) Den Betrag der Kranken- und Pensionsversicherungsträger leistet der Dachverband der österreichischen Sozialversicherungsträger für die bei ihm zusammengefassten Kranken- und Pensionsversicherungsträger gemäß Art. 7 Abs. 3.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026556)
 
 ## Art. 6 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 6**
@@ -68,7 +68,7 @@ Version since 2024-01-01
 - 1. die Einhaltung der Anforderungen der Rahmenkonzeption gemäß Anlage 1,
 - 2. die Dokumentation der Arbeitsergebnisse im Frühe-Hilfen-Dokumentationsystem FRÜDOK.
 (3) Neben der Finanzierung der regionalen Frühe Hilfen Netzwerke können Länder und Kranken- und Pensionsversicherungsträger maximal fünf Prozent der im jeweiligen Bundesland im Rahmen dieser Vereinbarung zur Verfügung stehenden Mittel auch für die Finanzierung der Frühe-Hilfen-Koordination und für die Abrechnung der Mittel verwenden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026557)
 
 ## Art. 7 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 7**
@@ -77,7 +77,7 @@ Version since 2024-01-01
 (2) Die Verwaltung der Finanzmittel gemäß Art. 5 auf Bundeslandebene erfolgt durch das jeweilige Land bzw. eine vom Land damit betraute Stelle, die die Verantwortung für die operative Abwicklung trägt. Die regionale Koordinierungsgruppe gemäß Art. 4 Abs. 2 hat ein Vorschlagsrecht, wobei bestehende Strukturen berücksichtigt werden. Die jeweilige Stelle ist dem Bund bekannt zu geben. Die Aufgaben der Stelle umfassen insbesondere notwendige Ausschreibungen der Umsetzung der regionalen Frühe-Hilfen-Netzwerke, die Prüfung von Finanzierungsanträgen, die Vertragsabwicklung mit den Trägern der regionalen Frühe-Hilfen-Netzwerke sowie die Prüfung der Tätigkeitsberichte und der Abrechnungen.
 (3) Die Finanzmittel, die auf das jeweilige Bundesland entfallen, werden von den Finanzierungspartnern in zwei gleich großen Raten, jeweils bis spätestens 15. März und 15. September des jeweiligen Kalenderjahres auf ein von der gemäß Abs. 2 festgelegten Stelle im jeweiligen Bundesland bekannt gegebenes Konto überwiesen. Eigenleistungen für die Frühe-Hilfen-Koordination gemäß Art. 6 Abs. 3 und die Bereitstellung des regionalen Frühe-Hilfen-Angebots gemäß Art. 7 Abs. 4 sind innerhalb des Bundeslandes zu verrechnen und können bei der Überweisung der jährlichen Teilraten im März und September in Abzug gebracht werden.
 (4) Für den Fall, dass die auf Bundeslandebene für die Bereitstellung des regionalen Frühe-Hilfen- Angebots (Familienbegleitung, Netzwerkmanagement, fachliche Leitung) zur Verfügung stehenden Mittel nicht durch Beauftragung von externen Umsetzungsträgern vergeben werden, sondern (teilweise) zur Finanzierung von Eigenleistung (z. B. eigene Dienstnehmer:innen oder Inhouse-Vergaben) des Landes bzw. von Kranken- und Pensionsversicherungsträgern verwendet werden, ist ebenso nachzuweisen, dass die Voraussetzungen gemäß Art. 6 erfüllt werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026558)
 
 ## Art. 8 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 8**
@@ -90,7 +90,7 @@ Version since 2024-01-01
 - 1. die widmungsgemäße Verwendung der Zuschüsse unter Zugrundelegung der Beträge gemäß Art. 5 und 6 nicht nachgewiesen werden konnte oder
 - 2. der mit der Mittelverwaltung betraute Finanzierungspartner den eigenen Finanzierungsanteil nicht in der vereinbarten Höhe eingebracht hat (d.h. die Finanzierungsmittel gemäß Art. 5 Abs. 4 und 5 für das regionale Frühe-Hilfen-Angebot gemäß Art. 5 und 6 unter Berücksichtigung eingebrachter Eigenmittel gemäß Art. 7 Abs. 4 nicht eingebracht hat).
 (6) Die Vertragsparteien verpflichten sich, die für die Durchführung der Förderungen und Mittelabrechnungen notwendigen datenschutzrechtlichen Voraussetzungen zu schaffen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026559)
 
 ## Art. 9 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 9**
@@ -99,26 +99,26 @@ Version since 2024-01-01
 (2) Das Monitoring erfolgt über die vom NZFH bereitgestellte elektronische Frühe-Hilfen- Dokumentation FRÜDOK. Ergänzend werden Informationen zu den strukturellen Rahmenbedingungen der Frühen Hilfen durch das NZFH gesammelt und einmal jährlich mit den Frühe-Hilfen-Koordinationen auf Länderebene abgeglichen. Die Auswertungen der FRÜDOK und die Strukturmerkmale der Frühen Hilfen werden vom NZFH in einem Jahresbericht aufbereitet und veröffentlicht.
 (3) Die Frühe-Hilfen-Koordinationen auf Länderebene erstellen einmal jährlich einen standardisierten Bericht zur Umsetzung der Frühen Hilfen im Bundesland. Die Struktur dieser Berichte wird in der nationalen Koordinierungsgruppe festgelegt. Die jährlichen Berichte werden allen Finanzierungspartnern zur Verfügung gestellt.
 (4) Das NZFH erstellt einmal jährlich einen Tätigkeitsbericht zur eigenen Arbeit sowie auf Basis aller regionalen Berichte einen österreichweiten Fortschrittsbericht zur Umsetzung von Frühen Hilfen, der allen Finanzierungspartnern zur Verfügung gestellt wird und nach Freigabe durch die nationale Koordinierungsgruppe gemäß Art. 4 Abs. 1 veröffentlicht wird.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026560)
 
 ## Art. 10 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 10**
 **Evaluierung**
 Der Einsatz der Mittel sowie die Auswirkung der Finanzierung werden als Grundlage für die Weiterentwicklung der Frühen Hilfen in Österreich im Einvernehmen der Finanzierungspartner einer österreichweiten Evaluierung unterzogen. Zeitpunkt und Ziel werden von der nationalen Koordinierungsgruppe gemäß Art. 4 Abs. 1 festgelegt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026561)
 
 ## Art. 11 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 11**
 **Controlling**
 Die Vertragsparteien haben das Recht, die widmungsgemäße Verwendung der Mittel sowie das Einbringen des gemäß Art. 5 vereinbarten Mittelanteils der jeweils anderen Finanzierungspartner insbesondere auf Basis des Berichts gemäß Art. 8 Abs. 2 zu überprüfen. Das Ergebnis einer allfälligen Überprüfung (Prüfbericht) ist an die nationale Koordinierungsgruppe Frühe Hilfen zu übermitteln. Die Abrechnungen müssen für eine Prüfung des Rechnungshofes zur Verfügung gestellt werden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026562)
 
 ## Art. 12 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 12**
 **Anpassung von Gesetzen**
 (1) Der Bund hat Sorge dafür zu tragen, dass die im Rahmen dieser Vereinbarung festgehaltenen Verpflichtungen der Kranken- und Pensionsversicherungsträger erfüllt werden und die dafür notwendigen gesetzlichen Anpassungen vorgenommen werden.
 (2) Die zur Durchführung dieser Vereinbarung allenfalls notwendigen bundes- und landesgesetzlichen Regelungen sind im Einklang mit Art. 13 in Kraft zu setzen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026563)
 
 ## Art. 13 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 13**
@@ -130,13 +130,13 @@ Version since 2024-01-01
 (3) Langen nach dem Zeitpunkt des Inkrafttretens dieser Vereinbarung gemäß Abs. 1 oder Abs. 2 die Mitteilungen weiterer Länder über die Erfüllung der nach der Landesverfassung erforderlichen Voraussetzungen für das Inkrafttreten beim Bundeskanzleramt ein, so tritt die Vereinbarung mit diesen Ländern jeweils rückwirkend mit 1. Jänner jenes Jahres in Kraft, in dem bis Ablauf des 31. März die Mitteilung beim Bundeskanzleramt eingelangt ist. Die Mittelanweisung erfolgt in diesem Fall, sofern nicht Art. 7 Abs. 3 zur Anwendung kommt, innerhalb von 8 Wochen nach dem Einlangen der Mitteilung. Langen die Mitteilungen nach Ablauf des 31. März beim Bundeskanzleramt ein, so tritt die Vereinbarung mit diesen Ländern mit 1. Jänner jenes Jahres in Kraft, das auf das Jahr folgt, in dem die Mitteilung beim Bundeskanzleramt eingelangt ist.
 (4) Das Bundeskanzleramt hat den Ländern das Erfüllen der Voraussetzungen für das Inkrafttreten sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
 (5) Werden die Voraussetzungen für das Inkrafttreten für ein oder mehrere Länder nicht oder erst nach Ablauf des 31. März eines Jahres erfüllt, so reduziert sich der Finanzierungsanteil des Bundes und der Kranken- und Pensionsversicherungsträger des jeweiligen Jahres um den Anteil des jeweiligen Landes bzw. der jeweiligen Länder. Die Finanzierungsanteile jener Länder, die die Voraussetzungen für das Inkrafttreten erfüllt haben, bleiben davon unberührt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026564)
 
 ## Art. 14 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 14**
 **Geltungsdauer**
 Diese Vereinbarung wird für den Zeitraum 1. Jänner 2024 bis 31. Dezember 2028 abgeschlossen und ist auch auf spätere Abrechnungen gemäß Art. 8 anzuwenden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026565)
 
 ## Art. 15 FRUEHE-HILFEN-VEREINBARUNG
 **Artikel 15**
@@ -145,15 +145,15 @@ Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim
 Gemäß Art. 13 Abs. 1 ist diese Vereinbarung zwischen dem Bund und den Ländern Niederösterreich, Tirol und Vorarlberg und gemäß Art. 13 Abs. 3 zwischen dem Bund und den Ländern Wien, Steiermark, Oberösterreich, Kärnten und Salzburg mit 1. Jänner 2024 in Kraft getreten.
 Der Burgenländische Landtag wurde mit dem Abschluss der Vereinbarung gemäß Artikel 15a B-VG über die Finanzierung der flächendeckenden und bedarfsgerechten Bereitstellung von Frühen Hilfen in Österreich („Frühe-Hilfen-Vereinbarung“) gemäß Art. 81 Abs. 3 L-VG befasst.
 Diese Vereinbarung ist gemäß Art. 13 Abs. 3 mit 1. Jänner 2024 in Kraft getreten.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026566)
 
 ## Anl. 1 FRUEHE-HILFEN-VEREINBARUNG
 **Anlage 1**
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026568)
 
 ## Anl. 2 FRUEHE-HILFEN-VEREINBARUNG
 **Anlage 2**
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026569)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

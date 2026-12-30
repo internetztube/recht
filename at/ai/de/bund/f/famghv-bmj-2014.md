@@ -24,7 +24,7 @@ Ordinance, first published BGBl. II Nr. 122/2014. [in force today (official)](ht
 - 17. Innsbruck,
 - 18. Wörgl und
 - 19. Feldkirch.
-Version since 2014-07-01
+Version since 2014-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162561)
 
 ## § 2 FamGHV-BMJ 2014
 **Mitbetreute Bezirksgerichte**
@@ -47,13 +47,13 @@ Version since 2014-07-01
 (17) Die Familiengerichtshilfe am Standort Innsbruck betreut neben dem Bezirksgericht Innsbruck auch die Bezirksgerichte Hall (in Tirol), Imst, Landeck, Reutte, Silz und Telfs.
 (18) Die Familiengerichtshilfe am Standort Wörgl betreut die Bezirksgerichte Kitzbühel, Kufstein, Lienz, Rattenberg, Schwaz und Zell am Ziller.
 (19) Die Familiengerichtshilfe am Standort Feldkirch betreut neben dem Bezirksgericht Feldkirch auch die Bezirksgerichte Bezau, Bludenz, Bregenz, Dornbirn und Montafon.
-Version since 2014-07-01
+Version since 2014-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162562)
 
 ## § 3 FamGHV-BMJ 2014
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2014 in Kraft.
 (2) Die Verordnung der Bundesministerin für Justiz, mit der angeordnet wird, für welche Bezirksgerichte eine Familiengerichtshilfe eingerichtet wird (FamGHV-BMJ), BGBl. II Nr. 185/2013, und die Verordnung des Bundesministers für Justiz, mit der angeordnet wird, für welche weiteren Bezirksgerichte eine Familiengerichtshilfe eingerichtet wird (2. FamGHV-BMJ), BGBl. II Nr. 508/2013, treten jeweils mit Ablauf des 30. Juni 2014 außer Kraft.
-Version since 2014-07-01
+Version since 2014-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162563)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

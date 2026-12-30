@@ -20,7 +20,7 @@ den tragischen Zwischenfall vom 7. Januar 1992 BEKLAGEND, bei dem fünf Mitglied
 6. BEKRÄFTIGT das mit Ziffer 6 der Resolution 713 (1991) und Ziffer 5 der Resolution 724 (1991) verfügte Embargo und BESCHLIESST, daß das Embargo in Übereinstimmung mit Ziffer 33 des Berichts des Generalsekretärs (S/23363) Anwendung findet;
 7. ERMUTIGT den Generalsekretär, seine humanitären Bemühungen in Jugoslawien fortzusetzen;
 8. BESCHLIESST, bis zur Herbeiführung einer friedlichen Lösung mit dieser Angelegenheit aktiv befaßt zu bleiben.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013785)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

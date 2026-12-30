@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 157/2018. [in force today (official)](ht
 **Lehrberuf Polsterer/Polsterin**
 § 1. (1) Der Lehrberuf Polsterer/Polsterin ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Polsterer oder Polsterin) zu bezeichnen.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204535)
 
 ## § 2 Polsterer/Polsterin-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2018-06-01
 - 7. Aufbauen von modernen Polstermöbeln durch Begurten, Einbringen von Federkernen und/oder Schaumstoffkombinationen, Bepolstern sowie Beziehen mit Bezugsstoff, Ausführen von Abschlussarbeiten,
 - 8. Reparieren von Polstermöbeln,
 - 9. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheits- und Umwelt-schutzvorschriften sowie von Normen und Qualitätsstandards.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204536)
 
 ## § 3 Polsterer/Polsterin-Ausbildungsordnung
 **Berufsbild**
@@ -66,7 +66,7 @@ Version since 2018-06-01
 | 31. | Die für den Lehrberuf relevanten Maßnahmen und Vorschriften zum Schutz der Umwelt: Grundkenntnisse der betrieblichen Maßnahmen zum sinnvollen Energieeinsatz im berufs-relevanten Arbeitsbereich; Grundkenntnisse der im berufsrelevanten Arbeitsbereich anfallenden Reststoffe und über deren Trennung, Verwertung sowie über die Entsorgung des Abfalls |
 | 32. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 33. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204537)
 
 ## § 4 Polsterer/Polsterin-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -75,7 +75,7 @@ Version since 2018-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204538)
 
 ## § 5 Polsterer/Polsterin-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -83,7 +83,7 @@ Version since 2018-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204539)
 
 ## § 6 Polsterer/Polsterin-Ausbildungsordnung
 **Fachkunde**
@@ -96,7 +96,7 @@ Version since 2018-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204540)
 
 ## § 7 Polsterer/Polsterin-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -109,14 +109,14 @@ Version since 2018-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204541)
 
 ## § 8 Polsterer/Polsterin-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat die Anfertigung einer Werkzeichnung eines Polstermöbels nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204542)
 
 ## § 9 Polsterer/Polsterin-Ausbildungsordnung
 **Praktische Prüfung**
@@ -131,7 +131,7 @@ Version since 2018-06-01
 - 2. Maßhaltigkeit und Sauberkeit,
 - 3. fachgerechte Ausführung,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204543)
 
 ## § 10 Polsterer/Polsterin-Ausbildungsordnung
 **Fachgespräch**
@@ -139,13 +139,13 @@ Version since 2018-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind einschlägige Schautafeln, Materialien, Werkzeuge und Demonstrationsobjekte heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204544)
 
 ## § 11 Polsterer/Polsterin-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204545)
 
 ## § 12 Polsterer/Polsterin-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -154,7 +154,7 @@ Version since 2018-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Polsterer, BGBl. Nr. 578/1974, tritt unbeschadet Abs. 4 mit Ablauf des 31. Mai 2018 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2018 im Lehrberuf Polsterer ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Polsterer gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Polsterer/Polsterin gemäß dieser Verordnung voll anzurechnen.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204546)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

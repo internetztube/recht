@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 20 Mariazeller Straße im Bereich
 type: "verordnungen"
 first_published: "BGBl. II Nr. 310/2001"
 source_id: "20001488"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001488"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

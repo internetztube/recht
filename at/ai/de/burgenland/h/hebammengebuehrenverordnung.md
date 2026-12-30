@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 39/1967. [in force today (official)](https:
 ## § 1 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 1**
 Den Hebammen stehen für die berufsmäßigen Leistungen Gebühren nach Maßgabe nachstehender Bestimmungen zu, wenn nicht andere Vorschriften, insbesondere von den Krankenkassen zu leistende Gebühren in Frage kommen.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001244)
 
 ## § 2 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 2**
@@ -23,12 +23,12 @@ Für nachstehend bezeichnete Leistungen gelangen folgende Gebühren zur Anwendun
 - 11. Bei Überführung der Gebärenden in eine Anstalt kann die Hebamme vor Beendigung der Geburt die Hälfte, nach Beendigung der Geburt, aber ohne Durchführung der vorgeschriebenen Wochenhilfe, die volle Gebühr beanspruchen.
 - 12. Bei Verrichtung in Häusern, die mehr als 2 km von der Wohnung der Hebamme entfernt liegen, steht der Hebamme, falls nicht ein freies Fuhrwerk zur Verfügung gestellt wird, sowohl für den Hinals auch für den Rückweg pro km eine Entschädigung von S 1,60 bis S 1,90 bei eigenem Fahrzeug (Fuhrwerk) höchstens S 1,90 zu. Bei Benützung der Eisenbahn sind der Fahrpreis zweiter Klasse und bei sonstigen öffentlichen Verkehrsmitteln (Autobus usw.) die Barauslagen zu erstatten. Besucht eine Hebamme auf einem Weg mehrere Frauen, so sind die gesamten Weggebühren anteilig zu berechnen.
 - 13. Die Hebamme hat Anspruch auf die Hälfte der Gebührensätze, wenn sich eine schwangere Frau bei ihr für die Hilfeleistung angemeldet hat und sie ohne vorherige Absage zur Geburt nicht beigezogen wurde.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001245)
 
 ## § 3 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 3**
 Soferne die Gebührenordnung einen Spielraum zwischen Höchst- und Mindestsätzen vorsieht, richten sich die zu bemessenden Gebühren nach den besonderen Umständen des einzelnen Falles, wobei insbesondere die Vermögenslage des Zahlungspflichtigen zu berücksichtigen ist.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001246)
 
 ## § 4 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 4**
@@ -36,24 +36,24 @@ Version since 1968-01-01
 - a) Wenn der Zahlungspflichtige ein Fürsorgeverband ist oder es sich nachweislich um Unbemittelte handelt, die keinen Anspruch auf Wochengeld oder Wochenfürsorge haben.
 - b) Wenn die Gebühr aus Mitteln einer milden Stiftung zu leisten ist.
 (2) In den angeführten Fällen ist die Berechnung höherer Sätze nur dann gestattet, wenn die besondere Schwierigkeit der Leistungen oder das Maß des Zeitaufwandes dies im einzelnen Falle rechtfertigt.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001250)
 
 ## § 5 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 5**
 Als Nacht im Sinne vorstehender Vorschriften gilt in der Zeit vom 1.4. bis 30.9. die Zeit von 21 Uhr bis 6 Uhr, in den übrigen Monaten die Zeit von 20 Uhr bis 7 Uhr.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001247)
 
 ## § 6 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 6**
 (1) Über Beschwerden hinsichtlich der Gebührenvorschreibungen entscheidet die Bezirksverwaltungsbehörde (Stadtsenat), gegen deren Entscheidung die Berufung an die Landesregierung zulässig ist. Das Verfahren regelt sich nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes (AVG 1950).
 (2) Übertretungen werden, soferne nicht anderweitig eine strafbare Handlung oder Unterlassung vorliegt, nach Maßgabe der Bestimmungen des Artikel VII, EGVG. 1950 geahndet.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001248)
 
 ## § 7 HEBAMMENGEBUEHRENVERORDNUNG
 **§ 7**
 (1) Diese Verordnung tritt am 1. Jänner 1968 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung wird die Verordnung der Landesregierung vom 8. Oktober 1958 über die Festsetzung der Gebühren der Hebammen (Hebammengebührenordnung), LGBl. Nr. 23, aufgehoben.
-Version since 1968-01-01
+Version since 1968-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001249)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

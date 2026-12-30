@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 44/2023. [in force today (official)](htt
 ## § 1 externe Qualitätssicherungsverordnung
 **Einrichtung einer Geschäftsstelle zur Qualitätssicherung von schulexternen Angeboten zur Unterstützung des schulischen Unterrichts**
 § 1. Bei der Bundesministerin bzw. dem Bundesminister für Bildung, Wissenschaft und Forschung wird eine Geschäftsstelle zur Qualitätssicherung von schulexternen Angeboten zur Unterstützung des schulischen Unterrichts im Themenfeld „Sexualpädagogik“ (im Folgenden: Geschäftsstelle Sexualpädagogik) eingerichtet. Mit den Aufgaben der Geschäftsstelle kann auch eine fachlich und organisatorisch geeignete Einrichtung mit Erfahrung in der Übernahme von Aufgaben oder der Unterstützung österreichischer Behörden im humanitären Bereich oder Erfahrung in der Qualitätssicherung von öffentlichen Bildungseinrichtungen betraut werden. Dieser Geschäftsstelle hat mindestens eine Person anzugehören, die über Expertise im Bereich Sexualpädagogik verfügt.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251082)
 
 ## § 2 externe Qualitätssicherungsverordnung
 **Aufgaben der Geschäftsstelle Sexualpädagogik**
@@ -14,7 +14,7 @@ Version since 2023-02-15
 - 2. die dem Bundesministerium für Bildung, Wissenschaft und Forschung webbasiert zugehenden Meldungen schulexterner Angebote unter fachlichen und didaktischen Gesichtspunkten zu beobachten und die dabei übermittelten Informationen auszuwerten,
 - 3. die Organisation von wissenschaftlichen Fachgutachten über schulexterne Angebote als externe fachliche Qualitätssicherung zur Unterstützung des schulischen Unterrichts durchzuführen, und
 - 4. Feedbackmeldungen zum Einsatz schulexterner Angebote von am Schulleben beteiligten Personen zu beobachten, auszuwerten und dem Board zu übermitteln.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251083)
 
 ## § 3 externe Qualitätssicherungsverordnung
 **Aufgaben des Boards**
@@ -24,7 +24,7 @@ Version since 2023-02-15
 - 2. die Festlegung der Vorgehensweise zur Unterstützung von Bildungsdirektionen und Schulen,
 - 3. die Beurteilung der von der Geschäftsstelle übermittelten Feedbackmeldungen sowie
 - 4. jährlich und über anlassfallbezogene Aufforderung seitens der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung über seine Wahrnehmungen zu berichten und Vorschläge zur Qualitätsentwicklung zu machen.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251084)
 
 ## § 4 externe Qualitätssicherungsverordnung
 **Geschäftsordnung**
@@ -32,7 +32,7 @@ Version since 2023-02-15
 (2) In der Geschäftsordnung ist vorzusehen, dass bei externen Qualitätssicherungsverfahren durch einstimmigen Beschluss des Boards jeweils zwei dem zu begutachtenden schulexternen Angebot adäquate Gutachterinnen oder Gutachter einzusetzen sind, die ein gemeinsames Gutachten zu erstellen haben.
 (3) In der Geschäftsordnung ist vorzusehen, dass die Mitglieder des Boards aus ihrem Kreis mit einfacher Mehrheit eine Person zu wählen haben, die das Board in fachlichen Fragen nach Außen vertritt.
 (4) Die Geschäftsordnung bedarf der Zustimmung des für das Schulwesen zuständigen Mitglieds der Bundesregierung.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251085)
 
 ## § 5 externe Qualitätssicherungsverordnung
 **Zusammensetzung und Bestellung des Boards**
@@ -43,7 +43,7 @@ Version since 2023-02-15
 vorgeschlagen.
 (3) Scheidet eine Person aus dem Board aus, so ist von dem vorschlagsberechtigten Mitglied der Bundesregierung unverzüglich ein neues Mitglied vorzuschlagen; im Fall des vom Board gewählten Mitglieds, ist durch das Board unverzüglich eine neue Person zu wählen. Die erstmalige Bestellung der Mitglieder gemäß Abs. 2 erfolgt für zwei Jahre.
 (4) Dem Board dürfen keine Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder der Landesregierung, Mitglieder des Nationalrates, des Bundesrates oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben, angehören.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251086)
 
 ## § 6 externe Qualitätssicherungsverordnung
 **Beurteilungsmaßstab – Qualitätsziel**
@@ -53,12 +53,12 @@ Version since 2023-02-15
 - 3. die Grundrechte von Schülerinnen und Schülern sowie das elterliche Erziehungsrecht zu achten und
 - 4. dem für staatlichen schulischen Unterricht grundrechtlich normierten Neutralitätsgebot, Pluralitätsgebot, Diskriminierungsverbot, Indoktrinationsverbot und Herabsetzungsverbot
 zu entsprechen.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251087)
 
 ## § 7 externe Qualitätssicherungsverordnung
 **Inkrafttreten**
 § 7. Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2023-02-15
+Version since 2023-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251088)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Der Verlauf der neu herzustellenden Rampen der Anschlußstelle Sterngasse der A 
 Die neu herzustellenden Rampen III bzw. IV zur Erweiterung der bestehenden Anschlußstelle Sterngasse führen von km 1,069 der Rampe 800 zur Sterngasse bzw. von der Sterngasse bis km 0,617 der Rampe 900 und stellen die Verbindung der A 23 Autobahn Südosttangente Wien zwischen Altmannsdorf und der Sterngasse her.
 Im einzelnen ist der Verlauf der neu herzustellenden Zu- und Abfahrtsrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten und beim Magistrat der Stadt Wien aufliegenden Planunterlagen im Maßstab 1 : 1000 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1992-01-11
+Version since 1992-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152927)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

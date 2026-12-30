@@ -7,7 +7,7 @@ Der Verwaltungsgerichtshof hat mit Erkenntnissen jeweils vom 20. November 2006, 
 - 1. Die in BGBl. II Nr. 170/2003 gemäß § 26a VwGG (nunmehr § 38a VwGG) kundgemachte Rechtsfrage wird wie folgt beantwortet:
 ‚Ein Bescheid, der die Vergütung von Energieabgaben auf Grund des § 2 Abs. 1 des Energieabgabenvergütungsgesetzes in der Stammfassung dieser Gesetzesbestimmung nach dem Strukturanpassungsgesetz, BGBl. Nr. 201/1996, bzw. in ihrer Fassung nach dem Bundesgesetz BGBl. Nr. 797/1996 Dienstleistungsunternehmen versagt, ist nicht deshalb rechtswidrig, weil der Anwendung der genannten Gesetzesbestimmung (in diesen beiden Fassungen) auch unter Berücksichtigung der Entscheidung der Europäischen Kommission vom 22. Mai 2002, C (2002) 1890fin, kundgemacht im Amtsblatt der Europäischen Gemeinschaften vom 10. Juli 2002, C 164, Seite 4, der Anwendungsvorrang des Gemeinschaftsrechts entgegen steht’.
 - 2. Auf die mit der Kundmachung eintretenden, in § 38a Abs. 4 VwGG genannten Rechtsfolgen wird verwiesen.
-Version since 2006-12-30
+Version since 2006-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40086124)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 24/2025. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung dient der Bekämpfung der Infektion mit dem Virus der Newcastle-Krankheit.
 (2) Hinsichtlich des in Abs. 1 genannten Zieles dient diese Verordnung auch der Durchführung der Verordnung (EU) 2016/429 zu Tierseuchen und zur Änderung und Aufhebung einiger Rechtsakte im Bereich der Tiergesundheit (im Folgenden: AHL) ABl. Nr. L 84 vom 31.03.2016 S.1, zuletzt geändert durch die delegierte Verordnung (EU) 2018/1629, ABl. Nr. L 272 vom 31.10.2018 S. 11, zuletzt berichtigt durch die Berichtigung ABl. Nr. L vom 15.12.2023 S. 1 inklusive der einschlägigen darauf basierenden Rechtsakten der Europäischen Union insbesondere der delegierten Verordnung (EU) 2020/687 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. Nr. L 174 vom 03.06.2020 S. 64, zuletzt geändert durch die delegierte Verordnung (EU) 2023/751, ABl. Nr. L 100 vom 13.04.2021 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 096 vom 05.04.2023 S. 90.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268495)
 
 ## § 2 NCK-BV
 **Begriffsbestimmungen**
@@ -17,19 +17,19 @@ Version since 2025-02-25
 - 1. Newcastle-Krankheit: Infektion mit dem Virus der Newcastle-Krankheit.
 - 2. Tier gelisteter Art: Die im Anhang der Durchführungsverordnung (EU) 2018/1882 über die Anwendung bestimmter Bestimmungen zur Seuchenprävention und –bekämpfung auf Kategorien gelisteter Seuchen und zur Erstellung einer Liste von Arten und Artengruppen, die ein erhebliches Risiko für die Ausbreitung dieser gelisteten Seuchen darstellen, ABl. Nr. L 308 vom 04.12.2018 S. 21, zuletzt geändert durch die Durchführungsverordnung (EU) 2024/216 ABl. Nr. L vom 12.01.2024 S. 1, für die Newcastle-Krankheit gelisteten Arten.
 - 3. Sperrzone: Sperrzone im Sinne des Art. 21 Abs. 1 der delegierten Verordnung (EU) 2020/687.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268496)
 
 ## § 3 NCK-BV
 **2. Abschnitt**
 **Bekämpfungsmaßnahmen**
 **Sperrzone**
 § 3. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz erklärt durch Veröffentlichung in den Amtlichen Verbraucher- und Veterinärnachrichten Gebiete zur Sperrzone, bestehend aus Schutzzone, Überwachungszone und gegebenenfalls weitere Sperrzone.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268497)
 
 ## § 4 NCK-BV
 **Probenahme in der Sperrzone**
 § 4. Die Genehmigung gemäß Art. 22 Abs. 7 der delegierten Verordnung (EU) 2020/687 gilt als erteilt, wenn der Tierarzt bzw. die Tierärztin die beabsichtigte Probenahme binnen zwei Werktagen vor der Probenahme bei der zuständigen Behörde meldet und diese die Probenahme nicht untersagt hat. Diese Meldung hat nachweislich zu erfolgen und mindestens den Betrieb, den Zeitpunkt, die Art und die Begründung für die beabsichtigte Probenahme zu enthalten. Die zuständige Behörde hat die Probenahme zu untersagen, wenn gegen diese rechtliche oder veterinärfachliche Bedenken bestehen..
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268498)
 
 ## § 5 NCK-BV
 **Maßnahmen in der Sperrzone – Verbringungen von toten Tieren**
@@ -37,12 +37,12 @@ Version since 2025-02-25
 - 1. in Österreich befinden oder,
 - 2. wenn die Verarbeitung und Beseitigung in Österreich nicht möglich ist, in einem anderen Mitgliedstaat der Europäischen Union befinden. In diesem Fall muss die Verbringung im Einklang mit den Bestimmungen des Art. 48 Abs. 1 und 3 der Verordnung (EG) Nr. 1069/2009 erfolgen.
 (2) Transportmittel für Verbringungen toter gehaltener Tiere gelisteter Arten aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen. Der Transportunternehmer hat die Dokumentation gemäß Art. 24 Abs. 2 Buchstabe b der delegierten Verordnung (EU) 2020/687 bei der der Reinigung und Desinfektion anschließenden Fahrt mitzuführen und auf Verlangen den Organen der Behörde vorzuweisen.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268499)
 
 ## § 6 NCK-BV
 **Maßnahmen in der Sperrzone – Verbringungen von lebenden Tieren und deren Erzeugnissen**
 § 6. Transportmittel für Verbringungen gehaltener Tiere gelisteter Arten und Erzeugnisse davon aus einer, in eine oder innerhalb einer Sperrzone bzw. durch eine Sperrzone hindurch müssen den Anforderungen des Art. 24 der delegierten Verordnung (EU) 2020/687 entsprechen. Der Transportunternehmer hat die Dokumentation gemäß Art. 24 Abs. 2 Buchstabe b der delegierten Verordnung (EU) 2020/687 bei der der Reinigung und Desinfektion anschließenden Fahrt mitzuführen und auf Verlangen den Organen der Behörde vorzuweisen.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268500)
 
 ## § 7 NCK-BV
 **Maßnahmen in einer Sperrzone – Betriebe in Sperrzonen**
@@ -54,7 +54,7 @@ Version since 2025-02-25
   - a) Personen, die mit gehaltenen Tieren gelisteter Arten oder deren Erzeugnissen in Berührung kommen, geeignete Maßnahmen treffen, um das Risiko der Übertragung der Newcastle-Krankheit auf ein Minimum zu reduzieren und
   - b) die Anzahl der Personen, die mit gehaltenen Tieren gelisteter Arten in Berührung kommen, auf ein erforderliches Ausmaß reduziert wird.
 - 5. Die Unternehmerin bzw. der Unternehmer hat Aufzeichnungen über alle Personen, die den Betrieb besuchen zu führen. Diese Aufzeichnungen sind jedoch nicht erforderlich, wenn die Besucherinnen und Besucher keinen Zugang zu den Bereichen haben, in denen die Tiere gehalten werden. Die Unternehmerin bzw. der Unternehmer hat diese Aufzeichnungen der Behörde auf Anfrage zur Verfügung zu stellen.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268501)
 
 ## § 8 NCK-BV
 **Verbote in der Sperrzone**
@@ -78,7 +78,7 @@ Version since 2025-02-25
 (4) Abweichend von Abs. 3 sind die in Abs. 3 genannten Erzeugnisse nicht von den in Abs. 1 vorgesehenen Verboten ausgenommen, wenn
 - 1. die Erzeugnisse während des Herstellungsprozesses, der Lagerung und des Transports nicht eindeutig von Erzeugnissen getrennt waren, die nicht für eine Versendung außerhalb der Sperrzone zugelassen sind, oder
 - 2. die Bezirksverwaltungsbehörde dies aufgrund von epidemiologischen Nachweisen, dass die Seuche auf diese Erzeugnisse, ausgehend von diesen oder durch diese übertragen werden kann, anordnet.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268502)
 
 ## § 9 NCK-BV
 **Verbringungen von Erzeugnissen**
@@ -90,19 +90,19 @@ Version since 2025-02-25
 - 1. außerhalb der Überwachungszone gehalten wurden,
 - 2. außerhalb der Überwachungszone gehalten und geschlachtet wurden oder
 - 3. außerhalb der Überwachungszone gehalten und in der Schutzzone geschlachtet wurden.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268503)
 
 ## § 10 NCK-BV
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 10. Diese Verordnung tritt mit dem der Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268504)
 
 ## § 11 NCK-BV
 **Außerkrafttreten**
 § 11. Die NCD-Verordnung, BGBl. Nr. 466/1995, tritt mit dem Zeitpunkt des Inkrafttretens dieser Verordnung außer Kraft.
-Version since 2025-02-25
+Version since 2025-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268505)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

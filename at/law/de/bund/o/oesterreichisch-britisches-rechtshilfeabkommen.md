@@ -4,6 +4,8 @@ short: "Österreichisch-britisches Rechtshilfeabkommen - Beendigung im Verhältn
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 29/2007"
 source_id: "20005268"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005268"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

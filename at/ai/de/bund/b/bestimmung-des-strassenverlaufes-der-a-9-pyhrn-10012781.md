@@ -8,7 +8,7 @@ Die neu herzustellenden Zu- und Auffahrtsrampen C und D zur Erweiterung der best
 Im einzelnen ist der Verlauf der neu herzustellenden Zu- und Abfahrtsrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Steiermärkischen Landesregierung sowie bei der Gemeinde Traboch aufliegenden Planunterlagen (Plan Nr. K 221/15/D im Maßstab 1 : 2 880) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten, BGBl. Nr. 595/1993, bezüglich der Rampe Ost, welche durch die Rampe C ersetzt wird, abgeändert.
-Version since 1998-04-22
+Version since 1998-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158577)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

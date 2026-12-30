@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 16 Abs. 2 und 5 des Niederlassungs- und Aufentha
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 44/2013"
 source_id: "20008290"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008290"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 245/2011. [in force today (official)](ht
 ## § 1 Wirkungscontrollingverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung regelt die Aufgaben und Instrumente sowie die Organisation des ressortübergreifenden Wirkungscontrolling. Des Weiteren regelt die Verordnung die Berichtspflichten der haushaltsleitenden Organe an die Bundeskanzlerin oder den Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle).
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131048)
 
 ## § 2 Wirkungscontrollingverordnung
 **Ziele**
@@ -14,7 +14,7 @@ Version since 2011-07-30
 - 1. die haushaltsleitenden Organe bei der systematischen Planung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf auch hinsichtlich des Ziels der tatsächlichen Gleichstellung von Frauen und Männern unterstützt,
 - 2. die Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf nach der Verordnung gemäß § 41 Abs. 2 BHG 2013 dargestellt sowie die tatsächlichen Ergebnisse beurteilbar werden und
 - 3. Regelungsvorhaben gemäß § 17 Abs. 1 BHG 2013 (Entwürfe für Gesetze, Verordnungen, über- oder zwischenstaatliche Vereinbarungen, Vereinbarungen gemäß Art. 15a B-VG sowie sonstige rechtsetzende Maßnahmen grundsätzlicher Art gemäß § 16 BHG 2013) und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013, soweit sie nicht unter § 11 Abs. 1a der WFA-Grundsatz-Verordnung – WFA-GV, BGBl. II Nr. 498/2012, in der Fassung der Verordnung BGBl. II Nr. 67/2015 fallen, auf deren tatsächliche Zielerreichung sowie deren wesentliche Auswirkungen nach einheitlichen Grundsätzen evaluiert werden.
-Version since 2015-04-01 (BGBl. II Nr. 68/2015)
+Version since 2015-04-01 (BGBl. II Nr. 68/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169913)
 
 ## § 3 Wirkungscontrollingverordnung
 **Organisation, Aufgaben und Instrumente**
@@ -22,7 +22,7 @@ Version since 2015-04-01 (BGBl. II Nr. 68/2015)
 (2) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) unterstützt die haushaltsleitenden Organe beim Wirkungscontrolling durch methodische und prozesshafte Begleitung. Diese ist durch Handlungsempfehlungen und Standards zur wirkungsorientierten Steuerung, wirkungsorientierten Folgenabschätzung und internen Evaluierung von Regelungsvorhaben und sonstigen Vorhaben zu gewährleisten.
 (3) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat im Rahmen des ressortübergreifenden Wirkungscontrolling bei den Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf sowie bei Regelungsvorhaben und sonstigen Vorhaben eine Qualitätssicherung durchzuführen.
 (4) Die Berichte über die Ergebnisse des Wirkungscontrolling sind dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates jährlich bis spätestens 31. Mai (Bericht über die Ergebnisse der internen Evaluierung) und bis spätestens 31. Oktober (Bericht zur Wirkungsorientierung) zu übermitteln.
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131050)
 
 ## § 4 Wirkungscontrollingverordnung
 **Qualitätssicherung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf**
@@ -40,7 +40,7 @@ Version since 2011-07-30
 - 4. die Verwendung von tatsächlich überprüfbaren Meilensteinen und Kennzahlen.
 (5) Ergibt die Prüfung der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifende Wirkungscontrollingstelle), dass die Abs. 3 und 4 sowie die Verordnung gemäß § 41 Abs. 2 BHG 2013 nicht eingehalten werden oder Zielkonflikte vorliegen, so sind die jeweiligen haushaltsleitenden Organe darüber in Kenntnis zu setzen.
 (6) Eine Anpassung der Angaben zur Wirkungsorientierung im Bundesvoranschlagsentwurf obliegt den haushaltsleitenden Organen. Wenn Empfehlungen der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifende Wirkungscontrollingstelle) nicht berücksichtigt werden, so hat das jeweilige haushaltsleitende Organ seine Vorgangsweise zu begründen.
-Version since 2026-03-05 (BGBl. II Nr. 41/2026)
+Version since 2026-03-05 (BGBl. II Nr. 41/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276486)
 
 ## § 5 Wirkungscontrollingverordnung
 **Qualitätssicherung der Angaben zur Wirkungsorientierung bei Regelungsvorhaben und sonstigen Vorhaben**
@@ -52,7 +52,7 @@ verbundenen Angaben zur Wirkungsorientierung auf deren Einklang mit den im § 41
 (2) Hierfür haben die haushaltsleitenden Organe im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013 die Regelungs- oder Vorhabensziele, Indikatoren zur Beurteilung der Zielerreichung, die gewählten Maßnahmen, einen allfälligen Zusammenhang zu Maßnahmen und/oder Wirkungszielen im Bundesvoranschlag sowie die sonstigen wesentlichen Auswirkungen darzustellen und der Bundeskanzlerin oder dem Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) im Rahmen der Begutachtung, falls diese nicht stattfindet spätestens vor Wirksamwerden beziehungsweise Durchführung, zur Kenntnis zu bringen.
 (3) Ergibt die Prüfung der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifenden Wirkungscontrollingstelle), dass der Abs. 1 nicht eingehalten wird, so ist das jeweilige haushaltsleitende Organ darüber in Kenntnis zu setzen.
 (4) Eine Anpassung der mit Regelungsvorhaben und sonstigen Vorhaben verbundenen Angaben zur Wirkungsorientierung obliegt den haushaltsleitenden Organen. Wenn Empfehlungen der Bundeskanzlerin oder des Bundeskanzlers (ressortübergreifende Wirkungscontrollingstelle) nicht berücksichtigt werden, so hat das jeweilige haushaltsleitende Organ seine Vorgangsweise zu begründen.
-Version since 2015-04-01 (BGBl. II Nr. 68/2015)
+Version since 2015-04-01 (BGBl. II Nr. 68/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169914)
 
 ## § 6 Wirkungscontrollingverordnung
 **Bericht zur internen Evaluierung von Regelungsvorhaben und sonstigen Vorhaben**
@@ -67,7 +67,7 @@ Version since 2015-04-01 (BGBl. II Nr. 68/2015)
 (4) Die haushaltsleitenden Organe haben die Vollständigkeit und Plausibilität der Angaben vor Übermittlung an die ressortübergreifende Wirkungscontrollingstelle sicherzustellen.
 (5) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) bringt die Berichte der haushaltsleitenden Organe zur internen Evaluierung der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen zeitnah zu Kenntnis.
 (6) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die Berichte der haushaltsleitenden Organe nach den Kriterien der Plausibilität und der Vollständigkeit einer Qualitätssicherung zu unterziehen, im Bedarfsfall zu kommentieren und in zusammenfassender Weise dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates und der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen jährlich bis spätestens 31. Mai zu Kenntnis zu bringen.
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131053)
 
 ## § 7 Wirkungscontrollingverordnung
 **Bericht zur Wirkungsorientierung**
@@ -79,14 +79,14 @@ Version since 2011-07-30
 (3) Die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) stellt den haushaltsleitenden Organen hierfür eine standardisierte Vorlage (Anhang 2) zur Verfügung. Dabei legt die Bundeskanzlerin oder der Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) die maximale Größe der Eingabefelder fest.
 (4) Die haushaltsleitenden Organe haben die Vollständigkeit und Plausibilität der Angaben vor Übermittlung an die Bundeskanzlerin oder den Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) sicherzustellen.
 (5) Die Bundeskanzlerin oder Bundeskanzler (ressortübergreifende Wirkungscontrollingstelle) hat die einzelnen Berichte der haushaltsleitenden Organe zusammenzufassen, im Bedarfsfall zu kommentieren sowie dem mit der Vorberatung von Bundesfinanzgesetzen befassten Ausschuss des Nationalrates und der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen jährlich bis spätestens 31. Oktober einen Bericht zur Wirkungsorientierung zu übermitteln.
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131054)
 
 ## § 8 Wirkungscontrollingverordnung
 **Inkrafttreten**
 § 8. (1) Diese Verordnung ist erstmals bei Erstellung des Bundesfinanzgesetzes für das Finanzjahr 2013 anzuwenden.
 (2) § 2 Abs. 2 Z 3 und § 5 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 68/2015 treten mit 1. April 2015 in Kraft.
 (3) § 4 Abs. 2 und der Entfall des § 9 in der Fassung der Verordnung BGBl. II Nr. 41/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-03-05 (BGBl. II Nr. 41/2026)
+Version since 2026-03-05 (BGBl. II Nr. 41/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276487)
 
 ## Anl. 1 Wirkungscontrollingverordnung
 Anhang 1: Angaben der haushaltsleitenden Organe für den Bericht zur internen Evaluierung von Regelungsvorhaben und sonstigen Vorhaben
@@ -104,7 +104,7 @@ Beurteilung des Erfolgs:
 **Erwartete finanzielle Auswirkungen:**
 **Tatsächlich eingetretene finanzielle Auswirkungen:**
 **Verbesserungspotenziale:**
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131095)
 
 ## Anl. 2 Wirkungscontrollingverordnung
 **Anhang 2: Angaben der haushaltsleitenden Organe für den Bericht zur Wirkungsorientierung**
@@ -122,7 +122,7 @@ Maßnahme 1 (die Vorlage gilt exemplarisch für die Maßnahmen 1-5 des Globalbud
 Wie sieht Erfolg aus:
 | Beitrag zu Wirkungsziel | Kennzahl(en)/ Meilenstein(e) | Ist-Zustand Jahr n-2 | Ziel-Zustand Jahr n-1 | Ist-Zustand Jahr n-1 | Abweichung Jahr n-1 | Ziel-Zustand Jahr n |
 Beurteilung des Erfolgs:
-Version since 2011-07-30
+Version since 2011-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131058)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

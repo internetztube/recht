@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 491/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der gesamtwirtschaftlichen Aspekte wirtschaftspolitischer Auswirkungen im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und zur vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145802)
 
 ## § 2 WFA-GWV
 **Begriffsbestimmungen**
@@ -21,27 +21,27 @@ Version since 2013-01-01
 - 8. Der Beschäftigungseffekt ist die durch zusätzliche oder geringere Nachfrage induzierte Änderung des Beschäftigungsvolumens.
 - 9. Die Angebotsseite einer Volkswirtschaft umfasst die gesamte Produktion der verfügbaren Waren und Dienstleistungen.
 - 10. Angebotsseitige Maßnahmen sind solche, die das Angebot an den Produktionsfaktoren (Arbeit und Kapital) oder deren Kombination und damit das gesamtwirtschaftlichen Angebot an Waren und Dienstleistungen beeinflussen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145803)
 
 ## § 3 WFA-GWV
 **Vereinfachte Abschätzung**
 § 3. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben der Anlage 1 zu prüfen, ob die gesamtwirtschaftlichen Aspekte wirtschaftspolitischer Auswirkungen wesentlich gemäß Anlage 1 WFA-GV betroffen sind.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145804)
 
 ## § 4 WFA-GWV
 **Vertiefende Abschätzung**
 § 4. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen gesamtwirtschaftlichen Aspekte wirtschaftspolitischer Auswirkungen nach den Vorgaben der Anlage 2 genauer zu prüfen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145805)
 
 ## § 5 WFA-GWV
 **Zeitraum der vertiefenden Abschätzung**
 § 5. Berechnungen nachfrageseitiger Maßnahmen sind für das laufende Kalenderjahr sowie für die nächsten vier Kalenderjahre durchzuführen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145806)
 
 ## § 6 WFA-GWV
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145807)
 
 ## Anl. 1 WFA-GWV
 **Anlage 1**
@@ -49,7 +49,7 @@ Version since 2013-01-01
 | Wirkungsdimension gesamtwirtschaftliche Aspekte wirtschaftspolitischer Auswirkungen | Fragen |
 | 1) Nachfrage | Hat die Regelung/das Vorhaben Auswirkungen auf die öffentliche Nachfrage oder indirekt auf die private oder Auslandsnachfrage aufgrund budgetär wirksamer Maßnahmen in den nächsten fünf Jahren? |
 | 2) Angebot und gesamtwirtschaftliche Rahmenbedingungen | Hat die Regelung/das Vorhaben Auswirkungen auf die gesamtwirtschaftlichen Rahmenbedingungen, sodass das Wachstumspotential beeinflusst wird, etwa das Angebot an Kapital und Arbeit bzw. die Produktivität dieser Produktionsfaktoren? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145808)
 
 ## Anl. 2 WFA-GWV
 **Anlage 2**
@@ -74,7 +74,7 @@ Version since 2013-01-01
 | Wie wird die Produktivität der Produktionsfaktoren beeinflusst? |
 | Standorteffekte und Wettbewerbsfähigkeit | Stehen mit der Regelung/ dem Vorhaben positive Auswirkungen auf den Wirtschaftsstandort und/oder die Wettbewerbsfähigkeit in Verbindung? |
 | Wie wird die Wirtschaftsattraktivität des Standorts beeinflusst? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145809)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

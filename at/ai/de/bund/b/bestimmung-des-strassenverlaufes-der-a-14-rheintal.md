@@ -7,7 +7,7 @@ Der Straßenverlauf eines Abschnittes der A 14 Rheintal Autobahn wird im Bereich
 Die neu herzustellende Straßentrasse zweigt bei km 56,20 vom Bestand ab, führt über die Halbanschlußstelle Brandnertal mit ihren Zu- und Abfahrtsrampen zur Landesstraße 81, Bürser Straße und bindet bei km 58,00 wieder in den Bestand ein.
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Zu- und Abfahrtsrampen der Halbanschlußstelle Brandnertal aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Vorarlberger Landesregierung sowie bei den Gemeinden Nüziders, Bürs und Bludenz aufliegenden Planunterlagen (Plan Nr. A 14 - 8701 im Maßstab 1 : 1 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1988-07-09
+Version since 1988-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151076)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

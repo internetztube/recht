@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 12a Z 2 und die Anlage B des Ausländerbeschäft
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 146/2017"
 source_id: "20010032"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010032"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

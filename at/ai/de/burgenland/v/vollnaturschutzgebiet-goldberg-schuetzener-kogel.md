@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 49/1973. [in force today (official)](https:
 **§ 1**
 (1) Der Goldberg (auch Schützener Kogel genannt) im Ried Obere Goldberg, K.G. Schützen am Gebirge, wird zum Vollnaturschutzgebiet erklärt.
 (2) Das Vollnaturschutzgebiet umfaßt die Grundstücke Nr. 1572/2 und 1572/3.
-Version since 1973-11-20
+Version since 1973-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006827)
 
 ## § 2 VOLLNATURSCHUTZGEBIET-GOLDBERG-SCHUETZENER-KOGEL
 **§ 2**
@@ -21,17 +21,17 @@ Insbesondere ist es verboten:
 - g) standortfremde Pflanzen und Tiere auszusetzen;
 - h) störenden Lärm zu erregen;
 - i) das Gebiet mit Fahrzeugen aller Art zu befahren, soferne dies nich anlässlich der land- und forstwirtschaftlichen Nutzung geschieht.
-Version since 1973-11-20
+Version since 1973-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006828)
 
 ## § 3 VOLLNATURSCHUTZGEBIET-GOLDBERG-SCHUETZENER-KOGEL
 **§ 3**
 Die bisher übliche landwirtschaftliche Nutzung ist erlaubt, die forstwirtschaftliche Nutzung ist nur mit Zustimmung der Landesregierung erlaubt.
-Version since 1973-11-20
+Version since 1973-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006829)
 
 ## § 4 VOLLNATURSCHUTZGEBIET-GOLDBERG-SCHUETZENER-KOGEL
 **§ 4**
 Übertretungen dieser Verordnung werden gemäß § 29 des Naturschutzgesetzes geahndet.
-Version since 1973-11-20
+Version since 1973-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006830)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

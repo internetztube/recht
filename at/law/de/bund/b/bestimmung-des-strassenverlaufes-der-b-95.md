@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 95 Turracher Straße im Bereich d
 type: "verordnungen"
 first_published: "BGBl. II Nr. 40/2001"
 source_id: "20001115"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001115"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

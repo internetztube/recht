@@ -25,7 +25,7 @@ auf die Bezirkshauptmannschaft Neusiedl am See.
   - f) Bezirk Oberpullendorf
 Angelegenheiten der Gemeinde Kaisersdorf
 auf die Bezirkshauptmannschaft Oberpullendorf.
-Version since 1995-11-22 (LGBl. Nr. 72/1995)
+Version since 1995-11-22 (LGBl. Nr. 72/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018696)
 
 ## Art. 2 BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN
 **II.**
@@ -38,7 +38,7 @@ auf die Bezirkshauptmannschaft Oberpullendorf
 b) Bezirk Oberwart
 Angelegenheiten der Gemeinde Pinkafeld
 auf die Bezirkshauptmannschaft Oberwart
-Version since 1995-11-22 (LGBl. Nr. 72/1995)
+Version since 1995-11-22 (LGBl. Nr. 72/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018697)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

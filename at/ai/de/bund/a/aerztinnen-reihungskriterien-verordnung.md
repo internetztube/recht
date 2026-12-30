@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 379/2017. [in force today (official)](ht
 ## § 1 ÄrztInnen-Reihungskriterien-Verordnung
 **Auswahl der Vertragsärztinnen/Vertragsärzte**
 § 1. Die Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen hat im Sinne des § 343 Abs. 1 erster Satz ASVG nach den im § 2 genannten Reihungskriterien zu erfolgen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199698)
 
 ## § 2 ÄrztInnen-Reihungskriterien-Verordnung
 **Reihungskriterien**
@@ -18,7 +18,7 @@ Version since 2018-01-01
 (3) Als weitere Kriterien für die Reihung können berücksichtigt werden:
 - 1. ein geleisteter Präsenz-, Ausbildungs- oder Zivildienst sowie zurückgelegte Mutterschutzzeiten nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221/1979, in der jeweils geltenden Fassung zurückgelegte Karenzzeiten, auch wenn diese in einem anderen EU-Mitgliedstaat oder EWR-Staat zurückgelegt wurden und Zeiten, für die ein Anspruch auf Kinderbetreuungsgeld oder gleichartige Leistungen für BewerberInnen aus anderen EU-Mitgliedstaaten oder EWR-Staaten besteht;
 - 2. die soziale Förderungswürdigkeit, etwa auf Grund von bestehenden Sorgepflichten für Kinder oder auf Grund von gegenwärtiger Arbeitslosigkeit.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199699)
 
 ## § 3 ÄrztInnen-Reihungskriterien-Verordnung
 **Bewertung**
@@ -37,18 +37,18 @@ Version since 2018-01-01
 - 2. an einem Hearing der allein Erstgereihten nach Abs. 4 zweiter Satz mindestens gleich viele Bewerberinnen wie Bewerber teilnehmen oder
 - 3. der Anteil der Vertragsärztinnen im Fachgebiet (Allgemeinmedizin und Sonderfächer) und im regionalen Versorgungsgebiet des ausgeschriebenen Einzelvertrages 50% oder mehr beträgt.
 (7) Die Anzahl der Bewerberinnen, die für das Hearing auf Grund der Anwendung des Abs. 5 in Betracht kommen, kann dadurch begrenzt werden, dass jeweils nur so viele Bewerberinnen zugelassen werden, als notwendig sind, um das Hearing mit gleich vielen Bewerberinnen wie Bewerbern durchzuführen. Die Zulassung erfolgt in der Reihenfolge, die sich aus der Anwendung aller Kriterien ergibt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199700)
 
 ## § 4 ÄrztInnen-Reihungskriterien-Verordnung
 **Vertrags-Gruppenpraxen**
 § 4. (1) Für die Auswahl von Vertrags-Gruppenpraxen sind die sich jeweils gemeinsam bewerbenden Ärztinnen/Ärzte als Team zu bewerten, wobei die nach § 2 zu erfüllenden Kriterien auf jede einzelne Gesellschafterin/jeden einzelnen Gesellschafter anzuwenden sind und die Bewertung nach § 3 teambezogen zu erfolgen hat.
 (2) Für die Besetzung einer in einer Vertrags-Gruppenpraxis gebundenen Planstelle ist der Gruppenpraxis ein Auswahlrecht innerhalb jener fünf bestgereihten Bewerberinnen und Bewerber eingeräumt, die zumindest 75% der Punktezahl der/des Erstgereihten erreicht haben. Sollte keine Bewerberin/kein Bewerber 75% erreichen, so besteht das Auswahlrecht innerhalb jener Bewerberinnen und Bewerber, die zumindest 60% der Punktezahl der/des Erstgereihten erreicht haben. § 3 Abs. 2 bleibt davon unberührt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199701)
 
 ## § 5 ÄrztInnen-Reihungskriterien-Verordnung
 **Veröffentlichung der Entscheidung**
 § 5. Die Entscheidung zu Gunsten einer Bewerberin/eines Bewerbers ist nach erfolgter Beschlussfassung durch den Krankenversicherungsträger und die Ärztekammer im Mitteilungsblatt der Landesärztekammer und im Internet zu veröffentlichen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199702)
 
 ## § 6 ÄrztInnen-Reihungskriterien-Verordnung
 **In-Kraft-Treten**
@@ -56,7 +56,7 @@ Version since 2018-01-01
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Reihungskriterien-Verordnung, BGBl. II Nr. 487/2002, zuletzt geändert durch die Verordnung, BGBl. II Nr. 64/2015, außer Kraft.
 (3) Am 31. Dezember 2017 bestehende Reihungsrichtlinien sind abweichend von Abs. 1 weiterhin anzuwenden, wenn und solange zwischen den jeweiligen zuständigen Krankenversicherungsträgern und Landesärztekammern nichts anderes vereinbart wird, längstens jedoch bis zum Ablauf des 1. Juli 2018.
 (4) Auswahlverfahren sind auf Grund der Reihungsrichtlinien zu entscheiden, die zum Zeitpunkt der Ausschreibung des Einzelvertrages gegolten haben.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199703)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

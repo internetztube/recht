@@ -10,25 +10,25 @@ Federal act, first published BGBl. I Nr. 110/2009. [in force today (official)](h
 - 2. alle insbesondere durch Erbgesundheitsgerichte erfolgten Anordnungen von Zwangssterilisationen oder zwangsweisen Schwangerschaftsabbrüchen;
 - 3. alle verurteilenden Entscheidungen, soweit diese wegen gleichgeschlechtlicher Handlungen erfolgten, sofern die der Verurteilung zugrundeliegende Tat nach den geltenden Bestimmungen nicht mit gerichtlicher Strafe bedroht wäre;
 - 4. alle sonstigen verurteilenden Entscheidungen, soweit in diesen typisch nationalsozialistisches Unrecht zum Ausdruck kommt, die gegen österreichische Staatsbürger im In- und Ausland sowie gegen nicht österreichische Staatsbürger im Inland mit dem Ziel der Durchsetzung oder Aufrechterhaltung des nationalsozialistischen Unrechtsregimes ergangen sind.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111421)
 
 ## § 2 Aufhebungs- und Rehabilitationsgesetz
 **Zusammentreffen**
 § 2. Strafgerichtliche Entscheidungen im Sinne des § 1 Abs. 2 Z 3 und 4 wegen mehrerer Taten gelten auch dann in ihrem verurteilenden Teil rückwirkend als nicht erfolgt, wenn die Verurteilung auch wegen Taten erfolgt ist, deren Strafbarkeit nicht als typisch nationalsozialistisches Unrecht zu begreifen ist, diese Taten jedoch von bloß untergeordneter Bedeutung sind.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111422)
 
 ## § 3 Aufhebungs- und Rehabilitationsgesetz
 **Antragsbefugnis und Zuständigkeit**
 § 3. (1) Opfer einer gerichtlichen Unrechtsentscheidung im Sinne des § 1 sowie deren Ehegatten, Lebensgefährten, Verwandten in gerader Linie oder Geschwister und deren Nachkommen können die Feststellung beantragen, dass diese Entscheidung als nicht erfolgt gilt.
 (2) Das Vorliegen der Voraussetzungen des § 1 stellt das Landesgericht für Strafsachen Wien durch einen Einzelrichter mit Beschluss fest, wobei in den Fällen des § 1 Abs. 1 und Abs. 2 Z 1 und 2 eine Prüfung im Einzelfall zu unterbleiben hat.
 (3) Ist eine Prüfung im Einzelfall zulässig und erforderlich, so hat das Gericht vor der Beschlussfassung eine Stellungnahme des Versöhnungsbeirats (§ 5) einzuholen. Soweit nichts anderes bestimmt ist, gelten im Übrigen für das Verfahren die Bestimmungen der StPO.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111423)
 
 ## § 4 Aufhebungs- und Rehabilitationsgesetz
 **Rehabilitierung**
 § 4. (1) Alle Opfer gerichtlicher Unrechtsentscheidungen im Sinne des § 1, sowie jene, die ohne deswegen verurteilt worden zu sein Akte des Widerstandes oder andere gegen das NS-Unrechtsregime gerichtete Akte gesetzt und dadurch etwa als Widerstandskämpfer oder insbesondere als Deserteure durch die bewusste Nichtteilnahme am Krieg an der Seite des nationalsozialistischen Unrechtsregimes oder als sogenannte „Kriegsverräter“ zu dessen Schwächung und Beendigung sowie zur Befreiung Österreichs beigetragen haben, sind rehabilitiert.
 (2) Ihnen und den Opfern anderer typischer nationalsozialistischer Unrechtshandlungen sowie allen Opfern der politischen Verfolgung und deren Familien spricht die Republik Österreich ihre Achtung aus. Mitgefühl gebührt auch den aus ihrer Heimat Vertriebenen und allen Opfern des vom nationalsozialistischen Unrechtsregime zu verantwortenden Krieges.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111424)
 
 ## § 5 Aufhebungs- und Rehabilitationsgesetz
 **Versöhnungsbeirat**
@@ -37,22 +37,22 @@ Version since 2009-12-01
 (3) Die Bundesministerin für Justiz hat die Mitglieder des Beirates von ihrer Funktion zu entheben, wenn sie darum ansuchen, wenn eine der für ihre Bestellung erforderlichen Voraussetzungen nicht mehr gegeben ist oder wenn sie die Pflichten ihres Amtes gröblich vernachlässigen, im letzteren Falle nach Anhörung der Vorschlagsberechtigten. Die Mitgliedschaft im Beirat ist ein unbesoldetes Ehrenamt. Den Mitgliedern gebührt der Ersatz der Reise- und Aufenthaltskosten unter sinngemäßer Anwendung der für Schöffen und Geschworene geltenden Bestimmungen des Gebührenanspruchsgesetzes 1975, BGBl. Nr. 136, wenn auf Grund anderer gesetzlicher Regelungen kein gleichartiger Anspruch besteht.
 (4) Der Beirat wird vom Vorsitzenden zu den Sitzungen einberufen. Die Einladungen sollen mit der Tagesordnung den Mitgliedern des Beirates spätestens acht Tage vor der Sitzung zugestellt werden. Der Beirat tagt in nichtöffentlicher Sitzung; er ist beschlussfähig, wenn mindestens die Hälfte der eingeladenen Mitglieder anwesend ist. Wurden die Mitglieder ordnungsgemäß eingeladen, so ist der Beirat auch dann beschlussfähig, wenn nach Ablauf von 30 Minuten weniger als die Hälfte der eingeladenen Mitglieder anwesend ist. Die Beschlüsse des Beirates werden mit Stimmenmehrheit gefasst. Der Vorsitzende gibt seine Stimme zuletzt ab; bei Stimmengleichheit entscheidet seine Stimme. Über die Sitzung des Beirates ist eine Niederschrift aufzunehmen, die alle Beschlüsse im Wortlaut, die Ergebnisse der Abstimmungen und den wesentlichen Verlauf der Verhandlungen zu enthalten hat; eine Abschrift ist den Mitgliedern des Beirates zu übersenden. Der Vorsitzende ist berechtigt, dem Beirat Experten mit beratender Stimme beizuziehen.
 (5) Dem Beirat obliegt es, Stellungnahmen auf Ersuchen der Gerichte zu Fragen typisch nationalsozialistischem Unrecht abzugeben.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111425)
 
 ## § 6 Aufhebungs- und Rehabilitationsgesetz
 **Inkrafttreten**
 § 6. Dieses Bundesgesetz tritt mit 1. Dezember 2009 in Kraft.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111426)
 
 ## § 7 Aufhebungs- und Rehabilitationsgesetz
 **Außerkrafttreten**
 § 7. Mit Ablauf des 30. November 2009 tritt das Bundesgesetz, mit dem ein Bundesgesetz über die Anerkennung der Leistungen im österreichischen Widerstand sowie zur abschließenden Beseitigung nationalsozialistischer Unrechtsakte erlassen wird (Artikel I, BGBl. I Nr. 86/2005) außer Kraft.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111427)
 
 ## § 8 Aufhebungs- und Rehabilitationsgesetz
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Gesetzes ist die Bundesministerin für Justiz betraut.
-Version since 2009-12-01
+Version since 2009-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111428)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

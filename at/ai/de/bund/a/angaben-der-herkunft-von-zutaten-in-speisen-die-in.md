@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 65/2023. [in force today (official)](htt
 ## § 1 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Zielbestimmung**
 § 1. Ziel dieser Verordnung ist die Information der Verbraucherinnen und Verbraucher über die Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251474)
 
 ## § 2 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Geltungsbereich**
@@ -13,7 +13,7 @@ Version since 2023-09-01
 - 1. Betreiberinnen und Betreiber von Großküchen, die regelmäßig eine grundsätzlich konstante Personengruppe mit Speisen im Rahmen eines längerfristigen Auftrages versorgen, und
 - 2. Anbieter von Gemeinschaftsverpflegung gemäß Art. 2 Abs. 2 lit. d der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, ABl. Nr. L 304 vom 22.11.2011 S. 18, in der Fassung ABl. Nr. L 327 vom 11.12.2015 S. 1, die die Herkunft von Zutaten in Speisen freiwillig ausloben.
 (2) Diese Verordnung gilt nicht für Verpflegs- und Betreuungseinrichtungen des Bundesheeres und anderer im öffentlichen Interesse tätigen Einsatzorganisationen bei Übungen und Einsätzen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251475)
 
 ## § 3 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Information über die Herkunft von Zutaten**
@@ -23,7 +23,7 @@ Version since 2023-09-01
 - 3. Ei, Flüssigei, -eigelb, -eiweiß oder Trockenei
 als Zutat enthalten, die Verbraucherinnen und Verbraucher über die Herkunft dieser Zutaten zu informieren.
 (2) Die in § 2 Abs. 1 Z 2 genannten Lebensmittelunternehmerinnen und Lebensmittelunternehmer haben sicherzustellen, dass freiwillige Informationen über die Herkunft von Zutaten in Speisen für die Verbraucherinnen und Verbraucher zutreffend und somit nicht irreführend sind.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251476)
 
 ## § 4 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Weitergabe der Information**
@@ -38,28 +38,28 @@ Version since 2023-09-01
 (9) Die Angabe des Ursprungslands gemäß den Abs. 2 bis 8 hat gemäß Art. 2 der Durchführungsverordnung (EU) 2018/775 mit den Einzelheiten zur Anwendung von Artikel 26 Absatz 3 der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel hinsichtlich der Vorschriften für die Angabe des Ursprungslands oder Herkunftsorts der primären Zutat eines Lebensmittels, ABl. Nr. L 131 vom 29.05.2018 S. 8, zu erfolgen.
 (10) Die Information über die Herkunft der in § 3 Abs. 1 Z 1 bis 3 aufgeführten Lebensmittel, die als Zutaten verwendet werden, kann von den in § 2 Abs. 1 Z 1 genannten Lebensmittelunternehmerinnen und Lebensmittelunternehmern, entweder bezogen auf eine einzelne Speise des in der Anlage aufgeführten Speisenkatalogs und auf ein konkretes Datum erfolgen oder auf den Anteil für das als Zutat verwendete Lebensmittel, gemessen am Gesamteinkauf, über einen Zeitraum von höchstens einem Jahr. Der Anteil am Gesamteinkauf ist als Prozentsatz auszudrücken.
 (11) Ist die Information über die Herkunft der in § 3 Abs. 1 Z 1 bis 3 aufgeführten Lebensmittel, die als Zutaten verwendet werden, in der Lieferkette nicht verfügbar, ist die Angabe „unbekannte Herkunft“ zulässig.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251477)
 
 ## § 5 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Dokumentation**
 § 5. (1) Die in § 2 genannten Lebensmittelunternehmerinnen und Lebensmittelunternehmer haben über geeignete Unterlagen, Systeme oder Verfahren zu verfügen, um dem Landeshauptmann als zuständige Behörde gemäß § 24 des Lebensmittelsicherheits- und Verbraucherschutzgesetzes – LMSVG, BGBl. I Nr. 13/2006, in der Fassung BGBl. I Nr. 256/2021, die Herkunft der in § 3 Abs. 1 Z 1 bis 3 aufgeführten Lebensmittel, sowie der freiwillig ausgelobten Lebensmittel nachzuweisen.
 (2) Als Nachweis gemäß Abs. 1 gilt die Teilnahme an gesetzlich anerkannten Herkunftssicherungssystemen oder an von fachlich qualifizierten öffentlichen Stellen betriebenen Systemen zur Herkunftskennzeichnung, die jedenfalls über ein externes Kontrollsystem verfügen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251478)
 
 ## § 6 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Inkrafttreten**
 § 6. Diese Verordnung tritt am 1. September 2023 in Kraft.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251479)
 
 ## § 7 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Evaluierung**
 § 7. Diese Verordnung ist drei Jahre nach ihrem Inkrafttreten hinsichtlich ihrer Praktikabilität, ihrer Wirksamkeit in Bezug auf mehr Transparenz für Verbraucherinnen und Verbraucher sowie der Aufnahme weiterer Speisen zu evaluieren.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251480)
 
 ## § 8 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Schlussbestimmung**
 § 8. Diese Verordnung wird unter Einhaltung des Art. 44 Abs. 3 der Verordnung (EU) Nr. 1169/2011 erlassen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251481)
 
 ## Anl. 1 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Anlage**
@@ -69,7 +69,7 @@ Version since 2023-09-01
 - 3. Speisen mit Milch oder Milchprodukten, die diese als qualitativen Bestandteil enthalten (z. B. Milchshake, Milchreis, Pudding oder Käsespätzle).
 - 4. Gekochtes Ei (weich oder hart, im Ganzen oder aufgeschnitten), gebratenes Ei, Ei im Glas oder Spiegelei als einzelne Speise oder als Beilage.
 - 5. Speisen, die Ei (sowie Flüssigei, -eigelb, -eiweiß oder Trockenei) als qualitativen Bestandteil enthalten (z. B. Eieromelett, Eierspeise etc.).
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251482)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

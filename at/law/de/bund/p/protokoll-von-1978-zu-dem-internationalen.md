@@ -4,6 +4,8 @@ short: "Protokoll von 1978 zu dem Internationalen Übereinkommen von 1973 zur Ve
 type: "verordnungen"
 first_published: "BGBl. Nr. 547/1990"
 source_id: "10010593"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010593"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

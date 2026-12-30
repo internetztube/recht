@@ -24,13 +24,13 @@ Ordinance, first published BGBl. II Nr. 197/2015. [in force today (official)](ht
 | 16. Urfahr | Alberndorf in der Riedmark, Altenberg bei Linz, Eidenberg, Engerwitzdorf, Feldkirchen an der Donau, Gallneukirchen, Goldwörth, Gramastetten, Hellmonsödt, Herzogsdorf, Kirchschlag bei Linz, Lichtenberg, Linz (Stadtteile Urfahr, Pöstlingberg und St. Magdalena), Ottensheim, Puchenau, Sonnberg im Mühlkreis, Steyregg, St. Gotthard im Mühlkreis, Walding. |
 | 17. Vöcklabruck | Ampflwang im Hausruckwald, Attersee am Attersee, Attnang-Puchheim, Atzbach, Aurach am Hongar, Berg im Attergau, Desselbrunn, Fornach, Frankenburg am Hausruck, Frankenmarkt, Gampern, Innerschwand am Mondsee, Lenzing, Manning, Mondsee, Neukirchen an der Vöckla, Niederthalheim, Nußdorf am Attersee, Oberhofen am Irrsee, Oberndorf bei Schwanenstadt, Oberwang, Ottnang am Hausruck, Pfaffing, Pilsbach, Pitzenberg, Pöndorf, Puchkirchen am Trattberg, Pühret, Redleiten, Redlham, Regau, Rüstorf, Rutzenham, Schlatt, Schwanenstadt, Schörfling am Attersee, Seewalchen am Attersee, Steinbach am Attersee, St. Georgen im Attergau, St. Lorenz, Straß im Attergau, Tiefgraben, Timelkam, Ungenach, Unterach am Attersee, Vöcklabruck, Vöcklamarkt, Weißenkirchen im Attergau, Weyregg am Attersee, Wolfsegg am Hausruck, Zell am Moos, Zell am Pettenfirst. |
 | 18. Wels | Aichkirchen, Bachmanning, Bad Wimsbach-Neydharting, Buchkirchen, Eberstalzell, Edt bei Lambach, Fischlham, Gunskirchen, Holzhausen, Krenglbach, Lambach, Marchtrenk, Neukirchen bei Lambach, Offenhausen, Pennewang, Pichl bei Wels, Sattledt, Schleißheim, Sipbachzell, Stadl-Paura, Steinerkirchen an der Traun, Steinhaus, Thalheim bei Wels, Weißkirchen an der Traun, Wels. |
-Version since 2015-07-15
+Version since 2015-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172520)
 
 ## § 2 Bezirksgerichte-Verordnung Oberösterreich 2015
 **Inkrafttreten und Übergangsbestimmungen**
 § 2. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Bundesregierung über die Zusammenlegung von Bezirksgerichten und über die Sprengel der verbleibenden Bezirksgerichte in Oberösterreich (Bezirksgerichte-Verordnung Oberösterreich 2012), BGBl. II Nr. 205/2012, außer Kraft.
-Version since 2015-07-15
+Version since 2015-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172521)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

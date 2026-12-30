@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 207/2002. [in force today (official)](ht
 - 2. die Wirksamkeit und Angemessenheit, insbesondere im Hinblick auf die Versorgung der Bevölkerung mit Gütern des täglichen Bedarfs, sowie
 - 3. die meteorologischen Verhältnisse des Belastungsgebietes
 insoweit Bedacht zu nehmen, als es die angestrebte Verringerung der Emissionen und die Verhinderung des weiteren Ansteigens der Immissionen zulassen.
-Version since 2002-05-29
+Version since 2002-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030788)
 
 ## § 2 Aktionsplan zum Immissionsschutzgesetz – Luft
 § 2. (1) Anordnungen gemäß § 1 Abs. 1 Z 1 sind nicht anzuwenden auf:
@@ -27,19 +27,19 @@ Version since 2002-05-29
 - 2. Schäden an der betroffenen oder an einer zwangsläufig im betriebstechnischen Zusammenhang betriebenen Anlage verursacht werden, die nicht oder nur mit einem unverhältnismäßig hohen Kostenaufwand behoben werden können, oder
 - 3. infolge des Abfahrvorganges in stärkerem Maße Luftverunreinigungen verursacht werden als durch einen Weiterbetrieb während eines Zeitraumes von mindestens 72 Stunden nach Überschreiten der Alarmwerte gemäß Anlage 4 IG-L.
 Die Anordnung der Beschränkung des Betriebes dieser Anlagen auf das unbedingt erforderliche Ausmaß ist jedoch zulässig.
-Version since 2002-05-29
+Version since 2002-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030789)
 
 ## § 3 Aktionsplan zum Immissionsschutzgesetz – Luft
 § 3. Sind zur Hintanhaltung von Überschreitungen gemäß Anlage 4 IG-L auch im Gebiet eines anderen Landes Maßnahmen zu setzen, hat der Landeshauptmann dieses Landes gleichzeitig Maßnahmen durch Verordnung oder Bescheid in Kraft zu setzen.
-Version since 2002-05-29
+Version since 2002-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030790)
 
 ## § 4 Aktionsplan zum Immissionsschutzgesetz – Luft
 § 4. Der Landeshauptmann hat bei Erlassung einer Verordnung nach § 26b Abs. 2 IG-L einen räumlichen Geltungsbereich für die verordneten Maßnahmen festzulegen.
-Version since 2002-05-29
+Version since 2002-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030791)
 
 ## § 5 Aktionsplan zum Immissionsschutzgesetz – Luft
 § 5. Der Landeshauptmann kann Anordnungen über eine Kennzeichnung der nach § 2 Abs. 1 ausgenommenen Fahrzeuge treffen.
-Version since 2002-05-29
+Version since 2002-05-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030792)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

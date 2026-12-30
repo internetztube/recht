@@ -17,11 +17,11 @@ Ordinance, first published BGBl. II Nr. 402/2020. [in force today (official)](ht
   - j) Erkrankungen sowie Abhängigkeiten von Alkohol und Suchtmitteln;
   - k) öffentlich sichtbare Nutzung von Online-Diensten, insbesondere Social Media-Plattformen, Internet-Foren oder eigenen Websites,
 - 2. zu Eltern, Ehegatten, eingetragenem Partner, Lebenspartnern sowie zu mit dem Bediensteten im selben Haushalt lebenden Personen über 18 Jahren die Themenbereiche a), d), g) und h).
-Version since 2020-09-17
+Version since 2020-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226528)
 
 ## § 2 VWP-V
 § 2. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2020-09-17
+Version since 2020-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226529)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

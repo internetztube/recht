@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 4 Abs. 3 Z 11 des Ausländerbeschäftigungsgeset
 type: "kundmachungen"
 first_published: "BGBl. Nr. 661/1992"
 source_id: "10001215"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001215"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

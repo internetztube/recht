@@ -10,7 +10,7 @@ Ordinance, first published BGBl. Nr. 428/1994. [in force today (official)](https
 - 1. in vom Bund erhaltenen Schülerheimen (ausgenommen in Schülerheimen, die ausschließlich oder vorwiegend für Schüler an land- und forstwirtschaftlichen Schulen bestimmt sind) und
 - 2. in vom Bund erhaltenen ganztägig geführten öffentlichen allgemeinbildenden Pflichtschulen (einschließlich der in öffentliche Pädagogische Hochschulen eingegliederten Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) und allgemeinbildenden höheren Schulen (Unterstufe) zum Betreuungsteil angemeldet sind sowie von Kindern, die für gemäß § 78 Abs. 3 SchOG an Bildungsanstalten für Elementarpädagogik angeschlossene Praxiskindergärten und Praxishorte.
 (2) Zu den Schülerheimen im Sinne des Abs. 1 Z 1 zählen insbesondere Bundeskonvikte, Tagesschulheime und offene Studiersäle (letztere jedoch nur, wenn die Betreuung der Schüler durch Bundeslehrer oder Bundeserzieher erfolgt).
-Version since 2020-10-20 (BGBl. II Nr. 451/2020)
+Version since 2020-10-20 (BGBl. II Nr. 451/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226980)
 
 ## § 2 Beiträge für Schülerheime und ganztägige Schulformen
 **Beiträge**
@@ -18,12 +18,12 @@ Version since 2020-10-20 (BGBl. II Nr. 451/2020)
 - 1. dem Betreuungsbeitrag (§ 5) für Unterbringung und Nachmittagsbetreuung an ganztägigen Schulformen und in Schülerheimen (halbintern), ausgenommen jedoch in den Lernzeiten,
 - 2. dem Betreuungs- und Nächtigungsbeitrag (§ 7a) für die Unterbringung in Schülerheimen (vollintern) und
 - 3. dem Verpflegungsbeitrag (§ 8).
-Version since 2001-09-01 (BGBl. II Nr. 301/2001)
+Version since 2001-09-01 (BGBl. II Nr. 301/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021593)
 
 ## § 3 Beiträge für Schülerheime und ganztägige Schulformen
 **Bekanntmachung der Beiträge**
 § 3. Die gemäß den folgenden Bestimmungen festgelegten Beiträge sind durch Anschlag in der Schule (Schülerheim) bekannt zu machen.
-Version since 1994-09-01
+Version since 1994-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125438)
 
 ## § 4 Beiträge für Schülerheime und ganztägige Schulformen
 **Entrichtung der Beiträge**
@@ -35,7 +35,7 @@ Version since 1994-09-01
 (6) Für Verpflegungsbeiträge können aus Gründen der Zweckmäßigkeit von Abs. 1 bis 5 abweichende Entrichtungstermine vorgesehen werden.
 (________________
 Anm. 1: Z 2 der Novelle BGBl. II Nr. 451/2020 lautet: „In § 4 Abs. 1 wird das Wort „Monat“ durch das Wort „Folgemonats“ ersetzt.“ Richtig wäre: „In § 4 Abs. 1 wird das Wort „Monats“ durch das Wort „Folgemonats“ ersetzt.“)
-Version since 2020-10-20 (BGBl. II Nr. 451/2020)
+Version since 2020-10-20 (BGBl. II Nr. 451/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226981)
 
 ## § 5 Beiträge für Schülerheime und ganztägige Schulformen
 **2. ABSCHNITT**
@@ -59,7 +59,7 @@ Version since 2020-10-20 (BGBl. II Nr. 451/2020)
 | von 18 379 bis 18 986,99 | 20 |
 | von 18 987 bis 19 500 | 10 |
 (3) Für die in einem Praxiskindergarten oder einem Praxishort des Bundes aufgenommenen Kinder sind als Elternbeiträge die für öffentliche Kindergärten bzw. Horte ortsüblichen Beiträge einzuheben, wobei auch ortsübliche Ermäßigungen gewährt werden können. Diese Elternbeiträge sollen, im Falle dass im Einzugsgebiet der Praxisstätte Beiträge für Kindergärten oder Horte eingehoben werden, nicht niedriger sein als monatlich € 65,--.
-Version since 2020-10-20 (BGBl. II Nr. 451/2020)
+Version since 2020-10-20 (BGBl. II Nr. 451/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226982)
 
 ## § 6 Beiträge für Schülerheime und ganztägige Schulformen
 **Ermäßigung des Betreuungsbeitrages**
@@ -67,7 +67,7 @@ Version since 2020-10-20 (BGBl. II Nr. 451/2020)
 (2) Über den Antrag auf Ermäßigung des Betreuungsbeitrages hat die zuständige Schulbehörde zu entscheiden. Bei der Festlegung des ermäßigten Betreuungsbeitrages gemäß § 5 Abs. 2 gilt als jährliches Einkommen der gemäß § 12 Abs. 9 und 10 unter Bedachtnahme auf § 3 Abs. 2 bis 6 des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, in seiner jeweils geltenden Fassung, als Bemessungsgrundlage festzusetzende Betrag. Sofern die Eltern nicht in Wohngemeinschaft leben und ein Elternteil auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, bleibt das Einkommen dieses Elternteiles außer Betracht und erhöht sich die Bemessungsgrundlage um 25 vH des 1 599 Euro übersteigenden Betrages der jährlichen Unterhaltsleistung.
 (3) Bis zur Entscheidung über einen Antrag gemäß Abs. 1 wird die Entrichtung des Betreuungsbeitrages im ersten Schuljahr des Besuches des Schülerheimes oder des Betreuungsteiles gestundet; In den folgenden Schuljahren ist bis zur Entscheidung der Beitrag des vergangenen Schuljahres zu leisten.
 (4) Tritt nach Stellung des Antrages auf Ermäßigung des Betreuungsbeitrages durch den Tod, eine schwere Erkrankung, die Pensionierung oder Arbeitslosigkeit eines leiblichen Elternteiles oder ein gleich schweres, von außen kommend es Ereignis oder durch die Änderung von gemäß § 12 Abs. 9 und 10 des Schülerbeihilfengesetzes 1983 zu berücksichtigenden Sachverhalten eine Minderung des zu berücksichtigenden Einkommens ein, ist ein neuerlicher Antrag auf Ermäßigung zulässig. Im Falle eines Anspruches auf eine weitergehende Ermäßigung des Betreuungsbeitrages ist der geringere Beitrag für die auf den Eintritt des maßgeblichen Ereignisses folgenden Monate festzusetzen.
-Version since 2014-08-01 (BGBl. II Nr. 190/2014)
+Version since 2014-08-01 (BGBl. II Nr. 190/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164229)
 
 ## § 7 Beiträge für Schülerheime und ganztägige Schulformen
 **Betreuungsbeitrag bei tageweisem Besuch**
@@ -77,7 +77,7 @@ Version since 2014-08-01 (BGBl. II Nr. 190/2014)
 | 2 Tage | 40vH |
 | 3 Tage | 60vH |
 | 4 Tage | 80vH“ |
-Version since 2005-09-01 (BGBl. II Nr. 283/2005)
+Version since 2005-09-01 (BGBl. II Nr. 283/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069255)
 
 ## § 7a Beiträge für Schülerheime und ganztägige Schulformen
 **2a. ABSCHNITT**
@@ -89,26 +89,26 @@ Version since 2005-09-01 (BGBl. II Nr. 283/2005)
 - 3. in der Höheren technischen Bundeslehranstalt, Bundeshandelsakademie und Bundeshandelsschule in Wien III monatlich 501 Euro, sofern der zu betreuende Schüler erheblich behindert im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in seiner jeweils geltenden Fassung ist, und
 - 4. im Übrigen monatlich 202 Euro.
 (2) Der Leiter des Schülerheimes oder der Leiter der Schule kann mit Zustimmung der zuständigen Schulbehörde im Hinblick auf Besonderheiten bei der Betriebsführung des Schülerheimes einen gegenüber Abs. 1 niedrigeren oder höheren, jedoch höchstens kostendeckenden, Beitrag festsetzen. Bei der Festsetzung eines höheren Beitrages ist weiters auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen.
-Version since 2014-08-01 (BGBl. II Nr. 190/2014)
+Version since 2014-08-01 (BGBl. II Nr. 190/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164230)
 
 ## § 7b Beiträge für Schülerheime und ganztägige Schulformen
 **Ermäßigung des Betreuungs- und Nächtigungsbeitrages**
 § 7b. Im Fall eines Antrages auf Ermäßigung des Betreuungs- und Nächtigungsbeitrages ist dieser gemäß § 6 sowie unter Anwendung des § 5 Abs. 2 festzusetzen. Bei bescheidmäßig zuerkannter Heimbeihilfe (§ 1 Abs. 1 Z 3 und § 11 Abs. 1 des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455, in seiner jeweils geltenden Fassung) ist eine Ermäßigung nur hinsichtlich des um das monatsanteilige Ausmaß der Heimbeihilfe verringerten Betreuungs- und Nächtigungsbeitrages zulässig.
-Version since 2001-09-01 (BGBl. II Nr. 301/2001)
+Version since 2001-09-01 (BGBl. II Nr. 301/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021600)
 
 ## § 8 Beiträge für Schülerheime und ganztägige Schulformen
 **3. ABSCHNITT**
 **Verpflegungsbeitrag**
 **Höhe des Verpflegungsbeitrages**
 § 8. Der Verpflegungsbeitrag gemäß § 2 Z 3 hat die Kosten der Verpflegung einschließlich der Verabreichung zu umfassen. Der Verpflegungsbeitrag ist vom Leiter des Schülerheimes oder vom Leiter der Schule festzusetzen, wobei dieser Beitrag höchstens kostendeckend sein darf.
-Version since 2001-09-01 (BGBl. II Nr. 301/2001)
+Version since 2001-09-01 (BGBl. II Nr. 301/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021601)
 
 ## § 8a Beiträge für Schülerheime und ganztägige Schulformen
 **Übergangsbestimmungen**
 § 8a. (1) Sofern die Beiträge gemäß § 5 Abs. 1 oder § 7a Abs. 1 Z 4 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter Beitrag zu entrichten.
 (2) Sofern die Beiträge gemäß § 7a Abs. 1 Z 1 bis 3 auf Grund dieser Verordnung den vorgeschriebenen Beitrag für bereits im Schuljahr 2000/2001 angemeldete Schüler um mehr als 10 vH übersteigen, ist für das Schuljahr 2001/2002 ein gegenüber dem Schuljahr 2000/2001 um 10 vH erhöhter und für das Schuljahr 2002/2003 ein gegenüber dem Schuljahr 2001/2002 um 10 vH erhöhter Beitrag zu entrichten.
 (3) Für Schülerinnen und Schüler, die aufgrund der Einschränkung des Unterrichts in Schulgebäuden wegen der Corona/COVID-19-Pandemie im Schuljahr 2019/20 Leistungen, für welche Beiträge nach dieser Verordnung zu zahlen sind, überwiegend nicht in Anspruch genommen haben, sind für die Beitragsmonate April 2020 und Mai 2020 keine Beiträge zu entrichten. Der Berechnung der Beiträge für den Monat Juni 2020 sind jene Tage zugrunde zu legen, an welchen eine Schülerin oder ein Schüler bis 29. Mai 2020 zur Inanspruchnahme von Leistungen für den Monat Juni angemeldet ist. Der Beitragsberechnung kann eine monatliche Durchschnittsbetrachtung zugrunde gelegt werden.
-Version since 2020-05-28 (BGBl. II Nr. 229/2020)
+Version since 2020-05-28 (BGBl. II Nr. 229/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223460)
 
 ## § 9 Beiträge für Schülerheime und ganztägige Schulformen
 **4. ABSCHNITT**
@@ -127,7 +127,7 @@ Version since 2020-05-28 (BGBl. II Nr. 229/2020)
 (6) § 8a Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 128/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) § 8a Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 229/2020 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) § 1 Abs. 1 Z 2, § 4 Abs. 1 und § 5 Abs. 3 dieser Verordnung in der Fassung BGBl. II Nr. 451/2020 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2020-10-20 (BGBl. II Nr. 451/2020)
+Version since 2020-10-20 (BGBl. II Nr. 451/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226983)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

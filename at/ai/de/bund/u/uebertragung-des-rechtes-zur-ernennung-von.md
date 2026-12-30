@@ -13,11 +13,11 @@ Ordinance, first published BGBl. II Nr. 469/2004. [in force today (official)](ht
   - b) der Dienstklassen III und IV der Verwendungsgruppe C,
   - c) der Dienstklassen III bis VI der Verwendungsgruppe B,
   - d) der Dienstklassen III bis VII der Verwendungsgruppe A.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058905)
 
 ## § 2 Übertragung des Rechtes zur Ernennung von Bundesbeamten/-innen an den Präsidenten/-in des Österreichischen Patentamtes
 § 2. Diese Verordnung tritt mit 1. Jänner 2005 in Kraft.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058906)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Einstellung von Strafverfahren und die Nachsicht von Strafen für Kämpf
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 14/1946"
 source_id: "20010365"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010365"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

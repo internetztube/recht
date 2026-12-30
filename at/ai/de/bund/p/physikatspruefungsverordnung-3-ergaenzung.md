@@ -10,7 +10,7 @@ Nicht rechtzeitig einlangende Gesuche sind für den nächsten Prüfungstermin ni
 3. Die Wiederholung (§§ 14 und 22) der Prüfung beziehungsweise eines Prüfungsaktes darf nur vor der Prüfungskommission derjenigen Stadt stattfinden, in welcher die Prüfung beziehungsweise der Prüfungsakt vorgenommen wurde.
 Eine zweite Wiederholung der Prüfung bloß aus einem Gegenstande oder des ganzen Prüfungsaktes ist nicht gestattet.
 4. Ein durch Umgehung der Bestimmungen dieser und der bezogenen Verordnungen erlangtes Befähigungszeugnis (§ 6) ist als ungültig zu betrachten und dem betreffenden Arzte abzunehmen.
-Version since 1875-10-03
+Version since 1875-10-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092186)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

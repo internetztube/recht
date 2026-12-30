@@ -29,7 +29,7 @@ für einen Anfangszeitraum von 100 Tagen ab dem Tag, nach welchem der Sicherheit
 _______________________
 *) Kundgemacht in BGBl. Nr. 322/1992
 **) Kundgemacht in BGBl. Nr. 313/1993
-Version since 1994-11-05
+Version since 1994-11-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014890)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

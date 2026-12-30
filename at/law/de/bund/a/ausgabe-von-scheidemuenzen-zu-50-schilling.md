@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 50 Schilling „Hochschule für Bodenkultu
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 254/1972"
 source_id: "10004127"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004127"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

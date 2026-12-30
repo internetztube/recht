@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 276/2013. [in force today (official)](ht
 (8) Ist die Benützung eines Massenbeförderungsmittels zumutbar (§ 2 Abs. 1), bemisst sich die Entfernung nach den Streckenkilometern des Massenbeförderungsmittels und allfälliger zusätzlicher Straßenkilometer und Gehwege. Beträgt die Gesamtstrecke zumindest 20 Kilometer, sind angefangene Kilometer auf volle Kilometer aufzurunden.
 (9) Ist die Benützung eines Massenbeförderungsmittels unzumutbar (§ 2 Abs. 1), bemisst sich die Entfernung nach den Straßenkilometern der schnellsten Straßenverbindung. Beträgt die Gesamtstrecke zumindest zwei Kilometer, sind angefangene Kilometer auf volle Kilometer aufzurunden.
 (10) Bei der Ermittlung der Straßenkilometer gemäß Abs. 8 und 9 sind nur abstrakte durchschnittliche Verhältnisse zu berücksichtigen, die auf einer typisierenden Betrachtung beruhen (insbesondere Durchschnittsgeschwindigkeiten). Konkrete Verhältnisse (insbesondere Staus oder privat veranlasste Umwege) sind nicht zu berücksichtigen.
-Version since 2014-06-25 (BGBl. II Nr. 154/2014)
+Version since 2014-06-25 (BGBl. II Nr. 154/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163101)
 
 ## § 2 Pendlerverordnung
 **Zumutbarkeit und Unzumutbarkeit der Benützung eines Massenbeförderungsmittels**
@@ -33,7 +33,7 @@ Version since 2014-06-25 (BGBl. II Nr. 154/2014)
 - 3. Steht sowohl ein Massenbeförderungsmittel als auch eine Kombination von Massenbeförderungs- und Individualverkehrsmittel zur Verfügung, liegt eine optimale Kombination im Sinne der Z 2 nur dann vor, wenn die nach Z 2 ermittelte Zeitdauer gegenüber dem schnellsten Massenbeförderungsmittel zu einer Zeitersparnis von mindestens 15 Minuten führt.
 (3) Sind die zeitlichen und örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonates im Wesentlichen gleich, und ergeben sich nach § 1 Abs. 2 und 3 unterschiedliche Zeitdauern, ist die längere Zeitdauer maßgebend.
 (4) Sind die zeitlichen oder örtlichen Umstände der Erbringung der Arbeitsleistung während des gesamten Kalendermonats nicht im Wesentlichen gleich, ist jene Zeit maßgebend, die erforderlich ist, um die Entfernung von der Wohnung zur Arbeitsstätte bzw. von der Arbeitsstätte zur Wohnung im Lohnzahlungszeitraum überwiegend zurückzulegen. Liegt kein Überwiegen vor, ist die längere Zeitdauer gemäß § 2 Abs. 2 maßgebend.
-Version since 2014-06-25 (BGBl. II Nr. 154/2014)
+Version since 2014-06-25 (BGBl. II Nr. 154/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163102)
 
 ## § 3 Pendlerverordnung
 **Pendlerrechner**
@@ -47,7 +47,7 @@ Version since 2014-06-25 (BGBl. II Nr. 154/2014)
 unrichtige Verhältnisse berücksichtigt werden. Dieser Nachweis kann vom Steuerpflichtigen nur im Rahmen der Einkommensteuerveranlagung erbracht werden. Die Nachweismöglichkeit erstreckt sich jedoch nicht auf jene Verhältnisse, die dem Pendlerrechner auf Grund einer abstrakten Betrachtung des Individualverkehrs hinterlegt sind und auf einer typisierenden Betrachtung beruhen (beispielsweise die hinterlegte Durchschnittsgeschwindigkeit).
 (6) Das Ergebnis des Pendlerrechners gilt als amtliches Formular im Sinne des § 16 Abs. 1 Z 6 lit. g EStG 1988, das der Arbeitnehmer dem Arbeitgeber ausgedruckt und unterschrieben oder elektronisch signiert übermitteln kann. Erfolgt keine Berücksichtigung des Pendlerpauschales und des Pendlereuro durch den Arbeitgeber bei Anwendung des Lohnsteuertarifs, hat der Arbeitnehmer das Ergebnis des Pendlerrechners für Zwecke der Berücksichtigung bei der Einkommensteuerveranlagung heranzuziehen und aufzubewahren.
 (7) Ist die Verwendung des Pendlerrechners nicht möglich (insbesondere weil die Wohnung oder Arbeitsstätte im Ausland liegt) oder liefert der Pendlerrechner dauerhaft kein Ergebnis (insbesondere bei Fehlermeldung wegen Zeitüberschreitung), hat der Arbeitnehmer für die Inanspruchnahme des Pendlerpauschales und des Pendlereuro das für derartige Fälle vorgesehene amtliche Formular zu verwenden. Wenn der Pendlerrechner dauerhaft kein Ergebnis liefert, ist dies durch einen entsprechenden Ausdruck oder durch ein PDF-Dokument des Pendlerrechners nachzuweisen.
-Version since 2019-11-07 (BGBl. II Nr. 324/2019)
+Version since 2019-11-07 (BGBl. II Nr. 324/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219107)
 
 ## § 4 Pendlerverordnung
 **Familienwohnsitz**
@@ -56,7 +56,7 @@ Version since 2019-11-07 (BGBl. II Nr. 324/2019)
 - 2. ein alleinstehender Steuerpflichtiger
 seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen eigenen Hausstand (Abs. 2) hat.
 (2) Der Steuerpflichtige hat einen eigenen Hausstand, wenn er eine Wohnung besitzt, deren Einrichtung seinen Lebensbedürfnissen entspricht. Ein eigener Hausstand liegt jedenfalls nicht vor, wenn der Steuerpflichtige Räumlichkeiten innerhalb eines Wohnverbandes einer oder mehrerer Person(en), die nicht (Ehe)Partner sind oder mit denen eine Lebensgemeinschaft besteht, mitbewohnt.
-Version since 2013-09-20
+Version since 2013-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156250)
 
 ## § 5 Pendlerverordnung
 **Inkrafttreten**
@@ -68,7 +68,7 @@ Version since 2013-09-20
 - 2. Trifft Z 1 zu, hat eine Aufrollung gemäß § 77 Abs. 3 EStG 1988 so bald als möglich, jedoch spätestens bis 31. Oktober 2014 zu erfolgen, sofern die technischen und organisatorischen Möglichkeiten beim Arbeitgeber dazu vorliegen und ein aufrechtes Dienstverhältnis bei demselben Arbeitgeber vorliegt.
 - 3. Wurde bereits vor der Anwendbarkeit der Verordnung vom Arbeitnehmer eine Erklärung zur Berücksichtigung des Pendlerpauschales (amtlicher Vordruck L 34) abgegeben, so hat dieser einen Ausdruck des ermittelten Ergebnisses des Pendlerrechners (§ 3 Abs. 6) bis spätesten 30. September 2014 beim Arbeitgeber abzugeben.
 (3) Elektronische Übermittlungen gemäß § 3 Abs. 6 und 7 in der Fassung BGBl. II Nr. 324/2019 sind nicht vor dem Vorliegen der technischen Voraussetzungen zulässig.
-Version since 2019-11-07 (BGBl. II Nr. 324/2019)
+Version since 2019-11-07 (BGBl. II Nr. 324/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219108)
 
 ## § 6 Pendlerverordnung
 **Übergangsbestimmungen**
@@ -78,7 +78,7 @@ Version since 2019-11-07 (BGBl. II Nr. 324/2019)
 - 2. Ergibt dieser Ausdruck gegenüber dem schon abgegebenen Ausdruck ein geringeres Pendlerpauschale und/oder einen geringeren Pendlereuro, ist das geringere Pendlerpauschale und/oder der geringere Pendlereuro erstmalig für Lohnzahlungszeiträume zu berücksichtigen, die nach dem 31. Dezember 2014 beginnen.
 (3) Abs. 1 und 2 gelten für die Berücksichtigung des Pendlerpauschales und des Pendlereuro im Wege der Einkommensteuerveranlagung entsprechend.
 (4) In den Monaten Mai 2022 bis Juni 2023 sind bei der Berücksichtigung des Pendlerpauschales und des Pendlereuro gemäß § 3 Abs. 6 zusätzlich zu den durch den Pendlerrechner ermittelten Pauschbeträgen (gemäß § 16 Abs. 1 Z 6 und § 33 Abs. 5 Z 4 EStG 1988) die Werte gemäß § 124b Z 395 EStG 1988 heranzuziehen. Der Arbeitgeber hat für diesen Zeitraum die höheren Werte im Rahmen der Lohnverrechnung zu berücksichtigen, eine erneute Abgabe des amtlichen Formulars nur aufgrund der höheren Werte ist nicht erforderlich.
-Version since 2022-07-09 (BGBl. II Nr. 275/2022)
+Version since 2022-07-09 (BGBl. II Nr. 275/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40245391)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

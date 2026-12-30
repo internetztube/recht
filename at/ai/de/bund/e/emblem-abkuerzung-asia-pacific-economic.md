@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 69/1997. [in force today (official)](https:
 
 ## Art. 1 Emblem, Abkürzung – Asia-Pacific Economic Cooperation
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß das Emblem und die Abkürzung der „Asia-Pacific Economic Cooperation“, welche im Markenregister des österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.
-Version since 1997-03-13
+Version since 1997-03-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143050)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

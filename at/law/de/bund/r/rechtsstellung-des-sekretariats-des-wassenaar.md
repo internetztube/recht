@@ -4,6 +4,8 @@ short: "Rechtsstellung des Sekretariats des Wassenaar Arrangements in Österreic
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 89/1997"
 source_id: "10001478"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001478"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

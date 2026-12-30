@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 15/1974. [in force today (official)](https:
 ## § 1 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 1**
 Zur Sicherung des Heilquellen- und Mineralwasservorkommens im Gebiete der Gemeinden Geresdorf-Sulz (Katastralgemeinden Gerersdorf bei Güssing und Sulz im Burgenland) und Güssing (Katastralgemeinde Steingraben) wird ein Schongebiet mit den aus der Anlage ersichtlichen Grenzen festgelegt.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001829)
 
 ## § 2 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 2**
@@ -20,27 +20,27 @@ Version since 1974-05-28
 - h) die Durchfahrt von Mineralöltransportfahrzeugen aller Art, ausgenommen die Zustellung ins Schongebiet;
 - i) jede Anlage in Verbindung mit strahlendem Material.
 (2) Bestehende Anlagen, die im Hinblick auf ihren Zustand oder ihre Beschaffenheit den Bestimmungen des Wasserrechtsgesetzes nicht widersprechen, bedürfen keiner nachträglichen wasserrechtlichen Bewilligung auf Grund dieser Verordnung. Sonstige bestehende Anlagen, Erweiterungen oder wesentliche Änderungen bestehender Anlagen bedürfen jedoch nach Maßgabe dieser Verordnung einer wasserrechtlichen Bewilligung.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001830)
 
 ## § 3 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 3**
 Eine Bewilligung nach § 2 darf nur erteilt werden, wenn sie keine nachteilige qualitative oder quantitative Beeinflussung des Heilquellen- und Mineralwasservorkommens zur Folge hat.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001831)
 
 ## § 4 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 4**
 Jedes Ausfließen von Chemikalien oder biologisch nicht oder nur schwer abbaubaren Stoffen wie insbesonders von Mineralölen, Pflanzenschutzmitteln u. dgl. ist unverzüglich vom Verursacher sowie vom Eigentümer, Besitzer oder Nutznießer des betroffenen Grundstückes der Wasserrechtsbehörde, der Güssinger Mineralwasser Aktiengesellschaft in Gerersdorf-Sulz sowie Alois und Maria Kanapes, Güssing, Steingraben 12, anzuzeigen.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001832)
 
 ## § 5 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 5**
 Wer den Bestimmungen der §§ 2 und 4 zuwiderhandelt, wird gemäß § 137 des Wasserrechtsgesetzes 1959, BGBl. Nr. 215, bestraft.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001833)
 
 ## § 6 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 6**
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung des Landeshauptmannes von Burgenland vom 3. Juli 1956, betreffend die Festsetzung eines Schutzgebietes für die Mineralwasserquellen in Sulz bei Güssing, LGBl. Nr. 5/1956, aufgehoben.
-Version since 1974-05-28
+Version since 1974-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001834)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

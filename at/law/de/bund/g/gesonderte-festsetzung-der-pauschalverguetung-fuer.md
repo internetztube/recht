@@ -4,6 +4,8 @@ short: "Gesonderte Festsetzung der Pauschalvergütung für die von Rechtsanwält
 type: "verordnungen"
 first_published: "BGBl. II Nr. 223/2011"
 source_id: "20007363"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007363"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

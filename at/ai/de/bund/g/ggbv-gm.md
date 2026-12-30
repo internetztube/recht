@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 203/2019. [in force today (official)](ht
   - d) die Nebengefahr radioaktiv aufweisen; oder
 - 2. die einen Umkreis von 100 km (Luftlinie) von der Abgabestelle oder
 - 3. Mengen je Beförderungseinheit von 333 kg oder Liter entsprechend den Angaben gemäß § 5 überschreiten.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215749)
 
 ## § 2 GGBV-GM
 **Verpackung**
@@ -27,14 +27,14 @@ in Kisten aus Metall oder Kunststoff befördert werden, die für feste Stoffe de
 (4) In Kisten gemäß Abs. 2 dürfen
 - 1. nicht mehr als 30 kg oder Liter an gefährlichen Gütern entsprechend den Angaben gemäß § 5 und
 - 2. Lebens-, Genuss- und Futtermittel nur dann zugleich enthalten sein, wenn diese selbst als gefährliche Güter nach den Bestimmungen dieser Verordnung befördert werden.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215750)
 
 ## § 3 GGBV-GM
 **Kennzeichnung**
 § 3. (1) Versandstücke gemäß § 2 Abs. 1 sind nach den Bestimmungen des ADR zu kennzeichnen und zu bezetteln.
 (2) Kisten gemäß § 2 Abs. 2 sind stattdessen deutlich (insbesondere gut kontrastierend zum Hintergrund) und dauerhaft mit der Aufschrift „GGBV-GM“ innerhalb einer rautenförmigen Fläche zu kennzeichnen, die von einer Linie mit einer Seitenlänge von mindestens 100 mm eingefasst ist. Die Begrenzungslinie der Raute muss mindestens 2 mm breit sein; die Zeichenhöhe der Aufschrift muss mindestens 10 mm betragen.
 (3) Bei bis zum 31.10.2019 hergestellten Kisten, die gemäß vor Inkrafttreten dieser Verordnung geltenden Bestimmungen mit der Kennzeichnung „Landwirtschaftliches Gefahrgut“ mit einer Schrifthöhe von mindestens 10 mm versehen sind, darf diese Kennzeichnung weiterhin anstelle jener gemäß Abs. 2 verwendet werden.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215751)
 
 ## § 4 GGBV-GM
 **Be- und Entladung, Handhabung**
@@ -43,7 +43,7 @@ Version since 2019-07-06
 (3) Bei Ladearbeiten ist das Rauchen in den Fahrzeugen und in deren Nähe untersagt.
 (4) Sind gefährliche Güter im Fahrzeug ausgetreten, so ist es so bald wie möglich, auf jeden Fall aber vor erneutem Beladen, zu reinigen. Ist das vor Ort nicht möglich, muss das Fahrzeug unter Beachtung einer ausreichenden Sicherheit bei der Beförderung der nächsten geeigneten Stelle zugeführt werden, wo eine Reinigung durchgeführt werden kann. Eine ausreichende Sicherheit bei der Beförderung liegt vor, wenn geeignete Maßnahmen ergriffen wurden, die ein unkontrolliertes Freiwerden der ausgetretenen gefährlichen Güter verhindern.
 (5) Gase in Flaschen sind in offenen oder belüfteten Fahrzeugen zu befördern.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215752)
 
 ## § 5 GGBV-GM
 **Dokumentation**
@@ -51,12 +51,12 @@ Version since 2019-07-06
 - 1. die UN-Nummer, der die Buchstaben „UN“ vorangestellt werden,
 - 2. die Verpackungsgruppe,
 - 3. die Gesamtmenge jedes gefährlichen Gutes mit unterschiedlichem Handelsnamen, unterschiedlicher UN-Nummer, oder unterschiedlicher Verpackungsgruppe (als Volumen, Brutto- oder Nettomasse; für gefährliche Güter in Geräten oder Ausrüstungen die Gesamtmenge der darin enthaltenen gefährlichen Güter in kg oder Liter).
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215753)
 
 ## § 6 GGBV-GM
 **Zustellung**
 § 6. Unternehmen, die Abgabestellen gemäß § 1 Abs. 1 betreiben, dürfen gefährliche Güter nach den Bestimmungen der §§ 1 bis 5 zu den Abnehmern sowie auch zum Weiterverkauf zwischen ihren Filialen befördern.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215754)
 
 ## § 7 GGBV-GM
 **Rücklieferung und Entsorgung**
@@ -65,7 +65,7 @@ Version since 2019-07-06
 (3) Abweichend von § 5 sind folgende Angaben zulässig:
 - 1. die ursprüngliche Menge der gemäß Abs. 1 beförderten gefährlichen Güter anstelle der in den Verpackungen noch vorhandenen Reste;
 - 2. Name und Adresse des Absenders oder Empfängers statt der Abgabestelle.
-Version since 2019-07-06
+Version since 2019-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215755)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

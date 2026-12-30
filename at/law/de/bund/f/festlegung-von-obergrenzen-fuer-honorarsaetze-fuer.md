@@ -4,6 +4,8 @@ short: "Festlegung von Obergrenzen für Honorarsätze für an geförderten Famil
 type: "verordnungen"
 first_published: "BGBl. II Nr. 14/2024"
 source_id: "20012503"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012503"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

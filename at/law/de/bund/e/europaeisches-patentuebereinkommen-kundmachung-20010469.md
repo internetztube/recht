@@ -4,6 +4,8 @@ short: "Europäisches Patentübereinkommen – Kundmachung einer Änderung der A
 type: "verordnungen"
 first_published: "BGBl. III Nr. 177/1999"
 source_id: "20010469"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010469"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

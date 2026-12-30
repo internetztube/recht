@@ -4,6 +4,8 @@ short: "Lehrplan des Lehrgangs für Früherziehung (einschließlich des Lehrgang
 type: "verordnungen"
 first_published: "BGBl. II Nr. 395/2021"
 source_id: "20011657"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011657"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

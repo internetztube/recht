@@ -4,6 +4,8 @@ short: "Durchführung von zeitlich begrenzten Sonderstützungsmaßnahmen für Er
 type: "verordnungen"
 first_published: "BGBl. II Nr. 271/2014"
 source_id: "20008972"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008972"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

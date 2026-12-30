@@ -10,25 +10,25 @@ Ordinance, first published BGBl. II Nr. 615/2003. [in force today (official)](ht
 /Dokumente/Bundesnormen/NOR40244238/image001.png
 (4) Die Monatsperformance (Mj) des Monats j (j = 1, ..., 12) ergibt sich aus dem Quotienten des Monatsertrags (MEj) des Monats j und des durchschnittlichen Monatsvermögens (MVj) des Monats j:
 /Dokumente/Bundesnormen/NOR40244238/image002.png
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244238)
 
 ## § 2 ME-V
 § 2. Das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten, für das gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, entspricht der individuellen Deckungsrückstellung zuzüglich der jeweiligen Schwankungsrückstellung und abzüglich etwaiger Deckungslücken gemäß § 20 Abs. 3d PKG, jeweils am Bilanzstichtag zu Beginn der Periode. Hat sich aus Anlass des Leistungsfalles oder nach dem Leistungsfall die geschäftsplanmäßig gebildete Deckungsrückstellung verändert, so ist das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten entsprechend zu verändern. Dabei sind der Berechnung der Deckungsrückstellung jene Pensionsleistungen zugrunde zu legen, die sich aus dem für die Berechnung des Mindestertrages heranzuziehenden Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten zum Zeitpunkt des Leistungsfalles oder zum Bilanzstichtag zu Beginn der Periode ergeben, für die gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, sofern dieser nach dem Leistungsfall liegt.
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244239)
 
 ## § 3 ME-V
 **Berechnung des SOLL-Wertes**
 § 3. Der SOLL-Wert (SOLL) wird jeweils zum Bilanzstichtag aus der durchschnittlichen monatlichen Rendite österreichischer Bundesanleihen am Sekundärmarkt („Umlaufgewichtete Durchschnittsrendite für Bundesanleihen“; kurz UDRB) oder eines an ihre Stelle tretenden Index der letzten 60 Monate ermittelt:
 /Dokumente/Bundesnormen/NOR40244240/image001.png
 Hier bezeichnet UDRBi die monatliche UDRB oder einen an ihre Stelle tretenden Index des Monats i.
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244240)
 
 ## § 4 ME-V
 **Berechnung des IST-Wertes**
 § 4. (1) Die Berechnung des IST-Wertes (IST) hat auf Monatsbasis zu erfolgen.
 (2) Bei der Berechnung wird der IST-Wert (IST) jeweils zum Bilanzstichtag aus der durchschnittlichen Monatsperformance der letzten 60 Monate ermittelt:
 /Dokumente/Bundesnormen/NOR40244241/image001.png
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244241)
 
 ## § 5 ME-V
 **Berechnung des Fehlbetrages**
@@ -36,7 +36,7 @@ Version since 2022-05-25 (BGBl. II Nr. 196/2022)
 (2) Liegt der IST-Wert (IST) unter dem SOLL-Wert (SOLL), so ist der Fehlbetrag zu errechnen.
 (3) Die Berechnung des Fehlbetrages (FB) der letzten fünf Jahre hat für jeden Anwartschafts- und für jeden Leistungsberechtigten individuell zu erfolgen:
 /Dokumente/Bundesnormen/NOR40048907/image001.png
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048907)
 
 ## § 6 ME-V
 **Berechnung des Vergleichswertes**
@@ -49,7 +49,7 @@ Vergleichs-SOLL-Wert des k-ten Folgejahres:
 Hier bezeichnet UDRBi die monatliche UDRB oder einen an ihre Stelle tretenden Index des Monats i.
 (3) Die Berechnung des Vergleichswertes (VW) hat für jeden Anwartschafts- und für jeden Leistungsberechtigten am jeweiligen Bilanzstichtag individuell zu erfolgen. Diese zusätzliche Berechnung ist jährlich solange weiterzuführen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht:
 /Dokumente/Bundesnormen/NOR40244242/image003.png
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244242)
 
 ## § 7 ME-V
 **Gutschrift**
@@ -59,36 +59,36 @@ Version since 2022-05-25 (BGBl. II Nr. 196/2022)
 (4) Wechselt im Folgejahr der Anwartschaftsberechtigte gemäß § 5 Z 1 PKG zum Leistungsberechtigten gemäß § 5 Z 2 PKG, hat die Gutschrift ab diesem Zeitpunkt zu erfolgen. Als Basis für die Verrentung ist dabei der Fehlbetrag oder der Vergleichswert des jeweils letzten Bilanzstichtags heranzuziehen.
 (5) Die Gutschrift hat unabhängig von der Art der Pensionskassenzusage zu erfolgen.
 (6) Scheidet ein Leistungsberechtigter auf Grund Kündigung des Pensionskassenvertrages gemäß § 17 Abs. 1 PKG aus einer Veranlagungs- und Risikogemeinschaft aus und wechselt die Pensionskasse, so ist die Jahrespension, die sich aus der Verrentung des Fehlbetrages oder des Vergleichswertes ergibt, dem Leistungsberechtigten im Folgejahr aus den Eigenmitteln der bisherigen Pensionskasse gutzuschreiben.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048909)
 
 ## § 8 ME-V
 § 8. (1) Bei Teilung einer Veranlagungs- und Risikogemeinschaft sind die in der Vergangenheit erreichten Veranlagungserträge der geteilten Veranlagungs- und Risikogemeinschaft so zu berücksichtigen, als ob die Veranlagungserträge auch bei den durch die Teilung neu entstandenen Veranlagungs- und Risikogemeinschaften erzielt worden wären.
 (2) Bei Zusammenlegung von mehreren Veranlagungs- und Risikogemeinschaften sind die in der Vergangenheit erreichten Veranlagungserträge für jeden Anwartschafts- oder Leistungsberechtigten der bisherigen Veranlagungs- und Risikogemeinschaft für die Berechnung des Fehlbetrages oder des Vergleichswertes individuell weiter zu berücksichtigen. Bei Übertritt eines Anwartschafts- oder Leistungsberechtigten innerhalb einer Pensionskasse von einer Veranlagungs- und Risikogemeinschaft in eine andere hat diese Berücksichtigung nur zu erfolgen, wenn der Grund des Übertrittes nicht auf der Seite des Anwartschafts- oder Leistungsberechtigten liegt.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048910)
 
 ## § 9 ME-V
 § 9. Gutschriften, die gemäß § 2 Abs. 2 und 3 PKG aus dem Vermögen der Pensionskasse geleistet wurden, können nicht rückverrechnet werden.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048911)
 
 ## § 10 ME-V
 § 10. Der Prüfaktuar hat die Übereinstimmung der Berechnung des Fehlbetrages und des Vergleichswertes sowie deren Verrentung mit den Bestimmungen der Mindestertragsverordnung sowie mit dem bewilligten Geschäftsplan der Pensionskasse zu prüfen.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048912)
 
 ## § 11 ME-V
 § 11. Im Geschäftsplan der Pensionskasse ist auf die Bestimmungen der Verordnung hinzuweisen.
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244243)
 
 ## § 12 ME-V
 **Verweise**
 § 12. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
 - 1. Soweit auf Bestimmungen der Formblatt- und Jahresmeldeverordnung 2019 – FJMV 2019, BGBl. II Nr. 333/2018, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden;
 - 2. soweit auf Bestimmungen des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden.
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244244)
 
 ## § 13 ME-V
 **Inkrafttreten**
 § 13. Die Abkürzung, § 1 Abs. 1 und 2, § 2, § 3 samt Überschrift, § 4 samt Überschrift, § 6 Abs. 2, § 11 sowie § 12 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 196/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-05-25 (BGBl. II Nr. 196/2022)
+Version since 2022-05-25 (BGBl. II Nr. 196/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244245)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

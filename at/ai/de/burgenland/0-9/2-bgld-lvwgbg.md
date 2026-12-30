@@ -9,7 +9,7 @@ Die Burgenländische Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, 
 1. § 94 Abs. 3 entfällt.
 2. Dem § 99 wird folgender Abs. 3 angefügt:
 „(3) § 94 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016279)
 
 ## Art. 2 2. Bgld. LVwgBG
 **Artikel 2**
@@ -26,7 +26,7 @@ Das Burgenländische Wählerevidenz-Gesetz, LGBl. Nr. 5/1996, in der Fassung des
 8. In § 10 Z 1 wird das Wort „Einspruch“ durch das Wort „Berichtigungsanträge“ ersetzt.
 9. Dem § 15 wird folgender Abs. 3 angefügt:
 „(3) § 6 Abs. 1 bis 5, § 7 Abs. 1, § 9 und § 10 Z 1 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Jänner 2014 in Kraft.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016280)
 
 ## Art. 3 2. Bgld. LVwgBG
 **Artikel 3**
@@ -35,7 +35,7 @@ Das Eisenstädter Stadtrecht 2003 - EisStR 2003, LGBl. Nr. 56/2003, in der Fassu
 1. § 92 Abs. 3 entfällt.
 2. Dem § 96 wird folgender Abs. 3 angefügt:
 „(3) § 92 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016281)
 
 ## Art. 4 2. Bgld. LVwgBG
 **Artikel 4**
@@ -47,7 +47,7 @@ Das Flurverfassungs-Landesgesetz, LGBl. Nr. 40/1970, in der Fassung des Gesetzes
 Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.“
 2. Der bisherige Text des § 109 erhält die Absatzbezeichnung „(1)“ und folgender Abs. 2 wird angefügt:
 „(2) § 88a in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016282)
 
 ## Art. 5 2. Bgld. LVwgBG
 **Artikel 5**
@@ -60,7 +60,7 @@ Das Landwirtschaftliche Bringungsrecht 1949, LGBl. Nr. 4/1949, in der Fassung de
 (2) Das Landesverwaltungsgericht hat dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft schriftliche Ausfertigungen der in den Angelegenheiten dieses Gesetzes ergangenen Erkenntnisse zu übermitteln.“
 2. Der bisherige Text des § 26 erhält die Absatzbezeichnung „(1)“ und folgender Abs. 2 wird angefügt:
 „(2) § 19 in der Fassung des Gesetzes LGBl. Nr. 1/2014 tritt mit 1. Jänner 2014 in Kraft.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016283)
 
 ## Art. 6 2. Bgld. LVwgBG
 **Artikel 6**
@@ -69,7 +69,7 @@ Das Ruster Stadtrecht 2003 - Ruster StR 2003, LGBl. Nr. 57/2003, in der Fassung 
 1. § 91 Abs. 3 entfällt.
 2. Dem § 95 wird folgender Abs. 3 angefügt:
 „(3) § 91 Abs. 3 entfällt mit 1. Jänner 2014 auf Grund des Gesetzes LGBl. Nr. 1/2014.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016284)
 
 ## Art. 7 2. Bgld. LVwgBG
 **Artikel 7**
@@ -78,7 +78,7 @@ Das Burgenländische Kinderbildungs- und -betreuungsgesetz 2009 - Bgld. KBBG 200
 1. In § 14 Abs. 9 und § 15 wird die Wortfolge „gemäß § 22a Burgenländisches Jugendwohlfahrtsgesetz, LGBl. Nr. 32/1992, zuletzt geändert durch LGBl. Nr. 9/2009“ jeweils durch die Wortfolge „gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013“ ersetzt.
 2. § 35 Abs. 14 in der Fassung des LGBl. Nr. 79/2013 erhält die Absatzbezeichnung „(15)“; folgender Abs. 16 wird angefügt:
 „(16) § 14 Abs. 9 und § 15 in der Fassung des Gesetzes LGBl. Nr. 1/2014 treten mit 1. Dezember 2013 in Kraft.“
-Version since 2014-02-12
+Version since 2014-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016285)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

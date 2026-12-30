@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Bauvorhabe
 type: "verordnungen"
 first_published: "BGBl. II Nr. 6/2005"
 source_id: "20003893"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003893"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -16,22 +16,22 @@ Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](h
 | Tirol | 13,700107% |
 | Vorarlberg | 5,473542% |
 | Wien | 13,630222% |
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228591)
 
 ## § 2 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2021 bis 2024
 **Gemeinden, Städte, Sozialfonds, Sozialhilfeverbände**
 § 2. Die Länder sind im Sinne des § 13 FVG 1948 verpflichtet, die Gemeinden, Städte, Sozialfonds und Sozialhilfeverbände mit den Mitteln gemäß § 1 entsprechend dem Verhältnis zu ihren tatsächlich getragenen Nettoausgaben in den entsprechenden Jahren zu beteilen, jedenfalls aber in Höhe der durch die Abschaffung des Pflegeregresses mit der ASVGNovelle BGBl. I Nr. 125/2017 tatsächlich entstandenen zusätzlichen finanziellen Ausgaben, soweit sie einer sparsamen, wirtschaftlichen und zweckmäßigen Vollziehung entsprechen. Die Länder sind verpflichtet, die gemäß § 1 zur Verfügung gestellten Mittel an die Gemeinden, Städte, Sozialfonds und Sozialhilfeverbände transparent und zeitnah zur Verfügung zu stellen.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228592)
 
 ## § 3 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2021 bis 2024
 **Anweisung der Mittel**
 § 3. Die Mittel gemäß § 1 werden in den Jahren 2021 bis 2024 jeweils im Dezember zur Anweisung gebracht.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228593)
 
 ## § 4 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2021 bis 2024
 **Vollziehung**
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2020-12-16
+Version since 2020-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228594)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

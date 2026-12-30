@@ -4,6 +4,8 @@ short: "Fahne, Emblem, Name und Abkürzung der Welttourismusorganisation (UNWTO)
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 4/2012"
 source_id: "20007624"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007624"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

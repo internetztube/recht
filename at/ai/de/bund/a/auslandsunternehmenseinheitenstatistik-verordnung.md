@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 365/2022. [in force today (official)](ht
 ## § 1 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund der Verordnung (EU) 2019/2152, der Durchführungsverordnung (EU) 2020/1197 und der Verordnung (EU) Nr. 549/2013 gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entsprechende Statistik über Auslandsunternehmenseinheiten zu erstellen.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281641)
 
 ## § 2 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Begriffsbestimmungen**
@@ -20,12 +20,12 @@ Version since 2026-10-30 (BGBl. II Nr. 313/2026)
 - 8. Quasi-Kapitalgesellschaft: Quasi-Kapitalgesellschaft gemäß Anhang Abschnitt III B 3.f) der Verordnung (EWG) Nr. 696/1993;
 - 9. Rechtliche Einheit: Rechtliche Einheit gemäß Anhang Abschnitt II A Z 3 und 4 der Verordnung (EWG) Nr. 696/1993;
 - 10. Unternehmen: Unternehmen gemäß Anhang Abschnitt III A der Verordnung (EWG) Nr. 696/1993.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247233)
 
 ## § 3 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Periodizität, Kontinuität**
 § 3. Die Erhebungen und Statistiken über Auslandsunternehmenseinheiten sind jährlich, die Erhebung und die Statistik gemäß den Punkten 1.15 und 1.16 der Anlage I in zweijährigen Abständen, über das jeweils vorangegangene Kalender- oder Wirtschaftsjahr (Berichtsjahr), erstmals über das Berichtsjahr 2021, durchzuführen.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247234)
 
 ## § 4 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Erhebungsmasse, Statistische Einheiten**
@@ -38,14 +38,14 @@ regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirt
 - 2. Unternehmen und Niederlassungen, die im Ausland ansässig sind und zum 31. Dezember eines Berichtsjahres von einer in Österreich ansässigen institutionellen Einheit kontrolliert werden (Auslandsunternehmenseinheiten inländischer Unternehmen) und schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Abschnitten B bis O sowie Q bis T der ÖNACE 2025
 regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils verrichten.
 (3) Die Systematik der Wirtschaftstätigkeiten (ÖNACE 2025), beruhend auf der Verordnung (EG) Nr. 1893/2006, wird gemäß § 4 Abs. 5 des Bundessstatistikgesetzes 2000 in der Bundesanstalt aufgelegt und ist unter der Internetadresse www.statistik.at veröffentlicht.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281642)
 
 ## § 5 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Erhebungsgegenstände und merkmale**
 § 5. Es sind zu erheben:
 - 1. bei statistischen Einheiten gemäß § 4 Abs. 1 Z 1 die Merkmale gemäß Anlage I,
 - 2. bei statistischen Einheiten gemäß § 4 Abs. 1 Z 2 die Merkmale gemäß Anlage II.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247236)
 
 ## § 6 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Erhebungsart**
@@ -55,7 +55,7 @@ Version since 2022-09-30
 - 3. die Merkmale gemäß den Punkten 1.15 und 1.16 der Anlage I durch Heranziehung der Daten, die aufgrund der Verordnung über Statistiken betreffend Forschung und experimentelle Entwicklung erhoben wurden;
 - 4. soweit die Erhebung der Merkmale im Einzelfall nicht gemäß Z 1 bis 3 erfolgen kann, durch Befragung bei den statistischen Einheiten gemäß § 4 Abs. 1 Z 1.
 (2) Zur Feststellung der Auslandsunternehmenseinheiten im Inland hat die Bundesanstalt die gemäß Abs. 1 Z 1 erhobenen Daten mit jenen des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 zu verknüpfen und durch Daten der Leistungs- und Strukturstatistik (Abs. 1 Z 2) sowie der Statistiken betreffend Forschung und experimentelle Entwicklung (Abs. 1 Z 3), durch Einsatz statistischer Methoden sowie Anwendung geeigneter statistischer Schätzverfahren zu ergänzen. Nur soweit dadurch die erforderliche Qualität der Statistiken nicht sichergestellt ist, ist eine Befragung bei den statistischen Einheiten gemäß § 4 Abs. 1 Z 1 zulässig.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247237)
 
 ## § 7 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 § 7. (1) Die Merkmale gemäß § 5 Z 2 sind auf folgende Arten zu erheben:
@@ -66,7 +66,7 @@ Version since 2022-09-30
   - b) indirekt kontrolliert werden, durch Befragung der in Österreich ansässigen institutionellen Einheit;
 - 4. die Merkmale gemäß den Punkten 2.6 und 2.7 der Anlage II durch Befragung der in Österreich ansässigen institutionellen Einheit.
 (2) Zur Feststellung der in Österreich ansässigen institutionellen Einheiten, die im Ausland ansässige Unternehmen und Niederlassungen kontrollieren, hat die Bundesanstalt die gemäß Abs. 1 Z 1 erhobenen Daten mit jenen des Registers der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 zu verknüpfen.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247238)
 
 ## § 8 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Auskunftspflicht**
@@ -78,34 +78,34 @@ Version since 2022-09-30
 - 2. eine im Inland ansässige institutionelle Einheit, welche Unternehmen und Niederlassungen im Ausland kontrolliert,
 im eigenen Namen betreiben. Tritt ein Fiskalvertreter (§ 27 des Umsatzsteuergesetzes 1994) auf, so ist dieser zur Auskunft verpflichtet.
 (3) Die Auskunftspflichtigen gemäß Abs. 2 sind verpflichtet, die von der Bundesanstalt erstellten Erhebungsformulare vollständig und nach dem besten Wissen auszufüllen und diese bis Ende Oktober des dem Berichtsjahr folgenden Jahres an die im Erhebungsformular angegebene Adresse zu übermitteln.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247239)
 
 ## § 9 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Erhebungsunterlagen**
 § 9. Für Befragungen hat die Bundesanstalt die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen. Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Wenn die technischen Voraussetzungen nicht gegeben sind, sind dem Auskunftspflichtigen auf Verlangen die Erhebungsformulare in Papierform zuzustellen.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247240)
 
 ## § 10 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Mitwirkungspflichten**
 § 10. Die Oesterreichische Nationalbank hat, sofern berechtigte Geheimhaltungsinteressen gemäß § 10 Abs. 6 des Bundesstatistikgesetzes 2000 nicht beeinträchtigt werden, auf Verlangen der Bundesanstalt die Daten gemäß § 6 Abs. 1 Z 1 sowie § 7 Abs. 1 Z 1 und Z 3 lit. a kostenlos bis spätestens Ende Juni des dem Berichtsjahr zweitfolgenden Jahres auf elektronischem Wege an die Bundesanstalt zu übermitteln.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247241)
 
 ## § 11 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Informationen über Erhebungszweck, Datenschutz sowie Auskunftspflichten**
 § 11. (1) Die Bundesanstalt hat die Auskunftspflichtigen (§ 8 Abs. 2) über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
 (2) Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247242)
 
 ## § 12 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Publikation der Ergebnisse**
 § 12. (1) Die Bundesanstalt hat die Ergebnisse der Statistik über die Struktur und Tätigkeit von Auslandsunternehmenseinheiten in Entsprechung des Artikels 1 der Durchführungsverordnung (EU) 2020/1197 dem Statistischen Amt der Europäischen Kommission (Eurostat) zu übermitteln und gemäß § 30 Abs. 1 des Bundesstatistikgesetzes 2000 der Öffentlichkeit unentgeltlich zur Verfügung zu stellen.
 (2) Die Bundesanstalt hat die Erstellung der Ergebnisse der Statistik über Auslandsunternehmenseinheiten durch Metadaten zu dokumentieren.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281643)
 
 ## § 13 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Verwendung der geschlechtsspezifischen Form**
 § 13. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2022-09-30
+Version since 2022-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247244)
 
 ## § 14 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Kostenersatz**
@@ -118,7 +118,7 @@ Version since 2022-09-30
 Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
 (2) Im Jahr 2027 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und für die Jahre ab 2028 neu festzulegen.
 (3) Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Wirtschaft, Energie und Tourismus.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281644)
 
 ## § 15 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Verweisungen**
@@ -133,7 +133,7 @@ Version since 2026-10-30 (BGBl. II Nr. 313/2026)
 - 8. Umsatzsteuergesetz 1994 – UStG 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2025;
 - 9. Leistungs- und Strukturstatistik-Verordnung 2022, BGBl. II Nr. 305/2022;
 - 10. FE-Statistik-Verordnung, BGBl. II Nr. 396/2003, in der Fassung der Verordnung BGBl. II Nr. 150/2008.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281645)
 
 ## § 16 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmung**
@@ -142,7 +142,7 @@ Version since 2026-10-30 (BGBl. II Nr. 313/2026)
 (3) Die Veröffentlichung der Ergebnisse der Auslandsunternehmenseinheitenstatistik über die Berichtsperiode 2020 und der Kostenersatz für das Kalenderjahr 2022 erfolgen gemäß der Auslandsunternehmenseinheitenstatistik-Verordnung in der Fassung der Verordnung BGBl. II Nr. 130/2019.
 (4) Der Titel, § 1, § 4 Abs. 1 Z 1 und 2, Abs. 2 Z 1 und 2 sowie Abs. 3, § 12 Abs. 1, § 14 Abs. 3, § 15 samt Überschrift, Punkt 1.3 der Anlage I sowie die Punkte 1.3, 1.5 und 2.3 der Anlage II in der Fassung der Verordnung BGBl. II Nr. 313/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Die Veröffentlichung der Ergebnisse der Auslandsunternehmenseinheitenstatistik über die Berichtsperiode 2025 erfolgt zusätzlich gemäß der Auslandsunternehmenseinheitenstatistik-Verordnung in der Fassung der Verordnung BGBl. II Nr. 365/2022.
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281646)
 
 ## Anl. 1 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Anlage I**
@@ -164,7 +164,7 @@ Merkmale der in Österreich ansässigen rechtlichen Einheiten und Niederlassunge
 - 1.14 Zahl der Beschäftigten
 - 1.15 Gesamtaufwendungen für innerbetriebliche Forschung und Entwicklung
 - 1.16 Gesamtzahl der Lohn- und Gehaltsempfänger für Forschung und Entwicklung
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281647)
 
 ## Anl. 2 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Anlage II**
@@ -185,7 +185,7 @@ Merkmale der im Ausland ansässigen rechtlichen Einheiten und Niederlassungen, d
 - 2.5 Zahl der Beschäftigten
 - 2.6 Personalaufwendungen
 - 2.7 Bruttoinvestitionen in Sachanlagen
-Version since 2026-10-30 (BGBl. II Nr. 313/2026)
+Version since 2026-10-30 (BGBl. II Nr. 313/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281648)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

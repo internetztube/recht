@@ -5,13 +5,13 @@ Ordinance, first published BGBl. II Nr. 152/2012. [in force today (official)](ht
 ## § 1 UMG-RegV
 **Ziel**
 § 1. Das Ziel der Verordnung ist die Schaffung nationaler Register für Organisationen sowie die Festlegung von Kriterien für die Eintragung in diesen Registern.
-Version since 2012-05-05
+Version since 2012-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139108)
 
 ## § 2 UMG-RegV
 **Begriffsbestimmungen**
 § 2. (1) Entsorgungsfachbetriebe (EFB-Betriebe) sind Organisationen, die Abfälle sammeln, befördern, sortieren, lagern, verwerten oder anderweitig behandeln und die eine Vereinbarung mit dem Verein für Entsorgungsfachbetriebe (V.EFB) über die Anwendung der Vorgaben des V.EFB getroffen haben.
 (2) ISO 14001 Betriebe sind Organisationen, die über ein zertifiziertes Umweltmanagementsystem gemäß ISO 14001 in Verbindung mit Anhang II Teil A der Verordnung (EG) Nr. 1221/2009 über die freiwillige Teilnahme von Organisationen an einem Gemeinschaftssystem für Umweltmanagement und Umweltbetriebsprüfung und zur Aufhebung der Verordnung (EG) Nr. 761/2001, sowie der Beschlüsse der Kommission 2001/681/EG und 2006/193/EG (im Folgenden: EMAS-Verordnung), ABl. Nr. L 342 vom 22.12.2009 S. 1, in der Fassung der Verordnung (EU) Nr. 1505/2017, ABl. Nr. L 222 vom 29.08.2017 S. 1, und der Verordnung (EU) Nr. 2026/2018, ABl. Nr. L 325 vom 20.12.2018 S. 18, verfügen.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238132)
 
 ## § 3 UMG-RegV
 **Eintragungsvoraussetzungen**
@@ -21,7 +21,7 @@ Version since 2021-10-01 (BGBl. II Nr. 417/2021)
 - 3. Vorlage eines aktuellen ISO 14001 Zertifikates, das von einem zugelassenen EMAS-Umweltgutachter ausgestellt ist und
 - 4. Nachweise über die Zahlung des für das Führen der Register durch die Umweltbundesamt GmbH als Dienstleister anfallenden Aufwandersatzes.
 (2) Die Umweltbundesamt GmbH hat das Vorliegen der Eintragungsvoraussetzungen zu prüfen und binnen zwölf Wochen nach Antragsstellung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Verfahrensergebnisse sowie einen Entscheidungsvorschlag vorzulegen. Sind die Voraussetzungen für die Eintragung erfüllt, hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie binnen einer Woche die Eintragung zu veranlassen.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238133)
 
 ## § 4 UMG-RegV
 **Anforderungen**
@@ -58,12 +58,12 @@ Version since 2021-10-01 (BGBl. II Nr. 417/2021)
   - g) einenVerweis auf die wichtigsten rechtlichen Bestimmungen, die die Organisation berücksichtigen muss, um die Einhaltung der rechtlichen Verpflichtungen im Umweltbereich zu gewährleisten, und eine Erklärung über die Einhaltung der Rechtsvorschriften;
   - h) Bestätigung hinsichtlich der Anforderungen des Art. 25 Abs. 8 der EMAS-Verordnung sowie Namen und Akkreditierungs- oder Zulassungsnummer des EMAS-Umweltgutachters und Datum der Validierung und
 - 4. der Umweltbundesamt GmbH im Dreijahresintervall den von einem EMAS-Umweltgutachter validierten Bericht gemäß Z 3 und das Zertifikat sowie jährlich die aktualisierten, von einem EMAS-Umweltgutachter validierten Daten im Bericht und die Bestätigung des EMAS-Umweltgutachters gemäß Z 2 vorlegen.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238134)
 
 ## § 5 UMG-RegV
 **Aufwandsersatz**
 § 5. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann sich bei der Errichtung und Führung der nationalen Register gemäß § 15 Abs. 5 des Umweltmanagementgesetzes, BGBl. I Nr. 96/2001, in der jeweils geltenden Fassung, eines Dienstleisters bedienen. Für die Eintragung bzw. für die Aufrechterhaltung der Eintragung in die weiteren nationalen Register ist die Umweltbundesamt GmbH Dienstleister. Der Umweltbundesamt GmbH ist der dadurch entstehende Aufwand pro Kalenderjahr zu ersetzen.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238135)
 
 ## § 6 UMG-RegV
 **Führung der nationalen Register**
@@ -74,18 +74,18 @@ Version since 2021-10-01 (BGBl. II Nr. 417/2021)
 - 4. Registernummer,
 - 5. Datum der Eintragung der Organisation,
 - 6. Datum einer Aussetzung bzw. Streichung der Organisation.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238136)
 
 ## § 7 UMG-RegV
 **Geschlechtsneutrale Funktionsbezeichnungen**
 § 7. Die in dieser Verordnung verwendeten Bezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2012-05-05
+Version since 2012-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139114)
 
 ## § 8 UMG-RegV
 **Inkrafttreten**
 § 8. (1) Diese Verordnung tritt an dem der Kundmachung folgenden Tag in Kraft.
 (2) Der Titel, die §§ 2, 3, 4, 5 und 6 sowie die Absatzbezeichnung des § 8 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 417/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2021-10-01 (BGBl. II Nr. 417/2021)
+Version since 2021-10-01 (BGBl. II Nr. 417/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238137)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

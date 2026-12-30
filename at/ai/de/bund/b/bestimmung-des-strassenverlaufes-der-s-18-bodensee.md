@@ -9,7 +9,7 @@ Die neu herzustellende Straßentrasse beginnt an der L 41 Sender Straße im Bere
 Die neu herzustellende Anschlußstelle liegt zwischen km 12,076 und km 13,092 der A 14 Rheintal Autobahn und stellt über ihre Zu- und Abfahrtsrampen die Verbindung mit der bestehenden L 41 Sender Straße sowie mit der unter Punkt 1 festgelegten S 18 Bodensee Schnellstraße her.
 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse sowie der neu herzustellenden Zu- und Abfahrtsrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Vorarlberger Landesregierung sowie bei den Gemeinden Wolfurt, Lauterach, Dornbirn, Lustenau, Fußach und Höchst aufliegenden Planunterlagen (Plan Nr. BS-9402 im Maßstab 1 : 2 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 2006-07-27
+Version since 2006-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081162)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

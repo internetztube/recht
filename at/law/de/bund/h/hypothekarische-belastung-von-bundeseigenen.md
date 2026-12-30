@@ -4,6 +4,8 @@ short: "Hypothekarische Belastung von bundeseigenen Liegenschaften wegen Aufnahm
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 152/1964"
 source_id: "20010331"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010331"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

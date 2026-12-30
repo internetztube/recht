@@ -4,6 +4,8 @@ short: "ADR - Verpackungen für Stoffe der Klasse 4.2 Z 31a) und 32a) - Widerruf
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 174/1999"
 source_id: "20000106"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000106"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

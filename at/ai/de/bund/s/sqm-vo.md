@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 158/2019. [in force today (official)](ht
 **Allgemeines**
 **Ziele**
 § 1. Die Bediensteten des Schulqualitätsmanagements haben zur Erfüllung des Bildungsauftrages der österreichischen Schule, insbesondere zur Optimierung der Lernbedingungen und der Lernergebnisse der Schülerinnen und Schüler durch Schaffung und Etablierung geeigneter Rahmenbedingungen und Maßnahmen beizutragen. Dabei sind die Kriterien der Rechtmäßigkeit, Zweckmäßigkeit und Wirtschaftlichkeit einzuhalten.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215285)
 
 ## § 2 SQM-VO
 **Organisation**
@@ -16,7 +16,7 @@ Version since 2019-06-14
 (3) Bedienstete des Schulqualitätsmanagements sind entweder im Fachstab oder als Schulqualitätsmanagerinnen oder Schulqualitätsmanager für Berufsschulen direkt unter der Leiterin oder dem Leiter des Bereichs Pädagogischer Dienst oder in einer Bildungsregion tätig.
 (4) Die Leitung einer Bildungsregion obliegt einer oder einem Bediensteten des Schulqualitätsmanagements.
 (5) Für das jeweilige Minderheitenschulwesen sind in der Bildungsdirektion für Burgenland und in der Bildungsdirektion für Kärnten Abteilungen im Bereich Pädagogischer Dienst eingerichtet.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215286)
 
 ## § 3 SQM-VO
 **2. Teil**
@@ -34,11 +34,11 @@ Version since 2019-06-14
 - 9. die Kommunikation und Zusammenarbeit mit Stakeholdern und externen Partnerinnen und Partnern in der Region.
 (2) Einer Leiterin oder einem Leiter einer Bildungsregion obliegt überdies die Festlegung der Zuständigkeiten der Bediensteten des Schulqualitätsmanagements für Schulen verschiedener Schularten und Schulcluster. Bei der Festlegung ist die schulartenspezifische Expertise der Bediensteten des Schulqualitätsmanagements zu berücksichtigen. Die Zuordnung einer oder eines Bediensteten des Schulqualitätsmanagements zu nur einer Schulart ist nur zulässig, wenn die betreffende bzw. der betreffende Bedienstete nur für eine Schulart Expertise besitzt. Bei der Aufteilung ist jedenfalls darauf Bedacht zu nehmen, dass jede Schulqualitätsmanagerin bzw. jeder Schulqualitätsmanager Zuständigkeit für Schulen aus dem allgemeinbildenden Schulwesen und dem berufsbildenden Schulwesen hat, wenn eine schulartenspezifische Expertise für beide Bereiche und eine entsprechende Anzahl an allgemeinbildenden und berufsbildenden Schulen in der Bildungsregion vorhanden sind.
 (3) Im Hinblick auf die Ergebnisse des Monitorings der Aufgaben des Pädagogischen Dienstes durch die Zentralstelle (BMBWF) hat eine Leiterin oder ein Leiter der Bildungsregion die Verantwortung, geeignete Maßnahmen zur Qualitätssicherung und -entwicklung in den Bildungsregionen zu setzen.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215287)
 
 ## § 4 SQM-VO
 § 4. Im Hinblick auf die Entwicklung und Implementierung von regionalen Konzepten und Maßnahmen zur Verbesserung der Bildungsqualität (§ 3 Abs. 1 Z 1) hat eine Leiterin oder ein Leiter einer Bildungsregion die unterschiedlichen Schularten zu berücksichtigen, die Entwicklung der Profile der Schularten sicherzustellen und pädagogische Potenziale gemäß den Vorgaben der Leitung des Bereichs Pädagogischer Dienst sowie den strategischen Vorgaben des zuständigen Bundesministeriums weiterzuentwickeln.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215288)
 
 ## § 5 SQM-VO
 **3. Teil**
@@ -54,39 +54,39 @@ Version since 2019-06-14
 - 7. die Bereitstellung pädagogischer Expertise an Schnittstellen und
 - 8. das Krisen- und Beschwerdemanagement im Eskalationsfall.
 (2) Eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements hat die Verantwortung für die Fachaufsicht über Schulleitungen und Schulcluster-Leitungen in ihrem oder seinem Aufgabenbereich.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215289)
 
 ## § 6 SQM-VO
 § 6. Im Hinblick auf die Sicherstellung der Implementierung von Reformen und Entwicklungsvorgaben in der Region (§ 5 Abs. 1 Z 2) ist ein für die Region angepasster Prozess samt Dokumentation zu erarbeiten.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215290)
 
 ## § 7 SQM-VO
 § 7. Im Hinblick auf die verpflichtende Mitwirkung am Qualitätsmanagement und Verantwortung (evidenzbasierte Steuerung der regionalen Bildungsplanung) für das Qualitätsmanagement (§ 5 Abs. 1 Z 3) ist ein regionaler Bildungs- und Entwicklungsplan im Sinne des Qualitätsmanagements unter Einbeziehung des Fachbereichs Inklusion, Diversität und Sonderpädagogik, der Schulpsychologie und der Personalsteuerung zu erstellen. Dem regionalen Bildungs- und Entwicklungsplan sind nachweislich zur Verfügung stehende Daten zu Grunde zu legen.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215291)
 
 ## § 8 SQM-VO
 § 8. Im Hinblick auf die schularten- und standortbezogene Schulentwicklung (§ 5 Abs. 1 Z 4) ist das auf Basis der Kriterien des Qualitätsrahmens beruhende evidenzbasierte Qualitätsmanagement sicher zu stellen. Eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements hat mit den Schulleitungen in ihrem oder seinem Verantwortungsbereich periodische Bilanz- und Zielvereinbarungsgespräche zu führen. Diese sind auf Basis der von den Schulleitungen und Schulcluster-Leitungen nach Vorgaben des Qualitätsmanagement-Systems auf Schulebene erstellten und vorgelegten Schulentwicklungsplänen, der relevanten Daten des Bildungsmonitorings, der Ergebnisse der internen Schulevaluation sowie der Berichte der externen Schulevaluation durchzuführen. Diesbezüglich hat eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements im Sinne der Beratung, Begleitung und Unterstützung mit den Schulleitungen und Schulcluster-Leitungen nachweislich schriftlich dokumentierte Vereinbarungen zu schließen und Maßnahmen zu vereinbaren.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215292)
 
 ## § 9 SQM-VO
 § 9. (1) Im Hinblick auf das laufende Qualitäts-Controlling (§ 5 Abs. 1 Z 5) hat eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements ihre oder seine Qualitätskontrollfunktion wahrzunehmen und die Qualitätsentwicklung an den Standorten und in der Region anhand der vom Bildungscontrolling bereitgestellten Daten, der Berichte der externen Schulevaluation sowie sonstiger Informationen zu beobachten.
 (2) Bedienstete des Schulqualitätsmanagements veranlassen für Schulen sowie für Schulcluster mit Qualitätsproblemen Beratungs- und Unterstützungsmaßnahmen und nehmen dabei die Schulleitung oder Schulcluster-Leitung in ihre Verantwortung. Wird im Rahmen der externen Schulevaluation festgestellt, dass an einem Schulstandort grundlegende Qualitätskriterien nicht erfüllt werden, sind gemeinsam mit der Schulleitung oder Schulcluster-Leitung Entwicklungsmaßnahmen samt Zeitplan für deren Umsetzung festzulegen.
 (3) Eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements hat die Verantwortung für das Monitoring der Umsetzung von Entwicklungsmaßnahmen zu tragen.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215293)
 
 ## § 10 SQM-VO
 § 10. Im Hinblick auf die strategische Personalführung (§ 5 Abs. 1 Z 6) auf Ebene der Schulleitungen und Schulcluster-Leitungen hat eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements einen strategischen Personal- und Entwicklungsplan für die Schulleitungen und Schulcluster-Leitungen in der Bildungsregion zu erstellen. Hierbei sind nachweislich periodisch Personalentwicklungsgespräche mit den Schulleitungen und Schulcluster-Leitungen zu führen, bei denen schriftlich dokumentierte Vereinbarungen festzuhalten und die Feststellung des notwendigen Fortbildungsbedarfes darzulegen sind.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215294)
 
 ## § 11 SQM-VO
 § 11. (1) Im Hinblick auf die Bereitstellung pädagogischer Expertise an inhaltlichen Schnittstellen (§ 5 Abs. 1 Z 7) durch eine Bedienstete oder einen Bediensteten des Schulqualitätsmanagements ist die Zusammenarbeit zwischen dem Präsidialbereich und dem Bereich Pädagogischer Dienst in Abstimmung mit der Abteilungsleitung anzustreben.
 (2) Eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements hat an der Zuteilung der den einzelnen Schulstandorten zukommenden Lehrpersonalressourcen durch den Präsidialbereich, insbesondere an der Feinsteuerung der Ressourcenzuteilung auf Ebene der Bildungsregion mitzuwirken, die Schüler/innenstrom-Lenkung an den Nahtstellen zu weiterführenden Schulen und die Umsetzung von Sonderprojekten sowie die Koordinierung des Lehrpersoneneinsatzes zu gewährleisten.
 (3) Weiters hat eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements pädagogische Gutachten bei Angelegenheiten, die verfahrensleitend von anderen Organisationseinheiten der Bildungsdirektion vollzogen werden sowie Gutachten für das Verfahren zur Erlangung des Öffentlichkeitsrechts gemäß Privatschulgesetz, BGBl. Nr. 244/1962, zu erstellen.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215295)
 
 ## § 12 SQM-VO
 § 12. Im Hinblick auf das Krisen- und Beschwerdemanagement im Eskalationsfall (§ 5 Abs. 1 Z 8) hat eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements eine regionale Risikoanalyse vorzunehmen und Vorsorge für potenzielle, regionale Krisen unter Einbeziehung der regionalen Hilfssysteme zu treffen. Regionale Krisen sind zu reflektieren und nachweislich aufzuarbeiten. Die Schulleitungen und Schulcluster-Leitungen sind dabei durch die Bedienstete oder den Bediensteten des Schulqualitätsmanagements zu unterstützen, ihre primäre Verantwortung bei Problemen am Schulstandort tatsächlich wahrzunehmen. In der jeweiligen Bildungsdirektion ist ein Beschwerdemanagement eingerichtet, das Anfragen zentral bündelt und bearbeitet. Die Behörde hat im Eskalationsfall aktiv zu werden.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215296)
 
 ## § 13 SQM-VO
 **Aufgaben im Fachstab**
@@ -97,7 +97,7 @@ Version since 2019-06-14
 - 4. Unterstützung bei der Gesamtsteuerung und Zusammenschau über alle Bildungsregionen, insbesondere in den Bereichen Qualitätsmanagement sowie Inklusion, Diversität und Sonderpädagogik sowie
 - 5. Unterstützung bei der Kommunikation und Zusammenarbeit mit Stakeholdern und externen Partner/innen.
 (2) Mitarbeiterinnen und Mitarbeitern im Fachstab obliegt keine Dienst- und Fachaufsicht.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215297)
 
 ## § 14 SQM-VO
 **Aufgaben der Schulqualitätsmanagerinnen oder Schulqualitätsmanager für Berufsschulen**
@@ -110,17 +110,17 @@ Version since 2019-06-14
 - 6. die Mitwirkung und pädagogische Expertise bei der Festlegung länderübergreifender Schulsprengel durch die Bildungsdirektion oder Landesregierung sowie
 - 7. die Wahrnehmung der Funktion als Ansprechpartnerin oder Ansprechpartner für alle Fragen zur dualen Ausbildung insbesondere für Sozialpartner, Arbeitsmarktservice und überbetriebliche Ausbildungseinrichtungen.
 (2) § 14 Abs. 1 Z 3 bis 7 ist auch für Bedienstete des Schulqualitätsmanagements, die einer Bildungsregion angehören und unter anderem für Berufsschulen zuständig sind, wahrzunehmen.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215298)
 
 ## § 15 SQM-VO
 **4. Teil**
 **Schlussbestimmungen**
 § 15. Mit der Vollziehung dieser Verordnung ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215299)
 
 ## § 16 SQM-VO
 § 16. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2019-06-14
+Version since 2019-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215300)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

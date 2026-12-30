@@ -29,13 +29,13 @@ Ordinance, first published BGBl. II Nr. 300/2015. [in force today (official)](ht
   - e) sonstige Versicherungsart.
 - 6. Eingebettete Option: Ein vertraglich oder gesetzlich festgelegtes Recht des Versicherungsnehmers, zu einem oder mehreren zukünftigen Zeitpunkten, sofern gewisse für die Ausübung der Option notwendige Bedingungen erfüllt sind, in den Versicherungsvertrag derart einzugreifen, dass sich künftige, dh. nach der Ausübung der eingebetteten Option liegende Zahlungsströme hinsichtlich ihrer Zeitpunkte, Höhe oder Eintrittswahrscheinlichkeit verändern. Dazu zählen jedenfalls Rückkaufsoptionen, Prämienfreistellungen, Rentenwahlrechte mit garantierten Rechnungsgrundlagen (insbesondere Rententafel und Rechnungszins), Nachversicherungsgarantien bei Heirat, Todesfall oder Geburt eines Kindes, Pflegerentenoptionen, Teilauszahlungsoptionen, Kapitalwahlrechte bei aufgeschobener Rentenversicherung, Aufschuboptionen, Verlängerungsoptionen, Abrufoptionen, Indexklauseln oder Erhöhungen der Versicherungssumme.
 - 7. Abrechnungsverband: Teilbestand des gesamten Versicherungsbestandes für gewinnberechtigte Lebensversicherungsverträge, der gebildet wird, um die Gewinnbeteiligung verursachungsgerecht vornehmen zu können, und der Versicherungsverträge zusammenfasst, die nach ihrer Struktur in gleicher Weise zum Gewinn beitragen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175136)
 
 ## § 2 VU-AktBV
 **Form der Übermittlung**
 § 2. (1) Der Aktuarsbericht ist der FMA im vom Unternehmen Adobe Systems entwickelten Portable Document Format (PDF) auf elektronischem Wege zu übermitteln. Das PDF-Dokument ist ohne Einschränkung der Funktionalität zu übermitteln.
 (2) Der Bestätigungsvermerk gemäß § 3 Abs. 3 Posten 3. ist vom Aktuar zu unterzeichnen und der FMA in eingescannter Form zu übermitteln.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175137)
 
 ## § 3 VU-AktBV
 **Gliederung des Aktuarsberichts**
@@ -70,7 +70,7 @@ Version since 2016-01-01
 (4) Gibt es zu einzelnen Posten aus Abs. 3 mangels Relevanz keine Ausführungen, so sind diese Posten im Aktuarsbericht anzuführen und mit dem Vermerk „entfällt“ zu versehen.
 (5) Die Seiten im Aktuarsbericht sind mit „Seite x von y“ zu nummerieren, wobei „x“ die aktuelle Seite und „y“ die Gesamtanzahl der Seiten im Aktuarsbericht bezeichnet.
 (6) Unmittelbar nach dem Titelblatt hat ein Inhaltsverzeichnis zu folgen, in dem die Gliederung gemäß Abs. 3 inklusive der jeweiligen Seitennummer, unter welcher der entsprechende Posten zu finden ist, angeführt ist.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175138)
 
 ## § 4 VU-AktBV
 **Inhalte der Gliederungsposten**
@@ -97,12 +97,12 @@ zu erläutern. In der Krankenversicherung nach Art der Lebensversicherung ist di
   - c) Wird der Bestätigungsvermerk versagt, ist folgende Formulierung in den Bestätigungsvermerk aufzunehmen: „Der Bestätigungsvermerk wird versagt.“.
 - 13. Überprüfung gemäß § 92 Abs. 2 VAG 2016 (Posten 4.1.): Wird im Versicherungsunternehmen die prämienbegünstigte Zukunftsvorsorge gemäß § 108g bis 108i EStG 1988 ohne externe Kapitalgarantie angeboten, so ist das Ergebnis der Überprüfung der Eignung des Modells und der verwendeten Parameter gemäß § 92 Abs. 2 VAG 2016 darzustellen.
 - 14. Auflistung der Tarife (Posten 4.2.): Es ist zumindest eine Auflistung aller Tarife, die sich entweder im Berichtsjahr im Verkauf befunden haben oder für die noch aufrechte Versicherungsverträge im Bestand geführt werden, unterteilt in die Versicherungsarten gemäß § 1 Z 4 und Z 5 anzuführen. Dabei sind bei jedem Tarif folgende Angaben zu machen: Tarifbezeichnung, Versicherungsart, Einreich- oder Genehmigungsdatum, Neubestand oder Altbestand, Beginndatum des Verkaufs, Auslaufdatum des Verkaufs (bei Altbestand), Abrechnungsverband, biometrische Grundlagen (insbesondere Sterbetafel, Rententafel, Kopfschadentabellen, Invalidisierungswahrscheinlichkeiten), zu berücksichtigen bei der Berechnung der Zinszusatzrückstellung, zu berücksichtigen bei der Berechnung der Mindestbemessungsgrundlage, sonstige verwendete statistische Daten, Rechnungszins, Höhe der Kostensätze für die Berechnung der Deckungsrückstellung (zahlenmäßige Angabe aller Kostensätze), Höhe des Zillmersatzes und Prozentsatz der Deckungsrückstellung in Bezug auf den Gesamtbestand.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175139)
 
 ## § 5 VU-AktBV
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf den Aktuarsbericht über das Geschäftsjahr 2016 anzuwenden. Der Aktuarsbericht für das Geschäftsjahr 2015 ist der FMA gemäß der Aktuarsberichtsverordnung, BGBl. II Nr. 228/2005, in der Fassung der Verordnung BGBl. II Nr. 398/2013, zu übermitteln.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175140)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

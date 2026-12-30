@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße – Hal
 type: "verordnungen"
 first_published: "BGBl. Nr. 923/1993"
 source_id: "10012234"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012234"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

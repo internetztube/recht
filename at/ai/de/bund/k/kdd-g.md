@@ -5,8 +5,8 @@ Federal act, first published BGBl. I Nr. 182/2023. [in force today (official)](h
 Open the part you need:
 
 - [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdd-g/1.md): Gegenstand · Zuständige Behörde · Datenschutz und Behördenkooperation · Einschränkung des Zugangs zu Vermittlungsdiensten
-- [§ 5 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdd-g/2.md): Strafbestimmungen · Geldstrafe und Zwangsgeld · Evaluierung
-- [§ 8 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdd-g/3.md): Verweisungen und Bezeichnungen · Vollziehung · In- und Außerkrafttreten und Übergangsbestimmungen
+- [§ 5 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdd-g/2.md): Strafbestimmungen · Geldstrafe und Zwangsgeld
+- [§ 7 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdd-g/3.md): Evaluierung · Verweisungen und Bezeichnungen · Vollziehung · In- und Außerkrafttreten und Übergangsbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

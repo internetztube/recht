@@ -9,7 +9,7 @@ Die neu herzustellende Anschlußstelle liegt zwischen km 287,74 und km 288,474 d
 Die neu herzustellende Straßentrasse beginnt bei km 118,835 und endet nach Einbindung der Zu- und Abfahrtsstraßen der Anschlußstelle Völkermarkt/Ost der A 2 Süd Autobahn bei km 119,553.
 Im einzelnen ist der Verlauf der Zu- und Abfahrtsstraßen der Anschlußstelle Völkermarkt/Ost sowie der B 70 Packer Straße aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei den Gemeinden Griffen und Völkermarkt aufliegenden Planunterlagen im Maßstab 1 : 2 880 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1988-01-30
+Version since 1988-01-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151247)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

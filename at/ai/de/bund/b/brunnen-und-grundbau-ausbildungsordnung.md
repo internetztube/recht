@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 261/2003. [in force today (official)](ht
 Lehrberuf Brunnen- und Grundbau
 § 1. (1) Der Lehrberuf Brunnen- und Grundbau ist mit einer dreijährigen Lehrzeit eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Brunnen- und Grundbauer oder Brunnen- und Grundbauerin) zu bezeichnen.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041162)
 
 ## § 2 Brunnen- und Grundbau-Ausbildungsordnung
 Berufsprofil
@@ -23,7 +23,7 @@ Berufsprofil
 - 10. Herstellen von Behältern und Tiefsilos, Fassen von Quellen, Ausführen von Wasserversickerungsanlagen,
 - 11. Verlegen von Kanal- und Wasserleitungen und Drainagen,
 - 12. Ausführen von Bauverfahren im Grundbau.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041163)
 
 ## § 3 Brunnen- und Grundbau-Ausbildungsordnung
 Berufsbild
@@ -233,7 +233,7 @@ ____________________________________________________________________
 Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041164)
 
 ## § 4 Brunnen- und Grundbau-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -242,7 +242,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik, Fachkunde und Fachzeichnen.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss, einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041165)
 
 ## § 5 Brunnen- und Grundbau-Ausbildungsordnung
 Praktischer Teil der Lehrabschlussprüfung
@@ -266,14 +266,14 @@ darüber hinaus ist aus den beiden nachfolgenden Bereichen jeweils eine Aufgabe 
 - 1. Fachgerechte Ausführung,
 - 2. Verwenden der richtigen Werkzeuge und Geräte bei der Ausführung der Prüfarbeit,
 - 3. Maßgenauigkeit, Sauberkeit und grundbautechnisch richtige Ausführung.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041166)
 
 ## § 6 Brunnen- und Grundbau-Ausbildungsordnung
 Fachgespräch
 § 6. (1) Die Prüfung im Gegenstand "Fachgespräch" ist unter Verwendung von Fachausdrücken vor der gesamten Prüfungskommission abzulegen; sie hat sich aus der praktischen Tätigkeit heraus zu entwickeln und das praktische Wissen des Prüflings festzustellen.
 (2) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis und der besonderen Anforderung an das Wasser als Lebensmittel zu entsprechen. Fragen über Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
 (3) Die Dauer der Prüfung im Gegenstand "Fachgespräch" soll je Prüfling 20 Minuten nicht übersteigen. Eine Verlängerung um höchstens zehn Minuten kann im Einzelfall erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich erscheint.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041167)
 
 ## § 7 Brunnen- und Grundbau-Ausbildungsordnung
 Durchführung der theoretischen Prüfung
@@ -281,7 +281,7 @@ Durchführung der theoretischen Prüfung
 (2) Der theoretische Prüfungsteil hat in der Regel zeitlich vor dem praktischen Prüfungsteil zu liegen.
 (3) Die schriftlichen Prüfungsaufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Im Gegenstand "Fachrechnen" ist die Verwendung von Formel- und Tabellenbehelfen zulässig.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041168)
 
 ## § 8 Brunnen- und Grundbau-Ausbildungsordnung
 Angewandte Mathematik
@@ -293,7 +293,7 @@ Angewandte Mathematik
 - 5. Materialbedarfsberechnung,
 - 6. Auswerten von Versuchen im Brunnen- und Grundbau.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041169)
 
 ## § 9 Brunnen- und Grundbau-Ausbildungsordnung
 Fachkunde
@@ -302,20 +302,20 @@ Fachkunde
 - 2. Werkzeuge und grundbautechnische Geräte,
 - 3. Arbeitsverfahren im Brunnen- und Grundbau.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist in diesem Gegenstand nach 80 Minuten zu beenden.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041170)
 
 ## § 10 Brunnen- und Grundbau-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung im Gegenstand "Fachzeichnen" hat die Anfertigung einer Werkzeichnung wie Ausbauplan und Verlegeplan, Lageplan uä. nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 105 Minuten zu beenden.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041171)
 
 ## § 11 Brunnen- und Grundbau-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nicht bestandenen Lehrabschlussprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nicht bestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041172)
 
 ## § 13 Brunnen- und Grundbau-Ausbildungsordnung
 Übergangsbestimmungen
@@ -323,7 +323,7 @@ Version since 2003-05-28
 (2) Die Prüfungsordnung für die Lehrabschlussprüfung im Lehrberuf Brunnenmacher, Verordnung BGBl. Nr. 70/1977, tritt unbeschadet Abs. 3 mit Ablauf 30. Juni 2003 außer Kraft.
 (3) Lehrlinge, die am 1. Juli 2003 im Lehrberuf Brunnenmacher ausgebildet wurden, können gemäß der in Abs. 1 angeführten Ausbildungsvorschrift bis zum Ende der vereinbarten Lehrzeit ausgebildet werden und können innerhalb eines Jahres nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 2 angeführten Prüfungsordnung antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Brunnenmacher entsprechend den Ausbildungsvorschriften gemäß Abs. 1 zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Brunnen- und Grundbau voll anzurechnen.
-Version since 2003-05-28
+Version since 2003-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041174)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

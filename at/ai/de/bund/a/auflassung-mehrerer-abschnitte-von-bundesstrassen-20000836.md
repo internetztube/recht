@@ -11,7 +11,7 @@ Der Straßenteil
 - 5. der B 117 Buchauer Straße von km 5,68 bis km 9,149 wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung BGBl. Nr. 330/1981 bestimmten - Abschnitt “St. Gallen” und
 - 6. der B 117 Buchauer Straße von km 1,40 bis km 2,25 wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung BGBl. Nr. 761/1990 bestimmten - Abschnitt “Altenmarkt-Weißenbach”
 für den Durchzugsverkehr entbehrlich wurde, als Bundesstraße aufgelassen.
-Version since 2000-08-12
+Version since 2000-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40010490)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

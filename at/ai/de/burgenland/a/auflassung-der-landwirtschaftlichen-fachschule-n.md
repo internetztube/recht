@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 55/2012. [in force today (official)](https:
 
 ## Art. 1 AUFLASSUNG-DER-LANDWIRTSCHAFTLICHEN-FACHSCHULE-N
 Die Landwirtschaftliche Fachschule Neusiedl am See, Fachrichtung Ländliche Hauswirtschaft, und das angegliederte Schülerheim werden gemäß § 75 Abs. 3 des Burgenländischen Landwirtschaftlichen Schulgesetzes, LGBl. Nr. 30/1985, in der Fassung des Gesetzes LGBl. Nr. 65/2009, mit Ende des Schuljahres 2013/2014 aufgelassen.
-Version since 2012-07-27
+Version since 2012-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013576)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 264/1997. [in force today (official)](ht
 ## § 1 Bekleidungsfertiger-Ausbildungsordnung
 Lehrberufe in der Bekleidungsfertigung
 § 1. In der Bekleidungsfertigung ist der Lehrberuf Bekleidungsfertiger mit einer zweijährigen Lehrzeit eingerichtet.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088396)
 
 ## § 2 Bekleidungsfertiger-Ausbildungsordnung
 Berufsprofil
@@ -17,7 +17,7 @@ Berufsprofil
 - 5. Fachgerechte Handhabung der in der Bekleidungsindustrie eingesetzten Maschinen, einschließlich der notwendigen Hilfsmittel und Apparate,
 - 6. Rationelles Ausführen von Arbeitsgängen in der industriellen Methode und Einsetzen der betrieblichen Fertigungstechnologie,
 - 7. Qualitätsbeurteilung der einzelnen Arbeitsgänge sowie des gesamten Werkstückes.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088397)
 
 ## § 3 Bekleidungsfertiger-Ausbildungsordnung
 Berufsbild
@@ -134,7 +134,7 @@ des Lebens und der Gesundheit
 30. Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 Vorschriften
 --------------------------------------------------------------------
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088398)
 
 ## § 4 Bekleidungsfertiger-Ausbildungsordnung
 Lehrabschlußprüfung
@@ -143,7 +143,7 @@ Gliederung
 (2) Die praktische Prüfung umfaßt die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfaßt die Gegenstände Fachkunde, Wirtschaftsrechnen und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule für den Lehrberuf Bekleidungsfertiger oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088399)
 
 ## § 5 Bekleidungsfertiger-Ausbildungsordnung
 Praktische Prüfung
@@ -163,7 +163,7 @@ oder
 - 1. fachgerechte Ausführung,
 - 2. Sauberkeit,
 - 3. Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088400)
 
 ## § 6 Bekleidungsfertiger-Ausbildungsordnung
 Fachgespräch
@@ -171,7 +171,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat den Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie die einschlägigen Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088401)
 
 ## § 7 Bekleidungsfertiger-Ausbildungsordnung
 Theoretische Prüfung
@@ -180,7 +180,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088402)
 
 ## § 8 Bekleidungsfertiger-Ausbildungsordnung
 Fachkunde
@@ -191,7 +191,7 @@ Fachkunde
 (2) Die Prüfung im Gegenstand Fachkunde kann in programmierter Form mit Fragebögen abgenommen werden. In diesem Fall sind aus jedem Bereich sechs Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088403)
 
 ## § 9 Bekleidungsfertiger-Ausbildungsordnung
 Wirtschaftsrechnen
@@ -200,26 +200,26 @@ Wirtschaftsrechnen
 - 2. einfache Kalkulation.
 (2) Die Verwendung von Rechenbehelfen, Formeln, Tabellen und Richtlinien ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden können. Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088404)
 
 ## § 10 Bekleidungsfertiger-Ausbildungsordnung
 Fachzeichnen
 § 10. (1) Die Prüfung im Gegenstand Fachzeichnen hat das Zeichnen eines einfachen Schnittes eines Wäschestückes nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Das Fachzeichnen ist nach 90 Minuten zu beenden.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088405)
 
 ## § 11 Bekleidungsfertiger-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlußprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend'' bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung abgelegt werden.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088406)
 
 ## § 12 Bekleidungsfertiger-Ausbildungsordnung
 Anwenden der Allgemeinen Lehrabschlußprüfungsordnung
 § 12. Im übrigen ist auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Bekleidungsfertiger die Allgemeine Lehrabschlußprüfungsordnung, BGBl. Nr. 670/1995, anzuwenden.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088407)
 
 ## § 14 Bekleidungsfertiger-Ausbildungsordnung
 Übergangsbestimmungen
@@ -227,7 +227,7 @@ Version since 1997-09-01
 (2) Die Ausbildungsvorschriften für den Lehrberuf Wäschenäher, BGBl. Nr. 430/1972, in der Fassung der Verordnung BGBl. Nr. 334/1985 treten unbeschadet Abs. 4 mit Ablauf des 30. Juni 1998 außer Kraft.
 (3) Die Prüfungsordnung für den Lehrberuf Wäschenäher, BGBl. Nr. 279/1975, tritt unbeschadet Abs. 4 mit Ablauf des 30. Juni 1998 außer Kraft.
 (4) Lehrlinge, die am 30. Juni 1998 im Lehrberuf Wäschenäher ausgebildet werden, sind gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit auszubilden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlußprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
-Version since 1997-09-01
+Version since 1997-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12088409)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

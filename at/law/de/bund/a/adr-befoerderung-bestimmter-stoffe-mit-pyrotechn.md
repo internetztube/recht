@@ -4,6 +4,8 @@ short: "ADR - Beförderung bestimmter Stoffe mit pyrotechn. Eigensch. - Widerruf
 type: "kundmachungen"
 first_published: "BGBl. Nr. 216/1993"
 source_id: "10012246"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012246"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

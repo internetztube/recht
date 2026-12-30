@@ -10,7 +10,7 @@ Die angemeldeten und in Evidenz genommenen Hunde sind mittels an Halsbändern od
 Hunde, welche ohne die vorgeschriebene Marke auf der Straße angetroffen werden, sind vom Wasenmeister bei den Hundestreifungen einzufangen.
 Die Entscheidung darüber, ob ein solcher eingefangener Hund an den Besitzer wieder ausgefolgt werden kann, hat über Ansuchen der Partei die zuständige Bezirksbehörde zu fällen.
 Übertretungen der obigen Vorschriften werden nach den Strafbestimmungen der eingangs erwähnten gesetzlichen Bestimmungen geahndet.
-Version since 1923-04-18
+Version since 1923-04-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000001)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

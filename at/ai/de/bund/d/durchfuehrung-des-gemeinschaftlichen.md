@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 365/2016. [in force today (official)](ht
 - 2. der Delegierten Verordnung (EU) 2015/560 der Kommission vom 15. Dezember 2014 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen (nachfolgend kurz „Delegierte Verordnung“ genannt),
 - 3. der Durchführungsverordnung (EU) 2015/561 der Kommission vom 7. April 2015 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 1308/2013 des Europäischen Parlaments und des Rates hinsichtlich des Genehmigungssystems für Rebpflanzungen (nachfolgend kurz „Durchführungsverordnung“ genannt) und
 - 4. des § 26 Weingesetz 2009 bezüglich des unionsrechtlichen Genehmigungssystems für Rebpflanzungen.
-Version since 2016-12-06
+Version since 2016-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188230)
 
 ## § 2 Durchführung des gemeinschaftlichen Genehmigungssystems für Rebpflanzungen
 **Antragstellung**
@@ -19,7 +19,7 @@ Version since 2016-12-06
 (4) Die Genehmigung für eine Rebpflanzung ist für jeden Weingarten erforderlich, der einer landesweinbaugesetzlichen Definition entspricht. Besteht keine landesweinbaugesetzliche Definition, so ist die Genehmigung für einen Weingarten erforderlich, der zur Erzeugung von Wein dient, welcher gem. § 2 Abs. 1 lit. 3 Weingesetz 2009 in Verkehr gebracht wird. Ab einer ausgepflanzten Fläche von 5 Ar ist für jeden Weingarten eine Genehmigung erforderlich.
 (5) Die Anträge auf Genehmigungen sind bei den nach den Landesgesetzen für die Führung des Rebflächenverzeichnisses zuständigen Stellen mittels Bescheid bei Vorliegen aller erforderlichen Voraussetzungen zu genehmigen oder bei Fehlen einer oder mehrerer Voraussetzungen mit Bescheid abzulehnen.
 (6) Gem. Art. 10 der Durchführungsverordnung kann der Weingarten in hinreichend begründeten Fällen auch auf einer anderen Fläche des Betriebs gepflanzt werden als der, für die die Genehmigung erteilt wurde.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253654)
 
 ## § 3 Durchführung des gemeinschaftlichen Genehmigungssystems für Rebpflanzungen
 **Einschränkungen für Genehmigungen für Neuanpflanzungen**
@@ -33,14 +33,14 @@ für die geschützte Ursprungsbezeichnung „Oberösterreich“ auf höchstens 1
 für die geschützten Ursprungsbezeichnungen „Salzburg“, „Tirol“ und „Vorarlberg“ in Summe auf höchstens 5 ha pro Jahr.
 (2) Wenn die zulässigen Anträge auf Neuauspflanzungen die gemäß Abs. 1 zur Verfügung gestellten Flächen und/oder 1% der tatsächlich mit Reben bepflanzten Gesamtfläche Österreichs überschreiten, wird gemäß § 26 Abs. 2 Weingesetz 2009 in Verbindung mit Art. 64 Abs. 2 lit. h der VO (EU) Nr. 1308/2013 das Prioritätskriterium „Vergrößerung kleiner und mittlerer Betriebe“ angewendet. Die Schwellenwerte gemäß Anhang II lit. H der Delegierten Verordnung betragen mindesten 0,5 ha und höchstens 50 ha. Der Antragsteller muss zum Zeitpunkt der Antragstellung bereits über eine Rebfläche verfügen. Die Reihung erfolgt gemäß der Größe der bereits vorhandenen Rebfläche, wobei Antragsteller mit kleinerer vorhandener Rebfläche denen mit größerer vorhandener Rebfläche vorgereiht werden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 304/2020)
-Version since 2021-02-16 (BGBl. II Nr. 304/2020)
+Version since 2021-02-16 (BGBl. II Nr. 304/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224657)
 
 ## § 4 Durchführung des gemeinschaftlichen Genehmigungssystems für Rebpflanzungen
 **Strafbestimmungen**
 § 4. (1) Wer eine erteilte Genehmigung für eine Neuanpflanzung nicht innerhalb ihrer Gültigkeitsdauer zu mindestens 80% der genehmigten Anpflanzungsfläche in Anspruch nimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 500 € pro nicht in Anspruch genommenem Hektar zu bestrafen.
 (2) Wer eine erteilte Genehmigung für eine Wiederbepflanzung oder eine Genehmigung aus einem umgewandelten Pflanzungsrecht nicht innerhalb ihrer Gültigkeitsdauer zu mindestens 80% der genehmigten Anpflanzungsfläche in Anspruch nimmt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 250 € pro nicht in Anspruch genommenem Hektar zu bestrafen.
 (3) Die Absätze 1 und 2 kommen im Fall höherer Gewalt nicht zur Anwendung, wobei Krankheit des Genehmigungsinhabers keinen Fall höherer Gewalt darstellt.
-Version since 2016-12-06
+Version since 2016-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188233)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

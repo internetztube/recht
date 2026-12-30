@@ -5,7 +5,7 @@ Ordinance, first published BGBl. Nr. 116/1976. [in force today (official)](https
 ## § 1 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Betriebe, die unter die Bestimmungen des Arbeitnehmerschutzgesetzes fallen, soweit für diese Betriebe nach den folgenden Bestimmungen eine Betriebsbewilligung erforderlich ist; sie gilt jedoch nicht für Betriebe, die dem Verkehrs-Arbeitsinspektionsgesetz, BGBl. Nr. 99/1952, unterliegen.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097878)
 
 ## § 2 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Betriebsbewilligung**
@@ -29,13 +29,13 @@ Betriebe, die unter den Geltungsbereich der Verordnung über die gesundheitliche
 (6) Werden Umstände bekannt, die die Bewilligungspflicht eines Betriebes im Sinne des Abs. 1 begründen könnten, zweifelt jedoch der Arbeitgeber daran, daß der Betrieb nur auf Grund einer Bewilligung geführt werden darf, so hat die zuständige Behörde zu prüfen und von Amts wegen durch Bescheid festzustellen, ob für die Führung des Betriebes eine Bewilligung notwendig ist. Ein Feststellungsbescheid ist jedoch nicht zu erlassen, wenn die Bewilligungspflicht offenkundig ist.
 (7) Durch ein Verfahren nach Abs. 6 wird späteren Feststellungen über Art und Ausmaß der Gefährdung nach Abs. 1 nicht vorgegriffen.
 (8) Abs. 6 ist sinngemäß anzuwenden, wenn der Arbeitgeber beantragt festzustellen, ob der Betrieb nur auf Grund einer Bewilligung nach Abs. 1 geführt werden darf.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097879)
 
 ## § 3 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Ansuchen um Betriebsbewilligung**
 § 3. (1) Um die Erteilung der Betriebsbewilligung hat der Arbeitgeber bei der zuständigen Behörde anzusuchen.
 (2) Dem Ansuchen sind eine Betriebsbeschreibung, die erforderlichen Pläne und sonstige für die Beurteilung des Betriebes notwendige Unterlagen in dreifacher Ausfertigung anzuschließen. Diesen Unterlagen müssen die für die Beurteilung des Betriebes vom Standpunkt des Arbeitnehmerschutzes maßgebenden Umstände zu entnehmen sein. Die Pläne müssen vor allem Aufschluß geben über die Größe und Lage der Arbeitsräume und die Belichtung derselben, über sonstige Betriebsräume und Lagerräume, über die Ausgänge, Verkehrs- und Fluchtwege, die Betriebseinrichtungen sowie die sanitären Vorkehrungen. Die Betriebsbeschreibung und die sonstigen Unterlagen müssen insbesondere Angaben enthalten über die Art des Betriebes und der Erzeugnisse desselben oder der in diesem ausgeübten Tätigkeiten, die Beleuchtung, Beheizung und Lüftung der Betriebsräume, die verwendeten Betriebseinrichtungen, sonstigen mechanischen Einrichtungen sowie Betriebsmittel, die Arbeitsvorgänge und Arbeitsverfahren, die zur Verwendung kommenden Arbeitsstoffe, die Art und Menge allfälliger Lagerungen und über die Zahl der im Betrieb Beschäftigten.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097880)
 
 ## § 4 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Erteilung der Betriebsbewilligung**
@@ -44,41 +44,41 @@ Version since 1976-04-02
 (3) Im Bewilligungsbescheid sind die aus Gründen des Arbeitnehmerschutzes notwendigen Bedingungen und Auflagen vorzuschreiben, soweit nicht bereits durch auf Grund des § 24 des Arbeitnehmerschutzgesetzes erlassene Verordnungen oder der im § 33 dieses Gesetzes angeführten Rechtsvorschriften die Verpflichtung zur Herstellung eines bestimmten Zustandes oder zur Durchführung bestimmter Vorkehrungen oder sonstiger Maßnahmen zum Schutz des Lebens und der Gesundheit der Arbeitnehmer gegeben ist.
 (4) Von der Betriebsbewilligung darf erst Gebrauch gemacht werden, wenn den Bedingungen und Auflagen des rechtskräftigen Bescheides entsprochen worden ist. Die Aufnahme der Tätigkeit im Betrieb ist der zuständigen Behörde und dem Arbeitsinspektorat unverzüglich schriftlich mitzuteilen. Wird die Tätigkeit im Betrieb nicht innerhalb von drei Jahren nach dem Zeitpunkt, zu dem die Bewilligung in Rechtskraft erwachsen ist, aufgenommen oder wird der Betrieb nach erfolgter Bewilligung durch mehr als drei Jahre nicht geführt, so erlischt die Bewilligung. Die zuständige Behörde kann diese Fristen auf Grund eines vor Ablauf derselben vom Arbeitgeber gestellten Antrages verlängern, wenn ihrer Einhaltung unvorhergesehene Schwierigkeiten entgegenstehen, wobei die Frist nur so weit erstreckt werden kann, daß ein Zeitraum von fünf Jahren insgesamt nicht überschritten wird.
 (5) Die Wirksamkeit der Betriebsbewilligung wird durch einen Wechsel in der Person des Arbeitgebers nicht berührt.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097881)
 
 ## § 5 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Bewilligungspflichtige Änderungen**
 § 5. (1) Werden in einem Betrieb, für den eine Bewilligung nach § 2 Abs. 1 erforderlich ist, Änderungen vorgenommen, durch die das Ausmaß der Gefährdung im Sinne des § 2 Abs. 1 gegenüber dem im Zeitpunkt der Erteilung der Bewilligung bestandenen vergrößert wird, oder die mit einer derartigen Gefährdung anderer Art als der bisher bestandenen verbunden sind, so ist für diese Änderungen die Bewilligung der zuständigen Behörde einzuholen.
 (2) Für das Ansuchen um Bewilligung der Änderung und die Erteilung derselben gelten § 3 und § 4 sinngemäß.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097882)
 
 ## § 6 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Vorschreibung weiterer Maßnahmen**
 § 6. (1) Zeigt sich in einem Betrieb nach rechtskräftig erteilter Betriebsbewilligung, daß den Erfordernissen des Schutzes des Lebens und der Gesundheit der Arbeitnehmer unter den vorgeschriebenen Bedingungen und Auflagen nicht in ausreichendem Maße entsprochen wird, so sind die zur Erreichung dieser Erfordernisse unbedingt notwendigen Maßnahmen von der zuständigen Behörde aufzutragen.
 (2) Hinsichtlich der Aufträge nach Abs. 1 gilt § 4 Abs. 3 sinngemäß.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097883)
 
 ## § 7 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Auflegen von Vorschriften und Bescheiden**
 § 7. Der Arbeitgeber hat neben den sonst für seinen Betrieb in Betracht kommenden Arbeitnehmerschutzvorschriften eine Abschrift der ihm mit dem Bewilligungsbescheid vorgeschriebenen Bedingungen und Auflagen sowie der nach § 6 erteilten Aufträge im Betrieb an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097884)
 
 ## § 8 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Behördenzuständigkeit**
 § 8. Zuständige Behörde im Sinne dieser Verordnung ist die nach § 30 des Arbeitnehmerschutzgesetzes zuständige Behörde.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097885)
 
 ## § 9 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Strafbestimmungen**
 § 9. Übertretungen dieser Verordnung sind nach Maßgabe des § 31 des Arbeitnehmerschutzgesetzes zu ahnden.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097886)
 
 ## § 10 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Übergangsbestimmungen**
 § 10. (1) Betriebe, für die eine Bewilligung nach § 2 Abs. 1 erforderlich wäre, dürfen ohne eine solche weitergeführt werden, wenn sie bereits am 1. Jänner 1973 geführt wurden. Solchen Betrieben hat die zuständige Behörde die zum Schutz der Arbeitnehmer erforderlichen Aufträge zu erteilen, soweit dies im Hinblick auf § 4 Abs. 3 erforderlich ist.
 (2) Änderungen in Betrieben nach Abs. 1, die nach dem 1. Jänner 1973 vorgenommen wurden, bedürfen einer Bewilligung, sofern durch diese Änderungen das Ausmaß der Gefährdung im Sinne des § 2 Abs. 1 gegenüber dem in dem angegebenen Zeitpunkt bestandenen vergrößert wurde oder mit den Änderungen eine derartige Gefährdung anderer Art als der bisher bestandenen verbunden ist. Für Ansuchen um Bewilligung solcher Änderungen und für die Erteilung dieser Bewilligung gelten § 3 und § 4 sinngemäß.
 (3) Bei Betrieben, die schon vor dem Inkrafttreten dieser Verordnung geführt wurden und die nicht unter Abs. 1 fallen, hat der Arbeitgeber innerhalb von sechs Monaten nach dem Inkrafttreten der Verordnung um Erteilung der Betriebsbewilligung anzusuchen.
-Version since 1976-04-02
+Version since 1976-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12097887)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

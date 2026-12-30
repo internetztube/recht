@@ -21,11 +21,11 @@ Ordinance, first published BGBl. II Nr. 79/1997. [in force today (official)](htt
 | 2643/2 |
 | 4349 |
 (2) Die Verwaltung dieser Liegenschaften verbleibt beim Bundesminister für Wissenschaft und Verkehr.
-Version since 1996-05-01
+Version since 1996-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158134)
 
 ## § 2 Liegenschaften, die von der Vermögensübertragung ausgenommen sind
 § 2. Diese Verordnung tritt rückwirkend mit 1. Mai 1996 in Kraft.
-Version since 1996-05-01
+Version since 1996-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158135)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

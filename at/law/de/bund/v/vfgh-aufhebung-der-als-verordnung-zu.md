@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung der als Verordnung zu qualifizierenden Teile des Erlasses
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 317/2021"
 source_id: "20011604"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011604"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 136/2021. [in force today (official)](ht
 
 ## § 1 Verlängerung der Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe nach § 12k Gehaltsgesetz 1956 und § 29p Vertragsbedienstetengesetz 1948
 § 1. Der im § 175 Abs. 101 GehG und im § 100 Abs. 93 VBG vorgesehene Endtermin 31. März 2021 wird bis zum Ablauf des 31. Mai 2021 verlängert.
-Version since 2021-04-01
+Version since 2021-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232160)
 
 ## § 2 Verlängerung der Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe nach § 12k Gehaltsgesetz 1956 und § 29p Vertragsbedienstetengesetz 1948
 § 2. § 1 tritt mit 1. April 2021 in Kraft.
-Version since 2021-03-31
+Version since 2021-03-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232161)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

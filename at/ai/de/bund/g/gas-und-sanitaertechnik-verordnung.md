@@ -19,7 +19,7 @@ Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum G
 - 7. Zeugnisse über eine ununterbrochene dreijährige einschlägige Tätigkeit als Selbstständiger, wenn für die betreffende Tätigkeit eine mindestens fünfjährige einschlägige Tätigkeit als Unselbstständiger nachgewiesen wird, oder
 - 8. Zeugnisse über eine ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens, wenn eine vorherige erfolgreich abgeschlossene Ausbildung wie in Z 2a oder 3a, sofern die gesamte Ausbildung eine mindestens dreijährige Dauer hatte, oder eine vorherige erfolgreich abgeschlossene mindestens dreijährige Ausbildung mit vergleichbarer Schwerpunktsetzung nachgewiesen wird.
 Die im Abs. 1 Z 4 und 7 geregelten Tätigkeiten dürfen, vom Zeitpunkt des Einlangens der Gewerbeanmeldung an gerechnet, nicht vor mehr als zehn Jahren beendet worden sein.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102611)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

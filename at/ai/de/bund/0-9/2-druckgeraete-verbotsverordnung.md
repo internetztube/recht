@@ -12,15 +12,15 @@ Federal act, first published BGBl. II Nr. 96/2007. [in force today (official)](h
 | 6. | Inhaltsstoff: | Stickstoff |
 | 7. | Jahr der Herstellung: | ab 2004 |
 | 8. | Kennzeichnung: | CE 0034 |
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178070)
 
 ## § 2 2. Druckgeräte-Verbotsverordnung
 § 2. Mit sofortiger Wirkung ist das Inverkehrbringen und die Inbetriebnahme der unter § 1 angeführten Druckgeräte verboten.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178071)
 
 ## § 3 2. Druckgeräte-Verbotsverordnung
 § 3. Bereits in Betrieb befindliche Druckgeräte gemäß § 1 sind außer Betrieb zu nehmen und dürfen erst nach Erfüllung der Maßnahmen, welche die Behörde gemäß § 17 Abs. 2 des Kesselgesetzes vorschreibt, wieder in Betrieb genommen werden.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178072)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

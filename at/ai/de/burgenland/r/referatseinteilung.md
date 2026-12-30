@@ -131,18 +131,18 @@ Angelegenheiten der Wohnbauförderung ausgenommen die Aufsicht über die gemeinn
 Sportwesen;
 Mitgliedschaft und Verwaltung von Vereinen, deren Tätigkeitsfelder im Zuständigkeitsbereich des Landesrates liegen;
 Beteiligungen des Landes gemäß Anlage 2.
-Version since 2025-02-07
+Version since 2025-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027726)
 
 ## Art. 2 REFERATSEINTEILUNG
 **Artikel 2**
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen jeweils die männliche und weibliche Form gleichermaßen ein.
-Version since 2025-02-07
+Version since 2025-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027727)
 
 ## Art. 3 REFERATSEINTEILUNG
 **Artikel 3**
 (1) Diese Verordnung LGBl. Nr. 9/2025 tritt mit dem Tag ihrer Kundmachung in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung LGBl. Nr. 9/2025 tritt die Referatseinteilung LGBl. Nr. 7/2020, in der Fassung der Verordnung LGBl. Nr. 3/2024, außer Kraft.
-Version since 2025-02-07
+Version since 2025-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027728)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

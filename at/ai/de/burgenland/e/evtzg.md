@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 30/2011. [in force today (official)](https:
 **§ 1**
 **Geltungsbereich**
 Dieses Gesetz regelt die Maßnahmen, die für die Anwendung der Verordnung (EG) Nr. 1082/2006 über den Europäischen Verbund für territoriale Zusammenarbeit (EVTZ), ABl. Nr. L 210 vom 31.07.2006 S. 19, in der Fassung der Verordnung 1302/2013/EU, ABl. Nr. L 347 vom 20.12.2013 S. 303, (im Folgenden: EVTZ-Verordnung), erforderlich sind und in die Gesetzgebungskompetenz des Landes fallen.
-Version since 2014-12-18 (LGBl. Nr. 66/2014)
+Version since 2014-12-18 (LGBl. Nr. 66/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016798)
 
 ## § 2 Bgld. EVTZG
 **§ 2**
@@ -17,7 +17,7 @@ Version since 2014-12-18 (LGBl. Nr. 66/2014)
 - 3. eines sonstigen Unternehmens oder einer sonstigen Einrichtung nach Art. 3 Abs. 1 lit. d oder e, deren Regelung gemäß Art. 14b Abs. 2 Z 2 B-VG in die Gesetzgebungskompetenz des Landes fällt.
 (2) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (3) Die Genehmigung der Teilnahme gemäß Abs. 1 kann durch die Landesregierung unter Auflagen und Bedingungen erteilt werden.
-Version since 2014-12-18 (LGBl. Nr. 66/2014)
+Version since 2014-12-18 (LGBl. Nr. 66/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016799)
 
 ## § 3 Bgld. EVTZG
 **§ 3**
@@ -32,7 +32,7 @@ anzuschließen.
 (3) Der Bundeskanzler ist von einer erfolgten Registrierung unverzüglich zu unterrichten.
 (4) (Anm.: entfallen mit LGBl. Nr. 79/2013)
 (5) Für Änderungen der Satzung eines EVTZ mit Sitz im Burgenland gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß. Änderungen der Satzung eines EVTZ mit Sitz im Burgenland aufgrund des Beitritts eines neuen Mitgliedes aus einem Mitgliedstaat, der die Übereinkunft bereits genehmigt hat, sind der Landesregierung mitzuteilen.
-Version since 2014-12-18 (LGBl. Nr. 66/2014)
+Version since 2014-12-18 (LGBl. Nr. 66/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016800)
 
 ## § 4 Bgld. EVTZG
 **§ 4**
@@ -41,7 +41,7 @@ Die Landesregierung ist zuständige Behörde nach Art. 13 und 14 der EVTZ-Verord
 - 1. die Verpflichtung eines Mitglieds nach § 2 Abs. 1 zum Austritt aus dem EVTZ,
 - 2. die Untersagung der Tätigkeit eines EVTZ mit Sitz im Burgenland und
 - 3. die Auflösung eines EVTZ mit Sitz im Burgenland.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015561)
 
 ## § 5 Bgld. EVTZG
 **§ 5**
@@ -58,7 +58,7 @@ Version since 2014-01-01 (LGBl. Nr. 79/2013)
 (5) Die Landesregierung kann sich über alle Angelegenheiten des EVTZ unterrichten und Kontrollen an Ort und Stelle vornehmen. Die Organe des EVTZ haben der Landesregierung im einzelnen Fall verlangte Auskünfte zu erteilen und Unterlagen zur Verfügung zu stellen.
 (6) Die Landesregierung bestimmt als zuständige Behörde im Sinne des Art. 9 Abs. 2 der EVTZ-Verordnung externe unabhängige Rechnungsprüferinnen oder Rechnungsprüfer mittels Bescheid, sofern solche nicht bereits in der Satzung des EVTZ benannt werden. Die Kosten der zu bestellenden externen unabhängigen Rechnungsprüferinnen oder Rechnungsprüfer sind vom EVTZ zu tragen.
 (7) Die Landesregierung trifft die entsprechenden Vorkehrungen nach Art. 6 Abs. 2 der EVTZ-Verordnung und unterrichtet gegebenenfalls nach Art. 6 Abs. 5 der EVTZ-Verordnung die anderen betroffenen Mitgliedstaaten.
-Version since 2014-12-18 (LGBl. Nr. 66/2014)
+Version since 2014-12-18 (LGBl. Nr. 66/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016801)
 
 ## § 6 Bgld. EVTZG
 **§ 6**
@@ -66,7 +66,7 @@ Version since 2014-12-18 (LGBl. Nr. 66/2014)
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 4 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 2 Abs. 2, § 3 Abs. 4, § 4 Abs. 2 sowie § 5 Abs. 8.
 (3) §§ 1, 2 Abs. 1 und 3, § 3 Abs. 1, 2 und 5 sowie § 5 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 66/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2014-12-18 (LGBl. Nr. 66/2014)
+Version since 2014-12-18 (LGBl. Nr. 66/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016802)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Amtliche Prüfungszeichen der Tschechischen und Slowakischen Föderative
 type: "kundmachungen"
 first_published: "BGBl. Nr. 428/1992"
 source_id: "10003054"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003054"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

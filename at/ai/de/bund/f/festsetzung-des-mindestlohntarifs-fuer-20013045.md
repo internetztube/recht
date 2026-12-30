@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 290/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273224)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
@@ -27,7 +27,7 @@ In den Häusern mit Holzstiegen erhöht sich das Entgelt, das sich aus Z 1 und 2
 (2) Der von der Hauseigentümerin bzw. vom Hauseigentümer an die Hausbesorgerin bzw. den Hausbesorger gemäß § 8 des Hausbesorgergesetzes monatlich als Zuschlag zum Entgelt zu leistende Materialkostenersatz (einschließlich Umsatzsteuer) wird mit 20% der sich aus Abs. 1 Z 1 und 2 ergebenden Höhe des Entgeltes festgesetzt.
 (3) Das gemäß § 10 des Hausbesorgergesetzes an die Hausbesorgerin bzw. den Hausbesorger oder eine bestellte Vertreterin bzw. einen bestellten Vertreter zu entrichtende Sperrgeld wird für die Inanspruchnahme der Dienste der Hausbesorgerin bzw. des Hausbesorgers vor 24 Uhr mit 6 € und für die Inanspruchnahme der Dienste nach 24 Uhr mit 7 € festgesetzt.
 (4) Die sich aus den Abs. 1 und 2 ergebende Gesamtsumme des errechneten Entgeltes ist kaufmännisch auf 10 Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273225)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
@@ -48,13 +48,13 @@ NOTE: in force only until 2026-12-31
 (6) Wird eine über die im § 4 Abs. 1, 3 und 4 des Hausbesorgergesetzes hinausgehende Anwesenheitspflicht vereinbart, so gebührt ein Stundenlohn von 8,74 €. An Sonn- und Feiertagen erhöht sich dieser Stundenlohn um 100%.
 (7) Für die Betreuung einer maschinellen Waschküche (Reinigung, Wartung und Beaufsichtigung der Maschinen und des Waschraumes gemäß § 4 Abs. 3 Hausbesorgergesetz) gebühren pro Waschmaschine samt allfälligen Zusatzmaschinen 27,63 € monatlich. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 3% der einkassierten Summe. Wenn jedoch die Berechnung des Entgeltes durch die Hausbesorgerin bzw. den Hausbesorger aufgrund des Verbrauches von Strom oder Gas erfolgt, gebührt ein Entgelt von 5% der einkassierten Summe.
 (8) Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Müllabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273226)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
 **Gehsteigreinigung**
 § 4. Für die Reinigung von Gehsteigen und Gehwegen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, also soweit deren Reinigung und Bestreuung bei Glatteis der Hauseigentümerin bzw. dem Hauseigentümer nach den bestehenden Vorschriften nicht obliegt (z. B. Gehsteige in Wohnhausanlagen), gebührt je Quadratmeter Gehsteigfläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung. Parkplätze und Zufahrten zu diesen sind von dieser Regelung nicht betroffen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273227)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
@@ -62,19 +62,19 @@ NOTE: in force only until 2026-12-31
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung (ausgenommen Entlohnung zu § 3 Abs. 1 Z 1, Abs. 2 und 4) und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung (ausgenommen Entlohnung zu § 3 Abs. 1 Z 1, Abs. 2 und 4), mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273228)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273229)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 2. Dezember 2024, M 18/2024/XXVI/99/18, BGBl. II Nr. 333/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273230)
 NOTE: in force only until 2026-12-31
 
 ---

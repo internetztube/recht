@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der zweite Satz des § 7 Abs. 2 des Bundesvergabege
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 154/1998"
 source_id: "10001531"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001531"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

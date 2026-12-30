@@ -12,7 +12,7 @@ State law, first published LGBl. Nr. 1/2016. [in force today (official)](https:/
 - 3. die Weitergabe der GIP-Daten namens der Vertragsparteien an Dritte.
 (3) Die Vertragsparteien räumen sich wechselseitig das Recht zur unentgeltlichen nicht exklusiven Nutzung der GIP-Daten - sofern nicht besondere Geheimhaltungsinteressen bestehen - ein. Die Eigentums- und Urheberrechte an den GIP-Daten verbleiben bei den jeweiligen Vertragsparteien.
 (4) Dem Verein werden die GIP-Daten ausschließlich zur Erfüllung seiner statutarischen Aufgaben überlassen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017639)
 
 ## Art. 2 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 2**
@@ -20,7 +20,7 @@ Version since 2016-01-02
 (1) Die Vereinsstatuten haben vorzusehen, dass die Vertragsparteien dem Verein gemäß Art. 1 Abs. 2 als ordentliche Mitglieder angehören. Die Vereinsstatuten können vorsehen, dass neben den Vertragsparteien in den Verein weitere Mitglieder aufgenommen werden können, wenn dies der Erreichung des in Art. 1 genannten Ziels förderlich ist.
 (2) Die Festlegung der Vereinsstatuten obliegt nach Maßgabe des Vereinsgesetzes 2002 der Mitgliederversammlung.
 (3) In den Vereinsstatuten ist ferner vorzusehen, dass die Organe des Vereins zur sparsamen, wirtschaftlichen und zweckmäßigen Verwendung der ihnen zur Verfügung gestellten Mittel verpflichtet sind und sie ihre Aufgaben nach den Grundsätzen der Objektivität und Gleichbehandlung wahrzunehmen haben.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017640)
 
 ## Art. 3 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 3**
@@ -28,21 +28,21 @@ Version since 2016-01-02
 (1) Zur Unterstützung und Finanzierung des Vereins stellen die Vertragsparteien dem Verein fachliche Ressourcen und finanzielle Mittel in Form von Mitgliedsbeiträgen, Zuschüssen und Leistungsentgelten zur Verfügung.
 (2) Die Vertragsparteien verpflichten sich, dem Verein zur Erfüllung der statutenmäßigen Aufgaben jährlich finanzielle Mittel in der Höhe von insgesamt max. EUR 750.000,-- zur Verfügung zu stellen. Ergibt eine Evaluierung einen Bedarf an weiteren Mitteln, so kann die Mitgliederversammlung diese Mittel einstimmig beschließen. Die anteilig zu leistenden finanziellen Mittel werden von der Mitgliederversammlung einstimmig festgelegt.
 (3) Werden über den Verein sonstige Mittel oder Einnahmen erzielt, so sind diese ausschließlich zur Finanzierung des Vereins und zur Erreichung des Vereinszwecks heranzuziehen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017641)
 
 ## Art. 4 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 4**
 **Kündigung**
 (1) Die Vertragsparteien verzichten für einen Zeitraum von zehn Jahren ab Inkrafttreten dieser Vereinbarung auf eine Kündigung.
 (2) Die Vereinbarung kann nach Ablauf dieser Frist von jeder Vertragspartei unter Einhaltung einer Frist von sechs Monaten zum Ende eines Kalenderjahres durch schriftliche Mitteilung an die übrigen Vertragsparteien gekündigt werden. Für die übrigen Vertragsparteien bleibt die Vereinbarung unverändert in Kraft.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017642)
 
 ## Art. 5 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 5**
 **Beitritt**
 (1) Diese Vereinbarung steht jenen Ländern, die die Vereinbarung im Zeitpunkt des Inkrafttretens noch nicht unterzeichnet haben, zum Beitritt offen.
 (2) Der Beitritt wird binnen 30 Tagen nach dem Einlangen der Beitrittserklärung und der Mitteilung über die Erfüllung der nach der Landesverfassung erforderlichen Voraussetzungen für den Beitritt beim Bundeskanzleramt gegenüber den bisherigen Vertragsparteien wirksam. Das Bundeskanzleramt hat dem beitretenden Land und den bisherigen Vertragsparteien den Zeitpunkt des Wirksamwerdens des Beitritts mitzuteilen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017643)
 
 ## Art. 6 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 6**
@@ -52,7 +52,7 @@ Version since 2016-01-02
 - 2. beim Bundeskanzleramt die Mitteilungen von zumindest acht Ländern über die Erfüllung der nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten eingelangt sind, frühestens jedoch am 1. Jänner 2016.
 (2) Langen nach Ablauf jenes Tages, an dem die Bedingungen gemäß Abs. 1 Z 1 und 2 eingetreten sind, Mitteilungen eines weiteren Landes über die Erfüllung der nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten beim Bundeskanzleramt ein, so tritt die Vereinbarung gegenüber diesem Land 30 Tage nach dem Einlangen der jeweiligen Mitteilung in Kraft.
 (3) Das Bundeskanzleramt hat den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 oder 2 sowie den Zeitpunkt des Inkrafttretens mitzuteilen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017644)
 
 ## Art. 7 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 7**
@@ -60,7 +60,7 @@ Version since 2016-01-02
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat die Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern über die Zusammenarbeit im Bereich der Verkehrsdateninfrastruktur durch die Österreichische Graphenintegrationsplattform GIP am 24. September 2015 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
 Diese Vereinbarung tritt gemäß ihrem Art. 6 Abs. 1 zwischen dem Bund und den Bundesländern Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Tirol, Vorarlberg und Wien mit 2. Jänner 2016 in Kraft.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017645)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

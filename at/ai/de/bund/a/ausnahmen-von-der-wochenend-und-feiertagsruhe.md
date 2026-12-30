@@ -7,11 +7,11 @@ Ordinance, first published BGBl. Nr. 150/1984. [in force today (official)](https
 (2) Arbeiten, die im unmittelbaren Zusammenhang mit den zugelassenen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zugelassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
 (3) Versuche in Laboratorien (Prüfständen) und Forschungsvorhaben, die auf Grund ihrer Eigenart während der Wochenend- und Feiertagsruhe nicht unterbrochen werden können, dürfen fortgeführt werden.
 (4) Die Zahl der beschäftigten Arbeitnehmer ist auf das unbedingt notwendige Ausmaß zu beschränken.
-Version since 1984-07-01
+Version since 1984-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12100497)
 
 ## § 2 Ausnahmen von der Wochenend- und Feiertagsruhe
 § 2. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
-Version since 1984-07-01
+Version since 1984-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12100498)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

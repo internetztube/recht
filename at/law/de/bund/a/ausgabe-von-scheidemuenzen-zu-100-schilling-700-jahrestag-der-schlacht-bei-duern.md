@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 100 Schilling „700. Jahrestag der Schlac
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 250/1978"
 source_id: "10004278"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004278"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

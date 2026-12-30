@@ -4,6 +4,8 @@ short: "Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, H
 type: "verordnungen"
 first_published: "BGBl. II Nr. 239/2017"
 source_id: "20009975"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009975"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

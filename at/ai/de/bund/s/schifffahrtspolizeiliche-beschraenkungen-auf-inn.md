@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 267/2004. [in force today (official)](ht
 - 1. für Schwimmkörper, die mit einem Maschinenantrieb ausgestattet sind (zB Wet-Bikes, Aqua-Scooter, Jet-Ski, Motor-Surfer),
 - 2. für Motorfahrzeuge, die mit einem Zwei-Takt-Antrieb ausgestattet sind.
 (3) Die Einfahrt in die Seitenarme auf der österreichischen Seite der Grenzstrecke des Inn bei Fluss-km 55,400 und Fluss-km 39,000 ist verboten.
-Version since 2004-07-01
+Version since 2004-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053459)
 
 ## § 2 Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 **Ausnahmen vom Fahrverbot**
@@ -22,7 +22,7 @@ Version since 2004-07-01
   - b. von Jagdschutzorganen, Fischereischutzorganen oder hiezu beauftragten Naturwacheorganen,
 - 3. Motorfahrzeuge, die ausschließlich mit einem durch Akkumulatoren gespeisten elektrischen Maschinenantrieb mit einer Antriebsleistung bis 600 W ausgestattet sind,
 - 4. Fahrzeuge und Schwimmkörper, die im Rahmen von behördlich bewilligten Veranstaltungen gemäß § 64 der Seen- und Fluss-Verkehrsordnung, BGBl. Nr. 42/1990 in der jeweils geltenden Fassung, eingesetzt werden, sofern die Bewilligung im Einvernehmen mit der für die schifffahrtspolizeiliche Verkehrsregelung zuständigen Behörde der Bundesrepublik Deutschland erteilt wurde.
-Version since 2011-08-10 (BGBl. II Nr. 253/2011)
+Version since 2011-08-10 (BGBl. II Nr. 253/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131117)
 
 ## § 3 Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 **Geschwindigkeitsbeschränkung**
@@ -30,17 +30,17 @@ Version since 2011-08-10 (BGBl. II Nr. 253/2011)
 - 1. Auf der österreichischen Seite der gesamten Grenzstrecke des Inn in Oberösterreich,
 - 2. auf der österreichischen Seite der gesamten Grenzstrecke der Salzach zwischen Fluss-km 0 (Einmündung in den Inn) und Fluss-km 59,300 (Einmündung der Saalach),
 - 3. auf der österreichischen Seite der gesamten Grenzstrecke der Saalach zwischen Fluss-km 0 (Einmündung in die Salzach) und Fluss-km 11,800 (Staatsgrenze bei Käferheim/Schwarzbach).
-Version since 2004-07-01
+Version since 2004-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053461)
 
 ## § 4 Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 **Beschränkung der Durchfahrtshöhe**
 § 4. Auf der österreichischen Seite der Grenzstrecke der Salzach zwischen Fluss-km 0 (Einmündung in den Inn) und Fluss-km 8,500 ist die Durchfahrtshöhe auf 1,5 m beschränkt.
-Version since 2004-07-01
+Version since 2004-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053462)
 
 ## § 5 Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 **Außer-Kraft-Treten bestehender Rechtsvorschriften**
 § 5. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung betreffend schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach, BGBl. Nr. 138/1992, in der Fassung BGBl. Nr. 410/1992 außer Kraft.
-Version since 2004-07-01
+Version since 2004-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40053463)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

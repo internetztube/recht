@@ -13,12 +13,12 @@ Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38
   - b) OMPI
 /Dokumente/Bundesnormen/NOR12028504/image002.jpg
 - 3. Die in der Anlage abgebildeten drei Zeichen.
-Version since 1970-10-14
+Version since 1970-10-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028504)
 
 ## Anl. 1 Zeichen - Weltorganisation für geistiges Eigentum
 **Anlage**
 /Dokumente/Bundesnormen/NOR12028505/image001.jpg
-Version since 1970-10-14
+Version since 1970-10-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028505)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

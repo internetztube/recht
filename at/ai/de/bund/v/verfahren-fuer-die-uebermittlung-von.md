@@ -9,7 +9,7 @@ Notice, first published BGBl. II Nr. 36/2006. [in force today (official)](https:
 +352 29 29 44 619 oder
 +352 29 29 44 623 oder
 +352 29 29 42 670
-Version since 2006-02-01
+Version since 2006-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074878)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

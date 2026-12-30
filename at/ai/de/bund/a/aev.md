@@ -5,7 +5,7 @@ Ordinance, first published BGBl. Nr. 599/1989. [in force today (official)](https
 ## § 1 AEV
 **Justizkonten**
 § 1. Als Justizkonten, auf die die durch Abbuchung und Einziehung entrichteten Gerichts- und Justizverwaltungsgebühren zugunsten des Bundes gutgeschrieben werden, werden die im Anhang angeführten Konten bei der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft (BIC: BUNDATWW) bestimmt.
-Version since 2022-01-01 (BGBl. II Nr. 595/2021)
+Version since 2022-01-01 (BGBl. II Nr. 595/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240436)
 Decisions (2 of 2):
 - [VwGH 2006/16/0147](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2006160147_20061218X00.md) 2006-12-18 [before current version]: … uchungs- und Einziehungs-Verordnung, BGBl. Nr. 599/1989 - AEV.Gegründet auf diese Bestimmung erließ der Bundesminister für Justiz die Abbuchungs- und Einziehungs-Verordnung, Bundesgesetzblatt Nr. 599 aus 1989, - AEV. In § 1 AEV wird das "Justizkonto" näher bestimmt.
 - [VwGH 2002/17/0002](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/06/JWT_2002170002_20020610X00.md) 2002-06-10 [before current version]: Da der Begriff der "Abwässer" im KKG ein eigenständiger, am Verursachungsprinzip orientierter Begriff des Kanalgebührenrechtes ist, war er auch nicht im Sinne der Begriffsdefinition in § 1 Abs. 3 Z 1 AEV auszulegen, welche Bestimmung überdies erst lange nach Inkrafttreten des KKG geschaffen wurde.
@@ -14,7 +14,7 @@ Decisions (2 of 2):
 ## § 5 AEV
 **Eingaben**
 § 5. Der Gebührenentrichter hat in der Eingabe das Konto, von dem die Gerichtsgebühren einzuziehen sind, sowie das kontoführende Kreditinstitut oder den Anschriftcode (§ 8 ERV 2021, BGBl. II Nr. 587/2021), unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, anzugeben. Das Konto ist durch Angabe der IBAN (International Bank Account Number) und bei nicht im Europäischen Wirtschaftsraum angesiedelten ausländischen Kreditinstituten das kontoführende Kreditinstitut durch Angabe des BIC (Business Identifier Code) zu bezeichnen. Gibt aber der Gebührenentrichter sowohl den Anschriftcode, unter dem ein Konto zur Einziehung der Gerichtsgebühren gespeichert ist, als auch ein Konto zur Einziehung der Gerichtsgebühren an, so sind die Gerichtsgebühren von diesem Konto einzuziehen.
-Version since 2021-12-24 (BGBl. II Nr. 587/2021)
+Version since 2021-12-24 (BGBl. II Nr. 587/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240376)
 Decisions (3 of 3):
 - [OGH 24Ds1/21p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/10/JJT_20211018_OGH0002_0240DS00001_21P0000_000.md) 2021-10-18 [before current version]: ES 6) gegen die in § 89c Abs 5 Z 1 GOG iVm Art 1 II § 4 GGG und § 5 AEV normierten Verpflichtungen verstieß (ES 6 f iVm ES 13). Ein diesbezüglicher Vorwurf war aber gar nicht Gegenstand des Disziplinarverfahrens, womit diese Erwägungen mangels Entscheidungsrelevanz einer Anfechtung entzogen sind.
 - [VwGH 2006/16/0147](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2006160147_20061218X00.md) 2006-12-18 [before current version]: § 5 AEV sieht die notwendige Angabe des Kontos, von dem die Gerichtsgebühren einzuziehen sind, oder des Anschriftcodes, unter dem ein Konto zur Einziehung der Gerichtsgebühr gespeichert ist, in Eingaben vor.
@@ -24,7 +24,7 @@ Decisions (3 of 3):
 ## § 6 AEV
 § 6. (1) Außerhalb des elektronischen Rechtsverkehrs hat der Gebührenentrichter in der Eingabe zusätzlich (neben den Angaben nach § 5) auf die erteilte Abbuchungsermächtigung (etwa durch die Vermerke „Gebühreneinzug!“ oder „AEV!“) und allenfalls auf den höchstens abzubuchenden Betrag hinzuweisen. Wenn auch andere Gerichtsgebühren als Pauschal- und Eingabengebühren, insbesondere Eintragungsgebühren, abgebucht und eingezogen werden sollen, so hat der Gebührenentrichter darauf zusätzlich hinzuweisen.
 (2) Die Hinweise nach Abs. 1 sowie die Angaben nach § 5 sind auf der ersten Seite der für das Gericht bestimmten Eingabe deutlich ersichtlich zu machen. Dadurch gilt die Ermächtigung zum Gebühreneinzug im Sinne des § 58 ZaDiG 2018 als erteilt. Sofern der Gebührenentrichter über einen Anschriftcode verfügt, hat er auch diesen dort anzuführen.
-Version since 2018-12-01 (BGBl. II Nr. 284/2018)
+Version since 2018-12-01 (BGBl. II Nr. 284/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209432)
 Decisions (1 of 1):
 - [VwGH 2013/16/0012](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2013160012_20141120X00.md) 2014-11-20 [before current version]: Begründend führte sie im Wesentlichen aus, dass in der Revision zwar der ADVM-Code des einbringenden Rechtsanwaltes angeführt sei, jedoch der postalisch eingebrachten Eingabe der gemäß § 6 Abs. 1 AEV erforderliche Hinweis auf die erteilte Abbuchungsermächtigung fehle und es dem Kostenbeamten deshalb nicht möglich gewesen sei, die angefallene Pauschalgebühr einzuziehen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AEV%20%C2%A76)
@@ -32,14 +32,14 @@ Decisions (1 of 1):
 ## § 8 AEV
 **Durchführung der Abbuchung und Einziehung**
 § 8. Die Abbuchung und die Einziehung der Gerichtsgebühren sind im Weg der automationsunterstützten Datenverarbeitung durchzuführen.
-Version since 1989-12-16
+Version since 1989-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034865)
 Decisions (1 of 1):
 - [VwGH 2006/16/0147](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2006160147_20061218X00.md) 2006-12-18: Gemäß § 8 AEV sind die Abbuchung und die Einziehung der Gerichtsgebühren im Weg der automationsunterstützten Datenverarbeitung durchzuführen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AEV%20%C2%A78)
 
 ## § 11 AEV
 § 11. Die Gerichtsgebühren werden im Auftrag des Bundes von der BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft abgebucht und eingezogen.
-Version since 2013-02-01 (BGBl. II Nr. 56/2013)
+Version since 2013-02-01 (BGBl. II Nr. 56/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147997)
 Decisions (2 of 2):
 - [VwGH 2012/16/0197](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/04/JWT_2012160197_20130429X00.md) 2013-04-29: § 11 AEV) Folge zu leisten; der Bund wiederum (im Wege der Österreichischen Postsparkasse) in einem "Einlösungsverhältnis" zur kontoführenden Stelle, das § 4 Abs. 4 GGG regelt:Ausgehend davon, dass die Zahlungspflicht für die in Rede stehende Pauschalgebühr nicht den …
 - [VwGH 2006/16/0147](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2006160147_20061218X00.md) 2006-12-18 [before current version]: Nach § 11 AEV werden die Gerichtsgebühren im Auftrag des Bundes von der Österreichischen Postsparkasse abgebucht und eingezogen.
@@ -51,7 +51,7 @@ Decisions (2 of 2):
 - 2. den Namen, das Konto sowie das kontoführende Kreditinstitut des Gebührenentrichters,
 - 3. ein Justizkonto (§ 1) sowie
 - 4. das Gericht, die Geschäftszahl der Eingabe und, soweit eine solche vorhanden ist, die Bemessungsgrundlage für die Gerichtsgebühren.
-Version since 2018-12-01 (BGBl. II Nr. 284/2018)
+Version since 2018-12-01 (BGBl. II Nr. 284/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209433)
 Decisions (2 of 2):
 - [VwGH 2013/16/0029](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/02/JWT_2013160029_20150226X00.md) 2015-02-26 [before current version]: Dem festgestellten Sachverhalt des angefochtenen Bescheides lässt sich jedoch nicht entnehmen, dass dem Vertreter des Beschwerdeführers die von ihm vermisste Bezeichnung der Parteien, deren Angabe Teil der in § 12 Z 4 AEV genannten Bezeichnung der Rechtssache ist, ersichtlich waren oder sein konnten.
 - [VwGH 2006/16/0147](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2006160147_20061218X00.md) 2006-12-18 [before current version]: § 12 AEV trifft nähere Bestimmungen über den Inhalt des Einziehungsauftrages des Bundes an die Österreichische Postsparkasse.
@@ -62,7 +62,7 @@ Decisions (2 of 2):
 § 13. (1) Wenn die Gerichtsgebühren nicht oder nicht vollständig abgebucht und eingezogen werden konnten, hat die BAWAG P.S.K. Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse Aktiengesellschaft über diesen Umstand im Wege einer automationsunterstützen Schnittstelle zum Zahlungsverkehr des Bundes zu informieren. Die Buchhaltungsagentur des Bundes hat diese Information dem Gericht, bei dem die Gebührenpflicht begründet wurde, mitzuteilen, sofern sie nicht direkt im Wege der an den Zahlungsverkehr des Bundes angebundenen Justiz-Applikationen (insbesondere Justiz Forderungsmanagement) bei diesem Gericht einlangt.
 (2) Liegt die Ursache der unterbliebenen oder unvollständigen Gebührenentrichtung durch Abbuchung und Einziehung im Bereich der Vorschreibungsbehörde (§ 6 GEG, § 209 Abs. 1 Geo.), so hat diese nochmals einen Gebühreneinzug zu veranlassen. In den übrigen Fällen unterbliebener oder unvollständiger Gebührenentrichtung hat die Vorschreibungsbehörde unter Bedachtnahme auf § 31 GGG einen Zahlungsauftrag zu erlassen.
 (3) Ist die Nacherhebung einer Gebühr wegen Änderung der Bemessungsgrundlage nach § 7 RATG oder aus Anlass einer Gebührenrevision notwendig, ist die Gebühr zunächst mit Lastschriftanzeige einzufordern und bei Nichtzahlung ein Zahlungsauftrag zu erlassen.
-Version since 2022-05-01 (BGBl. II Nr. 174/2022)
+Version since 2022-05-01 (BGBl. II Nr. 174/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243961)
 Decisions (3 of 3):
 - [VwGH 2013/16/0029](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/02/JWT_2013160029_20150226X00.md) 2015-02-26 [before current version]: … Beschwerdeführers veranlassten Rückbuchung, welche nach dem Inhalt des vorgelegten Gerichtsaktes binnen der genannten Frist erfolgte, ging die belangte Behörde zutreffend davon aus, dass die Gerichtsgebühren im Sinn des § 13 Abs. 1 AEV nicht abgebucht und eingezogen werden konnten.
 - [VwGH 2010/16/0089](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/04/JWT_2010160089_20130429X00.md) 2013-04-29 [before current version]: § 13 Abs. 2 AEV nochmals einen Gebühreneinzug zu veranlassen.
@@ -73,7 +73,7 @@ Decisions (3 of 3):
 **Rückzahlung**
 § 14. (1) § 30 GGG ist auch auf Gerichtsgebühren anzuwenden, die durch Abbuchung und Einziehung entrichtet werden.
 (2) Rückzahlungen hat der Rechnungsführer des Gerichtes durchzuführen.
-Version since 1989-12-16
+Version since 1989-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034871)
 
 ## § 15 AEV
 **Einführungszeitpunkt**
@@ -87,7 +87,7 @@ Version since 1989-12-16
 (8) § 5 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
 (9) § 1, § 13 Abs. 3 und der Anhang in der Fassung der Verordnung BGBl. II Nr. 595/2021 treten mit 1. Jänner 2022 in Kraft. Es bleibt zulässig, im Bereich der Bezirks- und Landesgerichte entstandene Gebühren weiterhin auf das Konto des übergeordneten Oberlandesgerichts gutzuschreiben.
 (10) § 13 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 174/2022 tritt mit 1. Mai 2022 in Kraft.
-Version since 2022-04-30 (BGBl. II Nr. 174/2022)
+Version since 2022-04-30 (BGBl. II Nr. 174/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243962)
 
 ## Anl. 1 AEV
 **Anhang**
@@ -222,7 +222,7 @@ Die Justizkonten gemäß § 1 haben folgenden IBAN:
 | 18. Bezirksgericht Bregenz | AT71 0100 0000 0548 0560 |
 | 19. Bezirksgericht Dornbirn | AT97 0100 0000 0548 0577 |
 | 20. Bezirksgericht Feldkirch | AT05 0100 0000 0548 0584 |
-Version since 2022-01-01 (BGBl. II Nr. 595/2021)
+Version since 2022-01-01 (BGBl. II Nr. 595/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240439)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

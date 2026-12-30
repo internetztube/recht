@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Worte in § 2 Abs. 1 der Steiermärkischen Ladensch
 type: "kundmachungen"
 first_published: "BGBl. Nr. 25/1989"
 source_id: "10001009"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001009"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -15,7 +15,7 @@ Bei allen Maßnahmen iSd Absatzes ist von der Gemeinde in geeigneter Form ein Hi
 (4) Die Mittel sind vom Bund bis 1. April 2022 an die Länder zu überweisen und von diesen bis spätestens 5. April 2022 an die einzelnen Gemeinden weiterzuleiten.
 (5) Die Gemeinden haben dem Bund bis 31. Dezember 2022 die widmungsgemäße Verwendung des Zweckzuschusses nachzuweisen. Nicht nachgewiesene oder nicht anerkannte Beträge sind an den Bund zurückerstatten, wobei diese Beträge vom Bund mit den Ertragsanteilsvorschüssen aufzurechnen sind.
 (6) Mit der Entgegennahme der Abrechnungsunterlagen und mit deren Prüfung ist mittels Vertrag die Buchhaltungsagentur des Bundes als Abwicklungsstelle zu betrauen.
-Version since 2022-03-18
+Version since 2022-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242960)
 
 ## § 3 Erhöhung der Inanspruchnahme von Impfungen gegen COVID-19
 **Übergangs- und Schlussbestimmungen**
@@ -25,7 +25,7 @@ Version since 2022-03-18
 (4) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 6 nicht anderes bestimmt, der Bundesminister für Finanzen betraut.
 (____________________
 Anm. 1: Bei diesem Bundesgesetz wurde kein § 2 beschlossen und kundgemacht.)
-Version since 2022-03-18
+Version since 2022-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242961)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

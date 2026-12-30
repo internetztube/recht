@@ -21,21 +21,21 @@ State law, first published LGBl. Nr. 40/1999. [in force today (official)](https:
 - a) Feststellung der Defizitquote der Gesamtheit der Gemeinden des Landes,
 - b) Zuteilung allfälliger zusätzlicher Quoten aus der Defizitquote des Landes an die Gemeinden bzw. umgekehrt.
 (4) Wenn über Angelegenheiten der Haushaltskoordinierung rechtlich verbindliche Vereinbarungen abgeschlossen werden, so gilt hiefür das Verfahren gemäß Art. 2 des Bundesverfassungsgesetzes über Ermächtigungen des Österreichischen Gemeindebundes und des Österreichischen Städtebundes, BGBl. I Nr. 61/1998.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007329)
 
 ## Art. 2 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 2**
 **Mittelfristige Ausrichtung der Haushaltsführung**
 (1) Bund, Länder und Gemeinden haben die mittelfristige Orientierung der Haushaltsführung sicherzustellen.
 (2) Bund, Länder und Gemeinden haben sich bei der Beschlußfassung über die jährlichen Haushaltsvoranschläge an den mittelfristigen Vorgaben zu orientieren.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007330)
 
 ## Art. 3 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 3**
 **Stabilitätsprogramme**
 (1) Der Bundesminister für Finanzen hat den Entwurf des Stabilitätsprogrammes unter Bedachtnahme auf die Ergebnisse der Haushaltskoordinierung zu erstellen (gegebenenfalls zu aktualisieren) und der Bundesregierung zur Beschlußfassung vorzulegen. Der Bundesminister für Finanzen hat sodann das Stabilitätsprogramm dem Nationalrat zur Kenntnis zu bringen sowie den zuständigen Organen der Europäischen Union zu übermitteln.
 (2) Der Bundesminister für Finanzen ist zuständig, die gemäß den gemeinschaftsrechtlichen Vorschriften über die Haushaltsdisziplin von Österreich verlangten Meldungen, Stellungnahmen und Berichte abzugeben.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007331)
 
 ## Art. 4 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 4**
@@ -55,7 +55,7 @@ Bis zum Inkrafttreten einer solchen Regelung erhöht sich die Defizitquote der b
 Die Erhöhung wird ab dem Zeitpunkt der Erstattung der Vorschläge im Verhältnis der geltenden Defizitaufteilung von allen Gebietskörperschaften gemeinsam aus ihren Defizitquoten getragen.
 - c) Die Grundlagen der Berechnung der Haushaltsergebnisse im Zusammenhang mit der den Ländern und Gemeinden eingeräumten Defizitquote von 0,3 % des BIP bilden bis 31.12.2001 die Anlagen 5a und 5b der Verordnung über Form und Gliederung der Voranschläge und Rechnungsabschlüsse der Länder, der Gemeinden und von Gemeindeverbänden. Ab 1.1.2002 sind die Haushaltsergebnisse für alle Gebietskörperschaften nach dem ESVG zu berechnen. Allfällige Defizite oder Überschüsse der Sozialversicherungen und der Kammern sind der Defizitquote des Bundes zuzurechnen.
 (6) Für den Abschluß der Vereinbarungen gemäß Abs. 3 lit. b und c gilt das Verfahren gemäß Art. 2 des Bundesverfassungsgesetzes über Ermächtigungen des Österreichischen Gemeindebundes und des Österreichischen Städtebundes, BGBl. I Nr. 61/1998.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007332)
 
 ## Art. 5 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 5**
@@ -86,14 +86,14 @@ Vorarlberg 5,365514 %
 (5) Die Gemeinden eines Landes haben gemeinsam eine Überschreitung der Defizitquote der Gemeinden des Landes zu verantworten. Allfällige Sanktionslasten sind durch Abzug bei den Ertragsanteilen der Gemeinden dieses Landes aufzubringen. Die Vereinbarung einer anderen Aufteilung ist zulässig.
 (6) Jedes Land mit seinen Gemeinden, Länder untereinander, einzelne Gemeinden innerhalb ihres Landes und die Gesamtheit der Gemeinden eines Landes mit den Gemeinden eines anderen Landes können Vereinbarungen schließen, welche Defizitquoten längstens auf die Dauer der jeweiligen Regelung ganz oder teilweise abgetreten werden.
 (7) Gebietskörperschaften, die ihre Defizitquoten überschreiten, haben auch dann die Überschreitung ihrer Defizitquoten zu verantworten, wenn wegen Überschreitungen verschiedener Gebietskörperschaften in verschiedenen Jahren eine Sanktionslast verhängt wird. In diesem Fall haben die jeweiligen Gebietskörperschaften die Sanktionslast im Verhältnis der Überschreitungen ihrer Defizitanteile in den jeweiligen Jahren zu tragen.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007333)
 
 ## Art. 6 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 6**
 **Schlußbestimmungen**
 (1) Diese Vereinbarung tritt außer Kraft, sobald die Vereinbarung über einen österreichischen Konsultationsmechanismus außer Kraft tritt.
 (2) In die bundesverfassungsgesetzliche und allenfalls einfachgesetzliche Umsetzung der Vereinbarungen über den Konsultationsmechanismus und den Stabilitätspakt wird eine Außerkrafttretensbestimmung aufgenommen, wonach die jeweilige gesetzliche Umsetzung außer Kraft tritt, wenn die jeweils zugrundeliegende Vereinbarung zwischen Bund, Ländern und Gemeinden außer Kraft tritt.
-Version since 1999-07-17
+Version since 1999-07-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007334)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

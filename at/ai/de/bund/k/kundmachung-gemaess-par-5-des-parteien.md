@@ -14,7 +14,7 @@ Entsprechend der durch § 5 des Bundesgesetzes über Förderungen des Bundes fü
 Die Änderung der Beträge wird mit 1. April 2018 wirksam.
 __________________
 (Anm.: siehe dazu aber § 5 Parteien-Förderungsgesetz 2012, BGBl. I Nr. 57/2012 idF BGBl. I Nr. 25/2018)
-Version since 2018-03-30
+Version since 2018-03-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

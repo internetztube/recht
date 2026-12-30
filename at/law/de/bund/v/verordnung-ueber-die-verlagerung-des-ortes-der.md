@@ -4,6 +4,8 @@ short: "Verordnung über die Verlagerung des Ortes der sonstigen Leistung bei de
 type: "verordnungen"
 first_published: "BGBl. Nr. 5/1996"
 source_id: "10005023"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005023"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

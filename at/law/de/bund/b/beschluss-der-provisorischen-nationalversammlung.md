@@ -4,6 +4,8 @@ short: "Beschluß der Provisorischen Nationalversammlung über die Aufhebung der
 type: "bundesverfassungsgesetze"
 first_published: "StGBl. Nr. 3/1918"
 source_id: "10000033"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000033"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

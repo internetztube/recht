@@ -4,6 +4,8 @@ short: "Offizielles Prüfungs- und Gewährzeichen \"ANZAC\" von Australien und N
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 345/2005"
 source_id: "20004359"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004359"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

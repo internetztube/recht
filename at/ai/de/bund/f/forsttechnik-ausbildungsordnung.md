@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 124/2016. [in force today (official)](ht
 **Lehrberuf Forsttechnik**
 § 1. (1) Der Lehrberuf Forsttechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Forsttechniker oder Forsttechnikerin) zu bezeichnen
-Version since 2021-06-01 (BGBl. II Nr. 194/2021)
+Version since 2021-06-01 (BGBl. II Nr. 194/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233305)
 
 ## § 2 Forsttechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2021-06-01 (BGBl. II Nr. 194/2021)
 - 6. Erhalten und Wiederinstandsetzen von Wald- und Forstwegen sowie von einfachen forstlichen und jagdlichen Einrichtungen,
 - 7. berufsspezifisches Bearbeiten von Werkstoffen (zB Holz),
 - 8. Ausführen aller Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und der einschlägigen Umweltstandards.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181386)
 
 ## § 3 Forsttechnik-Ausbildungsordnung
 **Berufsbild**
@@ -75,13 +75,13 @@ Version since 2016-06-01
 | 42. | Kenntnis der Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 43. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181387)
 
 ## § 4 Forsttechnik-Ausbildungsordnung
 § 4. (1) Dem Lehrling sind die im Berufsbild und im Abs. 2 festgelegten Fertigkeiten und Kenntnisse derart zu vermitteln, dass er spätestens sechs Monate nach Beginn des 2. Lehrjahres zur theoretischen sowie praktischen Fahrprüfung (§ 11 des Führerscheingesetzes, BGBl. Nr. 120/1997) zwecks Erwerbs des Führerscheins der Klasse F (beschränkt auf landwirtschaftliche Fahrzeuge) antreten kann.
 (2) Dem Lehrling ist vom Lehrberechtigten spätestens bis sechs Monate nach Beginn des 2. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung in Erster Hilfe zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
 (3) Die für die theoretische Fahrprüfung erforderliche Ausbildung und die praktische Fahrausbildung (Berufsbildpositionen 30 und 31) sind im Rahmen eines Ausbildungsverbundes mit einer Fahrschule durchzuführen. Die Prüfungskosten für den erstmaligen Antritt zur Führerscheinprüfung der Klasse F sind vom Lehrberechtigten zu tragen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181388)
 
 ## § 5 Forsttechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -90,7 +90,7 @@ Version since 2016-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Holz- und Pflanzenkunde, Forsttechnik und Waldwirtschaft.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181389)
 
 ## § 6 Forsttechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -98,7 +98,7 @@ Version since 2016-06-01
 § 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist.
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181390)
 
 ## § 7 Forsttechnik-Ausbildungsordnung
 **Holz- und Pflanzenkunde**
@@ -111,7 +111,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181391)
 
 ## § 8 Forsttechnik-Ausbildungsordnung
 **Forsttechnik**
@@ -123,7 +123,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181392)
 
 ## § 9 Forsttechnik-Ausbildungsordnung
 **Waldwirtschaft**
@@ -134,7 +134,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181393)
 
 ## § 10 Forsttechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -150,7 +150,7 @@ Version since 2016-06-01
 - 2. fachgerechte Arbeitsausführung,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge, Maschinen und Geräte,
 - 4. Arbeitssicherheit.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181394)
 
 ## § 11 Forsttechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -158,19 +158,19 @@ Version since 2016-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Apparate, Geräte, Werkzeuge oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in zumindest 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181395)
 
 ## § 12 Forsttechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181396)
 
 ## § 13 Forsttechnik-Ausbildungsordnung
 **Evaluierung**
 § 13 (1) Diese Verordnung tritt mit 1. Juni 2016 in Kraft.
 (2) Die §§ 1, 13 und 14 in der Fassung der Verordnung BGBl. II Nr. 194/2021 treten mit 1. Juni 2021 in Kraft.
-Version since 2021-06-01 (BGBl. II Nr. 194/2021)
+Version since 2021-06-01 (BGBl. II Nr. 194/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233306)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

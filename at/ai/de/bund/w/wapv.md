@@ -9,11 +9,11 @@ Ordinance, first published BGBl. II Nr. 401/2023. [in force today (official)](ht
 | Kleinbrand | 1 200 | 1 200 | 1 200 | 2 400 | 2 400 | 2 400 |
 | Mittelbrand | 5 000 | 24 000 | 36 000 | 9 000 | 48 000 | 72 000 |
 | Großbrand | 24 000 | 24 000 | 36 000 | 48 000 | 48 000 | 72 000 |
-Version since 2024-07-01
+Version since 2024-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258236)
 
 ## § 2 WaPV
 § 2. Diese Verordnung tritt mit 1. Juli 2024 in Kraft.
-Version since 2024-07-01
+Version since 2024-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258237)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

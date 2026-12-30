@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 450/2011. [in force today (official)](ht
 (4) Der Besuch der Weiterbildungsmaßnahmen erfolgt innerhalb der Dienstzeit.
 (5) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 235/2013)
 (6) (Anm.: aufgehoben durch VfGH, BGBl. II Nr. 235/2013)
-Version since 2013-08-09 (BGBl. II Nr. 235/2013)
+Version since 2013-08-09 (BGBl. II Nr. 235/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155272)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

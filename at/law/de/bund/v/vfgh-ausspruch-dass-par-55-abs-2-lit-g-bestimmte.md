@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 55 Abs. 2 lit. g, bestimmte Wortfolgen in § 55 
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 61/2014"
 source_id: "20008910"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008910"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

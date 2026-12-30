@@ -9,7 +9,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 10,950 im Bereich der beste
 - 3. Im Einzelnen ist der Verlauf der neu herzustellenden Straßentrassen aus den beim Bundesministerium für Verkehr, Innovation und Technologie und beim Magistrat der Stadt Wien (MA 18 und MA 28) aufliegenden Planunterlagen im Maßstab 1 : 2 000 zu ersehen. Die Festlegung der Straßenachsen erfolgte auf Grundlage des vom Bundesministerium für wirtschaftliche Angelegenheiten mit Erlass Zl. 811.003/16-VI/B/5/99 vom 26. Juli 1999 genehmigten Einreichprojektes. Dieses Einreichprojekt sowie die Beilage zu Zl. 811.003/9-III/6/00 vom 20. Dezember 2000, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik vom 22. Dezember 1977, BGBl. Nr. 17/1978, von der bestehenden Nordbrückenzu- und -abfahrt bis zur Kreuzung Voltagasse/Prager Straße aufgehoben.
-Version since 2001-02-01
+Version since 2001-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016315)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,7 +10,7 @@ Bei folgenden Verwaltungsübertretungen wird in den spezifisch genannten Angeleg
 - 2. Verwaltungsübertretungen nach § 58 Abs. 1 der Kraftfahrgesetz-Durchführungsverordnung 1967 - KDV 1967, BGBl. Nr. 399/1967, in der Fassung der Verordnung BGBl. II Nr. 384/2024, iVm § 134 Kraftfahrgesetz 1967 - KFG 1967, BGBl. Nr. 267/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2026, (Geschwindigkeitsüberschreitungen) einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 3. Verwaltungsübertretungen nach dem Abschnitt I bis XII - mit Ausnahme der §§ 5 bis 5b sowie der §§ 99a bis 99d - iVm §§ 99, 100 und 101 Straßenverkehrsordnung 1960 - StVO 1960, BGBl. Nr. 159/1960, in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2026, einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 4. Verwaltungsübertretungen nach der Kurzparkzonen-Überwachungsverordnung, BGBl. Nr. 857/1994, in der Fassung der Verordnung BGBl. II Nr. 145/2008, iVm §§ 99, 100 und 101 (jedoch ausgenommen §§ 99a bis 99d) StVO 1960, einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide.
-Version since 2026-08-01
+Version since 2026-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029563)
 
 ## § 2 BGLD-BH-UEV-VERKEHRSDELIKTE-2026
 **§ 2**
@@ -28,13 +28,13 @@ Bei folgenden Verwaltungsübertretungen wird, sofern es sich um Verkehrsdelikte 
 - 10. Verwaltungsübertretungen nach § 106 Abs. 7 iVm § 134 KFG 1967 (Nichtverwendung Sturzhelm) einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 11. Verwaltungsübertretungen nach §§ 7, 38 Abs. 10, § 46 Abs. 4 lit. a, b, c, d und f, § 53 Abs. 1 Z 24 und 25 iVm §§ 99, 100 und 101 (jedoch ausgenommen §§ 99a bis 99d) StVO 1960 (unbefugtes Befahren eines Fahrstreifens) einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide;
 - 12. Verwaltungsübertretungen nach § 102 Abs. 3 iVm § 134 KFG 1967 (Telefonieren während des Fahrens ohne Benützung einer Freisprecheinrichtung sowie jegliche andere Verwendung des Mobiltelefons, ausgenommen als Navigationssystem, sofern es im Wageninneren befestigt ist) einschließlich der Vollstreckung aller nach diesen Bestimmungen erlassenen Bescheide.
-Version since 2026-08-01
+Version since 2026-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029564)
 
 ## § 3 BGLD-BH-UEV-VERKEHRSDELIKTE-2026
 **§ 3**
 **Inkrafttreten und Außerkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft. Mit Inkrafttreten dieser Verordnung treten die Verordnungen LGBl. Nr. 40/2020, LGBl. Nr. 10/2022, LGBl. Nr. 66/2022 sowie LGBl. Nr. 5/2023 außer Kraft.
-Version since 2026-08-01
+Version since 2026-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029565)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

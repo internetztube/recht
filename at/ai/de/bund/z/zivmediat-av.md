@@ -9,29 +9,29 @@ Ordinance, first published BGBl. II Nr. 47/2004. [in force today (official)](htt
 - 2. vom Mediator die Rede ist, ist damit die eingetragene Mediatorin oder der eingetragene Mediator gemeint;
 - 3. sonstige personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
 (2) Bei der Vollziehung dieser Verordnung ist bezüglich einer bestimmten Person die jeweils geschlechtsspezifische Anrede oder Bezeichnung zu verwenden.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049500)
 
 ## § 2 ZivMediat-AV
 **Ausbildungsziel**
 § 2. Ziel der Ausbildung zum Mediator ist die Erlangung von Kenntnissen und Fertigkeiten, die für die Ausübung der Mediation erforderlich sind.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049501)
 
 ## § 3 ZivMediat-AV
 **Umfang**
 § 3. Die Ausbildung zum Mediator umfasst einen theoretischen und einen anwendungsorientierten Teil in der sich aus den Anlagen 1 bis 4 zu dieser Verordnung ergebenden Dauer, sofern sich aus der Anwendung des § 10 Abs. 2 ZivMediatG im Einzelfall nichts anderes ergibt.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049502)
 
 ## § 4 ZivMediat-AV
 **Inhalt**
 § 4. (1) Die theoretische Ausbildung umfasst die jeweils in Teil 1 der Anlagen und die anwendungsorientierte Ausbildung die jeweils in Teil 2 der Anlagen angeführten Ausbildungsinhalte im dort festgelegten Mindestausmaß.
 (2) Die anwendungsorientierte Ausbildung umfasst auch die praktische Umsetzung der theoretischen Ausbildungsinhalte unter Anleitung, Unterstützung und Kontrolle der Auszubildenden.
 (3) Theoretische Ausbildung darf mit anwendungsorientierter Ausbildung verbunden werden, doch sind die theoretischen und die anwendungsorientierten Ausbildungsinhalte in den Zeugnissen getrennt anzuführen.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049503)
 
 ## § 5 ZivMediat-AV
 **Berücksichtigung von Kenntnissen und Fähigkeiten**
 § 5. Das nach der Anlage 1 erforderliche Ausmaß der Ausbildung vermindert sich im Einzelfall gemäß § 10 Abs. 2 ZivMediatG, soweit der Auszubildende im Rahmen seiner Ausbildung für seine sonstige berufliche Tätigkeit Kenntnisse und Fertigkeiten erworben hat, die den in der Anlage angeführten Ausbildungsinhalten entsprechen, und soweit er auf Grund dieser beruflichen Tätigkeit in der Bearbeitung und Lösung von Konflikten praktische Erfahrung gewonnen hat, die ihm bei der Ausübung der Mediation zustatten kommt.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049504)
 Decisions (1 of 1):
 - [VwGH 2006/06/0220](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2010/06/JWT_2006060220_20100623X00.md) 2010-06-23: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZivMediat-AV%20%C2%A75)
@@ -44,7 +44,7 @@ Decisions (1 of 1):
 - 2. hinsichtlich der Eintragung von Mediatoren mit 1. März 2004
 in Kraft.
 (3) § 34 ZivMediatG bleibt unberührt.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049505)
 
 ## Anl. 1 ZivMediat-AV
 **Anlage 1**
@@ -68,7 +68,7 @@ Version since 2004-01-23
 | 4. Fallarbeit | 17 |
 | 5. begleitende Teilnahme an der Praxissupervision im Bereich der Mediation (davon 3 Einheiten Einzelsupervisionen) | 26 |
 | Gesamtsumme | 365 |
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049506)
 
 ## Anl. 2 ZivMediat-AV
 **Anlage 2**
@@ -92,7 +92,7 @@ Version since 2004-01-23
 | 4. Fallarbeit | 6 |
 | 5. begleitende Teilnahme an der Praxissupervision im Bereich der Mediation (davon 3 Einheiten Einzelsupervisionen) | 16 |
 | Gesamtsumme | 220 |
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049507)
 
 ## Anl. 3 ZivMediat-AV
 **Anlage 3**
@@ -117,7 +117,7 @@ Version since 2004-01-23
 | 5. begleitende Teilnahme an der Praxissupervision im Bereich der Mediation (davon 3 Einheiten Einzelsupervisionen) | 16 |
 | Gesamtsumme | 220 *) |
 *) Für Ziviltechniker zusätzlich 8 Mindesteinheiten
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049508)
 
 ## Anl. 4 ZivMediat-AV
 **Anlage 4**
@@ -141,7 +141,7 @@ Version since 2004-01-23
 | 4. Fallarbeit | 6 |
 | 5. begleitende Teilnahme an der Praxissupervision im Bereich der Mediation (davon 3 Einheiten Einzelsupervisionen) | 16 |
 | Gesamtsumme | 220 |
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049509)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

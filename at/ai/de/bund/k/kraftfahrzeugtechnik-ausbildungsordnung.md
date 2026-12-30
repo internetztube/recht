@@ -7,8 +7,8 @@ Ordinance, first published BGBl. II Nr. 408/2008. [in force today (official)](ht
 Open the part you need:
 
 - [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung/1.md): Lehrberuf Kraftfahrzeugtechnik · Berufsprofil
-- [§ 3 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Kraftfahrzeugtechnik · Mechanische Technologie · Angewandte Mathematik
-- [§ 9 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung/3.md): Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · Übergangsbestimmungen · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Inkrafttreten
+- [§ 3 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Kraftfahrzeugtechnik · Mechanische Technologie
+- [§ 8 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung/3.md): Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · Übergangsbestimmungen · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

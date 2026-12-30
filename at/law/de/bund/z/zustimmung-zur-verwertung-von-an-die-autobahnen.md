@@ -4,6 +4,8 @@ short: "Zustimmung zur Verwertung von an die Autobahnen- und Schnellstraßen-Fin
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 75/2014"
 source_id: "20008967"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008967"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 67/2021. [in force today (official)](ht
 ## § 1 VPG
 **Ziel**
 § 1. Durch dieses Bundesgesetz wird die Richtlinie (EU) 2018/958 über eine Verhältnismäßigkeitsprüfung vor Erlass neuer Berufsreglementierungen, ABl. Nr. L 173 vom 9.7.2018 S. 25, in österreichisches Recht umgesetzt.
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232559)
 
 ## § 2 VPG
 **Gegenstand und Anwendungsbereich**
@@ -15,7 +15,7 @@ Version since 2021-04-14
 - 1. die den Zugang zu reglementierten Berufen oder deren Ausübung nicht beschränken, einschließlich redaktioneller Änderungen oder technischer Anpassungen des Inhalts von Ausbildungsgängen oder der Aktualisierung von Ausbildungsvorschriften,
 - 2. die reglementierte Berufe betreffen, für die in einem gesonderten Rechtsakt der Europäischen Union spezifische Anforderungen an einen bestimmten Beruf festgelegt sind, soweit dieser Rechtsakt den Mitgliedstaaten keine Wahl der genauen Art und Weise der Umsetzung dieser Anforderungen lässt oder
 - 3. für die in einem gesonderten bundesgesetzlichen Rechtsakt die Richtlinie (EU) 2018/958 in innerstaatliches Recht umgesetzt ist.
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232560)
 
 ## § 3 VPG
 **Grundsätze der Verhältnismäßigkeit und Nichtdiskriminierung**
@@ -23,14 +23,14 @@ Version since 2021-04-14
 - 1. sie müssen für die Verwirklichung des angestrebten Ziels geeignet sein und dürfen nicht über das zur Erreichung dieses Ziels erforderliche Maß hinaus gehen (Grundsatz der Verhältnismäßigkeit);
 - 2. sie dürfen in Bezug auf Berufsangehörige, die dem Recht der Europäischen Union unterliegen, weder eine direkte noch eine indirekte Diskriminierung aufgrund der Staatsangehörigkeit oder des Wohnsitzes enthalten (Grundsatz der Nichtdiskriminierung).
 (2) Zur Sicherstellung der Einhaltung dieser Grundsätze ist vor der Erlassung neuer oder geänderter Rechtsvorschriften gemäß § 2 Abs. 1 eine Verhältnismäßigkeitsprüfung nach den Bestimmungen dieses Bundesgesetzes durchzuführen.
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232561)
 
 ## § 4 VPG
 **Verpflichtete Organe**
 § 4. (1) Die Verhältnismäßigkeitsprüfung ist von dem jeweils zuständigen Bundesminister, der jeweils zuständigen Bundesministerin bzw. der gegebenenfalls zuständigen Bundesregierung vor Erlassung einer Verordnung oder der Einbringung eines Gesetzesantrags in den Nationalrat durchzuführen. Wenn Gesetzesvorschläge von der Bundesregierung gemäß Art. 41 Abs. 1 BVG als Regierungsvorlagen dem Nationalrat zur parlamentarischen Behandlung vorgelegt werden, hat das zuständige Organ die Verhältnismäßigkeitsprüfung bereits vor Einbringung in den Ministerrat durchzuführen.
 (2) (Verfassungsbestimmung) Bei Gesetzesvorschlägen gemäß Art. 41 Abs. 1 und 2 BVG mit Ausnahme von Regierungsvorlagen, hinsichtlich derer bereits eine Verhältnismäßigkeitsprüfung gemäß Abs. 1 durchgeführt wurde und die im Nationalrat nicht geändert werden, obliegt die Durchführung der Verhältnismäßigkeitsprüfung dem Präsidenten bzw. der Präsidentin des Nationalrates nach Maßgabe des Bundesgesetzes über die Geschäftsordnung des Nationalrates. Der Präsident bzw. die Präsidentin des Nationalrates kann dabei das jeweils sachlich zuständige Bundesministerium beiziehen. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
 (3) Sind andere Organe als der Nationalrat, eine Bundesministerin, ein Bundesminister oder die Bundesregierung ermächtigt, Rechtsvorschriften gemäß § 2 Abs. 1 zu erlassen, so obliegt ihnen die Durchführung der Verhältnismäßigkeitsprüfung.
-Version since 2023-06-15 (BGBl. I Nr. 56/2023)
+Version since 2023-06-15 (BGBl. I Nr. 56/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253078)
 
 ## § 5 VPG
 **Anforderungen an die Verhältnismäßigkeitsprüfung**
@@ -38,7 +38,7 @@ Version since 2023-06-15 (BGBl. I Nr. 56/2023)
 (2) Jede Vorschrift im Sinne des § 2 Abs. 1 ist so ausführlich zu erläutern, dass eine Bewertung der Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit ermöglicht wird.
 (3) Die Gründe für die Beurteilung einer Vorschrift im Sinne des § 2 Abs. 1 als gerechtfertigt und verhältnismäßig müssen durch qualitative und, soweit möglich und relevant, quantitative Elemente substantiiert werden.
 (4) Bei der Durchführung der Verhältnismäßigkeitsprüfung ist auf Relevanz, auf inhaltliche Konsistenz, auf Verständlichkeit, auf Nachvollziehbarkeit, auf Vergleichbarkeit und auf Überprüfbarkeit zu achten.
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232563)
 
 ## § 6 VPG
 **Inhalt der Verhältnismäßigkeitsprüfung**
@@ -52,24 +52,24 @@ Version since 2021-04-14
 - 7. spezifische Anforderungen an die vorübergehende Erbringung von Dienstleistungen;
 - 8. Nichtdiskriminierung im Sinne des § 3 Abs. 1 Z 2.
 (2) Die Verhältnismäßigkeitsprüfung ist unter Berücksichtigung der in § 5 festgelegten Anforderungen nach dem in der Anlage angeführten Prüfschema durchzuführen.
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232564)
 
 ## § 7 VPG
 **Begutachtungsverfahren**
 § 7. Die verpflichteten Organe im Sinne des § 4 Abs. 1 und 3 haben den Entwurf der Rechtsvorschriften gemäß § 2 Abs. 1 einschließlich der Erläuterungen und der Verhältnismäßigkeitsprüfung gemäß § 6 vor der Erlassung einem allgemeinen Begutachtungsverfahren zu unterziehen. Der Entwurf samt Erläuterungen und Verhältnismäßigkeitsprüfung ist im Rahmen des Begutachtungsverfahrens für jedermann zugänglich zu veröffentlichen und es ist eine allgemeine Möglichkeit zur Stellungnahme zu geben.
-Version since 2023-06-15 (BGBl. I Nr. 56/2023)
+Version since 2023-06-15 (BGBl. I Nr. 56/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253079)
 
 ## § 8 VPG
 **Überwachung**
 § 8. (1) Nach der Erlassung von Vorschriften gemäß § 2 Abs. 1 haben die verpflichteten Organe im Sinne des § 4 Abs. 1 und 3 deren Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit im Sinne des § 3 Abs. 1 Z 1 zu überwachen sowie Entwicklungen, die nach der Erlassung der betreffenden Vorschriften eingetreten sind, Rechnung zu tragen. Im Falle des § 4 Abs. 2 obliegt dies dem Bundesminister bzw. der Bundesministerin, in dessen bzw. deren Wirkungsbereich die jeweilige Angelegenheit nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, oder nach besonderen Vollziehungsvorschriften in den Materiengesetzen fällt.
 (2) Bei der Überwachung gemäß Abs. 1 ist auf Relevanz, auf inhaltliche Konsistenz, auf Verständlichkeit, auf Nachvollziehbarkeit, auf Vergleichbarkeit und auf Überprüfbarkeit zu achten.
-Version since 2023-06-15 (BGBl. I Nr. 56/2023)
+Version since 2023-06-15 (BGBl. I Nr. 56/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253080)
 
 ## § 9 VPG
 **Vollziehung**
 § 9. (1) Mit der Vollziehung dieses Bundesgesetzes ist der oder die nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, bzw. der oder die nach besonderen Vollziehungsvorschriften in den Materiengesetzen jeweils zuständige Bundesminister oder jeweils zuständige Bundesministerin oder gegebenenfalls die Bundesregierung betraut.
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 4 Abs. 2 ist der Präsident bzw. die Präsidentin des Nationalrates betraut.
-Version since 2023-06-15 (BGBl. I Nr. 56/2023)
+Version since 2023-06-15 (BGBl. I Nr. 56/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253081)
 
 ## § 10 VPG
 **Inkrafttreten**
@@ -77,7 +77,7 @@ Version since 2023-06-15 (BGBl. I Nr. 56/2023)
 (2) In der Fassung des Bundesgesetzes BGBl. I Nr. 56/2023 treten in Kraft:
 - 1. § 4 Abs. 3, § 7, § 8 Abs. 1 und § 9 Abs. 1 mit 15. Juni 2023;
 - 2. (Verfassungsbestimmung) § 4 Abs. 2 und § 9 Abs. 2 mit 15. Juni 2023.
-Version since 2023-06-15 (BGBl. I Nr. 56/2023)
+Version since 2023-06-15 (BGBl. I Nr. 56/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253082)
 
 ## Anl. 1 VPG
 **Anlage (zu § 6)**
@@ -145,7 +145,7 @@ Wie ist der Grundsatz der Verhältnismäßigkeit im Hinblick auf spezifische Anf
   - d. sonstige Anforderungen.
 **8. Nichtdiskriminierung**
 Bewirkt die Regelung eine direkte oder indirekte Ungleichbehandlung aufgrund der Staatsangehörigkeit oder des Wohnsitzes, wenn ja, aus welchen Gründen ist eine solche Ungleichbehandlung gerechtfertigt?
-Version since 2021-04-14
+Version since 2021-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232569)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

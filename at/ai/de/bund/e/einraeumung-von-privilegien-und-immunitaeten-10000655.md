@@ -33,11 +33,11 @@ Auf Grund der in Z 1 genannten Umsatzsteuerbefreiung tritt gemäß § 12 Abs. 3 
 - 1. der Gegenstände, die vom Institut für seine amtliche Tätigkeit ein- oder ausgeführt werden,
 - 2. der Dienstfahrzeuge und Ersatzteile für diese, die für das Institut eingeführt werden, soweit sie für die amtliche Tätigkeit benötigt werden.
 Die bei der Einfuhr unerhoben gebliebenen Abgaben sind zu entrichten, wenn die nach Z 1 und 2 abgabenfrei eingeführten Gegenstände vom Institut vor Ablauf von zwei Jahren nach der Abfertigung zum freien Verkehr im Zollgebiet an andere Personen überlassen oder übertragen werden. Für Gegenstände, die nicht im Eigentum des Instituts stehen, besteht die Abgabenfreiheit nur so lange, als diese im Gebrauch des Instituts stehen.
-Version since 1979-01-01
+Version since 1979-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009357)
 
 ## § 2 Einräumung von Privilegien und Immunitäten
 § 2. Die vom Institut errichteten und für seine amtlichen Zwecke bestimmten Fonds und Stiftungen genießen die gleichen Privilegien und Immunitäten wie das Institut, soweit deren Betätigung nicht über den Rahmen einer bloßen Vermögensverwaltung hinausgeht.
-Version since 1979-01-01
+Version since 1979-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009358)
 
 ## § 3 Einräumung von Privilegien und Immunitäten
 § 3. Den Bediensteten des Instituts werden die folgenden Privilegien und Immunitäten gewährt:
@@ -52,13 +52,13 @@ Version since 1979-01-01
 - 1. Bei ihrem ersten Dienstantritt ihre Einrichtungsgegenstände und persönliche Habe in einem oder in mehreren getrennten Transporten und innerhalb von sechs Monaten die notwendigen Ergänzungen;
 - 2. alle vier Jahre ein Kraftwagen.
 (9) Befreiung von Steuern und sonstigen Abgaben sowie von wirtschaftlichen Einfuhrverboten und -beschränkungen bei der Einfuhr beschränkter Mengen bestimmter Artikel, die zum persönlichen Gebrauch und Verbrauch, jedoch nicht für Geschenk- oder Verkaufszwecke bestimmt sind; die Einfuhr dieser Waren erfolgt nicht durch die Bediensteten, sondern es können die Bediensteten mit Zustimmung des Bundesministers für Finanzen Zugang zu einem der in Wien bestehenden “Commissaries” erhalten; die Zustimmung kann insbesondere an die Bedingung geknüpft werden, daß für die Bediensteten des Instituts sinngemäß die gleichen Beschränkungen, Richtlinien und Vorschriften für den Zugang zum “Commissary” gelten wie für Angestellte der Organisation, die das “Commissary” eingerichtet hat.
-Version since 1980-01-01
+Version since 1980-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009359)
 
 ## § 4 Einräumung von Privilegien und Immunitäten
 § 4. (1) Vorbehaltlich der Abs. 2 und 3 tritt diese Verordnung mit 1. Jänner 1979 in Kraft.
 (2) § 3 Abs. 3 tritt mit 1. Jänner 1980 in Kraft.
 (3) Die in § 1 Abs. 1 Z 1 bis 6 und Abs. 3 Z 1 vorgesehenen Befreiungen werden rückwirkend ab 1. Jänner 1973 gewährt.
-Version since 1979-01-01
+Version since 1979-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009360)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 373/1988"
 source_id: "10011747"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011747"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

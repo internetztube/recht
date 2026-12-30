@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 651/1989. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/1.md): Abschnitt 1 · Abschnitt 1a · Abschnitt 2 · Teilung der Karenz zwischen Vater und Mutter · Aufgeschobene Karenz
-- [§ 5 to § 7d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/2.md): Karenz des Adoptiv- oder Pflegevaters · Karenz bei Verhinderung des anderen Elternteils · Kündigungs- und Entlassungsschutz bei Karenz · Recht auf Information · Beschäftigung während der Karenz · Anwendung sonstiger Bestimmungen des Mutterschutzgesetzes · Abla …
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/1.md): Abschnitt 1 · Abschnitt 1a · Abschnitt 2 · Teilung der Karenz zwischen Vater und Mutter
+- [§ 4 to § 7d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/2.md): Aufgeschobene Karenz · Karenz des Adoptiv- oder Pflegevaters · Karenz bei Verhinderung des anderen Elternteils · Kündigungs- und Entlassungsschutz bei Karenz · Recht auf Information · Beschäftigung während der Karenz · Anwendung sonstiger Bestimmungen des Mutt …
 - [§ 8 to § 8c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/3.md): Abschnitt 3 · Vereinbarte Teilzeitbeschäftigung · Gemeinsame Bestimmungen zur Teilzeitbeschäftigung · Verfahren beim Anspruch auf Teilzeitbeschäftigung
 - [§ 8d to § 9a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/4.md): Verfahren bei der vereinbarten Teilzeitbeschäftigung · Karenz an Stelle von Teilzeitbeschäftigung · Kündigungs- und Entlassungsschutz bei einer Teilzeitbeschäftigung · Teilzeitbeschäftigung des Adoptiv- oder Pflegevaters · Änderung der Lage der Arbeitszeit · A …
 - [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkg/5.md): Abschnitt 5 · Abschnitt 6 · Unabdingbarkeit · Übergangsbestimmungen · Übergangsbestimmungen (Option) für Geburten nach dem 30. Juni 2000, jedoch vor dem 1. Jänner 2002 · Vollziehung

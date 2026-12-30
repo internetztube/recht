@@ -4,6 +4,8 @@ short: "Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronens
 type: "verordnungen"
 first_published: "BGBl. Nr. 1080/1994"
 source_id: "10010860"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010860"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

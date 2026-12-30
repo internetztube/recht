@@ -4,6 +4,8 @@ short: "Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Unga
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 38/2006"
 source_id: "20004632"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004632"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

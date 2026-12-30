@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 102/2003. [in force today (official)](ht
 - 3. Berufsbildende höhere Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt;
 - 4. Lehrabschlussprüfung im Lehrberuf Zimmerer bzw. Zimmerei;
 - 5. In den Z 1 bis 4 nicht angeführte berufsbildende Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder andere vorher erfolgreich abgeschlossene Ausbildung, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, mit vergleichbarer Schwerpunktsetzung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102664)
 Decisions (1 of 1):
 - [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: 17 5.3. Der Verwaltungsgerichtshof hat zum Vorliegen der Voraussetzung der „einschlägigen Tätigkeit“ (dort im Zusammenhang mit § 1 Abs. 3 Z 3 der Zimmermeister-Verordnung) festgehalten, dass dies fallbezogen zu beurteilen ist und eine solche fallbezogene Beurteilung im Allgemeinen - wenn sie auf einer verfahrensrechtlich einwandfreien Grundlage erfolgte und in vertretbarer Weise im Rahmen der von der Rechtsprechung entwickelte …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Zimmermeister-Verordnung%20%C2%A71)
@@ -33,7 +33,7 @@ Decisions (1 of 1):
 ## § 2 Zimmermeister-Verordnung
 **Übergangsbestimmung**
 § 2. Zeugnisse über die erfolgreich abgelegte Konzessionsprüfung für das Gewerbe der Zimmermeister, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 27. Februar 1990, BGBl. Nr. 107, in der Fassung der Kundmachung BGBl. Nr. 37/1996 über den Befähigungsnachweis für die konzessionierten Baugewerbe erworben worden sind, sowie Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung für das Zimmermeistergewerbe, die gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für die Baugewerbe (Baugewerbe-Befähigungsnachweisverordnung), BGBl. Nr. 294/1996, erworben worden sind, gelten als Zeugnisse gemäß § 1 Abs. 1 Z 2.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039128)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

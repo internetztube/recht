@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 364/2001. [in force today (official)](https
 
 ## Art. 1 Lehrplan - Kath. Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen (ausgenommen die Sonderschule für schwerstbehinderte Kinder) wurde von der Katholischen Kirche erlassen und wird hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2001-10-10
+Version since 2001-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024447)
 
 ## Anl. 1 Lehrplan - Kath. Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 **Anlage**
@@ -80,7 +80,7 @@ ICH NEHME MEIN LEBEN IN DIE HAND/ICH ERWARTE ETWAS VOM LEBEN – GOTT IST MIT MI
 | – Kirchliche Beratungsstellen kennen lernen | Der hl. Severin – Begründer eines sozialen Netzes. |
 | – Beziehungen zur eigenen Pfarre entwickeln |
 | – Freizeit gestalten – Feste feiern | Kirchenjahr |
-Version since 2001-10-10
+Version since 2001-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40024448)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -15,7 +15,7 @@ Evangelischen Pfarrgemeinde A. B. Tirol-West mit dem Sitz in 6600 Reutte, Albert
 Evangelischen Tochtergemeinde A. B. Stadl-Paura-Lambach mit dem Sitz in 4651 Stadl-Paura,
 kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 9. August 1968 Rechtspersönlichkeit des öffentlichen Rechts zu.
 - 3. Die Umwandlung (Erhebung) der Evangelischen Tochtergemeinde A. B. Wien-Lainz mit dem Sitz in 1130 Wien XIII, Jagdschloßgasse Nr. 44, der gemäß § 3 Abs. 1 des zitierten Bundesgesetzes Rechtspersönlichkeit des öffentlichen Rechts zukommt, in eine Pfarrgemeinde erlangte am 9. August 1968 auch für den staatlichen Bereich Rechtswirksamkeit.
-Version since 1968-10-04
+Version since 1968-10-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006960)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

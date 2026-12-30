@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 188/2023. [in force today (official)](ht
 ## § 1 TrMLV 2023
 **Allgemeines**
 § 1. Die Lagerung von militärischer Munition nach § 1 der Munitionslagerverordnung 2006 (MLV 2006), BGBl. II Nr. 16/2006, in Lagerobjekten und Lagerräumen militärischer Bereiche, die nicht militärische Munitionslager sind, ist nur auf Grund der Bestimmungen dieser Verordnung zulässig.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253564)
 
 ## § 2 TrMLV 2023
 **Lagerung von militärischer Munition innerhalb militärischer Bereiche, die nicht militärische Munitionslager sind**
@@ -20,7 +20,7 @@ Version since 2023-07-01
 (2) Die Lagerobjekte und Lagerräume nach Abs. 1 sind in militärischen Bereichen von anderen Bauwerken räumlich so weit entfernt anzuordnen, dass im Falle eines Zündschlages eine Gefährdung von Menschen, die sich allenfalls in den Bauwerken aufhalten, oder eine Gefährdung dieser Bauwerke entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis ausgeschlossen ist. Der Schutzabstand ist auf Grund eines sicherheitstechnischen Gutachtens im Einzelfall festzulegen. Zwischen den Lagerobjekten ist jedenfalls der nach § 5 MLV 2006 jeweils maßgebliche Schutzabstand einzuhalten.
 (3) In überschütteten Gewölben von der im § 4 Abs. 1 Z 4 in Verbindung mit Abs. 2 Z 4 MLV 2006 beschriebenen Beschaffenheit und in anderen Objekten schwerer Bauart darf militärische Munition auch anderer Art sowie in einer größeren Explosivstoffhöchstbelagsmenge gelagert werden, sofern die Vorkehrungen nach Abs. 2 getroffen werden. Diese Vorkehrungen sind insoweit durch zusätzliche Sicherheitsvorkehrungen zu ergänzen, als dies notwendig ist, um eine Gefährdung von Menschen oder Sachen entsprechend dem jeweiligen Stand der technischen und militärischen Erkenntnisse in Wissenschaft und Praxis auszuschließen.
 (4) Bei der Errichtung, Herstellung, Instandsetzung und dem Betrieb ortsfester elektrischer Anlagen in oder bei den Lagerobjekten und Lagerräumen nach Abs. 1 sind die §§ 20 Abs. 3, 22 Abs. 2 und 23 MLV 2006 anzuwenden.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253565)
 
 ## § 3 TrMLV 2023
 **Lagerung von Munition in Wohnobjekten militärischer Bereiche**
@@ -32,35 +32,35 @@ Version since 2023-07-01
 - 4. Maschinenräume.
 (3) Die Lagerräume sind außerhalb des Einganges deutlich sichtbar mit dem für die eingelagerte Munitionsgefahrenklasse entsprechenden Hinweisschild zu kennzeichnen. Die Lagerräume haben aus hochbrandhemmenden Umfassungswänden zu bestehen und sind mit brandhemmenden Türen und Fenstern auszustatten. Die Fußböden haben aus nicht brennbarem Material zu bestehen. In den Lagerräumen darf sich kein Kaminanschluss befinden. Die Türen haben nach außen aufzuschlagen. Für die Verglasung von Fenstern ist mattiertes Glas zu verwenden. Fenster und Türen sind durch geeignete Vorrichtungen gegen Einbruch zu sichern.
 (4) In den Lagerräumen darf militärische Munition nur in verschlossener Transportverpackung gelagert werden. Zündmittel sind so weit wie möglich von anderer militärischer Munition in versperrbaren Behältern zu lagern. Die Lagerung anderer Stoffe oder Gegenstände in den Lagerräumen ist verboten. § 2 Abs. 4 ist anzuwenden.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253566)
 
 ## § 4 TrMLV 2023
 **Bereitstellungsmöglichkeiten**
 § 4. In Ermangelung von Möglichkeiten der Lagerung ist in unbewohnten Gebäuden (Objekten) militärischer Bereiche, die nicht militärische Munitionslager sind, eine Bereitstellung nach § 3 Abs. 3 MunLG 2003 zulässig. Eine Bereitstellung in diesen Objekten ist zulässig, sofern
 - 1. diese Gebäude hinsichtlich ihrer bautechnischen Beschaffenheit den im § 4 Abs. 1 Z 1 in Verbindung mit Abs. 2 Z 1 MLV 2006 beschriebenen Bauwerken vergleichbar sind oder durch zusätzliche Sicherheitsvorkehrungen sicherheitstechnisch angeglichen werden und
 - 2. durch eine auf die bautechnische Beschaffenheit dieser Objekte und allfällige zusätzliche Sicherheitsvorkehrungen Bedacht nehmende Beschränkung der bereitzustellenden militärischen Munition nach Art und Menge eine Gefährdung von Menschen oder Sachen außerhalb dieser Gebäude ausgeschlossen ist.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253567)
 
 ## § 5 TrMLV 2023
 **Brandschutz**
 § 5. In der Nähe des Einganges zu Lagerobjekten und Lagerräumen nach den §§ 2 und 3 sowie Objekten nach § 4, die nach den Bestimmungen dieser Verordnung zur Lagerung oder Bereitstellung militärischer Munition benützt werden, sind an gut sichtbarer und leicht zugänglicher Stelle geeignete Mittel der ersten Löschhilfe bereitzustellen und deutlich zu kennzeichnen.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253568)
 
 ## § 6 TrMLV 2023
 **Überprüfung**
 § 6. Lagerobjekte und Lagerräume nach den §§ 2 und 3 sowie Objekte nach § 4 sind vor der erstmaligen Inbetriebnahme und darüber hinaus alle drei Jahre auf ihren sicheren Zustand besonders zu überprüfen (Abnahmeprüfung, wiederkehrende Prüfung). Abweichend zur genannten Frist kann auf Grund erhöhten Gefahrenpotentials bei der Zulassung der Lagerobjekte und Lagerräume eine kürzere Frist zur Überprüfung festgelegt werden.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253569)
 
 ## § 7 TrMLV 2023
 **Übergangsbestimmungen**
 § 7. Alle noch in militärischer Nutzung stehenden Objekte, Munitionskästen und Räume nach der Verordnung des Bundesministeriums für Landesverteidigung vom 24. Juni 1968 über die Munitionslagerung in militärischen Anlagen, die nicht militärische Munitionslager sind, BGBl. Nr. 251/1968, sowie nach der Truppenmunitionslagerungsverordnung (TrpMV), BGBl. II Nr. 151/2002, gelten als nach dieser Verordnung errichtet.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253570)
 
 ## § 8 TrMLV 2023
 **In- und Außerkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. Juli 2023 in Kraft.
 (2) Mit Ablauf des 30. Juni 2023 tritt die Truppenmunitionslagerungsverordnung (TrpMV), BGBl. II Nr. 151/2002, außer Kraft.
-Version since 2023-07-01
+Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253571)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

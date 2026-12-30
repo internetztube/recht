@@ -4,6 +4,8 @@ short: "Pensionsregelungen von Kreditinstituten, die der Kontrolle des Rechnungs
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 46/2014"
 source_id: "20008893"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008893"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

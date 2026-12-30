@@ -5,7 +5,7 @@ Notice, first published BGBl. Nr. 309/1974. [in force today (official)](https://
 ## Art. 1 Hoheitszeichen – Großbritannien
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf das britische Hoheitszeichen „Auszeichnung der Königin für die Industrie“, dessen zwei Darstellungen im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, Anwendung findet.
 Durch diese Kundmachung wird die Kundmachung des Bundesministers für Handel, Gewerbe und Industrie vom 18. Feber 1972, BGBl. Nr. 181, betreffend staatliche Hoheitszeichen des Vereinigten Königreiches von Großbritannien und Nordirland nicht berührt.
-Version since 1974-06-07
+Version since 1974-06-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12029464)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

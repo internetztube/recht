@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 417/2005. [in force today (official)](ht
 ## § 1 Schleusenaufsichtsverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Schleusenaufsichten bei den Schleusen der Staustufen der Wasserstraße Donau gemäß § 11.02 Z 3 der Wasserstraßen-Verkehrsordnung, BGBl. II Nr. 31/2019.
-Version since 2019-02-01 (BGBl. II Nr. 32/2019)
+Version since 2019-02-01 (BGBl. II Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212973)
 
 ## § 2 Schleusenaufsichtsverordnung
 **Schifffahrtspolizeiliche Aufgaben im Rahmen der Schleusenaufsicht**
@@ -16,14 +16,14 @@ Version since 2019-02-01 (BGBl. II Nr. 32/2019)
 (4) Die Schleusenaufsichten sind ermächtigt, bei Vorliegen eines dringenden Verdachts einer Verwaltungsübertretung auf Grund eigener dienstlicher Wahrnehmung sowie auf Weisung der Schifffahrtsaufsicht die für die Einleitung eines Verwaltungsstrafverfahrens erforderlichen Daten von Schiffsführern und Besatzungsmitgliedern aufzunehmen und die Einhaltung der Vorschriften betreffend die Mindestbesatzung einschließlich der Ruhezeiten zu kontrollieren.
 (5) Die Schleusenaufsichten sind verpflichtet, auf Weisung der Schifffahrtsaufsicht die Erfüllung von schifffahrtspolizeilichen Anordnungen zu überprüfen.
 (6) Die Schleusenaufsichten sind mit der Kontrolle von Schifferdienstbüchern und der Eintragung von Kontrollvermerken gemäß § 6 Abs. 2 der Schiffsbesatzungsverordnung,, beauftragt.
-Version since 2019-02-01 (BGBl. II Nr. 32/2019)
+Version since 2019-02-01 (BGBl. II Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212974)
 
 ## § 3 Schleusenaufsichtsverordnung
 **Erteilung von Anordnungen**
 § 3. (1) Die Schleusenaufsichten sind in Wahrnehmung ihrer Aufgaben berechtigt, den Schiffsführern, anderen an Bord von Fahrzeugen oder Schwimmkörpern befindlichen Personen, Personen, unter deren Obhut Fahrzeuge, Schwimmkörper, Schifffahrtsanlagen oder schwimmende Anlagen gestellt sind, Benützern von Schifffahrtsanlagen oder schwimmenden Anlagen oder anderen Benützern der Wasserstraße oder ihrer Ufer für den Einzelfall Anordnungen zu erteilen. Derartige Anordnungen können insbesondere getroffen werden, wenn es die Sicherheit der Schifffahrt oder von Personen, die Flüssigkeit des Verkehrs, die Ordnung an Bord oder beim Stillliegen oder die Überwachung der Einhaltung der oben genannten Verwaltungsvorschriften erfordern. Diese Anordnungen dürfen, wenn es die Sicherheit der Schifffahrt oder von Personen erfordert, von den Bestimmungen der Wasserstraßen-Verkehrsordnung abweichen; sie können auch durch Zeigen geeigneter Schifffahrtszeichen gegeben werden.
 (2) Die Schleusenaufsichten sind verpflichtet, Fahrbefehle gemäß § 23 Abs. 3 des Schifffahrtsgesetzes auszuhändigen.
 (3) Die Schleusenaufsichten sind verpflichtet, auf Weisung der Schifffahrtsaufsicht schifffahrtspolizeiliche Anordnungen an die Schiffsführer schriftlich, mündlich, fernmündlich, über UKW-Schiffsfunk oder über Binnenschifffahrts-Informationsdienste weiterzuleiten.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072037)
 
 ## § 4 Schleusenaufsichtsverordnung
 **Regelung der Schifffahrt**
@@ -39,27 +39,27 @@ Version since 2005-12-16
 - 4. die Überwachung der Schiffsausrüstung sowie Funktion von Schiffstranspondern,
 - 5. die Veranlassung der Aufnahme nautisch relevanter Informationen in das Binnenschifffahrtsinformationssystem DoRIS.
 (7) Die Schleusenaufsichten sind verpflichtet, bei Verdacht auf zu geringe Fahrwassertiefe im Schleusenbereich die für die Fahrwassererhaltung zuständigen Organe der via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H. und die zuständige Schifffahrtsaufsicht zu verständigen.
-Version since 2019-02-01 (BGBl. II Nr. 32/2019)
+Version since 2019-02-01 (BGBl. II Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212975)
 
 ## § 5 Schleusenaufsichtsverordnung
 **Hilfeleistung für beschädigte Fahrzeuge**
 § 5. (1) Die Schleusenaufsichten sind verpflichtet, Informationen über Unfälle unverzüglich telefonisch und bei Bedarf schriftlich an die zuständige Schifffahrtsaufsicht weiterzuleiten.
 (2) Die Schleusenaufsichten sind verpflichtet, die Schifffahrtsaufsicht bei der Hilfeleistung für beschädigte Fahrzeuge gemäß § 38 Abs. 4 des Schifffahrtsgesetzes so gut wie möglich zu unterstützen.
 (3) Die Schleusenaufsichten, ausgenommen die Schleuse Nussdorf, sind verpflichtet, Meldungen über die Beförderung gefährlicher Güter gemäß § 8.02 der Wasserstraßen-Verkehrsordnung entgegenzunehmen, bis zum Abschluss der gemeldeten Beförderung aufzubewahren und über Anweisung der Schifffahrtsaufsicht an diese sowie an Einsatzkräfte weiterzuleiten. Sie sind verpflichtet, die Meldungen von Fahrzeugen im grenzüberschreitenden Verkehr auf der Grundlage von bilateralen Vereinbarungen an die Nachbarstaaten weiterzuleiten.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072039)
 
 ## § 6 Schleusenaufsichtsverordnung
 **Schreiben an die Schifffahrtsaufsicht**
 § 6. (1) Die Schleusenaufsichten haben an die Schifffahrtsaufsicht gerichtete Schreiben und Anträge wie zB Anträge auf die Anerkennung von Befähigungsausweisen gemäß § 121 Abs. 1 des Schifffahrtsgesetzes entgegenzunehmen und an die Schifffahrtsaufsicht weiterzuleiten.
 (2) Die Schleusenaufsichten sind verpflichtet, Zustellungen von Schriftstücken gemäß § 43 Abs. 1 des Schifffahrtsgesetzes durchzuführen.
 (3) Die Schleusenaufsichten sind ermächtigt, Gebühren und Verwaltungsabgaben im Zusammenhang mit schifffahrtsrechtlichen Verwaltungsverfahren entgegenzunehmen und an die Schifffahrtsaufsicht weiterzuleiten.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072040)
 
 ## § 7 Schleusenaufsichtsverordnung
 **Überprüfung der Voraussetzungen gemäß § 38 Abs. 8 Schifffahrtsgesetz**
 **Prüfung der technischen Kenntnisse und Fähigkeiten (Schleusenbefragung)**
 § 7. Zur Schleusenaufsicht dürfen nur Personen eingesetzt werden, die in den technischen Grundlagen der jeweiligen Schleusenanlagen sowie in der Handhabung der Bedienungs- und Signaleinrichtungen unterwiesen wurden. Die erforderlichen Kenntnisse und Fähigkeiten sind nach einer entsprechenden Überprüfung (Schleusenbefragung) einvernehmlich vom Bundesminister für Verkehr, Innovation und Technologie und dem Verfügungsberechtigten der Schleusenanlage festzustellen.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072041)
 
 ## § 8 Schleusenaufsichtsverordnung
 **Betrauungsprüfung**
@@ -101,19 +101,19 @@ Version since 2005-12-16
 - 8. Führung von Fahrgastschiffen:
   - a) Grundkenntnisse der technischen Vorschriften für die Stabilität von Fahrgastschiffen im Fall einer Havarie, für die Schottenteilung und für die Ebene der größten Einsenkung;
   - b) Maßnahmen zum Schutz der Fahrgäste im Allgemeinen sowie insbesondere bei Evakuierung, Havarie, Kollision, Auflaufen, Brand, Explosion und anderen Panik auslösenden Situationen.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072042)
 
 ## § 9 Schleusenaufsichtsverordnung
 **Bestellung und Abberufung**
 § 9. (1) Bedienstete der Schleusenaufsicht sind auf Antrag der via donau – Österreichische Wasserstraßen-Gesellschaft m. b. H. bei Vorliegen der Voraussetzungen gemäß § 38 Abs. 8 des Schifffahrtsgesetzes, des § 7 sowie eines Zeugnisses für den Schiffsfunkdienst vom Bundesminister für Verkehr, Innovation und Technologie mit Bescheid zu bestellen, auf ihre Dienstpflichten zu vereidigen und mit dem Dienstausweis gemäß Anhang 8 der Wasserstraßen-Verkehrsordnung sowie dem Dienstabzeichen gemäß Anhang 9 leg. cit. zu versehen. Die Bestellung kann für eine oder mehrere Schleusenanlagen erfolgen. Die Bestellung ist – soweit noch keine Betrauungsprüfung abgelegt wurde – auf zwei Jahre ab erfolgreicher Ablegung der ersten Schleusenbefragung zu befristen.
 (2) Die Bestellung ist zu widerrufen, wenn Umstände eintreten, die der Ausübung des Dienstes abträglich sind. Dies ist insbesondere der Fall, wenn das Dienstverhältnis aufgelöst wird oder Bestellungserfordernisse nicht mehr erfüllt werden. Dienstausweis und Dienstabzeichen sind im Falle eines Widerrufs sowie im Falle des Erlöschens der Bestellung zurückzustellen; der Bedienstete darf daher nicht weiter in der Schleusenaufsicht eingesetzt werden.
-Version since 2019-02-01 (BGBl. II Nr. 32/2019)
+Version since 2019-02-01 (BGBl. II Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212976)
 
 ## § 10 Schleusenaufsichtsverordnung
 **Übergangsbestimmungen**
 § 10. (1) Die Erfordernisse des § 38 Abs. 8 Z 1, 2 und 4 des Schifffahrtsgesetzes gelten bei Bediensteten, die gemäß § 22 Abs. 3 oder § 23 Abs. 2 des Wasserstraßengesetzes, BGBl. I Nr. 177/2004, zur dauernden Dienstleistung zugewiesen wurden, als erfüllt.
 (2) Hinsichtlich der Schleuse Nussdorf gelten die Erfordernisse des § 38 Abs. 8 Z 1, 2 und 4 des Schifffahrtsgesetzes bei denjenigen Bediensteten als erfüllt, die gemäß § 22 Abs. 1 oder § 23 Abs. 1 des Wasserstraßengesetzes zur dauernden Dienstleistung zugewiesen wurden, soweit sie am Tag vor dem In-Kraft-Treten des Wasserstraßengesetzes zum überwiegenden Teil mit Angelegenheiten der Verkehrsregelung bei der Schleuse Nussdorf befasst waren.
-Version since 2005-12-16
+Version since 2005-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40072044)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,11 +14,11 @@ Ordinance, first published BGBl. II Nr. 156/2023. [in force today (official)](ht
 - 7. Luftfahrzeuge und Schiffe, sofern diese direkt mit fossiler Energie betrieben werden können.
 - 8. Selbstfahrende Arbeitsmaschinen und nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte (Non Road Mobile Machinery), sofern diese direkt mit fossiler Energie betrieben werden können. Ausgenommen sind Maschinen und Geräte, die dem Umschlag vom Verkehrsträger Straße auf die Schiene dienen und im Rahmen des „Programms für die Unterstützung des Ausbaus von Anschlussbahnen sowie Umschlagsanlagen des Intermodalen Verkehrs“, SA. 104987 (2022/N), oder im Rahmen des „Investitionsförderprogramms Kombinierter Güterverkehr“, SA. 60132 (2021/N), gefördert werden; für diese kann ein Investitionsfreibetrag in Höhe von 10% im Sinne des § 11 EStG 1988 geltend gemacht werden.
 - 9. Nicht-kranbare Sattelanhänger.
-Version since 2023-05-25
+Version since 2023-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253071)
 
 ## § 2 Fossile Energieträger-Anlagen-VO
 § 2. Diese Verordnung ist erstmalig auf nach dem 31. Dezember 2022 angeschaffte oder hergestellte Wirtschaftsgüter anzuwenden.
-Version since 2023-05-25
+Version since 2023-05-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253072)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

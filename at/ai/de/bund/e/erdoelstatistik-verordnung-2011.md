@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 226/2011. [in force today (official)](ht
 
 ## § 1 Erdölstatistik-Verordnung 2011
 § 1. Der Bundesminister für Wirtschaft, Familie und Jugend hat zum Zwecke einer marktorientierten Erfassung der Versorgung mit Erdöl, Erdölprodukten und Biokraftstoffen laufend statistische Erhebungen für das gesamte Bundesgebiet durchzuführen.
-Version since 2011-07-22
+Version since 2011-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130188)
 
 ## § 2 Erdölstatistik-Verordnung 2011
 § 2. (1) Im Sinne dieser Verordnung fallen unter den Begriff „Erdöl, Erdölprodukte und Biokraftstoffe“ folgende Produkte:
@@ -38,7 +38,7 @@ Version since 2011-07-22
   - h) „Biowasserstoff“, das ist ein aus Biomasse und/oder biologisch abbaubaren Teilen von Abfällen hergestellter Wasserstoff;
   - i) „Reines Pflanzenöl“, das ist ein durch Auspressen, Extraktion oder vergleichbare Verfahren aus Ölsaaten gewonnenes, chemisch unverändertes Öl in roher oder raffinierter Form;
   - j) „Superethanol E 85“, das sind in einem Steuerlager gemäß § 25 Abs. 2 des Mineralölsteuergesetzes 1995 hergestellte Gemische, die im Zeitraum vom 1. Oktober bis zum 31. März (Winterhalbjahr) einen Gehalt an Bioethanol von mindestens 65% und höchstens 75% vol und im Zeitraum vom 1. April bis zum 30. September (Sommerhalbjahr) von mindestens 75% und höchstens 85% vol aufweisen.
-Version since 2014-12-17 (BGBl. II Nr. 352/2014)
+Version since 2014-12-17 (BGBl. II Nr. 352/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167414)
 
 ## § 3 Erdölstatistik-Verordnung 2011
 § 3. Die Erhebungen werden durchgeführt:
@@ -46,7 +46,7 @@ Version since 2014-12-17 (BGBl. II Nr. 352/2014)
 - 2. als monatliche Erhebungen über den Wert von Erdöl, Erdölprodukten und Biokraftstoffen, die von einem anderen EU-Mitgliedstaat nach Österreich oder von Österreich in einen anderen EU-Mitgliedstaat verbracht oder von einem Drittland eingeführt oder in ein Drittland (§ 3 Abs. 1 Z 2 des Erdölbevorratungsgesetzes 2012, BGBl. I Nr. 78/2012 (EBG 2012)) ausgeführt wurden. Dabei ist der Grenzwert anzugeben. Der Grenzwert ist in Euro je Tonne anzugeben. Grenzwert im Sinne dieser Verordnung ist jener statistische Wert, der den der statistischen Erhebung unterliegenden Waren zum Zeitpunkt der Verbringung von einem EU-Mitgliedstaat in das Bundesgebiet mit Ausnahme des Gebietes der Gemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) bzw. der Einfuhr von einem Drittland oder zum Zeitpunkt der Verbringung aus dem Bundesgebiet mit Ausnahme des Gebietes der Gemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) in einen EU-Mitgliedstaat bzw. der Ausfuhr in ein Drittland zukommt;
 - 3. als monatliche Erhebung über die Ursprungsländer oder Ursprungsmitgliedstaaten und die Bestimmungsländer oder Bestimmungsmitgliedstaaten der jeweiligen Mengen. Ist das Ursprungsland oder der Ursprungsmitgliedstaat nicht bekannt, so hat der Meldepflichtige das Versendungsland oder den Versendungsmitgliedstaat anzugeben. Ist das Bestimmungsland oder der Bestimmungsmitgliedstaat nicht bekannt, so hat der Meldepflichtige das Drittland oder den EU-Mitgliedstaat anzugeben, das oder der das letzte bekannte Ziel der Versendung bildet;
 - 4. als jährliche Erhebung über die Betriebseinrichtungen (Lagerkapazitäten).
-Version since 2014-12-17 (BGBl. II Nr. 352/2014)
+Version since 2014-12-17 (BGBl. II Nr. 352/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167415)
 
 ## § 4 Erdölstatistik-Verordnung 2011
 § 4. (1) Zur Meldung sind alle Unternehmen verpflichtet,
@@ -59,14 +59,14 @@ und gemäß § 3 Abs. 1 Z 7 EBG 2012 Importeur sind oder gemäß § 4 Abs. 1 zwe
   - b) auf deren Rechnung Waren gemäß § 2 aus dem Bundesgebiet – mit Ausnahme der Gemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) – in einen EU-Mitgliedstaat verbracht werden. Kommt der Verbringer der Ware seiner Meldepflicht nicht nach, ist der Versender meldepflichtig;
 - 5. deren vorwiegender Unternehmenszweck die Lagerhaltung von Waren gemäß § 2 ist.
 (2) Die Meldepflicht wird jeden Monat von neuem begründet und endet bei Wegfall der gemäß Abs. 1 maßgebenden Umstände am Ende des jeweiligen Kalenderjahres.
-Version since 2014-12-17 (BGBl. II Nr. 352/2014)
+Version since 2014-12-17 (BGBl. II Nr. 352/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167416)
 
 ## § 5 Erdölstatistik-Verordnung 2011
 § 5. Die Meldungen sind bis zum 20. des dem Berichtszeitraum folgenden Monats dem Bundesministerium für Wirtschaft, Familie und Jugend zu erstatten und können wie folgt vorgenommen werden:
 - 1. auf den, vom Bundesministerium für Wirtschaft, Familie und Jugend aufgelegten und den meldepflichtigen Betrieben kostenlos zugesandten Formblättern;
 - 2. mit den, vom Bundesministerium für Wirtschaft, Familie und Jugend kostenlos in elektronischem Format zur Verfügung gestellten Vorlagen oder
 - 3. im Wege einer Online-Datenübermittlung.
-Version since 2011-07-22
+Version since 2011-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130192)
 
 ## § 6 Erdölstatistik-Verordnung 2011
 § 6. (1) Die im Rahmen der Erdölstatistik erhobenen Daten finden für folgende Aufgabenbereiche Verwendung:
@@ -76,13 +76,13 @@ Version since 2011-07-22
 (2) Die Ergebnisse sind wie folgt zu veröffentlichen:
 - 1. Die Ergebnisse zu Abs. 1 Z 1 und 2 monatlich, wobei diese Veröffentlichung neben dem Berichtsmonat auch eine Kumulation vom Jänner des laufenden Jahres bis zum Berichtsmonat zu enthalten hat;
 - 2. die Ergebnisse zu Abs. 1 Z 3 vierteljährlich.
-Version since 2011-07-22
+Version since 2011-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130193)
 
 ## § 7 Erdölstatistik-Verordnung 2011
 § 7. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Wirtschaft und Arbeit betreffend statistische Erhebungen über die Lagerung und den Vertrieb von Erdöl und Erdölerzeugnissen (Erdölstatistik-Verordnung 2003), BGBl. II Nr. 464/2002, außer Kraft.
 (3) § 2 Abs. 1, § 3 Z 2 und § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 352/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2014-12-17 (BGBl. II Nr. 352/2014)
+Version since 2014-12-17 (BGBl. II Nr. 352/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167417)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,12 +6,12 @@ Ordinance, first published BGBl. II Nr. 591/2003. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung ist auf an der Heeresversorgungsschule verwendete Lehrer anzuwenden.
 (2) Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048212)
 
 ## § 2 Lehrverpflichtung der Lehrer an der Heeresversorgungsschule
 **Unterrichtsgegenstände**
 § 2. Die Unterrichtsfächer an der Heeresversorgungsschule werden wie in der Anlage angeführt in die Lehrverpflichtungsgruppen I bis V im Sinne des § 2 des Bundeslehrer-Lehrverpflichtungsgesetzes (BLVG), BGBl. Nr. 244/1965, eingereiht.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048213)
 
 ## § 3 Lehrverpflichtung der Lehrer an der Heeresversorgungsschule
 **Einrechnung von Nebenleistungen**
@@ -27,19 +27,19 @@ Version since 2004-01-01
 - 2. im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe V die Verwaltung der Lehrmittelsammlung von Wirtschafts- und Feldzeuggütern.
 (3) Die Tätigkeit als Sicherheitstechniker und Brandschutzbeauftragter wird im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe V in die Lehrverpflichtung eingerechnet.
 (4) Die Einrechnung der Nebenleistungen nach Abs. 1 bis 3 in das Ausmaß der Lehrverpflichtung ist für jeden Lehrer höchstens bis zum Ausmaß von zwei Wochenstunden der Lehrverpflichtungsgruppe II zulässig.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048214)
 
 ## § 4 Lehrverpflichtung der Lehrer an der Heeresversorgungsschule
 **Sonstige Nebenleistungen**
 § 4. (1) Zeiten, in denen ein Lehrer im Rahmen der sonstigen aus seinem Arbeitsplatz sich ergebenden Obliegenheiten außerhalb der mit seinem Unterricht verbundenen Pflichten zur Verrichtung einer Nebenleistung herangezogen wird, sind je Arbeitsstunde mit 0,5 Werteinheiten in die Lehrverpflichtung einzurechnen.
 (2) Als Nebenleistung nach Abs. 1 gelten Tätigkeiten im Bereich des Bundesministeriums für Landesverteidigung, sofern sie der Ausbildung des Lehrers angemessen, keine Lehrtätigkeiten und nicht durch § 3 erfasst sind.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048215)
 
 ## § 5 Lehrverpflichtung der Lehrer an der Heeresversorgungsschule
 **In- und Außer-Kraft-Treten**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2004 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2003 tritt die Verordnung des Bundesministers für Landesverteidigung über die Lehrverpflichtung und über die Einrechnung von Nebenleistungen in die Lehrverpflichtung der Bundeslehrer an der Heeresversorgungsschule, BGBl. Nr. 478/1988, außer Kraft.
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048216)
 
 ## Anl. 1 Lehrverpflichtung der Lehrer an der Heeresversorgungsschule
 **Anlage**
@@ -114,7 +114,7 @@ Version since 2004-01-01
 - 1. Praktische Ausbildung und Vorführung an anderen Dienststellen
 - 2. Praktische Verpflegungszubereitung
 - 3. Fachwerkstättenausbildung
-Version since 2004-01-01
+Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048217)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,13 +9,13 @@ Ordinance, first published BGBl. II Nr. 412/2000. [in force today (official)](ht
 - 2. Ausbildungsdienst oder
 - 3. Wehrdienst als Zeitsoldat.
 (2) Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013285)
 
 ## § 2 SV-WO
 **Anzahl der Soldatenvertreter**
 § 2. (1) Die Wahlberechtigten haben in jedem Vertretungsbereich einen Soldatenvertreter sowie drei Ersatzmänner zu wählen. Kann die erforderliche Anzahl von Ersatzmännern nicht erreicht werden, so darf deren Anzahl im erforderlichen Ausmaß unterschritten werden.
 (2) Hat sich die Zahl der Wahlberechtigten um mehr als die Hälfte geändert, so hat der Kommandant der Wahlstelle auf Verlangen von mehr als der Hälfte der Wahlberechtigten eine neue Wahl für die restliche Dauer der Funktionsperiode anzuordnen. Dies gilt auch, wenn die erforderliche Zahl der Soldatenvertreter eines Vertretungsbereiches infolge des Erlöschens oder Ruhens ihrer Funktion auch durch den Eintritt von Ersatzmännern nicht mehr erreicht werden kann.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013286)
 
 ## § 3 SV-WO
 **Ort und Zeitpunkt der Wahl**
@@ -24,7 +24,7 @@ Version since 2001-01-01
 (3) Der Tag der Wahl ist vom Kommandanten der Wahlstelle zu bestimmen. Der Wahltag ist in den Fällen des § 2 Abs. 2 so festzusetzen, dass die Wahl innerhalb von drei Wochen nach Einlangen des Antrages auf Neuwahlen oder nach Eintritt des Erlöschens oder des Ruhens stattfinden kann.
 (4) Als Stichtag für die Feststellung der Wahlberechtigung gilt der achte Tag vor dem Wahltag. Wahlberechtigte dürfen vom Stichtag bis zur Beendigung der Wahl nur mit Zustimmung des Bundesministers für Landesverteidigung und Sport zu einer anderen militärischen Dienststelle versetzt oder zugeteilt werden.
 (5) Der Kommandant der Wahlstelle hat Beginn und Dauer der Stimmabgabe sowie das Wahllokal so zu bestimmen und zu verlautbaren, dass jeder Wahlberechtigte von seinem Wahlrecht Gebrauch machen kann.
-Version since 2011-05-01 (BGBl. II Nr. 126/2011)
+Version since 2011-05-01 (BGBl. II Nr. 126/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128337)
 
 ## § 4 SV-WO
 **Wahlausschuss**
@@ -41,21 +41,21 @@ Im Falle der Verhinderung eines Wahlberechtigten nach Z 1 hat der nächstältest
 - 5. die Übergabe der Wahlunterlagen an den Kommandanten der Wahlstelle.
 (4) Der Wahlausschuss hat mit Stimmenmehrheit zu entscheiden. Eine Stimmenthaltung ist nicht zulässig.
 (5) Der Kommandant der Wahlstelle oder ein von diesem bestimmter Offizier hat mit beratender Stimme an den Sitzungen des Wahlausschusses teilzunehmen, wenn dies die Mehrheit der Mitglieder des Wahlausschusses verlangt.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013288)
 
 ## § 5 SV-WO
 **Vorbereitung der Wahl**
 § 5. (1) Der Kommandant der Wahlstelle hat eine Wählerliste aufzulegen. In die Wählerliste sind alle Soldaten einzutragen, die am Stichtag wahlberechtigt sind. Die Wählerliste ist durch sieben Tage vor der Wahl, beginnend mit dem Stichtag, bei der Wahlstelle und bei allfälligen Nebenwahlstellen aufzulegen. Jedem Wahlberechtigten steht das Recht zu, bis zum Tage vor dem Wahltag in die Wählerliste einzusehen und gegen unrichtige Eintragungen beim Wahlausschuss Einspruch zu erheben. Der Wahlausschuss hat den Einspruch unverzüglich zu prüfen und die Wählerliste erforderlichenfalls entsprechend zu ergänzen oder abzuändern.
 (2) Jedem Wahlberechtigten steht es frei, dem Wahlausschuss einen Kandidaten für die Soldatenvertreterwahl vorzuschlagen. Die Namen der vorgeschlagenen Kandidaten sind vom Wahlausschuss in einem Wahlvorschlag zusammenzufassen. Der Wahlvorschlag ist vom Kommandanten der Wahlstelle zu verlautbaren und vor Beginn der Wahl auch in den Wahlzellen anzuschlagen. Wählbar sind alle Wahlberechtigten ohne Rücksicht darauf, ob sie im Wahlvorschlag aufscheinen oder nicht.
 (3) Die Wahlwerbung hat sich ausschließlich auf die Person des Wahlwerbers zu beschränken. Jede Wahlwerbung im Wahllokal und in dessen unmittelbarer Nähe ist verboten.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013289)
 
 ## § 6 SV-WO
 **Durchführung der Wahl**
 § 6. (1) Der Kommandant der Wahlstelle ist für die ordnungsgemäße Durchführung der Wahl verantwortlich. Dabei ist insbesondere die Einhaltung der Grundsätze des geheimen und persönlichen Wahlrechtes zu gewährleisten. Der Kommandant hat die für die Wahl notwendigen Personal- und Sacherfordernisse sicherzustellen.
 (2) Während des Wahlvorganges hat mindestens ein Mitglied des Wahlausschusses im Wahllokal anwesend zu sein.
 (3) Jeder Wahlberechtigte oder der Kommandant der Wahlstelle oder ein von diesem bestimmter Offizier ist berechtigt, wegen Verletzung der Vorschriften über den Wahlvorgang Einspruch beim Vorsitzenden des Wahlausschusses zu erheben. Der Wahlausschuss hat den Einspruch unverzüglich zu prüfen. Ergibt diese Überprüfung, dass die Vorschriften über den Wahlvorgang verletzt worden sind, so hat der Kommandant der Wahlstelle oder der von diesem bestimmte Offizier unverzüglich das vorschriftsmäßige Verfahren sicherzustellen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013290)
 
 ## § 7 SV-WO
 **Briefwahl**
@@ -70,7 +70,7 @@ Der Stimmzettel und das Wahlkuvert haben von gleicher Beschaffenheit zu sein wie
 (4) Die Unterlagen nach Abs. 3 sind den Wahlberechtigten so zeitgerecht zu übermitteln, dass ihre Stimmen unter Berücksichtigung des Postweges bis zum Wahltag bei der Wahlstelle einlangen können.
 (5) In der Wählerliste ist bei den von der Anordnung einer Briefwahl betroffenen Wahlberechtigten der Vermerk “Briefwähler” anzubringen.
 (6) Die auf dem Postwege eingelangten Briefumschläge sind vom Vorsitzenden des Wahlausschusses ungeöffnet unter Verschluss bis zur Beendigung des Wahlvorganges im Wahllokal aufzubewahren.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013291)
 
 ## § 8 SV-WO
 **Wahlergebnis**
@@ -88,19 +88,19 @@ In den Fällen der Z 2 und 3 bleibt der Stimmzettel insoweit gültig, als er ein
 (5) Erachtet der Kommandant der Wahlstelle oder der von ihm bestimmte Offizier oder ein Mitglied des Wahlausschusses das Ergebnis der Stimmenzählung für unrichtig, so kann er die unverzügliche Überprüfung der Stimmenzählung verlangen. Diese Überprüfung hat der Wahlausschuss durchzuführen. Ergibt sich daraus die Unrichtigkeit des Ergebnisses der Stimmenzählung, so ist dieses unverzüglich richtig zu stellen.
 (6) Nach Beendigung der Stimmenzählung hat der Kommandant der Wahlstelle in Anwesenheit mindestens eines Mitgliedes des Wahlausschusses die gewählten Soldaten zu befragen, ob sie die Wahl annehmen. Lehnt der zum Soldatenvertreter gewählte Soldat die Wahl ab, so gilt der erste Ersatzmann als gewählt. Eine Ergänzung der Ersatzmänner findet nicht statt.
 (7) Das Wahlergebnis und die Namen des Soldatenvertreters sowie dessen Ersatzmänner sind vom Kommandanten der Wahlstelle unverzüglich in seinem Befehlsbereich auf die für Dienstanweisungen im Bundesheer übliche Art kundzumachen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013292)
 
 ## § 9 SV-WO
 **Sicherstellung der Rechtmäßigkeit**
 § 9. Werden nach einer Wahl Unregelmäßigkeiten festgestellt, die geeignet waren, das Wahlergebnis zu beeinflussen, so ist die gesamte Wahl oder genau zu bezeichnende Teile davon durch den Bundesminister für Landesverteidigung und Sport für ungültig zu erklären. In diesem Fall ist eine Wiederholung der Wahl unter Festsetzung des Wahltages anzuordnen.
-Version since 2011-05-01 (BGBl. II Nr. 126/2011)
+Version since 2011-05-01 (BGBl. II Nr. 126/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128338)
 
 ## § 10 SV-WO
 **Abberufung**
 § 10. (1) Bei einer Abstimmung über die Abberufung eines Soldatenvertreters oder eines Ersatzmannes sind die Bestimmungen über die Wahl der Soldatenvertreter mit der Maßgabe anzuwenden, dass die Stimmzettel auf “ja” oder “nein” zu lauten haben.
 (2) Jener Soldatenvertreter oder Ersatzmann, über dessen Abberufung abgestimmt wird, ist nicht zur Stimmabgabe berechtigt.
 (3) Für die Abberufung eines Soldatenvertreters oder Ersatzmannes ist die Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit gilt der Soldatenvertreter oder Ersatzmann in seiner Funktion bestätigt.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013294)
 
 ## § 11 SV-WO
 **Sonderbestimmungen für Soldaten im Ausbildungsdienst ab dem 13. Monat**
@@ -125,14 +125,14 @@ Version since 2001-01-01
 - 4. Die Wählerliste ist aufzulegen
   - a) durch drei Tage vor der Wahl, beginnend mit dem Stichtag, oder
   - b) im Falle der Z 2 einen Tag vor der Neuwahl.
-Version since 2011-05-01 (BGBl. II Nr. 126/2011)
+Version since 2011-05-01 (BGBl. II Nr. 126/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128339)
 
 ## § 12 SV-WO
 **Schlussbestimmung**
 § 12. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
 (1a) Der Titel, die Promulgationsklausel, das Inhaltsverzeichnis, § 3 Abs. 4, § 9 und § 11 samt Überschrift, jeweils in der Fassung der Verordnung BGBl. II Nr. 126/2011, treten mit 1. Mai 2011 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2000 tritt die Soldatenvertreter-Wahlordnung, BGBl. Nr. 89/1989, außer Kraft.
-Version since 2011-04-19 (BGBl. II Nr. 126/2011)
+Version since 2011-04-19 (BGBl. II Nr. 126/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128340)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

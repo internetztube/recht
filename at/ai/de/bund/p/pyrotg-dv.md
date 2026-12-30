@@ -30,7 +30,7 @@ Ordinance, first published BGBl. II Nr. 499/2009. [in force today (official)](ht
 - 2. die nach Abs. 5 vorgeschriebenen Auflagen nicht eingehalten werden oder
 - 3. gegen eine Verpflichtung nach § 5 verstoßen wird oder
 - 4. sonstige Leben, Gesundheit, Eigentum von Menschen oder die öffentliche Sicherheit gefährdende Umstände im Zusammenhang mit der Tätigkeit der Ausbildungseinrichtung als Pyrotechnik-Lehrgangsträger eintreten.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114813)
 
 ## § 2 PyroTG-DV
 **Anforderungen an die Ausbildung**
@@ -52,7 +52,7 @@ verfügen.
 (4) Die Schulungseinrichtung muss über die für die Vermittlung der Lehrinhalte erforderlichen Räumlichkeiten, Einrichtungen und Lehrmittel verfügen sowie über die für den praktischen Teil der Ausbildung notwendigen Übungsplätze, technischen Einrichtungen und Geräte.
 (5) Die Schulungseinrichtung hat den Lehrgangsteilnehmern die erforderlichen Lernunterlagen zur Verfügung zu stellen.
 (6) Die Schulungseinrichtung hat zu gewährleisten, dass der Lehrgang bei normalem Ausbildungsgang innerhalb von einem Monat abgeschlossen werden kann.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114814)
 
 ## § 3 PyroTG-DV
 **Prüfungen**
@@ -67,7 +67,7 @@ Version since 2010-01-04
 - 4. Vor- und Familienname sowie Geburtsdatum der geprüften Person und
 - 5. Ergebnisse des theoretischen und des praktischen Prüfungsteils sowie das Prüfungsendergebnis.
 (6) Das Prüfungsprotokoll ist von den Mitgliedern der Prüfungskommission und den prüfenden Personen des Lehrpersonals zu unterfertigen und von der Ausbildungseinrichtung mindestens 40 Jahre aufzubewahren oder automationsunterstützt zu speichern. Schriftliche Prüfungsunterlagen sind mindestens 5 Jahre aufzubewahren.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192041)
 
 ## § 4 PyroTG-DV
 **Zeugnisse**
@@ -75,7 +75,7 @@ Version since 2017-04-01 (BGBl. II Nr. 87/2017)
 (2) Wird die Prüfung in Form von Teilprüfungen abgelegt, darf erst nach erfolgreicher Absolvierung aller Teilprüfungen ein Abschlusszeugnis ausgestellt werden.
 (3) Das Zeugnis ist in Form einer schriftlichen Urkunde auszustellen.
 (4) Wenn ein Originalzeugnis in Verlust geraten ist, hat die Ausbildungseinrichtung über von ihr ausgestellte Zeugnisse ein Duplikat auszustellen.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114816)
 
 ## § 5 PyroTG-DV
 **Melde-, Auskunfts- und Übermittlungspflichten**
@@ -86,7 +86,7 @@ Version since 2010-01-04
 - 3. Anzahl der ausgestellten Zeugnisse und
 - 4. eine Sachverhaltsdarstellung besonderer Vorkommnisse, wie insbesondere Unfälle mit Personen- oder Sachschäden.
 (3) Auf Verlangen des Bundesministers für Inneres sind vom Lehrgangsträger die in der Ausbildung verwendeten Lehrmittel, insbesondere Skripten, sowie anonymisierte Prüfungsprotokolle und schriftliche Prüfungsunterlagen zur Einsichtnahme zu übermitteln.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114817)
 
 ## § 6 PyroTG-DV
 **2. Abschnitt**
@@ -98,7 +98,7 @@ Version since 2010-01-04
 sicher und ordnungsgemäß umzugehen.
 (2) Die Ausbildung muss die in Anlage I angeführte Gesamtzahl an Unterrichtseinheiten des jeweiligen Lehrganges, die vorgegebenen Unterrichtsgegenstände sowie praktische Übungen umfassen.
 (3) Eine Unterrichtseinheit muss mindestens 50 Minuten betragen.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114818)
 
 ## § 7 PyroTG-DV
 **Teilnahmevoraussetzungen**
@@ -108,20 +108,20 @@ Version since 2010-01-04
 - 2. als Teilnahmewerber für einen Lehrgang betreffend pyrotechnische Gegenstände der Kategorie F4 nachweisen, dass sie an mindestens fünfzehn Feuerwerken der Kategorie F4 im Umfang des § 20 Abs. 2 Z 2 PyroTG 2010 mitgewirkt haben oder
 - 3. als Teilnahmewerber für einen Lehrgang über pyrotechnische Gegenstände der Kategorie T2 einschließlich Sätze der Kategorie S2 nachweisen, dass sie an mindestens fünfzehn bühnen- oder theaterpyrotechnischen Vorführungen im Umfang des § 20 Abs. 2 Z 2 PyroTG 2010 mitgewirkt haben.
 Der Nachweis der Mitwirkung nach Z 2 oder 3 ist in Form einer schriftlichen Bestätigung des zur jeweiligen Verwendung der pyrotechnischen Gegenstände oder Sätze Berechtigten zu erbringen.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114819)
 
 ## § 8 PyroTG-DV
 **3. Abschnitt**
 **Pyrotechnik-Ausweis**
 **Antragsformular**
 § 8. Das Formular, mit dem die Ausstellung eines Pyrotechnik-Ausweises beantragt wird, hat dem Muster der Anlage II zu entsprechen.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114820)
 
 ## § 9 PyroTG-DV
 **Optische Gestaltung, Maße und Herstellungsverfahren**
 § 9. (1) Der Pyrotechnik-Ausweis ist als Karte auf Kunststoffbasis nach dem Muster der Anlage III zu gestalten. Er hat eine Breite von 85 Millimetern und eine Höhe von 54 Millimetern aufzuweisen.
 (2) Für die Herstellung des Pyrotechnik-Ausweises sind Verfahren zu wählen, wie sie in der Europäischen Union für die fälschungssichere Gestaltung von Dokumenten vorgesehen werden.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114821)
 
 ## § 10 PyroTG-DV
 **4. Abschnitt**
@@ -131,7 +131,7 @@ Version since 2010-01-04
 - 1. Bengalpulver,
 - 2. Schellackpulver und
 - 3. Rauchpulver.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114822)
 
 ## § 11 PyroTG-DV
 **5. Abschnitt**
@@ -139,21 +139,21 @@ Version since 2010-01-04
 **Sicherheitsabstände bei Verwendung pyrotechnischer Gegenstände und Sätze sowie beim Böllerschießen**
 § 11. (1) Bei der Verwendung pyrotechnischer Gegenstände und Sätze sind die auf der Kennzeichnung angegebenen Mindestsicherheitsabstände zu Personen, Tieren und explosions- oder brandgefährdeten Objekten einzuhalten. Fehlt eine derartige Information, sind Verwendungen nur bei Vorliegen einer entsprechenden Bewilligung nach § 32 Abs. 3 PyroTG 2010 oder nach Maßgabe des § 47 PyroTG 2010 zulässig; diesfalls sind Mindestsicherheitsabstände zu wählen, bei denen gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen, der öffentlichen Sicherheit oder von Tieren vermieden werden.
 (2) Bei der Verwendung von Böllerkanonen mit Böllerpatronen sind die in der Betriebsanleitung angegebenen Mindestsicherheitsabstände zu Personen, Tieren und explosions- oder brandgefährdeten Objekten einzuhalten. Ist in der Betriebsanleitung kein Mindestsicherheitsabstand angegeben, sind Mindestsicherheitsabstände zu wählen, bei denen gewährleistet ist, dass Gefährdungen von Leben, Gesundheit und Eigentum von Menschen, der öffentlichen Sicherheit oder von Tieren vermieden werden. Für das Böllerschießen mit pyrotechnischen Gegenständen der Kategorien F2 bis F4 gilt Abs. 1.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114823)
 
 ## § 12 PyroTG-DV
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
 **Sprachliche Gleichbehandlung**
 § 12. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114824)
 
 ## § 13 PyroTG-DV
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 4. Jänner 2010 in Kraft.
 (2) Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 287/2012 tritt mit 1. September 2012 in Kraft.
 (3) § 3 Abs. 5 Z 4 sowie Anlage II in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192042)
 
 ## Anl. 1 PyroTG-DV
 **Anlage I**
@@ -188,19 +188,19 @@ Version since 2017-04-01 (BGBl. II Nr. 87/2017)
 | Praktische Übungen und Demonstrationen | 08 UE |
 | Prüfung | 03 UE |
 | Gesamt-Unterrichtseinheiten | 36 UE |
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114826)
 
 ## Anl. 2 PyroTG-DV
 **Anlage II**
 (Anm.: Anlage II ist als PDF dokumentiert.
 1. Die Novellierungsanweisung in Artikel 5 Z 1 der Novelle BGBl. II Nr. 287/2012 konnte nicht eingearbeitet werden und lautet: „1. In der Anlage 2 wird jeweils das Wort „Bundespolizeidirektion“ durch das Wort „Landespolizeidirektion“ ersetzt.“.
 2. Die Novellierungsanweisungen in Artikel 4 Z 1 und 3 der Novelle BGBl. II Nr. 87/2017 konnten nicht eingearbeitet werden und lauten: „1. In § 3 Abs. 5 Z 4 sowie Anlage II wird die Wortfolge „Familien- oder Nachname“ durch das Wort „Familienname“ ersetzt. 3. In Anlage II wird die Wendung „Familienname/Nachname“ durch das Wort „Familienname“ ersetzt.)
-Version since 2017-04-01 (BGBl. II Nr. 87/2017)
+Version since 2017-04-01 (BGBl. II Nr. 87/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192043)
 
 ## Anl. 3 PyroTG-DV
 **Anlage III**
 /Dokumente/Bundesnormen/NOR40114828/image001.png
-Version since 2010-01-04
+Version since 2010-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40114828)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

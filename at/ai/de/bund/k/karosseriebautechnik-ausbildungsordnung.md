@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 335/1999. [in force today (official)](ht
 **Lehrberuf in der Metalltechnik**
 § 1. (1) In der Metalltechnik ist der Lehrberuf Karosseriebautechnik mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlußprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Karosseriebautechniker oder Karosseriebautechnikerin) zu bezeichnen.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000351)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Karosseriebautechnik-Ausbildungsordnung
@@ -26,7 +26,7 @@ NOTE: in force only until 2026-12-31
 - 10. Grundmaterial und Lackmaterial zur Konservierung und zur Verschönerung der Oberflächen aufbringen,
 - 11. technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren,
 - 12. kundenorientiertes Verhalten und Kundenberatung.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000352)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Karosseriebautechnik-Ausbildungsordnung
@@ -66,7 +66,7 @@ NOTE: in force only until 2026-12-31
 | 32. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 des Berufsausbildungsgesetzes) |
 | 33. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000353)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Karosseriebautechnik-Ausbildungsordnung
@@ -76,7 +76,7 @@ NOTE: in force only until 2026-12-31
 (2) Die praktische Prüfung umfaßt die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfaßt die Gegenstände Fachkunde, Fachrechnen und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000354)
 NOTE: in force only until 2030-12-31
 
 ## § 5 Karosseriebautechnik-Ausbildungsordnung
@@ -105,7 +105,7 @@ NOTE: in force only until 2030-12-31
 - 2. fachgerechte Ausführung von Schweißarbeiten,
 - 3. fachgerechte Ausführung der Oberflächenbehandlung,
 - 4. Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000355)
 NOTE: in force only until 2030-12-31
 
 ## § 6 Karosseriebautechnik-Ausbildungsordnung
@@ -114,7 +114,7 @@ NOTE: in force only until 2030-12-31
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Werkzeuge, Maschinen, Demonstrationsobjekte, Arbeitsbehelfe oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000356)
 NOTE: in force only until 2030-12-31
 
 ## § 7 Karosseriebautechnik-Ausbildungsordnung
@@ -124,7 +124,7 @@ NOTE: in force only until 2030-12-31
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anläßlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000357)
 NOTE: in force only until 2030-12-31
 
 ## § 8 Karosseriebautechnik-Ausbildungsordnung
@@ -139,7 +139,7 @@ NOTE: in force only until 2030-12-31
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000358)
 NOTE: in force only until 2030-12-31
 
 ## § 9 Karosseriebautechnik-Ausbildungsordnung
@@ -153,7 +153,7 @@ NOTE: in force only until 2030-12-31
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000359)
 NOTE: in force only until 2030-12-31
 
 ## § 10 Karosseriebautechnik-Ausbildungsordnung
@@ -161,20 +161,20 @@ NOTE: in force only until 2030-12-31
 § 10. (1) Die Prüfung hat das Anfertigen der Fertigungszeichnung eines Karosserieteiles zu umfassen.
 (2) Die Aufgaben sind so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000360)
 NOTE: in force only until 2030-12-31
 
 ## § 11 Karosseriebautechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151065)
 NOTE: in force only until 2030-12-31
 
 ## § 12 Karosseriebautechnik-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Blechschlosser, Fahrzeugfertiger, Kraftfahrzeugmechaniker, Lackierer, Lackiertechnik, Karosseur/in oder Spengler kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Karosseriebautechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Die §§ 6 und 11 sind anzuwenden.
-Version since 2013-06-01
+Version since 2013-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151066)
 NOTE: in force only until 2030-12-31
 
 ## § 14 Karosseriebautechnik-Ausbildungsordnung
@@ -184,7 +184,7 @@ NOTE: in force only until 2030-12-31
 (3) Lehrlinge, die am 31. Dezember 2007 im Lehrberuf Karosseur ausgebildet werden, sind gemäß den in Abs. 1 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit auszubilden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlußprüfung gemäß der in Abs. 2 angeführten Prüfungsordnung antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Karosseur entsprechend den in Abs. 1 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Karosseriebautechnik voll anzurechnen.
 (5) § 11 Abs. 1 und 2 und § 12 jeweils in der Fassung des Bundesgesetzes BGBl. II Nr. 138/2013 treten mit 1. Juni 2013 in Kraft.
-Version since 2013-05-28
+Version since 2013-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151067)
 NOTE: in force only until 2026-12-31
 
 ---

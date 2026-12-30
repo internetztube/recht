@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 69/2012. [in force today (official)](https:
 (1) Der Qualitätsrahmen für die Erwachsenenbildung Ö-Cert (im Folgenden „Ö-Cert“ genannt) hat das Ziel, die österreichweite Anerkennung von Qualitätsmanagement-Systemen und Qualitätssicherungsverfahren in der Erwachsenenbildung zwischen den einzelnen Ländern sowie zwischen dem Bund und den Ländern sicher zu stellen.
 (2) Durch Ö-Cert soll Klarheit für Teilnehmerinnen und Teilnehmer an Bildungsmaßnahmen, Fördergeber und Erwachsenenbildungsorganisationen darüber geschaffen werden, welche Qualitätsmanagement-Systeme und Qualitätssicherungsverfahren in der Erwachsenenbildung im gesamten Bundesgebiet von den Vertragsparteien anerkannt sind, sowie eine Verwaltungsvereinfachung für Fördergeber und Erwachsenenbildungsorganisationen bewirkt werden.
 (3) Zur Erreichung der im Abs. 1 und 2 festgelegten Ziele verpflichten sich die Vertragsparteien, bei der Vergabe von Förderungen entsprechend ihren jeweiligen Bestimmungen, sofern diese für Erwachsenenbildungsorganisationen ein Qualitätsmanagement-System oder ein Qualitätssicherungsverfahren vorsehen, die Erfüllung von Ö-Cert jedenfalls als ausreichenden Nachweis anzuerkennen.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013797)
 
 ## Art. 2 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 2**
@@ -21,7 +21,7 @@ Version since 2012-04-01
 (4) Eine Aberkennung von Ö-Cert und eine Streichung aus dem Verzeichnis erfolgt bei Überschreitung der sechsmonatigen Toleranzgrenze nach Ablauf des jeweiligen Zertifikats oder wenn die Grundvoraussetzungen nicht mehr erfüllt werden.
 (5) Die Vertragsparteien vereinbaren die Kriterien für die Anerkennung von Qualitätsmanagement-Systemen und Qualitätssicherungsverfahren gemäß Anlage 3 als Grundlage für allfällige Aktualisierungen der Anlage 1.
 (6) Zur Umsetzung von Ö-Cert werden eine Lenkungs- und eine Akkreditierungsgruppe eingerichtet.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013798)
 
 ## Art. 3 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 3**
@@ -33,7 +33,7 @@ Version since 2012-04-01
 - 3. Akkordierung der Öffentlichkeitsarbeit und
 - 4. Erlassung einer Geschäftsordnung für die Lenkungsgruppe und die Akkreditierungsgruppe.
 (3) Entscheidungen gemäß Abs. 2 Z 2, 3 und 4 werden bei Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder mit Dreiviertelmehrheit der anwesenden stimmberechtigten Mitglieder getroffen. Entscheidungen gemäß Abs. 2 Z 1 bedürfen der Zustimmung aller Mitglieder der Lenkungsgruppe. Die Vorsitzende oder den Vorsitzenden wählt die Lenkungsgruppe aus ihrer Mitte.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013799)
 
 ## Art. 4 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 4**
@@ -43,20 +43,20 @@ Version since 2012-04-01
 - 1. Prüfung der vorgelegten Bewerbungen für Ö-Cert und der Beschluss über die Vergabe bzw. Nicht-Vergabe von Ö-Cert (Eintrag in das Verzeichnis) gemäß Art. 2 Abs. 3 sowie Prüfung und Beschluss der Verlängerung bzw. Aberkennung dieses Eintrages in das Verzeichnis; die Entscheidungen der Akkreditierungsgruppe sind der Lenkungsgruppe zur Kenntnis zu bringen;
 - 2. Überprüfung der halbjährlichen Berichte der Erwachsenenbildungsorganisationen, die vorläufig in das Verzeichnis aufgenommen wurden und
 - 3. Herausgabe eines Jahresberichts.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013800)
 
 ## Art. 5 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 5**
 **Geschäftsstelle und Finanzierung**
 Die Geschäftsstelle als operative Ebene wird von der Bundesministerin für Unterricht, Kunst und Kultur eingerichtet und finanziert. Die Geschäftsstelle stellt auch die Infrastruktur für die Tätigkeit der Lenkungs- und Akkreditierungsgruppe bereit. Die Kosten für die Akkreditierungsgruppe trägt das Bundesministerium für Unterricht, Kunst und Kultur.
 Die Dienstreisekosten der Ländervertreterinnen oder Ländervertreter in der Lenkungsgruppe werden von den entsendenden Ländern getragen.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013801)
 
 ## Art. 6 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 6**
 **Verhältnis zu Rechtsvorschriften**
 Von dieser Vereinbarung bleibt § 8 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der Fassung BGBl. I Nr. 45/2010, unberührt.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013802)
 
 ## Art. 7 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 7**
@@ -64,13 +64,13 @@ Version since 2012-04-01
 (1) Diese Vereinbarung tritt für alle Vertragsparteien, deren Mitteilungen über die Erfüllung der nach der Bundesverfassung bzw. nach den Landesverfassungen für das In-Kraft-Treten erforderlichen Voraussetzungen bis zu diesem Zeitpunkt beim Bundesministerium für Unterricht, Kunst und Kultur eingelangt sind, mit 1. Dezember 2011 in Kraft, sofern bis zu diesem Zeitpunkt die Mitteilungen des Bundes und von zumindest sechs Ländern eingelangt sind. Ist dies nicht der Fall, tritt sie zu jenem folgenden Monatsersten in Kraft, an dem die Mitteilungen des Bundes und von zumindest sechs Ländern eingelangt sind.
 (2) Für jede andere Vertragspartei tritt diese Vereinbarung mit dem Monatsersten nach Einlangen der Mitteilung in Kraft.
 (3) Das Bundesministerium für Unterricht, Kunst und Kultur informiert die Länder über das In-Kraft-Treten.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013803)
 
 ## Art. 8 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 8**
 **Geltungsdauer**
 Die Vereinbarung wird auf unbestimmte Zeit abgeschlossen und kann jederzeit unter Einhaltung einer Frist von zwölf Monaten von jeder Vertragspartei schriftlich gekündigt werden. Im Falle einer Kündigung bleibt die Vereinbarung für die verbleibenden Vertragsparteien aufrecht, sofern der Bund und mindestens sechs Länder Vertragsparteien bleiben.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013804)
 
 ## Art. 9 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 9**
@@ -78,7 +78,7 @@ Version since 2012-04-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundesministerium für Unterricht, Kunst und Kultur hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über die Anerkennung des Qualitätsrahmens für die Erwachsenenbildung Ö-Cert am 1. März 2012 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
 Diese Vereinbarung tritt gemäß ihrem Art. 7 für den Bund, die Länder Kärnten, Niederösterreich, Oberösterreich, Salzburg und Vorarlberg mit 1. Dezember 2011, für das Land Wien mit 1. Jänner 2012, für das Land Tirol mit 1. März 2012 und für das Land Burgenland am 1. April 2012 in Kraft.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013805)
 
 ## Anl. 1 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Anlage 1**
@@ -92,7 +92,7 @@ Version since 2012-04-01
 | 7. | CERT-NÖ | CERT-Niederösterreich, Zertifizierungsstelle für Aus- und Weiterbildungsanbieter Donau-Universität Krems |
 | 8. | S-QS | Salzburger Qualitätssicherungs-/Qualitätsentwicklungsverfahren |
 | 9. | wien-cert | Qualitäts-Zeichen für Wiener Bildungsträger. Wiener ArbeitnehmerInnen Förderungsfonds - ein Fonds der Stadt Wien |
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013806)
 
 ## Anl. 2 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Anlage 2**
@@ -107,7 +107,7 @@ Version since 2012-04-01
 | 1. Die Organisation erkennt die gültige Allgemeine Erklärung der Menschenrechte an. Das heißt, der Zugang zu den Bildungsangeboten muss für alle Personen unabhängig von ihrem Geschlecht und Alter, ihrer Bildung, ihrer sozialen oder beruflichen Stellung, ihrer politischen oder weltanschaulichen Orientierung und ihrer Nationalität möglich sein. In den Bildungsmaßnahmen wird die Freiheit der Meinungsäußerung gewährleistet und gefördert. 2. Die Organisation ist der Demokratie verpflichtet. Diesem Selbstverständnis entsprechend werden keine antidemokratischen, rassistischen, antisemitischen, sexistischen und andere Menschengruppen diskriminierenden Inhalte und Verhaltensweisen zugelassen. Diesen Inhalten, Tendenzen und Verhaltensweisen wird in den Bildungsveranstaltungen entgegengewirkt. Zudem bietet die Organisation keinen Ort für die Verbreitung von antidemokratischen Weltbildern, sie bietet keine Möglichkeit Propaganda, Agitation oder Produktwerbung zu machen oder „Klientel“ für politische, religiöse und andere ideologische Gruppierungen zu rekrutieren. |
 | E.) Grundvoraussetzungen hinsichtlich Qualität |
 | 1. Die Organisation muss ein von Ö-Cert anerkanntes externes Qualitätstestat nach Anlage 1 aufweisen. 2. Bis 31. Dezember 2012 kann eine vorläufige Aufnahme in das Verzeichnis der Qualitätsanbieter erfolgen, wenn die Organisation den Nachweis begonnener Qualitätssicherungsmaßnahmen mit dem Ziel der Aufnahme in ein Qualitätsmanagement-System bzw. Qualitätssicherungsverfahren nach Anlage 1 nachweist. |
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013807)
 
 ## Anl. 3 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Anlage 3**
@@ -122,7 +122,7 @@ Version since 2012-04-01
 | Es liegt ein expliziter Qualitätsbegriff vor, der Teilnehmer- und Teilnehmerinnenbezug sowie Teilnehmer- und Teilnehmerinnenschutz aufweist. |
 | 5. Kriterium Entwicklungsbezug (Bestandteil der Organisations- und Personalentwicklung) |
 | Es wird im Verfahren Bezug auf künftige Entwicklungen genommen; dieser Entwicklungsbezug ist Bestandteil der Organisations- und Personalentwicklung. |
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013808)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

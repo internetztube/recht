@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Arts“, Universitätslehrgang „Musikma
 type: "verordnungen"
 first_published: "BGBl. II Nr. 145/2005"
 source_id: "20004112"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004112"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

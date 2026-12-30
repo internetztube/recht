@@ -5,15 +5,15 @@ Federal act, first published BGBl. I Nr. 121/2003. [in force today (official)](h
 ## § 1 Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen wird ermächtigt, den Geschäftsanteil des Bundes an der Tiroler Flughafenbetriebsgesellschaft mbH im Nominale von 5 000 000 €
 jeweils zur Hälfte an das Land Tirol und die Stadt Innsbruck um einen Preis von insgesamt 2 180 000 € sowie die im Eigentum des Bundes stehenden Liegenschaften gemäß Anlage an die Stadt Innsbruck um einen Preis von 2 940 000 € zu veräußern.
-Version since 2003-12-17
+Version since 2003-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046979)
 
 ## § 2 Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 § 2. Die Vorgänge auf Grund dieses Bundesgesetzes sind von allen bundesgesetzlichen Gebühren und Abgaben befreit.
-Version since 2003-12-17
+Version since 2003-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046980)
 
 ## § 3 Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich der Liegenschaftstransaktionen im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit betraut.
-Version since 2003-12-17
+Version since 2003-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046981)
 
 ## Anl. 1 Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 **Anlage**
@@ -418,7 +418,7 @@ Version since 2003-12-17
 | 81111 | Hötting | 4387 | 2120/10 |
 | 81111 | Hötting | 4387 | 2120/11 |
 | 81111 | Hötting | 4387 | 3702/2 |
-Version since 2003-12-17
+Version since 2003-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40046982)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

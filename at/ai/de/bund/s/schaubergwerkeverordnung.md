@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 209/2000. [in force today (official)](ht
 ## § 1 Schaubergwerkeverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für unter den Anwendungsbereich des Mineralrohstoffgesetzes fallende Tätigkeiten, soweit sie die Einrichtung und den Betrieb von Schaubergwerken, Fremdenbefahrungen oder vergleichbare Benützungen von Grubenbauen von stillgelegten Bergwerken betreffen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009016)
 
 ## § 2 Schaubergwerkeverordnung
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2001-01-01
 - 3. ein Grubenbau, ein planmäßig hergestellter bergmännischer Hohlraum unter Tage, also Einbaue wie Stollen und Schächte, Strecken sowie Abbaue usw.,
 - 4. Stilllegung, die Einstellung der Tätigkeiten des Bergbaubetriebes oder eines Bergbaus;
 - 5. Fremdenbefahrungen, Besichtigungen zu Vergnügungszwecken von Orten, an denen Tätigkeiten der im § 2 Abs. 1 des Mineralrohstoffgesetzes genannten Art ausgeübt werden, sowie des Bergbaugeländes.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009017)
 
 ## § 3 Schaubergwerkeverordnung
 **Sicherheitsmaßnahmen in Schaubergwerken oder Fremdenbefahrungen**
@@ -38,13 +38,13 @@ Version since 2001-01-01
 sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefahrungen vorzunehmen.
 (2) Der gemäß § 2 Abs. 3 des Mineralrohstoffgesetzes in Verbindung mit dessen § 113 vorzulegende Schaubergwerks-Betriebsplan ist gemäß der Anlage zu gliedern und inhaltlich so zu gestalten, dass eine Überprüfung der Einhaltung der in Anlage angeführten Sicherheitsmaßnahmen möglich ist.
 (3) Ansuchen gemäß § 189 des Mineralrohstoffgesetzes auf Bewilligung einer Fremdenbefahrung haben der Anlage entsprechende Sicherheitsmaßnahmen zu enthalten. Handelt es sich um obertägige Fremdenbefahrungen, sind die in Anlage angeführten Sicherheitsmaßnahmen nur soweit bekannt zu geben und vorzunehmen, als es der Natur der Fremdendenbefahrung entspricht.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009018)
 
 ## § 4 Schaubergwerkeverordnung
 **Unfälle und gefährliche Vorfälle sowie gefährliche Ereignisse im Schaubergwerk**
 § 4. (Anm.: Abs. 1 aufgehoben durch Art. 2 Z 1, BGBl. II Nr. 208/2022)
 (2) An Orten, wo sich ein tödlicher oder schwerer Unfall ereignet hat, darf vor der behördlichen Unfallerhebung nichts geändert werden. Hievon darf, soweit als nötig, abgegangen werden, wenn es die Bergungs- oder Rettungsarbeiten oder Rücksichten auf die Aufrechterhaltung oder Sicherheit des Betriebes erfordern. In den genannten Fällen ist ein Plan über die Lage zur Zeit des Unfalles anzufertigen und bei der späteren Erhebung dem Vertreter der Behörde vorzulegen.
-Version since 2022-06-02 (BGBl. II Nr. 208/2022)
+Version since 2022-06-02 (BGBl. II Nr. 208/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244626)
 
 ## § 5 Schaubergwerkeverordnung
 **Fahrbuch**
@@ -54,35 +54,35 @@ Version since 2022-06-02 (BGBl. II Nr. 208/2022)
 (2) Das Fahrbuch kann automationsunterstützt geführt werden. Die gespeicherten Daten müssen der Behörde auf Verlangen übermittelt werden.
 (3) Das Fahrbuch muss an einer den zuständigen verantwortlichen Personen zugänglichen Stelle aufbewahrt werden. Wird es automationsunterstützt geführt, müssen die zuständigen verantwortlichen Personen Zugriff auf die gespeicherten Daten haben.
 (4) Das Fahrbuch muss mindestens sieben Jahre ab dem letzten Eintrag aufbewahrt werden.
-Version since 2022-06-02 (BGBl. II Nr. 208/2022)
+Version since 2022-06-02 (BGBl. II Nr. 208/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244627)
 
 ## § 6 Schaubergwerkeverordnung
 **Vergleichbare Benützung von Grubenbauen von stillgelegten Bergwerken**
 § 6. Die §§ 3 bis 5 sind auf vergleichbare Benützungen von Grubenbauen von stillgelegten Bergwerken sinngemäß anzuwenden.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009021)
 
 ## § 7 Schaubergwerkeverordnung
 **Verbote für Schaubergwerke oder Fremdenbefahrungen**
 § 7. In brand-, schlagwetter- und kohlenstaubgefährdeten Bergbauen ist die Einrichtung von Schaubergwerken verboten.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009022)
 
 ## § 8 Schaubergwerkeverordnung
 **Ausnahmebewilligungen**
 § 8. Die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus kann über begründetes Ansuchen in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen Ausnahmen von der Einhaltung einzelner Bestimmungen dieser Verordnung durch Bescheid unter Festsetzung der erforderlichen Auflagen, Bedingungen und Befristungen bewilligen, wenn keine Beeinträchtigung des Schutzes des Lebens und der Gesundheit von Personen, von fremden, der Bergbauberechtigten oder dem Bergbauberechtigten nicht zur Benützung überlassenen Sachen sowie der Oberfläche erfolgt.
-Version since 2022-06-02 (BGBl. II Nr. 208/2022)
+Version since 2022-06-02 (BGBl. II Nr. 208/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244628)
 
 ## § 9 Schaubergwerkeverordnung
 **Übergangsbestimmungen**
 § 9. (1) Nach dieser Verordnung erforderliche Angleichungen sind bis zum 1. Jänner 2003 vorzunehmen.
 (2) Der Bundesminister für Wirtschaft und Arbeit kann die in Abs. 1 genannte Frist in begründeten Fällen um zwei Jahre verlängern, wenn ansonst ein unverhältnismäßig großer Eingriff in bestehende Rechte erfolgen würde.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009024)
 
 ## § 10 Schaubergwerkeverordnung
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
 (2) Punkt 10 der Anlage zu § 3 in der Fassung der Verordnung BGBl. II Nr. 298/2006 tritt am 1. August 2006 in Kraft.
 (3) Die §§ 5 und 8 sowie die Punkte 3, 10 und 12 der Anlage zu § 3 in der Fassung der Verordnung BGBl. II Nr. 208/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 4 Abs. 1 außer Kraft. Bestehende Fahrbücher müssen erst ein Jahr nach diesem Zeitpunkt § 5 in der Fassung der Verordnung BGBl. II Nr. 208/2022 entsprechen.
-Version since 2022-06-02 (BGBl. II Nr. 208/2022)
+Version since 2022-06-02 (BGBl. II Nr. 208/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244629)
 
 ## Anl. 1 Schaubergwerkeverordnung
 **Anlage**
@@ -158,7 +158,7 @@ Version since 2022-06-02 (BGBl. II Nr. 208/2022)
 - – Die Möglichkeit von gegenseitigen Beeinflussungen zwischen Gewinnungstätigkeit und dem Schaubergwerksbetrieb ist zu untersuchen und zu dokumentieren, insbesondere dann, wenn bestimmte untertägige Bergbauanlagen sowohl für Zwecke der Gewinnung als auch des Schaubergwerksbetriebes gemeinsam benützt werden. Dabei ist auf eine Behinderung der Gewinnung als auch auf eine Vermeidung der Gefährdung der Personen im Schaubergwerk Bedacht zu nehmen.
 **15. Gefährliche Ereignisse:**
 - – Bei Auftreten gefährlicher Ereignisse (§ 4 Abs. 1) ist der Besucherbetrieb im Schaubergwerk unverzüglich einzustellen. Eine Wiederaufnahme der Führungen darf erst erfolgen, wenn die Gefährdungen nicht mehr gegeben sind.
-Version since 2022-06-02 (BGBl. II Nr. 208/2022)
+Version since 2022-06-02 (BGBl. II Nr. 208/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244630)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

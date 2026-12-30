@@ -18,7 +18,7 @@ Neufeld an der Leitha
 Rechnitz; die Übertragung der Bauagenden bezieht sich jedoch nicht auf die Z 2
 - 5. Bezirkshauptmannschaft Mattersburg:
 Zemendorf-Stöttera
-Version since 1999-12-16 (LGBl. Nr. 66/1999)
+Version since 1999-12-16 (LGBl. Nr. 66/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006631)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

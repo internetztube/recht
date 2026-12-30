@@ -18,7 +18,7 @@ Das Exekutionsgericht hat die Beschlüsse, mit denen die Zwangsversteigerung bew
 (1) Vor der Verständigung des Erstehers von einem Überbot hat das Exekutionsgericht den Überbieter aufzufordern, binnen einer angemessen festzusetzenden Frist die Entscheidung der Behörde über die Genehmigungs-, Anzeige- oder Erklärungsbedürftigkeit oder die Genehmigung seines Rechtserwerbs zu beantragen, das Überbot anzuzeigen oder aber eine Erklärung im Sinn des Art. 3 Abs. 1 Z 4 vorzulegen.
 (2) Entscheidet die Behörde, dass die Übertragung des Eigentums an den Überbieter keiner Genehmigung, Anzeige oder Erklärung bedarf, erteilt sie die Genehmigung oder bestätigt sie die Nichtuntersagung oder kommt dem Exekutionsgericht innerhalb vier Monaten nach dem Einlangen des Antrags beziehungsweise der Anzeige (Abs. 1) bei der zuständigen Behörde ein Bescheid oder eine Bestätigung nicht zu, so hat das Exekutionsgericht das Überbot dem weiteren Verfahren zugrunde zu legen. Ebenso ist vorzugehen, wenn der Überbieter innerhalbder gemäß Abs. 1 festgesetzten Frist eine Erklärung im Sinn des § 3 Abs. 1 Z 4 vorlegt.
 (3) Wird ein Antrag oder eine Anzeige nach Abs. 1 nicht fristgerecht gestellt beziehungsweise erstattet oder kommt dem Exekutionsgericht binnen der im Abs. 2 genannten Frist ein Bescheid der Behörde zu, mit dem die Genehmigung versagt oder der Erwerb durch den Überbieter untersagt wird, und wird die Versagung beziehungsweise die Untersagung rechtskräftig, so hat das Exekutionsgericht das Überbot zurückzuweisen.“
-Version since 2005-05-27
+Version since 2005-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005361)
 
 ## Art. 2 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK
 **Artikel II**
@@ -27,7 +27,7 @@ Version since 2005-05-27
 - 1. die nach den jeweiligen Landesverfassungen erforderlichen Voraussetzungen für das In-Kraft-Treten erfüllt sind und beim Bundeskanzleramt die Mitteilungen aller Länder darüber vorliegen, sowie
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen für das In-Kraft-Treten erfüllt sind.
 (2) Das Bundeskanzleramt wird den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Tag des In-Kraft-Tretens der Vereinbarung mitteilen.
-Version since 2005-05-27
+Version since 2005-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005362)
 
 ## Art. 3 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK
 **Artikel III**
@@ -35,7 +35,7 @@ Version since 2005-05-27
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragspartnern sowie der Verbindungsstelle der Bundesländer beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern, mit der die Vereinbarung über zivilrechtliche Bestimmungen betreffend den Verkehr mit Baugrundstücken geändert wird, am 25. März 2004 zugestimmt.
 Diese Vereinbarung ist gemäß ihrem Artikel II Abs. 1 mit Ablauf des 27. Mai 2005 in Kraft getreten.
-Version since 2005-05-27
+Version since 2005-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005363)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

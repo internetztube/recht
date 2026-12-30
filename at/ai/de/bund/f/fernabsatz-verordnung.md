@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 105/2015. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung findet Anwendung auf öffentliche Apotheken (im Folgenden: Apotheken), die Arzneispezialitäten durch Fernabsatz abgeben.
 (2) Apotheken haben bei der Abgabe von Arzneispezialitäten durch Fernabsatz die Anforderungen der Apothekenbetriebsordnung 2005 – ABO 2005, BGBl. II Nr. 65/2005, in der jeweils geltenden Fassung, zu erfüllen, soweit in dieser Verordnung nicht abweichendes bestimmt ist.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268128)
 
 ## § 2 Fernabsatz-Verordnung
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 2a. Abgabe von Arzneispezialitäten durch Fernabsatz: die Versendung an oder die Hinterlegung für den Letztverbraucher auf Grund eines Vertrages gemäß Z 1;
 - 3. Pharmazeutische Qualitätssicherung: die Gesamtheit aller vorgesehenen Maßnahmen, die getroffen werden, um sicherzustellen, dass Arzneispezialitäten die für die vorgesehene Verwendung erforderliche Qualität aufweisen;
 - 4. Qualitätsrisikomanagement: ein systematischer Prozess zur Bewertung, Kontrolle, Kommunikation und Überwachung von Risiken, die die Qualität der Arzneispezialitäten beeinflussen können.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268129)
 
 ## § 3 Fernabsatz-Verordnung
 **Allgemeine Anforderungen**
@@ -32,7 +32,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 6. die Arzneispezialität an die Kundin/den Kunden oder an eine von dieser/diesem der Apotheke mitgeteilten Person ausgefolgt wird, wobei diese Mitteilung eine namentlich benannte natürliche Person oder einen benannten Kreis von natürlichen Personen beinhalten kann,
 - 7. die Arzneispezialität nur gegen eine Empfangsbestätigung ausgefolgt wird, und
 - 8. die Arzneispezialität, die der Apotheke rückübermittelt wurde, nicht wieder in Verkehr gebracht wird.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268130)
 
 ## § 4 Fernabsatz-Verordnung
 **Pharmazeutische Qualitätssicherung**
@@ -44,7 +44,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 4. im Fall der Versendung ein System zur Sendungsverfolgung besteht, und
 - 5. im Fall der Versendung eine Transportversicherung abgeschlossen wird.
 (3) Jede Apotheke, die Arzneispezialitäten durch Fernabsatz abgibt, muss über ein Qualitätsrisikomanagement verfügen. Die Auswirkungen der Ergebnisse aus diesem Prozess, welche die Qualität der Arzneispezialitäten beeinflussen können, sind zu überwachen. Anschließend sind gegebenenfalls Korrektur- oder Vorbeugemaßnahmen zu ergreifen. Im Rahmen des Qualitätsrisikomanagements müssen entsprechende Aufzeichnungen geführt und in der Apotheke aufbewahrt werden.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268131)
 Decisions (1 of 1):
 - [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: … s keine Mindestbestellmenge gibt (Z1), die Humanarzneispezialität ohne unnötigen Aufschub versendet (Z3) und nur gegen eine Empfangsbestätigung ausgefolgt wird (Z7). Durch ein pharmazeutisches Qualitätssicherungssystem (§4 Fernabsatz-Verordnung) ist insbesondere sicherzustellen, dass die Humanarzneispezialität zur Versendung geeignet ist und so verpackt, transportiert und geliefert wird, dass ihre Qualität und Wirksamkeit nachweislich nicht beeinträchtigt wird.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fernabsatz-Verordnung%20%C2%A74)
@@ -58,7 +58,7 @@ Decisions (1 of 1):
 (5) Unbeschadet der Abs. 3, 4 und 7 hat vor Abgabe einer Arzneispezialität durch Fernabsatz eine Beratung der Kundin/des Kunden durch eine Apothekerin/einen Apotheker der abgebenden Apotheke zu erfolgen, wenn dies aus Gründen der Arzneimittelsicherheit notwendig ist oder die Abgabe der Arzneispezialität eine Beratung erforderlich macht.
 (6) Sofern im Rahmen des Bestellvorgangs eine telefonische Beratung oder eine Beratung der Kundin/des Kunden durch E-Mail erfolgt ist, ist dies zu dokumentieren.
 (7) Die Bestellung ist von einer Apothekerin/einem Apotheker insbesondere im Hinblick auf die eindeutige Identifizierung der Arzneispezialität zu prüfen. Bei allfälligen Unklarheiten oder Bedenken ist die Kundin/der Kunde zu kontaktieren; sofern diesbezüglich keine Abklärung möglich ist, ist eine Abgabe durch Fernabsatz nicht zulässig.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268132)
 Decisions (1 of 1):
 - [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: Darüber hinaus haben Apotheken eine entsprechende pharmazeutische Beratung (vgl §5 Fernabsatz-Verordnung) sicherzustellen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fernabsatz-Verordnung%20%C2%A75)
@@ -67,14 +67,14 @@ Decisions (1 of 1):
 **Qualitätskontrolle**
 § 6. (1) Vor Abgabe der bestellten Arzneispezialität durch Fernabsatz hat unter Aufsicht einer Apothekerin/eines Apothekers der abgebenden Apotheke eine abschließende Kontrolle zu erfolgen, insbesondere ob die Sendung oder die Hinterlegung mit der Bestellung übereinstimmt.
 (2) Die Apothekerin/der Apotheker gemäß Abs. 1 hat die Arzneispezialität zur Abgabe durch Fernabsatz freizugeben; dies ist zu dokumentieren.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268133)
 
 ## § 7 Fernabsatz-Verordnung
 **Transport und Lieferung**
 § 7. (1) Sofern die Apotheke, die Arzneispezialitäten im Wege der Versendung abgibt, mit dem Transport und der Lieferung der zu versendenden Arzneispezialität ein Logistikunternehmen beauftragt, hat sie sich zu vergewissern, dass dieses im Hinblick auf seine zu verrichtende Tätigkeit über die erforderliche Sachkenntnis und Erfahrung sowie über ein System zur Sendungsverfolgung verfügt.
 (2) Über die Beauftragung gemäß Abs. 1 muss ein schriftlicher Vertrag zwischen der versendenden Apotheke als Auftraggeberin und dem Logistikunternehmen als Auftragnehmer bestehen, der in der Apotheke im Original oder in Form einer Kopie ständig aufliegen muss und auf Verlangen dem Bundesamt für Sicherheit im Gesundheitswesen vorzulegen ist. In einem solchen Vertrag müssen die Verantwortlichkeiten jeder Seite klar festgelegt werden.
 (3) Die versendende Apotheke hat dem beauftragten Logistikunternehmen die für die ordnungsgemäße Beförderung und Lieferung der Sendung notwendigen Informationen zur Verfügung zu stellen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268134)
 
 ## § 8 Fernabsatz-Verordnung
 § 8. (1) Arzneispezialitäten, die versendet werden, sind so zu transportieren, dass
@@ -86,7 +86,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 6. sie sicher vor Zugriff durch Unbefugte sind.
 (2) Die Transportverpackung ist zu qualifizieren, der Transportprozess, insbesondere die Transportdauer und Transporttemperatur, ist auf Grundlage des Qualitätsrisikomanagements zu validieren.
 (3) Die Transportverpackung darf keinen Hinweis darauf enthalten, dass es sich bei den versendeten Produkten um Arzneispezialitäten handelt. Transportverpackungen sind so zu wählen, dass es leicht zu überprüfen ist, ob die Verpackung unberechtigt geöffnet oder sonst beschädigt wurde oder ob eine Entnahme oder Beschädigung des Packungsinhalts erfolgt ist.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268135)
 
 ## § 9 Fernabsatz-Verordnung
 § 9. (1) Die versendende Apotheke hat jeder Sendung einer Arzneispezialität neben ihrer Informations- und Bestätigungspflicht nach § 7 Fern- und Auswärtsgeschäfte-Gesetz – FAGG, BGBl. I Nr. 33/2014, Unterlagen beizufügen, aus denen mindestens folgende Angaben zu entnehmen sind:
@@ -98,13 +98,13 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 6. gegebenenfalls Name und Adresse des mit der Beförderung und Lieferung beauftragten Logistikunternehmens, und
 - 7. Hinweis, gegebenenfalls die Apotheke zur Klärung von Fragen zu konsultieren.
 (2) Die Sendung ist der Kundin/dem Kunden oder gegebenenfalls einer Person gemäß § 3 Abs. 4 Z 6 gegen eine Empfangsbestätigung auszufolgen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268136)
 
 ## § 9a Fernabsatz-Verordnung
 **Hinterlegung**
 § 9a. (1) Die Hinterlegung hat in unmittelbar an die abgebende Apotheke angeschlossenen Räumlichkeiten oder Behältnissen zu erfolgen.
 (2) Sofern die Abgabe der Arzneispezialitäten durch die Apotheke im Wege der Hinterlegung erfolgt, gelten § 8 Abs. 1 und 2 und § 9 Abs. 1 Z 1 bis 5 und 7.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268137)
 
 ## § 10 Fernabsatz-Verordnung
 **Dokumentation**
@@ -118,13 +118,13 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 6. gegebenenfalls Name und Adresse des mit der Beförderung und Lieferung beauftragten Logistikunternehmens.
 (3) Sofern die Aufzeichnungen mit Hilfe der elektronischen Datenverarbeitung geführt werden, müssen die Aufzeichnungen gemäß den Bestimmungen des Signaturgesetzes, BGBl. I Nr. 190/1999, in der jeweils geltenden Fassung, digital signiert sein. Die mit solchen Systemen gespeicherten Daten müssen während ihrer Aufbewahrungsfrist jederzeit in lesbarer Form verfügbar gemacht werden können und dem Bundesamt für Sicherheit im Gesundheitswesen auf dessen Verlangen vorgelegt werden.
 (4) Alle Aufzeichnungen sind mindestens fünf Jahre ab der letzten datierten Unterschrift aufzubewahren.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268138)
 
 ## § 11 Fernabsatz-Verordnung
 **Verschwiegenheit**
 § 11. (1) Jede Apotheke, die Arzneispezialitäten durch Fernabsatz abgibt, hat Datensicherheitsmaßnahmen gemäß §§ 14 ff Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, zu ergreifen.
 (2) Alle Personen, die mit dem Fernabsatz von Arzneispezialitäten oder damit in Zusammenhang stehenden Tätigkeiten betraut sind, haben personenbezogene Daten, die ihnen ausschließlich auf Grund ihrer diesbezüglichen Tätigkeit anvertraut wurden oder zugänglich gemacht worden sind, unbeschadet sonstiger bestehender Verschwiegenheitspflichten, sowohl während als auch nach Ende ihrer Tätigkeit geheim zu halten, soweit kein rechtlich zulässiger Grund für eine Übermittlung der anvertrauten oder zugänglich gewordenen Daten besteht.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268139)
 
 ## § 12 Fernabsatz-Verordnung
 **Überwachung**
@@ -133,20 +133,20 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 (3) Überprüfungen sind, außer bei Gefahr im Verzug oder wenn Grund zur Annahme besteht, dass die Wirksamkeit der Amtshandlung dadurch beeinträchtigt würde, vorher anzukündigen. Die Überprüfungen sind, außer bei Gefahr im Verzug, während der Betriebszeiten durchzuführen.
 (4) Über jede Überprüfung ist eine Niederschrift gemäß §§ 14f AVG aufzunehmen, deren Inhalt vom Bundesamt für Sicherheit im Gesundheitswesen der Apothekenleiterin/dem Apothekenleiter zur Kenntnis zu bringen ist.
 (5) Wird bei der Überprüfung festgestellt, dass den Anforderungen dieser Verordnung nicht entsprochen wird, hat das Bundesamt für Sicherheit im Gesundheitswesen der Apothekenleiterin/dem Apothekenleiter nach Einholung deren/dessen Stellungnahme die Behebung der festgestellten Mängel mit Bescheid anzuordnen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, hat das Bundesamt für Sicherheit im Gesundheitswesen Maßnahmen zu verfügen, die die Abgabe von Arzneispezialitäten im Wege der Versendung hindern oder beschränken.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268140)
 
 ## § 13 Fernabsatz-Verordnung
 **Veröffentlichung und Inkrafttreten gemäß § 94i Abs. 3 Arzneimittelgesetz**
 § 13. (1) Die Durchführungsverordnung (EU) Nr. 699/2014 über die Gestaltung des gemeinsamen Logos zur Identifizierung von Personen, die der Öffentlichkeit Arzneimittel zum Verkauf im Fernabsatz anbieten, und über die technischen, elektronischen und kryptografischen Anforderungen zur Überprüfung der Echtheit desselben, ABl. Nr. L 184 vom 25.06.2014 S. 5, in der Fassung der Berichtigung ABl. Nr. L 297 vom 15.10.2014 S.41, wurde am 25.06.2014 im Amtsblatt der Europäischen Union veröffentlicht.
 (2) Gemäß § 94i Abs. 3 Arzneimittelgesetz treten die §§ 59 Abs. 10 Z 1 und 59a Abs. 1 bis 4 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2013, am 25. Juni 2015 in Kraft.
-Version since 2015-06-25
+Version since 2015-06-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170417)
 
 ## § 14 Fernabsatz-Verordnung
 **Inkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 25. Juni 2015 in Kraft.
 (2) § 2 Z 2a, § 3 Abs. 2 und 4, § 4 Abs. 2, § 5 Abs. 3, 5 und 7, § 6, § 7 Abs. 1, § 9 Abs. 1, § 9a samt Überschrift, § 10 Abs. 2 sowie § 12 Abs. 1 und 5 in der Fassung der Verordnung BGBl. II Nr. 227/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Der Titel, § 1 Abs. 1 und 2, § 2 Z 2a, § 3 Abs. 1 bis 4, § 4 Abs. 1 bis 3, § 5 Abs. 1, 3 bis 5 und 7, § 6 Abs. 1 und 2, § 7 Abs. 1, § 8 Abs. 1 und 3, § 9 Abs. 1, § 9a Abs. 2, § 10 Abs. 1, § 10 Abs. 2 Einleitungssatz und Abs. 2 Z 2 und 5, § 11 Abs. 1 und 2 sowie § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 10/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268141)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

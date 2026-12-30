@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 378/2017. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 § 1. (1) Die Auswahl der Vertragszahnärztinnen/Vertragszahnärzte, der zahnärztlichen Vertrags-Gruppenpraxen und der Vertragskieferorthopädinnen/Vertragskieferorthopäden hat im Sinne des § 343 Abs. 1 erster Satz in Verbindung mit § 343d ASVG nach den Bestimmungen dieser Verordnung zu erfolgen.
 (2) Der Begriff Zahnärztin/Zahnarzt bezieht sich auf alle Angehörigen des zahnärztlichen Berufs und Dentistenberufs im Sinne des Bundesgesetzes über die Ausübung des zahnärztlichen Berufs und des Dentistenberufs, BGBl. I Nr. 126/2005, in der jeweils geltenden Fassung.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199638)
 
 ## § 2 ZahnärztInnen-Reihungskriterien-Verordnung
 **Kriterien für die Auswahl der Vertragszahnärztinnen/Vertragszahnärzte und der zahnärztlichen Vertrags-Gruppenpraxen**
@@ -17,7 +17,7 @@ Version since 2018-01-01
 (2) Als weitere Kriterien für die Reihung können berücksichtigt werden:
 - 1. ein geleisteter Präsenz-, Ausbildungs- oder Zivildienst sowie zurückgelegte Mutterschutzzeiten nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221/1979, in der jeweils geltenden Fassung zurückgelegte Karenzzeiten, auch wenn diese in einem anderen EU-Mitgliedstaat oder EWR-Staat zurückgelegt wurden und Zeiten, für die ein Anspruch auf Kinderbetreuungsgeld oder gleichartige Leistungen für BewerberInnen aus anderen EU-Mitgliedstaaten oder EWR-Staaten besteht;
 - 2. die soziale Förderungswürdigkeit, etwa auf Grund von bestehenden Sorgepflichten für Kinder oder auf Grund von gegenwärtiger Arbeitslosigkeit.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199639)
 
 ## § 3 ZahnärztInnen-Reihungskriterien-Verordnung
 **Bewertung**
@@ -34,12 +34,12 @@ Version since 2018-01-01
 - 2. an einem Hearing der allein Erstgereihten nach Abs. 3 zweiter Satz mindestens gleich viele Bewerberinnen wie Bewerber teilnehmen oder
 - 3. der Anteil der Vertragszahnärztinnen im regionalen Versorgungsgebiet des ausgeschriebenen Einzelvertrages 50% oder mehr beträgt.
 (6) Die Anzahl der Bewerberinnen, die für das Hearing auf Grund der Anwendung des Abs. 4 in Betracht kommen, kann dadurch begrenzt werden, dass jeweils nur so viele Bewerberinnen zugelassen werden, als notwendig sind, um das Hearing mit gleich vielen Bewerberinnen wie Bewerbern durchzuführen. Die Zulassung erfolgt in der Reihenfolge, die sich aus der Anwendung aller Kriterien ergibt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199640)
 
 ## § 4 ZahnärztInnen-Reihungskriterien-Verordnung
 **Vertrags-Gruppenpraxen**
 § 4. Für die Auswahl von Vertrags-Gruppenpraxen sind die sich jeweils gemeinsam bewerbenden Zahnärztinnen/Zahnärzte als Team zu bewerten, wobei die nach § 2 zu erfüllenden Kriterien auf jede einzelne Gesellschafterin/jeden einzelnen Gesellschafter anzuwenden sind und die Bewertung nach § 3 teambezogen zu erfolgen hat.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199641)
 
 ## § 5 ZahnärztInnen-Reihungskriterien-Verordnung
 **Auswahl der Vertragskieferorthopädinnen/Vertragskieferorthopäden**
@@ -56,19 +56,19 @@ Version since 2018-01-01
   - d) Nachweis der Befähigung nach den Richtlinien des Austrian Board of Orthodontists (ABO) oder des European Board of Orthodontists (EBO) oder
   - e) entsprechende postgraduale Ausbildung in der Kieferorthopädie (zB MSc) oder Fortbildungsnachweis (zahnärztliches Fortbildungsdiplom „Kieferorthopädie“ der Österreichischen Zahnärztekammer) oder gleichwertige Weiterbildung innerhalb oder außerhalb der EU;
 - 3. für die Beurteilung des Kriteriums nach § 2 Abs. 1 Z 3 der Zeitpunkt der ersten Eintragung in die Bewerber/innen/liste der jeweiligen Landeszahnärztekammer maßgeblich ist. Voraussetzung für die Aufnahme in die Bewerber/innen/liste ist über das Recht zur selbständigen Berufsausübung als Zahnärztin/Zahnarzt hinaus das Vorliegen einer der in Z 2 angeführten Qualifikationen. In Bundesländern, in denen eine derartige BewerberInnenliste bis zum In-Kraft-Treten dieser Verordnung nicht besteht, ist dem Zeitpunkt der ersten Eintragung jener Zeitpunkt gleichzuhalten, zu dem die Bewerberin/der Bewerber die Voraussetzungen für eine Eintragung in die nunmehr zu schaffende BewerberInnenliste erstmals erfüllt hätte.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199642)
 
 ## § 6 ZahnärztInnen-Reihungskriterien-Verordnung
 **Veröffentlichung der Entscheidung**
 § 6. Die Entscheidung zu Gunsten einer Bewerberin/eines Bewerbers ist nach erfolgter Beschlussfassung durch den Krankenversicherungsträger und die Landeszahnärztekammer im offiziellen Publikationsorgan der Landeszahnärztekammer, in jenen Bundesländern, in denen ein offizielles Publikationsorgan der Landeszahnärztekammer nicht existiert, in jenem der Österreichischen Zahnärztekammer sowie im Internet zu veröffentlichen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199643)
 
 ## § 7 ZahnärztInnen-Reihungskriterien-Verordnung
 **In-Kraft-Treten**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft und ist auf Ausschreibungen von Einzelverträgen anzuwenden, die ab diesem Tag erfolgen.
 (2) Am 31. Dezember 2017 bestehende Reihungsrichtlinien sind abweichend von Abs. 1 weiterhin anzuwenden, wenn und solange zwischen den jeweiligen zuständigen Krankenversicherungsträgern und Landeszahnärztekammern nichts anderes vereinbart wird, längstens jedoch bis zum Ablauf des 1. Juli 2018.
 (3) Auswahlverfahren sind auf Grund der Reihungsrichtlinien zu entscheiden, die zum Zeitpunkt der Ausschreibung des Einzelvertrages gegolten haben.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199644)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

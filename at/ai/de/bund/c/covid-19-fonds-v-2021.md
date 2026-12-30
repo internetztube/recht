@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 611/2020. [in force today (official)](ht
 ## § 1 COVID-19-Fonds-V-2021
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Auszahlungen des COVID-19-Krisenbewältigungsfonds (in weiterer Folge „Fonds“ genannt) an die haushaltsleitenden Organe gemäß § 6 Abs. 1 Z 3 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, sofern damit eine Mittelverwendungsüberschreitung im Sinne des § 54 Abs. 1 BHG 2013 einhergeht.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229239)
 
 ## § 2 COVID-19-Fonds-V-2021
 **Empfangsberechtigte haushaltsleitende Organe**
 § 2. Empfangsberechtigt sind haushaltsleitende Organe gemäß § 6 Abs. 1 Z 3 BHG 2013.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229240)
 
 ## § 3 COVID-19-Fonds-V-2021
 **Auszahlungsverfahren**
@@ -27,7 +27,7 @@ Version since 2021-01-01
   - b. wird der COVID-19-MVÜ-Antrag abgelehnt, gilt das Auszahlungsverfahren als beendet.
 - 5. Der Bundesminister für Finanzen übermittelt die vorläufige Genehmigung an den Vizekanzler, der innerhalb einer Frist von zwei Wochen das notwendige Einvernehmen gemäß § 3 Abs. 3 COVID-19-FondsG entweder herstellen oder ablehnen kann. Nach fruchtlosem Verstreichen dieser Frist gilt das Einvernehmen jedenfalls als hergestellt.
 - 6. Nach Einvernehmensherstellung mit dem Vizekanzler veranlasst der Bundesminister für Finanzen die Auszahlung an das empfangsberechtigte haushaltsleitende Organ.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229241)
 
 ## § 4 COVID-19-Fonds-V-2021
 **Auszahlungsvoraussetzungen**
@@ -36,17 +36,17 @@ Version since 2021-01-01
 - 2. materiell-rechtliche Grundlage für die vom empfangsberechtigten Organ beabsichtigte Auszahlung;
 - 3. ausreichend Kapazitäten für Mehreinzahlungen bzw. Mehrerträge innerhalb der Rubrik gemäß Art V Z 4 Bundesfinanzgesetz 2021, BGBl. I Nr. 122/2020.
 (2) Der Bundesminister für Finanzen ist berechtigt, im Einzelfall zusätzliche, über die in § 3 vorgesehenen Nachweise hinausgehende Informationen zu verlangen, wenn dies nach den Bestimmungen des BHG 2013 geboten ist.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229242)
 
 ## § 5 COVID-19-Fonds-V-2021
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 1. Jänner 2021 in Kraft.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229243)
 
 ## § 6 COVID-19-Fonds-V-2021
 **Vollziehung**
 § 6. Mit der Vollziehung dieser Verordnung ist der Bundesminister für Finanzen betraut.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229244)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

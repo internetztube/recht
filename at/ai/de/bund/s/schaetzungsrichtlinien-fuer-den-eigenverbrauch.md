@@ -13,22 +13,22 @@ Ordinance, first published BGBl. Nr. 499/1985. [in force today (official)](https
 Bei nur teilweiser Verpflegung können die entsprechenden Anteile der so ermittelten Sachbezugswerte angesetzt werden;
   - b) von den nach lit. a ermittelten Werten, welche die Umsatzsteuer einschließen, entfallen 85 vH auf Speisen und Getränke, die dem ermäßigten Steuersatz gemäß § 10 Abs. 2 des Umsatzsteuergesetzes 1972 und 15 vH auf Getränke, die dem Normalsteuersatz gemäß § 10 Abs. 1 des Umsatzsteuergesetzes 1972 unterliegen. Eine Aufteilung dieser Art kann unterbleiben, wenn außer einem ortsüblichen Frühstücksgetränk kein dem Normalsteuersatz unterliegendes Getränk entnommen wird;
 - 2. soweit ein Unternehmer im Inland einen seinem Unternehmen dienenden Gegenstand für Zwecke verwendet oder verwenden läßt, die außerhalb des Unternehmens liegen, ist als Bemessungsgrundlage für den Eigenverbrauch jener Wert heranzuziehen, der bei der steuerlichen Gewinnermittlung nach den einkommensteuerrechtlichen Vorschriften als Privatentnahme zu berücksichtigen ist.
-Version since 1983-12-24
+Version since 1983-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047895)
 
 ## § 2 Schätzungsrichtlinien für den Eigenverbrauch
 § 2. (1) Ist die Bemessungsgrundlage für den Eigenverbrauch nach den Bestimmungen dieser Verordnung zu ermitteln, so entfällt insoweit die Aufzeichnungsverpflichtung gemäß § 18 Abs. 2 Z 2 des Umsatzsteuergesetzes 1972. Die Steuer für den Eigenverbrauch im Sinne des § 1 Z 2 ist erst in der für den letzten Voranmeldungszeitraum eines Veranlagungszeitraumes abzugebenden Voranmeldung zu berechnen; das gleiche gilt für Eigenverbrauchstatbestände gemäß § 1 Abs. 1 Z 2 lit. b des Umsatzsteuergesetzes 1972.
 (2) Die Fälligkeit der auf den Eigenverbrauch im Sinne des § 1 Z 2 dieser Verordnung sowie des § 1 Abs. 1 Z 2 lit. b des Umsatzsteuergesetzes 1972 entfallenden Umsatzsteuer wird abweichend von der gesetzlichen Regelung des § 21 Abs. 1 und 2 des Umsatzsteuergesetzes 1972 mit dem 10. Tag des zweiten Monates nach Ablauf des Veranlagungszeitraumes (§ 20 Abs. 1 und 3 des Umsatzsteuergesetzes 1972) bestimmt.
-Version since 1985-12-07 (BGBl. Nr. 499/1985)
+Version since 1985-12-07 (BGBl. Nr. 499/1985), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12048410)
 
 ## § 3 Schätzungsrichtlinien für den Eigenverbrauch
 § 3. (1) Diese Verordnung ist erstmals auf den Veranlagungszeitraum 1984 anzuwenden. Die Verordnung vom 15. Feber 1973, BGBl. Nr. 86, ist letztmals auf den Veranlagungszeitraum 1983 anzuwenden.
-Version since 1983-12-24
+Version since 1983-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047897)
 
 ## Art. 2 Schätzungsrichtlinien für den Eigenverbrauch
 **Artikel II**
 **(Anm.: Zu § 2 der V BGBl. Nr. 628/1983)**
 Diese Verordnung ist erstmals auf den Veranlagungszeitraum 1986 anzuwenden.
-Version since 1985-12-07
+Version since 1985-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161828)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

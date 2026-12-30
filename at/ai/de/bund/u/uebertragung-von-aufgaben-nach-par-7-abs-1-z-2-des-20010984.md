@@ -61,28 +61,28 @@ Ordinance, first published BGBl. II Nr. 35/2020. [in force today (official)](htt
 - 9. Zentrale Services
 - 10. das Bundesfinanzgericht
 - 11. die Finanzprokuratur
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224246)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013
 § 2. Die in § 1 Z 2 angeführten Organisationseinheiten werden als dem Finanzamt Österreich nachgeordnete haushaltsführende Stellen eingerichtet.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220938)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013
 § 3. Die in § 1 Z 4 angeführten Organisationseinheiten werden als dem Zollamt Österreich nachgeordnete haushaltsführende Stellen eingerichtet.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220939)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013
 § 4. Die in § 1 Z 7 angeführten Organisationseinheiten werden als dem Amt für Betrugsbekämpfung nachgeordnete haushaltsführende Stellen eingerichtet.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40220940)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013
 § 5. (1) Diese Verordnung tritt am 1. Jänner 2021 in Kraft.
 (2) Die Verordnung BGBl. II Nr. 50/2012 in der Fassung BGBl. II Nr. 292/2020 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224247)
 NOTE: in force only until 2026-12-31
 
 ---

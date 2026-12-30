@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 131/2017. [in force today (official)](ht
 **Lehrberuf Fertigteilhausbau**
 § 1. (1) Der Lehrberuf Fertigteilhausbau ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Fertigteilhausbauer oder Fertigteilhausbauerin) zu bezeichnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193239)
 
 ## § 2 Fertigteilhausbau-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2017-06-01
 - 7. Einbauen von weiteren vorgefertigten Bauteilen wie zB Türen und Fenster, Treppen, Wand- und Deckenverkleidungen und Holzfußböden mittels verschiedener Befestigungs- und Montagemethoden,
 - 8. Kontrollieren und Prüfen der ausgeführten Arbeiten sowie Erkennen und Beheben von Mängeln,
 - 9. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193240)
 
 ## § 3 Fertigteilhausbau-Ausbildungsordnung
 **Berufsbild**
@@ -84,12 +84,12 @@ Version since 2017-06-01
 | 49. | Die für den Lehrberuf relevanten Maßnahmen und Vorschriften zum Schutz der Umwelt: Grundkenntnisse der betrieblichen Maßnahmen zum sinnvollen Energie- und Ressourceneinsatz im berufsrelevanten Arbeitsbereich; Grundkenntnisse der im berufsrelevanten Arbeitsbereich anfallenden Reststoffe und über deren Trennung, Wiederverwendung, Recycling sowie über die Entsorgung des Abfalls |
 | 50. | Kenntnis der Unfallgefahren, insbesondere über Erste-Hilfe-Maßnahmen sowie der einschlägigen Sicherheitsvorschriften und der sonstigen in Betracht kommenden Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 51. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193241)
 
 ## § 4 Fertigteilhausbau-Ausbildungsordnung
 § 4. (1) Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 31) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193242)
 
 ## § 5 Fertigteilhausbau-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -98,7 +98,7 @@ Version since 2017-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fertighaustechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193243)
 
 ## § 6 Fertigteilhausbau-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -106,7 +106,7 @@ Version since 2017-06-01
 § 6. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüflingen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193244)
 
 ## § 7 Fertigteilhausbau-Ausbildungsordnung
 **Fertighaustechnik**
@@ -118,7 +118,7 @@ Version since 2017-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193245)
 
 ## § 8 Fertigteilhausbau-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -130,14 +130,14 @@ Version since 2017-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193246)
 
 ## § 9 Fertigteilhausbau-Ausbildungsordnung
 **Fachzeichnen**
 § 9. (1) Die Prüfung hat das Vervollständigen einer vorgegebenen Werkzeichnung zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193247)
 
 ## § 10 Fertigteilhausbau-Ausbildungsordnung
 **Praktische Prüfung**
@@ -153,7 +153,7 @@ Version since 2017-06-01
 - 1. Maßgenauigkeit,
 - 2. plangetreue Ausführung,
 - 3. richtiger Zusammenbau.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193248)
 
 ## § 11 Fertigteilhausbau-Ausbildungsordnung
 **Fachgespräch**
@@ -161,18 +161,18 @@ Version since 2017-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind einschlägige Schautafeln, Materialien, Werkzeuge und Demonstrationsobjekte heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften und Schutzmaßnahmen, über Unfallverhütung und Brandschutz sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193249)
 
 ## § 12 Fertigteilhausbau-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193250)
 
 ## § 13 Fertigteilhausbau-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 13. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Holz- und Sägetechniker, Holztechnik – Hauptmodul Bauelementeproduktion, Holztechnik – Hauptmodul Holzleimprodukte, Holztechnik – Hauptmodul Sägetechnik, Zimmerer, Zimmerei oder Zimmereitechnik kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Fertigteilhausbau abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gelten die §§ 11 und 12 sinngemäß.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193251)
 
 ## § 14 Fertigteilhausbau-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -180,7 +180,7 @@ Version since 2017-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Fertigteilhausbau, BGBl. II Nr. 331/1999, in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2017 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2017 im Lehrberuf Fertigteilhausbau ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Fertigteilhausbau zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Fertigteilhausbau gemäß dieser Verordnung voll anzurechnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193252)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

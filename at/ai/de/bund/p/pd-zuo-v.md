@@ -8,12 +8,12 @@ Ordinance, first published BGBl. II Nr. 399/2022. [in force today (official)](ht
 **Umfang der Berufspraxis**
 § 1. (1) Die gemäß § 38 Abs. 2b, 3 und 3a des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, und § 3 Abs. 2b, 3 oder 3a des Landesvertragslehrpersonengesetzes 1966 – LVG, BGBl. Nr. 172/1966, vorgeschriebene Berufspraxis ist – soweit § 4 nicht anderes bestimmt – im Umfang einer dreijährigen Vollbeschäftigung, die gemäß § 38 Abs. 2c VBG vorgeschriebene Berufspraxis ist im Umfang einer zweijährigen Vollbeschäftigung zu erbringen.
 (2) Vollbeschäftigung im Sinne des Abs. 1 liegt vor, wenn die in einem Dienstverhältnis absolvierten Beschäftigungszeiten in einem Ausmaß von 40 Wochenstunden oder mit dem für die jeweilige Branche für eine Vollbeschäftigung festgelegten Wochenstundenausmaß zurückgelegt worden sind. Sonstige Berufspraxiszeiten sind bezüglich ihres Umfanges anhand der Verträge, Umsatz- und Einkommensteuerbelege, Leistungsbeschreibungen, Referenzschreiben und sonstiger Projektdokumentationen zu beurteilen; Ausmaß und Inhalt der Tätigkeit sind von der Bewerberin oder vom Bewerber nachvollziehbar und unter Vorlage der entsprechenden Nachweise und Projektkalkulationen zu belegen und schriftlich zu bestätigen. Zeiten einer Teilbeschäftigung sind mit dem prozentuellen Ausmaß der Teilbeschäftigung an einer Vollbeschäftigung auf das Ausmaß einer Vollbeschäftigung anzurechnen.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247810)
 
 ## § 2 PD-Zuo-V
 **Zeitliche Lage der Berufspraxis beim Lehramt Berufsbildung**
 § 2. Die erforderliche Berufspraxis der über das Zuordnungserfordernis eines Lehramtes der Berufsbildung an berufsbildenden mittleren und höheren Schulen verwendeten Bundesvertragslehrpersonen (§ 38 Abs. 2b VBG) sowie der an Berufsschulen verwendeten Landesvertragslehrpersonen (§ 3 Abs. 2b Z 2 LVG) kann bereits vor dem Abschluss des Bachelor-Lehramtsstudiums der Berufsbildung, jedoch nach einer einschlägigen Berufsausbildung bzw. Berufsbildung zurückgelegt werden.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247811)
 
 ## § 3 PD-Zuo-V
 **Art der Berufspraxis**
@@ -29,18 +29,18 @@ Version since 2022-09-01
 - 9. Verwendung in den Unterrichtsgegenständen Physik, Biologie und Umweltkunde oder Chemie: Tätigkeiten in der Forschung, Labordiagnostik, Umweltanalytik, ebenso aber auch bei einer Tätigkeit in der Energie- oder Umweltberatung,
 - 10. Verwendung im Unterrichtsgegenstand Religion: Tätigkeit in Arbeitsfeldern der pastoralen Arbeit der jeweiligen anerkannten Kirche oder Religionsgesellschaft,
 - 11. Verwendung in einem Unterrichtsgegenstand: Tätigkeiten in der Erwachsenenbildung oder außerschulischen Bildungsarbeit im Themenfeld des jeweiligen Gegenstands.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247812)
 
 ## § 4 PD-Zuo-V
 **Abweichung bei der Dauer der Berufspraxis in bestimmten Verwendungen**
 § 4. (1) Bei einer Verwendung in Unterrichtsgegenständen der Didaktik und Pädagogik und diesen verwandten Unterrichtsgegenständen an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik ist eine zweijährige einschlägige Berufs- oder Lehrpraxis nach Ablegung der Reife- und Diplomprüfung für Kindergärten (und Horte) oder für Erzieherinnen und Erzieher bzw. Diplomprüfung (Kolleg) oder Diplomprüfung für Sonderkindergärtnerinnen und Sonderkindergärtner und Frühförderung oder für Erzieherinnen und Erzieher erforderlich.
 (2) Bei einer Verwendung in fachtheoretischen oder fachpraktischen Unterrichtsgegenständen an berufsbildenden mittleren und höheren Schulen in den Fachbereichen Ernährung, Mode und Design sowie Information und Kommunikation (Angewandte Digitalisierung) ist bei der Absolvierung des Lehramts-Bachelorstudiums der Berufsbildung eine Berufspraxis im Umfang von 30 Wochen erforderlich.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247813)
 
 ## § 5 PD-Zuo-V
 **Reduktion der Berufspraxiszeiten (Mangelsituation)**
 § 5. Solange geeignete Personen, die die für ihre Verwendung vorgeschriebene Berufspraxis nachweisen können, nicht gefunden werden, dürfen auch Personen aufgenommen werden, welche die vorgeschriebene Berufspraxis mindestens im halben Ausmaß, jedenfalls aber im Umfang einer einjährigen Berufspraxis erfüllen. Werden die Berufspraxiserfordernisse im Sinne des ersten Satzes erfüllt, gelten die vorgeschriebenen Berufspraxiserfordernisse auch für eine spätere gleichartige Verwendung als erfüllt.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247814)
 
 ## § 6 PD-Zuo-V
 **2. Abschnitt**
@@ -52,7 +52,7 @@ Version since 2022-09-01
 - 4. der Fachbereich Ernährung,
 - 5. der Fachbereich Soziales sowie
 - 6. der Fachbereich Erziehung, Bildungs- und Entwicklungsbegleitung.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247815)
 
 ## § 7 PD-Zuo-V
 **3. Abschnitt**
@@ -64,7 +64,7 @@ Version since 2022-09-01
 (3) Das BMBWF hat aus dem Kreis der bis zu sechs bestellten Mitglieder eine Vorsitzende oder einen Vorsitzenden (im Folgenden Vorsitz) sowie drei stellvertretende Vorsitzende zu bestellen.
 (4) Der Vorsitz hat bei einer mehr als vier Mitglieder umfassenden ZKQ für ein oder mehrere Kalenderjahre mehrere Senate, in denen entweder er selbst oder einer der stellvertretenden Vorsitze den Senat leitet, zu bilden und deren Zuständigkeit festzulegen. Bei Bedarf ist eine Abänderung der Zusammensetzung eines oder mehrerer Senate auch während eines Kalenderjahres zulässig.
 (5) Vom Bundesministerium für Bildung, Wissenschaft und Forschung können gemeinsam mit den Bildungsdirektionen für die Verwendung in der ZKQ Fachexpertinnen und Fachexperten aus dem Bereich der Lehrpersonen, Schulleitungen, Bediensteten der Schulverwaltung sowie der in die Lehrpersonenausbildung eingebundenen Pädagogischen Hochschulen und Universitäten als Ersatzmitglieder benannt werden. Bei der Verhinderung von bis zu zwei Mitgliedern eines Senates der ZKQ sind die Ersatzmitglieder oder die bis zu zwei weiteren Mitglieder der ZKQ vom Vorsitz des jeweiligen Senates ersatzweise in die ZKQ zu berufen. Nach Möglichkeit ist ein Ersatzmitglied aus dem jeweiligen Bundesland heranzuziehen, wobei einem Senat höchstens zwei Ersatzmitglieder angehören dürfen.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247816)
 
 ## § 8 PD-Zuo-V
 **Aufgabe der Zertifizierungskommission**
@@ -72,7 +72,7 @@ Version since 2022-09-01
 (2) Das BMBWF hat für die Durchführung der organisatorischen Aufgaben der ZKQ eine Geschäftsstelle einzurichten. Die Leitung der Geschäftsstelle obliegt dem Vorsitz der ZKQ. Die Geschäftsstelle hat die von den Interessentinnen und Interessenten für die Anstellung im Lehrberuf beizubringenden Nachweise für die ZKQ aufzubereiten und die Interessentinnen und Interessenten während des Verfahrens zur Zertifizierung für den Lehrberuf zu kontaktieren und informieren.
 (3) Der zuständige Senatsvorsitz hat sich zu versichern, dass kein Mitglied des zuständigen Senates der ZKQ hinsichtlich einer Interessentin oder eines Interessenten befangen ist. Weiters hat er die Mitglieder des zuständigen Senates der ZKQ darüber zu belehren, dass sie bezüglich der im Verfahren vor der ZKQ bekannt gewordenen Tatsachen zur Verschwiegenheit verpflichtet sind.
 (4) Zur Abhaltung der Sitzung des zuständigen Senates der ZKQ ist die Anwesenheit aller vier Senatsmitglieder bzw. deren Vertretung erforderlich. Die Sitzungen können online über einen internetbasierten Kommunikationsdienst abgehalten werden. Der Senatsvorsitz leitet die Sitzung und bestimmt die Reihenfolge der Wortmeldungen. Zur Feststellung der Eignung genügt die Mehrheit der abgegebenen Stimmen, bei Stimmengleichheit entscheidet die Stimme des zuständigen Senatsvorsitzes. Eine Enthaltung eines Kommissionsmitgliedes bei der Abstimmung ist nicht zulässig.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247817)
 
 ## § 9 PD-Zuo-V
 **2. Unterabschnitt:**
@@ -82,7 +82,7 @@ Version since 2022-09-01
 (3) Weiters hat der zuständige Senatsvorsitz zu prüfen, ob unter Bezugnahme auf die zur Unterrichtserteilung angestrebten Unterrichtsgegenstände das abgeschlossene Bachelor- oder Masterstudium eine geeignete Vorbildung darstellt.
 (4) Über die Absolvierung der ersten Stufe des Verfahrens hat der zuständige Senat der ZKQ zu entscheiden. Erweist sich die Interessentin oder der Interessent auf Grund der Prüfung des Antrages vorläufig für die Verwendung im Lehrberuf als geeignet, so ist diese oder dieser zur zweiten Stufe des Auswahlverfahrens, nämlich einem mittels Online-Assessment zu absolvierenden Test, zuzuweisen.
 (5) Über die Absolvierung der zweiten Stufe des Verfahrens hat der zuständige Senat der ZKQ zu entscheiden. Erweist sich die Interessentin oder der Interessent nach den Ergebnissen des Online-Assessments vorläufig für die Verwendung im Lehrberuf als geeignet, so ist diese oder dieser zur dritten Stufe des Auswahlverfahrens zuzulassen.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247818)
 
 ## § 10 PD-Zuo-V
 **3. Unterabschnitt**
@@ -90,7 +90,7 @@ Version since 2022-09-01
 § 10. (1) Nach der Zulassung der Interessentin oder des Interessenten zur dritten Stufe des Auswahlverfahrens hat der zuständige Senatsvorsitz die Ladung der Interessentin oder des Interessenten zu einem Assessment-Center vor dem zuständigen Senat der ZKQ entweder beim BMBWF, am Sitz einer Bildungsdirektion oder einer Pädagogischen Hochschule oder mittels online-Medium zu veranlassen. Der zuständige Senatsvorsitz entscheidet im Einzelfall, ob die Anhörung online oder in Präsenz durchgeführt wird.
 (2) Der zuständige Senatsvorsitz hat die Ladung der Interessentin oder dem Interessenten und den weiteren Mitgliedern des zuständigen Senates der ZKQ mindestens zwei Wochen vor der anberaumten Sitzung unter Angabe von Zeit und Ort der Sitzung durch die Geschäftsstelle zu veranlassen. Mit Zustimmung der zu ladenden Person ist eine Ladung auch unter Nichteinhaltung der zweiwöchigen Ladungsfrist wirksam.
 (3) Im Rahmen der Ladung der weiteren Mitglieder des zuständigen Senates der ZKQ hat der Senatsvorsitz diesen die vorliegenden Bewerbungsunterlagen und Ergebnisse des bisherigen Verfahrens, insbesondere auch des Tests gemäß § 9 Abs. 4 zu übermitteln.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247819)
 
 ## § 11 PD-Zuo-V
 **Beurteilung der Eignung**
@@ -105,7 +105,7 @@ zu beurteilen.
 (2) Nach der Anhörung der Interessentin oder des Interessenten hat sich der zuständige Senat der ZKQ über deren oder dessen Eignung zu beraten und über die Eignung abzustimmen.
 (3) Der zuständige Senatsvorsitz hat die Entscheidung des zuständigen Senates der ZKQ über eine festgestellte pädagogische, fachliche und persönliche Eignung der Interessentin oder des Interessenten näher zu begründen und insbesondere auszuführen, für welche Gegenstände die abgelegte Ausbildung zur Verwendung als Lehrperson befähigt. Bei einer Verneinung der pädagogischen, fachlichen oder persönlichen Eignung sind der Interessentin bzw. dem Interessenten auf deren bzw. dessen Wunsch die für die Entscheidung des Senates der ZKQ wesentlichen Gründe in einem Gespräch darzulegen.
 (4) Nach der Ablehnung ihrer oder seiner Eignung durch den Senat der ZKQ steht es jeder Interessentin bzw. jedem Interessenten nach Ablauf von sechs Monaten frei, das Eignungsfeststellungsverfahren neuerlich zu absolvieren.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247820)
 
 ## § 12 PD-Zuo-V
 **Niederschrift**
@@ -115,14 +115,14 @@ Version since 2022-09-01
 - 2. die Namen der anwesenden Mitglieder,
 - 3. den wesentlichen Inhalt der Beratungen,
 - 4. die getroffenen Beschlüsse.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247821)
 
 ## § 13 PD-Zuo-V
 **4. Abschnitt**
 **Schlussbestimmung**
 **Inkrafttreten und Außerkrafttreten**
 § 13. Diese Verordnung tritt mit 1. September 2022 in Kraft. Zeitgleich tritt die Verordnung BGBl. II Nr. 305/2015 in der Fassung der Verordnung BGBl. II Nr. 90/2017 außer Kraft.
-Version since 2022-09-01
+Version since 2022-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247822)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

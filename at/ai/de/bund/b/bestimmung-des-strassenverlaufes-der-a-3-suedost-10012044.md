@@ -9,7 +9,7 @@ Die neu herzustellende Zu- und Abfahrtsstraße („Zubringer Wulkaprodersdorf“
 Die neu herzustellende Straßentrasse beginnt bei km 46,343 (alt/neu) und bindet nach der Einbindung des „Zubringers Wulkaprodersdorf“ bei km 46,516 (alt)/km 46,541 (neu) wieder in den Bestand ein.
 - 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrassen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Burgenländischen Landesregierung sowie bei der Gemeinde Wulkaprodersdorf aufliegenden Planunterlagen (Plan Nr. 1 091 im Maßstab 1 : 1000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1991-12-24
+Version since 1991-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152613)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

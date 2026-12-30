@@ -10,17 +10,17 @@ Federal act, first published BGBl. I Nr. 62/2026. [in force today (official)](ht
 - 3. die Stärkung und der Ausbau der stofflichen Verwendung von Holz im Sinne der Bioökonomie als aktiver Beitrag zum Klimaschutz bei gleichzeitiger Sicherung von Wertschöpfung und Arbeitsplätzen in den Regionen Österreichs sowie
 - 4. die nachhaltige Verbesserung des ökologischen Zustands der Gewässer und des Wasserkreislaufs.
 (2) Die Ziele gemäß Abs. 1 sind durch die Sicherstellung einer nachhaltigen und bedarfsgerechten Mittelbereitstellung für Finanzierungsinstrumente in den Bereichen Wald und Wasser zu verwirklichen.
-Version since 2026-07-30
+Version since 2026-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280302)
 
 ## § 2 WWRG
 **Finanzierung**
 § 2. Zur Erreichung der Ziele gemäß § 1 Abs. 1 können für Finanzierungsinstrumente in den Bereichen Wald und Wasser unbeschadet bestehender Dotierungen Bundesmittel in den Jahren 2027 und 2028 zugesagt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Mittel können neuerlich zugesagt oder vergeben werden.
-Version since 2026-07-30
+Version since 2026-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280303)
 
 ## § 3 WWRG
 **Vollziehung**
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft betraut.
-Version since 2026-07-30
+Version since 2026-07-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280304)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

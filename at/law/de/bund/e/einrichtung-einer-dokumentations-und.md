@@ -4,6 +4,8 @@ short: "Einrichtung einer Dokumentations- und Informationsstelle für Sektenfrag
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 150/1998"
 source_id: "10010108"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010108"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

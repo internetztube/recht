@@ -35,12 +35,12 @@ Zentralanstalt für Meteorologie und Geodynamik, 1190 Wien, Hohe Warte 38
 G. Für geologische Beurteilungen:
 - 1. Abteilung 7 - Hauptreferat Kultur und Wissenschaft des Amtes der Burgenländischen Landesregierung, 7000 Eisenstadt, Europaplatz 1
 - 2. Geologische Bundesanstalt, 1030 Wien, Neulinggasse 38
-Version since 2011-04-19
+Version since 2011-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011969)
 
 ## § 2 FUER-DIE-DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSE
 **§2**
 Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit welcher die für die Durchführung von Heilvorkommen-Analysen zugelassenen Institute, Laboratorien und Untersuchungsanstalten bestimmt werden, LGBl. Nr.54/2000, außer Kraft.
-Version since 2011-04-19
+Version since 2011-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011970)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -34,7 +34,7 @@ Trockenmilch mit einem Gehalt an Fett von mindestens 26 Gewichtsprozent und weni
 Trockenmilch mit einem Gehalt an Fett von mehr als 1,5 Gewichtsprozent und weniger als 26 Gewichtsprozent.
       - d) Magermilchpulver
 Trockenmilch mit einem Gehalt an Fett von höchstens 1,5 Gewichtsprozent.
-Version since 2008-02-28 (BGBl. II Nr. 76/2008)
+Version since 2008-02-28 (BGBl. II Nr. 76/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096871)
 
 ## § 2 Trockenmilchverordnung
 **Behandlung bei der Herstellung**
@@ -54,7 +54,7 @@ Laktose ist ein natürlicher Bestandteil der Milch, der normalerweise aus Molke 
 (5) Bei der Herstellung von Erzeugnissen gemäß § 1 dürfen folgende Zusätze verwendet werden:
 - 1. Lebensmittelenzyme gemäß der Verordnung (EG) Nr. 1332/2008 über Lebensmittelenzyme, ABl. Nr. L 354 vom 31.12.2008 S. 7, in der Fassung der Verordnung (EU) Nr. 1056/2012, ABl. Nr. L 313 vom 13.11.2012 S. 9,
 - 2. Lebensmittelzusatzstoffe gemäß der Verordnung (EG) Nr. 1333/2008 über Lebensmittelzusatzstoffe, ABl. Nr. L 354 vom 31.12.2008 S. 16, zuletzt geändert durch die Verordnung (EU) Nr. 2024/2608, ABl. Nr. L 2024/2608 vom 08.10.2024.
-Version since 2026-06-14 (BGBl. II Nr. 53/2026)
+Version since 2026-06-14 (BGBl. II Nr. 53/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276613)
 
 ## § 3 Trockenmilchverordnung
 **Kennzeichnungsbestimmungen**
@@ -64,19 +64,19 @@ Version since 2026-06-14 (BGBl. II Nr. 53/2026)
 (4) Bei Erzeugnissen gemäß § 1 Z 2 ist anzugeben, dass das Erzeugnis „nicht als Nahrung für Säuglinge unter 12 Monaten bestimmt“ ist.
 (5) Bei Erzeugnissen unter 20 g je Einheit mit einer äußeren Umhüllung können die nach Abs. 2 bis 4 erforderlichen Angaben nur auf der äußeren Umhüllung vermerkt werden.
 (6) Bei Erzeugnissen gemäß § 2 Abs. 4 ist die Angabe „laktosefrei“ an gut sichtbarer Stelle und in deutlich lesbarer und unverwischbarer Form zusätzlich zur Nährwertkennzeichnung gemäß den Bestimmungen der Verordnung (EU) Nr. 1169/2011 auf der Verpackung des Erzeugnisses anzugeben. Die Angabe „Laktosegehalt: unter 0,1 Gramm je 100 Gramm“ oder eine inhaltsgleiche Angabe kann erfolgen.
-Version since 2026-06-14 (BGBl. II Nr. 53/2026)
+Version since 2026-06-14 (BGBl. II Nr. 53/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276614)
 
 ## § 4 Trockenmilchverordnung
 § 4. Unbeschadet der Bestimmung des § 3 Abs. 1 dürfen für bestimmte Erzeugnisse gemäß § 1 nachstehende besondere Bezeichnungen verwendet werden:
 - 1. Die Bezeichnung „kondensierte Kaffeesahne“ für „Kondensmilch mit hohem Fettgehalt“.
 - 2. Die Bezeichnungen „Rahmpulver“ und „Sahnepulver“ für „Milchpulver mit hohem Fettgehalt“.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049464)
 
 ## § 5 Trockenmilchverordnung
 **Probenahme und Analysemethoden**
 § 5. (1) Die Probenahme für Erzeugnisse gemäß § 1 hat gemäß den Bestimmungen des Anhangs der Richtlinie 87/524/EWG der Kommission vom 6. Oktober 1987 zur Festlegung der Gemeinschaftsmethoden für die Probenahme von Dauermilcherzeugnissen, ABl. Nr. L 306 vom 28.Oktober 1987, zu erfolgen.
 (2) Für die Prüfung der Zusammensetzung von Erzeugnissen gemäß § 1, welche nach den Kriterien des Anhangs I der Richtlinie 79/1067/EWG der Kommission vom 13. November 1979 zur Festlegung gemeinschaftlicher Analysemethoden zur Prüfung bestimmter Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 327 vom 24. Dezember 1979, zu erfolgen hat, sind jene Analysemethoden anzuwenden, die im Anhang II dieser Richtlinie beschrieben sind.
-Version since 2004-01-23
+Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049465)
 
 ## § 6 Trockenmilchverordnung
 **Schlussbestimmungen**
@@ -85,14 +85,14 @@ Version since 2004-01-23
 (3) Erzeugnisse, die nicht dieser Verordnung entsprechen, aber vor dem 17. Juli 2004 entsprechend den Bestimmungen der Verordnung über Kondensmilch- und Milchpulverarten, BGBl. II Nr. 129/1997, etikettiert wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
 (4) § 2 Abs. 4 und 5, § 3 Abs. 1, 2 und 6, § 6 Abs. 5 und § 7 in der Fassung der Verordnung BGBl. II Nr. 53/2026 treten mit 14. Juni 2026 in Kraft.
 (5) Erzeugnisse, die nicht den Anforderungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 53/2026 entsprechen und vor dem 14. Juni 2026 gekennzeichnet wurden, dürfen bis zum vollständigen Abbau der Bestände in Verkehr gebracht werden.
-Version since 2026-06-14 (BGBl. II Nr. 53/2026)
+Version since 2026-06-14 (BGBl. II Nr. 53/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276617)
 
 ## § 7 Trockenmilchverordnung
 § 7. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 15 vom 17.01.2002.
 - 2. Richtlinie 2007/61/EG zur Änderung der Richtlinie 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 258 vom 04.10.2007.
 - 3. Richtlinie (EU) 2024/1438 zur Änderung der Richtlinien des Rates 2001/110/EG über Honig, 2001/112/EG über Fruchtsäfte und bestimmte gleichartige Erzeugnisse für die menschliche Ernährung, 2001/113/EG über Konfitüren, Gelees, Marmeladen und Maronenkrem für die menschliche Ernährung und 2001/114/EG über bestimmte Sorten eingedickter Milch und Trockenmilch für die menschliche Ernährung, ABl. Nr. L 2024/1438 vom 24.05.2024.
-Version since 2026-06-14 (BGBl. II Nr. 53/2026)
+Version since 2026-06-14 (BGBl. II Nr. 53/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276616)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 29 Abs. 2 Z 2 sowie § 31 des Ziviltechnikerkamm
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 52/2003"
 source_id: "20002844"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002844"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

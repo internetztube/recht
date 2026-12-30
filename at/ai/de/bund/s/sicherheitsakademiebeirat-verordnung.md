@@ -17,7 +17,7 @@ Ordinance, first published BGBl. II Nr. 74/2001. [in force today (official)](htt
 - 1. bei der Gestaltung und Einführung von Lehrangeboten;
 - 2. in grundsätzlichen Fragen der Kooperation mit anderen Bildungs- und Forschungseinrichtungen;
 - 3. bei der Bestimmung von Forschungsschwerpunkten.
-Version since 2020-07-03 (BGBl. II Nr. 297/2020)
+Version since 2020-07-03 (BGBl. II Nr. 297/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224317)
 
 ## § 2 Sicherheitsakademiebeirat-Verordnung
 **Zusammensetzung**
@@ -27,24 +27,24 @@ Version since 2020-07-03 (BGBl. II Nr. 297/2020)
 - 2. der Gewerkschaft Öffentlicher Dienst,
 - 3. der Wirtschaftskammer Österreich,
 - 4. der Arbeitsgruppe für Gleichbehandlungsfragen des Bundesministeriums für Inneres.
-Version since 2018-06-01 (BGBl. II Nr. 103/2018)
+Version since 2018-06-01 (BGBl. II Nr. 103/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202300)
 
 ## § 3 Sicherheitsakademiebeirat-Verordnung
 **Funktionsperiode**
 § 3. (1) Der Beirat wird für zwei Jahre bestellt. Bei vorzeitigem Ausscheiden eines Mitglieds ist ein Nachfolger für den Rest der Funktionsperiode zu bestellen.
 (2) Der Bundesminister für Inneres kann Mitglieder wegen schwerer Verletzung ihrer Pflichten als Mitglieder des Beirats, Verzichts oder längerfristiger Verhinderung abberufen.
-Version since 2018-06-01 (BGBl. II Nr. 103/2018)
+Version since 2018-06-01 (BGBl. II Nr. 103/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202301)
 
 ## § 4 Sicherheitsakademiebeirat-Verordnung
 **Ehrenamtliche Tätigkeit, Kostenersatz**
 § 4. (1) Die Tätigkeit im Beirat ist ehrenamtlich.
 (2) Die Mitglieder haben Anspruch auf Ersatz ihrer Reisekosten nach Maßgabe der für Bundesbeamte des Allgemeinen Verwaltungsdienstes der Gebührenstufe 3 geltenden Vorschriften.
-Version since 2001-02-07
+Version since 2001-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016404)
 
 ## § 5 Sicherheitsakademiebeirat-Verordnung
 **Arbeitsgruppen und Beiziehung von Experten**
 § 5. Der Beirat kann zur Vorbereitung seiner Beschlüsse Arbeitsgruppen einsetzen und zur Erfüllung seiner Aufgaben Experten beiziehen. Ihre Reisekosten sind gemäß § 4 Abs. 2 zu ersetzen.
-Version since 2001-02-07
+Version since 2001-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016405)
 
 ## § 6 Sicherheitsakademiebeirat-Verordnung
 **Sitzungen**
@@ -54,42 +54,42 @@ Version since 2001-02-07
 (4) Dem Direktor sind die Ladungen zu Sitzungen entsprechend Abs. 1 zuzustellen. Er oder sein Vertreter ist zur Teilnahme an den Sitzungen ohne Stimmrecht berechtigt.
 (5) Der Vorsitzende oder sein Stellvertreter leitet die Sitzung und sorgt für die Protokollführung. Bei Verhinderung der Genannten bestimmt der Bundesminister für Inneres einen Sitzungsleiter aus dem Kreis der Mitglieder.
 (6) Zu Beginn jeder Sitzung ist die Tagesordnung zu beschließen. Der Vorsitzende hat den Beirat über die seit der letzten Sitzung angefallenen Geschäftsstücke zu informieren. Dazu gehören insbesondere im Zusammenhang mit der Sicherheitsakademie oder sonstigen Ausbildungsfragen stehende Erlässe des Bundesministers für Inneres, Zuschriften an den Vorsitzenden oder den Beirat und die Ergebnisse von Abstimmungen im Umlaufweg.
-Version since 2020-07-03 (BGBl. II Nr. 297/2020)
+Version since 2020-07-03 (BGBl. II Nr. 297/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224318)
 
 ## § 7 Sicherheitsakademiebeirat-Verordnung
 **Willensbildung**
 § 7. (1) Der Beirat fasst Beschlüsse in Anwesenheit des Vorsitzenden oder seines Stellvertreters und mindestens der Hälfte der übrigen Mitglieder. Beschlüsse werden mit einfacher Mehrheit gefasst. Der Vorsitzende stimmt als Letzter. Stimmenthaltungen sind unzulässig. Bei Stimmengleichheit entscheidet der Vorsitzende.
 (2) Sofern nichts anderes beschlossen wird, ist offen abzustimmen.
 (3) Der Vorsitzende kann eine Abstimmung im Umlaufweg über Gegenstände verfügen, die entweder keiner Beratung bedürfen oder infolge ihrer Dringlichkeit vor der nächsten Sitzung entschieden werden müssen. Das Umlaufstück hat einen begründeten Antrag zu enthalten, der so gefasst ist, dass mit ,,dafür” oder ,,dagegen” gestimmt werden kann.
-Version since 2001-02-07
+Version since 2001-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016407)
 
 ## § 8 Sicherheitsakademiebeirat-Verordnung
 **Protokolle**
 § 8. (1) Über die Sitzungen des Beirats sind Resümeeprotokolle zu erstellen. Diese haben jedenfalls die Anwesenden, die Tagesordnung sowie die Anträge und Beschlüsse zu enthalten. Dies gilt sinngemäß auch für Beschlüsse im Umlaufweg.
 (2) Die Protokolle samt Beilagen sind dem Bundesminister für Inneres, dem Direktor sowie jedem Mitglied des Beirats binnen sechs Wochen zu übermitteln.
-Version since 2001-02-07
+Version since 2001-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016408)
 
 ## § 9 Sicherheitsakademiebeirat-Verordnung
 **Geschäftsführung**
 § 9. Der Vorsitzende führt die Geschäfte des Beirats. Hiezu sind ihm vom Bundesminister für Inneres das erforderliche Personal und die Sachmittel zur Verfügung zu stellen.
-Version since 2001-02-07
+Version since 2001-02-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016409)
 
 ## § 10 Sicherheitsakademiebeirat-Verordnung
 **Inkrafttreten**
 § 10. (1) § 1 Abs. 3 und 4 in der Fassung BGBl. II Nr. 121/2013 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
 (2) Die Promulgationsklausel sowie die §§ 11 und 12 in der Fassung BGBl. II Nr. 103/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 2 Abs. 1 und 3 Abs. 1 in der Fassung BGBl. II Nr. 103/2018 treten mit 1. Juni 2018 in Kraft.
 (3) § 1 Abs. 2 und 3 sowie § 6 Abs. 1 in der Fassung BGBl. II Nr. 297/2020 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2020-07-03 (BGBl. II Nr. 297/2020)
+Version since 2020-07-03 (BGBl. II Nr. 297/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224319)
 
 ## § 11 Sicherheitsakademiebeirat-Verordnung
 **Sprachliche Gleichbehandlung**
 § 11. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
-Version since 2018-05-18 (BGBl. II Nr. 103/2018)
+Version since 2018-05-18 (BGBl. II Nr. 103/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202303)
 
 ## § 12 Sicherheitsakademiebeirat-Verordnung
 **Übergangsbestimmung**
 § 12. Die Funktionsperiode gemäß § 3 Abs. 1 für Mitglieder des Beirats, die vor dem Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 103/2018 bestellt wurden, endet mit 31. Mai 2018.
-Version since 2018-05-18 (BGBl. II Nr. 103/2018)
+Version since 2018-05-18 (BGBl. II Nr. 103/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40202304)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

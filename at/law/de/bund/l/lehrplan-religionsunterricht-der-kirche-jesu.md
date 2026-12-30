@@ -4,6 +4,8 @@ short: "Lehrplan – Religionsunterricht der Kirche Jesu Christi der Heiligen de
 type: "kundmachungen"
 first_published: "BGBl. Nr. 239/1988"
 source_id: "10009666"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009666"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung des Landeshauptmannes von NÖ über 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 302/1992"
 source_id: "10001188"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001188"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 280/2017. [in force today (official)](ht
 
 ## § 1 57. Nachtrag zum Arzneibuch
 § 1. Das Österreichische Arzneibuch, Amtliche Ausgabe 2017, wird in Kraft gesetzt.
-Version since 2017-10-25
+Version since 2017-10-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198604)
 
 ## § 2 57. Nachtrag zum Arzneibuch
 § 2. Das Österreichische Arzneibuch, Amtliche Ausgabe 2016, wird außer Kraft gesetzt.
-Version since 2017-10-25
+Version since 2017-10-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198605)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

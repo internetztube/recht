@@ -7,7 +7,7 @@ Notice, first published BGBl. Nr. 204/1952. [in force today (official)](https://
 2. Für den Transfer kommen die Vermögenswerte der Rückoptanten in Frage, die am 15. Mai 1952 vorhanden waren, sowie der normale Zuwachs dieser Vermögenswerte, der bis zum Tage des Transfers eintritt.
 3. Rückoptanten, die von der Möglichkeit eines Transfers Gebrauch machen wollen, haben die entsprechenden Gesuche in zweifacher Ausfertigung bis zum 31. März 1953 bei der Banca d'Italia in Bozen oder in Trento einzubringen.
 4. Die Oesterreichische Nationalbank wird Einzahlungen, die zu Zwecken des Transfers vorgenommen werden, bis 31. Dezember 1953 entgegennehmen.
-Version since 1952-11-29
+Version since 1952-11-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222941)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

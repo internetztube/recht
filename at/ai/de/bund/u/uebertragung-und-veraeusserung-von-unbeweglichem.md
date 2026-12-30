@@ -4,18 +4,18 @@ Federal act, first published BGBl. I Nr. 76/2005. [in force today (official)](ht
 
 ## § 1 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen wird ermächtigt, die im Eigentum der Republik Österreich stehenden Grundstücke gemäß Anlage A im Ausmaß von zirka 167 Hektar an die “Landwirtschaftliche Bundesversuchswirtschaften Gesellschaft m.b.H.” um 30 Mio. Euro zu veräußern.
-Version since 2005-07-29
+Version since 2005-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066258)
 
 ## § 2 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 § 2. (1) Die in der Anlage B angeführten Liegenschaften gehen in das Eigentum der Veterinärmedizinischen Universität Wien über.
 (2) Die Eigentümerbezeichnung ist von den Gerichten von Amts wegen auf “Veterinärmedizinische Universität Wien” zu berichtigen.
-Version since 2005-07-29
+Version since 2005-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066259)
 
 ## § 3 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 § 3. (1) Mit der Vollziehung des § 1 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Landesverteidigung betraut.
 (2) Mit der Vollziehung des § 2 Abs. 1 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (3) Mit der Vollziehung des § 2 Abs. 2 ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-Version since 2005-07-29
+Version since 2005-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066260)
 
 ## Anl. 1 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 **ANLAGE A zu § 1**
@@ -63,7 +63,7 @@ Version since 2005-07-29
 | 12.563 |
 ____________________
 *) Änderung der Fläche in Vorbereitung
-Version since 2005-07-29
+Version since 2005-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066261)
 
 ## Anl. 2 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 **Anlage B**
@@ -259,7 +259,7 @@ Version since 2005-07-29
 | 04321 Pottenstein | 454 | 188/5 | 2.140 |
 | 04321 Pottenstein | 953 | 192/10 | 69.416 |
 | 04321 Pottenstein | 953 | 192/14 | 47.683 |
-Version since 2005-07-29
+Version since 2005-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40066262)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 92/2006. [in force today (official)](htt
 ## § 1 Lebensmittelhygiene-Einzelhandelsverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung regelt spezifische Hygieneanforderungen an Lebensmittel tierischen Ursprungs für Einzelhandelsbetriebe, die gemäß Artikel 1 Abs. 5 lit. a oder b nicht in den Anwendungsbereich der Verordnung (EG) Nr. 853/2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs, ABl. Nr. L 139 vom 30. April 2004, zuletzt berichtigt durch ABl. Nr. L 46 vom 21. Februar 2008, fallen.
-Version since 2008-06-21 (BGBl. II Nr. 213/2008)
+Version since 2008-06-21 (BGBl. II Nr. 213/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099235)
 
 ## § 2 Lebensmittelhygiene-Einzelhandelsverordnung
 **Fleisch**
@@ -24,7 +24,7 @@ Version since 2008-06-21 (BGBl. II Nr. 213/2008)
 - 6. Die Vorschriften gemäß Z 1 bis 5 gelten sinngemäß auch für Fleisch von Kleinwild und Großwild gemäß Anhang I, Z 1.7. und 1.8. der Verordnung (EG) Nr. 853/2004.
 (3) Die Bestimmungen des Abs. 2 gelten auch für Einzelhandelsbetriebe, die ausschließlich direkt an den Endverbraucher abgeben, nicht jedoch für Einrichtungen der Gemeinschaftsversorgung.
 (4) Einzelhandelsbetriebe, die Verarbeitungsprodukte von einem Betrieb im Sinne des Abs. 1 beziehen, dürfen diese nur unter den in Abs. 1 genannten Bedingungen in Verkehr bringen, be- oder verarbeiten.
-Version since 2012-10-19 (BGBl. II Nr. 349/2012)
+Version since 2012-10-19 (BGBl. II Nr. 349/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142942)
 
 ## § 3 Lebensmittelhygiene-Einzelhandelsverordnung
 **Milch**
@@ -42,7 +42,7 @@ haben die Anforderungen der Verordnung (EG) Nr. 853/2004 zu erfüllen. Dies gilt
 haben die Anforderungen der Verordnung (EG) Nr. 853/2004 zu erfüllen. Dies gilt nicht für Einrichtungen der Gemeinschaftsversorgung, wo die Rohmilch im selben Betrieb zur Herstellung von erhitzten Speisen und Getränken dient, die unmittelbar zur direkten Abgabe an den Endverbraucher bestimmt sind.
 (4) Einzelhandelsbetriebe, die Verarbeitungsprodukte von einem Betrieb im Sinne des Abs. 1 beziehen, dürfen diese nur unter den in Abs. 1 genannten Bedingungen in Verkehr bringen, be- oder verarbeiten.
 (5) Die Vorschriften gemäß Abs. 1 bis 4 gelten sinngemäß auch für Kolostrum.
-Version since 2008-06-21 (BGBl. II Nr. 213/2008)
+Version since 2008-06-21 (BGBl. II Nr. 213/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099295)
 
 ## § 4 Lebensmittelhygiene-Einzelhandelsverordnung
 **Eier**
@@ -59,7 +59,7 @@ Version since 2008-06-21 (BGBl. II Nr. 213/2008)
   - c) die Eier zu Erzeugnissen weiterverarbeitet werden, die nicht dem Regelungsbereich der Verordnung (EG) Nr. 853/2004 unterliegen.
 (4) Einzelhandelsbetriebe im Sinne des Abs. 3 haben die Anforderungen folgender Bestimmungen der Verordnung (EG) Nr. 853/2004 zu erfüllen:
 - – Anhang III, Abschnitt X, Kapitel I.
-Version since 2010-08-10 (BGBl. II Nr. 254/2010)
+Version since 2010-08-10 (BGBl. II Nr. 254/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121540)
 
 ## § 5 Lebensmittelhygiene-Einzelhandelsverordnung
 **Fischereierzeugnisse**
@@ -77,17 +77,17 @@ haben die Anforderungen folgender Bestimmungen der Verordnung (EG) Nr. 853/2004 
 - 2. direkt an den Endverbraucher abgeben,
 haben die Anforderungen der Verordnung (EG) Nr. 853/2004 zu erfüllen. Dies gilt nicht für Einrichtungen der Gemeinschaftsversorgung, die ausschließlich direkt an den Endverbraucher abgeben.
 (4) Einzelhandelsbetriebe, die Zubereitungs- oder Verarbeitungsprodukte von einem Betrieb im Sinne des Abs. 1 beziehen, dürfen diese nur unter den in Abs. 1 genannten Bedingungen in Verkehr bringen, be- oder verarbeiten.
-Version since 2008-06-21 (BGBl. II Nr. 213/2008)
+Version since 2008-06-21 (BGBl. II Nr. 213/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099297)
 
 ## § 6 Lebensmittelhygiene-Einzelhandelsverordnung
 **Personenbezogene Bezeichnungen**
 § 6. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2006-03-02
+Version since 2006-03-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076222)
 
 ## § 7 Lebensmittelhygiene-Einzelhandelsverordnung
 **In-Kraft-Treten**
 § 7. § 3 Abs. 3 gilt rückwirkend mit 1. Jänner 2006.
-Version since 2006-03-02
+Version since 2006-03-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076223)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -15,7 +15,7 @@ Ordinance, first published BGBl. II Nr. 279/2025. [in force today (official)](ht
     - für die keine kollektivvertragsfähige Körperschaft besteht oder die nicht selbst kollektivvertragsfähig sind oder
     - die nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird,
 einschlägige Reinigungs- und Aufräumungsarbeiten verrichten oder die im Auftrage solcher Arbeitgeberinnen und Arbeitgeber bei dritten Personen diese Arbeiten in privaten Haushalten verrichten. Ausgenommen sind jene Arbeitnehmerinnen und Arbeitnehmer, deren Reinigungs- und Aufräumungsarbeiten als Wartung und Reinhaltung des Hauses zu werten sind.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273174)
 
 ## § 2 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Entgelt**
@@ -159,12 +159,12 @@ Der Lohn nach lit. a gebührt bei nachgewiesener Lehre, der Lohn nach lit. b geb
 | ab 6. Berufsjahr | 15,97,-- | 18,71,-- |
 | ab 11. Berufsjahr | 18,84,-- | 22,14,-- |
 Der Lohn nach lit. b gebührt bei Nachweis einer einschlägigen Ausbildung (z. B. Lehre oder Handelsschulabschluss).
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273175)
 
 ## § 3 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Naturalbezüge**
 § 3. Ist die Arbeitnehmerin bzw. der Arbeitnehmer zur Inanspruchnahme einer vereinbarten Wohnung und/bzw. Verpflegung nicht in der Lage (z. B. Dienstverhinderung durch Krankheit, Verzicht auf Dienstleistung während der Kündigungsfrist, bei begründetem vorzeitigen Austritt und bei unbegründeter fristloser Entlassung, Urlaub), so sind diese Sachbezüge in Geld zu vergüten und zwar pro Kalendertag in Höhe eines 30stel des für die Bewertung von Sachleistungen für die Sozialversicherung festgelegten Bewertungssatzes. Die einzelnen Bestandteile sind je nach Bezugsart in Bruchteilen zu berechnen, wobei je 1/10 für Frühstück, Gabelfrühstück und Jause, 3/10 für das Mittagessen, 2/10 für das Abendessen und 2/10 für Wohnen, Heizen und Beleuchten zu berechnen sind.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273176)
 
 ## § 4 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Lohnzuschläge**
@@ -174,38 +174,38 @@ Version since 2026-01-01
 - 3. Arbeitnehmerinnen bzw. Arbeitnehmer, die Reinigungsarbeiten nach Professionistinnen bzw. Professionisten (Malerinnen bzw. Maler, Installateurinnen bzw. Installateure usw.) durchführen, erhalten einen Zuschlag von 4,14 € pro Stunde.
 - 4. Für Mehrarbeitsleistungen gemäß § 5 Abs. 5 bis 7 und § 6 Abs. 5 HGHAngG gebührt mangels einer für die Arbeitnehmerin bzw. den Arbeitnehmer günstigeren Vereinbarung ein Zuschlag von 50% an Werktagen und von 100% an Sonn- und Feiertagen.
 - 5. Arbeitsschürzen sind der Arbeitnehmerin bzw. dem Arbeitnehmer auf Kosten der Arbeitgeberin bzw. des Arbeitgebers bei Dienstantritt in ordentlichem Zustand beizustellen. Verlangt die Arbeitgeberin bzw. der Arbeitgeber von der Arbeitnehmerin bzw. dem Arbeitnehmer eine besondere Kleidung, so hat die Arbeitgeberin bzw. der Arbeitgeber diese kostenlos beizustellen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273177)
 
 ## § 5 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Weihnachtsremuneration**
 § 5. Der Arbeitnehmerin bzw. dem Arbeitnehmer gebührt in jedem Kalenderjahr eine jeweils am 1. Dezember fällig werdende Weihnachtsremuneration in der Höhe eines Monatsbezuges, welcher dem Durchschnitt der letzten vollen sechs Bruttomonatsbarbezüge entspricht. Hat das Arbeitsverhältnis am Fälligkeitstag noch kein Jahr gedauert oder wurde es vor dem Fälligkeitstag aufgelöst, so gebührt der aliquote Teil der Remuneration.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273178)
 
 ## § 6 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Urlaubszuschuss**
 § 6. Den nicht unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, in der geltenden Fassung, fallenden Arbeitnehmerinnen und Arbeitnehmern gebührt ein Urlaubszuschuss, der gemäß § 9 Abs. 2 HGHAngG zu berechnen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273179)
 
 ## § 7 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Abrechnungsnachweis**
 § 7. Die Arbeitgeberin bzw. der Arbeitgeber ist verpflichtet, bei jeder Entgeltauszahlung der Arbeitnehmerin bzw. dem Arbeitnehmer eine genaue mit Datum versehene Abrechnung über die geleisteten Arbeitsstunden, das Entgelt, die Zulagen und die Abzüge spätestens einen Monat nach Auszahlung zu übergeben. Bei Arbeitsverhältnissen, die dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz, BGBl. I Nr. 100/2002, in der jeweils geltenden Fassung, unterliegen, hat der Abrechnungsnachweis auch den Beitrag an die Betriebliche Vorsorgekasse sowie dessen Bemessungsgrundlage zu enthalten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273180)
 
 ## § 8 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Berufsjahre**
 § 8. (1) Als Berufsjahre gelten die nachgewiesenen Jahre der einschlägigen Tätigkeit als Arbeitnehmerin bzw. Arbeitnehmer in privaten Haushalten. Dienstzeiten in anderen Arbeitsverhältnissen, ausgenommen Lehrzeiten, werden als Berufsjahre gewertet, wenn die Arbeitnehmerin bzw. der Arbeitnehmer überwiegend gleichartige Tätigkeiten verrichtet hat.
 (2) Karenzen nach Mutterschutzgesetz oder Väterkarenzgesetz, die aus Anlass der Geburt eines Kindes nach Beginn des Arbeitsverhältnisses in Anspruch genommen werden, sind im Ausmaß von höchstens 22 Monaten als Berufsjahre anzurechnen, soweit nicht gesetzlich eine weitergehendere Anrechnung vorgesehen ist. Dies gilt für Karenzen, die ab dem 1.1.2017 oder danach beginnen. Für Karenzen, die zu einem früheren Zeitpunkt beginnen, gelten die bisherigen Regelungen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273181)
 
 ## § 9 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Übergangsregelung**
 § 9. Bestehende günstigere Vereinbarungen dürfen nicht verschlechtert werden. Vereinbarungen mit Mindestlöhnen auf Basis der Mindestlohntarife aus dem Jahr 2011 werden, soweit sie günstiger sind als die neu festgesetzten Tarife, nicht geschmälert.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273182)
 
 ## § 10 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Wirksamkeitsbeginn**
 § 10. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 9. Dezember 2024, M 20/2024/XXV/99/1, BGBl. II Nr. 360/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273183)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

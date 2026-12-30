@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 3/1994. [in force today (official)](https:/
 (2) Die Vertragsparteien verpflichten sich, im Rahmen der ihnen verfassungsrechtlich zugeordneten Kompetenzbereiche ein umfassendes Pflegeleistungssystem an Geld- und Sachleistungen zu schaffen.
 (3) Die Pflegeleistungen werden unabhängig von der Ursache der Pflegebedürftigkeit gewährt.
 (4) Unter gleichen Voraussetzungen werden gleiche Leistungen als Mindeststandard gesichert.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005023)
 
 ## Art. 2 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 2**
@@ -20,7 +20,7 @@ Version since 1994-01-01
 (4) Das Pflegegeld ist mit Wirkung vom 1. Jänner 1994 und mit Wirkung vom 1. Jänner 1995 mit dem Anpassungsfaktor gemäß § 108 f des Allgemeinen Sozialversicherungsgesetzes in der jeweils geltenden Fassung zu vervielfachen.
 (5) Auf die Gewährung des Pflegegeldes besteht unabhängig von Einkommen und Vermögen ein Rechtsanspruch.
 (6) Die Länder werden Vereinbarungen gemäß Artikel 15a B-VG treffen, um bei Wohnsitzwechsel des Anspruchsberechtigten zwischen den Ländern Unterbrechungen bei der Auszahlung des Pflegegeldes zu vermeiden.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005024)
 
 ## Art. 3 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 3**
@@ -29,7 +29,7 @@ Version since 1994-01-01
 (2) Erbringen die Länder die dem Mindeststandard entsprechenden Sachleistungen (Art. 5) nicht selbst, so haben sie dafür zu sorgen, daß die sozialen Dienste bis zu dem in den Bedarfs- und Entwicklungsplänen (Art. 6) festgelegten Bedarf qualitäts- und bedarfsgerecht nach den Grundsätzen der Zweckmäßigkeit und Wirtschaftlichkeit von anderen Trägern erbracht werden.
 (3) Die Länder haben darauf hinzuwirken, daß von den Trägern der sozialen Dienste insbesondere die arbeits- und sozialversicherungsrechtlichen Vorschriften eingehalten werden. Ehrenamtlichkeit der Pflegekräfte soll weiterhin unterstützt werden.
 (4) Werden für die Erbringung der Pflegeleistungen Kostenbeiträge von den pflegebedürftigen Personen eingehoben, so sind soziale Gesichtspunkte zu berücksichtigen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005025)
 
 ## Art. 4 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 4**
@@ -38,52 +38,52 @@ Version since 1994-01-01
 (2) Die Länder werden insbesondere dafür sorgen, daß
 - a) alle angebotenen ambulanten teilstationären und stationären Dienste koordiniert und
 - b) Informationen und Beratung sichergestellt werden.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005026)
 
 ## Art. 5 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 5**
 **Mindeststandard der Sachleistungen**
 Der Mindeststandard der Sachleistungen hat dem Leistungskatalog und den Qualitätskriterien für die ambulanten, teilstationären und stationären Dienste (Anlage A) zu entsprechen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005027)
 
 ## Art. 6 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 6**
 **Bedarfs- und Entwicklungspläne der Länder**
 Zur langfristigen Sicherung des genannten Mindeststandards verpflichten sich die Länder, innerhalb von drei Jahren nach Inkrafttreten dieser Vereinbarung Bedarfs- und Entwicklungspläne gemäß Anlage B zu erstellen sowie diese innerhalb der vereinbarten Erfüllungszeitpunkte gemäß Anlage B umzusetzen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005028)
 
 ## Art. 7 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 7**
 **Sozialversicherungsrechtliche Absicherung der Pflegepersonen**
 Der Bund verpflichtet sich, eine sozialversicherungsrechtliche Absicherung der pflegenden Personen zu ermöglichen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005029)
 
 ## Art. 8 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 8**
 **Verfahren**
 Die Vertragsparteien verpflichten sich, in ihren jeweiligen Gesetzen übereinstimmende Klagsmöglichkeiten hinsichtlich der Geldleistungen beim zuständigen Landes(Kreis)gericht als Arbeits- und Sozialgericht bzw. Arbeits- und Sozialgericht Wien vorzusehen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005030)
 
 ## Art. 9 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 9**
 **Gegenseitige Informationspflicht und Datenschutz**
 (1) Die Vertragsparteien kommen überein, in ihre jeweiligen Gesetze eine Verpflichtung aufzunehmen, wonach die Entscheidungsträger und die übrigen Träger der Sozialversicherung, der Bezirksverwaltungsbehörden und Ämter der Landesregierungen auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln haben.
 (2) Die Vertragsparteien verpflichten sich, in ihre jeweiligen Gesetze eine Ermächtigung im Sinne des § 7 des Datenschutzgesetzes, BGBl. Nr. 565/1978, aufzunehmen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005031)
 
 ## Art. 10 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 10**
 **Finanzierung**
 (1) Der Aufwand für das Pflegegeld ist vom Bund und den Ländern im Rahmen der ihnen verfassungsrechtlich zugeordneten Kompetenzbereiche zu tragen. Die Träger der gesetzlichen Unfallversicherung haben den Aufwand für das Pflegegeld in dem Ausmaß selbst zu tragen, als dieses aufgrund kausaler Behinderungen geleistet wird.
 (2) Der Aufwand im Sinne des Artikel 3 ist von den Ländern zu tragen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005032)
 
 ## Art. 11 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 11**
 **Planung, Forschung, Öffentlichkeitsarbeit**
 (1) Die Vertragsparteien werden bei der Planung der Maßnahmen in der Pflegevorsorge die gesellschaftlichen Entwicklungen und die Ergebnisse der Forschung berücksichtigen.
 (2) Die Öffentlichkeit soll über die Zielsetzungen, die Maßnahmen und die Probleme der Pflegevorsorge informiert werden.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005033)
 
 ## Art. 12 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 12**
@@ -108,32 +108,32 @@ Sozialversicherungsträger,
 (4) Der Arbeitskreis wird zumindest einmal jährlich jeweils alternierend vom Bundesministerium für Arbeit und Soziales und den Ländern einberufen. Die Kosten werden von den entsendenden Stellen getragen.
 (5) Die Geschäfte des Arbeitskreises führt das Bundesministerium für Arbeit und Soziales.
 (6) Der Arbeitskreis kann zu den Sitzungen Sachverständige und Auskunftspersonen, insbesondere aus dem Bereich der Wissenschaft und Forschung, beiziehen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005034)
 
 ## Art. 13 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 13**
 **Personal**
 Die Vertragsparteien kommen überein, daß insbesondere Aus- und Weiterbildungsmöglichkeiten für Betreuungs-, Pflege- und Therapiepersonal sowie für das Personal zur Weiterführung des Haushaltes gefördert und sichergestellt werden. Die Ausbildungsmöglichkeiten sollen so gestaltet werden, daß die Durchlässigkeit zwischen den einzelnen Helfergruppen gewährleistet ist. Vor allem soll eine Verbesserung der Arbeitsbedingungen bewirkt werden. Die Vereinbarkeit von Pflegeberuf und Familie sowie die berufliche Wiedereingliederung der genannten Helfer sollen erleichtert und verstärkt werden.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005035)
 
 ## Art. 14 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 14**
 **Inkrafttreten**
 (1) Diese Vereinbarung tritt mit dem zweiten Monatsersten nach Einlangen der Mitteilungen aller Vertragsparteien beim Bundeskanzleramt, daß die nach der Bundesverfassung bzw. nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind, in Kraft.
 (2) Das Bundeskanzleramt hat die Vertragsparteien über die Mitteilungen nach Abs. 1 unverzüglich in Kenntnis zu setzen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005036)
 
 ## Art. 15 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 15**
 **Durchführung**
 Die Vertragsparteien verpflichten sich, die in ihre Kompetenzbereiche fallenden gesetzlichen Regelungen, die zur Durchführung dieser Vereinbarung erforderlich sind, zu treffen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005037)
 
 ## Art. 16 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 16**
 **Abänderung**
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen der Vertragsparteien möglich.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005038)
 
 ## Art. 17 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 17**
@@ -152,7 +152,7 @@ Für das Land Wien: Der Landeshauptmann: Zilk
 Geschehen in Linz, am 6. Mai 1993
 Der Burgenländische Landtag hat dieser Vereinbarung am 17. Juni 1993 gemäß Artikel 83 Abs. 2 L-VG die Zustimmung erteilt.
 Diese Vereinbarung tritt gemäß ihrem Artikel 14 am 1. Jänner 1994 in Kraft.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005039)
 
 ## Anl. 1 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Anlage A**
@@ -199,7 +199,7 @@ Fachlich qualifiziertes und Hilfspersonal ist in ausreichender Anzahl sicherzust
 Der Rechtsträger hat eine subsidiäre Sicherstellungspflicht für medizinische Belange. Die freie Arztwahl ist zu gewährleisten.
 - - Aufsichtsregelungen
 Die Länder haben Regelungen für die Aufsicht von Alten- und Pflegeheimen, die insbesondere auch den rechtlichen Schutz der Heimbewohner gewährleisten, zu erlassen.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12005040)
 
 ## Anl. 2 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Anlage B**
@@ -248,7 +248,7 @@ Behindertengesetz, Sozialhilfegesetz, Blindenbeihilfegesetz, Vorschriften für b
 Das in Punkt 6 festgestellte Versorgungsdefizit ist in allen Bereichen möglichst gleichmäßig abzudecken. Die Umsetzung hat so zu erfolgen, daß bis zu den Jahren 2000, 2005 und 2010 jeweils ein Drittel des Defizits abgedeckt wird.
 Anläßlich der Unterzeichnung dieser Vereinbarung hat der Landeshauptmann von Salzburg folgenden Vorbehalt des Landes Salzburg erklärt:
 “Auf Grund der Beschlüsse der Salzburger Landesregierung erkläre ich den Vorbehalt, daß Art. 10 der Vereinbarung landesgesetzliche Regelung über Kostenersätze der Gemeinden zu dem auf das Land fallenden Aufwand nicht ausschließt.”
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004888)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

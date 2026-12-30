@@ -4,6 +4,8 @@ short: "Feststellung des Bestandes der Islamischen Alevitischen Glaubensgemeinsc
 type: "verordnungen"
 first_published: "BGBl. II Nr. 75/2015"
 source_id: "20009130"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009130"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

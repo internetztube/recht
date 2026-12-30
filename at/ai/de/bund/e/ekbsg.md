@@ -6,8 +6,8 @@ Federal act, first published BGBl. I Nr. 220/2022. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekbsg/1.md): Allgemeine Bestimmungen · Befreiungen · Höhe des Beitrags · Absetzbetrag für begünstigte Investitionen · Beitragsschuldner, Entstehung und Fälligkeit des Beitrags · Erhebung des Beitrags · Plausibilitätsprüfung · Aufzeichnungs- und Übermittlungspflichten · Ver …
-- [§ 11 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekbsg/2.md): Inkrafttreten · Außerkrafttreten
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekbsg/1.md): Allgemeine Bestimmungen · Befreiungen · Höhe des Beitrags · Absetzbetrag für begünstigte Investitionen · Beitragsschuldner, Entstehung und Fälligkeit des Beitrags · Erhebung des Beitrags · Plausibilitätsprüfung · Aufzeichnungs- und Übermittlungspflichten · Ver …
+- [§ 10 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekbsg/2.md): Vollziehung · Inkrafttreten · Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

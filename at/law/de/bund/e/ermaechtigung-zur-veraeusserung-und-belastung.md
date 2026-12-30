@@ -4,6 +4,8 @@ short: "Ermächtigung zur Veräußerung und Belastung sowie Übertragung von unb
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 30/2018"
 source_id: "20010201"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010201"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

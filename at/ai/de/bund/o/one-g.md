@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 75/2021. [in force today (official)](ht
 (2) Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann die erste Geschäftsführerin bzw. den ersten Geschäftsführer der Gesellschaft interimistisch für die Dauer von höchstens neun Monaten bestellen.
 (3) Die Anteile der Gesellschaft stehen zu 100 vH im Eigentum des Bundes. Die Ausübung der Gesellschafterrechte für den Bund obliegt der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie wird ermächtigt, im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, bis zu 74 vH der Geschäftsanteile an der Gesellschaft an andere Gebietskörperschaften, Verkehrsunternehmen, die direkt oder indirekt zu 100 vH im Eigentum von Gebietskörperschaften sind oder von solchen kontrolliert werden, oder Verkehrsverbundorganisationsgesellschaften im Sinne des § 17 des Öffentlicher Personennah- und Regionalverkehrsgesetzes 1999, BGBl. I Nr. 204/1999 zu übertragen. Mit Ausnahme der Anteile des Bundes dürfen die Anteile einzelner Gesellschafter 25vH nicht überschreiten.
 (4) Die Errichtungserklärung gemäß § 3 Abs. 2 des GmbH-Gesetzes, RGBl. Nr. 58/1906 der Gesellschaft ist von der Bundesministerin bzw. dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu erstellen. In der Errichtungserklärung sind als Gegenstand des Unternehmens jedenfalls die im § 2 angeführten Aufgaben anzuführen.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232580)
 
 ## § 2 One G
 **Aufgaben**
@@ -25,7 +25,7 @@ Version since 2021-04-15
 (2) Die Gesellschaft ist berechtigt, zur Wahrnehmung ihrer Aufgaben Tochtergesellschaften zu gründen und Beteiligungen an Gesellschaften zu erwerben.
 (3) Die Gesellschaft und ihre Gesellschafter sind als gemeinsame Verantwortliche gem. Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 der Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 4.5.2016 S. 1, DSGVO ermächtigt, personenbezogene Daten für die Zwecke der Führung eines Kundenkontos gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Gemeinsame Kundenbasis).
 (4) Es dürfen jene personenbezogenen Daten verarbeitet werden, die zur Erreichung des Zwecks gemäß Abs. 3 notwendig sind. Hierunter fallen auch personenbezogene Daten, die im Zuge des Kundenservice anfallen und zu verarbeiten sind.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232581)
 
 ## § 3 One G
 **Finanzierung**
@@ -34,22 +34,22 @@ Version since 2021-04-15
 - 2. Zuschüssen der Gesellschafterinnen bzw. Gesellschafter;
 - 3. sonstigen Einnahmen;
 - 4. Der Bund hat an die Gesellschaft zum Zeitpunkt ihres Entstehens einen einmaligen Betrag in der Höhe von 6.000.000 Euro zu leisten.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232582)
 
 ## § 4 One G
 **Vertretung durch die Finanzprokuratur**
 § 4. Die Gesellschaft ist berechtigt, die Beratung und Vertretung der Finanzprokuratur in Anspruch zu nehmen.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232583)
 
 ## § 5 One G
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 1 Abs. 3 und 3 Z 2 die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232584)
 
 ## § 6 One G
 **In-Kraft-Treten**
 § 6. Dieses Bundesgesetz tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2021-04-15
+Version since 2021-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232585)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

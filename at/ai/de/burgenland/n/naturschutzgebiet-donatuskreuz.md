@@ -8,13 +8,13 @@ State law, first published LGBl. Nr. 64/2026. [in force today (official)](https:
 (1) Teile der Katastralgemeinde Marz werden zum „Naturschutzgebiet Donatuskreuz“ erklärt.
 (2) Das Naturschutzgebiet umfasst nachfolgende Grundstücke der Katastralgemeinde Marz zur Gänze: Nr. 1669, 1670, 1672/1, 1672/2, 1671/3, 1673, 1677, 2104, 2103, 2102/2, 2102/1, 2101, 2100, 2097/2, 2097/1, 2096/2, 2096/1, 2095/3, 2095/2, 2094, 2093/2, 2092, 2091, 2049/4. Die Fläche des Naturschutzgebietes wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im PDF-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
 (3) Die deklarative planliche Darstellung des „Naturschutzgebietes Donatuskreuz“ erfolgt in einem Übersichtsplan im Maßstab 1 : 3 000 (Anlage 2.1) sowie in zwei Detailplänen im Maßstab 1 : 1 000 (Anlage 2.2 und Anlage 2.3).
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029625)
 
 ## § 2 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 2**
 **Schutzgegenstand und Schutzzweck**
 Die Unterschutzstellung verfolgt die Sicherung und langfristige nachhaltige Erhaltung von Mageren Flachlandmähwiesen und Halbtrocken- und Trockenrasen sowie der dort vorkommenden Tier- und Pflanzenarten in dem in § 1 bezeichneten Gebiet.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029626)
 
 ## § 3 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 3**
@@ -40,60 +40,60 @@ beeinträchtigt, verboten, soweit ein solcher nicht im Interesse der Sicherheit 
 - 12. störenden Lärm zu erregen;
 - 13. Wildäcker anzulegen, Fütterungen durchzuführen, mobile Hochstände aufzustellen oder ortsfeste Hochstände zu errichten;
 - 14. Verkaufsbuden sowie Zelt- und Lagerplätze zu errichten oder Wohnwagen und Wohnmobile sowie diesen gleichzusetzenden Fahrzeugen abzustellen.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029627)
 
 ## § 4 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 4**
 **Landwirtschaftliche Nutzung**
 Die zeitgemäße, nachhaltige land- und forstwirtschaftliche Nutzung ist, eingeschränkt durch die Verbote des § 3 Abs. 2 Z 1, 3, 6, 7, 8, 11, 13 und 14, weiterhin erlaubt, sofern kein Eingriff vorliegt, der dem Schutzgegenstand oder dem Schutzzweck (§ 2) entgegensteht oder den Naturhaushalt nachteilig beeinträchtigt.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029628)
 
 ## § 5 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 5**
 **Jagd**
 Die rechtmäßige Ausübung der Jagd, eingeschränkt durch die Verbote des § 3 Abs. 2 Z 1, 3, 5 bis 9, 11, 13 und 14, wird durch diese Verordnung nicht berührt.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029629)
 
 ## § 6 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 6**
 **Schutzgebietsmanagement**
 Maßnahmen zur Erhaltung oder Verbesserung des Schutzzweckes bleiben von den Bestimmungen des § 3 unberührt, sofern damit keine nachhaltige Beeinträchtigung des Schutzzweckes verbunden ist.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029630)
 
 ## § 7 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 7**
 **Ausnahmebewilligungen**
 Die Landesregierung kann im Einzelfall Ausnahmen von den in den § 3 angeordneten Verboten und Beschränkungen bewilligen, wenn der Eingriff für wissenschaftliche Zwecke oder zum Zwecke der Ausbildung an wissenschaftlichen Institutionen erforderlich ist.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029631)
 
 ## § 8 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 8**
 **Strafbestimmungen, Wiederherstellung**
 (1) Übertretungen der in § 3 enthaltenen Bestimmungen sowie die Nichteinhaltung der nach § 7 erteilten Ausnahmebewilligungen werden gemäß § 78 des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der geltenden Fassung, geahndet.
 (2) Bei verbotenen Eingriffen gemäß § 3 hat die Behörde die Verpflichtete oder den Verpflichteten aufzufordern, binnen vier Wochen um nachträgliche Ausnahmebewilligung gemäß § 7 anzusuchen. Kommt die oder der Verpflichtete dieser Aufforderung nicht nach, wird die Bewilligung nicht erteilt oder steht von vornherein fest, dass einer nachträglichen Bewilligung rechtliche Interessen entgegenstehen, hat die Behörde die Wiederherstellung des gesetzmäßigen Zustandes binnen angemessener Frist zu verfügen. Die Bestimmungen des § 55 Abs. 2, 4, 5 und 6 NG 1990 sind sinngemäß anzuwenden.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029632)
 
 ## § 9 NATURSCHUTZGEBIET-DONATUSKREUZ
 **§ 9**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029633)
 
 ## Anl. 1 NATURSCHUTZGEBIET-DONATUSKREUZ
 **Anlage 1**
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029639)
 
 ## Anl. 2/1 NATURSCHUTZGEBIET-DONATUSKREUZ
 **Anlage 2.1**
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029640)
 
 ## Anl. 2/2 NATURSCHUTZGEBIET-DONATUSKREUZ
 **Anlage 2.2**
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029641)
 
 ## Anl. 2/3 NATURSCHUTZGEBIET-DONATUSKREUZ
 **Anlage 2.3**
-Version since 2026-10-01
+Version since 2026-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029642)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

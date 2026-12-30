@@ -7,12 +7,12 @@ Ordinance, first published BGBl. Nr. 623/1996. [in force today (official)](https
 (2) Die Grenzen dieses Sperrgebietes sind durch eine rote Linie gekennzeichnet
 - 1. in einem Übersichtsplan im Maßstab 1 : 25 000 und
 - 2. in drei Katasterplänen, Blatt 1 bis Blatt 3, jeweils im Maßstab 1 : 5 000.
-Version since 2010-03-01 (BGBl. II Nr. 44/2010)
+Version since 2010-03-01 (BGBl. II Nr. 44/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115166)
 
 ## § 2 Sperrgebiet Großmittel
 § 2. (1) Die von der Landeshauptstraße Nr. 159 entlang des Wiener Neustädter Kanals nach Sollenau verlaufende Straße, die in den Katasterplänen Blatt 1 und Blatt 3 durch eine beidseitig durchbrochene rote Linie gekennzeichnet wird, ist von der Erklärung zum Sperrgebiet ausgenommen.
 (2) Diese Ausnahme gilt nicht während der Zeiträume solcher militärischer Übungen, die eine Gefährdung dieses Gebietes bewirken oder die zur Erreichung eines Übungszieles eine ausschließlich militärische Nutzung dieses Gebietes erfordern.
-Version since 2010-03-01 (BGBl. II Nr. 44/2010)
+Version since 2010-03-01 (BGBl. II Nr. 44/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115167)
 
 ## § 3 Sperrgebiet Großmittel
 § 3. (1) Die Planunterlagen nach § 1 sind zur Einsicht aufzulegen
@@ -22,14 +22,14 @@ Version since 2010-03-01 (BGBl. II Nr. 44/2010)
 (2) Die Zeiten militärischer Übungen nach § 2 Abs. 2 sind bekanntzugeben
 - 1. durch Anschlag beim Kommando des Übungsplatzes Großmittel und
 - 2. durch geeignete Kennzeichnung in der Natur.
-Version since 2010-03-01 (BGBl. II Nr. 44/2010)
+Version since 2010-03-01 (BGBl. II Nr. 44/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115168)
 
 ## § 4 Sperrgebiet Großmittel
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 1997 in Kraft.
 (1a) § 1 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 91/2000 tritt mit 1. Mai 2000 in Kraft.
 (1b) Der Titel, die Promulgationsklausel sowie § 1 Abs. 2, § 2 Abs. 1 und § 3 Abs. 1, jeweils in der Fassung der Verordnung BGBl. II Nr. 44/2010, treten mit 1. März 2010 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1996 tritt die Verordnung des Bundesministers für Landesverteidigung vom 1. Dezember 1975 über das Sperrgebiet Großmittel, BGBl. Nr. 620/1975, außer Kraft.
-Version since 2010-02-06 (BGBl. II Nr. 44/2010)
+Version since 2010-02-06 (BGBl. II Nr. 44/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115169)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

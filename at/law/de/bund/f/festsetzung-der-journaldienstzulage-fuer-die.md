@@ -4,6 +4,8 @@ short: "Festsetzung der Journaldienstzulage für die Ärzte an den Universitäts
 type: "verordnungen"
 first_published: "BGBl. II Nr. 202/2000"
 source_id: "20000770"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000770"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Erklärung eines Bundesstraßenplanungsgebietes der Gemeinden Poysdorf u
 type: "verordnungen"
 first_published: "BGBl. II Nr. 341/2006"
 source_id: "20004977"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004977"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

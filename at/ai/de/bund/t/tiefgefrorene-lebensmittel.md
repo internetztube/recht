@@ -9,13 +9,13 @@ Ordinance, first published BGBl. Nr. 201/1994. [in force today (official)](https
 - 2. mit dem Hinweis abgegeben werden, daß sie diese Eigenschaft besitzen.
 (2) Diese Verordnung gilt nicht für Speiseeis.
 (3) Für Verzehrprodukte gelten die Bestimmungen dieser Verordnung sinngemäß.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137174)
 
 ## § 2 Tiefgefrorene Lebensmittel
 **Ausgangsstoffe – Zubereitung**
 § 2. (1) Die zur Herstellung tiefgefrorener Lebensmittel verwendeten Ausgangsstoffe müssen von einwandfreier und handelsüblicher Qualität sein und den nötigen Frischegrad besitzen.
 (2) Die Zubereitung der tiefzugefrierenden Erzeugnisse und das Tiefgefrieren müssen unverzüglich mit Hilfe geeigneter Geräte ausgeführt werden, damit die chemischen, biochemischen und mikrobiologischen Veränderungen auf das Mindestmaß reduziert werden.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137175)
 
 ## § 3 Tiefgefrorene Lebensmittel
 **Gefriermittel**
@@ -23,18 +23,18 @@ Version since 1994-03-19
 - – Luft,
 - – Stickstoff,
 - – Kohlendioxid.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137176)
 
 ## § 4 Tiefgefrorene Lebensmittel
 **Temperatur**
 § 4. (1) Die Temperatur tiefgefrorener Lebensmittel muß gleichbleibend sein und an allen Punkten des Erzeugnisses auf -18 ºC oder niedriger gehalten werden.
 (2) Beim Versand sowie beim örtlichen Vertrieb und in den Tiefkühltruhen des Einzelhandels ist im Rahmen redlicher Aufbewahrungs- und Vertriebsverfahren ein kurzzeitiger Anstieg der Temperatur um 3 ºC (bis höchstens -15 ºC) zulässig.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137177)
 
 ## § 5 Tiefgefrorene Lebensmittel
 **Verpackungen**
 § 5. Die zur Abgabe an den Letztverbraucher oder an Einrichtungen der Gemeinschaftsversorgung bestimmten tiefgefrorenen Lebensmittel sind vom Hersteller oder Verpacker so zu verpacken, daß sie vor einem Bakterienbefall von außen oder anderen nachteiligen äußeren Einflüssen sowie vor dem Austrocknen geschützt sind.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137178)
 
 ## § 6 Tiefgefrorene Lebensmittel
 **Kennzeichnung**
@@ -48,12 +48,12 @@ Version since 1994-03-19
 - c) eine Angabe, die die Feststellung des Loses (der Charge) ermöglicht;
 - d) Name oder Firma (Firmenschlagwort) und Anschrift des Herstellers, des Verpackers oder eines in einem EWR-Mitgliedstaat niedergelassenen Verkäufers.
 (3) Nur tiefgefrorene Lebensmittel gemäß dieser Verordnung dürfen die in Abs. 1 lit. a, b und Abs. 2 lit. a vorgesehenen Angaben aufweisen.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137179)
 
 ## § 7 Tiefgefrorene Lebensmittel
 **Übergangsbestimmung**
 § 7. Tiefgefrorene Lebensmittel, die dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Dezember 1994 in Verkehr belassen werden.
-Version since 1994-03-19
+Version since 1994-03-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137180)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

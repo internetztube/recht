@@ -16,7 +16,7 @@ Die Grenze verläuft von der nördlichen Ecke der Katastralgemeinde Kahlenberger
 - i) Die ehemaligen Ortsgemeinden Breitenlee und Eßling sowie der südlich der Nordbahn gelegene Teil der ehemaligen Ortsgemeinde Süßenbrunn und das Gebiet des Bezirksgerichtes Groß-Enzersdorf, welches am 14. Oktober 1938 zu den Stadtbezirken II und XXI gehörte, werden aus dem Sprengel des Bezirksgerichtes Groß-Enzersdorf ausgeschieden und dem Bezirksgericht Floridsdorf zugewiesen.
 - j) Die Ortsgemeinden Bisamberg, Enzersfeld, Flandorf, Gerasdorf, Hagenbrunn, Klein-Engersdorf, Königsbrunn, Lang-Enzersdorf und Seyring werden aus dem Sprengel des Bezirksgerichtes Floridsdorf ausgeschieden und hiefür das Bezirksgericht Floridsdorf-Umgebung errichtet.
 - k) (Anm.: materiell derogiert durch § 35 der V BGBl. Nr. 478/1971)
-Version since 1985-05-25 (BGBl. Nr. 203/1985)
+Version since 1985-05-25 (BGBl. Nr. 203/1985), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12005168)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

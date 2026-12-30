@@ -7,13 +7,13 @@ State law, first published LGBl. Nr. 81/2005. [in force today (official)](https:
 **Erklärung zum Geschützten Lebensraum**
 (1) Die Grundstücke Nr. 3607 (zum Teil), 3610, 3140 und 3142 (zum Teil) KG St. Georgen werden zum geschützten Lebensraum erklärt.
 (2) Die Grenzen des geschützten Lebensraumes sind in den Anlagen 1 und 2 zu dieser Verordnung festgelegt. Die Anlagen bilden einen wesentlichen Bestandteil dieser Verordnung.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005881)
 
 ## § 2 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **§ 2**
 **Schutzgegenstand und Schutzzweck**
 Diese Verordnung dient dem Schutz des Trockenrasengebietes oberhalb der St. Georgener Rochus-Kapelle bzw. im Bereich des Eisenstädter „Hetscherlberges“ in der KG St. Georgen, sowie der dort vorkommenden Tier- und Pflanzenarten in dem in § 1 bezeichneten Schutzgebiet.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005882)
 
 ## § 3 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **§ 3**
@@ -29,20 +29,20 @@ Version since 2005-09-27
 - 7. frei lebenden Tieren nachzustellen, sie zu beunruhigen, zu ihrem Fang geeignete Vorrichtungen anzubringen, sie zu fangen oder zu töten, Larven, Puppen, Eier oder Nester und sonstige Brut- und Wohnstätten solcher Tiere aufzusuchen, zu entfernen oder zu beschädigen, dies jedoch unbeschadet der auf Grund des Pflanzenschutzgesetzes angeordneten Abwehrmaßnahmen gegen Schädlinge;
 - 8. standortfremde Tiere oder Pflanzen auszusetzen;
 - 9. störenden Lärm zu erzeugen.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005883)
 
 ## § 4 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **§ 4**
 **Bewilligungen**
 Im Einzelfall können Eingriffe in den geschützten Lebensraum bewilligt werden, wenn der Eingriff für wissenschaftliche Zwecke oder für die Ausbildung an wissenschaftlichen Institutionen erforderlich ist.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005884)
 
 ## § 5 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **§ 5**
 **Wegegebot**
 Das Betreten des Schutzgebietes ist nur auf markierten Wegen gestattet. Die Markierung von Wegen ist von der Landesregierung im Einvernehmen mit dem Grundeigentümer vorzunehmen.
 Die Benutzung der Zufahrtswege für die zeitgemäße land- und forstwirtschaftliche Nutzung von land- und forstwirtschaftlichen Liegenschaften ist zulässig.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005885)
 
 ## § 6 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **§ 6**
@@ -53,15 +53,15 @@ Version since 2005-09-27
 - 3. die rechtmäßige Ausübung der Jagd;
 - 4. die Ausübung von Brauchtumsveranstaltungen (zB Sonnwendfeier) im Bereich „Gipfelkreuz Hetscherlberg“.
 (2) Die in Abs. 1 Z 1 und 2 angeführten Maßnahmen sind der Landesregierung spätestens zwei Wochen vor deren Durchführung zu melden, sofern sie nicht von der Naturschutzbehörde veranlasst werden. Die Landesregierung kann die Durchführung der Maßnahme innerhalb einer Frist von zwei Wochen ab Meldung untersagen oder Bedingungen und Auflagen vorschreiben, wenn mit einer Maßnahme eine nachhaltige Beeinträchtigung des Schutzzweckes verbunden ist.
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005886)
 
 ## Anl. 1 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **Anlage 1**
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014265)
 
 ## Anl. 2 GESCHUETZTER-LEBENSRAUM-ROCHUS-KAPELLE-UND-HETSC
 **Anlage 2**
-Version since 2005-09-27
+Version since 2005-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014266)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

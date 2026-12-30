@@ -4,6 +4,8 @@ short: "Vorzeitige Beendigung der im Nationalsozialistengesetz vorgesehenen Süh
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. Nr. 70/1948"
 source_id: "20011455"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011455"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

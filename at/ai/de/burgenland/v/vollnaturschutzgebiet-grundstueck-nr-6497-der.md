@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 11/1988. [in force today (official)](https:
 ## § 1 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 1**
 Das Grundstück Nr. 6497 der KG. Mönchhof in der Ried „Steinbruch“ wird zum Vollnaturschutzgebiet erklärt. Die Grenzen des Schutzgebietes sind in den Anlagen festgesetzt.
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006872)
 
 ## § 2 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 2**
@@ -19,27 +19,27 @@ Version since 1988-02-27
 - f) chemischen Stoffe jeglicher Art, Pflanzenschutzmittel (Herbizide, Insektizide u. dgl.), die die Lebensgemeinschaften (Biocoenosen) und deren Lebensräume (Biotope) verändern, in den Boden einzubringen;
 - g) Tafeln, Inschriften oder dgl. anzubringen, sofern es sich nicht um solche der Naturschutzbehörde handelt;
 - h) störenden Lärm zu erregen.
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006873)
 
 ## § 3 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 3**
 Die rechtmäßige Ausübung der Jagd wird mit Ausnahme des § 2 Abs. 2 lit. a durch diese Verordnung nicht berührt, die Anlage von Wildäckern und das Aufstellen von Hochständen ist jedoch verboten.
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006874)
 
 ## § 4 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 4**
 (1) Die Landesregierung kann im Einzelfall Ausnahmebewilligungen von den Bestimmungen des § 2 erteilen, wenn der Eingriff aus Gründen naturwissenschaftlicher Forschung erforderlich ist.
 (2) Die Landesregierung kann im Einvernehmen mit den verfügungsberechtigten Eigentümern, bzw. Beisitzern von Grundstücken entgegen den Bestimmungen des § 2 Maßnahmen (Pflegemaßnahmen oder Maßnahmen zur Verbesserung der Voraussetzungen für Flora und Fauna) durchführen oder durchführen lassen, soferne diese zur Erhaltung des ökologischen Gleichgewichtes und zur Wahrung der Verbesserung des Schutzzweckes notwendig sind.
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006875)
 
 ## § 5 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 5**
 Übertretungen der im § 2 enthaltenen Verbote werden gemäß § 29 des Naturschutzgesetzes 1961 i.d.g.F. geahndet.
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006876)
 
 ## Anl. 1 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **Anlage**
-Version since 1988-02-27
+Version since 1988-02-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006877)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

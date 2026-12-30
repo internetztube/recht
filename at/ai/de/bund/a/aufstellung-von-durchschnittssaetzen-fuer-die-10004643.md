@@ -64,7 +64,7 @@ Ordinance, first published BGBl. Nr. 55/1990. [in force today (official)](https:
 (2) Bei Mischbetrieben (zB Elektroinstallateur, Elektromechaniker) ist der Durchschnittssatz für jenen Gewerbezweig heranzuziehen, dessen Anteil am Umsatz überwiegt. Der Unternehmer ist bei entsprechender Trennung der Umsätze berechtigt, den für den einzelnen Gewerbezweig vorgesehenen Durchschnittssatz in Anspruch zu nehmen. Wird neben einem Gewerbe, das zu einem im Abs. 1 angeführten Gewerbezweig gehört, auch ein darin nicht angeführtes Gewerbe ausgeübt, so ist der Durchschnittssatz nur auf den Umsatz aus dem angeführten Gewerbe anzuwenden.
 (3) Die Durchschnittssätze sind in Hundertsätzen der vereinnahmten Entgelte ausgedrückt.
 (4) Die Führung von Aufzeichnungen im Sinne des § 18 des Umsatzsteuergesetzes 1994 schließt die Anwendung des Durchschnittssatzes nicht aus.
-Version since 2018-08-29 (BGBl. II Nr. 215/2018)
+Version since 2018-08-29 (BGBl. II Nr. 215/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206450)
 
 ## § 2 Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden
 § 2. Neben den mittels eines Durchschnittssatzes (§ 1) berechneten Betriebsausgaben sind bei der Gewinnermittlung noch nachstehende Posten - ausgenommen Aufwendungen für betriebsfremde Zwecke (Entnahmen, § 4 Abs. 1 Einkommensteuergesetz 1988) - als Betriebsausgaben zu berücksichtigen:
@@ -80,11 +80,11 @@ Version since 2018-08-29 (BGBl. II Nr. 215/2018)
 - 11. Ausgaben für Miete oder Pacht, Energie, Beheizung, Post und Telefon (laut Zahlungsbelegen),
 - 12. abgeführte Umsatzsteuer - abzüglich Umsatzsteuer vom Eigenverbrauch - und Umsatzsteuer (Vorsteuer) für aktivierungspflichtige Aufwendungen sowie Kommunalsteuer, Dienstgeberabgabe nach dem Landesgesetz LGBl. für Wien Nr. 17/1970 (laut Zahlungsbelegen),
 - 13. Beiträge zur Pflichtversicherung in der gesetzlichen Kranken-, Unfall- und Pensionsversicherung sowie Beiträge zur gesetzlichen Arbeitslosenversicherung.
-Version since 2018-08-29 (BGBl. II Nr. 215/2018)
+Version since 2018-08-29 (BGBl. II Nr. 215/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206446)
 
 ## § 3 Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden
 § 3. Die Verordnung ist erstmalig bei der Veranlagung für das Kalenderjahr 1989 anzuwenden. § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 215/2018 tritt mit 1. Jänner 2018 in Kraft und ist auf alle zum Zeitpunkt der Kundmachung der Verordnung noch nicht rechtskräftig veranlagten Fälle anzuwenden.
-Version since 2018-08-29 (BGBl. II Nr. 215/2018)
+Version since 2018-08-29 (BGBl. II Nr. 215/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40206447)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

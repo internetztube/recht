@@ -4,6 +4,8 @@ short: "Bemessung der Vergütung für besondere Gefährdung der Beamten des Exek
 type: "verordnungen"
 first_published: "BGBl. II Nr. 201/2005"
 source_id: "20004152"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004152"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

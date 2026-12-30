@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 136/2020. [in force today (official)](https
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Kollegs berufsbildender höherer Schulen (ausgenommen Kollegs der Bildungsanstalten)
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Kollegs für berufsbildende höhere Schulen (ausgenommen Kollegs der Bildungsanstalten) wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten mit 1. September 2020 an die Stelle der Bekanntmachung BGBl. Nr. 416/1989.
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222733)
 
 ## Anl. 1 Lehrplan für den katholischen Religionsunterricht an Kollegs berufsbildender höherer Schulen (ausgenommen Kollegs der Bildungsanstalten)
 **Anlage**
@@ -105,7 +105,7 @@ Die Schülerinnen und Schüler
 **Arbeit und Beruf**
 - – Beruf – Freizeit – Familie (Kompetenz 1, Kompetenz 5)
 - – Berufsethische Fragestellungen (Kompetenz 5)
-Version since 2020-09-01
+Version since 2020-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40222734)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

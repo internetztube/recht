@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 7m Abs. 7 des Arbeitsvertragsrechts-Anpassungsge
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 9/2018"
 source_id: "20010168"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010168"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

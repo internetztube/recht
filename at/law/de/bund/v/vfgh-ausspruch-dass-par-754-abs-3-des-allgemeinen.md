@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 754 Abs. 3 des Allgemeinen bürgerlichen Gesetzb
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 33/2022"
 source_id: "20011866"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011866"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

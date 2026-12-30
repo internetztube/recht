@@ -11,7 +11,7 @@ Die in § 10 Abs. 1 ORF-Beitrags-Gesetz 2024, BGBl. I Nr. 112/2023, angeordnete 
 Die mit § 31 ORF-G, BGBl. Nr. 379/1984, idF BGBl. I Nr. 112/2023 und dem ORF-Beitrags-Gesetz 2024, BGBl. I Nr 112/2023, erfolgte Neuregelung Finanzierung des öffentlich-rechtlichen Rundfunks bewirkt keinen unzulässigen Eingriff in das Recht auf freie Meinungsäußerung.
 § 13 und § 17 Abs. 7 und Abs. 8 ORF-Beitrags-Gesetz 2024, BGBl. I Nr. 112/2023, verstoßen nicht gegen das Grundrecht auf Datenschutz.
 - 2. Auf die mit der Kundmachung eintretenden, in § 86a Abs. 4 VfGG genannten Rechtsfolgen wird verwiesen.
-Version since 2025-07-08
+Version since 2025-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270400)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

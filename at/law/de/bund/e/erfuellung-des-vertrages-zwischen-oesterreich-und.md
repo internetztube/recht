@@ -4,6 +4,8 @@ short: "Erfüllung des Vertrages zwischen Österreich und Niederlande über den 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 900/1993"
 source_id: "10012233"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012233"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

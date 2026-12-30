@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Absätze in der Satzung 2004 der Salzburger Gebiets
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 132/2010"
 source_id: "20006759"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006759"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

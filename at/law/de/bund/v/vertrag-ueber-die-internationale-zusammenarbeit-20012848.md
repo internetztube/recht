@@ -4,6 +4,8 @@ short: "Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Paten
 type: "verordnungen"
 first_published: "BGBl. III Nr. 38/2025"
 source_id: "20012848"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012848"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

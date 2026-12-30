@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 57/2001. [in force today (official)](ht
 **Begriffsbestimmungen**
 § 1. (1) Truppen im Sinne dieses Bundesgesetzes sind Einheiten und Verbände ausländischer Land-, See- und Luftstreitkräfte sowie diesen angehörendes militärisches und ziviles Personal, soweit es sich im Zusammenhang mit der Ausübung ihres Dienstes auf österreichischem Hoheitsgebiet aufhält.
 (2) Der Aufenthalt umfasst das Überqueren der Grenze zu, den vorübergehenden Aufenthalt in und das Verlassen von österreichischem Hoheitsgebiet.
-Version since 2001-07-01
+Version since 2001-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018704)
 
 ## § 2 TrAufG
 **Gestatten des Aufenthaltes ausländischer Truppen**
@@ -24,7 +24,7 @@ Version since 2001-07-01
 (4) Soweit öffentliche Interessen dies erfordern, kann das Gestatten mit der Aufforderung zu bestimmtem Verhalten während des Aufenthaltes verbunden werden, insbesondere in Bezug auf die Art des Transportes von Kriegsmaterial und anderen Waffen oder die Wahl bestimmter Transportrouten.
 (5) Soweit das Völkerrecht für das Tragen von Uniformen oder Hoheitszeichen anderer Staaten oder zwischenstaatlicher Einrichtungen eine Zustimmung Österreichs vorsieht, gilt diese mit dem Gestatten des Aufenthaltes als erteilt, sofern im Einzelfall nicht anderes mitgeteilt wird.
 (6) Wird der Aufenthalt gemäß Abs. 1 gestattet, setzt der Bundesminister für Landesverteidigung hievon den Bundesminister für Inneres in Kenntnis.
-Version since 2019-12-01 (BGBl. I Nr. 102/2019)
+Version since 2019-12-01 (BGBl. I Nr. 102/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218252)
 
 ## § 3 TrAufG
 **Verhältnis zu anderen Bundesgesetzen**
@@ -38,7 +38,7 @@ Version since 2019-12-01 (BGBl. I Nr. 102/2019)
 - 7. das Waffengesetz 1996 (WaffG), BGBl. I Nr. 12/1997, und
 - 8. das Kriegsmaterialgesetz (KMG), BGBl. Nr. 540/1977.
 (2) Kraftfahrrechtliche Vorschriften über die Zulassung von Kraftfahrzeugen und straßenverkehrsrechtliche Bestimmungen über das Fahrverbot von Lastkraftfahrzeugen sind nur insoweit anwendbar, als sie auch für Fahrzeuge des Bundesheeres gelten.
-Version since 2013-08-07 (BGBl. I Nr. 181/2013)
+Version since 2013-08-07 (BGBl. I Nr. 181/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155577)
 
 ## § 4 TrAufG
 **Stellung der Truppen**
@@ -61,23 +61,23 @@ Version since 2013-08-07 (BGBl. I Nr. 181/2013)
 - 16. Vorbehaltlich gemeinschaftsrechtlicher Vorschriften kann die Truppe von Gebühren und Abgaben in Angelegenheiten, die die Truppe und die Durchführung ihrer Aufgaben betreffen, befreit werden; ebenso kann das Personal der Truppe von Steuern auf Bezüge und Einkünfte, die ihm in seiner Eigenschaft als Truppenpersonal vom Entsendestaat gezahlt werden, befreit werden.
 - 17. Vorbehaltlich gemeinschaftsrechtlicher Vorschriften können der Truppe Befreiungen und Vereinfachungen im Bereich des Zollrechts bei der Ein-, Aus- und Durchfuhr von Waren, die ausschließlich zur Verwendung durch die Truppe oder zum persönlichen Ge- und Verbrauch durch das Personal der Truppe für die Dauer des Aufenthalts bestimmt sind, gewährt werden.
 - 18. Die Auslegung dieser Vereinbarungen ist zunächst im Verhandlungswege zu klären; die Zuständigkeit einer völkerrechtlichen Gerichtsbarkeit oder Schiedsgerichtsbarkeit kann vereinbart werden.
-Version since 2019-12-01 (BGBl. I Nr. 102/2019)
+Version since 2019-12-01 (BGBl. I Nr. 102/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218253)
 
 ## § 5 TrAufG
 **Verfahren**
 § 5. Die zur Vollziehung dieses Bundesgesetzes erforderlichen Kontakte mit Vertretern von Völkerrechtssubjekten erfolgen auf diplomatischem Weg.
-Version since 2001-07-01
+Version since 2001-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018708)
 
 ## § 5a TrAufG
 **Verarbeitung personenbezogener Daten**
 § 5a. (1) Der Bundesminister für Landesverteidigung und die sonstigen mit der Vollziehung dieses Bundesgesetzes betrauten Behörden dürfen zur Wahrnehmung der ihnen jeweils nach diesem Bundesgesetz übertragenen Aufgaben Grunddaten nach § 55a Abs. 1 Z 1 WG 2001 von Personen nach § 1 Abs. 1 verarbeiten, sofern diese zur Aufgabenerfüllung erforderlich sind.
 (2) Besondere Bestimmungen über die Verarbeitung von personenbezogenen Daten in völkerrechtlichen Vereinbarungen bleiben unberührt.
-Version since 2018-05-25 (BGBl. I Nr. 32/2018)
+Version since 2018-05-25 (BGBl. I Nr. 32/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40203130)
 
 ## § 6 TrAufG
 **Verweisungen**
 § 6. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2001-07-01
+Version since 2001-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40018709)
 
 ## § 7 TrAufG
 **In-Kraft-Treten**
@@ -85,12 +85,12 @@ Version since 2001-07-01
 (2) § 2 Abs. 1 und 6, § 4 sowie § 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2009, treten mit 1. September 2009 in Kraft.
 (3) § 5a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (4) § 2 Abs. 1 und 6, § 4 und § 8, jeweils in der Fassung BGBl. I Nr. 102/2019, treten mit 1. Dezember 2019 in Kraft.
-Version since 2019-10-26 (BGBl. I Nr. 102/2019)
+Version since 2019-10-26 (BGBl. I Nr. 102/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218254)
 
 ## § 8 TrAufG
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 4 die Bundesregierung, sonst der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Europa, Integration und Äußeres betraut.
-Version since 2019-12-01 (BGBl. I Nr. 102/2019)
+Version since 2019-12-01 (BGBl. I Nr. 102/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218255)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

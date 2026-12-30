@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung über die Festsetzung des Hundertsat
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 94/1997"
 source_id: "10001502"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001502"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

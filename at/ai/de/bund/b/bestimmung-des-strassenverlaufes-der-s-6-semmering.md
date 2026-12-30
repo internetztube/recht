@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 24,385 an dem bereits mit V
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Anschlußstellen Maria Schutz, Spital am Semmering und Mürzzuschlag/Ost mit ihren Zu- und Abfahrtsstraßen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, bei den Ämtern der Niederösterreichischen und Steiermärkischen Landesregierung sowie bei den Gemeinden Schottwien, Semmering und Spital am Semmering aufliegenden Planunterlagen (Plan-Nr. 1 im Maßstab 1 : 25 000 und Plan-Nr. 3.1.3. im Maßstab 1 : 2 500) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik vom 16. März 1983, BGBl. Nr. 198, von km 24,385 bis km 26,000 abgeändert und die Verordnung vom 8. Feber 1984, BGBl. Nr. 110, zur Gänze aufgehoben.
-Version since 1990-02-03 (BGBl. Nr. 76/1990)
+Version since 1990-02-03 (BGBl. Nr. 76/1990), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151680)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. Nr. 1055/1994. [in force today (official)](http
 ## § 1 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Geltungsbereich**
 § 1. Die Bestimmungen dieser Verordnung gelten für die March ab Fluß-km 6,0 sowie für die Thaya von ihrer Mündung in die March bis Bernhardsthal.
-Version since 1994-12-30
+Version since 1994-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155711)
 
 ## § 2 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Schiffahrtspolizeiliche Beschränkungen**
@@ -16,7 +16,7 @@ Version since 1994-12-30
 - 4. Verbot des Befahrens von Nebenarmen,
 - 5. Fahrverbot bei Nacht,
 - 6. Fahrverbot in den Monaten Jänner bis Mai.
-Version since 1994-12-30
+Version since 1994-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155712)
 
 ## § 3 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Ausnahmen**
@@ -26,7 +26,7 @@ Version since 1994-12-30
 - 3. Fahrzeuge der Wasserbauverwaltung und Fahrzeuge in deren Auftrag und
 - 4. Fahrzeuge in Ausübung der Fischereiaufsicht.
 (2) Das Fahrverbot gemäß § 2 Z 1 gilt nicht für Fahrzeuge, die der gewerbsmäßigen Fahrgastschiffahrt im Gelegenheitsverkehr oder dem Fährverkehr dienen.
-Version since 2023-06-30 (BGBl. II Nr. 204/2023)
+Version since 2023-06-30 (BGBl. II Nr. 204/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253804)
 
 ## § 4 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Fahrgastschiffahrt**
@@ -44,7 +44,7 @@ Version since 2023-06-30 (BGBl. II Nr. 204/2023)
 (10) Güter müssen so verladen werden, daß die Sicherheit der Fahrgäste nicht beeinträchtigt wird. Wird der für Fahrgäste bestimmte Raum teilweise für Güter benützt, so vermindert sich die festgesetzte höchstzulässige Anzahl der Fahrgäste für jeden halben Quadratmeter der in Anspruch genommenen Fläche um einen Fahrgast. Die Beförderung gefährlicher Güter (zB Explosivstoffe, feuergefährliche, giftige, ätzende und radioaktive Stoffe) zusammen mit Fahrgästen ist verboten.
 (11) Die Übernahme von flüssigen Treibstoffen und Betriebsstoffen darf nur erfolgen, wenn keine Fahrgäste an Bord sind; davon ausgenommen sind Stoffe mit einem Flammpunkt von nicht mehr als 55 ºC in Gebinden mit einem Fassungsvermögen bis zu 20 l sowie Stoffe mit einem Flammpunkt von mehr als 55 ºC.
 (12) Fahrgastschiffe, die Fahrgäste an Bord haben, dürfen nicht in einem Verband fahren; dies gilt nicht für Fahrzeuge, die für einen solchen Verwendungszweck behördlich zugelassen sind.
-Version since 1994-12-30
+Version since 1994-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155714)
 
 ## § 5 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Betrieb von Fähren**
@@ -63,13 +63,13 @@ Version since 1994-12-30
 (13) Während der Überfahrt müssen die der Auffahrt bzw. dem Zugang dienenden Öffnungen im Geländer der Fähre geschlossen sein.
 (14) Als frei fahrende Fähren dürfen nur Motorfahrzeuge verwendet werden.
 (15) Bei Eistreiben, das im Durchschnitt drei Zehntel der Flußbreite erreicht, ist der Fährbetrieb einzustellen.
-Version since 1995-07-15 (BGBl. Nr. 457/1995)
+Version since 1995-07-15 (BGBl. Nr. 457/1995), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155774)
 
 ## § 6 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
 (2) § 3 Abs. 1 Z 1 bis 4 in der Fassung der Verordnung BGBl. II Nr. 204/2023 tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
-Version since 2023-06-30 (BGBl. II Nr. 204/2023)
+Version since 2023-06-30 (BGBl. II Nr. 204/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253805)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

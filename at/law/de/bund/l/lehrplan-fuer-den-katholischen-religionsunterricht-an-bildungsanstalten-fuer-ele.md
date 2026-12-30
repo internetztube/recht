@@ -4,6 +4,8 @@ short: "Lehrplan für den katholischen Religionsunterricht an Bildungsanstalten 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 297/2016"
 source_id: "20009665"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009665"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

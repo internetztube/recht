@@ -4,6 +4,8 @@ short: "Stoffe, die Arzneimitteln zum Zwecke der Färbung hinzugefügt werden d�
 type: "verordnungen"
 first_published: "BGBl. II Nr. 318/2009"
 source_id: "20006485"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006485"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

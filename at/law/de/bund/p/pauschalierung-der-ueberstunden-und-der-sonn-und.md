@@ -4,6 +4,8 @@ short: "Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung f
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 49/1976"
 source_id: "10008368"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008368"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

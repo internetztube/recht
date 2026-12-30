@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 299/2018. [in force today (official)](ht
 
 ## § 1 DAC-Verordnung „Südsteiermark“
 § 1. Das Weinbaugebiet Südsteiermark DAC entspricht dem politischen Bezirk Leibnitz ohne die Gemeindegebiete links der Mur.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209739)
 
 ## § 2 DAC-Verordnung „Südsteiermark“
 § 2. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark („Gebietswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
@@ -19,27 +19,27 @@ Version since 2018-11-30
 - 9. Der Wein darf nicht vor dem 1. März des auf die Ernte folgenden Jahres verkauft werden; ausgenommen davon sind Weine der Rebsorte Welschriesling.
 - 10. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 11. Die Rebsorte darf am Etikett nicht größer als die Bezeichnung Südsteiermark angegeben werden.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253631)
 
 ## § 3 DAC-Verordnung „Südsteiermark“
 § 3. Wein mit der Verkehrsbezeichnung „Südsteiermark DAC“ ist im Weinbaugebiet Steiermark herzustellen und abzufüllen. Die Herstellung und Abfüllung außerhalb des Weinbaugebietes Steiermark dürfen nur nach Meldung an sowie Genehmigung durch das Regionale Weinkomitee Steiermark erfolgen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren muss die Herkunft Südsteiermark ersichtlich sein.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209741)
 
 ## § 4 DAC-Verordnung „Südsteiermark“
 § 4. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Südsteiermark DAC“ zu stellen, hat dies dem Regionalen Weinkomitee Steiermark schriftlich oder per E-Mail mitzuteilen.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209742)
 
 ## § 5 DAC-Verordnung „Südsteiermark“
 § 5. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209743)
 
 ## § 6 DAC-Verordnung „Südsteiermark“
 § 6. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Südsteiermark DAC“ wird das Regionale Weinkomitee Steiermark ermächtigt, Beiträge einzuheben. Die Höhe der Beiträge ist vom Regionalen Weinkomitee Steiermark festzusetzen. Für die Umsetzung der Maßnahmen können Dritte beauftragt werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209744)
 
 ## § 7 DAC-Verordnung „Südsteiermark“
 § 7. Weine mit der Bezeichnung „Südsteiermark“ bis einschließlich des Jahrgangs 2017 dürfen weiterhin unter Einhaltung der allgemeinen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209745)
 
 ## § 8 DAC-Verordnung „Südsteiermark“
 § 8. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark und der Angabe einer ortsübergreifenden Weinbaugemeinde gemäß Anhang 1 („Ortswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Südsteiermark DAC sowie folgenden Anforderungen entspricht:
@@ -52,11 +52,11 @@ Version since 2018-11-30
 - 7. Die Bezeichnung „Südsteiermark DAC“ und die Ortsangabe sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Südsteiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 - 8. Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (Anm.: Art. 4 Z 1 der Novelle BGBl. II Nr. 250/2024 lautet: „§ 8 Abs. 8 entfällt“. Der Paragraph hat keine Absätze, daher konnte die Anweisung nicht durchgeführt werden.)
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230108)
 
 ## § 8a DAC-Verordnung „Südsteiermark“
 § 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist.
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230110)
 
 ## § 9 DAC-Verordnung „Südsteiermark“
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Südsteiermark DAC sowie folgenden Anforderungen entspricht:
@@ -68,13 +68,13 @@ Version since 2020-12-22 (BGBl. II Nr. 587/2020)
 - 6. Die Bezeichnung „Südsteiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben;wobei die Bezeichnung „Südsteiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 (7) Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (8) Bei Riedenweinen, die aus den abgegrenzten DAC-Ortsweingebieten stammen, ist die Ried ausschließlich in Verbindung mit dem Namen einer im Anhang angeführten ortsübergreifenden Weinbaugemeinde, in der die Ried gelegen ist, anzugeben.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265207)
 
 ## § 10 DAC-Verordnung „Südsteiermark“
 § 10. (1) Vor Inkrafttreten dieser Verordnung gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
 (2) Qualitätsweine mit der Angabe des Weinbaugebietes Steiermark dürfen keine kleinere geographische Angabe als „Steiermark“ enthalten.
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209748)
 
 ## Anl. 1 DAC-Verordnung „Südsteiermark“
 **Anhang**
@@ -94,7 +94,7 @@ Leitsorten: Sauvignon blanc, Muskateller
 **Ehrenhausen:**
 Im politischen Bezirk Leibnitz die Gemeinde Ehrenhausen an der Weinstraße mit Ausnahme der Katastralgemeinde Unterlupitscheni, von der Gemeinde Gamlitz die Katastralgemeinde Sulz und von der Gemeinde Straß in der Steiermark die Weinbauflächen rechts der Mur
 Leitsorten: Sauvignon blanc, Morillon
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253632)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

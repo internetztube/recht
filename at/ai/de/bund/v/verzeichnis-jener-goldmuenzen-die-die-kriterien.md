@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 19/2026. [in force today (official)](htt
 (2) Die Anlage ist in alphabetischer Reihenfolge der Länder und der Bezeichnungen der Münzen geordnet. Münzen der gleichen Kategorie sind in aufsteigender Reihenfolge ihres Werts geordnet.
 (3) In der Anlage entspricht die Bezeichnung der Münzen der auf ihnen angegebenen Währung. In den Fällen, in denen die Währung auf den Münzen nicht in lateinischer Schrift angegeben ist, steht die Bezeichnung (soweit möglich) in Klammern.
 (4) Ist eine Münze nicht in der Anlage angeführt, erfüllt sie aber die Voraussetzung des § 6 Abs. 1 Z 8 lit. j sublit. bb des Umsatzsteuergesetzes 1994, so kann für die Lieferung die Steuerbefreiung dennoch in Anspruch genommen werden.
-Version since 2026-01-29
+Version since 2026-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275620)
 
 ## Anl. 1 Verzeichnis jener Goldmünzen, die die Kriterien der Steuerbefreiung gemäß § 6 Abs. 1 Z 8 lit. j Umsatzsteuergesetz 1994 im Kalenderjahr 2026 jedenfalls erfüllen
 **Anlage**
@@ -1233,7 +1233,7 @@ Version since 2026-01-29
 | 100 TALA |
 | ZAIRE | 100 ZAIRES |
 | ZYPERN | 50 POUNDS |
-Version since 2026-01-29
+Version since 2026-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275621)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

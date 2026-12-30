@@ -9,7 +9,7 @@ Z.
 , seine Feststellung in der Frage der verfassungsgesetzlichen Zuständigkeit zur
 Erlassung von Gesetzen, betreffend Zwangsarbeits- und Besserungsanstalten, in folgenden Rechtssätzen zusammengefaßt:1. Das Reichsgesetz des ehemaligen Staates Österreich vom 24. Mai 1885, R.G.Bl. Nr. 90, betreffend die Zwangsarbeits- und Besserungsanstalten, bleibt als Bundesgesetz noch bis 30. September 1928 in Gültigkeit, soweit es nicht schon vorher durch ein die gleiche Angelegenheit im Sinne des Artikels 12 der Bundes-Verfassung regelndes Bundesgesetz außer Kraft gesetzt werden sollte.
 2. Die Landesgesetzgebungen können, wenn bis dahin ein solches Bundesgesetz nicht in Kraft gesetzt wird, die Angelegenheiten der Zwangsarbeits- und Besserungsanstalten mit Wirksamkeit vom 1. Oktober 1928 frei regeln, solange der Bund von dem ihm nach Artikel 12 zustehenden Gesetzgebungsrechte keinen Gebrauch macht.
-Version since 1927-12-07
+Version since 1927-12-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002024)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

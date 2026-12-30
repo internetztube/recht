@@ -4,6 +4,8 @@ short: "Verlagerung des Ortes der sonstigen Leistung bei der Gestellung von Pers
 type: "verordnungen"
 first_published: "BGBl. II Nr. 218/1998"
 source_id: "10005111"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005111"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

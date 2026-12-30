@@ -7,7 +7,7 @@ Federal act, first published BGBl. I Nr. 15/1997. [in force today (official)](ht
 § 1. (1) Zur Wahrnehmung des bisher von der betriebsähnlichen Einrichtung des Bundes Bundesforschungs- und Prüfzentrum Arsenal wahrgenommenen Aufgaben wird eine Gesellschaft mit beschränkter Haftung errichtet. Diese Gesellschaft führt die Firma „Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft m. b. H.“ (im folgenden: die Gesellschaft) und steht zu 100% im Eigentum des Bundes. Die Gesellschaft entsteht unter Ausschluß des § 2 Abs. 1 GmbH-Gesetz mit Inkrafttreten dieses Bundesgesetzes. Im übrigen ist, soweit dieses Gesetz keine abweichenden Vorschriften enthält, das Gesetz über die Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, anzuwenden.
 (2) Das Stammkapital der Gesellschaft beträgt Nominale 72 672 Euro. Es ist durch den Vermögensübergang gemäß § 2 aufgebracht. Auf den Vermögensübergang sind gemäß § 6a Abs. 4 GmbH-Gesetz die aktienrechtlichen Vorschriften über die Gründung mit Sacheinlagen anzuwenden.
 (3) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Ausübung der Gesellschafterrechte für den Bund obliegt dem Bundesminister für Wissenschaft, Verkehr und Kunst.
-Version since 2002-01-01 (BGBl. I Nr. 32/2002)
+Version since 2002-01-01 (BGBl. I Nr. 32/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026678)
 
 ## § 2 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Vermögensübertragung**
@@ -17,12 +17,12 @@ Version since 2002-01-01 (BGBl. I Nr. 32/2002)
 (4) Der Bundesminister für Wissenschaft, Verkehr und Kunst wird weiters ermächtigt, nach Maßgabe des Absatzes 5 im Einvernehmen mit dem Bundesminister für Finanzen 100% der von ihm im Rahmen seiner Gesellschafterfunktion verwalteten Anteile des Bundes an der Gesellschaft an die Österreichisches Forschungszentrum Seibersdorf GmbH zu übertragen.
 (5) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat in Ausschöpfung seiner Funktion als Verwalter der Anteile des Bundes an den beiden Gesellschaften so rechtzeitig auf eine entsprechende Beschlußfassung der betroffenen Gesellschaftsorgane hinzuwirken, daß eine strategische und operative Zusammenführung der Gesellschaft und der Österreichischen Forschungszentrum Seibersdorf GmbH bis zum 31. Dezember 1998 erfolgen kann. Zur Vorbereitung dieser Zusammenführung hat die Österreichische Forschungszentrum Seibersdorf GmbH gemeinsam mit der Gesellschaft bis zum 30. Juni 1998 ein Unternehmenskonzept vorzulegen, in dem Varianten der wirtschaftlichen und rechtlichen Selbständigkeit und die Auswirkungen der Zusammenführung, insbesondere deren wirtschaftliche Vorteilhaftigkeit, darzulegen sind.
 (6) Im Falle der Verschmelzung der Gesellschaft mit der AIT Austrian Institute of Technology GmbH (früherer Firmenwortlaut: „Österreichisches Forschungszentrum Seibersdorf GmbH“) tritt die AIT Austrian Institute of Technology GmbH an die Stelle der Gesellschaft in Bezug auf die Bestimmungen des vorliegenden Gesetzes, welche zum Zeitpunkt der Verschmelzung noch wirksam sind. Dies gilt insbesondere für die Bestimmungen über das Bundesamt „FPZ Arsenal“ gemäß § 7 und die Dienstleistungen der Beamten gemäß § 8.
-Version since 2011-12-08 (BGBl. I Nr. 112/2011)
+Version since 2011-12-08 (BGBl. I Nr. 112/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133373)
 
 ## § 3 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Abgaben- und Gerichtsgebührenbefreiung**
 § 3. Sämtliche mit der Errichtung und mit der Vermögensübertragung nach § 2 verbundenen Vorgänge und Kapitalerhöhungen aus dem Differenzbetrag gemäß § 2 Abs. 3 sind von allen durch Bundesgesetz geregelten Abgaben befreit; sie gelten nicht als steuerbare Umsätze im Sinne des Umsatzsteuergesetzes 1972, BGBl. Nr. 223.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157332)
 
 ## § 4 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Unternehmensgegenstand, Aufgaben und Befugnisse**
@@ -34,19 +34,19 @@ Version since 1997-01-01
 - d) Erstellung von Befunden, Gutachten, Berichten, Zertifikaten und Zeugnissen gegen Entgelt;
 - e) Dokumentation, Informationsvermittlung und Beratung gegen Entgelt.
 (3) Der Gesellschaft obliegen ferner die auf Grund des ATP-Durchführungsgesetzes, BGBl. Nr. 82/1991, des Akkreditierungsgesetzes, BGBl. Nr. 468/1992, sowie die auf Grund von internationalen Vereinbarungen und von Verwaltungsübereinkommen dem Bundesforschungs- und Prüfzentrum Arsenal zur Durchführung zugewiesenen Aufgaben.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157333)
 
 ## § 5 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Vertretung der Gesellschaft**
 § 5. (1) Die Gesellschaft hat einen oder mehrere Geschäftsführer. Die Bestellung von Prokuristen ist zulässig. Die Gesellschaft wird, wenn mehrere Geschäftsführer bestellt sind, durch zwei Geschäftsführer gemeinsam oder durch einen Geschäftsführer in Gemeinschaft mit einem Prokuristen vertreten. Bis zur Bestellung der ersten Geschäftsführer hat der Bundesminister für Wissenschaft, Verkehr und Kunst den am 31. Dezember 1996 im Amt befindlichen Direktor mit der interimistischen Führung der Geschäfte der Gesellschaft zu betrauen.
 (2) Die Gründererklärung ist vom Bundesminister für Wissenschaft, Verkehr und Kunst zu errichten. Die Gesellschaft ist von den ersten Geschäftsführern rückwirkend auf den Stichtag des Inkrafttretens dieses Gesetzes zur Eintragung im Firmenbuch anzumelden.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157334)
 
 ## § 6 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Bestellung der ersten Organe**
 § 6. (1) Die ersten Geschäftsführer sind vom Bundesminister für Wissenschaft, Verkehr und Kunst auf Grund einer öffentlichen Ausschreibung gemäß dem Bundesgesetz vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen der Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521/1982, zu bestellen.
 (2) Der Bundesminister für Wissenschaft, Verkehr und Kunst kann der Geschäftsführung eine Geschäftsordnung geben.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157335)
 
 ## § 7 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Bundesamt „FPZ Arsenal“**
@@ -54,7 +54,7 @@ Version since 1997-01-01
 (2) Dem Amt „FPZ Arsenal“ werden mit Inkrafttreten dieses Gesetzes für die gemäß § 8 Abs. 1 zugewiesenen Beamten die Aufgaben als Dienstbehörde übertragen, die bis zu diesem Zeitpunkt dem Bundesforschungs- und Prüfzentrum Arsenal gemäß Dienstrechtsverfahrensverordnung 1981, BGBl. Nr. 162, übertragen waren.
 (3) Dem Amt „FPZ Arsenal“ werden mit Inkrafttreten dieses Gesetzes überdies die Aufgaben als anweisende Stelle nach den Bestimmungen des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, übertragen, die bis zu diesem Zeitpunkt dem Bundesforschungs- und Prüfzentrum Arsenal übertragen waren.
 (4) Der am 31. Dezember 1996 im Amt befindliche Direktor des Bundesforschungs- und Prüfzentrum Arsenal übernimmt die Funktion der Leitung des Amtes des „FPZ Arsenal“ bis zur Ernennung des Leiters dieses Amtes durch den Bundespräsidenten.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157336)
 
 ## § 8 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Arbeitnehmer-Übergangsregelungen**
@@ -71,27 +71,27 @@ Version since 1997-01-01
 (6) Sind im Zusammenhang mit der Errichtung der Gesellschaft Kündigungen beabsichtigt, können diese vor dem 1. Jänner 1998 nicht rechtswirksam ausgesprochen werden. Sonstige besondere Kündigungsbestimmungen bleiben aber unberührt.
 (7) Für die im Abs. 1 genannten Beamten hat die Gesellschaft dem Bund den Aufwand der Aktivbezüge zu ersetzen und an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes im Umfang von 31 vH des Aufwandes der Aktivbezüge zu leisten. Pensionsbeiträge, die bei der Auszahlung der Aktivbezüge dieser Pensionen bereits vom Bund einbehalten werden, sind, mit Ausnahme der besonderen Pensionsbeiträge, auf diesen Beitrag anzurechnen. Im Falle einer künftigen Änderung der Höhe des Pensionsbeitrages der Bundesbeamten gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, ändert sich der Prozentsatz des Deckungsbeitrages im gleichen Verhältnis. Ab Inkrafttreten dieses Bundesgesetzes von Versicherungsträgern geleistete Überweisungsbeträge sind in voller Höhe an den Bund zu überweisen.
 (8) Für die Berechnung des Beitrages zur Deckung des Pensionsaufwandes nach Abs. 7 gelten als Aktivbezüge alle Geldleistungen, von denen der Pensionsbeitrag zu entrichten ist.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157337)
 
 ## § 9 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 § 9. (1) Die Zahl der Planstellen des Bundes ist nach Maßgabe des Ausscheidens von Bundesbediensteten aus dem aktiven Dienstverhältnis zu verringern.
 (2) Die Arbeitnehmer der Gesellschaft, die in ein Dienstverhältnis zum Bund wechseln, sind so zu behandeln, als ob es sich bei ihrem vorangegangenen Dienstverhältnis zur Gesellschaft um ein Dienstverhältnis zum Bund gehandelt hätte.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157338)
 
 ## § 10 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Übergang der Dienst- und Naturalwohnungen**
 § 10. Vertragsbedienstete des Bundes, die bis zum 31. Dezember 1996 Angehörige des Bundesforschungs- und Prüfzentrums Arsenal sind und eine Dienst- oder Naturalwohnung bewohnen, sind hinsichtlich dieser Wohnungen ab 1. Jänner 1997 so zu behandeln, als ob sie Bundesbedienstete wären, und behalten diese Wohnung so lange, als auf sie das Vertragsbedienstetengesetz 1948 angewendet wird. Dadurch wird kein Bestandsverhältnis an der Wohnung begründet, und die Bestimmungen der §§ 24a bis 24c des Gehaltsgesetzes 1956 finden weiterhin sinngemäß Anwendung.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157339)
 
 ## § 11 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Personalvertretung**
 § 11. Der nach den Bestimmungen des Bundes-Personalvertretungsgesetzes gewählte Dienststellenausschuß des Bundesforschungs- und Prüfzentrums Arsenal gilt bis zum Auslaufen der Funktionsperiode als Betriebsrat nach dem Arbeitsverfassungsgesetz für die im § 8 genannten Arbeitnehmer. Die dem Personalstand des Amtes „FPZ Arsenal“ angehörigen Beamten gehören darüber hinaus weiter dem Wirkungsbereich des Zentralausschusses beim Bundesministerium für Wissenschaft, Verkehr und Kunst für die Bediensteten mit Ausnahme der Hochschullehrer und des Verkehrsbereiches an.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157340)
 
 ## § 12 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Mitwirkung des Bundespensionsamtes und der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung**
 § 12. (1) Das Bundespensionsamt und die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung haben die derzeit dem Bundesrechenamt obliegenden Aufgaben für die Gesellschaft auf deren Verlangen gegen Entgelt weiterhin zu übernehmen.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157341)
 
 ## § 13 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Haftung**
@@ -100,17 +100,17 @@ Version since 1997-01-01
 (3) Hat die Gesellschaft dem Bund gemäß Abs. 2 Rückersatz geleistet, ist sie ihrerseits berechtigt, nach Maßgabe der §§ 3, 5 und 6 Abs. 2 des Amtshaftungsgesetzes von ihren Organen oder Arbeitnehmern Rückersatz zu fordern. Auf dieses Verfahren ist das Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985, anzuwenden.
 (4) Für die von Organen oder Arbeitnehmern der Gesellschaft in Wahrnehmung der gemäß § 4 Abs. 3 erbrachten Aufgaben dem Bund schuldhaft unmittelbar zugefügten Schäden haftet die Gesellschaft dem Bund nach den Bestimmungen des Organhaftpflichtgesetzes, BGBl. Nr. 181/1967, mit der Maßgabe, daß das Arbeits- und Sozialgerichtsgesetz nicht anwendbar ist; Abs. 1 Satz 2 gilt entsprechend. Das Organ oder der Arbeitnehmer haften dem Bund nicht.
 (5) Hat die Gesellschaft Schadenersatzleistungen gemäß Abs. 4 an den Bund erbracht, ist sie berechtigt, nach Maßgabe der §§ 1, 2 Abs. 2 und § 3 des Organhaftpflichtgesetzes, BGBl. Nr. 181/1967, Rückersatz von ihren Organen oder Arbeitnehmern zu fordern. Der Rückersatzanspruch verjährt in sechs Monaten nach Ablauf des Tages, an dem die Gesellschaft den Ersatzanspruch dem Bund gegenüber anerkannt hat oder rechtskräftig zum Ersatz verurteilt worden ist. Auf Klagen der Gesellschaft gegen ihre Organe oder Arbeitnehmer auf Rückersatz ist das Arbeits- und Sozialgerichtsgesetz anzuwenden.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157342)
 
 ## § 14 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Beratung und Vertretung durch die Finanzprokuratur**
 § 14. Die Gesellschaft ist berechtigt, gegen Entgelt in allen Rechtsangelegenheiten die Beratung und Vertretung durch die Finanzprokuratur in Anspruch zu nehmen.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157343)
 
 ## § 15 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Verweisungen**
 § 15. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157344)
 
 ## § 16 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Vollziehung**
@@ -119,17 +119,17 @@ Version since 1997-01-01
 - 2. hinsichtlich des § 4 Abs. 3 der Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
 - 3. hinsichtlich des § 17 der Bundesminister für wirtschaftliche Angelegenheiten und
 - 4. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wissenschaft, Verkehr und Kunst betraut.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157346)
 
 ## § 17 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 § 17. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes errichteten Betriebsanlagen nach § 74 ff. der Gewerbeordnung 1994, BGBl. Nr. 802/1993, dürfen auch nach diesem Zeitpunkt weiter betrieben werden. Innerhalb von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes ist jedoch um die Genehmigung der Errichtung und des Betriebes dieser Betriebsanlagen anzusuchen. Die Behörde kann in der Genehmigung festlegen, daß bestimmte Auflagen erst nach Ablauf einer angemessenen, höchstens fünf Jahre betragenden Frist eingehalten werden müssen, wenn die Gesellschaft nachweist, daß die Einhaltung dieser Auflagen erst innerhalb dieser Frist wirtschaftlich zumutbar ist und gegen die Fristeinräumung keine Bedenken vom Standpunkt des Schutzes der gemäß § 74 Abs. 2 der Gewerbeordnung 1994 umschriebenen Interessen stehen.
 (2) Wird innerhalb von sechs Monaten nach dem Inkrafttreten dieses Bundesgesetzes nicht um Genehmigung angesucht, so ist spätestens nach Ablauf dieser sechs Monate der Betrieb der betreffenden Anlage einzustellen. Wird die Genehmigung einer Anlage verweigert, so ist der Betrieb der Anlage mit der Rechtskraft des betreffenden Bescheides einzustellen. Für die Auflassung solcher Anlagen gelten die §§ 83, 367 Z 25 und 368 Z 1.16 der Gewerbeordnung 1994.
-Version since 1997-01-01
+Version since 1997-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157347)
 
 ## § 18 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
 (2) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
-Version since 2002-01-19 (BGBl. I Nr. 32/2002)
+Version since 2002-01-19 (BGBl. I Nr. 32/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026679)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

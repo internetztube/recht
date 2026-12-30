@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 79/2024. [in force today (official)](ht
 ## § 1 GewaltAFG
 **Ziele**
 § 1. Gewaltambulanzen sollen zur Erkennung von Gewalt und zur Aufklärung gewalttätiger Übergriffe beitragen, eine qualitätsvolle Befundung und Unterstützung der von Gewalt betroffenen Personen sicherstellen und dem Schutz der von Gewalt betroffenen Personen vor weiteren gewaltsamen Übergriffen dienen. Spuren und andere Beweise sollen gesichert, aufbewahrt und möglichst so aufbereitet werden, dass sie in allfälligen Verfahren als Beweismittel verwertbar sind.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263065)
 
 ## § 2 GewaltAFG
 **Förderung und Aufgaben**
@@ -18,7 +18,7 @@ Version since 2024-09-01
 - 6. an einer Evaluierung mitzuwirken.
 Zum Zwecke der Erreichung der in § 1 angeführten Ziele hat die nähere Determinierung dieser Aufgaben im Fördervertrag zu erfolgen.
 (2) Die genannten ärztlichen Leistungen sind durch Fachärztinnen bzw. Fachärzte für Gerichtsmedizin und, nur wenn solche vorerst nicht zur Verfügung stehen, durch speziell geschulte Ärztinnen bzw. Ärzte unter gerichtsmedizinischer Aufsicht zu erbringen. Alle anderen in der Gewaltambulanz tätigen Personen gelten im Hinblick auf die Verschwiegenheitspflicht als ärztliche Hilfspersonen. Alle Leistungen der Gewaltambulanzen sind den betroffenen Personen unentgeltlich sowie unabhängig von einer Anzeige oder einem behördlichen Verfahren zur Verfügung zu stellen.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263066)
 
 ## § 3 GewaltAFG
 **Datenverarbeitung**
@@ -48,23 +48,23 @@ Version since 2024-09-01
 - 5. Recht auf Einschränkung der Verarbeitung (§ 45 DSG, Art. 18 DSGVO),
 - 6. Widerspruchsrecht (Art. 21 DSGVO) sowie
 - 7. Recht auf Benachrichtigung von einer Verletzung des Schutzes personenbezogener Daten (§ 56 DSG und Art. 34 DSGVO).
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263067)
 
 ## § 4 GewaltAFG
 **Berichte und Evaluierung**
 § 4. (1) Die Fördernehmer haben den fördergebenden Bundesministerinnen beziehungsweise Bundesministern jährlich über ihre Tätigkeit, ihre Erfahrungen und Wahrnehmungen im vergangenen Kalenderjahr einen schriftlichen Bericht zu übermitteln.
 (2) Zur Überprüfung der Zielerreichung nach § 1 soll die Tätigkeit jedes Fördernehmers im Sinn dieses Gesetzes evaluiert werden.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263068)
 
 ## § 5 GewaltAFG
 **Inkrafttreten**
 § 5. Dieses Bundesgesetz tritt mit 01.09.2024 in Kraft.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263069)
 
 ## § 6 GewaltAFG
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes sind die für Justiz, für Frauen, für Familie, für Inneres, für Gesundheit und/oder Wissenschaft zuständigen Bundesministerinnen beziehungsweise Bundesminister betraut.
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263070)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

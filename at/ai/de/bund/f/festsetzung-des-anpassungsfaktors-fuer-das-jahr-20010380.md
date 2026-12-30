@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 282/2018. [in force today (official)](ht
 
 ## Art. 1 Festsetzung des Anpassungsfaktors für das Jahr 2019
 Unter Bedachtnahme auf den Richtwert nach § 108f Abs. 2 und 3 ASVG wird der Anpassungsfaktor für das Jahr 2019 mit 1,020 festgesetzt.
-Version since 2018-11-15
+Version since 2018-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209362)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,14 +6,14 @@ Ordinance, first published BGBl. II Nr. 45/2026. [in force today (official)](htt
 **Geltungsbereich**
 § 1. (1) Die Verordnung gilt für Arbeiten, die im Freien in Arbeitsstätten und im Freien auf auswärtigen Arbeitsstellen im Sinne des § 202 Abs. 1 Z 2 und Abs. 2 LAG verrichtet werden und bei denen Arbeitnehmerinnen und Arbeitnehmer Hitze oder natürlicher UV-Strahlung ausgesetzt sind oder ausgesetzt sein können.
 (2) Arbeiten von kurzer Dauer sind ausgenommen.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276523)
 
 ## § 2 LF-Hitze-V
 **Begriffsbestimmungen**
 § 2. (1) Unter Hitze im Sinne dieser Verordnung ist die Hitze zu verstehen, die durch die Sonneneinstrahlung entsteht.
 (2) Unter natürlicher UV-Strahlung im Sinn dieser Verordnung ist natürliche UV-Strahlung zu verstehen, die bei Hitze gemäß § 2 Abs. 1 auftreten kann.
 (3) Der UV-Index der Weltgesundheitsorganisation beschreibt den am Boden erwarteten Tagesspitzenwert der sonnenbrandwirksamen UV-Strahlung. Je höher der UV-Index, desto höher ist die UV-Belastung und desto kürzer ist die Zeitdauer bis ein UV-induzierter Schaden bei Exposition eintritt.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276524)
 
 ## § 3 LF-Hitze-V
 **Ermittlung und Beurteilung der Gefahren**
@@ -33,7 +33,7 @@ Version since 2026-03-06
 - 10. eine mögliche Erhöhung der UV-Belastung durch Oberflächenreflexion, zB bei Arbeiten mit Metallblechen oder Glasflächen,
 - 11. Akklimatisierung der Arbeitnehmerinnen und Arbeitnehmer oder
 - 12. besondere Gefahren aufgrund von Hitzewellen, zB zunehmende Erschöpfung von Arbeitnehmerinnen und Arbeitnehmern.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276525)
 
 ## § 4 LF-Hitze-V
 **Festlegung von Maßnahmen**
@@ -48,19 +48,19 @@ Version since 2026-03-06
 (3) Die Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 müssen in Arbeitsstätten für alle Arbeitnehmerinnen und Arbeitnehmer sowie für die Land- und Forstwirtschaftsinspektion elektronisch oder in Papierform einsehbar sein.
 (4) Die Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 sind umzusetzen, wenn die GeoSphere Austria eine Hitzewarnung mindestens der Stufe 2 (Vorsicht, gelb) ausweist.
 (5) Werden in einer Arbeitsstätte oder auf einer auswärtigen Arbeitsstelle Arbeitnehmerinnen und Arbeitnehmer mehrerer Arbeitgeberinnen und Arbeitgeber beschäftigt, so haben die betroffenen Arbeitgeberinnen und Arbeitgeber bei der Durchführung der Maßnahmen gegen Gefahren durch Hitze und natürliche UV-Strahlung zusammenzuarbeiten, insbesondere hat eine Koordination zu Maßnahmen zum Hitze- und UV-Schutz nach Abs. 1 zu erfolgen.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276526)
 
 ## § 5 LF-Hitze-V
 **Besondere Schutzmaßnahmen**
 § 5. (1) Bei Arbeiten auf Feldern, Wäldern und sonstigen auswärtigen Arbeitsstellen muss den Arbeitnehmerinnen und Arbeitnehmern ein den hygienischen Anforderungen entsprechendes Trinkwasser oder ein anderes alkoholfreies Getränk zur Verfügung gestellt werden. § 32 der Land- und forstwirtschaftlichen Arbeitsstättenverordnung – LF-AStV, BGBl. II Nr. 122/2023, ist anzuwenden.
 (2) Für persönliche Schutzausrüstung gilt der Vorrang von Kopfschutz mit UV-Schutzfunktion und UV-Schutzkleidung vor Hautschutz (Sonnenschutzcreme). Arbeitgeberinnen und Arbeitgeber müssen Schutzkleidung im Sinn des § 16 Abs. 2 Z 6 der Land- und forstwirtschaftlichen Verordnung Persönliche Schutzausrüstung – LF-PSA-V, BGBl. II Nr. 53/2024, gegen natürliche UV-Strahlung zur Verfügung stellen, die den Körper ausreichend bedeckt, wie zumindest T-Shirts mit UV-Schutzfunktion bis zur Mitte des Oberarms und Hosen mit UV-Schutzfunktion bis zum Knie, und dafür sorgen, dass diese getragen werden. Arbeitnehmerinnen und Arbeitnehmer sind verpflichtet, gemäß ihrer Unterweisung und den Anweisungen der Arbeitgeberin bzw. des Arbeitgebers die ihnen zur Verfügung gestellte, dieser Verordnung entsprechende persönliche Schutzausrüstung zweckentsprechend zu benutzen. Die Geltung der LF-PSA-V bleibt unberührt.
 (3) Für Aufenthaltsräume in Containern oder ähnlichen Einrichtungen in Arbeitsstätten und auf auswärtigen Arbeitsstellen sind alle Maßnahmen auszuschöpfen, damit eine übermäßige Erwärmung nicht eintritt. Erforderlichenfalls ist für eine ausreichende Kühlung zu sorgen.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276527)
 
 ## § 6 LF-Hitze-V
 **Arbeiten in Arbeitsmitteln im Freien**
 § 6. Arbeitgeberinnen und Arbeitgeber dürfen in Tagbauen, die im Rahmen von land- und forstwirtschaftlichen Nebengewerbe betrieben werden, nur selbstfahrende Arbeitsmittel zur Verfügung stellen, deren Fahrzeugkabinen mit einer Klimatisierung ausgestattet sind. Dies gilt auch für auswärtige Arbeitsstellen mit ähnlichen Bedingungen.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276528)
 
 ## § 7 LF-Hitze-V
 **Information und Unterweisung**
@@ -70,12 +70,12 @@ Version since 2026-03-06
 - 3. Zugang zur aktuellen Hitzewarnung und zum aktuellen UV-Index sowie Bedeutung der Informationen,
 - 4. Schutzmaßnahmen gegen Hitze und natürliche UV-Strahlung und
 - 5. Möglichkeit einer Untersuchung nach § 6 Abs. 1 Z 7 der Land- und forstwirtschaftlichen Gesundheitsüberwachungsverordnung – LF-VGÜ, BGBl. II Nr. 54/2024.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276529)
 
 ## § 8 LF-Hitze-V
 **Geltende Strafbestimmungen**
 § 8. Übertretungen der Bestimmungen dieser Verordnung sind nach § 424 Abs. 1 Z 2 LAG strafbar.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276530)
 
 ## § 9 LF-Hitze-V
 **Schluss- und Übergangsbestimmungen**
@@ -83,7 +83,7 @@ Version since 2026-03-06
 (2) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 6 ist auf Arbeitsmittel mit Fahrzeugkabinen ohne Klimatisierung, die im Zeitpunkt des Inkrafttretens der Verordnung bereits eingesetzt werden, nicht anwendbar. Für die Verwendung betroffener Arbeitsmittel sind andere geeignete Maßnahmen gemäß § 4 festzulegen. Ein Umstieg auf Klimatisierung muss bei der Anschaffung eines entsprechenden anderen Arbeitsmittels erfolgen.
 (4) Soweit in dieser Verordnung auf andere Bundesgesetze oder Verordnungen verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2026-03-06
+Version since 2026-03-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276531)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

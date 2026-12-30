@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 256/2018. [in force today (official)](ht
 ## § 1 BRZ-IT-Verfahren-ÜV
 **Betrieb und Weiterentwicklung eines Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal)**
 § 1. Die Bundesrechenzentrum GmbH wird mit dem Betrieb und der Weiterentwicklung des Internetserviceportals für Bürgerinnen und Bürger (Bürgerserviceportal) gemäß § 1 Abs. 2 Bundesgesetz über die Einrichtung und den Betrieb eines Unternehmensserviceportals (Unternehmensserviceportalgesetz – USPG), BGBl. I Nr. 52/2009 idF BGBl. I Nr. 32/2018, betraut.
-Version since 2018-09-25
+Version since 2018-09-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208139)
 
 ## § 2 BRZ-IT-Verfahren-ÜV
 **Betrieb und Weiterentwicklung von IT-Verfahren, die bisher zum Wirkungsbereich der Steuer- und Zollverwaltung gehört haben**
@@ -21,7 +21,7 @@ Version since 2018-09-25
 - 9. Basiskomponente BMF-meinpostkorb.at
 - 10. Online Formulare (Melde- und Kommunikationsinfrastruktur)
 - 11. IT-Prüfungs- und Organisationscontrolling
-Version since 2026-12-02 (BGBl. II Nr. 337/2026)
+Version since 2026-12-02 (BGBl. II Nr. 337/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282087)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

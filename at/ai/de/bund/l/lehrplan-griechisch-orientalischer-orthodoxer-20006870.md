@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 243/2010. [in force today (official)](https
 
 ## Art. 1 Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht
 Der in der Anlage wiedergegebene Lehrplan für den griechisch-orientalischen (orthodoxen) Religionsunterricht an den allgemein bildenden Pflichtschulen, den allgemein bildenden höheren Schulen (Sekundarstufe I) und der Polytechnischen Schule wurde von der griechisch-orientalischen Kirche in Österreich erlassen und wird mit Wirksamkeit vom 1. September 2010 gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121085)
 
 ## Anl. 1 Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht
 **Anlage**
@@ -228,7 +228,7 @@ Die Schüler und Schülerinnen sollen
 - 3.4. Die Berufung zu Ehe und Familie
 - 3.5. Prinzipien der orthodoxen Kindererziehung
 - 3.6. Leben in der Freude des orthodoxen Glaubens
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121086)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -18,7 +18,7 @@ In Fällen eines Fristsetzungsantrages, sofern die Voraussetzungen nach § 56 Ab
 - 4. Zu § 54 Abs. 1 Z 1 VwGG:
   - a) Ersatz des Aufwandes, der für die Partei mit Ausnahme der lit. b in den Fällen des § 54 Abs. 1 Z 1 VwGG mit dem Antrag auf Wiederaufnahme des Verfahrens verbunden war (Schriftsatzaufwand) 553,20 Euro
   - b) Ersatz des Aufwandes, der für die Partei im Sinne des § 21 Abs. 1 Z 2 VwGG in den Fällen des § 54 Abs. 1 Z 1 VwGG mit dem Antrag auf Wiederaufnahme des Verfahrens verbunden war (Schriftsatzaufwand) 276,60 Euro
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159201)
 Decisions (6 of 6):
 - [VwGH Ra 2022/21/0198](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022210198_20241218L00.md) 2024-12-18: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 A … | cites: … uptsache iSd § 47 Abs. 3 VwGG abgewiesen wurde, gebührt der Mitbeteiligen gemäß § 48 Abs. 3 Z 2 VwGG Aufwandersatz für die (nur) dazu erstattete Revisionsbeantwortung, wobei sich die Höhe des zugesprochenen Betrages aus § 1 Z 3 lit. a der VwGH-AufwErsV 2014 ergibt.
 - [VwGH Ra 2024/21/0082](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2024210082_20241024L00.md) 2024-10-24: Besondere Rechtsgebiete | cites: 20 Die Entscheidung über den Aufwandersatz beruht auf den §§ 47 ff VwGG, insbesondere § 50 VwGG, in Verbindung mit dem in § 1 Z 1 lit. a der VwGH-AufwErsV 2014 vorgesehenen Pauschalbetrag für Schriftsatzaufwand.
@@ -31,14 +31,14 @@ Decisions (6 of 6):
 ## § 2 VwGH-AufwErsV
 § 2. Die Höhe der nach § 49 Abs. 4 VwGG als Aufenthaltskosten zu ersetzenden Pauschalbeträge wird wie folgt festgestellt:
 Der Revisionswerber, die Partei im Sinne des § 21 Abs. 1 Z 2 VwGG und ein Mitbeteiligter haben als obsiegende Parteien zur Deckung der mit dem Aufenthalt am Sitz des Verwaltungsgerichtshofes notwendig verbundenen zusätzlichen Kosten für Verpflegung und Unterkunft (Aufenthaltskosten) Anspruch auf ein Verpflegskostenpauschale, dessen Höhe für je 24 Stunden einheitlich mit 29,50 Euro und auf ein Nächtigungspauschale, dessen Höhe einheitlich mit 50 Euro festgestellt wird. Übersteigt die Dauer des Aufenthaltes am Sitz des Verwaltungsgerichtshofes einschließlich der Dauer der Reise acht Stunden nicht, besteht der Anspruch auf Verpflegskostenpauschale nur in halber Höhe; unterschreitet sie fünf Stunden, besteht kein Anspruch auf ein Verpflegskostenpauschale.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159202)
 
 ## § 3 VwGH-AufwErsV
 § 3. Für die mit Ablauf des 31. Dezember 2013 beim Verwaltungsgerichtshof anhängigen Beschwerdeverfahren gilt:
 - 1. Auf die nach den – gemäß § 79 Abs. 11 letzter Satz VwGG weiter anzuwendenden – §§ 48 Abs. 1 bis 3, 54 Abs. 1 Z 1, 55 Abs. 1 und 56 VwGG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung als Aufwandersatz zu leistenden Pauschalbeträge ist § 1 der VwGH-Aufwandersatzverordnung 2008, BGBl. II Nr. 455/2008, anzuwenden.
 - 2. Die Höhe der nach dem – gemäß § 79 Abs. 11 letzter Satz VwGG weiter anzuwendenden – § 49 Abs. 4 VwGG in der bis zum Ablauf des 31. Dezember 2013 geltenden Fassung als Aufenthaltskosten zu ersetzenden Pauschalbeträge wird wie folgt festgestellt:
 Der Beschwerdeführer, die belangte Behörde und ein Mitbeteiligter haben als obsiegende Parteien zur Deckung der mit dem Aufenthalt am Sitz des Verwaltungsgerichtshofes notwendig verbundenen zusätzlichen Kosten für Verpflegung und Unterkunft (Aufenthaltskosten) Anspruch auf ein Verpflegskostenpauschale, dessen Höhe für je 24 Stunden einheitlich mit 29,50 Euro und auf ein Nächtigungspauschale, dessen Höhe einheitlich mit 50 Euro festgestellt wird. Übersteigt die Dauer des Aufenthaltes am Sitz des Verwaltungsgerichtshofes einschließlich der Dauer der Reise acht Stunden nicht, besteht der Anspruch auf Verpflegskostenpauschale nur in halber Höhe; unterschreitet sie fünf Stunden, besteht kein Anspruch auf ein Verpflegskostenpauschale.
-Version since 2014-01-18 (BGBl. II Nr. 8/2014)
+Version since 2014-01-18 (BGBl. II Nr. 8/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160481)
 Decisions (8 of 23):
 - [VwGH Ro 2014/07/0037](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/11/JWT_2014070037_20161124J00.md) 2016-11-24: Maßgebende Rechtslage maßgebender Sachverhalt Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Inhalt der Berufungsentscheidung "zu einem anderen Bescheid" Beschränkungen der Abänderungsbefugnis Beschränkung durch die Sache Bindung an den … | cites: 36 Der Ausspruch über den Aufwandersatz stützt sich auf die §§ 47 ff VwGG iVm § 79 Abs. 11 VwGG und § 3 der VwGH-AufwErsV, BGBl. II Nr. 518/2013 idF BGBl. II Nr. 8/2014, iVm der VwGH-Aufwandersatzverordnung 2008, BGBl. II Nr. 455. …
 - [VwGH Ro 2014/07/0040](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/05/JWT_2014070040_20150528J00.md) 2015-05-28: Maßgebende Rechtslage maßgebender Sachverhalt Besondere Rechtsgebiete Rechtskraft Besondere Rechtsprobleme Person des Bescheidadressaten dingliche Wirkung Individuelle Normen und Parteienrechte Auslegung von Bescheiden und von Parteierkläru … | cites: Der Ausspruch über den Aufwandersatz stützt sich auf die §§ 47 ff VwGG iVm § 79 Abs. 11 VwGG und § 3 der VwGH-AufwErsV, BGBl. II Nr. 518/2013 idF BGBl. II Nr. 8/2014, iVm der VwGH-Aufwandersatzverordnung 2008, BGBl. II Nr. 455. …
@@ -52,12 +52,12 @@ Decisions (8 of 23):
 
 ## § 4 VwGH-AufwErsV
 § 4. Auf die im Verfahren über Revisionen gemäß § 4 Abs. 1 bis 3 des Verwaltungsgerichtsbarkeits-Übergangsgesetzes – VwGbk-ÜG, BGBl. I Nr. 33/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2013, als Aufwandersatz zu leistenden und als Aufenthaltskosten zu ersetzenden Pauschalbeträge ist § 3 sinngemäß anzuwenden.
-Version since 2014-01-18 (BGBl. II Nr. 8/2014)
+Version since 2014-01-18 (BGBl. II Nr. 8/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160482)
 
 ## § 5 VwGH-AufwErsV
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt die VwGH-Aufwandersatzverordnung 2008, BGBl. II Nr. 455/2008, außer Kraft.
 (2) Die §§ 3 und 4 und die neue Paragraphenbezeichnung des bisherigen § 3 in der Fassung der Verordnung BGBl. II Nr. 8/2014 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
-Version since 2014-01-18 (BGBl. II Nr. 8/2014)
+Version since 2014-01-18 (BGBl. II Nr. 8/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160480)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Der Straßenteil
 - 7. der B 312 Loferer Straße von km 351,219 (alt) bis km 348,22 (alt) und der B 161 Paß Thurn Straße von km 161,315 (alt) bis zur Einbindung in die B 312 Loferer Straße wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung vom 9. Jänner 1978, BGBl. Nr. 58 abgeändert mit Verordnung vom 8. Februar 1990, BGBl. Nr. 109 bestimmten - Abschnitt „Knoten St. Johann in Tirol'' und
 - 8. der B 315 Reschen Straße von km 36,73 bis km 37,03 und von km 37,38 bis km 37,54 wird, soweit er durch die Umlegung auf die bereits fertiggestellten und verkehrsübergebenen - mit Verordnung vom 26. Juni 1985, BGBl. Nr. 276 bestimmten - Abschnitt „Lawinensicherung Hochfinstermünz, Abschnitt III''
 für den Durchzugsverkehr entbehrlich wurde, als Bundesstraße aufgelassen.
-Version since 1992-09-05
+Version since 1992-09-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153157)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Verlängerung von Fristen zur Geltendmachung von Rückstellungsansprüch
 type: "verordnungen"
 first_published: "BGBl. Nr. 167/1953"
 source_id: "20010169"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010169"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

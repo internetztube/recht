@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 295/2015. [in force today (official)](ht
 ## § 1 LV-GPV
 **Anwendungsbereich**
 § 1. Für jeden Tarif der Lebensversicherung, der gewinnberechtigt ist, ist im Rahmen der versicherungsmathematischen Grundlagen für die Lebensversicherung gemäß Z 19 bis 22 der Anlage A zum VAG 2016 ein Gewinnplan zu erstellen. Sofern es keine wesentlichen Unterschiede bezüglich der Gewinnbeteiligung gibt, können mehrere Tarife in einem gemeinsamen Gewinnplan zusammengefasst werden. Etwaige Unterschiede zwischen den Tarifen sind dabei entsprechend zu kennzeichnen und zu erläutern.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175052)
 
 ## § 2 LV-GPV
 **Form der Übermittlung**
 § 2. Die Gewinnpläne sind der FMA in standardisierter Form auf elektronischem Wege zu übermitteln. Das Dokument ist im vom Unternehmen Adobe Systems entwickelten Portable Document Format (PDF) ohne Einschränkung der Funktionalität zu übermitteln.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175053)
 
 ## § 3 LV-GPV
 **Gliederung der Gewinnpläne**
@@ -77,13 +77,13 @@ Version since 2016-01-01
 - 7. Sonstiges
 (5) Gibt es zu einzelnen Posten aus Abs. 4 mangels Relevanz keine Ausführungen, so sind diese Posten im Gewinnplan anzuführen und mit dem Vermerk „entfällt“ zu versehen. Entfällt ein Posten samt allen Unterposten, so genügt es, diesen anzuführen und mit dem Vermerk „entfällt“ zu versehen.
 (6) Für die Darstellung der Formeln ist eine übliche mathematische Darstellungsweise zu wählen. Es ist daher insbesondere nicht zulässig, die Formeln in Form eines Programmcodes darzustellen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175054)
 
 ## § 4 LV-GPV
 **Änderung des Gewinnplans**
 § 4. (1) Bei jeder Änderung des Gewinnplans ist eine Änderungsversion des Gewinnplans zu übermitteln. Alle Änderungen gegenüber dem zuletzt eingereichten Gewinnplan sind zu kennzeichnen. Im Posten 1.2. gemäß § 3 Abs. 4 ist anzugeben, dass es sich bei dem vorgelegten Gewinnplan um eine Änderungsversion handelt und wann die Vorgängerversion dieses Gewinnplans eingereicht worden ist. Außerdem ist anzuführen, in welchen Posten gemäß § 3 Abs. 4 es Änderungen gegenüber der letzten Vorlage des entsprechenden Gewinnplans gegeben hat. Die Änderungen sind ausführlich zu begründen. Die Versionsnummer gemäß § 3 Abs. 1 Z 6 ist gegenüber der letzten Vorlage entsprechend § 5 Abs. 1 Z 3 zu ändern.
 (2) Im Rahmen der Vorlage gemäß Abs. 1 ist auch eine vollständig konsolidierte Version (ohne Änderungsmarkierungen) des entsprechenden Gewinnplans vorzulegen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175055)
 
 ## § 5 LV-GPV
 **Inhalte der Gliederungsposten**
@@ -127,13 +127,13 @@ Weiters ist anzugeben, ob die Tarife der Lebensversicherung-Gewinnbeteiligungsve
 - 13. Deckungsrückstellung des Gewinnanteils (Posten 4.4.): Hier ist die Formel der Deckungsrückstellung des Gewinnanteils eines Vertrages zum Bilanzstichtag des Versicherungsjahres t anzuführen.
 - 14. Gewinnkomponenten (Posten 5.): Hier sind alle Gewinnkomponenten (beispielsweise Zinsgewinnanteil, Kostengewinnanteil, Risikogewinnanteil, Zusatzgewinnanteil, Schlussgewinnanteil, usw.) als eigener Unterabschnitt (beispielsweise 5.1. Zinsgewinnanteil, 5.2. Kostengewinnanteil, usw.) anzuführen. Für jede dieser Gewinnkomponenten sind eine verbale Beschreibung, die Bemessungsgrundlage, die Formeln und die Vorgangsweise der Ermittlung in Form einer weiteren Untergliederung anzuführen. Beim Schlussgewinnanteil ist außerdem anzuführen, ob der Schlussgewinnanteil höher oder niedriger ist als das Zweifache des letzten laufenden Gewinnanteils.
 - 15. Leistungen (Posten 6.): Hier sind alle Leistungen und Leistungsansprüche, die sich aus dem Gewinnbeteiligungssystem ergeben, anzuführen. Insbesondere ist zu erläutern, welche Leistungen in welchem Umfang garantiert sind bzw. durch negative zukünftige Entwicklungen wieder reduziert werden können.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175056)
 
 ## § 6 LV-GPV
 **Inkrafttreten und Übergangsbestimmungen**
 § 6. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
 (2) Gewinnpläne, die vor dem 1. Jänner 2016 eingereicht wurden, sind erst bei Änderungen nach Maßgabe von § 4 neu vorzulegen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175057)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

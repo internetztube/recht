@@ -12,12 +12,12 @@ Ordinance, first published BGBl. II Nr. 410/2008. [in force today (official)](ht
 - 5. Obstwein (insbesondere Most aus Äpfeln und/oder Birnen), Obststurm, Süßmost, direkt gepresster Gemüse-, Obst- und Beerensaft sowie Nektar und Sirup (frisch oder pasteurisiert), Wein, Traubenmost, Sturm, Beerenwein, Met, Holunderblütensirup;
 - 6. Rundholz, Brennholz, Hackschnitzel, Rinde, Christbäume, Forstpflanzen, Forstgewächse, Reisig, Schmuckreisig, Holzspäne, Schindeln, Holzkohle, Pech, Harz; weiters rohe Bretter und Balken sowie gefrästes Rundholz, sofern das Rohmaterial zumindest zu 65% aus der eigenen Produktion (dem eigenen Wald) stammt;
 - 7. Eier, Federn, Haare, Hörner, Geweihe, Zähne, Klauen, Krallen, Talg, Honig, Cremehonig, Propolis, Gelee Royal, Blütenpollen, Wachs, Komposterde, Humus, Naturdünger, Mist, Gülle, Rasenziegel, Heu (auch gepresst), Angora- oder Schafwolle (auch gesponnen), Speiseöle (insbesondere aus Sonnenblumen, Kürbis oder Raps), wenn diese bei befugten Gewerbetreibenden gepresst wurden, Samen (tierischen oder pflanzlichen Ursprungs) sowie im Rahmen der Land- und Forstwirtschaft anfallende Ausgangsprodukte für Medizin, Kosmetik, Farben und dergleichen.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102808)
 
 ## § 2 Urprodukteverordnung
 **Inkrafttreten**
 § 2. Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft, nicht jedoch vor dem 1. Jänner 2009.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102809)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

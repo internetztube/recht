@@ -6,7 +6,7 @@ Ordinance, first published dRGBl. I S 147/1943. [in force today (official)](http
 **Artikel 1**
 § 1 Abs. 2 des Gesetzes über das Verfahren in Binnenschiffahrtssachen erhält folgende Fassung:
 „(2) Das Gesetz gilt nicht für Binnengewässer, auf die die Seewasserstraßenordnung (SWO.) vom 31. Oktober 1933 (Reichsgesetzbl. II S. 833) nebst Ergänzungen anzuwenden ist; für Seehäfen, die Binnengewässer sind, gilt es jedoch ohne Rücksicht darauf, ob auf sie die Seewasserstraßenordnung Anwendung findet.“
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145079)
 
 ## Art. 2 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 2**
@@ -29,12 +29,12 @@ zum Schiffahrtsgericht für die Warthe bis zur Grenze zwischen dem Reichsgau War
 - 6. das Amtsgericht Lötzen
 zum Schiffahrtsgericht für die masurischen Wasserstraßen.
   - – Schiffahrtsobergericht Oberlandesgericht Königsberg -
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145080)
 
 ## Art. 3 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 3**
 Zum Schiffahrtsobergericht für das Schiffahrtsgericht Elbing (Artikel 3 Abs. 1 Nr. 22 der Vierten Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen vom 26. Juni 1941, Reichsgesetzbl. I S. 351) wird an Stelle des Oberlandesgerichts Königsberg das Oberlandesgericht Danzig bestimmt.
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145081)
 
 ## Art. 4 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 4**
@@ -45,17 +45,17 @@ zum Schiffahrtsgericht für den Pregel mit Insterburger Kanal, die Alle, den Kö
 - 24. das Amtsgericht Tilsit
 zum Schiffahrtsgericht für die Memel mit Nebenwasserstraßen und den Rußstrom bis Ruß ausschließlich, für die Deime von Kilometer 8 an, die Gilge und die zwischen Deime und Gilge liegenden Wasserstraßen sowie für den südlichen Teil des Kurischen Haffs bis zur Einmündung der Skirwieth ausschließlich und bis Pillkoppen (Kurische Nehrung) einschließlich und für alle in diesen Teil des Kurischen Haffs einmündenden Wasserstraßen;
   - – Schiffahrtsobergericht Oberlandesgericht Königsberg -“
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145082)
 
 ## Art. 5 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 5**
 Für die beim Inkrafttreten dieser Verordnung anhängigen Sachen bewendet es bei den bisherigen Vorschriften.
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145083)
 
 ## Art. 6 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 6**
 Diese Verordnung tritt am 1. April 1943 in Kraft.
-Version since 1943-04-01
+Version since 1943-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145084)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

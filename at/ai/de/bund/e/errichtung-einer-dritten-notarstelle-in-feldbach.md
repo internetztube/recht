@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 444/2001. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Feldbach
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Graz wird mit Wirksamkeit vom 1. Februar 2002 eine weitere Notarstelle mit dem Amtssitz in Feldbach errichtet.
-Version since 2001-12-15
+Version since 2001-12-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025454)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

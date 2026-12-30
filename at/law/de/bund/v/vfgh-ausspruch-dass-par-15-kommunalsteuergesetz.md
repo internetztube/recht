@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 15 Kommunalsteuergesetz 1993 verfassungswidrig w
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 147/2002"
 source_id: "20002158"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002158"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

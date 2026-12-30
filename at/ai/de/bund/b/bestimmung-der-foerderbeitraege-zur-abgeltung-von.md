@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 470/2005. [in force today (official)](ht
 | 3. | für Endverbraucher, deren Anlagen an die Netzebene 6 angeschlossen sind, …………………….. | 0,398 Cent/kWh |
 | 4. | für alle übrigen Endverbraucher ………………… | 0,464 Cent/kWh |
 bestimmt.
-Version since 2005-12-30
+Version since 2005-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073234)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

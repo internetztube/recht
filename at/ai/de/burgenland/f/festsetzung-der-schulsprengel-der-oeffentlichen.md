@@ -6,27 +6,27 @@ State law, first published LGBl. Nr. 41/2004. [in force today (official)](https:
 **§ 1**
 Der Schulsprengel der Landesberufsschule Eisenstadt umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
 Bäckerin/Bäcker; Bürokauffrau/Bürokaufmann, Buchhaltung, Einzelhandel, Friseurin und Perückenmacherin (Stylistin)/Friseur und Perückenmacher (Stylist), Kanzleiassistentin-Notariat und - Rechtsanwaltskanzlei/Kanzleiassistent-Notariat und - Rechtsanwaltskanzlei, Restaurantfachfrau/Restaurantfachmann, Köchin/Koch, Malerin und Anstreicherin/Maler und Anstreicher, Verwaltungsassistentin/Verwaltungsassistent und für die Schulpflichtigen aller weiteren Lehrberufe, sofern im Folgenden nichts anderes bestimmt ist.
-Version since 2004-06-24
+Version since 2004-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004059)
 
 ## § 2 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 2**
 Der Schulsprengel der Landesberufsschule Pinkafeld umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
 Baumaschinentechnik, Bürsten- und Pinselmacherin/Bürsten- und Pinselmacher, Fertigteilhausbau, Hafnerin/Hafner, Korb- und Möbelflechterin/Korb- und Möbelflechter, Kraftfahrzeugtechnik, Landmaschinentechnikerin/Landmaschinentechniker, Maschinenbautechnik, Maschinenfertigungstechnik, Maurerin/Maurer, Metalltechnik - Metallbautechnik, Metalltechnik - Metallbearbeitungstechnik, Platten- und Fliesenlegerin/Platten- und Fliesenleger, Schalungsbauerin/Schalungsbauer, Straßenerhaltungsfachfrau/Straßenerhaltungsfachmann, Tiefbauerin/Tiefbauer, Tischlerei, Zimmerei.
-Version since 2004-06-24
+Version since 2004-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004060)
 
 ## § 3 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 3**
 (1) Der Schulsprengel der Berufsschule Mattersburg umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
 Metalltechnik - Blechtechnik, Karosseriebautechnik, Kupferschmiedin/Kupferschmied, Rohrleitungsmonteurin/Rohrleitungsmonteur, Sanitär- und Klimatechnikerin - Lüftungsinstallation/Sanitär- und Klimatechniker - Lüftungsinstallation, Sanitär- und Klimatechnikerin - Gas- und Wasserleitungsinstallation/Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation, Sanitär- und Klimatechnikerin - Gas- und Wasserleitungsinstallation sowie Heizungsinstallation/Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation sowie Heizungsinstallation (Doppellehrberuf), Spenglerin/Spengler, Spenglerin sowie Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation/Spengler sowie Sanitär- und Klimatechniker - Gas- und Wasserleitungsinstallation (Doppellehrberuf).
 (2) Der Schulsprengel der Berufsschule Mattersburg umfasst die Freistädte Eisenstadt und Rust sowie alle Gemeinden der Bezirke Neusiedl am See, Eisenstadt-Umgebung und Mattersburg für die Schulpflichtigen des Lehrberufs Mechatronikerin/Mechatroniker.
-Version since 2012-02-11 (LGBl. Nr. 10/2012)
+Version since 2012-02-11 (LGBl. Nr. 10/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013147)
 
 ## § 4 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 4**
 (1) Der Schulsprengel der Berufsschule Oberwart umfasst das gesamte Landesgebiet für die Schulpflichtigen der nachstehenden Lehrberufe:
 Elektrobetriebstechnik mit Schwerpunkt Prozess- und Busleittechnik, Elektroanlagentechnik, Elektroinstallationstechnik mit Schwerpunkt Busleittechnik, Elektroenergietechnik.
 (2) Der Schulsprengel der Berufsschule Oberwart umfasst alle Gemeinden der Bezirke Oberpullendorf, Oberwart, Güssing und Jennersdorf für die Schulpflichtigen des Lehrberufs Mechatronikerin/Mechatroniker.
-Version since 2012-02-11 (LGBl. Nr. 10/2012)
+Version since 2012-02-11 (LGBl. Nr. 10/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013148)
 
 ## § 5 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 5**
@@ -160,13 +160,13 @@ Blumenbinderin und -händlerin (Floristin)/Blumenbinder und -händler (Florist),
 Mobilitätsservice, Reisebüroassistentin/Reisebüroassistent;
 - 63. Berufsschule für Elektrotechnik II, Mollardgasse 87, 1060 Wien:
 Veranstaltungstechnik.
-Version since 2004-06-24
+Version since 2004-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40004063)
 
 ## § 6 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 6**
 (1) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Burgenländischen Landesregierung vom 19. Mai 1998 über die Schulsprengel der öffentlichen Berufsschulen, LGBl. Nr. 44, außer Kraft.
 (2) § 3 Abs. 1 und 2, § 4 Abs. 1 und 2 und § 6 Abs. 1 der Novelle LGBl. Nr. 10/2012 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2012-02-11 (LGBl. Nr. 10/2012)
+Version since 2012-02-11 (LGBl. Nr. 10/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013149)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

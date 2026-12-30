@@ -21,7 +21,7 @@ in Angelegenheiten der Lenkerausforschung;
   - b) mit den in Z 1 genannten Organisationen und Konferenzen.
 - 3. Zur Verhandlung von Staatsverträgen, die Angelegenheiten des Wirkungskreises der unter Z 1 genannten internationalen Organisationen oder Angelegenheiten der Z 2 betreffen soweit solche Staatsverträge nicht gemäß Art. 50 B-VG nur mit Genehmigung des Nationalrates abgeschlossen werden dürfen, soweit solche Staatsverträge ausschließlich vom Bundesministerium für öffentliche Wirtschaft und Verkehr zu vollziehen sind,
 und soweit nicht, im Falle bilateraler Verhandlungen, die Delegation des ausländischen Staates von einem Angehörigen des Außenministeriums geleitet wird.
-Version since 1985-12-01 (BGBl. Nr. 612/1986)
+Version since 1985-12-01 (BGBl. Nr. 612/1986), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12011411)
 
 ## § 2 Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1973 an das Bundesministerium für öffentliche Wirtschaft und Verkehr
 § 2. (1) Die in § 1 ausgesprochene Ermächtigung wird unter der Bedingung erteilt,
@@ -32,11 +32,11 @@ Version since 1985-12-01 (BGBl. Nr. 612/1986)
 - 1. das Bundesministerium für Auswärtige Angelegenheiten im Einzelfall die Vertretung der Republik Österreich gegenüber den in § 1 Z 1 genannten Organisationen und Konferenzen und den Verkehr mit diesen, den in § 1 Z 2 genannten Schriftverkehr oder die in § 1 Z 3 genannte Verhandlung von Staatsverträgen sich vorbehält,
 - 2. das Bundesministerium für Auswärtige Angelegenheiten den vom Bundesministerium für öffentliche Wirtschaft und Verkehr entsandten Delegationen und Experten einen Vertreter des Bundesministeriums für Auswärtige Angelegenheiten beigibt oder diesen Delegationen und Experten Weisungen hinsichtlich der vom Bundesministerium für Auswärtige Angelegenheiten wahrzunehmenden Angelegenheiten erteilt.
 In den Fällen der Z 1 und 2 ist das Bundesministerium für öffentliche Wirtschaft und Verkehr rechtzeitig schriftlich zu verständigen.
-Version since 1985-12-01
+Version since 1985-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12011412)
 
 ## § 3 Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1973 an das Bundesministerium für öffentliche Wirtschaft und Verkehr
 § 3. Diese Verordnung tritt mit 1. Dezember 1985 in Kraft; mit gleichem Zeitpunkt tritt die Verordnung des Bundesministers für Auswärtige Angelegenheiten vom 9. Oktober 1977, mit der dem Bundesministerium für Verkehr gemäß § 15 des Bundesministeriengesetzes 1973 gewisse Ermächtigungen erteilt werden, BGBl. Nr. 527/1977, außer Kraft.
-Version since 1985-12-01
+Version since 1985-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12011413)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

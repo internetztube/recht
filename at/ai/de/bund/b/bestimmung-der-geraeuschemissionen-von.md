@@ -23,7 +23,7 @@ und
 - 2. Geräte, die feste Bestandteile eines Gebäudes oder der Installationen eines Gebäudes sind, zB Klima-, Heizungs- oder Lüftungsanlagen ausgenommen Haushaltsventilatoren, Dunstabzugshauben und freistehende Heizgeräte, Ölbrenner für Zentralheizungen sowie Pumpen für Wasserversorgungsanlagen und Abwasseranlagen,
 - 3. Bestandteile von Einrichtungen, wie Motoren,
 - 4. elektroakustische Geräte.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087267)
 
 ## § 2 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 2. Diese Verordnung versteht unter
@@ -32,12 +32,12 @@ Version since 1996-11-15
 - 3. Serie von Haushaltsgeräten alle Haushaltsgeräte desselben Modells (oder Typs) mit festgelegten Merkmalen, die von demselben Hersteller gebaut werden;
 - 4. Partie Haushaltsgeräte die festgelegte Menge einer bestimmten Serie, die unter einheitlichen Bedingungen hergestellt oder erzeugt wurde;
 - 5. Geräuschemission den A-bewerteten Schalleistungspegel LWA des Haushaltsgeräts in Dezibel (dB) mit Bezug auf die Schalleistung von einem Pikowatt (1 pW), der auf dem Luftweg übertragen wird.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087268)
 
 ## § 3 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 3. (1) Die Aufschrift über die Geräuschemission von Haushaltsgeräten (§ 72 Abs. 1 und 3 GewO 1994) hat den gemäß den §§ 4 und 5 bestimmten A-bewerteten Schalleistungspegel in dB, gerundet auf eine ganze Zahl, zu enthalten (Kennzeichnungswert LWA).
 (2) Für die in Ergänzungsverordnungen zur Produkte-Verbrauchsangabenverordnung 2011 PVV 2011, BGBl. II Nr. 232/2011, wie der Kühlgeräte-Verbrauchsangabenverordnung, BGBl. Nr. 569/1994, angeführten Haushaltsgeräte ist die Aufschrift gemäß Abs. 1 auf dem in diesen Verordnungen vorgesehenen Etikett anzubringen.
-Version since 2011-07-23 (BGBl. II Nr. 232/2011)
+Version since 2011-07-23 (BGBl. II Nr. 232/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130466)
 
 ## § 4 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 4. Der Kennzeichnungswert LWA ist zu bestimmen:
@@ -45,16 +45,16 @@ Version since 2011-07-23 (BGBl. II Nr. 232/2011)
 - 2. von Ziviltechnikern einschlägiger Fachrichtung,
 - 3. von zur Durchführung dieser Tätigkeit berechtigten Gewerbetreibenden,
 - 4. vom Hersteller oder, falls dieser seinen Sitz außerhalb der Gemeinschaft hat, von dem in der Gemeinschaft ansässigen Einfuhrhändler.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087270)
 
 ## § 5 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 5. (1) Die Bestimmung des Kennzeichnungswertes LWA ist nach den Regeln der Technik (soweit vorhanden, jedenfalls nach den einschlägigen im Amtsblatt der Europäischen Gemeinschaften veröffentlichten harmonisierten Normen) unter Beachtung der in der Anlage dargelegten Grundsätze vorzunehmen.
 (2) Gewerbetreibende, die Haushaltsgeräte gemäß § 1 Abs. 1 in den inländischen Verkehr bringen, müssen die die Ermittlung des Kennzeichnungswertes LWA betreffenden schriftlichen Unterlagen im Original, einer Zweitschrift oder einer Ablichtung bis zum Ablauf von fünf Jahren, nachdem das letzte Haushaltsgerät, für das dieser Kennzeichnungswert gilt, in den inländischen Verkehr gebracht worden ist, im Betrieb aufbewahren.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087271)
 
 ## § 6 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 6. Stellt sich auf Grund einer nach der Z 3 der Anlage vorgenommenen Prüfung heraus, daß der Schalleistungspegel der Partie höher ist als angegeben, so hat der gemäß § 72 Abs. 1 GewO 1994 zur Anbringung der Aufschrift verpflichtete Gewerbetreibende, sofern er nicht die fehlerhafte Partie aus dem Handel zieht, die Aufschrift unverzüglich zu berichtigen.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087272)
 
 ## Anl. 1 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 **Anlage**
@@ -68,7 +68,7 @@ Das allgemeine Verfahren nach Z 1 wird bei jeder Familie von Geräten durch eine
 - 3. Statistisches Verfahren
 - 3.1. Das statistische Verfahren zur Prüfung des angegebenen Schalleistungspegels für die Geräte einer Partie besteht in einer Prüfung je Einzelpartie von Geräten mittels einseitiger Tests.
 - 3.2. Die statistischen Grundparameter des statistischen Verfahrens nach Z 3.1 sind so beschaffen, daß die Annahmewahrscheinlichkeit bei 95 % liegt, wenn 6,5 % der Geräuschemissionswerte einer Partie über dem angegebenen Wert liegen. Der Stichprobenumfang für die einfache oder äquivalente Stichprobenprüfung beträgt 3. Die gewählte statistische Methode erfordert die Verwendung einer Gesamtbezugsstandardabweichung von 3,5 dB. Dies ist bei Durchführung einer Einzelstichprobenprüfung als erfüllt anzusehen, wenn der arithmetische Mittelwert der Schalleistungspegelwerte der drei Elemente der Stichprobe um mindestens 2 dB unter dem angegebenen Wert liegt.
-Version since 1996-11-15
+Version since 1996-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087273)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

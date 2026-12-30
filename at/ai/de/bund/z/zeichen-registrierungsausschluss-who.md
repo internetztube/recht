@@ -8,16 +8,16 @@ Ordinance, first published BGBl. Nr. 83/1953. [in force today (official)](https:
 - 2. „World Health Organisation“ - „WHO“,
 - 3. „Organisation Mondiale de la Sante“ - „OMS“,
 - 4. das in der Anlage abgebildete offizielle Zeichen der Weltgesundheitsorganisation.
-Version since 1953-12-30
+Version since 1953-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025245)
 
 ## § 2 Zeichen, Registrierungsausschluß - WHO
 § 2. Diese Verordnung tritt sechs Monate nach ihrer Kundmachung in Kraft.
-Version since 1953-12-30
+Version since 1953-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025246)
 
 ## Anl. 1 Zeichen, Registrierungsausschluß - WHO
 **Anlage**
 /Dokumente/Bundesnormen/NOR12025247/image001.jpg
-Version since 1953-12-30
+Version since 1953-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025247)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

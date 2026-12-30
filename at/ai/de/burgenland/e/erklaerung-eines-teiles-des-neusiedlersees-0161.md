@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 73/2002. [in force today (official)](https:
 - b) der Bundesgendarmerie und der Bundespolizeidirektion,
 - c) der Zollwache,
 - d) des Rettungs- und Feuerlöschdienstes.
-Version since 2002-07-03
+Version since 2002-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002815)
 
 ## § 2 ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES-0161
 **§ 2**
@@ -21,17 +21,17 @@ Version since 2002-07-03
 - c) der Zollwache,
 - d) des Rettungs- und Feuerlöschdienstes,
 - e) Fahrzeuge der Fahrgastschifffahrt bei einem Wasserstand des Neusiedlersees von weniger als 1,10 m (Messstelle Mörbisch am See beim Bootshaus der Gendarmerie).
-Version since 2002-07-03
+Version since 2002-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002816)
 
 ## § 3 ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES-0161
 **§ 3**
 Zuwiderhandlungen gegen die Verbote des § 1 und des § 2 werden gemäß § 42 des Schifffahrtsgesetzes als Verwaltungsübertretungen bestraft.
-Version since 2002-07-03
+Version since 2002-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002817)
 
 ## § 4 ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES-0161
 **§ 4**
 Die Verordnung tritt mit der Anbringung der jeweiligen Schifffahrtszeichen in Kraft.
-Version since 2002-07-03
+Version since 2002-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

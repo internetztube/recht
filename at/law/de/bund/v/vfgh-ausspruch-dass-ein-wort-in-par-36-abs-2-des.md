@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass ein Wort in § 36 Abs. 2 des Arbeitslosenversicheru
 type: "kundmachungen"
 first_published: "BGBl. Nr. 264/1991"
 source_id: "10001127"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001127"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

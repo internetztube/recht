@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 14/2002. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002/1.md): Abschnitt 1 · Abschnitt 2
-- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002/2.md): Abschnitt 3
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002/1.md): Abschnitt 1 · Abschnitt 2
+- [§ 9 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002/2.md): Abschnitt 3
 - [§ 16 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002/3.md): Abschnitt 4 · Anlage A
 
 ---

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 385/2017. [in force today (official)](ht
 
 ## § 0 Nitrat-Aktionsprogramm-Verordnung – Novelle 2017
 *No text in this corpus, open it in RIS.*
-Version since 2017-12-19
+Version since 2017-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199873)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

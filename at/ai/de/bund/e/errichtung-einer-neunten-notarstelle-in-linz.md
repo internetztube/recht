@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 264/2000. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer neunten Notarstelle in Linz
 Im Sprengel des Landesgerichtes Linz wird mit Wirksamkeit vom 1. Februar 2001 eine weitere Notarstelle mit dem Amtssitz in Linz errichtet.
-Version since 2000-08-18
+Version since 2000-08-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40010550)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -14,7 +14,7 @@ Federal act, first published BGBl. I Nr. 149/2011. [in force today (official)](h
 (6) In besonderen Bundesgesetzen im Sinne des Art. 42 Abs. 5 B-VG vorgesehene Haftungsrahmen werden in ihrer Höhe nicht berührt.
 (7) Verpflichtungen des Bundes und der außerbudgetären Einheiten des Bundes, die zu den Finanz- oder sonstigen Bundesschulden gezählt werden, sind auf die Obergrenze gemäß Abs. 1 nicht anzurechnen.
 (8) Haftungen von außerbudgetären Einheiten des Bundes gemäß Abs. 2 Z 2, für die eine Schadloshaltungsverpflichtung des Bundes gemäß Abs. 2 Z 1 besteht, sind nicht auf die Obergrenze gemäß Abs. 1 anzurechnen.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221367)
 
 ## § 2 BHOG
 **Verfahren**
@@ -24,7 +24,7 @@ Version since 2020-03-15 (BGBl. I Nr. 11/2020)
 (4) Im Rahmen der Darstellung des Ausnützungsstandes im Bundesrechnungsabschluss sind die außerbudgetären Einheiten des Bundes, die Haftungen gemäß § 1 Abs. 2 Z 2 übernommen haben, mit ihren jeweiligen Haftungsständen anzuführen.
 (5) Ergibt die Darstellung im Bundesrechnungsabschluss eine Überschreitung der Obergrenze gemäß § 1 Abs. 1, so ist zusätzlich eine weitere Darstellung der Haftungen gemäß § 1 Abs. 2 aufzunehmen, in der die Haftungsstände des Bundes und der außerbudgetären Einheiten des Bundes, die aufgrund von nach dem 31. März des vorvergangenen Jahres erfolgten Umklassifizierungen dem Sektor Staat, Teilsektor Bund, neu zuzurechnen sind, nicht zu berücksichtigen sind.
 (6) Überschreitungen der Obergrenze sind gemäß Artikel 6 Abs. 3 der HOG – Vereinbarung grundsätzlich ohne unnötigen Verzug, gemäß Artikel 4 Abs. 4 der HOG – Vereinbarung im Fall von Umklassifizierungen nach Maßgabe wirtschaftspolitischer Möglichkeiten binnen angemessener Frist wieder auf einen Wert unter der jeweiligen Obergrenze zu reduzieren. Die bei einem Überschreiten der Obergrenze gemäß § 1 Abs. 1 zur Umsetzung der Verpflichtung gemäß Artikel 4 Abs. 4 und Artikel 6 Abs. 3 der HOG – Vereinbarung erforderliche Reduktion der einzelgesetzlichen Haftungsrahmen bleibt einer bundesgesetzlichen Regelung vorbehalten.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221368)
 
 ## § 3 BHOG
 **Meldepflichten**
@@ -32,7 +32,7 @@ Version since 2020-03-15 (BGBl. I Nr. 11/2020)
 (2) In den der Aufnahme in die Verordnung folgenden Jahren sind sämtliche bestehenden und neu eingegangenen Haftungen dieser außerbudgetären Einheiten des Bundes auf die Obergrenze gemäß § 1 Abs. 1 anzurechnen.
 (3) Außerbudgetäre Einheiten des Bundes, die in die Verordnung gemäß Abs. 1 aufgenommen wurden, haben der Bundesanstalt „Statistik Österreich“ in elektronischer Form bis spätestens 31. Jänner eines jeden Jahres den Gesamtstand ihrer Haftungen gemäß § 1 Abs. 2 Z 2 zum Stichtag 31. Dezember des Vorjahres gegliedert nach Haftungsnehmer zu melden.
 (4) Wird eine außerbudgetäre Einheit des Bundes aus der Verordnung gestrichen, sind sämtliche bestehenden und neu eingegangenen Haftungen bis zum 31. Dezember des Jahres, in dem die Streichung erfolgt ist, auf die Obergrenze gemäß § 1 Abs. 1 anzurechnen und ist demgemäß auch noch die Meldung gemäß Abs. 3 bis zum 31. Jänner des Folgejahres zu erstatten.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221369)
 
 ## § 4 BHOG
 § 4. (1) Die Bundesanstalt „Statistik Österreich“ hat jährlich zum Stichtag 30. Juni eine Liste sämtlicher außerbudgetären Einheiten des Bundes gemäß § 1 Abs. 2 Z 2 zu erstellen und diese bis spätestens 31. August eines jeden Jahres dem Bundesminister für Finanzen zu übermitteln.
@@ -45,12 +45,12 @@ Version since 2020-03-15 (BGBl. I Nr. 11/2020)
 - 3. die Stände der Haftungen sowie
 - 4. ergänzende Erläuterungen und Anmerkungen der außerbudgetären Einheiten des Bundes gemäß § 1 Abs. 2 Z 2 im Zusammenhang mit Meldungen gemäß § 3
 zu verstehen.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221370)
 
 ## § 5 BHOG
 **Strafbestimmung**
 § 5. Wer seinen in § 3 Abs. 3 und 4 oder § 6 Abs. 3 normierten Meldeverpflichtungen nicht vollständig oder fristgerecht nachkommt, oder wer wissentlich unrichtige Angaben macht, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde – im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion – mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221371)
 
 ## § 6 BHOG
 **Übergangsbestimmungen**
@@ -61,14 +61,14 @@ Version since 2020-03-15 (BGBl. I Nr. 11/2020)
 (5) Die Bundesanstalt „Statistik Österreich“ hat die Liste gemäß § 4 Abs. 1 für das Jahr 2018 innerhalb einer Woche nach Kundmachung des Bundesgesetzes BGBl. I Nr. 11/2020 zu übermitteln.
 (6) Die Erlassung der Verordnung gemäß § 3 Abs. 1, mit welcher die außerbudgetären Einheiten des Bundes festgelegt werden, deren Haftungsstände im Bundesrechnungsabschluss für das Jahr 2019 gemäß § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2020 der Obergrenze gegenüberzustellen sind, hat innerhalb von drei Wochen nach Kundmachung des Bundesgesetzes BGBl. I Nr. 11/2020 zu erfolgen.
 (7) Die Meldung der in die Verordnung gemäß Abs. 6 aufgenommenen außerbudgetären Einheiten des Bundes hat bis spätestens 31. Jänner 2020 zu erfolgen.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221372)
 
 ## § 7 BHOG
 **Schlussbestimmungen**
 § 7. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nicht ausdrücklich etwas anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden.
 (3) Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40134828)
 
 ## § 8 BHOG
 § 8. (1) § 6 Abs. 1 und § 7 Abs. 2 treten mit Ablauf des Tages ihrer Kundmachung in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2012 in Kraft.
@@ -85,11 +85,11 @@ Version since 2012-01-01
 (5) § 1 Abs. 1 und Abs. 3 Z 2, § 2 Abs. 3, § 3 Abs. 1, Abs. 3 Z 1 und 2 und Abs. 4, § 4 Abs. 2 sowie § 6 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2016, BGBl. I Nr. 144/2015, treten mit 1. Jänner 2016 in Kraft; gleichzeitig treten § 2 Abs. 3 und § 3 Abs. 4 in der Fassung vor dem genannten Bundesgesetz außer Kraft.
 (6) § 1 Abs. 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2016 treten mit 31. Dezember 2015 in Kraft.
 (7) § 1 Abs. 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2016, treten mit 1. August 2016 in Kraft.
-Version since 2020-03-15 (BGBl. I Nr. 11/2020)
+Version since 2020-03-15 (BGBl. I Nr. 11/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221373)
 
 ## § 9 BHOG
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40134830)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

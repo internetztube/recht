@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 35/1995. [in force today (official)](https:
 - 2. Baubewilligungen und Benützungsbewilligungen für Bauten in Grünflächen (§ 16 des Bgld. Raumplanungsgesetzes)
 - 3. Erklärung von Grundstücken zu Bauplätzen in den Fällen der Z 1 und 2, soweit eine solche im Zeitpunkt des Antrages auf Erteilung der Baubewilligung noch nicht vorhanden ist;
 - 4. Durchführung aller baubehördlichen Verfahren und aller in der Burgenländischen Bauordnung normierten Maßnahmen bei mangelhafter und nicht bewilligter Bauführung sowie bei Baugebrechen in den Angelegenheiten nach Z 1 bis 3.
-Version since 1995-06-09
+Version since 1995-06-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018693)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

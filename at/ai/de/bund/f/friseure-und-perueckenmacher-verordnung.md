@@ -15,7 +15,7 @@ Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum A
 - 5. Zeugnisse über
   - a) eine ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Selbständiger und
   - b) eine mindestens fünfjährige einschlägige Tätigkeit als Unselbständiger.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102608)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

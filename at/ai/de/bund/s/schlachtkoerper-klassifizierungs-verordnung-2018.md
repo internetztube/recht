@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 23/2019. [in force today (official)](htt
 (3) Hinsichtlich der Schlachtkörper von Schweinen gilt:
 - 1. Die Verordnung findet auch auf Zuchtsauen und Zuchteber sowie Altschneider Anwendung.
 - 2. Für Schlachtbetriebe, in denen im Jahresdurchschnitt nicht mehr als 60 Schweine wöchentlich geschlachtet werden, gilt die Verordnung nur insoweit, als jene fakultativ eine Klassifizierung der Schweineschlachtkörper vornehmen oder diese durch einen Klassifizierungsdienst vornehmen lassen.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212447)
 
 ## § 2 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **2. Abschnitt**
@@ -34,14 +34,14 @@ Version since 2019-02-01
 (4) Das Ohr samt der zur Identifizierung gemäß den geltenden Tierkennzeichnungsvorschriften verwendeten Ohrmarke hat durch Schnittführung oder andere geeignete technische Maßnahmen bis zur Protokollierung der Ohrmarkennummer unter Beachtung einwandfreier hygienischer Bedingungen in bindegeweblicher Verbindung am Schlachtkörper zu verbleiben, sodass diese jederzeit ohne Schwierigkeiten abgelesen werden kann.
 (5) Der Verfügungsberechtigte hat zu gewährleisten, dass zum Zeitpunkt der Klassifizierung das Geburtsdatum des jeweiligen Rindes bekannt ist.
 (6) Der Einstufung und Kennzeichnung ist das Warmgewicht zugrunde zu legen, welches spätestens 30 Minuten nach dem Ausweiden vorschriftsmäßig zu ermitteln ist.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212448)
 
 ## § 3 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Kennzeichnung von Rinderschlachtkörpern**
 § 3. (1) Der Verfügungsberechtigte hat jedes Schlachtkörperviertel zum in Art. 8 Abs. 1 der delegierten Verordnung 2017/1182 genannten Zeitpunkt gemäß Abs. 2 lit. a, 3 lit. a, 4 und 5 der genannten Verordnung und mit der fortlaufenden Schlachtnummer in deutlich lesbarer Weise zu kennzeichnen.
 (2) Zusätzlich zu den Angaben nach Art. 8 Abs. 2 lit. a der genannten Verordnung sind die Zulassungsnummer des Schlachthofs, die Schlachtnummer des Tieres, das Schlachtdatum, das Schlachtkörpergewicht und gegebenenfalls ein Hinweis, dass die Einstufung nach apparativen Klassifzierungsmethoden erfolgt ist, enthalten.
 (3) Werden Etiketten zur Kennzeichnung verwendet, so müssen diese mindestens 50 cm2 groß sein und eine fortlaufende Nummer tragen. Sie haben außerdem eine Kurzbezeichnung des Klassifizierungsdienstes aufzuweisen.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212449)
 
 ## § 4 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **3. Abschnitt**
@@ -56,7 +56,7 @@ Version since 2019-02-01
 (3) Wird hingegen von der Aufmachungsform des Abs. 2 hinsichtlich des Gehirns oder des Rückenmarks oder hinsichtlich der Ausschnitte von Augen und Ohren abgewichen, so hat der betreffende Schlachtbetrieb die angewendete Schlachtkörperaufmachung dem Lieferanten des Tieres entsprechend Art. 1 lit. c der Durchführungsverordnung (EU) 2017/1184 sowie der Agrarmarkt Austria (AMA) gemäß § 2 der Vieh-Meldeverordnung 2018, BGBl. II Nr. 24/2019, mitzuteilen.
 (4) Die Berichtigungsfaktoren für Schweineschlachtkörper gemäß Art. 5 Abs. 1 zweiter Unterabsatz der Durchführungsverordnung (EU) 2017/1184 sind in § 9 Abs. 5 der Vieh-Meldeverordnung 2018 festgelegt. Diese sind im Rahmen der Meldungen gemäß der Vieh-Meldeverordnung 2018 anzuwenden.
 (5) Der Kopf des Schlachttieres darf unzerteilt an einer der beiden Schlachtkörperhälften verbleiben.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212450)
 
 ## § 5 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Einstufung**
@@ -67,7 +67,7 @@ MFA = 48,7719 – 0,48330 x a + 0,23127 x b.
 (4) Das Fleischmaß b ist – wie im Anhang dargestellt – die Stärke des Lendenmuskels in Millimeter, gemessen auf der Spaltfläche des Schlachtkörpers als kürzeste Verbindung des vorderen (cranialen) Endes des Musculus glutaeus medius zur oberen (dorsalen) Kante des Wirbelkanals.
 (5) Die Feststellung der Maße gemäß Abs. 3 und 4 hat mittels eines Lineals zu erfolgen.
 (6) Die Verwendung anderer Messgeräte, insbesondere von Klassifizierungsgeräten, ist bei Vorliegen der in § 11 normierten Voraussetzungen und Erfüllung der besonderen Bedingungen, die in der Richtlinie der AMA gemäß § 6 Abs. 3 des Vermarktungsnormengesetzes (VNG), BGBl. I Nr. 68/2007 in der geltenden Fassung, für die Durchführung der Klassifizierung festgelegt werden, zulässig. Für die Kontrolle des damit ermittelten Muskelfleischanteils ist das Verfahren gemäß Abs. 2 bis 4 Referenzmethode.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212451)
 
 ## § 6 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Protokoll bei Schweineschlachtkörpern**
@@ -80,7 +80,7 @@ Version since 2019-02-01
 - 5. den Schlachttag sowie
 - 6. den Namen oder das Kennzeichen des Klassifizierers und dessen Unterschrift.
 (3) Das Protokoll ist vom Verfügungsberechtigten mindestens sechs Monate lang aufzubewahren. Die zu den einzelnen Schlachtkörpern gesammelten Protokolle sind hierbei nach Schlachttagen und innerhalb der einzelnen Schlachttage nach fortlaufender Schlachtnummer chronologisch geordnet aufzubewahren.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212452)
 
 ## § 7 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Kennzeichnung von Schweineschlachtkörpern**
@@ -88,7 +88,7 @@ Version since 2019-02-01
 (2) Die nach Art. 8 Abs. 2 lit. b der delegierten Verordnung (EU) Nr. 2017/1182 am Schlachtkörper anzubringende Angabe der Schlachtkörperklasse oder des geschätzten Muskelfleischanteils muss mit Buchstaben und Ziffern erfolgen, die im Fall der Stempelung mindestens 2 cm hoch sind.
 (3) Unbeschadet der Kennzeichnungsvorschriften nach Art. 8 der delegierten Verordnung (EU) 2017/1182 hat der Verfügungsberechtigte auf jeder Schlachtkörperhälfte auch die fortlaufende Schlachtnummer in deutlich lesbarer Weise anzubringen.
 (4) Schlachtkörper von Schweinen mit einem Zweihälftengewicht von über 130 kg sowie Schlachtkörper von Zuchtsauen und Zuchtebern sowie Altschneidern sind mit dem Buchstaben „Z“ für die betreffende Handelsklasse zu kennzeichnen.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212453)
 
 ## § 8 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **4. Abschnitt**
@@ -97,14 +97,14 @@ Version since 2019-02-01
 § 8. (1) Erfolgt die Schlachtung in Schlachtbetrieben, in denen im Jahresdurchschnitt mehr als 20 mindestens acht Monate alten Rinder wöchentlich geschlachtet werden, so haben die Einstufung der Schlachtkörper, die Feststellung des Gewichtes, die Erstellung des Protokolls gemäß § 2 sowie die Kennzeichnung, ausgenommen jene gemäß § 3 Abs. 1, durch vom Schlachtbetrieb rechtzeitig zu verständigende Klassifizierer (qualifizierter Einstufer) gemäß § 6 Abs. 1 VNG zu erfolgen.
 (2) Liegt die Zahl der Schlachtungen während der Schlachtzeiten unter fünf Rindern pro Stunde, kann die AMA dem Klassifizierungsdienst genehmigen, dass die in Abs. 1 genannten Aufgaben unter seiner Organisation vom Schlachtbetrieb ausgeführt werden. Die besonderen Bedingungen für diese Regelung sind im Rahmen der Richtlinie der AMA gemäß § 6 Abs. 3 VNG für die Durchführung der Klassifizierung festzulegen.
 (3) Die Regelung gemäß Abs. 2 gilt ebenso für Betriebe, die im Jahresdurchschnitt nicht mehr als 20 Rinder wöchentlich schlachten und die Schlachtkörper durch einen Klassifizierungsdienst einstufen lassen. Erfasst sind hierbei auch Betriebe, die im Rahmen der fakultativen Einstufung einen Klassifizierungsdienst heranziehen (§ 1 Abs. 2 Z 2).
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212454)
 
 ## § 9 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Klassifizierungsdienst bei Schweineschlachtbetrieben**
 § 9. (1) Erfolgt die Schlachtung in einem Schlachtbetrieb, in dem im Jahresdurchschnitt mehr als 60 Schweine wöchentlich geschlachtet werden, so haben die Verwiegung, die Einstufung, die Erstellung des Protokolls sowie die Kennzeichnung, ausgenommen jene gemäß § 7 Abs. 1, durch einen vom Schlachtbetrieb rechtzeitig zu verständigenden Klassifizierer (qualifizierter Einstufer) gemäß § 6 Abs. 1 VNG zu erfolgen.
 (2) Liegt die Zahl der Schlachtungen während der Schlachtzeiten unter 25 Schweinen pro Stunde, kann die AMA dem Klassifizierungsdienst genehmigen, dass die in Abs. 1 genannten Aufgaben unter seiner Organisation vom Schlachtbetrieb ausgeführt werden. Die besonderen Bedingungen für diese Regelung sind im Rahmen der Richtlinie der AMA gemäß § 6 Abs. 3 VNG für die Durchführung der Klassifizierung festzulegen.
 (3) Die Regelung gemäß Abs. 2 gilt ebenso für Betriebe, die im Jahresdurchschnitt nicht mehr als 60 Schweine wöchentlich schlachten und die Schlachtkörper durch einen Klassifizierungsdienst klassifizieren lassen. Erfasst sind hierbei auch Betriebe, die im Rahmen der fakultativen Klassifizierung einen Klassifizierungsdienst heranziehen (§ 1 Abs. 3 Z 2).
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212455)
 
 ## § 10 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **5. Abschnitt**
@@ -112,12 +112,12 @@ Version since 2019-02-01
 **Elektronische Hilfsmittel**
 § 10. (1) Bei Schlachtbetrieben gemäß § 8 Abs. 1 und § 9 Abs. 1 kann die AMA gemäß § 6 Abs. 3 VNG in ihrer Richtlinie für die Durchführung der Klassifizierung im Sinne einer Erhöhung der Qualität der Klassifizierung zulassen, dass die Erfassung und Aufbewahrung der Protokolle gemäß den §§ 2 und 6 elektronisch erfolgen kann.
 (2) Weitere, in mittelbarem Zusammenhang mit der Klassifizierung stehende Daten in den Protokollen gemäß den §§ 2 und 6 dürfen nur erfasst werden, sofern deren Überprüfbarkeit oder Nachvollziehbarkeit gewährleistet ist. Die besonderen Bedingungen für diese Regelung sind im Rahmen der Richtlinie der AMA gemäß § 6 Abs. 3 VNG für die Durchführung der Klassifizierung festzulegen.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212456)
 
 ## § 11 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Messgeräte und Zusatzeinrichtungen**
 § 11. Die dem Klassifizierer (qualifizierten Einstufer) im Rahmen der Klassifizierung durch den Verfügungsberechtigten bereitzustellenden Messgeräte zur Bestimmung der Masse und die entsprechenden Zusatzeinrichtungen (Peripheriegeräte) müssen den Bezug nehmenden maß- und eichrechtlichen Vorschriften genügen. Dies gilt ebenso für allfällig eingesetzte Klassifizierungsgeräte.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212457)
 
 ## § 12 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **6. Abschnitt**
@@ -128,7 +128,7 @@ Version since 2019-02-01
 (3) Wird im Schlachtbetrieb ein Klassifizierungsdienst beschäftigt, ist die Einstufung durch diesen vorzunehmen.
 (4) Der Verfügungsberechtigte hat zu gewährleisten, dass zum Zeitpunkt der Einstufung das Geburtsdatum des jeweiligen Rindes bekannt ist.
 (5) Die Kennzeichnung dieser Schlachtkörper erfolgt gemäß Art. 4 der Verordnung (EG) Nr. 566/2008.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212458)
 
 ## § 13 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **7. Abschnitt**
@@ -165,19 +165,19 @@ nicht in der vorgeschriebenen Weise kennzeichnet,
 - 21. entgegen § 10 Abs. 1 Protokolle vorschriftswidrig elektronisch erfasst oder aufbewahrt,
 - 22. entgegen § 10 Abs. 2 Daten in Protokollen erfasst, die nicht überprüfbar und nachvollziehbar sind, oder
 - 23. entgegen § 12 Abs. 4 als Verfügungsberechtigter nicht sicherstellt, dass das Geburtsdatum zum Zeitpunkt der Einstufung bekannt ist.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212459)
 
 ## § 14 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Inkrafttreten; Außerkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. Februar 2019 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Handelsklassen für Rinder- und Schweineschlachtkörper sowie über die Einstufung von bis zu zwölf Monate alten Rindern (Schlachtkörper-Klassifizierungs-Verordnung), BGBl. II Nr. 71/2011, außer Kraft.
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212460)
 
 ## Anl. 1 Schlachtkörper-Klassifizierungs-Verordnung 2018
 **Anhang zu § 5**
 /Dokumente/Bundesnormen/NOR40212461/image001.jpg
 Köstinger
-Version since 2019-02-01
+Version since 2019-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212461)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

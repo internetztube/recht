@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 165/2018. [in force today (official)](ht
 ## § 1 Gleichhaltung von Lehrabschlussprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 1. (1) Die in der Anlage angeführten Lehrabschlussprüfungszeugnisse, die in der Autonomen Provinz Bozen (Südtirol) erworben wurden, sind den in der Anlage angeführten entsprechenden österreichischen Lehrabschlussprüfungszeugnissen hinsichtlich sämtlicher damit verbundener Rechte gleichgehalten.
 (2) Auf Antrag der im Lehrabschlusszeugnis angeführten Person hat die nach dem Arbeitsort oder Wohnort dieser Person zuständige Lehrlingsstelle darüber eine Bestätigung auszustellen. Die Ausstellung dieser Bestätigung ist von der Gebührenpflicht gemäß dem Gebührengesetz 1957, BGBl. Nr. 267/1957 idgF, und von Bundesverwaltungsabgaben befreit.
-Version since 2018-07-06
+Version since 2018-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204643)
 
 ## Anl. 1 Gleichhaltung von Lehrabschlussprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 **Anlage**
@@ -141,7 +141,7 @@ Version since 2018-07-06
 | 60. | Weber/Weberin | tessitore/tessitrice | 60. | Textilgestaltung – Schwerpunkt Weberei |
 | 61. | Werkzeugmacher/ Werkzeugmacherin | attrezzista | 61. | Metalltechnik – Hauptmodul Werkzeugbautechnik |
 | 62. | Zahntechnikerassistent/ Zahntechnikerassistentin | assistente odontotecnico/assistente odontotecnica | 62. | Zahntechniker/ Zahntechnikerin |
-Version since 2018-07-06
+Version since 2018-07-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204644)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

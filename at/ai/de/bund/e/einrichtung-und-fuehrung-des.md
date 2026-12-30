@@ -54,7 +54,7 @@ Bei der Anlegung des Binnenschiffsregisters ist nach den in der AV. vom 18. 7. 1
 Die Vordrucke für den Schiffsbrief sind von der (Anm.: gegenstandslos) zu beziehen.
 **IV.**
 Diese Verfügung tritt am 1. Januar 1940 in Kraft.
-Version since 1940-01-01
+Version since 1940-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251192)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

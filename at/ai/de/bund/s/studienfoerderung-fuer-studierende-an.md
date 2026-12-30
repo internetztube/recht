@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 390/2004. [in force today (official)](ht
 ## § 1 Studienförderung für Studierende an Konservatorien
 **Hauptstudiengänge**
 § 1. Die in der Anlage genannten Hauptstudiengänge an Konservatorien erfüllen die Voraussetzungen des § 5 Abs. 3 des Studienförderungsgesetzes 1992. Die Studiendauer bezieht sich auf Semester, auch wenn in einzelnen Organisationsstatuten die Studiendauer in Jahren angegeben wird.
-Version since 2011-01-15 (BGBl. II Nr. 9/2011)
+Version since 2011-01-15 (BGBl. II Nr. 9/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40126011)
 
 ## § 2 Studienförderung für Studierende an Konservatorien
 **Günstiger Studienerfolg**
@@ -13,12 +13,12 @@ Version since 2011-01-15 (BGBl. II Nr. 9/2011)
 - 1. in den ersten beiden Semestern durch den Nachweis der Aufnahme als ordentlicher Studierender im Hauptstudiengang,
 - 2. nach dem zweiten Semester und danach nach jedem vierten Semester durch Zeugnisse über die erfolgreiche Ablegung der im Organisationsstatut vorgesehenen Prüfungen in den Ergänzungsfächern der jeweiligen Studienrichtung im Ausmaß von fünf Wochenstunden pro Semester und
 - 3. bei jeder Antragstellung nach dem zweiten oder einem höheren Semester durch den Nachweis der positiven Beurteilung aus dem zentralen künstlerischen Fach im vorangegangenen Semester.
-Version since 2011-01-15 (BGBl. II Nr. 9/2011)
+Version since 2011-01-15 (BGBl. II Nr. 9/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40126012)
 
 ## § 3 Studienförderung für Studierende an Konservatorien
 **Übergangsbestimmung**
 § 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
-Version since 2011-01-15 (BGBl. II Nr. 9/2011)
+Version since 2011-01-15 (BGBl. II Nr. 9/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40126013)
 
 ## § 4 Studienförderung für Studierende an Konservatorien
 **In-Kraft-Treten**
@@ -40,7 +40,7 @@ Version since 2011-01-15 (BGBl. II Nr. 9/2011)
 (16) Z 12 der Anlage in der Fassung der Verordnung BGBl. II Nr. 260/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 125/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (18) Z 6 und Z 9 der Anlage in der Fassung der Verordnung BGBl. II Nr. 15/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2022/23 anzuwenden.
-Version since 2023-01-20 (BGBl. II Nr. 15/2023)
+Version since 2023-01-20 (BGBl. II Nr. 15/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250649)
 
 ## § 5 Studienförderung für Studierende an Konservatorien
 **Außer-Kraft-Treten bisheriger Rechtsvorschriften**
@@ -48,7 +48,7 @@ Version since 2023-01-20 (BGBl. II Nr. 15/2023)
 (2) Z 15 der Anlage in der Fassung der Verordnung BGBl. II Nr. 338/2014 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (3) Z 6 der Anlage tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 (4) Z 2, 7 und 8 der Anlage treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 260/2021 im Bundesgesetzblatt außer Kraft.
-Version since 2021-06-12 (BGBl. II Nr. 260/2021)
+Version since 2021-06-12 (BGBl. II Nr. 260/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235080)
 
 ## Anl. 1 Studienförderung für Studierende an Konservatorien
 **Anlage**
@@ -184,7 +184,7 @@ Version since 2021-06-12 (BGBl. II Nr. 260/2021)
 | Diplomstudium Instrumental- und Gesangspädagogik Jazz und Popularmusik | 8 |
 | Diplomstudium Instrumental- und Gesangspädagogik Klassik | 8 |
 | Künstlerisches Diplomstudium Musical | 8 |
-Version since 2023-01-20 (BGBl. II Nr. 15/2023)
+Version since 2023-01-20 (BGBl. II Nr. 15/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250650)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

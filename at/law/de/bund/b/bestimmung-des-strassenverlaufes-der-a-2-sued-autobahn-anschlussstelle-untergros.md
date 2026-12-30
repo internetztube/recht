@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes, der A 2 Süd Autobahn — Anschlußste
 type: "verordnungen"
 first_published: "BGBl. Nr. 108/1990"
 source_id: "10011923"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011923"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

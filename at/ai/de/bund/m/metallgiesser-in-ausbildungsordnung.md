@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 188/2010. [in force today (official)](ht
 **Lehrberuf Metallgießer/Metallgießerin**
 §1.(1)Der Lehrberuf Metallgießer/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2)Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119131)
 
 ## § 2 Metallgießer/in-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2010-07-01
 - 6. Ausleeren der Formen und Anwenden von Maßnahmen zum Entkernen,
 - 7. Nachbearbeiten der Gussteile wie zB Strahlen, Reinigen, Putzen, Schleifen, Entgraten,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen, Umwelt- und Qualitätsstandards.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119132)
 
 ## § 3 Metallgießer/in-Ausbildungsordnung
 **Berufsbild**
@@ -66,12 +66,12 @@ Version since 2010-07-01
 | 39. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§9 und 10 BAG) |
 | 40. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2)Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ( unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ( auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119133)
 
 ## § 4 Metallgießer/in-Ausbildungsordnung
 §4.(1)Die für den Umgang mit Staplern bzw. Kränen erforderliche Ausbildungen (Berufsbildposition 32) sind im Rahmen eines Ausbildungsverbundes mit einem dazu berechtigten Ausbildungsinstitut durchzuführen.
 (2)Dem Lehrling ist vom Lehrberechtigten im Laufe des 2. bzw. 3. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hebe- bzw. Transportmittel zu besuchen, sofern diese Ausbildung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119134)
 
 ## § 5 Metallgießer/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -80,7 +80,7 @@ Version since 2010-07-01
 (2)Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3)Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4)Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119135)
 
 ## § 6 Metallgießer/in-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -89,7 +89,7 @@ Version since 2010-07-01
 (2)Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3)Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4)Die schriftlichen Arbeiten des/der Prüfungskandidaten/in sind entsprechend zu kennzeichnen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119136)
 
 ## § 7 Metallgießer/in-Ausbildungsordnung
 **Fachkunde**
@@ -103,7 +103,7 @@ Version since 2010-07-01
 (2)Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je fünf Fragen zu stellen.
 (3)Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4)Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119137)
 
 ## § 8 Metallgießer/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -115,14 +115,14 @@ Version since 2010-07-01
 (2)Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3)Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4)Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119138)
 
 ## § 9 Metallgießer/in-Ausbildungsordnung
 **Fachzeichnen**
 §9.(1)Die Prüfung hat das Herauszeichnen eines einfachen Kernes aus einer Werkzeichnung sowie das Anfertigen einer Einformskizze, aus welcher das Eingusssystem ersichtlich ist, zu umfassen.
 (2)Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (3)Die Prüfung ist nach 110 Minuten zu beenden.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119139)
 
 ## § 10 Metallgießer/in-Ausbildungsordnung
 **Praktische Prüfung**
@@ -140,7 +140,7 @@ Version since 2010-07-01
 - 1. Fachgerechte Ausführung,
 - 2. Sauberkeit,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge und Geräte.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119140)
 
 ## § 11 Metallgießer/in-Ausbildungsordnung
 **Fachgespräch**
@@ -148,14 +148,14 @@ Version since 2010-07-01
 (2)Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der/die Prüfungskandidat/in zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3)Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und dem Tätigkeitsbereich des Lehrbetriebes zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile, Zeichnungen oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4)Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119141)
 
 ## § 12 Metallgießer/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 §12.(1)Die Lehrabschlussprüfung kann wiederholt werden.
 (2)Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3)Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119142)
 
 ## § 13 Metallgießer/in-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -164,7 +164,7 @@ Version since 2010-07-01
 (3)Die Prüfungsordnungen für den Lehrberuf Former und Gießer (Metall und Eisen), BGBl. Nr.227/1981, in der Fassung der Verordnung BGBl. Nr.351/1992, den Lehrberuf Gießereimechaniker, BGBl. Nr.332/1992, und den Lehrberuf Zinngießer, BGBl. Nr.268/1977, in der Fassung der Verordnung BGBl. Nr.369/1992, treten unbeschadet Abs.4 mit Ablauf des 30.Juni 2010 außer Kraft.
 (4)Lehrlinge, die am 30.Juni 2010 im Lehrberuf Former und Gießer (Metall und Eisen), Gießereimechaniker oder Zinngießer ausgebildet werden, können gemäß den in Abs.2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den in Abs.3 angeführten Prüfungsordnungen antreten.
 (5)Die Lehrzeiten, die in den Lehrberufen Former und Gießer (Metall und Eisen), Gießereimechaniker oder Zinngießer gemäß den in Abs.2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Metallgießer/in voll anzurechnen.
-Version since 2010-07-01
+Version since 2010-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119143)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

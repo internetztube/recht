@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Wortfolge „von 1 000 Euro“ in § 121 Abs. 2
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 92/2011"
 source_id: "20007491"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007491"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

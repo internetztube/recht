@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 56/2024. [in force today (official)](https:
 **§ 1**
 **Rettungsdienststandorte**
 Die Rettungsdienststandorte werden in durchgehend einsatzbereite Hauptdienststellen (§ 2) sowie temporär einsatzbereite Außenstellen (§ 3) unterteilt.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026921)
 
 ## § 2 Bgld. RDSt-VO
 **§ 2**
@@ -22,7 +22,7 @@ Hauptdienststellen bestehen an folgenden Standorten:
 - 8. 7400 Oberwart, Dornbruggasse 101;
 - 9. 7540 Güssing, Grazer Straße 24;
 - 10. 8380 Jennersdorf, Technologiepark 5.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026922)
 
 ## § 3 Bgld. RDSt-VO
 **§ 3**
@@ -36,13 +36,13 @@ Außenstellen bestehen an folgenden Standorten:
 - 6. 7503 Großpetersdorf, Bahnstraße 2b;
 - 7. 7551 Stegersbach, Mühlgasse 1;
 - 8. 7541 Rudersdorf, Hauptstraße 54.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026923)
 
 ## § 4 Bgld. RDSt-VO
 **§ 4**
 **Inkrafttreten**
 Die Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026924)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

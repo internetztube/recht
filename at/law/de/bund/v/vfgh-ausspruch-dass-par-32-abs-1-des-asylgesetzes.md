@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 32 Abs. 1 des Asylgesetzes 1997 verfassungswidri
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 196/1999"
 source_id: "10001574"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001574"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

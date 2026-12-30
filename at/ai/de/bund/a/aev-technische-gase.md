@@ -33,16 +33,16 @@ Ordinance, first published BGBl. Nr. 670/1996. [in force today (official)](https
 - 6. Einsatz von Pufferbecken für den Abwassermengenausgleich;
 - 7. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren;
 - 8. vom Abwasser gesonderte Entsorgung der den Ausgangsstoffen oder den technischen Gasen entzogenen festen Verunreinigungen sowie von Rückständen aus der Abwasserreinigung als Abfall (AWG, BGBl. Nr. 325/1990 idgF).
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237912)
 
 ## § 2 AEV technische Gase
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Nickel (Nr. 6), Ammonium (Nr. 7), Cyanid leicht freisetzbar (Nr. 8), Nitrit (Nr. 9), Sulfid (Nr. 12), Kohlenwasserstoff-Index (Nr. 15) und Phenolindex (Nr. 16) der Anlage A mit fünf Jahren gesondert zu begrenzen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215034)
 
 ## § 3 AEV technische Gase
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Bei einer Abwassereinleitung gemäß § 1 Abs. 2 Z 5 ergibt sich die höchstzulässige Tagesfracht für den Parameter Ammonium durch Multiplikation des als produktionsspezifische Fracht festgelegten Emissionswertes mit der im wasserrechtlichen Bewilligungsbescheid festzulegenden Größe der maximalen Tagesproduktionskapazität für Ammoniak (ausgedrückt in Tonnen NH3 pro Tag) einer Anlage gemäß § 1 Abs. 2 Z 5.
-Version since 1997-12-03
+Version since 1997-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140311)
 
 ## § 4 AEV technische Gase
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -55,7 +55,7 @@ Version since 1997-12-03
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 16 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215035)
 
 ## § 5 AEV technische Gase
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 Z 1 bis 4 und 6 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -63,7 +63,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (3) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (4) § 2, § 4 Abs. 4, Anlage A Pkt. 2.2, Pkt. 11 und Pkt. 15, und Anlage A Fußnote k), o) und p) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 (5) § 1 Abs. 3 Z 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237913)
 
 ## Anl. 1 AEV technische Gase
 **Anlage A**
@@ -134,7 +134,7 @@ Version since 2021-09-10 (BGBl. II Nr. 389/2021)
   - n) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 2 Z 2 erforderlich.
   - o) Im Einzelfall sind je nach Baustoffen und Mischungsverhältnissen in der öffentlichen Kanalisation höhere Werte zulässig (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
   - p) Die Festlegung für den Parameter Chemischer Sauerstoffbedarf erübrigt eine Festlegung für die Parameter Ges. org. geb. Kohlenstoff und Biochemischer Sauerstoffbedarf.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215037)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

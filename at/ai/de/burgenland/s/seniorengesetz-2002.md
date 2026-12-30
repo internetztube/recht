@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 90/2002. [in force today (official)](https:
 - 2. die Förderung jener Maßnahmen, die einer vertieften Verständigung der Generationen und dabei besonders dem Gespräch und dem Erfahrungsaustausch zwischen den Generationen dienen, und
 - 3. eine zweckmäßige sachliche und finanzielle Unterstützung diesbezüglicher Aktivitäten.
 (3) Das Land Burgenland hat im Rahmen seiner verfassungsgemäßen Zuständigkeiten dafür zu sorgen, dass sachlich nicht gerechtfertigte Ungleichbehandlungen zwischen Angehörigen verschiedener Generationen vermieden werden (Diskriminierungsverbot).
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003079)
 
 ## § 2 SENIORENGESETZ-2002
 **§ 2**
@@ -20,7 +20,7 @@ Burgenländische Seniorinnen und Senioren sind jene österreichischen Staatsbür
 - 1. in einer Gemeinde des Burgenlandes ihren Hauptwohnsitz haben und
   - 2. a) eine Pension oder einen Ruhebezug beziehen oder
   - b) das 60. Lebensjahr vollendet haben.
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003080)
 
 ## § 3 SENIORENGESETZ-2002
 **§ 3**
@@ -35,7 +35,7 @@ Version since 2002-08-08
 - 1. sich ihr in den maßgeblichen Organisationsvorschriften festgelegter Wirkungsbereich auf das gesamte Landesgebiet erstreckt;
 - 2. sie in mindestens drei politischen Bezirken des Landes eine Zweigorganisation hat und
 - 3. ihr mindestens 5 % der Seniorinnen oder Senioren (§ 2) als Mitglieder angehören.
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003081)
 
 ## § 4 SENIORENGESETZ-2002
 **§ 4**
@@ -56,7 +56,7 @@ Version since 2002-08-08
 - 3. die Mitgliederzahl nachzuweisen, die erforderlichen Aufzeichnungen zu führen und Belege aufzubewahren, die die Überprüfung der widmungsgemäßen Verwendung der Förderungsmittel ermöglichen.
 (7) Bei widmungswidriger Verwendung der gewährten Förderungsmittel und der Verweigerung der Aufzeichnungs-, Einsichts- und Auskunftspflichten (Abs. 6) hat der Förderungswerber auf Verlangen der Landesregierung die gewährten Förderungsmittel unverzüglich rückzuerstatten.
 (8) Auf die Gewährung einer Förderung im Rahmen der Allgemeinen Seniorenförderung besteht kein Rechtsanspruch.
-Version since 2009-12-03 (LGBl. Nr. 76/2009)
+Version since 2009-12-03 (LGBl. Nr. 76/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009717)
 
 ## § 5 SENIORENGESETZ-2002
 **§ 5**
@@ -70,7 +70,7 @@ Version since 2009-12-03 (LGBl. Nr. 76/2009)
 (2) Das Land hat für die in § 2 genannten Personen jährlich einen Betrag von je 20 Cent als Besonderen Seniorenförderungsbeitrag bereitzustellen, wobei § 4 Abs. 2, 6 und 7 sinngemäß gelten.
 (3) Die Förderung gemäß Abs. 1 kann überdies - je nach der erforderlichen Maßnahme - auch durch Beistellung von Personen oder von Sachleistungen zur Durchführung dieser Maßnahmen erfolgen.
 (4) Auf die Gewährung einer Förderung im Rahmen der Besonderen Seniorenförderung besteht kein Rechtsanspruch.
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003083)
 
 ## § 6 SENIORENGESETZ-2002
 **§ 6**
@@ -86,7 +86,7 @@ Version since 2002-08-08
 - 2. das Mitglied (Ersatzmitglied) seine Abberufung schriftlich beantragt oder
 - 3. die Voraussetzungen für seine Bestellung weggefallen sind.
 (8) Die Anzahl der Mitglieder des Landes-Seniorenbeirats (Abs. 3) ist durch Verordnung der Landesregierung festzusetzen. Die Geschäftsordnung des Landes-Seniorenbeirats (insbesondere hinsichtlich der Einberufung, den Vorsitz und die Beschlussfassung) ist durch den Landes-Seniorenbeirat zu erlassen.
-Version since 2022-01-01 (LGBl. Nr. 83/2020)
+Version since 2022-01-01 (LGBl. Nr. 83/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022445)
 
 ## § 7 SENIORENGESETZ-2002
 **§ 7**
@@ -96,7 +96,7 @@ Version since 2022-01-01 (LGBl. Nr. 83/2020)
 - 2. die Abgabe von Stellungnahmen zu Gesetzes- und Verordnungsentwürfen und sonstigen Richtlinien sowie
 - 3. die Abgabe von Stellungnahmen zu sonstigen Angelegenheiten, die für die Seniorinnen und Senioren von grundlegender Bedeutung sind.
 (2) Der Landes-Seniorenbeirat ist - unbeschadet des Abs. 1 Z 2 - jedenfalls zu allen Entwürfen von Landesgesetzen anzuhören.
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003085)
 
 ## § 8 SENIORENGESETZ-2002
 **§ 8**
@@ -106,7 +106,7 @@ Version since 2002-08-08
 (3) Die näheren Vorschriften über die Bestellung der Mitglieder (Ersatzmitglieder) des Gemeinde-Seniorenbeirats sind durch Beschluss des Gemeinderats festzulegen.
 (4) Die Gemeinden haben die in den Absätzen 1 bis 3 genannten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 (5) Den Gemeinde-Seniorenbeiräten sollen - nach Maßgabe einer einvernehmlichen Kostentragungsregelung hiefür - von der Gemeinde die zur Erfüllung ihrer Aufgaben erforderlichen Räumlichkeiten zur Verfügung gestellt werden.
-Version since 2002-08-08
+Version since 2002-08-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003086)
 
 ## § 9 SENIORENGESETZ-2002
 **§ 9**
@@ -115,7 +115,7 @@ Version since 2002-08-08
 (2) Der bestehende Burgenländische Seniorenbeirat hat bis zur Konstituierung des Landes-Seniorenbeirats gemäß § 6 die dem Landes-Seniorenbeirat nach § 7 obliegenden Aufgaben wahrzunehmen.
 (3) § 6 Abs. 6a und die Überschrift des § 9 in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (4) § 6 Abs. 6a und die Überschrift des § 9 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft; § 6 Abs. 6a tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
-Version since 2020-12-17 (LGBl. Nr. 83/2020)
+Version since 2020-12-17 (LGBl. Nr. 83/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022446)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

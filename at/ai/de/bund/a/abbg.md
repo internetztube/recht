@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 104/2019. [in force today (official)](h
 ## § 1 ABBG
 **Einrichtung**
 § 1. Der Bundesminister für Finanzen hat ein Amt für Betrugsbekämpfung (ABB) einzurichten. Der Wirkungsbereich des Amtes für Betrugsbekämpfung erstreckt sich auf das gesamte Bundesgebiet. Der Bundesminister für Finanzen hat mit Verordnung den Sitz des Amtes für Betrugsbekämpfung festzulegen.
-Version since 2021-01-01 (BGBl. I Nr. 99/2020)
+Version since 2021-01-01 (BGBl. I Nr. 99/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40224295)
 
 ## § 2 ABBG
 **Organisation**
@@ -23,7 +23,7 @@ einzurichten.
 - 1. bei Erfüllung finanzpolizeilicher Aufgaben gemäß § 3 Z 2 lit. a bis c,
 - 2. bei Erfüllung von Aufgaben der Steuerfahndung gemäß § 3 Z 3 lit. g und h und
 - 3. bei Erfüllung von Aufgaben der Zentralstelle Internationale Zusammenarbeit gemäß § 3 Z 4 lit. a und c.
-Version since 2022-07-20 (BGBl. I Nr. 108/2022)
+Version since 2022-07-20 (BGBl. I Nr. 108/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246232)
 Decisions (2 of 2):
 - [VwGH Ro 2022/13/0013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022130013_20241218J00.md) 2024-12-18
 - [VwGH Ro 2023/16/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2023160010_20241024J00.md) 2024-10-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … 985/A BlgNR 26. Gesetzgebungsperiode 69, ). 24 Organisatorisch ist die Durchführung von Finanzstrafverfahren durch das Amt für Betrugsbekämpfung als Finanzstrafbehörde dem Geschäftsbereich Finanzstrafsachen zugeordnet (§ 2 Abs. 2 Z 1 ABBG iVm § 3 Z 1 lit. a ABBG). Der Geschäftsbereich Finanzstrafsachen ist keine Behörde, sondern eine Organisationseinheit des Amts für Betrugsbekämpfung (vgl.
@@ -68,7 +68,7 @@ entsprochen wird. In Verwaltungsstrafverfahren nach § 71 AlVG und den betroffen
   - a) als Central Liaison Office die Durchführung der internationalen Amts- und Rechtshilfe in Abgabensachen,
   - b) als Competence Center for International Cooperation in Fiscal Criminal Investigations (CC ICFI) die Durchführung der internationalen Amts- und Rechtshilfe in Finanzstrafsachen sowie
   - c) im Rahmen von EUROFISC nach den Vorschriften der Verordnung (EU) Nr. 904/2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer, ABl. Nr. L 268 vom 12.10.2010 S. 1, zuletzt geändert durch die Verordnung (EU) 2018/1909, ABl. Nr. L 311 vom 07.12.2018 S. 1, und daraus folgend die Gewinnung von für die Erhebung von Abgaben maßgebenden Daten sowie im Rahmen der Verarbeitung im Wege der Geldwäschemeldestelle (§ 4 Abs. 2 Z 1 Bundeskriminalamt-Gesetz – BKAG, BGBl. I Nr. 22/2002) ein- und ausgehender Geldwäscheverdachtsmeldungen.
-Version since 2026-07-30 (BGBl. I Nr. 62/2026)
+Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280196)
 Decisions (3 of 3):
 - [VwGH Ro 2022/13/0013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022130013_20241218J00.md) 2024-12-18 [before current version]: Zur Frage der Zuständigkeit des Bundesfinanzgerichts stellte es fest, dass es sich bei der am 9. Februar 2021 durchgeführten Kontrolle um eine Maßnahme nach § 3 Abs. 2 lit. e ABBG handle, weshalb die Organe des Amtes für Betrugsbekämpfung weder als Organe der Abgabenbehörde noch als Finanzstrafbehörde tätig geworden seien.
 - [VwGH Ro 2023/16/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2023160010_20241024J00.md) 2024-10-24 [before current version]: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … em dieser Geschäftsbereiche noch nicht eindeutig zum Ausdruck bringe, dass die Behörde als Finanzstrafbehörde im Sinne des FinStrG tätig werde, zumal die Aufzählung der Zuständigkeiten der einzelnen Geschäftsbereiche in § 3 ABBG nur demonstrativer Natur sei.
@@ -83,23 +83,23 @@ Decisions (3 of 3):
 - 2. Vollstreckungshandlungen (§§ 31, 65 ff und 75 AbgEO) und
 - 3. Sicherungsmaßnahmen (§ 78 AbgEO)
 vorgenommen werden.
-Version since 2022-07-20 (BGBl. I Nr. 108/2022)
+Version since 2022-07-20 (BGBl. I Nr. 108/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246234)
 
 ## § 5 ABBG
 **Datenschutz**
 § 5. Die Verarbeitung personenbezogener Daten durch das Amt für Betrugsbekämpfung ist zulässig, wenn sie für Zwecke der Erfüllung der Aufgaben gemäß § 3 oder sonst zur Erfüllung seiner Aufgaben oder in Ausübung öffentlicher Gewalt, die ihm übertragen wurde, erforderlich ist.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218902)
 
 ## § 6 ABBG
 **Verweise auf andere Bundesgesetze**
 § 6. Wenn in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218903)
 
 ## § 7 ABBG
 **Schlussbestimmungen**
 § 7. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter.
-Version since 2021-01-01
+Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218904)
 
 ## § 8 ABBG
 **Inkrafttreten, Übergangsregelungen**
@@ -109,7 +109,7 @@ Version since 2021-01-01
 (4) § 1 und § 3 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (5) § 3 Z 2 lit. h bis j in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2024 tritt am Tag nach der Kundmachung in Kraft; § 3 Z 2 lit. i ist auf Verfahren anzuwenden, für die eine Verfolgungshandlung nach dem 1. September 2024 vorgenommen wird.
 (6) § 3 Z 2 lit. h in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2026-07-30 (BGBl. I Nr. 62/2026)
+Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280197)
 Decisions (2 of 2):
 - [VwGH Ra 2021/17/0103](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/01/JWT_2021170103_20240129L00.md) 2024-01-29 [before current version]: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfechtungsrecht VwRallg9/2 Parteibegriff Parteistellung strittige Rechtsnachfolger Zustellung Parteiengehör Parteiengehör … | cites: … ner Partei des Verfahrens zu vergleiche , VwGH 28.2.2018, Ra 2017/17/0703, mwN). 7 Gemäß § 8 Abs. 2 des Bundesgesetzes über die Schaffung eines Amtes für Betrugsbekämpfung (ABBG), BGBl. I Nr. 104/2019 in Verbindung mit § 8 Abs. 1 ABBG geht im Zusammenhang mit im Zeitpunkt des Inkrafttretens des ABBG anhängigen Verwaltungs- und Verwaltungsstrafverfahren im Sinne des § 3 Z 2 lit. e leg. cit. die den Abgabenbehörden gesetzlich eingeräumte Parteistellung auf das Amt für Betrugsbekämpfung über.
 - [VwGH Ro 2021/08/0016](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2023/09/JWT_2021080016_20230906J00.md) 2023-09-06 [before current version]: Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfechtungsrecht VwRallg9/2

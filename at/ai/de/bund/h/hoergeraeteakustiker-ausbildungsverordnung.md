@@ -16,7 +16,7 @@ Lehrjahr Ausmaß
 -----------------------------------------------------
 Hörgeräte-
 akustiker 3 Optiker 1. voll
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085031)
 
 ## § 2 Hörgeräteakustiker-Ausbildungsverordnung
 Lehrzeitanrechnungen auf verwandte Lehrberufe
@@ -27,7 +27,7 @@ Verwandter Lehrberuf auf den verwandten Lehrberuf
 Lehrjahr Ausmaß
 -----------------------------------------------------
 Hörgeräteakustiker 1. voll
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085032)
 
 ## § 3 Hörgeräteakustiker-Ausbildungsverordnung
 Berufsprofil
@@ -42,7 +42,7 @@ Berufsprofil
 - 8. Warten, Instandsetzen, Auswählen und Anpassen von Hörhilfen und Zubehör,
 - 9. Anleiten der Hörbehinderten bei der Benutzung von Hörhilfen und Zubehör,
 - 10. Messen und Beurteilen von Lärm, Beraten in vorbeugendem Gehörschutz sowie Auswählen und Anpassen von Gehörschutzmitteln.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085033)
 
 ## § 4 Hörgeräteakustiker-Ausbildungsverordnung
 Berufsbild
@@ -189,12 +189,12 @@ Lebens und der Gesundheit
 27. Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 Vorschriften
 ---------------------------------------------------------------------
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085034)
 
 ## § 5 Hörgeräteakustiker-Ausbildungsverordnung
 Ausbildung in Form der Doppellehre
 § 5. In Fällen der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sind dem Lehrling die Fertigkeiten und Kenntnisse beider Lehrberufe in der in den beiden Berufsbildern festgelegten zeitlichen Reihenfolge unter Bedachtnahme auf die sich gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer zu vermitteln.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085035)
 
 ## § 6 Hörgeräteakustiker-Ausbildungsverordnung
 Gliederung der Lehrabschlußprüfung
@@ -207,7 +207,7 @@ Gliederung der Lehrabschlußprüfung
 - 2. Fachrechnen,
 - 3. Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule für den Lehrberuf Hörgeräteakustiker oder den Ersatz der gesamten Lehrzeit auf Grund schulmäßiger Ausbildung gemäß einer Verordnung auf Grund des § 28 des Berufsausbildungsgesetzes nachgewiesen hat.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085036)
 
 ## § 7 Hörgeräteakustiker-Ausbildungsverordnung
 Praktische Prüfung
@@ -230,7 +230,7 @@ Prüfarbeit
 - 2. Richtige Geräteauswahl,
 - 3. Funktionsfähigkeit,
 - 4. Richtiges Verwenden der Meßgeräte und Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085037)
 
 ## § 8 Hörgeräteakustiker-Ausbildungsverordnung
 Fachgespräch
@@ -238,7 +238,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit herauszuentwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile, Zeichnungen oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085038)
 
 ## § 9 Hörgeräteakustiker-Ausbildungsverordnung
 Theoretische Prüfung
@@ -247,7 +247,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen.
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085039)
 
 ## § 10 Hörgeräteakustiker-Ausbildungsverordnung
 Fachkunde
@@ -262,7 +262,7 @@ Fachkunde
 (2) Die Fachkunde kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085040)
 
 ## § 11 Hörgeräteakustiker-Ausbildungsverordnung
 Fachrechnen
@@ -275,7 +275,7 @@ Fachrechnen
 (2) Die Verwendung von Rechenbehelfen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085041)
 
 ## § 12 Hörgeräteakustiker-Ausbildungsverordnung
 Fachzeichnen
@@ -284,19 +284,19 @@ Fachzeichnen
 - 2. einer Skizze für eine Schaltung eines Hörgeräteverstärkers zu umfassen.
 (2) Die Aufgaben sind so zu stellen, daß sie in der Regel in 75 Minuten durchgeführt werden können.
 (3) Das Fachzeichnen ist nach 90 Minuten zu beenden.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085042)
 
 ## § 13 Hörgeräteakustiker-Ausbildungsverordnung
 Wiederholungsprüfung
 § 13. (1) Die Lehrabschlußprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend'' bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend'' bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung abgelegt werden.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085043)
 
 ## § 14 Hörgeräteakustiker-Ausbildungsverordnung
 Anwenden der Allgemeinen Lehrabschlußprüfungsordnung
 § 14. Im übrigen ist auf die Durchführung der Lehrabschlußprüfung und der Zusatzprüfung im Lehrberuf Hörgeräteakustiker die Verordnung BGBl. Nr. 170/1974 anzuwenden.
-Version since 1995-09-08
+Version since 1995-09-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12085044)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

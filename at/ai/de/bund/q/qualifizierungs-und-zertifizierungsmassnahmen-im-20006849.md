@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 236/2010. [in force today (official)](ht
 § 1. Zweck dieser Verordnung ist
 - 1. die nähere Festlegung der Durchführung von Prüfungen und Zertifizierungen für Personen und Unternehmen, die bestimmte in der Verordnung (EU) Nr. 517/2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, ABl. Nr. L 150 vom 20.05.2014 S. 195 in Verbindung mit der Verordnung (EG) Nr. 304/2008 zur Festlegung der Mindestanforderungen für die Zertifizierung von Unternehmen und Personal in Bezug auf bestimmte fluorierte Treibhausgase enthaltende ortsfeste Brandschutzsysteme und Feuerlöscher sowie der Bedingungen für die gegenseitige Anerkennung der diesbezüglichen Zertifikate, ABl. Nr. L92 vom 03.04.2008 S.12 festgelegte Tätigkeiten an ortsfesten Brandschutzsystemen und Feuerlöschern im Zusammenhang mit fluorierten Treibhausgasen ausüben und
 - 2. die Zuordnung von Aufgaben der Prüfung und Zertifizierung zu bestimmten in diesem Bereich tätigen einschlägigen Organisationen der gewerblichen Wirtschaft als Prüf- und Zertifizierungsstellen gemäß § 4 Abs. 2 des Fluorierte Treibhausgase-Gesetzes 2009.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201114)
 
 ## § 2 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit ortsfesten Brandschutzsystemen und Feuerlöschern
 **Prüfstellen**
@@ -21,7 +21,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 Die Prüfungsniederschrift ist vom Prüfer zu unterfertigen und mindestens fünf Jahre lang aufzubewahren. Den für Berufsqualifikation im Sinne des Fluorierte Treibhausgase-Gesetzes 2009 zuständigen Bediensteten des Bundesministeriums für Nachhaltigkeit und Tourismus oder des jeweiligen Amtes der Landesregierung, der der Prüfung beiwohnt, ist von der Prüfstelle jederzeit Einsicht in die Prüfungsniederschrift zu gewähren.
 (5) Im Falle des nach Abs. 3 und 4 erbrachten Nachweises der verlangten Voraussetzungen für ein Zertifikat oder ein vorläufiges Zertifikat für Personen hat die Prüfstelle jeweils den Namen des Absolventen und den Namen und Sitz des Unternehmens, in dem die Person beschäftigt ist, zwecks Ausstellung eines Zertifikates für Personen an die Zertifizierungsstelle weiter zu leiten.
 (6) Falls die Prüfstelle zu der Ansicht gelangt, dass die Voraussetzungen nicht nachgewiesen sind, hat sie dies mit Bescheid gemäß § 4 Abs. 3 des Fluorierte Treibhausgase–Gesetzes 2009 mit einer Begründung festzustellen. In der Rechtsmittelbelehrung des Bescheides ist anzugeben, binnen welcher Frist die Berufung einzubringen ist und der Landeshauptmann zu bezeichnen, der für die Berufung zuständig ist.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201115)
 
 ## § 3 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit ortsfesten Brandschutzsystemen und Feuerlöschern
 **Zertifizierungsstellen für Personen**
@@ -38,7 +38,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 - 2. das Zertifizierungsdatum
 - 3. die Zertifizierungsnummer und
 - 4. Namen und Sitz des Unternehmens, in dem die zertifizierte Person tätig ist.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201116)
 
 ## § 4 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit ortsfesten Brandschutzsystemen und Feuerlöschern
 **Zertifizierung von Unternehmen**
@@ -50,7 +50,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 Dies gilt auch, falls der Antrag auf Zertifizierung gemäß § 4 Abs. 7 des Fluorierte Treibhausgase-Gesetzes 2009 bei der Zertifizierungsstelle für Personen eingebracht wird. In diesem Fall hat die Zertifizierungsstelle für Personen den Antrag samt beigebrachten Unterlagen an den Bundesminister für Nachhaltigkeit und Tourismus weiter zu leiten.
 (2) Der Bundesminister für Nachhaltigkeit und Tourismus hat bei Erfüllung der Voraussetzungen nach Abs. 1 Z 3 und 4 ein Unternehmenszertifikat mit dem Titel „Unternehmens – Zertifikat für bestimmte Tätigkeiten im Zusammenhang mit Arbeiten an ortsfesten Brandschutzsystemen nach § 4 Abs. 1 Fluorierte Treibhausgase-Gesetz 2009 in Verbindung mit der Verordnung des Bundesministers für Nachhaltigkeit und Tourismus über Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit ortsfesten Brandschutzsystemen und Feuerlöschern“ auszustellen. Die vorgenannten Anforderungen zur Ausübung der in § 3 Abs. 2 Z 2 des Fluorierte Treibhausgase-Gesetzes 2009 geregelten Tätigkeiten lassen die nach Gewerbeordnung 1994, BGBl. Nr. 194/1994, in der jeweils geltenden Fassung in Verbindung mit den einschlägigen Regelungen für einen Zugang zur selbstständigen Gewerbeausübung erforderlichen Voraussetzungen zur Ausübung dieser Tätigkeiten unberührt.
 (3) Unbeschadet der Verpflichtung des Bundesministers für Nachhaltigkeit und Tourismus zur Entziehung eines Unternehmens-Zertifikates gemäß § 4 Abs. 7 des Fluorierte Treibhausgase-Gesetzes 2009 kann der Bundesminister für Nachhaltigkeit und Tourismus – wenn begründete Bedenken bestehen, dass die Voraussetzungen für eine Unternehmenszertifizierung nicht mehr gegeben sein könnten – nähere Auskünfte über die aktuelle Situation bezüglich der Zertifizierungsvoraussetzungen, insbesondere eine Aktualisierung der nach Abs. 1 Z 1 bis 4 erforderlichen Informationen verlangen. Werden diese Informationen innerhalb eines Zeitraumes von 3 Monaten nicht übermittelt, ist ein Verfahren zur Entziehung des Unternehmenszertifikates einzuleiten.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201117)
 
 ## § 5 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit ortsfesten Brandschutzsystemen und Feuerlöschern
 **Schlussbestimmungen und Inkrafttreten**
@@ -59,7 +59,7 @@ Version since 2018-04-19 (BGBl. II Nr. 69/2018)
 (3) Die in der Verordnung gewählten Personenbezeichnungen sind als geschlechtsneutral zu verstehen.
 (4) Der Titel, § 1 Z 1, § 2 Abs. 2 zweiter bis fünfter Satz, Abs. 3 und 4, § 3 Abs. 2 und Abs. 3 zweiter Satz, § 4 Abs. 1 bis 3 und § 5 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 69/2018 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt der Anhang außer Kraft.
 (5) Mit dieser Verordnung in der Fassung der Novelle BGBl. II Nr. 69/2018 sind die nach der Verordnung (EU) Nr. 517/2014 in Verbindung mit der Verordnung (EG) Nr. 304/2008 verlangten Maßnahmen erlassen.
-Version since 2018-04-19 (BGBl. II Nr. 69/2018)
+Version since 2018-04-19 (BGBl. II Nr. 69/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201118)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

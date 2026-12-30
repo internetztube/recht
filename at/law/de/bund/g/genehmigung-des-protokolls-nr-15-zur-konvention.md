@@ -4,6 +4,8 @@ short: "Genehmigung des Protokolls Nr. 15 zur Konvention zum Schutze der Mensche
 type: "bundesverfassungsgesetze"
 first_published: "BGBl. I Nr. 112/2017"
 source_id: "20009945"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009945"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

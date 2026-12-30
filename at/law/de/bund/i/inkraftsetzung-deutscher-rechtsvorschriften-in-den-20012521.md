@@ -4,6 +4,8 @@ short: "Inkraftsetzung deutscher Rechtsvorschriften in den Gemeinden Mittelberg 
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 29/2024"
 source_id: "20012521"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012521"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

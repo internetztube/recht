@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 24/2026. [in force today (official)](https:
 **§ 1**
 **Ziel und Rechtsgrundlage**
 Diese Verordnung dient der Zuordnung der beitragspflichtigen Tätigkeiten zu den Beitragsgruppen A bis D, entsprechend der Bestimmung des § 23 Abs. 3 Bgld. TG 2021, LGBl. Nr. 6/2021, in der Fassung des Gesetzes LGBl. Nr. 2/2026.
-Version since 2026-03-10
+Version since 2026-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029198)
 
 ## § 2 FESTLEGUNG-DER-BEITRAGSGRUPPEN-FUER-DEN
 **§ 2**
@@ -212,13 +212,13 @@ Zimmermeister
 Ziviltechniker und Architekten
 (4) In die Beitragsgruppe D fallen folgende Tätigkeiten aus den Kammerorganisationen und den Fachgruppen der Wirtschaftskammer:
 Elektrizitätsunternehmen im Sinne des § 2 Z 12 Burgenländisches Elektrizitätswesengesetz 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, in der Fassung des Gesetzes LGBl. Nr. 19/2005, im Fall eines Erzeugers gemäß § 2 Z 19 ElWG 2006 ab einer Engpassleistung von mehr als 50 kW Gasversorgungsunternehmen
-Version since 2026-03-10
+Version since 2026-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029199)
 
 ## § 3 FESTLEGUNG-DER-BEITRAGSGRUPPEN-FUER-DEN
 **§ 3**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-03-10
+Version since 2026-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029200)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

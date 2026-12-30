@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 330/2023. [in force today (official)](ht
 ## § 1 VwGH-Grundausbildungsverordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Grundausbildung für die Mitarbeiterinnen und Mitarbeiter des Verwaltungsgerichtshofes, die auf Grund gesetzlicher Bestimmungen oder dienstvertraglicher Vereinbarung zur Absolvierung einer Grundausbildung verpflichtet sind oder für die gemäß dem BeamtenDienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257024)
 
 ## § 2 VwGH-Grundausbildungsverordnung
 **Ziele der Grundausbildung**
@@ -14,7 +14,7 @@ Version since 2024-01-01
 - 1. Erwerb von Kenntnissen sowie sozialen und technischen Fähigkeiten und Fertigkeiten, die für die vorgesehenen Aufgaben erforderlich sind,
 - 2. Vermittlung der rechtlichen, organisatorischen und praktischen Besonderheiten der Tätigkeiten im Verwaltungsgerichtshof, sowie
 - 3. Förderung der Fähigkeiten der wissenschaftlichen Mitarbeiterinnen und Mitarbeiter, ihre Rechtskenntnisse praktisch zu verwerten, Rechtsfälle mündlich und schriftlich darzustellen und ihre Entscheidungen zu begründen. Nach Möglichkeit sollen sie auch in geeigneter Weise (z. B. durch Exkursionen) Einblicke in andere staatliche Einrichtungen - wie insbesondere Gerichte des öffentlichen Rechts - und deren Arbeitsweise bekommen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257025)
 
 ## § 3 VwGH-Grundausbildungsverordnung
 **Organisation der Grundausbildung und Ausbildungsplan**
@@ -28,7 +28,7 @@ Version since 2024-01-01
 - 5. die Anrechnung außerhalb der Grundausbildung absolvierter Tätigkeiten oder Ausbildungen unter Angabe der Begründung (§ 30 BDG 1979).
 (4) Bei Wechsel des Arbeitsplatzes, Dienstzuteilung in einen anderen Ressortbereich oder sonstiger gerechtfertigter Abwesenheit vom Dienst (z. B. Karenzurlaub, längere Krankenstände) ist eine entsprechende Anpassung des Ausbildungsplanes vorzunehmen.
 (5) Die Aushändigung des Ausbildungsplanes bildet die Zuweisung zur Grundausbildung.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257026)
 
 ## § 4 VwGH-Grundausbildungsverordnung
 **Aufbau der Grundausbildung**
@@ -40,7 +40,7 @@ Version since 2024-01-01
 - 2. Entlohnungs-/Verwendungsgruppe v2/A 2;
 - 3. Entlohnungs-/Verwendungsgruppe v3/A 3;
 - 4. Entlohnungs-/Verwendungsgruppe v4/A 4.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257027)
 
 ## § 5 VwGH-Grundausbildungsverordnung
 **Theoretische Ausbildung**
@@ -52,7 +52,7 @@ Version since 2024-01-01
 (3) Inhalte, Ziele und Mindeststundenanzahl der Module der theoretischen Ausbildung sind in der Anlage geregelt.
 (4) Mit der Leitung innerhalb des Verwaltungsgerichtshofes durchzuführender Ausbildungsformen werden von der Präsidentin/vom Präsidenten des Verwaltungsgerichtshofes Mitglieder des richterlichen Gremiums oder andere qualifizierte Mitarbeiterinnen und Mitarbeiter betraut.
 (5) Die Zweckmäßigkeit und Effizienz der Ausbildungsformen ist von der mit Ausbildungsangelegenheiten befassten Personalabteilung laufend zu überprüfen. Die Ergebnisse dieser Bewertung sind bei späteren Zuweisungen zur Grundausbildung zu berücksichtigen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257028)
 
 ## § 6 VwGH-Grundausbildungsverordnung
 **Praktische Verwendung**
@@ -60,14 +60,14 @@ Version since 2024-01-01
 (2) Die praktische Ausbildung besteht in der Vermittlung aufgabenspezifischer Fähigkeiten, die am (Stamm)Arbeitsplatz der Auszubildenden erforderlich sind; dazu zählt auch die Beherrschung aller am Arbeitsplatz erforderlichen EDV-Anwendungen.
 (3) Mit der Durchführung der praktischen Ausbildung ist die/der Dienstvorgesetzte, hinsichtlich der EDV-Anwendungen die Leiterin/der Leiter der mit IT-Angelegenheiten befassten Organisationseinheit betraut. Diese haben der/dem Vorsitzenden der Dienstprüfungskommission spätestens 14 Tage vor dem Termin des abschließenden Fachgespräches einen Bericht über den Inhalt der praktischen Verwendung zu übermitteln.
 (4) Die Absolvierung der praktischen Verwendung ist eine Voraussetzung für die Zulassung zum abschließenden Fachgespräch (§ 31 Abs. 2 Z 3 BDG 1979).
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257029)
 
 ## § 7 VwGH-Grundausbildungsverordnung
 **Dienstprüfungskommission und Prüfungssenate**
 § 7. (1) Die/Der Vorsitzende und die erforderlichen weiteren Mitglieder der Dienstprüfungskommission sowie deren Stellvertreterinnen/Stellvertreter sind von der Präsidentin/vom Präsidenten des Verwaltungsgerichtshofes unter Bedachtnahme auf die unterschiedlichen Ausbildungsgruppen (§ 4 Abs. 2) auf die Dauer von 5 Jahren zu bestellen (§ 29 BDG 1979). Mit der Bestellung ist zugleich auszusprechen, für welche Entlohnungs-/Verwendungsgruppen und Ausbildungsabschnitte das Kommissionsmitglied als Prüferin/Prüfer zu fungieren hat.
 (2) Scheidet ein Mitglied der Dienstprüfungskommission aus dem Amt, so ist für den Rest der Funktionsperiode ein neues Mitglied zu bestellen.
 (3) Die/Der Vorsitzende der Dienstprüfungskommission hat für die Dauer der Funktionsperiode der Kommission jeweils einen Prüfungssenat für jede Entlohnungs-/Verwendungsgruppe (§ 4 Abs. 2) zu bilden. Jeder Prüfungssenat hat aus mindestens drei Mitgliedern zu bestehen; für jedes Mitglied ist eine Stellvertreterin/ein Stellvertreter zu bestellen, die/der im Verhinderungsfall ohne weiteres in den Prüfungssenat eintritt. Den Vorsitz in allen Prüfungssenaten führt die/der Vorsitzende der Dienstprüfungskommission.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257030)
 
 ## § 8 VwGH-Grundausbildungsverordnung
 **Prüfungsordnung**
@@ -76,26 +76,26 @@ Version since 2024-01-01
 (3) Ist im Rahmen der kommissionellen Prüfung die Ablegung einer schriftlichen Prüfung oder die Verfassung einer Hausarbeit vorgesehen, so hat die schriftliche Prüfung bzw. Aufgabenstellung der Hausarbeit so rechtzeitig zu erfolgen, dass die Abgabe der Arbeit spätestens 14 Tage vor der abschließenden kommissionellen Prüfung erfolgen kann. Allenfalls vorgeschriebene schriftliche Arbeiten können auch einer weiteren Erörterung im Rahmen des Fachgesprächs unterzogen werden.
 (4) Über den Verlauf und das Ergebnis jeder Teilprüfung ist ein von der Prüferin/vom Prüfer unterfertigtes Protokoll zu erstellen, das der/dem Vorsitzenden des Prüfungssenates zu übermitteln ist. Im Prüfungsprotokoll sind die gestellten Fragen und Aufgaben in Kurzform festzuhalten sowie die Bewertung mit den Kalkülen „bestanden“, „mit Auszeichnung bestanden“ oder „nicht bestanden“ anzuführen.
 (5) Eine nicht bestandene Teilprüfung oder kommissionelle Prüfung kann zwei Mal wiederholt werden. Die Reprobationsfrist beträgt 2 Monate.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257031)
 
 ## § 9 VwGH-Grundausbildungsverordnung
 **Anerkennung externer Prüfungen**
 § 9. (1) Die Aufnahme von Ausbildungsformen in den Ausbildungsplan, die von anderen Bundesdienststellen oder Einrichtungen außerhalb des Bundes durchgeführt werden (§ 3 Abs. 3 Z 1), darf nur bei Gleichwertigkeit und Zweckmäßigkeit dieser Ausbildungsform bzw. Maßnahme im Sinne des § 30 BDG 1979 erfolgen.
 (2) Die Anerkennung extern abgelegter Prüfungen hat durch die/den Vorsitzende/n des Prüfungssenates zu erfolgen und ist im Zeugnis unter Anführung des Bewertungskalküls festzuhalten.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257032)
 
 ## § 10 VwGH-Grundausbildungsverordnung
 **Zeugnis**
 § 10. (1) Über die Dienstprüfung ist ein von der Vorsitzenden/dem Vorsitzenden der Dienstprüfungskommission und den weiteren Mitgliedern des Prüfungssenates zu unterfertigendes Zeugnis auszustellen. In diesem Zeugnis sind allenfalls von der Dienstbehörde vorgenommene Anrechnungen außerhalb der Grundausbildung absolvierter Tätigkeiten oder Ausbildungen (§ 3 Abs. 3 Z 5), der Inhalt der praktischen Verwendung sowie die einzelnen Teilprüfungen unter Angabe der in § 8 Abs. 4 angeführten Leistungskalküle anzuführen.
 (2) Mit der erfolgreichen Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257033)
 
 ## § 11 VwGH-Grundausbildungsverordnung
 **Inkrafttreten**
 § 11. (1) Diese Grundausbildungsverordnung des Präsidenten des Verwaltungsgerichtshofes tritt mit 1. Jänner 2024 in Kraft. Die VwGH-Grundausbildungsverordnung idF BGBl. II Nr. 272/2016 tritt mit demselben Tag außer Kraft.
 (2) Mitarbeiterinnen und Mitarbeiter, die zum Zeitpunkt des Inkrafttretens dieser Verordnung ihre Grundausbildung bereits begonnen haben, können diese auch weiterhin nach den Bestimmungen in der zuletzt geltenden Fassung der VwGH-Grundausbildungsverordnung, BGBl. II Nr. 272/2016, absolvieren, wenn sie eine diesbezügliche nicht widerrufbare Erklärung innerhalb von 3 Monaten nach Inkrafttreten dieser Verordnung abgeben.
 (3) Die Funktionsdauer und die Zusammensetzung der zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden Dienstprüfungskommission und der Prüfungssenate bleiben unberührt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257034)
 
 ## Anl. 1 VwGH-Grundausbildungsverordnung
 **Anlage**
@@ -138,7 +138,7 @@ Version since 2024-01-01
 | 3. Organisation und Besonderheiten des Verwaltungsgerichtshofes | 16 |
 | – Verfassungsrechtliche und gesetzliche Grundlagen der Verwaltungsgerichtsbarkeit unter Berücksichtigung der Stellung des Verwaltungsgerichtshofes als Gesamtstaatsorgan – Organisations- und Geschäftsprozesse im Verwaltungsgerichtshof |
 | Mindeststunden gesamt | 110 |
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257035)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

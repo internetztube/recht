@@ -11,13 +11,13 @@ Ordinance, first published BGBl. II Nr. 376/2016. [in force today (official)](ht
 - a) Räumlich: für das Bundesland Vorarlberg.
 - b) Sachlich: für alle Heimarbeiten auf dem Gebiet der Schifflistickerei.
 - c) Persönlich: für alle Auftraggeber/innen, die der Industrie und dem Gewerbe angehören und Heimarbeiten auf dem Gebiet der Schifflistickerei ausgeben, und für alle Heimarbeiter/innen, die solche Heimarbeiten übernehmen, sofern nicht für Auftraggeber/innen und Heimarbeiter/innen durch einschlägige Heimarbeitsgesamtverträge eine andere Regelung getroffen wurde.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188428)
 
 ## § 2 Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Schifflistickerei der Industrie und des Gewerbes
 **Wirksamkeitsbeginn und Geltungsdauer**
 § 2. (1) Dieser Heimarbeitstarif gilt gemäß § 35 Abs. 1 des Heimarbeitsgesetzes für alle Aufträge, die ab 1. Jänner 2017 erteilt werden und gilt bis zu einer Aufhebung oder Abänderung gemäß § 36 Abs. 1 Heimarbeitsgesetz oder durch Heimarbeitsgesamtvertrag.
 (2) Die Stundenlöhne des Heimarbeitstarifes sind nur dann anzuwenden, wenn der Berechnung des Entgeltes für den Heimarbeitsauftrag nicht ein Stückentgelt, sondern nur ein Stundenlohn zugrunde gelegt wird.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188429)
 
 ## § 3 Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Schifflistickerei der Industrie und des Gewerbes
 **Tarifbestimmungen**
@@ -34,7 +34,7 @@ Für Ausrüstaufträge, bei denen Bügeln vorgesehen ist, wird der Stundenlohn u
 | Applikationen | 7,45 | € |
 II. Zuschlag
 Für schwarze und marineblaue Ware 10%.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188430)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

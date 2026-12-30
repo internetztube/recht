@@ -7,11 +7,11 @@ Ordinance, first published BGBl. II Nr. 128/2003. [in force today (official)](ht
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zur Herstellung von Arzneimitteln und Giften als erfüllt anzusehen:
 - 1. den erfolgreichen Abschluss der Studienrichtung Pharmazie oder der Studienrichtung Chemie oder der Studienrichtung Technische Chemie oder der Studienrichtung Biologie oder der Studienrichtung Medizin/Humanmedizin/Zahnmedizin oder der Studienrichtung Veterinärmedizin oder der Studienrichtung Lebensmittel- und Biotechnologie oder eines fachlich einschlägigen Fachhochschul-Studienganges und
 - 2. eine mindestens einjährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) auf dem Gebiet der Herstellung von Arzneimitteln und Giften.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039408)
 
 ## § 2 Zugangsvoraussetzungen für das reglementierte Gewerbe der Herstellung von Arzneimitteln und Giften und des Großhandels mit Arzneimitteln und Giften
 § 2. Die fachliche Qualifikation zum Großhandel mit Arzneimitteln ist durch Zeugnisse über eine mindestens zweijährige fachliche Tätigkeit im Gewerbe der Herstellung von oder des Großhandels mit Arzneimitteln einschließlich mindestens einem Jahr in einer Stellung mit einschlägiger Dispositionsbefugnis und die erfolgreich abgelegte Prüfung für den Großhandel mit Arzneimitteln als erfüllt anzusehen.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039409)
 
 ## § 3 Zugangsvoraussetzungen für das reglementierte Gewerbe der Herstellung von Arzneimitteln und Giften und des Großhandels mit Arzneimitteln und Giften
 § 3. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Großhandel mit Giften als erfüllt anzusehen:
@@ -29,13 +29,13 @@ höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Chemie oder
 - 1. als Leiter des Unternehmens oder einer Zweigniederlassung,
 - 2. als Stellvertreter des Unternehmers oder des Leiters des Unternehmens, wenn mit dieser Stellung eine Verantwortung verbunden ist, die der des vertretenen Unternehmers oder Leiters entspricht,
 - 3. in leitender Stellung beauftragt mit Handel und mit der Verteilung von Giftstoffen und für mindestens eine Abteilung des Unternehmens verantwortlich oder in leitender Stellung für die Verwendung der genannten Stoffe verantwortlich.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039410)
 
 ## § 4 Zugangsvoraussetzungen für das reglementierte Gewerbe der Herstellung von Arzneimitteln und Giften und des Großhandels mit Arzneimitteln und Giften
 **Übergangsbestimmungen**
 § 4. (1) Das Zeugnis über die erfolgreich abgelegte Prüfung gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 21. Dezember 1989 über den Befähigungsnachweis für das konzessionierte Gewerbe des Großhandels mit Drogen und Pharmazeutika, BGBl. Nr. 28/1990, gilt als Zeugnis über die erfolgreich abgelegte Ausbildung gemäß § 2.
 (2) Das Zeugnis über die erfolgreich abgelegte Prüfung gemäß der in Abs. 1 zitierten Verordnung für den auf den Großhandel mit Giften eingeschränkten Großhandel mit Drogen und Pharmazeutika gilt als Zeugnis über die erfolgreich abgelegte Prüfung gemäß § 3 Abs. 1 Z 3 lit. a.
-Version since 2003-02-12
+Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039411)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

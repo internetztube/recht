@@ -16,7 +16,7 @@ Von diesem Verbot sind ausgenommen die Boote:
 - c) der Zollwache
 - d) des Rettungs- und Feuerlöschdienstes.
 Übertretungen dieses Verbotes werden gemäß § 42 des Schiffahrtsgesetzes 1997 bestraft.
-Version since 1998-05-12
+Version since 1998-05-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006580)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

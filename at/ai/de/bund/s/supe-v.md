@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 11/2025. [in force today (official)](htt
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. Gegenstand dieser Verordnung sind die Einrichtung der ELGA- und eHealth-Supporteinrichtung (§ 17 GTelG 2012), die Festlegung der von ihren einzelnen Bereichen wahrzunehmenden Aufgaben sowie nähere Regelungen für die Wahrnehmung dieser Aufgaben.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268240)
 
 ## § 2 SupE-V
 **Begriffsbestimmungen**
@@ -19,7 +19,7 @@ Version since 2025-04-01
   - c) „Mitarbeiter/innen der Widerspruchstelle“: Mitarbeiter/innen der mit den Aufgaben der Widerspruchstelle gemäß § 10 Abs. 2 betrauten Einrichtungen;
   - d) „Mitarbeiter/innen der Serviceline“: Mitarbeiter/innen der mit den Aufgaben der Serviceline gemäß § 14 Abs. 2 betrauten Einrichtungen;
 - 3. „Widerspruchsmanagement“: Beratung über Widersprüche gemäß § 15 Abs. 2 und Widerrufe gemäß § 15 Abs. 4 GTelG 2012 sowie deren Rechtsfolgen, die Zusendung der Widerspruchsformulare sowie die Auskunftserteilung über den Bearbeitungsstatus.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268241)
 
 ## § 3 SupE-V
 **2. Abschnitt**
@@ -38,14 +38,14 @@ Version since 2025-04-01
 (4) Die betroffenen Personen können ihre Rechte gemäß § 15 Abs. 2 und 4, § 16 Abs. 1 und § 24e Abs. 3 GTelG 2012 auch über das Zugangsportal (§ 23 GTelG 2012) wahrnehmen.
 (5) Die in Abs. 2 genannten Stellen der ELGA- und eHealth-Supporteinrichtung haben einander bei der Erfüllung ihrer jeweiligen Aufgaben gegenseitig zu unterstützen, wobei die eHealth-Servicestelle als Koordinationsstelle dient.
 (6) Die ELGA- und eHealth-Supporteinrichtung ist Gesundheitsdiensteanbieter gemäß § 2 Z 2 GTelG 2012, aber kein ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 GTelG 2012 und kein eImpf-Gesundheitsdiensteanbieter gemäß § 2 Z 18 GTelG 2012.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268242)
 
 ## § 4 SupE-V
 **Mitarbeiter/innen der ELGA- und eHealth-Supporteinrichtung**
 § 4. (1) Die Mitarbeiter/innen der ELGA- und eHealth-Supporteinrichtung sind zur Verschwiegenheit über alle ihnen in Ausübung ihres Berufes anvertrauten oder bekannt gewordenen Tatsachen, auch über die Beendigung ihrer Tätigkeit bei der ELGA- und eHealth-Supporteinrichtung hinaus, verpflichtet. Die Einhaltung der Verschwiegenheitspflicht ist vor Aufnahme der Tätigkeit bei der ELGA- und eHealth-Supporteinrichtung schriftlich zu bestätigen.
 (2) Die Mitarbeiter/innen der ELGA- und eHealth-Supporteinrichtung sind vor Aufnahme ihrer Tätigkeit über die innerorganisatorischen Datenschutz- und Datensicherheitsvorschriften zu informieren. Der Erhalt dieser Information ist schriftlich zu bestätigen.
 (3) Die schriftlichen Bestätigungen gemäß Abs. 1 und 2 sind dem für das Gesundheitswesen zuständigen Bundesminister oder der zuständigen Bundesministerin auf dessen oder deren Verlangen vorzulegen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268243)
 
 ## § 5 SupE-V
 **3. Abschnitt**
@@ -56,14 +56,14 @@ Version since 2025-04-01
 - 2. die Unterstützung der ELGA-Systempartner bei der Weiterentwicklung der ELGA-Teilnehmer/innenrechte und der Sicherstellung des Datenschutzes bei ELGA- und eHealth-Angelegenheiten.
 (2) Die ELGA-Ombudsstelle hat den betroffenen Personen Auskünfte binnen der in Art. 12 Abs. 3 DSGVO festgelegten Frist zu erteilen. Anfragen, die nicht von dem Aufgabenbereich der ELGA-Ombudsstelle umfasst sind, sind von dieser an die richtige Stelle im Sinne des § 6 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991 (AVG), BGBl. Nr. 51/1991, zu verweisen.
 (3) Nimmt der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die Aufgaben gemäß Abs. 1 nicht selbst wahr, so kann er oder sie zur Erfüllung dieser Aufgaben eine oder mehrere von den Ländern gemäß § 11e Krankenanstalten- und Kuranstaltengesetz (KAKuG), BGBl. Nr. 1/1957, eingerichteten Patientenvertretungen als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) heranziehen. Die zivil- und datenschutzrechtlichen Details dieser Auftragsverarbeitung sind mittels Vereinbarung gemäß Art. 17 Bundes-Verfassungsgesetz (B-VG), BGBl. Nr. 1/1930, und Art. 28 DSGVO vorzusehen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268244)
 
 ## § 6 SupE-V
 **Mitarbeiter/innen der ELGA-Ombudsstelle**
 § 6. (1) Die Mitarbeiter/innen der ELGA-Ombudsstelle dürfen auf Verlangen der betroffenen Personen für diese gemäß § 5 Abs. 3 EGovernment-Gesetz (E-GovG), BGBl. I Nr. 10/2004, vertretungsweise handeln. Die Stammzahlenregisterbehörde hat auf Antrag des Mitarbeiters/der Mitarbeiterin der ELGA-Ombudsstelle an Stelle der Stammzahl, ein bPK-GH des oder der Vertretenen zur Verfügung zu stellen.
 (2) Die Mitarbeiter/innen der ELGA-Ombudsstelle haben über einschlägige Rechtskenntnisse zu verfügen, wobei der Abschluss eines rechtswissenschaftlichen Studiums nicht vorausgesetzt wird.
 (3) Die Mitarbeiter/innen der ELGA-Ombudsstelle dürfen nur dann tätig werden, wenn sie von einer betroffenen Person für einen konkreten Fall beauftragt wurden und sie deren Identität gemäß § 8 überprüft haben.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268245)
 
 ## § 7 SupE-V
 **Koordinierungsstelle**
@@ -75,7 +75,7 @@ Version since 2025-04-01
 - 3. die Wochen- und Monatsstatistiken zu erfassen und an die Koordinierungsstelle zu übermitteln.
 (4) Die Modalitäten der Teilnahme an der Koordinierungssitzung gemäß Abs. 3 Z 2 hat die Koordinierungsstelle festzulegen.
 (5) Der Tätigkeitsbericht gemäß Abs. 2 ist den ELGA-Systempartnern sowie den gemäß § 5 Abs. 3 herangezogenen Auftragsverarbeitern zu übermitteln und auf der Website des Bundesministeriums zu veröffentlichen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268246)
 
 ## § 8 SupE-V
 **Überprüfung der Identität der betroffenen Personen**
@@ -104,7 +104,7 @@ nachzuweisen.
 (5) Die Mitarbeiter/innen der ELGA-Ombudsstelle dürfen Auskünfte über die in ELGA und in den eHealth-Angelegenheiten gespeicherten Daten nur erteilen, wenn die eindeutige Identität gemäß Abs. 2 und 3 sowie das Bestehen einer allfälligen Vertretungsbefugnis gemäß Abs. 4 im Vier-Augen-Prinzip festgestellt wurde. Aus innerorganisatorischen Gründen darf von diesem Vier-Augen-Prinzip kurzzeitig abgegangen werden. Die Gründe hiefür sind von der ELGA-Ombudsstelle zu dokumentieren.
 (6) Ist den Mitarbeiter/innen der ELGA-Ombudsstelle die Einhaltung des Vier-Augen-Prinzips gemäß Abs. 5 regelmäßig nicht möglich, so hat die die ELGA-Ombudsstelle die Überprüfung der eindeutigen Identität gemäß Abs. 2 und 3 sowie das Bestehen einer allfälligen Vertretungsbefugnis gemäß Abs. 4 mittels eines adäquaten innerorganisatorischen und schriftlich festgelegten Kontrollmechanismus die Durchführung der Identitätsfeststellungen gemäß Abs. 1 zu kontrollieren und sicherzustellen.
 (7) Über die Überprüfung der eindeutigen Identität gemäß Abs. 2 und 3 und die Durchführung eines innerorganisatorischen Kontrollmechanismus gemäß Abs. 6 hat die ELGA-Ombudsstelle schriftliche Aufzeichnungen zu führen. Diese Aufzeichnungen sind von der Koordinierungsstelle gemäß § 7 Abs. 2 Z 4 regelmäßig risikobasierten Kontrollen zu unterziehen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268247)
 
 ## § 9 SupE-V
 **4. Abschnitt**
@@ -115,7 +115,7 @@ Version since 2025-04-01
 - 3. die Unterstützung der ELGA-Systempartner bei der Weiterentwicklung der Rechte der betroffenen Personen und der Sicherstellung des Datenschutzes bei ELGA- und eHealth-Angelegenheiten
 (2) Die eHealth-Servicestelle hat den betroffenen Personen Auskünfte binnen der in Art. 12 Abs. 3 DSGVO festgelegten Frist zu erteilen, soweit in einem Materiengesetz keine kürzere Frist vorgesehen ist.
 (3) Nimmt der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin die Aufgaben gemäß Abs. 1 nicht selbst wahr, so ist er oder sie ermächtigt, zur Erfüllung dieser Aufgaben eine Gesellschaft als Auftragsverarbeiterin (Art. 4 Z 8 DSGVO) heranzuziehen, deren alleinige Eigentümerin die Republik Österreich, vertreten durch den für das Gesundheitswesen zuständigen Bundesminister oder die zuständige Bundesministerin, ist. Die Details dieser Auftragsverarbeitung sind mittels Vereinbarung Art. 28 DSGVO vorzusehen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268248)
 
 ## § 10 SupE-V
 **5. Abschnitt**
@@ -126,7 +126,7 @@ Version since 2025-04-01
 - 2. die Bearbeitung von Widerrufen gemäß § 15 Abs. 4 GTelG 2012 und
 - 3. die Unterstützung der ELGA-Systempartner bei der Verbesserung des Widerspruchverfahrens.
 (2) Zur Erfüllung der Aufgaben gemäß Abs. 1 hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin gemäß § 31d Abs. 3 ASVG den Dachverband als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) heranzuziehen. Die Details dieser Auftragsverarbeitung sind mittels Vereinbarung Art. 28 DSGVO vorzusehen. Der Dachverband nimmt die Aufgaben der Widerspruchstelle im übertragenen Wirkungsbereich wahr und ist an die Weisung des für das Gesundheitswesen zuständigen Bundesministers oder der zuständigen Bundesministerin gebunden.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268249)
 
 ## § 11 SupE-V
 **Widersprüche gegen die ELGA-Teilnahme**
@@ -157,7 +157,7 @@ Im Falle einer gesetzlichen oder bevollmächtigten Vertretung kann auf die Angab
 ihre Rechtswirkung. Die Widerspruchstelle hat den betroffenen Personen die Eintragung gemäß Abs. 2 Z 2 und Z 3 zu bestätigen.
 (6) Bei Zweifeln über die Identität einer betroffenen Person gemäß Abs. 2 sind die Bestimmungen des AVG anzuwenden. Zur Überprüfung der Identität sind gemäß § 17 E-GovG die Angaben zu verwenden, die in den nach den Regeln der Amtshilfe (Art. 22 B-VG) zur Verfügung stehenden Registern enthalten sind.
 (7) Erklärungen, die nicht zu einer Eintragung eines Widerspruchs gegen die Teilnahme an ELGA durch die Widerspruchstelle führen, sind mittels Bescheid abzuweisen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268250)
 
 ## § 12 SupE-V
 **Widerrufe von Widersprüchen gegen die ELGA-Teilnahme**
@@ -176,13 +176,13 @@ Im Falle einer gesetzlichen oder bevollmächtigten Vertretung kann auf die Angab
 - 2. gemäß Abs. 1 Z 2 und 3 durch Übermittlung des Widerspruchsformulars an die Widerspruchstelle eingebracht wurden, entfalten durch Eintragung des Widerrufs des Widerspruchs gegen die Teilnahme an ELGA durch die Widerspruchstelle
 ihre Rechtswirkung. Die Widerspruchstelle hat den betroffenen Personen die Eintragung gemäß Abs. 2 Z 2 und Z 3 zu bestätigen.
 (5) § 11 Abs. 6 und 7 findet auch bei der Eintragung von Widerrufen von Widersprüchen gegen die Teilnahme an ELGA Anwendung.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268251)
 
 ## § 13 SupE-V
 **Mitarbeiter/innen der Widerspruchstelle**
 § 13. (1) Die Mitarbeiter/innen der Widerspruchstelle dürfen nur tätig werden, wenn ihre eindeutige Identität (§ 2 Z 2 E-GovG) festgestellt wurde.
 (2) Die Mitarbeiter/innen der Widerspruchstelle haben keinen Zugriff auf die ELGA-Gesundheitsdaten der betroffenen Personen. Der Dachverband hat dies durch organisatorische und technische Maßnahmen sicherzustellen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268252)
 
 ## § 14 SupE-V
 **6. Abschnitt**
@@ -194,14 +194,14 @@ Version since 2025-04-01
 - 4. die Unterstützung von ELGA-Gesundheitsdiensteanbietern bei technischen Fragen im Zusammenhang mit ELGA.
 (2) Zur Erfüllung der Aufgaben gemäß Abs. 1 hat der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin gemäß § 31d Abs. 3 ASVG den Dachverband als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) heranzuziehen. Die Details dieser Auftragsverarbeitung sind mittels Vereinbarung Art. 28 DSGVO vorzusehen. Der Dachverband nimmt die Aufgaben der Serviceline im übertragenen Wirkungsbereich wahr und ist an die Weisung des für das Gesundheitswesen zuständigen Bundesministers oder die zuständige Bundesministerin gebunden.
 (3) Die Mitarbeiter/innen der Serviceline haben keinen Zugriff auf die ELGA-Gesundheitsdaten der betroffenen Personen. Der Dachverband hat dies durch organisatorische und technische Maßnahmen sicherzustellen.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268253)
 
 ## § 15 SupE-V
 **7. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 15. Diese Verordnung tritt mit 1. April 2025 in Kraft.
-Version since 2025-04-01
+Version since 2025-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268254)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

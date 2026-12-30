@@ -4,6 +4,8 @@ short: "Übergang der Zivil- und Strafsachen bei Auflassung von Bezirksgerichten
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 67/1972"
 source_id: "10000503"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000503"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

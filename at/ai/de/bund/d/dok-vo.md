@@ -7,7 +7,7 @@ Ordinance, first published BGBl. Nr. 478/1996. [in force today (official)](https
 § 1. (1) Das Sicherheits- und Gesundheitsschutzdokument im Sinne des § 5 ASchG ist übersichtlich zu gestalten. Gleichartige Arbeitsplätze oder Arbeitsvorgänge oder Gefahrenbereiche können zusammengefaßt dokumentiert werden. Die für eine Arbeitsstätte erstellten Sicherheits- und Gesundheitsschutzdokumente sind möglichst einheitlich zu gestalten.
 (2) Die Dokumentation kann auch in graphischer Form erfolgen, soweit dies zweckmäßig ist, insbesondere durch Verwendung von Symbolen, Plänen, Layouts, und Skizzen.
 (3) Die Dokumentation kann auch automationsunterstützt erfolgen. Es muß gewährleistet sein, daß alle Berechtigten Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten haben. Ist der ausreichende Zugang nicht auf andere Weise gewährleistet, muß ein Ausdruck der Sicherheits- und Gesundheitsschutzdokumente zur Einsichtnahme aufliegen.
-Version since 1996-09-11
+Version since 1996-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112161)
 
 ## § 2 DOK-VO
 **Inhalt**
@@ -32,7 +32,7 @@ gegebenenfalls Wartungspläne für Arbeitsmittel;
 (4) Die in Abs. 3 angeführten Unterlagen können auch gesondert geführt werden. In diesem Fall muß das Sicherheits- und Gesundheitsschutzdokument einen Verweis auf diese Unterlagen enthalten.
 (5) Werden in dem Bereich, auf den sich das Sicherheits- und Gesundheitsschutzdokument bezieht, gefährliche Arbeitsstoffe verwendet, für die Grenzwerte im Sinne des § 45 ASchG gelten, sind im Dokument auch die zur Anwendung kommenden MAK-Werte oder TRK-Werte anzuführen.
 (6) Werden bei der Festlegung von Maßnahmen zur Gefahrenverhütung ÖNORMEN, harmonisierte europäische Normen (EN oder ÖNORM EN), ÖVE-Vorschriften, Unfallverhütungsvorschriften, Technische Richtlinien oder sonstige anerkannte Regeln der Technik zugrundegelegt, sind diese im Sicherheits- und Gesundheitsschutzdokument anzuführen.
-Version since 1996-09-11
+Version since 1996-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112162)
 Decisions (3 of 3):
 - [VwGH Ra 2016/02/0245](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2017/04/JWT_2016020245_20170407L00.md) 2017-04-07: Verantwortung für Handeln anderer Personen Besondere Rechtsgebiete Arbeitsrecht Arbeiterschutz | cites: Das Verwaltungsgericht verwies sodann auf § 5 Abs. 1 VStG und führte dazu weiters aus, da zum Tatbestand der Verwaltungsübertretung nach § 130 Abs. 1 Z 7 i.V.m. § 5 ASchG i. V.m. § 2 Abs. 3 Z 1 DOK-VO weder der Eintritt eines Schadens noch einer Gefahr gehöre, und über das Verschulden in der betreffenden Verwaltungsvorschrift keine Bestimmung enthalten sei, handle es sich um ein Ungehorsamsdelikt im Sinne des § 5 Abs. 1 VStG. Bei Ungehorsamsdelikten habe d …
 - [VwGH 2009/02/0014](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2010/09/JWT_2009020014_20100924X00.md) 2010-09-24: Die zum Kontrollzeitpunkt im Pflegeheim verwendete "Check-Liste" entspreche nicht im Mindesten den inhaltlichen Erfordernissen des § 2 DOK-VO, insbesondere fehlten eine arbeitsplatzbezogene Ermittlung der festgestellten Gefahren sowie die dazu vorgesehenen Maßnahmen zur Gefahrenverhütung.
@@ -41,24 +41,24 @@ Decisions (3 of 3):
 
 ## § 2a DOK-VO
 § 2a. Die Sicherheits- und Gesundheitsschutzdokumente für Arbeitsstätten, in denen nicht mehr als zehn Arbeitnehmer/innen regelmäßig beschäftigt werden und in denen keine Gefahren bestehen, für die Schutzmaßnahmen festzulegen sind, können entsprechend der Anlage zu dieser Verordnung gestaltet werden.
-Version since 1997-01-01 (BGBl. II Nr. 53/1997)
+Version since 1997-01-01 (BGBl. II Nr. 53/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113657)
 
 ## § 3 DOK-VO
 **Überprüfung und Anpassung**
 § 3. (1) Bei einer Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren oder der Maßnahmen zur Gefahrenverhütung im Sinne des § 4 Abs. 4 und 5 ASchG muß auch eine Anpassung des Sicherheits- und Gesundheitsschutzdokumentes erfolgen.
 (2) Aus dem Sicherheits- und Gesundheitsschutzdokument muß sich ergeben, wer die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren vorgenommen hat, wann sie erfolgt ist und auf welchen Bereich sie sich bezieht.
-Version since 1996-09-11
+Version since 1996-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112163)
 
 ## § 4 DOK-VO
 **Zuständige Personen**
 § 4. Aus dem Sicherheits- und Gesundheitsschutzdokument muß sich ergeben, welche Personen innerbetrieblich für Fragen der Sicherheit und des Gesundheitsschutzes zuständig sind, oder welche innerbetriebliche Stelle nähere Auskünfte über Personen und Dienste mit besonderen Aufgaben auf diesem Gebiet erteilt.
-Version since 1996-09-11
+Version since 1996-09-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12112164)
 
 ## § 5 DOK-VO
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2a in der Fassung der Verordnung BGBl. II Nr. 53 tritt mit 1. Jänner 1997 in Kraft.
-Version since 1997-02-21 (BGBl. II Nr. 53/1997)
+Version since 1997-02-21 (BGBl. II Nr. 53/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113658)
 
 ## Anl. 1 DOK-VO
 **Anlage**
@@ -70,7 +70,7 @@ Version since 1997-02-21 (BGBl. II Nr. 53/1997)
 Bei der Gefahrenermittlung und -beurteilung (§ 4 ASchG) wurden keine Gefährdungen von Arbeitnehmern festgestellt, für die Schutzmaßnahmen festzulegen wären.
 | Ermittlung durchgeführt von: |
 | Datum, Unterschrift: |
-Version since 1997-02-21 (BGBl. II Nr. 53/1997)
+Version since 1997-02-21 (BGBl. II Nr. 53/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12113659)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 462/2008. [in force today (official)](ht
 - 4. Mittel gemäß §17 Abs.5a BHG;
 - 5. Ausgaben, die zu einer gemäß §17a BHG flexibilisierten Organisationseinheit gehören;
 - 6. Mehrausgaben in der vom Bundesminister für Finanzen gemäß §41 Abs.6 Z6 BHG genehmigten Höhe.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103061)
 
 ## § 2 Rücklagen-Verordnung
 **Rücklagenarten**
@@ -29,14 +29,14 @@ Version since 2009-01-01
 (5) Durch Zahlungen nicht in Anspruch genommene zweckgebundene Einnahmen (§17 Abs.5 BHG) sind im jeweiligen Finanzjahr im Sinne von §38 Abs.1 BHG zu verwenden und erhöhen die Rücklagen, wobei die Zweckbestimmung erhalten bleibt.
 (6) Ergeben sich im laufenden Finanzjahr tatsächliche Mehreinnahmen, die auf Grund bundesfinanzgesetzlicher Ermächtigungen für Mehrausgaben herangezogen werden dürfen, so sind diese Mehreinnahmen den Rücklagen gleichzuhalten, wobei die nicht voranschlagswirksame Rücklagenermittlung schon vor Ende des Finanzjahres erfolgen kann. Durch Zahlung nicht in Anspruch genommene Mehreinnahmen sind im jeweiligen Finanzjahr im Sinne von §38 Abs.1 BHG zu verwenden und erhöhen die Rücklage gemäß Abs.2.
 (7) Durch Zahlung nicht in Anspruch genommene Geldmittel, die aufgrund spezieller Rechtsvorschriften auf Sonderkonten des Bundes veranlagt werden, sind innerhalb der jeweiligen Rücklage (Abs.1) jedenfalls gesondert zu erfassen und auszuweisen. Die Zweckbestimmung bleibt erhalten.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103062)
 
 ## § 3 Rücklagen-Verordnung
 **Rücklagenermittlung**
 §3. (1) Die Reihenfolge der Ermittlung ist so vorzunehmen, dass zuerst die Rücklagen gemäß §2 Abs.1 Z2 bis 5 festzustellen sind und dann die Rücklage der jeweiligen Untergliederung.
 (2) Die Ermittlung der Rücklagen darf nach Maßgabe des §53 BHG bis zum 30.Jänner des folgenden Finanzjahres vorgenommen werden.
 (3) Die Ermittlung gemäß Abs.1und 2 entfällt, wenn das haushaltsleitende Organ gegenüber dem Bundesminister für Finanzen schriftlich darauf verzichtet.
-Version since 2010-12-03 (BGBl. II Nr. 388/2010)
+Version since 2010-12-03 (BGBl. II Nr. 388/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123045)
 
 ## § 4 Rücklagen-Verordnung
 **Rücklagennachweis**
@@ -48,12 +48,12 @@ Version since 2010-12-03 (BGBl. II Nr. 388/2010)
 - 3 für EU-Einnahmen-Rücklage;
 - 4 für zweckgebundene Einnahmen-Rücklage;
 - 5 für Flexibilisierungs-Rücklage.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103064)
 
 ## § 5 Rücklagen-Verordnung
 **Verständigung vom Rücklagenstand**
 §5. Die Rücklagen sind vom Bundesminister für Finanzen nach Arten (§2 Abs.1) und innerhalb dieser in der jeweiligen Detailgliederung auszuweisen. Darüber hinaus sind für jede Rücklageart der bis zum 30.Jänner des folgenden Finanzjahres ermittelte Stand sowie der Stand des Vorjahres und die Veränderung zum Vorjahr auszuweisen. Der Bundesminister für Finanzen hat diesen Ausweis jeweils unverzüglich den haushaltsleitenden Organen und dem Rechnungshof - diesem nur, soweit ihm dieser Ausweis nicht ohnedies bereits unmittelbar im Wege automatisierter Verfahren zugänglich ist - zu übermitteln.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103065)
 
 ## § 6 Rücklagen-Verordnung
 **Rücklagenverwendung**
@@ -61,13 +61,13 @@ Version since 2009-01-01
 (2) Die Inanspruchnahme der Rücklagen gemäß §2 Abs.7 hat voranschlagswirksam zu erfolgen. Alle übrigen Mehrausgaben, die durch die Verwendung von Rücklagen getätigt werden, sind durch Mehreinnahmen aus Kreditoperationen zu bedecken.
 (3) Die haushaltsleitenden Organe können die gemäß §2 ermittelten und einer Untergliederung ihres Zuständigkeitsbereiches zugeordneten Rücklagen bei gleichzeitiger Reduzierung des entsprechenden Rücklagenstandes – soweit es sich um Rücklagen gemäß §2 Abs.1 Z 2 bis 5 handelt unter Beibehaltung ihres Verwendungszweckes – in der selben Untergliederung als Ausgaben im allgemeinen Haushalt gemäß § 16 Abs.1 BHG veranschlagen; dabei ist §6 Abs.1 dritter Satz sinngemäß anzuwenden.
 (4) Die haushaltsleitenden Organe können schriftlich gegenüber dem Bundesminister für Finanzen auf die in Abs.1 und 3 vorgesehene Verwendung von Rücklagen verzichten; in diesem Fall ist der Rücklagenstand durch den Bundesminister für Finanzen entsprechend zu vermindern und §6 Abs.1 dritter Satz sinngemäß anzuwenden.
-Version since 2010-12-03 (BGBl. II Nr. 388/2010)
+Version since 2010-12-03 (BGBl. II Nr. 388/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123046)
 
 ## § 7 Rücklagen-Verordnung
 **Inkrafttreten**
 §7. (1) Diese Verordnung tritt am 1.Jänner 2009 in Kraft und ist erstmals bei der Ermittlung der Rücklagen für das Finanzjahr 2009 anzuwenden.
 (2) §3 Abs.3 sowie §6 Abs.3 und 4 jeweils in der Fassung der Verordnung BGBl. II Nr. 388/2010 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
-Version since 2010-12-03 (BGBl. II Nr. 388/2010)
+Version since 2010-12-03 (BGBl. II Nr. 388/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40123047)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,22 +6,22 @@ Ordinance, first published BGBl. II Nr. 498/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der Auswirkungen auf die tatsächliche Gleichstellung von Frauen und Männern im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben für die vereinfachte und die vertiefende Abschätzung der Auswirkungen von Regelungsvorhaben und Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145837)
 
 ## § 2 WFA-GlstV
 **Vereinfachte Abschätzung**
 § 2. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben in Anlage 1 zu prüfen, ob die Wirkungsdimension der tatsächlichen Gleichstellung von Frauen und Männern voraussichtlich wesentlich betroffen ist. Dafür sind die entsprechenden Wesentlichkeitskriterien der WFA-Grundsatzverordnung (WFA-GV) heranzuziehen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145838)
 
 ## § 3 WFA-GlstV
 **Vertiefende Abschätzung**
 § 3. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen Auswirkungen auf die tatsächliche Gleichstellung von Frauen und Männern nach den Vorgaben in Anlage 2 genauer zu prüfen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145839)
 
 ## § 4 WFA-GlstV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145840)
 
 ## Anl. 1 WFA-GlstV
 **Anlage 1 zu § 2**
@@ -34,7 +34,7 @@ Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Öffentliche Einnahmen | 4. Auswirkungen auf öffentliche Einnahmen (Steuern, Abgaben, Gebühren)? |
 | Entscheidungsprozesse und –gremien | 5. Auswirkungen auf die Teilhabe an Entscheidungsprozessen oder die Zusammensetzung von Entscheidungsgremien? |
 | Körperliche und seelische Gesundheit | 6. Auswirkungen auf die körperliche oder seelische Gesundheit von Frauen und Männern (z.B. Schutz vor Gewalt)? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145841)
 
 ## Anl. 2 WFA-GlstV
 **Anlage 2 zu § 3**
@@ -71,7 +71,7 @@ Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Hat die Regelung/das Vorhaben Auswirkungen | Vertiefende Fragen |
 | 6.1. auf die körperliche und seelische Gesundheit | 6.1.a. Anzahl der Betroffenen |
 | von Frauen und Männern? | 6.1.b. Auswirkungen auf betroffene Bereiche; |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145842)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. Nr. 39/1995. [in force today (official)](https:
 ## § 1 VO-Abfindung
 **Abfindungsmenge**
 § 1. Abfindungsmenge ist die Alkoholmenge, die bei der Herstellung von Alkohol unter Abfindung der Alkoholsteuer unterliegt. Die Abfindungsmenge ist nach den Alkoholausbeuten für 100 Liter zur Destillation der in den §§ 2 und 3 genannten aufbereiteten alkoholbildenden Stoffe oder 100 kg des in § 4 genannten Getreides zu ermitteln. Von der in einer Abfindungsanmeldung insgesamt ermittelten Alkoholausbeute sind Mengen, die gemäß § 4 Abs. 2 Z 5 in Verbindung mit § 70 Abs. 1 des Alkoholsteuergesetzes, dem Abfindungsberechtigten als Hausbrand steuerfrei zustehen, vor Berechnung der Steuer abzuziehen.
-Version since 2006-08-25 (BGBl. II Nr. 319/2006)
+Version since 2006-08-25 (BGBl. II Nr. 319/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081595)
 
 ## § 2 VO-Abfindung
 § 2. Unbeschadet der für Probebetriebe gemäß § 69 Abs. 3 des Alkoholsteuergesetzes, BGBl. Nr. 703/1994, und in § 3 vorgesehenen Regelungen, gelten für 100 Liter zur Destillation aufbereitete alkoholbildende Stoffe und Obstweine folgende Ausbeuten:
@@ -29,18 +29,18 @@ l A
 - 17. Halmrüben 2
 - 18. nicht selbstgewonnene Äpfel, Birnen und nicht selbstgewonnenes sonstiges Kernobst 3,6 l A.
 Der Ausbeutesatz für zugekauftes Kernobst nach Z 18 findet bei jenen Abfindungsberechtigten Anwendung, die gemäß § 111 Abs. 1 und 2 Alkoholsteuergesetz zur Herstellung von 300 l A und zum Zukauf von alkoholbildenden Stoffen berechtigt sind.
-Version since 2006-08-25 (BGBl. II Nr. 319/2006)
+Version since 2006-08-25 (BGBl. II Nr. 319/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081597)
 Decisions (1 of 1):
 - [VwGH 2008/16/0168](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/12/JWT_2008160168_20111222X00.md) 2011-12-22: Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: Mit Bescheid vom 16. Jänner 2008 wies das beschwerdeführende Zollamt diesen Antrag u.a. mit der Begründung ab, in § 58 AlkStG iVm § 2 VO-Abfindung seien die selbstgewonnenen alkoholbildenden Stoffe, welche unter Abfindung zur Herstellung von Alkohol verwendet werden dürften, angeführt.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VO-Abfindung%20%C2%A72)
 
 ## § 3 VO-Abfindung
 § 3. Abweichend von § 2 Z 11 und 12 gilt für 100 Liter Obstwein als Alkoholausbeute der durch eine Untersuchungsanstalt nachweislich festgestellte Alkoholgehalt (Volumenkonzentration in Prozent) einer repräsentativen Probe des zur Destillation bestimmten Stoffes, vermindert, soweit dadurch die Ausbeute nach § 2 für den maßgeblichen alkoholbildenden Stoff nicht unterschritten wird, höchstens um zwei.
-Version since 1996-05-01 (BGBl. Nr. 115/1996)
+Version since 1996-05-01 (BGBl. Nr. 115/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054884)
 
 ## § 4 VO-Abfindung
 § 4. Für 100 kg Getreide gilt eine Ausbeute von 24 l A. Die zur Verzuckerung der Maische bestimmten Zusätze sind wie Getreide zu berücksichtigen.
-Version since 1998-07-01 (BGBl. II Nr. 172/1998)
+Version since 1998-07-01 (BGBl. II Nr. 172/1998), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12057092)
 
 ## § 5 VO-Abfindung
 **Brenndauer, Brennfrist**
@@ -49,7 +49,7 @@ Version since 1998-07-01 (BGBl. II Nr. 172/1998)
 (3) Die Brenndauer ist auf eine Folge von Tagen gleichmäßig zu verteilen. Gleichmäßig bedeutet, dass Brennbeginn und Brennende jeweils gleichlautend sein müssen. Abweichungen von dieser Regelung sind grundsätzlich nur am ersten und letzten Tag der Brenndauer zulässig. Die Brennfrist wird vom Abfindungsberechtigten selbst festgelegt. Unterbrechungen der Brenndauer an Sonn- und gesetzlichen Feiertagen sind ohne Begründung möglich. Darüber hinaus gehende Unterbrechungen der Brenndauer sowie Abweichungen von der Gleichmäßigkeit der Brennfrist sind nur bei ausreichender Begründung durch den Abfindungsberechtigten und mit Zustimmung des Zollamtes Österreich zulässig und dürfen innerhalb der Brenndauer nicht mehr als einen Kalendertag betreffen.
 (4) Der frühestmögliche Brennbeginn bei der Anmeldung der Alkoholherstellung im elektronischen Weg über FinanzOnline (elektronische Abfindungsanmeldung) ist 5 Stunden nachdem das Zollamt Österreich innerhalb der Öffnungszeiten von der Anmeldung Kenntnis erlangt hat.
 (5) Als Öffnungszeit gilt von Montag bis Freitag, ausgenommen Feiertage, die Zeit zwischen 8 und 14 Uhr.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228972)
 Decisions (1 of 1):
 - [VwGH 2001/17/0141](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2001170141_20050908X00.md) 2005-09-08 [before current version]: freie Beweiswürdigung Beweiswürdigung antizipative vorweggenommene | cites: Nach § 66 leg. cit. in Verbindung mit §§ 5 bis 7 VO-Abfindung sind beim Brennvorgang die von der Behörde festgesetzten Brennfristen einzuhalten.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VO-Abfindung%20%C2%A75)
@@ -61,7 +61,7 @@ Decisions (1 of 1):
 (4) Mit einer Anmeldung zur Alkoholherstellung kann jeweils nur eine Herstellungsverfahrensart angemeldet werden. Eine Aufschlüsselung der Brenndauer in Roh- und Feinbrand ist nicht erforderlich.
 (5) Die Herstellung des Alkohols aus den in der Anmeldung zur Alkoholherstellung angegebenen Rohstoffen darf nur innerhalb der zugelassenen Brenndauer erfolgen.
 (6) Innerhalb der in einer Anmeldung zur Alkoholherstellung festgelegten Brenndauer darf der Abfindungsberechtigte weder weitere Brennverfahren durchführen noch weitere Brenngeräte verwenden.
-Version since 2006-07-01 (BGBl. II Nr. 319/2006)
+Version since 2006-07-01 (BGBl. II Nr. 319/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081601)
 
 ## § 8 VO-Abfindung
 § 8. Für kleine Maischemengen wird eine Mindestbrenndauer unter Berücksichtigung von zwei Abtrieben vorgesehen, welche für einfache Brenngeräte mit einem
@@ -69,11 +69,11 @@ Version since 2006-07-01 (BGBl. II Nr. 319/2006)
 | bis 60 l | 6 Stunden, |
 | bis 80 l | 7 Stunden |
 | und über 80 l | 8 Stunden beträgt. |
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054312)
 
 ## § 9 VO-Abfindung
 § 9. Werden von Abfindungsberechtigten Maischen aus Stoffen angemeldet, die nicht gemischt verarbeitet werden, kann für die zweite und jede weitere Maische die Brenndauer um zwei Stunden verlängert werden.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054313)
 
 ## § 11 VO-Abfindung
 § 11. (1) Die Abfindungsanmeldung besteht aus
@@ -88,7 +88,7 @@ Version since 1995-01-01
 - 1. elektronisch über FinanzOnline (elektronische Abfindungsanmeldung) oder
 - 2. mit Vordruck VSt3 (Grunddaten) und VSt4 (Anmeldung zur Alkoholherstellung) im Postwege oder persönlich.
 (4) Der in der Anmeldung zur Alkoholherstellung errechnete Steuerbetrag wird dem Abfindungsberechtigten bei unbarer Zahlung in Form eines Tagesauszuges bekanntgegeben. Der dem Tagesauszug angeschlossene Erlagschein ist zur Zahlung bestimmt.
-Version since 2006-07-01 (BGBl. II Nr. 319/2006)
+Version since 2006-07-01 (BGBl. II Nr. 319/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081603)
 
 ## § 12 VO-Abfindung
 § 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
@@ -97,7 +97,7 @@ Version since 2006-07-01 (BGBl. II Nr. 319/2006)
 (4) § 2 Z 18, § 4 erster Satz und § 12 Abs. 4 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1998 treten mit 1. Juli 1998 in Kraft.
 (5) Die § 5, § 6 und § 11 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 319/2006 treten mit 1. Juli 2006 in Kraft.
 (6) § 5 in der Fassung der Verordnung BGBl. II Nr. 579/2020 tritt mit 1. Jänner 2021 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228973)
 
 ## Anl. 1 VO-Abfindung
 **Anlage zu § 6 der VO-Abfindung**
@@ -123,7 +123,7 @@ Version since 2020-12-19 (BGBl. II Nr. 579/2020)
 | 150 | 3,7 | 2,3 |
 Bruchteile einer Stunde sind auf volle Stunden aufzurunden!
 Unabhängig von der Art des Brennverfahrens ist bei Brenngeräten mit Verstärkungsanlagen (§ 59 Abs. 5 Z 7 AlkStG) die Konstante B anzuwenden.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228974)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

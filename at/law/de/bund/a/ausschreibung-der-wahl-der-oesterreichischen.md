@@ -4,6 +4,8 @@ short: "Ausschreibung der Wahl der österreichischen Mitglieder des Europäische
 type: "verordnungen"
 first_published: "BGBl. II Nr. 72/2024"
 source_id: "20012546"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012546"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

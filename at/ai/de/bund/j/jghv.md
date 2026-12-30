@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 136/2022. [in force today (official)](ht
 - 2. Krisenintervention (§ 48 Z 3 JGG),
 - 3. Haftentscheidungshilfe (§ 48 Z 4 JGG) sowie
 - 4. Äußerungen über die Zweckmäßigkeit einer Sozialnetzkonferenz und Teilnahme an solchen (§ 35a JGG).
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243354)
 
 ## § 2 JGHV
 **Standorte**
@@ -32,7 +32,7 @@ Version since 2022-04-01
 - 16. Innsbruck,
 - 17. Wörgl und
 - 18. Feldkirch.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243355)
 
 ## § 3 JGHV
 **Unterstützte Staatsanwaltschaften, Landes- und Bezirksgerichte**
@@ -54,12 +54,12 @@ Version since 2022-04-01
 (16) Die Jugendgerichtshilfe am Standort Innsbruck unterstützt die Staatsanwaltschaft Innsbruck, das Landesgericht Innsbruck sowie die Bezirksgerichte Hall (in Tirol), Imst, Innsbruck, Landeck, Reutte, Silz und Telfs.
 (17) Die Jugendgerichtshilfe am Standort Wörgl unterstützt die Staatsanwaltschaft Innsbruck, das Landesgericht Innsbruck sowie die die Bezirksgerichte Kitzbühel, Kufstein, Lienz, Rattenberg, Schwaz und Zell am Ziller.
 (18) Die Jugendgerichtshilfe am Standort Feldkirch unterstützt die Staatsanwaltschaft Feldkirch, das Landesgericht Feldkirch sowie die Bezirksgerichte Bezau, Bludenz, Bregenz, Dornbirn und Feldkirch.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243356)
 
 ## § 4 JGHV
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-04-01
+Version since 2022-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243357)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

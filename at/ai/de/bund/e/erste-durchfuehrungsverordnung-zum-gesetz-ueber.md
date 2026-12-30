@@ -9,12 +9,12 @@ Ordinance, first published dRGBl. I S 177/1935. [in force today (official)](http
 **§ 1**
 (1) In der Regel ist für jeden Stadt- und jeden Landkreis am Sitze der unteren Verwaltungsbehörde ein Gesundheitsamt einzurichten.
 (2) Ausnahmen bestimmt die oberste Landesbehörde im Einvernehmen mit dem Reichsminister des Innern.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129464)
 
 ## § 2 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 2**
 (Anm.: Abs. 1 und 2 gegenstandslos)
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129465)
 
 ## § 3 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 3**
@@ -22,7 +22,7 @@ Version since 1938-12-01
 (2) Gehören zu dem Bezirk des Gesundheitsamts mehrere Kreise oder größere kreisangehörige Gemeinden, so ist die Einrichtung von Nebenstellen des Gesundheitsamts zulässig.
 (3) Die Einrichtung von Bezirksstellen und Nebenstellen bedarf der Genehmigung, die von der obersten Landesbehörde oder der von ihr bestimmten Behörde erteilt wird.
 (Anm.: Abs. 4 gegenstandslos)
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129466)
 
 ## § 4 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Aufgabengebiet der Gesundheitsämter**
@@ -40,44 +40,44 @@ Version since 1938-12-01
 (12) Den Kampf gegen die Rauschgiftsucht, besonders gegen den Alkoholmißbrauch, hat das Gesundheitsamt dadurch zu unterstützen, daß es den Verbänden, die sich mit der Fürsorge für Süchtige befassen, die ärztlich-wissenschaftlichen Grundlagen für ihre Fürsorgemaßnahmen gibt.
 (13) Die Einrichtung und Unterhaltung von Fürsorge- und Beratungsstellen auf den im § 3 Abs. 1 Nr. I des Gesetzes unter f angegebenen Fürsorgegebieten gehört zu den Aufgaben des Gesundheitsamts, wenn bei diesen Stellen der Schwerpunkt der Tätigkeit in der ärztlichen Beratung und Untersuchung liegt. Mit anderen Fürsorge- oder Beratungsstellen hat das Gesundheitsamt eng zusammenzuarbeiten.
 (14) Wo es die örtlichen Verhältnisse erfordern, können für ein einzelnes Gesundheitsgebiet einem Gesundheitsamt die ärztlichen Aufgaben mehrerer Gesundheitsämter übertragen werden. Für die Übertragung ist die gemeinsame Aufsichtsbehörde zuständig. Mit ihrer Genehmigung können auch Fürsorge- und Beratungsstellen für mehrere Gesundheitsämter gemeinschaftlich eingerichtet und unterhalten werden.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129467)
 
 ## § 5 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 5**
 Zur Förderung der Körperpflege und Leibesübungen (§ 3 Abs. 1 Nr. II des Gesetzes) hat das Gesundheitsamt durch ärztlichen Rat mitzuwirken, wie gesundheitliche Schädigungen der dabei Beteiligten vermieden werden können; gegebenenfalls sind von ihm Veranstaltungen auf den bezeichneten Gebieten ärztlich zu überwachen.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129468)
 
 ## § 6 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 6**
 In größeren Gesundheitsämtern kann die Bearbeitung einzelner Aufgabengebiete, z. B. die der ärztlichen Mitwirkung bei Maßnahmen zur Förderung der Körperpflege und Leibesübungen, besonders zusammengefaßt werden.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129469)
 
 ## § 7 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 7**
 (Anm.: Abs. 1 und 2 gegenstandslos)
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129470)
 
 ## § 8 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 8**
 Zu den Anstalten und Einrichtungen, die nach § 3 Abs. 3 des Gesetzes in der Verwaltung der bisherigen Träger verbleiben, gehören auch Medizinal- und bakteriologische Untersuchungsstellen sowie Lebensmitteluntersuchungsstellen.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129471)
 
 ## § 9 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 9**
 Auf der durch § 3 des Gesetzes den Gesundheitsämtern übertragenen Gebieten haben sich kreisangehörige Gemeinden (Gemeindeverbände) jeder eigenen Tätigkeit zu enthalten.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129472)
 
 ## § 10 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 10**
 Die Durchführung der nach § 3 des Gesetzes den Gesundheitsämtern obliegenden Aufgaben wird in der Dienstordnung (§ 2 des Gesetzes) näher geregelt.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129473)
 
 ## § 11 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Besetzung der Gesundheitsämter mit Ärzten**
 **§ 11**
 (1) Beamtete Ärzte sind der Amtsarzt als Leiter des Gesundheitsamts und die neben ihm beim Gesundheitsamt als Beamte im Haupt- oder Nebenamt angestellten Ärzte.
 (2) Hilfsärzte sind die beim Gesundheitsamt auf Grund eines Dienstvertrages als voll oder teilweise beschäftigte Angestellte tätigen Ärzte.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129474)
 
 ## § 12 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 12**
@@ -88,25 +88,25 @@ Version since 1938-12-01
 - 3. das Bestehen der staatsärztlichen Prüfung; bis zum Erlaß einer für das Deutsche Reich ergehenden Prüfungsordnung gelten die vom Reichsminister des Innern anerkannten Prüfungsordnungen der Länder und die Bestimmungen der Länder über die gegenseitige Anerkennung staatsärztlicher Prüfungen,
 - 4. die Ausübung einer fünfjährigen praktischen Tätigkeit als Arzt nach Erlangung der ärztlichen Bestallung; der Reichsminister des Innern kann ausnahmsweise eine kürzere selbständige Tätigkeit als praktischer Arzt für ausreichend erklären und eine nicht als selbständiger Arzt verbrachte ärztliche Tätigkeit auf den fünfjährigen Zeitraum anrechnen.
 (3) Ärzte, die bisher ein kommunales Gesundheitsamt geleitet haben und nicht dem Erfordernis der Nr. 3 genügen, können als Amtsarzt in den Staatsdienst übernommen werden (§ 5 Abs. 3 des Gesetzes), wenn sie sich mindestens fünf Jahre als leitender Arzt eines Gesundheitsamts bewährt haben. Darüber, ob diese Voraussetzung im Einzelfall vorliegt, entscheidet der Reichsminister des Innern.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129475)
 
 ## § 13 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 13**
 (1) Die Vertretung des Amtsarztes ist durch einen Arzt zu sichern, der in der Regel beamteter Arzt sein muß.
 (2) Wird der Stellvertreter als beamteter Arzt angestellt, ohne daß er die staatsärztliche Prüfung abgelegt hat, so soll er diese innerhalb eines Jahres nach seiner Anstellung im Gesundheitsamt ablegen. Der Reichsminister des Innern kann während einer Übergangszeit von drei Jahren nach dem Inkrafttreten des Gesetzes Erleichterungen hinsichtlich einzelner Bedingungen der Prüfung gewähren.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129476)
 
 ## § 14 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 14**
 (1) Inwieweit ein Gesundheitsamt neben dem Amtsarzt und seinem Stellvertreter mit beamteten Ärzten oder Hilfsärzten zu besetzen ist, richtet sich nach der Größe und der Bevölkerungszahl seines Bezirks. Auch die Hilfsärzte müssen deutsche Reichsangehörige sein. Falls beamtete Ärzte oder Hilfsärzte die staatsärztliche Prüfung ablegen, gilt § 13 Abs. 2 Satz 2 entsprechend.
 (2) Die in einem staatlichen Gesundheitsamt tätigen Hilfsärzte werden von der obersten Landesbehörde oder der von ihr bestimmten Behörde angestellt.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129477)
 
 ## § 15 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Besetzung der Gesundheitsämter mit Hilfskräften**
 **§ 15**
 Art und Umfang der bei einem Gesundheitsamt anzustellenden Hilfskräfte (Gesundheitsaufseher, Gesundheitspflegerinnen, technische Assistentinnen, Schwestern und Helferinnen sowie Bürokräfte) richten sich jeweils nach dem Bedürfnis. Die bei Fürsorge- oder Beratungsstellen des Gesundheitsamts tätigen Gesundheitspflegerinnen können vom Gesundheitsamt dem Kreise zur Erledigung bestimmter Aufgaben, wie z. B. beim Wohlfahrts- oder Jugendamt, zur Verfügung gestellt werden.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129478)
 
 ## § 16 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Ausstattung der Gesundheitsämter mit Räumen und Einrichtungsgegenständen**
@@ -114,20 +114,20 @@ Version since 1938-12-01
 (1) Für jedes Gesundheitsamt sollen mindestens ein Dienstzimmer für den Amtsarzt, ein Warteraum und ein Zimmer für die Gesundheitspflegerin und die Schreibhilfe vorhanden sein.
 (2) Staatliche Gesundheitsämter sind möglichst in Gebäuden des Landes oder sonst in denen einer Kommunalverwaltung, kommunale Gesundheitsämter in Gebäuden des Kreises unterzubringen.
 (3) Das Gesundheitsamt muß über die für die ärztliche Untersuchung und seinen Betrieb erforderlichen Einrichtungen verfügen.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129479)
 
 ## § 17 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Zuschüsse zu den Kosten der Gesundheitsämter**
 **§ 17**
 (1) Die nach § 4 Absätze 1 und 2 des Gesetzes zu leistenden Zuschüsse setzt die Aufsichtsbehörde fest. Die Art der Einziehung der Zuschüsse bestimmt die oberste Landesbehörde.
 (2) Das Land hat im Falle des § 4 Abs. 1 des Gesetzes dem Kreise und der Kreis im Falle des § 4 Abs. 2 des Gesetzes dem Lande eine Verwendungsbescheinigung auszustellen. Die Rechnungsprüfung erfolgt im ersten Fall ausschließlich nach den für die Prüfung der Rechnungen des Landes, im zweiten Fall ausschließlich nach den für die Prüfung der Rechnungen des Kreises geltenden Vorschriften.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129480)
 
 ## § 18 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Gebühren der Gesundheitsämter**
 **§ 18**
 Die vom Gesundheitsamt erhobenen Gebühren (§ 7 des Gesetzes) sind Einnahmen des Kostenträgers des Gesundheitsamts.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129481)
 
 ## § 19 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Abschnitt II**
@@ -137,37 +137,37 @@ Version since 1938-12-01
 (1) Die staatlichen Gesundheitsämter üben ihre Tätigkeit in Anlehnung an die untere Verwaltungsbehörde aus und haben ihre Aufgaben in steter Fühlungnahme und enger Zusammenarbeit mit dieser Behörde durchzuführen.
 (2) Die untere Verwaltungsbehörde hat den Amtsarzt an allen Angelegenheiten zu beteiligen, die für die Durchführung der Aufgaben des Gesundheitsamts von Bedeutung sind oder von Bedeutung werden können. Der Amtsarzt ist zu Sitzungen, in denen solche Angelegenheiten erörtert werden, von der unteren Verwaltungsbehörde in gleicher Weise hinzuzuziehen, wie ein Beamter des Gemeindeverbandes (Stadtkreises) in leitender Stellung. Er hat in den Sitzungen beratende Stimme.
 (3) Näheres regelt die Dienstordnung.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129482)
 
 ## § 20 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Kommunale Gesundheitsämter**
 **§ 20**
 (1) Einrichtungen eines Stadt- oder eines Landkreises können als Gesundheitsamt anerkannt werden (§ 4 Abs. 2 des Gesetzes), wenn sie schon bisher die ärztlichen Aufgaben auf den im § 3 Abs. 1 Nrn. I und II des Gesetzes angegebenen Gebieten allein oder im Zusammenwirken mit anderen Einrichtungen des Kreises erfüllt haben. Dabei ist es unerheblich, wenn ihre Tätigkeit auf einzelnen dieser Gebiete noch nicht voll ausgebaut war. Sie müssen jedoch für die Übernahme dieser Aufgaben nach ihrem Personalbestand und ihrer räumlichen und sonstigen Ausgestaltung geeignet und ihr Weiterbestehen muß finanziell gesichert sein. Die Kosten dieser Einrichtung sind im Haushalt in Einnahme und Ausgabe abgesondert zu behandeln.
 (2) Die Anerkennung und ihr Widerruf (§ 6 des Gesetzes) erfolgt nach Anhören der obersten Landesbehörde durch den Reichsminister des Innern.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129483)
 
 ## § 21 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 21**
 Eine als Gesundheitsamt anerkannte kommunale Einrichtung erledigt die ihr obliegenden amtlichen Aufgaben als Auftragsangelegenheiten.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129484)
 
 ## § 22 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 22**
 (1) Der staatliche Amtsarzt eines kommunalen Gesundheitsamts hat den auf die Durchführung der Aufgaben des Gesundheitsamts bezüglichen Weisungen des Leiters des Kreises Folge zu leisten. Er untersteht jedoch nicht dessen Dienststrafgewalt.
 (2) Der § 19 Abs. 2 findet entsprechende Anwendung.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129485)
 
 ## § 23 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Abschnitt III**
 **Übergangsvorschriften**
 **§ 23**
 Solange für die Gesundheitsämter keine Reichsgebührenordnung erlassen ist (§ 7 des Gesetzes), haben die Ämter für die Erfüllung der ihnen im § 3 des Gesetzes übertragenen Aufgaben Gebühren nach Gebührenordnungen des Landes oder der Kreise zu erheben. Das Nähere regelt die oberste Landesbehörde.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129486)
 
 ## § 24 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **§ 24**
 Macht der Übertritt eines Beamten in den Dienst des Landes oder eines Kreises einen Wechsel des Wohnsitzes notwendig, so ist der neue Dienstherr verpflichtet, Umzugskosten und Trennungsentschädigung (Wohnungsbeihilfe) wie für unmittelbare Staatsbeamte zu leisten.
-Version since 1938-12-01
+Version since 1938-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129487)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -21,16 +21,16 @@ Ordinance, first published BGBl. II Nr. 553/2021. [in force today (official)](ht
 | 0878 | Business Informatics | Technische Wissenschaften |
 | 0879 | Data Intelligence | Technische Wissenschaften |
 | 0886 | Industrial Power Electronics | Technische Wissenschaften |
-Version since 2021-12-16
+Version since 2021-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240011)
 
 ## § 2 Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen und Fachhochschul-Diplomstudiengängen zu Doktoratsstudien
 § 2. Wird nur die Bezeichnung eines Fachhochschul-Studienganges gemäß § 1 geändert, so hat der jeweils zuständige Erhalter des Studienganges die Gleichwertigkeit des Studiums mit der bisherigen Bezeichnung den Universitäten zu bestätigen.
-Version since 2021-12-16
+Version since 2021-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240012)
 
 ## § 3 Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen und Fachhochschul-Diplomstudiengängen zu Doktoratsstudien
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2021-12-16
+Version since 2021-12-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240013)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

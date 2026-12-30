@@ -4,6 +4,8 @@ short: "Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausst
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 415/1990"
 source_id: "10004664"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004664"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

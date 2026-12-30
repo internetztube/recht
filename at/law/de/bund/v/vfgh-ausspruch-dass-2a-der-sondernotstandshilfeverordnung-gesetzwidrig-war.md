@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 2a der Sondernotstandshilfeverordnung gesetzwidr
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 145/2000"
 source_id: "20000682"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000682"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Unentgeltliche Eigentumsübertragung von Liegenschaften und Mobilien des
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 55/2017"
 source_id: "20009861"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009861"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

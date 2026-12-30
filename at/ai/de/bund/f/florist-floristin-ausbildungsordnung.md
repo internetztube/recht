@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 123/2016. [in force today (official)](ht
 **Lehrberuf Florist/Floristin**
 § 1. (1) Der Lehrberuf Florist/Floristin ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Florist oder Floristin) zu bezeichnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181372)
 
 ## § 2 Florist/Floristin-Ausbildungsordnung
 **Berufsprofil**
@@ -20,7 +20,7 @@ Version since 2016-06-01
 - 7. Erkennen und Bekämpfen einschlägiger Krankheiten und Schädlinge sowie Durchführen von Pflanzenschutz- und Düngemaßnahmen unter Beachtung der besonderen Schutzausrüstung,
 - 8. Ausführen von Bestellungen sowie Annehmen und Kontrollieren von Warenlieferungen,
 - 9. Führen von Verkaufsgesprächen sowie Beraten und Informieren von Kunden über Eigenschaften, Standortansprüche, Pflegemaßnahmen der Pflanzen und Blumen sowie über florale Gestaltungsmöglichkeiten.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181373)
 
 ## § 3 Florist/Floristin-Ausbildungsordnung
 **Berufsbild**
@@ -73,7 +73,7 @@ Version since 2016-06-01
 | 39. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 40. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181374)
 
 ## § 4 Florist/Floristin-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -82,7 +82,7 @@ Version since 2016-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Wirtschaftsrechnen und Pflanzenkunde.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181375)
 
 ## § 5 Florist/Floristin-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -90,7 +90,7 @@ Version since 2016-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181376)
 
 ## § 6 Florist/Floristin-Ausbildungsordnung
 **Fachkunde**
@@ -101,7 +101,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181377)
 
 ## § 7 Florist/Floristin-Ausbildungsordnung
 **Wirtschaftsrechnen**
@@ -109,7 +109,7 @@ Version since 2016-06-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181378)
 
 ## § 8 Florist/Floristin-Ausbildungsordnung
 **Pflanzenkunde**
@@ -122,7 +122,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181379)
 
 ## § 9 Florist/Floristin-Ausbildungsordnung
 **Praktische Prüfung**
@@ -140,7 +140,7 @@ Version since 2016-06-01
 - 2. Binde- und Arbeitstechnik,
 - 3. Formen- und Farbenharmonie,
 - 4. Arrangement der Arbeiten.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181380)
 
 ## § 10 Florist/Floristin-Ausbildungsordnung
 **Fachgespräch**
@@ -148,13 +148,13 @@ Version since 2016-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Der/die Prüfungskandidat/in hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des/der Prüfungskandidaten/in zu entsprechen. Hierbei sind einschlägige Schautafeln, Materialien, Werkzeuge und Demonstrationsobjekte heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften und Schutzmaßnahmen, über Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181381)
 
 ## § 11 Florist/Floristin-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181382)
 
 ## § 12 Florist/Floristin-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -163,7 +163,7 @@ Version since 2016-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Blumenbinder und -händler (Florist), BGBl. Nr. 231/1974, in der Fassung der Verordnung BGBl. Nr. 596/1986, tritt unbeschadet Abs. 4 mit Ablauf des 31. Mai 2016 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2016 im Lehrberuf Blumenbinder und -händler (Florist) ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Blumenbinder und -händler (Florist) gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Florist/Floristin voll anzurechnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181383)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

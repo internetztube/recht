@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 362/2021. [in force today (official)](ht
 
 ## § 1 Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 § 1. Im Falle von Verwaltungsübertretungen gemäß § 20 Abs. 1 und 2 sowie § 32 Abs. 1 zweiter Satz des Bundesstraßen-Mautgesetzes 2002 – BStMG, BGBl. I Nr. 109/2002, sind Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG nach dem Muster der Anlage zu gestalten.
-Version since 2021-10-19
+Version since 2021-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237409)
 
 ## § 2 Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 § 2. Für das in § 1 festgesetzte Formular gilt:
@@ -12,11 +12,11 @@ Version since 2021-10-19
 - 2. Im Falle von Verwaltungsübertretungen gemäß § 20 Abs. 3 BStMG sind im Formular die erforderlichen Änderungen vorzunehmen.
 - 3. Soweit dadurch die vorgeschriebenen Angaben nicht beeinträchtigt werden, können die Gliederung oder die Gestaltung des Formulars geändert und auf dem Formular sonstige Angaben oder Abbildungen angebracht werden.
 - 4. Soweit sich die im Formular verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen kann die jeweils geschlechtsspezifische Form verwendet werden.
-Version since 2021-10-19
+Version since 2021-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237410)
 
 ## § 3 Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 § 3. Diese Verordnung tritt mit 19. Oktober 2021 in Kraft.
-Version since 2021-10-19
+Version since 2021-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237411)
 
 ## Anl. 1 Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 **Anlage**
@@ -95,7 +95,7 @@ Hinweise:
 | Staat: … |
 | ………………………………………………………………………………………………………………. Ort, Datum, Unterschrift des Fahrzeughalters (Zulassungsbesitzers) |
 | Hinweise: – Bitte senden Sie das richtig, vollständig und leserlich ausgefüllte und unterfertigte Antwortformular innerhalb von 2 Wochen an die angeführte Behörde. – Es wird darauf hingewiesen, dass das Nichterteilen sowie das Erteilen einer unrichtigen oder unvollständigen Auskunft gemäß § 103 Abs. 2 in Verbindung mit § 134 Abs. 1 des österreichischen Kraftfahrgesetzes 1967 (KFG) mit bis zu € 5.000,00 bestraft wird. |
-Version since 2021-10-19
+Version since 2021-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237412)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 60/2009. [in force today (official)](htt
 - 3. der Schutz der Umwelt und von Gewässern vor einer über das zumutbare Maß hinausgehenden Beeinträchtigung,
 - 4. der Schutz der Lagerstätte und
 - 5. der Schutz der Oberfläche sowie die Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104433)
 
 ## Art. 1 § 2 BSpV
 **Sachlicher Geltungsbereich**
@@ -27,21 +27,21 @@ Version since 2009-04-01
 - 3. des Suchens und Erforschens von geologischen Strukturen, die sich zur Aufnahme von einzubringenden Stoffen eignen,
 - 4. des Einbringens der Stoffe in die geologischen Strukturen und des Lagerns in diesen sowie
 - 5. der Benützung von Grubenbauen eines stillgelegten Bergwerks zu anderen Zwecken als dem Gewinnen mineralischer Rohstoffe.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104434)
 
 ## Art. 1 § 3 BSpV
 **Persönlicher Geltungsbereich**
 § 3. (1) Die Bestimmungen dieser Verordnung sind von Bergbauberechtigten (§ 1 Z 20 MinroG) und Fremdunternehmern/innen (§ 1 Z 21 MinroG) einzuhalten.
 (2) Als Bergbauberechtigte(r) im Sinne dieser Verordnung gilt auch, wer die in § 2 Abs. 2 genannten Tätigkeiten ausübt, sofern dies nicht nur im Rahmen eines dem ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2006 und der Verordnung BGBl. II Nr. 13/2007, unterliegendem Beschäftigtenverhältnisses geschieht.
 (3) Bestimmungen zum Schutz der Arbeitnehmerinnen und Arbeitnehmer sind nicht Gegenstand dieser Verordnung und bleiben unberührt.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104435)
 
 ## Art. 1 § 4 BSpV
 **Begriffsbestimmungen**
 § 4. In dieser Verordnung verwendete Begriffe haben folgende Bedeutung:
 - 1. Maximale Schwinggeschwindigkeit (vi): der größte durch geeignete Messgeräte (§ 9 Abs. 2) gemessene Wert einer der drei Einzelkomponenten x (horizontal), y (transversal) und z (vertikal).
 - 2. Anhaltswert für die maximale Schwinggeschwindigkeit: ein unter Einbeziehung der begleitenden Frequenz festgelegter Wert, bei dessen Einhaltung ein Schaden an Gebäuden nicht zu erwarten ist.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104436)
 
 ## Art. 1 § 5 BSpV
 **Anwendung der Sprengarbeitenverordnung**
@@ -72,19 +72,19 @@ Version since 2009-04-01
   - a) § 23 Abs. 3 SprengV ist mit der Maßgabe anzuwenden, dass in den genannten Fällen keine Sprengarbeit durchgeführt werden darf.
   - b) § 23 Abs. 5 SprengV ist mit der Maßgabe anzuwenden, dass der Ausdruck „Arbeitnehmer/innen dürfen mit Sprengarbeiten nur beschäftigt werden“ durch den Ausdruck „Sprengarbeiten dürfen nur dann durchgeführt werden“ ersetzt wird.
 - 15. § 28 SprengV (Anwendungsbeschränkungen) ist mit der Maßgabe anzuwenden, dass der Ausdruck „Mit folgenden Sprengarten dürfen Arbeitnehmer/innen nicht beschäftigt werden“ durch den Ausdruck „Folgende Sprengarbeiten dürfen nicht durchgeführt werden“ ersetzt wird.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104437)
 
 ## Art. 1 § 6 BSpV
 **Abtun der Schüsse**
 § 6. Bei jeder Sprengung über Tage müssen alle geladenen Schüsse möglichst unmittelbar nach dem Laden und Besetzen in einem Zündgang (gemeinsames Zünden zusammen gehörender Sprengladungen) abgetan werden.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104438)
 
 ## Art. 1 § 7 BSpV
 **2. Abschnitt**
 **Schutz von fremden Gebäuden**
 **Anhaltswerte für die maximale Schwinggeschwindigkeit zum Schutz von Gebäuden**
 § 7. Zum Schutz von fremden nicht zur Benützung überlassenen Gebäuden vor Beschädigungen durch Sprengerschütterungen müssen die in der Anlage festgelegten Anhaltswerte für die maximale Schwinggeschwindigkeit eingehalten werden.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104439)
 
 ## Art. 1 § 8 BSpV
 **Pflicht zur Prognose**
@@ -92,46 +92,46 @@ Version since 2009-04-01
 - 1. die zu erwartende maximale Schwinggeschwindigkeit vi und
 - 2. die begleitenden Frequenzen. Wenn keine Erfahrungs- oder Messwerte vorliegen, ist die begleitende Frequenz mit 10 Hz anzunehmen.
 (2) Ergibt die Prognose eine Überschreitung eines in der Anlage genannten Anhaltswertes für die maximale Schwinggeschwindigkeit, so ist die Lademenge je Zeitzündstufe zu ändern oder eine Maßnahme gleicher Wirkung zu setzen und ist neuerlich eine Prognose zu erstellen.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104440)
 
 ## Art. 1 § 9 BSpV
 **Pflicht zur Messung**
 § 9. (1) Ist gemäß § 8 eine Prognose erstellt worden, sind die Sprengerschütterungen (Schwinggeschwindigkeiten und begleitende Frequenzen) durch geeignete Messgeräte (Abs. 2) zu erfassen.
 (2) Messgeräte sind geeignet, wenn sie einen 3-Komponentengeber x, y, z für einen Frequenzbereich von mindestens 2 bis 100 Hz aufweisen.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104441)
 
 ## Art. 1 § 10 BSpV
 **Bewertung der Messung – Festlegen von Maßnahmen**
 § 10. Ergibt eine Messung eine Überschreitung eines in der Anlage genannten Anhaltswertes für die maximale Schwinggeschwindigkeit, so ist die Lademenge je Zeitzündstufe zu ändern oder eine Maßnahme gleicher Wirkung zu setzen und ist neuerlich eine Prognose (§ 8) zu erstellen.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104442)
 
 ## Art. 1 § 11 BSpV
 **Vorlage an die Behörde**
 § 11. Die Prognosen und Messergebnisse sind drei Jahre aufzubewahren. Sie sind der Behörde auf Verlangen unverzüglich und in einer technischen Form, welche die Behörde zu empfangen in der Lage ist, zu übermitteln.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104443)
 
 ## Art. 1 § 12 BSpV
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Behörde**
 § 12. Behörde im Sinn dieser Verordnung ist die gemäß §§ 170 und 171 MinroG zuständige Behörde.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104444)
 
 ## Art. 1 § 13 BSpV
 **Ausnahmen**
 § 13. (1) Über Ansuchen der/des Bergbauberechtigten oder einer Fremdunternehmerin/eines Fremdunternehmers hat die Behörde eine Ausnahme von Bestimmungen dieser Verordnung, erforderlichenfalls unter Auflagen und Bedingungen, zu bewilligen, wenn dadurch die in § 1 genannten Schutzgüter im konkreten Fall nicht beeinträchtigt werden.
 (2) Einem Ansuchen um Ausnahmebewilligung nach Abs. 1 sind alle Beschreibungen und Behelfe, die für die Beurteilung der begehrten Ausnahme maßgebend sind (wie z. B. Darstellung der in diesem Bergbau geplanten Sprengungen in beschreibender und planlicher Art, Prognose gemäß § 8, Übersichtsplan in einem geeigneten Maßstab, in dem alle Bauwerke im Umkreis von wenigstens 500 Meter um den Sprengort eingezeichnet sind), anzuschließen.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104445)
 
 ## Art. 1 § 14 BSpV
 **Inkrafttreten**
 § 14. Die Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104446)
 
 ## Art. 1 § 15 BSpV
 **Feststellung gemäß § 195 Abs. 2 MinroG**
 § 15. Gemäß § 195 Abs. 2 MinroG wird festgestellt, dass mit Inkrafttreten dieser Verordnung die §§ 139 bis 156, 158 bis 171, 173 bis 184, 275 bis 281 und 285 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, zuletzt geändert durch die Verordnung BGBl. II Nr. 298/2006, soweit sie nicht bereits durch die SprengV als Belange des Arbeitnehmerschutzes betreffende Bestimmungen außer Kraft getreten sind, außer Kraft treten.
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104447)
 
 ## Anl. 1 BSpV
 **Anlage**
@@ -143,7 +143,7 @@ Version since 2009-04-01
 | Gewerblich genutzte Gebäude, Industriebauten | 20 | 15 + 0,5 f | 30 + 0,2 f | 40 |
 | Wohngebäude | 5 | 2,5 + 0,25 f | 10 + 0,1 f | 15 |
 | Besonders erschütterungs-empfindliche Gebäude (z. B. denkmalgeschützte) | 3 | 1,75 + 0,125 f | 6 + 0,04 f | 8 |
-Version since 2009-04-01
+Version since 2009-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104448)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

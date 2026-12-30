@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 185/2017. [in force today (official)](ht
 - 4. „Luftfahrtunternehmen“ Luftverkehrsunternehmen im Sinne des Luftfahrtgesetzes sowie sonstige Unternehmen, die über eine Berechtigung zur entgeltlichen Erbringung von Luftfahrt-Dienstleistungen verfügen;
 - 5. „Freischein Luftfahrt“ (§ 2 Abs. 2) die Bewilligung zur steuerfreien Verwendung von Luftfahrtbetriebsstoffen nach § 12 Abs. 1 Z 1 MinStG für nach § 4 Abs. 1 Z 1 MinStG begünstigte Luftfahrtunternehmen. Je nach Bewilligungsumfang ist dieser nach § 2 Abs. 2 dieser Verordnung als globaler, eingeschränkter oder Einzelfreischein auszustellen. Im Falle von § 2 Abs. 2 Z 1 (globaler Freischein) und Z 3 (Einzelfreischein) ist der Freischein als solcher auch Betankungsschein. Im Falle von § 2 Abs. 2 Z 2 (eingeschränkter Freischein) ist für nach § 4 Abs. 1 Z 1 MinStG begünstigte Luftfahrzeuge jeweils ein gesonderter Betankungsschein auszustellen (§ 2 Abs. 3);
 - 6. „Betankungsschein“ (§ 2 Abs. 3) die Bewilligung zur steuerfreien Verwendung von Luftfahrtbetriebsstoffen nach § 12 Abs. 1 Z 1 MinStG für nach § 4 Abs. 1 Z 1 MinStG begünstigte Luftfahrzeuge.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194485)
 
 ## § 2 Luftfahrtbegünstigungsverordnung
 **Bewilligungsarten**
@@ -33,7 +33,7 @@ Version since 2017-10-01
 - 3. Angaben zum Luftfahrzeug (Registrierung des Luftfahrzeuges, Herstellerbezeichnung, Seriennummer);
 - 4. gegebenenfalls eine Beschreibung der begünstigten Luftfahrt-Dienstleistung;
 - 5. der Zeitraum, innerhalb dessen Luftfahrtbetriebsstoffe unversteuert bezogen und steuerfrei verwendet werden dürfen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228981)
 
 ## § 3 Luftfahrtbegünstigungsverordnung
 **Bewilligungserteilung**
@@ -46,7 +46,7 @@ nachzuweisen.
 (4) Zur Erlangung eines Einzelfreischeins sind beispielsweise der Beförderungsauftrag oder Frachtdokumente vorzulegen.
 (5) Zur Erlangung eines gesonderten Betankungsscheines (§ 2 Abs. 3) ist der Freischein Luftfahrt, zu dem der Betankungsschein ausgestellt werden soll, anzugeben und die ausschließliche Nutzung des betreffenden Luftfahrzeugs in der gewerbsmäßigen Luftfahrt nachzuweisen oder glaubhaft zu machen. Weiters ist die Dauer anzugeben, für die der Betankungsschein ausgestellt werden soll. Die Befristung endet jedenfalls zum Zeitpunkt des Ablaufs des betreffenden Freischeins Luftfahrt.
 (6) Sind amtliche Vordrucke oder Muster vorgesehen, so sind diese zu verwenden.
-Version since 2017-10-01
+Version since 2017-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194487)
 
 ## § 4 Luftfahrtbegünstigungsverordnung
 **Unversteuerte Abgabe von Luftfahrtbetriebsstoffen**
@@ -57,19 +57,19 @@ Version since 2017-10-01
 - 2. der unversteuert abgegebene Luftfahrtbetriebsstoff nur als Luftfahrtbetriebsstoff einsetzbar ist, und
 - 3. die bestimmungsgemäße Verwendung insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann,
 kann das Zollamt Österreich auf Antrag des Verwenders im Zuge der Ausstellung des Betankungsscheines mit einem entsprechenden Vermerk von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen. Im Antrag hat der Verwender darzulegen, von welchen Standorten aus das Luftfahrzeug betankt werden soll.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228982)
 
 ## § 5 Luftfahrtbegünstigungsverordnung
 **Vergütung**
 § 5. (1) Zur Geltendmachung einer Vergütung nach § 5 Abs. 3a MinStG hat der Verwender der Luftfahrtbetriebsstoffe das Vorliegen der in § 4 Abs. 1 Z 1 MinStG genannten Voraussetzungen sowie die bereits erfolgte Entrichtung der Mineralölsteuer für die Luftfahrtbetriebsstoffe nachzuweisen oder zumindest glaubhaft zu machen.
 (2) In besonders berücksichtigungswürdigen Einzelfällen, in denen eine unmittelbare Abgabe des Luftfahrtbetriebsstoffs in das Luftfahrzeug aus tatsächlichen und wirtschaftlichen Gründen nicht in Betracht kommt, die bestimmungsgemäße Verwendung aber insbesondere anhand von Aufzeichnungen lückenlos dargelegt und Missbrauch ausgeschlossen werden kann, kann das Zollamt Österreich auf Antrag des Verwenders von dem Erfordernis der unmittelbaren Abgabe der Luftfahrtbetriebsstoffe in das Luftfahrzeug aus einem Steuer- oder Zolllager absehen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228983)
 
 ## § 6 Luftfahrtbegünstigungsverordnung
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 2017 in Kraft und ist auf Mineralöle anzuwenden, die nach dem 30. September 2017 als Luftfahrtbetriebsstoffe nach § 4 Abs. 1 Z 1 MinStG abgegeben werden. Werden Freischeine Luftfahrt und gesonderte Betankungsscheine vor diesem Zeitpunkt ausgestellt, ist in diesen darauf hinzuweisen, dass diese erst ab 1. Oktober 2017 wirksam werden.
 (2) § 2 Abs. 2 Z 2, § 4 Abs. 2 und 3 und § 5 Abs. 2, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228984)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

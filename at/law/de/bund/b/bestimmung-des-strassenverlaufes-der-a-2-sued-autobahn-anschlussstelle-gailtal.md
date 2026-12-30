@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstel
 type: "verordnungen"
 first_published: "BGBl. Nr. 237/1994"
 source_id: "10012307"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012307"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

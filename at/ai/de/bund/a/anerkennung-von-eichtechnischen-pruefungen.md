@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 169/2000. [in force today (official)](ht
 - 2. eine gleichwertige Prüfung durch eine Stelle nach § 2 bereits in einem dieser Staaten erfolgt ist und
 - 3. eine Festlegung betreffend die Stempelung gemäß § 4 getroffen worden ist.
 (2) Die Prüfergebnisse müssen dem Bundesamt für Eich- und Vermessungswesen zur Verfügung gestellt werden.
-Version since 2016-04-20 (BGBl. II Nr. 31/2016)
+Version since 2016-04-20 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179599)
 
 ## § 2 Anerkennung von eichtechnischen Prüfungen
 § 2. (1) Die von einer Stelle – nachfolgend eichtechnische Stelle genannt – durchgeführte Prüfung gilt als gleichwertig, wenn die eichtechnische Stelle ihre Kompetenz mittels einer Akkreditierung durch eine Akkreditierungsstelle nachweist und die Akkreditierungsstelle
@@ -29,11 +29,11 @@ Version since 2016-04-20 (BGBl. II Nr. 31/2016)
 - 1. in Österreich zur Eichung zugelassen sein,
 - 2. nach Vorschriften geprüft worden sein, die den österreichischen Eichvorschriften und Eichanweisungen gleichwertig sind, und
 - 3. die Aufschriften in deutscher Sprache aufweisen.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179600)
 
 ## § 3 Anerkennung von eichtechnischen Prüfungen
 § 3. Von den eichtechnischen Stellen sind Entgelte in der Höhe der Gebühren gemäß § 14 der Eichgebührenverordnung 2013, BGBl. II Nr. 311/2013, zu entrichten.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179601)
 
 ## § 4 Anerkennung von eichtechnischen Prüfungen
 § 4. (1) Die Dokumentation der Prüfergebnisse und die Art sowie die Zifferngröße der Kennzeichnung und der Stempelung der Messgeräte sowie Art und Häufigkeit der Überprüfung ist zwischen dem Bundesamt für Eich- und Vermessungswesen und der eichtechnischen Stelle schriftlich durch Vereinbarung festzulegen. Im Einzelfall können auch Festlegungen getroffen werden, die von den Bestimmungen der Abs. 2 bis 4 abweichen.
@@ -42,19 +42,19 @@ Version since 2016-01-30 (BGBl. II Nr. 31/2016)
 (3) Die zweistellige Ordnungszahl ist vom Bundesamt für Eich- und Vermessungswesen festzulegen.
 (4) Als Jahreszeichen sind die letzten zwei Ziffern der Jahreszahl zu verwenden (JJ).
 (5) Name und Anschrift der eichtechnischen Stelle sowie die Ausführung der festgelegten Stempel sind im Amtsblatt für das Eichwesen kundzumachen.
-Version since 2000-06-17
+Version since 2000-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008053)
 
 ## § 5 Anerkennung von eichtechnischen Prüfungen
 § 5. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 204/37 vom 21. Juli 1998, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217/18 vom 5. August 1998, notifiziert (Notifikationsnummer 98/0561/A und 99/0532/A).
-Version since 2000-06-17
+Version since 2000-06-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008054)
 
 ## § 6 Anerkennung von eichtechnischen Prüfungen
 § 6. § 1 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 274/2006 tritt mit 30. Oktober 2006 in Kraft.
-Version since 2006-07-22 (BGBl. II Nr. 274/2006)
+Version since 2006-07-22 (BGBl. II Nr. 274/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080401)
 
 ## § 7 Anerkennung von eichtechnischen Prüfungen
 § 7. § 1 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 31/2016 tritt mit 20. April 2016 in Kraft.
-Version since 2016-01-30 (BGBl. II Nr. 31/2016)
+Version since 2016-01-30 (BGBl. II Nr. 31/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40179602)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

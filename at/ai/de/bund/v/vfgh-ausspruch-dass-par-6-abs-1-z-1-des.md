@@ -7,7 +7,7 @@ Notice, first published BGBl. I Nr. 200/1999. [in force today (official)](https:
 (2) Der Verfassungsgerichtshof hat im selben Erkenntnis § 11 Abs. 1 Z 1 des Bundesvergabegesetzes 1997, BGBl. I Nr. 56, als verfassungswidrig aufgehoben.
 (3) Die Aufhebung tritt mit Ablauf des 31. Dezember 2000 in Kraft.
 (4) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
-Version since 1999-12-04
+Version since 1999-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000853)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Zulassung von Ausnahmen von der Wochenend- und Feiertagsruhe im Zusammen
 type: "verordnungen"
 first_published: "BGBl. II Nr. 557/2020"
 source_id: "20011391"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011391"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

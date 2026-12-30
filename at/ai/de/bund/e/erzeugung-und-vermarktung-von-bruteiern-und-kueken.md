@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 123/2008. [in force today (official)](ht
 S. 1 und
 - 2. Verordnung (EWG) Nr. 1868/77 der Kommission zur Durchführung der Verordnung (EWG) Nr. 2782/75 über die Erzeugung von und den Verkehr mit Bruteiern und Küken von Hausgeflügel, ABl. Nr. L 209 vom 17.8.1977, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1792/2006, ABl. Nr. L 362 vom 20.12.2006,
 S. 1.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097567)
 
 ## § 2 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Kennnummer für zugelassene Betriebe**
@@ -51,17 +51,17 @@ Sie ist von der zuständigen Bezirksverwaltungsbehörde (im Folgenden: Behörde)
 - k) Hühner in Kombination mit weiteren drei Geflügelarten 11
 - l) Kombination von mehreren Geflügelarten ohne Hühner 12
 (3) Bei der Angabe der Kennnummer ist zwischen die einzelnen Kennziffern im Sinne des Abs. 2 ein Bindestrich zu setzen.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097568)
 
 ## § 3 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Kennzeichnung von Bruteiern**
 § 3. Anstelle der in Art. 2 Abs. 1 der Verordnung (EWG) Nr. 1868/77 vorgeschriebenen Kennzeichnung der einzelnen Bruteier im Erzeugungsbetrieb durch Stempeln der Eier mit dessen Kennnummer dürfen gemäß Art. 2 Abs. 2 genannter Verordnung Bruteier auch im Erzeugungsbetrieb oder in der Brüterei vor Einlegen in den Brutschrank durch Stempeln der Eier mit einem schwarzen Punkt von mindestens vier Millimeter Durchmesser gekennzeichnet werden.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097569)
 
 ## § 4 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Begleitpapier für Küken**
 § 4. Das Begleitpapier für Küken im Sinne des Art. 13 der Verordnung (EWG) Nr. 2782/75 muss bei der Ein- oder Ausfuhr in doppelter Ausführung erstellt sein. Das Doppel des Begleitpapiers ist zum Zweck der Weiterleitung an das Bundesamt für Ernährungssicherheit bei der Zollstelle abzugeben, die die Küken zur Einfuhr oder Ausfuhr abfertigt.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097570)
 
 ## § 5 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Strafbestimmungen**
@@ -85,12 +85,12 @@ Version since 2008-04-10
   - b) Packungen oder andere Behältnisse nicht oder nicht in der vorgeschriebenen Weise kennzeichnet,
 - 3. entgegen Art. 3 Verpackungen nicht in der vorgeschriebenen Weise kennzeichnet.
 (3) Eine Verwaltungsübertretung im Sinne des § 21 Abs. 2 VNG begeht, wer entgegen § 3 Bruteier anders als in der dort zugelassenen Weise kennzeichnet.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097571)
 
 ## § 6 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Schlussbestimmung**
 § 6. Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Erzeugung und Vermarktung von Bruteiern und Kücken von Hausgeflügel, BGBl. Nr. 580/1995 in der Fassung BGBl. I Nr. 68/2007, außer Kraft.
-Version since 2008-04-10
+Version since 2008-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097572)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

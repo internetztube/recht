@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 63/2005. [in force today (official)](htt
 § 1. Bei der Inanspruchnahme ärztlicher Hilfe durch eine Vertragsärztin/einen Vertragsarzt, eine Vertragseinrichtung, Vertragsgruppenpraxis oder eine eigene Einrichtung der burgenländischen Gebietskrankenkasse in Eisenstadt als Stadt mit eigenem Statut, in Rust als Stadt mit eigenem Statut und in den politischen Bezirken Eisenstadt-Umgebung und Neusiedl am See entfällt die Vorlage des Krankenscheins (Krankenkassenschecks, Behandlungsscheins, Patientenscheins, Arzthilfescheins) im Zeitraum vom 28. Februar 2005 bis zum Ablauf des 29. Mai 2005, wenn
 - 1. die anspruchsberechtigte Person ihre persönliche e-card vorlegt und
 - 2. die/der in Anspruch genommene Vertragspartnerin/Vertragspartner oder die eigene Einrichtung die Prüfung der Anspruchsberechtigung im Wege der technischen Infrastruktur der e-card durchführen kann.
-Version since 2005-06-01 (BGBl. II Nr. 153/2005)
+Version since 2005-06-01 (BGBl. II Nr. 153/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065004)
 
 ## § 2 Krankenscheinvorlage - Verordnung
 § 2. Bei der Inanspruchnahme ärztlicher Hilfe durch eine Vertragsärztin/einen Vertragsarzt, eine Vertragseinrichtung, Vertragsgruppenpraxis oder eine eigene Einrichtung eines Krankenversicherungsträgers entfällt die Vorlage des Krankenscheins (Krankenkassenschecks, Behandlungsscheins, Patientenscheins, Arzthilfescheins) unter den in § 1 Z 1 und 2 genannten Voraussetzungen
@@ -50,7 +50,7 @@ Version since 2005-06-01 (BGBl. II Nr. 153/2005)
   - d) in den politischen Bezirken St. Johann im Pongau, Tamsweg und Zell am See;
   - e) in den politischen Bezirken Kitzbühel, Kufstein und Lienz;
   - f) in den folgenden Wiener Gemeindebezirken: 19. Bezirk, 20. Bezirk, 21. Bezirk und 22. Bezirk.
-Version since 2005-09-10 (BGBl. II Nr. 295/2005)
+Version since 2005-09-10 (BGBl. II Nr. 295/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069389)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

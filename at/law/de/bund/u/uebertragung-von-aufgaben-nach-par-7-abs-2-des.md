@@ -4,6 +4,8 @@ short: "Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2
 type: "verordnungen"
 first_published: "BGBl. II Nr. 486/2022"
 source_id: "20012127"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012127"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

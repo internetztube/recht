@@ -9,7 +9,7 @@ Federal act, first published BGBl. I Nr. 137/2002. [in force today (official)](h
 - 2. den Schutz des Lebens von Tieren und Pflanzen und
 - 3. den Schutz von Sachen in ihren für den Menschen wertvollen Eigenschaften
 soweit wie möglich sicherstellt.
-Version since 2002-08-14
+Version since 2002-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034574)
 
 ## § 1a BLRG
 **Begriffsbestimmungen**
@@ -21,14 +21,14 @@ Version since 2002-08-14
 (4) Feuer im Rahmen von Brauchtumsveranstaltungen im Sinne dieses Bundesgesetzes sind Feuer, die ausschließlich mit biogenen Materialien beschickt werden.
 (5) Abflammen im Sinne dieses Bundesgesetzes ist eine Hitzebehandlung von bewachsenen oder unbewachsenen Böden, wobei Schadorganismen zerstört werden, ohne dabei zu verbrennen.
 (6) Räuchern im Sinne dieses Bundesgesetzes ist das Abbrennen von stark rauchendem Rebholz oder Stroh zur direkten Frostbekämpfung im Obst- oder Weingarten.
-Version since 2013-06-19 (BGBl. I Nr. 97/2013)
+Version since 2013-06-19 (BGBl. I Nr. 97/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151689)
 
 ## § 2 BLRG
 **Verpflichtung zur Reinhaltung der Luft**
 § 2. (1) Jedermann ist verpflichtet, bei allen seinen Handlungen und Unterlassungen darauf zu achten, dass die natürliche Zusammensetzung der Luft durch Luftschadstoffe im Sinne des § 2 Abs. 1 des Immissionsschutzgesetzes-Luft, BGBl. I Nr. 115/1997 in der jeweils geltenden Fassung, wie Partikel, Gase, Dämpfe, Geruchsstoffe und Aerosole, nicht in einem dem Ziel dieses Bundesgesetzes widersprechenden Ausmaß verändert wird.
 (2) Beeinträchtigungen und Belästigungen Dritter durch Rauch und üble Gerüche sind soweit dies nach dem Stand der Technik möglich ist zu vermeiden. Bloß geringfügige Geruchs- und Rauchentwicklung gilt nicht als Beeinträchtigung oder Belästigung.
 (3) Ausgenommen von den Bestimmungen in Abs. 1 und 2 sind Emissionen von Luftschadstoffen, die durch eine luftreinhalterechtliche Genehmigung gedeckt sind oder bei ordnungsgemäßer landwirtschaftlicher Bewirtschaftung entstehen.
-Version since 2010-08-19 (BGBl. I Nr. 77/2010)
+Version since 2010-08-19 (BGBl. I Nr. 77/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120361)
 
 ## § 3 BLRG
 **Verbrennen von Materialien außerhalb von Anlagen**
@@ -51,26 +51,26 @@ Version since 2010-08-19 (BGBl. I Nr. 77/2010)
 zulassen.
 (5) Sofern keine Verordnung gemäß Abs. 4 besteht, kann die Bezirksverwaltungsbehörde auf Antrag mit Bescheid zeitliche und räumliche Ausnahmen vom Verbot gemäß § 3 Abs. 1 für das Verbrennen von biogenen Materialien gemäß Abs. 4 Z 1 und das Verbrennen von Rebholz in schwer zugänglichen Lagen zulassen.
 (6) Der Landeshauptmann und die Bezirksverwaltungsbehörde haben bei Anordnungen gemäß Abs. 4 bzw. 5 Sicherheitsvorkehrungen vorzusehen, die eine Gefährdung oder unzumutbare Belästigung der Bevölkerung hintanhalten.
-Version since 2017-01-01 (BGBl. I Nr. 58/2017)
+Version since 2017-01-01 (BGBl. I Nr. 58/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191869)
 
 ## § 4 BLRG
 **Behörde und Rechtsmittel**
 § 4. (1) Behörde im Sinne dieses Bundesgesetzes ist, soweit nicht anderes bestimmt ist, die Bezirksverwaltungsbehörde.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann gegen Bescheide, die eine Verwaltungsbehörde nach diesem Bundesgesetz erlassen hat, wegen Rechtswidrigkeit Beschwerde an das Verwaltungsgericht erheben.
-Version since 2013-06-19 (BGBl. I Nr. 97/2013)
+Version since 2013-06-19 (BGBl. I Nr. 97/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151691)
 
 ## § 5 BLRG
 **Kontrollbefugnisse**
 § 5. (1) Soweit dies zur Vollziehung dieses Bundesgesetzes erforderlich ist, sind die Organe der mit der Vollziehung betrauten Behörde im Rahmen ihrer Zuständigkeit sowie die von diesen herangezogenen amtlichen und nicht amtlichen Sachverständigen ermächtigt, Liegenschaften und Anlagen zu betreten, um Emissionskontrollen durchzuführen oder deren Auswertung nachzuprüfen; der Zutritt zu diesen Orten und die Durchführung von Emissionskontrollen oder die Nachprüfung der Auswertung dieser Kontrollen ist ihnen zu gestatten.
 (2) Zur Erfüllung der Assistenzverpflichtung gemäß § 6 Abs. 1 ist den Organen des öffentlichen Sicherheitsdienstes das Betreten der Liegenschaft zu gestatten.
 (3) Der Zutritt zu militärischen Liegenschaften und Anlagen bedarf der vorherigen Herstellung des Einvernehmens mit der zuständigen militärischen Dienststelle.
-Version since 2002-08-14
+Version since 2002-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034578)
 
 ## § 6 BLRG
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
 § 6. (1) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Kontrollbefugnisse (§ 5) im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (2) Ein Organ des öffentlichen Sicherheitsdienstes, dem der Verdacht eines Verstoßes nach § 3 Abs. 1 zur Kenntnis gelangt, hat unverzüglich die zuständige Behörde davon in Kenntnis zu setzen.
-Version since 2012-09-01 (BGBl. I Nr. 50/2012)
+Version since 2012-09-01 (BGBl. I Nr. 50/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138890)
 
 ## § 7 BLRG
 **Verhältnis zu anderen Rechtsvorschriften**
@@ -80,7 +80,7 @@ Version since 2012-09-01 (BGBl. I Nr. 50/2012)
 (4) Ausnahmen, welche gemäß § 3 Abs. 4 und 5 gewährt wurden, gelten nicht:
 - 1. in einem Ozonüberwachungsgebiet im Sinne des § 1 des Ozongesetzes, BGBl. I Nr. 34/2003, in der jeweils geltenden Fassung, im Fall der Überschreitung der Ozon-Informations- oder Alarmschwelle. Der Zeitraum der Überschreitung wird durch die Verlautbarung durch den Landeshauptmann nach § 8 des Ozongesetzes und die Verlautbarung der Entwarnung nach § 10 des Ozongesetzes bestimmt.
 - 2. in einem Gebiet, in dem Alarmwerte gemäß Anlage 4 des Immissionsschutzgesetzes-Luft überschritten sind.
-Version since 2010-08-19 (BGBl. I Nr. 77/2010)
+Version since 2010-08-19 (BGBl. I Nr. 77/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120364)
 
 ## § 8 BLRG
 **Strafbestimmungen**
@@ -90,12 +90,12 @@ Version since 2010-08-19 (BGBl. I Nr. 77/2010)
 - 3. die Organe der zuständigen Behörden oder die Organe des öffentlichen Sicherheitsdienstes an der Ausübung der im § 5 vorgesehenen Kontrollbefugnisse hindert;
 - 4. einer Anordnung gemäß § 3 Abs. 4 und 5 zuwiderhandelt.
 (2) Die auf Grund dieses Bundesgesetzes verhängten Geldstrafen fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die die Geldstrafe verhängte.
-Version since 2010-08-19 (BGBl. I Nr. 77/2010)
+Version since 2010-08-19 (BGBl. I Nr. 77/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40120365)
 
 ## § 9 BLRG
 **Vollziehung**
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
-Version since 2002-08-14
+Version since 2002-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40034582)
 
 ## § 10 BLRG
 **Inkrafttreten; Außerkrafttreten**
@@ -124,7 +124,7 @@ Dazu zählen insbesondere:
 (3) § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (4) Die §§ 1a Abs. 1 und 3 Abs. 1 und Abs. 4 Z 5 und 6 sowie § 4 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2013 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 3 Abs. 3 Z 4 bis 6 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit 1. Jänner 2017 in Kraft.
-Version since 2017-04-26 (BGBl. I Nr. 58/2017)
+Version since 2017-04-26 (BGBl. I Nr. 58/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191870)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

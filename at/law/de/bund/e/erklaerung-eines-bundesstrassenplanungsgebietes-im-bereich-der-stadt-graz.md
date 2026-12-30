@@ -4,6 +4,8 @@ short: "Erklärung eines Bundesstraßenplanungsgebietes im Bereich der Stadt Gra
 type: "verordnungen"
 first_published: "BGBl. II Nr. 40/2002"
 source_id: "20001765"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001765"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

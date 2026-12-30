@@ -4,6 +4,8 @@ short: "Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien
 type: "verordnungen"
 first_published: "BGBl. Nr. 81/1959"
 source_id: "20010384"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010384"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

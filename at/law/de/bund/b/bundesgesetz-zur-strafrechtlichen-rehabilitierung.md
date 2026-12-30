@@ -4,6 +4,8 @@ short: "Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 152/2023"
 source_id: "20012452"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012452"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -9,15 +9,15 @@ Ordinance, first published BGBl. II Nr. 301/2023. [in force today (official)](ht
 - 3. einer nicht stimmberechtigten stellvertretenden Vorsitzenden bzw. einem nicht stimmberechtigten stellvertretenden Vorsitzenden ein Sitzungsgeld in Höhe von 160 Euro;
 - 4. einem nicht stimmberechtigten Ersatzmitglied ein Sitzungsgeld in Höhe von 105 Euro.
 Das Sitzungsgeld gebührt für die erste Stunde und jede weitere vollendete Stunde. Für jede weitere angefangene halbe Stunde gebührt es jeweils im halben Ausmaß.
-Version since 2023-10-10
+Version since 2023-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256179)
 
 ## § 2 SchiCKomm-Sitzungsgeldverordnung 2023
 § 2. Die Schienen-Control GmbH hat die Sitzungsgelder den Mitgliedern vierteljährlich anzuweisen.
-Version since 2023-10-10
+Version since 2023-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256180)
 
 ## § 3 SchiCKomm-Sitzungsgeldverordnung 2023
 § 3. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Verkehr, Innovation und Technologie über die Sitzungsgelder der Schienen-Control Kommission (SchiCKomm-Sitzungsgeldverordnung 2012), BGBI. II Nr. 108/2012, außer Kraft.
-Version since 2023-10-10
+Version since 2023-10-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40256181)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

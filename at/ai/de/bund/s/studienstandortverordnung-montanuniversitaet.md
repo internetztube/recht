@@ -19,11 +19,11 @@ Ordinance, first published BGBl. II Nr. 318/2003. [in force today (official)](ht
 | Magisterstudium Metallurgie | 3 | „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
 | Petroleum Engineering | Bakkalaureatsstudium Petroleum Engineering | 7 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
 | Magisterstudium International Study Program in Petroleum Engineering; Magisterstudium Industrial Management and Business Administration | 3 3 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-Version since 2003-07-12
+Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042239)
 
 ## § 2 Studienstandortverordnung Montanuniversität Leoben
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2003-07-12
+Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042240)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

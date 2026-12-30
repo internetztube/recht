@@ -5,11 +5,11 @@ Ordinance, first published BGBl. II Nr. 361/1999. [in force today (official)](ht
 ## § 1 Gleichhaltung von Lehrabschlußprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 1. (1) Die in der Anlage angeführten Lehrabschlußprüfungszeugnisse, die in der Autonomen Provinz Bozen (Südtirol) erworben wurden, sind den in der Anlage angeführten entsprechenden österreichischen Lehrabschlußprüfungszeugnissen gleichgehalten.
 (2) Hierüber ist über Antrag der im Lehrabschlußzeugnis angeführten Person eine Bestätigung von der nach dem Arbeitsort oder Wohnort dieser Person zuständigen Lehrlingsstelle auszustellen. Diese Amtshandlung ist von Bundesverwaltungsabgaben befreit.
-Version since 1999-09-29
+Version since 1999-09-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40001037)
 
 ## § 2 Gleichhaltung von Lehrabschlußprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 2. Durch die Gleichhaltung werden der im Prüfungszeugnis angeführten Person die mit dem entsprechenden österreichischen Lehrabschlußprüfungszeugnis verbundenen Rechte verliehen.
-Version since 1999-09-29
+Version since 1999-09-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40001038)
 
 ## Anl. 1 Gleichhaltung von Lehrabschlußprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 **Anlage**
@@ -202,7 +202,7 @@ Version since 1999-09-29
 | 75. | Werkzeugmacher/attrezzista | 75. | Werkzeugmacher |
 | 76. | Zahntechnikergehilfe/assistente odontotecnico | 76. | Zahntechniker |
 | 77. | Zimmerer/carpentiere in legno | 77. | Zimmerer |
-Version since 1999-09-29
+Version since 1999-09-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40001039)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

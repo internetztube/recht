@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 49/2007. [in force today (official)](https:
 **§ 1**
 (1) Auf den Lacken im Seewinkel, dem Neufelder See und dem Neusiedlersee ist die Schifffahrt mit Fahrzeugen und Schwimmkörpern, die mit einem Verbrennungsmotor ausgestattet sind, verboten; dieses Verbot gilt auch für stillliegende Fahrzeuge und Schwimmkörper.
 (2) Als Ausstattung gemäß Abs. 1 gelten Einbau, Anhängen oder sonstiges Mitführen eines Verbrennungsmotors.
-Version since 2007-08-10
+Version since 2007-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007918)
 
 ## § 2 BESCHRAENKUNGEN-DER-SCHIFFFAHRT-AUF-BURGENLAENDI
 **§ 2**
@@ -32,19 +32,19 @@ eingeschränkt.
 (4) Die zahlenmäßigen Beschränkungen des Abs. 3 dürfen überschritten werden, wenn
 - 1. die Gesamtzahl der Motorfahrzeuge gemäß Abs. 2 nicht überschritten wird und
 - 2. keine Erhöhung der Beeinträchtigung der geschützten Interessen des § 16 Abs. 1 Z 1, 3 bis 6 sowie 11 Schifffahrtsgesetz durch die Überschreitung eintritt.
-Version since 2022-10-01 (LGBl. Nr. 69/2022)
+Version since 2022-10-01 (LGBl. Nr. 69/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024971)
 
 ## § 3 BESCHRAENKUNGEN-DER-SCHIFFFAHRT-AUF-BURGENLAENDI
 **§ 3**
 Zuwiderhandlungen gegen das Verbot des § 1 werden gemäß § 42 Schifffahrtsgesetz als Verwaltungsübertretungen bestraft.
-Version since 2007-08-10
+Version since 2007-08-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007920)
 
 ## § 4 BESCHRAENKUNGEN-DER-SCHIFFFAHRT-AUF-BURGENLAENDI
 **§ 4**
 (1) Die Verordnung tritt mit dem der Kundmachung im Landesgesetzblatt für Burgenland folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung LGBl. Nr. 10/1987, in der Fassung der Verordnung LGBl. Nr. 28/1992, außer Kraft.
 (2) § 2 Abs. 1 Z 8 und 11 in der Fassung der Verordnung LGBl. Nr. 36/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 2 Abs. 1 Z 6a und 12 sowie § 2 Abs. 2 in der Fassung der Verordnung LGBl. Nr. 69/2022 treten mit 1. Oktober 2022 in Kraft.
-Version since 2022-10-01 (LGBl. Nr. 69/2022)
+Version since 2022-10-01 (LGBl. Nr. 69/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024972)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

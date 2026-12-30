@@ -4,6 +4,8 @@ short: "Ermächtigung zum Verzicht auf Darlehensforderungen aus der bilateralen 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 84/1997"
 source_id: "10005068"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005068"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

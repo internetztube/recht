@@ -7,15 +7,15 @@ Ordinance, first published BGBl. Nr. 115/1955. [in force today (official)](https
 § 1. (1) Die gemäß § 4 Abs. 1 des Ersten Verstaatlichungs-Entschädigungsgesetzes auszugebenden Bundesschuldverschreibungen führen die Bezeichnung
 „4% Bundesschuldverschreibungen 1955“.
 (2) Die Schuldverschreibungen sind zur Eintragung in das Bundeschuldbuch gemäß § 2 der Bundesschuldbuchverordnung vom 13. Juli 1948, BGBl. Nr. 162, geeignet.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068699)
 
 ## § 2 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 2. Die Schuldverschreibungen lauten auf einen Nennbetrag von 350 S.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068700)
 
 ## § 3 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 3. Die Schuldverschreibungen werden vom 1. Jänner 1955 an mit 4% für das Jahr im nachhinein verzinst. Die Zinsen werden am 2. Jänner und 1. Juli jedes Jahres fällig.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068701)
 
 ## § 4 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 4. Die Schuldverschreibungen haben eine Laufzeit von zehn Jahren, d. i. bis 31. Dezember 1964, und werden nach Maßgabe der folgenden Bestimmungen getilgt:
@@ -32,19 +32,19 @@ Tilgungsquote erreicht oder überschreitet, findet in diesem Jahre keine Verlosu
 - e) Die Verlosungen finden erforderlichenfalls zwischen dem 15. Oktober und 15. November der Jahre 1958 bis einschließlich 1964 statt. Das Ergebnis der Verlosungen wird im Amtsblatt zur „Wiener Zeitung“ verlautbart. Zum Zwecke der Verlosung werden die Schuldverschreibungen zu Verlosungseinheiten (Serien) von je Nominale 350.000 S zusammengefaßt. Jede Serie umfaßt daher 1000 Schuldverschreibungen zu Nominale 350 S. Wird gemäß lit. c Ziffer 2 zur Erreichung der jährlichen Tilgungsquote nur ein Teil einer gezogenen Serie benötigt, so gelten von dieser Serie in arithmetischer Reihenfolge die Nummern als getilgt, die zur Erreichung des fehlenden Nominalbetrages benötigt werden.
 - f) Verloste Schuldverschreibungen werden an dem der Verlosung folgenden 2. Jänner zur Einlösung zum Nennbetrag fällig. Ihre Verzinsung endet am 31. Dezember des Verlosungsjahres.
 - g) Alle nach dem 31. Dezember 1957 ausgegebenen und nicht im Resttilgungs-Grundbetrag (lit. b) enthaltenen Schuldverschreibungen werden in sinngemäßer Anwendung der Bestimmungen lit. c bis f jährlich in dem Ausmaß getilgt, das der restlichen Laufzeit der Schuldverschreibungen entspricht.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068702)
 
 ## § 5 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 5. Das Bundesministerium für Finanzen kann die Schuldverschreibungen jeweils zum 2. Jänner mit dreimonatiger Kündigungsfrist aufkündigen. Aufkündigungen sowie alle anderen allgemeinen Mitteilungen über den Dienst dieser Schuldverschreibungen werden im Amtsblatt zur „Wiener Zeitung“ kundgemacht.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068703)
 
 ## § 6 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 6. Alle Kapital- und Zinsenzahlungen geschehen abzugsfrei zum Nennwert in gesetzlichen Zahlungsmitteln bei der Österr. Staatshauptkasse in Wien. Fällige Zinsen verjähren sechs Jahre, fällige Kapitalbeträge dreißig Jahre nach Fälligkeit.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068704)
 
 ## § 7 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 7. Die Schuldverschreibungen sind mündelsicher.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068705)
 
 ## § 8 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 **II. Verwendung zur Entrichtung von Abgaben.**
@@ -58,26 +58,26 @@ Version since 1955-06-24
 - f) das Datum der Einreichung des Antrages und
 - g) die Unterschrift des Abgabepflichtigen.
 (3) Mit der Übermittlung des Antrages einschließlich der Schuldverschreibungen an die Staatsschuldbuchhaltung kann auch eine Kreditunternehmung betraut werden.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068706)
 
 ## § 9 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 9. Die Staatsschuldbuchhaltung bestätigt dem Antragsteller den Eingang des Antrages und der Schuldverschreibungen auf einer Ausfertigung des Antrages und leitet den Antrag an das zuständige Finanzamt weiter.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068707)
 
 ## § 10 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 10. (1) Das Finanzamt prüft den Antrag auf das Zutreffen der Voraussetzungen im Sinne der Bestimmungen des § 4 Abs. 2 des Ersten Verstaatlichungs-Entschädigungsgesetzes und setzt den Abgabepflichtigen und die Staatsschuldbuchhaltung von der erfolgten Abstattung des zuzurechnenden Betrages mittels besonderer Mitteilung in Kenntnis. Im Falle der Zurückweisung des Erlages oder eines Teiles des Erlages wegen Überschreitung der Höchstgrenze erfolgt die Zurückweisung mittels Bescheides.
 (2) Als Tag der Abstattung gilt der Tag, an dem die Staatsschuldbuchhaltung den vom Abgabepflichtigen erteilten Antrag auf Zurechnung samt den Schuldverschreibungen erhalten hat.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068708)
 
 ## § 11 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 11. (1) Für eingereichte Schuldverschreibungen hat die Staatsschuldbuchhaltung nach Eingang der besonderen Mitteilung (§ 10 Abs. 1) Stückzinsen bis zum Vortag der Abstattung (§ 10 Abs. 2) zu vergüten.
 (2) Schuldverschreibungen, die infolge Überschreitung der Höchstgrenze (§ 10 Abs. 1) zurückgewiesen worden sind, werden dem Antragsteller bei Rücksendung gegen Ersatz der Versandkosten zurückgestellt. Dabei sind in dem Fall, als von eingereichten Schuldverschreibungen inzwischen durch Verlosung (§ 4 lit. e) Stücke gezogen worden sind, dem Abgabepflichtigen in erster Linie gezogene Stücke zurückzustellen.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068709)
 
 ## § 12 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 12. (1) Schuldverschreibungen, die so beschädigt sind, daß die Prüfung ihrer Echtheit nicht möglich ist, werden zur Abgabenentrichtung nicht in Zahlung genommen.
 (2) Fehlende Zinsscheine werden zum Nennbetrag abgezogen.
-Version since 1955-06-24
+Version since 1955-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12068710)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -17,7 +17,7 @@ Die Vereinbarungen zwischen dem Bundesminister für Verkehr der Bundesrepublik D
 - 11. nach Rn. 2010 des ADR über die Beförderung von Natriumhydroxid (Ätznatron) der Klasse 8, Ziffer 31a) in Kunststoffsäcken (BGBl. Nr. 31/1984)
 wurden mit Schreiben des Bundesministers für öffentliche Wirtschaft und Verkehr Zl. 151.064/1-I/5-92, am 9. April 1992 seitens der Republik Österreich widerrufen.
 Das Bundesministerium für Verkehr der Bundesrepublik Deutschland hat am 21. Juni 1992 diesen Widerrufen zugestimmt; die Vereinbarungen sind demgemäß mit diesem Datum außer Kraft getreten.
-Version since 1992-08-07
+Version since 1992-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153107)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

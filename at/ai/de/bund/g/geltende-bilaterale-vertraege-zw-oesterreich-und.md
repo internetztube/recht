@@ -22,7 +22,7 @@ Aufgrund einer einvernehmlichen Prüfung des bilateralen Vertragsbestandes zwisc
 - 16. Vertrag zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die Rechtshilfe in Strafsachen vom 1. Februar 1982 (BGBl. Nr. 542/1983);
 - 17. Vertrag zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die Auslieferung vom 1. Februar 1982 (BGBl. Nr. 546/1983);
 - 18. Abkommen zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über die Förderung und den Schutz von Investitionen vom 25. Oktober 1989 (BGBl. Nr. 152/1991).
-Version since 1997-09-20
+Version since 1997-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12016142)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

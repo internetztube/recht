@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 118/1997. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Wien-Margareten
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Wien wird mit Wirksamkeit vom 1. Februar 1998 eine weitere Notarstelle mit dem Amtssitz in Wien-Margareten errichtet.
-Version since 1997-05-07
+Version since 1997-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039972)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

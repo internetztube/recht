@@ -4,6 +4,8 @@ short: "Bestimmung des Trassenverlaufs der Güterzugumfahrung St. Pölten im Zug
 type: "verordnungen"
 first_published: "BGBl. II Nr. 382/1997"
 source_id: "10007880"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007880"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

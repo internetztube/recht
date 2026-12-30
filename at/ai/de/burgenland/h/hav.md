@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 42/2011. [in force today (official)](https:
 **Anwendungsbereich**
 (1) Diese Verordnung trifft Regelungen über die Anerkennung von Ausbildungseinrichtungen, die Aufsicht über diese Ausbildungseinrichtungen, das erforderliche Lehrpersonal sowie die Gestaltung der Prüfungen für die Ausbildung zur Heimhelferin oder zum Heimhelfer.
 (2) Weiters werden die Ausbildung zur Heimhelferin oder zum Heimhelfer sowie deren Fortbildung geregelt.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012145)
 
 ## § 2 Bgld. HAV
 **§ 2**
@@ -21,7 +21,7 @@ Version since 2011-06-08
 - 5. für die Ausbildung geeignete Räumlichkeiten sowie entsprechende Lehrmittel zur Verfügung stehen und
 - 6. die Möglichkeit der Fortbildung und Ergänzungsausbildung gewährleistet ist.
 (3) Der Bescheid hat neben der Entscheidung über den Antrag die erforderlichen Auflagen zu enthalten.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012146)
 
 ## § 3 Bgld. HAV
 **§ 3**
@@ -30,13 +30,13 @@ Version since 2011-06-08
 (2) Den mit der Durchführung der Aufsicht beauftragten Personen sind die zur Ausübung der Aufsicht erforderlichen Auskünfte zu erteilen. Es ist ihnen jederzeit der Zutritt zu den Räumlichkeiten und sonstigen Anlagen der Einrichtung zu gestatten und ihnen Einsicht in die erforderlichen Unterlagen zu gewähren.
 (3) Das Ergebnis der Überprüfung ist der Rechtsträgerin oder dem Rechtsträger der Einrichtung mitzuteilen.
 (4) Werden bei der Überprüfung Mängel festgestellt, ist der Rechtsträgerin oder dem Rechtsträger der Einrichtung die Behebung der Mängel binnen einer angemessenen Frist bescheidmäßig vorzuschreiben. Werden die festgestellten Mängel trotz Mahnung und Setzung einer angemessenen Nachfrist nicht behoben, ist die Bewilligung mit Bescheid zu entziehen.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012147)
 
 ## § 4 Bgld. HAV
 **§ 4**
 **Ausbildungsziel**
 Die theoretische und praktische Ausbildung hat darauf abzuzielen, Heimhelferinnen und Heimhelfer in die Lage zu versetzen, betreuungsbedürftigen Menschen bei der Haushaltsführung und den Aktivitäten des täglichen Lebens im Sinne einer Unterstützung von Eigenaktivitäten und der Hilfe zur Selbsthilfe beizustehen. Weiters sind die Heimhelferinnen oder Heimhelfer zu schulen, die Betreuung bei der Basisversorgung einschließlich der Einnahme und Anwendung von Arzneimitteln zu unterstützen.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012148)
 
 ## § 5 Bgld. HAV
 **§ 5**
@@ -47,7 +47,7 @@ Version since 2011-06-08
 (4) Eine Unterrichtseinheit (UE) im Rahmen der theoretischen Ausbildung umfasst 50 Minuten.
 (5) Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist verpflichtend. Es dürfen nicht mehr Fehlzeiten als 10% der gesamten Ausbildungsdauer und nicht mehr als 20% in einem der Wissensgebiete gemäß § 6 vorliegen.
 (6) Die Ausbildung ist innerhalb eines Zeitraumes von zwölf Monaten zu absolvieren.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028583)
 
 ## § 6 Bgld. HAV
 **§ 6**
@@ -90,7 +90,7 @@ Die Zusammenhänge zwischen Individuum und Gesellschaft ausgehend vom persönlic
 Gespräche erleben und erfahren und aus der Reflexion und persönlichen Erfahrung die Zusammenhänge von Kommunikation und Konflikt erkennen können, um Konfliktlösungen durch das Anwenden verschiedener Kommunikationsformen herbeiführen zu können.
 - 12. Grundzüge der sozialen Sicherheit:
 Die wichtigsten sozialrechtlichen Bestimmungen kennenlernen; berufsrelevante Grundlagen des Privatrechts und des öffentlichen Rechts kennen und deren Bedeutung für die eigene Berufspraxis verstehen sowie sozialhilferechtliche, schadenersatzrechtliche und erwachsenenschutzrechtliche Bestimmungen kennen und verstehen.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028584)
 
 ## § 7 Bgld. HAV
 **§ 7**
@@ -104,7 +104,7 @@ Version since 2025-09-27 (LGBl. Nr. 72/2025)
 - 3. Art des Praktikums (ambulant, teilstationär, stationär) und
 - 4. die Beurteilung, ob der angestrebte Erfolg erreicht wurde oder nicht.
 (5) Eine praktische Ausbildung darf ein Mal wiederholt werden.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028585)
 
 ## § 8 Bgld. HAV
 **§ 8**
@@ -121,13 +121,13 @@ Version since 2025-09-27 (LGBl. Nr. 72/2025)
 (6) Die Abschlussprüfung hat durch Fallbeispiele oder in Form von Einzelfragen pro Fach zu erfolgen.
 (7) Die Beurteilung hat durch „mit Erfolg bestanden“ oder „nicht bestanden“ zu erfolgen.
 (8) Die Abschlussprüfung darf zwei Mal wiederholt werden.
-Version since 2025-08-27 (LGBl. Nr. 72/2025)
+Version since 2025-08-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028596)
 
 ## § 9 Bgld. HAV
 **§ 9**
 **Qualifikationsnachweis**
 Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat ein Zeugnis, in dem bestätigt wird, dass die Ausbildungsteilnehmerin oder der Ausbildungsteilnehmer die gesamte Ausbildung zur Heimhelferin oder zum Heimhelfer erfolgreich absolviert hat, und einen Ausbildungsnachweis, der das Ausmaß der Unterrichtseinheiten und Praktikumsstunden in den jeweiligen Unterrichtsfächern und Praktikumsbereichen beinhaltet, auszustellen und beides mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012153)
 
 ## § 10 Bgld. HAV
 **§ 10**
@@ -135,7 +135,7 @@ Version since 2011-06-08
 (1) Ist eine Ausbildungsteilnehmerin oder ein Ausbildungsteilnehmer durch Krankheit oder aus anderen wichtigen Gründen, wie insbesondere Geburt eines Kindes, Erkrankung oder Tod eines Kindes, Wahlkindes oder Pflegekindes oder sonstiger naher Angehöriger, verhindert zur Abschlussprüfung anzutreten, hat sie oder er die Abschlussprüfung zum ehest möglichen Termin nachzuholen.
 (2) Tritt eine Ausbildungsteilnehmerin oder ein Ausbildungsteilnehmer zu der Abschlussprüfung nicht an, obwohl kein Verhinderungsgrund nach Abs. 1 vorliegt, ist der Nichtantritt einem „nicht bestanden“ gleichzusetzen.
 (3) Über das Vorliegen eines Verhinderungsgrundes gemäß Abs. 1 entscheidet die Prüfungskommission nach Glaubhaftmachung durch die Ausbildungsteilnehmerin oder den Ausbildungsteilnehmer.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012154)
 
 ## § 11 Bgld. HAV
 **§ 11**
@@ -149,7 +149,7 @@ Version since 2011-06-08
 - 6. Beurteilung der Abschlussprüfung sowie der Teilprüfungen und
 - 7. Begründung der Beurteilung der Abschlussprüfung.
 (2) Das Protokoll ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
-Version since 2011-06-08
+Version since 2011-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012155)
 
 ## § 12 Bgld. HAV
 **§ 12**
@@ -159,20 +159,20 @@ Version since 2011-06-08
 (3) Die Leistungen der Teilnehmerinnen und Teilnehmer sind gemäß § 8 zu beurteilen.
 (4) Wird ein Anpassungslehrgang mit „nicht bestanden“ beurteilt, darf er höchstens einmal wiederholt werden. Nach erfolglosem Ausschöpfen der Wiederholungsmöglichkeit ist eine nochmalige Absolvierung des Anpassungslehrgangs nicht zulässig.
 (5) Über den erfolgreich absolvierten Anpassungslehrgang ist eine Bestätigung auszustellen, die die Beurteilung des Anpassungslehrgangs zu enthalten hat. Die Bestätigung ist von der Leitung der Heimhilfeausbildung zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028586)
 
 ## § 13 Bgld. HAV
 **§ 13**
 **Fortbildung**
 Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrgangs sind mindestens 16 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028587)
 
 ## § 14 Bgld. HAV
 **§ 14**
 **Inkrafttreten**
 (1) Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 5 Abs. 1, 3, 5 und 6, § 6 Abs. 1 und 2, § 7 Abs. 1, § 8 Abs. 5, § 12 Abs. 1 sowie § 13 in der Fassung der Verordnung LGBl. Nr. 72/2025 treten mit dem der Kundmachung folgenden Tag in Kraft. Ausbildungen, die bis einschließlich 3. Jänner 2025 begonnen wurden und zum Zeitpunkt des Inkrafttretens dieser Verordnung in der Fassung LGBl. Nr. 72/2025 noch nicht abgeschlossen sind, können nach den bis zu diesem Zeitpunkt geltenden Bestimmungen fortgesetzt und abgeschlossen werden.
-Version since 2025-09-27 (LGBl. Nr. 72/2025)
+Version since 2025-09-27 (LGBl. Nr. 72/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028588)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

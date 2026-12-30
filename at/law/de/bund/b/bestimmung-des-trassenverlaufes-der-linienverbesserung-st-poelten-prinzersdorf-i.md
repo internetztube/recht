@@ -4,6 +4,8 @@ short: "Bestimmung des Trassenverlaufes der Linienverbesserung St. Pölten–Pri
 type: "verordnungen"
 first_published: "BGBl. Nr. 266/1994"
 source_id: "10007529"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007529"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

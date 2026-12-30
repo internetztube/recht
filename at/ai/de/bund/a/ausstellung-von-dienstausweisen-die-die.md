@@ -7,7 +7,7 @@ Für Bedienstete folgender Ressorts können Dienstausweise in Abweichung von § 
 – Bundesministerium für Inneres,
 – Bundesministerium für Bildung.
 Solche Dienstausweise verlieren mit Ablauf des 31. Dezember 2021 ihre Gültigkeit.
-Version since 2017-09-16
+Version since 2017-09-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197310)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

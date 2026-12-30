@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 31/2010. [in force today (official)](htt
 ## § 1 Gleichbehandlungsberichte - aufzunehmende statistische Daten
 **Berichtswesen**
 §1. In die Berichte gemäß §12 Abs.1 Bundes-Gleichbehandlungsgesetz sind die in den §§2 und 3 genannten statistischen und anonymisierten Daten aufzunehmen.
-Version since 2010-01-23
+Version since 2010-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115048)
 
 ## § 2 Gleichbehandlungsberichte - aufzunehmende statistische Daten
 **Stichtagsbezogene Daten**
@@ -20,7 +20,7 @@ Version since 2010-01-23
   - a) nach dem Beamten-Dienstrechtsgesetz1979, BGBl. Nr.333/1979, in der jeweils geltenden Fassung (Prüfungskommissionen, Berufungskommissionen, Leistungsfeststellungskommissionen, Disziplinarkommissionen, Disziplinaroberkommission),
   - b) nach dem Ausschreibungsgesetz1989, BGBl. Nr.85/1989, in der jeweils geltenden Fassung (Begutachtungskommissionen im Einzelfall und ständige Begutachtungskommissionen, Weiterbestellungskommissionen, Aufnahmekommissionen);
 - 5. Mitglieder gesetzlich eingerichteter Beiräte, soweit sie als Bedienstete des berichtlegenden Ressorts von diesem nominiert oder bestellt wurden.
-Version since 2010-01-23
+Version since 2010-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115049)
 
 ## § 3 Gleichbehandlungsberichte - aufzunehmende statistische Daten
 **Zeitraumbezogene Daten**
@@ -37,7 +37,7 @@ Version since 2010-01-23
   - a) bevorzugt aufgenommenen Bewerberinnen,
   - b) für ressortspezifische Leitungsfunktionen bestellten Bewerberinnen und
   - c) zu Aus- und Weiterbildungsmaßnahmen, auf die kein Rechtsanspruch besteht, zugelassenen Bewerberinnen.
-Version since 2010-01-23
+Version since 2010-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115050)
 
 ## § 4 Gleichbehandlungsberichte - aufzunehmende statistische Daten
 **Gliederung der Daten**
@@ -71,14 +71,14 @@ Version since 2010-01-23
   - b) für ressortspezifische Leitungsfunktionen bestellten Bewerberinnen und
   - c) zu Aus- und Weiterbildungsmaßnahmen, auf die kein Rechtsanspruch besteht, zugelassenen Bewerberinnen.
 (3) Alle Daten sind nach Dienstbehörden aufzugliedern.
-Version since 2010-01-23
+Version since 2010-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115051)
 
 ## § 5 Gleichbehandlungsberichte - aufzunehmende statistische Daten
 **Ermittlung, Verarbeitung und Übermittlung der Daten**
 §5. (1) Alle in §§2, 3 und 4 genannten Daten dürfen im Sinne des Bundesgesetzes über den Schutz personenbezogener Daten (Datenschutzgesetz2000 – DSG2000), BGBl.I Nr.165/1999, automationsunterstützt ermittelt und verarbeitet werden.
 (2) Zum Zweck der Berichterstellung gemäß §12 Abs.1 B-GlBG dürfen die in Abs.1 genannten Daten an die zuständige Zentralstelle übermittelt werden.
 (3) Mit Ausnahme der Angabe von Daten von mit hoher Wahrscheinlichkeit bestimmbaren Betroffenen dürfen alle Daten der Berichte gemäß §12 Abs.2 B-GlBG veröffentlicht werden.
-Version since 2010-01-23
+Version since 2010-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115052)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

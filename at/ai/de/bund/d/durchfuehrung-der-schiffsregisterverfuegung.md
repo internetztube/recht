@@ -27,7 +27,7 @@ Auch soweit Eintragungen in den noch nicht umgeschriebenen Registerblättern vor
 **VI.**
 **Mitteilungspflichten.**
 Die bisherigen Rechts- und Verwaltungsvorschriften über Mitteilungen von Eintragungen in das Schiffsregister an Behörden und andere Stellen sind weiter zu beachten.
-Version since 1941-01-04
+Version since 1941-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210072)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,13 +5,13 @@ Ordinance, first published BGBl. II Nr. 254/2024. [in force today (official)](ht
 ## § 1 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Inhalt**
 § 1. Diese Verordnung regelt nähere Bestimmungen zu Transportfähigkeit und Transportmittel sowie zusätzliche Bedingungen für lange Beförderungen von Tieren vor der Beförderung, beim Verladen von Tieren, während langer Beförderungen von Tieren sowie nach Ende des Transports.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265275)
 
 ## § 2 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Transportfähigkeit**
 § 2. (1) Bestehen keine besonderen rechtlichen Vorgaben zur Versorgung mit Wasser so hat der Betreuer bzw. der Fahrer dennoch darauf zu achten, ob der Zustand und das Verhalten der Tiere eine Tränkung während des Transports erforderlich macht und eine solche im Bedarfsfall vorzunehmen.
 (2) Der Auftraggeber hat dafür zu sorgen, dass nichtentwöhnte Tiere mit der Tränkvorrichtung am Transportmittel vertraut sind, und dass nichtentwöhnte Kälber bis zu einem Alter von zwei Monaten im Abstand von maximal neun Stunden mit artspezifischer Milch oder einem geeigneten Milchersatz gefüttert werden.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265276)
 
 ## § 3 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Anforderungen an das Transportmittel für lange Beförderungen und Beförderungen an Bestimmungsorte außerhalb Österreichs**
@@ -29,7 +29,7 @@ Abstand vom Ladeboden haben, ungehindert erreichbar und jeweils für die Tierart
 (5) Um Konkurrenzverhalten zwischen den Tieren zu vermeiden, muss eine ausreichende Anzahl von Tränken pro Ladebucht im Transportmittel vorhanden sein, mindestens jedoch zwei Tränkemöglichkeiten pro Ladebucht an verschiedenen Seiten und mit ausreichendem Abstand. Bei Kälbern ist mindestens eine Tränke je fünf Kälber vorzusehen.
 (6) Bei Transporten von Kälbern, Lämmern, Kitzen (Zickeln), Fohlen und Ferkeln, die älter als drei Wochen sind, bei denen der Bestimmungsort außerhalb Österreichs liegt, müssen die Fahrzeuge auch bei Kurzstreckentransporten den Vorgaben der Abs. 1 bis 5 entsprechen sowie die zusätzlichen Anforderungen für lange Beförderungen gemäß Anhang I Kapitel VI der Verordnung (EG) Nr. 1/2005 erfüllen. Davon ausgenommen sind Transporte zu Alm- oder Weideflächen im Ausland über eine Entfernung von weniger als 100 km ab dem Haltungsbetrieb sowie direkte landwirtschaftliche Transporte an Bestimmungsorte, an denen die Tiere für mindestens 30 Tage gehalten werden sollen oder bis zum nächstgelegenen Schlachthof bzw. zur nächstgelegenen Sammelstelle, wenn sich diese im Ausland befinden.
 (7) Alle nach Verordnung (EG) Nr. 1/2005 erforderlichen Ausstattungen des Transportmittels müssen in funktionsfähigem Zustand sein.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265277)
 
 ## § 4 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Bedingungen vor langen Beförderungen von Tieren**
@@ -42,7 +42,7 @@ Version since 2024-09-20
 - 2. der Transport auf der gesamten Strecke ausschließlich bei einer Außentemperatur von unter 30°C durchgeführt wird.
 (6) Ist entlang der geplanten Route eine Tagestiefsttemperatur von unter 5° Celsius zu erwarten, sind die Tiere jedenfalls vor Fahrtwind zu schützen.
 (7) Um eine einheitliche Beurteilung der Temperatur zu ermöglichen, ist die jeweilige Tageshöchsttemperatur entlang der Route zu berücksichtigen und bei der Planung ist die Wettervorhersage der GeoSphere Austria (https://portale.zamg.ac.at/Lebendtiertransporte/) zu verwenden. Dabei ist für jeden Tag die Tageshöchsttemperatur an einem zum heißesten Tageszeitpunkt durchfahrenen Ort zu ermitteln. Die Wettervorhersage ist für die geplante Route bis hin zum Bestimmungsort zu prüfen.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265278)
 
 ## § 5 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Bedingungen beim Verladen von Tieren**
@@ -60,7 +60,7 @@ zu betragen.
 - 1. bei Schafen mindestens 30 cm zu und
 - 2. bei Rindern bzw. Kälbern mindestens eine Handbreit Platz zur Decke über dem höchsten Punkt der Tiere
 zu betragen.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265279)
 
 ## § 6 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Dokumentenvorlage nach Ende des Transports**
@@ -71,13 +71,13 @@ Version since 2024-09-20
 - 4. der Kontrollbogen oder Ausdruck des entsprechenden EU-Kontrollgeräts, welches den Anforderungen des Anhang II 8.b der Verordnung (EG) Nr 1/2005 entspricht
 - 5. Informationen aus dem Navigationssystem gemäß Anhang I Kapitel VI 4.1 der Verordnung (EG) Nr. 1/2005
 - 6. Foto- und Videodokumentationen aller Versorgungsstationen, Kontrollstellen, Ver- und Entladevorgänge, und Unterbringung während eines etwaigen Seetransports, gemäß § 4 Abs. 2 und 3.Dabei müssen das Fahrzeug identifizierbar und der Zustand der Tiere beurteilbar sein.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265280)
 
 ## § 7 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) Die Anforderungen des § 3 in der Fassung BGBl. II Nr. 254/2024 sind ab 1. Juli 2025 zu erfüllen.
-Version since 2024-09-20
+Version since 2024-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265281)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

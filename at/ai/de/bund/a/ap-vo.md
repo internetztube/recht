@@ -4,18 +4,18 @@ Ordinance, first published BGBl. II Nr. 305/2005. [in force today (official)](ht
 
 ## § 1 AP-VO
 § 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4, 4a und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen. Die Übermittlung ist unbeschadet der Vorlagepflicht an die FMA gemäß § 44 Abs. 1 BWG in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank durchzuführen. Die Vorlage an die FMA hat unter Zugrundelegung der FMA-Incoming-Plattformverordnung – FMA-IPV zu erfolgen.
-Version since 2014-09-25 (BGBl. II Nr. 239/2014)
+Version since 2014-09-25 (BGBl. II Nr. 239/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164867)
 
 ## § 3 AP-VO
 **Darstellung**
 § 3. (1) Feststellungen, unabhängig davon, ob die Mängel und Verletzungen von Vorschriften vor Abschluss der Prüfung behoben wurden, sind in der Anlage jeweils unter Angabe der einschlägigen Gesetzesreferenzen in den dafür gekennzeichneten Feldern darzustellen. Dies gilt ebenso für die Darstellung wesentlicher Wahrnehmungen, sofern diese mit einer einschlägigen gesetzlichen Bestimmung in Verbindung gebracht werden können.
 (2) Soweit in der Anlage enthaltene Prüfmodule auf ein Kreditinstitut, eine Zweigstelle eines Kreditinstitutes gemäß § 9 Abs. 1 BWG oder eines CRR-Finanzinstitutes gemäß § 11 Abs. 1 BWG oder § 13 Abs. 1 BWG zufolge von Ausnahmebestimmungen der in der Anlage angeführten Gesetzesbestimmungen oder infolge fehlender Geschäftsvorfälle nicht zutreffen, ist dieser Umstand im betroffenen Prüfmodul mit „nicht anwendbar“, „keine Geschäftsfälle“ oder einer gleichwertigen Kennzeichnung darzustellen und zu erläutern.
-Version since 2014-09-25 (BGBl. II Nr. 239/2014)
+Version since 2014-09-25 (BGBl. II Nr. 239/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164868)
 
 ## § 4 AP-VO
 **Übermittlungsfrist**
 § 4. Die Anlage zum Prüfungsbericht über den Jahresabschluss gemäß § 63 Abs. 5 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 4 und 4a BWG bzw. die Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG als Ergebnis der Prüfung gemäß § 63 Abs. 6 BWG ist der FMA und der Oesterreichischen Nationalbank innerhalb der Fristen des § 44 Abs. 1 und 4 BWG vorzulegen.
-Version since 2026-06-19 (BGBl. II Nr. 143/2026)
+Version since 2026-06-19 (BGBl. II Nr. 143/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278549)
 
 ## § 5 AP-VO
 **In-Kraft-Treten**
@@ -45,12 +45,12 @@ zu beantworten.
 (16) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 413/2021 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2021 enden.
 (17) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 380/2022 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2022 enden.
 (18) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 143/2026 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2026 enden.
-Version since 2026-06-19 (BGBl. II Nr. 143/2026)
+Version since 2026-06-19 (BGBl. II Nr. 143/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278550)
 
 ## § 6 AP-VO
 **Außer-Kraft-Treten**
 § 6. Die Verordnung des Bundesministers für Finanzen über den bankaufsichtlichen Prüfungsbericht, BGBl. Nr. 119/1994, zuletzt geändert durch BGBl. II Nr. 410/2004, tritt mit 30. September 2005 außer Kraft; sie ist aber auf Geschäftsjahre, die vor dem 30. September 2005 enden, weiterhin anzuwenden.
-Version since 2005-09-29
+Version since 2005-09-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069361)
 
 ## Anl. 1 AP-VO
 **Anlage gemäß § 63 Abs. 5 und 7 BWG zum Prüfungsbericht (AzP)**
@@ -233,7 +233,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des Kreditinstituts (insbes
 Bei Anwendung des Art. 24 Abs. 2 der Verordnung (EU) Nr. 575/2013 (Bewertung gemäß IFRS):
 1. Erläuterung der in der Anlage zum Prüfungsbericht angeführten wesentlichen Einmaleffekte des UGB-Jahresabschlusses hinsichtlich ihrer Auswirkungen auf die Meldungen zu Gewinn- und Verlustrechnung und Gesamtergebnisrechnung gemäß den Meldebögen F 02.00 und F 03.00 des Anhangs III Teil 1 der Durchführungsverordnung (EU) 2021/451 zur Festlegung technischer Durchführungsstandards für die Anwendung der Verordnung (EU) Nr. 575/2013 auf die aufsichtlichen Meldungen der Institute und zur Aufhebung der Durchführungsverordnung (EU) Nr. 680/2014, ABl. Nr. L 97 vom 19.03.2021 S. 1, inklusive betragsmäßiger Angabe und Angabe der entsprechenden Meldepositionen:
 2. Erläuterung der in den Meldungen gemäß den Meldebögen F 02.00 und F 03.00 des Anhangs III Teil 1 der Durchführungsverordnung (EU) 2021/451 vorliegenden wesentlichen Einmaleffekte in Gewinn- und Verlustrechnung und Gesamtergebnisrechnung, die im UGB-Jahresabschluss zu keinen wesentlichen Einmaleffekten führen, inklusive betragsmäßiger Angabe und Angabe der entsprechenden Meldepositionen:
-Version since 2026-06-19 (BGBl. II Nr. 143/2026)
+Version since 2026-06-19 (BGBl. II Nr. 143/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278551)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

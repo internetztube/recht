@@ -12,34 +12,34 @@ In dieser Verordnung werden die auf die Grundbuchsanlegung in Tirol sich beziehe
 - 3. das Gesetz vom 25. Juli 1871, R.-G.-Bl. Nr. 96, über das Verfahren zum Zwecke der Richtigstellung von Grundbüchern, als G.-R.-G. (Grundbuchsrichtigstellungsgesetz).
 Unter dem Ausdrucke „Vollzugsvorschrift“ (V.-V.) ist die gegenwärtige Verordnung zu verstehen.
 Wo in der Vollzugsvorschrift der Ausdruck „Grundbuchsgericht“ gebraucht wird, wird darunter das nach der Jurisdictionsnorm zur Führung des Grundbuchs in Ansehung der betreffenden Liegenschaften berufene Gericht verstanden, auch wenn das Grundbuch noch nicht eröffnet ist.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022643)
 
 ## § 102 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **IV. Legalisatoren (§§ 102 bis 112).**
 **§ 102.**
 Den Legalisatoren steht nur die Beglaubigung von Unterschriften in Grundbuchssachen, mithin nur auf solchen Urkunden zu, die für eine grundbücherliche Eintragung bestimmt sind.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022744)
 
 ## § 103 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 103.**
 Hinsichtlich der Nothwendigkeit der Aufstellung von Legalisatoren in Gemeinden, in denen sich nicht der Sitz eines Gerichtes befindet, werden die Wünsche der Gemeindeausschüsse als maßgebend erachtet, derart, dass beim Vorhandensein der im Gesetze vorgeschriebenen Erfordernisse die vom Gemeindeausschusse beantragte Bestellung eines Legalisators nicht zu verweigern ist.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022745)
 
 ## § 104 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 104.**
 Sofern die persönlichen Verhältnisse, die bei der Bestellung eines Legalisators gemäß Art. X, § 3 G.-A.-R.-G. in Betracht zu kommen haben, dem Vorsteher des betreffenden Bezirksgerichtes nicht genügend bekannt sind, hat derselbe hierüber die nöthigen Auskünfte bei der politischen Bezirksbehörde einzuholen.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022746)
 
 ## § 105 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 105.**
 Das dem Legalisator auszufolgende Bestellungsdecret hat in einem Anhange den Wortlaut der §§ 8 und 9 des Art. X G.-A.-R.-G. zu enthalten.
 Auf dem Decrete ist die Bestätigung über die erfolgte Beeidigung beizusetzen.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022747)
 
 ## § 106 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 106.**
 Der Legalisator hat vor seiner Beeidigung die Genehmigung seines Amtssiegels durch den Präsidenten des Gerichtshofes erster Instanz zu erwirken. Zu diesem Behufe hat derselbe die erforderliche Anzahl von Exemplaren des Siegelabdruckes mit beigefügter Unterschrift, welch letztere seinen Vor- und Zunamen und seine Eigenschaft als Legalisator in Grundbuchssachen enthalten muss, dem Präsidenten des Gerichtshofes erster Instanz vorzulegen. Ein Exemplar des Siegelabdruckes bleibt bei dem Gerichtshofpräsidenten zurück, je eines wird den sämmtlichen Grundbuchsgerichten des betreffenden Gerichtshofsprengels mitgetheilt und eines dem Oberlandesgerichte vorgelegt.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022748)
 
 ## § 107 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 107.**
@@ -47,48 +47,48 @@ Dem Präsidenten des Gerichtshofes erster Instanz liegt ob, die erfolgte Bestell
 In gleicher Weise ist für die öffentliche Kundmachung zu sorgen, wenn die Wirksamkeit des Legalisators aufhört.
 Das Oberlandesgericht hat von drei zu drei Jahren eine Liste aller gemäß Art. X G.-A.-R.-G. zur Legalisierung in Grundbuchssachen berufenen Personen mit Angabe von Namen, Beschäftigung und Wohnsitz derselben, sowie der ihnen zugewiesenen Amtsgebiete in den genannten Zeitschriften kundzumachen und je eine Ausfertigung der Liste allen Grundbuchsgerichten in Tirol mitzutheilen.
 Die Grundbuchsgerichte sind verpflichtet, in diesen Listen die jeweils vorfallenden Aenderungen, soweit sie ihnen durch die öffentlichen Kundmachungen bekannt werden, durchzuführen.
-Version since 1996-01-01 (BGBl. Nr. 504/1994)
+Version since 1996-01-01 (BGBl. Nr. 504/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40020327)
 
 ## § 108 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 108.**
 Die dem Legalisator für die Beglaubigung einer Unterschrift von der Partei zu entrichtende Gebür (Legalisierungsgebür) wird auf 20 kr. festgesetzt. Bei gleichzeitiger Beglaubigung mehrerer Unterschriften auf derselben Urkunde findet Abs. 2, bei Legalisierungen in geringfügigen Grundbuchssachen Abs. 4 des § 10 des Art. X G.-A.-R.-G. Anwendung.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022750)
 
 ## § 109 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 109.**
 Der Legalisator ist verpflichtet, ein Legalisierungsregister nach Form. 50 zu führen, in welches er jede von ihm vorgenommene Beglaubigung in der Ordnung der Zeitfolge einzutragen hat.
 Das Legalisierungsregister wird dem Legalisator auf seine Kosten, mit den Seitenzahlen versehen, in der verlangten Zahl von 25, 50 oder 100 Blättern von dem Präsidenten des Gerichtshofes erster Instanz übergeben. Der Präsident unterschreibt unter Angabe der Blätterzahl das letzte Blatt des hinausgegebenen Registers und druckt sein Amtssiegel bei; er hält eine Vormerkung über die Zahl der Blätter und die Zeit ihrer Ausfolgung.
 Der Legalisator darf sich keines anderen Legalisierungsregisters bedienen und darf ein neues erst benützen, wenn das alte vollgeschrieben ist. Das Register ist deutlich zu führen und soll von einer Geschäftszahl zur anderen kein Raum für eine ganze Zeile leer bleiben. In die Spalten 6 und 7 ist, wenn sie zutreffen, ein Kopfstrich (Anm.: Zeichen nicht darstellbar) einzusetzen; falls eine Spalte nicht zutrifft, ist ein wagrechter Strich über dieselbe zu ziehen.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022751)
 
 ## § 110 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 110.**
 Der Vorsteher des Bezirksgerichtes, in dessen Sprengel der Legalisator seinen Hauptwohnsitz hat, ist berufen, von Zeit zu Zeit in das Legalisierungsregister Einsicht zu nehmen, um sich von dessen ordnungsmäßiger Führung und von einer entsprechenden Geschäftsgebarung des Legalisators Ueberzeugung zu verschaffen.
-Version since 1996-01-01 (BGBl. Nr. 504/1994)
+Version since 1996-01-01 (BGBl. Nr. 504/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40020328)
 
 ## § 111 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 111.**
 Der Legalisator muss sein Amtssiegel und das Legalisierungsregister sorgfältig verwahren.
 Soll das bisher verwendete Amtssiegel außer Gebrauch kommen, so hat der Vorsteher des Bezirksgerichtes dafür zu sorgen, dass selbes durch einen Einschnitt, der das Erkennen nicht hindert, unbrauchbar gemacht werde.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022753)
 
 ## § 112 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **§ 112.**
 Das Legalisierungsregister kann auch von dem Nachfolger eines Legalisators fortgeführt werden; der Beginn der Eintragungen des neuen Legalisators ist in geeigneter Weise ersichtlich zu machen.
 Die vollgeschriebenen Legalisierungsregister sind, am Schlusse mit der Unterschrift und dem Amtssiegel des Legalisators versehen, dem Grundbuchsgerichte zur Aufbewahrung zu übergeben. Das gleiche hat mit jenen Legalisierungsregistern zu geschehen, die zwar nicht vollgeschrieben sind, jedoch nicht mehr fortgeführt werden.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022754)
 
 ## § 113 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **V. Protokollarische Aufnahme von Urkunden bei Gericht.**
 **§ 113.**
 Die nach Art. XI G.-A.-R.-G. zulässige protokollarische Aufnahme von Urkunden durch das Grundbuchsgericht kann auch auf den außerhalb des Gerichtssitzes abgehaltenen Amtstagen stattfinden. Voraussetzung hiefür ist, dass dem Richter die einschlägigen Grundbuchsdaten (Bezeichnung des Objectes, Grundbuchseinlage, Grundbuchsstand) durch die Partei bekanntgegeben werden, oder dass derselbe allenfalls schon vorher Veranlassung hatte, diese Daten zu erheben. Auf die betreffenden Protokolle finden die hinsichtlich der Grundbuchssachen in den §§ 57 Abs. 2 und 61 der Geschäftsordnung enthaltenen Bestimmungen Anwendung.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022755)
 
 ## § 114 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **VI. Schlussbestimmung.**
 **§ 114.**
 Diese Verordnung tritt mit dem Tage ihrer Kundmachung in Wirksamkeit.
-Version since 1898-05-24
+Version since 1898-05-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12022756)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

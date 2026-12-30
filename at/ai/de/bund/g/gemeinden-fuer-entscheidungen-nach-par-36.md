@@ -12,7 +12,7 @@ Land Steiermark: Graz, Leoben, Mürzzuschlag;
 Land Tirol: Innsbruck;
 Land Wien: Wien.
 2. Diese Kundmachung tritt mit Wirksamkeit vom 1. August 1979 an die Stelle der Kundmachung vom 18. Jänner 1979, BGBl. Nr. 32.
-Version since 1982-01-01 (BGBl. Nr. 131/1981)
+Version since 1982-01-01 (BGBl. Nr. 131/1981), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12031397)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

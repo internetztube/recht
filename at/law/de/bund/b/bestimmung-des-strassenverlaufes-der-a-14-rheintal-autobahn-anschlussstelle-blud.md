@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 14 Rheintal Autobahn – Anschlu�
 type: "verordnungen"
 first_published: "BGBl. Nr. 616/1996"
 source_id: "10012583"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012583"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

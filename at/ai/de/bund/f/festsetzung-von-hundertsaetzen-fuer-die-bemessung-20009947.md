@@ -38,7 +38,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Dakar | 18 | Lissabon | 2 | Riga | 9 | Zürich | 49 |
 | Damaskus | – | London | 6 | Rio de Janeiro | 13 |
 | Den Haag | 8 | Los Angeles | 17 | Riyadh | – |
-Version since 2017-08-01
+Version since 2017-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195895)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

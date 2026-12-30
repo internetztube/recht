@@ -14,7 +14,7 @@ Ordinance, first published BGBl. Nr. 576/1974. [in force today (official)](https
 - c) Fachzeichnen.
 Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
-Version since 1974-10-01
+Version since 1974-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069838)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Waagenhersteller
 **Durchführung der praktischen Prüfung**
@@ -31,7 +31,7 @@ Messen, Anreißen, Feilen, Bohren, Biegen, Gewindeschneiden von Hand und
 Maßhaltigkeit und Sauberkeit,
 Funktionsfähigkeit,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
-Version since 1974-10-01
+Version since 1974-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069839)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Waagenhersteller
 **Durchführung der theoretischen Prüfung**
@@ -55,26 +55,26 @@ Grundlagen der einschlägigen Regeltechnik.
 (8) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
 (9) Die Prüfung im Gegenstand „Fachzeichnen“ hat das Anfertigen der Fertigungszeichnung eines Teiles einer Waage nach Angabe zu umfassen.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 90 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 105 Minuten zu beenden.
-Version since 1974-10-01
+Version since 1974-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069840)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Waagenhersteller
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1974-10-01
+Version since 1974-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069841)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Waagenhersteller
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Elektromechaniker für Schwachstrom, Feinmechaniker, Mechaniker oder Schlosser kann eine Zusatzprüfung im Lehrberuf Waagenhersteller abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ im Umfange des § 2 Abs. 1 lit. b und „Fachgespräch“ zu umfassen.
 (2) Für die Zusatzprüfung gilt § 2 sinngemäß.
-Version since 1976-07-21 (BGBl. Nr. 355/1976)
+Version since 1976-07-21 (BGBl. Nr. 355/1976), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071113)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Waagenhersteller
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Waagenhersteller ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Oktober 1974 in Kraft.
-Version since 1974-10-01
+Version since 1974-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069842)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

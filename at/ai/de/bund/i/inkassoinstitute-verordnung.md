@@ -11,12 +11,12 @@ Ordinance, first published BGBl. II Nr. 59/2003. [in force today (official)](htt
 - 4. Zeugnisse über den erfolgreichen Abschluss einer allgemein bildenden höheren Schule oder einer nicht unter Z 3 fallenden mindestens dreijährigen berufsbildenden Schule und jeweils eine mindestens zweijährige fachliche Tätigkeit oder
 - 5. Zeugnisse über eine mindestens fünfjährige fachliche Tätigkeit oder
 - 6. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102679)
 
 ## § 2 Inkassoinstitute-Verordnung
 **Übergangsbestimmung**
 § 2. Das Zeugnis über die erfolgreich abgelegte Prüfung gemäß § 1 der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für das Gewerbe der Inkassoinstitute, BGBl. Nr. 490/1993, gilt als Zeugnis über die erfolgreich abgelegte Ausbildung gemäß § 1 dieser Verordnung.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038790)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

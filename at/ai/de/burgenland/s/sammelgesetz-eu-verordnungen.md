@@ -15,7 +15,7 @@ State law, first published LGBl. Nr. 74/2019. [in force today (official)](https:
 - 3. der Durchführungsverordnung (EU) Nr. 2015/1866 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 511/2014 in Bezug auf das Register von Sammlungen, die Überwachung der Einhaltung der Vorschriften durch die Nutzer und bewährte Verfahren (Nagoya-Durchführungsverordnung),
 - 4. der Verordnung (EU) 2016/1191 zur Förderung der Freizügigkeit von Bürgern durch die Vereinfachung der Anforderungen an die Vorlage bestimmter öffentlicher Urkunden innerhalb der Europäischen Union und zur Änderung der Verordnung (EU) Nr. 1024/2012 (Urkundenverordnung).
 (2) Die Zuständigkeiten des Bundes zur Durchführung dieser Verordnungen bleiben unberührt.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021594)
 
 ## Art. 1 § 2 SAMMELGESETZ-EU-VERORDNUNGEN
 **2. Abschnitt**
@@ -32,7 +32,7 @@ Im Fall der Z 1 können durch Verordnung Wiederherstellungsmaßnahmen im Sinne d
 (5) Die Landesregierung kann durch Verordnung für invasive gebietsfremde Arten, die in der nationalen Liste im Sinne des Art. 12 Abs. 1 der IAS-Verordnung angeführt sind, Maßnahmen im Sinne der Art. 7, 13, 19 und 20 der IAS-Verordnung festlegen.
 (6) Vor der Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 ist der jeweilige Entwurf auf der Internetseite des Landes bekannt zu machen. Jedermann kann zum Entwurf binnen sechs Wochen Stellung nehmen. Fristgerecht eingelangte Stellungnahmen sind bei der Entscheidung über die Erlassung, Änderung oder Aufhebung eines Landesaktionsplanes nach Abs. 2 oder von Managementmaßnahmen nach Abs. 3 angemessen zu berücksichtigen.
 (7) Für Bescheide gemäß Art. 8 der IAS-Verordnung gilt hinsichtlich der Rechtsmittelbefugnis von Umweltorganisationen § 52b Abs. 1 Z 1 Burgenländisches Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. Nr. 27/1991, in der jeweils geltenden Fassung, sinngemäß.
-Version since 2025-09-26 (LGBl. Nr. 67/2025)
+Version since 2025-09-26 (LGBl. Nr. 67/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028570)
 
 ## Art. 1 § 3 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 3**
@@ -41,7 +41,7 @@ Version since 2025-09-26 (LGBl. Nr. 67/2025)
 - 1. die Landesregierung hinsichtlich der Vollziehung der Art. 7 bis 10, 12 bis 15, 17 bis 20, 31 und 32 der IAS-Verordnung, soweit diese Angelegenheiten nicht in die Zuständigkeit des Bundes fallen,
 - 2. die Bezirksverwaltungsbehörde hinsichtlich der Durchführung von Verwaltungsstrafverfahren nach § 5.
 (2) Die Landesregierung kann mit Verordnung einzelne Aufgaben gemäß Abs. 1 Z 1 an die Bezirksverwaltungsbehörden delegieren, wenn dies im Interesse der Zweckmäßigkeit, Einfachheit und Sparsamkeit gelegen ist.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021596)
 
 ## Art. 1 § 4 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 4**
@@ -51,7 +51,7 @@ Version since 2019-10-24
 (3) Organe nach Abs. 1 haben bei der Durchführung der ihnen obliegenden Aufgaben einen ihrer Organschaft bestätigenden Ausweis, Personen nach Abs. 2 haben einen schriftlichen Auftrag der Landesregierung und einen zur Feststellung ihrer Identität geeigneten Lichtbildausweis mit sich zu führen und auf Verlangen der oder dem Verfügungsberechtigten vorzuweisen.
 (4) Die Verfügungsberechtigung bezieht sich auf die Grundstücke und Gebäude oder die der IAS-Verordnung unterliegenden Tiere und Pflanzen.
 (5) Werden Grundstücke benutzt, so haben die Eigentümer der betroffenen Grundstücke bzw. die sonstigen Nutzungsberechtigten gegenüber der Behörde Anspruch auf Vergütung für die ihnen dadurch (Zutritt oder Zufahrt gemäß Abs. 1) verursachten Vermögensschäden. Die Ersatzansprüche sind bei sonstigem Verlust binnen drei Monaten nach dem Tag, an dem die oder der Betroffene von dem Schaden Kenntnis erlangt hat, bei der Behörde (§ 3) geltend zu machen. Im Verfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG anzuwenden. Gegen die Entscheidung der Behörde ist eine Beschwerde an das Landesverwaltungsgericht zulässig.
-Version since 2025-09-26 (LGBl. Nr. 67/2025)
+Version since 2025-09-26 (LGBl. Nr. 67/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028571)
 
 ## Art. 1 § 5 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 5**
@@ -60,7 +60,7 @@ Version since 2025-09-26 (LGBl. Nr. 67/2025)
 (2) Der Versuch ist strafbar.
 (3) Neben der Verhängung einer Geldstrafe können im Straferkenntnis Genehmigungen gemäß Art. 8 und 9 der IAS-Verordnung entzogen werden.
 (4) Der Verfall von invasiven gebietsfremden Arten von unionsweiter Bedeutung, die entgegen Art. 7 Abs. 1 der IAS-Verordnung gehalten, gezüchtet, verwendet, getauscht, zur Fortpflanzung, Aufzucht oder Veredelung gebracht oder in die Umwelt freigesetzt werden, kann nach Maßgabe des § 17 Verwaltungsstrafgesetz 1991 - VStG erklärt werden.
-Version since 2025-09-26 (LGBl. Nr. 67/2025)
+Version since 2025-09-26 (LGBl. Nr. 67/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028572)
 
 ## Art. 1 § 6 SAMMELGESETZ-EU-VERORDNUNGEN
 **3. Abschnitt**
@@ -71,7 +71,7 @@ Version since 2025-09-26 (LGBl. Nr. 67/2025)
 (2) Die Landesregierung hat im Fall der Feststellung von Mängeln im Sinne des Art. 9 Abs. 6 der Nagoya-Verordnung
 - 1. dem Nutzer nach Maßgabe des ersten UAbs. dieser Bestimmung mit Bescheid Abhilfemaßnahmen oder sonstige Maßnahmen vorzuschreiben oder
 - 2. nach Maßgabe des zweiten UAbs. dieser Bestimmung vorläufige Sofortmaßnahmen durch Ausübung unmittelbar verwaltungsbehördlicher Befehls- und Zwangsgewalt zu treffen.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021599)
 
 ## Art. 1 § 7 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 7**
@@ -82,14 +82,14 @@ Behörde nach diesem Abschnitt ist:
   - b) der Art. 3 bis 11 der Nagoya-Durchführungsverordnung;
 soweit dabei Mitteilungen oder sonstige Erledigungen an die Europäische Kommission oder an andere Mitgliedstaaten oder deren nationale Behörden zu erfolgen haben, hat die Landesregierung diese an den Bund zum Zweck der Weiterleitung an die Europäische Kommission, die betreffenden Mitgliedstaaten bzw. deren nationale Behörde zu richten,
 - 2. die Bezirksverwaltungsbehörde hinsichtlich der Durchführung von Verwaltungsstrafverfahren nach § 8.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021600)
 
 ## Art. 1 § 8 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 8**
 **Strafbestimmungen**
 (1) Verstöße gegen die Art. 4 und 7 der Nagoya-Verordnung sowie gegen Verordnungen und Bescheide der Landesregierung aufgrund dieser Bestimmungen stellen Verwaltungsübertretungen dar und sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (2) Der Versuch ist strafbar.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021601)
 
 ## Art. 1 § 9 SAMMELGESETZ-EU-VERORDNUNGEN
 **4. Abschnitt**
@@ -98,7 +98,7 @@ Version since 2019-10-24
 **Zentralbehörde**
 (1) Das Amt der Burgenländisches Landesregierung ist in allen landesgesetzlich geregelten Angelegenheiten Zentralbehörde im Sinne von Art. 15 Abs. 1 der Urkundenverordnung für die Übermittlung von Auskunftsersuchen an Behörden anderer Mitgliedstaaten über das Binnenmarkt-Informationssystem der Europäischen Union (IMI).
 (2) Das Amt der Burgenländischen Landesregierung ist weiters Zentralbehörde für die Entgegennahme und erforderlichenfalls Beantwortung von Auskunftsersuchen sowie für die Erteilung der für die Ersuchen erforderlichen Auskünfte in Bezug auf Bescheinigungen von Behörden anderer Herkunftsmitgliedstaaten, die jenen nach § 19 Abs. 3 der Burgenländischen Gemeindewahlordnung 1992, LGBl. Nr. 54/1992, in der jeweils geltenden Fassung, vergleichbar sind.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021602)
 
 ## Art. 1 § 10 SAMMELGESETZ-EU-VERORDNUNGEN
 **5. Abschnitt**
@@ -110,14 +110,14 @@ Soweit in diesem Gesetz auf Verordnungen der Europäischen Union Bezug genommen 
 - 2. Verordnung (EU) Nr. 511/2014 über Maßnahmen für die Nutzer zur Einhaltung der Vorschriften des Protokolls von Nagoya über den Zugang zu genetischen Ressourcen und die ausgewogene und gerechte Verteilung der sich aus ihrer Nutzung ergebenden Vorteile in der Union (Nagoya-Verordnung), ABl. Nr. L 150 vom 20.05.2014 S. 59,
 - 3. Durchführungsverordnung (EU) Nr. 2015/1866 mit Durchführungsbestimmungen zur Verordnung (EU) Nr. 511/2014 in Bezug auf das Register von Sammlungen, die Überwachung der Einhaltung der Vorschriften durch die Nutzer und bewährte Verfahren (Nagoya-Durchführungsverordnung), ABl. Nr. L 275 vom 20.10.2015 S. 4,
 - 4. Verordnung (EU) 2016/1191 zur Förderung der Freizügigkeit von Bürgern durch die Vereinfachung der Anforderungen an die Vorlage bestimmter öffentlicher Urkunden innerhalb der Europäischen Union und zur Änderung der Verordnung (EU) Nr. 1024/2012 (Urkundenverordnung), ABl. Nr. L 200 vom 26.07.2016 S. 1.
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021603)
 
 ## Art. 1 § 11 SAMMELGESETZ-EU-VERORDNUNGEN
 **§ 11**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 1, 2, 3, 6 und 7, § 4 Abs. 1 und 5 sowie § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 67/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-09-26 (LGBl. Nr. 67/2025)
+Version since 2025-09-26 (LGBl. Nr. 67/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028573)
 
 ## Art. 2 SAMMELGESETZ-EU-VERORDNUNGEN
 **Artikel 2**
@@ -129,7 +129,7 @@ Das Burgenländische Jagdgesetz 2017 - Bgld. JagdG 2017, LGBl. Nr. 24/2017, in d
 3. In § 162 Abs. 2 wird am Ende der Z 18 der Strichpunkt durch einen Satzpunkt ersetzt und Z 19 entfällt.
 4. Dem § 170 wird folgender Abs. 9 angefügt:
 „(9) Das Inhaltsverzeichnis und § 162 Abs. 2 Z 18 in der Fassung des Gesetzes LGBl. Nr. 74/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten §§ 157 und 162 Abs. 2 Z 19 außer Kraft.“
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021606)
 
 ## Art. 3 SAMMELGESETZ-EU-VERORDNUNGEN
 **Artikel 3**
@@ -139,7 +139,7 @@ Das Burgenländische Naturschutz- und Landschaftspflegegesetz - NG 1990, LGBl. N
 2. In § 78 Abs. 1 wird am Ende der Z 5 das Wort „oder“ durch einen Satzpunkt ersetzt und Z 6 entfällt.
 3. Dem § 80 wird folgender Abs. 9 angefügt:
 „(9) § 78 Abs. 1 Z 5 in der Fassung des Gesetzes LGBl. Nr. 74/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig treten § 56 Abs. 4 und § 78 Abs. 1 Z 6 außer Kraft.“
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021607)
 
 ## Art. 4 SAMMELGESETZ-EU-VERORDNUNGEN
 **Artikel 4**
@@ -149,7 +149,7 @@ Das Fischereigesetz 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr
 2. § 73 Abs. 5 entfällt.
 3. Dem § 75 wird folgender Abs. 6 angefügt:
 „(6) § 68 Abs. 5 und § 73 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 19/2017 treten mit dem der Kundmachung des Gesetzes LGBl. Nr. 74/2019 folgenden Tag außer Kraft.“
-Version since 2019-10-24
+Version since 2019-10-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021608)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

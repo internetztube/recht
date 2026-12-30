@@ -15,16 +15,16 @@ Ordinance, first published BGBl. II Nr. 178/2002. [in force today (official)](ht
 | Magisterstudium Instrumental-(Gesangs)pädagogik | 4 | „Magistra der Künste“ bzw. „Magister der Künste“, abgekürzt jeweils „Mag. art.“ |
 | Musik- und Bewegungserziehung | Bakkalaureatsstudium Elementare Musik- und Tanzpädagogik | 8 | „Bakkalaurea der Künste“ bzw. „Bakkalaureus der Künste“, abgekürzt jeweils „Bakk. art.“ |
 | Magisterstudium Elementare Musik- und Tanzpädagogik Magisterstudium Elementare Musik- und Bewegungspädagogik | 2 2 | für alle Magisterstudien: „Magistra der Künste“ bzw. „Magister der Künste“, abgekürzt jeweils „Mag. art.“ |
-Version since 2003-10-01 (BGBl. II Nr. 437/2003)
+Version since 2003-10-01 (BGBl. II Nr. 437/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045089)
 
 ## § 2 Studienstandortverordnung Universität Mozarteum Salzburg
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2002-05-01
+Version since 2002-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030049)
 
 ## § 3 Studienstandortverordnung Universität Mozarteum Salzburg
 § 3. (1) Diese Verordnung tritt mit 1. Mai 2002 in Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 437/2003 tritt mit 1. Oktober 2003 in Kraft.
-Version since 2003-09-17 (BGBl. II Nr. 437/2003)
+Version since 2003-09-17 (BGBl. II Nr. 437/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

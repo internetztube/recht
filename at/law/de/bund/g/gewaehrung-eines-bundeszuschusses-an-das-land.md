@@ -4,6 +4,8 @@ short: "Gewährung eines Bundeszuschusses an das Land Tirol aus Anlass des Jubil
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 21/2009"
 source_id: "20006237"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006237"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

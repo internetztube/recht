@@ -4,6 +4,8 @@ short: "Ausschluss von der Registrierung von Zeichen der Vereinigten Internation
 type: "verordnungen"
 first_published: "BGBl. Nr. 207/1964"
 source_id: "10002054"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002054"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass das Statut der Wohlfahrtseinrichtungen der Bundesin
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 349/2004"
 source_id: "20003536"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003536"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -39,25 +39,25 @@ für die Jahre Faktor
 2009 1,027
 2010 1,012
 2011 1,000
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013170)
 
 ## § 2 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0871
 **§ 2**
 **Höchstbeitragsgrundlage**
 Die tägliche Höchstbeitragsgrundlage gemäß § 19 Abs. 4 LBPG 2002 beträgt für das Kalenderjahr 2012 141,00 Euro.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013171)
 
 ## § 3 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0871
 **§ 3**
 **Geringfügigkeitsgrenze**
 Die Geringfügigkeitsgrenze gemäß § 17 Abs. 4 Z 1 LBPG 2002 beträgt für das Kalenderjahr 2012 376,26 Euro.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013172)
 
 ## § 4 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0871
 **§ 4**
 **Inkrafttreten**
 Diese Verordnung tritt mit 1. Jänner 2012 in Kraft.
-Version since 2012-01-01
+Version since 2012-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013173)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

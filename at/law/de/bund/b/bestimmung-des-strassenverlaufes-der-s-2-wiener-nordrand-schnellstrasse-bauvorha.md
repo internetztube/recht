@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 2 Wiener Nordrand Schnellstraße,
 type: "verordnungen"
 first_published: "BGBl. II Nr. 78/2007"
 source_id: "20005289"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005289"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

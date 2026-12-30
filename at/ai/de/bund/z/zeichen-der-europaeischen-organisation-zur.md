@@ -9,12 +9,12 @@ Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38
   - c) C.E.C.L.E.S.
   - d) E.L.D.O.
 - 2. Das in der Anlage abgebildete Zeichen.
-Version since 1970-04-11
+Version since 1970-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028490)
 
 ## Anl. 1 Zeichen der Europäischen Organisation zur Schaffung von Satellitenträgern
 **Anlage**
 /Dokumente/Bundesnormen/NOR12028493/image001.png
-Version since 1970-04-11
+Version since 1970-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028493)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

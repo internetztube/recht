@@ -47,38 +47,38 @@ Ordinance, first published BGBl. II Nr. 33/2026. [in force today (official)](htt
 | 6200 | Höhere land- und forstwirtschaftliche Lehranstalten | 172,50 | 17,80 | 13,30 |
 (2) Die Schulbuchlimits umfassen das Schulform-Grundlimit, das Religions- bzw. Ethik-Limit und das Digital-Limit für das Produkt „E-Book Solo“, das Produkt „E-Book+ Solo“ und den Preisanteil des E-Book+ in einem Kombiprodukt „Buch mit E-Book+“.
 (3) Unterrichtsmittel eigener Wahl gem. § 31a Abs. 1 Z 2 Familienlastenausgleichsgesetz 1976 idgF können bis zu 15 vH der maßgeblichen Höchstbeträge gem. Abs. 1 Schulform-Grundlimit und Religions- bzw. Ethik-Limit (Spalte 1 und Spalte 2) insoweit angeschafft werden, als dadurch die maßgeblichen Höchstbeträge gem. Abs. 1 nicht überschritten werden.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276344)
 NOTE: in force only until 2027-08-31
 
 ## § 2 Limit-Verordnung 2026/26
 § 2. Für Schüler/innen in der Übergangsstufe an allgemeinbildenden höheren Schulen als Vorbereitungsjahr für die AHS-Oberstufe beträgt das Schulbuchlimit € 85,00.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276345)
 NOTE: in force only until 2027-08-31
 
 ## § 3 Limit-Verordnung 2026/26
 § 3. (1) Die Schulbuchlimits pro Schüler/in an Volksschulen, Mittelschulen, Polytechnischen Schulen sowie allgemeinbildenden höheren Schulen, berufsbildenden mittleren und höheren Schulen und Berufsschulen betragen zusätzlich zu den Höchstbeträgen gem. § 1 für außerordentliche und ordentliche Schüler/innen mit nichtdeutscher Erstsprache in Deutschförderklassen, in Deutschförderkursen oder im Förderunterricht Deutsch als Zweitsprache bzw. im Unterrichtsfach Deutsch im Rahmen des Regelunterrichtes für den Lehrplan-Zusatz „Deutsch als Zweitsprache“ € 17,60 und für den Erstsprachenunterricht € 15,30.
 (2) Für Schüler/innen mit dem Lehrplan-Zusatz „Deutsch als Zweitsprache“ bzw. mit Erstsprachenunterricht kann neben dem Zusatzlimit in der Volksschule und in der Sekundarstufe I einmal ein Wörterbuch bestellt werden.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276346)
 NOTE: in force only until 2027-08-31
 
 ## § 4 Limit-Verordnung 2026/26
 § 4. An Schulen mit zweisprachigem Unterricht in allen Gegenständen (Minderheitensprachen, Volksgruppensprachen) dürfen zusätzlich zu den Höchstbeträgen gem. § 1 für die deutschsprachigen Schulbücher auch Schulbücher für die Minderheitensprache/Volksgruppensprache in dem Umfang (Anzahl der Titel) pro Schüler/in wie für den vergleichbaren deutschsprachigen Unterricht angeschafft werden.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276347)
 NOTE: in force only until 2027-08-31
 
 ## § 5 Limit-Verordnung 2026/26
 § 5. Die Höchstbeträge für die Durchschnittskosten pro Schüler/in, die an einem Sprachheilkurs teilnehmen, betragen zusätzlich € 6,00 zu den jeweils maßgeblichen Höchstbeträgen gem. § 1 für Volksschulen, Mittelschulen und allgemeinbildenden höheren Schulen – Unterstufe.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276348)
 NOTE: in force only until 2027-08-31
 
 ## § 6 Limit-Verordnung 2026/26
 § 6. Die Schulbücher für sehbehinderte Schüler/innen dürfen an Sonderschulen und für integrativ unterrichtete Schüler/innen pro Schüler/in und Schulstufe nur in dem Umfang (Anzahl der Titel) abgegeben werden, wie sie vergleichbare Schüler/innen ohne sonderpädagogischen Förderbedarf erhalten.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276349)
 NOTE: in force only until 2027-08-31
 
 ## § 7 Limit-Verordnung 2026/26
 § 7. Die Schulbücher für körperlich und mehrfachbehinderte Schüler/innen dürfen an Sonderschulen und für integrativ unterrichtete Schüler/innen pro Schüler/in und Schulstufe nur in dem Umfang (Anzahl der Titel) abgegeben werden, wie sie vergleichbare Schüler/innen ohne sonderpädagogischen Förderbedarf erhalten.
-Version since 2026-02-25
+Version since 2026-02-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276350)
 NOTE: in force only until 2027-08-31
 
 ---

@@ -6,19 +6,19 @@ State law, first published LGBl. Nr. 72/2020. [in force today (official)](https:
 **§ 1**
 **Anwendungsbereich**
 Die Bestimmungen dieser Verordnung gelten für SeniorInnentageszentren für die am 13. März 2023 eine rechtskräftige bescheidmäßige Betriebsbewilligung der Burgenländischen Landesregierung vorlag und für solche, deren Bewilligungsverfahren im Zeitpunkt des Inkrafttretens des Burgenländischen Sozialeinrichtungsgesetz 2023 - Bgld. SEG 2023, LGBl. Nr. 26/2023, anhängig waren.
-Version since 2023-11-16 (LGBl. Nr. 79/2023)
+Version since 2023-11-16 (LGBl. Nr. 79/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025956)
 
 ## § 2 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 2**
 **Begriffsbestimmung**
 SeniorInnentageszentren sind auf Dauer angelegte organisatorische Zusammenfassungen von Personen und Sachmitteln, die in der Lage sein müssen, unter ständiger Verantwortung der fachlichen Leitung, die dem gehobenen Dienst für Gesundheits- und Krankenpflege angehört, eine ausreichende, regelmäßige und geplante Pflege, Betreuung und Förderung eines wechselnden Kreises pflege- und betreuungsbedürftiger Personen (Tagesgästen) zu gewährleisten. Unabhängig von der Trägerschaft handelt es sich dabei um eine selbstständig wirtschaftende Einrichtung. SeniorInnentageszentren sind als Teil eines effizienten Zusammenwirkens der Betreuungssysteme innerhalb der jeweiligen Gemeinde zu sehen.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023043)
 
 ## § 3 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 3**
 **Einrichtungsgröße**
 Mit Rücksicht auf die Wirtschaftlichkeit des aus fachlichen Gesichtspunkten erforderlichen Personaleinsatzes und die Einwohnerzahl des Einzugsgebietes sollen mindestens fünf und maximal zwölf Plätze zur Verfügung stehen. Eine Über- oder Unterschreitung ist in begründeten Ausnahmefällen möglich.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023044)
 
 ## § 4 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 4**
@@ -36,7 +36,7 @@ Version since 2020-11-11
 (3) Sofern dies im Hinblick auf Lage und bauliche Gegebenheiten des SeniorInnentageszentrums erforderlich ist, sind entsprechende Vorkehrungen zur Gewährleistung einer angemessenen Raumtemperatur zu treffen.
 (4) Sämtliche Sitz- und Liegeflächen im Aufenthalts- und Ruheraum müssen abwischbar und desinfizierbar sein. Herstellerangaben über Desinfektionsmittelverträglichkeit der jeweiligen Oberfläche müssen vorliegen. Die Fußböden sind entsprechend den Hygienerichtlinien auszuführen. Die Eckverbindung zwischen Fußboden und Wand ist mit einer dauerelastischen flüssigkeitsdichten Verfugung herzustellen.
 (5) Die von den Tagesgästen regelmäßig benutzten Räume haben eine - dem jeweiligen Stand der Technik - entsprechende Sicherheitsbeleuchtung, Notrufanlage sowie eine Anlage für Telefonie, TV und Internet aufzuweisen.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023045)
 
 ## § 5 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 5**
@@ -49,7 +49,7 @@ Version since 2020-11-11
 (6) Die Ausbildung zur Seniorinnenbetreuerin/Seniorinnenanimateurin oder zum Seniorenbetreuer/ Seniorenanimateur muss zumindest mit 10 ECTS (European Credit Transfer and Accumulation System) akkreditiert sein und zumindest 144 UE (Unterrichtseinheiten) umfassen.
 (7) Beim Personaleinsatz sind die einschlägigen gesetzlichen Vorschriften einzuhalten, insbesondere die Bestimmungen des GuKG.
 (8) Personen des gehobenen Dienstes für Gesundheits- und Krankenpflege sowie der Pflegefach- und Pflegeassistenz müssen sich im Sinne der § 4 Abs. 2, §§ 63 und 104c GuKG über die neuesten Entwicklungen und Erkenntnisse der Gesundheits- und Krankenpflege sowie der medizinischen und anderen berufsrelevanten Wissenschaften gemäß rechtlicher Vorgaben regelmäßig fortbilden. Über den Besuch ist eine Bestätigung in der Einrichtung bereitzuhalten.
-Version since 2023-11-16 (LGBl. Nr. 79/2023)
+Version since 2023-11-16 (LGBl. Nr. 79/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025957)
 
 ## § 6 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 6**
@@ -70,7 +70,7 @@ verschiedene Bastelarbeiten, Fingergymnastik, Sitztänze, Bewegungs- und Gymnast
 - 3. Zwischen den Aktivitäten ist ausreichend Zeit für Ruhephasen, Einnahme der Mahlzeiten und ungestörte Kommunikationsmöglichkeit unter den Tagesgästen sicherzustellen.
 (3) Angehörigenarbeit
 Eine kontinuierliche Kommunikation zwischen Angehörigen der Tagesgäste und dem Betreuungspersonal ist sicherzustellen.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023047)
 
 ## § 7 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 7**
@@ -78,19 +78,19 @@ Version since 2020-11-11
 (1) Über jeden Tagesgast ist durch die fachliche Leitung ein Pflege- und Betreuungsplan zu erstellen. Im Sinne einer sachgerechten Pflege und Betreuung sind die für die Einrichtung definierten Hygienerichtlinien im Pflege- und Betreuungsplan zu berücksichtigen. Zusätzlich ist ein Hygienehandbuch von der fachlichen Leitung zu führen.
 (2) Der Pflege- und Betreuungsplan ist von der fachlichen Leitung oder deren Vertretung interdisziplinär zu dokumentieren und vierteljährlich zu evaluieren und gegebenenfalls an die aktuelle Pflege- und Betreuungssituation anzupassen.
 (3) Die Dokumentation hat in Anlehnung an etablierte Dokumentationssysteme der Langzeitpflegeeinrichtungen zu erfolgen.
-Version since 2023-11-16 (LGBl. Nr. 79/2023)
+Version since 2023-11-16 (LGBl. Nr. 79/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025958)
 
 ## § 8 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 8**
 **Verpflegung**
 Ein Speiseplan ist in allgemein zugänglichen Bereichen an gut sichtbarer Stelle für Tagesgäste auszuhängen. Die Tagesgäste müssen - je nach Bedarf - Frühstück, Mittagessen und Jause im SeniorInnentageszentrum einnehmen können. Zum Mittagessen ist Normalkost mit mindestens zwei Menüs zur Auswahl, wovon eines auch für Diabetiker geeignet sein muss, anzubieten.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023049)
 
 ## § 9 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 9**
 **Ermessensregelung**
 Abweichungen von den vorangeführten Bestimmungen in §§ 4 und 5 können seitens der Behörde auf Basis entsprechend begründeter Sachverständigengutachten - allenfalls unter Setzung ergänzender Auflagenpunkte - bewilligt werden, wobei gesetzlich geregelte Schutzziele zu beachten sind.
-Version since 2020-11-11
+Version since 2020-11-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023050)
 
 ## § 10 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 10**
@@ -101,7 +101,7 @@ Version since 2020-11-11
 (4) Die im § 5 Abs. 1 und 2 geforderten personellen Voraussetzungen müssen in SeniorInnentageszentren, für die im Zeitpunkt des Inkrafttretens der Verordnung in der Fassung LGBl. Nr. 72/2020 eine rechtskräftige Betriebsbewilligung besteht, ab 1. Jänner 2021 gegeben sein.
 (5) Die im § 5 Abs. 1 und Abs. 2 in der Fassung der Verordnung LGBl. Nr. 79/2023 normierten Anforderungen müssen ab dem 1. Jänner 2025 erfüllt sein.
 (6) §§ 1, 5 Abs. 1, § 7 Abs. 2 sowie § 10 Abs. 2, 4 und 5 in der Fassung der Verordnung LGBl. Nr. 79/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2023-11-16 (LGBl. Nr. 79/2023)
+Version since 2023-11-16 (LGBl. Nr. 79/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025959)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

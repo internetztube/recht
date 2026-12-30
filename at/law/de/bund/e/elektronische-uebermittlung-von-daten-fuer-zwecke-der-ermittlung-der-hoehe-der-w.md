@@ -4,6 +4,8 @@ short: "Elektronische Übermittlung von Daten für Zwecke der Ermittlung der Hö
 type: "verordnungen"
 first_published: "BGBl. II Nr. 28/2010"
 source_id: "20006655"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006655"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

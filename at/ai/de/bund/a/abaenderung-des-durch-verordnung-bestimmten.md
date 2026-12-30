@@ -4,17 +4,17 @@ Ordinance, first published BGBl. Nr. 234/1970. [in force today (official)](https
 
 ## § 1 Abänderung des durch Verordnung bestimmten Gefährdungsbereiches des Munitionslagers Hörsching
 § 1. Als Gefährdungsbereich des Munitionslagers Hörsching werden die im § 2 näher bezeichneten Teile der Katastralgemeinde Neubau (Gerichtsbezirk Linz-Land) bestimmt. Die genaue Abgrenzung der vom Gefährdungsbereich erfaßten Teile ist aus den, einen Bestandteil dieser Verordnung bildenden Anlagen 1 und 2 im einzelnen ersichtlich.
-Version since 1970-08-14
+Version since 1970-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059567)
 
 ## § 2 Abänderung des durch Verordnung bestimmten Gefährdungsbereiches des Munitionslagers Hörsching
 § 2. (1) In den engeren Gefährdungsbereich des Munitionslagers Hörsching fallen jene Grundstücke und Teile von Grundstücken, die innerhalb der aus Anlage 2 ersichtlichen, rot gezeichneten Einhüllenden liegen.
 (2) In den weiteren Gefährdungsbereich des Munitionslagers Hörsching fallen jene Grundflächen und Teile von Grundflächen, die zwischen den, aus Anlage 2 ersichtlichen, rot und blau gezeichneten Einhüllenden liegen.
-Version since 1970-08-14
+Version since 1970-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059568)
 
 ## § 3 Abänderung des durch Verordnung bestimmten Gefährdungsbereiches des Munitionslagers Hörsching
 § 3. (1) Diese Verordnung tritt mit Ablauf einer Woche nach dem Tage der Kundmachung in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministeriums für Landesverteidigung vom 14. Juni 1968, BGBl. Nr. 227, außer Kraft.
-Version since 1970-08-14
+Version since 1970-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059569)
 
 ## Anl. 1 Abänderung des durch Verordnung bestimmten Gefährdungsbereiches des Munitionslagers Hörsching
 **Anlage 1**
@@ -66,12 +66,12 @@ Version since 1970-08-14
 | 1433/4 | 3058 |
 | 1433/5 | 3063 |
 | 1449 |
-Version since 1970-08-14
+Version since 1970-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059570)
 
 ## Anl. 2 Abänderung des durch Verordnung bestimmten Gefährdungsbereiches des Munitionslagers Hörsching
 **Anlage 2**
 (Anm.: Anlage 2 aufgrund der Größe des Plans nicht darstellbar)
-Version since 1970-08-14
+Version since 1970-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059571)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

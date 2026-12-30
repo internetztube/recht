@@ -8,14 +8,14 @@ State law, first published LGBl. Nr. 30/1987. [in force today (official)](https:
 **§ 1**
 (1) Der Katastrophenschutzplan enthält die für die Entscheidung im Katastrophenfall notwendigen Grundlagen und die in einem solchen Fall in der Regel zu treffenden Maßnahmen.
 (2) Den einzelnen Abschnitten der Katastrophenschutzpläne sind, soweit herstellbar, graphische Darstellungen beizufügen. Diese sind möglichst als transparente Deckblätter über die Österreichische Militärkarte im Maßstab 1:50.000 (ÖMK 50) auszuführen. Soweit besondere Gründe dafür sprechen, können ausnahmsweise auch Karten in anderen Maßstäben verwendet werden. Ortsangaben haben möglichst mit Hilfe des Netzgitterverfahrens zu erfolgen.
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003120)
 
 ## § 2 KATASTROPHENSCHUTZPLAENE
 **Rechtsvorschriften und Planungen**
 **§ 2**
 (1) Den Katastrophenschutzplänen ist eine Zusammenstellung jener Rechtsvorschriften, die bei der Vorbereitung und Durchführung der Abwehr und Bekämpfung von Katastrophen anzuwenden sind, beizufügen.
 (2) Bei Erarbeitung der Katastrophenschutzpläne sind bestehende Planungen auf sachverwandten Gebieten einzubeziehen.
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003121)
 
 ## § 3 KATASTROPHENSCHUTZPLAENE
 **Gebietsbeschreibung**
@@ -40,7 +40,7 @@ Version since 1987-05-14
 - 17. Militärische Einrichtungen
 - 18. Kulturgüter
 - 19. Gesamtverzeichnis der amtlichen Gebäude von besonderer Bedeutung
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003122)
 
 ## § 4 KATASTROPHENSCHUTZPLAENE
 **Beurteilung der Gefahren / Gefahrenquellen**
@@ -57,7 +57,7 @@ Version since 1987-05-14
 - 8. Technische Gebrechen (Verkehr)
 - 9. Radioaktive Verstrahlung
 - 10. Seuchen, Epidemien, Wasserverunreinigung
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003123)
 
 ## § 5 KATASTROPHENSCHUTZPLAENE
 **Einsatzleitung des politischen Bezirkes**
@@ -74,13 +74,13 @@ Version since 1987-05-14
 - 3. Sonderrettungsdienste
 - 4. Räum- und Instandsetzungsdienst
 - 5. Strahlenschutzdienst
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003124)
 
 ## § 6 KATASTROPHENSCHUTZPLAENE
 **Einsatzleitung der Gemeinde**
 **§ 6**
 Die Einsatzleitung der Gemeinde ist in sinngemäßer Anwendung der Bestimmungen des § 5 einzurichten.
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003125)
 
 ## § 7 KATASTROPHENSCHUTZPLAENE
 **Alarmplan**
@@ -88,7 +88,7 @@ Version since 1987-05-14
 Im Alarmfall ist festzulegen:
 - 1. auf welche Weise Maßnahmen zur Katastrophenabwehr und -bekämpfung auszulösen sind; hiebei ist festzulegen, welche Personen oder Dienststellen (ständig oder während welcher Zeit) erreichbar sein müssen,
 - 2. wie der Einsatzleiter zu erreichen ist und die Bedrohten bei Gefahr im Verzug zu alarmieren sind.
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003126)
 
 ## § 8 KATASTROPHENSCHUTZPLAENE
 **Sonstige Einsatzmittel**
@@ -104,7 +104,7 @@ In die Katastrophenschutzpläne sind Unterlagen über sonstige zur Katastrophena
 - 8. Öffentliche und private Unternehmen für den Personen- und Gütertransport (Kraftwagendienste);
 - 9. Erzeuger- und Handelslager bestimmter für den Katastropheneinsatz erforderlicher Stoffe;
 - 10. Hilfs- und Sozialdienste.
-Version since 1987-05-14
+Version since 1987-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003127)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

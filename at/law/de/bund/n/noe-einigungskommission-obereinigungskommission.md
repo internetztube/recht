@@ -4,6 +4,8 @@ short: "NÖ Einigungskommission, Obereinigungskommission und land- und forstwirt
 type: "verordnungen"
 first_published: "LGBlNÖ. Nr. 9020/4-2"
 source_id: "20010960"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010960"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

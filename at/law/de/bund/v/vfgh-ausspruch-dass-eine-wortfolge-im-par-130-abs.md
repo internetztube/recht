@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass eine Wortfolge im § 130 Abs. 1 des GSVG verfassung
 type: "kundmachungen"
 first_published: "BGBl. Nr. 852/1992"
 source_id: "10001154"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001154"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

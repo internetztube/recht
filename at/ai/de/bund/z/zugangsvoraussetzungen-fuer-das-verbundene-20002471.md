@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 67/2003. [in force today (official)](htt
 - 8. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Maler und Anstreicher oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102568)
 
 ## § 2 Zugangsvoraussetzungen für das verbundene Handwerk der Maler und Anstreicher, der Lackierer, der Vergolder und Staffierer und der Schilderherstellung
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Lackierer (§ 94 Z 47 GewO 1994) als erfüllt anzusehen:
@@ -43,7 +43,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Lackierer oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102569)
 
 ## § 3 Zugangsvoraussetzungen für das verbundene Handwerk der Maler und Anstreicher, der Lackierer, der Vergolder und Staffierer und der Schilderherstellung
 § 3. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Vergolder und Staffierer (§ 94 Z 47 GewO 1994) als erfüllt anzusehen:
@@ -61,7 +61,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Vergolder und Staffierer oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102570)
 
 ## § 4 Zugangsvoraussetzungen für das verbundene Handwerk der Maler und Anstreicher, der Lackierer, der Vergolder und Staffierer und der Schilderherstellung
 § 4. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Schilderherstellung (§ 94 Z 47 GewO 1994) als erfüllt anzusehen:
@@ -79,7 +79,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Schilderherstellung oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102571)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 195/2008. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 14c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heb-ewrv-2008/1.md): 1. Abschnitt · Verweisungen · 2. Abschnitt · Erworbene Rechte – Allgemein · Erworbene Rechte – Deutschland · Erworbene Rechte – Tschechische Republik und Slowakei · Erworbene Rechte – Estland, Lettland, Litauen · Erworbene Rechte – Slowenien und Kroatien · Erw …
-- [§ 15 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heb-ewrv-2008/2.md): 4. Abschnitt · Außerkrafttreten · Anlage
+- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heb-ewrv-2008/1.md): 1. Abschnitt · Verweisungen · 2. Abschnitt · Erworbene Rechte – Allgemein · Erworbene Rechte – Deutschland · Erworbene Rechte – Tschechische Republik und Slowakei · Erworbene Rechte – Estland, Lettland, Litauen · Erworbene Rechte – Slowenien und Kroatien · Erw …
+- [§ 14a to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heb-ewrv-2008/2.md): Anpassungslehrgang · Beurteilung und Bestätigung · 3a. Abschnitt · 4. Abschnitt · Außerkrafttreten · Anlage
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

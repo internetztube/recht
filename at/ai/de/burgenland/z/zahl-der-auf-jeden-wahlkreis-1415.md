@@ -13,12 +13,12 @@ Aufgrund des Ergebnisses der Volkszählung vom 31. Oktober 2021 entfällt auf di
 | Wahlkreis 5 | politischer Bezirk Oberwart | 7 Mandate |
 | Wahlkreis 6 | politischer Bezirk Güssing | 3 Mandate |
 | Wahlkreis 7 | politischer Bezirk Jennersdorf | 2 Mandate |
-Version since 2023-06-06
+Version since 2023-06-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025719)
 
 ## § 2 ZAHL-DER-AUF-JEDEN-WAHLKREIS-1415
 **§ 2**
 Die Verteilung der Mandate gemäß § 1 ist allen Wahlen des Landtages zugrunde zu legen, die vom Wirksamkeitsbeginn der Kundmachung an bis zur Verlautbarung der Kundmachung der Mandatsverteilung aufgrund der jeweils nächsten Volkszählung stattfinden.
-Version since 2023-06-06
+Version since 2023-06-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025720)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

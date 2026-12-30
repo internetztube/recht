@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 179/2017. [in force today (official)](ht
 § 1. Diese Verordnung regelt die Grundsätze für
 - 1. die Zuweisung von Räumen und
 - 2. die Zahlung von Beiträgen zum Verwaltungsaufwand an Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Bildungseinrichtungen, an denen keine Hochschülerinnen- und Hochschülerschaft eingerichtet ist.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194206)
 
 ## § 2 HS-RVBV
 **Begriffsbestimmungen**
@@ -15,12 +15,12 @@ Version since 2017-07-01
 - 1. Bildungseinrichtungen: alle Bildungseinrichtungen gemäß § 1 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, in der jeweils geltenden Fassung;
 - 2. Studierende: alle Studierenden gemäß § 2 Abs. 1 und 2 HSG 2014 an der jeweiligen Bildungseinrichtung;
 - 3. Vertretungen von Studierenden: Vertretungen von Studierenden an Bildungseinrichtungen, an denen keine Hochschülerinnen- und Hochschülerschaft eingerichtet ist.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194207)
 
 ## § 3 HS-RVBV
 **Berechnung der Anzahl der Studierenden**
 § 3. Den Berechnungen im Sinne dieser Verordnung ist die Zahl der Studierenden im vorhergehenden Wintersemester zu Grunde zu legen. Die Anzahl der Studierenden von gemeinsam eingerichteten Studien ist anhand der Verteilungsschlüssel gemäß § 22 Abs. 5 und 7 der Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, unter Anwendung der in § 3 Abs. 2b HSG 2014 normierten Grundsätze, zu berechnen.
-Version since 2025-06-26 (BGBl. II Nr. 115/2025)
+Version since 2025-06-26 (BGBl. II Nr. 115/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270083)
 
 ## § 4 HS-RVBV
 **Zuweisung von Räumen**
@@ -41,14 +41,14 @@ Version since 2025-06-26 (BGBl. II Nr. 115/2025)
 (5) Der Raumbedarf umfasst nicht Mensen, Wirtschaftsbetriebe und Kindergärten, soweit diese Räume für diesen Zweck durch Beschluss der Rektorin oder des Rektors der Universität oder der Pädagogischen Hochschule oder der Rektorin oder des Rektors im Einvernehmen mit der Vertreterin oder dem Vertreter des Erhalters einer privaten Pädagogischen Hochschule oder der Leiterin oder des Leiters der Privatuniversität oder der Vertreterin oder des Vertreters des Erhalters eines Fachhochschul-Studienganges gewidmet wurden.
 (6) Wurden Räume der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretung von Studierenden ohne Widmung zugewiesen und nur durch internen Beschluss der Hochschülerinnen- und Hochschülerschaft oder der Vertretung von Studierenden für Kindergärten, Mensen etc. gewidmet, so sind diese Räume auf die Richtwerte gemäß Abs. 1 anzurechnen, sofern sie nicht nachträglich durch einen Beschluss der für die Raumzuordnung zuständigen Organe der Bildungseinrichtung als Mensenräume, Räume für Kindergärten oder Räume für Wirtschaftsbetriebe gewidmet werden.
 (7) Sämtliche Kosten, die einer Bildungseinrichtung auf Grund unsachgemäßen Gebrauchs der zugeteilten Räumlichkeiten entstehen, sind der Bildungseinrichtung von der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretung von Studierenden zu ersetzen.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194209)
 
 ## § 5 HS-RVBV
 **Büroausstattung**
 § 5. (1) Der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretung von Studierenden ist gemäß den §§ 14 und 25 HSG 2014 von der Rektorin oder dem Rektor der Universität oder der Pädagogischen Hochschule oder der Rektorin oder dem Rektor im Einvernehmen mit der Vertreterin oder dem Vertreter des Erhalters einer privaten Pädagogischen Hochschule oder der Leiterin oder dem Leiter der Privatuniversität oder der Vertreterin oder dem Vertreter des Erhalters eines Fachhochschul-Studienganges eine dem Standard der zentralen Verwaltung der Bildungseinrichtung entsprechende Büroausstattung (Büroeinrichtung, Computerausstattung, Telekommunikationseinrichtungen) zur Verfügung zu stellen und instand zu halten.
 (2) Anträge auf Büroausstattung gemäß Abs. 1 sind an die zuständigen Organe der Bildungseinrichtung zu richten und sind nach Dringlichkeit im Vergleich zu den übrigen Anträgen aus dem Verwaltungsbereich der Bildungseinrichtung zu berücksichtigen.
 (3) Sämtliche Kosten, die einer Bildungseinrichtung auf Grund unsachgemäßen Gebrauchs der zur Verfügung gestellten Büroausstattung entstehen, sind der Bildungseinrichtung von der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretung von Studierenden zu ersetzen.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194210)
 
 ## § 6 HS-RVBV
 **Beiträge zum Verwaltungsaufwand für Hochschülerinnen- und Hochschülerschaften an Universitäten und der Universität für Weiterbildung Krems**
@@ -60,31 +60,31 @@ Version since 2017-07-01
 | 4. für Universitäten über 30 000 Studierende, zusätzlich zu den Beträgen gemäß Z 1, 2 und 3 pro weitere angefangene 1 000 Studierende über 30 000 Studierende je | 430 Euro |
 (3) Als Mindestbeitrag gemäß § 14 Abs. 3 Z 2 in Verbindung mit Abs. 5 HSG 2014 gilt 70 % des gemäß Abs. 2 ermittelten Betrages.
 (4) Werden von der jeweiligen Hochschülerinnen- und Hochschülerschaft im Einvernehmen mit den zuständigen Organen der Universität Aufgaben der Universität wahrgenommen, die einen zusätzlichen Organisations- bzw. Bürobedarf verursachen, sind die nachweislich anfallenden Kosten von der Rektorin oder dem Rektor zu ersetzen.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194211)
 
 ## § 7 HS-RVBV
 **Beiträge zum Verwaltungsaufwand für Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Pädagogischen Hochschulen, Fachhochschulen und Privatuniversitäten**
 § 7. (1) Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Pädagogischen Hochschulen, Fachhochschulen und Privatuniversitäten erhalten gemäß § 14 Abs. 4 Z 1 HSG 2014 von der zuständigen Bundesministerin oder dem zuständigen Bundesminister nach Maßgabe der budgetären Möglichkeiten Beiträge zum Verwaltungsaufwand der jeweiligen Hochschülerinnen- und Hochschülerschaft oder der jeweiligen Vertretungen von Studierenden, zur Schulung von Studierendenvertreterinnen und Studierendenvertretern sowie zur fachlichen Information der Studierenden.
 (2) Den Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden ist ein Mindestbeitrag zum Verwaltungsaufwand von 5 vH der Gesamtsumme der Studierendenbeiträge des jeweiligen Studienjahres an der zugehörigen Bildungseinrichtung zur Verfügung zu stellen.
 (3) Anträge auf Beiträge zum Verwaltungsaufwand sind bis spätestens 31. Jänner des jeweiligen Jahres an die zuständige Bundesministerin oder den zuständigen Bundesminister zu richten. Dabei ist ein Formular gemäß Anlage zu verwenden.
-Version since 2025-06-26 (BGBl. II Nr. 115/2025)
+Version since 2025-06-26 (BGBl. II Nr. 115/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270084)
 
 ## § 8 HS-RVBV
 **Sonderbestimmungen für neu eingerichtete Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Bildungseinrichtungen**
 § 8. (1) Neu eingerichtete Hochschülerinnen- und Hochschülerschaften und Vertretungen von Studierenden an Bildungseinrichtungen nehmen ihre Tätigkeit mit der Funktionsperiode auf, die auf die konstituierende Wahl der Organe bzw. Vertretungsstrukturen folgt.
 (2) Bei der Zuteilung von Räumen hat die Rektorin oder der Rektor der Universität oder der Pädagogischen Hochschule oder die Rektorin oder der Rektor im Einvernehmen mit der Vertreterin oder dem Vertreter des Erhalters einer privaten Pädagogischen Hochschule oder die Leiterin oder der Leiter der Privatuniversität oder die Vertreterin oder der Vertreter des Erhalters eines Fachhochschul-Studienganges darauf zu achten, dass die in § 4 Abs. 2 festgelegten Richtwerte, binnen eines Jahres ab Aufnahme der Tätigkeit gemäß Abs. 1, erreicht werden.
 (3) Eine Antragstellung auf Beiträge zum Verwaltungsaufwand ist abweichend von § 7 Abs. 3 bis 31. Oktober des jeweiligen Jahres, ab Aufnahme der Tätigkeit gemäß Abs. 1, zulässig.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194213)
 
 ## § 9 HS-RVBV
 **Inkrafttreten und Übergangsbestimmungen**
 § 9. Die Verordnung tritt mit 1. Juli 2017 in Kraft und ist bezüglich der Beiträge zum Verwaltungsaufwand erstmals für die Erstellung des Jahresvoranschlages für das Wirtschaftsjahr 2018/2019 anzuwenden.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40194214)
 
 ## Anl. 1 HS-RVBV
 **Anlage**
 (Anm.: Anlage 1 ist als PDF dokumentiert)
-Version since 2025-06-26 (BGBl. II Nr. 115/2025)
+Version since 2025-06-26 (BGBl. II Nr. 115/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270085)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 218/1998. [in force today (official)](ht
 
 ## Art. 1 Verlagerung des Ortes der sonstigen Leistung bei der Gestellung von Personal
 Der Ort der sonstigen Leistung bei der Gestellung von Personal wird vom Inland in das Drittlandsgebiet verlagert, wenn das gestellte Personal im Drittland eingesetzt wird.
-Version since 1998-07-10
+Version since 1998-07-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12056521)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -15,19 +15,19 @@ die in den §§ 2 und 3 festgelegten vereinfachten Sorgfaltspflichten anwenden.
 (3) Die Kreditinstitute haben auch bei der Anwendung der vereinfachten Sorgfaltspflichten gemäß dieser Verordnung die Transaktionen und die Geschäftsbeziehungen in ausreichendem Umfang zu überwachen, um die Aufdeckung ungewöhnlicher oder verdächtiger Transaktionen zu ermöglichen.
 (4) Die Kreditinstitute dürfen bei den in Abs. 2 genannten Anderkonten nicht von einem geringen Risiko der Geldwäscherei oder Terrorismusfinanzierung ausgehen, wenn die ihnen vorliegenden Informationen darauf schließen lassen, dass das Risiko der Geldwäscherei oder der Terrorismusfinanzierung nicht gering ist. Diesfalls sind die in dieser Verordnung festgelegten vereinfachten Sorgfaltspflichten nicht anzuwenden.
 (5) Die Festlegung eines geringen Risikos der Geldwäscherei oder Terrorismusfinanzierung, die Anwendbarkeit der in den §§ 2 und 3 festgelegten vereinfachten Sorgfaltspflichten gegenüber Kunden in Bezug auf die in Abs. 2 genannten Anderkonten sowie die Abs. 3 und 4 gelten auch für CRR-Kreditinstitute, welche die Tätigkeiten gemäß Nummer 1 und 4 des Anhangs I der Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Berichtigung ABl. Nr. L 208 vom 02.08.2013 S. 73, zuletzt geändert durch die Richtlinie 2014/59/EU, ABl. Nr. L 173 vom 12.06.2014 S. 190, in Österreich über eine Zweigestelle gemäß § 9 BWG erbringen.
-Version since 2017-01-04
+Version since 2017-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190071)
 
 ## § 2 AndKo-SoV
 **Vereinfachte Sorgfaltspflichten im Hinblick auf die Feststellung und Überprüfung der Identität des Treugebers bei Sammel-, Verlassenschafts-, Pflegschafts- oder Insolvenzanderkonten von Rechtsanwälten oder Notaren**
 § 2. (1) Bei den in § 1 Abs. 2 Z 1 bis 4 genannten Anderkonten kann die Feststellung und Überprüfung der Identität des Treugebers oder der Treugeber durch die Kreditinstitute unterbleiben.
 (2) Stellen die Kreditinstitute fest, dass sie zur Erfüllung der Sorgfalts- und Meldepflichten gemäß FM-GwG hinsichtlich der in § 1 Abs. 2 Z 1 bis 4 genannten Anderkonten weitere Informationen zur Identität des oder der Treugeber benötigen, haben sie die notwendigen Informationen bei dem Rechtsanwalt oder Notar, für den das jeweilige Anderkonto geführt wird, anzufordern.
-Version since 2017-01-04
+Version since 2017-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190072)
 
 ## § 3 AndKo-SoV
 **Vereinfachte Sorgfaltspflichten im Hinblick auf die Feststellung und Überprüfung der Identität des Treugebers bei Anderkonten von Rechtsanwälten und befugten Immobilienverwaltern für Eigentümergemeinschaften**
 § 3. (1) Bei den in § 1 Abs. 2 Z 5 genannten Anderkonten kann die Feststellung und Überprüfung der Identität der Miteigentümer als Treugeber durch die Kreditinstitute anhand eines Grundbuchsauszuges erfolgen. Dieser Grundbuchsauszug kann nur für jene Miteigentümer als Treugeberidentitätsnachweis herangezogen werden, die natürliche Personen sind.
 (2) Stellen die Kreditinstitute fest, dass sie zur Erfüllung der Sorgfalts- und Meldepflichten gemäß FM-GwG hinsichtlich der in § 1 Abs. 2 Z 5 genannten Anderkonten weitere Informationen zur Identität der Treugeber benötigen, haben sie die notwendigen Informationen bei dem befugten Immobilienverwalter, für den das jeweilige Anderkonto geführt wird, anzufordern.
-Version since 2017-01-04
+Version since 2017-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40190073)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

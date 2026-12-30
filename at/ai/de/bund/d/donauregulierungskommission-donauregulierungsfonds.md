@@ -5,33 +5,33 @@ Federal act, first published BGBl. Nr. 371/1927. [in force today (official)](htt
 ## § 1 Donauregulierungskommission, Donauregulierungsfonds
 § 1. (1) Das diesem Gesetze angeschlossene, zwischen dem Bunde, dem Bundeslande Niederösterreich, dem Bundeslande Wien und der Gemeinde Wien getroffene Übereinkommen über die Beendigung der Tätigkeit der Donauregulierungskommission, die Aufteilung des Donauregulierungsfonds und die künftige Durchführung der bisher von der Donauregulierungskommission besorgten Arbeiten wird genehmigt.
 (2) Die Donauregulierungskommission und der Donauregulierungsfonds werden mit 31. Dezember 1927 aufgelöst.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129263)
 
 ## § 2 Donauregulierungskommission, Donauregulierungsfonds
 § 2. (1) Alle Privatrechte und privatrechtlichen Verbindlichkeiten der Donauregulierungskommission und des Donauregulierungsfonds gehen nach Maßgabe des im § 1 angeführten Übereinkommens und, soweit nicht im Übereinkommen oder in besonderen gesetzlichen Vorschriften anderes bestimmt ist, nach den im Absatz 3 bezeichneten Anteilen an den Bund, an das Bundesland Niederösterreich und an die Gemeinde Wien über.
 (2) Die grundbücherlich der Donauregulierungskommission oder dem Donauregulierungsfonds zugeschriebenen Liegenschaften werden übertragen, und zwar die in der Anlage 1 des Übereinkommens bezeichneten Liegenschaften in das Eigentum des Bundes, die in der Anlage 2 bezeichneten Liegenschaften in das Eigentum des Bundeslandes Niederösterreich und die in der Anlage 3 bezeichneten Liegenschaften in das Eigentum der Gemeinde Wien.
 (3) Die in den Anlagen 4 und 5 bezeichneten sowie alle in keiner der Anlagen 1 bis 5 vorkommenden, grundbücherlich der Donauregulierungskommission oder dem Donauregulierungsfonds zugeschriebenen Liegenschaften werden in das Miteigentum des Bundes, des Bundeslandes Niederösterreich und der Gemeinde Wien derart übertragen, daß das Eigentumsrecht dem Bunde zu zwei Sechsteln, dem Bundeslande Niederösterreich zu einem Sechstel und der Gemeinde Wien zu drei Sechsteln zusteht.
 (4) Die in der Anlage 4 bezeichneten Liegenschaften werden auf Grund vereinbarter Trennungspläne zwischen dem Bund, dem Bundeslande Niederösterreich und der Gemeinde Wien körperlich geteilt werden.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129264)
 
 ## § 3 Donauregulierungskommission, Donauregulierungsfonds
 § 3. (1) Zur grundbücherlichen Übertragung des Eigentums an den in den Anlagen 1 bis 5 bezeichneten Liegenschaften bedarf es einer besonderen Grundbuchsurkunde nicht. Zur Antragstellung ist jede der drei genannten Gebietskörperschaften berechtigt.
 (2) Die Einverleibung der Übertragung kann hinsichtlich aller in einem Gerichtssprengel gelegenen Liegenschaften mit einem Gesuche beantragt werden.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129265)
 
 ## § 4 Donauregulierungskommission, Donauregulierungsfonds
 § 4. (1) Die Durchführung der bisher von der Donauregulierungskommission besorgten Donauregulierungsarbeiten wird vom Bunde übernommen.
 (2) Die Durchführung der Donauregulierungsarbeiten kann durch Verordnung einer dem Bundesministerium für Land- und Forstwirtschaft unmittelbar nachgeordneten Dienststelle übertragen werden, der auch die Besorgung anderweitiger Angelegenheiten zugewiesen werden kann, die mit der Donaustrombauverwaltung oder mit der Regulierung oder Instandhaltung der dem internationalisierten Donaunetz angehörenden österreichischen Gewässer zusammenhängen.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129266)
 
 ## § 5 Donauregulierungskommission, Donauregulierungsfonds
 § 5. (1) Dieses Gesetz tritt am 31. Dezember 1927 unter der Voraussetzung in Kraft, daß bis zu diesem Zeitpunkte mit den §§ 1 und 2 dieses Bundesgesetzes übereinstimmende Landesgesetze für die Bundesländer Wien und Niederösterreich erlassen werden.
 (2) Verordnungen nach § 4, Absatz 2, dieses Bundesgesetzes können bereits von dem der Kundmachung des Gesetzes folgenden Tage an erlassen werden. Sie treten frühestens zugleich mit dem Gesetze in Kraft.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129267)
 
 ## § 6 Donauregulierungskommission, Donauregulierungsfonds
 § 6. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit den Bundesministern für Justiz, für Finanzen sowie für Handel und Verkehr betraut.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129268)
 
 ## Anl. 1/1 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 1.**
@@ -63,33 +63,33 @@ IX. Die mit Gesetz vom 27. Juli 1912, R. G. Bl. Nr. 177, geschaffenen Reservefon
 X. Auf die Anfechtung des vorliegenden Übereinkommens wegen Verletzung über die Hälfte des wahren Wertes wird allseitig verzichtet.
 XI. Dieses Übereinkommen wird unter dem Vorbehalt abgeschlossen, daß es durch ein Bundesgesetz und durch Landesgesetze der Landtage für Niederösterreich und für Wien und durch Beschluß des Gemeinderates der Stadt Wien bis längstens 31. Dezember 1927 genehmigt wird.
 Wien, am 22. November 1927.
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129269)
 
 ## Anl. 1/2 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 1.**
 **Teil 2**
 (Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
-Version since 1928-06-27 (BGBl. Nr. 157/1928)
+Version since 1928-06-27 (BGBl. Nr. 157/1928), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129270)
 
 ## Anl. 2 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 2.**
 (Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
-Version since 1928-06-07 (BGBl. Nr. 157/1928)
+Version since 1928-06-07 (BGBl. Nr. 157/1928), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129271)
 
 ## Anl. 3 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 3.**
 (Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
-Version since 1928-06-27 (BGBl. Nr. 157/1928)
+Version since 1928-06-27 (BGBl. Nr. 157/1928), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129272)
 
 ## Anl. 4 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 4.**
 (Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
-Version since 1927-12-31
+Version since 1927-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129273)
 
 ## Anl. 5 Donauregulierungskommission, Donauregulierungsfonds
 **Anlage 5.**
 (Anm.: Anlage nicht darstellbar es wird auf die gedruckte Form des BGBl. verwiesen)
-Version since 1928-06-27 (BGBl. Nr. 157/1928)
+Version since 1928-06-27 (BGBl. Nr. 157/1928), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12129274)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,12 +5,12 @@ Ordinance, first published dRGBl. I S 351/1941. [in force today (official)](http
 ## Art. 1 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 1**
 Die Amtsgerichte, denen auf Grund des § 4 Satz 2 Halbsatz 1 des Gesetzes über das Verfahren in Binnenschiffahrtssachen die Verhandlung und Entscheidung von Binnenschiffahrtssachen zugewiesen wird, führen bei der Verhandlung und Entscheidung der Binnenschiffahrtssachen die Bezeichnung „Schiffahrtsgerichte“.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145021)
 
 ## Art. 2 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 2**
 Die Verhandlung und Entscheidung über Berufungen und Beschwerden (Rekurse) gegen die Entscheidungen der Schiffahrtsgerichte wird den Oberlandesgerichten übertragen, die hierbei die Bezeichnung „Schiffahrtsobergerichte“ führen.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145022)
 
 ## Art. 3 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 3**
@@ -97,34 +97,34 @@ zum Schiffahrtsgericht für die Donau abwärts bis Passau einschließlich mit Le
 zum Schiffahrtsgericht für die Donau von Passau ausschließlich bis zur Reichsgrenze
 – Schiffahrtsobergericht Oberlandesgericht Wien –
 (2) Die Gerichtsbarkeit der Schiffahrtsgerichte erstreckt sich auf die im Abs. 1 genannten Gewässer nicht, soweit sie zum Geltungsbereich der Seewasserstraßenordnung vom 31. Oktober 1933 (Reichsgesetzbl. II S. 833) nebst Ergänzungen gehören.
-Version since 1943-04-01 (dRGBl. I S 147/1943)
+Version since 1943-04-01 (dRGBl. I S 147/1943), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210056)
 
 ## Art. 4 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 4**
 Soweit im Artikel 3 die Grenzen für die Bezirke der Schiffahrtsgerichte durch Ortsnamen bezeichnet sind, sind die Gemeindegrenzen dieser Orte maßgebend.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145024)
 
 ## Art. 5 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 5**
 Ist ein zum Schiffahrtsgericht bestelltes Amtsgericht mit mehreren Richtern besetzt, so sind bei der Geschäftsverteilung die Geschäfte des Schiffahrtsgerichts einem von ihnen zu übertragen.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145025)
 
 ## Art. 6 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 6**
 (1) Im Geltungsbereich der Reichszivilprozeßordnung ist gegen die Urteile der Schiffahrtsgerichte die Berufung ohne Rücksicht auf den Wert des Streitgegenstandes zulässig. § 20 der Bekanntmachung zur Entlastung der Gerichte vom 13. Mai 1924 (Reichsgesetzbl. I S 552) findet keine Anwendung.
 (2) Im Geltungsbereich der Zivilprozeßordnung vom 1. August 1895 sind im Verfahren vor den Schiffahrtsgerichten die Vorschriften über das Verfahren in Bagatellsachen nicht anzuwenden.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145026)
 
 ## Art. 7 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 7**
 Im Geltungsbereich der Reichszivilprozeßordnung wird die Zulässigkeit des Rechtsmittels nicht dadurch berührt, daß es statt bei dem Oberlandesgericht bei dem dem Amtsgericht übergeordneten Landgericht eingelegt ist; die Sache wird von Amts wegen an das Oberlandesgericht abgegeben.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145027)
 
 ## Art. 8 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 8**
 (1) Das Oberlandesgericht Karlsruhe hält seine mündlichen Verhandlungen in Binnenschiffahrtssachen in Mannheim ab.
 (2) Die bei dem Amtsgericht oder dem Landgericht Mannheim zugelassenen Rechtsanwälte sind zugleich bei dem Oberlandesgericht Karlsruhe, soweit es in Binnenschiffahrtssachen befindet, zugelassen.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145028)
 
 ## Art. 9 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 9**
@@ -132,17 +132,17 @@ Aufgehoben werden:
 - 1. die Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen vom 30. Januar 1937 (Reichsgesetzbl. I S. 101);
 - 2. die Zweite Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen vom 5. April 1938 (Reichsgesetzbl. I S. 374);
 - 3. die Dritte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen vom 30. März 1939 (Reichsgesetzbl. I S. 700).
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145029)
 
 ## Art. 10 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 10**
 Für die beim Inkrafttreten dieser Verordnung anhängigen Sachen bewendet es bei den bisherigen Vorschriften.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145030)
 
 ## Art. 11 Binnenschiffahrtssachen – Verfahren (4. DV)
 **Artikel 11**
 Diese Verordnung tritt am 1. August 1941 in Kraft.
-Version since 1941-08-01
+Version since 1941-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12145031)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

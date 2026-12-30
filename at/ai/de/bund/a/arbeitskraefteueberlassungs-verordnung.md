@@ -12,12 +12,12 @@ Ordinance, first published BGBl. II Nr. 92/2003. [in force today (official)](htt
   - d) den erfolgreichen Abschluss einer Handelsschule oder der Sonderform der Handelsschule gemäß § 61 Abs. 1 lit. a des Schulorganisationsgesetzes in der geltenden Fassung oder einer mindestens dreijährigen Fachschule für wirtschaftliche Berufe oder einer Hotelfachschule oder die erfolgreiche Ablegung einer Meisterprüfung, einer Befähigungsprüfung oder der Lehrabschlussprüfung in einem kaufmännischen Lehrberuf und jeweils eine mindestens zweijährige fachliche Tätigkeit (Abs. 2) und
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung.
 (2) Als fachliche Tätigkeit im Sinne des Abs. 1 gilt eine hauptberufliche Tätigkeit als Angestellter in leitender Stellung im Personalbereich oder als Werkstätten- oder Betriebsleiter mit mindestens 20 Mitarbeitern mit eigener Personalverantwortung oder als selbstständiger Unternehmer oder geschäftsführender Gesellschafter mit mindestens fünf Mitarbeitern.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039047)
 
 ## § 2 Arbeitskräfteüberlassungs-Verordnung
 **Übergangsbestimmung**
 § 2. Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung BGBl. Nr. 324/1988 sowie Zeugnisse über abgelegte Prüfungen, die gemäß der Verordnung BGBl. Nr. 507/1996 erworben worden sind, gelten als Zeugnisse über die erfolgreich absolvierte Ausbildung gemäß § 1.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039048)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

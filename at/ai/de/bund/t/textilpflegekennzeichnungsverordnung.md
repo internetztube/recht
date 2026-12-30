@@ -7,19 +7,19 @@ Ordinance, first published BGBl. Nr. 337/1975. [in force today (official)](https
 (2) Textilerzeugnisse im Sinne des Abs. 1 sind Erzeugnisse mit einem Gewichtsanteil von mindestens 80% an textilen Rohstoffen. Der Gewichtsanteil ist unter Anwendung der in der Anlage 2 vorgesehenen Feuchtigkeitszuschläge auf die Trockenmasse der Fasern zu berechnen.
 (3) Textile Rohstoffe sind Fasern, die sich verspinnen oder zu textilen Flächengebilden verarbeiten lassen.
 (4) Ausgenommen von den Bestimmungen dieser Verordnung sind die in der Anlage 3 angeführten Textilerzeugnisse.
-Version since 2009-11-01 (BGBl. II Nr. 337/2009)
+Version since 2009-11-01 (BGBl. II Nr. 337/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111082)
 
 ## § 2 Textilpflegekennzeichnungsverordnung
 § 2. (1) Die Textilpflegekennzeichnungssymbole müssen deutlich sicht- und lesbar sowie dauerhaft am oder im Textilerzeugnis angebracht sein. Bei Strumpfwaren, Handschuhen, Fäustlingen, Halstüchern, Kopftüchern und Krawatten kann die Anbringung der Textilpflegekennzeichnungssymbole auch in anderer Weise als dauerhaft am oder im Textilerzeugnis erfolgen. Bei Meterware ist die Kennzeichnung am Ballen (Rolle, Stück usw.) anzubringen und auf Verlangen des Käufers beim Kauf überdies auf der Rechnung anzuführen. Bei der zollamtlichen Eingangsabfertigung von Meterware genügt die Kennzeichnung auf der Faktura.
 (2) Besteht ein Textilerzeugnis aus verschiedenen Materialien, so muß die angegebene Pflegekennzeichnung den Pflegeeigenschaften aller verarbeiteten Materialien entsprechen.
 (3) Bilden Textilerzeugnisse ihrer Bestimmung nach ein Paar, so braucht nur ein Erzeugnis gekennzeichnet zu werden.
 (4) Die am oder im Textilerzeugnis dauerhaft angebrachten Pflegekennzeichnungssymbole müssen derart beschaffen sein, daß sie durch die Anwendung der angegebenen Plegevorgänge nicht beschädigt werden.
-Version since 1979-04-15 (BGBl. Nr. 159/1979)
+Version since 1979-04-15 (BGBl. Nr. 159/1979), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12030067)
 
 ## § 3 Textilpflegekennzeichnungsverordnung
 **Verantwortlichkeit**
 § 3. Für die Richtigkeit und Vollständigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
-Version since 1975-07-01
+Version since 1975-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12030068)
 
 ## § 4 Textilpflegekennzeichnungsverordnung
 **Übergangs- und Schlußbestimmungen**
@@ -28,7 +28,7 @@ Version since 1975-07-01
 (3) Die Kennzeichnungspflichten nach dieser Verordnung, BGBl. Nr. 337/1975 in der Fassung der Verordnung BGBl. II Nr. 294/2006, gelten bis zum 31. Dezember 2007 auch durch die Einhaltung der Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 577/1988 als erfüllt.
 (4) Textilprodukte, die bis zum 31. Dezember 2007 gemäß den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 577/1988 gekennzeichnet und in Verkehr gebracht worden sind, dürfen bis zum Abbau der Bestände verkauft oder abgegeben werden.
 (5) § 1 Abs. 1 und die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 337/2009 treten mit 1. November 2009 in Kraft.
-Version since 2009-11-20 (BGBl. II Nr. 337/2009)
+Version since 2009-11-20 (BGBl. II Nr. 337/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111083)
 
 ## Anl. 1 Textilpflegekennzeichnungsverordnung
 **Anlage 1**
@@ -39,7 +39,7 @@ Version since 2009-11-20 (BGBl. II Nr. 337/2009)
 | trockner möglich“. |
 | /Dokumente/Bundesnormen/NOR40111084/image008.jpg | Im Bügelsymbol ist die Temperaturstufe, die beim Bügeln nicht überschritten werden soll, durch Punkte anzugeben. Hierbei bedeuten drei Punkte „heiß“, zwei Punkte „mäßig heiß“ und ein Punkt „nicht heiß“. | /Dokumente/Bundesnormen/NOR40111084/image009.jpg |
 | /Dokumente/Bundesnormen/NOR40111084/image010.jpg | Im Symbol für die „professionelle Textilpflege“ sind die Reinigungsverfahren zumindest mit folgenden großen Anfangsbuchstaben zu bezeichnen: P [Perchlorethylen- oder Schwerbenzin (KWL)-Reinigung] F [Schwerbenzin (KWL)-Reinigung] W [Nassreinigung] | /Dokumente/Bundesnormen/NOR40111084/image011.jpg /Dokumente/Bundesnormen/NOR40111084/image012.jpg | Das Symbol für „keine Nassreinigung möglich“ ist als schwarz ausgefüllter Kreis und mit dem Zeichen X durchkreuzt darzustellen. |
-Version since 2009-11-01 (BGBl. II Nr. 337/2009)
+Version since 2009-11-01 (BGBl. II Nr. 337/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111084)
 
 ## Anl. 2 Textilpflegekennzeichnungsverordnung
 **Anlage 2**
@@ -112,7 +112,7 @@ Version since 2009-11-01 (BGBl. II Nr. 337/2009)
 | Metallisierte Faser | 2.00 |
 | Asbestfaser | 2.00 |
 | Papiergarn | 13.75 |
-Version since 1975-07-01
+Version since 1975-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12030072)
 
 ## Anl. 3 Textilpflegekennzeichnungsverordnung
 **Anlage 3**
@@ -169,7 +169,7 @@ Version since 1975-07-01
 - 50. Schuhbeutel
 - 51. Meterwarenreste unter 1 m Länge
 - 52. Einmalslips, Unterwäsche aus textilem Vliesstoff für Spitäler.
-Version since 1988-11-05 (BGBl. Nr. 577/1988)
+Version since 1988-11-05 (BGBl. Nr. 577/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12030073)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

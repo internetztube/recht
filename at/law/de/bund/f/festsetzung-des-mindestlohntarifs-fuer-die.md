@@ -4,6 +4,8 @@ short: "Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von A
 type: "verordnungen"
 first_published: "BGBl. II Nr. 258/2025"
 source_id: "20013020"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013020"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

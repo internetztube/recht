@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 20/2021. [in force today (official)](https:
 ## § 1 VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING
 **§ 1**
 Für das Gebiet des Bezirkes Güssing wird aufgrund des Beschlusses der Burgenländischen Landesregierung vom 7. April 2021 nach Maßgabe der folgenden Bestimmungen eine Volksbefragung angeordnet.
-Version since 2021-04-09
+Version since 2021-04-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023516)
 
 ## § 2 VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING
 **§ 2**
@@ -19,17 +19,17 @@ oder
 - b) in die Modernisierung des bestehenden Kulturzentrums
 investieren? O
 Kreuzen Sie bitte die von Ihnen bevorzugte Variante an. Bitte beachten Sie, dass Sie nur für eine Variante Ihre Stimme abgeben können.“
-Version since 2021-04-09
+Version since 2021-04-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023517)
 
 ## § 3 VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING
 **§ 3**
 Als Tag der Volksbefragung wird der 27. Juni 2021 festgesetzt.
-Version since 2021-04-09
+Version since 2021-04-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023518)
 
 ## § 4 VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING
 **§ 4**
 Stichtag ist der 9. April 2021.
-Version since 2021-04-09
+Version since 2021-04-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023519)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 4/2012. [in force today (official)](https:/
 **§ 1**
 **Bezeichnung als Grundwasserschongebiet**
 Zum Schutz der bestehenden Brunnenanlagen in Neufeld an der Leitha des Wasserleitungsverbandes Nördliches Burgenland sowie zur Sicherung der Grundwasservorkommen zur Trink- und Nutzwasserversorgung im Verbandsbereich wird in den Gemeinden Neufeld an der Leitha, Steinbrunn und Zillingtal das in den im § 2 dieser Verordnung bezeichneten Anlagen dargestellte Grundwasserschongebiet, im Folgenden kurz als Schongebiet bezeichnet, bestimmt.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013084)
 
 ## § 2 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 2**
 **Geltungsbereich**
 (1) Das Schongebiet erstreckt sich über Teile der Katastralgemeinden Neufeld an der Leitha, Steinbrunn und Zillingtal. In der Anlage 1 dieser Verordnung sind die Außengrenzen des Schongebiets durch eine Übersichtskarte im Maßstab 1 : 25 000 dargestellt. Die parzellenscharfe Abgrenzung des Schongebiets ist in den als Anlage 2 und 3 bezeichneten Lageplänen (Teilgebiet 1, Katastralgemeinde Neufeld an der Leitha, und Teilgebiet 2, Katastralgemeinde Steinbrunn und Katastralgemeinde Zillingtal) dieser Verordnung im Maßstab 1 : 2 500 dargestellt. Die Größe des Schongebiets beträgt 2,60 km2.
 (2) Soweit im räumlichen Geltungsbereich gemäß Abs. 1 strengere Anordnungen gemäß § 34 Abs. 1 WRG 1959, BGBl. Nr. 215, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2011, mit Bescheid getroffen wurden oder werden (Brunnenschutzgebiete), gehen diese Anordnungen den Bestimmungen dieser Schongebietsverordnung vor.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013085)
 
 ## § 3 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 3**
@@ -42,7 +42,7 @@ in medienbeständigen und dicht verschließbaren Stahl- oder Kunststoffbehälter
 - 12. die Errichtung oder die wesentliche Abänderung von Anlagen zur Lagerung von Jauche, Gülle oder Festmist sowie die Anlage von Felddüngerlagerstätten;
 - 13. die Erweiterung und Errichtung von Inertabfall- und Bodenaushubdeponien gemäß Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 178/2010;
 - 14. die Errichtung oder wesentliche Änderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 10 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 10 625 Mastgeflügelplätze, 350 Mastschweineplätze oder 112 Sauenplätze vorgesehen hat.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013086)
 
 ## § 4 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 4**
@@ -53,7 +53,7 @@ Im Schongebiet (§ 2) unterliegen folgende Maßnahmen unter Vorlage von Plänen 
 - 3. die Durchführung von Großveranstaltungen außerhalb von Gebäuden jeglicher Art mit mehr als 2 000 zu erwartenden Besuchern oder besonderem Gefährdungspotential, wie zB Motorsportveranstaltungen oder Sandgrubenrennen;
 - 4. die Errichtung von Folienhäusern zum Gemüseanbau;
 - 5. die Errichtung von Folientunnel.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013087)
 
 ## § 5 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 5**
@@ -66,13 +66,13 @@ Im Schongebiet (§ 2) sind nachstehende Maßnahmen unzulässig:
 - 5. die Ausbringung von stickstoffhältigen Auftaumitteln auf Verkehrsflächen, Parkflächen oder sonstigen befestigten Betriebsarealen, sofern die auf den genannten Flächen anfallenden Wässer nicht in einen Vorfluter oder in eine öffentliche Kanalisation eingeleitet werden;
 - 6. die Errichtung oder wesentliche Abänderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 40 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 42 500 Mastgeflügelplätze, 1 400 Mastschweinplätze oder 450 Sauenplätze vorgesehen hat;
 - 7. die Aufbereitung, Lagerung oder Verwendung von radioaktiven Stoffen.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013088)
 
 ## § 6 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 6**
 **Strafbestimmungen**
 Übertretungen der §§ 3, 4 und 5 dieser Verordnung werden gemäß § 137 WRG 1959, BGBl. Nr. 215, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2011, bestraft.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013089)
 
 ## § 7 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 7**
@@ -80,7 +80,7 @@ Version since 2012-01-24
 (1) Die Verordnung tritt mit dem der Verlautbarung folgenden Tag in Kraft.
 (2) Zugleich mit Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 23. Mai 1967, betreffend die Festlegung eines Grundwasserschongebietes in Neufeld an der Leitha, LGBl. Nr. 17/1967, in der Fassung LGBl. Nr. 22/1983, außer Kraft.
 (3) Die in § 2 Abs. 1 genannten Anlagen 1, 2 und 3 bilden einen wesentlichen Bestandteil dieser Verordnung und werden gemäß § 6 des Bgld. Verlautbarungsgesetzes 1990 verlautbart. Sie sind während der Dauer der Wirksamkeit dieser Verordnung bei den Gemeindeämtern Neufeld an der Leitha, Steinbrunn und Zillingtal, bei der Bezirkshauptmannschaft Eisenstadt-Umgebung sowie bei der für die Vollziehung des WRG 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung sind die Anlagen 1, 2 und 3 auch im Internet unter http://e-government.bgld.gv.at./landesrecht abrufbar.
-Version since 2012-01-24
+Version since 2012-01-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

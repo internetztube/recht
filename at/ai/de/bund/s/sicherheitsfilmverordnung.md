@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 34/1967. [in force today (official)](https:
 **Schwer entzündliche und schwer brennbare Filme**
 § 1. (1) Ein Film ist schwer entzündlich, wenn er sich unter den im § 2 festgesetzten Bedingungen bei einer Temperatur von 300 ºC +- 1 Grad bis 310 ºC +- 1 Grad innerhalb von 10 Minuten nicht entzündet.
 (2) Ein Film ist schwer brennbar, wenn seine Flamme unter den im § 3 festgesetzten Bedingungen nach Entfernung der Zündquelle vor dem vollständigen Verbrennen einer 300 mm langen horizontal ausgespannten Probe erlischt oder wenn seine Brenndauer bei derselben Probe unter den im § 3 festgesetzten Bedingungen mehr als 30 Sekunden, bei Filmen über 0,08 mm Dicke mehr als 45 Sekunden, beträgt.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069161)
 
 ## § 2 Sicherheitsfilmverordnung
 **Bestimmungen über das Prüfungsverfahren**
@@ -20,7 +20,7 @@ Version since 1967-01-25
 (5) Durch das Loch von 15 mm Durchmesser ist die an einem dünnen U-förmigen Drahthaken befestigte Filmprobe schnell einzuführen. Die Mitte der Filmprobe muß sich in derselben Tiefe befinden wie die Lötstelle des Thermoelementes oder die Mitte des Temperaturfühlers des Quecksilberthermometers. Es ist festzustellen, ob sich der Film nach der Einführung innerhalb von 10 Minuten entzündet.
 (6) Der Versuch gemäß Abs. 3 bis 5 ist dreimal, jedesmal mit einer neuen Probe, durchzuführen. Zwischen je zwei Versuchen muß der Ofen durch Abnahme des Deckels und Ausblasen durchlüftet werden.
 (7) Bei keinem der drei Versuche darf es zur Entzündung der Filmprobe im Sinne des § 1 Abs. 1 kommen.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069162)
 
 ## § 3 Sicherheitsfilmverordnung
 **b) Prüfung der Brenndauer**
@@ -30,7 +30,7 @@ Version since 1967-01-25
 (4) Die Brenndauer ist von dem Zeitpunkt, an dem die Flamme die Marke erreicht, bis zum vollständigen Verbrennen der Probe zu rechnen.
 (5) Der Versuch gemäß Abs. 1 bis 4 ist dreimal, jedesmal mit einer neuen Probe, durchzuführen.
 (6) Bei jedem der drei Versuche muß die Flamme vor dem vollständigen Verbrennen der Filmprobe erlöschen oder sich die im § 1 Abs. 2 festgesetzte Mindestbrenndauer ergeben.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069163)
 
 ## § 4 Sicherheitsfilmverordnung
 **ABSCHNITT II**
@@ -43,23 +43,23 @@ Version since 1967-01-25
   - b) mit Längsstrichen, die sich mindestens auf jedem vierten Steg wiederholen.
 (2) Die nach Abs. 1 vorgeschriebenen Kennzeichen müssen sich auf dem Film so oft wiederholen, daß kein Abschnitt von mehr als 100 mm Länge frei von Zeichen bleibt.
 (3) Laufbildsicherheitsfilme, die Farbfilme sind, dürfen abweichend von Abs. 1 Z 2 und Abs. 2 auch in der Weise gekennzeichnet sein, daß der Film mit fluoreszierenden Stoffen versehen ist, die ihn unter Einwirkung von ultravioletten Strahlen deutlich aufleuchten lassen. Außerdem muß eines der in Abs. 1 Z 2 lit. a genannten Zeichen mindestens am Anfang und am Ende jeder Filmrolle auf dem Filmrand erkennbar angebracht sein.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069164)
 
 ## § 5 Sicherheitsfilmverordnung
 **Kennzeichnung der Schmalfilme**
 § 5. Laufbildsicherheitsfilme bis einschließlich 34 mm Breite (Schmalfilme) müssen mit dem Namen, der Firma, dem Warenzeichen oder einem sonstigen auf den Hersteller hinweisenden Zeichen und mit dem Zusatz „S“, „Sicherheitsfilm“, „Nonflam“, „Non flam“ oder „Safety“ gekennzeichnet sein; diese Kennzeichnung muß sich auf der ganzen Länge des Films so oft wiederholen, daß kein Abschnitt von mehr als 500 mm Länge frei von Zeichen bleibt.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069165)
 
 ## § 6 Sicherheitsfilmverordnung
 **Kennzeichnung der Behälter**
 § 6. (1) Behälter zur Aufbewahrung von Laufbildfilmen, die nicht oder nicht ausschließlich auf anerkanntem Sicherheitsfilm hergestellt oder nicht gemäß § 4 gekennzeichnet sind, müssen mit einem auf die Feuergefährlichkeit des Inhaltes hinweisenden Kennzeichen nach dem Muster der Anlage versehen sein. Das Kennzeichen muß eine schwarz umrandete Flamme auf einer gelbroten rechteckigen Grundfläche, deren längerer Rand 210 mm und deren kürzerer Rand 148 mm beträgt, darstellen.
 (2) Abs. 1 gilt nicht für Behälter zur Aufbewahrung der im § 11 Abs. 3 des Bundesgesetzes über den gewerbsmäßigen Verkehr mit Laufbildfilmen (Sicherheitsfilmgesetz), BGBl. Nr. 264/1966, bezeichneten Laufbildfilme.
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069166)
 
 ## Anl. 1 Sicherheitsfilmverordnung
 **Anlage**
 /Dokumente/Bundesnormen/NOR12069167/image001.png
-Version since 1967-01-25
+Version since 1967-01-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12069167)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

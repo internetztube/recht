@@ -10,27 +10,27 @@ State law, first published LGBl. Nr. 11/2011. [in force today (official)](https:
 (2) Diese Vereinbarung ist nicht anzuwenden auf
 - 1. das Bundesheer und die Heeresverwaltung, soweit ihre Anwendung der Erfüllung der Aufgaben gemäß § 2 des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, entgegensteht, und
 - 2. Material, das ausschließlich für die Erfüllung der Aufgaben gemäß § 2 WG 2001 verwendet wird.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011833)
 
 ## Art. 2 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 2**
 **Energieeinsparrichtwert**
 (1) Der nationale Energieeinsparrichtwert (Endenergieeinsparrichtwert) ist nach Art. 4 Abs. 1 und Anhang I und II der Richtlinie zu berechnen. In Anwendung dieser Bestimmungen der Richtlinie wird für Österreich ein nationaler Energieeinsparrichtwert von 80 400 TJ für den 31. Dezember 2016, festgelegt.
 (2) Als Zwischenziel wird ein nationaler Energieeinsparrichtwert von 17 900 TJ für den 31. Dezember 2010 festgelegt.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011834)
 
 ## Art. 3 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 3**
 **Erreichung des Energieeinsparrichtwertes**
 (1) Die Vertragsparteien verpflichten sich, entsprechend dieser Vereinbarung im Rahmen ihres jeweiligen Wirkungsbereiches Maßnahmen zu setzen, dass durch Energiedienstleistungen und andere Energieeffizienzmaßnahmen der anzustrebende nationale Energieeinsparrichtwert nach Art. 2 bis zu den dort genannten Terminen erreicht werden kann.
 (2) Als Bereiche, in denen Energieeffizienzprogramme und andere Energieeffizienzmaßnahmen im Rahmen dieser Vereinbarung entwickelt und durchgeführt werden können, kommen insbesondere die im Anhang genannten Bereiche in Betracht.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011835)
 
 ## Art. 4 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 4**
 **Messung und Überprüfung von Energieeinsparungen**
 Die Messung und Überprüfung von Energieeinsparungen hat gemäß Anhang IV der Richtlinie im Einvernehmen zwischen den Vertragsparteien zu erfolgen, wobei den von der Europäischen Kommission harmonisierten Modellen zur bottom up-Berechnung Rechnung zu tragen ist (Art. 15 Abs. 3 in Verbindung mit Anhang IV der Richtlinie).
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011836)
 
 ## Art. 5 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 5**
@@ -43,14 +43,14 @@ Version since 2011-02-19
 - 1. den ersten Energieeffizienz-Aktionsplan bis spätestens 30. Juni 2007;
 - 2. den zweiten Energieeffizienz-Aktionsplan bis spätestens 30. Juni 2011;
 - 3. den dritten Energieeffizienz-Aktionsplan bis spätestens 30. Juni 2014.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011837)
 
 ## Art. 6 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 6**
 **Verantwortliche Stellen**
 (1) Die Aufsicht über die Durchführung der Energieeffizienz-Aktionspläne, die Messung der Energieeinsparungen aufgrund der getroffenen Energieeffizienzmaßnahmen sowie die Überprüfung ihres Beitrags zur Erreichung des festgelegten Energieeinsparrichtwertes nach den Art. 3 bis 5 obliegen im Wirkungsbereich des Bundes dem Bundesminister für Wirtschaft, Familie und Jugend und im Wirkungsbereich der Länder der jeweiligen Landesregierung.
 (2) Die in Abs. 1 genannten Stellen oder von einer Vertragspartei beauftragte Dritte überprüfen jährlich die in ihrem Wirkungsbereich erzielten Energieeinsparungen, soweit diese aufgrund von Energiedienstleistungen oder anderen Energieeffizienzmaßnahmen, einschließlich bereits getroffener Energieeffizienzmaßnahmen, erreicht wurden und fassen die Ergebnisse jeweils in einem Bericht zusammen. Die Berichte sind in geeigneter Weise (zB im Internet) zu veröffentlichen.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011838)
 
 ## Art. 7 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Abschnitt II**
@@ -68,27 +68,27 @@ Version since 2011-02-19
 (4) Die Vertragsparteien werden in ihrem Wirkungsbereich Leitlinien zur Berücksichtigung der Energieeffizienz und der Energieeinsparung bei der Vergabe öffentlicher Aufträge (zB im Rahmen der Zuschlagskriterien, bei der Festlegung technischer Spezifikationen ua.) erarbeiten und in geeigneter Weise (zB im Internet) veröffentlichen.
 (5) Die Vertragsparteien erleichtern und ermöglichen den Austausch vorbildlicher Praktiken zwischen Einrichtungen des öffentlichen Sektors, insbesondere zu energieeffizienten öffentlichen Beschaffungspraktiken, und zwar sowohl auf nationaler als auch internationaler Ebene. Zu diesem Zweck arbeiten die in Art. 6 genannten Stellen im Hinblick auf den Austausch der vorbildlichen Praxis nach Art. 7 Abs. 3 der Richtlinie mit der Europäischen Kommission zusammen.
 (6) Unbeschadet der Zuständigkeit anderer Bundesminister nach dem Bundesministeriengesetz 1986 oder anderen Bundesgesetzen in der jeweils geltenden Fassung, obliegt die Verantwortung für die Verwaltung, Leitung und Durchführung der Aufgaben nach Abs. 1, 2, 3, 4 und 5 im Sinne des Art. 5 Abs. 2 der Richtlinie sowie dieser Vereinbarung im Wirkungsbereich des Bundes dem Bundesminister für Wirtschaft, Familie und Jugend, im Wirkungsbereich der Länder der jeweiligen Landesregierung. Dabei können sich die Vertragsparteien zur Durchführung dieser Aufgaben Dritter bedienen.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011839)
 
 ## Art. 8 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 8**
 **Verfügbarkeit von Informationen für Marktteilnehmer**
 (1) Die Vertragsparteien haben den relevanten Marktteilnehmern auf geeignete Weise transparente Informationen über Energieeffizienzmechanismen und die zur Erreichung des Energieeinsparrichtwertes (Art. 2) festgelegten finanziellen und rechtlichen Rahmenbedingungen umfassend zur Kenntnis zu bringen.
 (2) Die Vertragsparteien sorgen dafür, dass größere Anstrengungen zur Förderung der Endenergieeffizienz unternommen werden. Sie schaffen geeignete Bedingungen und Anreize, damit die Marktbeteiligten den Endkunden mehr Information und Beratung über Endenergieeffizienz zur Verfügung stellen.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011840)
 
 ## Art. 9 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 9**
 **Musterverträge für Finanzinstrumente**
 Die in Art. 6 genannten Stellen haben vorhandenen oder potentiellen Abnehmern von Energiedienstleistungen und anderen Energieeffizienzmaßnahmen aus dem öffentlichen und privaten Sektor Musterverträge für diese Finanzinstrumente zur Verfügung zu stellen oder zugänglich zu machen.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011841)
 
 ## Art. 10 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 10**
 **Umsetzung der sonstigen Bestimmungen der Richtlinie 2006/32/EG**
 (1) Die Vertragsparteien verpflichten sich wechselseitig, zur Umsetzung der Art. 5, 6, 7 Abs. 2, Art. 8, 9 Abs. 1, Art. 10, 12 und 13 der Richtlinie in ihrem jeweiligen Wirkungsbereich entsprechend Art. 18 der Richtlinie alle jene Vorschriften zu erlassen oder Maßnahmen zu setzen, die zur Umsetzung der Richtlinie erforderlich sind.
 (2) Der Bund wird an die Energieverteiler, Verteilernetzbetreiber und Energieeinzelhandelsunternehmen mit dem Ziel herantreten, freiwillige Vereinbarungen gemäß Art. 6 Abs. 2 lit. b der Richtlinie abzuschließen, die Maßnahmen zur Erhöhung der Endenergieeffizienz zum Inhalt haben.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011842)
 
 ## Art. 11 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Abschnitt III**
@@ -99,32 +99,32 @@ Version since 2011-02-19
 - 2. die nach der Bundesverfassung erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind.
 Das Bundeskanzleramt wird den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 sowie den Tag des Inkrafttretens der Vereinbarung mitteilen.
 (2) Die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über die Einsparung von Energie und die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über gemeinsame Qualitätsstandards für die Förderung der Errichtung und Sanierung von Wohngebäuden zum Zweck der Reduktion des Ausstoßes an Treibhausgasen und andere Vereinbarungen gemäß Art. 15a B-VG bleiben - soweit nicht in dieser Vereinbarung Abweichendes geregelt ist - unberührt.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011843)
 
 ## Art. 12 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 12**
 **Durchführung der Vereinbarung**
 (1) Sofern für die Durchführung dieser Vereinbarung die Erlassung von Vorschriften notwendig ist, sind diese von der jeweils zuständigen Vertragspartei zu erlassen.
 (2) Jeweils zwölf Monate vor der Erstellung eines Energieeffizienz-Aktionsplans gemäß Art. 5 Abs. 1 sind zwischen den Vertragsparteien Verhandlungen aufzunehmen, um die zwischenzeitlich erfolgten Weiterentwicklungen des Standes der Technik sowie die bislang erzielten Ergebnisse bei der Erhöhung der Energieeffizienz mittels weiterer akkordierter Schritte in den jeweiligen Wirkungsbereich einbeziehen zu können. Sofern die im Art. 2 Abs. 2 bestimmte Zielsetzung nicht erreicht wird, sind weitere Maßnahmen zur Steigerung der Energieeffizienz zu vereinbaren.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011844)
 
 ## Art. 13 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 13**
 **Geltungsdauer, Kündigung**
 Diese Vereinbarung wird auf unbestimmte Zeit geschlossen. Jede Vertragspartei kann die Vereinbarung jederzeit schriftlich kündigen. Die Kündigung wird sechs Monate nach Ablauf des Tages, an dem sie beim Bundeskanzleramt einlangt, wirksam. Die Vereinbarung bleibt für die übrigen Vertragsparteien weiter in Kraft.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011845)
 
 ## Art. 14 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 14**
 **Mitteilungen**
 Alle die Vereinbarung betreffenden Erklärungen sind an das Bundeskanzleramt zu richten, das seinerseits die übrigen Vertragsparteien hievon unverzüglich in Kenntnis zu setzen hat.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011846)
 
 ## Art. 15 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 15**
 **Hinterlegung der Urkunden**
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011847)
 
 ## Art. 16 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Artikel 16**
@@ -132,7 +132,7 @@ Version since 2011-02-19
 Diese Vereinbarung ist in Umsetzung der Richtlinie 2006/32/EG vom Bund der Europäischen Kommission zu notifizieren.
 Der Burgenländische Landtag hat der Vereinbarung zwischen Bund und Ländern gemäß Art. 15a B-VG zur Umsetzung der Richtlinie 2006/32/EG über Endenergieeffizienz am 28. Oktober 2010 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 11 Abs. 1 am 19. Feber 2011 in Kraft.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011848)
 
 ## Anl. 1 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Anhang zu Artikel 3 Abs. 2**
@@ -164,7 +164,7 @@ Version since 2011-02-19
 - 5. Übergeordnete Maßnahmen
   - a) Vorschriften, Steuern und sonstige Abgaben, die eine Verringerung des Endenergieverbrauchs bewirken;
   - b) gezielte Aufklärungskampagnen, die auf die Verbesserung der Energieeffizienz und auf energieeffizienzsteigernde Maßnahmen abzielen.
-Version since 2011-02-19
+Version since 2011-02-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011849)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

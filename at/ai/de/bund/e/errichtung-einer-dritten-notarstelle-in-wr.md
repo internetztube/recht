@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 145/1984. [in force today (official)](https
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Wr. Neustadt
 Im Sprengel des Kreisgerichtes Wr. Neustadt wird mit Wirksamkeit vom 1. Juni 1984 eine weitere Notarstelle mit dem Amtssitz in Wr. Neustadt errichtet.
-Version since 1984-04-06
+Version since 1984-04-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209458)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

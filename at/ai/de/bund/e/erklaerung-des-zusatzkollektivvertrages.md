@@ -28,7 +28,7 @@ und Fach-Sozialbetreuer:innen mit den Schwerpunkten
 sowie Heimhelfer:innen (auch mit Verwendung als Alltagsbegleiter:innen),
 - 5. Angehörige der Sozialbetreuungsberufe, die vor Inkrafttreten der Vereinbarung gemäß Z 4 gleichwertige Qualifikationen im Sinne landesgesetzlicher Bestimmungen zu Sozialbetreuungsberufen erworben haben und diese nicht gemäß den Bestimmungen dieser Vereinbarung haben anrechnen lassen.
 Ausgenommen sind Arbeitnehmerinnen und Arbeitnehmer, deren Arbeitsverhältnisse durch einen gültigen Kollektivvertrag (mit Ausnahme eines Kollektivvertrages nach § 18 Abs. 3 ArbVG) erfasst sind.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277632)
 
 ## § 2 Erklärung des Zusatzkollektivvertrages „Zweckzuschuss“ zum SWÖ-KV 2026 über einen Pflegezuschuss zur Satzung
 **Inhalt der Satzung**
@@ -37,12 +37,12 @@ Der zwischen dem Verein Sozialwirtschaft Österreich – Verband der österreich
 **Zusatz‐Kollektivvertrag „Zweckzuschuss“ zum SWÖ‐KV 2026 über einen Pflegezuschuss**
 beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz unter Registerzahl KV 75/2026 hinterlegt und am 23. Februar 2026 auf der elektronischen Verlautbarungs- und Informationsplattform des Bundes kundgemacht,
 **wird zur Satzung erklärt.**
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277633)
 
 ## § 3 Erklärung des Zusatzkollektivvertrages „Zweckzuschuss“ zum SWÖ-KV 2026 über einen Pflegezuschuss zur Satzung
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. April 2026 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages. Die Verfallsfrist richtet sich nach dem durch BGBl. II Nr. 106/2026 zur Satzung erklärten Kollektivvertrag für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ) 2026.
-Version since 2026-04-01
+Version since 2026-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277634)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

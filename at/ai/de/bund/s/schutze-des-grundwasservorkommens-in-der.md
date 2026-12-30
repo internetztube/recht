@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 126/1969. [in force today (official)](https
 
 ## § 1 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 1. Das Grundwasservorkommen des im § 6 umschriebenen Gebietes (Grundwasserschongebiet) wird – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung und der örtlichen Feldbewässerung, soweit diese nicht mit gleichem Aufwand aus einem Oberflächengewässer erfolgen kann, gewidmet.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131444)
 
 ## § 2 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 2. Im Grundwasserschongebiet bedürfen nachstehende Maßnahmen vor ihrer Durchführung einer Bewilligung der Wasserrechtsbehörde:
@@ -13,29 +13,29 @@ Version since 1969-05-07
 - c) die Aufnahme und Erweiterung des Betriebes von Sand-, Schotter-, Kies- und Lehmgruben;
 - d) die Lagerung, Verwendung und Beförderung von radioaktiven Stoffen;
 - e) die Errichtung, Erweiterung oder wesentliche Änderung von Anlagen, bei deren Betrieb chemisch oder biologisch schwer abbaubare Stoffe in einer Art und in einem Ausmaß anfallen, welche die Beschaffenheit des Grundwassers gefährden.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131445)
 
 ## § 3 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 3. Auf dem militärischen Zwecken dauernd dienenden Gelände im Grundwasserschongebiet tritt bei den in § 2 genannten Maßnahmen an die Stelle der Bewilligungspflicht die Anzeigepflicht.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131446)
 
 ## § 4 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 4. Für die Handhabung der Bestimmungen der §§ 9, 10, 28 bis 35, 38 und 112 des Wasserrechtsgesetzes 1959 im Grundwasserschongebiet ist der Vorrang der Trinkwasserversorgung und der örtlichen Feldbewässerung maßgebend. Vor der Bewilligung von Wasserentnahmen ist der Bedarf zu prüfen und Vorsorge zu treffen, daß die Auswirkungen der Wasserentnahme in unschädlichen Grenzen gehalten oder abgegolten werden. In allen Verfahren ist die Vermeidung von Wasserverschwendungen, der Schutz der Gewässer von Verunreinigung und die Sanierung unzulänglicher Abwasser- und Abfallbeseitigungen anzustreben.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131447)
 
 ## § 5 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 5. Das Ausfließen von chemisch oder biologisch nicht oder nur schwer abbaubaren Stoffen, wie insbesondere von Mineralölen, Pflanzenschutzmitteln u. dgl., innerhalb des Grundwasserschongebietes ist unverzüglich vom Verursacher sowie vom Eigentümer, Besitzer oder Nutznießer des betroffenen Grundstückes der Wasserrechtsbehörde (Gewässeraufsicht) anzuzeigen. Darunter fällt jedenfalls das Auslaufen eines 200 l und mehr fassenden Treibstoffbehälters oder eines Behälters mit unverdünnten Pflanzenschutzmitteln.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131448)
 
 ## § 6 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 6. (1) Die Grenzen dieses Grundwasserschongebietes verlaufen von der Eisenbahnbrücke nördlich Sollenau über den Wiener Neustädter Kanal den Kanal entlang in Richtung Wiener Neustadt bis zur Kote 263, dann längs des Weges und der Straße nach Lichtenwörth bis zur Warmen Fischa, dieser flußabwärts folgend bis Eggendorf, durch den Verbindungskanal zwischen Warmer Fischa und Leitha knapp unterhalb der Brücke in Untereggendorf, dann der Leitha entlang flußabwärts bis zur Überspannung durch die 110-kV-Leitung Ternitz-Ebenfurht, dieser Hochspannungsleitung folgend über die Masten Nr. 137 und 138 und der in derselben Richtung anschließenden 110-kV-Leitung Ebenfuhrth-Wien über die Maste Nr. 5, 6 und 7 bis zur Eisenbahn, der Eisenbahnlinie über Pottendorf entlang bis zur Bahnbrücke über den Reisenbach (Kote 209), dann diesen entlang bis zur Gemeindegrenze Götzendorf-Margarethen am Moos, entlang dieser Gemeindegrenze und dem ihr folgenden Feldweg bis zur Landesstraße 2061 in Wienerherberg, dieser Straße in westlicher Richtung folgend bis zur Landeshauptstraße 156 Schwadorf-Traiskirchen, entlang dieser Landeshauptstraße über Ebergassing, Moosbrunn und Trumau bis zur Eisenbahnstrecke Traiskirchen-Sollenau und schließlich diese Bahntrasse entlang bis zur Eisenbahnbrücke an der Kreuzung mit dem Wiener Neustädter Kanal nördlich Sollenau.
 (2) Soweit die angeführten Grenzen entlang von Straßen- und Eisenbahnlinien führen, bleiben Bahn- und Straßengrund außerhalb des Grundwasserschongebietes, während Grenzen entlang von Gewässern diese in das Grundwasserschongebiet einbeziehen.
 (3) Die Grenzen dieses Grundwasserschongebietes sind in der Anlage dieser Verordnung festgehalten.
-Version since 1969-05-07
+Version since 1969-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12131449)
 
 ## § 7 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 7. Das Interesse des Wasserverbandes „Südliches Wiener Becken“ am Schutz des Grundwasservorkommens im Widmungs- und Schongebiet wird gemäß § 54 Abs. 2 lit. e WRG 1959 als rechtliches Interesse anerkannt.
-Version since 2000-06-17 (BGBl. II Nr. 167/2000)
+Version since 2000-06-17 (BGBl. II Nr. 167/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008062)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

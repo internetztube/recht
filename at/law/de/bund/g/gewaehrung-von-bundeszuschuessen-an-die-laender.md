@@ -4,6 +4,8 @@ short: "Gewährung von Bundeszuschüssen an die Länder Burgenland, Niederöster
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 202/2021"
 source_id: "20011751"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011751"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

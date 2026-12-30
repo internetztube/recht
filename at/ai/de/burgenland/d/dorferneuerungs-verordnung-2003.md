@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 69/2003. [in force today (official)](https:
 - 1. Die Dörfer und die ländlich geprägten Orte sollen in ihrer Eigenart als Wohn-, Arbeits-, und Sozialraum sowie in ihrer eigenständigen Kultur erhalten bleiben und erneuert werden, wobei die Lebensverhältnisse der Ortsbewohnerinnen und Ortsbewohner verbessert werden sollen;
 - 2. die wirtschaftliche Existenz der Dörfer soll abgesichert, die bauliche und kulturelle Eigenart gewährleistet, die Eigenständigkeit der Dörfer gestärkt und der Abwanderung aus den Dörfern strukturschwacher Räume entgegengewirkt werden.
 (2) Bei mehreren einzelnen Dorferneuerungsvorhaben in einer Planungsregion ist zur Erzielung einer größtmöglichen Wirksamkeit deren gegenseitige Abstimmung anzustreben.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003824)
 
 ## § 2 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 2**
@@ -22,19 +22,19 @@ Version since 2003-12-01
 - 3. Projekte mit nachhaltiger Wirkung für das Dorfgebiet;
 - 4. die Ortsbildpflege und Fassadenerneuerung.
 (2) Die Förderung besteht in der Gewährung von nicht rückzahlbaren Beiträgen für Maßnahmen im Sinne des Abs. 1 sowie in der Gewährung von Dorferneuerungspreisen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003825)
 
 ## § 3 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 3**
 **Förderungswerberinnen und Förderungswerber**
 Förderungswerberinnen und Förderungswerber können die zuständige Gemeinde, bei Planungsregionen die beteiligten Gemeinden oder die jeweiligen Projektträger sein.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003826)
 
 ## § 4 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 4**
 **Fachbeirat**
 Die Landesregierung hat zur Beratung wichtiger Angelegenheiten der Dorferneuerung Expertinnen und Experten insbesondere aus den Bereichen Raumplanung, Wirtschaft, Ökologie, Architektur, Kultur, Soziologie und Landschaftsplanung heranzuziehen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003827)
 
 ## § 5 DORFERNEUERUNGS-VERORDNUNG-2003
 **2. Abschnitt**
@@ -50,7 +50,7 @@ Version since 2003-12-01
 - 5. Maßnahmen der Dorfökologie, der dorfgemäßen Gestaltung des Wohnumfeldes und der Landschaftsgestaltung.
 (3) Bei der Erstellung des Dorferneuerungsplanes ist die Bevölkerung in Form einer örtlichen Arbeitsgruppe, durch welche sämtliche Interessensbereiche der Bevölkerung repräsentiert werden, nachweislich einzubinden.
 (4) Der Dorferneuerungsplan ist vom Gemeinderat zu beschließen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003828)
 
 ## § 6 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 6**
@@ -65,20 +65,20 @@ gefördert werden.
 - 2. bis zu 35 % der erwachsenen und anerkannten Realisierungskosten für die Realisierung von Dorferneuerungsprojekten solcher Gemeinden, die sich zu einer gemeinsamen Planungsregion zusammengeschlossen haben,
 gefördert werden, wobei die Gesamtheit aller öffentlichen Förderungen 50 v.H. der Gesamtkosten nicht überschreiten darf.
 (3) Die Auszahlung erfolgt nach Realisierungsfortschritt, wobei die letzte Rate nach vollständiger Fertigstellung anzuweisen ist.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003829)
 
 ## § 7 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 7**
 **Projekte mit nachhaltiger Wirkung**
 Projekte mit nachhaltiger Wirkung für das Dorfgebiet sind solche, die die wirtschaftliche, soziale und kulturelle Weiterentwicklung der Gemeinden längerfristig gewährleisten und geeignet sind, eine hohe Lebens- und Versorgungsqualität der Bevölkerung sowie positive Auswirkungen auf die Lebensverhältnisse und eine Verbesserung der Beschäftigungssituation der Ortsbewohnerinnen und Ortsbewohner herbeizuführen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003830)
 
 ## § 8 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 8**
 **Förderung von Projekten mit nachhaltiger Wirkung für das Dorfgebiet**
 (1) Projekte mit nachhaltiger Wirkung für das Dorfgebiet können im Rahmen der verfügbaren Mittel bis zu 35 % der erwachsenen und anerkannten Kosten gefördert werden, wobei die Gesamtheit aller öffentlichen Förderungen 50 % der Gesamtkosten nicht überschreiten darf.
 (2) Die Auszahlung erfolgt nach Realisierungsfortschritt, wobei die letzte Rate nach vollständiger Fertigstellung anzuweisen ist.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003831)
 
 ## § 9 DORFERNEUERUNGS-VERORDNUNG-2003
 **3. Abschnitt**
@@ -86,7 +86,7 @@ Version since 2003-12-01
 **§ 9**
 **Förderbare Maßnahmen**
 Förderbar sind ortsbildgerechte umfassende Maßnahmen am Baukörper sowie die Erneuerung von Fassaden an ortsbildprägenden Bauobjekten, wobei die Maßnahmen entweder Objektgruppen bzw. ganze Fassadenzeilen oder Einzelprojekte betreffen können, die das regional charakteristische und historisch gewachsene Erscheinungsbild der Bau- und Siedlungsstruktur einer Siedlung oder eines Siedlungsteiles bewahren. Voraussetzung für die Förderung ist, dass das Alter des Bauprojektes mindestens 20 Jahre beträgt und mindestens 20 Jahre seit der letzten Förderung für eine solche Maßnahme verstrichen sind.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003832)
 
 ## § 10 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 10**
@@ -95,7 +95,7 @@ Von den tatsächlichen und anerkannten Kosten kann im Rahmen der zur Verfügung 
 - 1. bei Einzelobjekten im Ausmaß bis zu 50 % der durch die Fassadenerneuerung erwachsenen und anerkannten Mehrkosten, höchstens aber von 3.000 Euro,
 - 2. bei Großprojekten, insbesondere bei öffentlichen Gebäuden (zB Schulen, Amtsgebäuden, Kirchen) im Ausmaß bis zu 50 % der durch die Fassadenerneuerung erwachsenen und anerkannten Mehrkosten, wobei von dem in Z 1 vorgesehenen Grenzwert abgesehen werden kann, oder
 - 3. bei Fassadenrestaurierungsaktionen denkmalgeschützter oder denkmalwürdiger Objekte und Ensembles, die als Gemeinschaftsaktionen zwischen dem für den Denkmalschutz zuständigen Bundesministerium, dem Land Burgenland und der Gemeinde durchgeführt werden, in jenem Ausmaß, welches nach dem Aufteilungsschlüssel dem Land zufällt, wobei der Landesbeitrag mit höchstens einem Fünftel der Gesamtkosten begrenzt ist.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003833)
 
 ## § 11 DORFERNEUERUNGS-VERORDNUNG-2003
 **4. Abschnitt**
@@ -103,7 +103,7 @@ Version since 2003-12-01
 **§ 11**
 **Zielsetzung**
 Die Landesregierung kann für die Maßnahmen der Dorferneuerung und der Ortsbildpflege insbesondere unter Beachtung von Wirtschaft, Ökologie, Kultur und Ästhetik sowie der Ortskultur Dorferneuerungspreise vergeben und Urkunden und Plaketten verleihen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003834)
 
 ## § 12 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 12**
@@ -114,7 +114,7 @@ Version since 2003-12-01
 - 3. für die Errichtung von besonders ortsbildprägenden Gebäuden bis 750 Euro;
 - 4. für die ortsbildgerechte Sanierung oder Umgestaltung von Gebäuden bis 750 Euro.
 (2) Dorferneuerungspreise können auch ohne Bewerbung mit Zustimmung des Betroffenen von Amts wegen vergeben werden.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003835)
 
 ## § 13 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 13**
@@ -124,13 +124,13 @@ Version since 2003-12-01
 (3) Die Aufgabe der Jury besteht darin Empfehlungen für die Vergabe des Dorferneuerungspreises an die Landesregierung vorzulegen.
 (4) Die Einberufung der Jury erfolgt durch die Vorsitzende oder den Vorsitzenden.
 (5) Die Jury ist beschlussfähig, wenn alle Mitglieder ordnungsgemäß eingeladen wurden und die oder der Vorsitzende und mindestens vier weitere Mitglieder anwesend sind. Die Jury fasst ihre Beschlüsse mit einfacher Stimmenmehrheit.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003836)
 
 ## § 14 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 14**
 **Ausschreibung, Einreichung**
 Die Ausschreibung des Dorferneuerungspreises ist im Landesamtsblatt für das Burgenland durchzuführen und hat die näheren Voraussetzungen für die Einreichung der Projekte zu enthalten.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003837)
 
 ## § 15 DORFERNEUERUNGS-VERORDNUNG-2003
 **5. Abschnitt**
@@ -154,14 +154,14 @@ Version since 2003-12-01
   - c) erforderlichenfalls Fotos vom derzeitigen Zustand
 - 4. für Ansuchen im Rahmen des Dorferneuerungspreises sind dem Antrag sämtliche für die Beurteilung des Projektes erforderlichen Unterlagen beizuschließen (zB Beschreibung, Pläne, Fotos).
 (2) Bei Erledigung der Eingaben im Sinne des Ansuchens hat die Landesregierung die Gewährung der Förderung einschließlich der Förderungshöhe dem Förderungswerber schriftlich mitzuteilen.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003838)
 
 ## § 16 DORFERNEUERUNGS-VERORDNUNG-2003
 **§ 16**
 **Flüssigmachung der Förderung**
 (1) Der Förderungswerber hat den Abschluss des Projektes bzw. einen Teilabschluss wesentlicher selbstständiger Bestandteile des Dorferneuerungsplanes dem Amt der Burgenländischen Landesregierung schriftlich mitzuteilen.
 (2) Die Auszahlung der bewilligten Förderung erfolgt nach Überprüfung des durchgeführten Vorhabens und nach Feststellung der Übereinstimmung der Ausführung mit den genehmigten vorgelegten Unterlagen des Ansuchens bzw. nach Realisierungsfortschritt, wobei die letzte Rate nach vollständiger Fertigstellung anzuweisen ist.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003839)
 
 ## § 17 DORFERNEUERUNGS-VERORDNUNG-2003
 **6. Abschnitt**
@@ -170,7 +170,7 @@ Version since 2003-12-01
 **In-Kraft-Treten**
 (1) Diese Verordnung tritt mit 1. Dezember 2003 in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Burgenländischen Landesregierung vom 19. Juni 1991 über die Förderung von Dorferneuerungsmaßnahmen in den burgenländischen Gemeinden (Bgld. Dorferneuerungs-Verordnung), LGBl. Nr. 53, in der Fassung der Verordnung LGBl. Nr. 38/2002, außer Kraft.
-Version since 2003-12-01
+Version since 2003-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003840)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

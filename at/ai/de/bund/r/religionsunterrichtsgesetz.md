@@ -13,24 +13,24 @@ Federal act, first published BGBl. Nr. 190/1949. [in force today (official)](htt
 - g) Anstalten der Lehrer- und Erzieherbildung (einschließlich der land- und forstwirtschaftlichen Lehranstalten), wobei an den Pädagogischen, Berufspädagogischen und Land- und forstwirtschaftlichen berufspädagogischen Akademien an die Stelle des Religionsunterrichtes der Unterricht in Religionspädagogik tritt und in den folgenden Bestimmungen unter Religionsunterricht auch Religionspädagogik zu verstehen ist.
 (2) Schüler, die das 14. Lebensjahr noch nicht vollendet haben, können jedoch von ihren Eltern zu Beginn eines jeden Schuljahres von der Teilnahme am Religionsunterricht schriftlich abgemeldet werden; Schüler über 14 Jahren können eine solche schriftliche Abmeldung selbst vornehmen.
 (3) An den öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Berufsschulen, soweit sie nicht unter Abs. 1 lit. e fallen, ist für alle Schüler, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, der Religionsunterricht ihres Bekenntnisses als Freigegenstand zu führen.
-Version since 2012-09-01 (BGBl. I Nr. 36/2012)
+Version since 2012-09-01 (BGBl. I Nr. 36/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138480)
 
 ## § 2 Religionsunterrichtsgesetz
 § 2. (1) Der Religionsunterricht wird durch die betreffende gesetzlich anerkannte Kirche oder Religionsgemeinschaft besorgt, geleitet und unmittelbar beaufsichtigt. Dem Bund steht jedoch – soweit § 7d nicht anderes bestimmt – das Recht zu, durch seine Schulaufsichtsorgane den Religionsunterricht in organisatorischer und schuldisziplinärer Hinsicht zu beaufsichtigen.
 (2) Die Lehrpläne für den Religionsunterricht werden hinsichtlich des Lehrstoffes und seiner Aufteilung auf die einzelnen Schulstufen von der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft im Rahmen der staatlich festgesetzten Wochenstundenzahl für den Religionsunterricht erlassen und sodann – soweit § 7d nicht anderes bestimmt – vom zuständigen Bundesminister bekanntgemacht. Den gesetzlich anerkannten Kirchen und Religionsgesellschaften ist vor der Festsetzung und vor jeder Änderung der Wochenstundenanzahl für den Religionsunterricht Gelegenheit zur Stellungnahme zu geben.
 (3) Für den Religionsunterricht dürfen nur Lehrbücher und Lehrmittel verwendet werden, die nicht im Widerspruch zur staatsbürgerlichen Erziehung stehen.
-Version since 1975-09-01 (BGBl. Nr. 324/1975)
+Version since 1975-09-01 (BGBl. Nr. 324/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118062)
 
 ## § 2a Religionsunterrichtsgesetz
 § 2a. (1) Die Teilnahme an den von den gesetzlich anerkannten Kirchen und Religionsgesellschaften zu besonderen Anlässen des schulischen oder staatlichen Lebens, insbesondere zu Beginn und am Ende des Schuljahres abgehaltenen Schülergottesdiensten sowie die Teilnahme an religiösen Übungen oder Veranstaltungen ist den Lehrern und Schülern freigestellt.
 (2) Den Schülern ist zur Teilnahme an den im Abs. 1 genannten Schülergottesdiensten und religiösen Übungen oder Veranstaltungen die Erlaubnis zum Fernbleiben vom Unterricht im bisherigen Ausmaß zu erteilen.
-Version since 1962-09-01 (BGBl. Nr. 243/1962)
+Version since 1962-09-01 (BGBl. Nr. 243/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118063)
 
 ## § 2b Religionsunterrichtsgesetz
 § 2b. (1) In den unter § 1 Abs. 1 fallenden Schulen, an denen die Mehrzahl der Schüler einem christlichen Religionsbekenntnis angehört, ist in allen Klassenräumen vom Schulerhalter ein Kreuz anzubringen.
 (2) Die Bestimmung des Abs. 1 gilt hinsichtlich jener Schularten, bezüglich deren Erhaltung dem Bund die Grundsatzgesetzgebung und den Ländern die Ausführungsgesetzgebung zukommt, als Grundsatzbestimmung.
 (3) Hinsichtlich jener Schulen, bezüglich deren Erhaltung die Gesetzgebung ausschließlich den Ländern zukommt, bleibt die Regelung der im Abs. 1 behandelten Frage der Landesgesetzgebung vorbehalten.
-Version since 1975-09-01 (BGBl. Nr. 324/1975)
+Version since 1975-09-01 (BGBl. Nr. 324/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118064)
 
 ## § 3 Religionsunterrichtsgesetz
 § 3. (1) Die Religionslehrer an den öffentlichen Schulen, an denen Religionsunterricht Pflichtgegenstand oder Freigegenstand ist, werden entweder
@@ -39,7 +39,7 @@ Version since 1975-09-01 (BGBl. Nr. 324/1975)
 (2) Die Anzahl der Lehrerstellen, die gemäß Abs. 1 lit. a besetzt werden, bestimmt die Gebietskörperschaft auf Antrag der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde.
 (3) Alle Religionslehrer unterstehen hinsichtlich der Vermittlung des Lehrgutes des Religionsunterrichtes den Vorschriften des Lehrplanes und den kirchlichen (religionsgesellschaftlichen) Vorschriften und Anordnungen; im übrigen unterstehen sie in der Ausübung ihrer Lehrtätigkeit den allgemeinen staatlichen schulrechtlichen Vorschriften.
 (4) (Anm.: aufgehoben durch BGBl. Nr. 243/1962)
-Version since 1962-09-01 (BGBl. Nr. 243/1962)
+Version since 1962-09-01 (BGBl. Nr. 243/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118065)
 
 ## § 4 Religionsunterrichtsgesetz
 § 4. (1) Die gemäß § 3 Abs. 1 lit. a von den Gebietskörperschaften (Bund, Länder) angestellten Religionslehrer sind Bedienstete der betreffenden Gebietskörperschaft. Auf sie finden die für die Lehrer an den betreffenden öffentlichen Schulen geltenden Vorschriften des Dienstrechtes einschließlich des Besoldungsrechtes und, sofern es sich um Religionslehrer handelt, die zu der Gebietskörperschaft in einem öffentlich-rechtlichen Dienstverhältnis stehen, auch einschließlich des Pensions- und des Disziplinarrechtes unter Bedachtnahme auf die Bestimmungen der folgenden Abs. 2 bis 5 Anwendung.
@@ -47,21 +47,21 @@ Version since 1962-09-01 (BGBl. Nr. 243/1962)
 (3) Wird einem unter Abs. 1 fallenden Religionslehrer die ihm erteilte Ermächtigung (Abs. 2) nach erfolgter Anstellung von der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde entzogen, so darf er für die Erteilung des Religionsunterrichtes nicht mehr verwendet werden.
 (4) Bei einem als Vertragsbediensteten angestellten Religionslehrer gilt der Entzug der kirchlichen (religionsgesellschaftlichen) Ermächtigung für den Dienstgeber als Kündigungsgrund, sofern nicht nach den Vorschriften des Vertragsbedienstetenrechtes zugleich ein Grund zur Entlassung oder für eine sonstige vorzeitige Auflösung des Dienstverhältnisses vorliegt.
 (5) Wird einem im öffentlich-rechtlichen Dienstverhältnis angestellten Religionslehrer die kirchliche (religionsgesellschaftliche) Ermächtigung entzogen, so ist er, wenn nicht zugleich ein Austritt aus dem Dienstverhältnis oder ein auf Entlassung lautendes Disziplinarerkenntnis oder ein den Verlust des Amtes zur Folge habendes rechtskräftiges strafgerichtliches Urteil vorliegt, oder sofern er nicht nach den allgemeinen Bestimmungen des Dienstrechtes wegen Dienstunfähigkeit – wobei der Entzug der kirchlichen (religionsgesellschaftlichen) Ermächtigung als solcher nicht als Dienstunfähigkeit gilt – oder wegen seines Alters in den dauernden Ruhestand versetzt wird oder wegen Erreichung der Altersgrenze von Gesetzes wegen in den dauernden Ruhestand tritt, aus dem öffentlich-rechtlichen Dienstverhältnis unter Bedachtnahme auf die sozialversicherungsrechtlichen Vorschriften auszuscheiden und so zu behandeln, als ob er Vertragsbediensteter wäre (Abs. 4); hiebei sind die für die Erlangung höherer Bezüge angerechneten Vordienstzeiten hinsichtlich der Höhe des Monatsentgeltes zu berücksichtigen.
-Version since 1988-09-01 (BGBl. Nr. 329/1988)
+Version since 1988-09-01 (BGBl. Nr. 329/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118066)
 
 ## § 5 Religionsunterrichtsgesetz
 § 5. (1) Die gemäß § 3 Abs. 1 lit. b von den gesetzlich anerkannten Kirchen und Religionsgesellschaften bestellten Religionslehrer müssen die österreichische Staatsbürgerschaft besitzen und – außer dem Erfordernis der kirchlich (religionsgesellschaftlich) erklärten Befähigung und Ermächtigung für die Erteilung des Religionsunterrichtes – hinsichtlich der Vorbildung die besonderen Anstellungserfordernisse erfüllen, die für die im § 3 Abs. 1 lit. a genannten Religionslehrer gelten. In besonders begründeten Ausnahmefällen kann – soweit § 7d nicht anderes bestimmt – der zuständige Bundesminister von dem Erfordernis der österreichischen Staatsbürgerschaft Nachsicht erteilen.
 (2) Durch die Bestellung dieser Religionslehrer wird ein Dienstverhältnis zu den Gebietskörperschaften (Bund, Länder) nicht begründet.
-Version since 1975-09-01 (BGBl. Nr. 324/1975)
+Version since 1975-09-01 (BGBl. Nr. 324/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118067)
 
 ## § 6 Religionsunterrichtsgesetz
 § 6. (1) Die im § 3 Abs. 1 lit. b genannten Religionslehrer erhalten für ihre Lehrtätigkeit an öffentlichen Schulen eine Vergütung nach den Ansätzen des Entlohnungsschemas II L (§ 44 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in seiner jeweils geltenden Fassung) zuzüglich der jeweiligen Bezugszuschläge, nach den für die Lehrer der betreffenden Schularten dort festgesetzten Entlohnungsgruppen.
 (2) Im übrigen finden hinsichtlich der Bemessung der Vergütung für die im § 3 Abs. 1 lit. b genannten Religionslehrer die Bestimmungen des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, in seiner jeweils geltenden Fassung, soweit sie sich auf Vertragsbedienstete des Entlohnungsschemas II L beziehen, dem Sinne nach – insbesondere hinsichtlich Dauer des Dienstverhältnisses, Kündigung, Abfertigung, Entlassung, Erkrankung, Todesfall – Anwendung. Desgleichen haben diese Religionslehrer Anspruch auf Vergütung nach den für die Vertragsbediensteten des Bundes jeweils geltenden Reisegebührenvorschriften mit der Maßgabe, daß bei Religionslehrern, die Geistliche oder Ordensangehörige oder Angehörige von Diakonissenanstalten sind, der Wohnort als Dienstort gilt.
-Version since 1962-09-01 (BGBl. Nr. 243/1962)
+Version since 1962-09-01 (BGBl. Nr. 243/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118068)
 
 ## § 7 Religionsunterrichtsgesetz
 § 7. Den Aufwand für die im § 6 angeführten Vergütungen trägt die Gebietskörperschaft (Bund, Länder), die nach Maßgabe der bundesgesetzlichen Vorschriften die Kosten der Besoldung der übrigen Lehrer an der betreffenden Schule trägt.
-Version since 1948-08-30
+Version since 1948-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118069)
 
 ## § 7a Religionsunterrichtsgesetz
 § 7a. (1) Nehmen am Religionsunterricht eines Bekenntnisses weniger als die Hälfte der Schüler einer Klasse teil, so können die Schüler dieses Bekenntnisses mit Schülern desselben Bekenntnisses von anderen Klassen oder Schulen (derselben Schulart oder verschiedener Schularten) zu Religionsunterrichtsgruppen zusammengezogen werden, soweit dies vom Standpunkt der Schulorganisation und des Religionsunterrichtes vertretbar ist.
@@ -69,24 +69,24 @@ Version since 1948-08-30
 (3) Nehmen am Religionsunterricht eines Bekenntnisses in einer Klasse vier oder drei Schüler teil, die zugleich weniger als die Hälfte der Schüler dieser Klasse sind, oder nehmen am Religionsunterricht in einer Religionsunterrichtsgruppe vier oder drei Schüler teil, die in ihren Klassen jeweils weniger als die Hälfte der Schüler jeder einzelnen Klasse sind, und konnte durch Zusammenziehung der Schüler gemäß Abs. 1 keine höhere Zahl erreicht werden, so beträgt die Wochenstundenanzahl für den Religionsunterricht (§ 2 Abs. 2) eine Wochenstunde; diese Verminderung tritt nicht ein, wenn der Lehrerpersonalaufwand für die Erteilung des Religionsunterrichtes hinsichtlich der Differenz auf das volle Wochenstundenausmaß von der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft getragen wird. In diesen Fällen gebühren den Religionslehrern nur die Bezahlung für eine Wochenstunde, nicht jedoch sonstige Vergütungen für finanzielle und zeitliche Aufwendungen für die im Zusammenhang mit der Erteilung dieses Religionsunterrichtes allenfalls erforderlichen Reisebewegungen.
 (4) Ein Religionsunterricht für weniger als drei Schüler einer Klasse, die zugleich weniger als die Hälfte der Schüler dieser Klasse sind, sowie ein Religionsunterricht für weniger als drei Schüler einer Religionsunterrichtsgruppe, die in ihren Klassen jeweils weniger als die Hälfte der Schüler jeder einzelnen Klasse sind, ist im vollen oder in dem in den Abs. 2 oder 3 angeführten verminderten Wochenstundenausmaß nur dann zu erteilen, wenn die betreffende gesetzlich anerkannte Kirche oder Religionsgesellschaft den Lehrerpersonalaufwand hiefür trägt.
 (5) Die Absätze 1 bis 4 finden keine Anwendung auf Religion als Wahlpflichtgegenstand an allgemeinbildenden höheren Schulen im Sinne des § 39 Abs. 1 Z 3 lit. b des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. Nr. 327/1988.
-Version since 1988-09-01 (BGBl. Nr. 329/1988)
+Version since 1988-09-01 (BGBl. Nr. 329/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118070)
 
 ## § 7b Religionsunterrichtsgesetz
 § 7b. (1) Als Religionslehrer an den unter § 1 fallenden mit dem Öffentlichkeitsrecht ausgestatteten und sonstigen privaten Schulen dürfen nur Personen verwendet werden, die von der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde als hiezu befähigt und ermächtigt erklärt sind. Wird einem solchen Religionslehrer die ihm erteilte Ermächtigung von der zuständigen kirchlichen (religionsgesellschaftlichen) Behörde entzogen, so darf er für die Erteilung des Religionsunterrichtes nicht mehr verwendet werden.
 (2) Auf die im Abs. 1 genannten Religionslehrer finden die Bestimmungen des § 3 Abs. 3 sowie sinngemäß die Bestimmungen des § 4 Abs. 4 und 5 Anwendung; ferner finden auf die im Abs. 1 genannten Schulen die Bestimmungen des § 7a sinngemäß Anwendung.
-Version since 1962-09-01 (BGBl. Nr. 243/1962)
+Version since 1962-09-01 (BGBl. Nr. 243/1962), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118071)
 
 ## § 7c Religionsunterrichtsgesetz
 § 7c. (1) Für die unmittelbare Beaufsichtigung des Religionsunterrichtes (§ 2 Abs. 1) werden von den gesetzlich anerkannten Kirchen und Religionsgesellschaften Fachinspektoren für den Religionsunterricht bestellt.
 (2) Durch die Bestellung zum Fachinspektor für den Religionsunterricht wird weder ein eigenes Dienstverhältnis zu den Gebietskörperschaften (Bund, Länder) begründet noch ein auf Grund der Anstellung als Religionslehrer (§ 3 Abs. 1 lit. a) bestehendes Dienstverhältnis zu einer Gebietskörperschaft (Bund, Länder) berührt.
 (3) Religionslehrern (§ 3 Abs. 1), die zu Fachinspektoren für den Religionsunterricht bestellt werden, ist, soweit sie unter die nach Abs. 4 festzusetzende Zahl fallen, für ihre Tätigkeit als Religionsinspektoren die nötige Lehrpflichtermäßigung oder Lehrpflichtbefreiung unter Belassung ihrer vollen Bezüge beziehungsweise ihrer vollen Vergütung zu gewähren. Außerdem ist ihnen nach den Grundsätzen, die für die Dienstzulagen der Fachinspektoren für einzelne Gegenstände gelten (§ 71 Abs. 2 des Gehaltsgesetzes 1956, BGBl. Nr. 54), ein Verwendungszuschuß in gleicher Höhe und erforderlichenfalls ein Reisekostenpauschale nach den für die Fachinspektoren für einzelne Gegenstände geltenden Grundsätzen zu gewähren. Der Verwendungszuschuß ist bei den als Fachinspektoren für den Religionsunterricht verwendeten Religionslehrern, die als Religionslehrer im öffentlich-rechtlichen Dienstverhältnis zu einer Gebietskörperschaft (Bund, Länder) stehen, nach den für die Dienstzulagen der Fachinspektoren für einzelne Gegenstände geltenden Grundsätzen (§ 71 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54) für die Bemessung des Ruhegenusses anrechenbar. Der aus den Bestimmungen dieses Absatzes sich ergebende Aufwand einschließlich der Vertretungskosten für die zu Fachinspektoren für den Religionsunterricht bestellten Religionslehrer ist entsprechend den Bestimmungen über den Personalaufwand für die Beamten des Schulaufsichtsdienstes vom Bund zu tragen.
 (4) Die Zahl der Fachinspektoren für den Religionsunterricht, auf die die Bestimmungen des Abs. 3 Anwendung finden, wird auf Antrag der zuständigen kirchlichen (religionsgesellschaftlichen) Behörden – soweit es sich nicht um land- und forstwirtschaftliche Schulen handelt, nach Anhörung der zuständigen Bildungsdirektion – vom zuständigen Bundesminister im Einvernehmen mit dem Bundeskanzler – soweit § 7d nicht anderes bestimmt – festgesetzt.
-Version since 2019-01-01 (BGBl. I Nr. 138/2017)
+Version since 2019-01-01 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197046)
 
 ## § 7d Religionsunterrichtsgesetz
 § 7d. (1) Die gemäß § 2 Abs. 1 zweiter Satz und Abs. 2 erster Satz, § 5 Abs. 1 letzter Satz und § 7c Abs. 4 vom Bund wahrzunehmenden Aufgaben kommen in den Angelegenheiten der land- und forstwirtschaftlichen Berufsschulen und der land- und forstwirtschaftlichen Fachschulen den Ländern zu; soweit in den angeführten Bestimmungen Bundesminister genannt sind, treten an ihre Stelle die Landesregierungen.
 (2) Die Regelung des Abs. 1 gilt nicht, soweit es sich um Fachschulen für die Ausbildung von Forstpersonal oder um öffentliche land- und forstwirtschaftliche Fachschulen handelt, die mit einer höheren land- und forstwirtschaftlichen Lehranstalt, mit einer Anstalt für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen, mit einer Fachschule für die Ausbildung von Forstpersonal oder mit einer land- und forstwirtschaftlichen Versuchsanstalt des Bundes organisatorisch verbunden sind.
-Version since 1975-09-01 (BGBl. Nr. 324/1975)
+Version since 1975-09-01 (BGBl. Nr. 324/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118073)
 
 ## § 8 Religionsunterrichtsgesetz
 § 8. Folgende Vorschriften, soweit sie noch in Geltung stehen, treten außer Kraft:
@@ -94,7 +94,7 @@ Version since 1975-09-01 (BGBl. Nr. 324/1975)
 - 2. die §§ 1 bis 5 des Gesetzes über Maßnahmen auf dem Gebiete des Schulwesens in Österreich, G. Bl. f. d. L. Ö. Nr. 121/1939;
 - 3. der Erlaß des Ministeriums für innere und kulturelle Angelegenheiten, Abt. IV: Erziehung, Kultus und Volksbildung, Z 335.908/1939-3 a vom 29. August 1939, Verordnungsblatt des Ministeriums für innere und kulturelle Angelegenheiten, Abt IV: Erziehung, Kultus und Volksbildung, Nr. 106;
 - 4. der Erlaß des Staatsamtes für Volksaufklärung, für Unterricht und Erziehung und für Kultusangelegenheiten vom 7. Juni 1945, Z 505, betreffend die vorläufige Regelung des Religionsunterrichtes an öffentlichen Schulen.
-Version since 1948-08-30
+Version since 1948-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118074)
 
 ## § 9 Religionsunterrichtsgesetz
 § 9. (1) Dieses Bundesgesetz tritt in jedem Bundesland mit dem 1. jenes Monates in Kraft, der der Kundmachung des mit diesem Bundesgesetze übereinstimmenden Landesgesetzes des betreffenden Bundeslandes nachfolgt, die Bestimmungen des § 3, Abs. (1) und Abs. (2), lit. a, sowie der §§ 4, 6 und 7 jedoch nicht vor dem 1. Jänner 1950.
@@ -103,19 +103,19 @@ Version since 1948-08-30
 (4) Für das Inkrafttreten der durch das Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, geänderten oder eingefügten Bestimmungen gilt Folgendes:
 - 1. § 10 Abs. 1 und 2 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 7c Abs. 4 tritt mit 1. Jänner 2019 in Kraft.
-Version since 2017-09-16 (BGBl. I Nr. 138/2017)
+Version since 2017-09-16 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197047)
 
 ## § 10 Religionsunterrichtsgesetz
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes, soweit sie in den Wirkungsbereich des Bundes fällt, sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14 Abs. 8 und 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ist der Bundesminister für Bildung betraut, soweit Abs. 2 nicht anderes bestimmt.
 (2) Mit der die land- und forstwirtschaftlichen Schulen des Bundes betreffenden Vollziehung des § 2b Abs. 1 und der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für die Religionslehrer sowie mit der Wahrnehmung der Rechte des Bundes gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich der dienst- und besoldungsrechtlichen Bestimmungen dieses Bundesgesetzes für Religionslehrer an sonstigen land- und forstwirtschaftlichen Schulen ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 (3) Mit der Vollziehung des § 7c Abs. 4 ist der gemäß Abs. 1 und 2 zuständige Bundesminister, jeweils im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen, betraut.
-Version since 2017-09-16 (BGBl. I Nr. 138/2017)
+Version since 2017-09-16 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197048)
 
 ## Art. 2 Religionsunterrichtsgesetz
 **Artikel II.**
 **(Anm.: Zu den §§ 1, 2 – 2b, 3, 7a – 7c und 9, BGBl. Nr. 190/1949)**
 Solange öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete hauswirtschaftliche Berufsschulen bestehen, ist für alle Schüler dieser Schulen, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, der Religionsunterricht ihres Bekenntnisses Pflichtgegenstand. Die Bestimmungen des Religionsunterrichtsgesetzes in der Fassung der Religionsunterrichtsgesetz-Novelle 1957 und in der Fassung des Artikels I dieses Bundesgesetzes finden hiebei sinngemäß Anwendung.
-Version since 1962-09-01
+Version since 1962-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161632)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

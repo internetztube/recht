@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 356/2016. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung ist auf Personen anzuwenden, die in ein privatrechtliches Dienstverhältnis zu einer Hochschülerinnen- und Hochschülerschaft aufgenommen werden und regelt den Abschluss und Bedingungen solcher Dienstverhältnisse. Personen, die mit Werkvertrag oder freiem Dienstvertrag bei einer Hochschülerinnen- und Hochschülerschaft beschäftigt werden, sind nicht erfasst.
 (2) Sofern diese Verordnung nicht anderes bestimmt, ist auf Dienstverhältnisse mit einer Hochschülerinnen- und Hochschülerschaft das Angestelltengesetz, BGBI. Nr. 292/1921, in der jeweils geltenden Fassung, anzuwenden.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187995)
 
 ## § 2 HS-DVV
 **Begriffsbestimmungen und Verweisungen**
@@ -17,12 +17,12 @@ Version since 2017-01-01
 - 4. Dienstvertrag: die Vereinbarung eines Dienstverhältnisses mit einer Hochschülerinnen- und Hochschülerschaft;
 - 5. Dienstnehmerin oder Dienstnehmer: Person, mit der ein Dienstverhältnis mit einer Hochschülerinnen- und Hochschülerschaft abgeschlossen wird.
 (2) Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187996)
 
 ## § 3 HS-DVV
 **Leitende Grundsätze**
 § 3. Die jeweilige Dienstgeberin hat sich beim Abschluss von Dienstverträgen an den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren. Beim Abschluss von Dienstverträgen ist auf die wirtschaftliche Leistungsfähigkeit der jeweiligen Hochschülerinnen- und Hochschülerschaft Bedacht zu nehmen.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187997)
 
 ## § 4 HS-DVV
 **Veröffentlichung von Stellenausschreibungen**
@@ -35,12 +35,12 @@ Version since 2017-01-01
 zu enthalten.
 (3) Diese öffentliche Ausschreibungspflicht gilt auch für Stellen mit geringfügiger Beschäftigung im Sinne des § 5 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBI. Nr. 189/1955.
 (4) Die Dienstgeberin hat jede Ausschreibung nachvollziehbar zu dokumentieren. Insbesondere sind die auf die ausgeschriebene Stelle bezogenen Bewerbungen samt Beilagen mindestens zwei Jahre lang aufzubewahren.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187998)
 
 ## § 5 HS-DVV
 **Abschlussbefugnis**
 § 5. Dienstverträge und Änderungen von Dienstverträgen sind von der oder dem Vorsitzenden gemeinsam mit der Wirtschaftsreferentin oder dem Wirtschaftsreferenten der jeweiligen Hochschülerinnen- und Hochschülerschaft abzuschließen.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187999)
 
 ## § 6 HS-DVV
 **Dienstvertrag**
@@ -56,7 +56,7 @@ Version since 2017-01-01
 - 8. Zeitpunkt der Fälligkeit des Entgelts;
 - 9. Angaben über das Beschäftigungsausmaß in Wochenstunden und die Festlegung der Dienstzeiten sowie
 - 10. Angaben zur Geltung des Angestelltengesetzes, insbesondere hinsichtlich Kündigungsfrist und Kündigungstermin.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188000)
 
 ## § 7 HS-DVV
 **Einreihung und Bemessung des Einstiegsentgelts**
@@ -78,7 +78,7 @@ bis zum Ausmaß von insgesamt höchstens vier Jahren.
 (6) Je nach Ausmaß der anrechenbaren Vorverwendungen erfolgt die Bemessung des Einstiegsentgelts durch Einreihung in eine Entlohnungsstufe, höchstens jedoch in die Entlohnungsstufe 3 der jeweils zutreffenden Entlohnungsgruppe v1 bis v5 gemäß § 71 Abs. 1 Vertragsbedienstetengesetz 1948, BGBl. Nr. 86/1948. Die mehrfache Anrechnung ein und desselben Zeitraums ist nicht zulässig. Eine Vorrückung in eine weitere Entlohnungsstufe ist ausgeschlossen.
 (7) In begründeten Fällen ist bei der Bemessung des Einstiegsentgelts eine Über- bzw. Unterschreitung des nach Abs. 6 erster Satz ermittelten Betrages um bis zu zehn Prozent zulässig.
 (8) Bezogen auf das Arbeitsjahr gebühren Weihnachtsremuneration und Urlaubszuschuss (Sonderzahlungen).
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188001)
 Decisions (1 of 1):
 - [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die Beschwerdeführerin in ihrer Funktion als ehemalige Vorsitzende … | cites: … nt und seine Kognitionsbefugnis überschritten, indem es in seiner Entscheidung – anders als der Bundesminister für Bildung, Wissenschaft und Forschung im Bescheid – davon ausgehe, dass die Beschwerdeführerin nicht gegen §7 HS-DVV, sondern gegen §9 Abs1 HS-DVV verstoßen habe.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HS-DVV%20%C2%A77)
@@ -87,7 +87,7 @@ Decisions (1 of 1):
 **Beschäftigungsausmaß sowie Fälligkeit und Auszahlung des Entgelts**
 § 8. (1) Das Entgelt gebührt für Vollzeitbeschäftigung, bei einer wöchentlichen Normalarbeitszeit von 40 Stunden gemäß § 3 Abs. 1 Arbeitszeitgesetz (AZG), BGBl. Nr. 461/1969. Bei Teilzeitbeschäftigung gebührt das Entgelt in dem, dem Beschäftigungsausmaß entsprechenden, Anteil.
 (2) Der Anspruch auf das monatliche Entgelt beginnt mit dem Tag des Dienstantritts. Das Entgelt ist für den Kalendermonat zu berechnen und zum Monatsletzten, sofern dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag, für den laufenden Kalendermonat auszuzahlen.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188002)
 
 ## § 9 HS-DVV
 **Entgelterhöhung**
@@ -95,7 +95,7 @@ Version since 2017-01-01
 (2) Das Entgelt unterliegt den allgemeinen Bezugserhöhungen für den Bundesdienst.
 (3) Ein Anspruch auf sonstige Entgelte – mit Ausnahme einer Mehr- bzw. Überstundenvergütung sowie der Sonderzahlungen – besteht nicht.
 (4) Mehr- bzw. Überstunden sind ausnahmslos nur nach vorheriger Anordnung durch die Dienstgeberin zu leisten. Die Abgeltung von Mehr- bzw. Überstundenarbeit durch Zeitausgleich ist primär anzustreben und dienstvertraglich zu vereinbaren.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188003)
 Decisions (1 of 1):
 - [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die Beschwerdeführerin in ihrer Funktion als ehemalige Vorsitzende … | cites: Ob das Bundesverwaltungsgericht den Sachverhalt im Lichte der §§7 und 9 HS-DVV zutreffend beurteilt hat und die Entscheidung des Bundesverwaltungsgerichtes in jeder Hinsicht rechtmäßig ist, hat nicht der Verfassungsgerichtshof, sondern gegebenenfalls der Verwaltungsgerichtshof zu beurteilen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HS-DVV%20%C2%A79)
@@ -103,18 +103,18 @@ Decisions (1 of 1):
 ## § 10 HS-DVV
 **Überleitungsbestimmung**
 § 10. Soll mit einer Dienstnehmerin oder einem Dienstnehmer einer Hochschülerinnen- und Hochschülerschaft ein neues Dienstverhältnis nach den Bestimmungen dieser Verordnung begründet werden, entfällt die Ausschreibungspflicht gemäß § 4. Dabei ist § 7 auch im Fall eines Wechsels zwischen den Verwendungsbildern nach § 7 Abs. 2 anzuwenden.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188004)
 
 ## § 11 HS-DVV
 **Inkrafttreten**
 § 11. Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188005)
 
 ## Anl. 1 HS-DVV
 **Anlage**
 **Musterdienstvertrag**
 (Anm.: Anlage (Musterdienstvertrag) ist als PDF dokumentiert)
-Version since 2017-01-01
+Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188006)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,14 +10,14 @@ Ordinance, first published BGBl. II Nr. 229/2007. [in force today (official)](ht
 - 3. an die Stelle des Begriffes „Arbeitgeber“ oder „Arbeitgeberin“ der Begriff „Dienstgeber“
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
 (2) § 16 Abs. 6 FK-V ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates „§ 95 Abs. 1“ das Zitat „§ 87 Abs. 1“ tritt.
-Version since 2007-10-01
+Version since 2007-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090858)
 
 ## § 2 B-FK-V
 **Übergangs- und Schlussbestimmungen**
 § 2. (1) Zeugnisse über den Nachweis von Fachkenntnissen, die vor In-Kraft-Treten dieser Verordnung durch Unterrichtsanstalten oder ermächtigte Einrichtungen gemäß § 7 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, oder durch ermächtigte Einrichtungen gemäß § 5 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982, ausgestellt wurden, sowie die gemäß § 113 Abs. 3 ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994, durch Bescheide des Bundesministers für Arbeit (Gesundheit) und Soziales beziehungsweise des Bundesministers für Wirtschaft und Arbeit anerkannte Zeugnisse gelten als Nachweis der Fachkenntnisse im Sinn dieser Verordnung.
 (2) Ausbildungseinrichtungen, die bei In-Kraft-Treten dieser Verordnung über eine aufrechte Ermächtigung gemäß § 7 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975 oder gemäß § 5 Abs. 1 der Verordnung über den Nachweis der Fachkenntnisse für die Vorbereitung und Organisation von bestimmten Arbeiten unter elektrischer Spannung über 1 kV, BGBl. Nr. 10/1982, verfügen, müssen bis spätestens 1. Februar 2008 die Anforderungen der §§ 9f der FK-V in der Fassung BGBl. II Nr. 13/2007 erfüllen.
 (3) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
-Version since 2007-10-01
+Version since 2007-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090859)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

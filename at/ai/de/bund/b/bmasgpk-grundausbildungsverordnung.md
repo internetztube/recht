@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 6/2026. [in force today (official)](http
 § 1. Diese Verordnung regelt die Grundausbildung für Bedienstete im Ressortbereich, die aufgrund des Vertragsbedienstetengesetzes 1948 oder dienstvertraglicher Vereinbarungen verpflichtet sind, eine Grundausbildung zu absolvieren, oder für die gemäß Beamten-Dienstrechtsgesetz 1979 der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
 (2) Bei Mitarbeiterinnen und Mitarbeitern mit bestandener Lehrabschlussprüfung in den Lehrberufen Verwaltungsassistentin bzw. Verwaltungsassistent und Informationstechnik-Systemtechnik oder verwandten Lehrberufen gilt die gesamte Grundausbildung der Verwendungs- bzw. Entlohnungsgruppen A 4, A 5 oder v4 als absolviert.
 (3) Ausgenommen sind Mitarbeiterinnen und Mitarbeiter, deren Verwendung die Ausbildungs- und Prüfungsvorschriften gemäß Z 1 (Physikatsprüfung) oder Z 4 (tierärztliche Physikatsprüfung) der Anlage 2 zum BDG 1979 voraussetzt.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275176)
 
 ## § 2 BMASGPK-Grundausbildungsverordnung
 **Ziele der Grundausbildung**
 § 2. Das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz bekennt sich zu einer zukunfts- und praxisorientierten, flexiblen und individuell auf den jeweiligen Arbeitsplatz abgestimmten Grundausbildung. Ziel der Grundausbildung ist es, den Mitarbeiterinnen und Mitarbeitern Grund- und Übersichtskenntnisse sowie fachliche und methodische Fähigkeiten, die für den vorgesehenen Aufgabenbereich erforderlich sind, die Besonderheiten des Dienstes im Ressortbereich und Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln. Dabei kommen moderne Blended-Learning-Methoden zum Einsatz, um eine praxisnahe und nachhaltige Kompetenzentwicklung zu gewährleisten. Die Grundausbildung bildet die Grundlage für lebenslanges Lernen, indem sie die Bereitschaft und Fähigkeit zur kontinuierlichen Weiterbildung fördert und Orientierung im Fortbildungsangebot vermittelt.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275177)
 
 ## § 3 BMASGPK-Grundausbildungsverordnung
 **Ausbildungsleiterin/Ausbildungsleiter/Lehrbeauftragte**
@@ -20,13 +20,13 @@ Version since 2026-01-08
 - 1. im Ausbildungsbereich der Zentralstelle sowie des nachgeordneten Bereichs der Arbeitsinspektion des Bundesministeriums für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz die Leiterin/der Leiter der Abteilung für Personal- und Organisationsentwicklung oder die/der von ihr/ihm mit dieser Aufgabe betraute Vertreterin/Vertreter,
 - 2. im Ausbildungsbereich des nachgeordneten Bereichs des Sozialministeriumservice die Leiterin/der Leiter des Support 4 – Personalausbildung, Bedienstetenschutz u. Sozialleistungen f. Dienstnehmer:innen.
 (2) Als Vortragende (Lehrbeauftragte) in den ressortinternen Modulen sind entsprechend qualifizierte Bedienstete heranzuziehen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275178)
 
 ## § 4 BMASGPK-Grundausbildungsverordnung
 **Ausbildungsformen**
 § 4. (1) Die Grundausbildung bzw. Teile davon können in Form von Seminaren, E-Learnings, Microlearnings, Selbststudium, Projektarbeiten, Nutzung digitaler Lernplattformen und Jobrotationen gestaltet werden. Der verstärkte Einsatz von Blended-Learning-Methoden gewährleistet eine praxisnahe und nachhaltige Kompetenzentwicklung.
 (2) Bei der Zuweisung zu einer der genannten Ausbildungsformen ist auf die familiären und persönlichen Verhältnisse der bzw. des Auszubildenden Rücksicht zu nehmen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275179)
 
 ## § 5 BMASGPK-Grundausbildungsverordnung
 **Aufbau der Grundausbildung**
@@ -36,7 +36,7 @@ Version since 2026-01-08
 - 3. der praktischen Verwendung.
 (2) Die Grundausbildung erfolgt auf Grund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen teilweise getrennt.
 (3) Bedienstete, die eine höhere Verwendung anstreben und alle sonstigen Voraussetzungen – außer der Grundausbildung – für die Überstellung in die höhere Verwendungs- oder Entlohnungsgruppe erfüllen, können nach Maßgabe freier Ausbildungskapazitäten zur theoretischen Ausbildung zugewiesen werden. Die praktische Verwendung kann erst nach tatsächlicher Verwendung auf dem höherwertigen Arbeitsplatz erfolgen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275180)
 
 ## § 6 BMASGPK-Grundausbildungsverordnung
 **Erstorientierung**
@@ -46,7 +46,7 @@ Version since 2026-01-08
 - 3. ein E-Learning zur Erstorientierung für neue Mitarbeiterinnen und Mitarbeiter, welches Basiswissen zu den Bereichen Dienst- und Besoldungsrecht, Aus- und Weiterbildung, Compliance, Netz- und Informationssicherheit, Infrastruktur und Sicherheit vermittelt.
 - 4. Ergänzend dazu fördern von der Ausbildungsleitung organisierte Willkommens- und Informationsveranstaltungen die ressortinterne Vernetzung, gewährleisten den Erstkontakt mit zentralen Ansprechstellen und schaffen ein besseres Verständnis für die innere Organisation und die ressortinternen Abläufe.
 (2) Die Erstorientierung hat der theoretischen Grundausbildung voranzugehen und erfolgt durch die Verwendung am Stammarbeitsplatz.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275181)
 
 ## § 7 BMASGPK-Grundausbildungsverordnung
 **Theoretische Ausbildung**
@@ -59,14 +59,14 @@ Version since 2026-01-08
 (4) Abweichend von Abs. 1 Ziffer 1 und von Abs. 3 können insbesondere im nachgeordneten Ressortbereich aufgrund arbeitsplatzspezifischer oder persönlicher Anforderungen Abweichungen in den Ausbildungscurricula bzw. den Ausbildungsplänen vorgesehen werden.
 (5) Inhalte und Gesamt- bzw. Mindeststunden der zu absolvierenden Pflicht- bzw. Wahlpflichtmodule sowie der jeweiligen Fächer sind in den Ausbildungscurricula in den Anlagen 1 bis 3 geregelt.
 (6) Die Grundausbildung ist in regelmäßigen Abständen durch die Ausbildungsleitung zu evaluieren.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275182)
 
 ## § 8 BMASGPK-Grundausbildungsverordnung
 **Praktische Verwendung**
 § 8. (1) Die praktische Verwendung hat über einen Zeitraum von mindestens sechs Monaten auf dem Stammarbeitsplatz der oder des Auszubildenden zu erfolgen.
 (2) Gemäß Ausbildungsplan können Auszubildende der Verwendungs-/Entlohnungsgruppen A1, A2, v1 oder v2 des Ressorts – abhängig von den Anforderungen an den konkreten Arbeitsplatz – über einen Zeitraum von mindestens einer bis zu vier Wochen einer praktischen Verwendung auf einen Rotationsarbeitsplatz zugeteilt werden.
 (3) In begründeten Fällen kann der Besuch eines Rotationsarbeitsplatzes außerhalb der Bundesverwaltung (z. B. bei Interessenvertretungen, ausgegliederten Einrichtungen oder Einrichtungen der Europäischen Union) erfolgen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275183)
 
 ## § 9 BMASGPK-Grundausbildungsverordnung
 **Ausbildungsplan**
@@ -78,7 +78,7 @@ Version since 2026-01-08
 - 4. die ressortinternen Pflichtmodule
 - 5. die praktische Verwendung und gegebenenfalls die nähere Ausgestaltung des Rotationsarbeitsplatzes.
 (3) Mit Abschluss des Ausbildungsgespräches und durch nachweisliche Übernahme des Ausbildungsplans ist die oder der Auszubildende der Grundausbildung zugewiesen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275184)
 
 ## § 10 BMASGPK-Grundausbildungsverordnung
 **Prüfungsordnung**
@@ -86,26 +86,26 @@ Version since 2026-01-08
 (2) Die Beurteilung einer im Rahmen der individuellen Schwerpunktausbildung im Ausbildungsplan vorgesehenen Prüfung in einem Fachbereich erfolgt durch die jeweils zuständigen Mitglieder der Dienstprüfungskommission. Die Bewertung einer allfälligen Projektarbeit und das damit verbundene Abschlussgespräch ersetzt eine Prüfung.
 (3) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die zweite Wiederholungsprüfung ist jedenfalls vor einem Prüfungssenat abzuhalten. Die Ausbildungsleitung hat zu gewährleisten, dass jede nicht bestandene Teilprüfung innerhalb von sechs Monaten wiederholt werden kann.
 (4) Über die bestandene Dienstprüfung ist ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Ausbildungsbestandteile zu bezeichnen und allfällige Beurteilungen festzuhalten. Das Original des Zeugnisses ist der Mitarbeiterin oder dem Mitarbeiter auszuhändigen. Eine Kopie des Zeugnisses ist gemeinsam mit den Teilprüfungsprotokollen im Personalakt abzulegen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275185)
 
 ## § 11 BMASGPK-Grundausbildungsverordnung
 **Prüfungskommission**
 § 11. (1) Gemäß § 29 Abs. 1 BDG 1979 ist beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz eine Dienstprüfungskommission zu bestellen, deren Mitglieder als Einzelprüferinnen bzw. Einzelprüfer oder als Mitglied eines Prüfungssenats tätig werden. Die bzw. der Vorsitzende und die übrigen Mitglieder der Dienstprüfungskommission sind für die Dauer von fünf Jahren zu bestellen.
 (2) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Ressorts, mit der rechtskräftigen Verhängung einer Disziplinarstrafe oder mit Zurücklegen der Funktion.
 (3) Bei Ausscheiden und bei Bedarf an Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275186)
 
 ## § 12 BMASGPK-Grundausbildungsverordnung
 **Anrechnung**
 § 12. (1) Auf die Grundausbildung können nach den Grundsätzen des § 30 BDG 1979 Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes sowie sonstige Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständige Arbeiten angerechnet werden. Die Anrechnungen sind im Ausbildungsplan und im Zeugnis festzuhalten.
 (2) Eine Anrechnung hat nach Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung durch die Ausbildungsleitung zu erfolgen.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275187)
 
 ## § 13 BMASGPK-Grundausbildungsverordnung
 **Inkrafttreten und Übergangsphase**
 § 13. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Die vor dem Tag der Kundmachung geltenden Bestimmungen zur Grundausbildung für den Ressortbereich treten mit demselben Tag außer Kraft.
 (2) Grundausbildungen, deren Ausbildungspläne vor dem Tag der Kundmachung genehmigt wurden, und in welchen die Absolvierung nach den bis zum Tag der Kundmachung gültigen Bestimmungen vereinbart wurde, können im Einvernehmen mit den Vorgesetzten in der ursprünglich vereinbarten Form abgeschlossen werden. Alle anderen Grundausbildungen werden automatisch übergeleitet. Anpassungen von genehmigten Ausbildungsplänen sind einvernehmlich im Einzelfall zulässig, sofern dies mit den in der Verordnung festgesetzten Zielen vereinbar ist.
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275188)
 
 ## Anl. 1 BMASGPK-Grundausbildungsverordnung
 **Anlage 1 – Zentralstelle**
@@ -138,7 +138,7 @@ Für Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1, A2 bzw. v2,
 | Wertschätzende Kommunikation | 1,5 |
 | Assessment der digitalen Kompetenzen | 2 |
 Unterrichtseinheiten (1 UE = 50 Min)
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275189)
 
 ## Anl. 2 BMASGPK-Grundausbildungsverordnung
 **Anlage 2 – Arbeitsinspektorate**
@@ -216,7 +216,7 @@ Für Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A3 bzw. v3.
 | Wertschätzende Kommunikation | 1,5 |
 | Assessment der digitalen Kompetenzen | 2 |
 Unterrichtseinheiten (1 UE = 50 Min)
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275190)
 
 ## Anl. 3 BMASGPK-Grundausbildungsverordnung
 **Anlage 3 – Sozialministeriumservice**
@@ -251,7 +251,7 @@ Arbeitsplätze der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1, A2 bzw. v2, A
 | Zeitmanagement | 2 |
 | Wertschätzende Kommunikation | 1,5 |
 Unterrichtseinheiten (1 UE = 50 Min)
-Version since 2026-01-08
+Version since 2026-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40275191)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

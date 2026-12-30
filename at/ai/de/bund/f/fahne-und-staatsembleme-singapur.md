@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 210/1998. [in force today (official)](https
 
 ## Art. 1 Fahne und Staatsembleme - Singapur
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes auf die Fahne und die Staatsembleme der Republik Singapur, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, Anwendung findet.
-Version since 1998-06-27
+Version since 1998-06-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40143069)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

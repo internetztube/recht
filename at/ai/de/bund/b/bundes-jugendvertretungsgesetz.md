@@ -7,13 +7,13 @@ Federal act, first published BGBl. I Nr. 127/2000. [in force today (official)](h
 **Allgemeine Bestimmungen**
 **Zielsetzung**
 § 1. Durch die in diesem Gesetz vorgesehenen Maßnahmen soll die Vertretung der Anliegen der Jugend gegenüber den politischen Entscheidungsträgern auf Bundesebene sichergestellt werden.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014158)
 
 ## § 2 Bundes-Jugendvertretungsgesetz
 **Begriffsbestimmungen**
 § 2. (1) Als Jugendliche im Sinne dieses Bundesgesetzes gelten alle jungen Menschen bis zur Vollendung ihres 30. Lebensjahres.
 (2) Als Jugendorganisationen im Sinne dieses Bundesgesetzes gelten freiwillige Vereinigungen mit eigener Rechtspersönlichkeit, deren Mitglieder vorwiegend Jugendliche im Sinne des Abs. 1 sind, denen gesamtösterreichische Bedeutung zukommt und deren Hauptzweck die Vertretung und die Förderung der Interessen von Jugendlichen ist.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014159)
 
 ## § 3 Bundes-Jugendvertretungsgesetz
 **2. Abschnitt**
@@ -23,7 +23,7 @@ Version since 2001-01-01
 (2) In Angelegenheiten, welche die Interessen der österreichischen Jugend berühren können, ist die Bundes-Jugendvertretung den gesetzlichen Interessenvertretungen der Dienstnehmer, der Wirtschaftstreibenden, der Landwirte und des Österreichischen Seniorenrates gleichgestellt.
 (3) Zur Konstituierung der Bundes-Jugendvertretung sind vom Bundesminister für soziale Sicherheit und Generationen die vorschlagsberechtigten Organisationen gemäß §§ 4 und 5 in geeigneter Weise auf ihr Vorschlagsrecht aufmerksam zu machen.
 (4) Die Organe der Bundes-Jugendvertretung sind die Vollversammlung und das Präsidium.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014160)
 
 ## § 4 Bundes-Jugendvertretungsgesetz
 **Zusammensetzung der Vollversammlung der Bundes-Jugendvertretung**
@@ -35,7 +35,7 @@ Version since 2001-01-01
 - 5. zwei Vertretern aus dem Kreis der Einrichtungen der offenen Jugendarbeit,
 - 6. je einem Vertreter einer verbandlich organisierten Jugendorganisation die außer der Mitgliederanzahl die Voraussetzungen gemäß § 6 Abs. 1 Bundes-Jugendförderungsgesetz erbringt und
 - 7. je einem Vertreter der gesetzlich anerkannten Volksgruppen und Minderheiten Österreichs.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014161)
 
 ## § 5 Bundes-Jugendvertretungsgesetz
 **Zusammensetzung des Präsidiums der Bundes-Jugendvertretung**
@@ -47,7 +47,7 @@ Version since 2001-01-01
 - 5. einem Vertreter der Bundesschülervertretung und
 - 6. einem Vertreter der Österreichischen Gewerkschaftsjugend.
 - 7. Wird vom Präsidium der Bundes-Jugendvertretung ein Geschäftsführer bestellt, so gehört dieser dem Präsidium mit beratender Stimme an.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014162)
 
 ## § 6 Bundes-Jugendvertretungsgesetz
 **Wirkungsbereich der Bundes-Jugendvertretung**
@@ -62,20 +62,20 @@ Version since 2001-01-01
   - d) Vorschlägen zu Themen, die die Jugend sowie das Zusammenleben und Zusammenwirken der Generationen betreffen,
   - e) Empfehlungen für die Erlassung von Richtlinien gemäß § 8 Bundesjugendförderungsgesetz und
   - f) Empfehlungen für die Gewährung von Förderungen jugendspezifischer Projekte nach § 7 Abs. 5 und 6 Bundesjugendförderungsgesetz, deren Antragssumme den Betrag von 14 534,6 Euro übersteigt.
-Version since 2002-01-01 (BGBl. I Nr. 136/2001)
+Version since 2002-01-01 (BGBl. I Nr. 136/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40023960)
 
 ## § 7 Bundes-Jugendvertretungsgesetz
 **Vorsitz in der Bundes-Jugendvertretung**
 § 7. (1) Der Vorsitz in der Bundesjugendvertretung wird mittels Losentscheid aus dem Kreis der ins Präsidium entsandten Personen ermittelt. Das erste Los beschreibt den ersten stellvertretenden Vorsitzenden, das zweite Los den Vorsitzenden und das dritte Los den zweiten stellvertretenden Vorsitzenden. Alle weiteren gezogenen Lose beschreiben die Reihenfolge in der sich der Vorsitz innerhalb der österreichischen Bundes-Jugendvertretung abwechselt. Die Vorsitzdauer beträgt jeweils sechs Monate. Die Vorsitz-Troika bildet sich aus der jeweils entsandten Person jener Organisation, die den Vorsitz zuletzt, aktuell und als nächstes inne hat.
 (2) Der Bundesminister für soziale Sicherheit und Generationen und die Öffentlichkeit sind in geeigneter Weise über das Ergebnis des Losentscheides und die daraus resultierende Reihenfolge der Vorsitzführung zu informieren.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014164)
 
 ## § 8 Bundes-Jugendvertretungsgesetz
 **Vollversammlung der Bundes-Jugendvertretung**
 § 8. (1) Die Vollversammlung der Bundes-Jugendvertretung tagt nach Bedarf auf Einberufung durch den Vorsitzenden, jedoch zumindest einmal jährlich oder innerhalb von acht Wochen, wenn es zumindest ein Drittel der Mitglieder verlangt.
 (2) Der Vollversammlung der Bundes-Jugendvertretung obliegt die Beratung über grundsätzliche Angelegenheiten der Bundes-Jugendvertretung und die Beschlussfassung über Resolutionen und Stellungnahmen an das Präsidium.
 (3) Die Führung des Vorsitzenden in der Vollversammlung der Bundes-Jugendvertretung obliegt dem Vorsitzenden des Präsidiums, erforderlichenfalls einem seiner Stellvertreter.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014165)
 
 ## § 9 Bundes-Jugendvertretungsgesetz
 **Präsidium der Bundes-Jugendvertretung**
@@ -96,7 +96,7 @@ Version since 2001-01-01
   - e) die näheren Bestimmungen zu den nach der ersten Konstituierung folgenden Nominierungen und Nachnominierungen der Präsidiumsmitglieder, deren Entsendeorganisationen nicht unmittelbar durch dieses Gesetz bestimmbar sind,
   - f) die näheren Bestimmungen zur Entsendung, Abberufung und Nennung von Mitgliedern und Ersatzmitgliedern aus den Entsendeorganisationen in das Präsidium der Bundes-Jugendvertretung, wobei die Entsendung und Abberufung den Mitgliedsorganisationen zu obliegen hat.
 (3) Nach Abs. 2 Z 4 und 5 beschlossene Geschäftsordnungen der Bundes-Jugendvertretung sind dem Bundesminister für soziale Sicherheit und Generationen in der jeweils geltenden Fassung vom Vorsitzenden unverzüglich zu übermitteln.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014166)
 
 ## § 10 Bundes-Jugendvertretungsgesetz
 **Geschäftsstelle der Bundes-Jugendvertretung**
@@ -107,30 +107,30 @@ Version since 2001-01-01
 (3) Solange einem Verein die Aufgaben gemäß Abs. 1 übertragen sind, ist er berechtigt, die Bezeichnung „Geschäftsstelle der Bundes-Jugendvertretung“ zu führen.
 (4) Der Bundesminister für soziale Sicherheit und Generationen hat im Amtsblatt zur Wiener Zeitung den Verein kundzumachen, bei dem die Voraussetzungen gemäß Abs. 1 vorliegen.
 (5) Soweit mit keinem Verein ein Vertrag nach Abs. 1 und 2 geschlossen ist, wird die Bundes-Jugendvertretung bei der Führung der Bürogeschäfte vom Bundesministerium für soziale Sicherheit und Generationen unterstützt.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014167)
 
 ## § 11 Bundes-Jugendvertretungsgesetz
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Verweisung auf andere Rechtsvorschriften**
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014168)
 
 ## § 12 Bundes-Jugendvertretungsgesetz
 **Personenbezogene Bezeichnungen**
 § 12. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014169)
 
 ## § 13 Bundes-Jugendvertretungsgesetz
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) § 6 Z 4 lit. f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
-Version since 2001-11-28 (BGBl. I Nr. 136/2001)
+Version since 2001-11-28 (BGBl. I Nr. 136/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40023961)
 
 ## § 14 Bundes-Jugendvertretungsgesetz
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40014171)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

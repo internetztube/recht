@@ -11,7 +11,7 @@ Angleichungs- und Ergänzungsbestimmungen für die (Anm.: gegenstandslos).
 Anmerkungen, die bei der Zwangsversteigerung des Schiffs oder Schiffsbauwerks oder in einem Insolvenzverfahren gegen den Eigentümer des Schiffs oder Schiffsbauwerks, gegen den Schiffshypothekengläubiger oder den Nießbraucher vorkommen, die Anmerkung des Eigentumsvorbehalts an Maschinen (§ 297 a ABGB., Artikel 24 § 1a der Verordnung zur Durchführung des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken) und die Löschung dieser Anmerkungen sind in der für die Eintragung von Verfügungsbeschränkungen vorgesehenen Spalte (§ 41 Abs. 1 Nr. 5, § 42 in Verbindung mit § 35 Abs. 1 Nr. 6, § 59 Abs. 1 Nr. 3 und § 60 Abs. 1 Nr. 5 SchiRegV.) einzutragen.
 - 3. Zu den §§ 42, 60 SchiRegV.
 Für die Eintragung eines Pfandrechts aus einer Exekution zur Sicherstellung (Artikel 22 § 37 der Verordnung zur Durchführung des Gesetzes über Rechte an eingetragenen Schiffen und Schiffsbauwerken) gilt § 35 Abs. 1 SchiRegV. entsprechend.
-Version since 1941-04-05
+Version since 1941-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040665)
 
 ## Art. 2 SchiRegV
 **II**
@@ -28,12 +28,12 @@ Version since 1941-04-05
 (1) Zum Binnenschiffsregister ist ein alphabetisches Verzeichnis der Namen der Eigentümer und Miteigentümer zu führen.
 (2) Nach der Löschung der Registereintragung ist auch die Eintragung im Namenverzeichnis und, wenn die Löschung sich nur auf einzelne von mehreren Registernummern bezieht, der Hinweis auf die einzelne Registernummer rot zu unterstreichen.
 (3) Das Namenverzeichnis kann in Form einer Kartei geführt werden.
-Version since 1941-04-05
+Version since 1941-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040666)
 
 ## Art. 3 SchiRegV
 **III**
 Die Bestimmungen unter I und II der AB. Nr. 535 v. 18.12.1939 (Dt. Just. S. 1902) haben ihre Bedeutung verloren.
-Version since 1941-04-05
+Version since 1941-04-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040667)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendige
 - 2. Neumarkt/Kallham-Staatsgrenze bei Braunau am Inn
 - 3. Linz-Staatsgrenze bei Summerau
 - 4. Raum Tulln-Staatsgrenze bei Gmünd
-Version since 1997-09-20
+Version since 1997-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089162)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

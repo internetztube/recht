@@ -64,7 +64,7 @@ wobei die vorstehenden Bestimmungen von Ziffer 14 einen Staat nicht dazu zwingen
 22. BESCHLIESST, aktiv mit der Angelegenheit befaßt zu bleiben und wann immer erforderlich sofort weitere Schritte zur Herbeiführung einer friedlichen Lösung im Einklang mit den einschlägigen Ratsresolutionen zu prüfen.
 ____________________
 *) Kundgemacht in BGBl. Nr. 313/1993
-Version since 1994-11-05
+Version since 1994-11-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014889)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

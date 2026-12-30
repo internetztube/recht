@@ -7,11 +7,11 @@ Federal act, first published BGBl. I Nr. 44/2011. [in force today (official)](ht
 Verkauf im Ausland:
 Bebautes städtisches Grundstück, ehemaliges Generalkonsulat der Republik Österreich in Brasilien mit der Adresse, Avenida Atlantica, 3.804 – Copacabana – Rio de Janeiro im Grundflächenausmaß von rund 1.000 m².
 Die Veräußerung der angeführten Liegenschaft hat bestmöglich zu erfolgen.
-Version since 2011-07-20
+Version since 2011-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130185)
 
 ## § 2 Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
-Version since 2011-07-20
+Version since 2011-07-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130186)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

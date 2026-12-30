@@ -10,7 +10,7 @@ State law, first published LGBl. Nr. 40/1969. [in force today (official)](https:
 (2) Dem Gemeinderat steht es frei, innerhalb der bundesgesetzlichen Ermächtigung hinsichtlich des Abgabengegenstandes, der Entstehung der Abgabenschuld, des Abgabenschuldners, der Bemessungsgrundlage und der Fälligkeit von diesem Gesetz abweichende Bestimmungen zu treffen.
 (3) Die Gemeinden werden gem. § 8 Abs. 5 F.-VG. 1948, BGBl. Nr. 45, ermächtigt, durch Verordnung des Gemeinderates Lustbarkeitsabgaben, die nicht in Hundertteilen des Eintrittsgeldes bemessen werden, nach Maßgabe der Bestimmungen dieses Gesetzes zu erheben.
 (4) Die Gemeinde hat ihre in diesem Gesetz geregelten Aufgaben mit Ausnahme des Verwaltungsstrafverfahrens im eigenen Wirkungsbereich zu besorgen.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001378)
 
 ## § 2 LUSTBARKEITSABGABEGESETZ-1969
 **Abgabepflicht von Veranstaltungen**
@@ -27,7 +27,7 @@ Vorträge, Vorlesungen, Deklamationen, Rezitationen, Vorführungen der Tanzkunst
 - 8. Vorführungen der Telepathie, Hypnose, der Bauchrede- und Taschenspielerkunst.
 - 9. Betrieb von Kegelbahnen (Sportkegelbahnen) an öffentlichen Orten, in Gast- und Schankwirtschaften oder in sonstigen jedermann zugänglichen Räumen.
 (2) Dient eine Veranstaltung nicht nur dem Vergnügen, sondern gleichzeitig auch noch erbauenden, belehrenden oder anderen nicht als Vergnügen anzusprechenden Zwecken, so unterliegt sie der Lustbarkeitsabgabe, wenn nicht ein Befreiungsgrund nach § 3 vorliegt.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001379)
 
 ## § 3 LUSTBARKEITSABGABEGESETZ-1969
 **Befreiungen**
@@ -42,13 +42,13 @@ wissenschaftlichen oder Bildungszwecken dienen;
 - 6. Die Vorführungen von Filmen, die gem. § 12 des Bgld. Lichtspielgesetzes 1960, LGBl. Nr. 1/1962, auf ihren kulturellen bzw. künstlerischen Wert geprüft und mit „besonders wertvoll“ oder „wertvoll“ oder „sehenswert“ bewertet wurden;
 - 7. Veranstaltungen von Theatern, die aus Mitteln des Bundes, eines Landes oder einer Gemeinde regelmäßige Zuschüsse erhalten;
 - 8. Ausspielungen gemäß § 2 des Glücksspielgesetzes - GSpG, BGBl. Nr. 620/1989, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017, durch Konzessionäre und Bewilligungsinhaber nach den §§ 5, 14 und 21 GSpG und deren Spielteilnehmer sowie Vertriebspartner.
-Version since 2019-06-25 (LGBl. Nr. 44/2019)
+Version since 2019-06-25 (LGBl. Nr. 44/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021002)
 
 ## § 4 LUSTBARKEITSABGABEGESETZ-1969
 **Befreiungen im Einzelfall**
 **§ 4**
 Der Gemeinderat kann auf Ansuchen alljährlich für zwei Veranstaltungen der Ortsfeuerwehr von der Entrichtung der Lustbarkeitsabgabe befreien, wenn der gesamte Reinertrag ausschließlich Feuerwehr- und Rettungszwecken zugeführt wird.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001381)
 
 ## § 5 LUSTBARKEITSABGABEGESETZ-1969
 **Anmeldung und Sicherheitsleistung**
@@ -56,7 +56,7 @@ Version since 1969-12-31
 (1) Alle abgabepflichtigen Vergnügungen sind bei der Gemeinde des Veranstaltungsortes mindestens zwei Werktage vorher anzumelden, worüber eine Bescheinigung auszustellen ist.
 (2) Zur Anmeldung verpflichtet ist sowohl der Unternehmer der Veranstaltung wie der Inhaber der dazu benützten Räume oder Grundstücke. Letzterer darf die Abhaltung der Veranstaltungen erst zulassen, wenn ihm die Anmeldebescheinigung vorgezeigt wird.
 (3) Für Lichtspielunternehmungen mit festem Standort und für regelmäßig wiederkehrende Veranstaltungen der gleichen Art genügt eine einmalige Anmeldung. Für ortsfremde Veranstalter kann die Gemeinde die Abhaltung einer Veranstaltung vom Erlag einer Vorauszahlung in der Höhe der voraussichtlichen Abgabe abhängig machen.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001382)
 
 ## § 6 LUSTBARKEITSABGABEGESETZ-1969
 **Art der Einhebung**
@@ -66,14 +66,14 @@ Version since 1969-12-31
 (3) Der Bürgermeister kann mit Zustimmung des Gemeinderates mit dem Abgabenschuldner eine Vereinbarung über die zu entrichtende Lustbarkeitsabgabe, insbesondere über ihre Berechnung, Fälligkeit, Einhebung und Pauschalierung treffen, soweit diese das Verfahren vereinfacht und das Erträgnis der Abgabe nicht wesentlich verändert. Eine wesentliche Veränderung des Abgabenergebnisses liegt nicht vor, wenn es 10 v.H. des Ausmaßes nicht über- oder unterschreitet, das sich ohne eine solche Vereinbarung ergeben würde.
 (4) Über die Vereinbarung ist eine Niederschrift aufzunehmen, die vom Bürgermeister, einem weiteren Mitglied des Gemeindevorstandes (Stadtsenates) und dem Abgabenschuldner zu unterfertigen ist. Eine Ausfertigung der Niederschrift ist dem Abgabenschuldner auszufolgen.
 (5) Vereinbarte Pauschalbeträge gelten als vollstreckbar gewordene Abgabenschuldigkeiten.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001383)
 
 ## § 7 LUSTBARKEITSABGABEGESETZ-1969
 **II. Kartensteuer**
 **Höhe der Abgabe**
 **§ 7**
 Der Gemeinderat setzt die Höhe der Abgabe in vollen Hundertteilen des Eintrittspreises (ausschließlich Lustbarkeitsabgabe, Opferfürsorgezuschlag, Aufführungsentgelte für Musik) bis zum Höchstausmaß von 25 v.H., bei Filmvorführungen bis zum Höchstausmaß von 10 v.H. fest.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001384)
 
 ## § 8 LUSTBARKEITSABGABEGESETZ-1969
 **Eintrittskarten**
@@ -82,14 +82,14 @@ Version since 1969-12-31
 (2) Die entwerteten Karten sind den Teilnehmern zu belassen und von diesen dem Beauftragten der Gemeinde auf Verlangen vorzuweisen.
 (3) Über die ausgegebenen Karten hat der Unternehmer (Abgabeschuldner) einen Nachweis zu führen, der drei Monate aufzubewahren und der Gemeinde auf Verlangen vorzulegen ist.
 (4) Für Freikarten und verbilligt abgegebene Karten ist die Abgabe nach dem normalen Eintrittspreis zu entrichten.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001385)
 
 ## § 9 LUSTBARKEITSABGABEGESETZ-1969
 **Fälligkeit und Entrichtung der Kartenabgabe**
 **§ 9**
 (1) Die als Kartensteuer eingehobene Lustbarkeitsabgabe ist bei Einzelveranstaltungen am zweiten Werktag nach der Veranstaltung fällig und ist auf Grund einer Lustbarkeitsabgabeerklärung des Abgabeschuldners beim Gemeindeamt (Magistrat) zu entrichten.
 (2) Die als Kartensteuer eingehobene Lustbarkeitsabgabe von ständigen Theater- und Lichtspielunternehmungen ist am 15. jeden Monates für den Vormonat fällig und auf Grund einer Lustbarkeitsabgabeerklärung des Abgabeschuldners beim Gemeindeamt (Magistrat) zu entrichten.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001386)
 
 ## § 10 LUSTBARKEITSABGABEGESETZ-1969
 **III. Pauschalabgabe**
@@ -100,20 +100,20 @@ Version since 1969-12-31
 (3) Für Veranstaltungen, die ohne Ausgabe von Eintrittskarten in öffentlichen oder für den Veranstaltungszweck besonders in Anspruch genommenen Räumlichkeiten oder im Freien stattfinden, wird die Abgabe nach der Größe der benützten Zuschauerfläche bemessen und beträgt für je angefangene 10 m2 1,05 Euro, für Veranstaltungen im Freien die Hälfte.
 (4) Für das Halten einer Vorrichtung zur mechanischen Wiedergabe von Musikstücken oder Deklamationen (Musikautomaten, Plattenspieler, Lautsprecheranlagen und dergleichen) an öffentlichen Orten, in Gastgewerbebetrieben sowie in sonstigen jedermann zugänglichen Räumen beträgt die Abgabe 1,80 Euro für je angefangene 10 m2 des benützten Raumes pro Monat; Rundfunk- und Fernsehgeräte gelten nicht als Vorrichtung in diesem Sinne.
 (5) Für Veranstaltungen, bei denen weder Eintrittskarten ausgegeben noch die Höhe der Abgabe nach den vorstehenden Bestimmungen festgesetzt werden kann, beträgt die Lustbarkeitsabgabe höchstens 25 v. H. der Bruttoeinnahmen. Ihre Höhe wird vom Gemeinderat festgesetzt (§ 6 Abs. 2).
-Version since 2002-01-01 (LGBl. Nr. 32/2001)
+Version since 2002-01-01 (LGBl. Nr. 32/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002102)
 
 ## § 11 LUSTBARKEITSABGABEGESETZ-1969
 **Fälligkeit und Entrichtung der Pauschalabgabe**
 **§ 11**
 Die Pauschalabgabe für Einzelveranstaltungen ist am Tage nach der Veranstaltung, die Abgabe nach § 10 Abs. 2, 4 und 5 bis zum 15. jeden Monates für den Vormonat fällig und ist auf Grund einer Lustbarkeitsabgabeerklärung des Unternehmers zu entrichten.
-Version since 1969-12-31
+Version since 1969-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12001388)
 
 ## § 12 LUSTBARKEITSABGABEGESETZ-1969
 **IV. Gemeinsame Bestimmungen**
 **Abgabeschuldner**
 **§ 12**
 Zur Entrichtung der Lustbarkeitsabgabe ist der Unternehmer der Veranstaltung, bei gewerbsmäßigen Betrieben der Betriebsinhaber (Pächter) verpflichtet. Im Falle des § 10 Abs. 2 ist Abgabenschuldner der Eigentümer des Apparates; der Inhaber der benützten Räume oder Grundstücke haftet jedoch neben dem Eigentümer des Apparates als Gesamtschuldner.
-Version since 1983-10-07 (LGBl. Nr. 29/1983)
+Version since 1983-10-07 (LGBl. Nr. 29/1983), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009593)
 
 ## § 13 LUSTBARKEITSABGABEGESETZ-1969
 **Strafen**
@@ -126,7 +126,7 @@ Wer
 - d) den gem. § 8 (3) zu führenden Nachweis über die ausgegebenen Karten weniger als 3 Monate aufbewahrt oder der Gemeinde auf ihr Verlangen nicht vorlegt;
 - e) die gem. §§ 9 und 11 abzugebende Lustbarkeitsabgabeerklärung nicht oder nicht rechtzeitig beim Gemeindeamt (Magistrat) vorlegt.
 (2) Die Verwaltungsübertretung wird im Falle des Abs. 1 lit. a mit Geld bis zum Fünffachen des hinterzogenen, verkürzten oder der Verkürzung ausgesetzten Abgabebetrages, im Falle der Uneinbringlichkeit mit Arrest bis zu einem Monat, in den übrigen Fällen mit Geld bis zu 360 Euro, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen geahndet.
-Version since 2002-01-01 (LGBl. Nr. 32/2001)
+Version since 2002-01-01 (LGBl. Nr. 32/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002103)
 
 ## § 14 LUSTBARKEITSABGABEGESETZ-1969
 **V. Schlußbestimmungen**
@@ -134,7 +134,7 @@ Version since 2002-01-01 (LGBl. Nr. 32/2001)
 (1) Dieses Gesetz tritt mit Wirkung vom 31. Dezember 1969 in Kraft.
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das bisherige Lustbarkeitsabgabegesetz, LGBl. Nr. 9/1950, in der Fassung des § 243 Z 3 der Landesabgabenordnung, LGBl. Nr 2/1963, außer Kraft.
 (3) § 3 in der Fassung des Gesetzes LGBl. Nr. 44/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2019-06-25 (LGBl. Nr. 44/2019)
+Version since 2019-06-25 (LGBl. Nr. 44/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021003)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

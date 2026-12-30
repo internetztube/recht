@@ -37,7 +37,7 @@ Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die
 | Chicago | - | Lemberg | - | Pretoria | - | Wilna | 4 |
 | Chişinău | - | Lima | - | Prishtina | - | Zürich | 42 |
 | Confignon | 40 | Lissabon | 5 | Rabat | - |
-Version since 2010-09-30
+Version since 2010-09-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122033)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

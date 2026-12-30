@@ -5,14 +5,14 @@ Federal act, first published BGBl. Nr. 159/1984. [in force today (official)](htt
 ## § 1 Wappengesetz
 **Das Wappen der Republik Österreich**
 § 1. Das Wappen der Republik Österreich (Bundeswappen) ist im Art. 8a Abs. 2 B-VG bestimmt und entspricht der Zeichnung des Bundeswappens in der einen Bestandteil dieses Gesetzes bildenden Anlage 1.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010859)
 
 ## § 2 Wappengesetz
 **Das Siegel der Republik Österreich**
 § 2. (1) Das Siegel der Republik Österreich ist kreisförmig und trägt im oberen Halbkreis um das Bundeswappen die Aufschrift „Republik Österreich“.
 (2) Je ein Exemplar des Siegelstockes wird vom Bundespräsidenten und vom Bundeskanzler verwahrt.
 (3) Hartdruck- oder Farbstampiglien mit dem Bundeswappen und der Aufschrift „Republik Österreich“ im oberen Halbkreis gelten als Siegel im Sinne des Abs. 1.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010860)
 
 ## § 3 Wappengesetz
 **Die Farben und die Flagge der Republik Österreich**
@@ -20,7 +20,7 @@ Version since 1984-04-27
 (2) Die Flagge der Republik Österreich besteht aus drei gleich breiten waagrechten Streifen, von denen der mittlere weiß, der obere und der untere rot sind.
 (3) Die Dienstflagge des Bundes entspricht der Flagge der Republik Österreich, weist aber außerdem in ihrer Mitte das Bundeswappen auf, welches gleichmäßig in die beiden roten Streifen hineinreicht. Das Verhältnis der Höhe der Dienstflagge des Bundes zu ihrer Länge ist zwei zu drei. Die Zeichnung der Dienstflagge des Bundes ist aus der einen Bestandteil dieses Gesetzes bildenden Anlage 2 (Anm.: die Anlage wird aus technischen Gründen nicht wiedergegeben) ersichtlich.
 (4) Die im Seeschiffahrtsgesetz, BGBl. Nr. 174/1981, enthaltenen Bestimmungen über die Flagge der Republik Österreich zur See (Seeflagge) werden durch dieses Bundesgesetz nicht berührt.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010861)
 
 ## § 4 Wappengesetz
 **Das Recht zum Führen des Bundeswappens**
@@ -28,23 +28,23 @@ Version since 1984-04-27
 (2) Das Recht zum Führen des Bundeswappens steht dem Bundespräsidenten, den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates, dem Präsidenten und dem Vizepräsidenten des Rechnungshofes, den Mitgliedern der Bundesregierung, den Staatssekretären und den Mitgliedern der Volksanwaltschaft zu.
 (3) Das Recht zum Führen des Bundeswappens steht ferner dem Landeshauptmann als Organ der mittelbaren Bundesverwaltung, den Behörden, Ämtern, Anstalten und sonstigen Dienststellen des Bundes, den Österreichischen Bundesforsten sowie dem Bundesheer zu; ebenso den Universitäten und Hochschulen einschließlich ihrer Institute, den Fakultäten, den Abteilungen und den besonderen Universitätseinrichtungen, soweit sie wenigstens beschränkte Rechtspersönlichkeit haben, sowie den Verwaltungen der Staatsmonopole.
 (4) Körperschaften des öffentlichen Rechts, juristische und physische Personen, die durch Bundesgesetz dazu berechtigt sind oder denen dieses Recht durch einen Verwaltungsakt auf Grund bundesgesetzlicher Bestimmungen verliehen wurde, dürfen das Bundeswappen führen.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010862)
 
 ## § 5 Wappengesetz
 **Das Recht zum Führen der Stampiglien des Bundes**
 § 5. (1) Das Recht zum Führen von Hartdruck- oder Farbstampiglien, die dem Siegel der Republik Österreich entsprechen, zusätzlich aber den Berechtigten bezeichnen, steht den im § 4 Abs. 2 und 3 genannten Berechtigten, ausgenommen Verwaltungen der Staatsmonopole, die als Aktiengesellschaft eingerichtet sind, sowie den dem Landeshauptmann als Organ der mittelbaren Bundesverwaltung unterstellten Landesbehörden zu.
 (2) In den im Abs. 1 angeführten Hartdruck- oder Farbstampiglien ist die abgekürzte Aufschrift „Rep. Österreich“ zulässig.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010863)
 
 ## § 6 Wappengesetz
 **Das Recht zum Führen der Dienstflagge des Bundes**
 § 6. Das Recht zum Führen der Dienstflagge des Bundes steht den im § 4 Abs. 2 und 3 genannten Berechtigten, ausgenommen Verwaltungen der Staatsmonopole, die als Aktiengesellschaft eingerichtet sind, zu.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010864)
 
 ## § 7 Wappengesetz
 **Die Verwendung der Abbildungen von Hoheitszeichen der Republik Österreich**
 § 7. Die Verwendung von Abbildungen des Bundeswappens, von Abbildungen der Flagge der Republik Österreich sowie der Flagge selbst ist zulässig, soweit sie nicht geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010865)
 
 ## § 8 Wappengesetz
 **Strafbestimmungen**
@@ -54,33 +54,33 @@ Version since 1984-04-27
 - 3. unbefugt die Dienstflagge des Bundes führt,
 - 4. Abbildungen des Bundeswappens oder Abbildungen der Flagge der Republik Österreich oder die Flagge selbst in einer Weise verwendet, die geeignet ist, eine öffentliche Berechtigung vorzutäuschen oder das Ansehen der Republik Österreich zu beeinträchtigen,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der ordentlichen Gerichte fallenden strafbaren Handlung bildet, nach § 54 des Seeschiffahrtsgesetzes, BGBl. Nr. 174/1981, oder nach anderen Verwaltungsvorschriften zu ahnden ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 600 Euro zu bestrafen. Über Beschwerden entscheidet das Landesverwaltungsgericht.
-Version since 2014-01-01 (BGBl. I Nr. 161/2013)
+Version since 2014-01-01 (BGBl. I Nr. 161/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154803)
 
 ## § 9 Wappengesetz
 **Schlußbestimmungen**
 § 9. (1) Rechtsvorschriften, die ein Recht zum Verleihen und zum Führen von Hoheitszeichen der Republik Österreich einräumen, werden durch dieses Bundesgesetz nicht berührt.
 (2) Bisher verwendete Hartdruck- oder Farbstampiglien, die nicht den Vorschriften des § 5 entsprechen, dürfen weiter verwendet werden, jedoch längstens bis zum Ablauf von fünf Jahren nach dem Inkrafttreten dieses Bundesgesetzes. Dies gilt nicht für Hartdruck- oder Farbstampiglien, deren Gestaltung gesetzlich gesondert geregelt ist.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010867)
 
 ## § 10 Wappengesetz
 **Vollziehungsklausel**
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 8 der Bundesminister für Inneres, im übrigen aber die Bundesregierung betraut.
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010868)
 
 ## § 11 Wappengesetz
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 27. April 1984 in Kraft.
 (2) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (3) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 tritt mit 1. Jänner 2014 in Kraft.
-Version since 2013-08-01 (BGBl. I Nr. 161/2013)
+Version since 2013-08-01 (BGBl. I Nr. 161/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154804)
 
 ## Anl. 1 Wappengesetz
 (Anm.: Anlage ist als PDF dokumentiert.)
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128639)
 
 ## Anl. 2 Wappengesetz
 (Anm.: Anlage ist als PDF dokumentiert.)
-Version since 1984-04-27
+Version since 1984-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40128640)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

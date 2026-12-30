@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 82 Abs. 1 zweiter Satz des Verfassungsgerichtsho
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 43/2015"
 source_id: "20009135"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009135"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

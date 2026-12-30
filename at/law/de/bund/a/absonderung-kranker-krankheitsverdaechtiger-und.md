@@ -4,6 +4,8 @@ short: "Absonderung Kranker, Krankheitsverdächtiger und Ansteckungsverdächtige
 type: "verordnungen"
 first_published: "RGBl. Nr. 39/1915"
 source_id: "10010177"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010177"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

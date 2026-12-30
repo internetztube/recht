@@ -10,11 +10,11 @@ Ordinance, first published BGBl. II Nr. 209/2006. [in force today (official)](ht
 - 4. Institut für Lebensmitteluntersuchung Salzburg für das Land Salzburg;
 - 5. Institut für Lebensmitteluntersuchung Wien – vorbehaltlich Z 6 – für die Länder Wien und Niederösterreich sowie das Burgenland, ausgenommen die politischen Bezirke Oberwart, Güssing und Jennersdorf;
 - 6. Institut für Lebensmitteluntersuchung Linz oder Institut für Lebensmitteluntersuchung Wien für die politischen Bezirke Amstetten, Scheibbs, Melk, Gmünd, Zwettl, Waidhofen/Thaya und Horn sowie für die Statutarstadt Waidhofen/Ybbs des Landes Niederösterreich.
-Version since 2010-12-18 (BGBl. II Nr. 438/2010)
+Version since 2010-12-18 (BGBl. II Nr. 438/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124385)
 
 ## § 2 Örtlicher Zuständigkeitsbereich der Österreichischen Agentur für Gesundheit und Ernähungssicherheit GmbH
 § 2. Der Wirkungsbereich, welcher den Untersuchungsanstalten gemäß § 72 LMSVG zukommt, bleibt durch diese Verordnung unberührt.
-Version since 2006-06-01
+Version since 2006-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077691)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

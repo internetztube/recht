@@ -4,6 +4,8 @@ short: "Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die B
 type: "verordnungen"
 first_published: "BGBl. Nr. 162/1961"
 source_id: "20010362"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010362"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

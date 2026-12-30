@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 1 Wiener Straße im Bereich der G
 type: "verordnungen"
 first_published: "BGBl. II Nr. 73/2002"
 source_id: "20001810"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001810"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

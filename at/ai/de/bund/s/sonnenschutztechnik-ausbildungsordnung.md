@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 135/2017. [in force today (official)](ht
 **Lehrberuf Sonnenschutztechnik**
 § 1. (1) Der Lehrberuf Sonnenschutztechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Sonnenschutztechniker oder Sonnenschutztechnikerin) zu bezeichnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193274)
 
 ## § 2 Sonnenschutztechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -18,7 +18,7 @@ Version since 2017-06-01
 - 5. Aufsuchen, Eingrenzen und Beseitigen von Fehlern, Mängeln und Störungen an Sonnenschutzanlagen sowie Prüfen, Instandsetzen und Warten von Sonnenschutzanlagen,
 - 6. Beraten, Übergeben der Sonnenschutzanlage und Einschulen der Kunden und Kundinnen (zB zu Behandlung und Pflege der Sonnenschutzanlagen),
 - 7. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193275)
 
 ## § 3 Sonnenschutztechnik-Ausbildungsordnung
 **Berufsbild**
@@ -84,7 +84,7 @@ Version since 2017-06-01
 | 51. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit, insbesondere Erste-Hilfe-Maßnahmen |
 | 52. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 BAG) |
 | 53. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193276)
 
 ## § 4 Sonnenschutztechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -93,7 +93,7 @@ Version since 2017-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Sonnenschutztechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193277)
 
 ## § 5 Sonnenschutztechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -101,7 +101,7 @@ Version since 2017-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist.
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193278)
 
 ## § 6 Sonnenschutztechnik-Ausbildungsordnung
 **Sonnenschutztechnik**
@@ -114,7 +114,7 @@ Version since 2017-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193279)
 
 ## § 7 Sonnenschutztechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -125,7 +125,7 @@ Version since 2017-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193280)
 
 ## § 8 Sonnenschutztechnik-Ausbildungsordnung
 **Fachzeichnen**
@@ -135,7 +135,7 @@ Version since 2017-06-01
 - 3. Aufnahme eines einfachen Schaltplanes und Stromlaufplanes (Handskizze).
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193281)
 
 ## § 9 Sonnenschutztechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -163,7 +163,7 @@ Version since 2017-06-01
 - 5. Herstellen der elektrischen Verbindungen und der Steuerungen,
 - 6. fachgerechtes Verwenden der richtigen Werkzeuge und Messgeräte,
 - 7. kundengerechtes Verhalten.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193282)
 
 ## § 10 Sonnenschutztechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -171,18 +171,18 @@ Version since 2017-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Im Fachgespräch soll der Prüfungskandidat/die Prüfungskandidatin zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Demonstrationsobjekte, Produktmuster, Werkzeuge, Bauteile, Montageanleitungen und Bedienungsanleitungen oder Anschlusspläne heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193283)
 
 ## § 11 Sonnenschutztechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193284)
 
 ## § 12 Sonnenschutztechnik-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Tapezierer/in und Dekorateur/in kann eine eingeschränkte Zusatzprüfung gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes im Lehrberuf Sonnenschutztechnik abgelegt werden. Diese erstreckt sich auf die Gegenstände Prüfarbeit im Umfang des § 9 Abs. 1 Z 2 (elektrotechnische Prüfarbeit) und Fachgespräch. Für die Zusatzprüfung gelten die §§ 9, 10 und 11 sinngemäß.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193285)
 
 ## § 13 Sonnenschutztechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -190,7 +190,7 @@ Version since 2017-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Sonnenschutztechnik, BGBl. II Nr. 151/2006, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2017 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2017 im Lehrberuf Sonnenschutztechnik ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Sonnenschutztechnik zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Sonnenschutztechnik gemäß dieser Verordnung voll anzurechnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193286)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

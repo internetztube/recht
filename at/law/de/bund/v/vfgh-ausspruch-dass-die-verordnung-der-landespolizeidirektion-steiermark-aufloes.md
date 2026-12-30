@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung der Landespolizeidirektion Steiermar
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 269/2018"
 source_id: "20010343"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010343"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

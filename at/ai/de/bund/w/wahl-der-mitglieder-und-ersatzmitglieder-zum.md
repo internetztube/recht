@@ -26,19 +26,19 @@ Ordinance, first published BGBl. II Nr. 375/2002. [in force today (official)](ht
 - 19. Universität für Musik und darstellende Kunst Graz;
 - 20. Universität für künstlerische und industrielle Gestaltung Linz;
 - 21. Akademie der bildenden Künste Wien.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036164)
 
 ## § 2 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Wahlgrundsätze**
 § 2. (1) Die Mitglieder der im Gründungskonvent vertretenen Personengruppen mit Ausnahme der Vertreterinnen und Vertreter der Studierenden sind auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Wahlrechts nach den Grundsätzen des Verhältniswahlrechts zu wählen.
 (2) Die Funktionsperiode der Mitglieder des Gründungskonvents beginnt mit dem Tag seiner Konstituierung und endet mit Ablauf des 31. Dezember 2003.
 (3) An den Universitäten gemäß § 1 Z 1 bis 3 und 7 bis 21 hat die Rektorin oder der Rektor die Wahlen so zeitgerecht auszuschreiben, dass die gewählten Vertreterinnen und Vertreter bis längstens 30. November 2002 zur Konstituierung zusammentreten können. Die Rektorin oder der Rektor legt den Tag, den Ort und die Zeit der jeweiligen Wahlen fest. An den Universitäten gemäß § 1 Z 4 bis 6 hat diese Aufgaben die Dekanin oder der Dekan der Medizinischen Fakultät wahrzunehmen, aus der die Medizinische Universität hervorgeht.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036165)
 
 ## § 3 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Aktives und passives Wahlrecht**
 § 3. Das aktive und passive Wahlrecht an der betreffenden Universität steht allen Personen zu, die gemäß § 122 Universitätsgesetz 2002 am Stichtag den in § 120 Abs. 7 Z 1 bis 3 Universitätsgesetz 2002 genannten Personengruppen angehören. Als der für das aktive und passive Wahlrecht maßgebliche Stichtag wird der Tag der Ausschreibung der Wahl im Mitteilungsblatt der betreffenden Universität festgesetzt. Die im Amt befindlichen Rektorinnen und Rektoren sowie Vizerektorinnen und Vizerektoren gemäß UOG 1993 und KUOG sind passiv nicht wahlberechtigt.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036166)
 
 ## § 4 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Wahlkommissionen**
@@ -51,7 +51,7 @@ Version since 2002-10-12
 (4) Wahlkommissionen, die weder über eine Vorsitzende oder einen Vorsitzenden noch über eine Stellvertreterin oder einen Stellvertreter verfügen, sind an den Universitäten gemäß § 1 Z 1 bis 3 und 7 bis 21 von der Rektorin oder vom Rektor, an den Universitäten gemäß § 1 Z 4 bis 6 von der Dekanin oder vom Dekan der Medizinischen Fakultät nach UOG 1993, einzuberufen. Sie oder er leitet die Sitzung bis zur Bestellung einer oder eines Vorsitzenden und einer Stellvertreterin oder eines Stellvertreters durch Beschluss.
 (5) Die Wahlkommission ist beschlussfähig, wenn wenigstens die Hälfte der Mitglieder persönlich anwesend ist. Beschlüsse der Wahlkommission werden mit Stimmenmehrheit gefasst. Bei Stimmengleichheit gibt die Stimme der oder des Vorsitzenden den Ausschlag. Ist die Wahlkommission nicht beschlussfähig, entscheidet die oder der jeweilige Vorsitzende für die Wahlkommission. Sie oder er hat in der nächsten Sitzung der Wahlkommission darüber zu berichten.
 (6) Die oder der Vorsitzende hat die Wahlkommission nach Kenntnis jedes Sachverhaltes, der eine Entscheidung der Wahlkommission erfordert, unverzüglich mündlich oder schriftlich zu einer Sitzung einzuberufen. Diese Sitzung der Wahlkommission hat frühestens zwei Tage, spätestens sieben Tage nach der Einberufung stattzufinden. Die Einberufung zu einer Sitzung der Wahlkommission kann auch bereits in der vorhergehenden Sitzung erfolgen. Dabei nicht anwesende Mitglieder sind von einer derartigen Einberufung unverzüglich zu verständigen.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036167)
 
 ## § 5 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Wahlkundmachung**
@@ -64,12 +64,12 @@ Version since 2002-10-12
 - 6. die Bestimmung, dass jeder Wahlvorschlag die in § 7 Abs. 1 genannte Mindestanzahl an zu wählenden Vertreterinnen und Vertreter zu enthalten hat;
 - 7. den Zeitraum und den Ort für die Einsichtnahme in die zugelassenen Wahlvorschläge (§ 7 Abs. 4);
 - 8. die Vorschrift, dass Stimmen gültig nur für zugelassene Wahlvorschläge abgegeben werden können (§ 8).
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036168)
 
 ## § 6 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Wählerinnen- und Wählerverzeichnis**
 § 6. Die zentrale Verwaltung der Universität hat der oder dem Vorsitzenden der Wahlkommission spätestens drei Arbeitstage nach der Ausschreibung der Wahl ein Verzeichnis der am Stichtag aktiv und passiv Wahlberechtigten zur Verfügung zu stellen. Das von der oder dem Vorsitzenden überprüfte Wählerinnen- und Wählerverzeichnis ist eine Woche lang zur Einsichtnahme durch die Wahlberechtigten aufzulegen. Während dieser Auflagefrist kann gegen das Verzeichnis schriftlich bei der oder dem jeweiligen Vorsitzenden Einspruch erhoben werden. Darüber ist von der Wahlkommission längstens zwei Arbeitstage nach Ende der Auflagefrist zu entscheiden. Die Entscheidung der Wahlkommission ist endgültig.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036169)
 
 ## § 7 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Wahlvorschläge**
@@ -78,14 +78,14 @@ Version since 2002-10-12
 (3) Die Kandidatur auf mehr als einem Wahlvorschlag ist unzulässig. Eine mehrfach angeführte Person ist von der Wahlkommission aus allen Wahlvorschlägen zu streichen. Wahlwerberinnen und Wahlwerber, denen die Wählbarkeit fehlt, sind ebenso aus dem Wahlvorschlag zu streichen.
 (4) Die Wahlkommission hat die eingebrachten Wahlvorschläge unverzüglich zu prüfen und vorhandene Bedenken spätestens zwei Arbeitstage nach Ablauf der Einreichfrist des Wahlvorschlages der oder dem Zustellungsbevollmächtigten des Wahlvorschlages mit dem Auftrag zur Verbesserung des Wahlvorschlages mitzuteilen. Ebenso sind die Wahlvorschläge, bei denen ein Fall des Abs. 3 vorliegt, den jeweiligen Zustellungsbevollmächtigten zur Ergänzung des Wahlvorschlages rückzuübermitteln. Eine Verbesserung des Wahlvorschlages ist innerhalb von zwei weiteren Arbeitstagen bei der oder dem Vorsitzenden der Wahlkommission einzubringen. Nicht zuzulassen sind Wahlvorschläge, die die Erfordernisse des § 5 Z 5 oder 6 nicht erfüllen. Die Entscheidung der Wahlkommission ist endgültig. Die zugelassenen Wahlvorschläge sind spätestens eine Woche vor der Wahl zur Einsicht aufzulegen.
 (5) Die Wahlkommission hat unverzüglich amtliche Stimmzettel aufzulegen, in die alle zugelassenen Wahlvorschläge in der Reihenfolge ihres Einlangens aufzunehmen sind. Bei gleichzeitigem Einlangen ist eine alphabetische Reihung der betreffenden Wahlvorschläge vorzunehmen.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036170)
 
 ## § 8 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Durchführung der Wahl**
 § 8. (1) Die oder der Vorsitzende der Wahlkommission oder ein von der Wahlkommission nominiertes Mitglied (Wahlleiterin oder Wahlleiter) hat für die ordnungsgemäße Durchführung der Wahl zu sorgen. Die von der Wahlkommission bestellte Protokollführerin oder der von der Wahlkommission bestellte Protokollführer hat über den Ablauf der Wahl eine Niederschrift zu führen. Die Niederschrift hat jedenfalls zu enthalten: Die Zahl der Wahlberechtigten, die Gesamtzahl der abgegebenen Stimmen, die Gesamtzahl der gültigen Stimmen, die Zahl der auf die einzelnen Wahlvorschläge entfallenden Stimmen und Mandate sowie die Namen der gewählten Personen.
 (2) Die Wahlen sind geheim durchzuführen. Die Wahl wird durch persönliche Abgabe des Stimmzettels am Wahlort vorgenommen. Die Wählerin oder der Wähler hat der Wahlleiterin oder dem Wahlleiter ihre oder seine Stimmberechtigung nachzuweisen.
 (3) Die Wählerin oder der Wähler kann ihre oder seine Stimme gültig nur für einen der zugelassenen Wahlvorschläge abgeben. Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welchen Wahlvorschlag die Wählerin oder der Wähler wählen wollte.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036171)
 
 ## § 9 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Ermittlung des Wahlergebnisses**
@@ -98,7 +98,7 @@ Version since 2002-10-12
 - 2. Entfallen gemäß Abs. 3 oder Abs. 5 beide Mandate auf einen Wahlvorschlag, sind die beiden Mandate der erst- und zweitgereihten Wahlwerberin oder dem erst- und zweitgereihten Wahlwerber des Wahlvorschlages zuzuteilen. Gehört keine dieser Personen der Personengruppe der Universitätsdozentinnen oder Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002) an, ist das zweite Mandat der oder dem an vorderster Stelle des Wahlvorschlages gereihten Universitätsdozentin oder Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002) zuzuteilen. Befinden sich an den Universitäten gemäß § 1 Z 16 bis 21 auf dem gewählten Wahlvorschlag keine Universitätsdozentinnen oder Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002), gilt § 9 Abs. 6 Z 2 erster Satz. Ersatzmitglied für eine Universitätsdozentin oder einen Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002) ist die in der Reihung des Wahlvorschlages nachfolgende Universitätsdozentin oder der in der Reihung des Wahlvorschlages nachfolgende Universitätsdozent (§ 122 Abs. 3 Universitätsgesetz 2002), sofern der Wahlvorschlag keine Universitätsdozentin oder keinen Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002) als direkt (ad personam) zugeordnetes Ersatzmitglied vorsieht. Dies gilt an den Universitäten gemäß § 1 Z 16 bis 21, sofern eine ausreichende Anzahl von Universitätsdozentinnen oder Universitätsdozenten (§ 122 Abs. 3 Universitätsgesetz 2002) im Wahlvorschlag vorhanden ist.
 (6) Ersatzmitglieder treten bei einer Verhinderung von gewählten Vertreterinnen und Vertretern für die Dauer der Verhinderung sowie im Falle des Erlöschens der Mitgliedschaft (§ 10) von gewählten Vertreterinnen und Vertretern für den Rest der Funktionsperiode an deren Stelle.
 (7) Die Wahlkommission hat das Wahlergebnis festzustellen und unverzüglich im Mitteilungsblatt der Universität zu verlautbaren.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036172)
 
 ## § 10 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Erlöschen der Mitgliedschaft**
@@ -107,7 +107,7 @@ Version since 2002-10-12
 - 2. durch Verlust der Zugehörigkeit zur betreffenden Personengruppe gemäß § 4 Abs. 1 Z 1 bis 3;
 - 3. durch Tod.
 (2) Eine Rücktrittserklärung ist gegenüber der oder dem Vorsitzenden des Gründungskonvents abzugeben. Die oder der Vorsitzende des Gründungskonvents hat die jeweilige Wahlkommission unverzüglich über ein Vorliegen eines Grundes nach Z 1 bis 3 zu informieren.
-Version since 2002-10-12
+Version since 2002-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036173)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

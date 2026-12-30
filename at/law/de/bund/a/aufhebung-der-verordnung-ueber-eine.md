@@ -4,6 +4,8 @@ short: "Aufhebung der Verordnung über eine Ausgleichszahlung nach § 9 Bundes-B
 type: "verordnungen"
 first_published: "BGBl. II Nr. 260/2010"
 source_id: "20006878"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006878"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

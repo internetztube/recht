@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 363/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/1.md): Allgemeine Bestimmungen · Geltungs- und Anwendungsbereich · Anwendung Klimaticket Österreich · Vertrieb · Rechte und Pflichten der Verkehrsunternehmen · Abgeltungsmodell · Überkompensation · Evaluierung
-- [§ 11 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/2.md): Rechtsschutz · Inkrafttreten
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/1.md): Allgemeine Bestimmungen · Geltungs- und Anwendungsbereich · Anwendung Klimaticket Österreich · Vertrieb · Rechte und Pflichten der Verkehrsunternehmen · Abgeltungsmodell · Überkompensation
+- [§ 10 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/2.md): Evaluierung · Rechtsschutz · Inkrafttreten
 - [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/3.md): Beilage 1: Allgemeine Geschäftsbedingungen für den Kauf des KlimaTicket Ö
 - [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/4.md): Erstattung, Umtausch und Rücktritt
 - [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets/5.md): Geltungsbereich KlimaTicket Ö

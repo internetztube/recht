@@ -4,6 +4,8 @@ short: "Zypriotische amtliche Prüfungs- und Gewährzeichen für zum Export best
 type: "kundmachungen"
 first_published: "BGBl. Nr. 257/1988"
 source_id: "10002869"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002869"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

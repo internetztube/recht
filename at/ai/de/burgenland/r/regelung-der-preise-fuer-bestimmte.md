@@ -32,7 +32,7 @@ in der Hochtarifzeit ..................42,60 g/kW
 in der Niedertarifzeit ................37,90 g/kW
 (2) Kraftwerkseigenbedarf im Sinne des Abs. 1 Punkt I und II ist der für den Betrieb der jeweiligen Stromerzeugungsanlage erforderliche Bedarf an elektrischer Energie.
 (3) Die im Abs. 1 genannten Preise sind Nettopreise; die Umsatzsteuer in der jeweiligen Höhe ist hinzuzurechnen.
-Version since 1997-04-01
+Version since 1997-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006242)
 
 ## § 2 REGELUNG-DER-PREISE-FUER-BESTIMMTE
 **§ 2**
@@ -52,20 +52,20 @@ Samstag ................................. 0 bis 6 Uhr
 und 13 bis 24 Uhr
 Sonntage und gesetzliche
 Feiertage ............................... 0 bis 24 Uhr
-Version since 1997-04-01
+Version since 1997-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006243)
 
 ## § 3 REGELUNG-DER-PREISE-FUER-BESTIMMTE
 **§ 3**
 **Meßpreis**
 Die Elektrizitätsversorgungsunternehmen, in deren Netz eingeliefert wird, dürfen den Einlieferern einen Meßpreis verrechnen. Der Meßpreis ist das Entgelt für die Beistellung der Meß-, Steuer- und Datenübertragungseinrichtungen, die durch die Anschlußgröße oder den Einspeisungstarif bedingt sind. Die Höhe des Meßpreises für die Einrichtungen richtet sich nach dem im jeweiligen Preisbescheid für das beziehende Elektrizitätsversorgungsunternehmen festgesetzen Meßpreis.
-Version since 1997-04-01
+Version since 1997-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006244)
 
 ## § 4 REGELUNG-DER-PREISE-FUER-BESTIMMTE
 **§ 4**
 **Schlußbestimmungen**
 (1) Diese Verordnung tritt nach Ablauf des Tages ihrer Verlautbarung in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Landeshauptmannes von Burgenland vom 28. September 1992, betreffend die Regelung der Preise für bestimmte Einspeisungen elektrischer Energie in das öffentliche Netz des Burgenlandes, verlautbart im “Amtsblatt der Wiener Zeitung” Nr. 229 vom 2. Oktober 1992 außer Kraft.
-Version since 1997-04-01
+Version since 1997-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12006245)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

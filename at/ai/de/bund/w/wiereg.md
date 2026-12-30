@@ -14,9 +14,9 @@ Open the part you need:
 - [§ 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/6.md): Einsicht der Verpflichteten in das Register
 - [§ 10 to § 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/7.md): Einsicht bei Vorliegen eines berechtigten Interesses · Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständen
 - [§ 10b to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/8.md): Verfahrensbestimmungen für die Einsicht bei Vorliegen eines berechtigten Interesses · Sorgfaltspflichten der Verpflichteten gegenüber Kunden
-- [§ 12 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/9.md): Behördliche Einsicht in das Register · Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher Vermerk · Behördliche Aufsicht
-- [§ 14a to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/10.md): Zusammenarbeit zwischen der Registerbehörde und anderen Behörden im Rahmen der Bekämpfung der Geldwäscherei und Terrorismusfinanzierung sowie zur Durchführung von Sanktionsmaßnahmen · Strafbestimmungen · Zwangsstrafen · Nutzungsentgelte · Übergangsvorschriften
-- [§ 19 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/11.md): Inkrafttreten · Verweisungen · Sprachliche Gleichbehandlung · Vollzugsklausel · Artikel 1
+- [§ 12 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/9.md): Behördliche Einsicht in das Register · Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher Vermerk
+- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/10.md): Behördliche Aufsicht · Zusammenarbeit zwischen der Registerbehörde und anderen Behörden im Rahmen der Bekämpfung der Geldwäscherei und Terrorismusfinanzierung sowie zur Durchführung von Sanktionsmaßnahmen · Strafbestimmungen · Zwangsstrafen
+- [§ 17 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/11.md): Nutzungsentgelte · Übergangsvorschriften · Inkrafttreten · Verweisungen · Sprachliche Gleichbehandlung · Vollzugsklausel · Artikel 1
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

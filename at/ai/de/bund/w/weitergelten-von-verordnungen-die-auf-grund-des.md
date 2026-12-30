@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 4/1961. [in force today (official)](https:/
 
 ## § 1 Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 § 1. Verordnungen, die auf Grund des Straßenpolizeigesetzes, BGBl. Nr. 46/1947, erlassen und durch eines der im § 2 Abs. 1 angeführten Verkehrsschilder (Straßenverkehrszeichen) kenntlich gemacht worden sind, gelten, soweit sich aus § 2 Abs. 2 und § 3 nichts anderes ergibt, bis zur Erlassung einer Verordnung auf Grund der Straßenverkehrsordnung 1960, BGBl. Nr. 159, weiter.
-Version since 1961-01-03
+Version since 1961-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12146746)
 
 ## § 2 Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 § 2. (1) Demgemäß sind die nachstehenden Verkehrsschilder (Straßenverkehrszeichen) weiterhin zu beachten:
@@ -16,18 +16,18 @@ Version since 1961-01-03
 - f) die im Potokoll über Straßenverkehrszeichen, BGBl. Nr. III A 8 (Vorrangstraße) und Nr. III A 9 (Ende des Vorranges) angeführten Richtzeichen,
 - g) die Zusatztafeln (§ 36 Abs. 10 des Straßenpolizeigesetzes) in Verbindung mit einem der in den lit. a bis f angeführten Verkehrsschilder (Straßenverkehrszeichen).
 (2) Verordnungen im Sinne des § 1, die durch unter Nr. 8a der Beilage A zum Straßenpolizeigesetz angeführte Warnungstafeln (Stopstraße), durch unter Nr. 21 der Beilage B zum Straßenpolizeigesetz angeführte Vorschriftstafeln (Parkverbot) oder durch unter Nr. 32 der Beilage C zum Straßenpolizeigesetz angeführte Hinweistafeln (Beginn der Vorrangstraße) kenntlich gemacht worden sind, treten gemäß § 104 Abs. 1 der Straßenverkehrsordnung 1960 mit 31. Dezember 1964 außer Kraft.
-Version since 1961-01-03
+Version since 1961-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12146747)
 
 ## § 3 Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 § 3. (1) Diese Verordnung gilt nicht
 - a) für Halteverbote, die auf Grund des Straßenpolizeigesetzes für den Bereich von Standplätzen des Platzfuhrwerks-Gewerbes (Taxi-Gewerbes) und des Ausflugswagen-(Stadtrundfahrten)Gewerbes erlassen worden sind,
 - b) für Halteverbote, die auf Grund des Straßenpolizeigesetzes erlassen worden sind und von denen die Ladetätigkeit ausgenommen worden ist, es sei denn, daß ein solches Verbot aus Gründen der Sicherheit, Leichtigkeit und Flüssigkeit des sich bewegenden oder zur Ordnung des ruhenden Verkehrs erforderlich ist.
 (2) Diese Verordnung gilt ferner nicht für Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen worden sind, jedoch mit der Straßenverkehrsordnung 1960 in Widerspruch stehen.
-Version since 1961-01-03
+Version since 1961-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12146748)
 
 ## § 4 Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 § 4. Übertretungen der gemäß der vorstehenden Bestimmungen weitergeltenden Verordnungen sind nach § 99 Abs. 3 lit. a der Straßenverkehrsordnung 1960 zu handen.
-Version since 1961-01-03
+Version since 1961-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12146749)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

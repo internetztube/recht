@@ -19,14 +19,14 @@ Federal act, first published BGBl. Nr. 38/1953. [in force today (official)](http
 - 10. die Verordnung vom 9. April 1930, BGBl. Nr. 116, betreffend die Registrierung von Verbandsmarken, abgeändert durch die Verordnung BGBl. Nr. 21/1935;
 - 11. die Verordnung über den Patentgerichtshof und die Behandlung der an ihn gerichteten Berufungen (Patentgerichtshof – Verordnung), BGBl. Nr. 154/1936;
 - 12. die Kundmachung vom 12. Oktober 1925, BGBl. Nr. 387, womit die Geschäftsordnung für den Patentgerichtshof verlautbart wird, ergänzt durch die Kundmachung BGBl. Nr. 363/1936.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208205)
 
 ## § 1a Marken-ÜG. 1953
 **II. ABSCHNITT.**
 **Aufhebung von Rechtsvorschriften.**
 § 1a. Die Verordnung über außerordentliche Maßnahmen im Warenzeichenrecht vom 23. November 1942, Deutsches RGBl. II S. 364, und die Zweite Verordnung über außerordentliche Maßnahmen im Warenzeichenrecht vom 21. Dezember 1944, Deutsches RGBl. II S. 75, sind am 18. Oktober 1945 außer Kraft getreten.
 (StGBl. Nr. 195/1945, §§ 1 und 2.)
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208206)
 
 ## § 2 Marken-ÜG. 1953
 § 2. (1) Alle übrigen sich auf das Markenrecht beziehenden, nach dem 12. März 1938 und vor dem 27. April 1945 erlassenen Gesetze, Verordnungen sowie alle damit zusammenhängenden Vorschriften sind am 19. Juli 1947 außer Kraft getreten.
@@ -40,7 +40,7 @@ Version since 1953-04-19
 - 7. die Zweite Verordnung über Maßnahmen auf dem Gebiete des Patent-, Gebrauchsmuster- und Warenzeichenrechts vom 9. November 1940, Deutsches RGBl. II S. 256;
 - 8. die Verordnung zur Änderung der Verordnung über das Warenzeichenrecht aus Anlaß der Wiedervereinigung der Ostmark mit dem Deutschen Reich vom 27. März 1941, Deutsches RGBl. I S. 178.
 (BGBl. Nr. 210/1951, Artikel V Z. 1.)
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208207)
 
 ## § 3 Marken-ÜG. 1953
 **III. ABSCHNITT.**
@@ -54,11 +54,11 @@ Version since 1953-04-19
 - 5. entfällt; (im Markenschutzgesetz 1953 berücksichtigt.)
 - 6. die Verordnung vom 9. April 1930, BGBl. Nr. 116, betreffend die Registrierung von Verbandsmarken, in der im § 1 Abs. 1 die Worte „von denen eines für die Kammer für Handel, Gewerbe und Industrie bestimmt ist und das zweite von der Kammer dem Patentamte vorzulegen ist“ entfallen sind;
 - 7. die Verordnung über den Patentgerichtshof und die Behandlung der an ihn gerichteten Berufungen (Patentgerichtshof-Verordnung), BGBl. Nr. 154/1936, in der im § 30 Abs. 2 an die Stelle der Worte „in den Markenregistern der Kammer für Handel, Gewerbe und Industrie“ die Worte „im Markenregister“ getreten sind.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208208)
 
 ## § 5 Marken-ÜG. 1953
 § 5. Im Österreichischen Patentamt wird ein Markenregister angelegt.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208210)
 
 ## § 6 Marken-ÜG. 1953
 § 6. (1) In dieses Markenregister sind auf Antrag Marken (Warenzeichen) mit ihrem alten Rang einzutragen, die
@@ -66,23 +66,23 @@ Version since 1953-04-19
 - b) in der Zeit vom 13. März 1938 bis 14. Mai 1938 auf dem Gebiet der Republik Österreich registriert wurden;
 - c) bis zum 27. April 1945 auf Grund von Anmeldungen, die beim Deutschen Reichspatentamt nach dem 12. September 1937 erfolgten, in die Warenzeichenrolle eingetragen wurden.
 (2) Von der Eintragung sind Marken (Warenzeichen) auszuschließen, die unsittliche oder Ärgernis erregende oder sonst gegen die öffentliche Ordnung verstoßende Darstellungen und Aufschriften enthalten.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208211)
 
 ## § 7 Marken-ÜG. 1953
 § 7. Warenzeichenanmeldungen, die beim Deutschen Reichspatentamt in der Zeit vom 13. September 1937 bis 27. April 1945 überreicht wurden, können, wenn sie bis zum 27. April 1945 noch nicht zur Eintragung geführt haben, wiederholt werden. Als Tag der Anmeldung ist auf Antrag der Tag der ursprünglichen Hinterlegung festzusetzen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208212)
 
 ## § 8 Marken-ÜG. 1953
 § 8. (1) Die zur Antragstellung nach § 6 Abs. 1 und § 7 Berechtigten (Inhaber der markenberechtigten Unternehmungen) sind durch ein Edikt aufzurufen.
 (2) Das Bundesministerium für Handel und Wiederaufbau bestimmt durch Verordnung den Zeitpunkt, bis zu dem die Anträge zu überreichen sind.1)
 __________________
 1) Dieser Zeitpunkt ist durch die Verordnung BGBl. Nr. 233/1950 mit 30. Juni 1951 bestimmt worden.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208213)
 
 ## § 9 Marken-ÜG. 1953
 § 9. (1) Bis zur Entscheidung über den Antrag nach § 6 Abs. 1 und § 7 oder bis zum Ablauf der im § 8 Abs. 2 festgesetzten Frist sind die Rechte aus den Marken nach den bisher geltenden Vorschriften zu beurteilen.
 (2) Ansprüche aus Marken (Warenzeichen), deren Eintragung im Abschnitt IV dieses Gesetzes nicht vorgesehen ist, deren Eintragung innerhalb der im § 8 Abs. 2 vorgesehenen Frist nicht beantragt oder deren Eintragung rechtskräftig abgewiesen wurde, können für die Zeit nach dem 27. April 1945 nicht mehr geltend gemacht werden.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208214)
 
 ## § 10 Marken-ÜG. 1953
 § 10. (1) Wer nach dem 12. September 1937 ein Gesuch um eine Fabriks- oder Handelsmarke in einem anderen Land als in Österreich vorschriftsmäßig hinterlegt hat oder sein Rechtsnachfolger genießt zum Zweck der Hinterlegung in Österreich bis zu einem durch Verordnung des Bundesministeriums für Handel und Wiederaufbau festzusetzenden Tag ein Prioritätsrecht.1) Demgemäß kann die nachher in der Republik Österreich bewirkte Hinterlegung durch inzwischen eingetretene Tatsachen, wie namentlich durch eine andere Hinterlegung oder durch die Anwendung der Marke nicht unwirksam gemacht werden. Die Prioritätsfrist wird nur durch die Erstanmeldung in Lauf gesetzt.
@@ -92,7 +92,7 @@ Version since 1953-04-19
 (5) Die Bestimmungen des Abs. 1 finden für die im § 6 Abs. 1 und § 7 angeführten Marken (Warenzeichen) und Warenzeichenanmeldungen keine Anwendung.
 __________________
 1) Dieser Zeitpunkt ist durch die Verordnung BGBl. Nr. 233/1950 mit 30. Juni 1951 bestimmt worden.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208215)
 
 ## § 11 Marken-ÜG. 1953
 § 11. (1) Das Prioritätsrecht nach § 10 ist ausdrücklich in Anspruch zu nehmen. Hiebei ist der Zeitpunkt der Anmeldung, deren Priorität in Anspruch genommen wird, und das Land, in dem diese Anmeldung bewirkt worden ist, anzugeben.
@@ -104,36 +104,36 @@ in der Fassung vom 13. März 1938 mit nachfolgenden Abänderungen sinngemäß An
 - 1. die Prioritätserklärung ist innerhalb der Frist von sechs Monaten nach dem Tag der im Inlande bewirkten Anmeldung abzugeben. Innerhalb derselben Frist kann ihre Berichtigung beantragt werden. Bei Anmeldungen, die in der Zeit vom 19. Oktober 1945 bis zum 19. Juli 1947 durchgeführt wurden, endet die Frist zur Abgabe der Prioritätserklärung in dem im § 8 Abs. 2 bestimmten Zeitpunkt; (BGBl. Nr. 210/1951, Artikel V Z. 4.)
 - 2. eine Wiedereinsetzung in den vorigen Stand wegen Versäumung der Frist zur Abgabe der Prioritätserklärung, ihrer Berichtigung oder zur Vorlage der Prioritätsbelege ist unter den Voraussetzungen der §§ 22 m bis 22 s des Markenschutzgesetzes zulässig;
 - 3. wird glaubhaft gemacht, daß der Prioritätsbeleg aus kriegsbedingten Gründen in der vorgeschriebenen Weise nicht erbracht werden kann, so kann das Prioritätsrecht auch auf andere Weise nachgewiesen werden.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208216)
 
 ## § 12 Marken-ÜG. 1953
 § 12. Der Geltendmachung von Ansprüchen auf Löschung stehen Löschungserkenntnisse aus der Zeit vom 13. März 1938 bis 27. April 1945 nicht entgegen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208217)
 
 ## § 13 Marken-ÜG. 1953
 § 13. Eingriffe in das Markenrecht, die in der Zeit vom 13. März 1938 bis zum 19. Juli 1947 begangen wurden, werden strafrechtlich nicht verfolgt.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208218)
 
 ## § 14 Marken-ÜG. 1953
 § 14. (1) Gleichzeitig mit dem Antrag auf Eintragung nach § 6 Abs. 1 ist für jede Marke eine Gebühr von 25 S zu entrichten.
 (2) Wurde nach dem 12. März 1938 die Einzahlung der Erneuerungsgebühr unterlassen, so ist ein Betrag von 25 S zugleich mit der im Abs. 1 genannten Gebühr einzuzahlen.
 (3) Gleichzeitig mit dem Antrag nach § 7 ist die Zahlung einer Gebühr nachzuweisen, auf die die im Markenschutzgesetz enthaltenen Bestimmungen über die Anmeldungsgebühr Anwendung finden.
 (4) Eine Rückzahlung der gleichzeitig mit dem Antrag zu entrichtenden Gebühren findet nicht statt. Fehlt bei der Einbringung eines Antrages der Nachweis der Gebührenzahlung, so ist der Antrag zurückzuweisen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208219)
 
 ## § 15 Marken-ÜG. 1953
 § 15. (1) Beim Patentamt seit dem 19. Oktober 1945 eingereichte Markenanmeldungen werden auf Antrag als Anträge, beziehungsweise Anmeldungen im Sinn der §§ 6, 7 und 10 weiterbehandelt. Der Antrag ist innerhalb der Frist des § 8 Abs. 2 einzubringen.
 (2) Die Bestimmungen des § 14 finden sinngemäß Anwendung. Die bei der Anmeldung eingezahlten Gebühren werden auf die Gebühren des § 14 angerechnet.
 (3) Wird bei den im Abs. 1 angeführten Markenanmeldungen der im Abs. 1 vorgesehene Antrag nicht gestellt, so erlöschen allfällige Prioritätsansprüche, die sich auf Marken oder Warenzeichen nach § 6 oder auf Warenzeichenanmeldungen nach den §§ 7 und 10 stützen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208220)
 
 ## § 16 Marken-ÜG. 1953
 § 16. Die Bestimmungen der §§ 6, 7, 10 und 15 finden insoweit Anwendung, als nicht andere zwischenstaatliche Regelungen getroffen werden.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208221)
 
 ## § 17 Marken-ÜG. 1953
 § 17. Vorschriften, die gemäß Abschnitt I wieder in Kraft gesetzt sind und mit den Bestimmungen der Abschnitte III und IV in Widerspruch stehen, sind unwirksam.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208222)
 
 ## § 17a Marken-ÜG. 1953
 **V. ABSCHNITT.**
@@ -142,7 +142,7 @@ Version since 1953-04-19
 (2) Die Verordnung kann diese Begünstigung jedoch nur zuerkennen, wenn und insoweit das betreffende Land für die Erneuerung der Registrierung internationaler Marken, für die Österreich Ursprungsland ist, gleiche Begünstigungen gewährt.
 (3) Zwischen dem Ablauf der normalen Schutzdauer und der Erneuerung der Marke gesetzte Handlungen können, unbeschadet der im Abs. 1 vorgesehenen Rückwirkung, als Eingriffshandlungen gegen die Marke weder zivil- noch strafrechtlich verfolgt werden.
 (BGBl. Nr. 210/1951, Artikel V Z. 5.)
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208223)
 
 ## § 18 Marken-ÜG. 1953
 **VI. ABSCHNITT.**
@@ -150,26 +150,26 @@ Version since 1953-04-19
 **(BGBl. Nr. 210/1951, Artikel V Z. 6.)**
 § 18. (1) Die Entscheidungen über Anträge nach § 6 Abs. 1 und den §§ 7, 10 und 15 obliegen dem Patentamt unter sinngemäßer Anwendung der im Markenschutzgesetz 1953 vorgesehenen Verfahrensvorschriften.
 (2) Das Patentamt hat in Streitfällen, die zivilrechtliche Vorfragen betreffen, die Beteiligten unter Festsetzung der Parteienrolle auf den Rechtsweg zu verweisen.
-Version since 1958-02-22 (BGBl. Nr. 30/1958)
+Version since 1958-02-22 (BGBl. Nr. 30/1958), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208230)
 
 ## § 19 Marken-ÜG. 1953
 § 19. Marken, die auf Grund des Abschnittes IV dieses Gesetzes in das Markenregister eingetragen werden, sind im Markenanzeiger zu veröffentlichen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208225)
 
 ## § 20 Marken-ÜG. 1953
 § 20. Mit dem rechtskräftigen Abschluß des Eintragungsverfahrens tritt die Eintragung der Marke in das neue Markenregister an die Stelle der ursprünglichen Eintragung. Im Markenregister ist darauf hinzuweisen, daß die ursprüngliche Eintragung hiemit außer Kraft tritt.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208226)
 
 ## § 21 Marken-ÜG. 1953
 § 21. Das Bundesministerium für Handel und Wiederaufbau ist ermächtigt, die zur Durchführung dieses Gesetzes nötigen Vorschriften im Verordnungsweg zu erlassen.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208227)
 
 ## § 22 Marken-ÜG. 1953
 **VII. ABSCHNITT.**
 **Vollziehung.**
 **(BGBl. Nr. 210/1951, Artikel V Z. 6.)**
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Handel und Wiederaufbau im Einvernehmen mit den beteiligten Bundesministerien betraut.
-Version since 1953-04-19
+Version since 1953-04-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208228)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

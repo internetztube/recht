@@ -6,11 +6,11 @@ Federal act, first published BGBl. Nr. 570/1983. [in force today (official)](htt
 § 1. (1) Die Republik Österreich leistet zur Internationalen Entwicklungsorganisation für das Fiskaljahr 1984 einen Beitrag in Höhe von 344 700 000 S.
 (2) Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich der Internationalen Entwicklungsorganisation gegenüber eine Verpflichtungserklärung zur Leistung dieses Beitrages abzugeben.
 (3) Die Vorsorge für die finanzielle Bedeckung hat der Bundesminister für Finanzen zu treffen.
-Version since 1983-11-26
+Version since 1983-11-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047927)
 
 ## § 2 Internationale Entwicklungsorganisation (IDA) - Beitrag
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1983-11-26
+Version since 1983-11-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047928)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

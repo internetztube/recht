@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 122/2016. [in force today (official)](ht
 **Lehrberuf Beschriftungsdesign und Werbetechnik**
 § 1. (1) Der Lehrberuf Beschriftungsdesign und Werbetechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Beschriftungsdesigner und Werbetechniker oder Beschriftungsdesignerin und Werbetechnikerin) zu bezeichnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181346)
 
 ## § 2 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -23,7 +23,7 @@ Version since 2016-06-01
 - 10. Beraten von Kunden/innen über Einsatz, Anwendung und Wartung von Schildern und Lichtwerbeanlagen,
 - 11. Erfassen und Dokumentieren von technischen Daten über den Arbeitsablauf und die Arbeitsergebnisse,
 - 12. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181347)
 
 ## § 3 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Berufsbild**
@@ -90,7 +90,7 @@ Version since 2016-06-01
 | 53. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 54. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181348)
 
 ## § 4 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -99,7 +99,7 @@ Version since 2016-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181349)
 
 ## § 5 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -107,7 +107,7 @@ Version since 2016-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181350)
 
 ## § 6 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Fachkunde**
@@ -118,7 +118,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181351)
 
 ## § 7 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -130,14 +130,14 @@ Version since 2016-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181352)
 
 ## § 8 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer einschlägigen Werkzeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181353)
 
 ## § 9 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -156,7 +156,7 @@ Version since 2016-06-01
 - 2. Winkeligkeit und Ebenheit,
 - 3. dem Werkstoff entsprechende Ausführung,
 - 4. fachgerechtes Verwenden der richtigen Werkzeuge und Maschinen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181354)
 
 ## § 10 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -164,13 +164,13 @@ Version since 2016-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Der/die Prüfungskandidat/in hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des/der Prüfungskandidaten/in zu entsprechen. Hierbei sind Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen, Unfallverhütung und umweltrelevante Maßnahmen sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181355)
 
 ## § 11 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181356)
 
 ## § 12 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -178,7 +178,7 @@ Version since 2016-06-01
 (2) Die Schilderherstellung-Ausbildungsordnung, BGBl. Nr. 342/1999 (Anm.: richtig: BGBl. II Nr 342/1999), in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet des Abs. 3 mit Ablauf des 31. Mai 2016 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2016 im Lehrberuf Schilderherstellung ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Schilderherstellung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Beschriftungsdesign und Werbetechnik voll anzurechnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181357)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

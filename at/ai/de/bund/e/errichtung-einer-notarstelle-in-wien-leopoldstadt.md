@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 160/2019. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer Notarstelle in Wien-Leopoldstadt
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Wien wird mit Wirksamkeit vom 1. Dezember 2019 eine weitere Notarstelle mit dem Amtssitz in Wien-Leopoldstadt errichtet.
-Version since 2019-06-18
+Version since 2019-06-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215278)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

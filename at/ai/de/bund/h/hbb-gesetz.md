@@ -4,8 +4,9 @@ Federal act, first published BGBl. I Nr. 7/2024. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbb-gesetz/1.md): Ziel und Gegenstand · Begriffsbestimmungen · Entwicklung und Einführung von Qualifikationen der Höheren Beruflichen Bildung · Inhaltliche Kriterien für Qualifikationen · Abschlussbezeichnungen · Das Verfahren und die Kriterien für die Entwicklung von Qualifika …
-- [§ 13 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbb-gesetz/2.md): Ablauf des Validierungs- oder Prüfungsverfahrens · Validierungs- und Prüfungstaxen · Datenerhebung, -verarbeitung und Monitoring, Datenschutzverantwortlicher · Dachmarke · Strafbestimmungen · Inkrafttreten · Vollziehung · Anlage
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbb-gesetz/1.md): Ziel und Gegenstand · Begriffsbestimmungen · Entwicklung und Einführung von Qualifikationen der Höheren Beruflichen Bildung · Inhaltliche Kriterien für Qualifikationen · Abschlussbezeichnungen · Das Verfahren und die Kriterien für die Entwicklung von Qualifika …
+- [§ 12 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbb-gesetz/2.md): Validierungs- und Prüfungsstellen · Ablauf des Validierungs- oder Prüfungsverfahrens · Validierungs- und Prüfungstaxen · Datenerhebung, -verarbeitung und Monitoring, Datenschutzverantwortlicher · Dachmarke · Strafbestimmungen · Inkrafttreten · Vollziehung
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbb-gesetz/3.md): Anlage
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

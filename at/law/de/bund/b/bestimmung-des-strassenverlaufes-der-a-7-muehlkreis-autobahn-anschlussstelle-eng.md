@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 7 Mühlkreis Autobahn – Anschlu
 type: "verordnungen"
 first_published: "BGBl. II Nr. 431/2004"
 source_id: "20003767"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003767"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

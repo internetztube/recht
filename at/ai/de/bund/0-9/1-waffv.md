@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 164/1997. [in force today (official)](ht
 - 3. Rahmenbedingungen der klinisch-psychologischen Gutachtenserstellung,
 - 4. Vertiefung der Inhalte durch konkrete Fallstudien.
 Die Erfüllung der in Abs. 1 Z 1 und Z 2 festgelegten Voraussetzungen ist vor Absolvierung der fachspezifischen Ausbildung bei der jeweiligen Ausbildungseinrichtung gemäß § 9 PlG 2013 oder Universität gemäß § 6 Abs. 1 UG nachzuweisen.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277260)
 
 ## § 2 1. WaffV
 **Fortbildungspflicht und Streichung von der Liste**
@@ -24,7 +24,7 @@ Version since 2026-04-28 (BGBl. II Nr. 95/2026)
 nachzuweisen.
 (2) Verstößt der Gutachter gegen die im WaffG oder in dieser Verordnung festgelegten Pflichten, hat der Bundesminister für Inneres den jeweiligen Gutachter von der Liste zu streichen. Im Falle einer Streichung verliert der Gutachter die Eignung, klinisch-psychologische Gutachten gemäß § 41 Abs. 1 WaffG zu erstellen.
 (3) Der Gutachter hat dem Bundesminister für Inneres unverzüglich mitzuteilen, sofern er die in § 1 Abs. 1 Z 1 festgelegte Voraussetzung nicht mehr erfüllt.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277261)
 
 ## § 3 1. WaffV
 **Begutachtung**
@@ -46,7 +46,7 @@ Version since 2026-04-28 (BGBl. II Nr. 95/2026)
 (5) Im Rahmen des Vorgespräches (Abs. 1 Z 1) sind insbesondere die Fragestellung (§ 3a Abs. 1) zu erläutern und der Rahmen und Umfang der klinisch-psychologischen Begutachtung darzulegen.
 (6) Im Rahmen der psychologischen Tests und Fragebögen (Abs. 1 Z 2) sind mindestens drei unterschiedliche – dem aktuellen Stand der psychologischen Wissenschaft entsprechende – Verfahren durchzuführen, wovon mindestens ein Verfahren aus dem Bereich kognitive Leistung/Intelligenz und zwei Verfahren aus den weiteren Bereichen gemäß Abs. 4 auszuwählen sind.
 (7) Im Explorationsgespräch (Abs. 1 Z 3) haben die Ergebnisse der psychologischen Tests und Fragebögen einzufließen. Zudem ist die Anamnese der zu begutachtenden Person aufzunehmen und sind weitergehende Fragen in Hinblick auf die Fragestellung gemäß § 3a Abs. 1, insbesondere die Motive für den Erwerb einer Schusswaffe, zu klären.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277262)
 
 ## § 3a 1. WaffV
 **Gutachten**
@@ -58,37 +58,37 @@ Version since 2026-04-28 (BGBl. II Nr. 95/2026)
 - 4. verwendete psychologische Tests und Fragebögen und
 - 5. Ergebnis des Gutachtens.
 (3) Die Gutachter haben bis 31. Jänner des Folgejahres dem Bundesminister für Inneres Daten über Anzahl und Ergebnis der von ihnen im abgelaufenen Kalenderjahr vorgenommenen Begutachtungen anonymisiert – getrennt nach Geschlechtern – zu übermitteln
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277269)
 
 ## § 3b 1. WaffV
 **Monitoring**
 § 3b. (1) Auf Verlangen der Behörde oder des Bundesministers für Inneres haben die Gutachter an einer Evaluation der Begutachtung oder der Erstellung des Gutachtens mitzuwirken.
 (2) Der Bundesminister für Inneres ist ermächtigt, klinisch-psychologische Gutachten durch Stichproben fachlich zu überprüfen. Die zu überprüfenden Gutachter haben auf Verlangen die Gutachten anonymisiert zu übermitteln.
 (3) Ergibt das Monitoring gemäß Abs. 1 und 2, dass der Gutachter nicht mehr geeignet ist, klinisch-psychologische Gutachten gemäß § 41 Abs. 1 WaffG zu erstellen, gilt § 2 Abs. 2 sinngemäß.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277270)
 
 ## § 4 1. WaffV
 **Kosten**
 § 4. (1) Für die Durchführung der Begutachtung und die Erstellung des Gutachtens samt Mitteilung für die Behörde (§ 3 und § 3a) gebührt ein im Vorhinein zu entrichtendes Entgelt in der Höhe von 678 Euro exkl. USt.
 (2) Das Entgelt gemäß Abs. 1 ist auf der Basis des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index wertgesichert, wobei die Indexzahl für den Monat Jänner 2026 die Ausgangsbasis bildet. Diese Wertsicherungsklausel wird angewendet, sofern diese eine Erhöhung oder Verminderung des Entgelts um mindestens fünf Prozent bewirkt. Die ermittelten Beträge sind auf volle Euro aufzurunden. Die Anpassung erfolgt jeweils zum 1. März eines jeden Jahres in jenem Ausmaß, in dem sich der Index im Vergleich zur letzten Anpassung verändert hat. Der bei einer solchen Anwendung der Wertsicherungsklausel zugrundeliegende Indexwert gilt dann für die nächste Berechnung als Basiszahl.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277263)
 
 ## § 5 1. WaffV
 **Expansivmunition**
 § 5. (1) Patronen für Faustfeuerwaffen mit Teilmantelgeschossen mit offenem oder geschlossenem Hohlspitz sowie Geschosse für diese Patronen sind mit 1. Jänner 1998 verboten. Solche Munition ist der Behörde ohne Anspruch auf Entschädigung abzuliefern.
 (2) Der Besitz der in Abs. 1 genannten Gegenstände ist, außer zum Zweck des alsbaldigen Verschießens oder des Exportes, bereits mit 1. Oktober 1997 verboten.
 (3) Die Einfuhr von Gegenständen gemäß Abs. 1 ist bereits mit 1. Juli 1997 verboten; dasselbe gilt für den Erwerb und das Überlassen dieser Gegenstände, außer zum Zweck des sofortigen Verschießens.
-Version since 1997-06-21
+Version since 1997-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12066104)
 
 ## § 6 1. WaffV
 **Sonstige verbotene Munition**
 § 6. Die Einfuhr und die entgeltliche Überlassung von Geschossen und Patronen mit Geschossen, die Explosivstoff oder andere chemische Wirkstoffe (ausgenommen Leuchtsätze) enthalten, sind verboten.
-Version since 1997-06-21
+Version since 1997-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12066105)
 
 ## § 6a 1. WaffV
 **Schreckschusswaffen**
 § 6a. Schreckschusswaffen gemäß § 3b Abs. 1 WaffG haben den im Anhang der Durchführungsrichtlinie (EU) 2019/69 zur Festlegung technischer Spezifikationen für Schreckschuss- und Signalwaffen gemäß der Richtlinie 91/477/EWG über die Kontrolle des Erwerbs und des Besitzes von Waffen, ABl. Nr. L 15 vom 17.01.2019 S. 22, angeführten technischen Spezifikationen zu entsprechen.
-Version since 2019-12-14 (BGBl. II Nr. 294/2019)
+Version since 2019-12-14 (BGBl. II Nr. 294/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218362)
 
 ## § 7 1. WaffV
 **Ausnahmen von der vorherigen Einwilligung**
@@ -97,13 +97,13 @@ Version since 2019-12-14 (BGBl. II Nr. 294/2019)
 - 2. Schusswaffen gemäß § 45 WaffG sowie
 - 3. Munition für diese Schusswaffen
 aus einem Mitgliedstaat der Europäischen Union in das Bundesgebiet benötigen Gewerbetreibende, die zum Handel mit nichtmilitärischen Schusswaffen berechtigt sind, keine vorherige Einwilligungserklärung der zuständigen Behörde.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277264)
 
 ## § 8 1. WaffV
 **Dienstwaffen**
 § 8. (1) Faustfeuerwaffen, die Staatsoberhäuptern oder Regierungsmitgliedern eines Mitgliedstaates der Europäischen Union als Dienstwaffen zur Verfügung stehen, oder die vergleichbaren Persönlichkeiten oder den Begleitpersonen all dieser Menschen auf Grund ihres Amtes oder Dienstes für einen Mitgliedstaat der Europäischen Union zur Verfügung stehen, dürfen, soweit es sich dabei nicht um Kriegsmaterial handelt, vom Berechtigten im Rahmen seines Amtes oder Dienstes ohne weiteres nach Österreich mitgebracht und hier geführt werden.
 (2) Auf Fremde mit einem Mittelpunkt der Lebensbeziehungen im Bundesgebiet, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einem anderen Staat eine Schusswaffe der Kategorie B als Dienstwaffe zugeteilt worden ist, haben – sofern Gegenseitigkeit besteht – ein Gutachten gemäß § 41 Abs. 1 WaffG nur beizubringen, wenn Anhaltspunkte dafür vorliegen, der Betroffene könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein, insbesondere unter psychischer Belastung dazu neigen, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277265)
 
 ## § 8a 1. WaffV
 **Ausnahmebestimmungen für Organe ausländischer Sicherheitsbehörden**
@@ -126,28 +126,28 @@ Version since 2026-04-28 (BGBl. II Nr. 95/2026)
 gestattet, wenn der Waffenbehörde durch die ausländische Sicherheitsbehörde glaubhaft gemacht wird, dass deren Organe diese Schusswaffen im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen. Die Berechtigung zum Führen der Schusswaffen erstreckt sich nur auf den für die Dienstverrichtung unbedingt nötigen Zeitraum. § 8 Abs. 1 bleibt unberührt.
 (2) Die Glaubhaftmachung hat bei der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, bei der Landespolizeidirektion zu erfolgen. Die örtliche Zuständigkeit richtet sich nach dem Einsatz- oder Veranstaltungsort, in Ermangelung eines solchen, sowie in den übrigen Fällen, nach dem im Amtssprengel der Waffenbehörde gelegenen Ort der Grenzübertrittsstelle.
 (3) Der ausländischen Sicherheitsbehörde ist von der nach Abs. 2 zuständigen Waffenbehörde die Glaubhaftmachung der Voraussetzungen nach Abs. 1 Z 1 bis 15 zu bestätigen. Die Organe der ausländischen Sicherheitsbehörde haben diese Bestätigung bei Einfuhr, Besitz und Führen der Schusswaffen bei sich zu führen und den Organen des öffentlichen Sicherheitsdienstes auf Verlangen auszuhändigen.
-Version since 2012-09-01 (BGBl. II Nr. 287/2012)
+Version since 2012-09-01 (BGBl. II Nr. 287/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142186)
 
 ## § 9 1. WaffV
 **Erweiterung bestehender Berechtigungen**
 § 9. Sollen Berechtigungen, die durch Ausstellung von Waffenpässen und Waffenbesitzkarten nach dem Waffengesetz 1986 erteilt wurden, erweitert werden, so erfolgt dies durch Ausstellung entsprechender Dokumente nach dem Waffengesetz 1996.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277266)
 
 ## § 9a 1. WaffV
 **Übergangsbestimmungen**
 § 9a. (1) Personen, die zum gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt bereits im vom Bundesminister für Inneres geführten Register gemäß § 1 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 95/2026, eingetragen sind, sind von der Pflicht zur erfolgreichen Absolvierung der fachspezifischen Ausbildung gemäß § 1 Abs. 1 Z 3 ausgenommen.
 (2) Gutachten, die aufgrund eines Mehrfachwahltests gemäß § 3 Abs. 2 in der Fassung vor Inkrafttreten der Verordnung BGBl. II Nr. 95/2026 erstellt wurden, gelten als Ergebnis eines klinisch-psychologischen Gutachtens gemäß § 41 Abs. 1 WaffG, wenn der Zeitpunkt der Erstellung nicht länger als drei Monate vor dem gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt liegt und es sich nicht um eine Beibringung gemäß § 58 Abs. 30a WaffG handelt.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277267)
 
 ## § 9b 1. WaffV
 **Verweise**
 § 9b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
-Version since 2026-04-28 (BGBl. II Nr. 95/2026)
+Version since 2026-04-28 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277271)
 
 ## § 10 1. WaffV
 **Außerkrafttreten**
 § 10. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres vom 29. Mai 1981, mit der die Einfuhr und die entgeltliche Überlassung bestimmter Munitionsarten verboten werden, BGBl. Nr. 275/1981, außer Kraft.
-Version since 1997-06-21
+Version since 1997-06-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12066109)
 
 ## § 11 1. WaffV
 **In-Kraft-Treten**
@@ -159,7 +159,7 @@ Version since 1997-06-21
 (5) §§ 1 bis 3b samt Überschriften, § 4, § 7, § 8 Abs. 2, § 9, § 9a sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 95/2026 treten mit dem gemäß § 62 Abs. 23 WaffG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
 (______________
 Anm. 1: gemäß BGBl. II Nr. 96/2026: 28.4.2026)
-Version since 2026-04-16 (BGBl. II Nr. 95/2026)
+Version since 2026-04-16 (BGBl. II Nr. 95/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277268)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

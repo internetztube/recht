@@ -4,6 +4,8 @@ short: "Beschluß des Exekutivausschusses zur Inkraftsetzung des Schengener Durc
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 204/1997"
 source_id: "10006000"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006000"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

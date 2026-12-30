@@ -20,7 +20,7 @@ Nachstehende Leiter- und Lehrerstellen an Berufsschulen werden als schulfest erk
 | 4. | Oberwart |
 | a) | Leiter | 1 Stelle |
 | b) | Lehrer | 5 Stellen |
-Version since 1999-11-27 (LGBl. Nr. 62/1999)
+Version since 1999-11-27 (LGBl. Nr. 62/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40000032)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

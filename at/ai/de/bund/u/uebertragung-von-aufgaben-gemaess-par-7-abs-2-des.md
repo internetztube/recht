@@ -11,16 +11,16 @@ Ordinance, first published BGBl. II Nr. 97/2012. [in force today (official)](htt
 - 5. Bundeskellereiinspektion;
 - 6. Bundesamt für Wasserwirtschaft und
 - 7. Bundesgärten.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137873)
 
 ## § 2 Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 2. Die haushaltsführenden Stellen gemäß § 1 bewirtschaften jeweils ein Detailbudget zweiter Ebene und sind dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in ihrer jeweiligen Funktion als haushaltsführende Stelle bzw. dem sachlich in Betracht kommenden Detailbudget erster Ebene nachgeordnet.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137874)
 
 ## § 3 Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 3. (1) Diese Verordnung tritt am 1. Jänner 2013 in Kraft; sie ist jedoch erstmals bei Erstellung des Bundesfinanzrahmengesetzes für die Finanzjahre 2013 bis 2016 sowie des Bundesfinanzgesetzes 2013 anzuwenden.
 (2) Die Verordnung BGBl. II Nr. 179/2008, tritt mit Ablauf des 31. Dezember 2012 mit der Maßgabe außer Kraft, dass sie noch bei Vollziehung des § 122 Abs. 3 BHG 2013 anzuwenden ist.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137875)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 396/1980. [in force today (official)](https
 
 ## § 1 Verordnung über die Schulzeit an Bundessportakademien
 § 1. Gemäß § 10 Abs. 3 des Bundessportakademiengesetzes gelten für die Bundessportakademien hinsichtlich der Unterrichtszeit die Bestimmungen des Schulzeitgesetzes, BGBl. Nr. 77/1985, für die berufsbildenden mittleren Schulen nach Maßgabe der folgenden Abweichungen.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192102)
 
 ## § 2 Verordnung über die Schulzeit an Bundessportakademien
 § 2. (1) Das Schuljahr beginnt mit dem ersten Werktag im Oktober und dauert bis zum Beginn des nächsten Schuljahres.
@@ -16,24 +16,24 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 - c) die Tage vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern (Osterferien);
 - d) die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
 (5) Außerdem dürfen in mehrtägigen Fachkursen oder in den im Lehrplan vorgesehenen Pflicht- und Freigegenständen in Spezialfächern im Rahmen der Sportlehrer-, Leibeserzieher- und Trainerausbildung auch Samstage und Sonntage, soweit sie nicht in die Weihnachtsferien fallen, vom Schulleiter einbezogen werden, wenn die Erteilung des Unterrichtes an den sonstigen Schultagen nicht stattfinden kann.
-Version since 2006-08-31 (BGBl. II Nr. 327/2006)
+Version since 2006-08-31 (BGBl. II Nr. 327/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081655)
 
 ## § 3 Verordnung über die Schulzeit an Bundessportakademien
 § 3. Soweit Lehrgänge unter Einbeziehung von Formen des Fernunterrichtes geführt werden, darf der Unterricht auch während der Hauptferien und der Semesterferien (§ 2 Abs. 2) sowie an den gemäß § 2 Abs. 4 schulfreien Tagen – ausgenommen der 24., 25. und 26. Dezember – stattfinden, sofern dies im Hinblick auf die Berufstätigkeit der Lehrgangsteilnehmer erforderlich ist. Beginn und Ende des Lehrganges sowie die Schul- und Prüfungstage sind in diesem Rahmen vom Schulleiter festzusetzen.
-Version since 1996-01-01 (BGBl. Nr. 774/1996)
+Version since 1996-01-01 (BGBl. Nr. 774/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12120689)
 
 ## § 4 Verordnung über die Schulzeit an Bundessportakademien
 § 4. Der Unterricht darf grundsätzlich nicht vor 7.00 Uhr beginnen und nicht länger als bis 21.00 Uhr dauern, sofern nicht die Eigenart von Unterrichtsveranstaltungen einen früheren Beginn bzw. eine längere Dauer erfordert.
-Version since 1980-10-01
+Version since 1980-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12120690)
 
 ## § 5 Verordnung über die Schulzeit an Bundessportakademien
 § 5. Eine Unterrichtsstunde hat 45 Minuten zu dauern; wenn es jedoch auf Grund der Eigenart von Unterrichtsveranstaltungen – insbesondere wegen der in den Wettkampfregeln vorgeschriebenen Dauer – erforderlich ist, kann hievon abgewichen werden. Längere als im § 4 Abs. 2 und 3 Schulzeitgesetz vorgesehene Pausen sind zu halten, wenn dies nach einzelnen Unterrichtsstunden aus sportmedizinischen Gründen erforderlich ist.
-Version since 1980-10-01
+Version since 1980-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12120691)
 
 ## § 5a Verordnung über die Schulzeit an Bundessportakademien
 **Schlussbestimmung**
 § 5a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192104)
 
 ## § 6 Verordnung über die Schulzeit an Bundessportakademien
 § 6. (1) Diese Verordnung tritt mit 1. Oktober 1980 in Kraft.
@@ -42,7 +42,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 - 2. § 3 mit 1. Jänner 1996.
 (3) § 2 Abs. 2 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 327/2006 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (4) Der Titel, § 1 und § 5a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192103)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 82/1998. [in force today (official)](htt
 
 ## Art. 1 Auslandsunterhaltsgesetz – Kanadische Provinzen
 Die Gegenseitigkeit mit der kanadischen Provinz Northwest Territories ist im vollen Umfang (auch hinsichtlich der Vollstreckung vollstreckbarer gerichtlicher Entscheidungen und sonstiger vollstreckbarer Schuldtitel) verbürgt.
-Version since 1998-03-14
+Version since 1998-03-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040087)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,12 +13,12 @@ Ordinance, first published BGBl. Nr. 279/1995. [in force today (official)](https
 - 4. im Inland nur Umsätze, die unter eine Sonderregelung gemäß § 25a, Art. 25a, § 25b UStG 1994 oder eine Regelung gemäß Art. 358 bis 369k der Richtlinie 2006/112/EG in einem anderen Mitgliedstaat fallen,
 ausgeführt hat.
 (2) Abs. 1 gilt nicht für Vorsteuerbeträge, die anderen als den in Abs. 1 bezeichneten Umsätzen im Inland zuzurechnen sind.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228967)
 
 ## Art. 1 § 2 Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Erstattungszeitraum**
 § 2. Erstattungszeitraum ist nach der Wahl des Unternehmers ein Zeitraum von mindestens drei Monaten bis zu höchstens einem Kalenderjahr. Der Erstattungszeitraum kann weniger als drei Monate umfassen, wenn es sich um den restlichen Zeitraum des Kalenderjahres handelt. In dem Antrag für diesen Zeitraum können auch abziehbare Vorsteuerbeträge aufgenommen werden, die in vorangegangene Erstattungszeiträume des betreffenden Kalenderjahres fallen.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054431)
 
 ## Art. 1 § 3 Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Erstattungsverfahren für im übrigen Gemeinschaftsgebiet ansässige Unternehmer**
@@ -35,20 +35,20 @@ Werden weitere zusätzliche Informationen angefordert, so besteht der Anspruch a
 (9) Die Höhe der Säumnisabgeltung beträgt für den nicht zeitgerecht erstatteten Abgabenbetrag 2%. Eine zweite Säumnisabgeltung ist festzusetzen, soweit der Abgabenbetrag nicht spätestens drei Monate nach dem Ende der Fristen in Abs. 5 und Abs. 6 erstattet wird. Eine dritte Säumnisabgeltung ist festzusetzen, soweit der Abgabenbetrag nicht spätestens drei Monate nach dem Eintritt der Verpflichtung zur zweiten Säumnisabgeltung erstattet wird. Die zweite und die dritte Säumnisabgeltung betragen jeweils 1% des zum maßgebenden Stichtag nicht erstatteten Abgabenbetrages.
 (10) Ein Anspruch auf Säumnisabgeltung besteht nicht, wenn der Unternehmer seiner Mitwirkungspflicht nicht innerhalb einer Frist von einem Monat nach Zugang einer entsprechenden Aufforderung der Abgabenbehörde nachkommt.
 (11) Eine Säumnisabgeltung, die den Betrag von 50 Euro nicht erreicht, ist nicht festzusetzen.
-Version since 2021-01-15 (BGBl. II Nr. 16/2021)
+Version since 2021-01-15 (BGBl. II Nr. 16/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230168)
 
 ## Art. 1 § 3a Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Erstattungsverfahren für nicht im Gemeinschaftsgebiet ansässige Unternehmer**
 § 3a. (1) Der nicht im Gemeinschaftsgebiet ansässige Unternehmer hat die Erstattung mittels amtlich vorgeschriebenem Vordruck beim Finanzamt Österreich zu beantragen. Der Antrag ist binnen sechs Monaten nach Ablauf des Kalenderjahres zu stellen, in dem der Erstattungsanspruch entstanden ist. In dem Antrag hat der Unternehmer den zu erstattenden Betrag selbst zu berechnen. Dem Erstattungsantrag sind die Rechnungen und die Belege über die entrichtete Einfuhrumsatzsteuer im Original beizufügen.
 (2) Der zu erstattende Betrag muss mindestens 400 Euro betragen. Das gilt nicht, wenn der Erstattungszeitraum das Kalenderjahr oder der letzte Zeitraum eines Kalenderjahres ist. Für diese Erstattungszeiträume muss der zu erstattende Betrag mindestens 50 Euro betragen. Von der Erstattung ausgeschlossen sind die Vorsteuerbeträge, die auf den Bezug von Kraftstoffen entfallen, sofern dem nicht Art. 41 Abs. 1 des Zusatzprotokolls vom 23. November 1970 zum Assoziierungsabkommen EWG-Türkei vom 12. September 1963 (ABl. Nr. L 293 vom 29.12.1972 S. 4) entgegensteht.
 (3) Der Unternehmer muss dem Finanzamt Österreich in den Fällen des § 1 Abs. 1 Z 1 durch behördliche Bescheinigung des Staates, in dem er ansässig ist, nachweisen, dass er als Unternehmer unter einer Steuernummer eingetragen ist.
-Version since 2026-11-25 (BGBl. II Nr. 330/2026)
+Version since 2026-11-25 (BGBl. II Nr. 330/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40282010)
 
 ## Art. 1 § 4 Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Berücksichtigung von Vorsteuerbeträgen, Belegnachweis**
 § 4. (1) Ist bei den in § 1 Abs. 1 genannten Unternehmern die Besteuerung nach den §§ 20 und 21 Abs. 1 bis 5 UStG 1994 durchzuführen, so sind hiebei die Vorsteuerbeträge nicht zu berücksichtigen, die nach § 1 Abs. 1 erstattet worden sind.
 (2) Die abziehbaren Vorsteuerbeträge sind in den Fällen des Abs. 1 durch Vorlage der Rechnungen und zollamtlichen Belege (Einfuhrumsatzsteuer) im Original nachzuweisen.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12054433)
 
 ## Art. 2 Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Artikel II**
@@ -61,7 +61,7 @@ Version since 1995-01-01
 (7) Art. I § 1 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 579/2020 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2021 fallen. Art. I § 3a Abs. 1 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
 (8) Art. I § 3 Abs. 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 16/2021 ist erstmals auf Vorsteuerbeträge anzuwenden, die in das Kalenderjahr 2021 fallen.
 (9) § 3a Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 16/2021 ist erstmals auf Vorsteuerbeträge anzuwenden, die auf den Bezug von Kraftstoffen nach dem 14. Jänner 2021 entfallen.
-Version since 2021-01-15 (BGBl. II Nr. 16/2021)
+Version since 2021-01-15 (BGBl. II Nr. 16/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230170)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

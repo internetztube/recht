@@ -48,14 +48,14 @@ Gemeinden Bocksdorf, Heugraben, Rohr im Burgenland, Neustift bei Güssing und K�
 Kehrgebiet 14
 Bereich:
 Gemeinde Mühlgraben, Gemeinde Jennersdorf mit den Ortsteilen Jennersdorf, Grieselstein, Henndorf und Rax, Gemeinde Neuhaus am Klausenbach mit den Ortsteilen Neuhaus am Klausenbach, Bonisdorf, Kalch und Krottendorf bei Neuhaus am Klausenbach, Gemeinde Sankt Martin an der Raab mit den Ortsteilen Sankt Martin an der Raab, Doiber, Gritsch, Neumarkt an der Raab, Oberdrosen und Welten, Gemeinde Minihof-Liebau mit den Ortsteilen Minihof-Liebau, Tauka und Windisch-Minihof, Gemeinde Mogersdorf mit den Ortsteilen Mogersdorf, Deutsch Minihof und Wallendorf und Gemeinde Weichselbaum mit den Ortsteilen Weichselbaum (Maria Bild), Krobotek und Rosendorf.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004035)
 
 ## § 2 KEHRGEBIETSEINTEILUNG
 **§ 2**
 **Schlußbestimmungen**
 (1) Die Verordnung tritt mit 1. Jänner 1992 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1991 tritt die Verordnung des Landeshauptmannes von Burgenland vom 15. April 1964, LGBl. Nr. 15 in der Fassung LGBl. Nr. 15/1967, außer Kraft.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004036)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

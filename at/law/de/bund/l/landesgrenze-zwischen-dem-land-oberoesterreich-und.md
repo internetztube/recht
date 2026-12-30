@@ -4,6 +4,8 @@ short: "Landesgrenze zwischen dem Land Oberösterreich und dem Land Salzburg im 
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 335/1971"
 source_id: "10000497"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000497"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

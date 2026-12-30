@@ -4,12 +4,12 @@ Ordinance, first published BGBl. II Nr. 384/2014. [in force today (official)](ht
 
 ## § 1 ADGMV 2015
 § 1. Die Grenzmenge der Stoffe nach § 22a Abs. 7 des Anti-Doping-Bundesgesetzes 2007, BGBl. I Nr. 30/2007, ist die in der Anlage bestimmte Menge.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167435)
 
 ## § 2 ADGMV 2015
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2015 in Kraft.
 (2) Die Anti-Doping-Grenzmengenverordnung 2010, BGBl. II Nr. 361/2010, tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167436)
 
 ## Anl. 1 ADGMV 2015
 **Anlage**
@@ -128,7 +128,7 @@ Bei Stoffen, die als Ester vorliegen, erfolgt eine Umrechnung auf die freie Verb
 | Trimetazidin | 1.100 mg |
 | PPAR-delta-Agonisten | 75 mg |
 | AMPK-Axen-Agonisten | 7.000 mg |
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40167437)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

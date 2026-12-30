@@ -5,11 +5,11 @@ Ordinance, first published BGBl. II Nr. 239/2012. [in force today (official)](ht
 ## § 1 MitV
 **Allgemeines**
 § 1. Ziel dieser Verordnung ist die transparente Mitteilung an Teilnehmer über bevorstehende einseitige nicht ausschließlich begünstigende Änderungen der Vertragsbedingungen durch Betreiber von Telekommunikationsdiensten nach § 25 Abs. 3 TKG 2003.
-Version since 2012-08-01
+Version since 2012-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140795)
 
 ## § 2 MitV
 § 2. Der Betreiber hat den Teilnehmer so zu informieren, dass der Teilnehmer leicht konkrete Kenntnis über den Inhalt und die Auswirkungen der Änderungen auf das betroffene Vertragsverhältnis erlangen kann.
-Version since 2012-08-01
+Version since 2012-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140796)
 
 ## § 3 MitV
 **Detaillierungsgrad der Mitteilung**
@@ -21,7 +21,7 @@ Version since 2012-08-01
 - 4. Einführung von neuen Entgelten und
 - 5. Datenübertragungsgeschwindigkeit und im ausschließlichen Einflussbereich des Anbieters von Internetzugangsdiensten liegende Parameter, die Auswirkungen auf die Datenübertragungsgeschwindigkeit haben.
 (3) Anzugeben ist, ob es sich um einmalige, regelmäßige oder variable Entgelte handelt. Bei regelmäßigen Entgelten ist anzugeben, in welchen Abständen das Entgelt verrechnet wird.
-Version since 2019-12-01 (BGBl. II Nr. 296/2019)
+Version since 2019-12-01 (BGBl. II Nr. 296/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218371)
 
 ## § 4 MitV
 **Inhalt der Mitteilung**
@@ -31,7 +31,7 @@ Version since 2019-12-01 (BGBl. II Nr. 296/2019)
 (4) Der Wortlaut des § 4 Abs. 1 und 3 ist mit dem geplanten In-Kraft-Tretensdatum der Änderungen sowie dem betroffenen Vertragsverhältnis bzw. den betroffenen Vertragsverhältnissen, falls mehrere Vertragsverhältnisse von identischen Änderungen betroffen sind, zu ergänzen. Zusätzlich sind Informationen zur Form der Kündigung samt den zur Ausübung der Kündigung notwendigen Kontaktmöglichkeiten in die Mitteilung, außerhalb des Rahmens nach § 5 Abs. 2 Z 2, aufzunehmen.
 (5) Für Mitteilungen per SMS ist abweichend von Abs. 3 der in § 5 Abs. 3 dargestellte Text zu verwenden.
 (6) Für nicht ausschließlich begünstigende Änderungen, die nach § 25 Abs. 3 TKG 2003 den Teilnehmer nicht zur kostenlosen Kündigung berechtigen, ist abweichend von Abs. 3 der in § 5 Abs. 4 dargestellte Text zu verwenden. Im Text nach § 5 Abs. 4 sind die Entscheidung der Behörde oder die Änderung der Rechtslage, die die Änderungen zwingend und unmittelbar erforderlich macht, durch den Betreiber zu bezeichnen.
-Version since 2019-12-01 (BGBl. II Nr. 296/2019)
+Version since 2019-12-01 (BGBl. II Nr. 296/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218372)
 
 ## § 5 MitV
 **Form der Mitteilung**
@@ -49,7 +49,7 @@ Version since 2019-12-01 (BGBl. II Nr. 296/2019)
 „Sie können bis zum [Nennung des In-Kraft-Tretensdatums] kündigen und sich Ihr Guthaben kostenlos auszahlen lassen. Die Kündigung muss uns bis zum oben genannten Datum zugegangen sein und wird mit Einlangen bei uns unverzüglich wirksam. Abweichend können Sie ein Wunschdatum (spätestens der [Nennung des In-Kraft-Tretensdatums]) in Ihrer Kündigung angeben. Bitte beachten Sie die Fristen für eine allfällige Rufnummernmitnahme.“.
 (4) In all jenen Fällen, in denen nach § 25 Abs. 3 TKG 2003 kein kostenloses Kündigungsrecht einzuräumen ist, obwohl eine nicht ausschließlich begünstigende Änderung vorgenommen wird, ist abweichend von § 4 Abs. 3 folgender Abschlusstext zu verwenden:
 „Die Änderungen der Vertragsbedingungen werden infolge einer Entscheidung der Behörde [Bezeichnung der Entscheidung der Behörde] oder auf Grund der Änderung der Rechtslage [Bezeichnung der Änderung der Rechtslage] zwingend und unmittelbar erforderlich. Nach § 25 Abs. 3 TKG 2003 berechtigt diese Änderung Sie daher nicht zur kostenlosen Kündigung des Vertrages.“.
-Version since 2019-12-01 (BGBl. II Nr. 296/2019)
+Version since 2019-12-01 (BGBl. II Nr. 296/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218373)
 
 ## § 6 MitV
 **In-Kraft-Treten**
@@ -57,7 +57,7 @@ Version since 2019-12-01 (BGBl. II Nr. 296/2019)
 (2) § 5 Abs. 1a und Abs. 1c und Abs. 3 in der Fassung BGBl. II Nr. 173/2016 treten mit Ablauf des Tages der Kundmachung im BGBl. in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
 (3) § 4 Abs. 3 und Abs. 5 sowie § 5 Abs. 1b in der Fassung BGBl. II Nr. 173/2016 treten mit 1. September 2016 in Kraft und gelten für alle Mitteilungen, die ab diesem Zeitpunkt beim Teilnehmer zugehen.
 (4) § 3 Abs. 2 Z 3 bis Z 5, § 4 Abs. 4 bis 6 sowie § 5 Abs. 1c, 3 und 4 in der Fassung BGBl. II Nr. 296/2019 treten mit 1.12.2019 in Kraft und gelten für Mitteilungen, die ab diesem Zeitpunkt dem Teilnehmer zugehen.
-Version since 2019-10-10 (BGBl. II Nr. 296/2019)
+Version since 2019-10-10 (BGBl. II Nr. 296/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218374)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

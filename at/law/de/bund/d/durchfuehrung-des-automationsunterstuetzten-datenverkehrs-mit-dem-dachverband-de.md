@@ -4,6 +4,8 @@ short: "Durchführung des automationsunterstützten Datenverkehrs mit dem Dachve
 type: "verordnungen"
 first_published: "BGBl. Nr. 124/1995"
 source_id: "10008955"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008955"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

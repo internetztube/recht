@@ -11,7 +11,7 @@ Ordinance, first published BGBl. Nr. 89/1996. [in force today (official)](https:
   - a) Bleioxyd (PbO), Bariumoxyd (BaO), Kaliumoxyd (K2O) oder Zinkoxyd (ZnO) allein oder zusammen in Höhe von mindestens 10 vH enthält, eine Dichte von mindestens 2,45 hat und dessen auf den Natrium-D-Strahl bezogene Brechungszahl mindestens 1,520 beträgt oder
   - b) Bleioxyd (PbO), Bariumoxyd (BaO) oder Kaliumoxyd (K2O) allein oder zusammen in Höhe von mindestens 10 vH enthält, eine Dichte von mindestens 2,40 und eine Oberflächenhärte nach Vickers von 550 ± 20 hat.
 (3) Die im Abs. 2 genannten chemischen und physikalischen Eigenschaften sind nach den in der Anlage zu dieser Verordnung angeführten Methoden zu bestimmen.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038376)
 
 ## § 2 Kristallglaskennzeichnungsverordnung
 § 2. (1) Glaswaren der im § 1 Abs. 2 angeführten Glasarten, bei denen die Glasart gekennzeichnet ist, dürfen im Inland nur gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden, wenn
@@ -39,7 +39,7 @@ Version since 1996-02-24
 /Dokumente/Bundesnormen/NOR12038377/image002.jpg
 - 3. bei der Glasart gemäß § 1 Abs. 2 Z 3 die Bezeichnung „Kristallglas'' verwendet wird.
 (2) Für Glasarten, die nicht im § 1 Abs. 2 angeführt sind, dürfen die im Abs. 1 angeführten Bezeichnungen nicht verwendet werden.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038377)
 
 ## § 3 Kristallglaskennzeichnungsverordnung
 § 3. (1) Werden Glaswaren der im § 1 Abs. 2 angeführten Glasarten mit den im § 2 Abs. 1 angeführten Bezeichnungen gekennzeichnet, dürfen zusätzlich folgende Symbole zur Kennzeichnung verwendet werden:
@@ -47,17 +47,17 @@ Version since 1996-02-24
 - 2. für Kristallglas gemäß § 1 Abs. 2 Z 3 lit. a ein quadratisches silberfarbenes Symbol mit einer Seitenlänge von mindestens 1 cm;
 - 3. für Kristallglas gemäß § 1 Abs. 2 Z 3 lit. b ein gleichseitiges silberfarbenes Dreieck mit einer Seitenlänge von mindestens 1 cm.
 (2) Die Symbole und die Bezeichnungen gemäß § 2 Abs. 1 dürfen auf demselben Etikett angebracht werden.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038378)
 
 ## § 4 Kristallglaskennzeichnungsverordnung
 § 4. Wird bei der Kennzeichnung von Glaswaren eine Marke, eine Firmenbezeichnung oder eine andere Aufschrift verwendet, die eine der Bezeichnungen gemäß § 2 Abs. 1 oder eine ähnliche Bezeichnung als Ganzes, als Eigenschaftswort oder als Wortstamm enthält, hat unmittelbar vor dieser Aufschrift gut sichtbar, deutlich lesbar und unverwischbar folgendes aufzuscheinen:
 - 1. bei Glaswaren der im § 1 Abs. 2 angeführten Glasarten die hiefür gemäß § 2 Abs. 1 vorgesehene Bezeichnung;
 - 2. bei anderen Glaswaren die genaue Angabe ihrer Zusammensetzung.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038379)
 
 ## § 5 Kristallglaskennzeichnungsverordnung
 § 5. Diese Verordnung ist auf Glaswaren, die zur Ausfuhr aus der Europäischen Gemeinschaft bestimmt sind, nicht anzuwenden.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038380)
 
 ## Anl. 1 Kristallglaskennzeichnungsverordnung
 **Anlage**
@@ -93,7 +93,7 @@ Methode auf der hydrostatischen Waage mit einer Genauigkeit von ± 0,01. Eine Pr
 Der Brechungsindex wird am Refractometer mit einer Genauigkeit von ± 0,001 ermittelt.
 - 2.3. Mikrohärte
 Die Vickers'sche Härte ist gemäß der Norm ASTM E 92-65 (Änderung 1965) zu messen, aber unter Annahme einer Last von 50 g und der Ermittlung des Durchschnitts aus 15 Bestimmungen.
-Version since 1996-02-24
+Version since 1996-02-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038381)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

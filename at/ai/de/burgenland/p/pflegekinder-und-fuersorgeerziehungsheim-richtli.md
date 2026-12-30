@@ -10,19 +10,19 @@ State law, first published LGBl. Nr. 10/1964. [in force today (official)](https:
 (1) Heime für Pflegekinder (Pflegekinderheime) im Sinne des § 18 des Gesetzes vom 16. November 1957 (Bgld. JWG.), LGBl. 2/1958, sind Einrichtungen, die dazu bestimmt sind, über mehr als zehn Minderjährige bis zum vollendeten 16. Lebensjahr die Sorge um deren Bedürfnisse, die das leibliche Wohl sowie die geistige, seelische und sittliche Entwicklung betreffen, tatsächlich auszuüben (Pflege).
 (2) Die Vorschriften dieser Verordnung finden auf Kinderheime dann keine Anwendung, wenn und insolange diese der Aufsicht der Schulbehörde unterliegen.
 (3) Einrichtungen, die Pflege im Sinne des Abs. 1 nicht voll gewährleisten, so insbesondere Krippen, Krabbelstuben, Kindergärten, Horte, Bewahranstalten u.a.m., unterliegen nicht den Vorschriften dieser Verordnung.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000777)
 
 ## § 2 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 2**
 **Fürsorgeerziehungsheime**
 Fürsorgeerziehungsheime sind Einrichtungen, die zur Aufnahme von unter Fürsorgeerziehung stehenden Minderjährigen bestimmt sind.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000778)
 
 ## § 3 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 3**
 **Anwendbarkeit einzelner Bestimmungen**
 Auf Pflegekinder- und Fürsorgeerziehungsheime im Sinne der §§ 1 und 2 dieser Verordnung die von öffentlichrechtlichen Körperschaften errichtet und betrieben werden, finden die Bestimmungen der Abschnitte III und IV und die Bestimmungen des § 16 dieser Verordnung keine Anwendung. Im übrigen sind die Bestimmungen des Abschnittes II auf diese Heime sinngemäß anzuwenden.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000779)
 
 ## § 4 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **Abschnitt II.**
@@ -31,13 +31,13 @@ Version since 1964-04-10
 **Lage der Heime**
 (1) Ein Heim soll nur an Orten errichtet werden, an denen es nicht oder doch nur in geringem Maße der Einwirkung von Abgasen oder störender Geräuschentwicklung industrieller und anderer Erwerbsbetriebe oder des Verkehrs ausgesetzt ist. Es soll auch nicht in unmittelbarer Nähe von Heil-, Pflege- oder Krankenanstalten, Heilstätten, Volksbelustigungsorten, Friedhöfen und Tierhaltungen oder an Hauptverkehrsstraßen liegen.
 (2) Jedes Heim muß über eine Anlage verfügen, die den Kindern Gelegenheit zu Spiel, sportlicher Betätigung und Aufenthalt im Freien bietet. Diese Anlage muß tunlichst dem Heim angeschlossen sein oder vom Heim aus leicht erreicht werden können.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000780)
 
 ## § 5 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 5**
 **Raumordnung der Heime**
 Gebäude und Räumlichkeiten müssen den einschlägigen baubehördlichen Bestimmungen entsprechen. Die Räume sind mit den entsprechenden Einrichtungsgegenständen zu versehen und nach den Geschlechtern zu trennen.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000781)
 
 ## § 6 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 6**
@@ -46,7 +46,7 @@ Version since 1964-04-10
 (2) Die Aufenthaltsräume müssen so gestaltet sein, daß sowohl für Arbeit als auch für Spiel genügend Luft, Belichtung und Bewegungsfreiheit gegeben ist. Die lichte Fensterfläche muß ein Sechstel der dazugehörigen Fußbodenfläche betragen. Ein Drittel der Fensterfläche ist zum Lüften einzurichten, womöglich als Kipp- oder Schwingfenster.
 (3) Für ausreichende Beheizung der Schlaf und Aufenthaltsräume ist vorzusorgen; die Schlaf- und Aufenthaltsräume sollen einen fußwarmen, leicht reinzuhaltenden Fußboden besitzen. Bei Öfen und Heizkörpern ist eine Schutzvorrichtung anzubringen.
 (4) In Säuglingsheimen müssen die Aufenthalts- und Schlafräume überdies mit waschbaren Wänden und Hohlkehlen sowie mit leicht waschbarem Fußboden ausgestattet sein.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000782)
 
 ## § 7 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 7**
@@ -54,25 +54,25 @@ Version since 1964-04-10
 (1) In Heimen, in denen die Unterbringung der Garderobe in eigens dazu bestimmten Räumen nicht möglich ist, müssen Kleiderablagen vorgesehen sein. Für jedes Kind hat ein Kasten zur Verfügung zu stehen. Hinreichende Beleuchtung und Belüftung muß gewährleistet sein. Die Wände der Garderoben und Kleiderablagen sind waschbar oder so herzustellen, daß eine Verschmutzung der Kleider wirksam verhindert wird.
 (2) Für das Erziehungspersonal sind Einzelzimmer mit fließendem Kalt- und Warmwasser vorzusehen.
 (3) Für Besuche der Angehörigen ist ein hiefür geeigneter Raum vorzusehen.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000783)
 
 ## § 8 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 8**
 **Wasserversorgung**
 Für jedes Heim muß vollkommen einwandfreies Wasser in ausreichendem Maße zur Verfügung stehen. Soferne das Heim nicht an eine öffentliche Trinkwasserversorgungsanlage angeschlossen ist, hat die Heimleitung jährlich einen von einer staatlichen Untersuchungsanstalt erstellten chemischen und bakteriologischen Wasseruntersuchungsbefund unaufgefordert dur zuständigen Verwaltungsbehörde vorzulegen.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000784)
 
 ## § 9 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 9**
 **Abwässerbeseitigung**
 Die Abwässerbeseitigungsanlagen müssen den baulichen und hygienischen Anforderungen entsprechen und es dürfen durch die Beseitigung der Abwässer keine bestehenden Trinkwasserversorgungsanlagen gefährdet werden. Hinsichtlich der Abwässerbeseitigungsanlagen muß, je nach Lage des Falles, ein baubehördlicher oder ein wasserrechtlicher Bewilligungsbescheid vorliegen, soferne die Beseitigung der Abwässer nicht durch Anschluß an eine wasserrechtlich genehmigte Kanalisationsanlage erfolgt.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000785)
 
 ## § 10 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 10**
 **Sanitäre Anlagen**
 Jedes Heim muß mit der erforderlichen Anzahl sanitärer Einrichtungen versehen sein. Es sind grundsätzlich nur Wasserklosette - für Knaben und Mädchen getrennt - vorzusehen, wobei auf je 12 Kinder ein WC, zu entfallen hat. Die Zugänge von den Schlafräumen zu den Klosettanlagen sind mit einer Nachtbeleuchtung zu versehen. Die Wände der sanitären Anlagen und unmittelbar dort, wo Waschbecken montiert werden, sind bis in eine Höhe von 1,50 m, im Badezimmer bis 1,80 m, fugenlos und leicht waschbar herzustellen, womöglich zu verfliesen. Der Fußboden in den genannten Räumen hat den gleichen Anforderungen zu entsprechen (Fliesen- oder Terrazzoboden). Vor den WC`s und Pissoirs sind, nach Geschlechtern getrennt, Vorräume anzuordnen, in denen ein Handwaschbecken zu montieren ist. Der Vorraum muß als Geruchsschleuse ausgebildet sein und muß belüftbar eingerichtet werden.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000786)
 
 ## § 11 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 11**
@@ -80,20 +80,20 @@ Version since 1964-04-10
 (1) Jedes Heim muß zur Aufnahme erkrankter Kinder bestimmte und geeignete Räume besitzen. Nach Möglichkeit ist ein Isolierzimmer für Infektionskranke vorzusehen. Die Krankenzimmer sind nach Geschlechtern zu trennen und müssen von den Schlaf- und Aufenthaltsräumen abgesondert sein. Sie müssen mit einer eigenen Wasch- und Badegelegenheit und mit eigenem Klosett versehen sein.
 (2) Die Krankenräume sollen mit waschbaren Wänden und Hohlkehlen sowie mit leicht waschbaren Fußböden ausgestattet sein.
 (3) Die für die erste Hilfeleistung notwendigen Behelfe sind stets bereit zu halten und ebenso wie die zur Verabreichung bereitstehender Medikamente derart zu verwahren, daß sie Unbefugten nicht zugänglich sind.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000787)
 
 ## § 12 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 12**
 **Küche und Lebensmittelvorratsräume**
 In der Küche, in Lebensmittelvorrats-, Kühl- und Abwaschräumen müssen die Wände auf eine Höhe von mindestens 1,60 m mit einem waschbaren Belag versehen sein. Der Fußboden muß für Ungeziefer jeder Art undurchdringbar und leicht waschbar sein.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000788)
 
 ## § 13 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 13**
 **Feuerschutz**
 (1) In jedem Stockwerk ist eine entsprechende Anzahl von Feuerschutzgeräten anzubringen, die stets in gebrauchsfertigem Zustand zu halten sind.
 (2) Die Heimleitung hat alle Vorkehrungen zu treffen, daß das Heim bei Feuersgefahr in kürzester Zeit geräumt werden kann.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000789)
 
 ## § 14 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 14**
@@ -101,7 +101,7 @@ Version since 1964-04-10
 (1) Die Bezeichnung des Heimes muß mit seinem Zweck übereinstimmen. Das Heim darf nur die im Bewilligungsbescheid genannte Bezeichnung führen, aus der der private Charakter des Heimes ersichtlich sein muß. Jede Änderung der Bezeichnung bedarf einer neuerlichen Genehmigung.
 (2) Säuglingsheime dürfen nicht gleichzeitig anderen Heimzwecken gewidmet werden. Die Verbindung eines Säuglingsheimes mit einem Kleinkinderheim ist jedoch zulässig.
 (3) Überhaupt ist die Verwendung des Heimes zu anderen als den der Widmung entsprechenden Zwecken unstatthaft. Es ist darum auch betriebsfremden Personen (Privatparteien) das Wohnen innerhalb des Heimbereiches nicht zu gestatten.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000790)
 
 ## § 15 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 15**
@@ -112,7 +112,7 @@ Version since 1964-04-10
 (4) Jeder Sterbefall, jede Erkrankung an einer anzeigepflichtigen Krankheit im Sinne des Epidemiegesetzes wie auch jeder Verdacht einer solchen Erkrankung ist der örtlich zuständigen Bezirksverwaltungsbehörde (Gesundheitsabteilung) unter Angabe des Namens und des Alters des Betroffenen und allenfalls auch der Krankheitsbezeichnung anzuzeigen. Bei Auftreten einer anzeigepflichtigen Krankheit oder des Verdachtes einer solchen, sind die vom zuständigen Amtsarzt, in dessen Auftrag oder vom Gemeindearzt im Sinne des Burgenländischen Gemeindesanitätsgesetzes 1955 (LGBl. 17) getroffenen Anordnungen genauestens zu befolgen.
 (5) Für eine entsprechende Pflege erkrankter, im Krankenzimmer untergebrachter Kinder, deren Beaufsichtigung und für einen ihrem Zustande angemessene Beschäftigung ist Sorge zu tragen.
 (6) Bei Tierhaltung im Bereiche des Heimes ist zu gewährleisten, daß eine Gefährdung von Menschen durch Krankheitsübertragung nicht stattfinden kann.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000791)
 
 ## § 16 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 16**
@@ -123,7 +123,7 @@ Version since 1964-04-10
 (4) Als Leiter eines Heimes darf nur bestellt werden, wer den Voraussetzungen nach Abs. 1 und 2 genügt und eine mehrjährige Praxis nach Abschluß einer Berufsausbildung im Sinne des Abs. 2 aufzuweisen hat.
 (5) Im Heim dürfen nur Personen beschäftigt werden, deren körperliche Eignung amtsärztlich festgestellt wurde. Die amtsärztliche Untersuchung hat in jedem Fall im Umfange des § 4 des Bazillenausscheidergesetzes (BGBl. Nr. 153/1945) zu erfolgen. Soweit nicht Wiederholungsuntersuchungen schon nach dem Bazillenausscheidergesetz und den hiezu ergangenen Verordnungen vorgeschrieben sind, sind die amtsärztlichen Untersuchungen im Umfange des § 4 leg. cit. in Zeitabständen von je 12 Monaten zu wiederholen.
 (6) Bei dem Erziehungs- und Hauspersonal übernimmt der Heimleiter die Überprüfung der Personaldokumente und trägt für das Zutreffen der Bedingungen die Verantwortung.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000792)
 
 ## § 17 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 17**
@@ -132,13 +132,13 @@ Version since 1964-04-10
 (2) Um eine einwandreie und pädagogische Betreuung zu gewährleisten, dürfen die einzelnen Gruppen nicht mehr als zwanzig, höchstens aber 25 Kinder umfassen.Falls es sich jedoch um behinderte Kinder handelt, müssen die Gruppen entsprechend kleiner sein.
 Die dem Heim anvertrauten Kinder sind nach sittlichen Grundsätzen und allgemein anerkannten pädagogischen Erkenntnissen zu Ordnung, Rechtlichkeit und sozialem Denken zu erziehen und pfleglich zu betreuen.
 (3) Körperliche Züchtigung oder entehrende Strafen sind verboten.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000793)
 
 ## § 18 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 18**
 **Abweichende Vorschriften für besondere Einzelfälle**
 Die Landesregierung kann unter steter Bedachtnahme auf das Wohl der Pflegekinder von den Bestimmungen dieses Abschnittes abweichend an Heime strengere Anforderungen stellen oder von einzelnen Erfordernissen dieses Abschnittes Nachricht erteilen, wenn sich dies zur Erreichung des Heimzweckes im Hinblick auf die Besonderheit des Einzelfalles als notwendig erweist.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000794)
 
 ## § 19 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **Abschnitt III**
@@ -146,7 +146,7 @@ Version since 1964-04-10
 **§ 19**
 (1) Die Bestimmungen des Abschnittes II gelten sinngemäß auch für Fürsorgeerziehungsheime.
 (2) Sind Fürsorgeerziehungsheime auch zur Aufnahme von Minderjährigen über 14 Jahren bestimmt, muß den Minderjährigen die Möglichkeit einer Berufsausbildung geboten werden.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000795)
 
 ## § 20 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **Abschnitt IV**
@@ -169,14 +169,14 @@ Version since 1964-04-10
 - d) die für das Heim verbindliche Heimordnung.
 (5) Die Bewilligung zur Errichtung des Heimes darf nur erteilt werden, wenn die Erfüllung der Voraussetzungen nach Abschnit II und III und auf Grund des § 18 dieser Verordnung etwa geforderten besonderen Voraussetzungen gesichert erscheint.
 (6) Die Bewilligung zum Betriebe eines Heimes darf nur nach durchgeführtem Lokalaugenschein und nur dann erteilt werden, wenn die Bedingungen der Errichtungsbewilligung (Abs. 5) erfüllt sind.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000796)
 
 ## § 21 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 21**
 **Vorläufige Bewilligung**
 (1) In Bescheiden, mit denen eine vorläufige Bewilligung erteilt, wird, sind die Maßnahmen genau zu bezeichnen, die innerhalb der festzusetzenden Frist durchzuführen sind.
 (2) Soll für dasselbe Heim nach Ablauf der vorläufigen Bewilligung aus wichtigen Gründen eine weitere vorläufige Bewilligung erteilt werden, ist die einzuräumende Frist so zu bemessen, daß die zusammengerechneten Fristen aus allen für dasselbe Heim erteilten vorläufigen Bewilligungen den Zeitraum von drei Jahren nicht übersteigen.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000797)
 
 ## § 22 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 22**
@@ -184,7 +184,7 @@ Version since 1964-04-10
 (1) Die Anerkennung eines Heimes der freien Jugendwohlfahrtspflege als Fürsorgeerziehungsheim setzt voraus, daß es den Bestimmungen der Abschnitte II und III nach Maßgabe der nach § 16 dieser Verordnung an das Heim zu stellenden besonderen Anforderungen oder Erleichterungen entspricht und dies im Wege eines Lokalaugenscheines festgestellt wird.
 (2) Bei der Bewerbung um die Anerkennung als Fürsorgeerziehungsheim ist im Sinne des § 20 dieser Verordnung ein Antrag beim Amte der Landesregierung einzubringen, der die im § 20 Abs. 3 bezeichneten Angaben und Nachweise enthalten muß, soferne das Heim nicht schon eine Bewilligung gemäß § 20 Abs. 6 dieser Verordnung besitzt.
 Der Antrag hat auch Angaben darüber zu enthalten, in welcher Weise für die Berufsausbildung der Minderjährigen Vorsorge getroffen ist.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000798)
 
 ## § 23 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 23**
@@ -195,14 +195,14 @@ Von dem für die Führung eines Heimes jeweils Verantwortlichen sind der Landesr
 - c) jede Änderung der Bezeichnung des Heimes und der Heimordnung;
 - d) jeder Wechsel in der Person des verantwortlichen Leiters des Heimes unter Angabe seiner fachlichen Ausbildung und Praxis;
 - e) jede Schließung des Heimes auf eine vier Wochen übersteigende Dauer; es sei denn, die vorübergehende Schließung erfolgt auf Grund sanitätspolizeilicher Vorschriften.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000799)
 
 ## § 24 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **§ 24**
 **Aufsicht**
 (1) In Ausübung des Aufsichtsrechtes haben sich die Organe der Landesregierung mindestens einmal jährlich zu überzeugen, ob die der seinerzeitigen Bewilligung oder Anerkennung zugrundegelegten Tatsachen noch fortbestehen und sonst keine Umstände eingetreten sind, die eine Gefährdung der dem Heim zur Pflege anvertrauten Minderjährigen besorgen lassen.
 (2) Werden anläßlich der Aufsichtsausübung Mängel festgestellt, die für die Minderjährigen Gefahren in sich schließen, kann dem verantwortlichen Leiter des Heimes eine angemessene Frist zu deren Behebung gesetzt werden. Sind nach Ablauf der Frist die festgestellten Mängel nicht behoben, ohne daß hiefür wichtige Gründe vorliegen, ist die erteilte Bewilligung oder Anerkennung zu widerrufen.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000800)
 
 ## § 25 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **Abschnitt V**
@@ -210,7 +210,7 @@ Version since 1964-04-10
 **§ 25**
 (1) Die verantwortlichen Leiter von Heimen, die im Zeitpunkt des Inkrafttretens dieser Verordnung bereits betrieben werden, haben innerhalb von drei Monaten nach Inrafttreten dieser Verordnung in sinngemäßer Anwendung der Vorschriften des § 20 den Antrag auf Bewilligung zum Betriebe eines Pflegekinderheimes einzubringen.
 (2) Die Bewilligung zum Betriebe eines Pflegekinderheimes darf nur erteilt werden, wenn nach durchgeführtem Lokalaugenschein das Vorhandensein der Voraussetzungen nach den Abschnitten II und III nach Maßgabe der an das Heim gemäß § 18 dieser Verordnung zu stellenden besonderen Anforderungen beziehungsweise Erleichterungen festgestellt wurde.
-Version since 1964-04-10
+Version since 1964-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000801)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

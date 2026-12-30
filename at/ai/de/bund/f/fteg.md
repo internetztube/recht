@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 133/2003. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fteg/1.md): Errichtung der Stiftung · Stiftungszweck und Aufgaben der Stiftung · Begünstigte · Stiftungsvermögen und Fördermittelaufbringung · Organe · Stiftungsvorstand · Aufgaben des Stiftungsvorstands · Zeichnung und Vertretung der Stiftung · Stiftungsrat · Organisatio …
-- [§ 14 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fteg/2.md): Verschwiegenheitsverpflichtung · Rechnungslegung · Gebühren- und Abgabenbefreiung · Auflösung der Stiftung · Andere Rechtsvorschriften · Sprachliche Gleichbehandlung · In-Kraft-Treten · Vollziehung
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fteg/1.md): Errichtung der Stiftung · Stiftungszweck und Aufgaben der Stiftung · Begünstigte · Stiftungsvermögen und Fördermittelaufbringung · Organe · Stiftungsvorstand · Aufgaben des Stiftungsvorstands · Zeichnung und Vertretung der Stiftung · Stiftungsrat · Organisatio …
+- [§ 13 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fteg/2.md): Verwaltung und interne Revision · Verschwiegenheitsverpflichtung · Rechnungslegung · Gebühren- und Abgabenbefreiung · Auflösung der Stiftung · Andere Rechtsvorschriften · Sprachliche Gleichbehandlung · In-Kraft-Treten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

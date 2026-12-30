@@ -12,7 +12,7 @@ Federal act, first published BGBl. I Nr. 63/2020. [in force today (official)](ht
 - 5. für alle im direkten Zusammenhang mit nach Z 2 entstandenen Kosten, wie Infrastrukturkosten sowie Recruiting- und Schulungskosten, im Zeitraum von März 2020 bis 30. Juni 2023 und
 - 6. für den administrativen Aufwand im Zusammenhang mit nach den Bestimmungen des § 5 und des § 5a Epidemiegesetz 1950 angeordneten und nach der Verordnung gemäß § 5a Epidemiegesetz 1950 durchzuführenden Testungen im Zeitraum von März 2020 bis 30. Juni 2023.
 (2) Die allgemeine Kostentragungsregelung der mittelbaren Bundesverwaltung (§ 2 FVG 1948 und § 1 Abs. 1 FAG 2017) und die Bestimmungen des Epidemiegesetzes 1950 bleiben unberührt.
-Version since 2023-01-01 (BGBl. I Nr. 206/2022)
+Version since 2023-01-01 (BGBl. I Nr. 206/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249173)
 
 ## § 1a COVID-19-Zweckzuschussgesetz
 **Sonderbestimmungen für bevölkerungsweite Testungen**
@@ -22,7 +22,7 @@ Version since 2023-01-01 (BGBl. I Nr. 206/2022)
 - 3. Die Kostentragung des Bundes umfasst nicht den Aufwand für räumliche Infrastruktur, die von den Ländern oder Gemeinden zur Durchführung von bevölkerungsweiten Testungen von Rechtsträgern in deren jeweiligem Eigentum angemietet werden; bei einer teilweisen Beteiligung des Landes bzw. der Gemeinde wird der Kostenersatz aliquot gekürzt.
 - 4. Kostenersätze an Gemeinden werden im Wege der Länder bei der Bundesministerin bzw. bei dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege der Länder ausbezahlt.
 - 5. Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
-Version since 2022-03-19 (BGBl. I Nr. 24/2022)
+Version since 2022-03-19 (BGBl. I Nr. 24/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242708)
 
 ## § 1b COVID-19-Zweckzuschussgesetz
 **Sonderbestimmungen für Impfstellen für bevölkerungsweite Impfaktionen gegen COVID19**
@@ -30,14 +30,14 @@ Version since 2022-03-19 (BGBl. I Nr. 24/2022)
 (2) Keinesfalls als Impfstellen im Sinn des Abs. 1 gelten im niedergelassenen Bereich tätige Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie selbständige Ambulatorien, soweit für die dort vorgenommenen Impfungen gegen COVID19 nach sozialversicherungsrechtlichen Bestimmungen ein Anspruch auf ein Honorar gegenüber den Krankenversicherungsträgern geltend gemacht werden kann.
 (3) Der Kostenersatz gemäß Abs. 1 umfasst die bis einschließlich 30. Juni 2023 tatsächlich angefallenen Kosten, erfolgt unter Anwendung der Bestimmungen des § 1a Z 2 bis 4 auf Impfstellen und umfasst auch die Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptberuflich tätige unterstützende Personen für ihren Einsatz bei Impfstellen gewährt werden. In den Richtlinien gemäß § 2 können auch Obergrenzen für die Stundensätze für das herangezogene ärztliche, medizinische und nichtmedizinische Personal vorgesehen werden.
 (4) Aufwandsentschädigungen, die von den Ländern und Gemeinden bis zum 31. März 2022 an nicht hauptberuflich tätige unterstützende Personen gewährt werden, sind im Ausmaß von bis zu 20 Euro je Stunde für medizinisch geschultes Personal und von bis zu 10 Euro je Stunde für sonstige unterstützende Personen von allen bundesgesetzlichen Abgaben befreit und gelten bis zur Höhe von 1 000,48 Euro im Kalendermonat nicht als Entgelt im Sinne des § 49 ASVG. Diese Aufwandsentschädigungen sind nicht auf die Ausgleichszulage und Leistungen der Mindestsicherung bzw. Sozialhilfe anzurechnen. Sie haben keine Auswirkungen auf die Kindeseigenschaft in der Pensionsversicherung. Die Bezieherinnen und Bezieher dieser Aufwandsentschädigungen sind in der gesetzlichen Unfallversicherung teilversichert.
-Version since 2023-01-01 (BGBl. I Nr. 206/2022)
+Version since 2023-01-01 (BGBl. I Nr. 206/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249174)
 
 ## § 1c COVID-19-Zweckzuschussgesetz
 **Aufwand für COVID19-Tests in öffentlichen Apotheken**
 § 1c. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den bis 31. März 2022 entstandenen Aufwand für die kostenlose Durchführung von Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV 2 (COVID19-Test) ersetzen.
 (2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlosen COVID19Tests von Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, einschließlich deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
-Version since 2021-11-01 (BGBl. I Nr. 187/2021)
+Version since 2021-11-01 (BGBl. I Nr. 187/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238268)
 
 ## § 1e COVID-19-Zweckzuschussgesetz
 **Mehraufwand der Rettungs und Krankentransportdienste**
@@ -46,7 +46,7 @@ Version since 2021-11-01 (BGBl. I Nr. 187/2021)
 - 2. der Mehraufwand aufgrund des Rettungs- und Krankentransports von an COVID19 erkrankten Personen, soweit nach sozialversicherungsrechtlichen Bestimmungen kein Anspruch auf einen Kostenersatz gegenüber den Krankenversicherungsträgern geltend gemacht werden kann, sowie
 - 3. der Mehraufwand für besondere Hygiene- und Desinfektionsmaßnahmen (einschließlich des dadurch erhöhten Personalaufwandes und der Verwendung von Schutzbekleidung), der aufgrund von COVID19 bei Rettungs- und Krankentransporten notwendig ist.
 (2) In den Richtlinien gemäß § 2 können auch Obergrenzen für den Ersatz einzelner Aufwendungen sowie pauschalierte Sätze pro Transport vorgesehen werden.
-Version since 2022-03-19 (BGBl. I Nr. 24/2022)
+Version since 2022-03-19 (BGBl. I Nr. 24/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242710)
 
 ## § 1f COVID-19-Zweckzuschussgesetz
 **Sonderbestimmungen für außerordentliche Zuwendungen**
@@ -65,7 +65,7 @@ gewährt werden und im Zeitraum von 1. Juni 2021 bis 31. Dezember 2021 ausgezahl
 Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Trägern betriebene Krankenanstalten, die gemäß § 16 des Bundesgesetzes über Krankenanstalten und Kuranstalten, BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020, gemeinnützig geführt werden
 (4) Der Kostenersatz ist betraglich mit durchschnittlich 500 Euro pro Bezieherin bzw. Bezieher einer außerordentlichen Zuwendung begrenzt. Die außerordentlichen Zuwendungen nach Abs. 2 sind bis zu einer Höhe von 2 500 Euro pro Bezieherin bzw. Bezieher von allen bundesgesetzlichen Abgaben befreit und gelten bis zu dieser Höhe nicht als Entgelt im Sinne des § 49 ASVG.
 (5) Kostenersätze an Gemeinden werden im Wege der Länder bei der Bundesministerin bzw. bei dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege der Länder ausbezahlt.
-Version since 2022-03-19 (BGBl. I Nr. 24/2022)
+Version since 2022-03-19 (BGBl. I Nr. 24/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242711)
 
 ## § 2 COVID-19-Zweckzuschussgesetz
 **Richtlinie**
@@ -75,12 +75,12 @@ Version since 2022-03-19 (BGBl. I Nr. 24/2022)
 - aus dem Jahr 2022 bis längstens 30. Juni 2023
 - aus dem Jahr 2023 bis längstens 31. Oktober 2023
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch die Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
-Version since 2022-12-30 (BGBl. I Nr. 206/2022)
+Version since 2022-12-30 (BGBl. I Nr. 206/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249175)
 
 ## § 3 COVID-19-Zweckzuschussgesetz
 **Vollziehung**
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut.
-Version since 2022-03-19 (BGBl. I Nr. 24/2022)
+Version since 2022-03-19 (BGBl. I Nr. 24/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242713)
 
 ## § 4 COVID-19-Zweckzuschussgesetz
 **Inkrafttreten**
@@ -109,7 +109,7 @@ Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptb
 (16) In der Fassung des Bundesgesetzes BGBI. I Nr. 206/2022 treten in Kraft
 - 1. § 1 Abs. 1 Z 2, 4, 5 und 6 sowie § 1b Abs. 3 mit Ablauf des 31. Dezember 2022,
 - 2. § 2 mit dem der Kundmachung folgenden Tag.
-Version since 2022-12-30 (BGBl. I Nr. 206/2022)
+Version since 2022-12-30 (BGBl. I Nr. 206/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249176)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

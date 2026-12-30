@@ -9,7 +9,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 0,0 (neu) an der B 171 Tiro
 Die neu herzustellende Anschlußstelle liegt zwischen AB-km 144,18 und AB-km 144,62 und stellt über ihre Zu- und Abfahrtsrampen die Verbindung zu dem unter Punkt 1 verordneten Abschnitt der B 315 Reschen Straße her.
 - 3. Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse sowie der neu herzustellenden Zu- und Abfahrtsrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Tiroler Landesregierung sowie bei den Gemeinden Zams und Fließ aufliegenden Planunterlagen (Plan Nr. B 94.1066-1, B 94.1068 und B 94.1070 jeweils im Maßstab 1:2 000 und B 94.1067 im Maßstab 1:5 000 sowie Übersichtskarte im Maßstab 1:20 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1995-02-23
+Version since 1995-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12155921)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

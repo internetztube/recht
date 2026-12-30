@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 46/2013. [in force today (official)](https:
 **Artikel 1**
 **Grundlage für den weiteren Ausbau ganztägiger Schulformen**
 Die Vertragsparteien kommen überein, die Geltungsdauer der Vereinbarung über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, nach Maßgabe der nachstehenden Artikel im jeweiligen Zuständigkeitsbereich bis zum Ende des Schuljahres 2018/19 zu verlängern und im genannten Zeitraum vollinhaltlich umzusetzen.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014716)
 
 ## Art. 2 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 2**
@@ -18,13 +18,13 @@ Diese Vereinbarung umfasst zusätzlich zu den in Art. 1 der Vereinbarung über d
   - b) Sicherstellung einer sinnvollen Freizeitgestaltung durch Angebote in den Bereichen schulische Kulturarbeit, Soziales Lernen, Sprach- und Leseförderung, geschlechterbewusste Pädagogik, schulische Gewaltprävention, interkulturelles Lernen, Freizeitprojekte, Gesundheits- und Bewegungserziehung sowie naturwissenschaftlich-technische Schwerpunkte,
   - c) Sicherstellung der räumlichen Voraussetzungen für die Umsetzung der schulischen Tagesbetreuung durch die Schaffung von Kommunikations- und Regenerationszonen und von Bereichen für die Verpflegung, Sport- und Freizeitgestaltung sowie durch die Adaptierung von Klassenräumen, um die individuelle Betreuung von Schülerinnen und Schülern, die Betreuung in Kleingruppen sowie Projektunterricht zu ermöglichen,
 - 3. Herstellung von gleichen Rahmenbedingungen der Tagesbetreuung in den unterschiedlichen Formen.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014717)
 
 ## Art. 3 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 3**
 **Pädagogisches Gesamtkonzept**
 Die Länder verpflichten sich, im Rahmen des pädagogischen Gesamtkonzepts gemäß Art. 4 Abs. 3 Z 1 lit. b der Vereinbarung über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, die Interessen und Begabungen der Schülerinnen und Schüler neben den in Art. 4 Abs. 3 Z 1 lit. b der angeführten Vereinbarung genannten Angeboten auch durch Sprach- und Leseförderung sowie Begabungsförderung zu fördern und im Rahmen des Freizeitbereiches der schulischen Tagesbetreuung ausreichende Bewegungsmöglichkeiten zu gewährleisten.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014718)
 
 ## Art. 4 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 4**
@@ -44,7 +44,7 @@ Version since 2013-09-01
 | Wien | 10.209.285,29 € | 10.209.285,29 € |
 | Österreich | 28.292.508,74 € | 28.292.508,74 € |
 (3) Die für das Jahr 2014 nach Maßgabe des oben angeführten Verteilungsschlüssels auch für infrastrukturelle Maßnahmen vorgesehenen Anschubfinanzierungsmittel können auch zur Finanzierung von infrastrukturellen Maßnahmen des Jahres 2013 verwendet werden.
-Version since 2015-01-01 (LGBl. Nr. 71/2014)
+Version since 2015-01-01 (LGBl. Nr. 71/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016902)
 
 ## Art. 5 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 5**
@@ -98,7 +98,7 @@ Version since 2015-01-01 (LGBl. Nr. 71/2014)
 Anderenfalls ist dieser Zweckzuschuss in den Jahren 2015 bis 2018 als Anschubfinanzierung von Personalkosten im Freizeitbereich der schulischen Tagesbetreuung nach Maßgabe des oben angeführten Verteilungsschlüssels zu verwenden, wobei 9.000,00 Euro pro Gruppe pro Jahr nicht überschritten werden dürfen.
 (4) In den Jahren 2016, 2017 und 2018 können die für Infrastruktur vorgesehenen Mittel um bis zu 20% des für Infrastruktur vorgesehenen Betrages überschritten werden (Flexibilisierungsklausel). Die Gesamtsumme des 2016, 2017 und 2018 zur Verfügung stehenden Betrages wird dadurch nicht erhöht.
 (5) Werden Anschubfinanzierungsmittel des Bundes dieser Vereinbarung in einem Jahr von einem Land nicht zur Gänze ausgeschöpft, können diese von den Ländern unter Beibehaltung der Zweckwidmung bis spätestens Ende des Unterrichtsjahres 2018/2019 in die nächsten Jahre übertragen werden. Am Ende der Laufzeit nicht verbrauchte Mittel sind an den Bund zurückzuzahlen.
-Version since 2015-01-01 (LGBl. Nr. 71/2014)
+Version since 2015-01-01 (LGBl. Nr. 71/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016903)
 
 ## Art. 6 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 6**
@@ -108,7 +108,7 @@ Version since 2015-01-01 (LGBl. Nr. 71/2014)
 (3) Die Länder verpflichten sich, den Nachweis der Auszahlung der Gelder an den Schulerhalter sowie die widmungsgemäße Verwendung der Mittel durch die Schulerhalter im Rahmen der schulischen Tagesbetreuung nach Maßgabe der Qualitätskriterien gemäß Art. 4 Abs. 3 Z 1 der Vereinbarung über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, zu überprüfen und dem Bund etwaige festgestellte Verstöße zu melden. Solche Verstöße begründen die Verpflichtung zur Rückzahlung der Mittel.
 (4) Der Bund behält sich das Recht vor, Einzelfallüberprüfungen an Schulen vorzunehmen und die eingesetzten Mittel bei etwaigen Verstößen zurückzufordern.
 (5) Im Jahr 2016 ist eine Zwischenevaluierung und im Jahr 2019 eine Endevaluierung durch den Bund durchzuführen, die aufbauend auf den Berichten der Länder gemäß Art. 3 Abs. 3 Z 6 der Vereinbarung über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, eine zusammenfassende Darstellung der Maßnahme zu umfassen hat.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014721)
 
 ## Art. 7 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 7**
@@ -117,19 +117,19 @@ Version since 2013-09-01
 (2) Tritt die Vereinbarung nicht nach Abs. 1 mit 1. September 2013 in Kraft, so tritt an dessen Stelle jener 1. September, bis zu dem die Inkrafttretensvoraussetzungen gemäß Abs. 1 erfüllt sind.
 (3) Das Bundeskanzleramt wird dem Bundesministerium für Unterricht, Kunst und Kultur und den Ländern die Erfüllung der Voraussetzungen nach Abs. 1 oder 2 oder nach Art. 8 mitteilen.
 (4) Die Vertragsparteien nehmen in Aussicht, rechtzeitig vor dem Auslaufen der Vereinbarung Verhandlungen über die Weiterführung der schulischen Tagesbetreuung aufzunehmen.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014722)
 
 ## Art. 8 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 8**
 **Beitritt**
 Diese Vereinbarung steht den Ländern, die sie beim Ablauf des Monats August 2013 noch nicht unterzeichnet haben, zum Beitritt offen. Sie wird diesen gegenüber jeweils mit 1. September jenes Jahres wirksam, in dem bis zum Ablauf des Monats August die Voraussetzungen gemäß Art. 7 Abs. 1 erfüllt sind und die Mitteilung des betreffenden Landes darüber beim Bundeskanzleramt vorliegt.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014723)
 
 ## Art. 9 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 9**
 **Geltungsdauer**
 Diese Vereinbarung gilt bis zum Ende des Schuljahres 2018/19.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014724)
 
 ## Art. 10 WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN
 **Artikel 10**
@@ -137,7 +137,7 @@ Version since 2013-09-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG über den weiteren Ausbau ganztägiger Schulformen am 27. Juni 2013 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 7 Abs. 1 für die Länder Burgenland, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg am 1. September 2013 in Kraft.
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40014725)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

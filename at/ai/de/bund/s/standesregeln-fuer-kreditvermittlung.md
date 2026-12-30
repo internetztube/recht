@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 86/2016. [in force today (official)](htt
 ## § 1 Standesregeln für Kreditvermittlung
 **Standesgemäßes Verhalten**
 § 1. Kreditvermittler im Sinne des § 136a Abs. 1 Z 2 lit. b GewO 1994 sowie im Sinne des § 117 Abs. 2 Z 5 GewO 1994 haben ihren Beruf gewissenhaft mit der Sorgfalt eines ordentlichen Kreditvermittlers auszuüben. Sie sind verpflichtet, jedes standeswidrige Verhalten zu unterlassen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180598)
 
 ## § 2 Standesregeln für Kreditvermittlung
 **Standeswidriges Verhalten**
 § 2. Standeswidrig ist ein Verhalten im Geschäftsverkehr mit den Auftraggebern oder ein Verhalten anderen Berufsangehörigen gegenüber, das geeignet ist, das Ansehen des Berufsstandes zu beeinträchtigen oder gemeinsame Interessen des Berufsstandes zu schädigen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180599)
 
 ## § 3 Standesregeln für Kreditvermittlung
 **Wohlverhaltensregeln in Bezug auf die Vermittlung von Krediten**
@@ -22,7 +22,7 @@ Version since 2016-04-22
 - 1. sich über die Bedürfnisse und Umstände des Verbrauchers informieren und
 - 2. geeignete Kreditverträge im Einklang mit Abs. 2, 3 und 4 empfehlen.
 (6) Bei der Erbringung von Beratungsdienstleistungen haben Kreditvermittler dem Verbraucher eine Aufzeichnung der abgegebenen Empfehlung auf Papier oder auf einem anderen dauerhaften Datenträger (§ 137a Abs. 2 GewO 1994) zur Verfügung zu stellen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180600)
 
 ## § 4 Standesregeln für Kreditvermittlung
 **Informationspflichten von Kreditvermittlern, Standards für Beratungsdienstleistungen**
@@ -42,7 +42,7 @@ Version since 2016-04-22
 (3) Der Kreditvermittler hat die in den §§ 5, 6 und 19 des Verbraucherkreditgesetzes – VKrG, BGBl. I Nr. 28/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2015, vorgesehenen Pflichten gegenüber den Verbrauchern im Sinn des § 1 Abs. 1 Z 2 und Abs. 3 KSchG einzuhalten.
 (4) Der Kreditvermittler hat die Informationen gemäß Abs. 1 in die angemessenen Erläuterungen im Sinne des § 8 Abs. 6 HIKrG einzubeziehen.
 (5) Die Bereitstellung von Informationen und Auskünften für Verbraucher gemäß den Anforderungen der Informationspflichten nach Abs. 1 bis 3 hat unentgeltlich zu erfolgen.
-Version since 2019-03-22
+Version since 2019-03-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180602)
 
 ## § 5 Standesregeln für Kreditvermittlung
 **Personal; Kenntnisse und Fähigkeiten**
@@ -50,7 +50,7 @@ Version since 2019-03-22
 - 1. für den Kreditvermittler arbeiten und direkt an Tätigkeiten des Kreditvermittlers mitwirken oder im Zuge der Ausübung dieser Tätigkeiten Kontakte zu Verbrauchern haben, oder
 - 2. den unter Z1 genannten Personen unmittelbar vorstehen und diese beaufsichtigen.
 (2) Kreditvermittler dürfen nur Personal einsetzen, das über angemessene Kenntnisse und Fähigkeiten in Bezug auf die Kreditvermittlung oder das Erbringen von Beratungsdienstleistungen verfügt, und haben das Personal, zB durch Schulungen, auf dem aktuellen Stand zu halten; enthält der Abschluss eines Kreditvertrages damit verbundene Nebenleistungen, sind angemessene Kenntnisse und Fähigkeiten für die Erbringung dieser Nebenleistungen erforderlich.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180603)
 
 ## § 6 Standesregeln für Kreditvermittlung
 **Unzulässige Kreditvermittlungen**
@@ -58,45 +58,45 @@ Version since 2016-04-22
 - 1. die Vermittlung von Krediten anzubieten oder durchzuführen, wenn er weiß oder bei Anwendung entsprechender Aufmerksamkeit wissen muss, dass diese Kredite gegen Rechtsvorschriften betreffend das Verbot des Wuchers verstoßen;
 - 2. die Vermittlung eines Kredites anzubieten oder durchzuführen, wenn er weiß oder bei Anwendung entsprechender Aufmerksamkeit wissen muss, dass der Kreditgeber ohne die erforderliche Bewilligung nach dem Bankwesengesetz, BGBl. Nr. 532/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2015, Geschäfte von Kreditinstituten betreibt;
 - 3. die Vermittlung eines Kredites von einem bestimmten Kreditgeber ohne dessen Einverständnis anzubieten oder durchzuführen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180604)
 
 ## § 7 Standesregeln für Kreditvermittlung
 **Umschuldung**
 § 7. (1) Bei der Vermittlung von Krediten, die der Umschuldung dienen, ist es unzulässig, Kredite anzubieten oder zu vermitteln, bei denen der effektive Jahreszinssatz gegenüber den effektiven Zinssätzen der abzulösenden Kredite bei Einrechnung der Provision eine monatliche wirtschaftliche Mehrbelastung für den Kreditwerber bedeutet.
 (2) Vor Umschuldungen in Fällen, in denen die Gefahr des Eintritts der Zahlungsunfähigkeit droht, hat der Kreditvermittler dem Kreditwerber die Inanspruchnahme einer staatlich anerkannten Schuldenberatungsstelle (§ 267f der Insolvenzordnung, RGBl. Nr. 337/1914, in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015) nachweislich zu empfehlen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180605)
 
 ## § 8 Standesregeln für Kreditvermittlung
 **Ersichtlichmachung der Höchstbeträge**
 § 8. Kreditvermittler haben in den für den Verkehr mit Verbrauchern bestimmten Räumen die für Kreditvermittlungen zulässigen Höchstsätze der Provisionen oder sonstigen Vergütungen mit dem ausdrücklichen Hinweis, dass es sich um Höchstbeträge handelt, ersichtlich zu machen. Diese Ersichtlichmachung hat auch dann zu erfolgen, wenn die Vermittlung von Krediten in Schaufenstern, Schaukästen oder durch Werbemittel (wie Flugblätter, Falter und dergleichen) angeboten wird.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180606)
 
 ## § 9 Standesregeln für Kreditvermittlung
 **Höchstbeträge der Provisionen oder sonstigen Vergütungen im Bereich der Personalkreditvermittlung**
 § 9. Die Provision oder sonstige Vergütung für die Vermittlung von Personalkrediten darf 5 vH der Bruttokreditsumme nicht übersteigen. In dem der Berechnung zugrunde zu legenden Bruttokreditbetrag dürfen keine Zinsen enthalten sein.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180607)
 
 ## § 10 Standesregeln für Kreditvermittlung
 **Mitteilung von Geschäftsbedingungen an den Verein für Konsumenteninformation**
 § 10. Kreditvermittler haben die von ihnen verwendeten Geschäftsbedingungen dem Verein für Konsumenteninformation zu übermitteln, es sei denn, sie verwenden nur Geschäftsbedingungen, die von der zuständigen Fachorganisation in der Wirtschaftskammer Österreich zur Verfügung gestellt werden.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180608)
 
 ## § 11 Standesregeln für Kreditvermittlung
 **Geschlechtsneutrale Bezeichnung**
 § 11. Die in dieser Verordnung verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180609)
 
 ## § 12 Standesregeln für Kreditvermittlung
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit Ausnahme des § 4 Abs. 1 Z 9 und des § 10 mit Ablauf des Tages ihrer Kundmachung in Kraft; gleichzeitig tritt mit Ausnahme des § 10 die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über Standes- und Ausübungsregeln für das Gewerbe der Personalkreditvermittler, BGBl. Nr. 505/1996, außer Kraft.
 (2) § 4 Abs. 1 Z 9 tritt mit Ablauf des 21. März 2019 in Kraft.
 (3) § 10 tritt mit Ablauf des 30. Juni 2017 in Kraft; gleichzeitig tritt § 10 der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über Standes- und Ausübungsregeln für das Gewerbe der Personalkreditvermittler, BGBl. Nr. 505/1996, außer Kraft.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180610)
 
 ## § 13 Standesregeln für Kreditvermittlung
 **Umsetzungshinweis**
 § 13. Durch diese Verordnung wird die Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt berichtigt durch ABl. Nr. L 246 vom 23.09.2015 S. 11, umgesetzt.
-Version since 2016-04-22
+Version since 2016-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180611)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

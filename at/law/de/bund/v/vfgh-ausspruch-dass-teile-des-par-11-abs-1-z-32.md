@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Teile des § 11 Abs. 1 Z 32 und des § 170 Abs. 2 d
 type: "kundmachungen"
 first_published: "BGBl. Nr. 81/1994"
 source_id: "10001329"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001329"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

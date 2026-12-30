@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass der dritte Satz des § 25 Abs. 1 des Arbeitslosenve
 type: "kundmachungen"
 first_published: "BGBl. Nr. 289/1995"
 source_id: "10001384"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001384"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

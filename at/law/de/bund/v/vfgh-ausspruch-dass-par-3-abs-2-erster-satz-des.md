@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 3 Abs. 2 erster Satz des Meldegesetzes 1972 verf
 type: "kundmachungen"
 first_published: "BGBl. Nr. 549/1994"
 source_id: "10001287"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001287"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

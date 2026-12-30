@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 256/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272916)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
@@ -26,7 +26,7 @@ NOTE: in force only until 2026-12-31
 (2) Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß § 4 Abs. 1 Z 1 lit. a bis d Hausbesorgergesetz erforderlichen Materialien wird eine Vergütung in Form eines Zuschlags zu dem Entgelt gemäß Abs. 1 Z 1 und 2 im Ausmaß von 15% festgesetzt. Der Zuschlag ist nicht Bestandteil des Entgeltes.
 (3) Das Sperrgeld für das Öffnen des Tores nach dem abendlichen ortsüblichen Torschluss bis 24 Uhr wird mit 6,23 €, nach 24 Uhr bis zum ortsüblichen Toröffnen mit 7,27 € festgesetzt. Das Sperrgeld ist ohne Rücksicht auf die Zahl der ein- und hinauszulassenden Personen, soferne diese zum Haushalt ein- und derselben bzw. desselben im Hause wohnenden Mieterin bzw. Mieters (Benützerin/Benützers) gehören, zu entrichten.
 (4) Die sich aus Abs. 1 und 2 ergebende Summe ist kaufmännisch auf Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272917)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
@@ -48,19 +48,19 @@ NOTE: in force only until 2026-12-31
 (5) Dem Entgelt nach Abs. 1 bis 4 wird der Zuschlag gemäß § 2 Abs. 2 dann hinzugerechnet, wenn es sich um Reinigungsarbeiten handelt.
 (6) Für die Betreuung einer maschinellen Waschküche mit bis zu vier Waschmaschinen pro Waschküche gebührt ein Entgelt von 74,15 € monatlich; für die Betreuung einer maschinellen Waschküche mit mehr als vier Waschmaschinen gebührt das doppelte Entgelt. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 (7) Für vereinbarte Anwesenheitspflicht zur Verrichtung anderer als der im § 4 Abs. 1 und 3 des Hausbesorgergesetzes genannten Dienstleistungen gebührt ein Stundenlohn von 9,47 €. An Sonn- und Feiertagen erhöht sich dieser Stundenlohn auf 18,94 €.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272918)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
 **Reinigung von Müllschachträumen**
 § 4. Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Müllabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter § 3 Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272919)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
 **Gehsteigreinigung**
 § 5. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die Entlohnung gemäß § 2 Abs. 1 Z 3 für die Reinigung von Gehsteigen, sowie für die Bestreuung bei Glatteis.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272920)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
@@ -68,19 +68,19 @@ NOTE: in force only until 2026-12-31
 § 6. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3 Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272921)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
 **Begünstigungsklausel**
 § 7. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272922)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Niederösterreich
 **Geltungstermin**
 § 8. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 4/2024/XXVI/99/4, BGBl. II Nr. 343/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272923)
 NOTE: in force only until 2026-12-31
 
 ---

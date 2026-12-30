@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 221/2010. [in force today (official)](ht
 ## § 1 VOPST
 **Geltungsbereich**
 § 1. Die Verordnung gilt in Arbeitsstätten, auf Baustellen und an auswärtigen Arbeitsstellen im Sinne des ASchG für Tätigkeiten, bei denen die Arbeitnehmer/innen während ihrer Arbeit einer Einwirkung durch optische Strahlung ausgesetzt sind oder ausgesetzt sein können.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119723)
 
 ## § 2 VOPST
 **Begriffsbestimmungen**
@@ -15,7 +15,7 @@ Version since 2010-07-09
 (4) Infrarotstrahlung ist optische Strahlung im Wellenlängenbereich von 780 nm bis 1 mm. Der Bereich der Infrarotstrahlung wird unterteilt in IR-A-Strahlung (780 nm bis 1400 nm), IR-B-Strahlung (1400 nm bis 3000 nm) und IR-C-Strahlung (3000 nm bis 1 mm).
 (5) Expositionsgrenzwerte sind Grenzwerte für die Exposition gegenüber optischer Strahlung, die unmittelbar auf nachgewiesenen gesundheitlichen Auswirkungen und biologischen Erwägungen beruhen. Durch die Einhaltung dieser Grenzwerte wird sichergestellt, dass Arbeitnehmer/innen, die künstlichen Quellen optischer Strahlung ausgesetzt sind, vor allen bekannten gesundheitsschädlichen Auswirkungen geschützt sind.
 (6) Ausmaß ist die kombinierte Wirkung von Bestrahlungsstärke, Bestrahlung und Strahldichte, der Arbeitnehmer/innen ausgesetzt sind.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119724)
 
 ## § 3 VOPST
 **Expositionsgrenzwerte**
@@ -23,7 +23,7 @@ Version since 2010-07-09
 - 1. Für inkohärente künstliche optische Strahlung: die Expositionsgrenzwerte gemäß Tabelle A.3, Anhang A unter Berücksichtung der Definitionen gemäß Anhang A;
 - 2. für kohärente optische Strahlung (LASER): die Expositionsgrenzwerte gemäß Tabellen B.4a, B.4b, B.4c, B.4d und B.4e, Anhang B unter Berücksichtung der Definitionen gemäß Anhang B.
 (2) Wenn die Bewertung gemäß § 4 ergibt, dass die Exposition der Arbeitnehmer/innen einen der Expositionsgrenzwerte für künstliche optische Strahlung nach Abs. 1 überschreitet sind § 6, § 7 Abs. 3, § 8 und § 9 Abs. 1 bis 3 anzuwenden.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119725)
 
 ## § 4 VOPST
 **Bewertungen und Messungen**
@@ -38,7 +38,7 @@ Version since 2010-07-09
 - 3. so dokumentiert werden (§ 5 ASchG), dass die Ergebnisse eindeutig und nachvollziehbar sind.
 (5) Bewertungen oder Messungen dürfen nur von fachkundigen Personen oder Diensten durchgeführt werden. Diese müssen die erforderlichen Fachkenntnisse und Berufserfahrungen besitzen und die Gewähr für die gewissenhafte und repräsentative Durchführung der Bewertungen und Messungen nach dem Stand der Technik bieten. Als Fachkundige können auch Betriebsangehörige eingesetzt werden.
 (6) Fachkundige Personen oder Dienste müssen über die je nach Art der Aufgabenstellung notwendigen und geeigneten Einrichtungen verfügen (z. B. Software für Berechnungen, Messgeräte, die den vorherrschenden Bedingungen insbesondere unter Berücksichtigung der Merkmale der zu messenden physikalischen Größe angepasst sind, oder aus denen die physikalische Größe eindeutig und repräsentativ abgeleitet werden kann, Vergleichsdaten, einschlägige technische Normen).
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119726)
 
 ## § 5 VOPST
 **Ermittlung und Beurteilung der Gefahren**
@@ -63,7 +63,7 @@ Version since 2010-07-09
 - 4. die Möglichkeit zur Verringerung der Einwirkung von optischer Strahlung durch Verriegelungseinrichtungen, Abschirmungen oder vergleichbaren Schutzvorrichtungen,
 - 5. Durchführung von unverzüglichen Maßnahmen zur Unterschreitung von Expositionsgrenzwerten.
 (5) Die Ermittlung und Beurteilung der Gefahren ist regelmäßig zu aktualisieren. Eine Überprüfung und erforderlichenfalls eine Anpassung gemäß § 4 Abs. 4 und 5 ASchG hat insbesondere auch zu erfolgen, wenn die Ermittlung und Beurteilung der Gefahren aufgrund bedeutsamer Veränderungen veraltet sein könnte, oder wenn es sich aufgrund der Ergebnisse einer Bewertung oder Messung oder aufgrund der Ergebnisse der Gesundheitsüberwachung als erforderlich erweist.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119727)
 
 ## § 6 VOPST
 **Information, Unterweisung, Anhörung und Beteiligung der Arbeitnehmer/innen**
@@ -79,14 +79,14 @@ Version since 2010-07-09
 - 1. Die Ergebnisse der Ermittlung und Beurteilung der Gefahren,
 - 2. die Maßnahmen gemäß § 8,
 - 3. die Auswahl von persönlicher Schutzausrüstung, Schutzmittel und Arbeitskleidung.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119728)
 
 ## § 7 VOPST
 **Maßnahmen und Maßnahmenprogramm**
 § 7. (1) Gefahren durch künstliche optische Strahlung müssen am Entstehungsort ausgeschlossen oder so weit verringert werden, als dies nach dem Stand der Technik und der Verfügbarkeit von geeigneten technischen Mitteln möglich ist.
 (2) Um die Einwirkung von künstlicher optischer Strahlung auf das niedrigste in der Praxis vertretbare Niveau zu senken, müssen Arbeitgeber/innen unter Beachtung der Grundsätze der Gefahrenverhütung (§ 7 ASchG) geeignete Maßnahmen setzen. Dies sind insbesondere Maßnahmen gemäß § 8.
 (3) Wenn die Expositionsgrenzwerte für künstliche optische Strahlung überschritten werden, müssen Arbeitgeber/innen bei der Festlegung von Maßnahmen gemäß § 4 Abs. 3 ASchG auch ein Programm mit Maßnahmen gemäß § 8 festlegen und durchführen, mit dem Ziel, diese zu unterschreiten.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119729)
 
 ## § 8 VOPST
 **Inhalt des Maßnahmenprogramms**
@@ -104,7 +104,7 @@ Version since 2010-07-09
   - a) Abstandsvergrößerung zur Strahlenquelle, insbesondere für Arbeitnehmer/innen, die nicht an diesen Arbeitsmitteln oder bei diesen Arbeitsvorgängen tätig sind oder sichere Arbeitsverfahren, sowie korrekte Handhabung der Arbeitsmittel und Verhaltensweisen zur Minimierung des Ausmaßes der Exposition der Arbeitnehmer/innen,
   - b) Begrenzen der Dauer der Exposition durch geeignete organisatorische Maßnahmen, wie eine Beschränkung der Beschäftigungsdauer, Arbeitsunterbrechungen oder die Einhaltung von Erholzeiten.
 (2) Bei Erstellung des Maßnahmenprogramms sind schutzbedürftige Arbeitnehmer/innen besonders zu berücksichtigen.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119730)
 
 ## § 9 VOPST
 **Persönliche Schutzausrüstung, Arbeitskleidung, Kennzeichnung**
@@ -116,39 +116,39 @@ Version since 2010-07-09
 (3) Die Überschreitung von Expositionsgrenzwerten nach Abs. 1 und 2 ist zu beurteilen
 - 1. ortsbezogen oder
 - 2. personenbezogen, sofern Ausmaß, Lage und Organisation der Aufenthaltsdauer der betroffenen Arbeitnehmer/innen im Sicherheits- und Gesundheitsschutzdokument festgelegt sind.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119731)
 
 ## § 10 VOPST
 **Natürliche optische Strahlung**
 § 10. Der Schutz von Arbeitnehmer/innen vor Gefahren durch natürliche optische Strahlung ist gemäß §§ 4, 5, 12 bis 15, 33 Abs. 5, 66, 69 und 70 ASchG zu berücksichtigen.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119732)
 
 ## § 11 VOPST
 **Ausnahmen**
 § 11. Gemäß § 95 Abs. 1 ASchG wird festgestellt, dass die Behörde von den Bestimmungen dieser Verordnung keine Ausnahme zulassen darf.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119733)
 
 ## § 12 VOPST
 **Umsetzung von Rechtsakten der Europäischen Union**
 § 12. Durch diese Verordnung wird die Richtlinie 2006/25/EG über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer/innen vor der Gefährdung durch künstliche optische Strahlung, ABl. Nr. L 114 vom 27.04.2004 S. 38, umgesetzt.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119734)
 
 ## § 13 VOPST
 **Übergangs- und Schlussbestimmungen**
 § 13. (1) Gemäß § 125 Abs. 8 ASchG wird festgestellt, dass mit Inkrafttreten dieser Verordnung in § 16 Abs. 1 der gemäß § 114 Abs. 4 Z 6 ASchG als Bundesgesetz geltenden Allgemeinen Arbeitnehmerschutzverordnung (AAV), BGBl. Nr. 218/1983, in der Fassung der Verordnung BGBl. II Nr. 242/2006, die Wortfolge „blendendes Licht, schädliche Strahlen“ außer Kraft tritt.
 (2) Gemäß § 114 Abs. 3 ASchG wird festgestellt, dass § 71 Abs. 2 ASchG hinsichtlich der Einwirkung künstlicher optischer Strahlung in Kraft tritt.
 (3) Vor In-Kraft-Treten dieser Verordnung aufgrund des ASchG oder aufgrund des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, erlassene Bescheide werden durch diese Verordnung nicht berührt, mit der Maßgabe, dass bescheidmäßige Vorschreibungen von Grenzwerten für künstliche optische Strahlung außer Kraft treten und die in § 3 festgelegten Expositionsgrenzwerte gelten.
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119735)
 
 ## Anl. 1 VOPST
 **ANHANG A zur Verordnung optische Strahlung Inkohärente optische Strahlung (künstliche)**
 (Anm.: Anlage A als PDF dokumentiert)
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119737)
 
 ## Anl. 2 VOPST
 **ANHANG B zur Verordnung optische Strahlung Kohärente optische Strahlung (LASER)**
 (Anm.: Anlage B als PDF dokumentiert)
-Version since 2010-07-09
+Version since 2010-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40119738)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

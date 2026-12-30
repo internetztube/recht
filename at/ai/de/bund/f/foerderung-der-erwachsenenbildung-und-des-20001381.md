@@ -17,7 +17,7 @@ Gemäß § 7 Abs. 1 des Bundesgesetzes über die Förderung der Erwachsenenbildu
 - 11. „Verband der wissenschaftlichen Gesellschaften Österreichs -
 VWGÖ“,
 - 12. „Forum Katholischer Erwachsenenbildung in Österreich“.
-Version since 2001-06-30
+Version since 2001-06-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40019036)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

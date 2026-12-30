@@ -24,12 +24,12 @@ Federal act, first published BGBl. I Nr. 33/2007. [in force today (official)](ht
 - 2. sonstige auf Grund der Betreuungsbedürftigkeit notwendige Anwesenheiten.
 (4) Zu den Tätigkeiten nach Abs. 3 Z 1 zählen auch die in § 3b Abs. 2 Z 1 bis 5 des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, genannten Tätigkeiten, solange keine Umstände vorliegen, die aus medizinischer Sicht für die Durchführung dieser Tätigkeiten durch Laien eine Anordnung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege erforderlich machen.
 (5) Weiters gelten Tätigkeiten nach §§ 14 Abs. 2 Z 4 und 15 Abs. 7 Z 1 bis 5 GuKG und Tätigkeiten, die der Betreuungskraft nach § 50b Ärztegesetz 1998, BGBl. I Nr. 169, übertragen wurden, dann als Betreuung im Sinne dieses Bundesgesetzes, wenn sie von der Betreuungskraft an der betreuten Person nicht überwiegend erbracht werden.
-Version since 2008-04-10 (BGBl. I Nr. 57/2008)
+Version since 2008-04-10 (BGBl. I Nr. 57/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097466)
 
 ## Art. 1 § 2 HBeG
 **Verweisungen**
 § 2. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088230)
 
 ## Art. 1 § 3 HBeG
 **2. Abschnitt**
@@ -41,7 +41,7 @@ Version since 2007-07-01
 (4) Darüber hinaus dürfen Arbeitnehmer/innen während jedes Zeitraumes von 24 Stunden insgesamt weitere zehn Stunden nicht in Anspruch genommen werden.
 (5) Übertretungen der Abs. 2 bis 4 sind nach § 23 HGHAG zu bestrafen.
 (6) Das Arbeitsverhältnis endet mit dem Tod der zu betreuenden Person auch dann, wenn ein/e Angehörige/r der zu betreuenden Person Arbeitgeber/in ist.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088231)
 
 ## Art. 1 § 4 HBeG
 **Arbeitsverhältnisse zu Trägerorganisationen**
@@ -49,7 +49,7 @@ Version since 2007-07-01
 (2) Abweichend von Abs. 1
 - 1. sind § 19c, § 19d und § 26 AZG anzuwenden,
 - 2. sind Übertretungen des § 3 Abs. 2 bis 4 nach § 28 Abs. 2 AZG zu bestrafen.
-Version since 2008-04-10 (BGBl. I Nr. 57/2008)
+Version since 2008-04-10 (BGBl. I Nr. 57/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097467)
 
 ## Art. 1 § 5 HBeG
 **3. Abschnitt**
@@ -57,24 +57,24 @@ Version since 2008-04-10 (BGBl. I Nr. 57/2008)
 **Handlungsleitlinien**
 § 5. (1) Die selbständig tätige Betreuungskraft ist verpflichtet, entsprechend der getroffenen Vereinbarung über Handlungsleitlinien für den Alltag und Notfall (§ 160 Abs. 2 Z 1 der Gewerbeordnung 1994, BGBl. Nr. 194) vorzugehen.
 (2) Die in einem Arbeitsverhältnis tätige Betreuungskraft ist gegenüber dem/der Arbeitgeber/in verpflichtet, die ihr vorgegebenen Handlungsleitlinien für den Alltag und den Notfall, insbesondere über die Verständigung bzw. Beiziehung von Angehörigen, Ärzten oder Einrichtungen, die mobile Dienste anbieten, bei erkennbarer Verschlechterung des Zustandsbildes, einzuhalten.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088233)
 
 ## Art. 1 § 6 HBeG
 **Zusammenarbeit**
 § 6. Die Betreuungskraft ist verpflichtet, mit anderen in die Pflege und Betreuung involvierten Personen und Einrichtungen zum Wohle der zu betreuenden Person zusammenzuarbeiten. Für eine in einem Arbeitsverhältnis tätige Betreuungskraft ist diese Verpflichtung eine aus dem Arbeitsverhältnis.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088234)
 
 ## Art. 1 § 7 HBeG
 **Verschwiegenheit**
 § 7. Die Betreuungskraft ist zur Verschwiegenheit über alle ihr in Ausübung ihrer Tätigkeit bekannt gewordenen oder anvertrauten Angelegenheiten verpflichtet, soweit sie nicht davon befreit wurde oder sich nicht eine Auskunftsverpflichtung aus gesetzlichen Bestimmungen ergibt. Für eine in einem Arbeitsverhältnis tätige Betreuungskraft ist diese Verschwiegenheitsverpflichtung eine aus dem Arbeitsverhältnis.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088235)
 
 ## Art. 1 § 8 HBeG
 **4. Abschnitt**
 **In-Kraft-Treten und Vollziehung**
 § 8. (1) Dieses Bundesgesetz tritt mit 1. Juli 2007 in Kraft. Auf Arbeitsverhältnisse, deren vertraglich vereinbarter Beginn vor dem 1. Juli 2007 liegt, ist dieses Bundesgesetz nur dann anzuwenden, wenn dies schriftlich vereinbart wird.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/in für Wirtschaft und Arbeit betraut.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088236)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

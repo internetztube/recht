@@ -4,6 +4,8 @@ short: "Museumsordnung für das MAK – Österreichisches Museum für angewandte
 type: "verordnungen"
 first_published: "BGBl. II Nr. 396/2009"
 source_id: "20006558"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006558"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

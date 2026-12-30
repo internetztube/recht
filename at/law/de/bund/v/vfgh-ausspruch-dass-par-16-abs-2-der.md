@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 16 Abs. 2 der Rechtsanwaltsordnung verfassungswi
 type: "kundmachungen"
 first_published: "BGBl. Nr. 202/1991"
 source_id: "10001107"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001107"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

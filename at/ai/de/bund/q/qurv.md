@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 370/2023. [in force today (official)](ht
   - c) in die Liste der Rechtsanwälte eingetragene Rechtsanwälte (§ 5 RAO), in die Liste der Rechtsanwalts-Gesellschaften eingetragene Rechtsanwalts-Gesellschaften (§ 1a RAO) und in die Liste der niedergelassenen europäischen Rechtsanwälte eingetragene europäische Rechtsanwälte (§§ 9 ff EIRAG).
 - 4. Quotenerklärung: Abgabenerklärung(en) eines vertretenen Abgabepflichtigen, dessen Steuernummer von einem Vertreter (Z 2) zur Quotenregelung (Z 1) angemeldet wurde. Diese können Einkommensteuererklärungen, Körperschaftsteuererklärungen, Abgabenerklärungen für die Feststellung der Einkünfte und/oder Umsatzsteuererklärungen (§ 134 Abs. 1 BAO) sowie Jahresabgabenerklärungen für die Kraftfahrzeugsteuer, die Elektrizitätsabgabe, die Erdgasabgabe und die Kohleabgabe sein. Einkommensteuererklärungen, mit denen ausschließlich Einkünfte im Sinne des § 2 Abs. 3 Z 4 EStG 1988 erklärt werden, für die die Einkommensteuer durch Abzug vom Arbeitslohn (Lohnsteuer) erhoben wurde oder zu erheben gewesen wäre, können nicht Quotenerklärungen sein, außer es handelt sich um Einkommensteuererklärungen von Grenzgängern oder von Personen, bei denen ein sonstiger internationaler Sachverhalt vorliegt. Ist der Abgabepflichtige verpflichtet, unter einer Steuernummer mehr als eine Abgabenerklärung einzureichen, besteht die Quotenerklärung aus sämtlichen in Betracht kommenden verpflichtend einzureichenden Abgabenerklärungen.
 - 5. Abberufung: Aufforderung des Finanzamts an den Vertreter, die Quotenerklärung (Z 4) innerhalb einer bestimmten Frist einzureichen; sie ist eine nur das Verfahren betreffende Verfügung (§ 244 BAO) und kann vollautomatisiert erfolgen.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262391)
 
 ## § 2 QuRV
 **Anmeldung zur Quotenregelung und Abmeldung von der Quotenregelung**
@@ -26,7 +26,7 @@ Version since 2024-06-12 (BGBl. II Nr. 146/2024)
 Die Anmeldung zur Quotenregelung nach dem 30. Juni des auf den Veranlagungszeitraum folgenden Kalenderjahres ist zu begründen. Sie hat für Steuernummern, für die Abgabenerklärungen für die Feststellung betrieblicher Einkünfte einzureichen sind, vor dem 31. Jänner, für alle übrigen Steuernummern vor dem 31. März des auf den Veranlagungszeitraum zweitfolgenden Kalenderjahres zu erfolgen.
 (4) Steuernummern von Abgabepflichtigen in Liquidation und Abgabepflichtigen, über die ein Insolvenzverfahren eröffnet ist, können nicht zur Quotenregelung angemeldet werden.
 (5) Vertreter können Steuernummern für einen Veranlagungszeitraum über die dafür im Verfahren FinanzOnline vorgesehene Funktion von der Quotenregelung abmelden. Die Abmeldung bewirkt, dass die Quotenerklärung für die abgemeldete Steuernummer in die Berechnung der noch einzureichenden Quotenerklärungen (§ 4 Abs. 2 und Abs. 3) ab dem nächsten Abgabetermin nicht mehr einfließt. Die Abmeldung gilt als begründeter Antrag auf Verlängerung der Frist zur Einreichung einer Abgabenerklärung im Sinn des § 134 Abs. 2 erster Satz BAO. Das Finanzamt hat für die Einreichung der noch ausständigen Abgabenerklärung(en) des betroffenen Abgabepflichtigen eine Nachfrist von einem Monat zu setzen. Das Setzen der Nachfrist kann vollautomatisiert erfolgen.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262392)
 
 ## § 3 QuRV
 **Ausscheiden von der Quotenregelung**
@@ -37,7 +37,7 @@ Version since 2024-06-12 (BGBl. II Nr. 146/2024)
 Das Setzen der Nachfrist kann vollautomatisiert erfolgen.
 (2) Wurde die Quote zum Ablauf einer Abberufungsfrist gemäß § 6 nicht vollständig erfüllt, hat das Finanzamt die abberufene(n) Steuernummer(n), für die die Quotenerklärung nicht eingereicht wurde, ohne Setzung einer Nachfrist mit einer nur das Verfahren betreffenden Verfügung aus der Quotenregelung auszuscheiden.
 (3) In den Fällen von Abs. 1 Z 1 und Z 2 sowie Abs. 2 in Verbindung mit § 6 Abs. 3 bewirkt das Ausscheiden, dass die Quotenerklärung für die ausgeschiedene Steuernummer in die Berechnung der noch einzureichenden Quotenerklärungen (§ 4 Abs. 2 und Abs. 3) ab dem nächsten Abgabetermin nicht mehr einfließt.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262393)
 
 ## § 4 QuRV
 **Einreichung von Quotenerklärungen**
@@ -51,7 +51,7 @@ Version since 2024-06-12 (BGBl. II Nr. 146/2024)
   - b) bis zum letzten Tag im Februar (Abgabetermin 4): 80% der Quotenerklärungen;
   - c) bis zum 31. März (Abgabetermin 5): 100% der Quotenerklärungen.
 (3) Von den Quotenerklärungen, die eine Abgabenerklärung für die Feststellung betrieblicher Einkünfte enthalten, sind mindestens 50% bis zum Abgabetermin 2 und 100% bis zum Abgabetermin 3 einzureichen. Die eingereichten Quotenerklärungen, die eine Abgabenerklärung für die Feststellung betrieblicher Einkünfte enthalten, sind für Zwecke der Berechnung der noch einzureichenden Quotenerklärungen gemäß Abs. 2 zu berücksichtigen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257597)
 
 ## § 5 QuRV
 **Anlassbezogene Abberufung von Quotenerklärungen**
@@ -63,7 +63,7 @@ Version since 2024-01-01
 - 5. in den Fällen des § 99 Abs. 2 FinStrG.
 (2) Eine infolge einer anlassbezogenen Abberufung eingereichte Quotenerklärung ist für die Berechnung der noch einzureichenden Quotenerklärungen (§ 4 Abs. 2 und Abs. 3) zum nächsten Abgabetermin zu berücksichtigen.
 (3) Wurde die Quotenerklärung infolge einer anlassbezogenen Abberufung gemäß Abs. 1 nicht eingereicht, hat das Finanzamt die betroffene Steuernummer ohne Setzung einer Nachfrist mit einer nur das Verfahren betreffenden Verfügung von der Quotenregelung auszuscheiden. § 3 Abs. 3 gilt sinngemäß. Nach Ausscheiden der Steuernummer aus der Quotenregelung kann das Finanzamt die Festsetzung einer Zwangsstrafe (§ 111 BAO) gegen den Abgabepflichtigen androhen.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262394)
 
 ## § 6 QuRV
 **Überwachung der Abgabetermine**
@@ -76,7 +76,7 @@ Version since 2024-06-12 (BGBl. II Nr. 146/2024)
 - 1. Wurden zum Abgabetermin 2 nicht 50% dieser Quotenerklärungen eingereicht, hat das Finanzamt alle noch einzureichenden Quotenerklärungen, die eine Abgabenerklärung für die Feststellung betrieblicher Einkünfte enthalten, mit Frist bis zum Abgabetermin 3 abzuberufen. Zusätzlich kann das Finanzamt die Festsetzung einer einmaligen Zwangsstrafe gegen den Vertreter androhen.
 - 2. Wurden zum Abgabetermin 3 nicht 100% der Quotenerklärungen, die eine Abgabenerklärung für die Feststellung betrieblicher Einkünfte enthalten, eingereicht und ist eine Abberufung gemäß Z 1 nicht erfolgt, hat das Finanzamt alle noch einzureichenden Quotenerklärungen bis zum Abgabetermin 4 abzuberufen. Zusätzlich kann das Finanzamt die Festsetzung einer einmaligen Zwangsstrafe gegen den Vertreter androhen.
 (Anm.: Z 3 aufgehoben durch BGBl. II Nr. 146/2024)
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262395)
 
 ## § 7 QuRV
 **Ausschluss von der Quotenregelung**
@@ -85,7 +85,7 @@ Version since 2024-06-12 (BGBl. II Nr. 146/2024)
 - 1. Der Vertreter hat die Quote bis zum Ablauf der bis 30. Juni des auf den Veranlagungszeitraum zweitfolgenden Kalenderjahres gesetzten Nachfrist jeweils in zwei aufeinander folgenden Kalenderjahren nicht zu 100% erfüllt.
 - 2. Der Vertreter hat die Quote bis zum Ablauf von Abgabetermin 5 jeweils in zwei aufeinander folgenden Kalenderjahren nicht zu 100% erfüllt und das Finanzamt hat in beiden Kalenderjahren keine Nachfrist gewährt.
 - 3. Der Vertreter hat, wenn das Finanzamt in bloß einem von zwei aufeinander folgenden Kalenderjahren eine Nachfrist bis 30. Juni des auf den Veranlagungszeitraum zweitfolgenden Kalenderjahres gewährt hat, die Quote in diesem Kalenderjahr bis zum Ablauf der Nachfrist und im anderen der beiden Kalenderjahre bis zum Ablauf von Abgabetermin 5 nicht zu 100% erfüllt.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257600)
 
 ## § 8 QuRV
 **Verweise**
@@ -99,18 +99,18 @@ Version since 2024-01-01
 - 7. Rechtsanwaltsordnung – RAO, RGBl. Nr. 96/1868, in der Fassung BGBl. I Nr. 39/2023,
 - 8. Wirtschaftstreuhandberufsgesetz 2017 – WTBG 2017, BGBl. I Nr. 137/2017, in der Fassung BGBl. I Nr. 42/2023.
 (2) Die Verordnung des Bundesministeriums für Justiz vom 15. Februar 1928 über die Einrichtung und Führung der Verzeichnisse der Notare und Notariatskandidaten, BGBl. Nr. 47/1928, ist in der Fassung BGBl. I Nr. 164/2005 anzuwenden.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262396)
 
 ## § 9 QuRV
 **Personenbezogene Bezeichnungen**
 § 9. Soweit sich die in dieser Verordnung verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für alle Geschlechter.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257602)
 
 ## § 10 QuRV
 **Inkrafttreten**
 § 10. (1) Die Verordnung tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
 (2) § 1 Z 4, § 2 Abs. 1, 3 und 5, § 3 Abs. 2 und 3, § 5 Abs. 3, § 6 Abs. 2 und 3, § 8 und § 10, jeweils in der Fassung des BGBl. II Nr. 146/2024 treten am Tag nach der Kundmachung in Kraft und sind erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
-Version since 2024-06-12 (BGBl. II Nr. 146/2024)
+Version since 2024-06-12 (BGBl. II Nr. 146/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262397)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

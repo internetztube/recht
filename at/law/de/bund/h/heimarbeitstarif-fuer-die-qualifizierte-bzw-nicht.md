@@ -4,6 +4,8 @@ short: "Heimarbeitstarif für die qualifizierte bzw. nicht qualifizierte Herstel
 type: "verordnungen"
 first_published: "BGBl. II Nr. 255/2026"
 source_id: "20013285"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013285"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

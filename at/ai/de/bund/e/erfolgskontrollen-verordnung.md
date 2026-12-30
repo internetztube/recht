@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 28/2001. [in force today (official)](htt
 ## § 1 Erfolgskontrollen-Verordnung
 **Durchführung der Erfolgskontrolle**
 § 1. Die gemäß § 17a Abs. 8 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, vom sachlich zuständigen haushaltsleitenden Organ spätestens ein Jahr vor Ablauf des Projektzeitraumes durchzuführende finanzielle Erfolgskontrolle hat die budgetären Zielsetzungen und finanziellen Indikatoren, die im Projektprogramm der jeweiligen Verordnungen des Bundesministers für Finanzen gemäß § 17a Abs. 1 und Abs. 9 Z 3 des Bundeshaushaltsgesetzes festgelegt sind, mit den tatsächlich erreichten Zielen (Soll-Ist-Vergleich) unter Zugrundelegung einer betriebswirtschaftlichen Betrachtungsweise zu vergleichen und deren Einhaltung zu überprüfen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015363)
 
 ## § 2 Erfolgskontrollen-Verordnung
 **Bericht über die Durchführung der Erfolgskontrolle**
@@ -15,7 +15,7 @@ Version since 2001-01-01
 (4) Der Bericht ist wie folgt zu gliedern:
 - 1. Analyse der Ausgangslage und Beschreibung der im Projektprogramm festgelegten Ziele,
 - 2. Darstellung der Ergebnisse gemäß § 3 unter Berücksichtigung der dort vorgegebenen Gliederung.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015364)
 
 ## § 3 Erfolgskontrollen-Verordnung
 **Inhalt der finanziellen Erfolgskontrolle**
@@ -31,12 +31,12 @@ Version since 2001-01-01
 - 9. allfällige Probleme bei der Umsetzung des Projektprogrammes und Angaben über deren Relevanz für die Organisationseinheit.
 (2) Die Ergebnisse gemäß Abs. 1 sind getrennt nach Finanzjahren, in absoluten und relativen Zahlen und in der Gliederung des Projektprogrammes darzustellen. Für das letzte Finanzjahr des Projektzeitraumes ist die voraussichtliche Entwicklung (Prognose) anzugeben.
 (3) Sollte im Projektzeitraum das Bundesfinanzgesetz Abweichungen vom Projektprogramm vorsehen, sind diese Abweichungen darzustellen und zu begründen. Der Soll-Ist-Vergleich gemäß Abs. 1 Z 4 und Z 5 hat sich in der Folge auf die durch das jeweilige Bundesfinanzgesetz festgelegten Planstellen, Ausgaben und Einnahmen, sowie den sich daraus ergebenden Saldo zu beziehen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015365)
 
 ## § 4 Erfolgskontrollen-Verordnung
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40015366)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

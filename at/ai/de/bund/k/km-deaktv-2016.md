@@ -6,14 +6,14 @@ Ordinance, first published BGBl. II Nr. 78/2016. [in force today (official)](htt
 **Deaktivierung**
 § 1. (1) Kriegsmaterial nach § 1 Art. I Z 1 lit. a der Verordnung der Bundesregierung vom 22. November 1977 betreffend Kriegsmaterial, BGBl. Nr. 624/1977, sowie Läufe und Verschlüsse für dieses Kriegsmaterial gelten als deaktiviert, wenn diese Gegenstände nach den Vorgaben des Anhanges I der Durchführungsverordnung (EU) Nr. 2015/2403 zur Festlegung gemeinsamer Leitlinien über Deaktivierungsstandards und -techniken, die gewährleisten, dass Feuerwaffen bei der Deaktivierung endgültig unbrauchbar gemacht werden, ABl. Nr. L 333 vom 19.12.2015 S. 62, umgebaut und mit einem entsprechenden Deaktivierungskennzeichen versehen worden sind.
 (2) Kriegsmaterial nach § 1 Art. I Z 1 lit. b der Verordnung BGBl. Nr. 624/1977 sowie Läufe und Verschlüsse für dieses Kriegsmaterial gelten als deaktiviert im Sinne des § 42b des Waffengesetzes 1996 (WaffG), BGBl. I Nr. 12/1997, wenn diese Gegenstände nach den Vorgaben der Anlage 1 umgebaut und mit einem entsprechenden Deaktivierungskennzeichen nach Anlage 2 gekennzeichnet worden sind.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180500)
 
 ## § 2 KM-DeaktV 2016
 **Nachweis über die erfolgten Deaktivierungsarbeiten**
 § 2. Über die erfolgten Deaktivierungsarbeiten von Kriegsmaterial nach § 1 Abs. 1 haben einen Nachweis (Bestätigung) auszustellen
 - 1. die deaktivierenden Gewerbetreibenden oder
 - 2. die deaktivierenden, besonders geschulten Fachorgane aus dem Vollziehungsbereich des Bundesministers für Landesverteidigung und Sport.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180501)
 
 ## § 3 KM-DeaktV 2016
 **Überprüfung der Deaktivierung**
@@ -25,24 +25,24 @@ Version since 2016-04-08
 - 1. den übergebenen Nachweis nach § 2 sowie
 - 2. die im Zuge der Überprüfung ausgestellte Deaktivierungsbescheinigung nach Anhang III der Durchführungsverordnung (EU) Nr. 2015/2403
 an den Bundesminister für Landesverteidigung und Sport zu übermitteln. Dieser hat die übermittelten Unterlagen 20 Jahre aufzubewahren.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180502)
 
 ## § 4 KM-DeaktV 2016
 **Deaktivierungskennzeichen für Kriegsmaterial nach § 1 Abs. 1**
 § 4. (1) Der Ländercode nach Anhang II der Durchführungsverordnung (EU) Nr. 2015/2403 wird mit der Bezeichnung „AT“ festgelegt. Die Buchstaben- und Ziffernkombination nach Punkt drei des Anhanges II, welche die überprüfende Stelle (§ 3 Abs. 1) eindeutig bezeichnet, vergibt der Bundesminister für Landesverteidigung und Sport. Der Zahlenstock hat die Buchstaben- und Ziffernkombination S0 bis Z9.
 (2) Das Deaktivierungskennzeichen ist mittels Schlagstempel, Rollstempel oder Lasergravur mit entsprechender Einbrenntiefe anzubringen.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180503)
 
 ## § 5 KM-DeaktV 2016
 **Deaktivierungsbescheinigung**
 § 5. Die Bescheinigungsnummer der Deaktivierungsbescheinigung nach dem Muster des Anhanges III der Durchführungsverordnung (EU) Nr. 2015/2403 ergibt sich aus folgender Kombination: „KM fortlaufende Nummer/JJJJ“.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180504)
 
 ## § 6 KM-DeaktV 2016
 **In- und Außerkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 8. April 2016 in Kraft.
 (2) Die Verordnung des Bundesministers für Landesverteidigung und Sport über die Deaktivierung von Kriegsmaterial (KM-DeaktV), BGBl. II Nr. 314/2012, tritt mit Ablauf des 7. April 2016 außer Kraft.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180505)
 
 ## Anl. 1 KM-DeaktV 2016
 **Anlage 1**
@@ -68,7 +68,7 @@ Version since 2016-04-08
 - 2. an Zünd- und Schlageinrichtungen:
 - a) Ausbau des Schlagbolzens und Verschweißen der Schlagbolzenbohrung, oder
 - b) Ausbauen des Schlagbolzens und Aufbohren der Schlagbolzenbohrung auf mindestens das Vierfache des ursprünglichen Durchmessers.
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180506)
 
 ## Anl. 2 KM-DeaktV 2016
 **Anlage 2**
@@ -88,7 +88,7 @@ Bild 1: Deaktivierungskennzeichen für ermächtigte Gewerbetreibende mit beispie
 Von den nach § 42b Abs. 3 WaffG besonders geschulten Fachorganen des Bundesministeriums für Landesverteidigung und Sport zur Kennzeichnung von ehemaligem Heeresgut sind für das Deaktivierungskennzeichen die Buchstaben „BH“ zu verwenden. Dabei gelten die unter Z 1 genannten Maße.
 /Dokumente/Bundesnormen/NOR40180507/image002.png
 Bild 2: Deaktivierungskennzeichen des Bundesministeriums für Landesverteidigung und Sport
-Version since 2016-04-08
+Version since 2016-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180507)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

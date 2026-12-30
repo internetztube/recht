@@ -9,7 +9,7 @@ G 151/96-3, dem Bundeskanzler zugestellt am 3. Juli 1996, ausgesprochen, daß
 - a) § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990, verfassungswidrig war und daß
 - b) § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. Nr. 257/1995, bis zum Ablauf des 21. April 1995 verfassungswidrig war.
 (2) § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990, ist auch in dem beim Verwaltungsgerichtshof zur Z 95/09/0140 anhängigen Verfahren nicht mehr anzuwenden.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015891)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

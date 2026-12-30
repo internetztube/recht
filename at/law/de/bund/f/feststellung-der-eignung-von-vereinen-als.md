@@ -4,6 +4,8 @@ short: "Feststellung der Eignung von Vereinen, als Erwachsenenschutzverein täti
 type: "verordnungen"
 first_published: "BGBl. II Nr. 241/2018"
 source_id: "20010307"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010307"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

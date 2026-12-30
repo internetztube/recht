@@ -4,6 +4,8 @@ short: "Anforderungen an die Fachkunde für die Zulassung unabhängiger Prüfein
 type: "verordnungen"
 first_published: "BGBl. II Nr. 424/2004"
 source_id: "20003766"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003766"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

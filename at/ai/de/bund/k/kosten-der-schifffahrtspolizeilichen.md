@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 192/2016. [in force today (official)](ht
 ## § 1 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Zweck der Norm**
 § 1. Zweck dieser Verordnung ist die Festlegung der für die schifffahrtspolizeiliche Verkehrsregelung, Überwachung oder Hilfeleistung auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, zu leistende Abgeltung für Personal- und Sachleistungen, die durch Organe des Bundes erbracht werden.
-Version since 2016-07-19
+Version since 2016-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185105)
 
 ## § 2 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Geltungsbereich**
@@ -19,7 +19,7 @@ Version since 2016-07-19
   - c) wegen der Abhaltung von Veranstaltungen
 angebracht werden müssen, sowie
 - 4. der Beistellung von Ausrüstungsgegenständen der Schifffahrtsaufsicht im Zuge der Hilfeleistung bei Havarien unter den Voraussetzungen des § 29 Abs. 7 des Schifffahrtsgesetzes.
-Version since 2025-12-23 (BGBl. II Nr. 315/2025)
+Version since 2025-12-23 (BGBl. II Nr. 315/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273757)
 
 ## § 3 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Zusammensetzung und Berechnung der Kosten**
@@ -67,7 +67,7 @@ zu erhöhen.
 (12) Ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge ist bei Sportveranstaltungen anzunehmen, wenn hierdurch für Zuseher die Anregung zu gleichartiger Betätigung entsteht und diese Betätigung im allgemeinen die Gesundheit der Ausübenden fördert; dies ist insbesondere bei Sportarten anzunehmen, die zuletzt bei Olympischen Spielen ausgeübt wurden. Ein öffentliches Interesse im Hinblick auf die Gesundheitsvorsorge ist nicht anzunehmen, wenn im Rahmen der Veranstaltung, ausgenommen für Sicherungs- oder Organisationszwecke, Motorfahrzeuge oder Schwimmkörper mit Maschinenantrieb zum Einsatz kommen.
 (13) Wird bei Veranstaltungen die örtlich zuständige Schifffahrtsaufsicht nicht spätestens bis zu dem im Bewilligungsbescheid vorgeschriebenen Zeitpunkt über eine Absage der Veranstaltung verständigt, setzen sich die Kosten für den Aufwand der Behörde aus einer Anfahrtspauschale für ein Dienstboot (Abs. 5 Z 1 lit. b), dem Sachaufwand für ein Dienstboot für eine angefangene halbe Stunde (Abs. 5 Z 2 lit. b) sowie den Personalkosten (Abs. 2 Z 2), Personalnebenkosten (Abs. 3) und Gemeinkostenbeitrag (Abs. 4) für zwei Schifffahrtsaufsichtsorgane für eine angefangene Stunde innerhalb der Normaldienstzeit zusammen. Dies gilt nicht, wenn die Veranstaltung aus Sicherheitsgründen (zB Hochwasser, widrige Witterungsbedingungen) abgesagt werden muss.
 (14) Die Kosten für den Sachaufwand gemäß Abs. 1 Z 4, 5 und 6 sind auf Grundlage des von der Statistik Austria monatlich verlautbarten Verbraucherpreisindex 2010 oder eines an seine Stelle tretenden Index jährlich anzupassen. Ausgangsbasis für die Wertsicherung ist die für den Monat Jänner 2015 verlautbarte endgültige Indexzahl. Die Berechnung der Wertsicherung erfolgt einmal jährlich durch Vergleich des Indexstandes des Monats Jänner mit dem Indexstand des Basismonats. Die Erhöhung der Kosten für den Sachaufwand wird jeweils rückwirkend zum 1. Jänner wirksam. Veränderungen der Indexzahl nach oben oder unten bis einschließlich 5 % bleiben unberücksichtigt. Überschreitet die Veränderung 5 %, wird die gesamte Veränderung berücksichtigt. Die neue Indexzahl ist jeweils Ausgangsbasis für die Errechnung der weiteren Änderungen.
-Version since 2025-12-23 (BGBl. II Nr. 315/2025)
+Version since 2025-12-23 (BGBl. II Nr. 315/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273758)
 
 ## § 4 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Fälligkeit und Abstattung der Kosten**
@@ -79,12 +79,12 @@ Version since 2025-12-23 (BGBl. II Nr. 315/2025)
 - 3. in Fällen gemäß § 3 Abs. 8 nach erfolgter Entfernung des schwimmenden Fahrwasserzeichens
 vorgeschrieben.
 (4) Die Kosten gemäß § 2 Abs. 2 Z 4 werden dem Verfügungsberechtigten des Fahrzeugs, für das die Hilfeleistung in Anspruch genommen wurde, nach Abschluss der Hilfeleistung vorgeschrieben.
-Version since 2025-12-23 (BGBl. II Nr. 315/2025)
+Version since 2025-12-23 (BGBl. II Nr. 315/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273759)
 
 ## § 5 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Außerkrafttreten**
 § 5. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Tragung der Kosten der schiffahrtspolizeilichen Verkehrsregelung, BGBl. II Nr. 312/1997, zuletzt geändert durch BGBl. II Nr. 134/2013, außer Kraft.
-Version since 2016-07-19
+Version since 2016-07-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185109)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

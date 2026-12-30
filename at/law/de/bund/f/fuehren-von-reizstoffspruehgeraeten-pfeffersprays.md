@@ -4,6 +4,8 @@ short: "Führen von Reizstoffsprühgeräten (Pfeffersprays) durch zivile Strafvo
 type: "verordnungen"
 first_published: "BGBl. II Nr. 257/2026"
 source_id: "20013287"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013287"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

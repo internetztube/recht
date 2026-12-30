@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 14/2000. [in force today (official)](htt
 (3) Bedienstete im Sinne des § 2 Abs. 1 B-BSG, die nicht nach dem PVG wahlberechtigt sind, sind bei der Berechnung der Mindestanzahl der zu bestellenden Sicherheitsvertrauenspersonen stichtagbezogen der gemäß Abs. 2 festgestellten Anzahl der Wahlberechtigten hinzuzurechnen.
 (4) In Dienststellen, in denen Dienststellenteile verschiedenen Gefahrenklassen (Gefahrenklassen-Verordnung, BGBl. Nr. 637/1995, in der jeweils geltenden Fassung) zugeordnet sind, ist für die Bestimmung der Mindestanzahl der zu bestellenden Sicherheitsvertrauenspersonen von jener Gefahrenklasse auszugehen, der die meisten Bediensteten angehören.
 (5) Mehrere auf dem Gelände einer Dienststelle gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude einer Dienststelle zählen zusammen als eine Arbeitsstätte. Die auf auswärtigen Arbeitsstellen beschäftigten Bediensteten sind einzurechnen.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003199)
 
 ## § 2 B-SVP-VO
 **Dienststellen mit mehreren Arbeitsstätten**
@@ -18,7 +18,7 @@ Version since 2000-01-19
 - 2. Für jede zur Dienststelle gehörende Arbeitsstätte, in der mehr als 50 Bedienstete beschäftigt werden, ist mindestens eine Sicherheitsvertrauensperson zu bestellen.
 - 3. Die gesonderte Bestellung nach Z 2 hat auch zu erfolgen, wenn sich auf Grund der Zahl der Arbeitsstätten insgesamt für die Dienststelle eine höhere Anzahl an Sicherheitsvertrauenspersonen ergibt, als der Mindestanzahl nach der Anlage entspricht.
 - 4. Eine Sicherheitsvertrauensperson, die für eine Arbeitsstätte mit mehr als 50 Bediensteten bestellt ist, kann zusätzlich noch die Betreuung von Arbeitsstätten übernehmen, in denen bis zu 50 Bedienstete beschäftigt werden, sofern sie nicht die einzige in der Dienststelle zu bestellende Sicherheitsvertrauensperson ist.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003200)
 
 ## § 3 B-SVP-VO
 **Auswahl und Qualifikation**
@@ -27,7 +27,7 @@ Version since 2000-01-19
 (2a) Die notwendigen fachlichen Voraussetzungen sind auch erfüllt, wenn eine Sicherheitsvertrauensperson eine Fachausbildung für Sicherheitsfachkräfte (§ 73 Abs. 2 B-BSG in Verbindung mit § 74 ArbeitnehmerInnenschutzgesetz – ASchG, BGBl. Nr. 450/1994) oder eine arbeitsmedizinische Ausbildung (§ 76 Abs. 3 B-BSG) erfolgreich absolviert hat.
 (3) Sicherheitsvertrauenspersonen, die vor ihrer Bestellung keine Ausbildung nach Abs. 2 absolviert haben, ist innerhalb des ersten Jahres der Funktionsperiode Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse durch eine solche Ausbildung zu erwerben.
 (4) Abs. 3 gilt auch für Personalvertreter, die gemäß § 10 Abs. 2 B-BSG die Aufgaben einer Sicherheitsvertrauensperson übernehmen.
-Version since 2024-08-01 (BGBl. II Nr. 214/2024)
+Version since 2024-08-01 (BGBl. II Nr. 214/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264578)
 
 ## § 4 B-SVP-VO
 **Wirkungsbereich**
@@ -35,25 +35,25 @@ Version since 2024-08-01 (BGBl. II Nr. 214/2024)
 (2) Bei der Aufteilung des Wirkungsbereiches der Sicherheitsvertrauenspersonen ist auf die organisatorischen, örtlichen und dienstlichen Gegebenheiten Bedacht zu nehmen.
 (3) Die Aufteilung des Wirkungsbereiches bedarf der Zustimmung der vorgesehenen Sicherheitsvertrauenspersonen und des für die Dienststelle zuständigen Personalvertretungsorganes.
 (4) Abs. 3 gilt sinngemäß für die Mitbetreuung weiterer Arbeitsstätten im Sinne des § 2 Z 4.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003202)
 
 ## § 5 B-SVP-VO
 **Frist für die Bestellung**
 § 5. Die Bestellung von Sicherheitsvertrauenspersonen hat binnen acht Wochen nach Ablauf der vorangegangenen Funktionsperiode zu erfolgen.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003203)
 
 ## § 6 B-SVP-VO
 **Nachbesetzung**
 § 6. (1) Wenn während der Funktionsperiode eine Sicherheitsvertrauensperson vorzeitig abberufen wird oder ihre Funktion erlischt (§ 10 Abs. 5 B-BSG), hat binnen acht Wochen eine Nachbesetzung zu erfolgen.
 (2) Die Nachbesetzung gemäß Abs. 1 hat für den Wirkungsbereich der ausgeschiedenen Sicherheitsvertrauensperson zu erfolgen. Die Nachbesetzung hat für den Rest der Funktionsperiode der übrigen Sicherheitsvertrauenspersonen zu erfolgen.
 (3) Wenn alle für eine Dienststelle oder Arbeitsstätte bestellten Sicherheitsvertrauenspersonen während der Funktionsperiode vorzeitig abberufen werden oder ihre Funktion erlischt (§ 10 Abs. 5 B-BSG), hat eine Neubestellung gemäß § 10 B-BSG zu erfolgen.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003204)
 
 ## § 7 B-SVP-VO
 **Vorsitzende**
 § 7. (1) Wurden für eine Dienststelle oder Arbeitsstätte mehrere Sicherheitsvertrauenspersonen bestellt, so können diese aus ihrem Kreis einen Vorsitzenden wählen.
 (2) Der Vorsitzende hat die Aufgabe, für die Zusammenarbeit der Sicherheitsvertrauenspersonen und für die Weitergabe von Informationen zu sorgen, und vertritt die Sicherheitsvertrauenspersonen gegenüber dem Dienstgeber und der Arbeitsinspektion.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003205)
 
 ## § 8 B-SVP-VO
 **Meldung und Information**
@@ -66,12 +66,12 @@ Version since 2000-01-19
 - 6. die Unterschrift des Vertreters des zuständigen Personalvertretungsorganes.
 (2) Außer im Fall einer Nachbesetzung (§ 6 Abs. 1) hat die Mitteilung auch Angaben über die Bedienstetenzahl zu enthalten.
 (3) Alle im Wirkungsberich der Sicherheitsvertrauensperson beschäftigten Bediensteten sind über die Bestellung der Sicherheitsvertrauensperson zu informieren. Die Information hat die in Abs. 1 vorgesehenen Angaben zu enthalten. Diese Information kann auch durch einen Aushang der Mitteilung an das Arbeitsinspektorat an einer für alle Bediensteten leicht zugänglichen Stelle erfolgen.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003206)
 
 ## § 9 B-SVP-VO
 **Inkrafttreten**
 § 9. Der Titel sowie § 3 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 214/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-08-01 (BGBl. II Nr. 214/2024)
+Version since 2024-08-01 (BGBl. II Nr. 214/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264579)
 
 ## Anl. 1 B-SVP-VO
 **Anlage**
@@ -104,7 +104,7 @@ Version since 2024-08-01 (BGBl. II Nr. 214/2024)
 | 601 | 900 | 4 |
 | 901 | 1 400 | 5 |
 In allen Gefahrenklassen ist für je weitere 800 Bedienstete jeweils eine zusätzliche Sicherheitsvertrauensperson zu bestellen. Bruchteile von 800 werden für voll gerechnet.
-Version since 2000-01-19
+Version since 2000-01-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40003207)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

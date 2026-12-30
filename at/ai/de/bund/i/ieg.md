@@ -7,14 +7,14 @@ Federal act, first published RGBl. Nr. 337/1914. [in force today (official)](htt
 § 1. (1) Die beiliegende Konkursordnung und Ausgleichsordnung und die angeschlossene Anfechtungsordnung treten, mit Ausnahme der im Absatz 3 bezeichneten Bestimmungen, am 1. Jänner 1915 in Kraft.
 (2) Mit diesem Tage wird die Konkursordnung vom 25. Dezember 1868, R. G. Bl. Nr. 1 von 1869, aufgehoben. Zugleich treten alle übrigen Bestimmungen in Gesetzen und Verordnungen, die mit den Vorschriften der Konkursordnung, der Ausgleichsordnung und der Anfechtungsordnung im Widerspruche stehen, insbesondere die Gesetze vom 16. März 1884, R. G. Bl. Nr. 35 und Nr. 36, und das Hofdekret vom 3. Februar 1821, J. G. S. Nr. 1737, über vor der Konkurseröffnung verfallene Steuerbeträge, außer Kraft.
 (Anm.: Abs. 3 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
-Version since 1997-10-01 (BGBl. I Nr. 114/1997)
+Version since 1997-10-01 (BGBl. I Nr. 114/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039536)
 Decisions (1 of 1):
 - [OGH 8ObS5/05a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/02/JJT_20050217_OGH0002_008OBS00005_05A0000_000.md) 2005-02-17: … edoch nur Urlaubsentschädigung für 72 Werktage als gesichert anerkannt und jenen Teil der Urlaubsentschädigung, der auf die Urlaubsjahre 1997/1998 und 1998/1999 entfiel, als wegen Verjährung nicht gesichert im Sinne des § 1 Abs 2 IEG - so wie das Berufungsgericht - abgewiesen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IEG%20%C2%A71)
 
 ## § 2 IEG
 § 2. Soweit in Gesetzen und Verordnungen auf die Insolvenzordnung oder eine der aufgehobenen gesetzlichen Bestimmungen verwiesen ist, treten die entsprechenden, mit dieser Kaiserlichen Verordnung erlassenen Vorschriften an deren Stelle.
-Version since 2010-07-01 (BGBl. I Nr. 29/2010)
+Version since 2010-07-01 (BGBl. I Nr. 29/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118658)
 
 ## § 3 IEG
 § 3. Unberührt bleiben insbesondere:
@@ -27,13 +27,13 @@ Version since 2010-07-01 (BGBl. I Nr. 29/2010)
 (Anm.: Z 7 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
 (Anm.: Z 8 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
 (Anm.: Z 9 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
-Version since 1997-10-01 (BGBl. I Nr. 114/1997)
+Version since 1997-10-01 (BGBl. I Nr. 114/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039538)
 
 ## § 13 IEG
 **Unzulässige Bezeichnungen**
 § 13. (1) In eine Firma dürfen keine Bezeichnungen aufgenommen und ihr keine Zusätze beigefügt werden, die wie insbesondere die Bezeichnungen „Konkurs“, „Ausgleich“, „Insolvenz“ geeignet sind, auf die Herkunft der Waren aus einer Konkursmasse, einem im Ausgleich befindlichen oder sonst zahlungsunfähigen Unternehmen hinzuweisen.
 (2) Solche Bezeichnungen oder Zusätze dürfen auch nicht im geschäftlichen Verkehr zur Bezeichnung des Geschäftszwecks oder zu Werbemaßnahmen verwendet werden, wenn die Waren nicht oder nicht mehr zur Gänze zum Bestand einer Konkursmasse, eines im Ausgleich befindlichen oder sonst zahlungsunfähigen Unternehmens gehören.
-Version since 1997-10-01 (BGBl. I Nr. 114/1997)
+Version since 1997-10-01 (BGBl. I Nr. 114/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039543)
 
 ## § 16 IEG
 **Schlußbestimmung.**
@@ -42,14 +42,14 @@ Version since 1997-10-01 (BGBl. I Nr. 114/1997)
 (3) Die §§ 12 und 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007 treten mit 1. Jänner 2008 in Kraft.
 (4) Die §§ 9a bis 12a sowie 14 und 15 treten mit Ablauf des 30. Juni 2010 außer Kraft.
 (5) §§ 4 bis 6 samt Überschrift treten mit Ablauf des 7. Juli 2022 außer Kraft. § 5 ist aber weiterhin auf Insolvenzverfahren anzuwenden, die vor dem 8. Juli 2022 eröffnet wurden.
-Version since 2021-12-11 (BGBl. I Nr. 199/2021)
+Version since 2021-12-11 (BGBl. I Nr. 199/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239167)
 
 ## § 17 IEG
 **Übergangsbestimmungen**
 § 17. (1) Vor dem 1. Jänner 2008 bevorrechtete Schuldnerberatungsstellen gelten mit 1. Jänner 2008 als anerkannte Schuldenberatungsstellen und unterliegen den §§ 12 und 12a in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007.
 (2) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2007 ist ab 1. Jänner 2008 – mit Ausnahme der geänderten Behördenzuständigkeit – auch auf anhängige Verfahren anzuwenden.
 (3) § 14 ist auf vor dem 1. Juli 2010 eröffnete Ausgleichsverfahren weiterhin anzuwenden.
-Version since 2010-05-21 (BGBl. I Nr. 29/2010)
+Version since 2010-05-21 (BGBl. I Nr. 29/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118067)
 
 ## Art. 6 § 2 IEG
 **Hinweis auf Umsetzung**
@@ -57,12 +57,12 @@ Version since 2010-05-21 (BGBl. I Nr. 29/2010)
 § 2. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2001/17/EG über die Sanierung und Liquidation von Versicherungsunternehmen, ABl. Nr. L 110/28 vom 20. April 2001;
 - 2. Richtlinie 2001/24/EG über die Sanierung und Liquidation von Kreditinstituten, ABl. Nr. L 125/15 vom 5. Mai 2001.
-Version since 2003-06-14
+Version since 2003-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041899)
 
 ## Art. 11 § 3 IEG
 **(Anm.: aus BGBl. Nr. 370/1982, zu Art. XI, RGBl. Nr. 337/1914)**
 § 3. Die auf § 23a AO beruhenden Kundmachungen über die Erteilung oder den Widerruf eines Kostenvorrechts gelten als Kundmachungen nach Art. XI der Einführungsverordnung in der Fassung dieses Bundesgesetzes weiter. In Konkursen kann das Kostenvorrecht nur in Anspruch genommen werden, wenn die Voraussetzungen des § 2 Abs. 2 lit. c vorliegen.
-Version since 1983-01-01
+Version since 1983-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160178)
 
 ## Art. 12 IEG
 **Artikel XII**
@@ -81,7 +81,7 @@ Version since 1983-01-01
 (11) (Anm.: ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (12) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
 (13) (Anm.: ÜR zu einem anderen Artikel der Sammelnovelle BGBl. I Nr. 114/1997)
-Version since 1997-09-13
+Version since 1997-09-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160338)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

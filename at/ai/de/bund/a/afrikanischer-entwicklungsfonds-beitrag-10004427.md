@@ -6,11 +6,11 @@ Federal act, first published BGBl. Nr. 206/1985. [in force today (official)](htt
 § 1. (1) Die Republik Österreich leistet zum Afrikanischen Entwicklungsfonds einen weiteren Beitrag in Höhe von 344 686 739 S.
 (2) Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich dem Afrikanischen Entwicklungsfonds gegenüber eine Verpflichtungserklärung zur Leistung eines weiteren Beitrages in der unter Abs. 1 genannten Höhe abzugeben.
 (3) Die Vorsorge für die finanzielle Bedeckung trifft der Bundesminister für Finanzen.
-Version since 1985-05-31
+Version since 1985-05-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12048468)
 
 ## § 2 Afrikanischer Entwicklungsfonds - Beitrag
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1985-05-31
+Version since 1985-05-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12048469)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

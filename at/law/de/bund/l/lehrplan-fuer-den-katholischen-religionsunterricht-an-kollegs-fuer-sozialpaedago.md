@@ -4,6 +4,8 @@ short: "Lehrplan für den katholischen Religionsunterricht an Kollegs für Sozia
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 300/2016"
 source_id: "20009669"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009669"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

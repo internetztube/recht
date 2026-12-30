@@ -17,7 +17,7 @@ Ordinance, first published BGBl. II Nr. 270/2000. [in force today (official)](ht
 - 11. Tiernahrung,
 - 12. Wolle, Garne und Zwirne und
 - 13. Schmieröle.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011034)
 
 ## § 2 Verpflichtung zur Grundpreisauszeichnung
 § 2. Bei nachstehend genannten Lebensmitteln ist der Grundpreis pro Stück auszuzeichnen:
@@ -27,7 +27,7 @@ Version since 2000-09-01
 - 4. Zitronen,
 - 5. Kiwi und
 - 6. Paprika.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011035)
 
 ## § 3 Verpflichtung zur Grundpreisauszeichnung
 § 3. (1) Bei nachstehend genannten Sachgütern kann als Maßeinheit, auf die sich der Grundpreis bezieht, jeweils 100 Gramm oder 100 Milliliter verwendet werden:
@@ -39,7 +39,7 @@ Version since 2000-09-01
 (2) Bei Bier ist die Maßeinheit, auf die sich der Grundpreis bezieht, 0,5 Liter.
 (3) Bei Zwirnen ist die Maßeinheit, auf die sich der Grundpreis bezieht, 1 000 Meter.
 (4) Bei Waschmitteln kann als Maßeinheit für den Grundpreis eine übliche Anwendung verwendet werden. Dies gilt auch für Wasch- und Reinigungsmittel, sofern sie einzeln portioniert sind und die Zahl der Portionen zusätzlich zur Gesamtfüllmenge angegeben ist.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011036)
 
 ## § 4 Verpflichtung zur Grundpreisauszeichnung
 § 4. Nachstehend genannte Lebensmittel werden von der Verpflichtung zur Auszeichnung des Grundpreises ausgenommen:
@@ -51,15 +51,15 @@ Version since 2000-09-01
 - 6. Tee und teeähnliche Erzeugnisse in Aufgussbeuteln,
 - 7. Backhilfsmittel, Vanillezucker, Vanillinzucker und Germ und
 - 8. Spirituosen in Kleinpackungen.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011037)
 
 ## § 5 Verpflichtung zur Grundpreisauszeichnung
 § 5. Unternehmer, die Warenautomaten betreiben, können den Grundpreis der Sachgüter, die mittels Automaten vertrieben werden, auch mit Hilfe einer gut lesbaren, am Automaten angebrachten Liste auszeichnen.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011038)
 
 ## § 6 Verpflichtung zur Grundpreisauszeichnung
 § 6. Die Verordnung tritt mit 1. September 2000 in Kraft.
-Version since 2000-09-01
+Version since 2000-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40011039)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

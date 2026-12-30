@@ -10,19 +10,19 @@ Ordinance, first published BGBl. Nr. 162/1961. [in force today (official)](https
 - 2. Für Personen mit Einkünften im Jahre 1955 von mehr als 15.000 S
   - a) bei Vorliegen der Voraussetzungen der Z. 1 lit. a der dort genannte Termin,
   - b) bei Vorliegen der Voraussetzungen der Z. 1 lit. b der 1. Oktober 1963.
-Version since 1961-07-01
+Version since 1961-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208713)
 
 ## § 2 Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann
 § 2. Z. 1 lit. c der Verordnung des Bundesministeriums für Finanzen vom 19. Juli 1960, BGBl. Nr. 162, wird aufgehoben.
-Version since 1961-07-01
+Version since 1961-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208714)
 
 ## § 3 Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann
 § 3. Diese Verordnung findet auf alle Anträge nach dem Kriegs- und Verfolgungssachschädengesetz Anwendung, die bis einschließlich 31. Dezember 1960 eingebracht, aber von den Finanzlandesdirektionen bis zu diesem Zeitpunkt noch nicht auf eine im § 1 erwähnte Art erledigt wurden.
-Version since 1961-07-01
+Version since 1961-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208715)
 
 ## § 4 Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann
 § 4. Diese Verordnung tritt mit 1. Juli 1961 in Kraft.
-Version since 1961-07-01
+Version since 1961-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208716)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

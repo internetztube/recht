@@ -10,7 +10,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. Juni 1979, V 25, 26, 27/78
 - 3. die vom Landeshauptmann von Burgenland “für die Landesregierung” erlassene Dienstanweisung vom 24. November 1977, Zl. LAD-1978/27-1977, betreffend Beschluß über die interne Geschäftsverteilung zur Vorbereitung der kollegialen Beratung und Beschlußfassung der Landesregierung durch ihre Mitglieder, mit Aufnahme des Punktes 4;
 - 4. die Verordnung der Burgenländischen Landesregierung vom 31. Mai 1978, LGBl. Nr. 19/1978, mit der die Geltungsdauer der Referatseinteilung 1977 verlängert wird.
 (2) Als gesetzwidrig wird aufgehoben Punkt 4 der vom Landeshauptmann von Burgenland “für die Landesregierung” erlassenen Dienstanweisung vom 24. November 1977, Zl. LAD-1978/27-1977, betreffend Beschluß über die interne Geschäftsverteilung zur Vorbereitung der kollegialen Beratung und Beschlußfassung der Landesregierung durch ihre Mitglieder.
-Version since 1979-07-27
+Version since 1979-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12002308)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

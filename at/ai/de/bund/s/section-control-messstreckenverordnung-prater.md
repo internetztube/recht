@@ -16,15 +16,15 @@ jeweils bis
 jeweils bis
   - a) km 10,78 der Richtungsfahrbahn Süden bzw.
   - b) km 0,03 der Rampe 34 (Knoten Prater).
-Version since 2025-05-28
+Version since 2025-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269455)
 
 ## § 2 Section Control-Messstreckenverordnung Prater Hochstraße 2025
 § 2. Beginn und Ende der überwachten Messstrecken sind anzukündigen.
-Version since 2025-05-28
+Version since 2025-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269456)
 
 ## § 3 Section Control-Messstreckenverordnung Prater Hochstraße 2025
 § 3. Die Section Control-Messstreckenverordnung Hochstraße St. Marx, BGBl. II Nr. 338/2020, und die Section Control-Messstreckenverordnung Knoten Kaisermühlen, BGBl. II Nr. 360/2020, werden aufgehoben.
-Version since 2025-05-28
+Version since 2025-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269457)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

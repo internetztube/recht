@@ -11,7 +11,7 @@ Der Ressortbereich im Sinne dieser Verordnung umfasst folgende Ausbildungsbereic
 - 3. Bundesverwaltungsgericht
 - 4. Datenschutzbehörde
 - 5. Bundesdenkmalamt.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198350)
 
 ## § 2 Grundausbildungsverordnung-BKA
 **Ziele der Grundausbildung**
@@ -21,7 +21,7 @@ Version since 2017-10-19
 - 2. spezielle Kenntnisse und Fähigkeiten des Arbeitsplatzes, den die/der Bedienstete zu Beginn der Grundausbildung innehat oder anstrebt,
 - 3. Besonderheiten des Dienstes im jeweiligen Ausbildungsbereich und
 - 4. umfassende Kenntnisse über die Funktionsweise des Ressorts, der österreichischen staatlichen Institutionen und der Europäischen Union sowie ausgegliederter Verwaltungsbereiche zu vermitteln.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198351)
 
 ## § 3 Grundausbildungsverordnung-BKA
 **Ausbildungsleiterin/Ausbildungsleiter, Lehrbeauftragte**
@@ -32,7 +32,7 @@ Version since 2017-10-19
 - 4. im Ausbildungsbereich der Datenschutzbehörde die Leiterin/der Leiter der Datenschutzbehörde oder die/der von ihr/ihm mit dieser Aufgabe betraute Vertreterin/Vertreter,
 - 5. im Ausbildungsbereich des Bundesdenkmalamtes die Verwaltungsdirektorin/der Verwaltungsdirektor.
 (2) Als Vortragende (Lehrbeauftragte) in den einzelnen Modulen sind entsprechend qualifizierte Bedienstete heranzuziehen.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198352)
 
 ## § 4 Grundausbildungsverordnung-BKA
 **Aufbau der Grundausbildung**
@@ -41,7 +41,7 @@ Version since 2017-10-19
 - 2. aus der praktischen Verwendung.
 (2) Die Grundausbildung erfolgt auf Grund der unterschiedlichen Anforderungen für Arbeitsplätze der verschiedenen Verwendungs- bzw. Entlohnungsgruppen entweder zur Gänze oder teilweise getrennt.
 (3) Bedienstete, die eine höhere Verwendung anstreben und alle sonstigen Voraussetzungen – außer der Grundausbildung – für die Überstellung in die höhere Verwendungs- oder Entlohnungsgruppe erfüllen, können nach Maßgabe freier Ausbildungskapazitäten zur theoretischen Ausbildung gemäß § 5 zugewiesen werden. Die praktische Verwendung gemäß § 6 kann erst nach tatsächlicher Verwendung auf dem höherwertigen Arbeitsplatz erfolgen.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198353)
 
 ## § 5 Grundausbildungsverordnung-BKA
 **Theoretische Ausbildung**
@@ -56,7 +56,7 @@ oder aus einer Kombination dieser Ausbildungsformen zu gestalten.
 (3) Die Teilnahme an Ausbildungsmodulen gemäß Abs. 2 Z 1 und 2 gilt als Dienst.
 (4) Inhalte und Gesamt- bzw. Mindeststunden der Pflicht- bzw. Wahlpflichtmodule, sowie der jeweiligen Fächer sind in den Anlagen 1 bis 4 geregelt. Ist ein Arbeitsplatz nicht eindeutig zuordenbar, ist im Ausbildungsplan festzulegen, aus welchen Wahlpflichtmodulen Kurse im Mindestausmaß zu absolvieren sind.
 (5) Die Grundausbildung ist in regelmäßigen Abständen durch die Ausbildungsleiterin/den Ausbildungsleiter zu evaluieren.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198354)
 
 ## § 6 Grundausbildungsverordnung-BKA
 **Praktische Verwendung**
@@ -66,7 +66,7 @@ Version since 2017-10-19
 zu erfolgen.
 (2) Zur Verwendung auf Rotationsarbeitsplätzen außerhalb der Bundesverwaltung bedarf es der Zustimmung der Auszubildenden/des Auszubildenden (§ 39a BDG 1979, § 6b VBG 1948).
 (3) Die praktische Verwendung auf dem Stammarbeitsplatz und auf den Rotationsarbeitsplätzen ist verpflichtend und gilt als Dienst.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198355)
 
 ## § 7 Grundausbildungsverordnung-BKA
 **Ausbildungsplan**
@@ -79,7 +79,7 @@ Version since 2017-10-19
 (3) Der Ausbildungsplan ist derart zu gestalten, dass ein Abschluss der Grundausbildung innerhalb von zwei Jahren nach Dienstantritt, bei einer kürzeren Ausbildungsphase innerhalb der im Gesetz maximal vorgeschriebenen Zeit, möglich ist.
 (4) Bei Wechsel des Arbeitsplatzes, Dienstzuteilung in einen anderen Ressortbereich oder bei längeren Abwesenheiten vom Dienst (z. B. Karenzurlaub, längere Krankenstände) ist von der Ausbildungsleiterin/vom Ausbildungsleiter unverzüglich eine entsprechende Anpassung des Ausbildungsplans vorzunehmen.
 (5) Mit Abschluss des Ausbildungsgesprächs gilt die/der Bedienstete der Grundausbildung zugewiesen.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198356)
 
 ## § 8 Grundausbildungsverordnung-BKA
 **Prüfungsordnung**
@@ -89,13 +89,13 @@ Version since 2017-10-19
 (4) Über den Verlauf der Teilprüfung ist ein von der Prüferin/vom Prüfer zu unterfertigendes Protokoll zu erstellen. Im Prüfungsprotokoll sind die Fragen bzw. die der/dem zu Prüfenden gestellten Aufgaben festzuhalten und anzugeben, ob die Teilprüfung als „bestanden“, „mit Auszeichnung bestanden“ oder „nicht bestanden“ zu qualifizieren ist.
 (5) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt zwei Monate. Die zweite Wiederholung hat vor einem Prüfungssenat unter dem Vorsitz der/des Vorsitzenden der Dienstprüfungskommission stattzufinden.
 (6) Die Dienstprüfung gilt dann als erfolgreich abgelegt, wenn alle Teilprüfungen bestanden, die Wahlpflichtmodule gemäß dem Ausbildungsplan absolviert, sowie die praktische Verwendung auf dem Rotationsarbeitsplatz abgeschlossen wurden.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198357)
 
 ## § 9 Grundausbildungsverordnung-BKA
 **Zeugnis**
 § 9. (1) Über die bestandene Dienstprüfung ist von der Vorsitzenden/vom Vorsitzenden der Dienstprüfungskommission ein Zeugnis auszustellen. Im Zeugnis sind sämtliche Teilprüfungen der Dienstprüfung zu bezeichnen und die jeweilige Beurteilung festzuhalten sowie die absolvierten Wahlpflichtmodule anzuführen.
 (2) Das Original des Zeugnisses ist der/dem Bediensteten auszuhändigen. Eine Kopie des Zeugnisses ist gemeinsam mit den Teilprüfungsprotokollen im Personalakt abzulegen.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198358)
 
 ## § 10 Grundausbildungsverordnung-BKA
 **Dienstprüfungskommission**
@@ -104,40 +104,40 @@ Version since 2017-10-19
 (3) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes bzw. mit der rechtskräftigen Verhängung einer Disziplinarstrafe. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst bzw. bei einer Außerdienststellung.
 (4) Bei Ausscheiden und bei Bedarf von Mitgliedern kann die Dienstprüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (5) Die Mitglieder der Dienstprüfungskommission sind in Ausübung dieser Funktion selbstständig und unabhängig.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198359)
 
 ## § 11 Grundausbildungsverordnung-BKA
 **Anrechnung**
 § 11. (1) Die erfolgreiche Absolvierung von Ausbildungen bei anderen Bundesdienststellen oder bei Einrichtungen außerhalb des Bundes, sowie sonstige, auch externe Qualifizierungsmaßnahmen und Berufserfahrungen können, gegen Vorlage der Zeugnisse bzw. sonstiger geeigneter Nachweise, auf die Grundausbildung nach den Grundsätzen des § 30 BDG 1979 angerechnet werden.
 (2) Die Anrechnung hat nach der Durchführung einer Gleichwertigkeits- und Zweckmäßigkeitsprüfung der Dienstbehörde bzw. Personalstelle durch die Ausbildungsleiterin/den Ausbildungsleiter zu erfolgen. Abweichend davon hat die Gleichwertigkeits- und Zweckmäßigkeitsprüfung im Ausbildungsbereich des Bundesverwaltungsgerichts bei Angehörigen der Verwendungs- bzw. Entlohnungsgruppen A, A1, v1, B, A2 oder v2 durch die Präsidentin/den Präsidenten des Bundesverwaltungsgerichts zu erfolgen.
 (3) Die Anrechnung und der Prüfungserfolg sind im Zeugnis festzuhalten.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198360)
 
 ## § 12 Grundausbildungsverordnung-BKA
 **Inkrafttreten und Übergangsphase**
 § 12. (1) Die Grundausbildungsverordnung des Bundeskanzlers (Verordnung des Bundeskanzlers über die Grundausbildung für die Bediensteten des Ressortbereiches) in der Fassung der Verordnung BGBl. II Nr. 275/2017 tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Die vor dem Tag der Kundmachung geltenden Bestimmungen zur Grundausbildung für den Ressortbereich des Bundeskanzleramtes treten mit demselben Tag außer Kraft.
 (2) Grundausbildungen, deren Ausbildungspläne vor dem Tag der Kundmachung genehmigt wurden, werden nach den bis zum Tag der Kundmachung gültigen Bestimmungen abgeschlossen.
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198361)
 
 ## Anl. 1 Grundausbildungsverordnung-BKA
 **Anlage 1: Inhalte und Gesamt- bzw. Mindeststundenanzahl der Pflicht- bzw. Wahlpflichtmodule, sowie der jeweiligen Fächer gemäß § 5 Abs. 4 für die Bereiche des Bundeskanzleramtes-Zentralleitung, der Datenschutzbehörde und des Österreichischen Staatsarchives ausgenommen Verwendungen im Archivdienst (siehe dazu Anlage 2)**
 (Anm.: Anlage 1 ist als PDF dokumentiert)
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198362)
 
 ## Anl. 2 Grundausbildungsverordnung-BKA
 **Anlage 2: Inhalte und Gesamt- bzw. Mindeststundenanzahl der Pflicht- bzw. Wahlpflichtmodule, sowie der jeweiligen Fächer gemäß § 5 Abs. 4 für den Bereich des Österreichischen Staatsarchivs**
 (Anm.: Anlage 2 ist als PDF dokumentiert)
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198363)
 
 ## Anl. 3 Grundausbildungsverordnung-BKA
 **Anlage 3: Inhalte und Gesamt- bzw. Mindeststundenanzahl der Pflicht- bzw. Wahlpflichtmodule, sowie der jeweiligen Fächer gemäß § 5 Abs. 4 für die Bereiche des Bundesverwaltungsgerichts**
 (Anm.: Anlage 3 ist als PDF dokumentiert)
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198364)
 
 ## Anl. 4 Grundausbildungsverordnung-BKA
 **Anlage 4: Inhalte und Gesamt- bzw. Mindeststundenanzahl der Pflicht- bzw. Wahlpflichtmodule, sowie der jeweiligen Fächer gemäß § 5 Abs. 4 für die Bereiche des Bundesdenkmalamtes**
 (Anm.: Anlage 4 ist als PDF dokumentiert)
-Version since 2017-10-19
+Version since 2017-10-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198365)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

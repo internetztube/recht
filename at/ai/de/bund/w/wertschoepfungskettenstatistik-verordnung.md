@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 133/2024. [in force today (official)](ht
 1. der Verordnung (EU) 2019/2152 über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken und
 2. der Durchführungsverordnung (EU) 2022/918 zur Festlegung der technischen Spezifikationen der Datenanforderungen für das Thema „globale Wertschöpfungsketten“ gemäß der Verordnung (EU) 2019/2152
 gemäß dieser Verordnung statistische Erhebungen durchzuführen und die entsprechenden Statistiken über globale Wertschöpfungsketten zu erstellen und zu veröffentlichen.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262262)
 
 ## § 2 Wertschöpfungskettenstatistik-Verordnung
 **Begriffsbestimmungen**
@@ -16,13 +16,13 @@ Version since 2024-05-28
 - 1. Rechtliche Einheiten: rechtliche Einheiten gemäß Anhang Abschnitt II A Z 3 und 4 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft;
 - 2. Unternehmen: Unternehmen gemäß Anhang Abschnitt III A der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft;
 - 3. Hauptrechtliche Einheit: die rechtliche Einheit, die aufgrund der Informationen im Register der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 als repräsentative Einheit für das zugehörige Unternehmen herangezogen wird.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262263)
 
 ## § 3 Wertschöpfungskettenstatistik-Verordnung
 **Periodizität, Kontinuität**
 § 3. (1) Die Erhebung hat alle drei Jahre, beginnend mit dem Kalenderjahr 2024, über die drei vorangehenden Kalenderjahre (Berichtsperiode) zu erfolgen.
 (2) Die Merkmale gemäß Anlage I Punkt I.1., I.2., I.3. und I.5. beziehen sich auf das letzte Kalenderjahr der Berichtsperiode, alle übrigen Merkmale gemäß den Anlagen I und II auf die gesamte Berichtsperiode.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262264)
 
 ## § 4 Wertschöpfungskettenstatistik-Verordnung
 **Statistische Einheiten, Erhebungsmasse**
@@ -31,7 +31,7 @@ Version since 2024-05-28
 2. eine mit einer solchen Tätigkeit verbundene Dienstleistung selbständig, regelmäßig und in der Absicht zur Erzielung eines Ertrages oder sonstigen wirtschaftlichen Vorteils erbringen.
 (2) Statistische Einheiten als Darstellungseinheiten im Sinne dieser Verordnung sind Unternehmen, die schwerpunktmäßig Wirtschaftstätigkeiten gemäß den Abschnitten B bis N der ÖNACE 2008 verrichten.
 (3) In den Erhebungsbereich fallen Unternehmen gemäß § 4 Abs. 2, die im letzten Jahr der Berichtsperiode 50 oder mehr Beschäftigte im Jahresdurchschnitt aufwiesen.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262265)
 
 ## § 5 Wertschöpfungskettenstatistik-Verordnung
 **Erhebungsmerkmale, Erhebungsart**
@@ -43,7 +43,7 @@ Version since 2024-05-28
 - 2. Verwaltungsdaten des Dachverbands der Sozialversicherungsträger zu Beschäftigungsverhältnissen in statistischen Einheiten gemäß § 4 Abs. 1 in der Berichtsperiode gemäß § 3;
 - 3. Verwaltungsdaten der Finanzbehörden zu Umsatzerlösen und Verdiensten in statistischen Einheiten gemäß § 4 Abs. 1 in der Berichtsperiode gemäß § 3;
 - 4. Statistikdaten der Oesterreichischen Nationalbank gemäß Meldeverordnung ZABIL-DL 1/2022 der Oesterreichischen Nationalbank betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs, sofern sie für die Erfüllung der internationalen Verpflichtungen und nationalen Informationsbedürfnisse erforderlich sind. Berechtigte Geheimhaltungsinteressen gemäß § 10 Abs. 6 des Bundesstatistikgesetzes 2000 dürfen nicht beeinträchtigt werden. Statistikdaten der Oesterreichischen Nationalbank unterliegen den Vertraulichkeits- bzw. Verwendungsbestimmungen gemäß § 6 Abs. 4 Devisengesetz 2004.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262266)
 
 ## § 6 Wertschöpfungskettenstatistik-Verordnung
 **Auskunftspflicht**
@@ -53,18 +53,18 @@ Version since 2024-05-28
 (4) Bei der Erstellung der Stichprobe hat die Bundesanstalt die statistischen Einheiten so auszuwählen, dass diese repräsentativ abgebildet werden. Als repräsentativ gelten Erhebungseinheiten gemäß § 4 Abs. 1, wenn sie branchen- und beschäftigtengrößenbezogen einen solchen Internationalisierungsgrad aufweisen, dass durch Einbeziehung der Erhebungseinheit in die Auswahl die globalen Wertschöpfungsketten unter Erhebung der Merkmale gemäß § 5 Abs. 1 hinreichend abgebildet werden können.
 (5) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragenen Personengesellschaften verpflichtet, die eine statistische Einheit im eigenen Namen betreiben, über die gemäß Abs. 1 Auskunftspflicht besteht. Hat eine Unternehmerin bzw. ein Unternehmer eine Fiskalvertreterin bzw. einen Fiskalvertreter gemäß § 27 Abs. 7 und 8 des Umsatzsteuergesetzes 1994 beauftragt, so ist die Fiskalvertreterin bzw. der Fiskalvertreter zur Auskunftserteilung verpflichtet.
 (6) Im Jahr 2025 hat die Bundesanstalt nach der ersten Berichtsperiode die Auskunftspflicht unter Beachtung der repräsentativen Abbildung der statistischen Einheiten in der Stichprobe einer Evaluierung zu unterziehen.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262267)
 
 ## § 7 Wertschöpfungskettenstatistik-Verordnung
 **Erhebungsunterlagen**
 § 7. Für Befragungen gemäß § 5 Abs. 1 Z 2 hat die Bundesanstalt die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für deren kostenlose Zustellung an jene statistischen Einheiten zu sorgen, für die Auskunftspflicht besteht.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262268)
 
 ## § 8 Wertschöpfungskettenstatistik-Verordnung
 **Mitwirkungspflicht der Auskunftspflichtigen**
 § 8. (1) Die Auskunftspflichtigen gemäß § 6 Abs. 2 sind verpflichtet, die von der Bundesanstalt bereitgestellten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese bis zum 30. Juni des der Berichtsperiode folgenden Jahres der Bundesanstalt zu übermitteln.
 (2) Soweit bei der bzw. dem Auskunftspflichtigen offensichtlich die technischen Voraussetzungen für eine elektronische Meldung gegeben sind, sind dieser bzw. diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Sind die technischen Voraussetzungen für eine elektronische Meldung bei der bzw. dem Auskunftspflichtigen nicht vorhanden, so hat die bzw. der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der Bundesanstalt schriftlich mitzuteilen und die ihr bzw. ihm aus diesem Grund übermittelten Erhebungsformulare in Papierform bis zum 30. Juni des der Berichtsperiode folgenden Jahres der Bundesanstalt postalisch zu übermitteln.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262269)
 
 ## § 9 Wertschöpfungskettenstatistik-Verordnung
 **Pflichten der Inhaberinnen bzw. Inhaber von Verwaltungs- und Statistikdaten**
@@ -73,12 +73,12 @@ Version since 2024-05-28
 - 2. § 5 Abs. 2 Z 3 vom Bundesminister für Finanzen,
 - 3. § 5 Abs. 2 Z 4 von der Oesterreichischen Nationalbank
 innerhalb von sechs Wochen der Bundesanstalt kostenlos im Wege eines Netzwerkverbundes mit der Bundesanstalt zur Verfügung zu stellen. Davon ausgenommen sind Daten, welche von der Oesterreichischen Nationalbank ausschließlich für die Bundesanstalt erhoben werden. Die Übermittlung von personenbezogenen Daten hat bei natürlichen Personen unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) (Teil 1 der Anlage zu § 3 Abs. 1 E-Gov-BerAbgrV) und bei nicht natürlichen Personen unter Verwendung der Stammzahl (§ 6 Abs. 3 E-GovG) ohne Namen der Betroffenen zu erfolgen.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262270)
 
 ## § 10 Wertschöpfungskettenstatistik-Verordnung
 **Information über Auskunfts- und Mitwirkungspflichten**
 § 10. Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu informieren.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262271)
 
 ## § 11 Wertschöpfungskettenstatistik-Verordnung
 **Publikation der Ergebnisse**
@@ -86,7 +86,7 @@ Version since 2024-05-28
 (2) Die Bundesanstalt hat gemäß § 30 Abs. 1 des Bundesstatistikgesetzes 2000 die Ergebnisse der Statistik über statistische Einheiten gemäß § 4 Abs. 2 längstens 12 Monate nach dem im § 8 Abs. 1 festgelegten Termin der Öffentlichkeit unentgeltlich zur Verfügung zu stellen.
 (3) Weiters sind die Statistikergebnisse der einzelnen Erhebungsmerkmale gemäß § 5 Abs. 1 sowie die daraus abgeleiteten Merkmale in der elektronischen Datenbank gemäß § 30 Abs. 2 des Bundesstatistikgesetzes 2000 zu veröffentlichen.
 (4) Die Bundesanstalt hat die Berechnung der Ergebnisse der Statistik der globalen Wertschöpfungsketten durch Metadaten zu dokumentieren.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262272)
 
 ## § 12 Wertschöpfungskettenstatistik-Verordnung
 **Kostenersatz**
@@ -96,7 +96,7 @@ Version since 2024-05-28
 Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
 (2) Im Jahr 2025 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und für die Jahre ab 2026 neu festzulegen.
 (3) Der Anspruch auf Kostenersatz besteht gegenüber der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262273)
 
 ## § 13 Wertschöpfungskettenstatistik-Verordnung
 **Verweisungen**
@@ -115,12 +115,12 @@ Version since 2024-05-28
 - 12. Umsatzsteuergesetz 1994 – UStG 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023;
 - 13. EGovernment-Bereichsabgrenzungsverordnung – E-Gov-BerAbgrV, BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013;
 - 14. EGovernment-Gesetz – E-GovG, BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2022.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262274)
 
 ## § 14 Wertschöpfungskettenstatistik-Verordnung
 **Inkrafttreten**
 § 14. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262275)
 
 ## Anl. 1 Wertschöpfungskettenstatistik-Verordnung
 **Anlage I**
@@ -155,7 +155,7 @@ Version since 2024-05-28
 | – Sitzregion der Unternehmen an die die Waren geliefert wurden (EU / andere europäische Länder inkl. UK / übrige Welt) |
 | I.5.4 | Art der erbrachten Dienstleistungen nach Kategorien (wenn der Kategorienwert mehr als 100 000 Euro beträgt) |
 | – Sitzregion der Unternehmen an die die Dienstleistungen geliefert wurden (EU / andere europäische Länder inkl. UK / übrige Welt) |
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262276)
 
 ## Anl. 2 Wertschöpfungskettenstatistik-Verordnung
 **Anlage II**
@@ -171,7 +171,7 @@ Version since 2024-05-28
 | – mit mehrstufiger kategorieller Angabe des Ausmaßes |
 | II.2.3 | Erfolgte Anpassungen in allgemeinen Geschäftsprozessen in der Berichtsperiode |
 | – mit mehrstufiger kategorieller Angabe des Ausmaßes |
-Version since 2024-05-28
+Version since 2024-05-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262277)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

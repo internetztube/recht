@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 429/1999. [in force today (official)](ht
 - 1. für die Mitwirkung an der Durchführung der Unfall- oder Pensionsversicherung bei einem anderen bundesgesetzlich eingerichteten Versicherungsträger;
 - 2. für die Mitwirkung an der Durchführung des Nachtschwerarbeitsgesetzes
 eine Kostenvergütung in der Höhe von 0,7% der jeweils abgeführten Beiträge mit Ausnahme der Zusatzbeiträge. Die Versicherungsträger sind berechtigt, diese Kostenvergütung von den jeweils abgeführten Beiträgen einzubehalten.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002064)
 
 ## § 2 Kostenvergütungsverordnung
 § 2. (1) Soweit die Kostenvergütung nach § 1 den Gebietskrankenkassen gebührt, handelt es sich um eine vorläufige Kostenvergütung. Die allen Gebietskrankenkassen für ein Geschäftsjahr gebührende Kostenvergütung verteilt sich als endgültige Kostenvergütung auf die einzelnen Gebietskrankenkassen nach einem Schlüssel (Abs. 2), der bis zum 15. April des Folgejahres vom Hauptverband der österreichischen Sozialversicherungsträger zu berechnen ist. Der Ausgleich zwischen der vorläufigen und der endgültigen Kostenvergütung ist sodann unverzüglich ohne Berichtigung in der Monatsabrechnung vorzunehmen.
@@ -20,11 +20,11 @@ zu der alle Gebietskrankenkassen umfassenden jeweiligen Summe dieser Zahlen. Die
 und
 - b) die Prozentsätze nach Z 3 im Ausmaß von 20%
 zu berücksichtigen sind; dabei ist auf jeweils vier Dezimalstellen zu runden.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002065)
 
 ## § 3 Kostenvergütungsverordnung
 § 3. Diese Verordnung tritt mit 1. Jänner 2000 in Kraft; zum selben Zeitpunkt tritt die Vergütungsverordnung, BGBl. II Nr. 18/1998, außer Kraft.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002066)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

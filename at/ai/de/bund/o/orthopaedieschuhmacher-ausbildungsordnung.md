@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 271/2002. [in force today (official)](ht
 **Lehrberuf Orthopädieschuhmacher**
 § 1. (1) Der Lehrberuf Orthopädieschuhmacher ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Orthopädieschuhmacher oder Orthopädieschuhmacherin) zu bezeichnen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032465)
 
 ## § 2 Orthopädieschuhmacher-Ausbildungsordnung
 **Berufsprofil**
@@ -22,7 +22,7 @@ Version since 2002-06-29
 - 9. Arbeiten unter Berücksichtigung der einzelnen Sicherheits- und Umweltstandards ausführen,
 - 10. technische Daten über den Arbeitsablauf und Arbeitsergebnisse erfassen,
 - 11. an der Kundenberatung mitwirken.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032466)
 
 ## § 3 Orthopädieschuhmacher-Ausbildungsordnung
 **Berufsbild**
@@ -90,7 +90,7 @@ Version since 2002-06-29
 | 60. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 des Berufsausbildungsgesetzes) |
 | 61. | Kenntnis der aushangpflichtigen arbeitsrechtlichen Bestimmungen |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist (unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben (auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032467)
 
 ## § 4 Orthopädieschuhmacher-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -99,7 +99,7 @@ Version since 2002-06-29
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Fachkunde und Fachzeichnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032468)
 
 ## § 5 Orthopädieschuhmacher-Ausbildungsordnung
 **Praktische Prüfung**
@@ -119,7 +119,7 @@ Rollen und Absatzbau unter Berücksichtigung der Statik;
 - b) Verwenden der richtigen Werkzeuge,
 - c) Ausführung der Prüfarbeit,
 - d) fachgerechtes Verhalten bei der Ausführung der Prüfarbeit.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032469)
 
 ## § 6 Orthopädieschuhmacher-Ausbildungsordnung
 **Fachgespräch**
@@ -127,7 +127,7 @@ Version since 2002-06-29
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Maschinen, Geräte, Arbeitsbehelfe und Exponate heranzuziehen. Fragen über Erste-Hilfe-Maßnahmen, einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung, über die einschlägigen Umweltschutz- und Entsorgungsmaßnahmen sowie über Hygiene sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032470)
 
 ## § 7 Orthopädieschuhmacher-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -136,7 +136,7 @@ Version since 2002-06-29
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032471)
 
 ## § 8 Orthopädieschuhmacher-Ausbildungsordnung
 **Fachzeichnen**
@@ -144,7 +144,7 @@ Version since 2002-06-29
 (2) Das Verwenden von Rechenbehelfen ist zulässig.
 (3) Die Aufgabe ist so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden kann.
 (4) Sie ist nach 60 Minuten zu beenden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032472)
 
 ## § 9 Orthopädieschuhmacher-Ausbildungsordnung
 **Fachkunde**
@@ -155,20 +155,20 @@ Version since 2002-06-29
 (2) Die Fachkunde kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je drei Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032473)
 
 ## § 10 Orthopädieschuhmacher-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032474)
 
 ## § 11 Orthopädieschuhmacher-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 11. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Schuhmacher kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Orthopädieschuhmacher abgelegt werden. Sie erstreckt sich auf die Prüfarbeit im Umfang des § 5 Abs. 1 Z 2 und 3 und das Fachgespräch. Die Prüfungskommission hat eine Prüfarbeit zu erstellen, die in der Regel in vier Arbeitsstunden durchgeführt werden kann. Nach fünf Stunden ist die Prüfarbeit zu beenden. Für die Zusatzprüfung gelten die §§ 5 und 6.
 (2) Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Oberteilherrichter und Schuhfertigung kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes verkleinerte Zusatzprüfung im Lehrberuf Orthopädieschuhmacher abgelegt werden. Sie erstreckt sich auf die Prüfarbeit. Für die Zusatzprüfung gilt § 6.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032475)
 
 ## § 13 Orthopädieschuhmacher-Ausbildungsordnung
 **Schluss- und Übergangsbestimmungen**
@@ -176,7 +176,7 @@ Version since 2002-06-29
 (2) Die Prüfungsordnung für die Lehrabschlussprüfung im Lehrberuf Orthopädieschuhmacher, BGBl. Nr. 466/1976, in der Fassung der Verordnung BGBl. Nr. 183/1982 tritt unbeschadet Abs. 3 mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft.
 (3) Lehrlinge, die zum Zeitpunkt des In-Kraft-Tretens dieser Verordnung im Lehrberuf Orthopädieschuhmacher gemäß den in Abs. 1 angeführten Ausbildungsvorschriften ausgebildet werden, sind entsprechend diesen Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit auszubilden und können bis zwei Jahre nach Ende der Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 2 angeführten Prüfungsordnung antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Orthopädieschuhmacher entsprechend den im Abs. 1 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Orthopädieschuhmacher voll anzurechnen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032477)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

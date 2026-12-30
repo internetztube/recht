@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 161/2014. [in force today (official)](ht
 - 1. Aufrechterhaltung des Waffenstillstandes zwischen den türkischen und türkisch-zypriotischen Kräften im Norden und den griechisch-zypriotischen Kräften im Süden,
 - 2. Sicherung und Überwachung einer Pufferzone entlang der Waffenstillstandslinie sowie
 - 3. Unterstützung bei der Leistung humanitärer Hilfe.
-Version since 2014-06-28
+Version since 2014-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163146)
 
 ## § 2 UNFICYP-Verordnung
 **Befugnisse und Mittel**
@@ -26,7 +26,7 @@ Version since 2014-06-28
 - 7. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen, gegen UNFICYP oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 8. Maßnahmen zum Schutz und zur Sicherung der UNFICYP oder von anderen im Rahmen des Einsatzes zu schützenden Rechtsgütern, einschließlich der zu diesem Zweck notwendigen vorbereitenden Maßnahmen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 181/2013, betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 8 angewendet werden.
-Version since 2014-06-28
+Version since 2014-06-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40163147)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Federal act, first published BGBl. II Nr. 136/2012. [in force today (official)](
 § 1. (1) Diese Verordnung gilt für Flüssiggas-Umbaubehälter und legt Bestimmungen bezüglich deren Überwachung und Betrieb fest.
 (2) Für in Betrieb oder in der Handelskette befindliche Flüssiggas-Umbaubehälter des den Umbau ausführenden Herstellers BAGOM INDUSTRIE GmbH (nunmehr G.A.M. HEAT GmbH), 39245 Gommern, Deutschland, mit einseitig eingeschweißter Ronde gelten die Bestimmungen der §§ 2 bis 7.
 (3) Für Flüssiggas-Umbaubehälter ohne eingeschweißter Ronde und für Flüssiggas-Umbaubehälter, an denen die Rondeneinschweißung gegen eine massive Schweißbadsicherung (zB Einlegering) erfolgte, gelten die Bestimmungen der §§ 2 und 4 Abs. 1.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178062)
 
 ## § 2 Überwachung von Flüssiggas-Umbaubehältern
 **Begriffsbestimmungen**
@@ -17,7 +17,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 - 3. Rondeneinschweißung: die Schweißverbindung zwischen der Ronde und dem Behältermantel;
 - 4. massive Schweißbadsicherung: Hilfsbauteile, die im Behälter verbleiben und dazu dienen, eine einwandfreie Wurzelschweißung zu gewährleisten, jedoch keine mittragende Funktion ausüben;
 - 5. Wirtschaftsakteure: Hersteller, Bevollmächtigter, Einführer und Händler gemäß Art. 2 Z 3 bis 7 der Verordnung (EG) Nr. 765/2008.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178063)
 
 ## § 3 Überwachung von Flüssiggas-Umbaubehältern
 **Überwachungsmaßnahmen und Fristen**
@@ -35,7 +35,7 @@ oder
 - 6. Als der Gasspürprüfung gleichwertig gelten reproduzierbare Methoden, welche zumindest gleiche Genauigkeit und Zuverlässigkeit der Aussage der Gasdichtheitsmessung nachweislich aufweisen. Der Nachweis hat Leckage-Messungen an einem erdverlegten, mit Undichtheiten versehenen Flüssiggasbehälter zu beinhalten sowie Anforderungen an das Prüfpersonal und die Geräteausstattung vorzugeben. Der Nachweis hat mittels Gutachten gegenüber der für die Überwachung zuständigen Kesselprüfstelle zu erfolgen.
 - 7. Ergibt sich auf Grund der Gasspürprüfung oder gleichwertiger Methoden der Verdacht auf eine Undichtigkeit des Behälters, ist unverzüglich die Kesselprüfstelle zu verständigen und der Behälter gegebenenfalls außer Betrieb zu nehmen. Die Kesselprüfstellen haben den Bundesminister für Wirtschaft, Familie und Jugend über festgestellte oder gemeldete Undichtheiten zu informieren.
 - 8. Werden bereits in Betrieb gestandene Flüssiggas-Umbaubehälter an einen anderen Aufstellungsort gebracht oder waren solche länger als ein Jahr nicht in Betrieb, so ist die vor Wiederaufnahme des Betriebes gemäß § 15 Abs. 5 Kesselgesetz durchzuführende Betriebsprüfung mit einer Beurteilung der qualitativen Ausführung der Rondeneinschweißung gemäß Abs. 1 zu ergänzen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178064)
 
 ## § 4 Überwachung von Flüssiggas-Umbaubehältern
 **Dokumentation**
@@ -43,7 +43,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 (2) Die von der Kesselprüfstelle gemäß den Bestimmungen des § 3 Abs. 1 vorgenommene Beurteilung der Rondeneinschweißung ist dem Prüfbuch anzuschließen.
 (3) Die Ausstattung des Flüssiggas-Umbaubehälters mit Gasspürsonden gemäß den Anforderungen des § 3 Abs. 3 Z 3 ist von der Kesselprüfstelle zu dokumentieren und diese Dokumentation ist dem Prüfbuch anzuschließen.
 (4) Die Ergebnisse der Gasspürprüfungen oder gleichwertiger Methoden gemäß § 3 Abs. 3 Z 4 und 5 sind zu dokumentieren und von der Kesselprüfstelle dem Prüfbuch anzuschließen. Im Falle der Prüfung gemäß § 3 Abs. 3 Z 4 lit. a sind die vom für die Füllung oder Montage der Flüssiggasanlage zuständigen Personal dokumentierten Prüfergebnisse vor deren Anschluss an das Prüfbuch von der Kesselprüfstelle zu kontrollieren und deren Plausibilität zu bestätigen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178065)
 
 ## § 5 Überwachung von Flüssiggas-Umbaubehältern
 **Verantwortliche Wirtschaftsakteure**
@@ -52,7 +52,7 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 - 2. der Ausstattung der Behälter mit Gasspürsonden (§ 3 Abs. 3 Z 3) und
 - 3. der Durchführung der Gasspürprüfung oder gleichwertiger Methoden (§ 3 Abs. 3 Z 4 lit. b und Z 5)
 sind jene Wirtschaftsakteure gemäß § 2 Z 5 verantwortlich, welche Flüssiggas-Umbaubehälter gemäß § 1 Abs. 2 auf dem österreichischen Markt für den Endbenutzer bereitgestellt haben oder bereitstellen.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178066)
 
 ## § 6 Überwachung von Flüssiggas-Umbaubehältern
 **Anordnungen an Befüller von Flüssiggas-Umbaubehälter**
@@ -60,12 +60,12 @@ Version since 2015-12-29 (BGBl. I Nr. 161/2015)
 - 1. die Durchführung der Gasspürprüfung oder gleichwertiger Methoden (§ 3 Abs. 3 Z 4 lit. a) und
 - 2. die Durchführung der Befüllung (§ 3 Abs. 3 Z 1)
 ist jeweils das Flüssiggasversorgungsunternehmen verantwortlich, welches die Befüllung vornimmt.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178067)
 
 ## § 7 Überwachung von Flüssiggas-Umbaubehältern
 **Informationsverpflichtung**
 § 7. Der für das Bereitstellen eines Flüssiggas-Umbaubehälters gemäß § 1 Abs. 2 auf dem österreichischen Markt für den Endbenutzer verantwortliche Wirtschaftsakteur hat der Behörde die kennzeichnenden Daten und die Standorte der bereitgestellten Flüssiggas-Umbaubehälter bekanntzugeben.
-Version since 2015-12-29 (BGBl. I Nr. 161/2015)
+Version since 2015-12-29 (BGBl. I Nr. 161/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178068)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

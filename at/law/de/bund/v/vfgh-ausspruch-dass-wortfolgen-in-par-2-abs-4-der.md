@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 340/2020"
 source_id: "20011246"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011246"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

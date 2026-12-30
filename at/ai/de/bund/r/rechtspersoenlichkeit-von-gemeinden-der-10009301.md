@@ -11,7 +11,7 @@ Evangelischen Pfarrgemeinde A. u. H.B. Klagenfurt-Ost mit dem Sitz in 9020 Klage
 Evangelischen Pfarrgemeinde A. u. H.B. Kitzbühel mit dem Sitz in 6370 Kitzbühel, Ölbergweg,
 Evangelischen Pfarrgemeinde A. B. Wien-Favoriten-Gnadenkirche mit dem Sitz in 1100 Wien 10, Herndlgasse 24,
 kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 2. September 1969 Rechtspersönlichkeit des öffentlichen Rechts zu.
-Version since 1969-10-17
+Version since 1969-10-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006958)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

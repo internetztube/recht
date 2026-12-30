@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 94/2018. [in force today (official)](htt
 - 1. bei Einhaltung des 1,5-fachen der in den Tabellen 1, 2 oder 3 der Anlage angegebenen Fehlergrenze um jeweils drei Jahre verlängert oder
 - 2. bei Einhaltung der in den Tabellen 1, 2 oder 3 der Anlage angegebenen Fehlergrenze um jeweils fünf Jahre verlängert,
 wenn die Richtigkeit des Wasserzählers vor Ablauf der Gültigkeit der Eichung durch eine Stichprobenprüfung gemäß dieser Verordnung nachgewiesen worden ist.
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201720)
 
 ## § 2 Verlängerung der Nacheichfrist für Wasserzähler
 § 2. (1) Das Verfahren zur Verlängerung der Nacheichfrist von Wasserzählern ist beim Bundesamt für Eich- und Vermessungswesens (BEV) zu beantragen und auf Grundlage des in der Anlage festgelegten Prüfverfahrens durchzuführen.
@@ -18,22 +18,22 @@ Version since 2018-05-09
 - 4. Zusammenfassung der Ergebnisse (falls zutreffend aufgeteilt nach den verschiedenen Prüfvorgaben gemäß Tabelle 1 bis 3 der Anlage;
 - 5. Gesamtergebnis betreffend die Einhaltung der Anforderungen gemäß § 1.
 (3) Wird im Antrag keine für die technischen Prüfungen ermächtigte Eichstelle benannt, so hat die technische Prüfung durch das BEV zu erfolgen. Der Antragsteller hat in diesem Fall im Antrag einen geeigneten Prüfstand bekanntzugeben, an dem die technische Prüfung durchgeführt werden soll. Das BEV hat sich von der Eignung des Prüfstandes vor dem Beginn der Prüfungen zu überzeugen.
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201721)
 
 ## § 3 Verlängerung der Nacheichfrist für Wasserzähler
 § 3. (1) Die Stichprobenprüfung erfolgt auf Antrag der für die Wasserzähler verantwortlichen Stelle. Mehrere Stellen können sich zur Bildung eines Loses von Wasserzählern zusammenschließen, wenn ein Gesamtverantwortlicher für die Abwicklung des Verfahrens genannt wird.
 (2) Der Antragsteller hat dem Bundesamt für Eich- und Vermessungswesen alle erforderlichen Informationen über die zur Stichprobenprüfung eingereichten Lose auch in elektronischer Form zu übermitteln.
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201722)
 
 ## § 4 Verlängerung der Nacheichfrist für Wasserzähler
 § 4. (1) Die Verlängerung der Nacheichfrist erstreckt sich auf alle zu einem Los zusammengefassten Wasserzähler.
 (2) Die Verlängerung der Nacheichfrist beginnt mit Ablauf des Kalenderjahres, in dem die Stichprobenprüfung durchgeführt wurde und endet unabhängig vom Jahr der Konformitätsbewertung oder der letzten Eichung für das gesamte Los nach Ablauf von drei oder fünf Jahren.
 (3) Die Verlängerung der Nacheichfrist nach § 1 ist im Amtsblatt für das Eichwesen kundzumachen.
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201723)
 
 ## § 5 Verlängerung der Nacheichfrist für Wasserzähler
 § 5. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2017/378/A).
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201724)
 
 ## Anl. 1 Verlängerung der Nacheichfrist für Wasserzähler
 **Anlage**
@@ -138,7 +138,7 @@ Um für die Lose bis zu einem Losumfang von 10 000 Geräten eine höhere Annahme
 **) In den Zeilen „zweite Stichprobe“ bezieht sich die Anzahl der fehlerhaften Geräte jeweils auf den kumulativen Stichprobenumfang.
 6. Prüfergebnis
 Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Punkt 5 dieser Anlage (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen.
-Version since 2018-05-09
+Version since 2018-05-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201725)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

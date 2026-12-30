@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 388/2021. [in force today (official)](ht
 ## § 1 BMKÖS-DAV
 **Gegenstand**
 § 1. Diese Verordnung regelt abweichend von § 280a Abs. 2 bis 5 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl Nr. 333/1979, kürzere oder längere Fristen für Aufbewahrungspflichten.
-Version since 2021-09-09
+Version since 2021-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237857)
 
 ## § 2 BMKÖS-DAV
 **Aufbewahrungspflichten**
@@ -32,17 +32,17 @@ Version since 2021-09-09
 - 18. im Zusammenhang mit Sportleistungsabzeichen verarbeitet werden, sind mindestens dreißig Jahre, längstens jedoch einhundertzwanzig Jahre, beziehungsweise
 - 19. im Zusammenhang mit Arbeitsplatzbewertungen verarbeitet werden, sind einhundertzwanzig Jahre
 aufzubewahren, wobei eine Veröffentlichung der Daten beziehungsweise ein damit in Zusammenhang stehendes Verfahren die jeweilige Frist unterbricht.
-Version since 2025-02-15 (BGBl. II Nr. 18/2025)
+Version since 2025-02-15 (BGBl. II Nr. 18/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268465)
 
 ## § 3 BMKÖS-DAV
 § 3. Sofern eine betroffene Person ihre Rechte gemäß Kapitel III der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, geltend macht, sind die im Zuge dieser Geltendmachung verarbeiteten personenbezogenen Daten und besondere Kategorien personenbezogener Daten von Personen gemäß § 280 Abs. 1 BDG 1979, sofern es sich dabei nicht um die betroffene Person handelt, drei Jahre und drei Monate ab der Geltendmachung aufzubewahren.
-Version since 2025-02-15 (BGBl. II Nr. 18/2025)
+Version since 2025-02-15 (BGBl. II Nr. 18/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268466)
 
 ## § 4 BMKÖS-DAV
 **Schlussbestimmungen**
 § 4. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 2 samt Überschrift, § 3 und § 4 in der Fassung der Verordnung BGBl. II Nr. 18/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Eine automatisierte Löschroutine betreffend die maximale Aufbewahrungspflicht gemäß § 2 Z 7 darf ab 01. Juli 2025 vorgesehen werden.
-Version since 2025-02-15 (BGBl. II Nr. 18/2025)
+Version since 2025-02-15 (BGBl. II Nr. 18/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268467)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

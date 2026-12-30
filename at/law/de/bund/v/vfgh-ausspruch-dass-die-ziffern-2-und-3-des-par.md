@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Ziffern 2 und 3 des § 121 Abs. 5 EStG verfassu
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 116/2002"
 source_id: "20002152"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002152"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

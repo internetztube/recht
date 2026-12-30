@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 50/2017. [in force today (official)](htt
 ## § 1 Bezirksgerichte-Verordnung Burgenland 2017
 **Zusammenlegung von Bezirksgerichten**
 § 1. Im Bundesland Burgenland wird das Bezirksgericht Jennersdorf vom Bezirksgericht Güssing aufgenommen.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191295)
 
 ## § 2 Bezirksgerichte-Verordnung Burgenland 2017
 **Sprengel der Bezirksgerichte**
@@ -17,12 +17,12 @@ Version since 2018-01-01
 | 4. Neusiedl am See | Andau, Apetlon, Bruckneudorf, Deutsch Jahrndorf, Edelstal, Frauenkirchen, Gattendorf, Gols, Halbturn, Illmitz, Jois, Kittsee, Mönchhof, Neudorf, Neusiedl am See, Nickelsdorf, Pama, Pamhagen, Parndorf, Podersdorf am See, Potzneusiedl, St. Andrä am Zicksee, Tadten, Wallern im Burgenland, Weiden am See, Winden am See, Zurndorf. |
 | 5. Oberpullendorf | Deutschkreutz, Draßmarkt, Frankenau-Unterpullendorf, Großwarasdorf, Horitschon, Kaisersdorf, Kobersdorf, Lackenbach, Lackendorf, Lockenhaus, Lutzmannsburg, Mannersdorf an der Rabnitz, Markt St. Martin, Neckenmarkt, Neutal, Nikitsch, Oberloisdorf, Oberpullendorf, Pilgersdorf, Piringsdorf, Raiding, Ritzing, Steinberg-Dörfl, Stoob, Unterfrauenhaid, Unterrabnitz-Schwendgraben, Weingraben, Weppersdorf. |
 | 6. Oberwart | Badersdorf, Bad Tatzmannsdorf, Bernstein, Deutsch Schützen-Eisenberg, Grafenschachen, Großpetersdorf, Hannersdorf, Jabing, Kemeten, Kohfidisch, Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt Allhau, Markt Neuhodis, Mischendorf, Neustift an der Lafnitz, Oberdorf im Burgenland, Oberschützen, Oberwart, Pinkafeld, Rechnitz, Riedlingsdorf, Rotenturm an der Pinka, Schachendorf, Schandorf, Stadtschlaining, Unterkohlstätten, Unterwart, Weiden bei Rechnitz, Wiesfleck, Wolfau. |
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191296)
 
 ## § 3 Bezirksgerichte-Verordnung Burgenland 2017
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191297)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

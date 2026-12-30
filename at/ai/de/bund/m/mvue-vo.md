@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 512/2012. [in force today (official)](ht
 (3) Bei Überschreitungen von Obergrenzen eines Globalbudgets im Ergebnishaushalt ist die Trennung zwischen finanzierungswirksamen und nicht finanzierungswirksamen Aufwendungen zu beachten (§ 53 Abs. 1 iVm § 31 Abs. 2 BHG 2013). Hiernach sind Umschichtungen zwischen diesen beiden Aufwandskategorien unzulässig. Der Antrag auf Überschreitung ist daher jeweils dann zu stellen, wenn zusätzliche Aufwendungen einer dieser Aufwandskategorien erforderlich sind. Überschreitungen, welche Auszahlungen und korrespondierende finanzierungswirksame Aufwendungen betreffen, sind unter einem zu beantragen.
 (4) Anträge gemäß Abs. 1 sind so zeitgerecht an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen zu übermitteln, dass sie oder er die erforderliche Prüfung einschließlich der Prüfung der Vereinbarkeit mit den Zielen und Grundsätzen der Haushaltsführung gemäß § 2 BHG 2013 durchführen und die allfällige Zustimmung vor dem 31. Dezember des Finanzjahres erteilen kann.
 (5) Ressortübergreifende Budgetübertragungen auf Grund der Änderung von gesetzlichen Organisationsvorschriften bedürfen keines Antrages; solche Budgetübertragungen sind im Einvernehmen mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen gesondert abzuwickeln.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145894)
 
 ## § 2 MVÜ-VO
 **Gesonderte Darstellung für Finanzierungs- und Ergebnishaushalt**
@@ -18,7 +18,7 @@ Version since 2013-01-01
 - 2. zusätzlich erforderliche finanzierungswirksame Aufwendungen samt Ausgleichsvorschlag sowie
 - 3. zusätzlich erforderliche nicht finanzierungswirksame Aufwendungen.
 (2) Die Abwicklung mehrerer sachlich oder zeitlich zusammenhängender Gebarungsfälle in einem Antrag ist zulässig, wenn sich die Mittelverwendungsüberschreitung nur auf ein Detailbudget bezieht.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145895)
 
 ## § 3 MVÜ-VO
 **Angaben zu Bedeckung und Ausgleich**
@@ -33,14 +33,14 @@ Version since 2013-01-01
 - 2. Mehraufbringungen finanzierungswirksamer Erträge.
 (3) In dem Umfang, in dem die Überschreitung einer Auszahlungsobergrenze durch Kreditoperationen im Finanzierungshaushalt bedeckt wird, wie insbesondere bei variablen Auszahlungen (§ 54 Abs. 6 BHG 2013) oder bei der Entnahme von Rücklagen (§ 56 Abs. 2 BHG 2013), ist für die entsprechenden, damit in Zusammenhang stehenden zusätzlichen finanzierungswirksamen Aufwendungen im Ergebnishaushalt in diesem Finanzjahr kein Ausgleichsvorschlag erforderlich. Dasselbe gilt für Umschichtungen gemäß § 53 Abs. 2 Z 3 BHG 2013.
 (4) Für die Überschreitung von nicht finanzierungswirksamen Aufwendungen ist kein Ausgleichsvorschlag erforderlich (§ 54 Abs. 9 BHG 2013).
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145896)
 
 ## § 4 MVÜ-VO
 **Periodenübergreifende Überschreitungsgebarungen**
 § 4. (1) Fallen bei dem einer Mittelverwendungsüberschreitung zugrundeliegenden Gebarungsfall die Zeitpunkte, zu welchen ein finanzierungswirksamer Aufwand oder nicht finanzierungswirksamer Aufwand bewirkt wird (Ergebnishaushalt), und die Zeitpunkte der Fälligkeit der korrespondierenden Auszahlungen (Finanzierungshaushalt) ganz oder teilweise in unterschiedliche Finanzjahre, so ist der Antrag nur hinsichtlich der das laufende Finanzjahr betreffenden Mittelverwendungsüberschreitungen zu stellen. Im Antrag müssen jedoch die Angaben über die zeitlichen und betraglichen Auswirkungen des der Überschreitung zugrundeliegenden Gebarungsfalles gemäß § 5 für alle betroffenen Finanzjahre enthalten sein.
 (2) Bei nicht finanzierungswirksamen Aufwendungen ist § 3 Abs. 4 anzuwenden.
 (3) Die Vorgangsweise hinsichtlich der Begründung von Vorbelastungen gemäß § 60 BHG 2013 bleibt unberührt.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145897)
 
 ## § 5 MVÜ-VO
 **Sonstige Angaben im Antrag; Trennung nach fixen und variablen Mittelverwendungen**
@@ -58,18 +58,18 @@ Version since 2013-01-01
 - (3) Bei Überschreitungen variabler Mittelverwendungsobergrenzen kann, soweit sie auf die Anwendung der Parameter gemäß §§ 12 Abs. 5 und 54 Abs. 6 BHG 2013 zurückgehen, auf die Angabe der Bedeckung und des Ausgleichs sowie ihrer Begründung gemäß Abs. 1 Z 5 und 6 verzichtet werden; in diesem Fall ist darzulegen, dass sämtliche Rücklagen des jeweiligen variablen Bereichs entnommen wurden.
 - (4) Im Falle von Überschreitungen gemäß § 54 Abs. 8 BHG 2013 sind auch die Auswirkungen auf die Untergliederung anzugeben; weiters ist darzulegen, dass sämtliche Möglichkeiten von Mittelumschichtungen ausgeschöpft wurden und die betroffenen haushaltsführenden Stellen im Zusammenwirken mit dem haushaltsleitenden Organ die bestehenden Rücklagen im höchstmöglichen Ausmaß bei den von ihnen bewirtschafteten Detailbudgets entnommen haben.
 - (5) Darüber hinaus haben die haushaltsleitenden Organe auf Ersuchen der Bundesministerin für Finanzen oder des Bundesministers für Finanzen ergänzende Informationen nachzureichen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145898)
 
 ## § 6 MVÜ-VO
 **Berichterstellung**
 § 6. Die Berichte gemäß § 54 Abs. 12 BHG 2013 sind von der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen auf Grundlage der von den haushaltsleitenden Organen in den Anträgen gemäß § 5 zu Verfügung gestellten Informationen zu erstellen. Darüber hinaus haben die haushaltsleitenden Organe in diesem Zusammenhang auf Ersuchen der Bundesministerin für Finanzen oder des Bundesministers für Finanzen ergänzende Informationen nachzureichen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145899)
 
 ## § 7 MVÜ-VO
 **Inkrafttreten**
 § 7. (1) Diese Verordnung samt Anlage tritt mit 1. Jänner 2013 in Kraft.
 (2) Gleichzeitig tritt die MVÜ-VO, BGBl. II Nr. 442/2012, außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145900)
 
 ## Anl. 1 MVÜ-VO
 **Anlage**
@@ -77,7 +77,7 @@ Version since 2013-01-01
 Antrag des/der
 **Nachweisung über überplanmäßige Mittelverwendungen im Jahr 20xx**
 (Anm.: Die Anlage ist als PDF dokumentiert.)
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145902)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

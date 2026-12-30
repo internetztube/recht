@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 67/2025. [in force today (official)](https:
 
 ## Art. 1 Aufgabenübertragung an den Staatssekretär
 Der Aufgabenbereich Deregulierung und Entbürokratisierung, Auslandskultur und Unternehmensservice wurde mit Wirkung vom 1. April 2025 gemäß Art. 78 Abs. 3 des Bundes-Verfassungsgesetzes dem Staatssekretär im Bundesministerium für europäische und internationale Angelegenheiten Josef Schellhorn zur Besorgung übertragen.
-Version since 2025-04-15
+Version since 2025-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269199)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

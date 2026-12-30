@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 413/2005. [in force today (official)](ht
 - 2. zu Maßnahmen zur Sicherstellung der zeitnahen Aktualisierung der Staatendokumentation nach relevanten Änderungen und deren Dokumentation;
 - 3. bezüglich der Förderung der Kooperation mit nationalen und internationalen staatlichen Stellen, privaten Institutionen, Forschungseinrichtungen, die sich mit relevanten Themen befassen;
 - 4. welche Sach-, Personal- und Geldmittel dem Direktor für die Führung der Staatendokumentation zur Verfügung gestellt werden sollen.
-Version since 2014-01-01 (BGBl. II Nr. 456/2013)
+Version since 2014-01-01 (BGBl. II Nr. 456/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159221)
 
 ## § 2 Staatendokumentationsbeirat-Verordnung
 **Mitglieder**
@@ -20,13 +20,13 @@ Version since 2014-01-01 (BGBl. II Nr. 456/2013)
 - 1. eine Verletzung der Verschwiegenheitspflichten,
 - 2. eine beharrliche Verweigerung der Teilnahme an Sitzungen und Arbeitsgruppen des Beirats oder
 - 3. eine beharrliche Weigerung einer Stimmabgabe entgegen § 5 Abs. 1.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071822)
 
 ## § 3 Staatendokumentationsbeirat-Verordnung
 **Arbeitsgruppen und Beiziehung von Experten**
 § 3. (1) Der Beirat kann zur Vorbereitung seiner Beschlüsse Arbeitsgruppen mit Beschluss einsetzen und zur Erfüllung seiner Aufgaben Experten beiziehen. Wenn sich das Bundesamt für Fremdenwesen und Asyl bei der Führung der Staatendokumentation Dritter bedient, kann insbesondere ein Vertreter des Dritten als ständiger Experte beigezogen werden.
 (2) Ein Beschluss nach Abs. 1 hat die wesentlichen Aufgaben und Zielsetzungen der Arbeitsgruppe zu enthalten.
-Version since 2014-01-01 (BGBl. II Nr. 456/2013)
+Version since 2014-01-01 (BGBl. II Nr. 456/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159222)
 
 ## § 4 Staatendokumentationsbeirat-Verordnung
 **Sitzungen**
@@ -35,7 +35,7 @@ Version since 2014-01-01 (BGBl. II Nr. 456/2013)
 (3) Die Mitglieder haben das Recht, Anträge zu stellen.
 (4) Der Vorsitzende oder sein Stellvertreter leitet die Sitzung und sorgt für die Protokollführung. Bei Verhinderung der Genannten leitet das an Jahren älteste Mitglied des Beirats die Sitzung.
 (5) Zu Beginn jeder Sitzung ist die Tagesordnung zu beschließen. Der Vorsitzende hat den Beirat über die seit der letzten Sitzung angefallenen Geschäftsstücke zu informieren. Dazu gehören insbesondere im Zusammenhang mit der Staatendokumentation stehende Erlässe des Bundesministers für Inneres, Zuschriften an den Vorsitzenden oder den Beirat und die Ergebnisse von Abstimmungen im Umlaufweg. Der Direktor hat über Aufforderung des Beirates in der darauf folgenden Sitzung über relevante Entwicklungen zu berichten.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071824)
 
 ## § 5 Staatendokumentationsbeirat-Verordnung
 **Willensbildung**
@@ -43,30 +43,30 @@ Version since 2006-01-01
 (2) Sofern nichts anderes beschlossen wird, ist offen abzustimmen.
 (3) Der Vorsitzende kann eine Abstimmung im Umlaufweg verfügen, wenn die Entscheidungsfindung entweder keiner Beratung bedarf oder infolge ihrer Dringlichkeit vor der nächsten Sitzung abgeschlossen werden muss. Das Umlaufstück hat einen begründeten Antrag zu enthalten, der so gefasst ist, dass mit „dafür“ oder „dagegen“ gestimmt werden kann.
 (4) Wird ein Antrag abgelehnt, so ist dieser als „qualifizierte Mindermeinung“ dem Bundesminister für Inneres zur Kenntnis zu bringen, wenn wenigstens mehr als ein Drittel der abgegebenen Stimmen auf diesen entfallen sind.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071825)
 
 ## § 6 Staatendokumentationsbeirat-Verordnung
 **Protokolle**
 § 6. (1) Über die Sitzungen des Beirats sind Resümeeprotokolle zu erstellen. Diese haben jedenfalls die Anwesenden, die Tagesordnung sowie die Anträge und Beschlüsse zu enthalten. Dies gilt sinngemäß auch für Beschlüsse im Umlaufweg.
 (2) Die Protokolle samt Beilagen sind dem Bundesminister für Inneres sowie jedem Mitglied des Beirats binnen sechs Wochen zu übermitteln.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071826)
 
 ## § 7 Staatendokumentationsbeirat-Verordnung
 **Geschäftsführung**
 § 7. (1) Der Direktor führt die Geschäfte des Beirats. Hiezu sind ihm vom Bundesminister für Inneres das erforderliche Personal und die Sachmittel zur Verfügung zu stellen.
 (2) Soweit für die Führung der Geschäfte des Beirats nähere Bestimmungen („Richtlinien“) notwendig sind, kann der Beirat solche Richtlinien beschließen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071827)
 
 ## § 8 Staatendokumentationsbeirat-Verordnung
 **Sprachliche Gleichbehandlung**
 § 8. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40071828)
 
 ## § 9 Staatendokumentationsbeirat-Verordnung
 **In-Kraft-Treten**
 § 9. (1) Diese Verordnung tritt mit 1. Jänner 2006 in Kraft.
 (2) Die Promulgationsklausel und die §§ 1 Abs. 1 sowie 3 Abs. 1 in der Fassung der Verordnung der Bundesministerin für Inneres BGBl. II Nr. 456/2013 treten mit Ablauf des 31. Dezember 2013 in Kraft.
-Version since 2013-12-18 (BGBl. II Nr. 456/2013)
+Version since 2013-12-18 (BGBl. II Nr. 456/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159223)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

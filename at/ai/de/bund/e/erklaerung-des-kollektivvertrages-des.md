@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 293/2026. [in force today (official)](ht
 - a) Fachlich: für Anbieter von Rettungs- und Krankentransportdiensten, ausgenommen Berg-, Wasser-, Höhlen-, Flugrettung und Rettungshundestaffel
 - b) Räumlich: für die Republik Österreich
 - c) Persönlich: für alle Arbeitgeber/innen im fachlichen Geltungsbereich sowie die von diesen Arbeitgeber/innen im räumlichen Geltungsbereich beschäftigten Arbeitnehmer/innen und Lehrlinge, sofern ihre Arbeitsverhältnisse nicht durch einen gültigen Kollektivvertrag (ausgenommen Kollektivverträge gemäß § 18 Abs. 4 ArbVG) erfasst sind.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281043)
 
 ## § 2 Erklärung des Kollektivvertrages des Österreichischen Roten Kreuzes 2026 zur Satzung
 **Inhalt der Satzung**
@@ -30,12 +30,12 @@ beim Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumenten
 - – Anhang für das Bundesland Niederösterreich: Pkt. 7,
 - – Anhang für das Bundesland Salzburg: Pkt. 5,
 - – Anhang für das Bundesland Tirol: Teil A Pkt. 14., 15.3. und 18., sowie Teil B Pkt. 6. und 7.6.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281044)
 
 ## § 3 Erklärung des Kollektivvertrages des Österreichischen Roten Kreuzes 2026 zur Satzung
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. September 2026 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281045)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

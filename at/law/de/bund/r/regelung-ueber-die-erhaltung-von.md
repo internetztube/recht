@@ -4,6 +4,8 @@ short: "Regelung über die Erhaltung von Wärmebereitungsgeräten im Teilanwendu
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 100/2014"
 source_id: "20009038"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009038"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

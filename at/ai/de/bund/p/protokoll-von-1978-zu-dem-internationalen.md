@@ -7,7 +7,7 @@ Die Kundmachung der am 9. September 1988 beschlossenen Festsetzung des Datums de
 _________________________
 *) Kundgemacht in BGBl. Nr. 434/1988 idF BGBl. Nr. 335/1990.
 **) Laut Mitteilung des Generalsekretärs der IMO sind diese Bestimmungen in bezug auf das Ostseegebiet mit 1. Oktober 1989 in Kraft getreten.
-Version since 1990-08-25
+Version since 1990-08-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135055)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

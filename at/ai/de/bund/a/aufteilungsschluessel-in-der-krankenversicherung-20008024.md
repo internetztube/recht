@@ -20,7 +20,7 @@ Für das Kalenderjahr 2011 wird für die Aufteilung der Beiträge in der Kranken
 | Betriebskrankenkasse Zeltweg | 0,11612 |
 | Betriebskrankenkasse Kapfenberg | 0,41372 |
 | Versicherungsanstalt für Eisenbahnen und Bergbau | 0,06338 |
-Version since 2012-10-18
+Version since 2012-10-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142908)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

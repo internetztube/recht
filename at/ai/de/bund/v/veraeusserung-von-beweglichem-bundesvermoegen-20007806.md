@@ -5,11 +5,11 @@ Federal act, first published BGBl. I Nr. 35/2012. [in force today (official)](ht
 ## § 1 Veräußerung von beweglichem Bundesvermögen
 § 1. Die Bundesministerin für Finanzen ist zu nachstehender Verfügung über bewegliches Bundesvermögen ermächtigt:
 Verkauf von 40 Stück Kampfpanzern des Waffensystems Leopard 2A4 samt Zubehör um mindestens 14 862 500 €.
-Version since 2012-04-25
+Version since 2012-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138647)
 
 ## § 2 Veräußerung von beweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
-Version since 2012-04-25
+Version since 2012-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138648)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

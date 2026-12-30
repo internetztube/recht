@@ -6,7 +6,7 @@ Ordinance, first published BGBl. Nr. 411/1980. [in force today (official)](https
 Die Kundmachung der Regelung Nr. 38 über einheitliche Vorschriften für die Genehmigung von Nebelschlußleuchten für Kraftfahrzeuge und deren Anhänger, gemäß dem Übereinkommen über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Kraftfahrzeugen und über die gegenseitige Anerkennung der Genehmigung (BGBl. Nr. 177/1971), hat dadurch zu erfolgen, daß diese Regelung zur Einsicht während der Amtsstunden im Bundesministerium für Verkehr und bei allen Ämtern der Landesregierungen aufliegt. *)
 ___________
 *) Da die österreichische Mitteilung betreffend die Anwendung der Regelung Nr. 38 am 22. Juli 1980 beim Generalsekretär der Vereinten Nationen eingelangt ist, tritt diese Regelung gemäß Art. 1 Abs. 8 des genannten Übereinkommens mit 20. September 1980 für Österreich in Kraft.
-Version since 1980-09-20
+Version since 1980-09-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021254)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

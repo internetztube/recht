@@ -25,13 +25,13 @@ Ordinance, first published BGBl. II Nr. 37/2025. [in force today (official)](htt
 - 18. amtliche Beauftragung(en);
 - 19. Ermächtigung zur Ausstellung eines Heimtierausweises gemäß § 26 des Tiergesundheitsgesetzes 2024, BGBl. I Nr. 53/2024.
 (2) Jeder in die Liste eingetragenen Person ist eine unverwechselbare Nummer (Tierärztenummer) zuzuweisen.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268634)
 
 ## § 2 Tierärzteliste und -ausweisV
 **Öffentlicher Teil der Tierärzteliste**
 § 2. (1) Die Liste ist hinsichtlich der Daten gemäß § 1 Abs. 1 Z 1, 2, 6 bis 8 und 10 bis 15 öffentlich. Die von den Tierärztinnen und Tierärzten gemäß § 8 Abs. 4 TÄG bekannt gegebenen speziellen veterinärmedizinischen Tätigkeitsbereiche, die sonstigen die Berufsausübung betreffenden besonderen Kenntnisse und Fertigkeiten sowie die über die Ordinationstelefonnummer hinausgehenden Kommunikationseinrichtungen dürfen ebenfalls veröffentlicht werden.
 (2) Die Kammer hat dafür Sorge zu tragen, dass während der für den Parteienverkehr festgesetzten Dienststunden die Einsichtnahme in den öffentlichen Teil der Tierärzteliste gemäß Abs. 1 für jedermann möglich ist. Weiters ist die Anfertigung von Abschriften daraus jedermann gestattet; für Kopien ist ein von der Kammer festzusetzender Kostenersatz zu leisten.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268635)
 
 ## § 3 Tierärzteliste und -ausweisV
 **Strukturierung der Tierärzteliste**
@@ -41,21 +41,21 @@ Version since 2025-03-01
 - 3. Tierärztinnen und Tierärzten, die die Berufseinstellung erklärt haben oder von der Pflichtmitgliedschaft zur Kammer ausgenommen sind sowie
 - 4. Tierärztinnen und Tierärzten, die den Beruf gemäß § 7 Abs. 1 TÄG in Österreich ausüben,
 möglich ist. Weiters muss eine Sortierung der in Z 1 bis 3 genannten Tierärztinnen und Tierärzte nach Bundesländern und Bezirksverwaltungsbehörden (Berufssitz oder Dienstort, liegt ein solcher nicht vor nach dem Hauptwohnsitz) möglich sein.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268636)
 
 ## § 4 Tierärzteliste und -ausweisV
 **Anmeldungs- und Eintragungsform in die Tierärzteliste**
 § 4. (1) Die Kammer hat für die Anmeldung zur Eintragung in die Tierärzteliste sowie für die Unterschriftsleistung gemäß Abs. 3 jeweils ein Formblatt aufzulegen. Zusätzlich ist die Änderung der Daten auch über das elektronische Formular auf der Internetseite der Kammer möglich.
 (2) In dem nach Abs. 1 aufgelegten Formblatt bzw. dem elektronischen Formular können außer den nach § 1 Abs. 1 erforderlichen Angaben auch weitere Angaben gemäß § 8 Abs. 4 TÄG aufgenommen werden.
 (3) Jede Tierärztin bzw. jeder Tierarzt hat bei der Anmeldung zur Eintragung in die Tierärzteliste auf dem von der Kammer aufzulegenden Formblatt in entsprechenden Ausfertigungen jeweils ihre bzw. seine eigenhändige Unterschrift (Vor- und Familienname) zu leisten. Hiervon ist auch die elektronische Signatur sowie die Unterschrift im Wege der elektronischen Datenübermittlung (zB Unterschrift am Tablet) umfasst.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268637)
 
 ## § 5 Tierärzteliste und -ausweisV
 **Meldungen**
 § 5. (1) Die Kammer hat jede Eintragung in die Tierärzteliste ohne Verzug je nach gewähltem Berufssitz oder Dienstort der zuständigen Bezirksverwaltungsbehörde sowie der zuständigen Landeshauptfrau bzw. dem zuständigen Landeshauptmann mitzuteilen. Diese Mitteilungen haben die im § 1 angeführten Daten zu enthalten.
 (2) Darüber hinaus hat die Kammer jede Änderung oder Ergänzung der in § 1 Abs. 1 Z 1, 6 bis 10 und 14 bis 16 genannten Daten der zuständigen Bezirksverwaltungsbehörde sowie der Landeshauptfrau bzw. dem Landeshauptmann mitzuteilen.
 (3) Die Kammer hat dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz jeweils im Jänner, April, Juli und Oktober eine vollständige, aktuelle Tierärzteliste einschließlich der Tierärztenummern in elektronischer Form kostenfrei zu übermitteln.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268638)
 
 ## § 6 Tierärzteliste und -ausweisV
 **Streichung aus der Tierärzteliste**
@@ -64,14 +64,14 @@ Version since 2025-03-01
 - 2. die Streichung aus der Tierärzteliste durch ein rechtskräftiges Erkenntnis der Disziplinarkommission gemäß § 66 TÄKamG angeordnet wird oder
 - 3. die Tierärztin bzw. der Tierarzt auf die Berechtigung zur Ausübung des tierärztlichen Berufes in Österreich schriftlich verzichtet und – sofern nicht lediglich eine grenzüberschreitende Tätigkeit gemäß § 7 TÄG vorliegt – unter Rückstellung ihres bzw. seines Tierärzteausweises die Streichung aus der Tierärzteliste verlangt.
 (2) Die Daten über Tierärztinnen und Tierärzte, die aus der Liste gestrichen wurden, sind von der Kammer 30 Jahre, unter Angabe des Grundes der Streichung, aufzubewahren. Diese Daten dürfen für die Beurteilung von neuerlichen Anträgen auf Eintragung in die Tierärzteliste sowie insbesondere auch zur Auskunftserteilung gemäß § 4 Abs. 2 und 3 TÄKamG herangezogen werden.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268639)
 
 ## § 7 Tierärzteliste und -ausweisV
 **Liste der hausapothekenführenden Tierärztinnen und Tierärzte**
 § 7. (1) Die Kammer hat die Liste der hausapothekenführenden Tierärztinnen und Tierärzte elektronisch zu führen. Die Datensätze sind nach der Datensatzbeschreibung des Anhanges 1 Pkt. 1. anzulegen und fünf Jahre ab der Abmeldung der betreffenden Hausapotheke aufzubewahren.
 (2) Die Identifikationsnummer der tierärztlichen Hausapotheke hat aus der Standortnummer und der Tierarztnummer zu bestehen und dem in Anhang 1 Pkt. 2. beschriebenen Format zu entsprechen.
 (3) Die Kammer hat zu gewährleisten, dass Arzneimittel-Großhändler zur Verifizierung der Bezugsberechtigung der Tierärztin bzw. des Tierarztes Einsicht in die Liste der hausapothekenführenden Tierärztinnen und Tierärzte erhalten. Diese Liste hat auch alle in Abs. 1 letzter Satz angeführten Datensätze von abgemeldeten tierärztlichen Hausapotheken zu beinhalten, allerdings nur innerhalb längstens eines Jahres nach deren Abmeldung.(4) Die Kammer hat zu gewährleisten, dass An- und Abmeldungen von tierärztlichen Hausapotheken unverzüglich in der Liste der hausapothekenführenden Tierärztinnen und Tierärzte vermerkt werden.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268640)
 
 ## § 8 Tierärzteliste und -ausweisV
 **Tierärzteausweis**
@@ -98,14 +98,14 @@ Version since 2025-03-01
 - 4. wenn das Lichtbild beschädigt ist oder
 - 5. wenn das Lichtbild die Ausweisinhaberin bzw. den Ausweisinhaber nicht mehr einwandfrei erkennen lässt.
 (7) Ausgestellte Tierärzteausweise sind – sofern sie nicht in Verlust geraten sind oder gestohlen wurden – anlässlich einer Neuausstellung von der Kammer einzuziehen und zu vernichten. Die Kammer ist verpflichtet, ein Verzeichnis in Verlust geratener oder gestohlener Tierärzteausweise zu führen.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268641)
 
 ## § 9 Tierärzteliste und -ausweisV
 **In- und Außerkrafttreten sowie Übergangsbestimmungen**
 § 9. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Tierärzteliste und -ausweisVO, BGBl. II Nr. 421/2012, außer Kraft.
 (3) Die bis zum Inkrafttreten dieser Verordnung behalten aufgrund der Tierärzteliste und -ausweisVO, BGBl. II Nr. 421/2012, ausgestellten Tierärzteausweise bis zu einer Neuausstellung ihre Gültigkeit.
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268642)
 
 ## Anl. 1 Tierärzteliste und -ausweisV
 **Anhang 1**
@@ -146,7 +146,7 @@ HA10123
 Die Identifikationsnummer der tierärztlichen Hausapotheke setzt sich aus deren Standortnummer (nach 2.1.) sowie aus der fünfstelligen Tierarztnummer der verantwortlichen Tierärztin oder des verantwortlichen Tierarztes zusammen. Einer vierstelligen Tierarztnummer ist dabei eine „0“ voran zu stellen.
 Beispieldatensatz:
 HA1012309876
-Version since 2025-03-01
+Version since 2025-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268643)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

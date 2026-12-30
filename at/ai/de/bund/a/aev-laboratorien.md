@@ -43,15 +43,15 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 - 9. Einsatz von Pufferbecken zum Ausgleich von hydraulischen oder Konzentrationsspitzen.
 - 10. Bei einem Laboratorium gemäß Abs. 2, welches in eine Produktions-, Bearbeitungs-, Verarbeitungs- oder Behandlungsanlage integriert ist, Mitreinigung des Laborabwassers bei jenem Produktionsabwasser, das die gleiche oder eine ähnliche Zusammensetzung aufweist.
 - 11. Einsatz physikalischer, physikalisch-chemischer oder chemischer, bei Direkteinleitern in Abhängigkeit von der Abwasserbeschaffenheit auch biologischer Abwasserreinigungsverfahren.
-Version since 2023-04-04 (BGBl. II Nr. 89/2023)
+Version since 2023-04-04 (BGBl. II Nr. 89/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252015)
 
 ## § 2 AEV Laboratorien
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter Antimon (Nr. 1), Molybdän (Nr. 3), Thallium (Nr. 4), Vanadium (Nr. 5), Wismut (Nr. 6), Wolfram (Nr. 7), Ammonium (Nr. 8) und Kohlenwasserstoff-Index (Nr. 11) der Anlage A sowie für einen sonstigen gemäß § 1 Abs. 1 vorgeschriebenen gefährlichen Abwasserinhaltsstoff gemäß Anlage B der AAEV gesondert zu begrenzen; die Frist hat sieben Jahre zu betragen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215005)
 
 ## § 3 AEV Laboratorien
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139088)
 
 ## § 4 AEV Laboratorien
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -68,7 +68,7 @@ Version since 1996-12-29
 - 4. die durch laufende und regelmäßige Aufzeichnungen dokumentierte ständige Beachtung der für das Laboratorium in Betracht kommenden Maßnahmen nach dem Stand der Technik gemäß § 1 Abs. 5 zur Vermeidung der Ableitung gefährlicher Abwasserinhaltsstoffe in jährlichen Intervallen der Wasserrechtsbehörde nachgewiesen wird.
 (5) Bei einer Abwassereinleitung aus einem Laboratoriumsverbund, in dem verschiedenartige Laboratorien unter den Bedingungen des § 1 Abs. 4 lit. b vereinigt sind, kann Abs. 4 sinngemäß angewandt werden mit der Maßgabe, daß als Grenze der Geringfügigkeit pro Laboratoriumsart gemäß § 1 Abs. 2 Z 1 bis 7 ein Verbrauch an vollentsalztem und destilliertem Wasser von 4 m3/d gilt und die Gesamtmenge des Verbrauches an vollentsalztem und destilliertem Wasser des Laboratoriumsverbundes nicht größer ist als 14 m3/d.
 (6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215006)
 
 ## § 5 AEV Laboratorien
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
@@ -76,7 +76,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (4) § 2, § 4 Abs. 6, Anlage A Pkt. 11 und Anlage A Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
 (5) § 1 Abs. 3 Z 4 und Abs. 5 Z 8 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2023-04-04 (BGBl. II Nr. 89/2023)
+Version since 2023-04-04 (BGBl. II Nr. 89/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252016)
 
 ## Anl. 1 AEV Laboratorien
 **ANLAGE A**
@@ -116,7 +116,7 @@ Version since 2023-04-04 (BGBl. II Nr. 89/2023)
 - b) Der Emissionswert ist im Einzelfall bei Gefahr von Geruchsbelästigungen oder bei Korrosionsgefahr für ementgebundene Werkstoffe im Kanalisations- und Kläranlagenbereich (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW) festzulegen.
 - c) Summe von Org. geb. Stickstoff, Ammonium-Stickstoff, Nitrit-Stickstoff und Nitrat-Stickstoff.
 - d) Wird das Abwasser mittels biologischer Verfahren gereinigt und liegt der wasserrechtlichen Bewilligung der Abwasserreinigungsanlage eine Tagesrohzulauffracht von mehr als 300 kg BSB5 zugrunde, so ist die der Abwasserreinigungsanlage zufließende Fracht an Ges. geb. Stickstoff um mehr als 75% zu vermindern (Mindestwirkungsgrad). Der Mindestwirkungsgrad bezieht sich auf die der Abwasserreinigungsanlage zufließende bzw. die aus der Abwasserreinigungsanlage abfließende Fracht an Ges. geb. Stickstoff.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215008)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

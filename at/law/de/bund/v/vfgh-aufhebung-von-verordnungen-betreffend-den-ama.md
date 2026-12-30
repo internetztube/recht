@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 106/2007"
 source_id: "20005330"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005330"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

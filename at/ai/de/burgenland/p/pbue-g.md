@@ -18,7 +18,7 @@ Dieses Gesetz regelt
 - 7. den Betriebsübergang auf das Land, eine Gemeinde oder einen Gemeindeverband (§ 9),
 - 8. die Datenübermittlung, (§ 10)
 - 9. die Rechtsnachfolge (§ 11).
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028108)
 
 ## § 2 Bgld. PBÜ-G
 **§ 2**
@@ -27,7 +27,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 (2) „Rechtsträger“ im Sinne dieses Gesetzes sind juristische Personen des öffentlichen oder privaten Rechts sowie Personengesellschaften des Handelsrechts. Die vom Land verschiedenen Rechtsträger werden in den folgenden Bestimmungen kurz als „Rechtsträger“ bezeichnet.
 (3) „Zugewiesene Landesbedienstete“ im Sinne dieses Gesetzes sind die im Dienststand stehenden Landesbeamtinnen, Landesbeamten und Landesvertragsbediensteten, die einem Rechtsträger zur Dienstleistung zugewiesen werden.
 (4) „Betriebsübergang“ im Sinne dieses Gesetzes ist der Übergang eines Betriebs, eines Unternehmens oder eines Betriebs- oder Unternehmensteils von einer Veräußerin oder einem Veräußerer auf eine Erwerberin oder einen Erwerber im Sinne des Art. 1 der Richtlinie 2001/23/EG des Rates vom 12. März 2001 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Unternehmens- oder Betriebsteilen, Abl. Nr. L 082 vom 22. März 2001, S. 16 (§ 10 dieses Gesetzes).
-Version since 2004-03-01
+Version since 2004-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003915)
 
 ## § 3 Bgld. PBÜ-G
 **2. Abschnitt**
@@ -46,7 +46,7 @@ Version since 2004-03-01
 - 2. ansonsten nach Ablauf von vier Wochen nach der Zustellung der schriftlichen Verständigung.
 Die Zuweisung wird mit dem in der Zuweisungsverfügung bestimmten Tag, frühestens jedoch drei Monate vor der Zustellung der Zuweisungsverfügung wirksam.
 (5) Die Gewährung eines Sonderurlaubes für die Ausübung von Tätigkeiten nach Abs. 1 Z 1 ist nicht zulässig.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028109)
 
 ## § 4 Bgld. PBÜ-G
 **§ 4**
@@ -57,7 +57,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
   - b) ein sonstiges wichtiges dienstliches Interesse daran besteht.
 (2) Der Widerruf der Zuweisung einer Landesbeamtin oder eines Landesbeamten ist mit Bescheid zu verfügen.
 (3) § 3 Abs. 4 ist sinngemäß anzuwenden.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028110)
 
 ## § 5 Bgld. PBÜ-G
 **§ 5**
@@ -67,7 +67,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 (3) Zugewiesene Landesbedienstete haben gegenüber dem Land Anspruch auf Fortzahlung ihrer Bezüge. Dienst- und besoldungsrechtliche Maßnahmen, wie Vorrückung, Beförderung, Nebengebühren und Reisegebühren, richten sich nach den für die Landesbediensteten geltenden dienst- und besoldungsrechtlichen Vorschriften.
 (4) Sollte der Rechtsträger den zugewiesenen Landesbediensteten für die Dauer der Zuweisung über die besoldungsrechtlichen Ansprüche hinaus finanzielle Zuwendungen gewähren, so begründen diese keinen Anspruch gegenüber dem Land.
 (5) Dienstort der zugewiesenen Landesbediensteten im Sinne der dienst- und besoldungsrechtlichen Vorschriften ist die Gemeinde, in der die Arbeitsstätte des Rechtsträgers liegt, in der diese Landesbediensteten verwendet werden. Diese Arbeitsstätte gilt als Dienststelle der zugewiesenen Landesbediensteten im Sinne der dienst- und besoldungsrechtlichen Vorschriften.
-Version since 2005-10-01 (LGBl. Nr. 75/2005)
+Version since 2005-10-01 (LGBl. Nr. 75/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40005736)
 
 ## § 6 Bgld. PBÜ-G
 **§ 6**
@@ -75,7 +75,7 @@ Version since 2005-10-01 (LGBl. Nr. 75/2005)
 (1) Die Diensthoheit gegenüber den dem Rechtsträger zugewiesenen Landesbediensteten wird von der Landesregierung ausgeübt.
 (2) Die Landesregierung ist gegenüber den nach § 3 Abs. 1 Z 1 lit. b zugewiesenen Landesbeamtinnen und Landesbeamten Dienstbehörde und gegenüber den zugewiesenen Landesvertragsbediensteten mit der Vertretung des Landes als Dienstgeber betraut.
 (3) Das für Personalangelegenheiten zuständige Mitglied des Vorstandes oder der Geschäftsführung des Rechtsträgers ist fachlich und innerdienstlich Vorgesetzte oder Vorgesetzter der oder des zugewiesenen Landesbediensteten. Er ist in diesen Angelegenheiten an die Weisungen der Landesregierung gebunden. Wird eine Weisung im Sinne des zweiten Satzes von einem Organ des Rechtsträgers nicht befolgt, so geht die Zuständigkeit in dieser konkreten Angelegenheit auf die Landesregierung über. Die vom Zuständigkeitsübergang betroffenen Bediensteten sowie das im dritten Satz angeführte Organ des Rechtsträgers sind vom Zuständigkeitsübergang unverzüglich schriftlich zu verständigen.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028111)
 
 ## § 6a Bgld. PBÜ-G
 **§ 6a**
@@ -92,7 +92,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 - 5. allgemeine Anwendungs- und Auslegungsfragen der dienst- und besoldungsrechtlichen Vorschriften zur Sicherung eines einheitlichen Rechtsvollzuges.
 (3) Im Falle der Beendigung des Dienstverhältnisses durch den Rechtsträger ist zuvor die Zustimmung der Landesregierung einzuholen.
 (4) Der Rechtsträger kann sich zur Erfüllung der durch Abs. 1 iVm Abs. 2 übertragenen Angelegenheiten eines weiteren Rechtsträgers bedienen. Davon ausgenommen sind sämtliche sich aus dem Dienstverhältnis ergebenden Entscheidungen. In diesem Fall ist zuvor die Zustimmung der Landesregierung einzuholen. Für die Datenübermittlung gilt § 10 sinngemäß.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028115)
 
 ## § 7 Bgld. PBÜ-G
 **§ 7**
@@ -103,7 +103,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 - 3. die Voraussetzungen für den Widerruf der Zuweisung,
 - 4. eine allfällige Vertretung des Dienstgebers nach § 6a,
 - 5. ob und in welchem Ausmaß der Rechtsträger dem Land den während der Zuweisung entstehenden Aktivitätsaufwand samt Nebenkosten zu ersetzen und einen Beitrag zur Deckung des Pensionsaufwandes (Deckungsbeitrag) zu leisten hat.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028112)
 
 ## § 8 Bgld. PBÜ-G
 **§ 8**
@@ -115,7 +115,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 (5) Die Bestimmungen der Abs. 1 bis 4 finden keine Anwendung, wenn durch eine Maßnahme nach § 3 Abs. 1 Z 1 lit. a hoheitliche Aufgaben auf einen Rechtsträger übertragen werden.
 (6) Sofern andere gesetzliche Regelungen oder Gläubigerschutzbestimmungen für die oder den Landesbediensteten nichts Günstigeres bestimmen, haften für Verpflichtungen aus einem Dienstverhältnis zum Land, das vor dem Zeitpunkt des Übergangs begründet wurde, das Land und der Rechtsträger zur ungeteilten Hand, wobei hinsichtlich deren Haftung § 1409 ABGB anzuwenden ist.
 (7) Für Abfertigungsansprüche, die nach dem Übergang des Dienstverhältnisses entstehen, haftet das Land fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Überganges des Dienstverhältnisses entspricht. Eine Vereinbarung zwischen dem Land und der oder dem Landesvertragsbediensteten über die Ausbezahlung einer Zwischenabfertigung aus Anlass des Überganges des Dienstverhältnisses wird hiedurch nicht ausgeschlossen.
-Version since 2004-03-01
+Version since 2004-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40003921)
 
 ## § 9 Bgld. PBÜ-G
 **§ 9**
@@ -127,7 +127,7 @@ Version since 2004-03-01
 - 2. Arbeitsbedingungen handelt, für die zwischen dem Land oder dem Veräußerer oder der seine Befugnisse ausübenden Person einerseits und den Vertretern Arbeit- oder Dienstnehmerinnen oder Arbeit- oder Dienstnehmer andererseits einvernehmlich solche Änderungen vereinbart wurden, die dem Fortbestand des Unternehmens, Betriebes, Unternehmens- oder Betriebsteiles des Veräußerers und dadurch der Erhaltung von Arbeitsplätzen dienen.
 (4) Soweit die gemäß Abs. 1 oder 3 übergegangenen Rechte und Pflichten zum Vorteil der oder des betroffenen Vertragsbediensteten abweichen, gelten sie als gemäß § 7 des Bgld. LBedG 2020 oder § 14 des Bgld. GemBG 2014 in der jeweils geltenden Fassung, getroffene Regelungen, die frühestens nach dem Ablauf eines Jahres ab dem Zeitpunkt des Betriebsüberganges einvernehmlich abgeändert werden können.
 (5) Ein Betriebsübergang gilt nicht als Kündigungsgrund gemäß § 107 Abs. 3 des Bgld. LBedG 2020 oder § 127 Abs. 3 des Bgld. GemBG 2014 in der jeweils geltenden Fassung.
-Version since 2020-12-19 (LGBl. Nr. 88/2020)
+Version since 2020-12-19 (LGBl. Nr. 88/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023162)
 
 ## § 10 Bgld. PBÜ-G
 **3. Abschnitt**
@@ -135,13 +135,13 @@ Version since 2020-12-19 (LGBl. Nr. 88/2020)
 **§ 10**
 **Datenübermittlung**
 Das Land hat dem Rechtsträger jene personenbezogenen Daten im Sinn des Art. 4 Z 1 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, zu übermitteln, die diese zur ordnungsgemäßen Wahrnehmung ihrer sich aus diesem Gesetz ergebenden Rechte und Pflichten benötigt. Der Rechtsträger oder der Veräußerer haben dem Land jene personenbezogenen Daten zu übermitteln, die zur ordnungsgemäßen Ausübung der Diensthoheit bzw. der Dienstgeberaufgaben erforderlich sind. Diese Ermächtigungen beziehen sich, soweit zumindest einer der in Art. 9 Abs. 2 DSGVO angeführten Fälle vorliegt, auch auf besondere Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028113)
 
 ## § 11 Bgld. PBÜ-G
 **§ 11**
 **Rechtsnachfolge**
 Tritt an die Stelle des Rechtsträgers im Wege der Gesamtrechtsnachfolge eine andere Gesellschaft, gelten die gemäß § 3 Abs. 1 zugewiesenen Landesbediensteten ab dem Eintritt der Gesamtrechtsnachfolge dem Rechtsnachfolger oder der Rechtsnachfolgerin als zugewiesen. Ab diesem Zeitpunkt stehen dem Rechtsnachfolger oder der Rechtsnachfolgerin die sich aus diesem Gesetz ergebenden Rechte und Pflichten zu und hat die gemäß § 10 vom Land durchzuführende Datenübermittlung gegenüber dem Rechtsnachfolger oder der Rechtsnachfolgerin zu erfolgen.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028114)
 
 ## § 12 Bgld. PBÜ-G
 **§ 12**
@@ -149,7 +149,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Verweise auf das Allgemeine bürgerliche Gesetzbuch - ABGB, JGS Nr. 946/1811, beziehen sich auf das Bundesgesetz in der Fassung BGBl. I Nr. 33/2024.
 (3) Mit diesem Gesetz wird die Richtlinie 2001/23/EG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Wahrung von Ansprüchen der Arbeitnehmer beim Übergang von Unternehmen, Betrieben oder Unternehmens- oder Betriebsteilen, ABl. Nr. L 082 vom 22.03.2001 S. 16, umgesetzt.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028116)
 
 ## § 13 Bgld. PBÜ-G
 **§ 13**
@@ -159,7 +159,7 @@ Version since 2025-05-24 (LGBl. Nr. 35/2025)
 (3) Durch dieses Gesetz werden das Gesetz über die Zuweisung von Landesbediensteten und die Übertragung von Aufgaben an die Krankenanstaltengesellschaft m.b.H. Burgenland, LGBl. Nr. 1/1993, sowie § 41 LBDG 1997 nicht berührt.
 (4) § 9 Abs. 1, 4 und 5 in der Fassung des Gesetzes LGBl. Nr. 88/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Das Inhaltsverzeichnis, die Abschnittsbezeichnungen samt Überschriften, § 1 Z 5a, 8 und 9, § 4 Abs. 3, § 6 Abs. 3, § 6a, § 7 Z 4 und 5 sowie die §§ 10 bis 13 in der Fassung des Gesetzes LGBl. Nr. 35/2025 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 4 Abs. 1 Z 1.
-Version since 2025-05-24 (LGBl. Nr. 35/2025)
+Version since 2025-05-24 (LGBl. Nr. 35/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028117)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

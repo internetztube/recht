@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 447/2021. [in force today (official)](ht
 Für das Kalenderjahr 2020 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionistinnen und Pensionisten (Rentnerinnen und Rentner) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:
 | Österreichische Gesundheitskasse | 99,95057 |
 | Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau | 0,04943 |
-Version since 2021-10-29
+Version since 2021-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238681)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ Der Verfassungsgerichtshof hat laut Erkenntnis vom 3. Oktober 1990,
 V 38-41/89-10 und V 42, 43/89-10, zu Recht erkannt:
 - 1. Die Standesregel 3.6. der Ziviltechniker, Verordnung der Bundes-Ingenieurkammer vom 27. Juni 1972, Z 1130/72, bzw. vom 30. Oktober 1973, Z 2090/73, kundgemacht in den Amtlichen Nachrichten der Bundeskammer und der Länderkammern am 19. März 1974, wird als gesetzwidrig aufgehoben.
 - 2. Der zweite Satz des Punktes 2. der 26. Verordnung der Bundes-Ingenieurkammer vom 16. Mai 1975, Z 1064/75, kundgemacht in den Amtlichen Nachrichten der Bundeskammer und der Länderkammern am 22. Mai 1975, war gesetzwidrig.
-Version since 1990-12-29
+Version since 1990-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013046)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

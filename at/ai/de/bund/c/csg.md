@@ -6,7 +6,7 @@ Federal act, first published BGBl. Nr. 385/1996. [in force today (official)](htt
 **Anwendungsbereich, Begriffsbestimmungen, Verweise**
 § 1. (1) Dieses Bundesgesetz ist anzuwenden auf Container, die zur Beförderung von Gütern bestimmt sind, und auf die Beförderung solcher Container. Es gelten die Begriffsbestimmungen des Art. II des Internationalen Übereinkommens über sichere Container (CSC), BGBl. Nr. 552/1987. Als Beförderung gilt auch der Umschlag von einem Verkehrsmittel auf ein anderes.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden. Wird auf Bestimmungen des CSC oder seiner Anlagen verwiesen, so sind sie in ihrer jeweils gemäß Art. IX und X CSC für Österreich geltenden Fassung anzuwenden, soweit diese in Österreich kundgemacht ist.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157011)
 
 ## § 2 CSG
 **Zulassung**
@@ -18,7 +18,7 @@ Version since 1996-08-01
   - a) auf Grund ihrer Zweckbestimmung überwiegend stationär verwendet werden oder
   - b) beim österreichischen Bundesheer ausschließlich für militärische Zwecke verwendet werden oder
   - c) gemäß § 6 eingeschränkt zugelassen sind.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157012)
 
 ## § 3 CSG
 **Zulassungsverfahren**
@@ -31,7 +31,7 @@ Version since 1996-08-01
 (4) Ist eine Identifizierungsnummer seitens des Herstellers nicht bekannt, so hat der Bundesminister für Wissenschaft, Verkehr und Kunst bei der Zulassung eine solche zuzuweisen.
 (5) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat eine Kurzbezeichnung in Form von zwei Großbuchstaben einer in Abs. 2 genannten Stelle oder Organisation dann zuzuweisen, wenn auf der Grundlage ihres Berichtes erstmals eine Zulassung erteilt wird.
 (6) Für die Zulassung ist eine Verwaltungsabgabe zu entrichten. Diese beträgt bei einzelnen Containern 109 Euro, bei Baumustern 145 Euro.
-Version since 2002-01-01 (BGBl. I Nr. 32/2002)
+Version since 2002-01-01 (BGBl. I Nr. 32/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026672)
 
 ## § 4 CSG
 **Besonderheiten der Baumusterzulassung**
@@ -48,7 +48,7 @@ Version since 2002-01-01 (BGBl. I Nr. 32/2002)
 (2) Die Prüfung eines Baumusters erfolgt anhand der Konstruktionspläne und eines Prototyps und hat auch die Fertigungskontrolle (Abs. 1 Z 2) zu umfassen. Die Stelle oder Organisation, die den Bericht gemäß § 3 Abs. 2 angefertigt hat, muß auch in Stichproben untersuchen, ob die hergestellten Container dem zugelassenen Baumuster entsprechen, und hierüber der Zulassungsbehörde berichten. Soweit sie es für erforderlich hält, oder auf Anordnung der Zulassungsbehörde, hat sie zu diesem Zweck in jeder Herstellungsphase einer Serie einzelne Container auf Kosten des Herstellers erneut einer Prüfung gemäß Anlage II des CSC zu unterziehen. Falls ein Tätigwerden dieser Stelle oder Organisation unmöglich ist, kann eine andere den Bestimmungen des § 3 Abs. 2 entsprechende damit beauftragt werden. Dieser sind sämtliche Zulassungsunterlagen zur Verfügung zu stellen. Gleiches gilt nach Zustimmung der Zulassungsbehörde bei Unzumutbarkeit, wie insbesondere bei Fertigung im Ausland.
 (3) Der Hersteller hat vor Aufnahme der Produktion einer jeden neuen Serie von Containern, die entsprechend einem zugelassenen Baumuster hergestellt werden, die Zulassungsbehörde und die in Abs. 2 genannte Stelle oder Organisation zu unterrichten.
 (4) Weichen Container in ihrer Ausführung vom zugelassenen Baumuster ab, so kann der Bundesminister für Wissenschaft, Verkehr und Kunst diese ohne neuerliche Prüfung zulassen, wenn die in Abs. 2 genannte Stelle oder Organisation bestätigt, daß die Änderung die Gültigkeit der für die Zulassung des Baumusters durchgeführten Prüfungen nicht berührt.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157014)
 
 ## § 5 CSG
 **Sicherheitszulassungsschild**
@@ -61,7 +61,7 @@ Zeile 8: „SIDE WALL STRENGTH ..... P“ oder „RESISTANCE DE LA PAROI LATERAL
 - 1. am Container Änderungen vorgenommen worden sind, durch welche die ursprüngliche Zulassung und die Angaben auf dem Sicherheitszulassungsschild ungültig werden, oder
 - 2. der Container aus dem Verkehr gezogen und nicht mehr gemäß den Bestimmungen dieses Gesetzes instandgehalten wird, oder
 - 3. die Zulassung entzogen wurde.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157015)
 
 ## § 6 CSG
 **Eingeschränkte Zulassung**
@@ -76,12 +76,12 @@ Version since 1996-08-01
 - 2. der Container aus dem Verkehr gezogen und nicht mehr gemäß den Bestimmungen dieses Gesetzes instandgehalten wird, oder
 - 3. die Zulassung entzogen wurde.
 (5) Für die eingeschränkte Zulassung ist eine Verwaltungsabgabe in derselben Höhe zu entrichten wie für die Zulassung gemäß § 3.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157016)
 
 ## § 7 CSG
 **Änderungen an zugelassenen Containern**
 § 7. Der Eigentümer hat erneut die Zulassung zu beantragen, wenn an einem zugelassenen Container Änderungen vorgenommen worden sind, durch welche sich Änderungen der Bautechnik ergeben. Der Bundesminister für Wissenschaft, Verkehr und Kunst kann von einer neuerlichen Prüfung gemäß Anlage II des CSC oder einem Bericht gemäß § 6 Abs. 2 absehen, wenn eine in § 3 Abs. 2 genannte Stelle oder Organisation bestätigt, daß die ursprünglichen Sicherheitskennwerte nicht unterschritten werden.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157017)
 
 ## § 8 CSG
 **Instandhaltung und Überprüfung**
@@ -93,7 +93,7 @@ Version since 1996-08-01
 (6) Die Überprüfungen gemäß Abs. 4 sind im Zusammenhang mit einer größeren Reparatur, Wiederaufarbeitung und zu Beginn oder bei Beendigung des Mietverhältnisses durchzuführen. Sie müssen in jedem Fall mindestens alle 30 Monate stattfinden.
 (7) Der Eigentümer eines zugelassenen Containers hat Aufzeichnungen über durchgeführte Instandhaltungsüberprüfungen und Reparaturen zu führen, in die der Behörde und den Kontrollorganen (§ 10) auf Verlangen Einsicht zu gewähren ist. Bei Eigentümerwechsel sind die Aufzeichnungen dem neuen Eigentümer zu übergeben und von diesem fortzusetzen.
 (8) Hat der Eigentümer seinen Wohnsitz oder Hauptsitz in einem Land, das noch keine Vorschriften hinsichtlich der Überprüfung von Containern erlassen hat, so kann er sich den Bestimmungen dieses Paragraphen unterwerfen und ist insoweit einem Eigentümer mit Wohnsitz oder Hauptsitz im Inland gleichzuhalten. Hat der Eigentümer seinen Wohnsitz oder Hauptsitz im Inland und überprüft er seine Container nach den Vorschriften einer anderen Vertragspartei des CSC, so muß er innerhalb eines Jahres ab Inkrafttreten dieses Gesetzes die Bestimmungen dieses Paragraphen anwenden und gegebenenfalls einen Antrag gemäß Abs. 4 stellen.
-Version since 2002-01-01 (BGBl. I Nr. 32/2002)
+Version since 2002-01-01 (BGBl. I Nr. 32/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026673)
 
 ## § 9 CSG
 **Beförderung von Containern**
@@ -103,7 +103,7 @@ Version since 2002-01-01 (BGBl. I Nr. 32/2002)
 - 2. gemäß § 6 zugelassen ist, aber nicht mit den Angaben gemäß § 6 Abs. 3 und 4 versehen ist, oder die Beförderung nicht § 6 Abs. 1 oder § 6 Abs. 3 Z 3 entspricht oder
 - 3. nach Ablauf des dafür angegebenen Datums nicht überprüft worden ist.
 Die bereits begonnene Beförderung darf allerdings bis zu ihrem Endpunkt fortgesetzt werden, wenn dieser im Inland liegt und die Behörde hievon in Kenntnis gesetzt worden ist. Die Beförderung eines Containers, die ausschließlich der Behebung eines Mangels im Sinne der Z 1 bis 3 dient, ist jedenfalls zulässig.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157019)
 Decisions (1 of 1):
 - [VwGH 2001/03/0140](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2004/05/JWT_2001030140_20040527X00.md) 2004-05-27: Verantwortung für Handeln anderer Personen Besondere Rechtsgebiete Diverses
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CSG%20%C2%A79)
@@ -119,18 +119,18 @@ die Einhaltung der Bestimmungen des § 9 zu überwachen und Verstöße der Behö
 (2) Bei Kontrollen anläßlich des Einbringens eines Containers in das Bundesgebiet kann von einer Anzeige abgesehen werden, wenn der beanstandete Container unverzüglich wieder in das Ausland verbracht wird.
 (3) Werden im Falle des § 9 Abs. 1 die Mängel nicht umgehend behoben, haben die Kontrollorgane die unbedingt notwendigen Sicherheitsmaßnahmen anzuordnen. Von diesen sowie bei Zweifeln über Art und Ausmaß der Gefahr ist unverzüglich die Behörde zu verständigen, die mit Bescheid über das weitere Vorgehen abspricht, insbesondere ob und wie der Container stillzulegen ist, ob und unter welchen Auflagen eine Stillegung durch die Kontrollorgane aufgehoben wird und gegebenenfalls, was mit der Ladung des Containers zu geschehen hat. Mit Erlassen des Bescheides treten die Anordnungen der Kontrollorgane außer Kraft. Rechtsmittel gegen den Bescheid haben keine aufschiebende Wirkung. Der Führer des Beförderungsmittels gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 (4) Erlangt die Behörde davon Kenntnis, daß ein Container, der gemäß den Bestimmungen des CSC zugelassen ist, diesen nicht entspricht, oder ein gemäß § 6 zugelassener Container Mängel im Sinne des § 9 Abs. 1 oder 2 aufweist, so hat sie den Bundesminister für Wissenschaft, Verkehr und Kunst zu verständigen. Dieser hat, wenn der Container in Österreich zugelassen worden ist, gemäß § 11, andernfalls gemäß Art. VI Abs. 2 CSC vorzugehen.
-Version since 2012-07-01 (BGBl. I Nr. 35/2012)
+Version since 2012-07-01 (BGBl. I Nr. 35/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138026)
 
 ## § 11 CSG
 **Entziehung der Zulassung**
 § 11. Entspricht ein in Österreich zugelassener Container nicht den auf ihn anzuwendenden Bestimmungen dieses Gesetzes, so hat der Bundesminister für Wissenschaft, Verkehr und Kunst den Eigentümer aufzufordern, binnen einer zwei Monate nicht übersteigenden Frist den gesetzmäßigen Zustand herzustellen und ihm dies anzuzeigen. Erfolgt die Anzeige nicht fristgerecht, kann die Zulassung ohne weiteres Verfahren entzogen werden.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157021)
 
 ## § 12 CSG
 **Behördenzuständigkeit**
 § 12. (1) Zuständige Behörde im Sinne dieses Bundesgesetzes ist, soweit darin nicht abweichende Bestimmungen enthalten sind, die Bezirksverwaltungsbehörde.
 (2) Die in § 10 Abs. 1 genannten Organe haben an der Vollziehung dieses Bundesgesetzes in dem in diesem vorgesehenen Ausmaß mitzuwirken. Sie unterstehen dabei in fachlicher Hinsicht der gemäß Abs. 1 zuständigen Behörde.
-Version since 2014-01-01 (BGBl. I Nr. 96/2013)
+Version since 2014-01-01 (BGBl. I Nr. 96/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151188)
 
 ## § 13 CSG
 **Strafbestimmungen**
@@ -145,7 +145,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Geldstrafen sowie der Erlös verfallener Sachen fließen zur Deckung des Aufwandes jeweils zur Hälfte jener Gebietskörperschaft zu, die
 - 1. den Aufwand der Behörde zu tragen hat, die die Geldstrafe verhängte;
 - 2. den Aufwand für die Organe zu tragen hat, die für diese Behörde tätig geworden sind.
-Version since 2002-01-01 (BGBl. I Nr. 32/2002)
+Version since 2002-01-01 (BGBl. I Nr. 32/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026674)
 Decisions (1 of 1):
 - [VwGH 2001/03/0140](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2004/05/JWT_2001030140_20040527X00.md) 2004-05-27: Verantwortung für Handeln anderer Personen Besondere Rechtsgebiete Diverses
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CSG%20%C2%A713)
@@ -153,19 +153,19 @@ Decisions (1 of 1):
 ## § 14 CSG
 **Übergangsbestimmung**
 § 14. Vor dem 1. Juli 1997 gebaute Container müssen den Vorschriften dieses Gesetzes ab dem 1. Juli 1998 entsprechen. Auf zugelassene Container ist dieses Bundesgesetz ab seinem Inkrafttreten anzuwenden.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157024)
 
 ## § 14a CSG
 **In-Kraft-Treten**
 § 14a. (1) § 3 Abs. 6, § 8 Abs. 4 und § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 (2) § 10 Abs. 1 Z 2 in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, tritt mit 1. Juli 2012 in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 3 außer Kraft.
 (3) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2013 tritt mit 1. Jänner 2014 in Kraft.
-Version since 2013-06-19 (BGBl. I Nr. 96/2013)
+Version since 2013-06-19 (BGBl. I Nr. 96/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151189)
 
 ## § 15 CSG
 **Vollziehung**
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wissenschaft, Verkehr und Kunst betraut.
-Version since 1996-08-01
+Version since 1996-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157025)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -21,7 +21,7 @@ kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 5. Juli 1977 Rechtsper
 Evangelischen Pfarrgemeinde A.B. Steyr/Münichholz
 mit dem Sitz in 4405 Steyr, Lortzing-Straße 19,
 kommt gemäß § 4 Abs. 1 des zitierten Bundesgesetzes ab 6. Juli 1977 Rechtspersönlichkeit des öffentlichen Rechts zu.
-Version since 1977-10-14
+Version since 1977-10-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007160)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -15,7 +15,7 @@ Ordinance, first published BGBl. II Nr. 270/2025. [in force today (official)](ht
 - 3. fachlich: für private Bildungseinrichtungen, die die Erteilung von Unterricht über Bildungsinhalte gemäß § 3 Abs. 2 Z 1 Schulorganisationsgesetz zum Gegenstand haben, sowie Einrichtungen zur politischen, sozial- und wirtschaftskundlichen Bildung, Einrichtungen zur beruflichen Weiterbildung, Einrichtungen zur Nachholung, Fortführung und Erweiterung der Schulbildung, Einrichtungen zur Aus- und Fortbildung von Erwachsenenbildnerinnen und Erwachsenenbildnern, Einrichtungen, welche Bildung als Hilfe zur Lebensbewältigung anbieten, und Sprachinstitute.
 Ausgenommen vom Geltungsbereich dieses Mindestlohntarifes sind Einrichtungen mit künstlerischem Bildungsziel sowie Ausbildungseinrichtungen im Sinne des § 30 Berufsausbildungsgesetz und Einrichtungen, die eine ergänzende Ausbildung im Sinne des § 2a Abs. 1 und 2 Berufsausbildungsgesetz vermitteln (Ausbildungsverbund), sofern die Haupttätigkeit dieser Einrichtungen nicht in der Vorbereitung für die Lehrabschlussprüfung gemäß § 23 Abs. 5 lit. a Berufsausbildungsgesetz liegt.
 Ausgenommen sind private Bildungseinrichtungen, die der jeweils geltenden Satzungserklärung des Kollektivvertrages für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen unterliegen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273046)
 
 ## § 2 Festsetzung des Mindestlohntarifs für in privaten Bildungseinrichtungen beschäftigte Arbeitnehmerinnen und Arbeitnehmer
 **Gehaltsschema**
@@ -103,7 +103,7 @@ Für die Normalarbeitszeit von 40 Stunden pro Woche gebührt ein monatliches Ent
 | ab dem 5. Berufsjahr | 4997,-- |
 - 8. Schulassistentinnen und Schulassistenten
 Auf Schulassistentinnen und Schulassistenten, das sind Personen, die Hilfe bei der Basisversorgung (Essen, Hygienemaßnahmen etc.) und im lebenspraktischen Training (z. B. An- und Ausziehen etc.) leisten sowie zur Reinigung und Pflege des Klassenraumes und Garderobenbereichs eingesetzt werden, ist der Mindestlohntarif für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und –horten, M 22/2025/XXII/96/2, anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273047)
 
 ## § 3 Festsetzung des Mindestlohntarifs für in privaten Bildungseinrichtungen beschäftigte Arbeitnehmerinnen und Arbeitnehmer
 **Allgemeine Bestimmungen**
@@ -112,12 +112,12 @@ Version since 2026-01-01
 (3) Als Berufsjahre für die Beschäftigungsgruppe 1 gelten die Zeiten, in welchen überwiegend unterrichtende oder überwiegend ausbildende Tätigkeiten ausgeübt wurden. Als Berufsjahre für die Beschäftigungsgruppen 2 bis 7 gelten die Zeiten der praktischen Angestelltentätigkeit. Die Gehaltserhöhung durch Eintritt in ein höheres Berufsjahr tritt mit dem ersten Tag desjenigen Monats in Kraft, in den der Beginn des neuen Berufsjahres fällt.
 (4) In einem Dienstverhältnis mit gemischter Tätigkeit aus den Beschäftigungsgruppen 1 einerseits und 2 bis 7 andererseits ist das Entgelt entsprechend den Tätigkeiten aliquot zu berechnen.
 (5) Zeiten von im Arbeitsverhältnis in Anspruch genommenen gesetzlichen Elternkarenzzeiten und Hospizkarenzen, die ab dem 1. Jänner 2013 beginnen, sind für eine Vorrückung in die nächst höhere Stufe bis zum Höchstausmaß von 10 Monaten pro Karenz anzurechnen, soweit nicht gesetzlich eine weitergehende Anrechnung vorgesehen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273048)
 
 ## § 4 Festsetzung des Mindestlohntarifs für in privaten Bildungseinrichtungen beschäftigte Arbeitnehmerinnen und Arbeitnehmer
 **Geltungsbeginn**
 § 4. Dieser Mindestlohntarif tritt mit 1. Jänner 2026 in Kraft und ändert den Mindestlohntarif vom 17. Dezember 2024, M 24/2024/XXIII/97/1, BGBl. II Nr. 382/2024.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273049)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

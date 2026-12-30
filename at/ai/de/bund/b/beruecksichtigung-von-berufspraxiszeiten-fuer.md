@@ -9,13 +9,13 @@ Ordinance, first published BGBl. II Nr. 105/2017. [in force today (official)](ht
 (3) Einschlägigkeit liegt vor, wenn die Berufspraxis ihrem Inhalt nach einschlägig in Bezug auf den überwiegenden Teil der vorgesehenen Verwendung ist.
 (4) Berufstätigkeiten sind im vollen Umfang anrechenbar, wenn sie im Ausmaß einer Vollbeschäftigung zurückgelegt worden sind.
 (5) Anrechenbare Berufspraxiszeiten im Sinne dieser Verordnung sind Zeiten, die zum Zeitpunkt des Beginns des Dienstverhältnisses nicht mehr als 20 Jahre zurückliegen.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192410)
 
 ## § 2 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer vorgeschriebenen Berufspraxis**
 § 2. (1) Die durch Verordnung gemäß § 38 Abs. 6 VBG vorgeschriebenen Berufspraxiszeiten sind als Vordienstzeiten anzurechnen.
 (2) Für die die Zuordnungserfordernisse für das Entlohnungsschema pd gemäß § 38 Abs. 7 VBG erfüllenden Lehrpersonen sind die nach der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 – BDG 1979, BGBl. Nr. 333/1979, als Ernennungserfordernis vorgeschriebenen Berufspraxiszeiten als Vordienstzeiten anzurechnen.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192411)
 
 ## § 3 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer zusätzlichen Berufspraxis für die Verwendung in fachtheoretischen oder fachpraktischen Unterrichtsgegenständen und in allgemein bildenden Unterrichtsgegenständen (Quereinsteigerinnen und Quereinsteiger)**
@@ -42,7 +42,7 @@ Version since 2017-04-11
 - 6. Verwendung im Unterrichtsgegenstand Religion: einschlägige Tätigkeit in Arbeitsfeldern der Pastoral oder im seelsorgerlichen oder gemeindepädagogischen Dienst der jeweiligen Kirche oder Religionsgesellschaft;
 - 7. Verwendung im Unterrichtsgegenstand Geschichte, Politische Bildung eine einschlägige Tätigkeit in einem Archiv oder Museum;
 - 8. Verwendung im Unterrichtsgegenstand Geografie und Wirtschaftskunde: einschlägige Tätigkeit in der Raumplanung oder Meteorologie.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192412)
 
 ## § 4 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Berufspraxiszeiten für Absolventinnen und Absolventen eines Lehramtsstudiums im Bereich der Allgemeinbildung (§ 38 Abs. 2 und 7 VBG)**
@@ -51,7 +51,7 @@ Version since 2017-04-11
 - 1. für im Unterrichtsgegenstand Informatik ausgebildete Lehrpersonen: eine Tätigkeit in der Informatikbranche, beispielsweise in der Systementwicklung oder in der Netzwerkbetreuung;
 - 2. für im Fremdsprachenunterricht ausgebildete Lehrpersonen: eine vor allem auf Kommunikation in der lebenden Fremdsprache, für die das Lehramt erlangt worden ist, angelegte berufliche Tätigkeit im Ausland;
 - 3. für im Gegenstand Musikerziehung oder Instrumentalunterricht ausgebildete Lehrpersonen: eine berufliche Tätigkeit als Musikerin oder Musiker.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192413)
 
 ## § 5 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung von Zeiten einer Unterrichts- bzw. Lehrtätigkeit**
@@ -63,17 +63,17 @@ Version since 2017-04-11
 sind im Ausmaß von bis zu zwölf Jahren als Vordienstzeit anzurechnen.
 (2) Zeiten einer Lehrtätigkeit an einer Universität, Fachhochschule oder Pädagogischen Hochschule sind im Ausmaß von bis zu sechs Jahren als Vordienstzeit anzurechnen.
 (3) Zeiten einer Unterrichtstätigkeit im Rahmen der Erwachsenenbildung sind im Ausmaß von bis zu sechs Jahren, davon Zeiten außerhalb des zu unterrichtenden Fachgebietes im Umfang von bis zu drei Jahren, als Vordienstzeit anzurechnen.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192414)
 
 ## § 6 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anrechnung zusätzlicher Vordienstzeiten**
 § 6. Berufspraxiszeiten, die über die in den §§ 3 bis 5 festgelegten Höchstgrenzen hinausgehen, können im Rahmen der Obergrenze von zwölf Jahren dann angerechnet werden, wenn diese zusätzlichen Zeiten aus besonderen Gründen zu einer weiteren erheblichen Verbesserung des Arbeitserfolges führen.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192415)
 
 ## § 7 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Inkrafttreten**
 § 7. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2017-04-11
+Version since 2017-04-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192416)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 128/2016. [in force today (official)](ht
 § 1. (1) Der Lehrberuf Luftfahrzeugtechnik ist mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) Die Lehrlinge im Lehrberuf Luftfahrzeugtechnik müssen gemäß Anhang III (Teil-66) der Verordnung (EU) Nr. 1321/2014 über die Aufrechterhaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen, in der jeweils gültigen Fassung, ausgebildet werden.
 (3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Luftfahrzeugtechniker, Luftfahrzeugtechnikerin) zu bezeichnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181359)
 
 ## § 2 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Berufsprofil**
@@ -23,7 +23,7 @@ Version since 2016-06-01
 - 9. Aufsuchen, Eingrenzen und Beseitigen von Fehlern, Mängeln und Störungen an Luftfahrzeugsystemkomponenten,
 - 10. Erfassen und Erstellen der erforderlichen Dokumentationen sowie technischer Daten über den Arbeitsablauf und die Arbeitsergebnisse unter Berücksichtigung der national und international vorgegebenen Luftfahrtgesetze und Normen,
 - 11. fachgerechtes Anwenden luftfahrtspezifischer Werkzeuge und Testeinrichtungen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181360)
 
 ## § 3 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Berufsbild**
@@ -62,7 +62,7 @@ Version since 2016-06-01
 | 22. | Kenntnis über die Erstversorgung bei betriebsspezifischen Arbeitsunfällen und den innerbetrieblichen Brandschutz |
 | 23. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (5) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181361)
 
 ## § 4 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Lehrabschlussprüfung**
@@ -71,7 +71,7 @@ Version since 2016-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik, Technologie und Luftfahrzeugtechnik.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181362)
 
 ## § 5 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Theoretische Prüfung**
@@ -79,7 +79,7 @@ Version since 2016-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüflingskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181363)
 
 ## § 6 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Angewandte Mathematik**
@@ -91,7 +91,7 @@ Version since 2016-06-01
 - 5. Physikalische Berechnung aus Kalorik.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181364)
 
 ## § 7 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Technologie**
@@ -104,7 +104,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181365)
 
 ## § 8 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Luftfahrzeugtechnik**
@@ -117,7 +117,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181366)
 
 ## § 9 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Praktische Prüfung**
@@ -144,7 +144,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind händisch oder rechn
   - a) funktionsgerechter Zusammenbau,
   - b) fachgerechtes Verwenden der richtigen Werkzeuge und Messgeräte,
   - c) richtige Umsetzung der Instandhaltung- bzw. Reparaturanweisung.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181367)
 
 ## § 10 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Fachgespräch**
@@ -152,20 +152,20 @@ Version since 2016-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Der/die Prüfungskandidat/in hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des/der Prüfungskandidaten/in zu entsprechen. Hierbei sind Werkzeuge, Demonstrationsobjekte, Arbeitsbehelfe oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181368)
 
 ## § 11 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht Genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181369)
 
 ## § 12 Luftfahrzeugtechnik-Ausbildungsordnung 2016
 **Inkrafttreten und Schlussbestimmungen**
 § 12. (1) Diese Verordnung tritt mit 1. Juni 2016 in Kraft.
 (2) Die Ausbildungsordnung für den Lehrberuf Luftfahrzeugtechnik, BGBl. II Nr. 271/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2016 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2016 im Lehrberuf Luftfahrzeugtechnik ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181370)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

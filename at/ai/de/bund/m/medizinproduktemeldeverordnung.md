@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 261/2011. [in force today (official)](ht
 - 7. Meldungen von Zwischenfällen und
 - 8. das Verfahren des Datenaustausches mit Eudamed.
 (2) Die Gesundheit Österreich GmbH hat ein Register zu führen, das der Erfassung von Meldungen gemäß Abs. 1 Z 1 bis 5 dient.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131183)
 
 ## § 2 Medizinproduktemeldeverordnung
 **Begriffsbestimmungen**
@@ -22,7 +22,7 @@ Version since 2011-08-17
 - 1. „Eudamed“: die Europäische Datenbank für Medizinprodukte gemäß dem Beschluss der Kommission (2010/227/EU) vom 19. 04. 2010 (ABl. L Nr. 102 vom 23. 04. 2010, S 45);
 - 2. „Register“: das von der Gesundheit Österreich GmbH geführte Register für Medizinprodukte;
 - 3. „Benannte Stelle“: eine Stelle gemäß § 2 Abs. 16 MPG.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131184)
 
 ## § 3 Medizinproduktemeldeverordnung
 **Meldungen an die Gesundheit Österreich GmbH**
@@ -58,7 +58,7 @@ Version since 2011-08-17
 - 6. Bezeichnung: allgemeine Beschreibung der Gültigkeit,
 - 7. Einzelheiten zum Produkt (z. B. Produktname oder -fabrikat oder, falls nicht verfügbar, allgemeine Bezeichnung, generischer Name) und
 - 8. Status und gegebenenfalls Gründe für die Entscheidung.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131185)
 
 ## § 4 Medizinproduktemeldeverordnung
 **Form der Meldungen an die Gesundheit Österreich GmbH**
@@ -66,7 +66,7 @@ Version since 2011-08-17
 (2) Die Meldepflichtigen gemäß § 3 Abs. 1 bis 3 sind für die Richtigkeit und Vollständigkeit ihrer Meldungen verantwortlich.
 (3) Die Meldepflichtigen gemäß § 3 haben nachträgliche Änderungen, Berichtigungen oder Ergänzungen der übermittelten Daten unverzüglich mitzuteilen.
 (4) Die Gesundheit Österreich GmbH hat Datensicherheitsmaßnahmen gemäß §§ 14 ff Datenschutzgesetz 2000, BGBl. I Nr. 165/1999, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 135/2009, zu ergreifen.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131186)
 
 ## § 5 Medizinproduktemeldeverordnung
 **Meldungen an das Bundesamt für Sicherheit im Gesundheitswesen**
@@ -84,18 +84,18 @@ die ihnen auf Grund ihrer beruflichen Tätigkeit bekanntgeworden sind, unverzüg
 - 4. Modifikationen des Produktdesigns von Komponenten oder des Herstellungsprozesses und
 - 5. Modifikationen der Kennzeichnung oder Gebrauchsanweisung
 dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich zu melden.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131187)
 
 ## § 6 Medizinproduktemeldeverordnung
 **Klinische Prüfungen und Leistungsbewertungsprüfungen**
 § 6. Meldungen von klinischen Prüfungen oder von Leistungsbewertungsprüfungen und Meldungen über deren Abschluss gemäß § 40 MPG, Meldungen von Änderungen am Prüfplan gemäß § 40a MPG sowie Meldungen von schwerwiegenden unerwünschten Ereignissen gemäß § 42 Abs. 8 MPG haben bei Produkten der Richtlinien 90/385/EWG, 93/42/EWG und 98/79/EG an das Bundesamt für Sicherheit im Gesundheitswesen zu erfolgen.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131188)
 
 ## § 7 Medizinproduktemeldeverordnung
 **Form der Meldungen an das Bundesamt für Sicherheit im Gesundheitswesen**
 § 7. (1) Die Meldungen gemäß §§ 5 und 6 haben elektronisch mittels Meldeformularen zu erfolgen, die auf der Website des Bundesamtes für Sicherheit im Gesundheitswesen von diesem zu veröffentlichen sind.
 (2) In den Meldeformularen gemäß Abs. 1 dürfen mit Ausnahme von Angaben über meldende Personen oder Institutionen keine personenbezogenen Daten enthalten sein.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131189)
 
 ## § 8 Medizinproduktemeldeverordnung
 **Meldungen an Eudamed**
@@ -108,17 +108,17 @@ Version since 2011-08-17
 - 4. grundsätzliche Entscheidungen, wie etwa Untersagung, Aussetzung oder eine vorzeitige Beendigung aus Sicherheitsgründen.
 (4) Die Daten gemäß Abs. 1 bis 3, die ab 1. Mai 2011 bis zum Inkrafttreten dieser Verordnung gemeldet wurden, sind umgehend an Eudamed zu übermitteln. Die Daten gemäß Abs. 1 bis 3, die ab Inkrafttreten dieser Verordnung gemeldet werden, sind laufend an Eudamed zu übermitteln.
 (5) Die Daten von Herstellern, Bevollmächtigten und von Produkten, die bis zum 30. April 2011 der Gesundheit Österreich GmbH gemeldet wurden, sind von dieser gemäß Artikel 14a Abs. 1 lit. a der Richtlinie 93/42/EWG und Artikel 12 Abs. 1 lit. a der Richtlinie 98/79/EG bis spätestens 30. April 2012 an Eudamed zu übermitteln.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131190)
 
 ## § 9 Medizinproduktemeldeverordnung
 **Form der Meldungen an Eudamed**
 § 9. Alle Meldungen an Eudamed haben in elektronischer, verschlüsselter Form über die von der Europäischen Kommission zur Verfügung gestellten webbasierten Eingabemasken zu erfolgen. Technisch validierte Daten können auch in einem automatisierten Verfahren über eine elektronische Schnittstelle hochgeladen werden.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131191)
 
 ## § 10 Medizinproduktemeldeverordnung
 **Bezugnahme auf Rechtsakte der Europäischen Union**
 § 10. Durch diese Verordnung wird der Beschluss der Kommission 2010/227/EU über die Europäische Datenbank für Medizinprodukte (Eudamed), ABl. Nr. L 102 vom 23. 04. 2010, S. 45, umgesetzt.
-Version since 2011-08-17
+Version since 2011-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131192)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

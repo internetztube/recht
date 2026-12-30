@@ -15,20 +15,20 @@ State law, first published LGBl. Nr. 54/2022. [in force today (official)](https:
 - 6. KG 34058 Pinkafeld, EZ 2953, Grundstücke Nr. 2285, 2286, 2287, 2288, 2289, 2329, 2330, 2331/2 und 2332.
 (3) Stellt sich im Einzelfall nach dem Inkrafttreten dieses Gesetzes heraus, dass der zum 31. Dezember 2022 bestehende Buchstand eines grundbücherlich eingetragenen Objektes den Burgenländischen Landesjagdverband infolge des Bestehens von Eigentumsrechten Dritter nicht zur Übertragung des Eigentums an das Land Burgenland berechtigen würde, so ist dieser Buchstand maßgeblich und ist eine allfällige Eigentumszuordnung an das Land nichtig.
 (4) Die Grundbuchsgerichte haben auf Ansuchen die hinsichtlich der Eigentumsverhältnisse auf Grundlage dieses Gesetzes zur Berichtigung des Grundbuches erforderlichen Eintragungen vorzunehmen (§ 136 Allgemeines Grundbuchsgesetz 1955 - GBG 1955, BGBl. Nr. 39/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2020).
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024847)
 
 ## § 2 VERMOEGENSRECHTSNACHFOLGE-NACH-DER-AUFLOESUNG-DE
 **§ 2**
 **Auskunftspflichten und Einsichtsrechte**
 (1) Der Landesregierung als Aufsichtsbehörde nach § 119 Bgld. JagdG 2017 sind vom Burgenländischen Landesjagdverband auf Verlangen umgehend die laufenden Verträge sowie zusätzlich eine Vermögens- und Anlagenaufstellung (Anlagenspiegel) zu den im Rechnungsabschluss nach § 121 Abs. 3 Z 1 Bgld. JagdG 2017 enthaltenen Vermögenswerten vorzulegen.
 (2) Der Landesregierung ist zur geordneten und rechtmäßigen Übertragung des Vermögens und Wahrnehmung ihrer aufsichtsbehördlichen Aufgaben im erforderlichen Ausmaß Einsicht in alle von § 171 Abs. 11 Bgld. JagdG 2017 oder diesem Gesetz betroffenen Unterlagen zu Vermögenswerten und Verbindlichkeiten zu gewähren.
-Version since 2022-08-01
+Version since 2022-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024848)
 
 ## § 3 VERMOEGENSRECHTSNACHFOLGE-NACH-DER-AUFLOESUNG-DE
 **§ 3**
 **Inkrafttreten**
 § 1 tritt mit 1. Jänner 2023 und § 2 tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2022-07-09
+Version since 2022-07-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024849)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse beginnt bei Plan-km 75,156 (entspricht km 
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Anschlußstelle Wels/Süd mit ihren Zu- und Abfahrtsrampen sowie der Anschlußstelle Wels/West mit den Spuren 200 und 400 aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Oberösterreichischen Landesregierung sowie bei den Gemeinden Sattledt, Steinerkirchen an der Traun, Steinhaus und Wels aufliegenden Planunterlagen im Maßstab 1:2000 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik vom 10. Oktober 1984, BGBl. Nr. 401 bezüglich des Bereiches von km 64,70 bis km 65,20 sowie bezüglich der Rampen 200 und 400 der Anschlußstelle Wels/West abgeändert.
-Version since 1991-08-29
+Version since 1991-08-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152572)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

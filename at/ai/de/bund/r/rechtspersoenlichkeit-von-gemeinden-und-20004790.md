@@ -14,7 +14,7 @@ Notice, first published BGBl. II Nr. 220/2006. [in force today (official)](https
 - 9. Die Evangelische Tochtergemeinde A.B. Leobersdorf, zugehörig zur weiterhin bestehen bleibenden Evangelischen Pfarrgemeinde A.u.H.B. Bad Vöslau, wird mit Wirkung vom 31. Dezember 2005 aufgelöst und verliert die Stellung als Körperschaft des öffentlichen Rechts.
 - 10. Die Ghanaische Evangelische Gemeinde mit Sitz in Braunhubergasse 20, 1110 Wien, wurde mit Wirkung vom 13. Mai 2005 als Personalgemeinde der Evangelischen Kirche A.u.H.B. in Österreich errichtet und genießt die Stellung einer Körperschaft des öffentlichen Rechts.
 - 11. Die Evangelische Pfarrgemeinde A.B. Korneuburg mit Sitz in Kielmannseggasse 8, 2100 Korneuburg, wurde mit Wirkung vom 19. September 2005 aus der Evangelischen Superintendenz A.B. Wien ausgegliedert und in die Evangelische Superintendenz A.B. Niederösterreich eingegliedert.
-Version since 2006-06-13
+Version since 2006-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079166)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

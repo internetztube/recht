@@ -13,7 +13,7 @@ Federal act, first published BGBl. I Nr. 77/2015. [in force today (official)](ht
 (3) Produkte im Sinne dieses Gesetzes sind ferner Maschinen, Geräte, Ausrüstungen oder deren Teile oder Zubehör gemäß
 - 1. der Verordnung (EU) Nr. 2016/425 über persönliche Schutzausrüstungen und zur Aufhebung der Richtlinie 89/686/EWG , ABl. Nr. L 81 vom 31.03.2016 S. 51,
 - 2. der Verordnung (EU) Nr. 2016/426 über Geräte zur Verbrennung gasförmiger Brennstoffe und zur Aufhebung der Richtlinie 2009/142/EG, ABl. Nr. L 81 vom 31.03.2016 S. 99.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248251)
 
 ## § 2 MING
 **Verordnungsermächtigung**
@@ -23,13 +23,13 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 - 2. Pflichten der Wirtschaftsakteure und nach Maßgabe der unionsrechtlichen Bestimmungen auch Pflichten anderer natürlicher oder juristischer Personen;
 - 3. Anforderungen für das Ausstellen dieser Produkte;
 - 4. Anforderungen an die notifizierten Stellen.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248252)
 
 ## § 3 MING
 **2. Notifizierung von Konformitätsbewertungsstellen**
 **Notifizierende Behörde**
 § 3. Behörde zur Notifizierung von Konformitätsbewertungsstellen für Produkte gemäß § 1 Abs. 2 und Abs. 3 ist die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248253)
 
 ## § 4 MING
 **Notifizierungsverfahren**
@@ -40,14 +40,14 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 (5) Über die Erteilung, die Ablehnung, den Widerruf, die Aussetzung, die Einschränkung der beantragten Notifizierung sowie deren Erweiterung entscheidet die notifizierende Behörde mit Bescheid. Im Falle des Widerrufs oder wenn die notifizierte Stelle ihre Tätigkeit einstellt, ist die notifizierende Behörde befugt geeignete Maßnahmen vorzuschreiben, um zu gewährleisten, dass die Akten dieser Stelle von einer anderen notifizierten Stelle weiterbearbeitet und die Akten für die Marktüberwachungsbehörde und für die notifizierende Behörde auf Verlangen bereitgehalten werden. Die notifizierte Stelle hat die beabsichtigte Einstellung ihrer Tätigkeit nachweislich und zeitgerecht, zumindest jedoch vor der tatsächlichen Einstellung, der notifizierenden Behörde mitzuteilen.
 (6) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat der Europäischen Kommission und den anderen Mitgliedstaaten der Europäischen Union jede später eintretende Änderung der Notifizierung zu melden.
 (7) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung nähere Bestimmungen über das Notifizierungsverfahren festlegen, wie zum Beispiel Inhalt und Form zu verwendender Formulare, sofern dies eine zeit- und kostensparende Beurteilung der Anträge ermöglicht oder der Erleichterung der Prüfung der Einhaltung der Pflichten notifizierter Stellen dient.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248254)
 
 ## § 5 MING
 **Beschwerde gegen eine Feststellung notifizierter Stellen**
 § 5. (1) Bei der Bundesministerin bzw. bei dem Bundesminister für Arbeit und Wirtschaft können Beschwerden gegen Feststellungen notifizierter Stellen eingebracht werden.
 (2) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat eine Beschwerde im Sinne des Absatzes 1 zu prüfen und kann gegebenenfalls ein Verfahren gemäß § 4 Abs. 5 dieses Bundesgesetzes einleiten.
 (3) Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft kann durch Verordnung nähere Bestimmungen zum Beschwerdeverfahren gemäß Abs. 1 festlegen.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248255)
 
 ## § 6 MING
 **3. Marktüberwachung**
@@ -55,7 +55,7 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 § 6. (1) Marktüberwachungsbehörde im Sinne dieses Bundesgesetzes, und zwar Behörde erster Instanz, ist das Bundesamt für Eich- und Vermessungswesen.
 (2) Das Zollamt Österreich arbeitet − im Rahmen seines Wirkungsbereiches − nach Maßgabe des Kapitels VII der Verordnung (EU) 2019/1020 an der Marktüberwachung mit. Im Rahmen dieser Zusammenarbeit hat das Zollamt Österreich die im Rahmen seiner zollamtlichen Tätigkeiten gewonnenen, auch personenbezogenen Informationen, die für die Aufgabenerfüllung der Marktüberwachungsbehörde sowie für die Vollziehung dieses Bundesgesetzes erforderlich sind, der Marktüberwachungsbehörde mitzuteilen.
 (3) Die Marktüberwachungsbehörde und das Zollamt Österreich sind zur Wahrnehmung der ihnen in diesem Bundesgesetz übertragenen Aufgaben und ihrer in der Verordnung (EU) 2019/1020 festgelegten Informations- und Meldeverpflichtungen berechtigt Daten zu ermitteln, automationsunterstützt zu verarbeiten und an zuständige Stellen der Europäischen Union und anderer Mitgliedstaaten weiterzuleiten. Diese Daten können personenbezogen sein, sofern dies beispielsweise für die Identifizierung eines Produktes oder für seine Rückverfolgung in der Lieferkette erforderlich ist.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248256)
 
 ## § 7 MING
 **Marktüberwachungsbefugnisse und -maßnahmen**
@@ -72,7 +72,7 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 (11) Die Marktüberwachungsbehörde ist befugt, von den Wirtschaftsakteuren die Übermittlung aller zum Nachweis der Konformität des Produktes erforderlichen Informationen und Unterlagen zu verlangen. Diese Unterlagen und Informationen sind vom Wirtschaftsakteur in deutscher Sprache beizubringen.
 (12) Die Marktüberwachungsbehörde ist für die Abwicklung von Schutzklauselverfahren, wie sie in den Verordnungen gemäß § 2 Abs. 2 oder in den EUVerordnungen gemäß § 1 Abs. 3 vorgesehen sind, zuständig.
 (13) Über die durchgeführten und geplanten Aktivitäten, insbesondere im Hinblick auf die Erfüllung ihrer Aufgaben nach diesem Paragrafen hat die Marktüberwachungsbehörde jährlich einen Tätigkeitsbericht an die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft zu übermitteln.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248257)
 Decisions (1 of 1):
 - [VwGH Ra 2025/04/0145](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/08/JWT_2025040145_20260818L00.md) 2026-08-18: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Individuelle Normen und Parteienrechte Auslegung von Bescheiden und von Parteierklärungen VwRall … | cites: Der Revisionswerber sei jedoch Marktüberwachungsbehörde und zur Erlassung von Maßnahmen gemäß § 338 Abs. 9 GewO 1994 in Verbindung mit § 7 Abs. 3 MING befugt.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MING%20%C2%A77)
@@ -83,7 +83,7 @@ Decisions (1 of 1):
 (2) Sofern Maßnahmen gemäß Art. 19 der Verordnung (EU) 2019/1020 bei einem Produkt, von dem ein ernstes Risiko ausgeht, getroffen oder beabsichtigt werden, hat die Marktüberwachungsbehörde unverzüglich im Wege von RAPEX die notwendigen Informationen dem nationalen Kontaktpunkt weiterzuleiten und die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft zu informieren.
 (3) Bei Vorliegen der Voraussetzungen des Art. 20 der Verordnung (EU) 2019/1020 ist die Europäische Kommission über die Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz mittels RAPEX zu informieren.
 (Anm.: Abs. 4 und 5 aufgehoben durch Art. 1 Z 19, BGBl. I Nr. 204/2022)
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248258)
 
 ## § 12 MING
 **4. Strafbestimmungen und Vollzug**
@@ -93,7 +93,7 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 - 2. einer Anordnung gemäß § 7 zuwiderhandelt;
 - 3. seinen Verpflichtungen gemäß Art. 4 Abs. 1, 3 oder 4, Art. 5 oder 7 der Verordnung (EU) 2019/1020 zuwiderhandelt, soweit sie sich auf Produkte im Sinne des § 1 Abs. 2 und 3 beziehen.
 (2) Verwaltungsstrafbehörde erster Instanz zur Ahndung der Verwaltungsübertretungen gemäß Abs. 1 ist die Bezirksverwaltungsbehörde. Gegen Straferkenntnisse oder die Verfügung der Einstellung eines Strafverfahrens steht der Marktüberwachungsbehörde die Beschwerde an das Verwaltungsgericht des Landes zu. Gegen im Strafverfahren ergangene Erkenntnisse und Beschlüsse des Verwaltungsgerichtes des Landes ist die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft befugt, zur Wahrung einer einheitlichen Rechtsprechung, Revision an den Verwaltungsgerichtshof zu erheben.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248259)
 
 ## § 13 MING
 **Inkrafttreten**
@@ -102,12 +102,12 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 (3) Die §§ 7 Abs. 1, 7 Abs. 3, 7 Abs. 3 Z 1, 7 Abs. 4, 7 Abs. 6, 7 Abs. 7, 12 Z 1 und 13 Abs. 3 in der Fassung BGBl. I Nr. 96/ 2016 treten mit 21.04.2018 in Kraft. Gleichzeitig treten die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über das Inverkehrbringen und Ausstellen von persönlichen Schutzausrüstungen und über die grundlegenden Sicherheitsanforderungen an persönliche Schutzausrüstungen (PSA-Sicherheitsverordnung, PSASV), BGBl II Nr. 596/1994, zuletzt geändert durch BGBl. II Nr. 45/2016, sowie die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über das Inverkehrbringen und Ausstellen von Gasgeräten und die grundlegenden Sicherheitsanforderungen an Gasgeräte (Gasgeräte-Sicherheitsverordnung, GSV), BGBl. II Nr. 430/1994, zuletzt geändert durch BGBl. II Nr. 114/2011, außer Kraft.
 (4) § 1 Abs. 1 bis 3, § 2 Abs. 1 und 2 Z 1 bis 3, § 3, § 4 Abs. 1 und 2 sowie 5 bis 7, § 5 Abs. 1 bis 3, § 6 Abs. 1 bis 3, § 7 samt Überschrift, § 10 Abs. 1 bis 3, § 12, § 13 Abs. 5, § 13a samt Überschrift und § 14 Abs. 1 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2022 treten am Tag nach der Kundmachung in Kraft. §§ 8 und 9 samt Überschriften, § 10 Abs. 4 und 5 und § 11 samt Überschrift treten zum selben Zeitpunkt außer Kraft.
 (5) § 6 Abs. 1, § 7 Abs. 5 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2022 sind auf Verfahren anzuwenden, die ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängig werden. Verfahren, die zu diesem Zeitpunkt bereits anhängig sind, sind von der Bezirksverwaltungsbehörde als zuständiger Marktüberwachungsbehörde fortzuführen.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248260)
 
 ## § 13a MING
 **Evaluierung**
 § 13a. Die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft hat die Auswirkungen der Ausübung von Befugnissen durch Befassung der Telekom-Control-Kommission gemäß dem § 7 Abs. 6 und 8 auf die darin genannten Anbieter von Diensten der Informationsgesellschaft sowie die Telekom-Control-Kommission gemeinsam mit der Bundesministerin bzw. dem Bundesminister für Finanzen nach Ablauf von drei Jahren nach Inkrafttreten dieses Bundesgesetzes zu evaluieren.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248262)
 
 ## § 14 MING
 **Vollzugsklausel**
@@ -116,7 +116,7 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022)
 (3) Mit der Vollziehung des § 6 Abs. 2 und 3 ist, soweit es die Mitwirkung von Organen des Zollamts Österreich betrifft, die Bundesministerin bzw. der Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen betraut.
 (4) Mit der Vollziehung des § 7 Abs. 6 und 8 ist, soweit es die Telekom-Control-Kommission betrifft, die Bundesministerin bzw. der Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft betraut.
 (5) Mit der Vollziehung des § 7 Abs. 7 ist, soweit es die Mitwirkung der Organe des öffentlichen Sicherheitsdienstes betrifft, die Bundesministerin bzw. der Bundesminister für Inneres im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft betraut.
-Version since 2022-12-28 (BGBl. I Nr. 204/2022)
+Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248261)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Ausgabe von Scheidemünzen zu 20 Schilling „250. Geburtstag von Joseph
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 184/1982"
 source_id: "10004363"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004363"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -6,13 +6,13 @@ State law, first published LGBl. Nr. 8/2026. [in force today (official)](https:/
 **§ 1**
 **Aufhebung**
 Die Verordnung der Burgenländischen Landesregierung vom 16. März 2021 über die Zuordnung der Gemeinden zum Tourismusverband Mittelburgenland-Rosalia, LGBl. Nr. 14/2021, wird aufgehoben.
-Version since 2026-02-01
+Version since 2026-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029082)
 
 ## § 2 ZUORDNUNG-DER-GEMEINDEN-ZUM-TOURISMUSVERBAND-1556
 **§ 2**
 **Inkrafttreten**
 Diese Verordnung tritt mit 1. Februar 2026 in Kraft.
-Version since 2026-02-01
+Version since 2026-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029083)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

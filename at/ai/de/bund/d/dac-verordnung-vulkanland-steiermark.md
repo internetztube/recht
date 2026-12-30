@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 299/2018. [in force today (official)](ht
 
 ## § 1 DAC Verordnung „Vulkanland Steiermark“
 § 1. Das Herkunftsgebiet für Vulkanland Steiermark DAC entspricht dem Weinbaugebiet Vulkanland Steiermark.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265201)
 
 ## § 2 DAC Verordnung „Vulkanland Steiermark“
 § 2. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark („Gebietswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
@@ -19,27 +19,27 @@ Version since 2024-09-17 (BGBl. II Nr. 250/2024)
 - 9. Der Wein darf nicht vor dem 1. März des auf die Ernte folgenden Jahres verkauft werden; ausgenommen davon sind Weine der Rebsorte Welschriesling.
 - 10. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.
 - 11. Die Rebsorte darf am Etikett nicht größer als die Bezeichnung Vulkanland Steiermark angegeben werden.
-Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+Version since 2023-06-24 (BGBl. II Nr. 191/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253633)
 
 ## § 3 DAC Verordnung „Vulkanland Steiermark“
 § 3. Wein mit der Verkehrsbezeichnung „Vulkanland Steiermark DAC“ ist im Weinbaugebiet Steiermark herzustellen und abzufüllen. Die Herstellung und Abfüllung außerhalb des Weinbaugebietes Steiermark dürfen nur nach Meldung an sowie Genehmigung durch das Regionale Weinkomitee Steiermark erfolgen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren muss die Herkunft Vulkanland Steiermark ersichtlich sein.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209753)
 
 ## § 4 DAC Verordnung „Vulkanland Steiermark“
 § 4. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Vulkanland Steiermark DAC“ zu stellen, hat dies dem Regionalen Weinkomitee Steiermark schriftlich oder per E-Mail mitzuteilen.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209754)
 
 ## § 5 DAC Verordnung „Vulkanland Steiermark“
 § 5. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, es sei denn, dass er am Ort der Verabreichung sofort genossen werden soll. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 l und 2,0 l nicht zulässig.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209755)
 
 ## § 6 DAC Verordnung „Vulkanland Steiermark“
 § 6. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Vulkanland Steiermark DAC“ wird das Regionale Weinkomitee Steiermark ermächtigt, Beiträge einzuheben. Die Höhe der Beiträge ist vom Regionalen Weinkomitee Steiermark festzusetzen. Für die Umsetzung der Maßnahmen können Dritte beauftragt werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209756)
 
 ## § 7 DAC Verordnung „Vulkanland Steiermark“
 § 7. Weine mit der Bezeichnung „Vulkanland Steiermark“ bis einschließlich des Jahrgangs 2017 dürfen weiterhin unter Einhaltung der allgemeinen bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209757)
 
 ## § 8 DAC Verordnung „Vulkanland Steiermark“
 § 8. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark und der Angabe einer ortsübergreifenden Weinbaugemeinde gemäß Anhang 1 („Ortswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Vulkanland Steiermark DAC sowie folgenden Anforderungen entspricht:
@@ -52,11 +52,11 @@ Version since 2018-11-30
 - 7. Die Bezeichnung „Vulkanland Steiermark DAC“ und die Ortsangabe sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) und dem Vorderetikett verpflichtend anzugeben; wobei die Bezeichnung „Vulkanland Steiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 - 8. Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Rückenetikett (Hauptetikett) ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (Anm.: Art. 2 Z 2 der Novelle BGBl. II Nr. 250/2024 lautet: „§ 8 Abs. 8 entfällt“. Der Paragraph hat keine Absätze, daher konnte die Anweisung nicht durchgeführt werden.)
-Version since 2020-12-22 (BGBl. II Nr. 578/2020)
+Version since 2020-12-22 (BGBl. II Nr. 578/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230120)
 
 ## § 8a DAC Verordnung „Vulkanland Steiermark“
 § 8a. Der Begriff „Reserve“ darf verwendet werden, wenn der früheste Verkaufstermin um 18 Monate später als in § 2 Z 9, § 8 Z 4 oder § 9 Z 3 festgelegt ist.
-Version since 2020-12-22 (BGBl. II Nr. 578/2020)
+Version since 2020-12-22 (BGBl. II Nr. 578/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230123)
 
 ## § 9 DAC Verordnung „Vulkanland Steiermark“
 § 9. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark und der Angabe einer Ried („Riedenwein“) in Verkehr gebracht werden, wenn er den Anforderungen für Vulkanland Steiermark DAC sowie folgenden Anforderungen entspricht:
@@ -68,13 +68,13 @@ Version since 2020-12-22 (BGBl. II Nr. 578/2020)
 - 6. Die Bezeichnung „Vulkanland Steiermark DAC“ und die Ried sind auf dem Hauptetikett (Etikett mit sämtlichen verpflichteten Angaben) verpflichtend anzugeben; wobei die Bezeichnung „Vulkanland Steiermark DAC“ am Vorderetikett keiner Größenbeschränkung unterliegt, und die Rebsorte in größeren Schriftzeichen angegeben werden darf.
 (7) Riedenweine, die nicht aus den abgegrenzten DAC-Ortsweingebieten stammen, dürfen ebenfalls Riedbezeichnungen tragen. Bei derartigen Riedenweinen ist die Angabe der politischen Gemeinde am Vorderetikett unzulässig. Der Riedenname darf unter Einhaltung der entsprechenden Vorschriften am Vorderetikett angegeben werden. Am Hauptetikett ist die Gemeinde lediglich in Zusammenhang mit der Abfüllerangabe, oder, wenn rechtlich erforderlich, in Zusammenhang mit der Riedenangabe anzuführen.
 (8) Bei Riedenweinen, die aus den abgegrenzten DAC-Ortsweingebieten stammen, ist die Ried ausschließlich in Verbindung mit dem Namen einer im Anhang angeführten ortsübergreifenden Weinbaugemeinde, in der die Ried gelegen ist, anzugeben.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265203)
 
 ## § 10 DAC Verordnung „Vulkanland Steiermark“
 § 10. (1) Vor Inkrafttreten dieser Verordnung gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
 (2) Qualitätsweine mit der Angabe des Weinbaugebietes Steiermark dürfen keine kleinere geographische Angabe als „Steiermark“ enthalten.
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
-Version since 2018-11-30
+Version since 2018-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209760)
 
 ## Anl. 1 DAC Verordnung „Vulkanland Steiermark“
 **Anhang**
@@ -109,7 +109,7 @@ Leitsorten: Sauvignon blanc, Weissburgunder
 **Gleichenberg**
 Die Gemeinde Bad Gleichenberg, die Katastralgemeinden Gnas, Fischa, Hirsdorf, Maierdorf, Kohlberg II und Obergnas (Gemeinde Gnas), die Katastralgemeinden Gossendorf, Mühldorf, Leitersdorf, Feldbach, Weißenbach und Oedt (Gemeinde Feldbach), sowie die Katastralgemeinde Perlsdorf (Gemeinde Paldau).
 Leitsorten: Chardonnay und Sauvignon Blanc.
-Version since 2022-01-27 (BGBl. II Nr. 30/2022)
+Version since 2022-01-27 (BGBl. II Nr. 30/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241671)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

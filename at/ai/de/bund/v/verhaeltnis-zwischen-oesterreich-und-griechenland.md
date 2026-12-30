@@ -8,7 +8,7 @@ Die königlich griechische Regierung hat auf Grund des Artikels 241, Absatz 1, d
 - b) Konvention vom 28. März 1874 zwischen der österreichisch-ungarischen Monarchie und dem Königreiche Griechenland über die gegenseitige Auslieferung desertierter Matrosen, R. G. Bl. Nr. 70 ex 1875;
 - c) Staatsvertrag vom 21. Dezember 1904 zwischen der österreichisch-ungarischen Monarchie und dem Königreiche Griechenland wegen wechselseitiger Auslieferung von Verbrechern, R. G. Bl. Nr. 129 ex 1907.
 Die vorstehenden Vertragsverhältnisse sind auf Grund des Artikels 241, Absatz 2, des Staatsvertrages von St. Germain im Verhältnisse zwischen der Republik Österreich und dem Königreiche Griechenland am 18. Oktober 1920 in Kraft getreten.
-Version since 1920-10-18
+Version since 1920-10-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12001360)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

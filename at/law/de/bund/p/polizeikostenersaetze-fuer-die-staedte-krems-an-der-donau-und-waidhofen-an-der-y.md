@@ -4,6 +4,8 @@ short: "Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 200/2024"
 source_id: "20012644"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012644"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

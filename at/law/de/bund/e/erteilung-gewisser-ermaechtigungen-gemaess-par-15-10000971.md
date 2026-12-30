@@ -4,6 +4,8 @@ short: "Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministerienge
 type: "verordnungen"
 first_published: "BGBl. Nr. 254/1988"
 source_id: "10000971"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000971"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

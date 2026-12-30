@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Wortfolgen in den §§ 70, 74, 138 und § 139 des P
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 51/2006"
 source_id: "20004678"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004678"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

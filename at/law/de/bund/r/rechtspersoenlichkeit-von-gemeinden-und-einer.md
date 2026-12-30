@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Gemeinden und einer Einrichtung der Evangelisc
 type: "kundmachungen"
 first_published: "BGBl. Nr. 547/1988"
 source_id: "10009651"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009651"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

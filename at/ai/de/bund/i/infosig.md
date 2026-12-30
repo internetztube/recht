@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 23/2002. [in force today (official)](ht
 § 1. (1) Ziel der Bestimmungen der §§ 1 bis 10 ist die Umsetzung völkerrechtlicher Verpflichtungen Österreichs zur sicheren Verwendung von klassifizierten Informationen, unabhängig von Darstellungsform und Datenträger, im Bereich der Dienststellen des Bundes.
 (2) Die Voraussetzungen für den Zugang zu klassifizierten Informationen nach § 3 Abs. 1 gelten nicht für den Bundespräsidenten, den Bereich des Nationalrates und des Bundesrates, die Mitglieder der Bundesregierung, die Staatssekretäre, die Gerichtsbarkeit, den Verfassungsgerichtshof und den Verwaltungsgerichtshof, den Rechnungshof und die Volksanwaltschaft. Die Weitergabe von klassifizierten Informationen an diese Organe und Einrichtungen unterliegt keinen Berschränkungen nach diesem Bundesgesetz, jedoch völkerrechtlich vorgesehenen Einschränkungen.
 (3) Dieses Bundesgesetz berührt nicht die den in Abs. 2 genannten Organen und Einrichtungen übertragenen Verpflichtungen und Aufgaben.
-Version since 2003-12-31 (BGBl. I Nr. 129/2003)
+Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047190)
 Decisions (1 of 1):
 - [VwGH 2004/09/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/01/JWT_2004090139_20070118X00.md) 2007-01-18: "Die als erwiesen angenommene Tat" Begriff Tatbild Beschreibung (siehe auch Umfang der Konkretisierung) Inhalt des Spruches Diverses Mängel im Spruch unvollständige Angabe der verletzten Verwaltungsvorschrift Mängel im Spruch Fehlen von wes … | cites: … fochtenen Bescheides kommt die belangte Behörde zu dem - auch für den Verwaltungsgerichtshof unzweifelhaften - Ergebnis, dass gegenüber der Volksanwaltschaft im Grunde des Art. 148b Abs. 1 zweiter Satz B-VG wie auch des § 1 Abs. 2 InfoSiG keine Amtsverschwiegenheit besteht und dass dem Beschwerdeführer eine diesbezügliche Dienstpflichtverletzung nicht vorgeworden werden kann.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=InfoSiG%20%C2%A71)
@@ -22,7 +22,7 @@ Decisions (1 of 1):
 - 3. „GEHEIM“, wenn die Informationen vertraulich sind und ihre Preisgabe zudem die Gefahr einer erheblichen Schädigung der in § 6 Abs. 1 IFG genannten Interessen schaffen würde;
 - 4. „STRENG GEHEIM“, wenn die Informationen geheim und überdies ihr Bekanntwerden eine schwere Schädigung der in § 6 Abs. 1 IFG genannten Interessen wahrscheinlich machen würde.
 (3) Solange Informationen klassifiziert sind, findet auf sie § 5 des Bundesarchivgesetzes, BGBl. I Nr. 162/1999, keine Anwendung.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270905)
 
 ## § 3 InfoSiG
 **Voraussetzungen für den Zugang zu klassifizierten Informationen**
@@ -37,19 +37,19 @@ Version since 2025-09-01 (BGBl. I Nr. 50/2025)
   - c) kein geringerer als der von der zuständigen Dienststelle vorgesehene Schutzstandard gewährleistet wird.
 (2) Ein Bediensteter einer Dienststelle des Bundes darf den Zugang zu klassifizierten Informationen nur unter den Voraussetzungen des Abs. 1 Z 1 suchen.
 (Anm.: Abs. 3 aufgehoben durch Art. 3 Z 2, BGBl. I Nr. 32/2018)
-Version since 2018-05-25 (BGBl. I Nr. 32/2018)
+Version since 2018-05-25 (BGBl. I Nr. 32/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201898)
 
 ## § 4 InfoSiG
 **Verschwiegenheitspflicht**
 § 4. Jede Person, der auf Grund dieses Bundesgesetzes Zugang zu klassifizierten Informationen gewährt wird,
 - 1. ist zur Verschwiegenheit über die ihr dadurch zur Kenntnis gelangten Informationen verpflichtet und
 - 2. hat durch Einhaltung der vorgesehenen Schutzstandards dafür Sorge zu tragen, dass kein Unbefugter Kenntnis von den klassifizierten Informationen erlangt.
-Version since 2002-01-16
+Version since 2002-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027391)
 
 ## § 5 InfoSiG
 **Amtshilfe**
 § 5. Im Rahmen der Leistung von Amtshilfe dürfen klassifizierte Informationen nur weitergegeben werden, wenn das ersuchende Organ dies ausdrücklich begehrt und den erforderlichen Schutzstandard zu gewährleisten vermag. Im Begehren ist anzugeben, bis zu welcher Klassifizierungsstufe für einen ausreichenden Schutzstandard vorgesorgt ist.
-Version since 2003-12-31 (BGBl. I Nr. 129/2003)
+Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047192)
 
 ## § 6 InfoSiG
 **Informationssicherheitsverordnung**
@@ -62,7 +62,7 @@ Version since 2003-12-31 (BGBl. I Nr. 129/2003)
 - 6. Maßnahmen zur Überprüfung der weiteren Notwendigkeit der Klassifizierung,
 - 7. zu Zwecken der Informationssicherheit erforderliche technische Datensicherheitsmaßnahmen sowie
 - 8. die Vorgangsweise bei der Deklassifizierung von Informationen.
-Version since 2002-01-16
+Version since 2002-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027393)
 
 ## § 7 InfoSiG
 **Informationssicherheitsbeauftragte**
@@ -70,7 +70,7 @@ Version since 2002-01-16
 (2) Dem Informationssicherheitsbeauftragten obliegt die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes, der Informationssicherheitsverordnung, der Übereinkommen gemäß § 14 und der sonstigen Informationssicherheitsvorschriften sowie die periodische Überprüfung der Sicherheitsvorkehrungen für den Schutz von klassifizierten Informationen und die Berichterstattung darüber an die Informationssicherheitskommission nach § 8. Im Falle der Wahrnehmung eines Mangels hat der Informationssicherheitsbeauftragte auf die unverzügliche Behebung des Mangels hinzuwirken.
 (3) Der Informationssicherheitsbeauftragte trägt dafür Sorge, dass in seinem Ressortbereich alle Personen, auf die die Voraussetzungen des § 3 Abs. 1 Z 1 bis 2 zutreffen, sicherheitsüberprüft werden.
 (4) Der Informationssicherheitsbeauftragte hat den zuständigen Bundesminister in Angelegenheiten der Informationssicherheit zu beraten und erforderlichenfalls Vorschläge zu deren Verbesserung zu erstatten.
-Version since 2006-01-14 (BGBl. I Nr. 10/2006)
+Version since 2006-01-14 (BGBl. I Nr. 10/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073802)
 
 ## § 8 InfoSiG
 **Informationssicherheitskommission**
@@ -82,14 +82,14 @@ Version since 2006-01-14 (BGBl. I Nr. 10/2006)
 - 5. Sicherheitsunbedenklichkeitsbescheinigungen für Personen, Unternehmen, Einrichtungen und Anlagen auszustellen.
 (2) Die Informationssicherheitskommission gibt sich durch einstimmigen Beschluss eine Geschäftsordnung, die jedenfalls Regelungen hinsichtlich der Einberufung und des Geschäftsgangs von Sitzungen, der Organisation der Arbeiten sowie hinsichtlich der Willensbildung enthält.
 (3) Soweit es für die ordnungsgemäße Wahrnehmung ihrer Aufgaben erforderlich ist, kann die Informationssicherheitskommission ihren Sitzungen auch sonstige Experten beiziehen. Näheres bestimmt die Geschäftsordnung.
-Version since 2006-01-14 (BGBl. I Nr. 10/2006)
+Version since 2006-01-14 (BGBl. I Nr. 10/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073803)
 
 ## § 9 InfoSiG
 **Gerichtlich strafbare Handlungen**
 § 9. (1) Wer entgegen den Bestimmungen dieses Bundesgesetzes eine ihm ausschließlich auf Grund von § 3 Abs. 1 dieses Bundesgesetzes anvertraute oder zugänglich gewordene, als „VERTRAULICH“, „GEHEIM“ oder „STRENG GEHEIM“ klassifizierte Information offenbart oder verwertet, deren Offenbarung oder Verwertung geeignet ist, die öffentliche Sicherheit, die umfassende Landesverteidigung oder die auswärtigen Beziehungen zu beeinträchtigen, ist, sofern die Tat nicht nach anderen Bundesgesetzen mit strengerer Strafe bedroht ist, vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (3) Offenbart der Täter Informationen, die verfassungsgefährdende Tatsachen (§ 252 Abs. 3 StGB) betreffen, so ist er nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
-Version since 2002-01-16
+Version since 2002-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027396)
 
 ## § 10 InfoSiG
 **Verwaltungsübertretung**
@@ -97,14 +97,14 @@ Version since 2002-01-16
 - 1. wer die Verschwiegenheitspflicht nach § 4 Z 1 verletzt oder
 - 2. wer entgegen § 4 Z 2 Schutzstandards nicht einhält, wenn dadurch ein Unbefugter Kenntnis von klassifizierten Informationen erlangt.
 (2) Verwaltungsübertretungen nach Abs. 1 sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis 3 000 Euro zu bestrafen.
-Version since 2002-01-16
+Version since 2002-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027397)
 
 ## § 11 InfoSiG
 **2. Abschnitt**
 **Sicherheitsunbedenklichkeitsbescheinigungen für Unternehmen und Anlagen**
 **Anwendungsbereich des 2. Abschnitts**
 § 11. Die Bestimmungen der §§ 11 bis 13 regeln die Ausstellung von Sicherheitsunbedenklichkeitsbescheinigungen für Unternehmen, Einrichtungen und Anlagen, die auf Grund völkerrechtlicher Verpflichtungen in unmittelbar anwendbaren Staatsverträgen gemäß Art. 50 Abs. 1 B-VG und Übereinkommen gemäß § 14 zur sicheren Verwendung klassifizierter Informationen für die Teilnahme an industriellen Tätigkeiten und Forschungstätigkeiten sowie zur Erlangung von Aufträgen erforderlich sind.
-Version since 2006-01-14 (BGBl. I Nr. 10/2006)
+Version since 2006-01-14 (BGBl. I Nr. 10/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073804)
 
 ## § 12 InfoSiG
 **Ausstellung und Widerruf von Sicherheitsunbedenklichkeitsbescheinigungen**
@@ -118,12 +118,12 @@ Version since 2006-01-14 (BGBl. I Nr. 10/2006)
 (4b) Wenn Personen im Ausland Zugang zu klassifizierten Informationen oder Zutritt zu Örtlichkeiten einer erhöhten Sicherheitsstufe erhalten sollen, dürfen im Rahmen des internationalen Besuchskontrollverfahrens die sie betreffenden personenbezogenen Daten mit ihrer Einwilligung der Einrichtung, die für die Sicherheit des Zugangs zu den betreffenden Informationen oder Örtlichkeiten zuständig ist, übermittelt werden. § 25 MBG bleibt unberührt.
 (5) Kann eine Sicherheitsunbedenklichkeitsbescheinigung nicht ausgestellt werden, hat der zuständige Bundesminister (Abs. 1) den Antragsteller hiervon unverzüglich nach Kenntnis dieses Umstandes schriftlich zu informieren.
 (6) Ist der Antrag im Sinne des Abs. 1 beim Bundesminister für Landesverteidigung zu stellen, so obliegt diesem die Feststellung, ob eine Einrichtung den in der Informationssicherheitsverordnung (§ 6) vorgesehenen Schutz für klassifizierte Informationen der im Antrag bezeichneten Klassifizierungsstufe gewährleisten kann. Abs. 3 ist mit der Maßgabe anzuwenden, dass an Stelle der Sicherheitsüberprüfung eine Verlässlichkeitsprüfung gemäß §§ 23 und 24 Militärbefugnisgesetz, BGBl. I Nr. 86/2000, durchzuführen ist. Der Bundesminister für Landesverteidigung ist ermächtigt, durch Verordnung eine dem Bundesministerium für Landesverteidigung nachgeordnete Dienststelle an seiner Stelle mit der Wahrnehmung dieser Aufgaben zu betrauen.
-Version since 2018-05-25 (BGBl. I Nr. 32/2018)
+Version since 2018-05-25 (BGBl. I Nr. 32/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201899)
 
 ## § 13 InfoSiG
 **Kostenersatzpflicht**
 § 13. Für die Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung gebührt dem Bund als Ersatz ein Pauschalbetrag, der durch Verordnung des sachlich zuständigen Bundesministers im Einvernehmen mit dem Bundesminister für Inneres entsprechend den tatsächlichen durchschnittlichen Kosten festgelegt wird. In den Fällen des § 12 Abs. 6 ist dieses Einvernehmen nicht erforderlich. Weiters hat der Antragsteller dem Bund die Barauslagen für Sachverständige zu ersetzen, auch wenn dem Antrag auf Ausstellung einer Sicherheitsunbedenklichkeitsbescheinigung nicht gefolgt wird.
-Version since 2006-01-14 (BGBl. I Nr. 10/2006)
+Version since 2006-01-14 (BGBl. I Nr. 10/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073806)
 
 ## § 14 InfoSiG
 **3. Abschnitt**
@@ -138,28 +138,28 @@ Version since 2006-01-14 (BGBl. I Nr. 10/2006)
 - 5. die Zustellung von klassifizierten Informationen für Unternehmen an die zuständige Behörde der jeweils anderen Vertragspartei und die Verpflichtung der zuständigen Behörde, diese Informationen nach deren Klassifizierung entsprechend den Geheimhaltungsstufen des Übereinkommens den Unternehmen weiterzuleiten,
 - 6. den Einsatz von bestimmten Zustelldiensten und Verschlüsselungsgeräten,
 - 7. die Zustellung der Sicherheitsunbedenklichkeitsbescheinigungen und deren Widerruf an die zuständige Behörde der jeweils anderen Vertragspartei.
-Version since 2006-01-14 (BGBl. I Nr. 10/2006)
+Version since 2006-01-14 (BGBl. I Nr. 10/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073852)
 
 ## § 15 InfoSiG
 **Sprachliche Gleichbehandlung**
 § 15. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke betreffen, soweit es inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
-Version since 2003-12-31 (BGBl. I Nr. 129/2003)
+Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047193)
 
 ## § 16 InfoSiG
 **Verweisungen**
 § 16. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze verweisen auf deren jeweils geltende Fassung.
-Version since 2003-12-31 (BGBl. I Nr. 129/2003)
+Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047194)
 
 ## § 17 InfoSiG
 **Vollziehung**
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, jedoch in Angelegenheiten, die nur den Wirkungsbereich eines Mitglieds der Bundesregierung betreffen, dieses betraut.
-Version since 2003-12-31 (BGBl. I Nr. 129/2003)
+Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047195)
 
 ## § 18 InfoSiG
 **Inkrafttreten**
 § 18. (1) § 3 Abs. 1 und § 12 Abs. 4b in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 3 Abs. 3 außer Kraft.
 (2) § 2 Abs. 1 und 2 in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
-Version since 2025-07-25 (BGBl. I Nr. 50/2025)
+Version since 2025-07-25 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270906)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

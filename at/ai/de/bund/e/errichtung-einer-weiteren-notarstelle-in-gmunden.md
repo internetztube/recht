@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 215/2016. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Gmunden
 Im Sprengel des Landesgerichtes Wels wird mit Wirksamkeit vom 1. Februar 2017 eine weitere Notarstelle mit dem Amtssitz in Gmunden errichtet.
-Version since 2016-08-09
+Version since 2016-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186075)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

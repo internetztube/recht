@@ -5,18 +5,18 @@ Ordinance, first published BGBl. II Nr. 53/2025. [in force today (official)](htt
 ## § 1 VetGÜV
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die außerordentliche veterinärpolizeiliche Überwachung von Grenzen des Bundesgebietes zur Verhinderung der Einschleppung einer Tierseuche nach Österreich.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269346)
 
 ## § 2 VetGÜV
 **Tiere gelisteter Arten**
 § 2. Tiere gelisteter Arten im Sinne dieser Verordnung sind jene Tiere, die in einer in den Amtlichen Verbraucher- und Veterinärnachrichten kundgemachten Verordnung mit dem Titel „Kundmachung über Grenzen, die einer außerordentlichen veterinärbehördlichen Überwachung unterliegen“ in Bezug auf die betreffenden Staatsgrenzen genannt sind.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269347)
 
 ## § 3 VetGÜV
 **Außerordentliche veterinärpolizeiliche Überwachung**
 § 3. (1) Die Bezirksverwaltungsbehörde ist berechtigt, Transportmittel, in denen nach ihrer Beschaffenheit Tiere gelisteter Arten, deren Erzeugnisse sowie Heu und Stroh transportiert werden können, beim Übertritt der Grenze von in § 2 genannten Verordnung kundgemachten Staaten nach Österreich einer außerordentlichen veterinärpolizeilichen Überwachung (amtliche Kontrolle) zu unterziehen.
 (2) Die Bezirksverwaltungsbehörde ist zudem berechtigt, Transportmittel, in denen Tiere gelisteter Arten aus den in der in § 2 genannten Verordnung kundgemachten Staaten nach Österreich transportiert werden oder wurden, einer außerordentlichen veterinärpolizeilichen Überwachung zu unterziehen.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269348)
 
 ## § 4 VetGÜV
 **Befugnisse der Behörde und Mitwirkungspflichten**
@@ -36,20 +36,20 @@ Version since 2025-05-21 (BGBl. II Nr. 89/2025)
 - 7. die Anordnung der Anhaltung durch deutlich sichtbare Anhaltezeichen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes, Organe des Zollamt Österreich sowie die Organe nach § 12b des Grenzkontrollgesetzes, BGBl. Nr. 435/1996, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 206/2021, haben bei der Wahrnehmung der ihnen sonst obliegenden Aufgaben über Ersuchen der Bezirksverwaltungsbehörde gemäß § 4 Abs. 8 des Tiergesundheitsgesetzes 2024, BGBl. I Nr. 53/2024, im Rahmen der Tätigkeiten nach Abs. 1 Z 1 bis 3 an der Vollziehung dieser Verordnung mitzuwirken.
 (4) Die Lenkerin bzw. der Lenker des Transportmittels sowie die Eigentümerin bzw. der Eigentümer oder die sonst für die Tiere verantwortlichen Personen haben die Maßnahmen gemäß Abs. 1 zu dulden sowie die für die Durchführung der Überwachung notwendige Unterstützung zu leisten.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269349)
 
 ## § 4a VetGÜV
 **Desinfektion von Fahrzeugen an der Grenze**
 § 4a. (1) Die Organe der Bezirksverwaltungsbehörde können sämtliche Fahrzeuge, die die Grenzen zu den in den in einer in der Verordnung gemäß § 2 kundgemachten Staaten passieren, anhalten und einer Reinigung und Desinfektion unterziehen.
 (2) Organe der Bezirksverwaltungsbehörde können Lenker und Lenkerinnen, weitere Insassen und Insassinnen der in Abs. 1 genannten Fahrzeuge sowie Fußgänger und Fußgängerinnen zur Reinigung und Desinfektion des Schuhwerks auffordern.
 (3) Lenker und Lenkerinnen dieser Fahrzeuge, sonstige Insassen und Insassinnen sowie Fußgänger und Fußgängerinnen haben dieser Anordnung Folge zu leisten und die Reinigung und Desinfektion zu dulden bzw. durchzuführen.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269351)
 
 ## § 5 VetGÜV
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem Zeitpunkt der Veröffentlichung im Bundesgesetzblatt in Kraft.
 (2) § 1, § 2, § 3, § 4 Abs. 1 Z 2 sowie Abs. 2 und § 4a in der Fassung der Verordnung BGBl. II Nr. 89/2025 treten mit 21. Mai 2025 in Kraft. Gleichzeitig tritt die Anlage außer Kraft.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269350)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

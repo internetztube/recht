@@ -9,7 +9,7 @@ Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendige
 - 3. Wien Eisenstadt Oberwart Graz Klagenfurt Villach Staatsgrenze Österreich/Italien
 - 4. Wien Staatsgrenze bei Bernhardsthal
 - 5. Parndorf Staatsgrenze bei Kittsee
-Version since 1994-02-05
+Version since 1994-02-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12082154)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 11/2012. [in force today (official)](htt
 Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendigen Eisenbahnanlagen) werden zu Hochleistungsstrecken erklärt:
 - 1. Gänserndorf – Marchegg;
 - 2. Wien – Staatsgrenze bei Marchegg.
-Version since 2012-01-11
+Version since 2012-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135524)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

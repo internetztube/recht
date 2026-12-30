@@ -9,7 +9,7 @@ Ordinance, first published RVBl. S 2/1944. [in force today (official)](https://w
 (3) Ortslinien im Sinne des § 1 Abs. 1 Buchst. b der Verordnung (Kraftomnibusse) sind Linien, die in ihrem ganzen Verlauf innerhalb der Grenzen eines Gemeindebezirks liegen. Den Ortslinien stehen solche Linien gleich, die in ihrem Verlauf innerhalb der Grenzen zweier aneinander grenzender Gemeindebezirke liegen.
 (4) Die Verpflichtung zur unentgeltlichen Beförderung erstreckt sich auch auf die dem Personenverkehr dienenden örtlichen Verkehrsmittel der Küsten- und Binnenschiffahrt (insbesondere des Fährdienstes).
 (5) Unternehmen mit durchschnittlich nicht mehr als zehn Beschäftigten sind von der Verpflichtung zur unentgeltlichen Beförderung befreit.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056552)
 
 ## Art. 2 Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 **II. Personenkreis.**
@@ -31,24 +31,24 @@ Besatzungspersonenbeschädigten stehen ehemalige Angehörige der Schutzpolizei g
 - j) Beschädigte, die nach den Reichsarbeitsdienstversorgungsgesetzen versorgt werden, wenn sie ein Versehrtengeld mindestens der Stufe III und dazu eine Versehrtengeldzulage nach dem Einsatzfürsorge- und -versorgungsgesetz erhalten;
 - k) Beschädigte, die nach den Vorschriften der Personenschädenverordnung versorgt werden, wenn sie ein Versehrtengeld mindestens der Stufe III und dazu eine Versehrtengeldzulage nach dem Einsatzfürsorge- und -versorgungsgesetz erhalten.
 Diese Gruppe umfaßt unter den genannten Voraussetzungen hauptsächlich Personen, die durch Einwirkung von Waffen und sonstigen Kampfmitteln oder im unmittelbaren Zusammenhang mit Kampfhandlungen beschädigt worden sind. Es kommen u. a. in Betracht: die zum Luftschutzdienst herangezogenen Luftschutzdienstpflichtigen, die auf Grund der Notdienstverordnung herangezogenen Angehörigen der Polizeireserve, des verstärkten Zollgrenzschutzes, des Wasserstraßenschutzes und des Bahnschutzes, die um Runderlaß des ... (Anm.: gegenstandslos) des Inneren vom 21. August 1940 – I Ra 5047/40-240 (MBliV. S. 1702) Nr. 1 genannten Personen (Arbeitskräfte der Organisation Todt u. a., die im ... (Anm.: gegenstandslos) und im Feldzug in Polen beschädigten ... (Anm.: gegenstandslos) (Runderlaß des ... (Anm.: gegenstandslos) des Inneren vom 6. Februar 1941 – I Ra 5342/41- 240-MBliV. S. 232), die nach dem Runderlaß des ... (Anm.: gegenstandslos) des Inneren vom 11. November 1940 – I Ra 5861/40-240-(MBliV. S. 2113) versorgten, bei Kampfhandlungen beschädigten Zivilpersonen, insbesondere Bombenbeschädigte, und die bei Kampfhandlungen beschädigten Zivilpersonen im Elsaß, in Lothringen und in Luxemburg (Runderlaß des ... (Anm.: gegenstandslos) des Inneren vom 4. Juli 1941 – I Ra 7244/41-240- MBliV. S. 1238), ferner die im ... (Anm.: gegenstandslos) im Westen (Elsaß, Lothringen, Luxemburg, Eupen, Malmedy und Moresnet) beschädigten deutschen Staatsangehörigen oder deutschen Volkszugehörigen (Runderlaß des ... (Anm.: gegenstandslos) des Inneren vom 4. Mai 1948 – I Ra 16068/43- 240c-MBliV. S. 778).
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056553)
 
 ## Art. 3 Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 **III. Ausnahmsweise Erstattung von Fahrgeldausfällen.**
 Ausnahmen von dem Grundsatz, daß die durch die Verordnung bedingten Fahrgeldausfälle bis zum Ablauf des auf das Kriegsende folgenden Rechnungsjahres nicht erstattet werden (§ 4), kommen insbesondere dann in Betracht, wenn ein Verkehrsunternehmen in außergewöhnlich starkem Maße der unentgeltlichen Benutzung durch Kriegsbeschädigte und Gleichstehende ausgesetzt ist und seine wirtschaftliche Leistungsfähigkeit dadurch erheblich beeinträchtigt wird. Das Nähere hierüber wird bestimmt werden, sobald die praktische Auswirkung der Verordnung zu übersehen ist.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056554)
 
 ## Art. 4 Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 **IV. Aufrechterhaltung bisheriger Vergünstigungen.**
 (1) Die Verordnung regelt die Vergünstigungen für die vorstehend bezeichneten Kriegsbeschädigten und Gleichstehenden einheitlich; sie tritt insoweit an die Stelle etwaiger örtlicher Sonderregelungen. Dagegen läßt sie bestehende Vergünstigungen, die darüber hinaus anderen Gruppen von Kriegsbeschädigten und Gleichstehenden, z. B. Beschädigten mit einer geringeren Minderung der Erwerbsfähigkeit, gewährt werden, unberührt. Diese Vergünstigungen können daher in der bisherigen Weise weitergewährt werden. Auch an den vielfach getroffenen Regelungen, wonach die Fahrgeldausfälle den Verkehrsunternehmen nach bestimmten Grundsätzen von den Gemeinden (Städten, Landkreisen) erstattet werden, soll nichts geändert werden, soweit es sich nicht um die in der Verordnung bezeichneten Kriegsbeschädigten und Gleichstehenden handelt. Von einer Ausdehnung der örtlichen Regelungen auf weitere Gruppen Kriegsbeschädigter und Gleichstehender soll abgesehen werden.
 (2) Um den in §§ 1, 2 der Verordnung bezeichneten Kriegsbeschädigten und Gleichstehenden, soweit erforderlich, auch die kostenfreie Benutzung der Verkehrsmittel von Unternehmen zu ermöglichen, die nach Abschnitt I Abs. 5 von der Verpflichtung zur unentgeltlichen Beförderung befreit sind, können die Stadt- und Landkreise mit ihren Mitteln einen entsprechenden Ausgleich schaffen.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056555)
 
 ## Art. 5 Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 **V. Ausweis.**
 (1) Die Berechtigung zur unentgeltlichen Beförderung ist durch den Schwerkriegsbeschädigtenausweis – Muster C – nachzuweisen.
 (2) Die Einzelheiten über den Schwerkriegsbeschädigtenausweis, insbesondere über seine Ausstellung und Gültigkeitsdauer sowie über die Zuständigkeit für Beschwerdeentscheidungen, sind in den Bestimmungen über den Schwerkriegsbeschädigtenausweis geregelt.
-Version since 1944-01-26
+Version since 1944-01-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40056556)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

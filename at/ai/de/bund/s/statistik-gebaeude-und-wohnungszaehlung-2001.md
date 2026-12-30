@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 147/2001. [in force today (official)](ht
 - 3. land- oder forstwirtschaftliche Wirtschaftsgebäude, soweit sie nicht auch Wohnzwecken dienen;
 - 4. nicht land- oder forstwirtschaftliche Gebäude für öffentliche oder betriebliche Zwecke mit einer verbauten Fläche von weniger als 20 Quadratmetern, soweit sie nicht auch Wohnzwecken dienen;
 - 5. Gebäude, die militärischen Zwecken dienen, ausgenommen die darin befindlichen Wohnungen.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017689)
 
 ## § 2 Statistik - Gebäude- und Wohnungszählung 2001
 § 2. (1) Bei den Erhebungen sind festzustellen:
@@ -21,38 +21,38 @@ Version since 2001-04-07
 (2) Die Erhebungen haben sich im Einzelnen auf folgende Merkmale zu erstrecken:
 - 1. bei Gebäuden auf jene Merkmale, die im Gebäudeblatt (Anlage 1) angeführt sind;
 - 2. bei Wohnungen und sonstigen Räumlichkeiten auf jene Merkmale, die im Wohnungsblatt (Anlage 2) angeführt sind.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017690)
 
 ## § 3 Statistik - Gebäude- und Wohnungszählung 2001
 § 3. (1) Das Gebäudeblatt ist vom Eigentümer des Gebäudes oder von seinem Bevollmächtigten, das Wohnungsblatt vom Wohnungsinhaber (Hauptmieter, Nutzungsberechtigter, Wohnungseigentümer) auszufüllen. Wird die Wohnung zur Gänze als Arbeitsstätte genützt, ist das Wohnungsblatt vom Inhaber oder verantwortlichen Leiter der Arbeitsstätte auszufüllen.
 (2) Das Wohnungsblatt ist vom Eigentümer des Gebäudes oder von seinem Bevollmächtigten auszufüllen, wenn die begründete Vermutung besteht, dass ein Wohnungsinhaber nicht vorhanden oder nicht erreichbar ist.
 (3) Der Personenbezug in Form der Adressen ist nach Vorliegen der Voraussetzungen nach § 5 Abs. 2 Z 1 und 2 Bundesstatistikgesetz 2000, BGBl. Nr. 163/1999, unverzüglich zu beseitigen. Für Zwecke der statistischen Auswertung ist als kleinste regionale Einheit der statistische Zählersprengel vorzusehen.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017691)
 
 ## § 4 Statistik - Gebäude- und Wohnungszählung 2001
 § 4. (1) Die Gemeinden sind verpflichtet, an den Erhebungen mitzuwirken. Sie haben die bei den Erhebungen einzuhaltende Vorgangsweise anzuordnen und ortsüblich bekannt zu machen.
 (2) Die zur Auskunft Verpflichteten (§ 3) haben in der von der Gemeinde angeordneten Vorgangsweise an den Erhebungen mitzuwirken.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017692)
 
 ## § 5 Statistik - Gebäude- und Wohnungszählung 2001
 § 5. Die Angabe zur Frage 1.2 des Gebäudeblattes, welche für Gebäude gemacht wurde, die sich im alleinigen oder überwiegenden Eigentum des Bundes, eines Landes oder von anderen öffentlich-rechtlichen Körperschaften, Anstalten, Fonds sowie von gesetzlich anerkannten Kirchen oder Religionsgesellschaften einschließlich ihrer Einrichtungen befinden (§ 2 Abs. 1 des Denkmalschutzgesetzes, BGBl. Nr. 533/1923, zuletzt geändert durch BGBl. I Nr. 170/1999), und die Adressen dieser Gebäude dürfen für die Aktualisierung einer Datei denkmalgeschützter Objekte an das Bundesdenkmalamt weitergegeben werden.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017693)
 
 ## § 6 Statistik - Gebäude- und Wohnungszählung 2001
 § 6. Die Pauschalabfindung für die Kosten, die den Gemeinden bei der Mitwirkung an den Erhebungen erwachsen, erfolgt im Rahmen des Finanzausgleichs im Jahr 2001.
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017694)
 
 ## Anl. 1 Statistik - Gebäude- und Wohnungszählung 2001
 **Anlage 1**
 /Dokumente/Bundesnormen/NOR40017695/image001.png
 /Dokumente/Bundesnormen/NOR40017695/image002.png
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017695)
 
 ## Anl. 2 Statistik - Gebäude- und Wohnungszählung 2001
 **Anlage 2**
 /Dokumente/Bundesnormen/NOR40017696/image001.png
 /Dokumente/Bundesnormen/NOR40017696/image002.png
-Version since 2001-04-07
+Version since 2001-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017696)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

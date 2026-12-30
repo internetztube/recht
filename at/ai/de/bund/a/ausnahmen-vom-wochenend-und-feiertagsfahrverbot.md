@@ -20,11 +20,11 @@ Ordinance, first published BGBl. II Nr. 252/2024. [in force today (official)](ht
 - 14. Hafen Krems
 - 15. Hafen Linz
 - 16. Hafen Wien Freudenau
-Version since 2024-09-19
+Version since 2024-09-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265264)
 
 ## § 2 Ausnahmen vom Wochenend- und Feiertagsfahrverbot
 § 2. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Zugleich tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über Ausnahmen vom Wochenend- und Feiertagsfahrverbot, BGBl. Nr. 855/1994, in der Fassung der Verordnung BGBl. II Nr. 119/2007, außer Kraft.
-Version since 2024-09-19
+Version since 2024-09-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265265)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

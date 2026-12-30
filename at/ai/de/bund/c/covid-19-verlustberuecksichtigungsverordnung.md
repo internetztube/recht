@@ -14,42 +14,42 @@ Ordinance, first published BGBl. II Nr. 405/2020. [in force today (official)](ht
   - c) Sie darf fünf Millionen Euro nicht übersteigen.
 (2) Der Abzug und die Hinzurechnung (§ 2) der COVID-19-Rücklage hat beim selben Steuerpflichtigen zu erfolgen. Bei Gesellschaften, deren Gesellschafter als Mitunternehmer anzusehen sind, wird die COVID-19-Rücklage nicht im Rahmen des Feststellungsverfahrens (§ 188 der Bundesabgabenordnung (BAO), BGBl. Nr. 1961/194), sondern im Rahmen der Veranlagung der Mitunternehmer berücksichtigt.
 (3) Bei Unternehmensgruppen darf eine COVID-19-Rücklage nur durch den Gruppenträger gebildet werden; das Höchstausmaß gemäß Abs. 1 Z 3 lit. c richtet sich entsprechend § 26c Z 76 lit. c KStG 1988 nach der Anzahl der unbeschränkt und beschränkt steuerpflichtigen Gruppenmitglieder zuzüglich des Gruppenträgers.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226535)
 
 ## § 2 COVID-19-Verlustberücksichtigungsverordnung
 § 2. Die bei der Veranlagung 2019 berücksichtigte COVID-19-Rücklage ist im Rahmen der Veranlagung 2020 als Hinzurechnungsposten bei Ermittlung des Gesamtbetrages der Einkünfte anzusetzen. Dieser lässt die Höhe der betrieblichen Einkünfte unberührt.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226536)
 
 ## § 3 COVID-19-Verlustberücksichtigungsverordnung
 § 3. Endet im Kalenderjahr 2020 ein abweichendes Wirtschaftsjahr, besteht das Wahlrecht, die COVID-19-Rücklage nach dem voraussichtlichen negativen Gesamtbetrag der betrieblichen Einkünfte 2020 oder vom voraussichtlichen negativen Gesamtbetrag der betrieblichen Einkünfte 2021 zu bemessen. Wird der voraussichtliche negative Gesamtbetrag der betrieblichen Einkünfte 2021 herangezogen, sind sämtliche Bestimmungen der § 1 und § 2, die sich auf die Jahre 2020 und 2019 beziehen, auf die Jahre 2021 und 2020 zu beziehen. Bei Unternehmensgruppen ist auf das abweichende Wirtschaftsjahr des Gruppenträgers abzustellen.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226537)
 
 ## § 4 COVID-19-Verlustberücksichtigungsverordnung
 § 4. Die Bildung einer COVID-19-Rücklage erfolgt auf Antrag. Der Antrag kann ab 21. September 2020 unter Verwendung des dafür vorgesehenen amtlichen Formulars gestellt werden. Wurde das betreffende Jahr bereits rechtskräftig veranlagt, gilt der Antrag als rückwirkendes Ereignis im Sinne des § 295a BAO.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226538)
 
 ## § 5 COVID-19-Verlustberücksichtigungsverordnung
 **2. Abschnitt**
 **Herabsetzung von Vorauszahlungen für 2019**
 § 5. Sind die Voraussetzungen für die Berücksichtigung einer COVID-19-Rücklage im Rahmen der Veranlagung 2019 gegeben, kann bis zur Abgabe der Steuererklärung für 2019 beantragt werden, die Vorauszahlungen an Einkommen- bzw. Körperschaftsteuer für das Jahr 2019 nachträglich herabzusetzen. Die Steuer ist mit dem Betrag festzusetzen, der sich als voraussichtliche Steuer des Jahres 2019 auf Grundlage einer Veranlagung unter Berücksichtigung einer COVID-19-Rücklage ergibt. Eine Ermittlung dieses voraussichtlichen Betrages ist dem Antrag anzuschließen.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226539)
 
 ## § 6 COVID-19-Verlustberücksichtigungsverordnung
 **3. Abschnitt**
 **Verlustrücktrag**
 § 6. Die nach Hinzurechnung der COVID-19-Rücklage verbleibenden Verluste des Jahres 2020 können nach Maßgabe der § 124b Z 355 EStG 1988 sowie § 26c Z 76 KStG 1988 in das Jahr 2019 rückgetragen werden. Die erfolgte Berücksichtigung der COVID-19-Rücklage bleibt dadurch unberührt.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226540)
 
 ## § 7 COVID-19-Verlustberücksichtigungsverordnung
 § 7. Wird durch den bei der Veranlagung 2019 zu berücksichtigenden Verlustrücktrag aus dem Jahr 2020 der Höchstbetrag nicht ausgeschöpft, kann insoweit eine Berücksichtigung des Verlustrücktrages im Rahmen der Veranlagung 2018 beantragt werden. Dabei gilt:
 - 1. Als Verlustrücktrag kann im Jahr 2018 höchstens ein Betrag von zwei Millionen Euro nach Maßgabe der § 124b Z 355 EStG 1988 sowie § 26c Z 76 KStG 1988 abgezogen werden.
 - 2. Soweit Verluste aus der Veranlagung 2020 weder bei der Veranlagung 2019 noch bei der Veranlagung 2018 berücksichtigt werden, können sie nach Maßgabe des § 18 Abs. 6 ab dem Veranlagungszeitraum 2021 abgezogen werden (Verlustabzug).
 Wird bei einem abweichenden Wirtschaftsjahr das Wahlrecht ausgeübt, den Verlust aus der Veranlagung 2021 rückzutragen (§ 124b Z 355 lit. b), sind die vorstehenden Bestimmungen, soweit sie das Jahr 2020, 2019 und 2018 betreffen, auf das Jahr 2021, 2020 und 2019 zu beziehen.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226541)
 
 ## § 8 COVID-19-Verlustberücksichtigungsverordnung
 § 8. Für die Übertragung des Verlustrücktrages auf einen anderen Steuerpflichtigen gelten die für den Verlustabzug bestehenden Grundsätze. Eine Übertragung des Verlustrücktrages im Rahmen von Umgründungen auf den Rechtsvorgänger ist nicht zulässig.
-Version since 2020-09-18
+Version since 2020-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226542)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

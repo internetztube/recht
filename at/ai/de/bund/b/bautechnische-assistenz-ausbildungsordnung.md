@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 151/2018. [in force today (official)](ht
 **Lehrberuf Bautechnische Assistenz**
 § 1. (1) Der Lehrberuf Bautechnische Assistenz ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bautechnischer Assistent oder Bautechnische Assistentin) zu bezeichnen.
-Version since 2023-04-25 (BGBl. II Nr. 114/2023)
+Version since 2023-04-25 (BGBl. II Nr. 114/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252420)
 
 ## § 2 Bautechnische Assistenz-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2023-04-25 (BGBl. II Nr. 114/2023)
 - 6. Anwenden von Informationstechnologien wie technischer Branchensoftware, Netzwerken, Intranet, Internet und Datenbanken,
 - 7. Anwenden des betrieblichen Daten- und Dokumentenmanagements unter Beachtung des Datenschutzes,
 - 8. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Normen und Vorschriften (wie ÖNORMEN, Bauvertragsnormen oder Empfehlungen wie der Leitfaden zur Kostenabschätzung), Sicherheitsvorschriften (wie das Baukoordinationsgesetz) sowie Qualitätsstandards.
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204480)
 
 ## § 3 Bautechnische Assistenz-Ausbildungsordnung
 **Berufsbild**
@@ -79,7 +79,7 @@ Version since 2018-06-01
 | 5.7 | Grundkenntnisse der Abrechnungen von Bauvorhaben | Kenntnis und Mitwirkung bei der Abrechnung von Bauvorhaben auch mittels Abrechnungssoftware | Abrechnen von Bauvorhaben auch mittels Abrechnungssoftware |
 | 5.8 | – | Mitwirken beim Kontrollieren und Zuordnen von Lieferscheinen | Kontrollieren und Zuordnen von Lieferscheinen |
 | 5.9 | Grundkenntnisse der Abrechnungssoftware (und deren Einsatzmöglichkeiten wie Mengenermittlung/Massen-ermittlung, Leistungsbeschreibung, Ausschreibungs- Leistungsverzeichnis, Preisspiegel, Auftrags-LV, Abrechnungs-LV, Bauabrechnung, Baukostenermittlung, Kostenüberwachung, Baukosten-controlling) | Kenntnis der Abrechnungssoftware (und deren Einsatzmöglichkeiten wie Mengenermittlung/Massenermittlung, Leistungsbeschreibung, Ausschreibungs-LV, Preisspiegel, Auftrags-LV, Abrechnungs-LV, Bauabrechnung, Baukostenermittlung, Kostenüberwachung, Baukostencontrolling) |
-Version since 2018-06-01
+Version since 2018-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204481)
 
 ## § 4 Bautechnische Assistenz-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -88,7 +88,7 @@ Version since 2018-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204482)
 
 ## § 5 Bautechnische Assistenz-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -96,7 +96,7 @@ Version since 2019-01-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204483)
 
 ## § 6 Bautechnische Assistenz-Ausbildungsordnung
 **Bautechnik**
@@ -109,7 +109,7 @@ Version since 2019-01-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204484)
 
 ## § 7 Bautechnische Assistenz-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -122,7 +122,7 @@ Version since 2019-01-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204485)
 
 ## § 8 Bautechnische Assistenz-Ausbildungsordnung
 **Praktische Prüfung**
@@ -138,7 +138,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind händisch oder rechn
 - 2. korrekte Massenermittlung,
 - 3. korrekte Abrechnung,
 - 4. fachgerechte Arbeitsweise.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204486)
 
 ## § 9 Bautechnische Assistenz-Ausbildungsordnung
 **Fachgespräch**
@@ -146,20 +146,20 @@ Version since 2019-01-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204487)
 
 ## § 10 Bautechnische Assistenz-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40204488)
 
 ## § 11 Bautechnische Assistenz-Ausbildungsordnung
 **Schlussbestimmungen und Inkrafttreten**
 § 11. (1) Die Bestimmungen der §§ 1 bis 3 und 11 betreffend die Ausbildungsordnung für den Lehrberuf Bautechnische Assistenz treten mit 1. Juni 2018 in Kraft.
 (2) Die Bestimmungen de6r7 §§ 4 bis 10 betreffend die Lehrabschlussprüfung für den Lehrberuf Bautechnische Assistenz treten mit 1. Januar 2019 in Kraft.
 (3) Die Ausbildungsordnung für den Lehrberuf Bautechnische Assistenz ist für Lehrverhältnisse ab dem 1. Juni 2018 mit der Maßgabe anzuwenden, dass in solche Lehrverhältnisse nur aufsteigend nach Lehrjahren eingetreten werden kann. Lehrlinge, deren erstes Lehrjahr vor dem 31. Mai 2019, deren zweites Lehrjahr vor dem 31. Mai 2020 oder deren drittes Lehrjahr vor dem 31. Mai 2021 endet, können nicht in diesen Lehrberuf eintreten, auch wenn dies auf der Anrechnung von Lehr- oder Ausbildungszeiten beruht.
-Version since 2023-04-25 (BGBl. II Nr. 114/2023)
+Version since 2023-04-25 (BGBl. II Nr. 114/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40252422)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

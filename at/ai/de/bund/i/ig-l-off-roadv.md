@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 76/2013. [in force today (official)](htt
 - 4. mobile technische Einrichtungen, Maschinen und Geräte mit Dualbetrieb (Elektro- und Dieselmotor), wenn ausschließlich der Elektromotor in Betrieb ist,
 - 5. mobile technische Einrichtungen, Maschinen und Geräte, soweit sie im Rahmen einer land- oder forstwirtschaftlichen Nebentätigkeit für den Winterdienst verwendet werden, sowie
 - 6. mobile technische Einrichtungen, Maschinen und Geräte, die von einer diese mobilen technischen Einrichtungen, Maschinen und Geräte betreffenden maximal zehn Jahre alten gewerblichen Betriebsanlagengenehmigung, Gewinnungsbetriebsplangenehmigung gemäß Mineralrohstoffgesetz, BGBl. I Nr. 38/1999, oder Bergbauanlagenbewilligung gemäß Mineralrohstoffgesetz umfasst sind.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148773)
 
 ## § 2 IG-L Off-RoadV
 **Beschränkung der Verwendung mobiler technischer Einrichtungen, Maschinen und Geräte**
@@ -30,7 +30,7 @@ Version since 2013-10-01
 | Leistung | Termin |
 | 130 bis 560 kW | 1. 10. 2018 |
 | 19 bis 130 kW | 1. 10. 2019 |
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148774)
 
 ## § 3 IG-L Off-RoadV
 **Ausnahmen für bestimmte Arten mobiler technischer Einrichtungen, Maschinen und Geräte**
@@ -41,7 +41,7 @@ Version since 2013-10-01
 - 4. Schub- und Laderaupen mit Spezialaufbauten, etwa ein Kabelpflug oder Rohrleger, sowie
 - 5. mobile technische Einrichtungen, Maschinen und Geräte, die vor Inkrafttreten dieser Verordnung mit einem Partikelfiltersystem ausgestattet wurden, das früheren Bestimmungen der Landeshauptmänner über mobile technische Einrichtungen, Maschinen und Geräte entspricht, die gemäß § 13 Abs. 3 letzter Satz IG-L, BGBl. I Nr. 115/1997, mit dem Inkrafttreten dieser Verordnung außer Kraft getreten sind. Eine Überprüfung der grundsätzlichen Funktionsfähigkeit des Partikelfiltersystems muss entsprechend § 4 Abs. 3 jährlich vorgenommen werden.
 (2) § 2 ist auf jene mobilen technischen Einrichtungen, Maschinen und Geräte nicht anzuwenden, für die eine Bestätigung eines befugten Ziviltechnikers oder Ingenieurbüros vorliegt, dass eine Nachrüstung mit einem Partikelfiltersystem aus motor- oder einsatztechnischen Gründen nicht möglich ist oder dadurch die ursprüngliche Leistungsfähigkeit der mobilen technischen Einrichtung, der Maschine oder des Geräts so eingeschränkt wird, dass ein marktüblicher Gebrauch nicht mehr möglich wäre. Diese Bestätigung muss so aufbewahrt werden, dass sie während einer Kontrolle am Einsatzort verfügbar ist, und ist der Behörde auf Verlangen vorzulegen.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148775)
 
 ## § 4 IG-L Off-RoadV
 **Ausnahmen in Hinblick auf die Ausrüstung mit Partikelfiltersystemen**
@@ -54,17 +54,17 @@ Version since 2013-10-01
 (3) Der Betreiber, der von der Ausnahme gemäß Abs. 1 Gebrauch macht, hat zumindest einmal pro Jahr eine Überprüfung der grundsätzlichen Funktionsfähigkeit des Partikelfiltersystems durch eine gemäß Abs. 4 befugte Stelle vornehmen zu lassen. Dazu reicht in der Regel eine optische Begutachtung der Innenseite des Auspuffrohres und der Abgase beim Startvorgang oder die Verwendung eines einfachen Handmessgerätes. Eine Überprüfung der Anforderungen nach Anlage 1 muss in diesem Rahmen nicht durchgeführt werden. Eine Dokumentation über die zuletzt vorgenommene Durchführung dieser Kontrolle ist wie ein schriftlicher Nachweis gemäß Abs. 1 aufzubewahren und auf Verlangen der zuständigen Behörde vorzulegen. Eine Überprüfung, ob das Partikelfiltersystem den Bestimmungen der Anlage 1 entspricht, hat im Rahmen dieser jährlichen Überprüfung nicht zu erfolgen.
 (4) Befugte Stellen zur Durchführung einer Überprüfung gemäß Abs. 3 sind akkreditierte Stellen, Anstalten des Bundes oder eines Bundeslandes, Ziviltechniker oder Gewerbetreibende im Rahmen ihrer Befugnisse (insbesondere einschlägig tätige Ingenieurbüros oder Inhaber eines Befähigungsnachweises für das Gewerbe KFZ-Techniker oder KFZ-Mechaniker).
 (5) Messverfahren und Prüfabläufe zur Feststellung der Übereinstimmung eines Partikelfiltersystems mit den Bestimmungen der Anlage 1 richten sich nach dem Stand der Technik.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148776)
 
 ## § 5 IG-L Off-RoadV
 **Informationen über die räumliche Ausdehnung von IG-L-Sanierungsgebieten**
 § 5. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat aktuelle Informationen über die räumliche Ausdehnung von Sanierungsgebieten, in denen § 2 anzuwenden ist, auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Öffentlichkeit zur Verfügung zu stellen.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148777)
 
 ## § 6 IG-L Off-RoadV
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit 1. Oktober 2013 in Kraft.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148778)
 
 ## Anl. 1 IG-L Off-RoadV
 **Anlage 1**
@@ -77,7 +77,7 @@ Partikelfiltersysteme müssen:
 - 6. über eine Reinigungs- und Wartungsanleitung verfügen,
 - 7. ohne kupferhaltige Zusätze oder katalytische kupferhaltige Beschichtungen im Abgasbehandlungssystem betrieben werden und
 - 8. die bei ihrem Betrieb entstehenden sekundären Schadstoffemissionen so weit begrenzen, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148779)
 
 ## Anl. 2 IG-L Off-RoadV
 **Anlage 2**
@@ -89,7 +89,7 @@ Der schriftliche Nachweis darüber, dass Partikelfiltersysteme den Bestimmungen 
   - c) des Partikelfiltersystems,
 - 3. Name und Adresse der Stelle, die die Erfüllung der Bestimmungen der Anlage 1 vorgenommen und bestätigt hat, sowie
 - 4. Name und Funktion der Person, die die Bestätigung über die Erfüllung der Bestimmungen der Anlage 1 unterzeichnet hat.
-Version since 2013-10-01
+Version since 2013-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148780)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

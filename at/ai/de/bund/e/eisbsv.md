@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 219/2012. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für alle Eisenbahnen (Haupt- und Nebenbahnen, Straßenbahnen, Anschlussbahnen und Materialbahnen) gemäß § 1 EisbG in der jeweils geltenden Fassung und bestimmt das zum Schutze der Eisenbahnanlagen, des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf einer Eisenbahn und des Verkehrs auf einer Eisenbahn gebotene Verhalten der Bahnbenützenden.
 (2) Bahnbenützende im Sinne dieser Verordnung sind Fahrgäste und Personen, die Fahrgäste begleiten oder abholen, sowie alle sonstigen Personen, die sich nicht für Zwecke der Abwicklung des Betriebes oder des Verkehrs der Eisenbahn auf Eisenbahnanlagen oder in Schienenfahrzeugen aufhalten (zB Güterverkehrskunden, Reinigungspersonal, Bauarbeiter von Nicht-Eisenbahnunternehmen).
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140699)
 Decisions (1 of 1):
 - [OGH 2Ob243/16y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2017/08/JJT_20170817_OGH0002_0020OB00243_16Y0000_000.md) 2017-08-17: 2. Die übrigen vom Rechtsmittelwerber als Schutzgesetze angesehenen Bestimmungen sehen – soweit sie sich nicht ohnehin an Bahnbenützende bzw Arbeitnehmer und nicht an die Beklagte richten (vgl § 47 ff EisbG, § 1 EisbSV etc) – in ebenso genereller Form allgemeine Pflichten der Arbeitgeber für die Sicherheit und Gesundheit ihrer Arbeitnehmer zu sorgen (vgl § 3 Abs 1 ASchG) vor. …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisbSV%20%C2%A71)
@@ -26,7 +26,7 @@ ist auf jenes Ausmaß zu beschränken, das nach dem Anhalten von Zügen und vor 
 - 1. Angehörige von Einsatzorganisationen und sonstige Hilfskräfte im Zuge eines Hilfseinsatzes oder
 - 2. Personen, die sich mit ausdrücklicher Zustimmung des Eisenbahnunternehmens im nicht dem allgemeinen Verkehrsgebrauch dienenden Bereichen aufhalten sollen,
 wenn durch betriebliche Maßnahmen und vor Ort anwesende geschulte Eisenbahnbedienstete ein gefahrloses Betreten gewährleistet wird.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140700)
 
 ## § 3 EisbSV
 **Verhalten der im § 47 Abs. 2 EisbG genannten Personen**
@@ -35,7 +35,7 @@ Version since 2012-09-01
 - 1. vorherige Verständigung des Eisenbahnunternehmens von der beabsichtigten Betretung des Gefahrenraumes von Gleisen;
 - 2. sofern von einem Eisenbahnbediensteten auf sichere Verkehrswege hingewiesen wird, sind diese zu benützen;
 - 3. zur besseren Erkennbarkeit ist eine geeignete, der Bestimmung des § 102 Abs. 10 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 116/2010, entsprechende Warnkleidung mit weiß retroreflektierenden Streifen zu tragen.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140701)
 
 ## § 4 EisbSV
 **Besondere Erlaubnis zum Betreten von Eisenbahnanlagen**
@@ -44,12 +44,12 @@ Version since 2012-09-01
 - 1. sofern vorhanden, sind ausschließlich die gemäß den örtlichen Richtlinien ausgewiesenen innerbetrieblichen Verkehrswege, die dazu dienen, Gebäude, Betriebsanlagen oder Arbeitsplätze sicher zu erreichen, zu benützen;
 - 2. der Gefahrenraum von Gleisen darf nur in unabdingbaren Fällen betreten werden;
 - 3. zur besseren Erkennbarkeit ist eine geeignete, der Bestimmung des § 102 Abs. 10 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 116/2010, entsprechende Warnkleidung mit weiß retroreflektierenden Streifen zu tragen.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140702)
 
 ## § 5 EisbSV
 **Besondere Gefahrenbereiche**
 § 5. Bei Hochspannungsanlagen ohne geeignete, isolierende Schutzvorrichtung ist vom Körper sowie den mitgeführten Gegenständen ein Schutzabstand einzuhalten, sofern nicht zweifelsfrei festgestellt wurde, dass diese Hochspannungsanlagen nicht unter Spannung stehen und geerdet sind.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140703)
 
 ## § 6 EisbSV
 **Verhalten der Bahnbenützenden**
@@ -80,15 +80,15 @@ aufzuhalten, soweit dies nicht nach dem Anhalten von Zügen und vor dem Türschl
 (8) Nicht-öffentliche Eisenbahnübergänge dürfen nur von den hiezu Berechtigten und nur unter den vom Eisenbahnunternehmen aus Sicherheitsgründen vorzuschreibenden Bedingungen benützt werden.
 (9) Ausnahmen von den Verboten gemäß Abs. 1 bis 8 sind zulässig, wenn solche im Einzelfall durch Eisenbahnaufsichtsorgane angeordnet wurden, die sich überzeugt haben, dass diesen Anordnungen gefahrlos nachgekommen werden kann.
 (10) Die in § 3 Abs. 1 genannten Personen sind von der Einhaltung der Bestimmungen der Abs. 1 bis 7 ausgenommen, soweit dies zur Ausübung der Dienstobliegenheiten erforderlich ist. Staatliche Sicherheitsorgane dürfen darüber hinaus Schusswaffen im geladenen Zustand auch dann mit sich führen, wenn dies zur Ausübung der Dienstobliegenheiten nicht erforderlich ist.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140704)
 
 ## § 7 EisbSV
 § 7. Zuwiderhandlungen gegen die Gebots- und Verbotsbestimmungen dieser Verordnung sind nach § 162 Abs. 1 EisbG strafbar.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140705)
 
 ## § 8 EisbSV
 § 8. Diese Verordnung tritt mit 1. September 2012 in Kraft.
-Version since 2012-09-01
+Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140706)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

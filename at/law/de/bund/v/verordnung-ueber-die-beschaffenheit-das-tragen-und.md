@@ -4,6 +4,8 @@ short: "Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Am
 type: "verordnungen"
 first_published: "BGBl. Nr. 133/1962"
 source_id: "10008192"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008192"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

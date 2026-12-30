@@ -25,11 +25,11 @@ Ordinance, first published BGBl. II Nr. 98/2003. [in force today (official)](htt
 - 10. ununterbrochene fünfjährige fachspezifische Tätigkeit in leitender Stellung, davon eine mindestens dreijährige einschlägige Tätigkeit mit technischen Aufgaben und mit der Verantwortung für mindestens eine Abteilung des Unternehmens,
 wenn für die betreffende Tätigkeit der erfolgreiche vorherige
 Abschluss einer mindestens dreijährigen Ausbildung im Sinne von Z 2a bis 5a oder einer sonst schwerpunktmäßig vergleichbaren, durch ein staatlich anerkanntes Zeugnis bestätigten oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung nachgewiesen wird.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102657)
 
 ## § 2 Vulkaniseur-Verordnung
 § 2. Das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung gemäß Abs. 1 Z 1 ist nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses seit der Ablegung der Prüfung zehn Jahre lang nicht mehr die den Gegenstand des Gewerbes der Vulkaniseure bildenden Tätigkeiten ausgeübt hat.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102658)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

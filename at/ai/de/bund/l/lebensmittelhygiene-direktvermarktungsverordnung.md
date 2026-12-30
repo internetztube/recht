@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 108/2006. [in force today (official)](ht
 ## § 1 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Geltungsbereich**
 § 1. Diese Verordnung regelt die Hygieneanforderungen bei der direkten Abgabe kleiner Mengen bestimmter Lebensmittel an den Endverbraucher oder an örtliche Einzelhandelsunternehmen, die diese direkt an den Endverbraucher abgeben.
-Version since 2012-06-22 (BGBl. II Nr. 210/2012)
+Version since 2012-06-22 (BGBl. II Nr. 210/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140393)
 
 ## § 2 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Fische und pflanzliche Erzeugnisse**
@@ -13,7 +13,7 @@ Version since 2012-06-22 (BGBl. II Nr. 210/2012)
 - 1. Es ist soweit das nach dem jeweiligen Stand der Wissenschaft möglich und nach der Verkehrsauffassung nicht unzumutbar ist, sicherzustellen, dass die Primärerzeugnisse vor Kontaminationen geschützt werden.
 - 2. Die für die Abgabe und damit zusammenhängenden Vorgänge verwendeten Anlagen, Behälter, Transportkisten, Ausrüstungen und Fahrzeuge müssen bei ihrer Verwendung sauber sein. Mehrwegbehälter, Transportkisten, Ausrüstungen und Fahrzeuge sind nach jeder Verwendung zu reinigen und erforderlichenfalls in geeigneter Weise zu desinfizieren.
 - 3. Lebensmittelunternehmer, die geschlachtete Fische abgeben, müssen die Erzeugnisse bei einer Temperatur lagern und befördern, die jener von Schmelzeis entspricht.
-Version since 2012-06-22 (BGBl. II Nr. 210/2012)
+Version since 2012-06-22 (BGBl. II Nr. 210/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140394)
 
 ## § 3 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Rohmilch und Rohrahm**
@@ -21,7 +21,7 @@ Version since 2012-06-22 (BGBl. II Nr. 210/2012)
 - 1. § 2 Z 1 und 2.
 - 2. §§ 2 bis 6 der Rohmilchverordnung, BGBl. II Nr. 106/2006, in der jeweils geltenden Fassung.
 - 3. Der abgegebene Rohrahm darf nur aus Rohmilch, welche die Kriterien gemäß § 6 der Rohmilchverordnung erfüllt, hergestellt sein.
-Version since 2012-06-22 (BGBl. II Nr. 210/2012)
+Version since 2012-06-22 (BGBl. II Nr. 210/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140395)
 
 ## § 4 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Eier**
@@ -29,7 +29,7 @@ Version since 2012-06-22 (BGBl. II Nr. 210/2012)
 - 1. Die Eier müssen im Erzeugerbetrieb bis hin zum Verkauf an den Endverbraucher sauber, trocken und frei von Fremdgeruch gelagert, sowie wirksam vor Stößen und vor Sonneneinstrahlung geschützt werden.
 - 2. Die Eier müssen bei einer vorzugsweise konstanten Temperatur aufbewahrt und befördert werden, die die hygienische Beschaffenheit der Erzeugnisse am besten gewährleistet.
 - 3. Die Eier müssen binnen 21 Tagen nach dem Legen an den Endverbraucher abgegeben werden.
-Version since 2006-03-11
+Version since 2006-03-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076356)
 
 ## § 5 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Frei lebendes Großwild**
@@ -42,7 +42,7 @@ erforderlichenfalls müssen die Tiere entblutet werden. Es müssen insbesondere 
 - 5. Die Wildkörper insgesamt müssen nach dem Erlegen innerhalb einer angemessenen Zeitspanne auf nicht mehr als +7°C abgekühlt werden, zum menschlichen Verzehr vorgesehene Eingeweide auf nicht mehr als +3°C. Soweit es die klimatischen Verhältnisse erlauben, ist eine aktive Kühlung nicht erforderlich.
 - 6. Tierkörper dürfen nicht übereinander liegend gelagert oder so transportiert werden, dass sie hygienisch beeinträchtigt werden.
 - 7. Die Vermarktung hat längstens binnen 7 Tagen nach dem Erlegen zu erfolgen.
-Version since 2019-12-14 (BGBl. II Nr. 392/2019)
+Version since 2019-12-14 (BGBl. II Nr. 392/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219611)
 
 ## § 6 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Frei lebendes Kleinwild**
@@ -52,7 +52,7 @@ Version since 2019-12-14 (BGBl. II Nr. 392/2019)
 - 3. Die Wildkörper müssen nach dem Erlegen innerhalb einer angemessenen Zeitspanne auf nicht mehr als +4°C abgekühlt werden. Soweit es die klimatischen Verhältnisse erlauben, ist eine aktive Kühlung nicht erforderlich. Magen und Gedärme müssen sobald wie möglich entfernt werden.
 - 4. Tierkörper dürfen nicht übereinander liegend gelagert oder so transportiert werden, dass sie hygienisch beeinträchtigt werden.
 - 5. Die Vermarktung hat binnen 7 Tagen nach dem Erlegen zu erfolgen.
-Version since 2019-12-14 (BGBl. II Nr. 392/2019)
+Version since 2019-12-14 (BGBl. II Nr. 392/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219612)
 
 ## § 7 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Zerlegtes Wild und Wildfleisch**
@@ -60,7 +60,7 @@ Version since 2019-12-14 (BGBl. II Nr. 392/2019)
 - 1. Das Entbluten, Enthäuten oder Rupfen, Ausnehmen und weitere Zurichten muss ohne ungebührliche Verzögerung so vorgenommen werden, dass jede Kontamination des Fleisches vermieden wird. Es müssen insbesondere Vorkehrungen getroffen werden, um das Auslaufen von Magen und Darminhalt während des Ausnehmens von Kleinwild zu verhindern.
 - 2. Wildfleisch ist unter Berücksichtigung der Transportdauer, der Transportbedingungen und der eingesetzten Transportmittel so zu befördern, dass die vorgeschriebenen Temperaturen des Fleisches nicht überschritten werden.
 - 3. Bei der Abgabe ist das Fleisch in geeigneter Weise mit dem Hinweis „Wildbret aus Direktvermarktung“ unter Nennung des Jagdgebietes zu kennzeichnen.
-Version since 2006-03-11
+Version since 2006-03-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076359)
 
 ## § 8 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Geflügel- und Kaninchenfleisch**
@@ -74,16 +74,16 @@ Version since 2006-03-11
 - 4. Das Betäuben, Entbluten, Enthäuten oder Rupfen, Ausnehmen und weitere Zurichten müssen ohne ungebührliche Verzögerung so vorgenommen werden, dass jede Kontamination des Fleisches vermieden wird. Es müssen insbesondere Vorkehrungen getroffen werden, um das Auslaufen von Magen und Darminhalt während des Ausnehmens zu verhindern. Nach dem Ausnehmen müssen die Schlachtkörper gesäubert und so schnell wie möglich auf eine Temperatur von nicht mehr als +4°C abgekühlt werden, es sei denn, das Fleisch wird in warmem Zustand zerlegt. In diesem all ist es unmittelbar nach der Zerlegung auf +4°C abzukühlen oder zu verarbeiten.
 - 5. Geflügel- und Kaninchenfleisch ist unter Berücksichtigung der Transportdauer, der Transportbedingungen und der eingesetzten Transportmittel so zu befördern, dass eine hygienisch bedenkliche Beeinträchtigung der Sendung ausgeschlossen ist. Insbesondere müssen die Transportmittel so ausgestattet sein, dass eine Temperatur des Fleisches von +4°C während des Transportes nicht überschritten wird.
 - 6. Bei der Abgabe außerhalb des Produktionsbetriebes durch eine andere Person als den Produzenten ist das Fleisch in geeigneter Weise mit dem Hinweis „aus bäuerlicher Schlachtung“, dem Namen und Adresse des Produzenten sowie dem Schlachtdatum zu versehen.
-Version since 2012-06-22 (BGBl. II Nr. 210/2012)
+Version since 2012-06-22 (BGBl. II Nr. 210/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140396)
 
 ## § 9 Lebensmittelhygiene-Direktvermarktungsverordnung
 **Personenbezogene Bezeichnungen**
 § 9. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
-Version since 2006-03-11
+Version since 2006-03-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076361)
 
 ## § 10 Lebensmittelhygiene-Direktvermarktungsverordnung
 § 10. Die §§ 5 Z 3 und 6 Z 2 in der Fassung der Verordnung BGBl. II Nr. 392/2019 treten mit 14. Dezember 2019 in Kraft.
-Version since 2019-12-10 (BGBl. II Nr. 392/2019)
+Version since 2019-12-10 (BGBl. II Nr. 392/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219613)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 47/2018. [in force today (official)](htt
 ## § 1 Verpackungsholz- Kontroll- Verordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung sieht begleitende Maßnahmen zum Durchführungsbeschluss (EU) 2018/1137 betreffend Überwachung, Pflanzengesundheitskontrollen und zu ergreifende Maßnahmen bei Holzverpackungsmaterial für den Transport von Waren mit Ursprung in bestimmten Drittländern, ABl. Nr. L 205 vom 14.8.2018 S 54, vor.
-Version since 2018-10-01 (BGBl. II Nr. 267/2018)
+Version since 2018-10-01 (BGBl. II Nr. 267/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208517)
 
 ## § 2 Verpackungsholz- Kontroll- Verordnung
 **Spezifische Sendungen**
@@ -16,7 +16,7 @@ Version since 2018-10-01 (BGBl. II Nr. 267/2018)
 zu erfolgen.
 (3) Die Auswahl der zu untersuchenden Sendungen hat anhand der in der Spalte 3 des Anhanges angeführten Kontrollfrequenz zu erfolgen. Das Bundesamt für Wald hat die Einführer nach statistischen Grundsätzen auszuwählen.
 (4) Das Bundesamt für Wald hat vor der Erteilung der Zustimmung zur Weiterleitung einer Sendung an einen im Bundesgebiet gelegenen Bestimmungsort gemäß § 29 des Pflanzenschutzgesetzes 2011 festzustellen, ob die beantragte Örtlichkeit als Bestimmungsort, insbesondere im Hinblick auf die technische Ausstattung, Untersuchungsmöglichkeiten, ausreichender Stellkapazität oder Beleuchtung geeignet ist. Das Bundesamt für Wald hat die Einzelheiten der Mindestanforderungen an Bestimmungsorte im Amtsblatt des Bundesamtes für Wald festzulegen.
-Version since 2018-10-01 (BGBl. II Nr. 267/2018)
+Version since 2018-10-01 (BGBl. II Nr. 267/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208518)
 
 ## § 3 Verpackungsholz- Kontroll- Verordnung
 **Pflichten der Einführer und Mitwirkung der Zollbehörden**
@@ -26,7 +26,7 @@ Version since 2018-10-01 (BGBl. II Nr. 267/2018)
 (4) Für die Weiterleitung von einer Eintrittstelle an einen Bestimmungsort ist das Transportdokument gemäß Anhang 6 der Pflanzenschutzverordnung 2011, BGBl. II Nr. 299/2011, unter Beachtung der Besonderheiten des Durchführungsbeschlusses 2013/92/EU zu verwenden.
 (5) Die Einführer sind verpflichtet, dem Kontrollorgan die zur Durchführung einer ordnungsgemäßen Untersuchung erforderliche Hilfe zu leisten oder für eine solche Hilfeleistung vorzusorgen.
 (6) Untersuchungspflichtige spezifische Sendungen dürfen erst dann in eines der in Art. 5 Z 16 lit. a und b des Zollkodex angeführten Zollverfahren übergeführt werden, wenn die Untersuchung abgeschlossen und die Sendung durch die zuständige amtliche Stelle freigegeben ist. Die Überführung in das Zollverfahren des Versands (Art. 210 lit. a des Zollkodex) ist auch dann zulässig, wenn das Bundesamt für Wald die Zustimmung zur Weiterleitung an einen Bestimmungsort gemäß § 29 Pflanzenschutzgesetz 2011 erteilt hat.
-Version since 2018-03-20
+Version since 2018-03-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200570)
 
 ## § 4 Verpackungsholz- Kontroll- Verordnung
 **Gebühren**
@@ -40,17 +40,17 @@ eine Gebühr zu entrichten.
 (5) Das Bundesamt für Wald hat im Amtsblatt des Bundesamtes für Wald einen Gebührentarif für die Gebühr gemäß Abs. 1 Z 1 kundzumachen. In diesem Tarif sind im Bedarfsfalle Tarifposten für unterschiedliche Kontrollfrequenzen festzulegen.
 (6) Die Gebühr gemäß Abs. 1 Z 2 ist im Einzelfall nach den erbrachten Aufwendungen (Personal- und Sachaufwand) zu verrechnen; diese Gebühren sind Barauslagen im Sinne des § 76 AVG, BGBl. Nr. 51/1991.
 (7) Die Gebühr verbleibt beim Bundesamt für Wald.
-Version since 2018-03-20
+Version since 2018-03-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200571)
 
 ## § 5 Verpackungsholz- Kontroll- Verordnung
 **Amtliche Maßnahmen**
 § 5. Wird bei einer Untersuchung gemäß dem 4. Abschnitt des Pflanzenschutzgesetzes 2011 von einem Kontrollorgan des Bundesamtes für Wald ein Befall mit Schadorganismen festgestellt, oder festgestellt, dass die gemäß dem Internationalen Standard ISPM Nr. 15 vorgeschriebene Kennzeichnung des Holzverpackungsmaterials nicht konform ist, oder Rinde über das erlaubte Maß vorhanden ist, so darf die Freigabe der Sendung nur dann erfolgen, wenn durch die Anordnung einer der in § 30 des Pflanzenschutzgesetzes 2011 angeführten amtlichen Maßnahmen sichergestellt werden kann, dass eine Verbreitung von Schadorganismen verhindert werden kann. Nicht dem Internationalen Standard ISPM Nr. 15 entsprechendes Holzverpackungsmaterial darf jedoch auch nach durchgeführten Behandlungsmaßnahmen nicht mehr als Verpackungsmaterial tatsächlich zur Beförderung von Gegenständen aller Art verwendet werden, sondern ist auf Anordnung der zuständigen Behörde zu vernichten.
-Version since 2018-10-01 (BGBl. II Nr. 267/2018)
+Version since 2018-10-01 (BGBl. II Nr. 267/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208519)
 
 ## § 6 Verpackungsholz- Kontroll- Verordnung
 **Inkrafttreten**
 § 6. Die Verordnung in der Fassung der Verordnung BGBl. II Nr. 267/2018 tritt am 1. Oktober 2018 in Kraft.
-Version since 2018-10-01 (BGBl. II Nr. 267/2018)
+Version since 2018-10-01 (BGBl. II Nr. 267/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208521)
 
 ## Anl. 1 Verpackungsholz- Kontroll- Verordnung
 **Anhang**
@@ -107,7 +107,7 @@ Version since 2018-10-01 (BGBl. II Nr. 267/2018)
 | 8708 40 20 | Schaltgetriebe und Teile davon, für die industrielle Montage von Einachsschleppern, Personenkraftwagen und Fahrzeugen, ihrer Beschaffenheit nach vor allem für die Personenbeförderung bestimmt, Fahrzeugen für die Warenbeförderung mit Kolbenverbrennungsmotor mit Selbstzündung (Diesel- oder Halbdieselmotor) und einem Hubraum von ≤ 2 500 ccm oder mit Fremdzündung und einem Hubraum von ≤ 2 800 ccm, Kraftfahrzeugen zu besonderen Zwecken der Pos. 8705, a.n.g. | 5 |
 | 8708 91 20 | Kühler und Teile davon, für die industrielle Montage von Einachsschleppern, Personenkraftwagen und Fahrzeugen, ihrer Beschaffenheit nach vor allem für die Personenbeförderung bestimmt, Fahrzeugen für die Warenbeförderung mit Kolbenverbrennungsmotor mit Selbstzündung (Diesel- oder Halbdieselmotor) und einem Hubraum von ≤ 2 500 ccm oder mit Fremdzündung und einem Hubraum von ≤ 2 800 ccm, Kraftfahrzeugen zu besonderen Zwecken der Pos. 8705, a.n.g. | 5 |
 | 8708 92 20 | Auspufftöpfe (Schalldämpfer) und Auspuffrohre sowie Teile davon, für die industrielle Montage von Einachsschleppern, Personenkraftwagen und Fahrzeugen, ihrer Beschaffenheit nach vor allem für die Personenbeförderung bestimmt, Fahrzeugen für die Warenbeförderung mit Kolbenverbrennungsmotor mit Selbstzündung (Diesel- oder Halbdieselmotor) und einem Hubraum von ≤ 2 500 ccm oder mit Fremdzündung und einem Hubraum von ≤ 2 800 ccm, von Kraftfahrzeugen zu besonderen Zwecken der Pos. 8705, a.n.g. | 5 |
-Version since 2018-10-01 (BGBl. II Nr. 267/2018)
+Version since 2018-10-01 (BGBl. II Nr. 267/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208520)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

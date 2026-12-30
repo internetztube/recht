@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 117/2017. [in force today (official)](ht
 ## § 1 InvF-LRMV
 **Zweck**
 § 1. Diese Verordnung dient der Festlegung von Kriterien, die ein angemessener Risikomanagementprozess für Liquiditätsrisiken gemäß § 88 InvFG 2011 zu erfüllen hat.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192969)
 
 ## § 2 InvF-LRMV
 **Anwendungsbereich**
 § 2. Die Bestimmungen dieser Verordnung sind von Verwaltungsgesellschaften bei der Verwaltung von Organismen zur gemeinsamen Veranlagung in Wertpapieren (OGAW) einzuhalten. Auf Organismen für gemeinsame Anlagen, die gemäß dem 3. Teil 1. Hauptstück des InvFG 2011 gebildet werden, findet diese Verordnung keine Anwendung.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192970)
 
 ## § 3 InvF-LRMV
 **Anforderungen an das Liquiditätsrisikomanagement**
@@ -27,7 +27,7 @@ Für die Zwecke dieser Ziffer berücksichtigt die Verwaltungsgesellschaft das Pr
 - 6. die Verwaltungsgesellschaft die für die Steuerung des Liquiditätsrisikos jedes verwalteten OGAW erforderlichen Instrumente und Vorkehrungen berücksichtigt und umsetzt. Die Verwaltungsgesellschaft ermittelt die Umstände, unter denen diese Instrumente und Vorkehrungen sowohl unter normalen als auch unter außergewöhnlichen Umständen eingesetzt werden können und berücksichtigt dabei die faire Behandlung aller Anteilinhaber in Bezug auf jeden verwalteten OGAW. Der Risikomanagementprozess für Liquiditätsrisiken darf derartige Instrumente und Vorkehrungen nur vorsehen, wenn eine angemessene Offenlegung im Prospekt gemäß § 131 InvFG 2011 vorgenommen wurde.
 (3) Die Verwaltungsgesellschaft dokumentiert ihren Risikomanagementprozess für Liquiditätsrisiken gemäß Abs. 1 und 2, überprüft ihn mindestens einmal jährlich und aktualisiert ihn bei Änderungen oder neuen Vorkehrungen.
 (4) Die Verwaltungsgesellschaft berücksichtigt in ihrem Liquiditätsmanagementsystem und in ihrem Risikomanagementprozess für Liquiditätsrisiken gemäß Abs. 1 und 2 angemessene Eskalationsmaßnahmen, um zu erwartende oder tatsächliche Liquiditätsengpässe oder andere Notsituationen des OGAW zu bewältigen.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192971)
 
 ## § 4 InvF-LRMV
 **Limits und Stresstests**
@@ -40,17 +40,17 @@ Version since 2017-07-01
 - 4. tragen Bewertungssensitivitäten unter Stressbedingungen Rechnung; und
 - 5. werden unter Berücksichtigung der Anlagestrategie, des Liquiditätsprofils, der Anteilinhaberart und der Rücknahmegrundsätze des OGAW in einer der Art des OGAW angemessenen Häufigkeit, jedoch mindestens monatlich, durchgeführt.
 (4) Verwaltungsgesellschaften handeln im Hinblick auf das Ergebnis von Stresstests im besten Interesse der Anteilinhaber.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192972)
 
 ## § 5 InvF-LRMV
 **Kohärenz von Anlagestrategie, Liquiditätsprofil und Rücknahmegrundsätzen**
 § 5. Die Verwaltungsgesellschaft hat sicherzustellen, dass das Liquiditätsprofil der Vermögenswerte des OGAW mit der Anlagestrategie und den Rücknahmegrundsätzen im Einklang steht, sodass die Anteilinhaber die Möglichkeit haben, ihre Anlagen in einer der fairen Behandlung aller Anteilinhaber des OGAW entsprechenden Art und im Einklang mit den Rücknahmegrundsätzen des OGAW und seinen Verpflichtungen zurückzugeben. Dabei berücksichtigt die Verwaltungsgesellschaft die Auswirkungen, die Rücknahmen auf die zugrunde liegenden Preise oder Spreads der einzelnen Vermögenswerte des OGAW haben könnten.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192973)
 
 ## § 6 InvF-LRMV
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit 1. Juli 2017 in Kraft.
-Version since 2017-07-01
+Version since 2017-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192974)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,13 +20,13 @@ Ordinance, first published BGBl. II Nr. 249/2025. [in force today (official)](ht
     - 4. Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften
 und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Arbeitgeberin bzw. Arbeitgeber der Hausbetreuerin bzw. des Hausbetreuers weder Mitglieder einer gesetzlichen Interessenvertretung noch einer freiwilligen kollektivvertragsfähigen Berufsvereinigung sind.
 - c) Fachlich: Für die unter lit. b Z 1 bis 4 genannten Tätigkeiten, unabhängig davon, ob diese von einer Arbeitnehmerin oder einem Arbeitnehmer auf einer Liegenschaft oder mehreren Liegenschaften verrichtet werden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272899)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Entlohnungssysteme**
 § 2. Die diesem Mindestlohntarif unterliegenden Arbeitnehmerinnen und Arbeitnehmer sind gemäß Abschnitt II (Entlohnungsschema A) bzw. Abschnitt III (Entlohnungsschema B) zu entlohnen. Die Entlohnung jeder vereinbarten Tätigkeit entweder nach Abschnitt II (Entlohnungsschema A) oder nach Abschnitt III (Entlohnungsschema B) ist schriftlich zu vereinbaren.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272900)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -35,45 +35,45 @@ NOTE: in force only until 2026-12-31
 | Einstufungsgruppe 1 | 14,15 € |
 | Einstufungsgruppe 2 | 15,72 € |
 | Einstufungsgruppe 3 | 20,57 € |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272901)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Lohnzahlungszeitraum**
 § 4. Der der Arbeitnehmerin bzw. dem Arbeitnehmer gebührende Lohn ist monatlich im Nachhinein bis zum Dritten des Folgemonates zu bezahlen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272902)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Sonderzahlungen**
 § 5. Der Arbeitnehmerin bzw. dem Arbeitnehmer gebühren in jedem Jahr außerdem ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung; mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezuges. Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für den Juni zustehenden Lohnes auszuzahlen. Die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen. Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272903)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Rufbereitschaft**
 § 6. Für jede Stunde einer vereinbarten Rufbereitschaft gebühren 25 % des Betrages nach § 11 Abs. 2.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272904)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Arbeitsmaterial**
 § 7. Das zur Erfüllung der Tätigkeiten erforderliche Material (z. B. Putzmittel, Streumittel) und notwendige Sacherfordernisse (z. B. Arbeitsgeräte, Werkzeug) sowie Schutzkleidung sind von der Arbeitgeberin bzw. vom Arbeitgeber zur Verfügung zu stellen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272905)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Fahrtkosten und andere Aufwendungen**
 § 8. (1) Sämtliche Wegzeiten, die im Zusammenhang mit der Erbringung der Dienstleistung notwendig sind, sind mit Ausnahme der täglichen Wegstrecke vom Wohnort zum Dienstort und zurück, als Arbeitszeiten zu bezahlen und die tarifgünstigsten Fahrtkosten zu vergüten.
 (2) Wird die Erreichbarkeit der Arbeitnehmerin bzw. des Arbeitnehmers durch ein Mobiltelefon vereinbart, so ist der Arbeitnehmerin bzw. dem Arbeitnehmer entweder ein Mobiltelefon zur Verfügung zu stellen oder sind ihr bzw. ihm die Aufwendungen zu ersetzen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272906)
 NOTE: in force only until 2026-12-31
 
 ## § 9 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Inkrafttreten**
 § 9. (1) Dieser Mindestlohntarif gilt für Dienstverhältnisse, die nach dem 30. September 2005 abgeschlossen werden. Bestehende günstigere Vereinbarungen bleiben von diesem Mindestlohntarif unberührt.
 (2) Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 1/2024/XXVI/99/1, BGBl. II Nr. 335/2024 und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272907)
 NOTE: in force only until 2026-12-31
 
 ## § 10 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -81,7 +81,7 @@ NOTE: in force only until 2026-12-31
 **Entlohnungsschema A**
 **Voraussetzung**
 § 10. Voraussetzung für die Anwendung dieses Abschnittes ist die Vereinbarung des Beginns und des Endes der täglichen und wöchentlichen Normalarbeitszeit zwischen Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber nach Maßgabe der vereinbarten Arbeitszeitverteilung (wie z. B. Gleitzeit, Durchrechnung).
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272908)
 NOTE: in force only until 2026-12-31
 
 ## § 11 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -90,7 +90,7 @@ NOTE: in force only until 2026-12-31
 (2) Alle anderen Arbeitnehmerinnen und Arbeitnehmer werden, sofern für ihre Tätigkeit keine besondere Ausbildung bzw. Qualifikation notwendig ist, in Einstufungsgruppe 2 (§ 3) eingestuft.
 (3) Arbeitnehmerinnen und Arbeitnehmer mit besonderer Ausbildung bzw. Qualifikation werden in Einstufungsgruppe 3 (§ 3) eingestuft.
 (4) Für die Durchführung der in Abs. 1 bis 3 genannten Arbeiten gilt der in § 3 für die jeweilige Einstufungsgruppe festgelegte Betrag zuzüglich eines Zuschlags von 7% als Stundenlohn.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272909)
 NOTE: in force only until 2026-12-31
 
 ## § 12 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -105,7 +105,7 @@ NOTE: in force only until 2026-12-31
 (8) Für Arbeiten, die im Vergleich zu den allgemein üblichen Arbeitsbedingungen infolge der schädlichen Einwirkungen von gesundheitsgefährdenden Stoffen oder Strahlen, von Hitze, von Gasen, Dämpfen, Säuren, Laugen, Staub oder Erschütterungen oder infolge einer Sturz- oder anderen Gefahr zwangsläufig eine höhere Gefährdung von Leben, Gesundheit oder körperlicher Sicherheit der Arbeitnehmerinnen und Arbeitnehmer mit sich bringen (z. B. Arbeiten auf Leitern und Gerüsten, Dächern, Zierlichten und Fassaden), gebührt eine Gefahrenzulage in der Höhe von 15% des Stundenlohnes nach § 11.
 (9) Für Arbeiten, die im Vergleich zu den allgemein üblichen Arbeitsbedingungen eine außerordentliche Erschwernis mit sich bringen (z. B. Arbeiten in exponierter Haltung), gebührt eine Erschwerniszulage in der Höhe von 15% des Stundenlohnes nach § 11.
 (10) Für jede Arbeitszeit außerhalb der vereinbarten Normalarbeitszeit und jeden Zuschlag gilt, dass pro angefangener halber Stunde eine halbe Stunde berechnet wird. Zuschläge stehen nebeneinander zu.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272910)
 NOTE: in force only until 2026-12-31
 
 ## § 13 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -113,7 +113,7 @@ NOTE: in force only until 2026-12-31
 **Entlohnungsschema B**
 **Voraussetzung**
 § 13. Voraussetzung für die Anwendung dieses Abschnittes ist, dass die Arbeitnehmerin bzw. der Arbeitnehmer den Beginn und das Ende der Normalarbeitszeit innerhalb des Zeitraumes von Montag 6.00 bis Samstag 13.00 Uhr selbstverantwortlich einseitig festlegen kann.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272911)
 NOTE: in force only until 2026-12-31
 
 ## § 14 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -124,7 +124,7 @@ NOTE: in force only until 2026-12-31
 (4) Für Arbeiten, die im Vergleich zu den allgemein üblichen Arbeitsbedingungen eine außerordentliche Erschwernis mit sich bringen (z. B. Arbeiten in exponierter Haltung), gebührt eine Erschwerniszulage in der Höhe von 15% des Betrages nach § 11 Abs. 1 bis 3.
 (5) Für Arbeiten, die im Vergleich zu den allgemein üblichen Arbeitsbedingungen infolge der schädlichen Einwirkungen von gesundheitsgefährdenden Stoffen oder Strahlen, von Hitze, von Gasen, Dämpfen, Säuren, Laugen, Staub oder Erschütterungen oder infolge einer Sturz- oder anderen Gefahr zwangsläufig eine höhere Gefährdung von Leben, Gesundheit oder körperlicher Sicherheit der Arbeitnehmerinnen und Arbeitnehmer mit sich bringen (z. B. Arbeiten auf Leitern und Gerüsten, Dächern, Zierlichten und Fassaden), gebührt eine Gefahrenzulage in der Höhe von 15% des Betrages nach § 11 Abs. 1 bis 3.
 (6) Für außerordentliche notwendige Arbeiten an Sonn- und Feiertagen oder während der Nachtstunden zwischen 22.00 und 5.00 Uhr gebührt ein Zuschlag von 100% des Stundenlohnes nach § 11 Abs. 4.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272912)
 NOTE: in force only until 2026-12-31
 
 ## § 15 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
@@ -164,13 +164,13 @@ NOTE: in force only until 2026-12-31
 | Grünflächenbetreuung nach Bedarf (Mähen und Schnittgutentfernen) für die ersten 500 m2 | pro m2 | 0,10 | 2 |
 | Grünflächenbetreuung nach Bedarf (Mähen und Schnittgutentfernen) für die weiteren 501 m2 bis 4 000 m2 | pro m2 | 0,05 | 2 |
 | Grünflächenbetreuung nach Bedarf (Mähen und Schnittgutentfernen) für die darüber hinaus gehenden m2 | pro m2 | 0,03 | 2 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272913)
 NOTE: in force only until 2026-12-31
 
 ## § 16 Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 **Andere Tätigkeiten**
 § 16. Alle zusätzlichen Tätigkeiten, die in § 15 keine Berücksichtigung gefunden haben, sind unter sinngemäßer Anwendung von § 11 Abs. 1 bis 3 einzustufen und zu entlohnen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272914)
 NOTE: in force only until 2026-12-31
 
 ---

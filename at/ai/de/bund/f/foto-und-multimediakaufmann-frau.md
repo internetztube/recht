@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 194/2009. [in force today (official)](ht
 **Lehrberuf Foto- und Multimediakaufmann/-frau**
 § 1. (1) Der Lehrberuf Foto- und Multimediakaufmann/-frau ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106397)
 
 ## § 2 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Berufsprofil**
@@ -22,7 +22,7 @@ Version since 2009-07-01
 - 9. Führen von Verkaufsgesprächen,
 - 10. Entgegennehmen und Abwickeln von Bestellungen und Kundenaufträgen inklusive Rechnungslegung und Zahlungsverkehr,
 - 11. Behandeln von Kundenreklamationen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106398)
 
 ## § 3 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Berufsbild**
@@ -126,7 +126,7 @@ Version since 2009-07-01
 | 3.5.6 | – | – | Grundkenntnisse des betrieblichen Zahlungsverkehrs mit Dienstleistern und Lieferanten |
 | 3.5.7 | Ermitteln des Verkaufspreises |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ( unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ( auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106399)
 
 ## § 4 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -135,7 +135,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung umfasst den Gegenstand Geschäftsfall.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Projektarbeit und Fachgespräch.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106400)
 
 ## § 5 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -144,7 +144,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106401)
 
 ## § 6 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Geschäftsfall**
@@ -153,7 +153,7 @@ Version since 2009-07-01
 2. Leistungsbereich Absatz.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 150 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 180 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106402)
 
 ## § 7 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Praktische Prüfung**
@@ -167,7 +167,7 @@ Version since 2009-07-01
 (4) Der schriftliche Teil ist nach 60 Minuten zu beenden.
 (5) Der mündliche Teil ist vor der gesamten Prüfungskommission abzulegen und hat sich ausgehend von der schriftlichen Arbeit auf die Präsentation und weitergehende Bearbeitung der schriftlich ausgearbeiteten Arbeitsaufgaben zu erstrecken. Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (6) Der mündliche Teil soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106403)
 
 ## § 8 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Fachgespräch**
@@ -181,23 +181,23 @@ Version since 2009-07-01
 - 5. Anbahnung von Zusatzverkäufen,
 - 6. Behandlung von Reklamationen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106404)
 
 ## § 9 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 9. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Die Wiederholungsprüfung ist auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106405)
 
 ## § 10 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 10. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Einzelhandel kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Foto- und Multimediakaufmann/-frau abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für die Zusatzprüfung gelten §§ 8 und 9 sinngemäß.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106406)
 
 ## § 11 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Übergangsbestimmungen**
 § 11. Personen, die die Lehrabschlussprüfung im Lehrberuf Fotokaufmann abgelegt haben, sind auf Grund des § 24 Abs. 5 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 82/2008, unmittelbar zur Führung der Bezeichnung Foto- und Multimediakaufmann/-frau berechtigt.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106407)
 
 ## § 12 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Schlussbestimmungen**
@@ -206,7 +206,7 @@ Version since 2009-07-01
 (3) Die Prüfungsordnung für den Lehrberuf Fotokaufmann, BGBl. Nr. 323/1991, tritt unbeschadet Abs. 4 mit Ablauf des 30. Juni 2009 außer Kraft.
 (4) Lehrlinge, die am 30. Juni 2009 im Lehrberuf Fotokaufmann ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Fotokaufmann gemäß den in Abs. 2 angeführten Ausbildungs-vorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Foto- und Multimediakaufmann/-frau voll anzurechnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106408)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

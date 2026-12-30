@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse beginnt bei km 13,60 (neu) und schließt b
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Niederösterreichischen Landesregierung sowie bei den Marktgemeinden Trumau und Ebreichsdorf aufliegenden Planunterlagen (Plan Nr. A 3/17-89 im Maßstab 1 : 2 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung vom 4. November 1981, BGBl. Nr. 495, von km 13,00 bis km 15,011 abgeändert.
-Version since 1989-12-30
+Version since 1989-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151504)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

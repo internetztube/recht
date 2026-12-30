@@ -4,6 +4,8 @@ short: "Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarkt
 type: "verordnungen"
 first_published: "BGBl. II Nr. 382/2008"
 source_id: "20006057"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006057"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

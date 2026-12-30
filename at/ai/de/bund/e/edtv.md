@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 259/2023. [in force today (official)](ht
 ## § 1 EDTV
 **Begriffsbestimmung**
 § 1. Elektronischer Dateitransfer im Sinne dieser Verordnung ist die Ende-zu-Ende verschlüsselte Übertragung elektronischer Dateien mittels Uploads bzw. Downloads über eine von einer Abgabenbehörde des Bundes, einer Finanzstrafbehörde oder dem Bundesfinanzgericht zur Verfügung gestellten Plattform.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255506)
 
 ## § 2 EDTV
 **Erledigungen**
@@ -31,7 +31,7 @@ Version since 2023-09-01
 (3) Wird von der Zustellung mittels elektronischem Dateitransfer Gebrauch gemacht, muss dem Adressaten der Zustellung ermöglicht werden, innerhalb der gesetzten Frist im Wege des elektronischen Dateitransfers
 - 1. Anbringen zur Erfüllung der Verpflichtung einzureichen und bzw. oder
 - 2. Dateien zu übermitteln.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255507)
 
 ## § 3 EDTV
 **Anbringen und Dateiübermittlung**
@@ -41,12 +41,12 @@ Version since 2023-09-01
 wenn die Zustellung der Erledigung im Wege des elektronischen Dateitransfers erfolgt ist und der Adressat der Verpflichtung oder dessen Vertreter gemäß § 83 BAO oder dessen Verteidiger gemäß § 77 FinStrG die von der Abgabenbehörde, der Finanzstrafbehörde oder dem Bundesfinanzgericht vorgegebene technische Übermittlungsschiene für den elektronischen Dateitransfer innerhalb der gesetzten Frist verwendet.
 (2) Anbringen und Übermittlungen von Dateien, die im Wege des elektronischen Dateitransfers übermittelt wurden, obwohl die Erledigung, auf die sich das Anbringen bzw. die Übermittlung einer Datei bezieht, nicht im Wege des elektronischen Dateitransfers zugestellt wurde, sind unbeachtlich.
 (3) Anbringen, die im Wege des elektronischen Dateitransfers übermittelt werden, sind mit einer qualifizierten elektronischen Signatur zu versehen.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255508)
 
 ## § 4 EDTV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. September 2023 in Kraft.
-Version since 2023-09-01
+Version since 2023-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40255509)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

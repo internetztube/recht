@@ -8,12 +8,12 @@ Ordinance, first published BGBl. Nr. 611/1981. [in force today (official)](https
 (2) Wünsche können mündlich in einer persönlichen Aussprache dem Vorgesetzten vorgetragen oder schriftlich bei der Einrichtung, bei der der Zivildienstleistende seinen Dienst verrichtet, eingebracht werden. Sie sind ausdrücklich als Wünsche zu bezeichnen und zu begründen.
 (3) Wünsche sind vom Vorgesetzten nach sorgfältiger Prüfung ohne unnötigen Verzug zu erledigen. Fällt die Erledigung nicht in seinen Wirkungsbereich, hat er den Wunsch unverzüglich an die ihrem Wirkungsbereich nach zur Erledigung berufene Stelle weiterzuleiten. Er kann zu weitergeleiteten Wünschen Stellung nehmen und kann, falls er einen Wunsch nicht befürwortet, dies begründen.
 (4) Wird ein Wunsch nicht oder nicht vollständig erfüllt, hat der Zivildienstleistende das Recht, seinen Wunsch schriftlich beim Rechtsträger der Einrichtung, bei der er seinen Dienst leistet, einzubringen. Der Rechtsträger hat den Wunsch unter sinngemäßer Anwendung des Abs. 3 endgültig zu erledigen.
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060579)
 
 ## § 2 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 **Beschwerden**
 § 2. Der Zivildienstleistende hat das Recht, sich über ihn betreffende Mängel und Übelstände im Bereich des Zivildienstes, insbesondere über erlittenes Unrecht oder Eingriffe in seine dienstlichen Befugnisse, zu beschweren (Ordentliche Beschwerde).
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060580)
 
 ## § 3 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 § 3. (1) Die Beschwerde kann mündlich in einer persönlichen Aussprache dem Vorgesetzten vorgetragen oder schriftlich bei der Einrichtung, bei der der Zivildienstleistende seinen Dienst verrichtet, eingebracht werden. Sie ist ausdrücklich als Beschwerde zu bezeichnen und zu begründen.
@@ -21,7 +21,7 @@ Version since 1982-01-01
 (3) Die Beschwerde ist binnen sieben Tagen nach Kenntnis des Beschwerdegrundes einzubringen. Sie darf nicht früher als an dem auf die Kenntnis des Beschwerdegrundes folgenden Tag eingebracht werden.
 (4) Kann eine mündlich vorgetragene Beschwerde durch den Vorgesetzten nicht sofort in Entsprechung der Beschwerde erledigt werden, so ist über die Beschwerde eine Niederschrift zu verfassen.
 (5) Werden durch die Beschwerde Mängel oder Übelstände bekannt, sind die erforderlichen Maßnahmen zu deren Abstellung zu treffen. Durch diese Maßnahmen darf die Bearbeitung oder Weiterleitung der Beschwerde nicht beeinträchtigt werden.
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060581)
 
 ## § 4 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 § 4. (1) Die Beschwerde ist grundsätzlich vom Vorgesetzten des Beschwerdeführers, sofern sie gegen diesen gerichtet ist, vom Rechtsträger der Einrichtung, bei der der Beschwerdeführer Zivildienst leistet, zu erledigen. Ist der danach zur Erledigung Berufene nicht befugt oder nicht in der Lage, auf Grund des Beschwerdevorbringens allfällig notwendige Maßnahmen zu verfügen, so hat er die Beschwerde an die nächsthöhere zu solchen Maßnahmen befugte Stelle zur Erledigung weiterzuleiten.
@@ -34,7 +34,7 @@ Version since 1982-01-01
 - 3. allfällige Maßnahmen auf Grund des Beschwerdevorbringens.
 (6) Die Erledigung ist dem Beschwerdeführer unverzüglich schriftlich zur Kenntnis zu bringen. Die schriftliche Verständigung kann unterbleiben, wenn der Beschwerdeführer nach mündlicher Mitteilung des gesamten in Abs. 5 genannten Erledigungsinhaltes ausdrücklich auf eine schriftliche Verständigung von der Erledigung der Beschwerde verzichtet. Der Verzicht ist in einer Niederschrift festzuhalten.
 (7) Wurde die Beschwerde verspätet eingebracht, ist dem Beschwerdeführer von der sonst zur inhaltlichen Erledigung der Beschwerde zuständigen Stelle lediglich mitzuteilen, daß seine Beschwerde wegen Fristversäumnisses nicht mehr zulässig war.
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060582)
 
 ## § 5 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 § 5. (1) Wird einer Beschwerde zur Gänze oder teilweise nicht entsprochen, so ist der Beschwerdeführer berechtigt, die Beschwerde binnen sieben Tagen nach Zustellung oder Ausfolgung der Erledigung, sofern der Beschwerdeführer auf eine schriftliche Verständigung von der Erledigung verzichtet hat nach Kenntnis des Erledigungsinhaltes, weiterzuführen. Die Weiterführung der Beschwerde ist bis zum Bundesminister für Inneres zulässig.
@@ -43,23 +43,23 @@ Version since 1982-01-01
 - 1. wenn die Beschwerde vom Vorgesetzten des Zivildienstleistenden oder einer sonst zur Verfügung allfällig notwendiger Maßnahmen befugten Stelle innerhalb der Einrichtung erledigt wurde, vom Rechtsträger der Einrichtung, bei der der Zivildienstleistende seinen Dienst verrichtet,
 - 2. wenn die Beschwerde vom Rechtsträger der Einrichtung erledigt wurde, vom Bundesminister für Inneres
 nach den Bestimmungen des § 4 zu erledigen.
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060583)
 
 ## § 6 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 **Strafbestimmungen**
 § 6. (1) Wer einen ihm unterstehenden Zivildienstleistenden durch Weisungen, Zuwendung oder Versprechen von Geschenken oder anderen Vorteilen oder durch Drohungen zu bewegen sucht, eine Beschwerde zu unterlassen oder zurückzuziehen, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 218 € zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer eine Beschwerde eines ihm unterstehenden Zivildienstleistenden, die er weiterzuleiten oder selbst zu erledigen hätte, unterdrückt.
-Version since 2002-01-01 (BGBl. II Nr. 3/2002)
+Version since 2002-01-01 (BGBl. II Nr. 3/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026876)
 
 ## § 7 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 **Verfahrensrechtliche und Schlußbestimmungen**
 § 7. Auf das Verfahren der ordentlichen Beschwerde sind die §§ 6 Abs. 1, 7, 13 Abs. 3, 14, 21 bis 33, 71 bis 73 des Allgemeinen Verwaltungsverfahrensgesetzes 1950, BGBl. Nr. 172, sinngemäß anzuwenden.
-Version since 1982-01-01
+Version since 1982-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12060585)
 
 ## § 8 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 § 8. (1) Diese Verordnung tritt am 1. Jänner 1982 in Kraft.
 (2) § 6 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 3/2002 tritt mit 1. Jänner 2002 in Kraft.
-Version since 2002-01-05 (BGBl. II Nr. 3/2002)
+Version since 2002-01-05 (BGBl. II Nr. 3/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40026877)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

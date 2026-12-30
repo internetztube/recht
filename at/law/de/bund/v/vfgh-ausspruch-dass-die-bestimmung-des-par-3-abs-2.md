@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Bestimmung des § 3 Abs. 2 sowie die Anlage B d
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 341/2013"
 source_id: "20008638"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008638"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

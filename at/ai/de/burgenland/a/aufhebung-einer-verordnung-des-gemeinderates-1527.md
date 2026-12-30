@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 50/2025. [in force today (official)](https:
 ## Art. 1 AUFHEBUNG-EINER-VERORDNUNG-DES-GEMEINDERATES-1527
 Die Verordnung des Gemeinderates der Gemeinde Schandorf vom 15.12.2024, ohne Zahl, mit der entsprechend der Vermessungsurkunde der Vermessung Huber ZT GmbH, Plan.Nr. 7908 vom 25.04.2023, Trennstücke des Grundstückes 3120 ins öffentliche Gut gewidmet werden, wird als gesetzwidrig aufgehoben.
 Die Verordnung tritt mit dem auf die Kundmachung im Landesgesetzblatt folgenden Tag in Kraft.
-Version since 2025-07-15
+Version since 2025-07-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028217)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

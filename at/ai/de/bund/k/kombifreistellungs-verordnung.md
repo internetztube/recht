@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 399/1997. [in force today (official)](ht
 - 3. vom nächstgelegenen technisch geeigneten Entladebahnhof unter Berücksichtigung der transportwirtschaftlichen Zumutbarkeit, wenn sie auf der kürzesten verkehrsüblichen und nach den kraftfahrrechtlichen und straßenpolizeilichen Vorschriften zulässigen Route durchgeführt wird oder von einem innerhalb eines Umkreises von höchstens 150 km Luftlinie gelegenen Entladehafen zum Empfänger mit Kraftfahrzeugen auf der Straße (Nachlaufverkehr),
 - 4. bei der entweder der Ort der Absendung und/oder der Bestimmungsort außerhalb von Österreich liegen.
 (2) Grenzüberschreitender Kombinierter Verkehr liegt auch dann vor, wenn entweder der Vorlaufverkehr oder der Nachlaufverkehr auf der Straße entfällt.
-Version since 1997-12-17
+Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089266)
 Decisions (1 of 1):
 - [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: [...]“ 10 Im gegenständlichen Fall ist nicht strittig, dass eine Güterbeförderung im Vorlaufverkehr (§ 1 Abs. 1 Z 1 Kombifreistellungs-Verordnung) im Rahmen des grenzüberschreitenden Kombinierten Verkehrs stattgefunden hat, bei der weder eine beglaubigte Abschrift der Konzessionsurkunde noch ein beglaubigter Auszug aus dem Gewerberegister des Güterbeförderungsunternehmens mitgeführt wurden.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kombifreistellungs-Verordnung%20%C2%A71)
@@ -24,7 +24,7 @@ CEMT Resolution CEMT/CM(94)10 für den Zugang zum Beruf des Güterkraftverkehrsu
 - 2. entweder
   - a) Österreich und der betreffende Staat die Anwendbarkeit der in Anlage 2 enthaltenen CEMT Resolution CEMT/CM(97)22 auf Basis der Gegenseitigkeit erklärt haben, oder
   - b) die Anwendbarkeit der CEMT Resolution CEMT/CM(97)22 in bilateralen Vereinbarungen festgelegt wird.
-Version since 1997-12-17
+Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089267)
 Decisions (1 of 1):
 - [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: 16 Gestützt auf die genannte Verordnungsermächtigung befreit § 2 Abs. 1 Kombifreistellungs-Verordnung die Güterbeförderung im Rahmen des grenzüberschreitenden Kombinierten Verkehrs (vgl. dazu die Begriffsdefinition des § 1 der Verordnung) unter näher angeführten Voraussetzungen von der Bewilligungspflicht gemäß § 7 Abs. 1 GütbefG. Diese Befreiung bezieht sich …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kombifreistellungs-Verordnung%20%C2%A72)
@@ -36,7 +36,7 @@ Decisions (1 of 1):
 - 2. beim Kombinierten Verkehr mit einem Binnenschiff
   - a) im Vorlaufverkehr ein vollständig ausgefüllter CMR-Frachtbrief mit dem Vermerk „Anlieferung zu Binnenschiff“ und der Angabe des Hafens der Beladung;
   - b) im Nachlaufverkehr ein vollständig ausgefüllter CMR-Frachtbrief mit einem Schiffsfrachtbrief (Ladeschein), wobei vor Beginn des Nachlaufverkehrs die Angaben der Häfen der Be- und Entladung durch einen Stempel der Hafenverwaltung zu bestätigen sind.
-Version since 1997-12-17
+Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089268)
 
 ## Anl. 1 Kombifreistellungs-Verordnung
 **Anlage 1**
@@ -78,7 +78,7 @@ Die Mitgliedsländer gewährleisten, daß die zuständigen Behörden die Zulassu
 **3 Gegenseitige Amtshilfe**
 - 3.1 Sind von nicht gebietsansässigen Verkehrsunternehmen schwere oder wiederholte Verstöße gegen Verkehrsvorschriften begangen worden und könnten diese zu einem Entzug der Genehmigung zur Ausübung des Berufs des Güterkraftverkehrsunternehmers führen, so unterrichten die Mitgliedsländer das Mitgliedsland, in dem das zuwiderhandelnde Verkehrsunternehmen seinen Sitz hat, über alle ihnen vorliegenden Informationen über diese Verstöße sowie über die von ihnen zur Ahndung getroffenen Maßnahmen.
 - 3.2 Die Mitgliedsländer leisten einander bei der Durchführung dieser Bestimmungen gegenseitig Amtshilfe.
-Version since 1997-12-17
+Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089269)
 
 ## Anl. 2 Kombifreistellungs-Verordnung
 **Anlage 2**
@@ -96,7 +96,7 @@ Mögliche Nachweise sind zB:
 - 4. Die Mitgliedsländer treffen die erforderlichen Maßnahmen, damit einige Steuern und Straßenverkehrsabgaben für Straßenfahrzeuge (Lastkraftwagen, Zugmaschinen, Anhänger, Sattelanhänger) im Verhältnis zu der Strecke, die diese Fahrzeuge im Kombinierten Verkehr auf der Schiene zurücklegen, entweder pauschal oder anteilig erstattet werden oder die Straßenfahrzeuge von diesen Steuern und Straßenverkehrsabgaben befreit werden.
 - 5. Diese Regelungen werden auf der Grundlage der Gegenseitigkeit zwischen den Mitgliedsländern der CEMT angewendet.
 - 6. Die Mitgliedsländer leiten die erforderlichen Schritte ein, um diese Regelungen spätestens bis zum 1. Januar 1999 anzuwenden.
-Version since 1997-12-17
+Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089270)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

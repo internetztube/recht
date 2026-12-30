@@ -4,6 +4,8 @@ short: "Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 48/1868"
 source_id: "10009170"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009170"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

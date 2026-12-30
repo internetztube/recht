@@ -13,7 +13,7 @@ Die vorgenannten Planunterlagen, Projektsunterlagen sowie die Beilagen 1 und 2 z
 St. Valentin, Ennsdorf, Enns und Asten zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf die vorangeführten Straßenabschnitte Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung BGBl. Nr. 198/1978 aufgehoben.
-Version since 2001-03-07
+Version since 2001-03-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017423)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

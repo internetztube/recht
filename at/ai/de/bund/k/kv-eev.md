@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 94/2015. [in force today (official)](htt
 § 1. (1) Kleine Versicherungsvereine gemäß § 5 Z 4 VAG 2016 haben das Eigenmittelerfordernis auf Grund der in den §§ 2 und 3 genannten Indizes zu ermitteln.
 (2) Das Eigenmittelerfordernis hat dem jeweils höheren der beiden gemäß §§ 2 und 3 zu ermittelnden Indizes zu entsprechen.
 (3) Die Vorschriften über die Sicherheitsrücklage gemäß § 71 VAG 2016, welche gemäß § 45 VAG 2016 satzungsgemäß zu bilden ist und welche die individuellen Risiken des kleinen Versicherungsvereins ausreichend zu berücksichtigen hat, bleiben unberührt.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170170)
 
 ## § 2 kV-EEV
 **Prämienindex**
 § 2. Zur Ermittlung des Prämienindex ist der Betrag der abgegrenzten Prämien des Geschäftsjahres heranzuziehen. Von diesem Betrag ist der Anteil der Rückversicherer abzuziehen. Auf den so ermittelten Betrag der abgegrenzten Prämien im Eigenbehalt ist ein Satz von 50% anzuwenden.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170171)
 
 ## § 3 kV-EEV
 **Versicherungssummenindex**
@@ -31,12 +31,12 @@ Version since 2016-01-01
   - a) für die erste Stufe bis zu 400 000 000 Euro gilt Faktor 0,00313;
   - b) für die zweite Stufe von 400 000 001 Euro bis 4 000 000 000 Euro gilt Faktor 0,00212;
   - c) für die dritte Stufe ab 4 000 000 001 Euro gilt Faktor 0,0001.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170172)
 
 ## § 4 kV-EEV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 1. Jänner 2016 in Kraft und ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170173)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Federal act, first published BGBl. Nr. 389/1979. [in force today (official)](htt
 - 1. Staatsgrenze: die Staatsgrenze zwischen der Republik Österreich (Land Oberösterreich hinsichtlich des § 2, Land Tirol hinsichtlich des § 3) und der Bundesrepublik Deutschland;
 - 2. Vertrag: der Vertrag zwischen der Republik Österreich und der Bundesrepublik Deutschland vom 20. April 1977 über den Verlauf der gemeinsamen Staatsgrenze im Grenzabschnitt „Dreieckmark-Dandlbachmündung“ und in einem Teil des Grenzabschnittes „Scheibelberg-Bodensee“ sowie über Befugnisse der Grenzkommission;
 - 3. Anlagen: die Anlagen zu dem in der Z 2 genannten Vertrag.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096994)
 
 ## § 2 Änderung der Staatsgrenze Österreich – BRD
 **Änderungen des Verlaufes der Staatsgrenze im Grenzabschnitt „Dreieckmark-Dandlbachmündung“**
@@ -18,19 +18,19 @@ Version since 2008-01-01 (BGBl. I Nr. 2/2008)
 und
 - 3 (Grenzkarte im Maßstab 1:2 000)
 bestimmt.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096995)
 
 ## § 3 Änderung der Staatsgrenze Österreich – BRD
 **Verlauf der Staatsgrenze im Teilabschnitt Inn des Grenzabschnittes „Scheibelberg-Bodensee“**
 § 3. (1) Im Teilabschnitt Inn der Sektion I des Grenzabschnittes „Scheibelberg-Bodensee“ folgt die Staatsgrenze, soweit ihr Verlauf nach Art. 4 Abs. 1 des Vertrages durch den Talweg des Inns bestimmt ist, allen natürlichen und künstlichen Veränderungen des Talweges, soweit dieser innerhalb der Flußsohle verbleibt, wie sie in der Anlage 5 („Plan des Teilabschnittes Inn“ im Maßstab 1:5 000) festgelegt ist.
 (2) Unter dem Talweg im Sinne des Abs. 1 ist die kontinuierlich verlaufende Verbindungslinie der jeweils tiefsten Punkte der Flußsohle zu verstehen. Als Flußsohle gilt die zwischen der unteren Begrenzung der beiderseitigen Uferböschungen liegende Fläche.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096996)
 
 ## § 4 Änderung der Staatsgrenze Österreich – BRD
 **Inkrafttreten und Vollziehung**
 § 4. (1) Dieses Bundesgesetz tritt vorbehaltlich des zur Wirksamkeit seines § 2 erforderlichen übereinstimmenden Verfassungsgesetzes des Landes Oberösterreich und vorbehaltlich des zur Wirksamkeit seines § 3 erforderlichen Verfassungsgesetzes des Landes Tirol in demselben Zeitpunkt in Kraft wie der Vertrag.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096997)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

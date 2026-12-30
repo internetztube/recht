@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 94 von der 31. bis zur 48. Novelle zum ASVG verf
 type: "kundmachungen"
 first_published: "BGBl. Nr. 15/1991"
 source_id: "10001091"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001091"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,7 +8,7 @@ Federal act, first published BGBl. Nr. 156/1946. [in force today (official)](htt
 (3) Die nach der Entziehung erworbenen dinglichen Rechte Dritter sind wirkungslos, soweit sie nicht vom geschädigten Eigentümer im Zuge des Verfahrens anerkannt werden. Bestandverträge von unbestimmter Dauer bleiben aufrecht. Bestandverträge von bestimmter Dauer gehen in solche von unbestimmter Dauer über.
 (4) Der geschädigte Eigentümer kann bei Eigenbedarf Bestandverhältnisse an Wohn- und Geschäftsräumen, die dem Eigentümer entzogen worden sind, vorzeitig auflösen.
 (5) Die auf den in Abs. (1) genannten Vermögen grundbücherlich zur Sicherstellung für Rückstände an Reichsfluchtsteuer und Judenvermögensabgabe eingetragenen dinglichen Rechte sind von Amts wegen oder auf Antrag zu löschen.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008032)
 Decisions (1 of 1):
 - [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft Verschmelzungsvertrag, Erlöschen der übergebenden G. Genossenschaftsregister, Ei …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A71)
@@ -18,7 +18,7 @@ Decisions (1 of 1):
 (2) Von den gesetzlichen Erben sind nur Ehegatten, Vorfahren und Nachkommen des Verstorbenen sowie dessen Geschwister und deren Kinder, sonstige gesetzliche Erben aber nur dann zur Erhebung des Rückstellungsanspruches berufen, wenn sie in Hausgemeinschaft mit dem Erblasser gelebt haben.
 (3) Bevollmächtigte Vertreter können Rückstellungsansprüche nur auf Grund einer Vollmacht anmelden, die nach dem 27. April 1945 ausgestellt worden ist. Die Echtheit der Unterschrift muß beglaubigt sein.
 (4) Durch ein besonderes Gesetz wird geregelt, wer zur Erhebung von Rückstellungsansprüchen in den Fällen berechtigt ist, in denen der geschädigte Eigentümer eine juristische Person war, die ihre Rechtspersönlichkeit auf Grund einer Verfügung der in § 1, Abs. (1), genannten Art verloren und nicht wieder erlangt hat.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008034)
 Decisions (1 of 1):
 - [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft Verschmelzungsvertrag, Erlöschen der übergebenden G. Genossenschaftsregister, Ei …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A72)
@@ -29,7 +29,7 @@ Decisions (1 of 1):
 (3) Bei bücherlichen Rechten hat der Bescheid auszusprechen, welche Lasten als wirkungslos [§ 1, Abs. (3)] zu löschen sind.
 (4) Auf die Ersatzansprüche für Aufwendungen sind die allgemeinen zivilrechtlichen Bestimmungen über Geschäftsführung ohne Auftrag anzuwenden. Die Ansprüche sind im Bescheide nach Möglichkeit festzustellen. Im Falle der Geltendmachung solcher Ansprüche können die Erträgnisse des Vermögens [§ 1, Abs. (2)] bis zur Höhe dieser Ansprüche zurückbehalten werden. Darüber hinaus kann zugunsten der Republik Österreich das Pfandrecht für einen Höchstbetrag zur Sicherstellung der aus der Abrechnung sich ergebenden Ansprüche einverleibt werden.
 (5) Der Rückstellungsbescheid gilt als öffentliche Urkunde, auf Grund deren bücherliche Einverleibungen und Vormerkungen vollzogen werden können.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008036)
 Decisions (1 of 1):
 - [OGH 3Ob241/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1951/05/JJT_19510509_OGH0002_0030OB00241_5100000_000.md) 1951-05-09: Beurkundung der Verwaltungsbehörde, Überprüfung der Richtigkeit einer -, Richtigkeit verwaltungsbehördlicher Urkunden, Überprüfung der -, Überprüfung verwaltungsverfahrensrechtlicher Vorfragen durch das Gericht, Urkunde der Verwaltungsbehör …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A73)
@@ -37,19 +37,19 @@ Decisions (1 of 1):
 ## § 4 Erstes Rückstellungsgesetz
 § 4. (1) Für das Verfahren nach diesem Bundesgesetze gelten die Bestimmungen des AVG.
 (2) Gegen einen Bescheid der Finanzlandesdirektion (§ 3) ist die Berufung an das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung zulässig; diese kann auch von der Finanzprokuratur erhoben werden, die im Verfahren Parteienstellung hat.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008038)
 
 ## § 5 Erstes Rückstellungsgesetz
 § 5. Ansprüche auf einen über die Rückstellung [§ 1, Abs. (1) und (2)] hinausgehenden Ersatz können bis zur weiteren gesetzlichen Regelung nicht geltend gemacht werden.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008039)
 
 ## § 6 Erstes Rückstellungsgesetz
 § 6. Die durch dieses Bundesgesetz veranlaßten Rechtsvorgänge, Amtshandlungen, amtlichen Ausfertigungen, Eingaben, Protokolle, Urkunden und Zeugnisse unterliegen keiner öffentlichen Abgabe.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008041)
 
 ## § 7 Erstes Rückstellungsgesetz
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung im Einvernehmen mit den beteiligten Bundesministerien betraut.
-Version since 1946-09-14
+Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008042)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

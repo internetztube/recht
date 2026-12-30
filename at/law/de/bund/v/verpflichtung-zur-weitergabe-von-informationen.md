@@ -4,6 +4,8 @@ short: "Verpflichtung zur Weitergabe von Informationen über die Herkunft von Fl
 type: "verordnungen"
 first_published: "BGBl. II Nr. 566/2021"
 source_id: "20011761"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011761"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

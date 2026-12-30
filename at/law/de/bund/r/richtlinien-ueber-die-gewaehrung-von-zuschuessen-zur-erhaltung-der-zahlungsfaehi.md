@@ -4,6 +4,8 @@ short: "Richtlinien über die Gewährung von Zuschüssen zur Erhaltung der Zahlu
 type: "verordnungen"
 first_published: "BGBl. II Nr. 326/2020"
 source_id: "20011230"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011230"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

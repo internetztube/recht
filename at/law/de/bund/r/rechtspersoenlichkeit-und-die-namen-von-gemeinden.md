@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit und die Namen von Gemeinden der Evangelischen Kirc
 type: "kundmachungen"
 first_published: "BGBl. Nr. 291/1995"
 source_id: "10009981"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009981"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

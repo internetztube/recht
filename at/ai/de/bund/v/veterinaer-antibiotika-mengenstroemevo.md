@@ -8,14 +8,14 @@ Ordinance, first published BGBl. II Nr. 83/2014. [in force today (official)](htt
 **Gegenstand und Geltungsbereich**
 § 1. (1) Diese Verordnung bietet die rechtliche Basis für ein System zur Erfassung des Vertriebs und des Verbrauchs von Antibiotika im Veterinärbereich in Österreich.
 (2) Ziel dieser Verordnung ist die Erfassung der im Veterinärbereich abgegebenen Antibiotikamengen.
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161972)
 
 ## § 2 Veterinär-Antibiotika-MengenströmeVO
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung sind:
 - 1. Antibiotika: antimikrobiell wirksame Substanzen, die in Form von zugelassenen Arzneispezialitäten als Tierarzneimittel in Verkehr gebracht werden und die im ATCvet (Anatomical Therapeutic Chemical) System zur Klassifizierung von Tierarzneimitteln unter den Codes QA (Alimentary tract and metabolism), QD (Dermatologicals), QG (Antiinfectives and Antiseptics), QJ (Antiinfectives for systemic use) und QP51AG (Antiparasitic products, Antiinsecticides and Repellents) gelistet sind;
 - 2. durchführende Stelle: die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH (AGES).
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161973)
 
 ## § 3 Veterinär-Antibiotika-MengenströmeVO
 **Datenübermittlung, Tierarzneimitteldatensatz**
@@ -26,20 +26,20 @@ Version since 2014-04-15
 - 2. die Art der Datenübermittlung.
 (4) Um eine einheitliche Datenübermittlung zu gewährleisten, ist von der durchführenden Stelle ein elektronisch abrufbarer, tagesaktueller Tierarzneimitteldatensatz gemäß Anhang 1 zur Verfügung zu stellen.
 (5) Die durchführende Stelle hat für die Aktualität des in Abs. 4 genannten Tierarzneimitteldatensatzes zu sorgen.
-Version since 2022-03-29 (BGBl. II Nr. 127/2022)
+Version since 2022-03-29 (BGBl. II Nr. 127/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243114)
 
 ## § 4 Veterinär-Antibiotika-MengenströmeVO
 **Datenauswertung**
 § 4. (1) Die Auswertung der übermittelten Daten ist von der durchführenden Stelle vorzunehmen.
 (2) Der Bericht über die Auswertung der Daten ist von der durchführenden Stelle dem Bundesminister für Gesundheit zu übermitteln. Die Ergebnisse dieses Berichts werden vom Bundesminister für Gesundheit auf der Homepage des Bundesministeriums für Gesundheit veröffentlicht.
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161975)
 
 ## § 5 Veterinär-Antibiotika-MengenströmeVO
 **Fristen und Sanktionen**
 § 5. (1) Die zur Übermittlung verpflichteten natürlichen und juristischen Personen (§§ 6 und 7) haben dafür zu sorgen, dass den in einem Kalenderjahr entstandenen Meldepflichten bis zum 31. März des folgenden Kalenderjahres entsprochen wird und bis zu diesem Zeitpunkt die Meldungen bei der durchführenden Stelle eingelangt sind.
 (2) Wer den Meldepflichten nach Abs. 1 schuldhaft nicht oder nicht zeitgerecht nachkommt, begeht einen Verstoß gegen § 8 Abs. 4 des Tierarzneimittelkontrollgesetzes (TAKG), BGBl. I Nr. 28/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2008, der nach § 13 Abs. 1 Z 10 TAKG zu ahnden ist.
 (3) Verstöße gegen die Meldeverpflichtung gemäß §§ 6 und 7 sind von der durchführenden Stelle an die örtlich zuständige Behörde (Landeshauptfrau/Landeshauptmann) zu melden. Diese hat zur allfälligen Einleitung eines Strafverfahrens die Anzeigen an die für den Sitz der tierärztlichen Hausapotheke zuständige Bezirksverwaltungsbehörde zu übermitteln.
-Version since 2022-03-29 (BGBl. II Nr. 127/2022)
+Version since 2022-03-29 (BGBl. II Nr. 127/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243115)
 
 ## § 6 Veterinär-Antibiotika-MengenströmeVO
 **2. Abschnitt**
@@ -55,7 +55,7 @@ Version since 2022-03-29 (BGBl. II Nr. 127/2022)
 (3) Die Meldungen sind nach den in Anhang 2 angeführten Datensätzen zu formatieren.
 (4) Die Qualitätskontrolle der von den in Österreich tätigen Herstellern, Zulassungsinhabern (Depositeuren) und Arzneimittel-Großhändlern übermittelten Daten und die Datenauswertung für den Vertrieb von Antibiotika in Österreich hat durch die durchführende Stelle zu erfolgen.
 (5) Die Rückübermittlung der Daten aus der Vertriebsmengenerfassung an die EMA hat durch die durchführende Stelle zu erfolgen.
-Version since 2016-01-01 (BGBl. II Nr. 5/2016)
+Version since 2016-01-01 (BGBl. II Nr. 5/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178861)
 
 ## § 7 Veterinär-Antibiotika-MengenströmeVO
 **Verpflichtungen hausapothekenführender Tierärztinnen und Tierärzte**
@@ -68,7 +68,7 @@ der durchführenden Stelle zur Verfügung zu stellen.
 (4) Der Erfassungszeitraum hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Mengen sind einmal jährlich nach der vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlichten Vorgangsweise zu erfassen und unter Einhaltung der Frist des § 5 Abs. 1 unter Verwendung der in Anhang 3 beschriebenen Datensätze im festgelegten Datenformat elektronisch an die durchführende Stelle zu übermitteln. Eine Meldung hat auch dann zu erfolgen, wenn im Erfassungszeitraum keine Antibiotika abgegeben wurden (Abgabe-Leermeldung).
 (5) Zur Übermittlung von Meldungen gemäß Abs. 2 können sich Tierärztinnen und Tierärzte anerkannter Meldestellen bedienen. Der Bundesminister für Gesundheit kann derartige Meldestellen durch Kundmachung in den „Amtlichen Veterinärnachrichten“ als anerkannte Meldestellen festlegen, wenn dies den Grundsätzen der Zweckmäßigkeit und Raschheit des Meldeverfahrens entspricht und die Meldestellen die Voraussetzungen des Abs. 6 erfüllen. Tierärztinnen und Tierärzte, die von dieser Möglichkeit Gebrauch machen, müssen sich der Meldestelle gegenüber schriftlich verpflichten, dass alle Meldungen gemäß Abs. 2 – unbeschadet der Bestimmungen des § 9 – über diese Meldestelle gemeldet werden.
 (6) Anerkannte Meldestellen müssen die weiter zu meldenden Daten plausibilisieren und für die Meldungen über funktionierende elektronische Schnittstellen verfügen, über die die Daten an die durchführende Stelle gemäß den Vorgaben des Anhang 3 übermittelt werden. Eine Veröffentlichung als anerkannte Meldestelle setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
-Version since 2022-03-29 (BGBl. II Nr. 127/2022)
+Version since 2022-03-29 (BGBl. II Nr. 127/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243116)
 
 ## § 8 Veterinär-Antibiotika-MengenströmeVO
 **3. Abschnitt**
@@ -78,7 +78,7 @@ Version since 2022-03-29 (BGBl. II Nr. 127/2022)
 - 1. Daten über die Anwendung von Antibiotika durch die Tierhalterin bzw. durch den Tierhalter,
 - 2. Daten über die Anwendung von Antibiotika durch die Tierärztin bzw. durch den Tierarzt.
 (2) Der Erfassungszeitraum der freiwilligen Meldungen hat jeweils das vorangegangene Kalenderjahr vollständig zu enthalten. Die Meldungen sind bis zum 31. März des Folgejahres an die durchführende Stelle zu übermitteln.
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161979)
 
 ## § 9 Veterinär-Antibiotika-MengenströmeVO
 **Bündler**
@@ -87,7 +87,7 @@ Version since 2014-04-15
 (3) Weiters müssen Bündler in der Lage sein, sämtliche Abgabemeldungen einer Tierärztin bzw. eines Tierarztes dieselbe Tierart betreffend entgegenzunehmen, zu bearbeiten und als Jahresmeldung weiterzuleiten, sohin gleichzeitig als anerkannte Meldestelle im Sinne des § 7 für die betreffende Tierart zu fungieren. Handelt es sich bei diesen Datenübermittlungen um solche nach § 7 Abs. 2 (Pflichtmeldungen von Tierärztinnen und Tierärzten), müssen Bündler in der Lage sein, die Datensätze bereits beim Einlangen auf die Daten nach Anhang 3 zu reduzieren und darüber hinausgehende Informationen zu löschen sowie aus den im Verlauf des Erfassungszeitraums eingelangten Datenübermittlungen die Jahresmeldung nach § 7 Abs. 2 zu generieren und diese der durchführenden Stelle zu übersenden.
 (3a) Bei Inanspruchnahme eines Bündlers zur Übermittlung von Pflichtmeldungen gemäß § 7 gilt die Verpflichtung des § 7 der Tierärztin bzw. des Tierarztes hinsichtlich der betroffenen Tierart als erfüllt.
 (4) Eine Veröffentlichung als Bündler setzt das Vorliegen dieser Möglichkeiten sowie den erfolgreichen Abschluss eines Testlaufs zur Überprüfung der Schnittstelle (Übermittlung eines Musterdatensatzes an die durchführende Stelle) voraus. Liegen diese Möglichkeiten nicht mehr vor, erlischt die Anerkennung. Das Erlöschen der Anerkennung wird vom Bundesminister für Gesundheit in den „Amtlichen Veterinärnachrichten“ veröffentlicht.
-Version since 2016-01-01 (BGBl. II Nr. 5/2016)
+Version since 2016-01-01 (BGBl. II Nr. 5/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178863)
 
 ## § 10 Veterinär-Antibiotika-MengenströmeVO
 **4. Abschnitt**
@@ -98,7 +98,7 @@ Version since 2016-01-01 (BGBl. II Nr. 5/2016)
 (3) Die erstmalige Jahresmeldung nach § 7 hat bis zum 31. März 2016 für den Erfassungszeitraum 2015 zu erfolgen.
 (4) § 5 Abs. 2, § 6 Abs. 1, § 7 Abs. 1 und 2, § 9 Abs. 2, 3 und 3a sowie Anhang 2 in der Fassung BGBl. II Nr. 5/2016 treten mit 1. Jänner 2016 in Kraft.
 (5) Die Änderungen in den § 3 Abs. 1, § 5 Abs. 3 und § 7 Abs. 4 bis 6 sowie § 7 Abs. 3 neu treten mit 29.03.2022 in Kraft.
-Version since 2022-03-29 (BGBl. II Nr. 127/2022)
+Version since 2022-03-29 (BGBl. II Nr. 127/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243117)
 
 ## Anl. 1 Veterinär-Antibiotika-MengenströmeVO
 **Anhang 1**
@@ -166,7 +166,7 @@ Anmerkung: Die detaillierte technische Spezifikation ist auf der Homepage der du
 | Fachinformation | Nein | Text | Link auf die gültige Fachinformation |
 | Gebrauchsinformation | Nein | Text | Link auf die gültige Gebrauchsinformation |
 | Antibiotika Mengenstromverordnung | Nein | Boolean |
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161982)
 
 ## Anl. 2 Veterinär-Antibiotika-MengenströmeVO
 **Anhang 2**
@@ -185,7 +185,7 @@ _________________
 * Format der Firmenbuchnummer: FN[Leerzeichen][bis zu sechs Ziffern][Prüfbuchstabe]
 ** Wartung der Liste durch ÖTK
 *** gemäß der veröffentlichten Liste(n) der durchführenden Stelle
-Version since 2016-01-01 (BGBl. II Nr. 5/2016)
+Version since 2016-01-01 (BGBl. II Nr. 5/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40178865)
 
 ## Anl. 3 Veterinär-Antibiotika-MengenströmeVO
 **Anhang 3**
@@ -203,7 +203,7 @@ Version since 2016-01-01 (BGBl. II Nr. 5/2016)
 | Anwendungseinheit | Ja | Katalog | Kleinste anzuwendende Einheit in „ml“, „l“, „g“, „kg“, „stk“ |
 * Wartung der Liste durch ÖTK
 ** gemäß der veröffentlichten Liste(n) der durchführenden Stelle
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161984)
 
 ## Anl. 4 Veterinär-Antibiotika-MengenströmeVO
 **Anhang 4**
@@ -229,7 +229,7 @@ Version since 2014-04-15
 | HAPO_ID ** | Nein | Text | Identifikationsnummer der tierärztlichen Hausapotheke |
 * gemäß der veröffentlichten Liste(n) der durchführenden Stelle
 ** Wartung der Liste durch ÖTK
-Version since 2014-04-15
+Version since 2014-04-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161985)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

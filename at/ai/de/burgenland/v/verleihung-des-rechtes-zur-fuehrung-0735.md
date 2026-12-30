@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 49/2009. [in force today (official)](https:
 
 ## Art. 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0735
 Der Gemeinde Kittsee wird das Recht zur Führung der Bezeichnung „Marktgemeinde“ verliehen.
-Version since 2009-06-24
+Version since 2009-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009346)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

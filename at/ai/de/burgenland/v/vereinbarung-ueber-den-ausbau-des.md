@@ -135,7 +135,7 @@ Die zur Durchführung dieser Vereinbarung allenfalls notwendigen bundes- und lan
 **„Artikel 10**
 **Qualitätssicherung**
 Die Vertragsparteien kommen überein, zur Sicherung der Betreuungsqualität in Kinderbildungs- und -betreuungsangeboten bundesweite Empfehlungen über Mindeststandards in der Kinderbetreuung zu erarbeiten. Hiefür soll ein bundesweiter Qualitätsrahmen für die elementarpädagogischen Einrichtungen bis 2016 entwickelt werden.“
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016738)
 
 ## Art. 2 VEREINBARUNG-UEBER-DEN-AUSBAU-DES
 **Abschnitt II**
@@ -148,7 +148,7 @@ Version since 2013-09-01
 (7) Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG über eine Änderung der Vereinbarung gemäß Artikel 15a B-VG über den Ausbau des institutionellen Kinderbetreuungsangebots am 23. Oktober 2014 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Abschnitt II Abs. 1 für den Bund und die Länder Burgenland, Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien hinsichtlich Art. 4 Z 3 und Z 4 rückwirkend mit 1. September 2013, im Übrigen rückwirkend mit 1. Jänner 2014 in Kraft
-Version since 2013-09-01
+Version since 2013-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

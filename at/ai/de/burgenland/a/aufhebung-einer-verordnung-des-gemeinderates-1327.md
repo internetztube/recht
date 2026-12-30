@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 45/2021. [in force today (official)](https:
 ## Art. 1 AUFHEBUNG-EINER-VERORDNUNG-DES-GEMEINDERATES-1327
 Die Verordnung des Gemeinderates der Marktgemeinde Litzelsdorf vom 18.08.2020, ohne Zahl, mit der im Ortsbereich Blumengasse - Mitterberg eine 30 km/h Geschwindigkeitsbeschränkung verfügt wird, wird als gesetzwidrig aufgehoben.
 Die Verordnung tritt mit dem auf die Kundmachung im Landesgesetzblatt folgenden Tag in Kraft.
-Version since 2021-07-08
+Version since 2021-07-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023680)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

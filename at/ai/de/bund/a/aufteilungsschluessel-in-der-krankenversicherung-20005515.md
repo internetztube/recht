@@ -21,7 +21,7 @@ Für das Kalenderjahr 2006 wird für die Aufteilung der Beiträge in der Kranken
 | Betriebskrankenkasse Zeltweg | 0,12042 |
 | Betriebskrankenkasse Kapfenberg | 0,49237 |
 | Versicherungsanstalt für Eisenbahnenund Bergbau | 0,06392 |
-Version since 2007-11-01
+Version since 2007-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

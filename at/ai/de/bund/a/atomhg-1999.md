@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 170/1998. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atomhg-1999/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Haftung des Beförderers · Haftungsumfang und ausschluß · Sicherstellung · 3. Abschnitt · Deckungsvorsorge · 4. Abschnitt · Verursachung · Auskunftspflichten · 5. Abschnitt · Sonstige Ersatzansprüche · Haftun …
-- [§ 19 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atomhg-1999/2.md): Rückgriffs- und Ausgleichsansprüche · Verjährung · Unwirksame Vereinbarungen · Zuständigkeit · Anzuwendendes Recht · Direktklage · Strafbestimmungen · 6. Abschnitt · Vorschriften der Sozialversicherung · Vollzug · Inkrafttreten · Außerkrafttreten
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atomhg-1999/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Haftung des Beförderers · Haftungsumfang und ausschluß · Sicherstellung · 3. Abschnitt · Deckungsvorsorge · 4. Abschnitt · Verursachung · Auskunftspflichten · 5. Abschnitt
+- [§ 16 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atomhg-1999/2.md): Sonstige Ersatzansprüche · Haftung für Gehilfen · Haftung mehrerer Haftpflichtiger · Rückgriffs- und Ausgleichsansprüche · Verjährung · Unwirksame Vereinbarungen · Zuständigkeit · Anzuwendendes Recht · Direktklage · Strafbestimmungen · 6. Abschnitt · Vorschrif …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

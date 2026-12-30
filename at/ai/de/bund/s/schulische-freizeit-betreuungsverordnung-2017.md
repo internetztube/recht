@@ -13,24 +13,24 @@ Ordinance, first published BGBl. II Nr. 374/2017. [in force today (official)](ht
   - c) Schulrechtliche Grundlagen (§ 4) sowie
 - 2. einer oder mehrerer besonderer Qualifikationen gemäß dem 3. Abschnitt dieser Verordnung.
 (2) Personen, die den Nachweis über die Qualifikationen gemäß Abs. 1 in Verbindung mit dem 3. Abschnitt erbringen, sind zur Ausübung von Erziehungstätigkeiten im Rahmen der Freizeit an ganztägigen Schulformen befähigt.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199567)
 
 ## § 2 Schulische-Freizeit-Betreuungsverordnung 2017
 **2. Abschnitt**
 **Allgemeine Qualifikationen**
 **Erste Hilfe**
 § 2. Der Nachweis der Qualifikation im Bereich „Erste Hilfe“ wird durch den erfolgreichen Abschluss eines den Vorgaben bekannter Rettungseinsatzorganisationen entsprechenden Erste-Hilfe-Kurses mit einer Mindestausbildungsdauer von 16 Stunden erbracht.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199568)
 
 ## § 3 Schulische-Freizeit-Betreuungsverordnung 2017
 **Freizeitpädagogik**
 § 3. Der Nachweis der Qualifikation im Bereich „Freizeitpädagogik“ wird durch den erfolgreichen Abschluss eines Hochschullehrganges oder eines Lehrganges „Freizeitpädagogische Grundlagen“ an einer öffentlichen oder anerkannten privaten Pädagogischen Hochschule im Ausmaß von mindestens 5 ECTS-Anrechnungspunkten erbracht.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199569)
 
 ## § 4 Schulische-Freizeit-Betreuungsverordnung 2017
 **Schulrechtliche Grundlagen**
 § 4. Der Nachweis der Qualifikation im Bereich „Schulrechtliche Grundlagen“ wird durch den erfolgreichen Abschluss eines Hochschullehrganges oder eines Lehrganges „Schulrechtliche Grundlagen“ an einer öffentlichen oder anerkannten privaten Pädagogischen Hochschule im Ausmaß von mindestens 5 ECTS-Anrechnungspunkten erbracht.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199570)
 
 ## § 5 Schulische-Freizeit-Betreuungsverordnung 2017
 **3. Abschnitt**
@@ -40,7 +40,7 @@ Version since 2018-01-01
 - 1. Bachelorstudium Lehramt im Unterrichtsfach „Bewegung und Sport“ oder Bachelorstudium „Sport- und Bewegungswissenschaften“: Absolvierte Module im Ausmaß von mindestens 30 ECTS-Anrechnungspunkten;
 - 2. Lehrgang zur Ausbildung von Instruktorinnen und Instruktoren, Trainerinnen und Trainern sowie Lehrerinnen und Lehrern an der Bundessportakademie: Absolvierte Mindestausbildungsdauer 200 Stunden;
 - 3. der erfolgreiche Abschluss einer Schule mit sportlichem Schwerpunkt sowie zusätzlich die Absolvierung eines Lehrganges zur Ausbildung von Instruktorinnen und Instruktoren, Trainerinnen und Trainern sowie Lehrerinnen und Lehrern an der Bundessportakademie im Ausmaß von mindestens 150 Stunden.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199571)
 
 ## § 6 Schulische-Freizeit-Betreuungsverordnung 2017
 **Musik**
@@ -50,26 +50,26 @@ Version since 2018-01-01
 - 3. der erfolgreiche Abschluss einer allgemeinbildenden höheren Schule unter besonderer Berücksichtigung der musischen Ausbildung mit Klausurarbeit im Prüfungsgebiet „Musikkunde“ oder „Musikerziehung“ sowie
   - a) die Absolvierung von Modulen aus Z 2 im Ausmaß von mindestens 15 ECTS-Anrechnungspunkten oder
   - b) die Absolvierung von Modulen eines Universitätslehrganges in den Bereichen Elementare Musikpädagogik oder Elementare Musik- und Bewegungserziehung im Ausmaß von mindestens 15 ECTS-Anrechnungspunkten.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199572)
 
 ## § 7 Schulische-Freizeit-Betreuungsverordnung 2017
 **Kreative Gestaltung**
 § 7. Besondere Qualifikationen im Bereich „Kreative Gestaltung“ sind:
 - 1. Bachelorstudium Lehramt für die einschlägigen Unterrichtsgegenstände in den Bereichen Bildnerische Erziehung sowie Werken (technisches, textiles): Absolvierte Module aus den künstlerisch-praktischen und pädagogisch-didaktischen Bereichen im Ausmaß von mindestens 30 ECTS-Anrechnungspunkten;
 - 2. der erfolgreiche Abschluss einer allgemeinbildenden höheren Schule unter besonderer Berücksichtigung der musischen Ausbildung mit schulautonomer Schwerpunktsetzung im bildnerischen Bereich mit Klausurarbeit im Prüfungsgebiet „Bildnerische Erziehung“ sowie die Absolvierung von Modulen aus Z 1 im Ausmaß von mindestens15 ECTS-Anrechnungspunkten.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199573)
 
 ## § 8 Schulische-Freizeit-Betreuungsverordnung 2017
 **Theater**
 § 8. Besondere Qualifikationen im Bereich „Theater“ sind absolvierte Module eines Hochschullehrganges mit Mastergraduierung an einer öffentlichen oder anerkannten privaten Pädagogischen Hochschule im Bereich Theaterpädagogik im Ausmaß von mindestens 30 ECTS-Anrechnungspunkten.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199574)
 
 ## § 9 Schulische-Freizeit-Betreuungsverordnung 2017
 **Außerschulische Jugendarbeit**
 § 9. Besondere Qualifikationen im Bereich „Außerschulische Jugendarbeit“ sind:
 - 1. Der erfolgreiche Abschluss eines durch das jeweilige Landesjugendreferat und das Bundesministerium für Familien und Jugend zertifizierten Grundkurses im Bereich Außerschulische Jugendarbeit sowie die Absolvierung von zwei der drei Bereiche „Sport“, „Musik“ oder „Kunst und Kreativität“ im Ausmaß von jeweils mindestens 5 ECTS-Anrechnungspunkten eines Hochschullehrganges oder Lehrganges an einer öffentlichen oder anerkannten privaten Pädagogischen Hochschule;
 - 2. der erfolgreiche Abschluss eines durch das jeweilige Landesjugendreferat und das Bundesministerium für Familien und Jugend zertifizierten Aufbaulehrganges im Bereich Außerschulische Jugendarbeit.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199575)
 
 ## § 10 Schulische-Freizeit-Betreuungsverordnung 2017
 **Soziales**
@@ -77,19 +77,19 @@ Version since 2018-01-01
 - 1. Bachelorstudium an einer Fachhochschule in den Bereichen Sozialarbeit oder Soziale Arbeit: Absolvierte Module aus den Bereichen der Handlungsfelder und Methoden der Sozialarbeit im Ausmaß von mindestens 30 ECTS-Anrechnungspunkten;
 - 2. der erfolgreiche Abschluss einer Akademie für Sozialarbeit gemäß Abschnitt IV des II. Hauptstücks, Teil B, des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2001;
 - 3. Masterstudium mit sozialpädagogischem Schwerpunkt an einer Universität: Absolvierte Module aus dem Bereich Sozialpädagogik im Ausmaß von mindestens 30 ECTS-Anrechnungspunkten.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199576)
 
 ## § 11 Schulische-Freizeit-Betreuungsverordnung 2017
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
 § 11. Diese Verordnung tritt mit 1. Jänner 2018 in Kraft.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199577)
 
 ## § 12 Schulische-Freizeit-Betreuungsverordnung 2017
 **Außerkrafttreten**
 § 12. Die Schulische-Freizeit-Betreuungsverordnung, BGBl. II Nr. 159/2015, tritt mit Ablauf des 31. Dezember 2017 außer Kraft.
-Version since 2018-01-01
+Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199578)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

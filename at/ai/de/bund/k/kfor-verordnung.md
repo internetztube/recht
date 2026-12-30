@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 190/2012. [in force today (official)](ht
 - 3. Wahrnehmung von Grenzüberwachungsaufgaben,
 - 4. Gewährleistung des Schutzes und der Bewegungsfreiheit der „United Nations Interim Administration Mission in Kosovo“ (UNMIK) und der anderen internationalen Organisationen und
 - 5. uneingeschränkte Zusammenarbeit mit dem Internationalen Gericht für das ehemalige Jugoslawien.
-Version since 2012-06-02
+Version since 2012-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140214)
 
 ## § 2 KFOR-Verordnung
 **Befugnisse und Mittel**
@@ -32,7 +32,7 @@ Version since 2012-06-02
 - 7. Beendigung von Angriffen, einschließlich sonstiger erforderlicher Maßnahmen, gegen KFOR oder andere im Rahmen des Einsatzes besonders zu schützende Rechtsgüter, und
 - 8. Maßnahmen zum Schutz und zur Sicherung der KFOR oder von anderen im Rahmen des Einsatzes zu schützenden Rechtsgütern, einschließlich der zu diesem Zweck notwendigen vorbereitenden Maßnahmen.
 (4) Bei der Ausübung und Durchsetzung der einzelnen Befugnisse ist § 4 des Militärbefugnisgesetzes (MBG), BGBl. I Nr. 86/2000, betreffend den Grundsatz der Verhältnismäßigkeit anzuwenden. Die Sonderregelungen im Einsatz nach § 18 Abs. 5 und § 19 Abs. 5 MBG dürfen zur Durchsetzung der Befugnisse nach Abs. 3 Z 1 bis 8 angewendet werden.
-Version since 2012-06-02
+Version since 2012-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140215)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

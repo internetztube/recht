@@ -8,7 +8,7 @@ Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38
 - b) LATIN AMERICAN FREE TRADE ASSOCIATION (LAFTA)
 - c) ASSOCIATION LATINOAMERICANA DE LIBRE COMERCIO (ALALC)
 - d) ASSOCIACAO LATINO-AMERICANA DE LIVRE COMERCIO (ALALC)
-Version since 1970-05-21
+Version since 1970-05-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12028500)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

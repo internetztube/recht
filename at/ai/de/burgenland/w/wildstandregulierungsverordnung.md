@@ -65,7 +65,7 @@ State law, first published LGBl. Nr. 26/2017. [in force today (official)](https:
 (4) In der Schusszeit darf die Jagd auf die in Abs. 1 angeführten Tiere im Rahmen der jagdgesetzlichen Vorschriften ausgeübt werden.
 (5) Nachwuchsstücke des Schalenwildes mit Ausnahme des Schwarzwildes sind Stücke im ersten Lebensjahr, wobei hierfür als fiktiver Setztermin der 31. März anzusehen ist.
 (6) Rehböcke der Klasse II und Schmalgeißen des Rehwildes können zur Verhinderung von Schäden an Weinbaukulturen in diesen bereits ab 1. April erlegt werden. Über die geplanten Abschüsse in den Weinbaukulturen ist in der Zeit von 1. April bis 15. April die Bezirksverwaltungsbehörde vorab vom zuständigen Jagdleiter in Kenntnis zu setzen.
-Version since 2024-07-26 (LGBl. Nr. 48/2024)
+Version since 2024-07-26 (LGBl. Nr. 48/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026782)
 
 ## § 2 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 2**
@@ -110,13 +110,13 @@ Version since 2024-07-26 (LGBl. Nr. 48/2024)
 - 7. Waldiltis
 - 8. großes Wiesel oder Hermelin
 - 9. kleines Wiesel
-Version since 2024-07-26 (LGBl. Nr. 48/2024)
+Version since 2024-07-26 (LGBl. Nr. 48/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026783)
 
 ## § 3 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 3**
 **Ausnahmen**
 Soweit Maßnahmen, die der Wildstandregulierung in Naturschutzgebieten, Europaschutzgebieten, geschützten Landschaftsteilen und Nationalparken im Sinne des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 70/2020, dienen, betroffen sind, werden diese Maßnahmen durch diese Verordnung nicht berührt.
-Version since 2021-07-09 (LGBl. Nr. 48/2021)
+Version since 2021-07-09 (LGBl. Nr. 48/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023763)
 
 ## § 4 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 4**
@@ -129,13 +129,13 @@ Version since 2021-07-09 (LGBl. Nr. 48/2021)
 - 5. Name und Wohnort der Empfängerin oder des Empfängers,
 - 6. Ort und Zweck der Aufzucht.
 (2) Als Aufzuchtzweck gilt die künstliche Nachzucht von Federwild für Bestandsaufstockung oder für wildbiologische Forschungsvorhaben.
-Version since 2017-05-18
+Version since 2017-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019064)
 
 ## § 5 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 5**
 **Aufzeichnungen**
 Die Eigentümerin oder der Eigentümer des Federwildes hat über die Inverkehrsetzung von Eiern des Federwildes Aufzeichnungen zu führen und hierüber der Bezirksverwaltungsbehörde jährlich Meldung zu erstatten.
-Version since 2021-07-09 (LGBl. Nr. 48/2021)
+Version since 2021-07-09 (LGBl. Nr. 48/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023764)
 
 ## § 6 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 6**
@@ -144,7 +144,7 @@ Version since 2021-07-09 (LGBl. Nr. 48/2021)
 (2) Für die Erstellung des Abschussplanes ist ausschließlich das in der Anlage 1 angeführte Muster zu verwenden und in jeder der fünf an die Bezirksverwaltungsbehörde zu übermittelnden Ausfertigungen des Abschussplanes die Richtigkeit der darin enthaltenen Angaben durch eigenhändige Unterschrift zu bescheinigen.
 (3) Die Aufgliederung des Rehwildes in der Abschussplanung ist in Böcke der Klasse I und II, Geißen und Kitze vorzunehmen. Hinsichtlich der zur Kenntnisnahme vorgelegten Abschusspläne oder des von der Behörde verfügten Abschusses sind die Bestimmungen des § 82 Abs. 5 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017, anzuwenden.
 (4) Sind beim Rehwild die Voraussetzungen des § 82 Abs. 5 Burgenländisches Jagdgesetz 2017, LGBl. Nr. 24/2017, nicht gegeben, so ist zur Herstellung eines ausgeglichenen Geschlechterverhältnisses die erforderliche Verteilung der einzelnen Kategorien für den Abschuss zu verfügen.
-Version since 2017-05-18
+Version since 2017-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019066)
 
 ## § 7 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 7**
@@ -173,7 +173,7 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 - 3. 40% Nachwuchsstücke.
 (9) Liegt die angestrebte Wilddichte, Geschlechterverteilung, Altersstruktur und räumliche Wildverteilung in der Planungseinheit bei Rot-, Dam- oder Muffelwild nicht vor, so sind die zu verfügenden Abschüsse für die jeweiligen Kategorien in der Form anzupassen, dass ein qualitativ guter, der Größe und den Äsungsverhältnissen des Jagdgebietes angepasster und den Interessen der Land- und Forstwirtschaft nicht widersprechender Wildstand erreicht wird.
 (10) Die Abschusszahlen für die Planung und Verfügung sind auf kaufmännische Art auf ganze Zahlen zu runden.
-Version since 2017-05-18
+Version since 2017-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019067)
 
 ## § 8 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 8**
@@ -183,27 +183,27 @@ Version since 2017-05-18
 (3) Im Rehwild-Abschussplanformular (Anlage 1) hat die oder der Jagdausübungsberechtigte Angaben über die Wildschadenssituation zu machen.
 (4) Beim Rotwild schließt die Erfüllung der Gesamtabschusszahl an Trophäenträger den Abschuss weiterer Trophäenträger des Rotwildes in den übrigen Jagdgebieten mit gemeinsam verfügtem Abschuss aus, wobei so lange möglich, eine etwaige Übererfüllung (zB Fehlabschüsse, Fallwild) einer Klasse in der nächstälteren Klasse anzurechnen ist.
 (5) Um eine vollständige Abschussplanung bei den Hirschen des Rotwildes in allen Altersklassen zu gewährleisten, hat die Bezirksverwaltungsbehörde in der Verfügung des Abschussplanes auszusprechen, in welcher Form und in welchem Zeitraum während des Jagdjahres die Bewertung der Trophäenträger der Klasse I und II des Rotwildes zu erfolgen hat.
-Version since 2019-05-14 (LGBl. Nr. 32/2019)
+Version since 2019-05-14 (LGBl. Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020885)
 
 ## § 9 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 9**
 **Abschussliste; Abschussbuch**
 (1) Zur Führung der Abschussliste (§ 85 des Burgenländischen Jagdgesetzes 2017) ist ausschließlich das von der Landesregierung gemäß § 158 Abs. 4 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, in der Fassung des Gesetzes LGBl. Nr. 63/2018, bereit gestellte Muster der Anlage 2 zu verwenden.
 (2) Das während des Jagdjahres erlegte, verendete oder gefallene Niederwild ist unverzüglich in einem Abschussbuch zu verzeichnen; in die Abschussliste sind die Jahressummen einzutragen.
-Version since 2019-05-14 (LGBl. Nr. 32/2019)
+Version since 2019-05-14 (LGBl. Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020886)
 
 ## § 10 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 10**
 **Bewertungsrichtlinien für Trophäen**
 (1) Die Erlegerinnen und Erleger trophäentragender Schalenwildstücke, mit Ausnahme von Schwarzwild, haben zur Bewertung die Trophäen und den linken Unterkieferast ausgekocht, unverfälscht und nicht montiert, vorzulegen, bei Rot- und Damwild ist die Trophäe mit dem Oberkiefer vorzulegen. Bei den Böcken des Rehwildes der Klasse II ist die Vorlage des linken Unterkieferastes nicht erforderlich. Zu diesem Zweck haben sie die Trophäen und den Unterkieferast während des laufenden und des ihm folgenden Jagdjahres aufzubewahren. Bei Stopfpräparaten hat die Bewertung vor Beginn der Präparation zu erfolgen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
 (2) Grundlage für die Bewertung sind in erster Linie die Gebissmerkmale (Zahnausbildung und Zahnabnutzung), die Verknöcherungsmerkmale am Schädel und weitere Merkmale an Kopf und Gebiss, die auf das Alter schließen lassen.
-Version since 2023-01-01 (LGBl. Nr. 48/2021)
+Version since 2023-01-01 (LGBl. Nr. 48/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40023765)
 
 ## § 11 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 11**
 **Übergangsbestimmungen**
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
-Version since 2017-05-18
+Version since 2017-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019071)
 
 ## § 12 WILDSTANDREGULIERUNGSVERORDNUNG
 **§ 12**
@@ -216,15 +216,15 @@ Version since 2017-05-18
 (6) Die Überschrift des § 10 in der Fassung der Verordnung LGBl. Nr. 48/2021 tritt am 1. Jänner 2023 in Kraft, gleichzeitig entfallen § 10 Abs. 3 bis 5.
 (7) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 89/2023 treten am 1. Jänner 2024 in Kraft.
 (8) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 48/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2024-07-26 (LGBl. Nr. 48/2024)
+Version since 2024-07-26 (LGBl. Nr. 48/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026784)
 
 ## Anl. 1 WILDSTANDREGULIERUNGSVERORDNUNG
 **Anlage 1**
-Version since 2017-05-18
+Version since 2017-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019074)
 
 ## Anl. 2 WILDSTANDREGULIERUNGSVERORDNUNG
 **Anlage 2**
-Version since 2019-05-14 (LGBl. Nr. 32/2019)
+Version since 2019-05-14 (LGBl. Nr. 32/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020889)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

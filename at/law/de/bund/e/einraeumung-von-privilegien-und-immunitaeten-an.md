@@ -4,6 +4,8 @@ short: "Einräumung von Privilegien und Immunitäten an zwischenstaatliche Organ
 type: "verordnungen"
 first_published: "BGBl. Nr. 40/1955"
 source_id: "10000272"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000272"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

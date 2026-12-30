@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 171/2000. [in force today (official)](ht
 
 ## Art. 1 Auflassung eines für den Durchzugsverkehr entbehrlich gewordenen Abschnittes der B 6 Laaer Straße im Bereich der Gemeinden Ernstbrunn und Niederleis
 Der Straßenteil der B 6 Laaer Straße von km 27,40 bis km 28,975 wird, soweit er durch die Umlegung auf den bereits fertiggestellten und verkehrsübergebenen - mit Verordnung vom 4. Oktober 1994, BGBl. Nr. 827, bestimmten - Abschnitt “Umfahrung Au” für den Durchzugsverkehr entbehrlich wurde, als Bundesstraße aufgelassen.
-Version since 2000-06-22
+Version since 2000-06-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008073)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

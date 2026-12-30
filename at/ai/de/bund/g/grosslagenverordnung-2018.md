@@ -46,12 +46,12 @@ Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](ht
   - c) Nußberg: Katastralgemeinden Nußdorf und Heiligenstadt;
   - (d) Maurerberg: Katastralgemeinden Mauer, Kalksburg, Rodaun und Liesing;
   - e) Laaerberg: Katastralgemeinde Oberlaa Stadt.
-Version since 2022-01-27 (BGBl. II Nr. 30/2022)
+Version since 2022-01-27 (BGBl. II Nr. 30/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40241667)
 
 ## § 2 Großlagenverordnung 2018
 **Außerkrafttreten**
 § 2. Mit dem Inkrafttreten dieser Verordnung tritt die Großlagen-Verordnung 2008, BGBl. II Nr. 216/2008, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2009, außer Kraft.
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205527)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

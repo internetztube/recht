@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung mit der die Systemnutzungstarife bes
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 63/2001"
 source_id: "20001160"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001160"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

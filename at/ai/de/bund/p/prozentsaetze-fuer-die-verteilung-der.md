@@ -4,14 +4,14 @@ Ordinance, first published BGBl. II Nr. 248/2011. [in force today (official)](ht
 
 ## § 1 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 § 1. Die hier geregelten Schlüssel sind bei der Verteilung der Ertragsanteile der Länder und Gemeinden an den gemeinschaftlichen Bundesabgaben für die Jahre 2011 bis 2014 anzuwenden. Bei den im Jahr 2011 fälligen Vorschüssen auf die Ertragsanteile sind sie ab der Kundmachung dieser Verordnung anzuwenden.
-Version since 2011-08-09
+Version since 2011-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131085)
 
 ## § 2 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 **Zu § 9 Abs. 1 FAG 2008**
 § 2. Die Erträge der Abgaben mit einheitlichem Schlüssel werden zwischen dem Bund, den Ländern (Wien als Land) und den Gemeinden (Wien als Gemeinde) in folgendem Hundertsatzverhältnis geteilt:
 | Bund | Länder | Gemeinden |
 | Abgaben mit einheitlichem Schlüssel: | 67,417 | 20,700 | 11,883 |
-Version since 2011-08-09
+Version since 2011-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131086)
 
 ## § 3 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 **Zu § 9 Abs. 7 Z 5 FAG 2008**
@@ -53,7 +53,7 @@ und die verbleibenden Anteile in folgendem Verhältnis:
 | Tirol | 11,98 % |
 | Wien | 7,71 % |
 Die erste Halbjahresrate wird erstmals bei der auf den Baubeginn der Umfahrung Feldkirch-Süd folgenden Überweisung der Vorschüsse auf die Ertragsanteile überwiesen. Die restlichen sieben Halbjahresraten sind jeweils in Abständen von sechs Monaten zu überweisen. Durch einen späteren – auch nach 2014 gelegenen – Baubeginn wird der Anspruch des Landes Vorarlberg auf den Vorweganteil in Höhe von 39,97 Millionen Euro nicht berührt.
-Version since 2011-08-09
+Version since 2011-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131087)
 
 ## § 4 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 **Zu § 9 Abs. 10 und 11 FAG 2008**
@@ -65,7 +65,7 @@ bei Gemeinden mit 20 001 bis 50 000 Einwohnern und
 bei Städten mit eigenem Statut mit höchstens 50 000 Einwohnern mit 2
 und bei Gemeinden mit über 50 000 Einwohnern und der Stadt Wien mit 2 1/3
 vervielfacht. Zu diesen Beträgen wird bei Gemeinden, deren Einwohnerzahl im Bereich von 9 000 bis 10 000, von 18 000 bis 20 000 oder von 45 000 bis 50 000 liegt, bei Städten mit eigenem Statut jedoch nur bei solchen, deren Einwohnerzahl im Bereich von 45 000 bis 50 000 liegt, ein weiterer Betrag dazugezählt. Dieser beträgt bei Gemeinden bis 10 000 Einwohnern 110/201, bei den anderen Gemeinden 3 1/3 vervielfacht mit der Zahl, mit der die Einwohnerzahl die untere Bereichsgrenze übersteigt. Die länderweise Zusammenzählung der so ermittelten Gemeindezahlen ergibt die abgestuften Bevölkerungszahlen der Länder.
-Version since 2011-08-09
+Version since 2011-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131088)
 
 ## § 5 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 **Zu § 11 Abs. 6 FAG 2008**
@@ -92,7 +92,7 @@ Die Anteile der weiteren Gemeinden betragen jährlich je Einwohner in Euro:
 | Voitsberg | 13,87 |
 | Imst | 3,65 |
 Diese Beträge werden erstmals für die Ertragsanteile des Jahres 2012 gemäß § 11 Abs. 7 FAG 2008 valorisiert.
-Version since 2011-08-09
+Version since 2011-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131089)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

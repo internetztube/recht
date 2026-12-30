@@ -9,13 +9,13 @@ Ordinance, first published BGBl. II Nr. 295/2007. [in force today (official)](ht
 § 1. Diese Verordnung dient der Durchführung
 - 1. der Verordnung (EG) Nr. 320/2006 mit einer befristeten Umstrukturierungsregelung für die Zuckerindustrie in der Europäischen Gemeinschaft und zur Änderung der Verordnung (EG) Nr. 1290/2005 über die Finanzierung der Gemeinsamen Agrarpolitik, ABl. Nr. L 58 vom 28. 02. 2006 S. 42, und
 - 2. der Verordnung (EG) Nr. 968/2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 320/2006 des Rates mit einer befristeten Umstrukturierungsregelung für die Zuckerindustrie in der Europäischen Gemeinschaft, ABl. Nr. L 176/2006 vom 27. 06.2006 S. 32.
-Version since 2007-10-30
+Version since 2007-10-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091582)
 
 ## § 2 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Zuständigkeit**
 § 2. (1) Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist im Hinblick auf die §§ 3, 4, 5, 7 und 9 der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zuständig.
 (2) Für die Vollziehung der übrigen Bestimmungen dieser Verordnung und der in § 1 genannten Rechtsakte ist die Marktordnungsstelle „Agrarmarkt Austria“ (AMA) zuständig.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100032)
 
 ## § 3 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **2. Hauptstück**
@@ -24,12 +24,12 @@ Version since 2008-07-01 (BGBl. II Nr. 233/2008)
 **Quotenaufgabe durch die Zuckerindustrie**
 **Einladung zur Konsultation**
 § 3. Die AGRANA Zucker GmbH. hat dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft eine Kopie der Einladung und der begleitenden Dokumente nach Art. 2 Abs. 3 der Verordnung (EG) Nr. 968/2006 zu übermitteln.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100037)
 
 ## § 4 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Mitteilung des Zeitraums**
 § 4. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft legt den Zeitraum nach Art. 3 Abs. 6 Unterabsatz 2 der Verordnung (EG) Nr. 320/2006 fest. Die AGRANA Zucker GmbH und die VÖR Rübenbauern Vertretungs- und Übernahmegesellschaft m.b.H. sind davon gemäß Art. 6 Abs. 1 lit. a der Verordnung (EG) Nr. 968/2006 in Kenntnis zu setzen.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100048)
 
 ## § 5 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Antrag auf Umstrukturierungsbeihilfe**
@@ -37,28 +37,28 @@ Version since 2008-07-01 (BGBl. II Nr. 233/2008)
 (2) Die Europäische Kommission ist durch das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Art. 8 Abs. 6 und nach Art. 9 Abs. 4 der VO (EG) Nr. 968/2006 entsprechend in Kenntnis zu setzen.
 (3) Wurde einem Antrag auf Umstrukturierungsbeihilfe nach Abs. 1 stattgegeben, und sind hinreichende finanzielle Mittel im Umstrukturierungsfonds vorhanden, ist die AGRANA Zucker GmbH. durch das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gem. Art. 10 Abs. 4 der Verordnung (EG) Nr. 968/2006 in Kenntnis zu setzen, dass eine Umstrukturierungsbeihilfe gewährt werden kann.
 (4) Das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat der Europäischen Kommission und der AMA jeweils eine Kopie des genehmigten Umstrukturierungsplans zu übermitteln.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100038)
 
 ## § 6 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Gewährung der Umstrukturierungsbeihilfe**
 § 6. Die Auszahlung der Umstrukturierungsbeihilfe nach Art. 10 Abs. 4 der Verordnung (EG) Nr. 320/2006 in Verbindung mit Art. 16 Abs. 1 und 2, sowie mit Art. 19 Abs. 2 der Verordnung (EG) Nr. 968/2006 hat durch die AMA mit Bescheid zu erfolgen.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100040)
 
 ## § 7 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Änderung des Umstrukturierungsplans**
 § 7. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über einen Antrag nach Art. 11 Abs. 2 der Verordnung (EG) Nr. 968/2006 bescheidmäßig abzusprechen.
 (2) Das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat der Europäischen Kommission eine Kopie des geänderten Umstrukturierungsplans zu übermitteln.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100041)
 
 ## § 8 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Freigabe von Sicherheiten**
 § 8. Die AMA hat über Anträge nach Art. 22 Abs. 1 und Abs. 2 der Verordnung (EG) Nr. 968/2006 bescheidmäßig abzusprechen.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100042)
 
 ## § 9 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Berichterstattung**
 § 9. Die AGRANA Zucker GmbH. hat dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einen Fortschrittsbericht und einen Abschlussbericht nach Art. 23 Abs. 2 der Verordnung (EG) Nr. 968/2006 zu übermitteln. Der AMA ist durch die AGRANA Zucker GmbH. jeweils eine Kopie dieser Berichte zu übermitteln.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100043)
 
 ## § 10 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **2. Abschnitt**
@@ -68,19 +68,19 @@ Version since 2008-07-01 (BGBl. II Nr. 233/2008)
 (2) Das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft teilt der GmbH. nach Abs. 1 die durch die Kommission festgestellten und mitgeteilten Mittel, die im Umstrukturierungsfonds für die befristete Beihilfe für Österreich verfügbar sind, unverzüglich schriftlich mit.
 (3) Erfordern diese Mittel eine Anpassung des nationalen Umstrukturierungsprogramms, hat die VÖR Rübenbauern Vertretungs- und Übernahmegesellschaft m.b.H. dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vor dem 31. August 2008 oder 2009 entsprechend der Mitteilung nach Abs. 2 angepasste Mindestangaben im Sinne von Abs. 1 zur Prüfung und Aufnahme in das nationale Umstrukturierungsprogramm mitzuteilen.
 (4) Die AMA ist von der Notifikation eines Umstrukturierungsprogramms nach Abs. 1 oder Abs. 3 an die Europäische Kommission unverzüglich in Kenntnis zu setzen.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100051)
 
 ## § 11 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Fortschrittsbericht**
 § 11. (1) Die VÖR Rübenbauern Vertretungs- und Übernahmegesellschaft m.b.H. hat dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft jährlich vom Stand der Durchführung des nationalen Umstrukturierungsprogramms in Kenntnis zu setzen. Zu diesem Zweck ist ein Fortschrittsbericht gemäß Art. 23 Abs. 2 Unterabsatz 1 der Verordnung (EG) Nr. 968/2006 vorzulegen.
 (2) Vor Auszahlung der letzten Tranche der befristeten Beihilfe ist dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ein endgültiger Fortschrittsbericht gemäß Art. 23 Abs. 2 Unterabsatz 2 der Verordnung (EG) Nr. 968/2006 zu übermitteln.
 (3) Der AMA ist jeweils eine Kopie dieser Fortschrittsberichte durch die VÖR Rübenbauern Vertretungs- und Übernahmegesellschaft m. b.H. zu übermitteln.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100052)
 
 ## § 12 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Nationale Beihilfe**
 § 12. Die Auszahlung der nationalen Beihilfe gemäß Art. 17 Abs. 1 der Verordnung (EG) Nr. 968/2006 erfolgt durch die AMA mit Bescheid.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100053)
 
 ## § 13 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **3. Hauptstück**
@@ -88,19 +88,19 @@ Version since 2008-07-01 (BGBl. II Nr. 233/2008)
 **Kontrolle und Wiedereinziehung**
 § 13. (1) Die AMA hat Kontrollen nach Art. 25 der Verordnung (EG) Nr. 968/2006 durchzuführen und einen Kontrollbericht zu erstellen.
 (2) Sie hat eine Wiedereinziehung der Beihilfe nach Art. 26 Abs. 1 der Verordnung (EG) Nr. 968/2006 zu verfügen.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100044)
 
 ## § 14 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Strafbestimmungen**
 § 14. (1) Eine Verwaltungsübertretung im Sinne von § 30 Abs. 2 MOG 2007 begeht insbesondere, wer eine in dieser Verordnung vorgesehene Meldung oder Anzeige nicht oder nicht rechtzeitig erstattet.
 (2) Die Bezirksverwaltungsbehörden haben die AMA über den Ausgang der bei ihnen aufgrund dieser Verordnung anhängigen Strafverfahren zu verständigen.
 (3) Die AMA hat eine Geldbuße nach Art. 27 Abs. 1 und 3 der Verordnung (EG) Nr. 968/2006 einzuheben.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100045)
 
 ## § 15 Durchführung der befristeten Umstrukturierungsregelung für den österreichischen Zuckersektor
 **Schlussbestimmungen**
 § 15. Diese Verordnung gilt ab dem 30. Oktober 2007.
-Version since 2008-07-01 (BGBl. II Nr. 233/2008)
+Version since 2008-07-01 (BGBl. II Nr. 233/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40100046)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 497/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der Auswirkungen von Informationsverpflichtungen auf Verwaltungskosten für Bürgerinnen und Bürger und für Unternehmen im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013 anhand des Standardkostenmodells.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und zur vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145828)
 
 ## § 2 WFA-VKV
 **Begriffsbestimmungen**
@@ -36,23 +36,23 @@ Zu berücksichtigen sind nur solche im statistischen Unternehmensregister (§ 25
 - 10. Direkte Kosten für Bürgerinnen und Bürger oder externe Kosten für Unternehmen umfassen bei Informationsverpflichtungen
   - a) für Bürgerinnen und Bürger Barauslagen, die Kosten externer Dienstleister oder sonstige Anschaffungskosten,
   - b) für Unternehmen die Anzahl der Stunden eines externen Dienstleisters multipliziert mit dem jeweiligen Stundensatz oder die Kosten einer Pauschalleistung.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145829)
 
 ## § 3 WFA-VKV
 **Vereinfachte Abschätzung**
 § 3. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben in Anlage 1 zu prüfen, ob die Auswirkungen auf die Verwaltungskosten für Bürgerinnen und Bürger und für Unternehmen aufgrund von neuen oder geänderten Informationsverpflichtungen beziehungsweise auf den Vollzug von Informationsverpflichtungen voraussichtlich wesentlich gemäß Anlage 1 WFA-GV sind.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145830)
 
 ## § 4 WFA-VKV
 **Vertiefende Abschätzung**
 § 4. Im Rahmen der vertiefenden Abschätzung sind die Verwaltungskosten nach den Vorgaben in Anlage 2 (Berechnungsmethode) und Anlage 3 (Stundensätze) zu berechnen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145831)
 
 ## § 5 WFA-VKV
 **Schlussbestimmungen**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung treten die Richtlinien zur Anwendung des Standardkostenmodells auf Informationsverpflichtungen für Bürger/innen und für Unternehmen (Standardkostenmodell-Richtlinien), BGBl. II Nr. 278/2009, außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145832)
 
 ## Anl. 1 WFA-VKV
 **Anlage 1**
@@ -68,7 +68,7 @@ Zeit = Zeit pro Fall × Anzahl der Fälle;
 Direkte Kosten = direkte Kosten pro Fall × Anzahl der Fälle
 - 2. für Unternehmen:
 Verwaltungskosten der Informationsverpflichtung = [(Zeit in Stunden × Durchschnittstundensatz gemäß Anlage 3 × Frequenz pro Jahr) + externe Kosten pro Jahr] × Unternehmensanzahl
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145833)
 
 ## Anl. 2 WFA-VKV
 **Anlage 2**
@@ -88,7 +88,7 @@ Zeit = Zeit pro Fall × Anzahl der Fälle;
 Direkte Kosten = direkte Kosten pro Fall × Anzahl der Fälle
   - b) Die Verwaltungskosten einer Informationsverpflichtung für Unternehmen ergeben sich aus der Summe der Kosten aller Verwaltungstätigkeiten. Die Verwaltungslasten einer Informationsverpflichtung für Unternehmen ergeben sich aus den Verwaltungskosten abzüglich der Sowieso-Kosten. Die Berechnung hat pro Unternehmensgruppierung und Jahr folgendermaßen zu erfolgen:
 Kosten der Verwaltungstätigkeit = [(Zeit × Stundensatz gemäß Anlage 3 × Frequenz) + Jährliche Abschreibung für die Anschaffungskosten + externe Kosten] × Unternehmensanzahl Verwaltungslasten = Kosten der Verwaltungstätigkeit – Sowieso-Kosten
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145834)
 
 ## Anl. 3 WFA-VKV
 **Anlage 3**
@@ -109,7 +109,7 @@ plus Anpassung auf Basis der Steigerung des Arbeitskostenindex der Bundesanstalt
 plus Aufschlag von 25% auf Basis des Standardkostenmodells
 2) Basis: Grüner Bericht 2011, plus Aufschläge wie in FN 1.
 3) Mittelwert der Stundensätze der Qualifikationsklassen
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145835)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

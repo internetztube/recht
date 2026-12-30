@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Bundesminister für Verkehr der Republik Österrei
 Das Eidgenössische Justiz- und Polizeidepartement hat am 18. Juli 1990 dem Widerruf zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 423/1981
-Version since 1990-09-19
+Version since 1990-09-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152389)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

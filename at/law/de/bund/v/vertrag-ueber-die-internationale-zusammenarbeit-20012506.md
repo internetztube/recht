@@ -4,6 +4,8 @@ short: "Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Paten
 type: "verordnungen"
 first_published: "BGBl. III Nr. 209/2023"
 source_id: "20012506"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012506"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 109/2024. [in force today (official)](ht
 ## § 1 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat in Umsetzung des Straßenverkehrsunfallstatistik-Gesetzes und zur Erfüllung der Verpflichtungen Österreichs aufgrund der Entscheidung 93/704/EG über die Einrichtung einer gemeinschaftlichen Datenbank über Straßenverkehrsunfälle, ABl. Nr. L 329 vom 30.12.1993 S. 63, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003, ABl. L 284 vom 31.10.2003 S. 1, Statistiken über Straßenverkehrsunfälle mit Personenschaden für die Berichtsjahre 2024 bis 2028 entsprechend dieser Verordnung zu erstellen.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261519)
 NOTE: in force only until 2029-09-30
 
 ## § 2 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -21,7 +21,7 @@ NOTE: in force only until 2029-09-30
 - 6. Unfallbeteiligte Personen: Beteiligungsart, Alter, Geschlecht, Nationalität, Verletzungsgrad, Todeseintritt, Lenkberechtigung, Erstausstellungsdatum der Lenkberechtigung, Schulweg, Fahrerflucht, Verkehrstüchtigkeit und Arten der Beeinträchtigung, Grad der Alkoholisierung – Atemluft, Blutalkoholkonzentration – Promille, Alkoholtest verweigert, Beeinträchtigung amtsärztlich festgestellt, vermutete Alkoholisierung, vermutlicher Hauptunfallverursacher, Sicherheitseinrichtungen: Radhelm, Kinderrückhalteeinrichtung, Sicherheitsgurt, Sturzhelm, Airbag;
 - 7. Vermutliche Hauptunfallursache: Fehlverhalten beteiligter Personen, fahrzeugspezifische Ursachen, Beeinträchtigung.
 (2) Eine Person gilt als getötet, wenn sie entweder am Unfallort oder innerhalb von 30 Tagen, gerechnet ab dem Unfallereignis, an den Unfallfolgen verstirbt.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261520)
 NOTE: in force only until 2029-09-30
 
 ## § 3 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -35,7 +35,7 @@ NOTE: in force only until 2029-09-30
 - 4. Datenübernahme von fahrzeugbezogenen Daten aus dem Kraftfahrzeugzentralregister gemäß § 47 Abs. 4 des Kraftfahrgesetzes 1967 – KFG. 1967, BGBl. Nr. 267/1967 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2023;
 - 5. Plausibilitätsprüfung der Schnittstellendaten durch aktbezogene Kontrolle der Unfalldaten;
 - 6. Einrichtung von zwei fachbezogenen Genehmigungsstufen.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261521)
 NOTE: in force only until 2029-09-30
 
 ## § 4 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -44,19 +44,19 @@ NOTE: in force only until 2029-09-30
 (2) Die Hauptergebnisse sind zu den vorläufigen, quartalsweisen Statistiken gemäß Anlage 1 und zu den vorläufigen, halbjährlichen und den endgültigen, jährlichen Statistiken gemäß Anlage 2 zu erstellen. Die Detailergebnisse zu den endgültigen, jährlichen Statistiken sind gemäß Anlage 3 zu erstellen.
 (3) Die Bundesanstalt hat die vorläufigen Hauptergebnisse der Quartals- und Halbjahresstatistiken spätestens vier Monate und die endgültigen Haupt- und Detailergebnisse der Jahresstatistiken spätestens sechs Monate nach Ende des jeweiligen Berichtszeitraumes zu veröffentlichen. Die Bundesanstalt hat das Datum der Veröffentlichung spätestens zwei Wochen davor der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und dem Bundesminister für Inneres mitzuteilen.
 (4) Die Ergebnisse sind in dem in den Anlagen 1 bis 3 festgelegten Umfang unentgeltlich und frei zugänglich auf der Website der Bundesanstalt zu veröffentlichen.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261522)
 NOTE: in force only until 2029-09-30
 
 ## § 5 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
 **Kostenersatz**
 § 5. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie leistet der Bundesanstalt für die Erstellung der Statistiken über Straßenverkehrsunfälle mit Personenschaden nach dieser Verordnung einen jährlichen Kostenersatz gemäß § 32 des Bundesstatistikgesetzes 2000 für das Berichtsjahr 2024 in der Höhe von 451.334,60 Euro. Dieser Betrag ist für die folgenden Berichtsjahre jährlich auf der Basis des von der Bundesanstalt Statistik Österreich ermittelten Verbraucherpreisindex 2020 bzw. des allenfalls an dessen Stelle tretenden Index zu valorisieren und auf volle Euro zu runden. Die jährliche Wertanpassung erfolgt jeweils im Monat Februar eines Jahres, wobei die Veränderungsrate des Vorjahres für die Valorisierung herangezogen wird. Die Auszahlung des Kostenersatzes erfolgt im jeweils laufenden Berichtsjahr in vierteljährlichen Raten. Im Jahr 2028 sind die Kosten für die Bundesanstalt für die Erstellung der Statistiken über Straßenverkehrsunfälle mit Personenschaden nach dieser Verordnung einer Evaluierung zu unterziehen, welche im Umfang der Evaluierung aus dem Jahr 2023 gleicht, und durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres und dem Bundeskanzler für die Berichtsjahre ab 2029 neu festzulegen.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261523)
 NOTE: in force only until 2029-09-30
 
 ## § 6 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
 **Außerkrafttreten**
 § 6. Diese Verordnung tritt mit 30. September 2029 außer Kraft.
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261524)
 NOTE: in force only until 2029-09-30
 
 ## Anl. 1 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -68,7 +68,7 @@ Die quartalsweisen Statistiken (1. Quartal und die kumulierten Quartale 1-3) umf
 - ● Unfälle mit Kindern,
 - ● Verletzte und Getötete nach Verkehrsarten,
 - ● Unfälle mit schweren Lkw
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261525)
 NOTE: in force only until 2029-09-30
 
 ## Anl. 2 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -82,7 +82,7 @@ Die jährlichen und halbjährlichen Statistiken umfassen Periodenvergleiche mit 
 - ● Verletzte und Getötete nach Verkehrsarten, Beteiligungsarten, Altersklassen und Geschlecht, Sicherheitseinrichtungen,
 - ● Verkehrsarten mit besonderer Berücksichtigung der schweren Lkw, nach Antriebsarten
 - ● (Tödliche) Unfälle nach Hauptunfallursachen
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261526)
 NOTE: in force only until 2029-09-30
 
 ## Anl. 3 Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
@@ -96,7 +96,7 @@ Die Detailergebnisse der Jahresstatistiken umfassen vertiefende Analysen im Sinn
 - ● Verkehrsarten mit besonderer Berücksichtigung der leichten Lkw und Busse, nationale und internationale Kfz-(Unterscheidungs) Kennzeichen, Transport gefährlicher Güter
 - ● Unfallumstände mit besonderer Berücksichtigung der GeisterfahrerInnen
 - ● Lenkerinnen und Lenker (Mitfahrerinnen und Mitfahrer, Fußgängerinnen und Fußgänger): Ausstellungsjahr der Lenkberechtigung, Fahren ohne Lenkberechtigung, Fahrerflucht, Nationalität
-Version since 2024-04-24
+Version since 2024-04-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261527)
 NOTE: in force only until 2029-09-30
 
 ---

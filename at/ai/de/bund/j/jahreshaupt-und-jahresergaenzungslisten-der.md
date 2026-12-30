@@ -5,11 +5,11 @@ Ordinance, first published BGBl. Nr. 342/1990. [in force today (official)](https
 ## § 1 Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen
 § 1. (1) Die Verzeichnisse (§§ 5 Abs. 3, 6, 10 bis 12 GSchG) der in der Anlage genannten Gemeinden (Gemeindebezirke) bilden jeweils die Jahresergänzungsliste des örtlich zuständigen in Strafsachen tätigen Gerichtshofes erster Instanz, die Verzeichnisse aller übrigen Gemeinden bilden jeweils die Jahreshauptliste.
 (2) In die Vorschläge (§ 18 Abs. 2 und 3 GSchG) aufgenommene Personen mit Wohnanschriften in den in der Anlage genannten Gemeinden (Gemeindebezirken) bilden jeweils die Jahresergänzungsliste für Jugendstrafsachen, alle übrigen in die Vorschläge aufgenommenen Personen bilden jeweils die Jahreshauptliste.
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12035396)
 
 ## § 2 Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen
 § 2. Diese Verordnung tritt mit 1. Juli 1990 in Kraft.
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12035398)
 
 ## Anl. 1 Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen
 **Anlage zu § 1 der Verordnung über die Bildung der Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen**
@@ -44,7 +44,7 @@ Version since 1990-07-01
 | Landesgericht für Strafsachen Wien | Alsergrund, Döbling, Hernals, Innere Stadt, Josefstadt, Neubau, Ottakring, Währing |
 | Jugendgerichtshof Wien | Favoriten, Innere Stadt, Landstraße, Leopoldstadt, Simmering |
 | Kreisgericht Wiener Neustadt | Bad Fischau-Brunn, Eggendorf, Felixdorf, Katzelsdorf, Lanzenkirchen, Lichtenwörth, Theresienfeld, Weikersdorf am Steinfelde, Wiener Neustadt, Wöllersdorf-Steinabrückl, Zillingdorf |
-Version since 1990-07-01
+Version since 1990-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12035400)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

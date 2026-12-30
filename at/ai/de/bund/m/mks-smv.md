@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 55/2025. [in force today (official)](htt
 ## § 1 MKS-SMV
 **Lebende Tiere**
 § 1. Die Verbringung von Tieren nach Österreich, die gemäß der Durchführungsverordnung (EU) 2018/1882 für die Maul- und Klauenseuche gelistet sind, wenn diese vor der Verbringung seit dem 1. März 2025 in den in einer Verordnung in den Amtlichen Verbraucher- und Veterinärnachrichten mit dem Titel „Kundmachung von Gebieten im Sinne des § 1 der MKS-SMV“ genannten Gebieten gehalten wurden, ist verboten.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269343)
 
 ## § 2 MKS-SMV
 **Erzeugnisse**
@@ -23,13 +23,13 @@ nach Österreich ist verboten, soweit diese Produkte seit dem 1. März 2025 in d
 (3) Folgende Erzeugnisse sind von den in Abs. 1 vorgesehenen Verboten ausgenommen:
 - 1. Erzeugnisse tierischen Ursprungs, die in Bezug auf die betreffende Seuche im Einklang mit Anhang VII der delegierten Verordnung (EU) 2020/687 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. Nr. L 174 vom 03.06.2020 S. 64, zuletzt geändert durch die delegierte Verordnung (EU) 2023/751, ABl. Nr. L 100 vom 13.04.2023 S. 7, zuletzt berichtigt durch die Berichtigung ABl. Nr. L 96 vom 05.04.2023 S. 90, als sichere Ware gelten,
 - 2. Erzeugnisse tierischen Ursprungs, die der entsprechenden Behandlung im Einklang mit Anhang VII der delegierten Verordnung (EU) 2020/687 unterzogen wurden.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269344)
 
 ## § 2a MKS-SMV
 **Kontrolle**
 § 2a. (1) Die Kontrolle des § 2 hat im Rahmen der außerordentlichen veterinärpolizeilichen Überwachung gemäß den Bestimmungen der Veterinärbehördlichen Grenzüberwachungsverordnung, BGBl. II Nr. 53/2025, in der jeweils geltenden Fassung, zu erfolgen.
 (2) Transportunternehmerinnen und Transportunternehmer haben den Organen der Behörde auf deren Verlangen glaubhaft zu machen, dass die von ihnen transportierten Tiere und Erzeugnisse nicht den Verbringungsverboten in den §§ 1 und 2 unterliegen.
-Version since 2025-04-14 (BGBl. II Nr. 66/2025)
+Version since 2025-04-14 (BGBl. II Nr. 66/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269195)
 
 ## § 3 MKS-SMV
 **Inkrafttreten**
@@ -37,7 +37,7 @@ Version since 2025-04-14 (BGBl. II Nr. 66/2025)
 (2) § 1, § 2 Z 3, 4, 7 und 8, § 2a sowie § 2b in der Fassung der Verordnung BGBl. II Nr. 58/2025 treten mit dem Zeitpunkt der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 2, 2a, § 2b Abs. 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 66/2025 treten mit 14. April 2025 in Kraft.
 (4) § 1, § 2 Abs. 1 und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 89/2025 treten mit dem 21. Mai 2025 in Kraft. Gleichzeitig treten § 2b samt Überschrift und die Anlage außer Kraft.
-Version since 2025-05-21 (BGBl. II Nr. 89/2025)
+Version since 2025-05-21 (BGBl. II Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,7 +20,7 @@ Ordinance, first published BGBl. II Nr. 460/2012. [in force today (official)](ht
 - 13. ist sich insbesondere im Umgang mit Patienten/-innen und Begleitpersonen der Bedeutung einer respektvollen Haltung, der Freundlichkeit, des Einfühlungsvermögens, der Notwendigkeit der Wahrung der Intimsphäre, der Verschwiegenheit, der berufsethischen Grundsätze sowie der Sensibilität für verschiedene Kulturen bewusst und verfügt über Basisfertigkeiten der Kommunikation zur Anbahnung der Compliance der Patienten/-innen;
 - 14. kann sich auf der Grundlage seiner/ihrer fachlichen und sozialkommunikativen Kompetenzen und Selbstkompetenzen in interdisziplinäre Behandlungsteams einbringen;
 - 15. beherrscht die rechtlichen Grundlagen der Trainingstherapie und der im Bereich der Trainingstherapie tätigen Gesundheitsberufe.
-Version since 2012-12-19
+Version since 2012-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145303)
 
 ## § 2 TT-AV
 **Ausbildung**
@@ -39,7 +39,7 @@ Version since 2012-12-19
 - 9. Die Anleitung im Rahmen der praktischen Ausbildung an den Praktikumsstellen erfolgt im Einvernehmen und unter kontinuierlicher Rückkoppelung mit den jeweiligen Lehrenden der theoretischen Ausbildung. Sie bedarf einer pädagogisch-didaktischen Vorbereitung, Durchführung, Nachbereitung, Reflexion und Evaluation.
 - 10. Die Anleitung für die praktische Ausbildung an den Praktikumsstellen erfolgt durch fachkompetente Personen. Die Praktikumsanleiter/innen müssen über eine facheinschlägige Berufserfahrung in einem für das jeweilige Praktikum relevanten Berufsfeld verfügen sowie pädagogisch-didaktisch für die Vermittlung der im jeweiligen Praktikum zu erwerbenden Kompetenzen geeignet sein.
 (5) Über eine positiv absolvierte ergänzende Ausbildung in der Trainingstherapie ist eine Bestätigung auszustellen. Die Bestätigung hat einen Hinweis auf diese Verordnung zu enthalten.
-Version since 2012-12-19
+Version since 2012-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145304)
 
 ## Anl. 1 TT-AV
 **Anlage**
@@ -61,7 +61,7 @@ Version since 2012-12-19
     - - Neurologie/Psychiatrie/Psychosomatik.
 - 2. Die praktische Ausbildung umfasst mindestens 13 ECTS (Richtwert: 325 Stunden).
 - 3. Der überwiegende Anteil der praktischen Ausbildung hat in Krankenanstalten stattzufinden.
-Version since 2012-12-19
+Version since 2012-12-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145305)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

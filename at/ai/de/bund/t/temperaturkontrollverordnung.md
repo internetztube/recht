@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 581/1996. [in force today (official)](https
 - 2. das Analyseverfahren (Anlage 2),
 nach den in den Anlagen beschriebenen Methoden durchzuführen.
 (2) Die in Abs. 1 beschriebenen Kontrollverfahren sind anzuwenden, wenn die Kontrolle berechtigte Zweifel an der Einhaltung der in der Verordnung über tiefgefrorene Lebensmittel, BGBl. Nr. 201/1994, in der jeweils geltenden Fassung, aufgestellten Temperaturgrenzwerten aufkommen lässt.
-Version since 2006-08-18 (BGBl. II Nr. 305/2006)
+Version since 2006-08-18 (BGBl. II Nr. 305/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081427)
 
 ## Anl. 1 Temperaturkontrollverordnung
 **Anlage 1**
@@ -28,7 +28,7 @@ Auswahl von vier Proben an folgenden kritischen Stellen:
     - – obere und untere Ecken der Vorderseite der Sendung (so nahe wie möglich an der Luftrückführung des Kälteaggregats).
 - 1.3. Tiefkühltruhen des Einzelhandels
 Aus drei Stellen, die für die wärmsten Punkte der verwendeten Tiefkühltruhe repräsentativ sind, ist eine Probe für die Prüfung zu entnehmen.
-Version since 1997-05-01
+Version since 1997-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140023)
 
 ## Anl. 2 Temperaturkontrollverordnung
 **Anlage 2**
@@ -67,7 +67,7 @@ Die Messung wird wie folgt durchgeführt:
   - b) Sofern die Vorgehensweise nach Buchstabe a) nicht möglich ist, wird der Meßfühler mindestens so tief eingeführt, daß der Abstand von der Oberfläche seinen drei- bis vierfachen Durchmesser beträgt.
   - c) Einige Lebensmittel können aufgrund ihrer Größe oder Zusammensetzung (z. B. grüne Erbsen) zur Bestimmung ihrer Innentemperatur nicht angebohrt werden. In diesen Fällen ist die Innentemperatur des Erzeugnisses durch Einführen eines vorgekühlten stichelartigen Meßfühlers in die Mitte des Paketes in Kontakt mit dem Lebensmittel zu bestimmen.
   - d) Die angegebene Temperatur ist abzulesen, wenn sie einen konstanten Wert erreicht hat.
-Version since 1997-05-01
+Version since 1997-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140024)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

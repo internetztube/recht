@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 24/2013. [in force today (official)](htt
 (2) Der Begriff Vollbeschäftigtenäquivalente (VBÄ) ist als Messgröße des tatsächlichen Personaleinsatzes anzusehen, für den zu einem bestimmten Stichtag Leistungsentgelte aus dem Personalaufwand bezahlt werden.
 (3) Die bindenden Zielwerte nach § 44 Abs. 3 BHG 2013 legen den maximalen Personalstand in Vollbeschäftigtenäquivalenten (VBÄ) je haushaltsleitendem Organ gemäß § 6 BHG 2013 in einem Finanzjahr fest. Die haushaltsleitenden Organe gemäß § 6 BHG 2013 haben dafür zu sorgen, dass diese bindenden Zielwerte gemäß § 44 Abs. 3 BHG 2013 mit Ende des Finanzjahres, jeweils zum 31. Dezember, erfüllt oder unterschritten sind.
 (4) Die im Personalplan ausgewiesenen Planstellenobergrenzen je Untergliederung setzen die Maximalzahl an besetzbaren Planstellen für jeden Tag des Jahres fest. Eine Planstelle ermächtigt zur Beschäftigung von Personal im Ausmaß von bis zu einem Vollbeschäftigtenäquivalent.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146256)
 
 ## § 2 PersKapCoVo 2013
 **Ziele und Aufgaben**
@@ -21,7 +21,7 @@ Version since 2013-01-10
 (2) Um die Einhaltung der Obergrenzen gemäß Abs. 1 gewährleisten zu können, ist ein ressortinternes Personalkapazitätscontrolling von den haushaltsleitenden Organen gemäß § 6 BHG 2013 durchzuführen.
 (3) Das Personalkapazitätscontrolling hat die Steuerung des Personaleinsatzes zu unterstützen und soll möglichst frühzeitig die personellen Auswirkungen von Planungs-, Entscheidungs- und Vollzugsprozessen sowie wesentliche Änderungen im Hinblick auf die Entwicklung der Planstellen, der bindenden Zielwerte nach § 44 Abs. 3 BHG 2013 und der mittelverwendungswirksamen Personalkapazitäten erkennbar machen sowie Vorschläge für die erforderlichen Steuerungsmaßnahmen ausarbeiten.
 (4) Im Rahmen des Personalkapazitätscontrollings sind regelmäßig Meldungen nach § 4 Abs. 4 und 5, § 5 und § 6 von den haushaltsleitenden Organen gemäß § 6 BHG 2013 an den Bundeskanzler oder die Bundeskanzlerin zu übermitteln. Die Bundeskanzlerin oder der Bundeskanzler hat die Ergebnisse des Personalkapazitätscontrollings der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen zur Kenntnis zu bringen.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146257)
 
 ## § 3 PersKapCoVo 2013
 **Organisation und Durchführung**
@@ -31,7 +31,7 @@ Version since 2013-01-10
 (4) Allfällige im Vergleich zu den §§ 4, 5 und 6 weitere oder tiefer gegliederte Inhalte des Personalkapazitätscontrollings sind von den haushaltsleitenden Organen gemäß § 6 BHG 2013 zu koordinieren und der Bundeskanzlerin oder dem Bundeskanzler auf Anforderung zur Verfügung zu stellen.
 (5) Die Zusammenführung und Interpretation der Daten des Personalkapazitätscontrollings auf Bundesebene obliegt der Bundeskanzlerin oder dem Bundeskanzler.
 (6) Sofern zum Zeitpunkt der Erstellung der Berichte gemäß § 4 Abs. 2 und 3 für das Finanzjahr vom Nationalrat kein Bundesfinanzgesetz beschlossen und auch keine vorläufige Vorsorge durch das Bundesgesetz gemäß Art. 51a Abs. 4 B-VG getroffen wurde, so ist der zuletzt beschlossene Personalplan den Controllingberichten zu Grunde zu legen.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146258)
 
 ## § 4 PersKapCoVo 2013
 **Controlling der mittelverwendungswirksamen Personalkapazitäten (Vollbeschäftigtenäquivalente), der bindenden Zielwerte nach § 44 Abs. 3 BHG 2013 und des Personalplanes**
@@ -55,7 +55,7 @@ In den Quartalberichten sind jedenfalls darüber hinausgehend die Anzahl der Pen
 (6) Das Controlling der mittelverwendungswirksamen Vollbeschäftigtenäquivalente insbesondere im Zusammenhang mit den bindenden Zielwerten nach § 44 Abs. 3 BHG 2013 und den im Personalplan ausgewiesenen Planstellenobergrenzen umfasst folgende Berichtspflichten:
 - 1. Soll-Ist-Vergleiche und
 - 2. Abweichungsanalysen.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146259)
 
 ## § 5 PersKapCoVo 2013
 **Controlling der Geschlechterverteilung im Bundesdienst als Beitrag zur Erreichung des Ziels der tatsächlichen Gleichstellung von Männern und Frauen**
@@ -63,7 +63,7 @@ Version since 2013-01-10
 (2) Die haushaltsleitenden Organe gemäß § 6 BHG 2013 haben der Bundeskanzlerin oder dem Bundeskanzler alle zwei Jahre die Ziele des Frauenanteils in den höchsten besoldungsrechtlichen Einstufungen gemäß Tabelle F des Personalplanes (Anlage IV des Bundesfinanzgesetzes) im Zuge der Erstellung des Personalplanes zu übermitteln.
 (3) Der Bericht in Bezug auf die Zielsetzung und Zieleinhaltung der Kenngrößen hinsichtlich des Frauenanteils in den höchsten besoldungsrechtlichen Einstufungen je haushaltsleitendem Organ ist von der Bundeskanzlerin oder vom Bundeskanzler bis spätestens zum Ende des 2. Quartals des Folgejahres der Bundesregierung zur Kenntnis zu bringen.
 (4) Bei Nichterreichung der Ziele hat das betreffende haushaltsleitende Organ gemäß § 6 BHG 2013 der Bundeskanzlerin oder dem Bundeskanzler spätestens bis Ende des 1. Quartals des Folgejahres nach Zielüberschreitung eine Begründung in elektronischer Form zu übermitteln, aus welchen Gründen eine Zielerreichung nicht möglich war.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146260)
 
 ## § 6 PersKapCoVo 2013
 **Berichtswesen über den Personal- und Pensionsaufwand**
@@ -71,12 +71,12 @@ Version since 2013-01-10
 (2) Im Jahresbericht gemäß § 4 Abs. 2 ist der Personalaufwand in Millionen Euro mit mindestens drei Dezimalstellen anzuführen und davon jedenfalls gesondert darzustellen: Aufwand für Geldbezüge, Auslandszulagen, sonstige Aufwandsentschädigungen, Vergütungen für Nebentätigkeit, sonstige Mehrdienstleistungen, Überstundenvergütungen, Jubiläumszuwendungen, Belohnungen, Geldaushilfen und Leistungsprämien, Erschwerniszulagen, Gefahrenzulagen, Dienstgeberbeiträge sowie Sozialleistungen und Dotierungen von Rückstellungen gemäß Kontenplanverordnung 2013, BGBl. II Nr. 74/2012. Des Weiteren ist der Personalaufwand nach Untergliederung zu gliedern und der Personalaufwand für Bundesbedienstete, die für aus dem Bundeshaushalt ausgegliederte Rechtsträger und deren Nachfolgeunternehmen Leistungen erbringen, gesondert auszuweisen.
 (3) Der Personalaufwand für die Monats- und Quartalsberichte gemäß § 4 Abs. 3 ist jedenfalls zu untergliedern in Bezüge, sonstige Mehrdienstleistungen, sowie Überstundenvergütungen und ist in Millionen Euro mit mindestens drei Dezimalstellen anzuführen. Für die Quartalsberichte ist außerdem eine Prognose über den Personalaufwand und den Pensionsaufwand zu übermitteln. Des Weiteren ist der Personalaufwand nach Untergliederung zu gliedern und der Personalaufwand für Bundesbedienstete, die für aus dem Bundeshaushalt ausgegliederte Rechtsträger und deren Nachfolgeunternehmen Leistungen erbringen, gesondert auszuweisen.
 (4) Der Personal- und Pensionsaufwand für den Jahresbericht ist bis spätestens zum 10. Februar des nachfolgenden Finanzjahres und der Personal- und Pensionsaufwand für die Monats- und Quartalsberichte sind bis spätestens zum 20. des folgenden Monats an die Bundeskanzlerin oder den Bundeskanzler auf elektronischem Weg weiterzuleiten.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146261)
 
 ## § 7 PersKapCoVo 2013
 **Übergangsbestimmungen**
 § 7. Die Zielwerte gemäß § 5 Abs. 2 sind von den haushaltsleitenden Organen gemäß § 6 BHG 2013 der Bundeskanzlerin oder dem Bundeskanzler im Zuge der Personalplanerstellung 2014 für das Jahr 2017 zu melden.
-Version since 2013-01-10
+Version since 2013-01-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146262)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

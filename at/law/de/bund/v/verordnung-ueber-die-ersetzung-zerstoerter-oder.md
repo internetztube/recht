@@ -4,6 +4,8 @@ short: "Verordnung über die Ersetzung zerstörter oder abhanden gekommener geri
 type: "bundesgesetze"
 first_published: "dRGBl. I S 395/1942"
 source_id: "10001877"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001877"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

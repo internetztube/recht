@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 172/2012. [in force today (official)](ht
 **Allgemeines**
 **Regelungsgegenstand**
 § 1. Diese Verordnung bestimmt Standards für Netzbetreiber bezüglich der Sicherheit, Zuverlässigkeit und Qualität der gegenüber dem Netzbenutzer erbrachten Dienstleistungen und Kennzahlen zur Überwachung der Einhaltung dieser Standards.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139870)
 
 ## § 2 Gasnetzdienstleistungsqualitätsverordnung
 **Begriffsbestimmungen**
@@ -23,14 +23,14 @@ Version since 2013-01-01
 (3) Soweit in dieser Verordnung auf die Begriffe „Erdgas“ oder „Gas“ Bezug genommen wird, sind darunter auch auf Erdgasqualität aufbereitete biogene Gase zu verstehen.
 (4) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 (5) Soweit in dieser Verordnung auf Bestimmungen anderer Verordnungen der E-Control verwiesen wird, sind die Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156104)
 
 ## § 3 Gasnetzdienstleistungsqualitätsverordnung
 **2. Abschnitt**
 **Standards**
 **Erfüllung der Standards**
 § 3. Die in §§ 4 bis 7 sowie §§ 9 bis 11 festgelegten Standards gelten als erfüllt, wenn sie vom Netzbetreiber in 95% oder mehr der entsprechenden Fälle je Standard eingehalten werden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139872)
 
 ## § 4 Gasnetzdienstleistungsqualitätsverordnung
 **Netzzutritt**
@@ -38,7 +38,7 @@ Version since 2013-01-01
 (2) Der Verteilernetzbetreiber ist verpflichtet, auf vollständige Anträge auf Netzzutritt innerhalb angemessener, vierzehn Tage nicht überschreitender, Frist ab Einlangen mit einem konkreten Vorschlag betreffend die weitere Vorgangsweise – insbesondere unter Angabe einer Ansprechperson und der voraussichtlichen Dauer der Herstellung oder Änderung des Netzanschlusses – zu reagieren. Bei Vorliegen der den Mindestangaben gemäß Anlage 1 der Gas-Marktmodell-Verordnung 2012, BGBl. II Nr. 171/2012 entsprechenden Informationen ist der Antrag als vollständig zu betrachten.
 (3) Sollten die Angaben des Antragstellers für die Beantwortung durch den Verteilernetzbetreiber nicht ausreichen, hat dieser die benötigten weiteren Angaben umgehend vom Netzbenutzer anzufordern.
 (4) Der Verteilernetzbetreiber hat mit dem Netzbenutzer eine angemessene und verbindliche Frist für die Durchführung des Netzzutritts zu vereinbaren. Wird der Netzzutritt in Abwesenheit des Netzbenutzers hergestellt, ist dieser über die Durchführung umgehend schriftlich zu informieren. Ist für die Durchführung des Netzzutritts die Anwesenheit des Netzbenutzers erforderlich, gilt § 10 sinngemäß.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156105)
 
 ## § 5 Gasnetzdienstleistungsqualitätsverordnung
 **Netzzugang**
@@ -51,7 +51,7 @@ Version since 2014-01-01 (BGBl. II Nr. 271/2013)
 - 3. zwanzig Arbeitstage für Lastprofilzähler und Mengenumwerter.
 Ersetzt ein intelligentes Messgerät eines der in den Z 1 bis 3 genannten Messgeräte, so kommen diese Fristen zur Anwendung.
 (5) Ist eine Messeinrichtung bei Netzbenutzern mit Standardlastprofil vorhanden, hat der Verteilernetzbetreiber die Anlage innerhalb von zwei Arbeitstagen in Betrieb zu nehmen. Beruft sich ein Netzbenutzer auf die Grundversorgung gemäß § 124 GWG 2011, verkürzt sich diese Frist auf einen Arbeitstag.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156106)
 
 ## § 6 Gasnetzdienstleistungsqualitätsverordnung
 **Netzrechnungslegung**
@@ -59,27 +59,27 @@ Version since 2014-01-01 (BGBl. II Nr. 271/2013)
 (2) Netzrechnungen werden vom Verteilernetzbetreiber in seinem Abrechnungssystems binnen zwei Arbeitstagen ab Einlangen des Ansuchens um Rechnungskorrektur korrigiert und in korrigierter Form dem Netzbenutzer umgehend übermittelt, sofern dem Verteilernetzbetreiber alle für die Durchführung der Rechnungskorrektur erforderlichen Informationen vorliegen.
 (3) Sollten die Angaben für die Bearbeitung des Ansuchens um Rechnungskorrektur durch den Verteilernetzbetreiber nicht ausreichen, hat dieser die benötigten weiteren Angaben umgehend vom Netzbenutzer anzufordern.
 (4) Nach Vollziehung des Versorgerwechsels oder Beendigung des Vertragsverhältnisses und nach Vorliegen der vom Netzbenutzer für die Rechnungserstellung zu liefernden Daten ist vom Verteilernetzbetreiber innerhalb von sechs Wochen eine Zwischen- bzw. Endabrechnung durchzuführen und dem Netzbenutzer umgehend zu übermitteln. Der Verteilernetzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Versorger zu übermitteln, sofern der bisherige Versorger auch die Rechnung für Netznutzung legt.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156107)
 
 ## § 7 Gasnetzdienstleistungsqualitätsverordnung
 **Abschaltung und Wiederherstellung des Netzzugangs**
 § 7. (1) Der Verteilernetzbetreiber ist verpflichtet, dem Netzbenutzer die Wiederherstellung des Netzzugangs nach Abschaltung in Folge von Zahlungsverzug spätestens am nächsten Arbeitstag nach durch den Netzbenutzer nachgewiesener Einzahlung der offenen Forderung oder einer allfälligen Sicherheitsleistung oder Vorauszahlung unter Beachtung der Bestimmungen der §§ 124 und 127 Abs. 3 und 5 GWG 2011 sowie unter der Voraussetzung eines aufrechten Erdgasliefervertrags anzubieten und durchzuführen.
 (2) Dem Netzbenutzer ist vom Verteilernetzbetreiber die Möglichkeit zur Barzahlung offener Forderungen sowie einer allfälligen Sicherheitsleistung oder Vorauszahlung zumindest innerhalb der allgemeinen Geschäftszeiten einzuräumen. Für die Inanspruchnahme der Barzahlungsmöglichkeit dürfen dem Netzbenutzer keine Kosten verrechnet werden.
 (3) Abschaltungen in Folge von Zahlungsverzug dürfen nicht am letzten Arbeitstag vor Wochenenden oder gesetzlichen Feiertagen vorgenommen werden.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156108)
 
 ## § 8 Gasnetzdienstleistungsqualitätsverordnung
 **Störfälle und Versorgungsunterbrechungen**
 § 8. (1) Bei geplanten Versorgungsunterbrechungen und Einschränkungen der Einspeisemöglichkeit sind die betroffenen Netzbenutzer sowie deren Versorger mindestens fünf Tage vor Beginn in geeigneter Weise zu verständigen und über die voraussichtliche Dauer der Versorgungsunterbrechung oder der Einschränkung der Einspeisemöglichkeit zu informieren. Ist das Einvernehmen mit dem Netzbenutzer im Einzelfall hergestellt, kann die Benachrichtigung auch kurzfristiger erfolgen.
 (2) Bei Auftreten eines Störfalles, welcher zu einer Beeinträchtigung der Versorgung beziehungsweise der Einspeisemöglichkeit führt, ist vom Netzbetreiber unverzüglich mit der Behandlung zu beginnen, sind die unbedingt erforderlichen Arbeiten ehestmöglich zu beenden und die betroffenen Netzbenutzer über die voraussichtliche oder tatsächliche Dauer des Störfalles in geeigneter Weise zu informieren.
 (3) Für die Behebung von im Netz des Netzbetreibers auftretenden Störfällen und für Maßnahmen zur Beseitigung von Gefahren in gastechnischen Anlagen im Rahmen seiner gesetzlichen Verpflichtungen hat der Netzbetreiber einen 24-Stunden Notdienst sicherzustellen, der im Störfall Maßnahmen zur Gefahrenabwehr bzw. zur Wiederaufnahme der Versorgung einleitet.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139877)
 
 ## § 8a Gasnetzdienstleistungsqualitätsverordnung
 **Datenübermittlung, -bereitstellung und -sicherheit**
 § 8a. (1) Der Verteilernetzbetreiber hat sämtliche in den Marktregeln vorgesehenen Datenübermittlungen und –bereitstellungen in der jeweils vorgesehenen Art und Weise durchzuführen.
 (2) Der Verteilernetzbetreiber hat sämtliche Prozesse, insbesondere in Bezug auf die von ihm eingesetzte Informationstechnik, gegen unberechtigten Zugriff und Manipulation gemäß dem Stand der Technik abzusichern. Dies gilt insbesondere für alle Prozesse im Zusammenhang mit dem Einsatz intelligenter Messgeräte.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156114)
 
 ## § 9 Gasnetzdienstleistungsqualitätsverordnung
 **Ermittlung des Zählerstandes**
@@ -87,12 +87,12 @@ Version since 2014-01-01 (BGBl. II Nr. 271/2013)
 (1a) Die Ablesung der Messeinrichtungen ist vom Verteilernetzbetreiber rechtzeitig, mindestens jedoch vierzehn Tage im Voraus, schriftlich anzukündigen, wenn die Anwesenheit des Netzbenutzers an Ort und Stelle erforderlich ist.
 (2) Erfolgt die Ablesung unangekündigt und in Abwesenheit des Netzbenutzers, ist dieser über die durchgeführte Ablesung umgehend in geeigneter Weise zu informieren. Der Verteilernetzbetreiber hat den abgelesenen Zählerstand innerhalb von fünf Arbeitstagen unter den Daten gemäß § 11 Abs. 6 Z 9 einzutragen.
 (3) Dem Netzbenutzer ist vom Verteilernetzbetreiber bei Selbstablesung jederzeit die Möglichkeit einzuräumen, den Zählerstand auch in elektronischer Form zu übermitteln.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156109)
 
 ## § 10 Gasnetzdienstleistungsqualitätsverordnung
 **Termineinhaltung**
 § 10. Verteilernetzbetreiber haben mit dem Netzbenutzer für Termine, insbesondere für die Durchführung von Reparaturen und Wartungen sowie Ablesungen, bei denen die Anwesenheit des Netzbenutzers an Ort und Stelle erforderlich ist, Zeitfenster von zwei Stunden zu vereinbaren, wobei auf Terminwünsche des Netzbenutzers einzugehen ist.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139879)
 
 ## § 11 Gasnetzdienstleistungsqualitätsverordnung
 **Kundeninformation und Beschwerdemanagement**
@@ -119,12 +119,12 @@ Version since 2013-01-01
 (8) Der Verteilernetzbetreiber hat den Netzbenutzer in geeigneter Weise, zumindest auf dem der Rechnung gemäß § 127 Abs. 1 GWG 2011 beizulegenden Informationsblatt, über die Möglichkeit der Selbstablesung bei Änderungen des Energiepreises bzw. der Systemnutzungsentgelte sowie beim Versorgerwechsel zu informieren.
 (9) Der Verteilernetzbetreiber ist verpflichtet, dem Netzbenutzer einmal jährlich in geeigneter Weise Informationen über die Standards gemäß § 4 bis § 13 zu übermitteln.
 (10) Der Verteilernetzbetreiber hat den Netzbenutzer schriftlich und zeitnah über den Einbau eines intelligenten Messgeräts gemäß § 128 Abs. 1 GWG 2011 und die damit verbundenen Rahmenbedingungen, insbesondere im Hinblick auf Datenschutz sowie Bereitstellung und Übermittlung der Informationen gemäß § 129 GWG 2011 zu informieren.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156110)
 
 ## § 13 Gasnetzdienstleistungsqualitätsverordnung
 **Sicherheit und Zuverlässigkeit des Netzbetriebs**
 § 13. Der Netzbetreiber hat die Regeln der Technik zur Sicherstellung eines sicheren und zuverlässigen Gasnetzbetriebes iSd § 133 iVm § 7 Z 53 GWG 2011 einzuhalten. Die Einhaltung dieser Regeln der Technik ist durch Zertifizierung durch eine nach dem Akkreditierungsgesetz, BGBl. Nr. 468/1992, akkreditierte Prüf-, Überwachungs- oder Zertifizierungsstelle oder durch gleichwertige Nachweisführung gegenüber der Regulierungsbehörde nachzuweisen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139882)
 
 ## § 14 Gasnetzdienstleistungsqualitätsverordnung
 **3. Abschnitt**
@@ -140,7 +140,7 @@ Version since 2013-01-01
 - 7. Für jede Versorgungsunterbrechung und Einschränkung der Einspeisemöglichkeit: Dauer in Minuten, Anzahl der betroffenen Netzbenutzer und Anteil dieser an der Gesamtzahl der Netzbenutzer getrennt nach Netzebenen, geplantem/ungeplantem Ereignis, Ursache;
 - 8. Anzahl und Gesamtdauer der Versorgungsunterbrechungen und Einschränkungen der Einspeisemöglichkeit, getrennt nach geplanten und ungeplanten Ereignissen und Netzebenen.
 (2) Sämtliche Daten, die zur Berechnung der in Abs. 1 aufgelisteten Kennzahlen notwendig sind, hat der Verteilernetzbetreiber für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156111)
 
 ## § 15 Gasnetzdienstleistungsqualitätsverordnung
 **4. Abschnitt**
@@ -148,13 +148,13 @@ Version since 2014-01-01 (BGBl. II Nr. 271/2013)
 **Inkrafttreten**
 § 15. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft, soweit § 16 nichts anderes bestimmt.
 (2) § 2 Abs. 5, § 4 Abs. 4, § 5 Abs, 4, § 5 Abs. 1, 5, § 6 Abs. 1 und 4, § 7 Abs. 1, § 8a, § 9 Abs. 1 bis 3, § 11 Abs. 3, 4, 6, 7, 8 und 10, § 14, § 16 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 271/2013 treten mit 1. Jänner 2014 in Kraft. § 12 in der Fassung der Verordnung BGBl. II Nr. 172/2012 tritt mit Kundmachung dieser Verordnung außer Kraft.
-Version since 2013-09-19 (BGBl. II Nr. 271/2013)
+Version since 2013-09-19 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156112)
 
 ## § 16 Gasnetzdienstleistungsqualitätsverordnung
 **Übergangsbestimmung**
 § 16. (1) Netzbetreiber haben der Verpflichtung zur Veröffentlichung und Übermittlung an die Regulierungsbehörde gemäß § 14 erstmals bis zum 31. März 2014 auf Basis der im Kalenderjahr 2013 erhobenen Kennzahlen gemäß der Vorgaben der Fassung der Verordnung BGBl. II Nr. 172/2012 nachzukommen. Die Kennzahlen für das Kalenderjahr 2014, die bis zum 31. März 2015 veröffentlicht und übermittelt werden müssen, sind gemäß den Vorgaben der Fassung der Verordnung BGBl. II Nr. 271/2013 zu erstellen.
 (2) Die Verpflichtung, Daten der letzten drei Abrechnungsjahre gemäß § 11 Abs. 6 Z 8 und 9 zur Verfügung zu stellen, tritt in vollem Umfang erst per 1. Jänner 2015 in Kraft. Im Jahr 2013 besteht diese Verpflichtung für die Daten aus dem Jahr 2012 und im Jahr 2014 für jene aus den Jahren 2012 und 2013.
-Version since 2014-01-01 (BGBl. II Nr. 271/2013)
+Version since 2014-01-01 (BGBl. II Nr. 271/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40156113)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

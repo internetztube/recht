@@ -9,7 +9,7 @@ Federal act, first published BGBl. II Nr. 256/2003. [in force today (official)](
 - 2. BAWB: Bundesamt für Weinbau;
 - 3. HBLA: Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau;
 - 4. Koster: auf dem Gebiet der Weinkost erfahrene und geschulte Personen aus den Bereichen Weinbau, Weinhandel, einschlägige Forschung und Lehre sowie Konsumenten.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040985)
 
 ## § 2 Kostverordnung
 **Weinkostkommissionen**
@@ -21,7 +21,7 @@ Version since 2004-01-27
   - b) Teilnahme an einer Kosterschulung und erfolgreiche Absolvierung der Kosterprüfung an der HBLA;
   - c) Zulassung und Bestellung durch das Gremium gemäß § 3.
 (3) Die Wahrnehmung der Geschäfte der Weinkostkommission obliegt dem Vorsitzenden. Er hat sich dabei des Personals und der Einrichtungen des BAWB und der HBLA zu bedienen.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265225)
 
 ## § 3 Kostverordnung
 **Gremium**
@@ -35,7 +35,7 @@ Version since 2024-09-17 (BGBl. II Nr. 250/2024)
 - 2. je ein Vertreter der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs.
 (3) Die Mitglieder werden von der entsendungsberechtigten Stelle bestellt. Jedes Mitglied kann sich vertreten lassen. Das Amt eines Mitgliedes ist ein unbesoldetes Ehrenamt. Die Funktion der Mitglieder endet durch schriftliche Rücktrittserklärung eines Mitgliedes oder der entsendungsberechtigten Stelle.
 (4) Dem Vorsitzenden obliegt die Einladung zu Sitzungen, Festlegung der Tagesordnung und Weiterleitung der Protokolle. Die für die Erledigung der laufenden Aufgaben des Gremiums erforderlichen Unterlagen sind – jeweils für ihren Bereich – vom BAWB und von der HBLA zur Verfügung zu stellen.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040987)
 
 ## § 4 Kostverordnung
 **Sitzungen des Gremiums**
@@ -44,7 +44,7 @@ Version since 2004-01-27
 (3) Der Vorsitzende eröffnet, leitet und schließt die Sitzungen; die Sitzungen sind nicht öffentlich.
 (4) Das Gremium ist beschlussfähig, wenn zur Sitzung ordnungsgemäß eingeladen wurde und mindestens vier Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Beschlüsse werden mit einer qualifizierten Mehrheit von zwei Drittel der anwesenden Mitglieder gefasst.
 (5) Über den Verlauf jeder Sitzung ist ein Protokoll zu führen, das den Tag der Sitzung, die Namen der Anwesenden, die Tagesordnung, den wesentlichen Inhalt der Verhandlungen und die gefassten Beschlüsse zu enthalten hat. Bei Erstellung des Protokolls ist darauf Bedacht zu nehmen, dass auch die Auffassung der in der Minderheit gebliebenen Mitglieder zum Ausdruck kommt. Das Protokoll hat auch jene Ausführungen zu enthalten, deren Protokollierung von einem Mitglied ausdrücklich verlangt wurde. Jedem Mitglied ist eine Ausfertigung des Protokolls samt allfälliger Beilagen zeitgerecht vor der nächsten Sitzung zu übersenden. Über die Genehmigung des Protokolls und allfällige Berichtigungen ist bei der nächsten Sitzung Beschluss zu fassen.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040988)
 
 ## § 5 Kostverordnung
 **Kosterschulung, Kosterprüfung und Kosterevaluierung**
@@ -53,14 +53,14 @@ Version since 2004-01-27
 (3) Im Sinne der Qualitätssicherung ist regelmäßig vorzusehen:
 - 1. eine Vorstellung von Schulungsweinen vor Beginn der Verkostung und die Verwendung von Evaluierungsweinen während der Verkostung, wobei diese Weine von der HBLA zur Verfügung zu stellen sind, und
 - 2. eine Bewertung der Koster durch Kosterevaluierung anhand des Kostverhaltens nach einem im Einvernehmen zwischen BAWB und HBLA erstellten und einheitlich anzuwendenden System sowie allenfalls eine Nachschulung des betreffenden Kosters.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040989)
 
 ## § 6 Kostverordnung
 **Gelöbnis und sonstige Pflichten**
 § 6. (1) Die Vorsitzenden der Weinkostkommissionen und deren Stellvertreter haben vor dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, die übrigen Mitglieder vor dem Vorsitzenden der jeweiligen Weinkostkommission zu geloben, dass sie ihre Tätigkeit unparteiisch und nach bestem Wissen und Gewissen ausüben sowie über ihre Tätigkeit jedermann gegenüber Verschwiegenheit wahren werden.
 (2) Unbeschadet des Abs. 1 ist es den Mitgliedern einer Weinkostkommission untersagt, ein Geschäfts- oder Betriebsgeheimnis zu offenbaren oder zu verwerten, das ihnen bei ihrer Tätigkeit anvertraut oder zugänglich geworden ist.
 (3) Die Mitglieder einer Weinkostkommission sind verpflichtet, im Geschäftsverkehr jeden Hinweis auf ihre Tätigkeit als Mitglied einer Weinkostkommission zu unterlassen.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040990)
 
 ## § 7 Kostverordnung
 **Mitteilung an das Gremium**
@@ -70,13 +70,13 @@ Version since 2004-01-27
 - 3. er bei Verkostungen wiederholt unentschuldigt ferngeblieben ist oder
 - 4. er sonstigen Pflichten gemäß dieser Verordnung nicht nachkommt.
 (2) Die Koster sind verpflichtet, den Vorsitzenden von einer Verurteilung gemäß Abs. 1 Z 1 unverzüglich in Kenntnis zusetzen.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040991)
 
 ## § 8 Kostverordnung
 **Einreichung der Proben**
 § 8. (1) Die Einreichung von Proben im Rahmen der Erteilung der staatlichen Prüfnummer ist beim BAWB und dessen Außenstellen und bei der HBLA möglich. Im Einvernehmen zwischen BAWB und HBLA ist ein Probenplan zu erstellen, der nach Maßgabe der Zweckmäßigkeit, Sparsamkeit und Einfachheit eine möglichst schnelle Bearbeitung der Proben unter möglichst guter Auslastung der vorhandenen Kapazitäten und Berücksichtigung der geografischen Eigenschaften der Proben zu gewährleisten hat. In den Kostkommissionen beim BAWB und bei der HBLA können sämtliche Proben unabhängig von ihrer Herkunft verkostet werden.
 (2) Die Proben sind nach ihrer Einreichung derart aufzubewahren, dass Veränderungen möglichst ausgeschlossen werden.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040992)
 
 ## § 9 Kostverordnung
 **Verkostung**
@@ -92,7 +92,7 @@ Version since 2004-01-27
 - 1. auf Grund der gemäß Abs. 8 vorliegenden Einzelergebnisse das Kosturteil für jede Probe zu ermitteln,
 - 2. über jede Sitzung ein Protokoll zu führen, in das Beginn und Ende der Sitzung, die Namen der Anwesenden und die Abstimmungsverhältnisse der Kosturteile einzutragen sowie die Einzelergebnisse der Koster als Beilage anzuschließen sind, und
 - 3. den Kostern die Kosturteile nach Beendigung der Verkostung in geeigneter Form mitzuteilen.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265226)
 
 ## § 10 Kostverordnung
 **Kosturteil**
@@ -104,19 +104,19 @@ Version since 2024-09-17 (BGBl. II Nr. 250/2024)
 - 1. das Erzeugnis entspricht in sensorischer Hinsicht, wenn die gestellte Frage von mindestens sieben der zwölf Koster mit JA beantwortet wurde (positives Kosturteil: 7 JA – 5 NEIN, 8 JA – 4 NEIN, 9 JA – 3 NEIN, 10 JA – 2 NEIN, 11 JA – 1 NEIN, 12 JA);
 - 2. das Erzeugnis entspricht in sensorischer Hinsicht nicht, wenn die gestellte Frage von mindestens sechs der zwölf Koster mit NEIN beantwortet wurde (negatives Kosturteil: 6 NEIN – 6 JA, 7 NEIN – 5 JA, 8 NEIN – 4 JA, 9 NEIN – 3 JA, 10 NEIN – 2 JA, 11 NEIN – 1 JA, 12 NEIN).
 (3) Im Gutachten ist anzugeben, ob das Erzeugnis in sensorischer Hinsicht entspricht oder nicht, und das Abstimmungsverhältnis festzuhalten.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040994)
 
 ## § 11 Kostverordnung
 **Aufwandersatz**
 § 11. (1) Die Tätigkeit in der Weinkostkommission ist ein unbesoldetes Ehrenamt. Für die Teilnahme an den Verkostungen ist vom BAWB oder von der HBLA, je nach Standort der Verkostung, eine Aufwandsentschädigung von 40 € je Mitglied der Weinkostkommission und Verkostung, zu leisten.
 (2) Zur Deckung der Reisekosten gebührt den Kostern eine Reisekostenvergütung im Ausmaß der Gebührenstufe 3 der Reisegebührenvorschrift für Bundesbedienstete.
 (3) Soweit gemäß Abs. 2 eine Reisekostenvergütung zu gewähren ist, hat der Koster hierüber spätestens vier Wochen nach Beendigung der Reise dem Vorsitzenden Rechnung zu legen.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265227)
 
 ## § 12 Kostverordnung
 **In-Kraft-Treten**
 § 12. Diese Verordnung tritt mit Aufhebung der im Gesetzesrang stehenden Verordnung des Bundesministers für Land- und Forstwirtschaft vom 9. November 1972, mit der eine Geschäftsordnung für Weinkostkommissionen erlassen wird, BGBl. Nr. 470/1972, in Kraft.
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040996)
 
 ## Anl. 1 Kostverordnung
 **Anlage**
@@ -124,7 +124,7 @@ Version since 2004-01-27
 **Datum der Verkostung:**
 **Platz Nr.**
 | Lfd.Nr | Bezeichnung der Probe Weinart, Qualitätsstufe, Sorte, Jahrgang, geogr. Angaben, ev. Zusatzbezeichnung | Beurteilung „Ist das Erzeugnis unter dieser Bezeichnung verkehrsfähig?“ JA/NEIN | Begründung der negativen Beurteilung wegen Fehler hinsichtlich Aussehen, Geruch, Geschmack |
-Version since 2004-01-27
+Version since 2004-01-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040997)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

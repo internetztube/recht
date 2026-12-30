@@ -9,7 +9,7 @@ Die Trasse schließt im Osten im Bereich Hadersdorf an die dort unterirdisch gef
 3. Bei der Erlassung der Verordnung wurden die Ergebnisse der Umweltverträglichkeitsprüfung (Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, Ergebnis der öffentlichen Erörterung) gemäß § 17 Abs. 3 UVP-G berücksichtigt.
 Die Umweltverträglichkeitserklärung und das Umweltverträglichkeitsgutachten sowie das Protokoll der öffentlichen Erörterung liegen bei den in Abs. 2 genannten Standortgemeinden zur öffentlichen Einsicht auf.
 Eine Veröffentlichung der wesentlichen Entscheidungsgründe im Sinne des § 17 Abs. 5 UVP-G erfolgt unmittelbar im Anschluß an die Verlautbarung dieser Verordnung in einer Ausgabe der Wiener Zeitung sowie des Niederösterreichischen Amtsblattes und wird in den in Abs. 2 genannten Standortgemeinden zur öffentlichen Einsicht aufgelegt werden.
-Version since 1999-07-22
+Version since 1999-07-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12091250)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

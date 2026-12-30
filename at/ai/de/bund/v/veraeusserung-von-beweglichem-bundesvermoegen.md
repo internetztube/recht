@@ -5,11 +5,11 @@ Federal act, first published BGBl. I Nr. 113/2002. [in force today (official)](h
 ## § 1 Veräußerung von beweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über bewegliches Bundesvermögen ermächtigt:
 Verkauf des Waffensystems M60A3 samt Umlauf- und Ersatzteilen um 31 337 436,00 Euro an die Arabische Republik Ägypten.
-Version since 2002-07-27
+Version since 2002-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40033338)
 
 ## § 2 Veräußerung von beweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2002-07-27
+Version since 2002-07-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40033339)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

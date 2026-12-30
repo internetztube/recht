@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 392/2002. [in force today (official)](ht
 - 2. an die Stelle der Begriffe „Arbeitnehmerin“ oder „Arbeitnehmer“ der Begriff „Bedienstete“ oder „Bediensteter“ und
 - 3. an die Stelle des Begriffes „Arbeitgeber“ oder „Arbeitgeberin“ der Begriff „Dienstgeber“
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
-Version since 2005-10-01 (BGBl. II Nr. 293/2005)
+Version since 2005-10-01 (BGBl. II Nr. 293/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069385)
 
 ## § 2 B-AM-VO
 **Übergangsbestimmungen**
@@ -22,7 +22,7 @@ Version since 2005-10-01 (BGBl. II Nr. 293/2005)
 - 6. die Verordnung, mit der eine ÖNORM über Prüfvorschriften für Krane und Hebezeuge verbindlich erklärt wird, BGBl. Nr. 68/1985,
 - 7. die Verordnung über die Verbindlicherklärung einer ÖNORM für die Verwendung künstlicher Schleifkörper, BGBl. Nr. 506/1981,
 - 8. die Verordnung, mit der ÖNORMEN über Bolzensetzgeräte für verbindlich erklärt werden, BGBl. Nr. 290/1989.
-Version since 2002-11-01
+Version since 2002-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40036723)
 
 ## § 3 B-AM-VO
 **In-Kraft-Treten**
@@ -32,7 +32,7 @@ Version since 2002-11-01
 - 2. Einrichtungen zum Schutz der Bediensteten bei mobilen Arbeitsmitteln gemäß § 53 Abs. 1, 3, 6, 11, 12 und 13 AM-VO.
 (3) Gemäß § 98 Abs. 1 und 6 B-BSG wird festgestellt, dass mit 1. November 2002 § 36 und § 37 Abs. 1 bis 5 B-BSG in Kraft treten.
 (4) § 1 in der Fassung BGBl. II Nr. 293/2005 tritt mit 1. Oktober 2005 in Kraft.
-Version since 2005-09-09 (BGBl. II Nr. 293/2005)
+Version since 2005-09-09 (BGBl. II Nr. 293/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069386)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

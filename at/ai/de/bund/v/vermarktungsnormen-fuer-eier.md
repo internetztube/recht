@@ -10,22 +10,22 @@ Ordinance, first published BGBl. II Nr. 365/2009. [in force today (official)](ht
 (2) Diese Verordnung gilt nicht für Eier, die der Erzeuger im Rahmen des Abhof-Verkaufs oder im Verkauf an der Tür unmittelbar an den Endverbraucher abgibt.
 (3) Weiters gilt diese Verordnung, ausgenommen die Vorschriften zur Kennzeichnung der einzelnen Eier gemäß § 5, nicht für Eier, die der Erzeuger dem Endverbraucher durch Verkauf auf einem örtlichen öffentlichen Markt unmittelbar abgibt.
 (4) Im Falle von Abs. 2 und 3 darf keine Sortierung nach Güte- oder Gewichtsklassen vorgenommen werden.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111688)
 
 ## § 2 Vermarktungsnormen für Eier
 **Rechnungen, Lieferscheine oder sonstige Transportbegleitpapiere**
 § 2. In Rechnungen, Lieferscheinen oder sonstigen Transportbegleitpapieren, ausgenommen in Papieren der genannten Art des Einzelhandels, sind die Güte- und Gewichtsklassen anzugeben, unter denen die Eier jeweils geliefert, verkauft oder sonst in Verkehr gebracht worden sind.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111689)
 
 ## § 3 Vermarktungsnormen für Eier
 **Werbung**
 § 3. In öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, darf für Eier nicht ohne Angabe der Güte- und Gewichtsklassen geworben werden, sofern dabei Preise angegeben werden, die sich unmittelbar auf eine Gewichtseinheit beziehen.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111690)
 
 ## § 4 Vermarktungsnormen für Eier
 **Marktnotierungen**
 § 4. Börsen, Verwaltungen öffentlicher Märkte oder sonstige Stellen, die amtliche oder für gesetzlich vorgesehene Zwecke bestimmte Preisnotierungen oder Preisfeststellungen für Eier vornehmen, sind verpflichtet, ihren Notierungen oder Feststellungen die Güte- und Gewichtsklassen zugrunde zu legen.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111691)
 
 ## § 5 Vermarktungsnormen für Eier
 **Kennzeichnung der Eier**
@@ -39,7 +39,7 @@ Version since 2009-11-17
 - 2. der in Art. 10 der Verordnung (EG) Nr. 589/2008 vorgesehenen Angabe zu kennzeichnen.
 (5) Erfolgt die Kennzeichnung von Eiern der Güteklasse B gemäß Abs. 4 Z 2 mittels eines farbigen Punktes, so hat sich die gewählte Farbe deutlich von der Eioberfläche abzuheben. Die Verwendung schwarzer Farbe ist hierbei aber unzulässig.
 (6) Werden Eier direkt vom Erzeugerbetrieb an Verarbeitungsbetriebe der Nahrungsmittelindustrie geliefert, sind Marktteilnehmer im Sinne des Art. 1 lit. o der Verordnung (EG) Nr. 589/2008 gemäß Art. 11 Abs. 1 genannter Verordnung auf Antrag durch die zuständige Bezirksverwaltungsbehörde (im Folgenden: Behörde) von der Kennzeichnungspflicht gemäß Anhang XIV Teil A Abschnitt III Nummer 1 der Verordnung (EG) Nr. 1234/2007 auszunehmen.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111692)
 
 ## § 6 Vermarktungsnormen für Eier
 **Zulassung der Erzeugerbetriebe**
@@ -52,7 +52,7 @@ Version since 2009-11-17
 (4) Auf eine bestehende Registrierung als Erzeugerbetrieb kann durch Abgabe einer schriftlichen Erklärung verzichtet werden. Der Verzicht wird mit dem Datum wirksam, welches der Registrierungsinhaber bestimmt hat, frühestens jedoch mit jenem Tag, an dem die Verzichtserklärung der Behörde zugekommen ist. Die Behörde hat den Verzicht zu bestätigen.
 (5) Die Registrierung der Erzeugerbetriebe ist über die elektronische Datenbank des Geflügelgesundheitsdienstes Österreich (Österreichische Qualitätsgeflügelvereinigung, QGV) abzuwickeln. Die Datenbank ist im gegenständlichen Bereich seitens der Behörde durch unverzügliche Eingabe gegebenenfalls neu vorliegender Daten ständig aktuell zu halten.
 (6) Zum Zwecke der Rückverfolgbarkeit von Eiern ist den Kontrollorganen sowie den mit der Vollziehung des Veterinär- und Lebensmittelrechts betrauten Organen, soweit dies zur Erfüllung der gesetzlich übertragenen Aufgaben erforderlich ist, der Zugang zur elektronischen Datenbank zu gewährleisten. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (im Folgenden: Bundesminister) hat Zugriff auf die in der Datenbank gespeicherten Daten.
-Version since 2017-03-15 (BGBl. II Nr. 71/2017)
+Version since 2017-03-15 (BGBl. II Nr. 71/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191572)
 
 ## § 7 Vermarktungsnormen für Eier
 **Zulassung der Packstellen**
@@ -69,14 +69,14 @@ Version since 2017-03-15 (BGBl. II Nr. 71/2017)
 - 3. die lebensmittelhygienerechtliche Zulassung gemäß § 5 Abs. 1 der Lebensmittelhygiene-Zulassungsverordnung entzogen wurde.
 (7) Auf eine bestehende Zulassung als Packstelle kann durch Abgabe einer schriftlichen Erklärung verzichtet werden. Der Verzicht wird mit dem Datum wirksam, welches der Zulassungsinhaber bestimmt hat, frühestens jedoch mit jenem Tag, an dem die Verzichtserklärung der Behörde zugekommen ist. Die Behörde hat den Verzicht zu bestätigen.
 (8) Die Registrierung der Packstellen ist im Wege der QGV-Datenbank durchzuführen. Die Datenbank ist im Sinne von § 6 Abs. 5 aktuell zu halten. Bezüglich des Zugangs zu den solcherart erfassten Daten gilt § 6 Abs. 6 sinngemäß.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111694)
 
 ## § 8 Vermarktungsnormen für Eier
 **Berichts- und Meldepflichten**
 § 8. (1) Die Behörde hat den Bundesminister von nach § 5 Abs. 6 genehmigten Anträgen zu unterrichten.
 (2) Die Kontrollstellen teilen dem Bundesminister im Wege des Landeshauptmanns unter Verwendung eines vom Bundesminister aufgelegten Formblattes jährlich in elektronischer Form bis 31.1. des Folgejahres die Anzahl der gemäß der Verordnung (EG) Nr. 589/2008 durchgeführten Kontrollen und deren Ergebnis mit.
 (3) Die Kontrollstellen haben dem Bundesminister jeden festgestellten Verstoß, der nach Art. 32 der Verordnung (EG) Nr. 589/2008 geeignet sein könnte, den innergemeinschaftlichen Handel zu beeinträchtigen, sowie jeden hinreichenden Verdacht darauf unverzüglich auf elektronischem Wege zu melden.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111695)
 
 ## § 9 Vermarktungsnormen für Eier
 **Strafbestimmungen**
@@ -112,7 +112,7 @@ Version since 2009-11-17
 - 15. als Verantwortlicher eines Erzeugerbetriebs, einer Sammelstelle oder Packstelle entgegen Art. 20, 21 oder 22 zu führende Register nicht oder nicht ordnungsgemäß führt oder entgegen Art. 23 diese Aufzeichnungen nicht die vorgeschriebene Mindestfrist aufbewahrt,
 - 16. Eier entgegen der nach Art. 30 Abs. 2 vorgeschriebenen Kennzeichnung einführt sowie
 - 17. Verpackungen mit Eiern, die eingeführt werden, nicht gemäß Art. 30 Abs. 3 kennzeichnet.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111696)
 
 ## § 10 Vermarktungsnormen für Eier
 **Übergangsbestimmungen**
@@ -121,17 +121,17 @@ Version since 2009-11-17
 (3) Erfolgt bis 31. Dezember 2010 keine Bekanntgabe der Betriebsart nach Abs. 1, so ist der Packstelle die Zulassung zu entziehen.
 (4) Bestände an Material für Verpackung und Kennzeichnung mit aufgedruckten alten Packstellen-Kennnummern, die vor Bekanntgabe der neuen Kennnummer vorhanden waren, können bis 31. Dezember 2012 weiter verwendet werden.
 (5) Erzeugerbetriebe, denen bis zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits ein Erzeugercode zugewiesen wurde, können die Erweiterung ihres Erzeugercodes gemäß § 5 Abs. 3 beantragen. Die Behörde hat in diesem Falle gemäß § 6 Abs. 1 zweiter Satz vorzugehen und hierbei gleichzeitig die entsprechenden Eingaben in der QGV-Datenbank gemäß § 6 Abs. 5 durchzuführen.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111697)
 
 ## § 11 Vermarktungsnormen für Eier
 **Verweisungen auf andere Rechtsvorschriften**
 § 11. Soweit in dieser Verordnung auf andere bundesgesetzliche Vorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111698)
 
 ## § 12 Vermarktungsnormen für Eier
 **Inkrafttreten**
 § 12. Mit Inkrafttreten dieser Verordnung tritt die Verordnung über Vermarktungsnormen für Eier, BGBl. II Nr. 356/2007, außer Kraft.
-Version since 2009-11-17
+Version since 2009-11-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111699)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

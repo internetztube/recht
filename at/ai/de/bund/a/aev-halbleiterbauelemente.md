@@ -35,16 +35,16 @@ weitestgehender Verzicht auf den Einsatz von Chlor oder chlorabspaltenden Chemik
 - 7. Einsatz von Pufferbecken zur Abminderung von Abwassermengen- und Schmutzfrachtspitzen;
 - 8. Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren für einzelne Teilströme (zB Oxidation/Reduktion, Fällung/Flockung, Extraktion, Membrantechnik, Elektrolyse) und für das Gesamtabwasser (zB Neutralisation, Sedimentation, Filtration, Fällung/Flockung, Ionentausch);
 - 9. vom Abwasser gesonderte Erfassung und Verwertung der Rückstände aus der Produktion und Verarbeitung sowie der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009146)
 
 ## § 2 AEV Halbleiterbauelemente
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Antimon (Nr. 5), Arsen (Nr. 6), Blei (Nr. 7), Cadmium (Nr. 9), Chrom-Gesamt (Nr. 10), Kupfer (Nr. 11), Molybdän (Nr. 12), Nickel (Nr. 13), Selen (Nr. 14), Zink (Nr. 15), Zinn (Nr. 16), Ammonium (Nr. 17), AOX (Nr. 24), Kohlenwasserstoff-Index (Nr. 25), POX (Nr. 26) und BTXE (Nr. 28).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214920)
 
 ## § 3 AEV Halbleiterbauelemente
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen.
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009148)
 
 ## § 4 AEV Halbleiterbauelemente
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -57,13 +57,13 @@ Version since 2001-07-18
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 28 der Anlage A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5-Fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214921)
 
 ## § 5 AEV Halbleiterbauelemente
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2.2 und Pkt. 25, Anlage A Fußnote g) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214922)
 
 ## Anl. 1 AEV Halbleiterbauelemente
 **Anlage A**
@@ -153,7 +153,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - k) Die Emissionsbegrenzung ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- oder Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - l) Die Festlegungen für die Parameter TOC und CSB erübrigen eine Festlegung für den Parameter BSB5
 - m) Die Einleitung von Tensiden darf zu keinen nachteiligen Einwirkungen auf den Betrieb der öffentlichen Kanalisations- und Abwasserreinigungsanlage führen (Schaumentwicklung, Schwimmschlammdecken, Rückgang des Sauerstoffeintrages bei Belüftungseinrichtungen und Ähnliche).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214923)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

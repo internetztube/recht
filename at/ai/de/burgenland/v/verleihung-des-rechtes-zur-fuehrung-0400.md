@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 75/1992. [in force today (official)](https:
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0400
 **§ 1**
 Der Gemeinde Wolfau wird das Recht zur Führung der Bezeichnung “Marktgemeinde” verliehen.
-Version since 1992-09-05
+Version since 1992-09-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006207)
 
 ## § 2 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0400
 **§ 2**
 Diese Verordnung tritt mit 5. September 1992 in Kraft.
-Version since 1992-09-05
+Version since 1992-09-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006208)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,11 +7,11 @@ Ordinance, first published BGBl. Nr. 407/1986. [in force today (official)](https
 (2) Dieser Verordnung unterliegen nicht
 - 1. Bekleidung, die der Textilkennzeichnungsverordnung, BGBl. Nr. 336/1975, oder der Verordnung über die Kennzeichnung der Beschaffenheit und Pflege von Pelzbekleidung, BGBl. Nr. 274/1986, oder der Schuhkennzeichnungsverordnung, BGBl. Nr. 44/1974, unterliegt,
 - 2. unter Verwendung von Leder hergestellte Handschuhe, Kopfbedeckungen, Krawatten, Gürtel, Hosenträger und Arbeitsschutzbekleidung.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034111)
 
 ## § 2 Kennzeichnung von Lederbekleidung
 § 2. Zur Abgabe an Letztverbraucher bestimmte Lederbekleidung ist, sofern sie im Inland gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt wird, nach den Bestimmungen dieser Verordnung zu kennzeichnen. Die Kennzeichnungspflicht erstreckt sich weiters auf Muster, einen Hinweis auf mögliche Bestellungen enthaltende Abbildungen oder Beschreibungen von Lederbekleidung sowie Kataloge und Prospekte mit derartigen Abbildungen oder Beschreibungen, sofern sie im Inland gewerbsmäßig Letztverbrauchern gezeigt oder überlassen werden.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034112)
 
 ## § 3 Kennzeichnung von Lederbekleidung
 § 3. (1) Die Kennzeichnung ist deutlich sichtbar und lesbar in deutscher Sprache und lateinischen Buchstaben anzugeben. Die Beschaffenheit ist durch Stempel, Anhängerzettel, Etiketten oder in ähnlicher Form an oder in der Lederbekleidung sowie in einem nach dem Kauf auszufolgenden Beleg (Rechnung, Begleitschrift, Prospekt oder Katalog) ersichtlich zu machen. Die Pflegekennzeichnung ist an oder in der Lederbekleidung dauerhaft anzubringen.
@@ -24,15 +24,15 @@ Version since 1988-01-01
 - 2. für die Pflege:
   - a) der Hinweis, ob und gegebenenfalls welches für alle verarbeiteten Materialien geeignete fachmännische Reinigungsverfahren angewendet werden soll;
   - b) beim Tauchverfahren ist die Tauchflüssigkeit (Reinigungsflotte) anzugeben.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034113)
 
 ## § 4 Kennzeichnung von Lederbekleidung
 § 4. Für die Richtigkeit der Kennzeichnungsangaben auf Grund dieser Verordnung ist der Unternehmer, in dessen Betrieb oder in dessen Auftrag die Kennzeichnung erfolgt ist, bei Importware der Importeur verantwortlich.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034114)
 
 ## § 5 Kennzeichnung von Lederbekleidung
 § 5. Diese Verordnung tritt mit 1. Jänner 1988 in Kraft.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034115)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

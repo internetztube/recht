@@ -41,7 +41,7 @@ Die Übertragung erfolgt bezüglich folgender Gemeinden:
   - - Oberdorf im Burgenland
   - - Oberschützen
   - - Unterkohlstätten
-Version since 2022-07-19 (LGBl. Nr. 56/2022)
+Version since 2022-07-19 (LGBl. Nr. 56/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024879)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

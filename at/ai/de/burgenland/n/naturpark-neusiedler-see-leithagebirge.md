@@ -19,13 +19,13 @@ Blumenstängel, Edelgraben, Goldberg, Heidenberg, Kreiner, Lange Satzen, Lerchfe
   - d) Jois:
 Ortsried Scheibenäcker, Untersatz, Unterschmallister.
 (3) Die Grenzen des Naturparkes sind in der Anlage, die einen wesentlichen Bestandteil dieser Verordnung bildet, dargestellt.
-Version since 2006-02-01
+Version since 2006-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006248)
 
 ## § 2 NATURPARK-NEUSIEDLER-SEE-LEITHAGEBIRGE
 **§ 2**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
-Version since 2006-02-01
+Version since 2006-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006249)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

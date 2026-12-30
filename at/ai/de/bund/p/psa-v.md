@@ -5,8 +5,8 @@ Ordinance, first published BGBl. II Nr. 77/2014. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psa-v/1.md): 1. Abschnitt: Allgemeine Bestimmungen · Begriffsbestimmungen · Allgemeine Pflichten der Arbeitgeber/innen · Arbeitsplatzevaluierung · Bewertung der persönlichen Schutzausrüstung · Auswahl der persönlichen Schutzausrüstung · Information und Unterweisung · 2. Ab …
-- [§ 10 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psa-v/2.md): Augen- und Gesichtsschutz · Gehörschutz · Hand- und Armschutz · Hautschutz · Persönliche Schutzausrüstung gegen Absturz, Ertrinken und Versinken · Atemschutz · Schutzkleidung
-- [§ 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psa-v/3.md): 3. Abschnitt: Übergangs- und Schlussbestimmungen
+- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psa-v/2.md): Augen- und Gesichtsschutz · Gehörschutz · Hand- und Armschutz · Hautschutz · Persönliche Schutzausrüstung gegen Absturz, Ertrinken und Versinken · Atemschutz
+- [§ 16 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psa-v/3.md): Schutzkleidung · 3. Abschnitt: Übergangs- und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Erweiterung d
 type: "verordnungen"
 first_published: "BGBl. II Nr. 268/2009"
 source_id: "20006421"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006421"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

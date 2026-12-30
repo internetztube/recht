@@ -4,6 +4,8 @@ short: "Verbot der Einräumung eines Fruchtgenussrechts an einer Liegenschaft al
 type: "bundesgesetze"
 first_published: "JGS Nr. 1305/1816"
 source_id: "10001626"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001626"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

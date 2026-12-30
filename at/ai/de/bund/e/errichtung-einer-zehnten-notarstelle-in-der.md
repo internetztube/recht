@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 165/1998. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer zehnten Notarstelle in der Landeshauptstadt Salzburg
 Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. September 1998 eine weitere Notarstelle mit dem Amtssitz in der Landeshauptstadt Salzburg errichtet.
-Version since 1998-05-14
+Version since 1998-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040036)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

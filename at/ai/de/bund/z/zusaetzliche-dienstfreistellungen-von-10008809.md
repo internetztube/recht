@@ -9,7 +9,7 @@ In den Bereichen folgender Zentralausschüsse können von der zuständigen Zentr
 (Anm.: Z 3 und 4 aufgehoben durch BGBl. II Nr. 407/2006)
 - 5. im Bereich des Zentralausschusses beim Bundesministerium für Landesverteidigung drei Bedienstete,
 - 6. im Bereich jedes Zentralausschusses für die Landeslehrer an allgemeinbildenden Pflichtschulen je ein Bediensteter.
-Version since 2006-10-31 (BGBl. II Nr. 407/2006)
+Version since 2006-10-31 (BGBl. II Nr. 407/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40083806)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

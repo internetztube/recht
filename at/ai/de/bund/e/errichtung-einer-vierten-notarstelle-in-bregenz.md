@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 102/1988. [in force today (official)](https
 
 ## Art. 1 Errichtung einer vierten Notarstelle in Bregenz
 Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. März 1988 eine weitere Notarstelle mit dem Amtssitz in der Landeshauptstadt Bregenz errichtet.
-Version since 1988-02-17
+Version since 1988-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12034582)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

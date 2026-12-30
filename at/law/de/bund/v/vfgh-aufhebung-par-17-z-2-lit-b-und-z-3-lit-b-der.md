@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung § 17 Z 2 lit. b und Z 3 lit. b der Systemnutzungstarife-
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 297/2008"
 source_id: "20005955"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005955"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

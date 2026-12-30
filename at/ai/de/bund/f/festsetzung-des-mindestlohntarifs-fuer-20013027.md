@@ -14,7 +14,7 @@ Ordinance, first published BGBl. II Nr. 266/2025. [in force today (official)](ht
 - 2. persönlich und fachlich: für Hausbesorgerinnen und Hausbesorger, auf die das Hausbesorgergesetz, BGBl. Nr. 16/1970, Anwendung findet und deren Arbeitgeberinnen und Arbeitgeber,
   - a) die in ihrer Eigenschaft als Arbeitgeberinnen und Arbeitgeber von Hausbesorgerinnen und Hausbesorgern nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273027)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
@@ -25,7 +25,7 @@ NOTE: in force only until 2026-12-31
 (2) Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten erforderlichen Materialien wird eine Vergütung (Materialkostenersatz) in Form eines Zuschlages zum Entgelt nach Abs. 1 Z 1 im Ausmaß von 20 v.H. festgesetzt. Dieser Zuschlag ist kein Bestandteil des Entgelts.
 (3) Wer in der vorgeschriebenen Sperrzeit die Dienste der Hausbesorgerin bzw. des Hausbesorgers oder der bestellten Vertreterin bzw. des bestellten Vertreters zum Öffnen des Tores in Anspruch nimmt, hat an die Hausbesorgerin bzw. den Hausbesorger (Vertreterin bzw. Vertreter) für das Öffnen des Tores vor Mitternacht ein Sperrgeld von 6 €, nach Mitternacht ein solches von 7 €, zu entrichten.
 (4) Die sich nach den Abs. 1 und 2 ergebende Gesamtsumme ist auf den nächsthöheren Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273028)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
@@ -48,13 +48,13 @@ NOTE: in force only until 2026-12-31
 (7) Müssen die außerordentlichen Reinigungsarbeiten nach Abs. 1 bis 3 aus besonderen Gründen an einem Sonn- oder Feiertag durchgeführt werden, gebührt hiefür ein zusätzliches Entgelt von 13,40 € pro Stunde.
 (8) Für vereinbarte über die im § 4 Abs. 4 Hausbesorgergesetz hinausgehende Anwesenheitspflicht gebührt ein Stundenlohn von 9,41 €. An Sonn- und Feiertagen erhöht sich dieser Lohn auf 18,82 €.
 (9) Für die Betreuung einer maschinellen Waschküche mit bis zu vier Maschinen (Waschmaschinen, Trockenmaschinen, Bügelmaschinen u.a.) gebühren pro Waschküche 76,14 € monatlich; dasselbe Entgelt gebührt sinngemäß für Räume, in denen nur Trocken- oder Bügelmaschinen u.ä. installiert sind. Für die Betreuung einer maschinellen Waschküche mit mehr als vier Maschinen gebührt das doppelte Entgelt. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benutzung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273029)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
 **Gehsteigreinigung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 2 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die gemäß § 2 Abs. 1 Z 2 festgesetzte Entlohnung.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273030)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
@@ -62,19 +62,19 @@ NOTE: in force only until 2026-12-31
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273031)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273032)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 3. Dezember 2024, M 12/2024/XXVI/99/12, BGBl. II Nr. 340/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273033)
 NOTE: in force only until 2026-12-31
 
 ---

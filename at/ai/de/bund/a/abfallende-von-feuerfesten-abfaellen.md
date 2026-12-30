@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 100/2024. [in force today (official)](ht
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für feuerfeste Abfälle gemäß Anhang 1 zur Verwendung als feuerfeste Werkstoffe, bei denen die Abfalleigenschaft gemäß § 5 Abs. 2 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 66/2023, endet (Recycling-Refractories).
 (2) Verpflichtete dieser Verordnung sind Abfallerzeuger, Abfallsammler und Abfallbehandler.
-Version since 2024-05-01
+Version since 2024-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261305)
 
 ## § 2 Abfallende von feuerfesten Abfällen
 **Begriffsbestimmungen**
@@ -22,7 +22,7 @@ Version since 2024-05-01
 - 9. Stichprobe: eine Probe, die
   - a) an einem bestimmten Ort zu einem bestimmten Zeitpunkt gezogen wird und
   - b) nicht einzeln untersucht, sondern mit anderen Stichproben zu einer qualifizierten Stichprobe zusammengefasst wird.
-Version since 2024-05-01
+Version since 2024-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261306)
 
 ## § 3 Abfallende von feuerfesten Abfällen
 **Abfallende für feuerfeste Abfälle**
@@ -42,12 +42,12 @@ verwendet werden (bestimmungsgemäße Verwendung).
 (8) Der Hersteller von Recycling-Refractories muss fortlaufende Aufzeichnungen über die Abnehmer der abgegebenen Recycling-Refractories (Name, Adresse, Menge, Datum der Übergabe) führen und sieben Jahre aufbewahren.
 (9) Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie müssen auf Verlangen die Beurteilungsnachweise und Aufzeichnungen vorgelegt werden. Beurteilungsnachweise und Konformitätserklärungen, die nicht elektronisch im Wege des Registers gemäß § 22 Abs. 1 AWG 2002 übermittelt wurden, müssen mindestens sieben Jahre nach Ablauf der Gültigkeit aufbewahrt werden.
 (10) Nicht verwertbare Rückstände, die bei der Herstellung von Recycling-Refractories anfallen, sind ordnungsgemäß zu beseitigen.
-Version since 2025-07-22 (BGBl. II Nr. 166/2025)
+Version since 2025-07-22 (BGBl. II Nr. 166/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270816)
 
 ## § 4 Abfallende von feuerfesten Abfällen
 **Beginn der verpflichtenden Verwendung elektronischer Spezifikationen und Anwendungen**
 § 4. Für elektronische Übermittlungen sind die durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie am EDM-Portal (edm.gv.at) veröffentlichten Spezifikationen und die für die elektronischen Übermittlungen über das Register eingerichteten Anwendungen zu verwenden. Die Verwendung der jeweiligen Anwendung ist nach Ablauf eines Monats nach ihrer Übernahme in den Regelbetrieb verpflichtend. Die Information über die Übernahme in den Regelbetrieb erfolgt am EDM-Portal (edm.gv.at).
-Version since 2024-05-01
+Version since 2024-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261308)
 
 ## § 5 Abfallende von feuerfesten Abfällen
 **Inkrafttreten**
@@ -55,7 +55,7 @@ Version since 2024-05-01
 (2) Abweichend von Anhang 1 Punkt 3 dürfen Analysen der Parameter MgO, Al2O3, CaO, SiO2, Cr2O3, C und Fe2O3 bis zum Ablauf des 31. Dezember 2027 durch befugte Fachpersonen oder Fachanstalten durchgeführt werden, die keine dafür akkreditierten Konformitätsbewertungsstellen sind.
 (3) Diese Verordnung ist auf Recycling-Refractories anzuwenden, die vor dem Inkrafttreten dieser Verordnung als Produkte verwendet wurden. Bescheidmäßige Bestimmungen, die dieser Verordnung wiedersprechen, treten mit Inkrafttreten dieser Verordnung außer Kraft.
 (4) § 3 Abs. 4 und § 5 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 166/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-07-22 (BGBl. II Nr. 166/2025)
+Version since 2025-07-22 (BGBl. II Nr. 166/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270817)
 
 ## Anl. 1 Abfallende von feuerfesten Abfällen
 **Anhang 1**
@@ -116,7 +116,7 @@ Die Untersuchungsergebnisse sind in einem Beurteilungsnachweis zu dokumentieren.
 Ein Beurteilungsnachweis ist bis zum Vorliegen eines neuen Beurteilungsnachweises, längstens jedoch ein Jahr gültig.
 Bei jeder Änderung der Entstehung der Recycling-Refractories, einschließlich der Inputmaterialien oder des Prozesses, die zu einer Änderung der Produktgruppe führt, muss eine neue Erstuntersuchung durchgeführt werden.
 Der Hersteller von Recycling-Refractories hat ein Qualitätsmanagementsystem gemäß ÖNORM EN ISO 9001 „Qualitätsmanagementsysteme – Anforderungen“, ausgegeben am 15. November 2015, oder gemäß ÖNORM EN ISO 14001 „Umweltmanagementsysteme – Anforderungen mit Anleitung zur Anwendung“, ausgegeben am 15. November 2015, einzurichten. Die Einhaltung der Vorgaben dieser Verordnung sind im Rahmen dieses Qualitätsmanagementsystems zu dokumentieren.
-Version since 2024-05-01
+Version since 2024-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261310)
 
 ## Anl. 2 Abfallende von feuerfesten Abfällen
 **Anhang 2**
@@ -128,7 +128,7 @@ Version since 2024-05-01
 | 4) Das oben beschriebene Produkt ist konform mit den Anforderungen der folgenden Dokumente: § 3 der Verordnung über das Abfallende von feuerfesten Abfällen, BGBl. II Nr. 100/2024 |
 | 5) Zusätzliche Angaben: – Kennung des zugehörigen Beurteilungsnachweises: – Gültigkeit des zugehörigen Beurteilungsnachweises: – Die Untersuchungen wurden von folgender externen befugten Fachperson oder Fachanstalt durchgeführt: – Angabe zur bestimmungsgemäßen Verwendung: |
 | 6) Unterzeichnet für und im Namen von: (Ort und Datum der Ausstellung) (Name, Funktion) (Unterschrift oder Äquivalent, autorisiert durch den Aussteller) |
-Version since 2024-05-01
+Version since 2024-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40261311)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

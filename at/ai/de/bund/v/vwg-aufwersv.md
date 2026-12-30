@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 517/2013. [in force today (official)](ht
 - 5. Ersatz des Verhandlungsaufwands der belangten Behörde als obsiegende Partei 461,00 Euro
 - 6. Ersatz des Aufwands, der für den Beschwerdeführer mit dem Antrag auf Wiederaufnahme des Verfahrens verbunden war (Schriftsatzaufwand) 553,20 Euro
 - 7. Ersatz des Aufwands, der für die belangte Behörde mit dem Antrag auf Wiederaufnahme des Verfahrens verbunden war (Schriftsatzaufwand) 276,60 Euro
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159317)
 Decisions (7 of 7):
 - [VwGH Ra 2023/21/0059](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/06/JWT_2023210059_20250612L00.md) 2025-06-12: … haftbeschwerde des Mitbeteiligten statt und stellte fest, „dass die Verhängung der Schubhaft sowie die Anhaltung in Schubhaft vom 18.8.2022 - 28.8.2022 rechtswidrig waren“ (Spruchpunkt A.I.). Gemäß § 35 Abs. 2 VwGVG iVm § 1 Z 1 VwG-AufwErsV verpflichtete es den Bund zum Aufwandersatz in der Höhe von € 1.659,60 an den Mitbeteiligten (Spruchpunkt A.II.) und wies den Kostenersatzantrag des Bundesamtes für Fremdenwesen und Asyl (BFA) ab (Spruchpunkt A.III.). Gemäß § 25a Abs. 1 VwGG sprach das BVwG a …
 - [VwGH Ra 2022/21/0198](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022210198_20241218L00.md) 2024-12-18: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 A … | cites: … Im Übrigen wird das angefochtene Erkenntnis gemäß Paragraph 42, Absatz 4, VwGG in seinem von der Revision ebenfalls bekämpften Spruchpunkt A.II. dahin abgeändert, dass dieser nunmehr zu lauten hat: „Gemäß § 35 VwGVG iVm § 1 Z 1 der VwG-AufwErsV hat der Bund der Beschwerdeführerin Aufwendungen in der Höhe von € 1.535,20 binnen zwei Wochen bei sonstiger Exekution zu ersetzen.
@@ -24,7 +24,7 @@ Decisions (7 of 7):
 
 ## § 2 VwG-AufwErsV
 § 2. Diese Verordnung tritt mit 1. Jänner 2014 in Kraft; gleichzeitig tritt die UVS-Aufwandersatzverordnung 2008, BGBl. II Nr. 456/2008, außer Kraft.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159318)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

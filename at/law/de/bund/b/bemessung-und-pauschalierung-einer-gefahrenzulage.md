@@ -4,6 +4,8 @@ short: "Bemessung und Pauschalierung einer Gefahrenzulage für Beamte im Sonderd
 type: "verordnungen"
 first_published: "BGBl. Nr. 608/1986"
 source_id: "10008611"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008611"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

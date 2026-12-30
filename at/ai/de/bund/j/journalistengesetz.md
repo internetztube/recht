@@ -8,7 +8,7 @@ Federal act, first published StGBl. Nr. 88/1920. [in force today (official)](htt
 **§ 1.**
 (1) Die Vorschriften dieses Gesetzes gelten für alle mit der Verfassung des Textes oder mit der Zeichnung von Bildern betrauten Mitarbeiter einer Zeitungsunternehmung, die mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben (Redakteure, Schriftleiter).
 (2) Die Vorschriften dieses Gesetzes gelten sinngemäß für die Mitarbeiter einer Nachrichtenagentur, einer Rundfunkunternehmung (Ton- oder Bildfunk) oder einer Filmunternehmung, die mit der Gestaltung des Textes oder mit der Herstellung von Bildern (Laufbildern) über aktuelles Tagesgeschehen betraut und mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161616)
 Decisions (2 of 2):
 - [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
 - [OGH 4Ob152/57](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1958/02/JJT_19580225_OGH0002_0040OB00152_5700000_000.md) 1958-02-25 [before current version]: Fachzeitschrift, Anwendung des Journalistengesetzes, Journalistengesetz, Mitarbeiter von Fachund Werbeschriften, Werbeschrift, Anwendung des Journalistengesetzes, Zeitschrift, Anwendung des Journalistengesetzes
@@ -24,17 +24,17 @@ Decisions (2 of 2):
 - 3. den Verhältnissatz, in dem sich die festen Bezüge bei längerer Dauer des Arbeitsverhältnisses von mindestens fünf zu fünf Jahren bis zum sechzigsten Lebensjahr erhöhen;
 - 4. die Dauer des jährlichen Urlaubes,
 - 5. die Dauer der Kündigungsfrist.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092354)
 
 ## § 3 Journalistengesetz
 **§ 3.**
 Die Dauer des dem Redakteur zu gewährenden jährlichen Urlaubes muß mindestens 30 Werktage, nach mehr als zehnjähriger Dauer des Arbeitsverhältnisses 39 Werktage betragen, innerhalb welcher Zeit die festen Bezüge fortlaufen. Im übrigen gilt Artikel I Abschnitt 1 des Bundesgesetzes vom 7. Juli 1976 betreffend die Vereinheitlichung des Urlaubsrechtes und die Einführung einer Pflegefreistellung, BGBl. Nr. 390.
-Version since 1984-01-01 (BGBl. Nr. 81/1983)
+Version since 1984-01-01 (BGBl. Nr. 81/1983), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092355)
 
 ## § 4 Journalistengesetz
 **§ 4.**
 Die Kündigungsfrist muß mindestens drei Monate betragen und erhöht sich nach fünfjähriger ununterbrochener Dauer des Arbeitsverhältnisses mit jedem Jahre um einen Monat bis zum Höchstausmaß von einem Jahr.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092356)
 
 ## § 8 Journalistengesetz
 **Veräußerung der Zeitungsunternehmung**
@@ -44,7 +44,7 @@ Version since 1920-02-29
 (3) Tritt der Erwerber in den Vertrag ein oder hat er innerhalb der Frist den Eintritt nicht ausdrücklich abgelehnt, so kann er den Vertrag innerhalb eines Jahres nach der Veräußerung nicht kündigen.
 (4) Das Recht des Redakteurs, den Vertrag unter Einhaltung der gesetzlichen oder vereinbarten Kündigungsfrist zu kündigen, ferner das Recht beider Teile, die vorzeitige Auflösung des Vertrages aus wichtigen Gründen zu verlangen, sowie die in den §§ 5 bis 7 festgesetzten Rechte und Pflichten bleiben unberührt.
 (5) Besteht nach § 14 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/ 2002, Anspruch auf Verfügung über eine Abfertigung aus dem nach Abs. 1 beendeten Vertrag, ist diese auf die nach Abs. 2 gebührende Entschädigung anzurechnen.
-Version since 2008-01-01 (BGBl. I Nr. 102/2007)
+Version since 2008-01-01 (BGBl. I Nr. 102/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094082)
 Decisions (1 of 1):
 - [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Journalistengesetz%20%C2%A78)
@@ -52,20 +52,20 @@ Decisions (1 of 1):
 ## § 9 Journalistengesetz
 **§ 9.**
 Für die Zahlung der aus § 8 Abs. 2 sich ergebenden Ansprüche des Redakteurs haften der Erwerber und der Veräußerer zur ungeteilten Hand.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092361)
 
 ## § 10 Journalistengesetz
 **Auflassung der Zeitungsunternehmung**
 **§ 10.**
 Wird die Zeitungsunternehmung aufgelassen, so kann dem Redakteur nur unter Einhaltung einer Kündigungsfrist von mindestens sechs Monaten gekündigt werden, wenn nicht gemäß § 4 oder zufolge Vertrages eine längere Kündigungsfrist einzuhalten ist.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092362)
 
 ## § 11 Journalistengesetz
 **Wechsel der politischen Richtung**
 **§ 11.**
 (1) Wechselt eine Zeitungsunternehmung die von ihr bisher eingehaltene politische Richtung, so kann der Redakteur, dem die Fortsetzung seiner Tätigkeit ohne Änderung seiner Gesinnung nicht zugemutet werden kann, innerhalb eines Monates, nachdem er von dem Wechsel der politischen Richtung Kenntnis erlangt haben mußte, den Vertrag ohne Einhaltung einer Kündigungsfrist lösen.
 (2) Dem Redakteur stehen in diesem Falle gegen die Zeitungsunternehmung die im § 8 Abs. 2 bezeichneten Ansprüche zu.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092363)
 
 ## § 12 Journalistengesetz
 **Wechsel der politischen Richtung**
@@ -74,12 +74,12 @@ Version since 1920-02-29
 (2) Der Obmann muß Mitglied der Nationalversammlung sein. Kommt die Obmannwahl nicht zustande, so wird aus den Mitgliedern der Nationalversammlung durch den Präsidenten ein Obmann bestellt.
 (3) Im übrigen finden die Vorschriften des vierten Abschnittes des sechsten Teiles der Zivilprozeßordnung über das schiedsrichterliche Verfahren Anwendung. Findet das Schiedsgericht, daß die Behauptung des Redakteurs über den Wechsel der politischen Richtung wider besseres Wissen erhoben wurde, so kann es eine Mutwillensstrafe bis zum Betrage von 485 Euro über ihn verhängen (§ 220 ZPO).
 (4) Das Gericht ist an die Entscheidung des Schiedsgerichtes gebunden.
-Version since 2002-01-01 (BGBl. I Nr. 98/2001)
+Version since 2002-01-01 (BGBl. I Nr. 98/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40022550)
 
 ## § 13 Journalistengesetz
 **§ 13.**
 Insoweit in diesem Gesetze nichts anderes bestimmt ist, bleiben die bestehenden Vorschriften über das Dienstverhältnis der Redakteure unberührt.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161617)
 Decisions (1 of 1):
 - [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Journalistengesetz%20%C2%A713)
@@ -87,39 +87,39 @@ Decisions (1 of 1):
 ## § 14 Journalistengesetz
 **§ 14.**
 Die Rechte, die den Redakteuren auf Grund dieses Gesetzes zustehen, können durch den Arbeitsvertrag weder aufgehoben noch beschränkt werden.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092366)
 
 ## § 15 Journalistengesetz
 **§ 15.**
 Die Vorschriften dieses Gesetzes finden auch auf die am Tage des Wirksamkeitsbeginnes dieses Gesetzes bestehenden Arbeitsverhältnisse der Redakteure Anwendung.
-Version since 1920-02-29
+Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092367)
 
 ## § 16 Journalistengesetz
 **Abschnitt 2**
 **Ständige freie Mitarbeiter**
 § 16. (1) Ständiger freier Mitarbeiter im Sinne dieses Bundesgesetzes ist: wer – ohne in einem Arbeitsverhältnis zu stehen – in einem Medienunternehmen oder Mediendienst (ausgenommen im Österreichischen Rundfunk im Sinne des Bundesgesetzes BGBl. Nr. 379/1984) an der inhaltlichen Gestaltung eines Mediums oder der Mitteilungen eines Mediendienstes journalistisch mitwirkt, sofern er diese journalistische Tätigkeit ständig und nicht bloß als Nebenbeschäftigung ausübt, im wesentlichen persönlich erbringt und über keine unternehmerische Struktur verfügt.
 (2) Die in diesem Bundesgesetz verwendeten Begriffe „Medium“, „Medienunternehmen“ und „Mediendienst“ sind im Sinne des § 1 Z 1, 6 und 7 des Mediengesetzes, BGBl. Nr. 314/1981, zu verstehen.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161618)
 
 ## § 17 Journalistengesetz
 **Abschluß von Gesamtverträgen für ständige freie Mitarbeiter**
 § 17. (1) Durch Gesamtverträge können die Honorarbedingungen und Aufwandsersätze der ständigen freien Mitarbeiter im Sinne des § 16 sowie die Rechtsbezeichnungen der Gesamtvertragsparteien geregelt werden. Die Gesamtverträge bedürfen der Schriftform.
 (2) Zum Abschluß von Gesamtverträgen sind kollektivvertragsfähige juristische Personen befugt. Wird einer auf freiwilliger Mitgliedschaft beruhenden Berufsvereinigung die Kollektivvertragsfähigkeit zuerkannt und schließt diese einen Gesamtvertrag ab, so verliert die in Betracht kommende gesetzliche Interessenvertretung hinsichtlich der Mitglieder der Berufsvereinigung die Fähigkeit zum Abschluß von Gesamtverträgen für die Dauer der Geltung und für den Geltungsbereich des von der Berufsvereinigung abgeschlossenen Gesamtvertrages.
 (3) Die Bestimmungen in Gesamtverträgen können durch Einzelvertrag weder aufgehoben noch beschränkt werden. Sondervereinbarungen sind, sofern sie der Gesamtvertrag nicht ausschließt, nur gültig, soweit sie für die ständigen freien Mitarbeiter im Sinne des § 16 günstiger sind oder Angelegenheiten betreffen, die im Gesamtvertrag nicht geregelt sind.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161619)
 
 ## § 18 Journalistengesetz
 **Geltungsbereich und Gesamtverträge**
 § 18. (1) Der Gesamtvertrag erstreckt sich, sofern er nicht anderes bestimmt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches auf ständige freie Mitarbeiter im Sinne des § 16 und auf Medienunternehmen (Mediendienste), die zur Zeit des Abschlusses des Gesamtvertrages Mitglieder einer am Gesamtvertrag beteiligten Körperschaft waren oder später werden (Vertragsparteien).
 (2) Geht der Betrieb oder ein Teil des Betriebes eines Medienunternehmens (Mediendienstes), das (der) einem Gesamtvertrag unterliegt, auf einen Dritten über, so erstreckt sich der Gesamtvertrag auch auf diesen.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161620)
 
 ## § 19 Journalistengesetz
 **Rechtswirkungen der Gesamtverträge**
 § 19. (1) Der Gesamtvertrag gilt, soweit er nicht die Rechtsbeziehungen zwischen den Vertragsparteien regelt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches als Bestandteil der Verträge, die zwischen den ständigen freien Mitarbeitern im Sinne des § 16 und dem Medienunternehmen (Mediendienst) abgeschlossen werden.
 (2) Enthält der Gesamtvertrag keine Vorschriften über seinen Wirksamkeitsbeginn, so beginnen seine Rechtswirkungen mit dem auf die Kundmachung im „Amtsblatt zur Wiener Zeitung“ folgenden Tag.
 (3) Die Rechtswirkungen des Gesamtvertrages treten auch für nichtvertragsangehörige ständige freie Mitarbeiter im Sinne des § 16 ein, die von einem vertragsangehörigen Medienunternehmen (Mediendienst) beschäftigt werden. Dies gilt jedoch nur solange, als für diese ständigen freien Mitarbeiter im Sinne des § 16 nicht ein anderer Gesamtvertrag abgeschlossen wird.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161621)
 
 ## § 20 Journalistengesetz
 **Hinterlegung und Kundmachung von Gesamtverträgen**
@@ -127,12 +127,12 @@ Version since 1999-09-01 (BGBl. I Nr. 178/1999)
 (2) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat eine Ausfertigung des bei ihr hinterlegten Gesamtvertrages dem Hinterleger mit der Bestätigung der durchgeführten Hinterlegung zurückzustellen; eine Ausfertigung ist einem Register der Gesamtverträge einzuverleiben.
 (3) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat den Abschluß eines jeden bei ihm hinterlegten Gesamtvertrages durch Einschaltung im „Amtsblatt zur Wiener Zeitung“ binnen einer Woche nach Vorlage des Gesamtvertrages kundzumachen. Die Kosten der Kundmachung sind von den vertragschließenden Parteien zu gleichen Teilen zu tragen. Weiters hat das Bundesministerium für Arbeit, Gesundheit und Soziales jedem für Arbeits- und Sozialrechtssachen zuständigen Gerichtshof eine Ausfertigung des Gesamtvertrages mit Angabe des Datums seiner Kundmachung im „Amtsblatt zur Wiener Zeitung“ und der Zahl der Registereintragung unverzüglich zu übermitteln.
 (4) Der Hinterleger eines Gesamtvertrages hat je eine Ausfertigung des Gesamtvertrages dem Österreichischen Statistischen Zentralamt in Wien und den nach dem Geltungsbereich des Gesamtvertrages in Betracht kommenden Interessenvertretungen im Medienbereich, sofern diese nicht selbst Vertragsparteien sind, zu übermitteln.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161622)
 
 ## § 21 Journalistengesetz
 **Abänderung und Verlängerung von Gesamtverträgen**
 § 21. § 20 gilt sinngemäß auch für Abänderungen und Verlängerungen von Gesamtverträgen.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161623)
 
 ## § 22 Journalistengesetz
 **Geltungsdauer und Verlängerung von Gesamtverträgen**
@@ -142,12 +142,12 @@ Version since 1999-09-01 (BGBl. I Nr. 178/1999)
 (4) Ein von einer gesetzlichen Interessenvertretung abgeschlossener Gesamtvertrag erlischt für die Mitglieder einer zum Abschluß eines Gesamtvertrages fähigen Berufsvereinigung mit dem Tag, an dem ein von der Berufsvereinigung abgeschlossener Gesamtvertrag wirksam wird.
 (5) Das Bundesministerium für Arbeit, Gesundheit und Soziales hat das Erlöschen des Gesamtvertrages jeweils binnen einer Woche nach dem Einlangen der Anzeige gemäß Abs. 2 sowie nach dem in Abs. 3 und 4 bezeichneten Tag im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Kosten der Kundmachung sind von den Vertragsparteien des erloschenen Gesamtvertrages zu gleichen Teilen zu tragen.
 (6) Das Erlöschen des Gesamtvertrages ist vom Bundesministerium für Arbeit, Gesundheit und Soziales im Kataster der Gesamtverträge vorzumerken.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161624)
 
 ## § 23 Journalistengesetz
 **Nachwirkung**
 § 23. Die Rechtswirkungen des Gesamtvertrages bleiben nach seinem Erlöschen für Vertragsverhältnisse, die unmittelbar vor seinem Erlöschen durch ihn erfaßt waren, so lange aufrecht, als für diese Vertragsverhältnisse nicht ein neuer Gesamtvertrag wirksam oder nicht ein neuer Einzelvertrag abgeschlossen wird.
-Version since 1999-09-01 (BGBl. I Nr. 178/1999)
+Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161625)
 
 ## § 24 Journalistengesetz
 **Abschnitt 3**
@@ -159,7 +159,7 @@ Version since 1999-09-01 (BGBl. I Nr. 178/1999)
 (4) § 12 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (5) § 8 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (6) § 8 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2007 tritt mit 1. Jänner 2008 in Kraft.
-Version since 2007-12-29 (BGBl. I Nr. 102/2007)
+Version since 2007-12-29 (BGBl. I Nr. 102/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094083)
 
 ## Art. 6 Journalistengesetz
 **ARTIKEL VI**
@@ -188,7 +188,7 @@ bei einer Dienstzeit von weniger als 10 Jahren 28 Werktage, nach Vollendung des 
 bei einer Dienstzeit von weniger als 20 Jahren 33 Kalendertage,
 bei einer Dienstzeit von 20 aber weniger als 25 Jahren 35 Kalendertage,
 nach Vollendung des 25. Jahres 40 Kalendertage.
-Version since 1984-01-01
+Version since 1984-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160959)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -25,7 +25,7 @@ Für das Kalenderjahr 1999 wird für die Aufteilung der Beiträge in der Kranken
 | Betriebskrankenkasse Pengg | 0,07954 |
 | Versicherungsanstalt des österreichischen Bergbaues | 0,00237 |
 | Versicherungsanstalt der österreichischen Eisenbahnen | 0,00000 |
-Version since 2000-11-01
+Version since 2000-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012410)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

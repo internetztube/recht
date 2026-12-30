@@ -16,7 +16,7 @@ entstehen.
 - 4. die bei der Antragstellung vorzulegenden und in den Formularen für die Kostenbefreiung oder Kostendeckelung nach dieser Bestimmung abzufragenden Daten und die Weitergabe von Daten im erforderlichen Ausmaß;
 - 5. die Art und Weise der Veröffentlichung der Informationen und Formulare zur Kostenbefreiung nach dieser Bestimmung auf der Internetseite der ORF-Beitrags Service GmbH;
 - 6. die für die Leistungen der ORF-Beitrags Service GmbH durch die Ökostromabwicklungsstelle zu entrichtende Abgeltung.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263388)
 
 ## § 2 EAG-Befreiungsverordnung
 **Befreiungstatbestand für begünstigte Haushalte**
@@ -33,7 +33,7 @@ Version since 2024-07-11 (BGBl. II Nr. 197/2024)
 - 2. Verzicht oder Tod des Inhabers der Kostenbefreiung;
 - 3. Ablauf des Befreiungszeitraumes;
 - 4. Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten gemäß § 72 Abs. 2 EAG in Verbindung mit § 51 Abs. 3 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, in der jeweils geltenden Fassung.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263389)
 Decisions (1 of 1):
 - [VfGH V25/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/06/JFT_20250606_24V00025_00.md) 2025-06-06: Zurückweisung eines Gerichtsantrags auf Aufhebung einer Wortund Zeichenfolge der Erneuerbaren-Ausbau-G-BefreiungsV mangels (aktueller) Präjudizialität | cites: Zudem verweist sie auf die Erläuterungen zu §2 der EAG-Befreiungsverordnung. 7. Die verordnungserlassende Behörde hat die Akten betreffend das Zustandekommen der EAG-Befreiungsverordnung vorgelegt und eine Äußerung erstattet, in der sie den Bedenken des Bundesverwaltungsgerichtes im Wesentlichen wie folgt entgegentritt: Aus einer Ges …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EAG-Befreiungsverordnung%20%C2%A72)
@@ -51,7 +51,7 @@ Decisions (1 of 1):
 - 2. Verzicht oder Tod des Inhabers der Deckelung;
 - 3. Ablauf des Befreiungszeitraumes;
 - 4. Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten gemäß § 72a Abs. 2 EAG in Verbindung mit § 51 Abs. 3 der Fernmeldegebührenordnung.
-Version since 2022-03-01
+Version since 2022-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242483)
 
 ## § 4 EAG-Befreiungsverordnung
 **Antragstellung und Nachweis der Genehmigungsvoraussetzungen**
@@ -61,14 +61,14 @@ Version since 2022-03-01
 - 2. durch den Anspruchsberechtigten gemäß § 3 dieser Verordnung durch Erfüllung der in § 50 Abs. 2 bis Abs. 6 und § 51 Abs. 1 zweiter Satz der Fernmeldegebührenordnung festgelegten Bestimmungen.
 (3) Die Identifizierung der von der Befreiung betroffenen Zählpunkte hat durch Vorlage geeigneter Unterlagen durch den Antragsteller zu erfolgen.
 (4) Der Anspruchsberechtigte ist durch die ORF-Beitrags Service GmbH innerhalb von vier Wochen ab vollständiger Vorlage der Unterlagen über die Genehmigung oder Ablehnung des Antrages auf Befreiung bzw. Deckelung schriftlich zu informieren. Der Zeitraum für die Befreiung bzw. Deckelung ist in dem Schreiben anzugeben. Eine Ablehnung des Antrages ist zu begründen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263390)
 
 ## § 5 EAG-Befreiungsverordnung
 **Bereitstellung von Informationen und Antragsformularen**
 § 5. (1) Informationen zur Beantragung der Befreiung gemäß § 2 und der Deckelung gemäß § 3 sowie das jeweils zu verwendende Formular sind dabei von der ORF-Beitrags Service GmbH auf ihrer Internetseite leicht zugänglich zu machen und eine klare Trennung zwischen der Befreiung bzw. Deckelung nach dem EAG einerseits und anderen, von der ORF-Beitrags Service GmbH administrierten Befreiungs- oder Zuschussleistungen andererseits vorzunehmen, um Verwechslungen zu vermeiden.
 (2) Die E-Control kann der ORF-Beitrags Service GmbH Vorgaben zur Gestaltung der Antragsformulare machen.
 (3) Auf die Möglichkeit einer Kostenbefreiung bzw. -deckelung ist in den Rechnungen gemäß § 82 Abs. 1 ElWOG 2010 bzw. § 127 Abs. 1 GWG 2011 gesondert hinzuweisen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263391)
 
 ## § 6 EAG-Befreiungsverordnung
 **Zeitraum der Befreiung bzw. Deckelung**
@@ -77,7 +77,7 @@ Version since 2024-07-11 (BGBl. II Nr. 197/2024)
 - 1. bei einer Befreiung gemäß § 2 die Kosten gemäß § 1 Abs. 1 nicht mehr und
 - 2. bei einer Deckelung gemäß § 3 die Kosten gemäß § 1 Abs. 1 Z 1 und 2 nur bis höchstens 75 Euro pro Kalenderjahr
 in Rechnung zu stellen. Auf der Abrechnung über die Systemnutzungsentgelte ist auf die Befreiung bzw. Deckelung hinzuweisen.
-Version since 2022-03-01
+Version since 2022-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242486)
 
 ## § 7 EAG-Befreiungsverordnung
 **Datenübermittlung**
@@ -88,23 +88,23 @@ Version since 2022-03-01
   - b) ist die Identifikation des antragsgegenständlichen Haushalts und der dazugehörigen Zählpunkte beim Netzbetreiber anhand der bereitgestellten Daten nicht eindeutig möglich, kann sich die ORF-Beitrags Service GmbH der Zählpunkt- und Endverbraucheridentifikation und, soweit darüber hinausgehend erforderlich, der Anlagenabfrage beim Netzbetreiber gemäß dem Anhang zur Wechselverordnung 2014 (WVO 2014), BGBl. II Nr. 167/2014, in der jeweils geltenden Fassung sinngemäß bedienen;
 - 2. eine Verwendung des Datenaustauschs und der dadurch durch die ORF-Beitrags Service GmbH verarbeiteten, personenbezogenen Daten für andere Zwecke ist unzulässig;
 - 3. die personenbezogenen Daten sind binnen drei Jahren nach Ablauf der Befreiung bzw. Deckelung zu löschen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263392)
 
 ## § 8 EAG-Befreiungsverordnung
 **Berichtswesen**
 § 8. Die ORF-Beitrags Service GmbH hat der E-Control für das vorangegangene Kalenderjahr bis spätestens 31. März des Folgejahres einen jährlichen Bericht über die Abwicklung der Befreiung und Deckelung zu übermitteln. Der Bericht hat jedenfalls die Anzahl der Neuanträge, der Verlängerungen von auslaufenden Befreiungen sowie die Anzahl der Ablehnungen zu enthalten. Die Summe der Anzahl der bearbeiteten Anträge ist nach Deckelungen gemäß § 3 und Befreiungen gemäß § 2, diese wiederum nach den in § 47 der Fernmeldegebührenordnung genannten Kategorien der Anspruchsberechtigten, aufzuschlüsseln. Der Bericht ist auf Ersuchen der EControl anzupassen und auf den Internetseiten der ORF-Beitrags Service GmbH und der EControl zu veröffentlichen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263393)
 
 ## § 9 EAG-Befreiungsverordnung
 **Auskunfts-, Vorlage- und Meldepflicht**
 § 9. (1) Der Anspruchsberechtigte bzw. der Antragsteller hat der ORF-Beitrags Service GmbH eine Änderung der Anspruchsvoraussetzungen, insbesondere eine Änderung seiner Einkommensverhältnisse oder des Hauptwohnsitzes, unverzüglich bekannt zu geben. Die ORF-Beitrags Service GmbH hat auf diese Verpflichtung im Zuge des Antragsverfahrens ausdrücklich hinzuweisen. Ebenso hat der Netzbetreiber auf diese Verpflichtung bei der Rechnungslegung hinzuweisen.
 (2) Der Anspruchsberechtigte bzw. der Antragsteller hat der ORF-Beitrags Service GmbH auf Verlangen jederzeit Auskünfte zu den Umständen der Anspruchsberechtigung zu geben.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263394)
 
 ## § 10 EAG-Befreiungsverordnung
 **Informationspflicht über den Befreiungstatbestand für begünstigte Haushalte**
 § 10. Die ORF-Beitrags Service GmbH ist verpflichtet, alle Personen, die gemäß § 4a des ORF-Beitrags-Gesetzes 2024 von der Pflicht zur Entrichtung der Rundfunkgebühren, nicht jedoch gemäß § 46 Abs. 1 und § 49 Abs. 1 ÖSG 2012, BGBl. I Nr. 75/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2021, von der Pflicht zur Entrichtung der Ökostrompauschale und des Ökostromförderbeitrags befreit sind, mit postalischen oder elektronischen Schreiben über die Möglichkeit der Kostenbefreiung gemäß § 2 zu informieren. Den Schreiben ist das Formular für die Beantragung der Kostenbefreiung nach dieser Bestimmung beizulegen. Die Versendung der Schreiben hat binnen eines Monats nach Aufforderung der E-Control zu beginnen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263395)
 
 ## § 11 EAG-Befreiungsverordnung
 **Abgeltung der Leistungen der ORF-Beitrags Service GmbH**
@@ -114,18 +114,18 @@ Version since 2024-07-11 (BGBl. II Nr. 197/2024)
 - 3. für die Informationspflichten gemäß § 10 samt Kommunikationsbegleitung 206 000 Euro.
 (2) Pro Erledigung werden für jeden bearbeiteten Antrag gemäß § 2 Kosten in Höhe von 6,20 Euro netto und für jeden bearbeiteten Antrag gemäß § 3 Kosten in Höhe von 19,10 Euro netto ersetzt.
 (3) Die Rechnungslegung der ORF-Beitrags Service GmbH an die Ökostromabwicklungsstelle über die erbrachten Leistungen erfolgt vierteljährlich.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263396)
 
 ## § 12 EAG-Befreiungsverordnung
 **Übergangsbestimmung**
 § 12. Eine nach gemäß § 46 Abs. 1 und § 49 Abs. 1 ÖSG 2012 erteilte Genehmigung auf Befreiung von der Entrichtung der Ökostrompauschale und des Ökostromförderbeitrags gilt bis zum Ende des jeweiligen Befreiungszeitraumes als Befreiung gemäß § 2 weiter. Nach Ablauf dieses Befreiungszeitraumes ist die Befreiung bei der ORF-Beitrags Service GmbH erneut zu beantragen.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263397)
 
 ## § 13 EAG-Befreiungsverordnung
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt, soweit nichts anderes bestimmt wird, mit 1. März 2022 in Kraft. Gleichzeitig tritt die Befreiungsverordnung Ökostrom, BGBl. II Nr. 237/2012, außer Kraft. Bis zur operativen Indienststellung der Einrichtung über den Datenaustausch gemäß § 7 dürfen durch die ORF-Beitrags Service GmbH die bisherigen Schnittstellenapplikationen weiterverwendet werden.
 (2) § 1 Abs. 2 Z 3, 5 und 6, § 2 Abs. 1 Z 1 lit. b und Z 2 lit. b, § 4 Abs. 1 und 4, § 5 Abs. 1 und 2, die §§ 7 bis 10, § 11 samt Überschrift, § 12 und § 13 in der Fassung der Verordnung BGBl. II Nr. 197/2024 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
-Version since 2024-07-11 (BGBl. II Nr. 197/2024)
+Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263398)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

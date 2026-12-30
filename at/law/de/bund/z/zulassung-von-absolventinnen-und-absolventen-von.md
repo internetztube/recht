@@ -4,6 +4,8 @@ short: "Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstu
 type: "verordnungen"
 first_published: "BGBl. II Nr. 218/2017"
 source_id: "20009964"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009964"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 301/2002. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/1.md): 1. Abschnitt · BVT-Schlussfolgerungen · Begriffsbestimmungen · 2. Abschnitt · Messungen und Überwachung · Ableitbedingungen für Abgase · Berichterstattung an die Europäische Kommission · 3. Abschnitt
-- [§ 9 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/2.md): Messungen und Überwachung · 4. Abschnitt · Übergangsbestimmungen für Betriebsanlagen gemäß § 1 Z 2 · In-Kraft-Treten · Außer-Kraft-Treten · Geschlechtsneutrale Bezeichnung · Umsetzung von Rechtsakten der Europäischen Gemeinschaft · Anhang 1
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/1.md): 1. Abschnitt · BVT-Schlussfolgerungen · Begriffsbestimmungen · 2. Abschnitt · Messungen und Überwachung · Ableitbedingungen für Abgase · Berichterstattung an die Europäische Kommission
+- [§ 8 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/2.md): 3. Abschnitt · Messungen und Überwachung · 4. Abschnitt · Übergangsbestimmungen für Betriebsanlagen gemäß § 1 Z 2 · In-Kraft-Treten · Außer-Kraft-Treten · Geschlechtsneutrale Bezeichnung · Umsetzung von Rechtsakten der Europäischen Gemeinschaft · Anhang 1
 - [Anl. 2 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/3.md): Anhang 2 · Anhang 3 · Anhang 4
 - [Anl. 5 to Anl. 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav/4.md): Anhang 5 · Anhang 6 · Anhang 7 · Anhang 8 · Anlage
 

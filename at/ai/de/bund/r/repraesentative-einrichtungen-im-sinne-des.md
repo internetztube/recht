@@ -9,7 +9,7 @@ Folgende Einrichtungen bzw. Organisationen sind im Hinblick auf ihre Aufgaben, Z
 - 3. Österreichischer Komponistenbund;
 - 4. Österreichischer Kunstsenat;
 - 5. Verband der Filmregisseure Österreichs.
-Version since 1983-02-04
+Version since 1983-02-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12120876)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

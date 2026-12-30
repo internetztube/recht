@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung der Verordnung der ASFINAG, mit der auf der A 12 Inntalau
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 48/2023"
 source_id: "20012179"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012179"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,7 +7,7 @@ Notice, first published BGBl. I Nr. 112/2000. [in force today (official)](https:
 (2) Der Verfassungsgerichtshof hat im selben Erkenntnis das Wort “Mutter” in § 102b Abs. 1 GSVG in der Fassung des Art. 8 Abschnitt I Z 58 des Arbeits- und Sozialrechts-Änderungsgesetzes 1997 - ASRÄG 1997, BGBl. I Nr. 139/1997 (22. Novelle zum GSVG), als verfassungswidrig aufgehoben.
 (3) Die Aufhebung tritt mit Ablauf des 30. Juni 2001 in Kraft.
 (4) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
-Version since 2000-11-18
+Version since 2000-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012576)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

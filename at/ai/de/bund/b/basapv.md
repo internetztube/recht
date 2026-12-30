@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 25/2015. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung ist anwendbar auf Unternehmen im Sinne von § 1 Abs. 1 Z 1 und 4 BaSAG, die nicht von der Europäischen Zentralbank gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 direkt beaufsichtigt werden.
 (2) Abweichend von Abs. 1 ist diese Verordnung insoweit nicht auf Unternehmen anwendbar, soweit gegenüber diesen die Festlegungen gemäß § 4 Abs. 1 und 2 BaSAG institutsbezogen durch rechtskräftigen Bescheid erfolgt sind.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269493)
 
 ## § 2 BaSaPV
 **Begriffsbestimmungen**
@@ -30,7 +30,7 @@ Version since 2025-05-29 (BGBl. II Nr. 98/2025)
   - b) EU-Mutterunternehmen, die zur Erstellung eines Gruppensanierungsplans gemäß § 15 Abs. 1 verpflichtet sind und nicht der Kategorie 1 oder 2 zuzuordnen sind.
 (Anm.: lit. c aufgehoben durch BGBl. II Nr. 76/2016)
 - 4. Unternehmen der Kategorie 4: Zentralinstitute institutsbezogener Sicherungssysteme gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013, die zur Erstellung eines Gruppensanierungsplans gemäß § 6 Abs. 2 in Verbindung mit § 15 Abs. 1 BaSAG verpflichtet sind.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269494)
 
 ## § 3 BaSaPV
 **Proportionalität**
@@ -66,7 +66,7 @@ Entsprechen die Indikatoren gemäß sublit. aa, bb und cc einander, genügt die 
   - c) Abweichend von lit. b ist § 10 Abs. 1 BaSAG für CRR-Wertpapierfirmen gemäß § 2 Z 3 BaSAG, die Unternehmen der Kategorie 3 sind, mit der Maßgabe anzuwenden, dass der Sanierungsplan die Indikatoren gemäß Z 1 lit. c sowie jeweils einen weiteren Indikator aus den Bereichen Profitabilität und Qualität der Aktiva zu enthalten hat.
 (2) Die Unternehmen der Kategorie 3 können einen begründeten Antrag stellen, dass nur die erforderlichen Szenarien und Indikatoren des Abs. 1 Z 2 in ihrem Sanierungsplan enthalten sein müssen. Dem Antrag ist stattzugeben, wenn eine solche Reduktion aufgrund der Art, des Umfangs und der Komplexität der Geschäftstätigkeit, der Beteiligungsstruktur, der Rechtsform und des Risikoprofils des Antragsstellers angemessen ist.
 (3) Unternehmen der Kategorie 4 sind von der Anwendung vereinfachter Anforderungen gemäß Abs. 1 jedenfalls ausgenommen.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269495)
 
 ## § 4 BaSaPV
 **Zeitpunkt der erstmaligen Übermittlung des Sanierungsplans**
@@ -74,7 +74,7 @@ Version since 2025-05-29 (BGBl. II Nr. 98/2025)
 - 1. im Fall von Unternehmen der Kategorien 1, 2 und 3 spätestens bis zum auf den Abschluss des Geschäftsjahres folgenden 31. Dezember und
 - 2. im Fall von Unternehmen der Kategorie 4 spätestens bis zum auf den Abschluss des Geschäftsjahres folgenden 30. September
 zu aktualisieren und an die FMA zu übermitteln. Ab Übermittlung eines auf den Zahlen ausweislich des letzten geprüften Jahresabschlusses beruhenden Sanierungsplans ist der Sanierungsplan entsprechend § 5 zu aktualisieren und an die FMA zu übermitteln.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269496)
 
 ## § 5 BaSaPV
 **Zeitpunkt und Häufigkeit der Aktualisierung des Sanierungsplans**
@@ -82,7 +82,7 @@ Version since 2025-05-29 (BGBl. II Nr. 98/2025)
 - 1. Die Unternehmen der Kategorie 1 haben den Sanierungsplan alle drei Jahre spätestens bis 31. Dezember zu aktualisieren und an die FMA zu übermitteln.
 - 2. Die Unternehmen der Kategorien 2 und 3 haben den Sanierungsplan alle zwei Jahre spätestens bis 31. Dezember zu aktualisieren und an die FMA zu übermitteln.
 - 3. Die Unternehmen der Kategorie 4 haben den Sanierungsplan einmal jährlich spätestens bis 30. September zu aktualisieren und an die FMA zu übermitteln.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269497)
 
 ## § 6 BaSaPV
 **Verweise**
@@ -91,14 +91,14 @@ Version since 2025-05-29 (BGBl. II Nr. 98/2025)
 - 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 1024/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. Nr. L 218 vom 19.08.2015 S. 82;
 - 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013 verwiesen wird, bezieht sich dies auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/2987, ABl. Nr. L 2024/2987 vom 04.12.2024;
 - 4. soweit auf Bestimmungen der Verordnung (EU) 2019/2033 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Verordnung (EU) 2023/2869, ABl. Nr. L 2023/2869 vom 20.12.2023.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269498)
 
 ## § 7 BaSaPV
 **Inkrafttreten**
 § 7. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) §§ 1, 2, 3 Abs. 1 Z 1 lit. b und Abs. 3, § 4 Z 2 sowie § 5 Z 2 in der Fassung der Verordnung BGBl. II Nr. 76/2016 treten mit 15. April 2016 in Kraft.
 (3) § 1 Abs. 1, § 2 Z 1 lit. a und b, § 2 Z 2 lit. a sublit. bb und cc, § 3 Abs. 1 Z 1 lit. b und c, § 3 Abs. 1 Z 2 lit. c, § 3 Abs. 1 Z 3 lit. b und c sowie die §§ 4 bis 6 samt Überschriften in der Fassung der Verordnung BGBl. II Nr. 98/2025 treten mit Ablauf des Tages der Kundmachung in Kraft. Abweichend von § 5 Z 1 und 2 haben Unternehmen der Kategorien 1, 2 und 3, die bereits vor dem 1. Jänner 2025 einen Sanierungsplan zu übermitteln hatten, diesen im Fall von Unternehmen der Kategorien 1 und 2 erstmals bis spätestens 31. Dezember 2026, im Fall von Unternehmen der Kategorie 3 erstmals bis spätestens 31. Dezember 2025 wieder zu aktualisieren und zu übermitteln.
-Version since 2025-05-29 (BGBl. II Nr. 98/2025)
+Version since 2025-05-29 (BGBl. II Nr. 98/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269499)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,19 +5,19 @@ Federal act, first published BGBl. Nr. 628/1991. [in force today (official)](htt
 ## § 1 Unterhaltsschutzgesetz 1985
 **Haftung für fremde Unterhaltsschulden**
 § 1. Geht jemand, der gesetzlich zur Leistung von Unterhalt verpflichtet ist, keinem Erwerb nach, der ihm die Erfüllung dieser Pflicht ermöglichen würde, und gewährt ihm ein Dritter in Kenntnis dieser Pflicht Unterhalt, ohne seinerseits hiezu gesetzlich verpflichtet zu sein, so haftet der Dritte dem Unterhaltsberechtigten als Bürge und Zahler für die Unterhaltsschulden, die auf die Zeit der Unterhaltsgewährung entfallen.
-Version since 1985-11-07
+Version since 1985-11-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12033962)
 
 ## § 3 Unterhaltsschutzgesetz 1985
 **Schlußbestimmungen**
 § 3. Wo in anderen Bundesgesetzen die §§ 2 oder 3 des Bundesgesetzes vom 4. Februar 1925, BGBl. Nr. 69, über den Schutz des gesetzlichen Unterhaltsanspruches angeführt sind, tritt an die Stelle dieser Anführung die der entsprechenden Bestimmung des vorliegenden Bundesgesetzes.
-Version since 1985-11-07
+Version since 1985-11-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12033964)
 Decisions (1 of 1):
 - [OGH 4Ob72/54](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1954/05/JJT_19540518_OGH0002_0040OB00072_5400000_000.md) 1954-05-18 [before current version]: Lohnforderung, Unterhaltsexekution, Unterhaltsanspruch Pfändung
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Unterhaltsschutzgesetz%201985%20%C2%A73)
 
 ## § 4 Unterhaltsschutzgesetz 1985
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
-Version since 1985-11-07
+Version since 1985-11-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12033965)
 
 ## Art. 34 Unterhaltsschutzgesetz 1985
 **Artikel XXXIV**
@@ -32,7 +32,7 @@ Version since 1985-11-07
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
 (16) (Anm.: Außerkrafttretensbestimmung zur Exekutionsordnung)
-Version since 1992-03-01
+Version since 1992-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12160269)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

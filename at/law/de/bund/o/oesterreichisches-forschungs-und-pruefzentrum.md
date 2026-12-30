@@ -4,6 +4,8 @@ short: "Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 15/1997"
 source_id: "10012682"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012682"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

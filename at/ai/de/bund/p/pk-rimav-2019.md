@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 331/2018. [in force today (official)](ht
 § 1. (1) Diese Verordnung legt Anforderungen für das Risikomanagement gemäß § 21a Abs. 1 bis 4 PKG fest, welches die Gesamtheit aus Risikomanagementsystem, Risikomanagementprozessen und der Risikomanagementfunktion umfasst und vom Vorstand als dauerhafter Prozess in Form eines Regelkreises zu implementieren ist.
 (2) Der Vorstand der Pensionskasse hat dafür Sorge zu tragen, dass das Risikomanagement durch Personen erfolgt, die dafür fachlich geeignet sind, und dass angemessene technische Ressourcen für das Risikomanagement zur Verfügung stehen.
 (3) Für konsortial geführte Veranlagungs- und Risikogemeinschaften sind die Bestimmungen dieser Verordnung auf konsolidierter Ebene anzuwenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210117)
 
 ## § 2 PK-RiMaV 2019
 **Risikomanagementfunktion**
@@ -19,7 +19,7 @@ Version since 2019-01-01
 (2) Die Risikomanagementfunktion ist in wesentliche strategische Entscheidungen einzubinden. Davon sind jedenfalls Entscheidungen über die in § 3 Z 1 angeführten Maßnahmen erfasst.
 (3) Mögliche Interessenkonflikte der Risikomanagementfunktion sind zu identifizieren. Liegen Interessenkonflikte vor, sind diese zu beschreiben und Mitigationsmaßnahmen zu dokumentieren. Die Risikomanagementfunktion ist derart einzurichten, dass Interessenkonflikte, die mit Tätigkeiten der Vermögensveranlagung verbunden sind, vermieden werden. Die Risikomanagementfunktion ist von durchführenden Tätigkeiten der Vermögensveranlagung organisatorisch zu trennen.
 (4) Die Pensionskassen haben Vertretungsregelungen für den Inhaber der Risikomanagementfunktion vorzusehen, die sicherstellen, dass die Abwesenheit oder das Ausscheiden von verantwortlichen Personen nicht zu bedeutsamen Störungen des Risikomanagementprozesses führen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210118)
 
 ## § 3 PK-RiMaV 2019
 **Risikomanagementsystem**
@@ -37,7 +37,7 @@ Version since 2019-01-01
 - 5. die Dokumentation, aus der die Einhaltung der Anforderungen des § 21a PKG und dieser Verordnung für sachkundige Dritte nachvollziehbar hervorgeht;
 - 6. das Berichtsverfahren und Prozesse, die gewährleisten, dass Informationen über die wesentlichen Risiken, denen die Risikoträger ausgesetzt sind, den verantwortlichen Personen der Pensionskasse zugänglich sind; und
 - 7. die regelmäßige Überprüfung der Wirksamkeit des Risikomanagementsystems und bei Bedarf dessen Anpassung.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210119)
 
 ## § 4 PK-RiMaV 2019
 **Risikoanalyse**
@@ -57,7 +57,7 @@ Version since 2019-01-01
 (6) Bei der Ermittlung der Risikotragfähigkeit und der Risikobereitschaft sind Aspekte des Aktiv-Passiv-Managements zu berücksichtigen. Darunter fallen insbesondere
 - 1. in Bezug auf die Pensionskasse: die Verwaltungskostenrückstellung, die Höhe und mögliche Entwicklungen wesentlicher Kostenbestandteile, die Verpflichtungen aus Garantien, operationelle und technologische Aufwendungen, die Rückversicherung und andere Risikominderungstechniken und
 - 2. in Bezug auf die Veranlagungs- und Risikogemeinschaften, die Sub-VG und die Sicherheits-VRG: die Höhe und mögliche Entwicklungen der Schwankungsrückstellung, die Rückversicherung, die Höhe und mögliche Entwicklungen weiterer Rückstellungen sowie Fehlbeträge, die Höhe und mögliche Entwicklungen wesentlicher Kostenbestandteile, die Höhe und mögliche Entwicklungen des technischen Ergebnisses und das zu erwartende Liquiditätsprofil.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210120)
 
 ## § 5 PK-RiMaV 2019
 **Risikobewertung**
@@ -65,13 +65,13 @@ Version since 2019-01-01
 (2) Die Pensionskasse hat für die Risikobewertungen Risikomodelle zu verwenden, mit deren Hilfe sich Aussagen über die jeweilige Risikosituation und Risikoentwicklung ableiten lassen. Die Risikobewertung hat im Einklang mit der Risikotragfähigkeit und der Risikobereitschaft gemäß § 4 Abs. 4 und 5 zu erfolgen und hat in den Risikomanagementprozess eingebunden zu sein.
 (3) Die Risikomodelle sind zumindest einmal im Kalenderjahr auf ihre Eignung zu überprüfen. Bei wesentlichen Änderungen eines Risikomodells sind mindestens einmal die Berechnungen mit den bisherigen und den geänderten Modellannahmen parallel durchzuführen.
 (4) Szenarioanalysen und Stresstests, die nicht nur mehr oder minder wahrscheinliche, sondern auch außergewöhnliche Szenarien in Betracht ziehen und auf die jeweiligen Risikoträger abgestimmt sind, sind regelmäßig durchzuführen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210121)
 
 ## § 6 PK-RiMaV 2019
 **Risikosteuerung**
 § 6. (1) Bei der Risikosteuerung sind gemäß § 21a Abs. 3 Z 2 PKG die Ergebnisse der Risikoanalyse und Risikobewertung zu berücksichtigen.
 (2) Für wesentliche Risiken sind im Einklang mit der gemäß § 4 Abs. 5 festgelegten Risikobereitschaft Limits festzulegen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210122)
 
 ## § 7 PK-RiMaV 2019
 **Risikoüberwachung**
@@ -79,12 +79,12 @@ Version since 2019-01-01
 (2) Die gemäß § 6 Abs. 2 festgelegten Limits sind im Rahmen des Risikomanagementsystems unter Vermeidung von Interessenkonflikten fortlaufend zu überwachen.
 (3) Prozesse und angemessene Maßnahmen bei Limitüberschreitungen sind vorab festzulegen. Im Fall einer Limitüberschreitung ist die Einhaltung dieser Maßnahmen zu dokumentieren.
 (4) Mit Hilfe von Frühwarnmechanismen ist zu gewährleisten, dass geänderte Risikosituationen, verringerte Risikotragfähigkeit sowie drohende Limitüberschreitungen zeitnah erkannt und die notwendigen Maßnahmen daraus abgeleitet werden können.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210123)
 
 ## § 8 PK-RiMaV 2019
 **In- und Außerkrafttreten**
 § 8. Diese Verordnung tritt mit 1. Jänner 2019 in Kraft.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210124)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

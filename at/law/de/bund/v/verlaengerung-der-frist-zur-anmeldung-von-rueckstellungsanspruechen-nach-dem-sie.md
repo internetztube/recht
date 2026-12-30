@@ -4,6 +4,8 @@ short: "Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach
 type: "verordnungen"
 first_published: "BGBl. Nr. 179/1953"
 source_id: "10000246"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000246"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

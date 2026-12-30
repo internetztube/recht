@@ -26,7 +26,7 @@ Ordinance, first published BGBl. II Nr. 436/2013. [in force today (official)](ht
 (5) Der Prüfbericht gemäß Abs. 1, die Untergliederung gemäß Abs. 2 und der Prüfbericht gemäß § 10 Abs. 1 sind der FMA konform zum PDF/A2-Format nach Maßgabe der von der Internationalen Organisation für Normung (ISO) herausgegebenen Norm ISO 19005-2-2011 auf elektronischem Wege zu übermitteln. Die PDF-Dokumente sind ohne Einschränkungen der Funktionalität zu übermitteln.
 (6) Die aufgrund dieser Verordnung jährlich vorzulegenden Prüfberichte berühren nicht die Pflicht des Prüfaktuars unterjährig seine Prüfungstätigkeit auszuüben.
 (7) Soweit in einer VRG nach dieser Verordnung geforderte Angaben aufgrund des Charakters einer VRG von vornherein nicht relevant sind, können diese Angaben unter Hinweis auf diesen Umstand entfallen.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210151)
 
 ## § 2 PAktPBV
 **Grundlagen der Prüfung**
@@ -40,7 +40,7 @@ Version since 2019-01-01 (BGBl. II Nr. 334/2018)
 - 7. die Angabe, ob es sich um eine Sicherheits-VRG nach § 12a PKG handelt;
 - 8. die Angabe, ob in dieser VRG Zusagen mit Wechselmöglichkeiten nach § 12 Abs. 7 Z 2 PKG verwaltet werden;
 - 9. die Darstellung der Wechselmöglichkeiten nach § 12 Abs. 7 Z 2 PKG.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210152)
 
 ## § 3 PAktPBV
 **Anwartschafts- und Leistungsberechtigte**
@@ -59,7 +59,7 @@ Version since 2019-01-01 (BGBl. II Nr. 334/2018)
 - 4. Austritt;
 - 5. Todesfall.
 (4) Die Inanspruchnahme von Wechselmöglichkeiten gemäß § 12 Abs. 7 Z 2 PKG in eine andere VRG oder Sub-VG ist entsprechend der Gliederung gemäß Anlage 4 darzustellen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158866)
 
 ## § 4 PAktPBV
 **Informationen an die Anwartschafts- und Leistungsberechtigten**
@@ -68,7 +68,7 @@ Version since 2014-01-01
 - 2. Richtigkeit der Angaben;
 - 3. Kontrolle von zukunftsbezogenen Darstellungen und deren zugrunde liegenden Annahmen, insbesondere ob diese zum Zeitpunkt der Überprüfung als realistisch und vorsichtig zu beurteilen sind;
 - 4. Verständlichkeit der Aussagen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158867)
 
 ## § 5 PAktPBV
 **Veranlagungsergebnis**
@@ -77,7 +77,7 @@ Version since 2014-01-01
 (3) Gutschriften gemäß § 12a Abs. 1 Z 2 und 4 PKG sowie die allfällige Aufzinsung nach § 12a Abs. 1 Z 3 PKG sind zu dokumentieren.
 (4) Vergütungen gemäß § 16a Abs. 4b PKG und die entsprechenden bilanziellen Darstellungen sind zu erläutern.
 (5) Hinsichtlich der Zinsenerträge gemäß § 48 PKG sind die Berechnungsbasis gemäß § 48 PKG, die Entwicklung der Übertragung sowie die betragsmäßige Höhe der Zinsen und der Zinssatz anzugeben.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158868)
 
 ## § 6 PAktPBV
 **Deckungsrückstellung, Schwankungsrückstellung**
@@ -95,7 +95,7 @@ Version since 2014-01-01
 - 9. Führung einer negativen Schwankungsrückstellung gemäß § 24a Abs. 8 PKG;
 - 10. Personenkreis und Umfang der Inanspruchnahme von § 49 Abs. 2 Z 4 PKG.
 (4) Die Entwicklung der Schwankungsrückstellung ist zumindest entsprechend der Gliederung gemäß Anlage 3 darzustellen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158869)
 
 ## § 7 PAktPBV
 **Versicherungstechnisches Ergebnis**
@@ -112,7 +112,7 @@ Weiters ist darzulegen, ob den Versicherungserfordernissen gemäß § 20 Abs. 1 
 - 4. ob die Inanspruchnahme von Wechselmöglichkeiten gemäß § 12 Abs. 7 Z 2 PKG zu Selektionseffekten führt und deren Auswirkungen auf das versicherungstechnische Ergebnis;
 - 5. ob die Zeichnungs- und Annahmepolitik der Pensionskasse gemäß § 21e Abs. 3 Z 5 PKG, sofern sie über eine solche verfügt, angemessen ist;
 - 6. ob bei der Berechnung der versicherungstechnischen Rückstellungen angemessene Methoden, Basismodelle und zu diesem Zweck zugrunde gelegte Annahmen verwendet wurden und ob die Annahmen einem Vergleich mit Erfahrungswerten standhalten.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210153)
 
 ## § 8 PAktPBV
 **Ergebnis der Veranlagungs- und Risikogemeinschaft**
@@ -123,7 +123,7 @@ Version since 2019-01-01 (BGBl. II Nr. 334/2018)
 - 3. Vorliegen von Arbeitgeberguthaben oder -reserven, deren Entwicklung und Verzinsung;
 - 4. stichprobenmäßige Prüfung der Übereinstimmung der Kostenberechnung für die Ermittlung von Überweisungsbeträgen sowie für beitragsfrei gestellte Anwartschaften mit dem Geschäftsplan oder dem Pensionskassenvertrag.
 (3) Anzugeben ist, ob Änderungen der bestehenden Beitrags- und Leistungsordnung erforderlich wären.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158871)
 
 ## § 9 PAktPBV
 **Zusammenfassung und Bestätigungsvermerk**
@@ -135,7 +135,7 @@ Version since 2014-01-01
 (5) Die Einhaltung des Geschäftsplans und etwaige Auflagen gemäß § 20 Abs. 4 PKG sind zu beschreiben.
 (6) Sind nach dem abschließenden Ergebnis der versicherungsmathematischen Überprüfung keine Einwendungen zu erheben, so hat der Prüfaktuar dies durch folgenden Vermerk zu bestätigen: „Die durchgeführten Prüfungen führten zu keinen Einwendungen. Nach meiner pflichtgemäßen Prüfung wurden die gesetzlichen Bestimmungen sowie der Geschäftsplan eingehalten. Die Belange der Anwartschafts- und Leistungsberechtigten sind aus heutiger Sicht ausreichend gewahrt und die dauernde Erfüllbarkeit der Verpflichtungen ist aus versicherungsmathematischer Sicht gesichert.“
 (7) Der Prüfbericht ist eigenhändig zu unterfertigen.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210154)
 
 ## § 10 PAktPBV
 **Verwaltungskostenrückstellung**
@@ -151,37 +151,37 @@ Version since 2019-01-01 (BGBl. II Nr. 334/2018)
 - 4. besteht eine Unter- oder Überdeckung gemäß § 2 Abs. 5 oder § 4 Verwaltungskostenrückstellungsverordnung 2013, BGBl. II Nr. 381/2013, so sind die ursprüngliche Unter- oder Überdeckung, die bisherigen Veränderungen sowie die am Ende des betreffenden Geschäftsjahres noch bestehende Verpflichtung anzugeben;
 - 5. sind nach dem abschließenden Ergebnis der versicherungsmathematischen Überprüfung keine Einwendungen zu erheben, so hat der Prüfaktuar dies durch folgenden Vermerk zu bestätigen: „Die durchgeführten Prüfungen führten zu keinen Einwendungen. Nach meiner pflichtgemäßen Prüfung wurden die gesetzlichen Bestimmungen sowie der Geschäftsplan eingehalten. Die Belange der Anwartschafts- und Leistungsberechtigten sind aus heutiger Sicht ausreichend gewahrt.“;
 - 6. die eigenhändige Unterschrift des Prüfaktuars.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210155)
 
 ## § 11 PAktPBV
 **In- und Außerkrafttreten**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2014 in Kraft und ist erstmals auf den Prüfbericht über das Geschäftsjahr 2013 anzuwenden; zugleich tritt die Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Mindestgliederung und -inhalt des Prüfaktuar-Prüfberichtes gemäß § 21 Abs. 8 PKG (Prüfaktuar-Prüfberichtverordnung), BGBl. II Nr. 418/2005, mit Ablauf des 31. Dezember 2013 außer Kraft.
 (2) Der Titel, § 1 Abs. 1 bis 3 und 5, § 2 Z 3, § 7 Abs. 3 Z 4 bis 6, § 9 Abs. 2, 2a und 4, § 10 Abs. 2 Z 3a und § 11 in der Fassung der Verordnung BGBl. II Nr. 334/2018 treten mit 1. Jänner 2019 in Kraft und sind erstmalig auf den Prüfbericht gemäß § 1 Abs. 1, die Untergliederung gemäß § 1 Abs. 2 und den Prüfbericht gemäß § 10 Abs. 1 über das Geschäftsjahr 2019 anzuwenden.
-Version since 2019-01-01 (BGBl. II Nr. 334/2018)
+Version since 2019-01-01 (BGBl. II Nr. 334/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210156)
 
 ## Anl. 1 PAktPBV
 **Anlage 1**
 **Entwicklung der Anwartschafts- und Leistungsberechtigten**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158875)
 
 ## Anl. 2 PAktPBV
 **Anlage 2**
 **Entwicklung der Deckungsrückstellung**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158876)
 
 ## Anl. 3 PAktPBV
 **Anlage 3**
 **Entwicklung der Schwankungsrückstellung**
 (Anm.: Anlage 3 ist als PDF dokumentiert.)
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158877)
 
 ## Anl. 4 PAktPBV
 **Anlage 4**
 **Inanspruchnahme von Wechselmöglichkeiten gemäß § 12 Abs. 7 Z 2 PKG**
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158878)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

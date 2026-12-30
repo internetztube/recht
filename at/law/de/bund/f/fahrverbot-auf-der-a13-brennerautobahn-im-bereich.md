@@ -4,6 +4,8 @@ short: "Fahrverbot auf der A13 Brennerautobahn im Bereich Anschlussstelle Innsbr
 type: "verordnungen"
 first_published: "BGBl. II Nr. 290/2020"
 source_id: "20011208"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011208"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 170/1998. [in force today (official)](ht
 (2) Nicht dieser Verordnung unterliegen
 - 1. Fahrzeuge, in denen Gußasphalt lediglich warm und pastös gehalten wird (sogenannte „Asphaltkocher“) und
 - 2. Fahrzeuge, in denen in einem Arbeitsgang abgetragener Straßenasphalt mit Bitumenzugaben versehen wird.
-Version since 1998-06-01
+Version since 1998-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090491)
 
 ## § 2 Aufbereitung von bituminösem Mischgut in mobilen Einrichtungen
 § 2. (1) Diese Verordnung tritt mit 1. Juni 1998 in Kraft.
 (2) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 83/189/EWG des Rates vom 28. März 1983 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission notifiziert (Notifikationsnummer 97/574/A).
-Version since 1998-06-01
+Version since 1998-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090492)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

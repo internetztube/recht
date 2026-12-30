@@ -21,12 +21,12 @@ Ordinance, first published BGBl. II Nr. 170/2010. [in force today (official)](ht
 | Steuernummer | Halcom ONE FOR ALL! |
 | Steuernummer | Postarca smart card |
 | Spanien | Persönliche ID-Nummer | DNI electronic (DNI electrónico) |
-Version since 2010-06-16
+Version since 2010-06-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118547)
 
 ## § 2 E-Government-Gleichwertigkeitsverordnung
 **Notifikationshinweis**
 §2. Diese Verordnung wurde unter Einhaltung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr.L204 vom 21.07. 1998 S37, in der Fassung der Richtlinie 98/48/EG, Abl. Nr.L217 vom 05.08.1998 S18, der Kommission notifiziert (Notifikationsnummer 2009/0624/A).
-Version since 2010-06-16
+Version since 2010-06-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40118548)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

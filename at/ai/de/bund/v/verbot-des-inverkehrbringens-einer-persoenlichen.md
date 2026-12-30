@@ -10,7 +10,7 @@ Jiangsu Teyin Nonwoven Fabrics Co. Ltd, 2 Dongsi road, Industrial ZC Hongze Town
 - 4. Inverkehrbringer in Österreich haben im Wege ihres Vertriebsnetzes Maßnahmen zu setzen, um eine Rücknahme vom Markt oder eine Nachrüstung bereits ausgelieferter derartiger Persönlicher Schutzausrüstungen durch Beistellung umfassender Informationen über die eingeschränkte Schutzklasse, die Verwendungsgrenzen (vor allem in zeitlicher Hinsicht) und die Identifizierungsmöglichkeit des Herstellers/Importeurs in die Europäische Union zu ermöglichen, um so die Übereinstimmung mit den angeführten grundlegenden Gesundheits- und Sicherheitsanforderungen herzustellen. Nachrüstungen müssen für den Verwender der Persönlichen Schutzausrüstung kostenlos erfolgen.
 - 5. Die Marktüberwachungsbehörden haben zur Umsetzung dieser Kundmachung entsprechende behördliche Maßnahmen zu setzen.
 - 6. Die österreichischen Interessenverbände der einschlägigen Inverkehrbringer, Vertreiber und Verwender werden aufgefordert, bei der Herstellung des Rechtszustandes mitzuwirken.
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088899)
 
 ## Anl. 1 Verbot des Inverkehrbringens einer Persönlichen Schutzausrüstung (PSA)
 **Anlage**
@@ -46,7 +46,7 @@ Brüssel, den 03/V/2007
 Für die Kommission
 Günter VERHEUGEN
 Vizepräsident der Kommission
-Version since 2007-07-18
+Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088900)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

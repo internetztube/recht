@@ -29,7 +29,7 @@ auf die Bezirkshauptmannschaft Oberpullendorf;
 **VII. Bezirk Oberwart**
 Angelegenheiten der Gemeinden Bernstein, Deutsch Schützen-Eisenberg, Hannersdorf , Kemeten (bezieht sich nur auf Bauten im Grünland), Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt Allhau, Markt Neuhodis, Obersdorf im Burgenland, Oberwart, Riedlingsdorf (bezieht sich bei Riedlingsdorf nur auf Bauten in Grünflächen), Schachendorf, Stadtschlaining, Unterwart, Weiden bei Rechnitz, Wiesfleck und Wolfau
 auf die Bezirkshauptmannschaft Oberwart.
-Version since 1999-06-29 (LGBl. Nr. 37/1999)
+Version since 1999-06-29 (LGBl. Nr. 37/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018718)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

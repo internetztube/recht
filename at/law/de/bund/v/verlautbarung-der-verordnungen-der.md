@@ -4,6 +4,8 @@ short: "Verlautbarung der Verordnungen der Cybersicherheitsbehörde im Bundesges
 type: "verordnungen"
 first_published: "BGBl. II Nr. 270/2026"
 source_id: "20013295"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013295"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

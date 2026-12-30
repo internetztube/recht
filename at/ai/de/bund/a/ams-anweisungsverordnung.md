@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 120/2004. [in force today (official)](ht
 ## § 1 AMS – Anweisungsverordnung
 **Automationsunterstütztes Verfahren**
 § 1. Im übertragenen Wirkungsbereich gemäß § 42 des Arbeitsmarktservicegesetzes (AMSG), BGBl. Nr. 313/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 71/2003, gelten für die anordnenden Organe des Arbeitsmarktservice im Rahmen der automationsunterstützten Abwicklung der finanziellen Leistungen, unbeschadet der Bundeshaushaltsverordnung 1989, BGBl. Nr. 570, zuletzt geändert durch die Verordnung BGBl. Nr. 165/1996, die folgenden Regelungen.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050734)
 
 ## § 2 AMS – Anweisungsverordnung
 **Direkte Übermittlung**
 § 2. Alle im Zusammenhang mit finanziellen Leistungen stehenden Verfügungen des Arbeitsmarktservice können mittels elektronischer Datenverarbeitung direkt von den Geschäftsstellen des Arbeitsmarktservice an das für die Datenverarbeitung zuständige Organ ohne Mitwirkung eines ausführenden Organs weitergegeben werden. Für die Datenverarbeitung zuständig ist für finanzielle Leistungen gemäß § 33 AMSG mit Ausnahme der beruflichen und geographischen Mobilitätsbeihilfen die Bundesgeschäftsstelle des Arbeitsmarktservice und für die übrigen finanziellen Leistungen die Bundesrechenzentrum GmbH.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050735)
 
 ## § 3 AMS – Anweisungsverordnung
 **Gebarungssicherheit**
@@ -18,27 +18,27 @@ Version since 2004-02-09
 (2) Weiters ist sicherzustellen, dass stichprobenartig (zB nach Zufallsalgorithmus) Zahlungs- und Verrechnungsaufträge vor der Anweisung und Weitergabe von einer dritten Person (Supervisor) geprüft werden.
 (3) Der Vorstand des Arbeitsmarktservice hat Betragsgrenzen bzw. Gebarungsvorgänge festzusetzen, ab bzw. bei denen vor der Genehmigung und Freigabe zwingend die Zustimmung der Landesgeschäftsstelle einzuholen ist (Sechsaugenprinzip).
 (4) Bei jeder Geschäftsstelle ist durch das AMS sicherzustellen, dass stichprobenartig systematische Kontrollen (zB nach Zufallsalgorithmus usw.) im Nachhinein durchgeführt werden. Diese Kontrolle ist durch geeignete organisatorische und personelle Vorkehrungen zu gewährleisten.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050736)
 
 ## § 4 AMS – Anweisungsverordnung
 **Kontrolle durch die Buchhaltung**
 § 4. Das Arbeitsmarktservice ist verpflichtet, den gemäß § 6 des Bundeshaushaltsgesetzes zuständigen Buchhaltungen die entsprechenden Daten zur Kontrolle der ordnungsgemäßen Abwicklung der finanziellen Leistungen in angemessener Zeit zur Verfügung zu stellen. Dabei ist vorzusehen, dass der Buchhaltung ein Zugriff nach festgelegten Kriterien bzw. stichprobenartig (zB nach Zufallsalgorithmus) im Einzelfall möglich ist. Inwieweit dabei auch die Bundesrechenzentrum GmbH mitzuwirken hat, ist vom Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050737)
 
 ## § 5 AMS – Anweisungsverordnung
 **Verfahrensvorschriften**
 § 5. Für die Abwicklung des automationsunterstützten Verfahrens gelten die gemäß § 2 Abs. 1 zweiter Satz der Bundeshaushaltsverordnung 1989 (BHV 1989) erlassenen Verfahrensvorschriften, insbesondere die Vorschrift zur Durchführung der Anordnung und Anweisung finanzieller Leistungen im AMS (VV-ALV) und die Vorschrift für die Durchführung der Anordnung und Anweisung von finanziellen Leistungen im Bereich der Arbeitsmarktförderung im Arbeitsmarktservice (VV-AMF). Änderungen und Ergänzungen dieser Verfahrensvorschriften sind vom Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen und dem Rechnungshof zu erlassen.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050738)
 
 ## § 6 AMS – Anweisungsverordnung
 **Außer-Kraft-Treten**
 § 6. Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung der Bundesministerin für Arbeit, Gesundheit und Soziales über die Durchführung der Anordnung und Anweisung finanzieller Leistungen im Arbeitsmarktservice (AMS), BGBl. II Nr. 308/1997, außer Kraft.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050739)
 
 ## § 7 AMS – Anweisungsverordnung
 **In-Kraft-Treten**
 § 7. Diese Verordnung tritt mit 9. Februar 2004 in Kraft.
-Version since 2004-02-09
+Version since 2004-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40050740)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

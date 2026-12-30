@@ -23,7 +23,7 @@ diese Ausnahme gilt jedoch nicht für ab dem 1. Jänner 2007 begründete Arbeits
   - Arbeitsverhältnisse, die auf Basis einer Zuweisung durch einen Kostenträger (Arbeitsmarktservice/AMS, Sozialversicherungsträger/SV, Bundesamt für Soziales und Behindertenwesen, etc.) Qualifizierungsmaßnahmen zum Inhalt haben,
   - (Ferial)Praktikant/inn/en sowie Volontäre/Volontärinnen. Volontär/in ist, wer sich kurzfristig ausschließlich zu Ausbildungszwecken in einer Einrichtung aufhält; ein geringes Entgelt steht einem Volontariat nicht entgegen. (Ferial)Praktikant/in ist, wer im Rahmen einer schulischen oder universitären Ausbildung aufgrund eines Lehrplanes bzw einer Studienordnung verpflichtet ist, praktische Tätigkeiten nachzuweisen.
 Ausgenommen sind weiters Arbeitnehmer/innen gemäß § 36 Abs. 2 Z 1 oder 3 Arbeitsverfassungsgesetz, § 1 Abs. 1 Z 8 Arbeitszeitgesetz, § 1 Abs. 2 Z 5 Arbeitsruhegesetz und § 10 Abs. 2 Z 2 Arbeiterkammergesetz 1992, soweit sich die Satzungserklärung auf die §§ 4 bis 12, 14, 15 und 19 des in § 2 angeführten Kollektivvertrags bezieht.
-Version since 2012-02-01
+Version since 2012-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137650)
 
 ## § 2 Satzung des Kollektivvertrages für die Berufsvereinigung von Arbeitgebern für Gesundheits- und Sozialberufe (BAGS)
 **Inhalt der Satzung**
@@ -39,12 +39,12 @@ beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz unter Registe
   - § 42
 - 3. Soweit in § 30a Z 1 auf das Inkrafttreten von § 30a Abs. 1 (in der Fassung 1.1.2004) abgestellt wird, tritt an Stelle dieses Datums das des Inkrafttretens der Satzung (§ 3).
 - 4. Soweit in § 41 Z 2/B auf das Inkrafttreten des Kollektivvertrags Bezug genommen wird, tritt an Stelle dieses Datums das Datum „1. Mai 2006“. Für Arbeitsverhältnisse, für die diese Satzung erst nach dem 1. Mai 2006 wirksam wird, gilt eine Optierungsfrist von sechs Monaten ab dem Wirksamwerden der Satzung.
-Version since 2012-02-01
+Version since 2012-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137651)
 
 ## § 3 Satzung des Kollektivvertrages für die Berufsvereinigung von Arbeitgebern für Gesundheits- und Sozialberufe (BAGS)
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Als Wirksamkeitsbeginn der Satzung wird der 1. Februar 2012 festgesetzt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2012-02-01
+Version since 2012-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137652)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

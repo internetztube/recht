@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 184/2004. [in force today (official)](ht
 **Abschnitt A**
 **Kontrollbefugnisse (§ 9 Abs. 1 ZollR-DG)**
 § 1. Die Einfuhr- und Ausfuhrkontrollen nach den Bestimmungen des Vermarktungsnormengesetzes hinsichtlich von Obst, Gemüse, Hühnereiern, Bruteiern und Küken sowie Geflügelfleisch sind durch die in der Vermarktungsnormen-Kontrollverordnung, BGBl. II Nr. 281/2010 in der geltenden Fassung, festgelegten Zollstellen vorzunehmen.
-Version since 2010-10-01 (BGBl. II Nr. 314/2010)
+Version since 2010-10-01 (BGBl. II Nr. 314/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122063)
 
 ## § 3a ZollR-DV 2004
 **Abschnitt B**
@@ -14,35 +14,35 @@ Version since 2010-10-01 (BGBl. II Nr. 314/2010)
 **Öffnungszeiten (§ 10 ZollR-DG)**
 § 3a. (1) In anderen als in § 10 Abs. 2 ZollR-DG genannten Fällen können die Zollstellen auf Antrag, der während der Öffnungszeiten einzubringen ist, außerhalb der Öffnungszeiten die Gestellung und Abfertigung von Waren auf dem Amtsplatz zulassen, wenn dies hinsichtlich des erforderlichen Personalaufwandes vertretbar ist.
 (2) Die Gestellung und Abfertigung von Waren an zugelassenen Warenorten kann nach Maßgabe des § 11 Abs. 7 und 8 ZollR-DG sowie die Durchführung bewilligter Amtshandlungen nach Maßgabe des § 11 Abs. 9 ZollR-DG auch außerhalb der Öffnungszeiten der zuständigen Zollstelle erfolgen.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185281)
 
 ## § 3b ZollR-DV 2004
 **Amtsplatz (§ 11 ZollR-DG)**
 § 3b. Die Zollstellen können nach Maßgabe des § 11 Abs. 9 ZollR-DG fallweise über Ansuchen die Durchführung von Amtshandlungen außerhalb des Amtsplatzes, welche nicht in Zusammenhang mit einer konkreten Abfertigung stehen, bewilligen.
-Version since 2007-07-01 (BGBl. II Nr. 144/2007)
+Version since 2007-07-01 (BGBl. II Nr. 144/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087937)
 
 ## § 6 ZollR-DV 2004
 **Abschnitt C**
 **Übertragung von Zuständigkeiten (§ 40 Abs. 2 und § 118 Abs. 4 ZollR-DG)**
 § 6. Zuständige Zollbehörde zur Erteilung von verbindlichen Zolltarifauskünften (vZTA) ist das Zollamt Österreich.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230751)
 
 ## § 9a ZollR-DV 2004
 **Abschnitt D**
 **Ergänzende Regelungen zu delegierten Rechtsakten und Durchführungsrechtsakten der Europäischen Kommission (§ 1 Abs. 4 ZollR-DG)**
 **Zu Art. 19 Abs. 3 der Delegierten Verordnung (EU) Nr. 2015/2446**
 § 9a. Die Verwendung anderer Mittel als die der elektronischen Datenverarbeitung in Zusammenhang mit Art. 19 Abs. 3 der Delegierten Verordnung (EU) Nr. 2015/2446 zur Ergänzung der Verordnung (EU) Nr. 952/2013 mit Einzelheiten zur Präzisierung von Bestimmungen des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 1 in der geltenden Fassung, wird in Form einer papiermäßigen Vorgangsweise zugelassen.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185299)
 
 ## § 9b ZollR-DV 2004
 **Zu Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446**
 § 9b. (1) Die Gestellung und Anmeldung von Waren durch andere Formen der Willensäußerung (Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446) ist auch außerhalb der Öffnungszeiten der Zollstellen zulässig.
 (2) Werden Waren durch Handlungen nach Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446 angemeldet, gilt dies auch als Antrag auf Feststellung der Einfuhrabgabenfreiheit und das Nichttätigwerden der Zollbehörde als Feststellung im Sinn des § 87 ZollR-DG.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185300)
 
 ## § 10 ZollR-DV 2004
 § 10. Reisende dürfen die Anmeldung im Sinne des Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446 dadurch abgeben, dass sie innen an der Windschutzscheibe des von ihnen benutzten Personenwagens eine Papier- oder Kunststoffscheibe anbringen, die ein Zeichen nach dem Muster im Anhang aufweist.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185283)
 Decisions (1 of 1):
 - [VwGH 99/16/0179](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/04/JWT_1999160179_20020424X00.md) 2002-04-24 [before current version]: Der Vertreter des Warenempfängers habe daher keinen Antrag iSd § 10 ZollR-DV gestellt bzw die Möglichkeit der Beanspruchung des Plafondzollsatzes überhaupt nicht in Betracht gezogen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZollR-DV%202004%20%C2%A710)
@@ -50,17 +50,17 @@ Decisions (1 of 1):
 ## § 13 ZollR-DV 2004
 **Zu Art. 83 Abs. 1 Buchstabe b und Abs. 3 der Delegierten Verordnung (EU) Nr. 2015/2446**
 § 13. Das Zollamt Österreich kann die Sicherheitsleistung in Form der Verpfändung von Sparurkunden von Kreditinstituten mit Sitz oder Niederlassung im Anwendungsgebiet zulassen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230752)
 
 ## § 14 ZollR-DV 2004
 **Zu Art. 88 der Delegierten Verordnung (EU) Nr. 2015/2446**
 § 14. Die Mitteilung der Zollschuld hat im Sinn von Art. 88 Abs. 1 und 2 der Delegierten Verordnung (EU) Nr. 2015/2446 zu unterbleiben, wenn im Fall einer durch einen Verstoß entstandenen Zollschuld der Gesamtbetrag der Einfuhr- oder Ausfuhrabgaben sowie im Fall einer nachzuerhebenden Zollschuld der Betrag der nachzuerhebenden Einfuhr- oder Ausfuhrabgaben 10 Euro je Erhebungsmaßnahme nicht erreicht.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185285)
 
 ## § 14a ZollR-DV 2004
 **Zu Art. 161 der Delegierten Verordnung (EU) Nr. 2015/2446**
 § 14a. Bei Einfuhren nicht kommerzieller Art kann die Bewilligung der Endverwendung oder der aktiven Veredelung auch Personen erteilt werden, die nicht im Zollgebiet der Union ansässig sind.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185301)
 
 ## § 15 ZollR-DV 2004
 **Abschnitt E**
@@ -72,36 +72,36 @@ Version since 2016-07-22 (BGBl. II Nr. 197/2016)
 - 4. bei Zollplafonds auch in einer mündlichen Zollanmeldung, oder
 - 5. im Falle der Wiedereröffnung oder rückwirkenden Eröffnung eines Zollkontingents – ausgenommen bei Zutreffen des § 21 – in einem Antrag an das Zollamt Österreich.
 Die Zollanmeldung, die Meldung oder der Antrag hat alle Angaben zu enthalten, die für die Anwendung des beantragten Zollsatzes erforderlich sind.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230753)
 
 ## § 19 ZollR-DV 2004
 § 19. Das Zollamt Österreich hat alle eingehenden
 - 1. Zollkontingentanträge an die Europäische Kommission – im Folgenden: Kommission – zu übermitteln, es sei denn, dass die Kommission die Erschöpfung des Kontingents bekannt gegeben hat;
 - 2. Zollplafondanträge der Kommission zu den von dieser bekannt gegebenen Zeitpunkten zu melden.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230754)
 
 ## § 20 ZollR-DV 2004
 § 20. Bei Zollkontingenten und Zollplafonds ist bei der Berechnung der Abgaben der Kontingentzollsatz bzw. der Plafondzollsatz anzuwenden. Bei Zollkontingenten, welche gemäß Artikel 53 der Durchführungsverordnung (EU) Nr. 2015/2447 mit Einzelheiten zur Umsetzung von Bestimmungen der Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 343 vom 29.12.2015 S. 558 in der geltenden Fassung als kritisch gelten, ist außerdem eine Sicherheitsleistung gemäß Art. 91 des Zollkodex zu erheben. Die Sicherheitsleistung ist in Höhe der Differenz zwischen den Abgaben, berechnet nach dem Kontingentzollsatz und den Abgaben, berechnet nach dem günstigsten weltweit anwendbaren Zollsatz, der außerhalb des Kontingents vorgesehen ist und für den die Voraussetzungen erfüllt sind, zu erheben.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230755)
 
 ## § 21 ZollR-DV 2004
 § 21. Zollkontingentanträge, bei denen auf Grund der Kontingenterschöpfung der Kontingentzollsatz nicht oder nur teilweise zur Anwendung kommt, sind vom Zollamt Österreich in Evidenz zu nehmen, wenn die Antragstellung vor der Veröffentlichung der Erschöpfung in der automatisierten Datenbank des Gebrauchszolltarifs erfolgt ist. Die Evidenznahme ist vom Zollamt Österreich im Rahmen der Nacherhebung dem Antragsteller bekannt zu geben, ansonsten in der Zollanmeldung zu vermerken. Wird ein bereits erschöpftes Zollkontingent wieder eröffnet, sind Kontingentanträge, die vom Zollamt Österreich in Evidenz genommen wurden, von Amts wegen vor der jeweiligen Ziehung an die Europäische Kommission zu übermitteln.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230756)
 
 ## § 22 ZollR-DV 2004
 § 22. Die Zollkontingente und Zollplafonds sind im Österreichischen Gebrauchszolltarif angeführt. Der von der Europäischen Kommission bekannt gegebene Stand über die Eröffnung, Wiedereröffnung oder Erschöpfung von Kontingenten bzw. über die Nichtanwendung von Zollplafonds ist in der automatisierten Datenbank des Gebrauchszolltarifs (§ 51 Abs. 3 ZollR-DG) enthalten. Soweit dieser Stand nicht durch Verordnung festgelegt wird, ist die automatisierte Datenbank des Gebrauchszolltarifs verbindlich.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185291)
 
 ## § 23 ZollR-DV 2004
 § 23. Bei Waren, die einer unionsweiten Überwachung nach Art. 55 der Durchführungsverordnung (EU) Nr. 2015/2447 unterliegen, hat das Zollamt Österreich alle eingehenden Zollanmeldungen zu den festgelegten Zeitpunkten der Europäischen Kommission zu melden.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230757)
 
 ## § 24 ZollR-DV 2004
 **Abschnitt F**
 **Nachweise betreffend zolltarifliche Abgabenbegünstigungen (§ 5 ZollR-DG in Verbindung mit der KN-VO)**
 § 24. (1) Für die Einreihung in Unterpositionen für reinrassige Zuchttiere ist vom Antragsteller der Nachweis, dass es sich um ein derartiges Tier handelt, durch eine Bestätigung der Landwirtschaftskammer zu erbringen, in deren Bereich das Tier in das Zuchtbuch (Herdebuch) einzutragen ist.
 (2) Für die Einreihung bestimmter Waren zur Verwendung als Saatgut (ex Pos. 0701 und 0712 sowie ex Kap. 10 und 12) ist vom Antragsteller als Nachweis eine vom Bundesamt für Ernährungssicherheit bestätigte Einfuhranzeige gemäß Saatgutgesetz 1997 vorzulegen.
-Version since 2004-05-01
+Version since 2004-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40051826)
 
 ## § 25 ZollR-DV 2004
 **Abschnitt G**
@@ -132,7 +132,7 @@ oder
   - b) Buchstabe f, und
   - c) Buchstabe g, soweit es sich um Waren im Sinne von § 91 Abs. 1 ZollR-DG handelt.
 - 6. die in internationalen Vereinbarungen im Sinne von Art. 128 Abs. 2 ZBefrVO oder in anderen völkerrechtlichen Verträgen vorgesehenen Einfuhrabgabenbefreiungen.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185293)
 
 ## § 26 ZollR-DV 2004
 § 26. (1) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 1 und 4 ist nicht erforderlich für Waren, die zum Verkauf in Commissary shops an zutrittsberechtigte Personen bestimmt sind.
@@ -141,7 +141,7 @@ Version since 2016-07-22 (BGBl. II Nr. 197/2016)
 (4) Eine gesonderte Entscheidung nach § 25 Abs. 2 Z 4 ist nicht erforderlich für Waren zum persönlichen Ge- oder Verbrauch anderer als in Abs. 3 genannter Angehöriger internationaler Organisationen und ausländischer ständiger Vertretungen hierzu mit Sitz im Anwendungsgebiet hinsichtlich folgender, in den jeweiligen Amtssitzabkommen enthaltener Befreiungen für:
 - 1. Einrichtungsgegenstände und persönliche Habe (Hausrat im Sinne von Art. 2 Abs. 1 Buchstabe c) i) bzw. Buchstabe d ZBefrVO in einem oder mehreren getrennten Transporten innerhalb von 12 Monaten seit dem ersten Dienstantritt,
 - 2. nach Ablauf der in Z 1 genannten Frist notwendige Ergänzungen des Hausrates im Sinne von Z 1, sofern der Gesamtwarenwert je Sendung den Betrag von 350 Euro nicht übersteigt.
-Version since 2010-10-01 (BGBl. II Nr. 314/2010)
+Version since 2010-10-01 (BGBl. II Nr. 314/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122069)
 
 ## § 27 ZollR-DV 2004
 **Abschnitt H**
@@ -156,7 +156,7 @@ Version since 2010-10-01 (BGBl. II Nr. 314/2010)
   - b) der Umladung von Waren oder der Änderung von zollamtlichen Verschlüssen oder Nämlichkeitszeichen im Versandverfahren bestehen;
 - 3. zur Nämlichkeitssicherung von Unionswaren bei oder zu einer Zollstelle erfolgen, die vom übrigen Zollgebiet auf der Straße nur über das Gebiet eines Drittstaates zu erreichen ist;
 - 4. im Postverkehr unter Vorlage durch die Österreichische Post AG erfolgen.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185294)
 
 ## § 28 ZollR-DV 2004
 **Zu § 104 Abs. 1 ZollR-DG**
@@ -165,12 +165,12 @@ Version since 2016-07-22 (BGBl. II Nr. 197/2016)
 - 2. bei Lagerung auf Freilagerflächen je belegtem Quadratmeter und Kalendertag 0,36 Euro.
 (2) Soweit das Lagergeld nach der Masse berechnet wird, wird zu seiner Bemessung die Rohmasse (Rohgewicht), das ist die Masse unter Einschluss aller Umschließungen, zuzüglich allfälliger Paletten, der gesamten Sendung herangezogen.
 (3) Bei Berechnung des Lagergeldes nach dem Quadratmeter wird die belegte Fläche durch Vervielfachung der größten Längsabmessung mit der größten Breitenabmessung der gelagerten Ware bzw. deren allfälligen Umschließung oder Palette ermittelt; die Summe der danach belegten Quadratmeter wird auf volle Quadratmeter aufgerundet.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185295)
 
 ## § 29 ZollR-DV 2004
 **Zu § 107 ZollR-DG**
 § 29. Der Sachaufwand zur Bemessung der Kostenersätze für die Erteilung von Auskünften nach § 8 Abs. 3 ZollR-DG wird mit 4,3 Euro je aufgewendete angefangene Minute bestimmt.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185296)
 
 ## § 30 ZollR-DV 2004
 **Abschnitt I**
@@ -185,7 +185,7 @@ Version since 2016-07-22 (BGBl. II Nr. 197/2016)
 - 2. Abs. 1 Z 2 das Dreifache,
 - 3. Abs. 1 Z 3 das Zweifache,
 - 4. Abs. 1 Z 4 das Zweifache.
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185302)
 
 ## § 31 ZollR-DV 2004
 **Abschnitt J**
@@ -200,7 +200,7 @@ Version since 2016-07-22 (BGBl. II Nr. 197/2016)
 (7) Die Aufhebung des § 2 durch die Verordnung BGBl. II Nr. 448/2013 tritt mit 1. Jänner 2014 in Kraft.
 (8) Amtssiegel der in § 11 der Verordnung des Bundesministers für Finanzen zur Durchführung des Abgabenverwaltungsorganisationsgesetzes 2010 (AVOG 2010 – DV) in der Fassung bis 31. Dezember 2020 aufgelisteten Zollämter können von den Zollstellen des Zollamtes Österreich bis zum Ablauf des 31. Dezember 2021 weiterverwendet werden.
 (9) § 6, §13, § 15 Z 5, § 19, § 20, § 21, § 23, § 31 Abs. 8 und die Überschrift zu Abschnitt J, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft. § 17 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230761)
 
 ## Anl. 1 ZollR-DV 2004
 **Anhang**
@@ -208,7 +208,7 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 **Muster des Zeichens zur Abgabe einer Anmeldung im Sinne des Art. 141 Abs. 1 der Delegierten Verordnung (EU) Nr. 2015/2446**
 /Dokumente/Bundesnormen/NOR40185298/image001.png
 (Beschreibung: grünes Achteck mit weißem Rechteck, das den Schriftzug „NICHTS ZU DEKLARIEREN“ in schwarzer oder grüner Schrift enthält)
-Version since 2016-07-22 (BGBl. II Nr. 197/2016)
+Version since 2016-07-22 (BGBl. II Nr. 197/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185298)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

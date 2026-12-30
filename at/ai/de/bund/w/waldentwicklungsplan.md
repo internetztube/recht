@@ -9,7 +9,7 @@ Ordinance, first published BGBl. Nr. 582/1977. [in force today (official)](https
 - a) Planung und Durchführung von Maßnahmen der mit der Vollziehung des Forstgesetzes 1975 beauftragten Organe der Behörde und
 - b) eine Entscheidungshilfe für die Sachverständigentätigkeit der Organe des forsttechnischen Dienstes der Behörde.
 (4) Unbeschadet der Bestimmung des Abs. 3 ist der Waldentwicklungsplan nach Maßgabe der gebotenen Möglichkeiten so zu erstellen, daß diesem auch Hinweise für außerforstliche Planungen entnommen werden können.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132568)
 
 ## § 2 Waldentwicklungsplan
 § 2. Gegenstand der Darstellung und Planung im Teilplan sind
@@ -17,12 +17,12 @@ Version since 1978-01-01
 - b) Grundflächen, deren Neubewaldung zur Verbesserung der Wirkungen des Waldes beitragen können,
 - c) Bereiche, in denen die Abgrenzung zwischen Forst-, Land- und Almwirtschaft für eine bessere Entfaltung der Wirkungen des Waldes vorteilhaft ist, und
 - d) sonstige forstlich relevante Sachverhalte (wie Beanspruchung, Belastbarkeit und Schäden).
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132569)
 
 ## § 3 Waldentwicklungsplan
 § 3. (1) Der Teilplan hat sich auf mindestens eine Planungseinheit zu erstrecken; er kann auch die Summe mehrerer Planungseinheiten, höchstens jedoch ein Bundesland umfassen.
 (2) Die Planungseinheit ist der örtliche Bereich eines politischen Bezirkes oder der einer Bezirksforstinspektion (Forstbezirk).
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132570)
 
 ## § 4 Waldentwicklungsplan
 § 4. (1) Der Teilplan hat aus einem kartographischen und einem textlichen Teil zu bestehen.
@@ -37,7 +37,7 @@ Version since 1978-01-01
 - c) Hinweise auf Funktionsbeeinträchtigungen,
 - d) Hinweise für forstliche Einzelplanungen und forstpolitische Maßnahmen im Sinne des § 1 Abs. 3 lit. a,
 - e) erforderlichenfalls Planungen gemäß den §§ 7 lit. c und 24 des Forstgesetzes 1975.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132571)
 
 ## § 5 Waldentwicklungsplan
 § 5. (1) Eine Funktionsfläche ist die räumliche Einheit von Waldflächen, innerhalb derer jeder einzelnen Funktion eine einheitliche Wertigkeit zukommt. Darzustellen sind Funktionsflächen, wenn diese ein Mindestausmaß von 10 ha aufweisen. Kleinere Funktionsflächen, soweit diesen eine besondere Bedeutung zukommt, können durch Symbole dargestellt werden.
@@ -58,20 +58,20 @@ Version since 1978-01-01
 | rot | ……………………………………………………………………….. | Schutzfunktion |
 | blau | ……………………………………………………………………….. | Wohlfahrtsfunktion |
 | gelb | ……………………………………………………………………….. | Erholungsfunktion |
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132572)
 
 ## § 6 Waldentwicklungsplan
 § 6. (1) Bei der Erstellung des Teilplanes ist auf den jeweiligen Stand der wissenschaftlichen Erkenntnisse und auf die Erfahrung entsprechend Bedacht zu nehmen.
 (2) Treten Änderungen in den Grundlagen oder in deren Bewertung ein, so ist der Teilplan diesen geänderten Verhältnissen anzupassen. Für solche Anpassungen ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft einzuholen.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132573)
 
 ## § 7 Waldentwicklungsplan
 § 7. Bis zur Erstellung eines Teilplanes dürfen für Pläne gemäß § 24 Abs. 1 des Forstgesetzes 1975 auch andere, dem Planungszweck entsprechende, vom § 3 Abs. 2 abweichende örtliche Bereiche als Planungseinheit herangezogen werden.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132574)
 
 ## § 8 Waldentwicklungsplan
 § 8. Diese Verordnung tritt mit 1. Jänner 1978 in Kraft.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132575)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

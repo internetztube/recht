@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse springt bei km 38,7 der A 4 Ost Autobahn i
 Im einzelnen ist der Verlauf der Trasse aus dem Verordnungsplan (Planzeichen 506/UVE, Pläne 1-4 im Maßstab 1:2000) zu ersehen. Die Festlegung der Straßenachsen erfolgt auf Grund des von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG) als Projektwerberin im Juni 2003 eingereichten Projektes.
 Der vorgenannte Verordnungsplan und die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass BMVIT-313.506/0008-II/ST-ALG/2004, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, bei den Ämtern der Niederösterreichischen und der Burgenländischen Landesregierung und in den Gemeinden Bruckneudorf, Parndorf, Neudorf, Potzneusiedl, Gattendorf, Pama, Kittsee und Prellenkirchen in den Gemeindeämtern zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2004-11-26
+Version since 2004-11-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058363)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

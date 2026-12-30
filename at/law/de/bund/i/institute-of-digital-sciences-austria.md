@@ -4,6 +4,8 @@ short: "Institute of Digital Sciences Austria (Interdisciplinary Transformation 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 43/2024"
 source_id: "20012571"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012571"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

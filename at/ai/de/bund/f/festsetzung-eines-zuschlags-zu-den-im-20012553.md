@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 217/2010. [in force today (official)](ht
 ## § 1 Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen
 § 1. (1) Zu den im Gerichtskommissionstarifgesetz, in der Fassung der Verordnungen des Bundesministers für Justiz BGBl. Nr. 603/1978, BGBl. Nr. 100/1985 und BGBl. II Nr. 148/1997, angeführten festen Gebührenbeträgen wird ein Zuschlag von 20 vH festgesetzt.
 (2) Die sich hiernach ergebenden Gebührenbeträge werden in der einen Bestandteil dieser Verordnung bildenden Anlage festgestellt.
-Version since 2010-08-01
+Version since 2010-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260874)
 
 ## § 2 Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen
 § 2. (1) Diese Verordnung tritt mit 1. August 2010 in Kraft.
 (2) Sie ist auf Amtshandlungen der Notare anzuwenden, die nach dem 31. Juli 2010 beendet werden.
-Version since 2010-08-01
+Version since 2010-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260875)
 
 ## Anl. 1 Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen
 **Anlage**
@@ -50,7 +50,7 @@ Version since 2010-08-01
   - 8. über 10 900 Euro bis einschließlich 14 530 Euro 41,80 Euro,
   - 9. über 14 530 Euro bis einschließlich 363 360 Euro für je angefangene weitere 7 270 Euro um 21,40 Euro mehr,
   - 10. über 363 360 Euro für je angefangene weitere 7 270 Euro um 10,80 Euro mehr, jedoch nie mehr, als einer Bemessungsgrundlage von 1 816 820 Euro entspräche.
-Version since 2010-08-01
+Version since 2010-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260876)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

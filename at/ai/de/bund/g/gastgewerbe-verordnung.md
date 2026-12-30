@@ -18,12 +18,12 @@ Z 4 erfassten berufsbildenden höheren Schule, in der schwerpunktmäßig gastgew
 - 10. Zeugnis über die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Konditor (Zuckerbäcker) und eine nachfolgende ununterbrochene, mindestens zweieinhalbjährige Tätigkeit in leitender Stellung im Gastgewerbe oder
 - 11. Zeugnis über die erfolgreich abgelegte Befähigungsprüfung.
 (2) Die fachliche Qualifikation zum Antritt eines Gastgewerbes in der Betriebsart einer Kaffeekonditorei oder eines Eissalons ist weiters durch das Zeugnis über die erfolgreich abgelegte Meisterprüfung im Handwerk der Konditoren (Zuckerbäcker) einschließlich der Lebzelter und der Konditen-, Gefrorenes- und Schokoladewarenerzeugung (§ 94 Z 40 GewO 1994) als erfüllt anzusehen.
-Version since 2024-03-15 (BGBl. II Nr. 76/2024)
+Version since 2024-03-15 (BGBl. II Nr. 76/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260869)
 
 ## § 2 Gastgewerbe-Verordnung
 **Übergangsbestimmungen**
 § 2. Zeugnisse über eine erfolgreich abgelegte Konzessionsprüfung gemäß § 1 Z 3 der Gastgewerbe-Befähigungsnachweisverordnung, BGBl. Nr. 387/1974, sowie über eine erfolgreich abgelegte Befähigungsprüfung gemäß § 2 der Gastgewerbe-Befähigungsnachweisverordnung, BGBl. II Nr. 19/1997, gelten als Zeugnisse über die Befähigungsprüfung gemäß § 1 Z 11.
-Version since 2003-01-29
+Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038642)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

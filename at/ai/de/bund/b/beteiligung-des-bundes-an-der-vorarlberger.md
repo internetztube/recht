@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 720/1995. [in force today (official)](https
 
 ## Art. 1 Beteiligung des Bundes an der Vorarlberger Illwerke Aktiengesellschaft
 Die Beteiligung des Bundes an der Vorarlberger Illwerke Aktiengesellschaft kann 0 vH betragen.
-Version since 1995-11-01
+Version since 1995-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12086883)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

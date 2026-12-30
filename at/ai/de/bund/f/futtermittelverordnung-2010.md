@@ -10,39 +10,39 @@ Ordinance, first published BGBl. II Nr. 316/2010. [in force today (official)](ht
 - 1 „Futtermittelunternehmer“: natürliche oder juristische Personen gemäß der Verordnung (EG) Nr. 767/2009 über das Inverkehrbringen und die Verwendung von Futtermitteln, ABl. Nr. L 229 vom 1.9.2002 S. 1, die Futtermittel, Vormischungen oder Zusatzstoffe herstellen, verarbeiten, lagern, transportieren oder in Verkehr bringen;
 - 2. „unerwünschte Stoffe“: die in Anhang I der Richtlinie 2002/32/EG über unerwünschte Stoffe in der Tierernährung, ABl. Nr. L 140 vom 30.5.2002 S. 10, aufgezählten Stoffe, die in Futtermitteln enthalten sein und sich auf die tierische oder menschliche Gesundheit nachteilig auswirken können.
 (2) Soweit Abs. 1 nicht näheres bestimmt, gelten die Begriffsbestimmungen der einschlägigen EU-Rechtsakte des Futter- und Lebensmittelsrechts, insbesondere der Verordnungen (EG) Nr. 767/2009, Nr. 1831/2003 über Zusatzstoffe zur Verwendung in der Tierernährung, ABl. Nr. L 268 vom 18.10.2003 S. 29, und Nr. 183/2005 mit Vorschriften über die Futtermittelhygiene, ABl. Nr. L 35 vom 8.2.2005 S. 1.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122136)
 
 ## § 2 Futtermittelverordnung 2010
 **Allgemeine Anforderungen**
 § 2. (1) Futtermittel, Vormischungen und Zusatzstoffe dürfen nur in Verkehr gebracht und verwendet werden, wenn sie sicher, unverdorben, unverfälscht, zweckentsprechend und von handelsüblicher Beschaffenheit sind. Futtermittel, Vormischungen und Zusatzstoffe dürfen keine schädlichen Auswirkungen auf die tierische oder menschliche Gesundheit oder die Umwelt haben und dürfen nicht in irreführender Weise in Verkehr gebracht werden.
 (2) Futtermittel, Vormischungen und Zusatzstoffe, die in Verkehr gebracht oder verwendet werden, haben den Vorschriften der Verordnungen (EG) Nr. 767/2009, Nr. 1831/2003 sowie Nr. 183/2005 zu entsprechen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122137)
 
 ## § 3 Futtermittelverordnung 2010
 **Kennzeichnung und Verpackung**
 § 3. (1) Werden bei der Kennzeichnung von Futtermitteln Angaben gemäß Art. 13 der Verordnung (EG) Nr. 767/2009 gemacht, um Besonderheiten hervorzuheben, so hat die für das Inverkehrbringen verantwortliche Person dem Bundesamt für Ernährungssicherheit auf Anfrage die erforderliche wissenschaftliche Begründung vorzulegen.
 (2) Wird bei der Kennzeichnung von Futtermitteln der Energiegehalt angeben, so ist dieser gemäß der Anlage zu berechnen.
 (3) In Ergänzung zu Art. 23 der Verordnung (EG) Nr. 767/2009 ist die Abgabe von losen Mischfuttermitteln an registrierte Zwischenhändler zulässig, sofern es der Versorgung des lokalen Marktes dient.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122138)
 
 ## § 4 Futtermittelverordnung 2010
 **Höchstgehalte an unerwünschten Stoffen und Pestizidrückständen**
 § 4. (1) Futtermittel, Vormischungen und Zusatzstoffe dürfen nur in Verkehr gebracht werden, wenn die im Anhang I der Richtlinie 2002/32/EG und die für Pestizidrückstände festgelegten Höchstgehalte gemäß der Verordnung (EG) Nr. 396/2005/EG über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs, ABl. Nr. L 70 vom 16.3.2005 S. 1, nicht überschritten werden.
 (2) Futtermittel, Vormischungen und Zusatzstoffe, die dem Anhang I der Richtlinie 2002/32/EG nicht entsprechen, dürfen nicht durch Vermischung mit anderen Erzeugnissen verdünnt werden. Die Behörden (§ 10) können die erforderlichen Maßnahmen zur Entgiftung anordnen.
 (3) Futtermittel, die unerwünschte Stoffe enthalten, dürfen nicht verfüttert werden, wenn sie eine Gefahr für die tierische oder menschliche Gesundheit oder die Umwelt darstellen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122139)
 
 ## § 5 Futtermittelverordnung 2010
 **Einfuhr**
 § 5. (1) Die Einfuhr von Futtermitteln, Vormischungen und Zusatzstoffen nicht tierischen Ursprungs ist nur über die Einfuhrorte Flughafen Wien, Flughafen Linz, Bahnhof Buchs und Tisis zulässig.
 (2) Der Futtermittelunternehmer oder sein Vertreter hat die Ankunft der Sendung mindestens zwei Arbeitstage vor dem tatsächlichen Eintreffen dem Bundesamt für Ernährungssicherheit unter Vorlage des Einfuhrdokuments gemäß EU-Recht mitzuteilen. Dem Bundesamt für Ernährungssicherheit obliegen die Durchführung und Bescheinigung der Dokumentenprüfung, Nämlichkeitskontrollen und Warenuntersuchungen gemäß den einschlägigen EU-Rechtsakten.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122140)
 
 ## § 6 Futtermittelverordnung 2010
 **Bezug und Verwendung von Futtermitteln, Vormischungen und Zusatzstoffen**
 § 6. (1) Futtermittelunternehmer dürfen nur Futtermittel aus Betrieben, Anlagen oder anderen Futtermittelunternehmern beziehen und verwenden, die registriert oder zugelassen sind.
 (2) Vitamine, Spurenelemente, Carotinoide, Xanthophylle, Mikroorganismen, Enzyme und Antioxidantien mit festgelegtem Höchstgehalt sowie Wachstumsförderer und Kokzidiostatika, einschließlich Vormischungen mit den genannten Zusatzstoffen, dürfen nur an zur Verwendung berechtigte zugelassene oder registrierte Betriebe abgegeben werden.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122141)
 
 ## § 7 Futtermittelverordnung 2010
 **2. Abschnitt**
@@ -69,7 +69,7 @@ Version since 2010-09-01
 - 11. Angaben über das Aus- und Fortbildungssystem für das mit der Herstellung befasste Personal.
 (4) Das Bundesamt für Ernährungssicherheit kann, sofern es die einheitliche Durchführung erfordert, Formblätter für die Anträge auf Zulassung festlegen.
 (5) Die Erfüllung der Anforderungen an die Zulassung von Herstellerbetrieben ist vom Bundesamt für Ernährungssicherheit im Rahmen des Zulassungsverfahrens und in weiterer Folge risikobasiert entsprechend dem mehrjährigen integrierten Kontrollplan zu überprüfen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122142)
 
 ## § 8 Futtermittelverordnung 2010
 **Registrierung**
@@ -84,14 +84,14 @@ Version since 2010-09-01
 (5) Betriebe, die gemäß der Verordnung (EG) Nr. 852/2004 über Lebensmittelhygiene, ABl. Nr. L 226 vom 25.6.2004 S. 3, registriert sind, gelten als registrierte Betriebe gemäß der Verordnung (EG) Nr. 183/2005.
 (6) Tierärzte, die zur Führung einer Hausapotheke berechtigt sind, gelten als registrierte Betriebe gemäß der Verordnung (EG) Nr. 183/2005. Besteht bei der Kontrolle der Hausapotheke der Verdacht, dass Futtermittel, Vormischungen oder Zusatzstoffe entgegen den Bestimmungen des Futtermittelgesetzes 1999 in Verkehr gebracht oder verwendet werden, so haben die Organe des Landeshauptmanns das Bundesamt für Ernährungssicherheit zu verständigen.
 (7) Die Abgabe von Futtermitteln für Heimtiere, soweit diese fertig verpackt sind, bedarf keiner Registrierung. Abgabestellen eines zugelassenen oder registrierten Betriebes – ausgenommen jene gemäß § 3 Abs. 3 –, die Zusatzstoffe, Vormischungen oder Futtermittel in Verkehr bringen, ohne im internationalen Handel tätig zu sein, sind dem Bundesamt für Ernährungssicherheit zu melden und bedürfen keiner Zulassung oder Registrierung.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122143)
 
 ## § 9 Futtermittelverordnung 2010
 **Registrierung landwirtschaftlicher Betriebe**
 § 9. (1) Landwirtschaftliche Betriebe, die Futtermittel erzeugen, herstellen oder an Nutztiere verfüttern und andere als in § 7 oder § 8 Abs. 1 Z 3 und 4 genannte Tätigkeiten ausüben (Verordnung (EG) Nr. 183/2005), bedürfen einer Registrierung durch den Landeshauptmann. Die Erzeugung von Futtermitteln zur Verfütterung an Nutztiere für den privaten Eigengebrauch, einschließlich der Fütterung zu diesem Zweck, bedarf keiner Registrierung. Im Rahmen der Registrierung sind Name und Anschrift des verantwortlichen Betriebsinhabers sowie Daten, die zu einer risikoorientierten Überwachung erforderlich sind, zu erfassen, wobei vorhandene Daten (§ 20 Abs. 5 FMG 1999) zu nutzen sind.
 (2) Eine Erfassung im land- und forstwirtschaftlichen Betriebsinformationssystem (LFBIS) gilt als Registrierung im Sinne von Abs. 1. Ebenso gelten landwirtschaftliche Betriebe, die gemäß der Verordnung (EG) Nr. 852/2004 registriert sind, als registrierte Betriebe gemäß der Verordnung (EG) Nr. 183/2005.
 (3) Name und Adresse der registrierten Betriebe sind auf Verlangen von Personen, die ein berechtigtes Interesse (Art. 5 Abs. 6 der Verordnung (EG) Nr. 183/2005) nachweisen können, vom Landeshauptmann bekanntzugeben.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122144)
 
 ## § 10 Futtermittelverordnung 2010
 **3. Abschnitt**
@@ -100,7 +100,7 @@ Version since 2010-09-01
 § 10. (1) Die Kontrolle hinsichtlich des Inverkehrbringens, einschließlich der vorgelagerten Herstellung obliegt dem Bundesamt für Ernährungssicherheit.
 (2) Die Kontrolle hinsichtlich der Herstellung und Verfütterung am landwirtschaftlichen Betrieb obliegt dem Landeshauptmann.
 (3) Die Kontrollen sind in Übereinstimmung mit der Verordnung (EG) Nr. 882/2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30.4.2004 S 1, durchzuführen.
-Version since 2017-10-04 (BGBl. II Nr. 267/2017)
+Version since 2017-10-04 (BGBl. II Nr. 267/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197903)
 
 ## § 11 Futtermittelverordnung 2010
 **Einfuhrkontrolle**
@@ -110,24 +110,24 @@ Version since 2017-10-04 (BGBl. II Nr. 267/2017)
 (4) Folgende Futtermittel unterliegen nicht der Einfuhrkontrolle:
 - 1. Futtermittel, die für gleichzeitig mitgeführte Tiere bestimmt sind;
 - 2. Futtermittel für Heimtiere bis zu einem Wert von 75 € oder einem Nettogewicht von 10 kg.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122146)
 
 ## § 12 Futtermittelverordnung 2010
 **Informationspflichten und Aktionsplan**
 § 12. (1) Ergibt sich im Rahmen der Kontrolle der begründete Verdacht eines Risikos für die menschliche oder tierische Gesundheit, so hat das Bundesamt für Ernährungssicherheit alle relevanten Informationen an die Europäische Kommission im Wege des Schnellwarnsystems gemäß Art. 50 der Verordnung (EG) Nr. 178/2002 zur Festlegung der Grundsätze und Anforderungen des Lebensmittelrechts, ABl. Nr. L 31 vom 1.2.2002 S. 1, zu melden.
 (2) Liegen Informationen vor, dass von Futtermitteln, Vormischungen oder Zusatzstoffen ein Risiko für die menschliche oder tierische Gesundheit ausgeht, so hat das Bundesamt für Ernährungssicherheit die beteiligten Verkehrskreise in geeigneter Weise zu informieren.
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Durchführung der Abs. 1 und 2 einen Aktionsplan zu erstellen, der die Vorgehensweise der beteiligten Behörden sowie die Informationswege im Falle des Vorliegens eines Risikos für die menschliche oder tierische Gesundheit festlegt.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122147)
 
 ## § 13 Futtermittelverordnung 2010
 **Beanstandung und Anordnung von Maßnahmen**
 § 13. Werden durch das Aufsichtsorgan bei einer Vor-Ort-Kontrolle Mängel festgestellt, die die Setzung einer Maßnahme nach § 17 Abs. 5 des Futtermittelgesetzes erfordert, so hat das Aufsichtsorgan den Verantwortlichen über die Rechtswidrigkeit aufzuklären und die festgestellten Mängel und die angeordneten Maßnahmen in der Niederschrift festzuhalten.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122148)
 
 ## § 14 Futtermittelverordnung 2010
 **Probenahme und Analysemethoden**
 § 14. Die Probenahme und Analyse für die amtliche Untersuchung haben nach den in der Verordnung (EG) Nr. 152/2009 zur Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Untersuchung von Futtermitteln, ABl. Nr. L 54 vom 26.2.2009 S. 1, festgelegten Verfahren zu erfolgen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122149)
 
 ## § 15 Futtermittelverordnung 2010
 **Aus- und Fortbildung der Aufsichtsorgane**
@@ -144,7 +144,7 @@ nachgewiesen werden kann.
 (3) Die gemäß den §§ 10 und 11 zuständigen Behörden haben für die Aufsichtsorgane mindestens alle fünf Jahre eine Fortbildung von insgesamt mindestens zwei Tagen vorzusehen.
 (4) Die gemäß den §§ 10 und 11 zuständigen Behörden können zulassen, dass für die Durchführung der Probenahme und von anderen Kontrolltätigkeiten Personen eingesetzt werden, die nicht die Anforderungen nach den Abs. 1 bis 3 erfüllen, soweit die Personen hinreichend geschult und die erworbenen Kenntnisse und Fertigkeiten durch Bescheinigung nachgewiesen wurden.
 (5) Im Rahmen der praktischen Fortbildung von Aufsichtsorganen haben die Organe des Bundesamts für Ernährungssicherheit und des Landeshauptmanns gemeinsame Begehungen am Ort der Kontrolle durchzuführen.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122150)
 
 ## § 16 Futtermittelverordnung 2010
 **4. Abschnitt**
@@ -152,7 +152,7 @@ Version since 2010-09-01
 **Inkrafttreten**
 § 16. (1) Diese Verordnung tritt mit 1. September 2010 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Futtermittelverordnung 2000, BGBl. II Nr. 93/2000 in der Fassung der Verordnungen BGBl. II Nr. 51/2001, 373/2001, 28/2002, 243/2003, 368/2004, 132/2005 und 24/2006, außer Kraft.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122151)
 
 ## § 17 Futtermittelverordnung 2010
 **Bezugnahme auf Rechtsvorschriften**
@@ -166,7 +166,7 @@ Version since 2010-09-01
 - 7. Richtlinie 2009/141/EG zur Änderung von Anhang I der Richtlinie 2002/32/EG hinsichtlich der Höchstgehalte für Arsen, Theobromin, Datura sp., Ricinus communis L., Croton tiglium L. und Abrus precatorius L., ABl. Nr. L 308 vom 24.11.2009 S. 20;
 - 8. Richtlinie 2010/6/EU zur Änderung von Anhang I der Richtlinie 2002/32/EG in Bezug auf Quecksilber, freies Gossypol, Nitrite und Mowrah, Bassia, Madhuca, ABl. Nr. L 37 vom 10.2.2010 S. 29.
 (2) Soweit in dieser Verordnung auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122152)
 
 ## Anl. 1 Futtermittelverordnung 2010
 **Anlage**
@@ -185,7 +185,7 @@ g = Gramm
 | ME (MJ/kg TM) mit Gasbildung = 7,17- 0,01171 × g Rohasche + 0,00712 × g Rohprotein + 0,01657 × g Rohfett + 0,00200 × g Stärke - 0,00202 × g Säure-Detergenzien-Faser, aschefrei + 0,06463 × ml Gasbildung in 200 mg TM |
 | Schweine | alle, ausgenommen – Ergänzungsfuttermittel mit mehr als 250g Rohprotein/kg und – Milchaustausch- futtermitteln | ME (MJ/kg) = 0,021503 × g Rohprotein + 0,032497 × g Rohfett - 0,021071 × g Rohfaser + 0,016309 × g Stärke + 0,014701 × g organischer Rest organischer Rest (= org. Substanz – RP – RFE – RFA – Stärke) |
 | Pferde | alle, ausgenommen Mischfuttermittel mit – mehr als 8% Fett – mehr als 35% Rohfaser | DE in MJ/kg = + g Rohprotein × 0,0209 + g Rohfett × 0,0420 + g Rohfaser ×0,0001+ g N-freie Extraktstoffe × 0,0185 -3,54 |
-Version since 2010-09-01
+Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122153)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

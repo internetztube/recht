@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 422/1979. [in force today (official)](https://
 
 ## Art. 1 Hoheitszeichen - USA
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf das staatliche Hoheitszeichen der Vereinigten Staaten von Amerika (Emblem „National Aeronautics and Space Administration“ in zwei Ausführungsformen) Anwendung findet, das im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt.
-Version since 1979-10-26
+Version since 1979-10-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12031374)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Eignung des Vereins „Zentrum für sichere Informationstechnologie – 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 208/2016"
 source_id: "20009620"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009620"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

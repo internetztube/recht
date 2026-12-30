@@ -24,11 +24,11 @@ Der Anspruch auf die Monatspauschale beginnt mit dem Tag der Zuweisung zum Fahrp
   - b) für die Fälle des Abs. 7 lit. b aus der Division des Monatspauschales (Abs. 5) durch die Anzahl der Werktage, vermehrt um die Anzahl der auf einen Werktag fallenden Feiertage des Monats,
 (9) Dienstfreie Tage, die als Zeitausgleich für geleistete Überstunden oder turnusmäßig für die Überschreitung der durchschnittlichen Tagespflichtleistung gewährt werden, sind keine Urlaubstage im Sinne des Abs. 7 lit. a.
 (10) Als Abzug vom Fahrdienst im Sinne des Abs. 7 lit. a gilt nicht die Heranziehung zu anderen Diensten als dem Lenkerdienst, wenn das auf Gründe zurückzuführen ist, die vom Bediensteten nicht zu vertreten sind, und die Dauer dieser Verwendung vier Tage im Monat nicht übersteigt; übersteigt sie dieses Ausmaß, dann ist das Monatspauschale (Abs. 5) für den gesamten Zeitraum (Werktage) dieser Verwendung zu kürzen.
-Version since 2015-07-01
+Version since 2015-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40171684)
 
 ## § 2 LTG-VO 2015
 § 2. Diese Verordnung tritt mit 1. Juli 2015 in Kraft und ersetzt die Verordnung BGBl. II Nr. 56/2014.
-Version since 2015-07-01
+Version since 2015-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40171685)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

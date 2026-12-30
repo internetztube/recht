@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 26/1988. [in force today (official)](https:
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0416
 **§ 1**
 Der Gemeinde Mariasdorf wird das Recht zur Führung der Bezeichnung „Marktgemeinde” verliehen.
-Version since 1988-05-01
+Version since 1988-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006238)
 
 ## § 2 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0416
 **§ 2**
 Diese Verordnung tritt mit 1. Mai 1988 in Kraft.
-Version since 1988-05-01
+Version since 1988-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006239)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

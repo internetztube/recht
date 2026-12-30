@@ -48,7 +48,7 @@ Verordnung vom 25. April 1991, Zl. 39 001/02-III/B/7c/91, ABl. vom 30. April 199
   - hh) § 1, ZTNr. 0207 42 B3b
   - ii) § 1, ZTNr. 0207 42 B4
 Verordnung vom 19. Juli 1991, Zl. 39 001/03-III/B/7c/91, ABl. vom 31. Juli 1991, Nr. 176.
-Version since 1996-10-12
+Version since 1996-10-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015959)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

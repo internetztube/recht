@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung § 2 Abs. 4 erster Satz der Verordnung des Landeshauptman
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 112/2004"
 source_id: "20003238"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003238"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

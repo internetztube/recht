@@ -11,7 +11,7 @@ Lehrberuf Verfahrenstechnik für die Getreidewirtschaft
 (2) Der Lehrbetrieb hat neben dem Allgemeinen Teil (Basismodul) zumindest einen Schwerpunkt (Schwerpunktmodul) zu vermitteln.
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Verfahrenstechniker für die Getreidewirtschaft oder Verfahrenstechnikerin für die Getreidewirtschaft) zu bezeichnen.
 (4) Die Schwerpunktausbildung ist im Lehrvertrag und im Lehrzeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufes zu vermerken.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059034)
 
 ## § 2 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Berufsprofil
@@ -35,7 +35,7 @@ Berufsprofil
   - c) Produktionsvorgänge steuern und überwachen,
   - d) Roh- und Hilfsstoffe sowie daraus hergestellte Erzeugnisse verwiegen, fördern und lagern,
   - e) Maßnahmen zur Qualitätssicherung durchführen.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059035)
 
 ## § 3 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Berufsbild
@@ -206,7 +206,7 @@ betrieblichen Mitwirken bei
 sicherungsmaßnahmen sicherungsmaßnahmen
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059036)
 
 ## § 4 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -218,7 +218,7 @@ Gliederung
 - 2. Fachkunde,
 - 3. Spezielle Fachkunde.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059037)
 
 ## § 5 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Praktische Prüfung
@@ -235,7 +235,7 @@ Prüfarbeit
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte, Maschinen und Anlagen,
 - 4. fachgerechtes Verwenden von Sicherheits- und Umweltvorschriften.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059038)
 
 ## § 6 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Fachgespräch
@@ -243,7 +243,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und der Schwerpunktausbildung zu entsprechen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Es ist jedenfalls nach 30 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059039)
 
 ## § 7 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Theoretische Prüfung
@@ -252,7 +252,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und der Schwerpunktausbildung zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059040)
 
 ## § 8 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Fachrechnen
@@ -264,7 +264,7 @@ Fachrechnen
 - 5. Ausbeuteberechnung.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059041)
 
 ## § 9 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Fachkunde
@@ -276,21 +276,21 @@ Fachkunde
 - 5. Qualitätssicherung.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059042)
 
 ## § 10 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Spezielle Fachkunde
 § 10. (1) Die Prüfung im Gegenstand „Spezielle Fachkunde“ hat das Anfertigen der zusammenhängenden Darstellung eines Arbeitsvorganges mit Skizze (Diagramm) zu umfassen; für das Diagramm sind übliche Symbolfiguren zu verwenden. Die Aufgabenstellung hat sich auf ein Teilgebiet der gesamten Verarbeitung zu beschränken.
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059043)
 
 ## § 11 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059044)
 
 ## § 12 Verfahrenstechnik für die Getreidewirtschaft-Ausbildungsordnung
 Schluss- und Übergangsbestimmungen
@@ -301,7 +301,7 @@ Schluss- und Übergangsbestimmungen
 (3) Die Lehrzeiten, die im Lehrberuf Getreidemüller entsprechend den in Abs. 1 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Verfahrenstechnik für die Getreidewirtschaft voll anzurechnen.
 (4) Lehrlinge, die im Lehrberuf Getreidemüller die gesamte Lehrzeit ausgebildet wurden, können bis zum Ablauf des 31. Dezember 2007 nach ihrer Wahl sowohl zur Lehrabschlussprüfung gemäß der in Abs. 1 angeführten Prüfungsordnung für den Lehrberuf Getreidemüller, BGBl. Nr. 680/1974, als auch zur Lehrabschlussprüfung gemäß der Prüfungsordnung für den Lehrberuf Verfahrenstechnik für die Getreidewirtschaft antreten.
 (5) Personen, die eine Lehrabschlussprüfung im Lehrberuf Getreidemüller nach dem 30. Juni 2001 abgelegt haben, sind unmittelbar berechtigt, die Berufsbezeichnung Verfahrenstechniker für Getreidewirtschaft bzw. Verfahrenstechnikerin für Getreidewirtschaft zu führen.
-Version since 2004-12-02
+Version since 2004-12-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059045)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

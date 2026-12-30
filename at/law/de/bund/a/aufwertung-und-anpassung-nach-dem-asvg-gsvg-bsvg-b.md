@@ -4,6 +4,8 @@ short: "Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bun
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 263/2025"
 source_id: "20013024"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013024"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

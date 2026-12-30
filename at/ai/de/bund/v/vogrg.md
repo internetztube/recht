@@ -7,8 +7,8 @@ Federal act, first published BGBl. Nr. 396/1976. [in force today (official)](htt
 Open the part you need:
 
 - [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/1.md): ABSCHNITT I · ABSCHNITT II
-- [§ 6 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/2.md): ABSCHNITT III · ABSCHNITT IV · ABSCHNITT V
-- [§ 22 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/3.md): Abschnitt VI
+- [§ 6 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/2.md): ABSCHNITT III · ABSCHNITT IV · ABSCHNITT V
+- [§ 20 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/3.md): Abschnitt VI
 - [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/4.md): Anlage 1
 - [Anl. 1 (piece 2) to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vogrg/5.md): Anlage 2
 

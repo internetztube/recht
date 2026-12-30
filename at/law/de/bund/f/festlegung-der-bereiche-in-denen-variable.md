@@ -4,6 +4,8 @@ short: "Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 325/2012"
 source_id: "20008004"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008004"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

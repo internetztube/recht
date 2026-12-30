@@ -38,17 +38,17 @@ entsprechend den Bestimmungen der Vollzugsanweisung betreffend die Verwertung vo
 - 13. Bei Direkteinleitern Einsatz physikalisch-chemischer Abwasserreinigungsverfahren (zB zur Stickstoffentfernung durch Ammoniakabtrennung aus den Kochbrüden mittels Strippung) und Einsatz biologischer Abwasserreinigungsverfahren mit Kohlenstoffentfernung, Nitrifikation sowie Stickstoff- und Phosphorentfernung.
 - 14. Soweit auf Grund der eingesetzten Verarbeitungstechnologie möglich Rücknahme von Sterilisatorabläufen sowie von Schlämmen aus der mechanischen oder biologischen Abwasserreinigung in den Verarbeitungsprozeß.
 - 15. Vom Abwasser gesonderte Entsorgung von bei der Abwasserreinigung anfallenden, nicht gemäß Z 14 verwertbaren Schlämmen als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139121)
 
 ## § 2 AEV Tierkörperverwertung
 § 2. Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für die Parameter
 Ammonium (Nr. 5), Sulfid (Nr. 8), AOX (Nr. 12) und Kohlenwasserstoff-Index (Nr. 14) der Anlage A sowie für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff der Anlage B der AAEV
 gesondert zu begrenzen; die Frist hat zehn Jahre zu betragen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215065)
 
 ## § 3 AEV Tierkörperverwertung
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV anhand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 1996-12-29
+Version since 1996-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139123)
 
 ## § 4 AEV Tierkörperverwertung
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -62,13 +62,13 @@ Version since 1996-12-29
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2 oder 3, Nr. 5 oder Nr. 8 bis 14 der Anlage A ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem (bei Ammonium dessen 2fachem) liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur, pH-Wert, Ges. geb. Stickstoff und Gesamt-Phosphor gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215066)
 
 ## § 5 AEV Tierkörperverwertung
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sieben Jahren den Emissionsbegrenzungen gem. Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anlage A Pkt. 2 und Pkt. 14 und Anlage A Fußnote d) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215067)
 
 ## Anl. 1 AEV Tierkörperverwertung
 **ANLAGE A**
@@ -125,7 +125,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - i) Bei CSB-Zulaufkonzentrationen der Tagesmischproben von größer als 1 000 mg/l (gemessen als arithm. Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der Abwasserreinigungsanlage maßgebend.
 - j) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
 - k) Vorschreibung nur erforderlich, wenn bei der chemischen Entfettung kohlenwasserstoffhaltige Lösemittel eingesetzt werden.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215068)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

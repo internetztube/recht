@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 27/1997. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/1.md): Geltungsbereich · Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG · Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 2 ASchG · Eignungs- und Folgeuntersuchungen für Arbeitnehmer/innen, die unter Tage im Bergbau beschäftigt werden · Eignungs- und Fol …
-- [§ 12 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/2.md): Schlußbestimmungen · Anlage 1
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/1.md): Geltungsbereich · Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 1 ASchG · Eignungs- und Folgeuntersuchungen gemäß § 49 Abs. 2 ASchG · Eignungs- und Folgeuntersuchungen für Arbeitnehmer/innen, die unter Tage im Bergbau beschäftigt werden · Eignungs- und Fol …
+- [§ 10 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/2.md): Ausnahme · Umsetzung von Rechtsakten der Europäischen Union · Schlußbestimmungen · Anlage 1
 - [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/3.md): Anlage 2
 - [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/4.md): c. Befunderhebung:
 - [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgue/5.md): c. Befunderhebung:

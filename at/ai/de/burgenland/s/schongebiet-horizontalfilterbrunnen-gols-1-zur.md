@@ -6,14 +6,14 @@ State law, first published LGBl. Nr. 83/2019. [in force today (official)](https:
 **§ 1**
 **Bezeichnung als Grundwasserschongebiet**
 Zum Schutz des bestehenden Horizontalfilterbrunnens Gols 1 des Wasserleitungsverbandes Nördliches Burgenland in Gols sowie zur Sicherung des Grundwasservorkommens zur Trink- und Nutzwasserversorgung im Verbandsbereich wird in der Gemeinde Gols das in den im § 2 dieser Verordnung bezeichneten Anlagen dargestellte Grundwasserschongebiet, im Folgenden kurz als Schongebiet bezeichnet, bestimmt.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021628)
 
 ## § 2 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 2**
 **Geltungsbereich**
 (1) Das Schongebiet erstreckt sich über Teile der Katastralgemeinde Gols. In der Anlage 1 dieser Verordnung sind die Außengrenzen des Schongebietes durch einen Übersichtslageplan im Maßstab 1 : 25 000 dargestellt. Die parzellenscharfe Abgrenzung des Schongebietes ist im als Anlage 2 dieser Verordnung bezeichneten Lageplan Übersicht Schutzzone III Süd im Maßstab 1 : 2 500 und im Lageplan Übersicht Schutzzone III Nord im Maßstab 1 : 2 500 dargestellt. Die Größe des Schongebietes beträgt 662 ha.
 (2) Soweit im räumlichen Geltungsbereich gemäß Abs. 1 strengere Anordnungen gemäß § 34 Abs. 1 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2018, mit Bescheid getroffen wurden oder werden (Brunnenschutzgebiete), gehen diese Anordnungen den Bestimmungen dieser Schongebietsverordnung vor.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021629)
 
 ## § 3 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 3**
@@ -42,7 +42,7 @@ in medienbeständigen und dicht verschließbaren Stahl- oder Kunststoffbehälter
 - 12. die Errichtung oder die wesentliche Änderung von Anlagen zur Lagerung von Jauche, Gülle oder Festmist sowie die Anlage von Felddüngerlagerstätten;
 - 13. die Erweiterung und Errichtung von Inertabfall- und Bodenaushubdeponien gemäß Deponieverordnung 2008, BGBl. II Nr. 39/2008, in der Fassung der Verordnung BGBl. II Nr. 291/2016;
 - 14. die Errichtung oder wesentliche Änderung von Betrieben zur Tierhaltung, wenn der Betrieb mehr als 10 000 Legehennen-, Junghennen-, Mastelterntier- oder Truthühnerplätze, 10 625 Mastgeflügelplätze, 350 Mastschweinplätze oder 112 Sauenplätze vorgesehen hat.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021630)
 
 ## § 4 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 4**
@@ -53,7 +53,7 @@ Im Schongebiet (§ 2) unterliegen folgende Maßnahmen unter Vorlage von Plänen 
 - 3. die Durchführung von Großveranstaltungen außerhalb von Gebäuden jeglicher Art mit mehr als 2 000 zu erwartenden Besuchern oder besonderem Gefährdungspotential, wie zB Motorsportveranstaltungen oder Sandgrubenrennen;
 - 4. die Errichtung von Folienhäusern zum Gemüseanbau, wobei die Anzeige die zur Anwendung kommenden Stickstoffdünger und Pestizide nach Art und Menge zu enthalten hat;
 - 5. die Errichtung von Folientunnel zum Gemüseanbau, wobei die Anzeige die zur Anwendung kommenden Stickstoffdünger und Pestizide nach Art und Menge zu enthalten hat.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021631)
 
 ## § 5 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 5**
@@ -68,20 +68,20 @@ Im Schongebiet (§ 2) sind nachstehende Maßnahmen unzulässig:
 - 7. die Aufbereitung, Lagerung oder Verwendung von radioaktiven Stoffen;
 - 8. die Ausbringung von Abwässern, Klärschlamm, Senkgrubenräumgut und Gülle, nur bei letzterer ausgenommen die bodennahe Ausbringung;
 - 9. die Verwendung der Wirkstoffe Terbuthylazin und Metazachlor.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021632)
 
 ## § 6 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 6**
 **Strafbestimmungen**
 Übertretungen der §§ 3, 4 und 5 dieser Verordnung werden gemäß § 137 Abs. 1 Z 15 und Abs. 3 Z 4 WRG 1959, BGBl. Nr. 215/1959, in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2018, bestraft.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021633)
 
 ## § 7 SCHONGEBIET-HORIZONTALFILTERBRUNNEN-GOLS-1-ZUR
 **§ 7**
 **Schlussbestimmungen**
 (1) Die Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die in § 2 Abs. 1 genannten Anlagen 1 und 2 bilden einen wesentlichen Bestandteil dieser Verordnung und werden gemäß § 10 des Bgld. Verlautbarungsgesetzes 2015 - Bgld. VerlautG 2015, LGBl. Nr. 65/2014, kundgemacht. Sie sind während der Dauer der Wirksamkeit dieser Verordnung beim Gemeindeamt Gols, bei der Bezirkshauptmannschaft Neusiedl am See sowie bei der für die Vollziehung des Wasserrechtsgesetzes 1959 zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Unabhängig von dieser Kundmachung sind die Anlagen 1 und 2 auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
-Version since 2019-11-14
+Version since 2019-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40021634)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Die Angehörigen und die Erzeugnisse jedes der beiden Länder werden gegenseitig
 Dieser Vertrag wird während fünf Jahren wirksam sein, die einen Monat nach dem Tage zu laufen beginnen, an dem seine Genehmigung durch die Republik Österreich der abessinischen Regierung notifiziert worden sein wird. Wenn weder der eine noch der andere Teil dem anderen zwölf Monate vor Ablauf dieser fünf Jahre durch eine offizielle Erklärung seine Absicht zur Kenntnis bringt, die Wirksamkeit des Vertrages zu beendigen oder ihn abzuändern, wird er ein weiteres Jahr in Kraft bleiben und so fort bis zum Ablauf eines Jahres nach Kündigung.
 Der eingangs erwähnte Staatsvertrag wurde vom Bundespräsidenten am 19. November 1926 genehmigt. Die Notifikation an die abessinische Regierung erfolgte am 23. Februar 1927.
 Das Übereinkommen ist daher am 23. März 1927 in Kraft getreten.
-Version since 1927-04-16
+Version since 1927-04-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12067936)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,7 +10,7 @@ Die Führung des Binnenschiffsregisters für Schiffe, deren Heimatort an einem d
 - 4. dem Amtsgericht Dresden für das Stromgebiet der Elbe von der Grenze zwischen dem (Anm.: gegenstandslos) Sudetenland und dem Protektorat Böhmen und Mähren bis zur Grenze zwischen dem (Anm.: gegenstandslos) Sudetenland.
 Die Zuständigkeit des Amtsgerichts Konstanz (vgl. I 1 der AB. vom 12. 8. 1939 – Dt. Just. S. 1361 –) erstreckt sich auch auf Schiffe, deren Heimatort an dem zur (Anm.: gegenstandslos) gehörenden Teil des Bodensees liegt.
 Die unter II und III der AB. vom 12. 8. 1939 – Dt. Just. S. 1361 – getroffenen Bestimmungen sind in der (Anm.: gegenstandslos) Sudetenland entsprechend anzuwenden.
-Version since 2000-01-01 (BGBl. I Nr. 61/2018)
+Version since 2000-01-01 (BGBl. I Nr. 61/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102696)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

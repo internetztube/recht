@@ -4,6 +4,8 @@ short: "Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisie
 type: "verordnungen"
 first_published: "BGBl. II Nr. 543/2020"
 source_id: "20011384"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011384"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

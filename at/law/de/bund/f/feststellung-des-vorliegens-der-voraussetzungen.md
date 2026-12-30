@@ -4,6 +4,8 @@ short: "Feststellung des Vorliegens der Voraussetzungen gemäß § 60 Abs. 1 des
 type: "verordnungen"
 first_published: "BGBl. II Nr. 126/2018"
 source_id: "20010223"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010223"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

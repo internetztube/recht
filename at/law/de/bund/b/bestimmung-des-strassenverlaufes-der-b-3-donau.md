@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 3 Donau Straße und der B 227 Don
 type: "verordnungen"
 first_published: "BGBl. II Nr. 66/2001"
 source_id: "20001163"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001163"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

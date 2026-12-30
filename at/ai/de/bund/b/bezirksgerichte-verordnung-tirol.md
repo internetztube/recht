@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 240/2002. [in force today (official)](ht
 | Aufnehmende Bezirksgerichte |
 | Hopfgarten | Kitzbühel |
 | Matrei in Osttirol | Lienz |
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032264)
 
 ## § 2 Bezirksgerichte-Verordnung Tirol
 **Sprengel der Bezirksgerichte**
@@ -27,13 +27,13 @@ Version since 2002-07-01
 | 11. Silz | Haiming, Längenfeld, Mieming, Mötz, Obsteig, Ötz, Rietz, Roppen, Sautens, Silz, Sölden, Stams, Umhausen. |
 | 12. Telfs | Flaurling, Hatting, Inzing, Oberhofen im Inntal, Oberperfuss, Pettnau, Pfaffenhofen, Polling in Tirol, Ranggen, Telfs, Unterperfuss, Wildermieming, Zirl. |
 | 13. Zell am Ziller | Aschau im Zillertal, Brandberg, Finkenberg, Fügen, Fügenberg, Gerlos, Gerlosberg, Hainzenberg, Hart im Zillertal, Hippach, Kaltenbach, Mayrhofen, Ramsau im Zillertal, Ried im Zillertal, Rohrberg, Schlitters, Schwendau, Stumm, Stummerberg, Tux, Uderns, Zell am Ziller, Zellberg. |
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032265)
 
 ## § 3 Bezirksgerichte-Verordnung Tirol
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2002 in Kraft.
 (2) Die Verordnung der Bundesregierung über die Sprengel der in Tirol gelegenen Bezirksgerichte, BGBl. Nr. 77/1971, zuletzt geändert durch die Verordnung BGBl. Nr. 87/1983, tritt mit Ablauf des 30. Juni 2002 außer Kraft.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032266)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

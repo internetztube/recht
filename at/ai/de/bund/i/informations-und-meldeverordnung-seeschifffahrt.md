@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 439/2004. [in force today (official)](ht
 - 1. Kriegsschiffe, Flottenhilfsschiffe oder sonstige Schiffe, die im Staatsdienst stehen und ausschließlich anderen als Handelszwecken dienen,
 - 2. Fischereifahrzeuge, historische Schiffe und Jachten (§ 2 Z 5 SeeSchFG) mit einer Länge von weniger als 45 m.
 - 3. Bunker auf Fahrzeugen unter 1 000 BRZ sowie Bordvorräte und Schiffsausrüstungen.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130477)
 
 ## § 2 Informations- und Meldeverordnung – Seeschifffahrt
 **Begriffsbestimmungen**
@@ -21,7 +21,7 @@ Version since 2011-07-27 (BGBl. II Nr. 237/2011)
 - 5. „FAL-Richtlinie“: Richtlinie 2010/65 über Meldeformalitäten für Schiffe beim Einlaufen in und/oder Auslaufen aus Häfen der Mitgliedstaaten und zur Aufhebung der Richtlinie 2002/6/EG, ABl. Nr. L 283 vom 29.10.2010, S. 1;
 - 6. „SafeSeaNet“: das gemeinschaftliche System für den Austausch von Seeverkehrsinformationen, welches den Anforderungen des Anhanges III der Informations- und Melde-Richtlinie entspricht;
 - 7. LRIT (Long Range Identification and Tracking): System zur Fernidentifizierung und -verfolgung von Seeschiffen gemäß Kapitel V Regel 19-1 der Anlage des SOLAS-Übereinkommens (§ 1 Z 1 SSEG).
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130478)
 
 ## § 3 Informations- und Meldeverordnung – Seeschifffahrt
 **Anmeldung vor dem Einlaufen in den Hafen eines Mitgliedstaates**
@@ -30,39 +30,39 @@ Version since 2011-07-27 (BGBl. II Nr. 237/2011)
 - 1. mindestens 24 Stunden im Voraus,
 - 2. spätestens zu dem Zeitpunkt, zu dem das Schiff aus dem vorigen Hafen ausläuft, sofern die Reisezeit weniger als 24 Stunden beträgt oder
 - 3. wenn der Anlaufhafen nicht bekannt ist oder sich während der Fahrt ändert, sobald diese Information vorliegt.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130479)
 
 ## § 4 Informations- und Meldeverordnung – Seeschifffahrt
 **Schiffsmeldesysteme**
 § 4. Der Kapitän eines österreichischen Seeschiffes ist verpflichtet, bei der Einfahrt in das Gebiet eines verbindlichen Schiffsmeldesystems gemäß Kapitel V Regel 11 des SOLAS-Übereinkommens, welches von einem oder mehreren Staaten, von denen mindestens einer ein Mitgliedstaat der Europäischen Gemeinschaft ist, betrieben wird, dieses System gemäß den IMO-Regelungen bei der Meldung der von ihm zu übermittelnden Informationen gemäß Anlage I Z 4 der Informations- und Melde-Richtlinie zu nutzen.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130480)
 
 ## § 5 Informations- und Meldeverordnung – Seeschifffahrt
 **Schiffswegeführung**
 § 5. Der Kapitän eines österreichischen Seeschiffes ist verpflichtet, bei der Einfahrt in das Gebiet eines verbindlichen Systems der Schiffswegeführung gemäß Kapitel V Regel 10 des SOLASÜbereinkommens, welches von einem oder mehreren Staaten, von denen mindestens einer ein Mitgliedstaat der Europäischen Gemeinschaft ist, betrieben wird, dieses System gemäß den IMO-Regelungen zu nutzen.
-Version since 2004-11-20
+Version since 2004-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058332)
 
 ## § 6 Informations- und Meldeverordnung – Seeschifffahrt
 **Schiffsverkehrsdienste (Vessel Traffic Services – VTS)**
 § 6. Der Kapitän eines österreichischen Seeschiffes ist verpflichtet, bei der Einfahrt in das Anwendungsgebiet eines VTS-Dienstes gemäß Kapitel V Regel 12 des SOLAS-Übereinkommens, welcher von einem oder mehreren Staaten, von denen mindestens einer ein Mitgliedstaat der Europäischen Gemeinschaft ist, betrieben wird, diesen Dienst gemäß den IMO-Regelungen zu nutzen.
-Version since 2004-11-20
+Version since 2004-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058333)
 
 ## § 7 Informations- und Meldeverordnung – Seeschifffahrt
 **Automatisches Schiffsidentifizierungssystem (Automatic Identification System – AIS)**
 § 7. (1) Österreichische Seeschiffe müssen nach Maßgabe der in Anhang II der Informations- und Melde-Richtlinie enthaltenen Bestimmungen mit einem AIS-System gemäß Kapitel V Regel 19 Z 2.4 des SOLAS-Übereinkommens ausgerüstet sein, welches den von der IMO entwickelten Leistungsnormen zu entsprechen hat.
 (2) Der Kapitän eines österreichischen Seeschiffes, welches mit einem AIS-System ausgerüstet ist, hat dieses fortwährend in Betrieb zu halten.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130481)
 
 ## § 8 Informations- und Meldeverordnung – Seeschifffahrt
 **Schiffsdatenschreiber (Voyage Data Recorder – VDR)**
 § 8. (1) Österreichische Seeschiffe müssen nach Maßgabe der in Anhang II der Informations- und Melde-Richtlinie enthaltenen Bestimmungen mit einem Schiffsdatenschreiber gemäß Kapitel V Regel 20 des SOLAS-Übereinkommens ausgerüstet sein, welcher den in Anhang II der Informations- und Melde-Richtlinie angeführten Normen zu entsprechen hat.
 (2) Die mit einem Schiffsdatenschreiber aufgezeichneten Daten sind im Falle einer Untersuchung nach einem Unfall in Hoheitsgewässern eines Mitgliedstaates der Europäischen Gemeinschaft diesem zur Verfügung zu stellen.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130482)
 
 ## § 8a Informations- und Meldeverordnung – Seeschifffahrt
 **Systeme zur Fernidentifizierung und -verfolgung von Seeschiffen (Long Range Tracking and Identification – LRIT)**
 § 8a. Österreichische Seeschiffe müssen mit LRIT gemäß Kapitel V Regel 19-1 der Anlage des SOLAS-Übereinkommens ausgerüstet sein, welches den von der IMO entwickelten Leistungsnormen zu entsprechen hat.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130486)
 
 ## § 9 Informations- und Meldeverordnung – Seeschifffahrt
 **Meldung von gefährlichen und umweltschädlichen Gütern**
@@ -73,7 +73,7 @@ Version since 2011-07-27 (BGBl. II Nr. 237/2011)
 - 2. für die in Anhang I des MARPOL-Übereinkommens genannten Stoffe das Sicherheitsdatenblatt sowie die anderen Angaben, die gemäß der IMO-Entschließung MSC.286(86) auf dem Sicherheitsdatenblatt angeführt werden,
 - 3. die Notrufdaten des Versenders.
 (4) Die in Abs. 1, 2 und 3 angeführten Verpflichtungen des Kapitäns gelten abweichend von § 1 Abs. 1 unabhängig von der Größe des Seeschiffes.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130483)
 
 ## § 10 Informations- und Meldeverordnung – Seeschifffahrt
 **Meldung von Vorkommnissen und Unfällen auf See**
@@ -84,30 +84,30 @@ Version since 2011-07-27 (BGBl. II Nr. 237/2011)
 - 4. alle auf See treibende Schlämme von umweltschädlichen Stoffen, Container oder Stückgüter.
 (2) Die Meldung gemäß Abs. 1 hat zumindest die Identität des Schiffes, seine Position, den Abfahrtshafen, den Bestimmungshafen und die Adresse zu enthalten, unter der Informationen über an Bord befindliche gefährliche oder umweltschädliche Güter erhältlich sind, wie auch die Anzahl der Personen an Bord, Einzelheiten des Ereignisses sowie alle in der IMO-Entschließung A.851(20) „Allgemeine Grundsätze und Anforderungen für Schiffsmeldesysteme einschließlich Richtlinien über die Meldung von Ereignissen mit gefährlichen Gütern, Schadstoffen oder meeresverunreinigenden Stoffen“ genannten Informationen.
 (3) Der Reeder eines österreichischen Seeschiffes hat nach Erhalt einer Meldung gemäß Abs. 1 mit der zuständigen Küstenstation Kontakt aufzunehmen und sich ihr, falls erforderlich, zur Verfügung zu stellen.
-Version since 2006-07-22 (BGBl. II Nr. 275/2006)
+Version since 2006-07-22 (BGBl. II Nr. 275/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40080451)
 
 ## § 11 Informations- und Meldeverordnung – Seeschifffahrt
 **Maßnahmen bei Vorkommnissen und Unfällen auf See**
 § 11. Der Reeder und der Kapitän eines österreichischen Seeschiffes sowie der Eigentümer an Bord befindlicher gefährlicher oder umweltschädlicher Güter sind im Falle eines Vorfalles gemäß § 10 Abs. 1 verpflichtet, mit den zuständigen Behörden uneingeschränkt zusammenzuarbeiten und diesen insbesondere alle sachdienlichen Informationen zur Verfügung zu stellen. Über Aufforderung übermitteln sie der zuständigen Behörde die in § 9 Abs. 3 genannten Informationen.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130484)
 
 ## § 12 Informations- und Meldeverordnung – Seeschifffahrt
 **Maßnahmen bei außergewöhnlich schlechten Wetterbedingungen**
 § 12. (1) Der Kapitän eines österreichischen Seeschiffes hat den Reeder des Schiffes über alle Anordnungen und Empfehlungen zu informieren, die von der zuständigen Behörde eines Mitgliedstaates der Europäischen Gemeinschaft aufgrund außergewöhnlich schlechter Wetterbedingungen getroffen wurden.
 (2) Entspricht die Entscheidung des Kapitäns nicht der gemäß Abs. 1 getroffenen Anordnung oder Empfehlung, so hat er dies gegenüber der zuständigen Behörde zu begründen.
-Version since 2004-11-20
+Version since 2004-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058339)
 
 ## § 13 Informations- und Meldeverordnung – Seeschifffahrt
 **Meldeformalitäten gemäß FAL-Richtlinie**
 § 13. (1) Die Übermittlung der Informationen gemäß Anhang zur FAL-Richtlinie (§ 3 Abs. 1) kann in Papierform oder in elektronischer Form erfolgen. Ab 30. Juni 2015 hat die Übermittlung ausschließlich in elektronischer Form zu erfolgen.
 (2) Die Übermittlung in Papierform ist mittels der im FAL-Übereinkommen vorgesehenen Musterformulare vorzunehmen.
 (3) Die Übermittlung in elektronischer Form hat über ein einziges Fenster („single window“) zu erfolgen; das digitale Format hat den Anforderungen des Anhanges III der Informations- und Melde-Richtlinie (SafeSeaNet) zu entsprechen.
-Version since 2011-07-27 (BGBl. II Nr. 237/2011)
+Version since 2011-07-27 (BGBl. II Nr. 237/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40130485)
 
 ## § 14 Informations- und Meldeverordnung – Seeschifffahrt
 **Außer-Kraft-Treten bestehender Rechtsvorschriften**
 § 14. Mit In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Wissenschaft und Verkehr über das Meldewesen in der Seeschifffahrt (Melde-Verordnung), BGBl. II Nr. 253/1998, außer Kraft.
-Version since 2004-11-20
+Version since 2004-11-20, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40058341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

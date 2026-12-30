@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 187/2019. [in force today (official)](ht
 **Lehrberuf Bäckerei**
 § 1. (1) Der Lehrberuf Bäckerei ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bäcker oder Bäckerin) zu bezeichnen.
-Version since 2019-08-01
+Version since 2019-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215588)
 
 ## § 2 Bäckerei-Ausbildungsordnung
 **Berufsprofil**
@@ -23,7 +23,7 @@ Version since 2019-08-01
 - 10. Lagern, Kühlen und Tiefkühlen von Backprodukten,
 - 11. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Hygienevorschriften, Normen und Umweltstandards.
 (2) Für die Definition der angeführten Backerzeugnisse wird auf das Österreichische Lebensmittel-buch (Codex Alimentarius Austriacus) in der jeweils gültigen Auflage verwiesen.
-Version since 2019-08-01
+Version since 2019-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215589)
 
 ## § 3 Bäckerei-Ausbildungsordnung
 **Berufsbild**
@@ -85,7 +85,7 @@ Version since 2019-08-01
 | 47. | Die für den Lehrberuf relevanten Maßnahmen und Vorschriften zum Schutze der Umwelt: Grundkenntnisse der betrieblichen Maßnahmen zum sinnvollen Energieeinsatz im berufs-relevanten Arbeitsbereich; Grundkenntnisse der im berufsrelevanten Arbeitsbereich anfallenden Reststoffe und deren Trennung, Verwertung sowie über die Entsorgung des Abfalls |
 | 48. | Kenntnis der sich aus dem Lehrvertrag ergebenden Rechte und Pflichten (§§ 9 und 10 Berufsausbildungsgesetz) |
 | 49. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2019-08-01
+Version since 2019-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215590)
 
 ## § 4 Bäckerei-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -94,7 +94,7 @@ Version since 2019-08-01
 (2) Die theoretische Prüfung umfasst die Fachkunde und Bäckereitechnologie und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215591)
 
 ## § 5 Bäckerei-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -102,7 +102,7 @@ Version since 2020-01-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215592)
 
 ## § 6 Bäckerei-Ausbildungsordnung
 **Fachkunde und Bäckereitechnologie**
@@ -114,7 +114,7 @@ Version since 2020-01-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215593)
 
 ## § 7 Bäckerei-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -126,7 +126,7 @@ Version since 2020-01-01
 (2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215594)
 
 ## § 8 Bäckerei-Ausbildungsordnung
 **Praktische Prüfung**
@@ -141,7 +141,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 (4) Für die Bewertung der Prüfarbeit sind folgende Kriterien maßgebend:
 - 1. Die hergestellten Produkte müssen vom Aussehen und Geschmack her einwandfrei sein,
 - 2. die Herstellung muss fachgemäß und hygienisch einwandfrei erfolgen.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215595)
 
 ## § 9 Bäckerei-Ausbildungsordnung
 **Fachgespräch**
@@ -149,13 +149,13 @@ Version since 2020-01-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Im Fachgespräch soll der Prüfungskandidat/die Prüfungskandidatin zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Werkzeuge, Demonstrationsobjekte oder Arbeitsbehelfe heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215596)
 
 ## § 10 Bäckerei-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
-Version since 2020-01-01
+Version since 2020-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215597)
 
 ## § 11 Bäckerei-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -165,7 +165,7 @@ Version since 2020-01-01
 (4) Die Bestimmungen der §§ 4 bis 10 betreffend die Lehrabschlussprüfung für den Bäcker/in, BGBl. II Nr. 192/2010, treten unbeschadet Abs. 5 und 6 mit Ablauf des 31. Dezember 2019 außer Kraft.
 (5) Lehrlinge, die am 31. Juli 2019 im Lehrberuf Bäcker/in ausgebildet werden, können gemäß den in Abs. 3 angeführten Bestimmungen bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der Bestimmungen gemäß Abs. 4 antreten.
 (6) Die Lehrzeiten, die im Lehrberuf Bäcker/in gemäß den in Abs. 3 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Bäckerei gemäß dieser Verordnung voll anzurechnen.
-Version since 2019-07-05
+Version since 2019-07-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215598)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Kundmachung betreffend die von der Europäischen Kommission festgesetzte
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 560/2021"
 source_id: "20011760"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011760"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

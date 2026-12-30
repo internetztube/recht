@@ -6,7 +6,7 @@ Federal act, first published BGBl. Nr. 432/1996. [in force today (official)](htt
 **Zielsetzung**
 § 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für Arbeit und Wirtschaft zu unterstützen.
 (2) Die Förderungsmaßnahmen haben – mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen – der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
-Version since 2024-01-01 (BGBl. I Nr. 185/2022)
+Version since 2024-01-01 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248390)
 
 ## § 2 KMU-Förderungsgesetz
 **Förderungsarten**
@@ -18,7 +18,7 @@ Version since 2024-01-01 (BGBl. I Nr. 185/2022)
 (2a) Als weitere Förderungsmaßnahme stehen Kredite der vom Bundesminister für Arbeit und Wirtschaft beauftragten Abwicklungsstelle für die gewerbliche Tourismusförderung, die diese mittels Kreditoperationen bei der Europäischen Investitionsbank oder anderen supranationalen Banken des Euroraums finanziert, für Investitionen der Tourismus- und Freizeitwirtschaft zur Verfügung. Diese Kredite dürfen nur in Entsprechung der jeweils geltenden EU-beihilfenrechtlichen Bestimmungen und nur im Rahmen der gemäß § 4 erlassenen Richtlinien vergeben werden.
 (3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1, Abs. 2 und Abs. 2a für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
-Version since 2022-12-07 (BGBl. I Nr. 185/2022)
+Version since 2022-12-07 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248393)
 
 ## § 3 KMU-Förderungsgesetz
 **Abwicklung**
@@ -35,7 +35,7 @@ Version since 2022-12-07 (BGBl. I Nr. 185/2022)
 (3) Die Abwicklungsstelle hat die ihr übertragenen Aufgaben mit der Sorgfalt eines ordentlichen Kaufmannes sparsam, wirtschaftlich und zweckmäßig zu führen.
 (4) Die Abwicklungsstelle unterliegt hinsichtlich ihrer Tätigkeit nach diesem Bundesgesetz der Kontrolle durch den Rechnungshof.
 (5) Als Abwicklungsstelle gelten jeweils die AWS und jede sonstige vom Bundesminister für Arbeit und Wirtschaft gemäß § 3 Abs. 1 beauftragte Abwicklungsstelle.
-Version since 2022-12-07 (BGBl. I Nr. 185/2022)
+Version since 2022-12-07 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248394)
 Decisions (2 of 2):
 - [VfGH V98/2017 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2018/06/JFT_20180611_17V00098_00.md) 2018-06-11 [before current version]: Zurückweisung von Individualanträgen mangels Verordnungsqualität der angefochtenen Sonderrichtlinie "Beschäftigungsbonus" sowie der Richtlinie für eine KMU-Investitionszuwachsprämie | cites: … 1 Zielsetzung […] Förderungsgeber ist der Bund, vertreten durch das Bundesministerium für Wissenschaft, Forschung und Wirtschaft (BMWFW). Mit der Durchführung der Förderungen nach der vorliegenden Richtlinie sind gemäß §3 KMU-Förderungsgesetz die Austria Wirtschaftsservice Gesellschaft mbH (kurz: aws) und die Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (kurz: ÖHT) als Abwicklungsstellen betraut.
 - [OGH 7Ob93/06m](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/05/JJT_20060510_OGH0002_0070OB00093_06M0000_000.md) 2006-05-10 [before current version]: Kennung XPUBL Diese Entscheidung wurde veröffentlicht in ÖBA 2006,930 XPUBLEND | cites: … Text Entscheidungsgründe: In Vollziehung des Gesetzes über besondere Förderungen von kleinen und mittleren Unternehmen (KMU- Förderungsgesetz, BGBl 1996/432 idgF) gewährt die beklagte Partei (als „Abwicklungsstelle" iSd § 3 Abs 1 KMU-Förderungsgesetz) dafür geeigneten Tourismus- und Freizeitbetrieben Unterstützungen in Form von Garantieübernahmen.
@@ -59,7 +59,7 @@ Decisions (2 of 2):
 - 7. den Gerichtsstand.
 (Anm.: Abs. 2a mit Ablauf des 31.12.2022 außer Kraft getreten)
 (3) Diese Richtlinien sind in der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind. Die Abwicklungsstelle hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
-Version since 2024-07-19 (BGBl. I Nr. 86/2024)
+Version since 2024-07-19 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263818)
 Decisions (2 of 2):
 - [VfGH V98/2017 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2018/06/JFT_20180611_17V00098_00.md) 2018-06-11 [before current version]: Zurückweisung von Individualanträgen mangels Verordnungsqualität der angefochtenen Sonderrichtlinie "Beschäftigungsbonus" sowie der Richtlinie für eine KMU-Investitionszuwachsprämie | cites: §4 KMU-Förderungsgesetz als auch §5 ARR 2014 iVm dem Anhang der ARR 2014 würden im Detail regeln, welchen Inhalt die zu erlassenden Richtlinien haben müssten.
 - [OGH 7Ob93/06m](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/05/JJT_20060510_OGH0002_0070OB00093_06M0000_000.md) 2006-05-10 [before current version]: Kennung XPUBL Diese Entscheidung wurde veröffentlicht in ÖBA 2006,930 XPUBLEND | cites: Für die Durchführung dieser Förderungsmaßnahmen wurden gemäß § 4 KMU-Förderungsgesetz vom Bundesministerium für Wirtschaft und Arbeit die „Richtlinien für die Übernahme von Garantien für Tourismus- und Freizeitbetriebe 2001 bis 2006" (im Folgenden: Richtlinien) vom 10. Juli 2001 erlassen.
@@ -69,12 +69,12 @@ Decisions (2 of 2):
 **Förderungsentscheidung**
 § 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für Arbeit und Wirtschaft zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für Arbeit und Wirtschaft oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die vom Bundesminister für Arbeit und Wirtschaft beauftragte Abwicklungsstelle für die gewerbliche Tourismusförderung eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
-Version since 2024-01-01 (BGBl. I Nr. 185/2022)
+Version since 2024-01-01 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248397)
 
 ## § 6 KMU-Förderungsgesetz
 **Förderungsmittel**
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
-Version since 2024-01-01 (BGBl. I Nr. 116/2020)
+Version since 2024-01-01 (BGBl. I Nr. 116/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227029)
 
 ## § 7 KMU-Förderungsgesetz
 **Haftungen**
@@ -91,18 +91,18 @@ Version since 2024-01-01 (BGBl. I Nr. 116/2020)
 (7) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 5 und 6 erforderlich ist.
 (8) Auf Haftungen gemäß Abs. 1 ist § 82 Abs. 2 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, nicht anzuwenden.
 (9) Die Abwicklungsstelle kann im Rahmen eines beschleunigten Verfahrens für Überbrückungsgarantien den Vertrag über ihre Haftung (Garantieerklärung) dem Förderungsnehmer auch elektronisch übermitteln. Die Unterzeichnung dieser Garantieerklärung durch die Abwicklungsstelle kann in diesem Fall durch eine Nachbildung der eigenhändigen Unterschrift (Faksimile) erfolgen.
-Version since 2024-08-01 (BGBl. I Nr. 86/2024)
+Version since 2024-08-01 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263819)
 
 ## § 8 KMU-Förderungsgesetz
 **Abgaben- und Gebührenbefreiungen**
 § 8. Die gemäß § 7 Abs. 1 erforderlichen Rechtsgeschäfte der vom Bundesminister für Arbeit und Wirtschaft beauftragten Abwicklungsstelle für die gewerbliche Tourismusförderung sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Eingaben sind von den Stempelgebühren befreit.
-Version since 2024-07-19 (BGBl. I Nr. 86/2024)
+Version since 2024-07-19 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263820)
 
 ## § 9 KMU-Förderungsgesetz
 **Übergangsbestimmung**
 § 9. (1) Die Verpflichtung zur Schadloshaltung gemäß § 7 Abs. 1 gilt im Rahmen des in § 7 Abs. 2 vorgesehenen Gesamtobligos für Haftungen, die die AWS vor dem Inkrafttreten dieses Bundesgesetzes übernommen hat, kraft Gesetzes als übernommen.
 (2) Bei allen bis zum 31. Dezember 2021 gemäß diesem Bundesgesetz sowie gemäß Garantiegesetz 1977 ausgestellten Garantien der AWS und der ÖHT erstreckt sich die Schadloshaltungsverpflichtung des Bundes auch auf die von der AWS und der ÖHT garantierten anteiligen Zinsen und Kosten. Bei bereits schlagend gewordenen Garantien der AWS und der ÖHT, bei denen sich die Schadloshaltungsverpflichtung nicht ausdrücklich auf Zinsen und Kosten erstreckt hat, ist der Aufwand der AWS und der ÖHT, sofern dies nicht aus der Rücklage für Schadensfälle oder im Rahmen der Schadloshaltungsverpflichtung des Bundes abgedeckt wurde, gemäß § 3 Abs. 2 Z 4 dieses Bundesgesetzes sowie gemäß § 2 Abs. 4 Z 1 Austria Wirtschaftsservice-Gesetz abzudecken.
-Version since 2024-07-19 (BGBl. I Nr. 86/2024)
+Version since 2024-07-19 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263821)
 
 ## § 10 KMU-Förderungsgesetz
 **Schlußbestimmungen**
@@ -128,7 +128,7 @@ Version since 2024-07-19 (BGBl. I Nr. 86/2024)
 (18) § 1 Abs. 1, § 2 Abs. 2 und 2a, § 3 Abs. 1 und 5, § 4 Abs. 2a, § 5 Abs. 1, § 7 Abs. 1, 2, 2a, 2b und 3a, § 8 Abs. 1, § 9 Abs. 2 sowie § 10 Abs. 1 und 2 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (19) § 7 Abs. 2a tritt mit Ablauf des 31. Juli 2024 außer Kraft. Bestehende Haftungen des Bundes, die aufgrund des § 7 Abs. 1 in Verbindung mit Abs. 2a übernommen worden sind, werden durch das Außerkrafttreten nicht berührt. Die Verordnung des Bundesministers für Finanzen zur Festlegung des Haftungsrahmens zur Bewältigung der Krisensituation aufgrund von COVID19 für das KMUFörderungsgesetz (KMUFörderungsgesetz COVID19-HaftungsrahmenV), BGBl. II Nr. 123/2020, tritt mit Ablauf des 31. Juli 2024 außer Kraft. Die Verlängerung von Verpflichtungen, die auf den Haftungsrahmen dieser Verordnung anzurechnen waren, über ihre ursprüngliche Laufzeit hinaus, ist auch nach Außerkrafttreten dieser Verordnung zulässig, sofern die Stundungen der Finanzierungen zur Vermeidung von negativen wirtschaftlichen Auswirkungen auf die betroffenen Unternehmen erforderlich und zweckmäßig sind. Solche Verlängerungen sind auch nach Auslaufen der Haftungsrahmen gemäß diesem Absatz nicht auf den jeweiligen Haftungsrahmen gemäß § 7 Abs. 2 anzurechnen.
 (20) § 7 Abs. 2c und 2d treten mit Ablauf des 31. Juli 2024 außer Kraft. Forderungen, die gemäß § 7 Abs. 2d in der Fassung BGBl. I Nr. 185/2022 bis zum Ablauf des 31. Juli 2024 von der AWS oder der Österreichische Hotel- und Tourismusbank Gesellschaft m.b.H. (ÖHT) an die COVID19 Finanzierungsagentur des Bundes GmbH (COFAG) übertragen worden sind, sind von der COFAG ehestmöglich unentgeltlich auf die AWS zum Zweck der Betreibung der Forderungen zu übertragen. Forderungen, die aufgrund der Inanspruchnahme einer Haftung, mit welcher die ÖHT das Kreditrisiko vollständig abgedeckt hat und für die gemäß § 7 Abs. 1 in Verbindung mit Abs. 2a in der Fassung BGBl. I Nr. 185/2022 eine Schadloshaltungshaltungsverpflichtung des Bundes übernommen wurde, auf die ÖHT übergegangen sind, sind ab dem 1. August 2024 von der ÖHT auf die AWS zum Zweck der Betreibung der Forderung durch die AWS unentgeltlich zu übertragen. Dabei ist § 7 Abs. 2d in der Fassung BGBl. I Nr. 185/2022 sinngemäß anzuwenden. Die Übertragung dieser Forderungen ist von den Gebühren nach § 33 TP 21 des Gebührengesetzes 1957, BGBl. Nr. 267/1957, befreit. Die AWS hat sämtliche Erlöse aus der Betreibung der ihr von der COFAG oder der ÖHT übertragenen Forderungen der von der AWS zum Zwecke der Risikovorsorge für Zahlungen aus von der AWS gemäß § 7 Abs. 1 in Verbindung mit Abs. 2a in der Fassung BGBl. I Nr. 185/2022 übernommenen Garantien gebildeten Rücklage für Schadensfälle zuzuführen.
-Version since 2024-07-19 (BGBl. I Nr. 86/2024)
+Version since 2024-07-19 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263822)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

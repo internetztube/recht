@@ -15,14 +15,14 @@ nachgewiesen wird, oder
 (3) Ausbildungen nach Abs. 1 Z 3 und 5 sind Folgende:
 Studienrichtung Medizin/Humanmedizin/ Zahnmedizin oder Lehrabschlussprüfung im Lehrberuf Kosmetiker (Schönheitspfleger), Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege oder eine andere vorher erfolgreich abgeschlossene, staatlich oder von einer zuständigen Berufs- oder Handelsorganisation anerkannte Ausbildung mit vergleichbarer Schwerpunktsetzung.
 (4) Unter einer fachlichen Tätigkeit im Sinne des Abs. 1 ist eine hauptberufliche, nicht im Rahmen eines Lehrverhältnisses zurückgelegte Beschäftigung im Rahmen einer befugten Berufsausübung zu verstehen.
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102674)
 
 ## § 2 Zugangsvoraussetzungen für das reglementierte Gewerbe der Kosmetik (Schönheitspflege)
 **Fachliche Qualifikation zum Piercen und Tätowieren**
 § 2. Die fachliche Qualifikation zum Piercen und Tätowieren ist nachzuweisen durch:
 - 1. das Zeugnis über den erfolgreichen Besuch des in der Anlage festgelegten Lehrganges für das Piercen und Tätowieren und
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für das Piercen und Tätowieren.
-Version since 2003-02-15
+Version since 2003-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039434)
 
 ## § 3 Zugangsvoraussetzungen für das reglementierte Gewerbe der Kosmetik (Schönheitspflege)
 **Ausbildungsberechtigte Personen für das Piercen und Tätowieren**
@@ -34,17 +34,17 @@ Version since 2003-02-15
 - 5. hinsichtlich des Punktes 2.8 der theoretischen Ausbildung durch einen klinischen Psychologen oder einen Facharzt für Psychiatrie,
 - 6. hinsichtlich des Punktes 2.9 der theoretischen Ausbildung durch einen Juristen sowie
 - 7. hinsichtlich der praktischen Ausbildung durch eine Person, die zur Ausübung der gewerblichen Tätigkeit des Piercens und Tätowierens berechtigt ist und seit mindestens zwei Jahren die Tätigkeit des Piercens und Tätowierens ausgeübt hat und regelmäßig an beruflichen Weiterbildungsveranstaltungen im Ausmaß von mindestens 16 Stunden im Jahr teilnimmt, unter Anleitung und Aufsicht eines Arztes, der über die erforderlichen Kenntnisse verfügt.
-Version since 2003-02-15
+Version since 2003-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039435)
 
 ## § 4 Zugangsvoraussetzungen für das reglementierte Gewerbe der Kosmetik (Schönheitspflege)
 **Ergänzungsprüfung für das Piercen und Tätowieren**
 § 4. Im Fall der Erfüllung der fachlichen Qualifikation zum Antritt des Gewerbes der Kosmetik (Schönheitspflege) gemäß § 1 Abs. 1 Z 1 bis 5 entfallen bestimmte Teile der Befähigungsprüfung für das Piercen und Tätowieren gemäß § 2 Z 2.
-Version since 2003-02-15
+Version since 2003-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039436)
 
 ## § 5 Zugangsvoraussetzungen für das reglementierte Gewerbe der Kosmetik (Schönheitspflege)
 **Übergangsbestimmungen**
 § 5. (1) Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung BGBl. Nr. 629/1990 und Zeugnisse über erfolgreich abgelegte Prüfungen, die gemäß der Verordnung BGBl. Nr. 29/1996 erworben worden sind, gelten als Zeugnisse über erfolgreich abgelegte Prüfungen gemäß § 1 Abs. 1 Z 1 dieser Verordnung.
-Version since 2003-02-15
+Version since 2003-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039437)
 
 ## Anl. 1 Zugangsvoraussetzungen für das reglementierte Gewerbe der Kosmetik (Schönheitspflege)
 Anlage
@@ -180,7 +180,7 @@ Fachvortragenden,
 Ohrläppchen) und
 2.11.3. ein Tattoo ..................... 10
 3. Die Gesamtzahl der Lehrstunden hat mindestens 97 zu betragen.
-Version since 2003-02-15
+Version since 2003-02-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039438)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

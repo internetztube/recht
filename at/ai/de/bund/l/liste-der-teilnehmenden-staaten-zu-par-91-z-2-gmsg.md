@@ -95,7 +95,7 @@ Ordinance, first published BGBl. II Nr. 64/2026. [in force today (official)](htt
 - 89. Vereinigtes Königreich
 __________________
 * Seit 23. März 2022 ist der Informationsaustausch mit Russland aufgrund des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen (Amtshilfekonvention) suspendiert.
-Version since 2026-05-01
+Version since 2026-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276731)
 
 ## § 2 Liste der teilnehmenden Staaten zu § 91 Z 2 GMSG
 § 2. Folgende teilnehmenden Staaten erfüllen gemäß § 91 Z 2 GMSG die Voraussetzungen des § 7 OECD-MCAA:
@@ -164,15 +164,15 @@ Version since 2026-05-01
 - 63. Vereinigtes Königreich
 ______________________
 * Seit 23. März 2022 ist der Informationsaustausch mit Russland aufgrund des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen (Amtshilfekonvention) suspendiert.
-Version since 2026-05-01
+Version since 2026-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276732)
 
 ## § 3 Liste der teilnehmenden Staaten zu § 91 Z 2 GMSG
 § 3. Diese Verordnung tritt am 1. Mai 2026 in Kraft.
-Version since 2026-05-01
+Version since 2026-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276733)
 
 ## § 4 Liste der teilnehmenden Staaten zu § 91 Z 2 GMSG
 § 4. Die Verordnung BGBl. II Nr. 85/2025 tritt am 1. Mai 2026 außer Kraft.
-Version since 2026-05-01
+Version since 2026-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276734)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

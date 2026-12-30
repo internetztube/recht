@@ -4,11 +4,11 @@ Ordinance, first published BGBl. I Nr. 229/2021. [in force today (official)](htt
 
 ## § 2 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2021-12-31
+Version since 2021-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240660)
 
 ## § 3 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
 § 3. Mit dem Inkrafttreten dieses Bundesgesetzes tritt § 1 des Bundesgesetzes, mit dem die Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie genehmigt wird, BGBl. I Nr. 128/2020, außer Kraft.
-Version since 2021-12-31
+Version since 2021-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240661)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

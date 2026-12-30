@@ -29,11 +29,11 @@ Für die Gesetzgebung der Länder auf dem Gebiete der fachlichen Anstellungserfo
 - 4. für Erzieher an Sonderhorten und für Erzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen und Schüler von Sonderschulen bestimmt sind:
   - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sondererzieher; oder
   - b) die erfolgreiche Ablegung der Lehramtsprüfung für Sonderschulen.
-Version since 2025-07-25 (BGBl. I Nr. 44/2025)
+Version since 2025-07-25 (BGBl. I Nr. 44/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270675)
 
 ## Art. 1 § 2 AE-GG
 § 2. Der Ausführungsgesetzgebung steht es frei, über die im § 1 festgelegten fachlichen Anstellungserfordernisse hinausgehende fachliche Anstellungserfordernisse – vor allem für Leiter – vorzuschreiben.
-Version since 1968-12-04
+Version since 1968-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12095791)
 
 ## Art. 1 § 3 AE-GG
 § 3. Für die Fälle, in denen keine geeignete Person zur Verfügung steht, die die in Betracht kommenden, auf Grund der §§ 1 und 2 vorgeschriebenen Anstellungserfordernisse erfüllt, kann die Ausführungsgesetzgebung für die auf die Dauer dieser Voraussetzung stattfindende Verwendung in einem kündbaren Dienstverhältnis, das keinen Anspruch auf Umwandlung in ein unkündbares Dienstverhältnis gibt, folgende Anstellungserfordernisse als ausreichend anerkennen:
@@ -47,13 +47,13 @@ Version since 1968-12-04
   - a) die erfolgreiche Ablegung einer der in § 1 Z 2 genannten Prüfungen; oder
   - b) Sofern auch keine Person, die die Voraussetzung nach lit. a erfüllt, zur Verfügung steht:
 die erfolgreiche Ablegung einer anderen als der im § 1 Z 4 lit. b genannten Lehrbefähigungs- oder Lehramtsprüfung oder einer der in § 1 Z 1 oder in § 1 Z 3 genannten Prüfungen.
-Version since 2021-10-29 (BGBl. I Nr. 185/2021)
+Version since 2021-10-29 (BGBl. I Nr. 185/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238679)
 
 ## Art. 1 § 4 AE-GG
 § 4. (1) Die in den §§ 1 und 3 angeführten Prüfungen sind durch Zeugnisse öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen oder staatlicher Prüfungskommissionen, die auf Grund schulrechtlicher Vorschriften eingerichtet sind, nachzuweisen.
 (2) Von anderen Staaten als von Staaten, deren Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern, ausgestellte Zeugnisse sind als Nachweis gemäß Abs. 1 nur zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind.
 (3) Die Landesausführungsgesetze können festlegen, daß von anderen Staaten als von Staaten, deren Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern, ausgestellte Zeugnisse als inländischen Zeugnissen gleichwertig gelten, wenn mit diesen Zeugnissen im jeweiligen Ausstellungsland die Voraussetzungen zur Ausübung des entsprechenden Berufes (§ 1) ohne zusätzliche Voraussetzungen verbunden ist.
-Version since 1994-08-20 (BGBl. Nr. 639/1994)
+Version since 1994-08-20 (BGBl. Nr. 639/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12109467)
 
 ## Art. 2 AE-GG
 **Artikel II**
@@ -64,7 +64,7 @@ Version since 1994-08-20 (BGBl. Nr. 639/1994)
 (5) § 1 Z 1 lit. e und f in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze der Länder sind binnen sechs Monaten zu erlassen.
 (6) § 1 Z 1 lit. f und g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze der Länder sind innerhalb eines Jahres vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet zu erlassen.
 (7) § 1 Z 1 lit. g, h und i tritt mit Ablauf des Tages der Kundmachung in Kraft. Die Ausführungsgesetze der Länder sind binnen eines Jahres zu erlassen. § 1 Z 1 lit. h und i gilt nur für Studierende, die längstens bis zum 1. Oktober 2029 diese Ausbildungen begonnen haben. Die Ausbildungen sind bis zum 31. Jänner 2028 im Sinne des § 18 BHG 2013 in Zusammenarbeit mit den Universitäten zu evaluieren und dem Nationalrat spätestens im Juni 2028 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Die Evaluierung soll sich dabei insbesondere auf die faktische Inanspruchnahme der Studienplätze, die Zusammensetzung der Studierenden, die Qualität der Ausbildung, die erzielten Abschlüsse und den Übertritt in das Berufsfeld beziehen.
-Version since 2025-07-25 (BGBl. I Nr. 44/2025)
+Version since 2025-07-25 (BGBl. I Nr. 44/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40270674)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

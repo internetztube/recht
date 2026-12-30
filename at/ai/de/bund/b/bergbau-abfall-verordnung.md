@@ -15,7 +15,7 @@ bei der Bewirtschaftung bergbaulicher Abfälle im Sinne des § 1 Z 27 MinroG.
 - 3. die Entscheidung 2009/359/EG zur Ergänzung der Begriffsbestimmung von „Inertabfälle“ gemäß Artikel 22 Absatz 1 Buchstabe f der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 46,
 - 4. die Entscheidung 2009/360/EG zur Ergänzung der technischen Anforderungen für die Charakterisierung der Abfälle gemäß der Richtlinie 2006/21/EG, ABl. Nr. L 110 vom 01.05.2009 S. 48, und
 - 5. die Entscheidung 2009/335/EG über technische Leitlinien für die Festsetzung der finanziellen Sicherheitsleistung gemäß der Richtlinie 2006/21/EG, ABl. Nr. L 101 vom 21.04.2009 S. 25.
-Version since 2013-05-23 (BGBl. II Nr. 132/2013)
+Version since 2013-05-23 (BGBl. II Nr. 132/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151007)
 
 ## § 2 Bergbau-Abfall-Verordnung
 **Ausnahmen und Erleichterungen**
@@ -26,12 +26,12 @@ Version since 2013-05-23 (BGBl. II Nr. 132/2013)
 - 2. für unverschmutzten Boden sowie
 - 3. für nicht gefährliche Abfälle, die keine Inertabfälle sind,
 es sei denn, die bergbaulichen Abfälle werden in einer Abfallentsorgungsanlage der Kategorie A abgelagert.
-Version since 2013-05-23 (BGBl. II Nr. 132/2013)
+Version since 2013-05-23 (BGBl. II Nr. 132/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151008)
 
 ## § 3 Bergbau-Abfall-Verordnung
 **Persönlicher Geltungsbereich**
 §3. Die Bestimmungen dieser Verordnung richten sich an Bergbauberechtigte; ist jedoch die Durchführung der Tätigkeit einem/einer Fremdunternehmer/-in (§1 Z21 MinroG) übertragen, dann an diesen/diese.
-Version since 2010-05-01
+Version since 2010-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117436)
 
 ## § 4 Bergbau-Abfall-Verordnung
 **Abfallbewirtschaftungsplan Inhalt**
@@ -46,7 +46,7 @@ Version since 2010-05-01
 - 8. die Einstufung der Abfallentsorgungsanlage gemäß den Kriterien nach Anhang III der Richtlinie 2006/21/EG in Verbindung mit der Entscheidung 2009/337/EG einschließlich der erforderlichen Informationen über die maßgeblichen Tatsachen und Gründe für die Einstufung,
 - 9. Vorkehrungen und Maßnahmen zur Begrenzung schwerer Unfälle einschließlich der für die Aufstellung interner Notfallpläne und externer Alarm- und Gefahrenabwehrpläne erforderlichen Informationen gemäß § 119b Abs. 6 MinroG bei Abfallentsorgungsanlagen der Kategorie A und
 - 10. eine Einschätzung der möglichen Gefährdung durch Unfälle bei Anlagen, die nicht der Kategorie A des Anhangs III der Richtlinie 2006/21/EG zuzuordnen sind.
-Version since 2013-05-23 (BGBl. II Nr. 132/2013)
+Version since 2013-05-23 (BGBl. II Nr. 132/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151009)
 
 ## § 5 Bergbau-Abfall-Verordnung
 **Anforderungen an Bau und Betrieb von Abfallentsorgungsanlagen**
@@ -58,7 +58,7 @@ Version since 2013-05-23 (BGBl. II Nr. 132/2013)
 (3) Es sind Vorkehrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage zu treffen. Hiezu ist ein Überwachungsplan aufzustellen, regelmäßig auf den neusten Stand zu bringen und im Betrieb verfügbar zu halten. Entsprechendes gilt für Vorkehrungen im Fall einer Instabilität der Abfallentsorgungsanlage oder einer Kontaminierung von Gewässern oder Boden. Über die Durchführung der Überwachung und Inspektionen sind Aufzeichnungen zu führen. Der Behörde ist mindestens einmal jährlich anhand der Aufzeichnungen nachzuweisen, dass die Anforderungen für den Betrieb der Abfallentsorgungsanlage eingehalten werden. Bei einem Wechsel in der Person des Bergbauberechtigten während der Betriebsphase sind die aktuellen Informationen und Aufzeichnungen nachweislich an den neuen Bergbauberechtigten weiterzugeben.
 (4) Für den Betrieb der Abfallentsorgungsanlage ist eine zuverlässige natürliche Person, die über die technischen Erfordernisse und Erfahrungen für die Überwachung und Inspektion der Abfallentsorgungsanlage verfügt, zu bestellen. Es ist dafür zu sorgen, dass diese Person sich entsprechend den Anforderungen fortbildet. Weiters ist für die technische Entwicklung und die Ausbildung des beim Betrieb der Abfallentsorgungsanlage beschäftigten Personals zu sorgen.
 (5) Eine wesentliche Änderung einer Abfallentsorgungsanlage (§ 119a Abs. 8 Z 1 MinroG) liegt vor, wenn die Änderung erhebliche negative Auswirkungen auf die menschliche Gesundheit oder die Umwelt haben kann.
-Version since 2013-05-23 (BGBl. II Nr. 132/2013)
+Version since 2013-05-23 (BGBl. II Nr. 132/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151010)
 
 ## § 6 Bergbau-Abfall-Verordnung
 **Zusätzliche Anforderungen an Absetzteiche, die Zyanid enthalten**
@@ -69,12 +69,12 @@ Version since 2013-05-23 (BGBl. II Nr. 132/2013)
   - c) 10 ppm ab dem 1. Mai 2018, und
 - 2. bei Abfallentsorgungsanlagen, die nach dem 1. Mai 2008 zugelassen wurden: 10 ppm.
 (2) Abs. 1 gilt nicht für bis zum 1. Mai 2008 stillgelegte Absetzteiche.
-Version since 2013-05-23 (BGBl. II Nr. 132/2013)
+Version since 2013-05-23 (BGBl. II Nr. 132/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40151011)
 
 ## § 7 Bergbau-Abfall-Verordnung
 **Rückverfüllung in Abbauhohlräume**
 §7. Die Rückverfüllung von bergbaulichen Abfällen in Abbauhohlräume zum Schutz der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit hat ordnungsgemäß zu erfolgen. Erforderlichenfalls sind Maßnahmen zur Stabilisierung der Abfälle, zur Vermeidung der Verschmutzung der Gewässer und des Bodens sowie zur Überwachung zu treffen. Die Überwachung umfasst insbesondere die Prüfung einschließlich erforderlicher Messungen mit geeigneten Geräten, die Säuberung und Instandhaltung von vorhandenen Überlaufkanälen und –rinnen, sonstige Erhaltungsmaßnahmen sowie die regelmäßige Berichterstattung an die Behörde.
-Version since 2010-05-01
+Version since 2010-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117440)
 
 ## § 8 Bergbau-Abfall-Verordnung
 **Sicherheitsmanagement und Notfallplan**
@@ -86,7 +86,7 @@ Version since 2010-05-01
 - 5. Notfallplanung: Festlegung und Durchführung von Verfahren zur Beschreibung vorhersehbarer Notfälle durch systematische Analyse und zur Vorbereitung, Erprobung und Überprüfung von Notfallplänen für derartige Notfälle;
 - 6. Leistungsüberwachung: Festlegung und Durchführung von Verfahren zur kontinuierlichen Bewertung der Einhaltung der Ziele, die in der Strategie des Betreibers/der Betreiberin zur Vermeidung schwerer Unfälle und im Sicherheitsmanagement festgelegt sind, sowie von Mechanismen zur Prüfung und Einleitung von Abhilfemaßnahmen bei Nichteinhaltung. Die Verfahren haben sich auf das System des Betreibers/der Betreiberin zur Meldung schwerer Unfälle und Beinaheunfälle zu erstrecken, insbesondere bei Versagen von Schutzvorkehrungen, sowie auf deren Untersuchung und auf Folgemaßnahmen, die aufgrund der aus den Unfällen gezogenen Lehren ergriffen werden;
 - 7. Prüfung und Überprüfung: Festlegung und Durchführung von Verfahren für eine regelmäßige, systematische Bewertung der Strategie zur Vermeidung schwerer Unfälle und der Wirksamkeit und Eignung des Sicherheitsmanagements; dokumentierte Überprüfung der Leistungsfähigkeit der Strategie und des Sicherheitsmanagements sowie deren Aktualisierung durch die oberste Leitung der Betriebsorganisation.
-Version since 2010-05-01
+Version since 2010-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117441)
 
 ## § 9 Bergbau-Abfall-Verordnung
 **Informationen**
@@ -114,7 +114,7 @@ Version since 2010-05-01
 - 9. Information auf eine andere vergleichbare Art und Weise, durch die gewährleistet ist, dass die möglicherweise betroffene Öffentlichkeit erreicht wird.
 (3) Der Inhalt der Information gemäß Abs.1 muss der von einem schweren Unfall betroffenen Öffentlichkeit ständig zugänglich sein.
 (4) Die Information der von einem schweren Unfall betroffenen Öffentlichkeit darf aus Gründen der Zweckmäßigkeit auch mehrere unter die Informationspflicht fallende Betriebe eines Betreibers oder mehrere in einem räumlichen und sachlichen Zusammenhang stehende der Informationspflicht unterliegende Abfallentsorgungsanlagen mehrerer Betreiber umfassen.
-Version since 2010-05-01
+Version since 2010-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117442)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

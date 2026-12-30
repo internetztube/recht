@@ -9,11 +9,11 @@ Ordinance, first published BGBl. II Nr. 416/2024. [in force today (official)](ht
 - 3. für die an der Netzebene 5 angeschlossenen Netznutzer 8 992,14 Euro;
 - 4. für die an der Netzebene 6 angeschlossenen Netznutzer 553,36 Euro;
 - 5. für die an der Netzebene 7 angeschlossenen Netznutzer 19,02 Euro.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267586)
 
 ## § 2 Erneuerbaren-Förderpauschale-Verordnung 2025
 § 2. Diese Verordnung tritt mit 1. Jänner 2025 in Kraft; zugleich tritt die Ökostrompauschale-Verordnung 2021, BGBl. II Nr. 622/2020, außer Kraft; sie ist auf für die Kalenderjahre 2021 bis 2023 zu entrichtende Ökostrompauschalen weiterhin anzuwenden.
-Version since 2025-01-01
+Version since 2025-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267587)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 15 Abs. 4 Z 3 Studienförderungsgesetz 1992 verf
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 27/2005"
 source_id: "20004038"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004038"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

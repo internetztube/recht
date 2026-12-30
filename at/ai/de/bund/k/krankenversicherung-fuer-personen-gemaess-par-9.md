@@ -27,7 +27,7 @@ Ordinance, first published BGBl. Nr. 420/1969. [in force today (official)](https
 - 19. unterstützungswürdige hilfs- und schutzbedürftige Fremde nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über gemeinsame Maßnahmen zur vorübergehenden Grundversorgung für hilfs- und schutzbedürftige Fremde;
 - 20. Bezieherinnen und Bezieher einer Leistung der Sozialhilfe oder der Bedarfsorientierten Mindestsicherung nach den in Ausführung der Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über eine bundesweite Bedarfsorientierte Mindestsicherung beschlossenen Sozialhilfe- oder Mindestsicherungsgesetzen der Länder mit Ausnahme der nach § 19a ASVG selbstversicherten Personen sowie der anspruchsberechtigten Angehörigen einer nach einer anderen Bestimmung pflichtversicherten Person;
 (Anm.: Z 21 mit 31.5.2025 außer Kraft getreten)
-Version since 2025-06-01 (BGBl. II Nr. 419/2019)
+Version since 2025-06-01 (BGBl. II Nr. 419/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268843)
 NOTE: in force only until 2026-12-31
 NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258328)
 
@@ -60,13 +60,13 @@ NOTE: new version from 2027-01-01: [future text](https://www.ris.bka.gv.at/Dokum
 - j) für die im § 1 Z 18 genannten Personen mit dem Tag des Verlassens des Bundesgebietes,
 - k) für die im § 1 Z 19 genannten Personen mit dem Tag der Abmeldung aus der Grundversorgung,
 - l) für die im § 1 Z 20 genannten Personen mit dem letzten Tag des Zeitraumes, für den eine in § 1 Z 20 genannte Leistung zuerkannt wird.
-Version since 2025-06-01 (BGBl. II Nr. 262/2010)
+Version since 2025-06-01 (BGBl. II Nr. 262/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268849)
 
 ## § 3 Krankenversicherung für Personen gemäß § 9 ASVG
 **Zuständigkeit**
 § 3. (1) Zur Durchführung der Krankenversicherung für die im § 1 Z 1 bis 6 sowie 8 bis 20 genannten Personen ist die Österreichische Gesundheitskasse zuständig.
 (2) Zur Durchführung der Krankenversicherung für die im § 1 Z 7 genannten Personen ist bei Vorschüssen der Pensionsversicherungsanstalt die Österreichische Gesundheitskasse, bei Vorschüssen der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau die betreffende Anstalt zuständig; bei Bezug von mehreren Vorschüssen richtet sich die Zuständigkeit nach dem höheren (höchsten) Bezug.
-Version since 2025-06-01 (BGBl. II Nr. 262/2010)
+Version since 2025-06-01 (BGBl. II Nr. 262/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268850)
 
 ## § 4 Krankenversicherung für Personen gemäß § 9 ASVG
 **Meldungen**
@@ -89,7 +89,7 @@ Version since 2025-06-01 (BGBl. II Nr. 262/2010)
 - o) für die im § 1 Z 18 genannten Personen dem Bundesministerium für Inneres,
 - p) für die im § 1 Z 19 genannten Personen, soweit sie von einem Bundesland aufgenommen oder betreut werden, diesem Bundesland, sonst dem Bundesministerium für Inneres,
 - q) für die im § 1 Z 20 genannten Personen dem zuständigen Träger der Sozialhilfe.
-Version since 2025-06-01 (BGBl. II Nr. 262/2010)
+Version since 2025-06-01 (BGBl. II Nr. 262/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268851)
 
 ## § 5 Krankenversicherung für Personen gemäß § 9 ASVG
 **Beiträge**
@@ -100,7 +100,7 @@ Version since 2025-06-01 (BGBl. II Nr. 262/2010)
 (4) Für die im § 1 Z 2, 3, 7, 10, 12 bis 16 genannten Personen beträgt der Beitrag 10,5 v. H. der Beitragsgrundlage.
 (4a) Die Beiträge für die im § 1 Z 20 genannten Personen sind mit dem Prozentsatz der Beitragsgrundlage zu bemessen, der im § 73 Abs. 1 Z 1 ASVG festgesetzt ist, erhöht um jenen Hebesatz, der nach § 73 Abs. 2 ASVG für die nach § 8 Abs. 1 Z 1 lit. a ASVG krankenversicherten Personen gilt.
 (5) Beitragszeitraum ist der Kalendermonat; er ist einheitlich mit 30 Kalendertagen anzunehmen.
-Version since 2025-06-01 (BGBl. II Nr. 262/2010)
+Version since 2025-06-01 (BGBl. II Nr. 262/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268852)
 
 ## § 6 Krankenversicherung für Personen gemäß § 9 ASVG
 **Entrichtung der Beiträge**
@@ -118,7 +118,7 @@ Version since 2025-06-01 (BGBl. II Nr. 262/2010)
 (6) Der Fonds der Wiener Kaufmannschaft hat von jedem an eine der im § 1 Z 16 genannten Personen zur Auszahlung gelangenden Ruhegenuß einen Betrag in der Höhe von 5,25 vH der Beitragsgrundlage (§ 5 Abs. 1) einzubehalten. Der Beitragsanteil des Versicherten ist gemeinsam mit dem übrigen Beitragsanteil an die zuständige Gebietskrankenkasse abzuführen.
 (7) Die Beiträge für die im § 1 Z 19 genannten Personen sind, soweit diese von einem Bundesland betreut werden, von diesem Bundesland, sonst vom Bund zu entrichten.
 (8) Die Beiträge für die im § 1 Z 20 genannten Personen sind von jenem Bundesland zu entrichten, das für die Sozialhilfe oder Bedarfsorientierte Mindestsicherung der jeweiligen Person zuständig ist.
-Version since 2025-06-01 (BGBl. II Nr. 262/2010)
+Version since 2025-06-01 (BGBl. II Nr. 262/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268853)
 
 ## § 7 Krankenversicherung für Personen gemäß § 9 ASVG
 **Aufhebung und Verordnungen**
@@ -126,7 +126,7 @@ Version since 2025-06-01 (BGBl. II Nr. 262/2010)
 - 1. die Verordnung BGBl. Nr. 11/1958 über Änderungen in der Durchführung der Krankenversicherung für die gemäß § 509 ASVG. als in diese Versicherung einbezogen geltenden Personen, in der Fassung der Verordnungen BGBl. Nr. 252/1958, 39/1961, 170/1964 und 177/1968;
 - 2. die Verordnung BGBl. Nr. 287/1959 über die Einbeziehung weiterer Gruppen von Personen in die Krankenversicherung, in der Fassung der Verordnungen BGBl. Nr. 40/1961, 178/1968 und 74/1969;
 - 3. die Verordnungen BGBl. Nr. 90/1962 über die Einbeziehung weiterer Gruppen von Personen in die Krankenversicherung, in der Fassung der Verordnungen BGBl. Nr. 172/1964 und 179/1968.
-Version since 1992-01-01 (BGBl. Nr. 669/1991)
+Version since 1992-01-01 (BGBl. Nr. 669/1991), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40057305)
 
 ## § 8 Krankenversicherung für Personen gemäß § 9 ASVG
 **Wirksamkeitsbeginn**
@@ -136,7 +136,7 @@ Version since 1992-01-01 (BGBl. Nr. 669/1991)
 (4) § 5 Abs. 4a in der Fassung der Verordnung BGBl. II Nr. 529/2021 tritt mit 1. Jänner 2022 in Kraft.
 (5) Die §§ 1 Z 20 und 21, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 104/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft und mit Ablauf des 4. März 2025 außer Kraft. Die §§ 1 Z 20, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 529/2021 treten mit 5. März 2025 in Kraft.
 (6) Die §§ 1 Z 19, 20 und 21, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 47/2025 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 1 Z 21 tritt mit 31. Mai 2025 außer Kraft. Die §§ 1 Z 20, 2 Abs. 1 lit. m und 2 lit. j, 3 Abs. 1, 4 Abs. 1 und 2 lit. o, 5 Abs. 1 und 3 sowie 6 Abs. 4 in der am 5. März 2025 geltenden Fassung treten mit 1. Juni 2025 in Kraft.
-Version since 2025-12-24 (BGBl. II Nr. 319/2025)
+Version since 2025-12-24 (BGBl. II Nr. 319/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274670)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

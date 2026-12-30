@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 101/2013. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für Verwaltungsgesellschaften gemäß § 3 Abs. 2 Z 1 InvFG 2011.
 (2) Diese Verordnung gilt nicht für Wertpapierleihgeschäfte für einen Spezialfonds, wenn dessen Anteilinhaber Kreditinstitute im Sinne des § 1 Abs. 1 BWG sind, die verliehenen Wertpapiere als Sicherheiten im Rahmen von Refinanzierungsgeschäften mit der Europäischen Zentralbank, mit einer Zentralbank eines Mitgliedstaates des EWR, der Schweizerischen Nationalbank oder mit der US Federal Reserve eingesetzt werden, und alle Anteilinhaber dem ausdrücklich zustimmen.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149711)
 
 ## § 2 WPV
 **Wertpapierleih- und Pensionsgeschäfte**
@@ -17,7 +17,7 @@ Version since 2013-05-01
 (5) Die Verwaltungsgesellschaft muss im Falle eines Pensionsgeschäfts jederzeit zur Rückforderung des vollen Geldbetrages oder zur Beendigung des Pensionsgeschäfts entweder in aufgelaufener Gesamthöhe oder zum Marktwert (Mark-to-Market-Wert) berechtigt sein. Kann der Geldbetrag jederzeit zum Marktwert zurückgefordert werden, ist der Marktwert des Pensionsgeschäfts zur Berechnung des Nettoinventarwerts des Kapitalanlagefonds heranzuziehen. Pensionsgeschäfte bis maximal sieben Tage gelten als Vereinbarungen, bei denen die Verwaltungsgesellschaft die Vermögenswerte jederzeit zurückfordern kann.
 (6) Die Verwaltungsgesellschaft hat sicherzustellen, dass das Risikomanagementverfahren des Kapitalanlagefonds alle mit den Wertpapierleih- oder Pensionsgeschäften in Zusammenhang stehenden Risiken angemessen erfasst.
 (7) Die mit den Wertpapierleih- oder Pensionsgeschäften in Zusammenhang stehenden Risikopositionen sind bei der Berechnung der Ausfallsrisikogrenze für OTC-Derivate gemäß § 74 Abs. 2 InvFG 2011 einzurechnen.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149712)
 Decisions (1 of 1):
 - [OGH 9Ob64/20g](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/03/JJT_20210324_OGH0002_0090OB00064_20G0000_000.md) 2021-03-24: Die Bedeutung des im französischen Text verwendeten Begriffs 'confectionner', der sich allgemein mit 'herstellen, anfertigen' übersetzen läßt, erlaubt ohne weiteres eine Auslegung des Art. 25 § 2 WPV 1989 dahin, daß auch vollständig im Ausland hergestellte Sendungen Inlandspost im Sinne des § 1 sein können (…).“„... Der Begriff 'versandfertig machen' legt die Deutung nahe, daß nur die der eigentlichen Postdienstleistung unmittelbar vorangehenden Tätigkeiten, n …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=WPV%20%C2%A72)
@@ -42,7 +42,7 @@ Decisions (1 of 1):
 - 7. die Dauer des Wertpapierleihgeschäfts.
 (4) Die Verwaltungsgesellschaft hat sicherzustellen, dass sie jederzeit über den Marktwert der verliehenen Wertpapiere und über den Marktwert der hinterlegten Sicherheiten informiert ist.
 (5) Verleiht eine Verwaltungsgesellschaft, welche im überwiegenden Eigentum der Zentralorganisation eines Kreditinstitute-Verbunds gemäß § 30a BWG steht, Wertpapiere an diese Zentralorganisation, sind die Kriterien des Abs. 1 Z 2, 4 und 5 nicht anwendbar.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149714)
 
 ## § 4 WPV
 **Sicherheiten**
@@ -60,7 +60,7 @@ Version since 2014-01-01
 (4) Sofern das Eigentum an den übertragenen Sicherheiten auf die Verwaltungsgesellschaft für den Kapitalanlagefonds übergegangen ist, sind die erhaltenen Sicherheiten von der Depotbank des Kapitalanlagefonds zu verwahren. Anderenfalls ist eine Verwahrung durch einen Dritten zulässig, sofern dieser einer Aufsicht unterliegt, welche nach Auffassung der FMA derjenigen nach dem Unionsrecht gleichwertig ist, und kein konzernangehöriges Unternehmen der Gegenpartei oder eine relevante Person in Bezug auf die Gegenpartei ist. Im Falle der Verwahrung von Sichteinlagen oder kündbaren Einlagen ist sicherzustellen, dass die Anlagegrenze des § 74 Abs. 1 letzter Satz InvFG 2011 jederzeit eingehalten wird.
 (5) Die Verwaltungsgesellschaft hat sicherzustellen, dass sie entgegengenommene Sicherheiten unverzüglich ohne Bezugnahme oder Zustimmung der Gegenpartei verwerten kann.
 (6) Die Verwaltungsgesellschaft hat für den Kapitalanlagefonds über eine Bewertungsabschlagspolitik (Haircut-Strategie) für jede als Sicherheit erhaltene Vermögensart zu verfügen und die Eigenschaften der Vermögenswerte, wie insbesondere die Kreditwürdigkeit sowie die Preisvolatilität der jeweiligen Vermögensgegenstände, sowie die Ergebnisse der gemäß § 6 durchgeführten Stresstests zu berücksichtigen. Die Bewertungsabschlagspolitik ist zu dokumentieren und hat hinsichtlich der jeweiligen Arten der Vermögensgegenstände jede Entscheidung, einen Bewertungsabschlag anzuwenden oder davon Abstand zu nehmen, nachvollziehbar zu machen.
-Version since 2015-02-01 (BGBl. II Nr. 8/2015)
+Version since 2015-02-01 (BGBl. II Nr. 8/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168307)
 
 ## § 5 WPV
 **Wiederveranlagung von Sicherheiten**
@@ -70,7 +70,7 @@ Version since 2015-02-01 (BGBl. II Nr. 8/2015)
 - 3. Veranlagung in Vermögensgegenstände im Rahmen eines Pensionsgeschäftes im Sinne des § 83 InvFG 2011, sofern es sich bei der Gegenpartei des Pensionsgeschäfts um ein Kreditinstitut handelt, welches zumindest Aufsichtsbestimmungen unterliegt, die nach Auffassung der FMA denjenigen des Unionsrechts gleichwertig sind, und sofern die Verwaltungsgesellschaft zur jederzeitigen und vollständigen Rückforderung der Sichteinlagen und kündbaren Einlagen berechtigt ist;
 - 4. Veranlagung in Geldmarktfonds mit kurzer Laufzeitstruktur gemäß § 3 Geldmarktfondsverordnung – GMF-V, BGBl. II. Nr. 262/2011 in der jeweils geltenden Fassung, die im Inland oder in einem Mitgliedstaat errichtet sind;
 (2) Die Wiederveranlagung von Sichteinlagen und kündbaren Einlagen hat den Bestimmungen des § 4 Abs. 2 Z 7 hinsichtlich der Risikostreuung von unbaren Sicherheiten zu entsprechen.
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149716)
 
 ## § 6 WPV
 **Stresstests**
@@ -79,7 +79,7 @@ Version since 2013-05-01
 - 2. den empirischen Ansatz bei der Folgenabschätzung samt Back-Tests von Liquiditätsrisikoschätzungen;
 - 3. die Häufigkeit der Berichte sowie die Meldegrenzen und Verlusttoleranzschwellen und
 - 4. die Maßnahmen zum Eindämmen von Verlusten, einschließlich der Bewertungsabschlagspolitik (Haircut-Strategie) und Schutz vor Unterdeckung (Gap-Risk).
-Version since 2013-05-01
+Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149717)
 
 ## § 7 WPV
 **Anlegerinformation**
@@ -96,7 +96,7 @@ Version since 2013-05-01
 - 9. sofern es sich bei einem oder mehreren dieser Unternehmen um konzernangehörige Unternehmen der Verwaltungsgesellschaft oder der Verwahrstelle oder um eine relevante Personen im Sinne des § 3 Abs. 2 Z 21 InvFG 2011 handelt, einen Hinweis darauf;
 - 10. sofern nach § 4 Abs. 2 Z 7 eine vollständige Besicherung des Kapitalanalagefonds durch von einem Mitgliedstaat begebene oder garantierte Wertpapiere vorzunehmen ist, einen Hinweis darauf;
 - 11. Angaben darüber, welcher Mitgliedstaat, welche seiner Gebietskörperschaften oder welche internationale Einrichtung öffentlich-rechtlichen Charakters jene Wertpapiere begibt oder garantiert, die die Verwaltungsgesellschaft für den Kapitalanlagefonds gemäß § 4 Abs. 2 Z 7 als Sicherheiten für mehr als 20 vH des Nettoinventarwerts des Kapitalanlagefonds entgegennimmt.
-Version since 2015-02-01 (BGBl. II Nr. 8/2015)
+Version since 2015-02-01 (BGBl. II Nr. 8/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168308)
 
 ## § 8 WPV
 **Rechnungslegung**
@@ -107,7 +107,7 @@ Version since 2015-02-01 (BGBl. II Nr. 8/2015)
 - 4. Angaben zu den aus Wertpapierleih- oder Pensionsgeschäften entstandenen Gebühren, direkten und indirekten operationellen Kosten und Erträgen des Kapitalanlagefonds für den jeweiligen Rechnungslegungszeitraum;
 - 5. die Identität des Emittenten der Sicherheiten, sofern die entgegengenommenen Sicherheiten 20 vH des Nettoinventarwerts des Kapitalanlagefonds überschreiten; und
 - 6. ob der Kapitalanlagefonds hinsichtlich der vorgenommenen Wertpapierleih- oder Pensionsgeschäfte vollständig durch entgegengenommene Wertpapiere besichert wird, die von einem Mitgliedstaat begeben oder garantiert werden.
-Version since 2015-02-01 (BGBl. II Nr. 8/2015)
+Version since 2015-02-01 (BGBl. II Nr. 8/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168309)
 
 ## § 9 WPV
 **Inkrafttreten**
@@ -115,7 +115,7 @@ Version since 2015-02-01 (BGBl. II Nr. 8/2015)
 (2) Verwaltungsgesellschaften, welche bereits vor dem Inkrafttreten dieser Verordnung Wertpapierleih- oder Pensionsgeschäfte für Kapitalanlagefonds abgeschlossen haben, haben den Sicherheitenbestand spätestens bis zum 18. Februar 2014 anzupassen. Ein bereits vor dem Inkrafttreten dieser Verordnung bestehender Sicherheitenbestand darf bis zur Anpassung an die Bestimmungen dieser Verordnung nicht mehr verringert werden. Für sämtliche Wiederveranlagungen von Barsicherheiten gilt § 5 hingegen ab Inkrafttreten dieser Verordnung.
 (3) Die Anforderungen des § 7 sind für zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits bestehende Kapitalanlagefonds bei der nächsten Änderung des Prospekts oder der Anlegerinformation umzusetzen, spätestens jedoch bis zum 18. Februar 2014.
 (4) § 4 Abs. 2 Z 7, § 7 Abs. 2 Z 9 bis 11 und § 8 Z 4 bis 6 in der Fassung der Verordnung BGBl. II Nr. 8/2015 treten am 1. Februar 2015 in Kraft.
-Version since 2015-01-24 (BGBl. II Nr. 8/2015)
+Version since 2015-01-24 (BGBl. II Nr. 8/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40168310)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

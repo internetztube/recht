@@ -5,17 +5,17 @@ State law, first published LGBl. Nr. 93/2022. [in force today (official)](https:
 ## § 1 AUSSCHREIBUNG-DER-WAHL-DER-MITGLIEDER-1387
 **§ 1**
 Die Wahl der Mitglieder der Vollversammlung der Burgenländischen Landwirtschaftskammer wird ausgeschrieben.
-Version since 2022-12-10
+Version since 2022-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025173)
 
 ## § 2 AUSSCHREIBUNG-DER-WAHL-DER-MITGLIEDER-1387
 **§ 2**
 Als Wahltag wird der 26. März 2023 festgesetzt.
-Version since 2022-12-10
+Version since 2022-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025174)
 
 ## § 3 AUSSCHREIBUNG-DER-WAHL-DER-MITGLIEDER-1387
 **§ 3**
 Als Stichtag wird der 3. Jänner 2023 bestimmt.
-Version since 2022-12-10
+Version since 2022-12-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025175)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

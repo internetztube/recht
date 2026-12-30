@@ -19,24 +19,24 @@ Ordinance, first published BGBl. II Nr. 324/2001. [in force today (official)](ht
 | c) bei einer Schülerinnen- und Schülerzahl von mehr als 575 | 200 vH. |
 (2) Sind berufsbildende mittlere Schulen gemäß § 54 Abs. 2 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, berufsbildenden höheren Schulen eingegliedert, ist für die gesamte Unterrichtsanstalt Abs. 1 Z 1 anzuwenden, wobei für die Ermittlung der gemäß Abs. 1 Z 1 maßgeblichen Schülerzahl die tatsächliche Schülerzahl der mittleren Schule mit 85 vH zu berücksichtigen ist.
 (3) Die Vergütung gemäß Abs. 1 Z 1 lit. c bis g und Z 2 lit. c kann auf zwei oder mehr Lehrer entsprechend den übertragenen Aufgaben der Bildungsberatung aufgeteilt werden.
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208627)
 
 ## § 2 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 2. Für die Tätigkeit als Sicherheitstechniker an technischen und gewerblichen mittleren und höheren Schulen gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 im Ausmaß von 80 vH.
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208628)
 
 ## § 3 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 3. (1) Den mit Aufgaben der Studienkoordination (Abs. 2) an im Schulorganisationsgesetz geregelten öffentlichen Schulen für Berufstätige sowie an mit dem Öffentlichkeitsrecht ausgestatteten Schulen für Berufstätige, denen der Bund Subventionen zum Personalaufwand gemäß Abschnitt IV des Privatschulgesetzes, BGBl. Nr. 244/1962, gewährt, betrauten Lehrkräften gebühren in den Monaten September bis Juni des betreffenden Schuljahres monatliche Vergütungen im Gesamtausmaß von einer halben Wochenstunde im Sinne des § 61b Abs. 1 Z 1 Gehaltsgesetz 1956 für jeweils neun zu betreuende Studierende der Schule; für verbleibende fünf bis acht Studierende gebührt eine weitere Vergütung im Ausmaß einer halben Wochenstunde.
 (2) Die Studienkoordination umfasst neben den bisher den Klassenvorständinnen und Klassenvorständen obliegenden nunmehr im Modulverbund zu besorgende Tätigkeiten der Betreuung der Studierenden in allgemeinen Studienangelegenheiten, der Beratung und Unterstützung der Studierenden bei individuellen Entscheidungen im Rahmen der Schullaufbahn, der Abstimmung der Unterrichtsarbeit auf die Leistungssituation und Belastbarkeit der Studierenden und der Führung der Amtsschriften.
 (3) Sind an einer Schule mehrere Lehrkräfte mit der Wahrnehmung von Aufgaben der Studienkoordination gemäß Abs. 2 betraut, sind die für die Schule zur Verfügung stehenden Wochenstunden auf diese Lehrkräfte unter Bedachtnahme auf die ihnen übertragenen Aufgaben jeweils im Ausmaß eines ganzzahligen Vielfachen einer halben Wochenstunde, mindestens jedoch im Ausmaß einer Wochenstunde, aufzuteilen.
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208629)
 
 ## § 4 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 4. (1) Die Schulleitung (Schulcluster-Leitung) kann bis zu 15 von Hundert der einer mittleren oder höheren Schule für Kustodiate und Nebenleistungen zugewiesenen Ressourcen (Wochenstunden der Lehrverpflichtungsgruppe II) einer oder mehreren Lehrpersonen für Nebenleistungen übertragen. Bruchteile einer Wochenstunde sind auf eine volle Wochenstunde aufzurunden.
 (2) Der oder den Lehrpersonen gebührt für die Wahrnehmung der übertragenen Nebenleistungen in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 | 1. wenn die Nebenleistung von der Schulleitung mit einer Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist, | in der in § 61b Abs. 1 Z 1 lit a GehG vorgesehenen Höhe, |
 | 2. wenn die Nebenleistung von der Schulleitung mit einer halben Wochenstunde der Lehrverpflichtungsgruppe II bewertet ist, | in der in § 61b Abs. 1 Z 2 lit. a GehG vorgesehenen Höhe. |
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208632)
 
 ## § 5 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 5. Für die Tätigkeit Studienberatung an den öffentlichen Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 8 des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006, gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 im nachstehenden Ausmaß:
@@ -45,12 +45,12 @@ Version since 2018-09-01 (BGBl. II Nr. 268/2018)
 | 3. bei einer Studierendenzahl von 751 bis einschließlich 1 100 | 400 vH, |
 | 4. bei einer Studierendenzahl von mehr als 1 100 | 500 vH, |
 wobei ausschließlich Studierende der Erstausbildungen zu zählen sind.
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208633)
 
 ## § 6 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 **Schlussbestimmung**
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2018-09-01 (BGBl. II Nr. 268/2018)
+Version since 2018-09-01 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208630)
 
 ## § 7 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 7. (1) Diese Verordnung tritt am 1. September 2001 in Kraft.
@@ -64,7 +64,7 @@ Version since 2018-09-01 (BGBl. II Nr. 268/2018)
 - 2. ab dem Schuljahr 2011/2012 auf die übrigen Schulen.
 (6) §1 Abs. 1, § 4 und § 6a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) Die §§ 1, 4 und 6 treten mit Ablauf des 31. August 2018 außer Kraft. Die §§ 1, 2, 3, 4, 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 268/2018 treten mit 1. September 2018 in Kraft.
-Version since 2018-10-19 (BGBl. II Nr. 268/2018)
+Version since 2018-10-19 (BGBl. II Nr. 268/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40208631)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

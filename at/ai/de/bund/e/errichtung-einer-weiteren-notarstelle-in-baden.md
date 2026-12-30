@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 250/2019. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Baden
 Im Sprengel des Landesgerichtes Wiener Neustadt wird mit Wirksamkeit vom 1. Februar 2022 eine weitere Notarstelle mit dem Amtssitz in Baden errichtet.
-Version since 2019-08-24
+Version since 2019-08-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217162)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

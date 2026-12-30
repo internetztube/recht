@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Wortfolge „Sachverständigen oder“ in § 12
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 40/2015"
 source_id: "20009132"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009132"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

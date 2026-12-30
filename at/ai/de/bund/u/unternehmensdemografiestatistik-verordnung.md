@@ -35,7 +35,7 @@ zu enthalten.
 - 1. Beschäftigtengrößenklassen (0, 1 bis 4, 5 bis 9 und 10 oder mehr unselbständig Beschäftigte) und
 - 2. Gruppen von Rechtsformen (Einzelunternehmen, Kapitalgesellschaften, Personengesellschaften und andere Rechtsformen)
 zu enthalten.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232171)
 
 ## § 2 Unternehmensdemografiestatistik-Verordnung
 **Begriffsbestimmungen**
@@ -63,7 +63,7 @@ Version since 2021-03-31 (BGBl. II Nr. 138/2021)
 - 21. Registrierung: Aufnahme einer rechtlichen Einheit (Z 1) in das Unternehmensregister gemäß § 25 des Bundesstatistikgesetzes 2000;
 - 22. Insolvenz: Einleitung eines Insolvenzverfahrens einer rechtlichen Einheit (Z 1) gemäß Insolvenzordnung – IO, RGBl. Nr. 337/1914;
 - 23. Berichtsjahr: Zeitraum von 1. Jänner bis 31. Dezember eines Kalenderjahres.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232172)
 
 ## § 3 Unternehmensdemografiestatistik-Verordnung
 **Periodizität, Kontinuität**
@@ -72,14 +72,14 @@ Version since 2021-03-31 (BGBl. II Nr. 138/2021)
 - 2. die Statistiken gemäß § 1 Abs. 1 Z 3 und 6 ab dem Berichtsjahr 2013 jährlich;
 - 3. die Statistiken gemäß § 1 Abs. 1 Z 4 ab dem Berichtsjahr 2021 jährlich;
 - 4. die Statistiken gemäß § 1 Abs. 1 Z 5 ab dem Berichtsjahr 2021 quartalsweise.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232173)
 
 ## § 4 Unternehmensdemografiestatistik-Verordnung
 **Erhebungsmasse, Statistische Einheiten**
 § 4. Statistische Einheiten sind für die Statistiken gemäß § 1 Abs. 1 Z 1 bis 4 und 6 Unternehmen und für die Statistik gemäß § 1 Abs. 1 Z 5 rechtliche Einheiten, die im Bundesgebiet ansässig sind und schwerpunktmäßig eine der folgenden Tätigkeiten der gemäß § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematiken der Wirtschaftstätigkeiten ausüben:
 - 1. für die Statistiken gemäß § 1 Abs. 1 Z 1 bis 5 Tätigkeiten gemäß den Abschnitten B bis S (ohne Abschnitt O) der ÖNACE 2008;
 - 2. für die Statistik gemäß § 1 Abs. 1 Z 6 Tätigkeiten gemäß den Abschnitten J, K, M und O bis R, den Abteilungen C 19 bis C 30, C 33, H 50, H 51, N 78 und N 80 sowie den Gruppen C 18.2 und C 32.5 der ÖNACE 2008.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232174)
 
 ## § 5 Unternehmensdemografiestatistik-Verordnung
 **Erhebungsmerkmale**
@@ -97,7 +97,7 @@ Version since 2021-03-31 (BGBl. II Nr. 138/2021)
 - 11. Schließungsjahr,
 - 12. Registrierung der rechtlichen Einheit und
 - 13. Insolvenz der rechtlichen Einheit.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232175)
 
 ## § 6 Unternehmensdemografiestatistik-Verordnung
 **Erhebungsart**
@@ -105,42 +105,42 @@ Version since 2021-03-31 (BGBl. II Nr. 138/2021)
 - 1. durch Heranziehung der Daten des von der Bundesanstalt gemäß Bundesstatistikgesetz 2000 zu führenden Unternehmensregisters und des Registers über statistische Einheiten;
 - 2. durch Beschaffung von Verwaltungsdaten von den Finanz- und Justizbehörden und vom Dachverband der Sozialversicherungsträger sofern die Daten in den Registern gemäß Z 1 nicht zur Verfügung stehen;
 - 3. die Merkmale gemäß § 5 Z 10 und 11 durch Befragung bei den statistischen Einheiten, soweit die Erhebung gemäß Z 1 und 2 nicht möglich ist.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232176)
 
 ## § 7 Unternehmensdemografiestatistik-Verordnung
 **Auskunftspflicht**
 § 7. (1) Bei Befragungen (§ 6 Z 3) besteht Auskunftspflicht gemäß § 9 des Bundesstatistikgesetzes 2000.
 (2) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragenen Personengesellschaften verpflichtet, die eine statistische Einheit, über die gemäß Abs. 1 Auskunftspflicht besteht, im eigenen Namen betreiben. Tritt ein Fiskalvertreter (§ 27 Umsatzsteuergesetz 1994) auf, so ist dieser zur Auskunft verpflichtet.
 (3) Die Auskunftspflichtigen gemäß Abs. 2 sind verpflichtet, die von der Bundesanstalt erstellten Erhebungsformulare vollständig und nach dem besten Wissen auszufüllen und diese bis Ende März des dem Berichtsjahr folgenden Jahres an die im Erhebungsformular angegebene Adresse zu übermitteln.
-Version since 2009-08-27
+Version since 2009-08-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109600)
 
 ## § 8 Unternehmensdemografiestatistik-Verordnung
 **Erhebungsunterlagen**
 § 8. Für Befragungen hat die Bundesanstalt die Erhebungsformulare einheitlich für das Bundesgebiet aufzulegen und für ihre kostenlose Zustellung an jene statistischen Einheiten zu sorgen, für die Auskunftspflicht besteht. Dabei sind Angaben über die Möglichkeit der elektronischen Beantwortung mittels Internet beizulegen.
-Version since 2009-08-27
+Version since 2009-08-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109601)
 
 ## § 9 Unternehmensdemografiestatistik-Verordnung
 **Mitwirkungspflichten**
 § 9. Die Finanz- und Justizbehörden und der Dachverband der Sozialversicherungsträger haben die Daten entsprechend dem Verlangen der Bundesanstalt kostenlos auf elektronischen Datenträgern zu übermitteln. Zu den Daten sind die für die Verarbeitung notwendigen Datenbeschreibungen und Merkmalsdefinitionen zur Verfügung zu stellen.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232177)
 
 ## § 10 Unternehmensdemografiestatistik-Verordnung
 **Informationen über Erhebungszweck, Datenschutz sowie Auskunftspflichten**
 § 10. (1) Die Bundesanstalt hat die Auskunftspflichtigen (§ 7 Abs. 2) über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
 (2) Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2009-08-27
+Version since 2009-08-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109603)
 
 ## § 11 Unternehmensdemografiestatistik-Verordnung
 **Übermittlung und Publikation der Ergebnisse**
 § 11. (1) Die Bundesanstalt hat die Ergebnisse der Statistiken gemäß § 1 Abs. 1 Z 1 bis 5 dem Statistischen Amt der Europäischen Kommission (Eurostat) zu übermitteln.
 (2) Die Bundesanstalt hat unverzüglich nach Erstellung der Statistiken die Ergebnisse gemäß § 1 Abs. 3 bis 7 kostenlos im Internet zur Verfügung zu stellen.
 (3) Die Bundesanstalt hat die Berechnung der Ergebnisse der Statistik durch Metadaten zu dokumentieren.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232178)
 
 ## § 12 Unternehmensdemografiestatistik-Verordnung
 **Verwendung der geschlechtsspezifischen Form**
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
-Version since 2009-08-27
+Version since 2009-08-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109605)
 
 ## § 13 Unternehmensdemografiestatistik-Verordnung
 **Kostenersatz**
@@ -153,7 +153,7 @@ Version since 2009-08-27
 Der endgültige Kostenersatz ist jeweils auf Grundlage der Jahresabschlussrechnungen zu leisten.
 (2) Im Jahr 2025 sind die Kosten für die Durchführung der Statistiken nach dieser Verordnung einer Evaluierung zu unterziehen und für die Folgejahre neu festzulegen.
 (3) Der Anspruch auf Kostenersatz besteht gegenüber der Bundesministerin für Digitalisierung und Wirtschaftsstandort.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232179)
 
 ## § 14 Unternehmensdemografiestatistik-Verordnung
 **Verweisungen**
@@ -164,7 +164,7 @@ Version since 2021-03-31 (BGBl. II Nr. 138/2021)
 - 4. Verordnung (EG) Nr. 1059/2003 über die Schaffung einer gemeinsamen Klassifikation der Gebietseinheiten für die Statistik (NUTS), ABl. Nr. L 154 vom 21.06.2003 S. 1, zuletzt geändert durch die Delegierte Verordnung 2019/1755, ABl. Nr. L 270 vom 24.10.2019 S. 1;
 - 5. Insolvenzordnung – IO, RGBl. Nr. 337/1914, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020;
 - 6. Umsatzsteuergesetz 1994, BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2020.
-Version since 2021-03-31 (BGBl. II Nr. 138/2021)
+Version since 2021-03-31 (BGBl. II Nr. 138/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40232180)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

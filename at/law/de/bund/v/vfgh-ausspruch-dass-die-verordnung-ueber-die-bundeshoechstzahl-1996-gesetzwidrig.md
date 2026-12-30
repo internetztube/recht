@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass die Verordnung über die Bundeshöchstzahl 1996 ges
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 184/1997"
 source_id: "10001517"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001517"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -25,18 +25,18 @@ Ordinance, first published BGBl. II Nr. 56/1997. [in force today (official)](htt
 (4) Als Entgelt gilt der in den Tarifverträgen und ähnlichen Verträgen festgelegte Betrag an den Arzt, Dentisten oder sonstigen Vertragspartner, soweit die Leistung im Rahmen eines Vertrages (Einzelvertrag) mit einem Sozialversicherungsträger, einer Krankenfürsorgeeinrichtung oder einem Träger des öffentlichen Fürsorgewesens erbracht wird. Die Auszahlung erfolgt im Zuge der Endabrechnung mit der Sozialversicherung.
 (5) Ist gesetzlich oder vertraglich eine (teilweise) Bezahlung seitens des Patienten vorgesehen, bezieht sich der erstattungsfähige Ausgleich auf das gesamte Entgelt. Voraussetzung ist jedoch, daß es sich um eine Leistung im Rahmen eines Einzelvertrags handelt und der vom Patienten zu zahlende Betrag im Tarifvertrag festgelegt ist.
 (6) Für Leistungen für Versicherte gemäß § 80 in Verbindung mit § 85 BSVG wird die Ausgleichszahlung im Ausmaß des jeweiligen nach Abs. 1 bis 3 festgelegten Ausgleichssatzes gewährt. Als Berechnungsgrundlage werden jene Leistungen herangezogen, die vom Versicherungsträger verrechnet werden oder für die dem Versicherten eine Kostenerstattung gebührt. In Fällen einer Kostenerstattung erfolgt die Anweisung an den Vertragspartner durch den Versicherungsträger.
-Version since 2013-01-31 (BGBl. II Nr. 42/2013)
+Version since 2013-01-31 (BGBl. II Nr. 42/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147376)
 
 ## § 3 Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 § 3. Der Ausgleichssatz für die Alten-, Behinderten- und Pflegeheime gem. § 3 Abs. 2 Gesundheits- und Sozialbereich-Beihilfengesetz beträgt 4% des Entgelts ohne Ausgleich.
-Version since 2013-01-31 (BGBl. II Nr. 42/2013)
+Version since 2013-01-31 (BGBl. II Nr. 42/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40147377)
 
 ## § 4 Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 § 4. (1) Unter Entgelte aus öffentlichen Mitteln im Sinne des § 2 Gesundheits- und Sozialbereich-Beihilfengesetz fallen auch Entgelte für nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Leistungen, die an andere Kranken- und Kuranstalten, die nach diesen Umsatzsteuerbestimmungen befreite Leistungen bewirken, erbracht werden.
 (2) Falls eine steuerfreie Leistung einer Kranken- oder Kuranstalt im Zusammenhang mit der Inanspruchnahme der Sonderklasse einem Patienten ganz oder teilweise weiterverrechnet wird, zählt dieser Betrag nicht zu den Entgelten aus öffentlichen Mitteln und fällt unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Er ist daher der leistungserbringenden Kranken- oder Kuranstalt mitzuteilen.
 (3) Entgelte für im Ausland versicherte Patienten - soweit sie nicht über einen Landesfonds oder einen inländischen Sozialversicherungsträger abgerechnet werden - sind solchen für Privatpatienten gleichzusetzen und fallen daher unter die Kürzungsbestimmung des § 2 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz. Falls seitens der Kranken- oder Kuranstalt keine Verrechnung mit dem Patienten oder dessen Versicherung erfolgt, ist für die Ermittlung des Kürzungsbetrages vereinfachend der jeweilige anstaltsbezogene Pflegegebührensatz (inklusive Vorsteuerkostenzuschlag) heranzuziehen.
 (4) Für den Landesfonds oder inländischen Sozialversicherungsträger gilt im Einzelfall als Beihilfenäquivalent 11,1% des Entgelts. Sofern durch einen Dritten an den Landesfonds oder den Sozialversicherungsträger eine Kostenerstattung erfolgt, die ein Beihilfenäquivalent beinhaltet, ist dieses an das Finanzamt für Großbetriebe bis zum 20. des auf den Zahlungseingang folgenden Monats schriftlich zu erklären und abzuführen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228965)
 
 ## § 6 Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 § 6. (1) § 4 Abs. 3 und 4 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
@@ -45,7 +45,7 @@ Version since 2021-01-01 (BGBl. II Nr. 579/2020)
 (4) § 1 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2005 ist auf Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
 (5) § 1 Abs. 1 tritt mit 1. März 2014 in Kraft. § 1 Abs. 1 in der Fassung BGBl. II Nr. 90/2005 ist weiterhin auf Sachverhalte anzuwenden, die nach § 1 Abs. 2 des Gesundheits- und Sozialbereich-Beihilfengesetzes, BGBl. Nr. 746/1996 in der Fassung von BGBl. I Nr. 105/2004 zu behandeln sind. § 1 Abs. 2 tritt mit 1. Jänner 2014 außer Kraft. § 1 Abs. 3 ist rückwirkend auf Sachverhalte anzuwenden, die nach dem 1. Jänner 2011 verwirklicht wurden und bis Kundmachung dieser Verordnung noch nicht mit rechtskräftigem Bescheid erledigt worden sind.
 (6) § 4 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 579/2020, tritt mit 1. Jänner 2021 in Kraft. § 1 und § 5 treten mit Ablauf des 31. Dezember 2020 außer Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40228966)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

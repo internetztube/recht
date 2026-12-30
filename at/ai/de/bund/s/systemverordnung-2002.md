@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 431/2002. [in force today (official)](ht
 ## § 1 Systemverordnung 2002
 **Sicherheitseinstufung**
 § 1. Der Betreiber hat bei der Sicherheitseinstufung gemäß § 6 GTG die im Anhang I Teil A angeführten Kriterien unter Anwendung der im Anhang I Teil B angeführten Vorgehensweise zu beachten. Die Sicherheitseinstufung ist schriftlich festzuhalten und zu begründen (§ 6 Abs. 8 GTG). Diese Sicherheitseinstufung bestimmt die Einschließungsstufe in den Tabellen des Anhangs II.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037095)
 
 ## § 2 Systemverordnung 2002
 **Organisatorische und technische Sicherheitsmaßnahmen**
@@ -14,13 +14,13 @@ Version since 2002-12-01
 (3) Bei Arbeiten mit GVM an Tieren in Tieranlagen sind die in Anhang II, Tabelle Ic, genannten organisatorischen und technischen Sicherheitsmaßnahmen zusätzlich zu den in Anhang II, Tabelle Ia, genannten Maßnahmen zu treffen.
 (4) Bei Arbeiten mit transgenen Pflanzen in Gewächshäusern und Anzuchträumen sind die in Anhang II, Tabelle III, genannten organisatorischen und technischen Sicherheitsmaßnahmen zu treffen.
 (5) Bei Arbeiten mit transgenen Tieren in Tierhaltungsräumen und Außengehegen sind die im Anhang II, Tabelle IV, genannten organisatorischen und technischen Sicherheitsmaßnahmen zu treffen.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037096)
 
 ## § 3 Systemverordnung 2002
 **Sicherheitsmaßnahmen in besonderen Fällen**
 § 3. (1) Der Betreiber darf organisatorische und technische Sicherheitsmaßnahmen einer bestimmten Einschließungsstufe mit solchen einer höheren Einschließungsstufe kombinieren.
 (2) Der Betreiber darf in begründeten Ausnahmefällen mit Zustimmung der Behörde gemäß § 10 Abs. 3 GTG einzelne organisatorische und technische Sicherheitsmaßnahmen einer bestimmten Einschließungsstufe nicht anwenden oder organisatorische und technische Sicherheitsmaßnahmen einer bestimmten Einschließungsstufe mit solchen einer niedrigeren Einschließungsstufe kombinieren.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037097)
 
 ## § 4 Systemverordnung 2002
 **Übergangsbestimmung**
@@ -28,17 +28,17 @@ Version since 2002-12-01
 (2) Für Arbeiten und Arbeitsreihen mit GVO gemäß Abs. 1 hat der Betreiber eine Überprüfung der Sicherheitseinstufung gemäß dieser Verordnung spätestens innerhalb von vier Monaten nach deren In-Kraft-Treten vorzunehmen.
 (3) Führt die Überprüfung der Sicherheitseinstufung gemäß Abs. 2 zu einer Erhöhung der Sicherheitsstufe, so hat der Betreiber spätestens innerhalb einer weiteren Frist von zwei Monaten erforderlichenfalls eine Anmeldung gemäß § 19 GTG vorzunehmen oder eine Genehmigung gemäß § 20 GTG zu beantragen.
 (4) Der Betreiber hat bei Arbeiten oder Arbeitsreihen mit GVO die gemäß §§ 2 und 3 vorgeschriebenen organisatorischen und technischen Sicherheitsmaßnahmen innerhalb von sechs Monaten nach In-Kraft-Treten dieser Verordnung zu treffen; sind solche Maßnahmen zur Abwehr von unmittelbaren Gefahren für die Sicherheit (§ 1 Z 1 GTG) erforderlich, so hat der Betreiber diese unverzüglich nach der Überprüfung gemäß Abs. 2 zu treffen.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037098)
 
 ## § 5 Systemverordnung 2002
 **In-Kraft-Treten**
 § 5. Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft. Zugleich tritt die Systemverordnung, BGBl. Nr. 116/1996, außer Kraft.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037099)
 
 ## § 6 Systemverordnung 2002
 **Umsetzungshinweis**
 § 6. Durch diese Verordnung wird die Richtlinie 98/81/EG des Rates vom 26. Oktober 1998 zur Änderung der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen, ABl. Nr. L 330 vom 26. Oktober 1998, S 13, umgesetzt.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037100)
 
 ## Anl. 1 Systemverordnung 2002
 **Anhang I**
@@ -147,13 +147,13 @@ Dieser erste Schritt führt zur Zuordnung der herzustellenden oder verwendeten G
 - b) Merkmale der Arbeit oder Arbeitsreihe mit GVO (zB Maßstab, Arbeiten mit GVM an Pflanzen oder Tieren, biologische Sicherheitsmaßnahmen, Kultivierungsbedingungen, geplante Beseitigung der Abfälle und Abwässer).
 Anhand der gemäß lit. a und b festgelegten organisatorischen und technischen Sicherheitsmaßnahmen ist die Einschließungsstufe festzustellen. Die so getroffene Feststellung der Einschließungsstufe kann die im ersten Schritt vorläufig ermittelte Sicherheitsstufe der Arbeit oder Arbeitsreihe mit GVO erhöhen, erniedrigen oder unverändert lassen.
 - 3. Zur Bestätigung der Richtigkeit dieser Sicherheitseinstufung der Arbeit oder Arbeitsreihe mit GVO ist die Angemessenheit der in der festgestellten Einschließungsstufe vorgesehenen organisatorischen und technischen Sicherheitsmaßnahmen für die konkrete Arbeit mit GVO nach dem Stand von Wissenschaft und Technik zu überprüfen und gegebenenfalls die Sicherheitseinstufung zu korrigieren.
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037101)
 
 ## Anl. 2 Systemverordnung 2002
 **Anhang II**
 Organisatorische und technische Sicherheitsmaßnahmen
 (Anm.: Anhang II ist als PDF dokumentiert.)
-Version since 2002-12-01
+Version since 2002-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037102)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

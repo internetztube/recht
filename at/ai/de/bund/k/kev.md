@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 365/2004. [in force today (official)](ht
 - 5. Quartalsstatistiken über Umsätze und Anzahl von Bündelprodukten,
 - 6. Quartalsstatistiken über die Anzahl von Portiervorgängen,
 - 7. Quartalsstatistiken über betriebswirtschaftliche Kennzahlen zu Mitarbeitern und Investitionen im Telekommunikationssektor.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197837)
 
 ## § 2 KEV
 **Statistische Einheiten**
@@ -24,30 +24,30 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 - 4. im Geschäftsfeld öffentliches Anbieten von Breitbandzugängen tätig sind, hinsichtlich der Anlagen 4 und 5.
 (Anm.: Z 5 aufgehoben durch BGBl. II Nr. 105/2013)
 (2) Statistische Einheiten im Sinn dieser Verordnung sind hinsichtlich der Anlage 7 sämtliche Betreiber von öffentlichen Telekommunikationsnetzen sowie Betreiber von öffentlichen Telekommunikationsdiensten.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197838)
 
 ## § 3 KEV
 **Erhebungsmerkmale**
 § 3. Zu erheben sind die in den Anlagen angegebenen Erhebungsmerkmale in dem dort angegebenen Betrachtungszeitraum und unter Berücksichtigung der dort angeführten Anmerkungen.
-Version since 2004-10-01
+Version since 2004-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055804)
 
 ## § 4 KEV
 **Durchführung der Erhebungen**
 § 4. (1) Erhebungen im Rahmen der Kommunikationsstatistik erfolgen durch vierteljährliche Befragung der Einheiten gemäß § 2. Grundsätzlich ist eine Vollerhebung vorzunehmen. Soweit es möglich ist, die Daten einer Stichprobenerhebung durch Heranziehung der von der Regulierungsbehörde in der letzten Marktanalyse (§ 36 TKG 2003) erhobenen Daten auf die Gesamtheit hochzurechnen, kann die Regulierungsbehörde von einer Vollerhebung absehen und eine Stichprobenerhebung durch Befragung der im Hinblick auf die jeweils erhobenen statistischen Merkmale größten Unternehmen vornehmen.
 (2) Die Erstellung der Statistiken und die sonstigen statistischen Arbeiten erfolgen durch die Rundfunk und Telekom Regulierungs-GmbH.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197839)
 
 ## § 5 KEV
 **Auskunftspflicht**
 § 5. (1) Auskunftspflichtig ist der Inhaber oder verantwortliche Leiter einer Einheit gemäß § 2.
 (2) Die Angaben nach § 3 sind von den Auskunftspflichtigen in von der Rundfunk und Telekom Regulierungs-GmbH vorgegebener, strukturierter, elektronischer Form (E-Mail oder Datenträger) der Rundfunk und Telekom Regulierungs-GmbH zu übermitteln.
 (3) Die Angaben nach § 3 sind jeweils spätestens zehn Wochen nach Ende eines Kalendervierteljahrs für das vergangene Kalendervierteljahr zu übermitteln.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197840)
 
 ## § 6 KEV
 **Erhebungsunterlagen**
 § 6. Die Rundfunk und Telekom Regulierungs-GmbH hat die Erhebungsunterlagen in elektronischer Form bereit zu stellen und für die Möglichkeit der kostenlosen Abrufbarkeit für die Auskunftspflichtigen zu sorgen.
-Version since 2004-10-01
+Version since 2004-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40055807)
 
 ## § 7 KEV
 **Auswertung und Publikationen**
@@ -87,13 +87,13 @@ Version since 2004-10-01
 - 7. Statistiken über betriebswirtschaftliche Kennzahlen zu Mitarbeitern und Investitionen im Telekommunikationssektor, diese haben zu umfassen:
   - a) Quartalswerte über die Anzahl eigener Mitarbeiter und die Anzahl von Leasingpersonal und freien Mitarbeitern,
   - b) Jahreswerte über die Höhe der Investitionen in technische Infrastruktur und in Vertrieb und Kundenservice (Call Center, Shops) im Telekommunikationssektor sowie die Höhe der erhaltenen Förderungen für den Ausbau von Infrastruktur.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197841)
 
 ## § 8 KEV
 **In-Kraft-Treten**
 § 8. (1) Diese Verordnung tritt mit 1. Oktober 2004 in Kraft.
 (2) § 1 Abs. 2 Z 3 bis 7, § 2 Abs. 1 Z 1 bis 4, § 2 Abs. 2, § 4 Abs. 1, § 5 Abs. 3, § 7, § 8 sowie die Anlagen 1 bis 7 in der Fassung der Verordnung BGBl. II Nr. 259/2017 treten mit 1. Oktober 2017 in Kraft.
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197842)
 
 ## Anl. 1 KEV
 **Anlage 1**
@@ -114,7 +114,7 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Gesprächsdauer (Verkehrswerte) aus Terminierung | Minuten | Vierteljährlich |
 | Umsätze aus (ungebündelten) Transitdiensten im festen öffentlichen Telefonnetz | Euro | Vierteljährlich |
 | Gesprächsdauer (Verkehrswerte) aus (ungebündelten) Transitdiensten im festen öffentlichen Telefonnetz | Minuten | Vierteljährlich |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197843)
 
 ## Anl. 2 KEV
 **Anlage 2**
@@ -133,7 +133,7 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Umsätze aus International Roaming (Visitor roaming) | Euro | Vierteljährlich |
 | Umsätze aus dem Verkauf von Airtime an Wiederverkäufer | Euro | Vierteljährlich |
 | Umsätze aus dem Verkauf von National Roaming (inkl. MVNO Zugang) | Euro | Vierteljährlich |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197844)
 
 ## Anl. 3 KEV
 **Anlage 3**
@@ -144,7 +144,7 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Umsätze aus nationalen Mietleitungen und Ethernetdiensten auf Vorleistungsebene | Euro | Vierteljährlich | Unterschieden nach Mietleitung/Ethernetdienst |
 | Anzahl nationale terminierende Segmente Mietleitungen und Ethernetdienste | Anzahl | Vierteljährlich | Unterschieden nach Datenrate (= 10 Mbit/s, 10 bis 100 Mbit/s, = 100 Mbit bis 1 Gbit/s, = 1 Gbit/s) und Mietleitung/Ethernetdienst |
 | Anzahl nationale Trunk Segmente Mietleitungen und Ethernetdienste | Anzahl | Vierteljährlich | Unterschieden nach Datenrate (= 10 Mbit/s, 10 bis 100 Mbit/s, = 100 Mbit bis 1 Gbit/s, = 1 Gbit/s) und Mietleitung/Ethernetdienst |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197845)
 
 ## Anl. 4 KEV
 **Anlage 4**
@@ -158,7 +158,7 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Datenvolumen Up- und Download Endkundenmarkt bei Breitbandanschlüssen im Festnetz | Gbyte | Vierteljährlich |
 | Anzahl der am Vorleistungmarkt angebotenen Breitbandanschlüsse | Anzahl | Vierteljährlich | Unterschieden nach Infrastruktur (DSL über eigene Leitung, DSL über entbündelte Leitung, Virtuelle Entbündelung, Kabelmodem, FWA (fixed wireless access), FTTH, Mobil, Sonstige) sowie nach Bitstream und Resale |
 | Umsätze aus am Vorleistungmarkt angebotenen Breitbandanschlüssen | Euro | Vierteljährlich | Unterschieden nach festen und mobilen Anschlüssen sowie Bitstream und Resale |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197846)
 
 ## Anl. 5 KEV
 **Anlage 5**
@@ -166,14 +166,14 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Anzahl Bündelprodukte | Anzahl | Vierteljährlich | Unterschieden nach Bündelart (Breitband stand alone, Bündel Breitband+Sprache, Breitband+TV, Sprache+TV, Sprache+Mobil, TV+Mobil, Breitband+Mobil, Sprache+Breitband+TV, Sprache+Mobil+Breitband, Sprache+Mobil+TV, Breitband+Mobil+TV, Bündel aus vier Diensten) sowie nach Privat-und Nichtprivatkundenprodukten |
 | Umsatz Bündelprodukte | Euro | Vierteljährlich | Unterschieden nach Bündelart (Breitband stand alone, Bündel Breitband+Sprache, Breitband+TV, Sprache+Breitband+TV, sonstige Bündel mit Breitband, sonstige Bündel ohne Breitband) sowie nach Privat- und Nichtprivatkundenprodukten |
 | Anzahl der in Bündeln bezogenen SIM-Karten | Anzahl | Vierteljährlich |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197847)
 
 ## Anl. 6 KEV
 **Anlage 6**
 **Erhebungsbereich: Portierung**
 | Erhebungsmerkmal | Anzugebende Einheit | Betrachtungs- zeitraum | Anmerkungen / Detaillierungen |
 | Anzahl der Portiervorgänge nach Rufnummernbereichen | Anzahl | Vierteljährlich | Unterschieden nach Bereich (geografische Rufnummern, mobile Rufnummern, Diensterufnummern) sowie nach Anzahl Rufnummern und Anzahl Teilnehmer |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197848)
 
 ## Anl. 7 KEV
 **Anlage 7**
@@ -183,7 +183,7 @@ Version since 2017-10-01 (BGBl. II Nr. 259/2017)
 | Investitionen in technische Infrastruktur | Euro | Jährlich |
 | Investitionen in Vertrieb und Kundenservice (Call Center, Shops) | Euro | Jährlich |
 | Erhaltene Förderungen für den Ausbau von Infrastruktur | Euro | Jährlich |
-Version since 2017-10-01 (BGBl. II Nr. 259/2017)
+Version since 2017-10-01 (BGBl. II Nr. 259/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40197849)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

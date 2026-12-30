@@ -13,23 +13,23 @@ Sämtliche Änderungen wie der Ausfall des Fluges oder auch allfällige zeitlich
 (2) Sollte im Falle einer Landung keine rechtzeitige Meldung erfolgt sein, dürfen frühestens 90 Minuten nach dem Zeitpunkt der später erfolgten Meldung die Reisenden den Militärflugplatz verlassen und die mitgeführten Waren sowie das benutzte Luftfahrzeug vom Flugfeld weggebracht werden. Im Falle eines Starts hat die Meldung spätestens 90 Minuten vorher zu erfolgen. Ein Start vor Ablauf dieser Zeit ist nicht gestattet.
 (3) Wenn sich zum angegebenen Zeitpunkt der Landung oder des Starts ein Organ der Zollbehörde am Flugplatz zu einer Kontrolle nicht einfindet, ist die örtlich zuständige Militärflugleitung befugt, den Flug ohne Zollkontrolle abzufertigen.
 (4) Als Drittstaat gilt ein Staat, der nicht der Europäischen Union angehört.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230729)
 
 ## § 2 Militärflugplatz-Nebenwegverkehrs-Verordnung
 § 2. (1) Der zuständige Kasernkommandant ist verpflichtet, den Zollbeamten die Kontrolle ohne hohen personellen und administrativen Aufwand sowie ohne Verursachung zusätzlicher Kosten zu ermöglichen. Den Erfordernissen der militärischen Sicherheit ist dabei Rechnung zu tragen.
 (2) Kontrollen der Zollbehörde können auch außerhalb einer angemeldeten Drittlandsflugbewegung durchgeführt werden. Im Zuge dieser Kontrollen kann in die bei der örtlich zuständigen Militärflugleitung zu führenden Aufzeichnungen Einsicht genommen werden.
 (3) Die zollrechtlichen Vorgaben bei den Abläufen sind einzuhalten, und es sind keine unbefugten Drittlandsflüge von oder zu den Militärflugplätzen durchzuführen.
 (4) Über Flüge aus und in Drittstaaten sind Aufzeichnungen zu führen, welche den Zollbehörden auf Verlangen vorzulegen sind.
-Version since 2009-08-04
+Version since 2009-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109001)
 
 ## § 3 Militärflugplatz-Nebenwegverkehrs-Verordnung
 § 3. Folgende Militärflugplätze in Österreich fallen unter diese Verordnung und befinden sich im Zuständigkeitsbereich des Zollamtes Österreich: Tulln-Langenlebarn, Wiener Neustadt West, Linz (Hörsching), Zeltweg und Aigen.
-Version since 2021-01-01 (BGBl. II Nr. 579/2020)
+Version since 2021-01-01 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230730)
 
 ## § 4 Militärflugplatz-Nebenwegverkehrs-Verordnung
 § 4. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 1 Abs. 1 und § 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 579/2020, treten mit 1. Jänner 2021 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230731)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

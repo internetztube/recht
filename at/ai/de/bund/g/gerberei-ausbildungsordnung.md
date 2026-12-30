@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 100/2008. [in force today (official)](ht
 Lehrberuf Gerberei
 § 1. (1) Der Lehrberuf Gerberei ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Gerber oder Gerberin) zu bezeichnen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097247)
 
 ## § 2 Gerberei-Ausbildungsordnung
 Berufsprofil
@@ -17,7 +17,7 @@ Berufsprofil
 - 4. Zurichten von Leder durch Verfahrensschritte wie Falzen, Färben, Nachgerben, Finischen, Bügeln oder Prägen,
 - 5. Erfassen technischer Daten über den Arbeitsablauf und Beurteilen der Qualität der Produkte,
 - 6. Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097248)
 
 ## § 3 Gerberei-Ausbildungsordnung
 Berufsbild
@@ -226,7 +226,7 @@ ____________________________________________________________________
 Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097249)
 
 ## § 4 Gerberei-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -235,7 +235,7 @@ Gliederung
 (2) Die theoretische Prüfung umfasst die Gegenstände Gerbtechnik und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097250)
 
 ## § 5 Gerberei-Ausbildungsordnung
 Theoretische Prüfung
@@ -244,7 +244,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097251)
 
 ## § 6 Gerberei-Ausbildungsordnung
 Gerbtechnik
@@ -255,7 +255,7 @@ Gerbtechnik
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je zehn Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097252)
 
 ## § 7 Gerberei-Ausbildungsordnung
 Angewandte Mathematik
@@ -268,7 +268,7 @@ Angewandte Mathematik
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
 Praktische Prüfung
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097253)
 
 ## § 8 Gerberei-Ausbildungsordnung
 Prüfarbeit
@@ -286,7 +286,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 - 2. Genauigkeit und Sauberkeit,
 - 3. Verwenden der richtigen Werkzeuge, Geräte und Maschinen,
 - 4. Beachtung des Umweltaspektes.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097254)
 
 ## § 9 Gerberei-Ausbildungsordnung
 Fachgespräch
@@ -294,14 +294,14 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Werkzeuge, Demonstrationsobjekte, Arbeitsbehelfe oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097255)
 
 ## § 10 Gerberei-Ausbildungsordnung
 Wiederholungsprüfung
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097256)
 
 ## § 11 Gerberei-Ausbildungsordnung
 Inkrafttreten und Schlussbestimmungen
@@ -309,7 +309,7 @@ Inkrafttreten und Schlussbestimmungen
 (2) Die Ausbildungsordnung für den Lehrberuf Gerberei, BGBl. II Nr. 305/2000, in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. März 2008 außer Kraft.
 (3) Lehrlinge, die am 31. März 2008 im Lehrberuf Gerberei ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Gerberei zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Gerberei gemäß dieser Verordnung voll anzurechnen.
-Version since 2008-04-01
+Version since 2008-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097257)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

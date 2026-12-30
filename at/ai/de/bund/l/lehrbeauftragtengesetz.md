@@ -21,7 +21,7 @@ Ein Halbtag im Sinne der vorstehenden Bestimmungen ist dann gegeben, wenn die Ve
 | und für eine Praxisstunde mit drei oder mehr Schülern | 2,9 €. |
 (7) Die in den Abs. 4 bis 6 angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den der Referenzbetrag gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
 (8) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 7 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
-Version since 2016-07-12 (BGBl. I Nr. 56/2016)
+Version since 2016-07-12 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182254)
 
 ## § 1a Lehrbeauftragtengesetz
 § 1a. (1) Werden
@@ -31,15 +31,15 @@ Version since 2016-07-12 (BGBl. I Nr. 56/2016)
 Formen des Fernunterrichtes oder des Fernstudiums einbezogen, sind die im Lehr- oder Studienplan oder die in der Ausschreibung von Lehrveranstaltungen festgelegten Zeiträume der Individualphase des Fernunterrichts bzw. Fernstudiums (Abs. 2 letzter Satz) für Lehrbeauftragte im vollen Ausmaß gemäß § 1 Abs. 4 Z 1 bis 3 zu vergüten.
 (2) Fernunterricht oder Fernstudium im Sinne dieses Gesetzes liegt vor, wenn die Ausbildung nach einem feststehenden Curriculum, einem Aus- und Weiterbildungsplan (oder die Fortbildung auf Grund einer Ausschreibung), in einer Sozial- und in einer Individualphase so durchgeführt wird, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Dabei darf die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der dafür vom Lehrbeauftragten bereitzustellenden Materialien in Form des Selbststudiums zu dienen, wobei die Studierenden auch während der Individualphase nachweislich fachlich vom Lehrbeauftragten zu betreuen sind und eine interaktive Kommunikation zu ermöglichen ist. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
 (3) Durch die Vergütung nach Abs. 1 sind sämtliche für den Fernunterricht bzw. das Fernstudium notwendigen Aufwendungen des Lehrbeauftragten in zeitlicher und sonstiger Hinsicht (Erstellung bzw. Bereitstellung von Materialien für den Fernunterricht bzw. das Fernstudium) abgegolten.
-Version since 2012-09-01 (BGBl. I Nr. 9/2012)
+Version since 2012-09-01 (BGBl. I Nr. 9/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136217)
 
 ## § 2 Lehrbeauftragtengesetz
 § 2. Auf den Rückersatz zu Unrecht empfangener Vergütungen sind §§ 13a und 13b des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß anzuwenden.
-Version since 2007-10-01 (BGBl. I Nr. 71/2007)
+Version since 2007-10-01 (BGBl. I Nr. 71/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091603)
 
 ## § 3 Lehrbeauftragtengesetz
 § 3. Die Bundesministerin oder der Bundesminister für Bildung und Frauen, bezüglich der land- und forstwirtschaftlichen Lehranstalten und der Hochschule für Agrar- und Umweltpädagogik Wien jedoch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, hat durch Verordnung oder im Einzelfall festzulegen, welche Lehr- bzw. Unterrichtsveranstaltungen in die einzelnen Gruppen von Lehr- bzw. Unterrichtsveranstaltungen gemäß § 1 Abs. 4 Z 1 bis 3 einzureihen sind.
-Version since 2016-07-12 (BGBl. I Nr. 56/2016)
+Version since 2016-07-12 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182255)
 
 ## § 3a Lehrbeauftragtengesetz
 **Fremdsprachenassistenz**
@@ -60,12 +60,12 @@ Version since 2016-07-12 (BGBl. I Nr. 56/2016)
 - 1. mit Zeitablauf oder
 - 2. durch Austritt mit Ablauf des Monats, in dem der Austritt erklärt worden ist, sofern in der Erklärung nicht ein späterer Monat bestimmt ist oder
 - 3. durch einen von der für die Bildungseinrichtung zuständigen Dienstbehörde erster Instanz verfügten Ausschluss wegen Verlustes der Eignung, unbefriedigenden Arbeitserfolges oder pflichtwidrigen Verhaltens.
-Version since 2016-07-12 (BGBl. I Nr. 56/2016)
+Version since 2016-07-12 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182256)
 
 ## § 4 Lehrbeauftragtengesetz
 **Schlussbestimmungen**
 § 4. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2007-10-01 (BGBl. I Nr. 71/2007)
+Version since 2007-10-01 (BGBl. I Nr. 71/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091608)
 
 ## § 5 Lehrbeauftragtengesetz
 § 5. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -81,7 +81,7 @@ Version since 2007-10-01 (BGBl. I Nr. 71/2007)
 - 2. § 1 Abs. 1 erster Satz und Abs. 2, § 1 Abs. 4 Z 1 und 2 sowie Abs. 5, § 1a Abs. 1 Z 2 und 3, § 2, § 3 (hinsichtlich der nicht von Z 1 umfassten Änderung) und § 4 samt Überschrift treten mit 1. Oktober 2007 in Kraft,
 - 3. § 1 Abs. 1 zweiter Satz und § 3a samt Überschrift treten mit 1. Oktober 2008 in Kraft.
 (10) Der Titel, § 1 Abs. 1, 3, 6 und 7, § 3, § 3a Abs. 1 und 5 sowie § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2016 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2016-07-12 (BGBl. I Nr. 56/2016)
+Version since 2016-07-12 (BGBl. I Nr. 56/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40182257)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

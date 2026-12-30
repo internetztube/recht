@@ -9,13 +9,13 @@ Federal act, first published BGBl. I Nr. 72/2014. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Verfassungsbestimmung**
 § 1. (Verfassungsbestimmung) Die Erlassung, Änderung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
-Version since 2014-08-12
+Version since 2014-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164376)
 
 ## § 20 KPG
 **Vollziehung**
 § 20. (Anm.: Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft)
 (2) (Verfassungsbestimmung) Mit der Vollziehung von § 1 ist die Bundesregierung betraut.
-Version since 2017-07-27 (BGBl. I Nr. 108/2017)
+Version since 2017-07-27 (BGBl. I Nr. 108/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195129)
 NOTE: new version from a date still to be fixed: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164445)
 
 ---

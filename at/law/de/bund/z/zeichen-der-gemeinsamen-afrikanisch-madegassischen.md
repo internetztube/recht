@@ -4,6 +4,8 @@ short: "Zeichen der Gemeinsamen Afrikanisch-Madegassischen Organisation (O.C.A.M
 type: "kundmachungen"
 first_published: "BGBl. Nr. 144/1970"
 source_id: "10002168"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002168"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

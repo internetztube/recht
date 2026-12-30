@@ -4,6 +4,8 @@ short: "Ausstattung und Art der Medaille für Verdienste um die Vorbereitung und
 type: "verordnungen"
 first_published: "BGBl. Nr. 382/1976"
 source_id: "10009425"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009425"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

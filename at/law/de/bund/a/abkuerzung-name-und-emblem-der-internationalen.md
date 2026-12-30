@@ -4,6 +4,8 @@ short: "Abkürzung, Name und Emblem der Internationalen ITER - Fusionsenergieorg
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 386/2013"
 source_id: "20008670"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008670"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

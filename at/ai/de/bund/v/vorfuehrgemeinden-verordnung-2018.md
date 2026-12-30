@@ -4,19 +4,19 @@ Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](ht
 
 ## § 1 Vorführgemeinden-Verordnung 2018
 § 1. Zum Zwecke der Prüfung des Lesegutes von Prädikatsweinen auf Qualität und Menge durch den Mostwäger werden in der Anlage, aufgeschlüsselt in die Weinbaugebiete Burgenland und Niederösterreich, die Gemeinden in denen ein größerer Anfall an diesem Lesegut zu erwarten ist, als Vorführgemeinden bestimmt. In allen anderen Gemeinden ist die Lesegutkontrolle bei der Lese oder in der Betriebsstätte zu ermöglichen.
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205541)
 
 ## § 2 Vorführgemeinden-Verordnung 2018
 § 2. Als Verwaltungsabgabe für die Kontrolle wird ein Betrag von 0,007 € je Kilogramm des kontrollierten Lesegutes festgesetzt. Die Verwaltungsabgabe ist von der Bundeskellereiinspektion vorzuschreiben und fließt dem Bund zu.
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205542)
 
 ## § 3 Vorführgemeinden-Verordnung 2018
 § 3. Wurde bei der Lese von Spätlese- und Eisweinen mittels Traubenvollernter eine Kontrolle durch den Mostwäger auch in den Weingärten durchgeführt, so sind die Kosten für diese Kontrolle in der Höhe von 7,27 € je angefangene Stunde vom zum Zeitpunkt der Absichtsmeldung über den Wein Verfügungsberechtigten dem Bund zu ersetzen. Die Kosten sind von der Bundeskellereiinpsktion vorzuschreiben.
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205543)
 
 ## § 4 Vorführgemeinden-Verordnung 2018
 § 4. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Vorführgemeinden und über Kosten der Kontrolle von Prädikatsweinen, BGBl. Nr. 470/1986, in der Fassung BGBl. II Nr. 571/1988, außer Kraft.
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205544)
 
 ## Anl. 1 Vorführgemeinden-Verordnung 2018
 **Anlage**
@@ -164,7 +164,7 @@ Vorführzeit: 10:00-18:00
 **Trausdorf a.d.W.**
 Vorführplatz: Brückenwaage Flugplatzstraße 5
 Vorführzeit: 10:00-18:00
-Version since 2018-07-24
+Version since 2018-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205545)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

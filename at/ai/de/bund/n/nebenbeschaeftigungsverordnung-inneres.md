@@ -5,18 +5,18 @@ Ordinance, first published BGBl. II Nr. 84/2016. [in force today (official)](htt
 ## § 1 Nebenbeschäftigungsverordnung – Inneres
 **Generelle Unzulässigkeit von Nebenbeschäftigungen**
 § 1. Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben Tätigkeiten ausüben, für die die Ausstellung von Urkunden, die über ihre Identität täuschen, vorgesehen ist, sind alle Nebenbeschäftigungen unzulässig.
-Version since 2016-05-01
+Version since 2016-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180581)
 
 ## § 2 Nebenbeschäftigungsverordnung – Inneres
 **Gewährung von Förderungen**
 § 2. Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben maßgeblichen Einfluss auf die Gewährung von Förderungen und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, sind Nebenbeschäftigungen als Organe von juristischen Personen, Personengesellschaften sowie sonstiger Rechtsträger, die für solche Förderungen aus dem jeweiligen Einflussbereich des Bediensteten in Betracht kommen, jedenfalls unzulässig.
-Version since 2016-05-01
+Version since 2016-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180582)
 
 ## § 3 Nebenbeschäftigungsverordnung – Inneres
 **Vergabeverfahren**
 § 3. (1) Für Bedienstete, die im Rahmen ihrer dienstlichen Aufgaben Einfluss auf Vergabeverfahren nach dem Bundesvergabegesetz 2018 – BVergG 2018, BGBl. I Nr. 65/2018, und auf die dazu notwendigen Vorbereitungsmaßnahmen haben, insbesondere durch Beteiligung an der Durchführung eines Vergabeverfahrens oder durch Einfluss auf den Ausgang des Verfahrens oder eines Abschnittes desselben,sind Nebenbeschäftigungen im Geschäftsbereich von Bewerbern, Bietern und Auftragnehmern nach diesem Bundesgesetz sowie sonstigen Unternehmen, die jeweils mit dem Bereich des Bundesministeriums für Inneres in einer Geschäftsbeziehung stehen, jedenfalls unzulässig, wenn diese Geschäftsbeziehungen im jeweils in Betracht kommenden Einflussbereich des Bediensteten liegen.
 (2) Abs. 1 ist auch auf Vergabeverfahren anzuwenden, die nicht dem BVergG 2018 unterliegen.
-Version since 2024-09-18 (BGBl. II Nr. 251/2024)
+Version since 2024-09-18 (BGBl. II Nr. 251/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265248)
 
 ## § 4 Nebenbeschäftigungsverordnung – Inneres
 **Weitere unzulässige Nebenbeschäftigungen**
@@ -38,24 +38,24 @@ Version since 2024-09-18 (BGBl. II Nr. 251/2024)
 - 3. Botendienste;
 - 4. Transportbegleiter (Verkehrslotse).
 (4) Exekutivbedienstete sind Beamte des Aktivstandes sowie Vertragsbedienstete, die dem Wachkörper Bundespolizei angehören oder gemäß § 5 Abs. 2 SPG zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt sind, und die sich nicht in einem Urlaub unter Entfall der Bezüge befinden.
-Version since 2024-07-19 (BGBl. II Nr. 16/2024)
+Version since 2024-07-19 (BGBl. II Nr. 16/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259644)
 
 ## § 5 Nebenbeschäftigungsverordnung – Inneres
 **Sprachliche Gleichbehandlung**
 § 5. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise.
-Version since 2016-05-01
+Version since 2016-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180585)
 
 ## § 6 Nebenbeschäftigungsverordnung – Inneres
 **Verweisungen**
 § 6. Verweisungen in dieser Verordnung auf Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
-Version since 2016-05-01
+Version since 2016-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40180586)
 
 ## § 7 Nebenbeschäftigungsverordnung – Inneres
 **Inkrafttreten**
 § 7. (1) Die Verordnung tritt mit 1. Mai 2016 in Kraft.
 (2) Die §§ 1 bis 4 gelten auch für solche Nebenbeschäftigungen, die vor Ablauf des 30. April 2016 gemeldet wurden.
 (3) Die §§ 3 und 4 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 16/2024 treten sechs Monate nach Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-01-19 (BGBl. II Nr. 16/2024)
+Version since 2024-01-19 (BGBl. II Nr. 16/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40259645)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

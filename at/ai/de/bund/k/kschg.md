@@ -16,8 +16,8 @@ Open the part you need:
 - [§ 27i to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/10.md): Kündigung durch Heimträger · II. HAUPTSTÜCK · Klageberechtigung
 - [§ 30 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/11.md): Anwendung des UWG · III. HAUPTSTÜCK · Besondere Aufklärungspflichten des Immobilienmaklers · Höchstdauer von Alleinvermittlungsaufträgen · Schriftlichkeit und zwingende Bestimmungen beim Maklervertrag
 - [§ 32 to § 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/12.md): Strafbestimmungen · Unterlassungsexekution · Übergangs- und Schlußbestimmungen
-- [§ 41a to Art. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/13.md): Artikel 1 · Artikel II · Artikel 4 · (Anm.: aus BGBl. Nr. 481/1985, zu BGBl. Nr. 140/1979) · Artikel 5
-- [Art. 5 § 2 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/14.md): (Anm.: aus BGBl. I Nr. 33/2014, zu den §§ 3, 5a, 5b, 5c, 6b, 6c, 7a, 7b, 26d, 28a, 30a und 32, BGBl. Nr. 140/1979) · Artikel 7 · Artikel 9 · Personenbezogene Bezeichnungen · Artikel XXXII · Anhang I
+- [§ 41a to Art. 4 § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/13.md): Artikel 1 · Artikel II · Artikel 4 · (Anm.: aus BGBl. Nr. 481/1985, zu BGBl. Nr. 140/1979)
+- [Art. 5 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/14.md): Artikel 5 · (Anm.: aus BGBl. I Nr. 33/2014, zu den §§ 3, 5a, 5b, 5c, 6b, 6c, 7a, 7b, 26d, 28a, 30a und 32, BGBl. Nr. 140/1979) · Artikel 7 · Artikel 9 · Personenbezogene Bezeichnungen · Artikel XXXII · Anhang I
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

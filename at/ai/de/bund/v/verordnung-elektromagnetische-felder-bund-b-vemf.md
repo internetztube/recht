@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 384/2016. [in force today (official)](ht
 ## § 1 Verordnung elektromagnetische Felder Bund – B-VEMF
 **Anwendungsbereich**
 § 1. Diese Verordnung gilt für den Anwendungsbereich des Bundes-Bedienstetenschutzgesetzes – B-BSG, BGBl. I Nr. 70/1999, für Tätigkeiten, bei denen die Bediensteten während ihrer Arbeit einer Einwirkung durch elektromagnetische Felder ausgesetzt sind oder ausgesetzt sein können.
-Version since 2016-12-14
+Version since 2016-12-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188418)
 
 ## § 2 Verordnung elektromagnetische Felder Bund – B-VEMF
 **Anwendung der VEMF**
@@ -14,18 +14,18 @@ Version since 2016-12-14
 - 2. an die Stelle des Begriffes „Arbeitgeber/innen“ der Begriff „Dienstgeber“ und
 - 3. an die Stelle der Abkürzung „ASchG“ die Abkürzung „B-BSG“
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
-Version since 2016-12-14
+Version since 2016-12-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188419)
 
 ## § 3 Verordnung elektromagnetische Felder Bund – B-VEMF
 **Umsetzung von Rechtsakten der Europäischen Union**
 § 3. Durch diese Verordnung wird die Richtlinie 2013/35/EU über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (elektromagnetische Felder) (20. Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG) und zur Aufhebung der Richtlinie 2004/40/EG, ABl. Nr. L 179 vom 29.06.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 120 vom 13.05.2015 S. 62, umgesetzt.
-Version since 2016-12-14
+Version since 2016-12-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188420)
 
 ## § 4 Verordnung elektromagnetische Felder Bund – B-VEMF
 **Schlussbestimmungen und Inkrafttreten**
 § 4. (1) Gemäß § 87 Abs. 1 B-BSG wird festgelegt, dass die zuständige Leiterin oder der zuständige Leiter der Zentralstelle von den Bestimmungen dieser Verordnung keine Ausnahme zulassen darf.
 (2) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2016-12-14
+Version since 2016-12-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188421)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

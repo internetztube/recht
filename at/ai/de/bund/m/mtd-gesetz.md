@@ -9,7 +9,7 @@ Federal act, first published BGBl. Nr. 460/1992. [in force today (official)](htt
 § 3. (Anm.: Abs. 1 bis 4a aufgehoben durch BGBl. I Nr. 100/2024)
 (5) Der (Die) Bundesminister (Bundesministerin) für Gesundheit und Frauen hat für Ausbildungen gemäß Abs. 4 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen.
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 100/2024)
-Version since 2024-09-01
+Version since 2024-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264071)
 NOTE: in force only until 2027-08-31
 Decisions (3 of 3):
 - [VwGH 2009/10/0223](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/04/JWT_2009100223_20130425X00.md) 2013-04-25 [before current version]: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Besondere Rechtsgebiete | cites: … lassenen Ausbildungs- und Prüfungsvorschriften) einschließlich der Regelungen dieser Gesetze betreffend die Akkreditierung von Fachhochschul-Studiengängen für den gehobenen medizinischen Dienst zum Ausdruck kommen: Nach § 3 Abs. 1 MTD-Gesetz ist zur berufsmäßigen Ausübung eines bestimmten in diesem Bundesgesetz geregelten gehobenen medizinisch-technischen Dienstes berechtigt, wer (u.a.) eine Ausbildung an einer medizinisch-technischen Akademie für den entsprechenden gehobenen medizinisch-technisc …

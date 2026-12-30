@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 240/2025. [in force today (official)](ht
 § 1. (1) Der Denkmalbeirat ist beim Bundesdenkmalamt in Wien eingerichtet.
 (2) Der Denkmalbeirat besteht aus einer bzw. einem Vorsitzenden, einer bzw. einem stellvertretenden Vorsitzenden und den weiteren Mitgliedern.
 (3) Mit dieser Verordnung werden die Zusammensetzung und Aufgaben des Denkmalbeirates geregelt. Der Denkmalbeirat beschließt auf Grundlage dieser Verordnung seine Geschäftsordnung, die der Bundesministerin bzw. dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport vorzulegen ist.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272523)
 
 ## § 2 Denkmalbeirat
 **Aufgaben des Denkmalbeirates**
@@ -18,7 +18,7 @@ Version since 2025-11-13
 - 3. er gemäß § 15 Abs. 4 DMSG über Ersuchen der Bundesministerin bzw. des Bundesministers für Wohnen, Kunst, Kultur, Medien und Sport oder des Bundesdenkmalamtes oder aus eigener Initiative Wahrnehmungsberichte verfasst,
 - 4. er sich gegenüber der Bundesministerin bzw. dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport oder dem Bundesdenkmalamt über Ersuchen oder aus eigener Initiative zu allgemeinen oder im Einzelfall bedeutenden Fragen des Denkmalschutzes äußert.
 (3) Vor der Bewilligung der Zerstörung eines geschützten Denkmals ist der Denkmalbeirat gemäß § 5 Abs. 5 DMSG zu hören. Die Anhörung hat in einem zeitlich angemessenen Zeitabstand, jedenfalls sechs Wochen vor der Bewilligung der Zerstörung eines geschützten Denkmals zu erfolgen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272524)
 
 ## § 3 Denkmalbeirat
 **Zusammensetzung**
@@ -43,14 +43,14 @@ Version since 2025-11-13
 (3) Die Funktionsperiode der Mitglieder beträgt sechs Jahre. Die Funktionsperiode der bzw. des Vorsitzenden und der bzw. des stellvertretenden Vorsitzenden beträgt drei Jahre. Nach Ablauf der Funktionsperiode sind neuerliche Ernennungen möglich.
 (4) Der Denkmalbeirat soll aus zumindest 30, höchstens aber 60 Personen bestehen.
 (5) Die bzw. der Vorsitzende, die bzw. der stellvertretende Vorsitzende und die ernannten Mitglieder können von der Bundesministerin bzw. vom Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport aus wichtigem, in der Person gelegenem Grund abberufen werden.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272525)
 
 ## § 4 Denkmalbeirat
 **Vorsitz, Stellvertretung**
 § 4. (1) Die bzw. der Vorsitzende vertritt den Denkmalbeirat nach außen. Sie bzw. er beruft das Plenum ein, legt dessen vorläufige Tagesordnung fest, führt im Plenum den Vorsitz und setzt für bestimmte Angelegenheiten Ausschüsse ein.
 (2) Die bzw. der Vorsitzende kann der bzw. dem stellvertretenden Vorsitzenden die Besorgung bestimmter Angelegenheiten auf Dauer oder bestimmte Zeit übertragen. Ist die bzw. der Vorsitzende an der Wahrnehmung ihrer bzw. seiner Aufgaben dauernd verhindert oder an der Wahrnehmung einzelner dringender Aufgaben vorübergehend verhindert, tritt die bzw. der stellvertretende Vorsitzende an ihre bzw. seine Stelle, solange noch keine neue Vorsitzende bzw. kein neuer Vorsitzender ernannt worden ist. Für den Fall, dass sowohl die bzw. der Vorsitzende als auch deren bzw. dessen Stellvertretung verhindert sind, übernimmt das an Lebensjahren älteste Mitglied sämtliche der bzw. dem Vorsitzenden sowie der bzw. dem stellvertretenden Vorsitzenden obliegenden Aufgaben.
 (3) Die Bundesministerin bzw. der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport, die Präsidentin bzw. der Präsident des Bundesdenkmalamtes und von diesen entsandte Bundesbedienstete können am Plenum und an den Sitzungen der Ausschüsse als Beobachterin bzw. Beobachter teilnehmen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272526)
 
 ## § 5 Denkmalbeirat
 **Plenum**
@@ -61,7 +61,7 @@ Version since 2025-11-13
 (5) Der Denkmalbeirat kann zu seinen Sitzungen, soweit es erforderlich ist, weitere Expertinnen und Experten bzw. sonstige Auskunftspersonen, die keine Mitglieder des Beirates sind, zur fachlichen Erörterung eines Tagesordnungspunktes beiziehen. Für diese Expertinnen und Experten bzw. sonstigen Auskunftspersonen gelten die Rechte und Pflichten gemäß § 9 sinngemäß.
 (6) Das Plenum beschließt den Jahresbericht und allfällige Wahrnehmungsberichte.
 (7) Der Jahresbericht und allfällige Wahrnehmungsberichte sowie die dazugehörigen Beschlussentwürfe sind von der bzw. dem Vorsitzenden oder von einer bzw. einem von ihr bzw. ihm eingesetzten Berichterstatterin bzw. Berichterstatter oder von einem von ihr bzw. ihm eingesetzten Ausschuss vorzubereiten.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272527)
 
 ## § 6 Denkmalbeirat
 **Ausschüsse**
@@ -70,38 +70,38 @@ Version since 2025-11-13
 (3) Die Leiterin bzw. der Leiter eines Ausschusses beruft unter Angabe der vorläufigen Tagesordnung und Anschluss etwaiger Unterlagen die Sitzung des Ausschusses ein. Die Leiterin bzw. der Leiter eines Ausschusses eröffnet und leitet die Sitzung. Zu Beginn jeder Sitzung ist die endgültige Tagesordnung festzulegen. Im Übrigen gilt § 5 Abs. 2.
 (4) Die Sitzungen der jeweiligen Ausschüsse sind nicht öffentlich.
 (5) Die Ausschüsse sind beschlussfähig, wenn die Mitglieder, die dem Ausschuss angehören, ordnungsgemäß geladen wurden und die Leiterin bzw. der Leiter des Ausschusses und zumindest zwei weitere Mitglieder anwesend sind. Die Ausschüsse entscheiden mit absoluter Mehrheit der gültigen Stimmen. Bei Stimmengleichstand gibt die Stimme der Leiterin bzw. des Leiters des Ausschusses den Ausschlag.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272528)
 
 ## § 7 Denkmalbeirat
 **Berichterstatterin/Berichterstatter**
 § 7. Die bzw. der Vorsitzende des Denkmalbeirates oder die Leiterin bzw. der Leiter eines Ausschusses können zur Vorbereitung bestimmter Angelegenheiten, die im Plenum bzw. in einem Ausschuss behandelt werden sollen, ein Mitglied zur Berichterstatterin bzw. zum Berichterstatter bestellen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272529)
 
 ## § 8 Denkmalbeirat
 **Protokoll**
 § 8. (1) Der wesentliche Verlauf und die Abstimmungsergebnisse des Plenums und der Sitzungen der Ausschüsse sind von der bzw. dem Vorsitzenden des Denkmalbeirates bzw. von der Leiterin bzw. dem Leiter des jeweiligen Ausschusses in einem Protokoll festzuhalten. Die bzw. der Vorsitzende des Denkmalbeirates oder die Leiterin bzw. der Leiter eines Ausschusses kann zur Erstellung des Protokolls ein Mitglied als Schriftführerin bzw. Schriftführer bestellen.
 (2) Die Richtigkeit und Vollständigkeit des Protokolls ist je nach Behandlung im Plenum oder in einem Ausschuss von der bzw. dem Vorsitzenden des Denkmalbeirates oder von der Leiterin bzw. dem Leiter eines Ausschusses zu unterfertigen und im Falle der Bestellung einer Schriftführerin bzw. eines Schriftführers zudem auch von dieser bzw. diesem mit einer Unterschrift zu bestätigen. Eine Abschrift des Protokolls ist den Mitgliedern des Denkmalbeirats, der Bundesministerin bzw. dem Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport und der Präsidentin bzw. dem Präsidenten des Bundesdenkmalamtes zu übermitteln.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272530)
 
 ## § 9 Denkmalbeirat
 **Rechte und Pflichten der Mitglieder**
 § 9. (1) Die Mitglieder des Denkmalbeirates haben ihre Tätigkeit nach bestem Wissen und Gewissen zu erfüllen und den Stand von Wissenschaft und Technik zu beachten. Die Mitglieder sind in Hinblick auf die ihnen ausschließlich im Rahmen ihrer Tätigkeit als Beiratsmitglied bekanntgewordenen Tatsachen verpflichtet, gegenüber jedermann, dem sie über solche Tatsachen nicht eine amtliche Mitteilung zu machen haben, geheim zu halten, soweit dies erforderlich und verhältnismäßig ist.
 (2) Ein Mitglied des Denkmalbeirates hat vor seiner Ernennung bzw. im Rahmen der Ausübung der Beiratstätigkeit Interessenkonflikte unverzüglich dem Denkmalbeirat sowie der Präsidentin bzw. dem Präsidenten des Bundesdenkmalamtes offenzulegen. Ein Mitglied des Denkmalbeirates hat sich der Ausübung seines Amtes zu enthalten und seine Vertretung zu veranlassen, wenn wichtige Gründe vorliegen, die geeignet sind, seine volle Unbefangenheit in Zweifel zu setzen. Die Vertretung darf nur durch ein anderes Mitglied des Denkmalbeirates erfolgen. Die Regelungen bzw. Inhalte des Verhaltenskodex zur Korruptionsprävention im öffentlichen Dienst der Republik Österreich sind in sinngemäßer Anwendung von jedem Mitglied des Denkmalbeirates einzuhalten.
 (3) Die Mitglieder können die Tätigkeit für den Denkmalbeirat in bestimmten Angelegenheiten, aus denen ihnen ein Nachteil erwachsen könnte, ablehnen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272531)
 
 ## § 10 Denkmalbeirat
 **Sekretariat, Hilfsleistungen und sonstige Kosten**
 § 10. (1) Innerhalb des Bundesdenkmalamtes wird zur Besorgung der organisatorisch-administrativen und finanziellen Angelegenheiten des Denkmalbeirates ein Sekretariat eingerichtet. Die wissenschaftlichen und sonstigen Einrichtungen des Bundesdenkmalamtes stehen dem Denkmalbeirat zur Verfügung. Die Präsidentin bzw. der Präsident des Bundesdenkmalamtes trifft auf Vorschlag der bzw. des Vorsitzenden des Denkmalbeirates die notwendigen Verfügungen.
 (2) Die Kosten, die sich aus der Besorgung der organisatorisch-administrativen und finanziellen Angelegenheiten des Denkmalbeirats ergeben, sind vom Bundesdenkmalamt zu veranschlagen und zu tragen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272532)
 
 ## § 11 Denkmalbeirat
 **Jahresbericht, Wahrnehmungsbericht**
 § 11. (1) Der Denkmalbeirat verfasst jährlich einen Bericht über seine Tätigkeit im vorangegangenen Jahr (Jahresbericht).
 (2) Der Denkmalbeirat kann dem Jahresbericht einen Wahrnehmungsbericht anschließen, in dem er sich zu allgemeinen Fragen des Denkmalschutzes und der Denkmalpflege äußern, wahrgenommene Mängel aufzeigen und Empfehlungen abgeben kann. Darüber hinaus kann sich der Denkmalbeirat unabhängig von einem Jahresbericht gemäß § 2 Abs. 2 Z 4 zu allgemeinen oder im Einzelfall bedeutenden Fragen des Denkmalschutzes äußern, soweit er dies im Rahmen der Wahrnehmung seiner Aufgaben für zweckmäßig erachtet.
 (3) Der Jahresbericht und allfällige Wahrnehmungsberichte sind von der bzw. dem Vorsitzenden des Denkmalbeirats an die Bundesministerin bzw. den Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport zu richten. Eine Abschrift ist der bzw. dem Präsidenten des Bundesdenkmalamtes zu übermitteln. Der Jahresbericht und allfällige Wahrnehmungsberichte sind auf den Webseiten des Bundesministeriums für Wohnen, Kunst, Kultur, Medien und Sport und des Bundesdenkmalamtes zu veröffentlichen. Äußerungen gemäß § 2 Abs. 2 Z 4 sind auf den Webseiten zu veröffentlichen, wenn der Denkmalbeirat dies mit der Äußerung beschlossen hat.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272533)
 
 ## § 12 Denkmalbeirat
 **Aufwandsentschädigungen, Gebühren**
@@ -109,13 +109,13 @@ Version since 2025-11-13
 (2) Der bzw. dem Vorsitzenden kann die Bundesministerin bzw. der Bundesminister für Wohnen, Kunst, Kultur, Medien und Sport eine pauschalierte monatliche Aufwandsentschädigung von 500 Euro und der bzw. dem stellvertretenden Vorsitzenden von 400 Euro gewähren.
 (3) Für die im Rahmen der Ausübung der Beiratstätigkeit erstellten schriftlichen Gutachten stehen den Mitgliedern Gebühren in Höhe der Gebühren für Sachverständige nach dem Gebührenanspruchsgesetz, BGBl. Nr. 136/1975, in der geltenden Fassung, zu.
 (4) Der Ersatz von im Rahmen der Ausübung der Beiratstätigkeit angefallenen Reisekosten hat unter sinngemäßer Anwendung der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der geltenden Fassung, zu erfolgen.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272534)
 
 ## § 13 Denkmalbeirat
 **Übergangsbestimmungen**
 § 13. (1) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur über den Denkmalbeirat, BGBl. II Nr. 572/2003, außer Kraft.
 (2) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-11-13
+Version since 2025-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272535)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

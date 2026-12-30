@@ -85,7 +85,7 @@ Die in der Tabelle angegebenen Werte beziehen sich auf eine Geschoßhöhe von 3,
 (5) Die Gültigkeit dieser Vereinbarung endet mit Ablauf des im Zeitpunkt des Inkrafttretens dieser Vereinbarung geltenden Finanzausgleichsgesetzes.“
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG zwischen dem Bund und den Ländern, mit der die Vereinbarung über Maßnahmen im Gebäudesektor zum Zweck der Reduktion des Ausstoßes an Treibhausgasen geändert wird (Änderungsvereinbarung betreffend Klimaschutzmaßnahmen im Gebäudesektor) am 27. April 2017 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung tritt gemäß ihrem Art. 21 Abs. 1 für den Bund und alle Länder mit 14. August 2017 in Kraft.
-Version since 2017-08-14
+Version since 2017-08-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019548)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

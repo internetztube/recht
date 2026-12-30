@@ -8,12 +8,12 @@ Ordinance, first published BGBl. Nr. 242/1991. [in force today (official)](https
 - 1. der höheren Internatsschulen des Bundes (Bundeserziehungsanstalten),
 - 2. der höheren technischen und gewerblichen Lehranstalten, sofern diese Zentrallehranstalten (§ 3 Abs. 4 Bundes-Schulaufsichtsgesetz, BGBl. Nr. 240/1962, in der jeweils geltenden Fassung) sind und des Bundesinstitutes für Heimerziehung in Baden sowie
 - 3. der höheren Land- und forstwirtschaftlichen Lehranstalten und der Forstfachschule.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123614)
 
 ## § 2 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Beschaffenheit der Stimmzettel**
 § 2. Stimmzettel, Wahlkuverts und Briefumschläge für die Wahl der Zentrallehranstaltenschülervertretung müssen die gleiche Größe, Farbe und Beschaffenheit aufweisen. Die Stimmzettel sind entsprechend der Anlage zu gestalten.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123615)
 
 ## § 3 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Zusendung der Stimmzettel an die Wahlberechtigten**
@@ -21,22 +21,22 @@ Version since 1991-05-17
 - 1. einen leeren Umschlag (Wahlkuvert),
 - 2. einen Stimmzettel und
 - 3. einen frankierten und mit der Adresse der Wahlkommission sowie mit dem Vor- und Zunamen des Wahlberechtigten versehenen und besonders gekennzeichneten Briefumschlag.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123616)
 
 ## § 4 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Briefwahl**
 § 4. Die zur Briefwahl Berechtigten haben ihre ausgefüllten Stimmzettel der Wahlkommission auf dem Postweg zu übermitteln. Die Stimmzettel müssen sich in dem durch die Wahlkommission zugesendeten Wahlkuvert befinden. Das Wahlkuvert ist vom Wahlberechtigten in den von der Wahlkommission übermittelten Briefumschlag zu legen. Zur Wahrung des Wahlgeheimnisses ist der Briefumschlag zu verschließen. Der verschlossene Briefumschlag ist so rechtzeitig zu übermitteln, daß er vor der Stimmenauszählung bei der Wahlkommission einlangt. Später einlangende Stimmzettel sind bei der Stimmenauszählung nicht zu berücksichtigen.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123617)
 
 ## § 5 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Personenbezogene Bezeichnungen**
 § 5. Personenbezogene Bezeichnungen in dieser Verordnung gelten jeweils auch in ihrer weiblichen Form.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123618)
 
 ## § 6 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Inkrafttreten und Außerkrafttreten**
 § 6. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 235/1981 außer Kraft.
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123619)
 
 ## Anl. 1 Briefwahl zur Zentrallehranstaltenschülervertretung
 | Reihung | Vor-und Zuname des Kandidaten/der Kandidatin | Wahlpunkte |
@@ -44,7 +44,7 @@ Version since 1991-05-17
 | 2 | 3 |
 | 3 | 2 |
 | 4 | 1 |
-Version since 1991-05-17
+Version since 1991-05-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123620)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

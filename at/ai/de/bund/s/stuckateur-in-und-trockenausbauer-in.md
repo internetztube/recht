@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 127/2015. [in force today (official)](ht
 **Lehrberuf Stuckateur/in und Trockenausbauer/in**
 § 1. (1) Der Lehrberuf Stuckateur/in und Trockenausbauer/in ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Stuckateur und Trockenausbauer oder Stuckateurin und Trockenausbauerin) zu bezeichnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170639)
 
 ## § 2 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Berufsprofil**
@@ -21,7 +21,7 @@ Version since 2015-06-01
 - 8. Herstellen von Schablonen und Formen für Stuck- und Verputzarbeiten,
 - 9. Herstellen und Versetzen von Stuckteilen, Gesimsen und Profilen im Innen- und Außenbereich,
 - 10. Ausführen von Instandsetzungs- und Restaurierungsarbeiten.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170640)
 
 ## § 3 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Berufsbild**
@@ -77,7 +77,7 @@ Version since 2015-06-01
 | 42. | Kenntnis der Erstversorgung bei betriebsspezifischen Arbeitsunfällen |
 | 43. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, zu entsprechen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170641)
 
 ## § 4 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -86,7 +86,7 @@ Version since 2015-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170642)
 
 ## § 5 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -94,7 +94,7 @@ Version since 2015-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist.
 (2) Die theoretische Prüfung sollte in der Regel vor der praktischen Prüfung abgehalten werden.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170643)
 
 ## § 6 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Fachkunde**
@@ -109,7 +109,7 @@ Version since 2015-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170644)
 
 ## § 7 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -121,14 +121,14 @@ Version since 2015-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 50 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 70 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170645)
 
 ## § 8 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer Werkzeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170646)
 
 ## § 9 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Praktische Prüfung**
@@ -148,7 +148,7 @@ Version since 2015-06-01
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen,
 - 4. fachgerechte Arbeitsweise.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170647)
 
 ## § 10 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Fachgespräch**
@@ -156,13 +156,13 @@ Version since 2015-06-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hierbei sind Prüfstücke, Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile, Zeichnungen oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Aufzeichnungspflichten, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170648)
 
 ## § 11 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170649)
 
 ## § 12 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -170,7 +170,7 @@ Version since 2015-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Stukkateur und Trockenausbauer, BGBl. Nr. 1096/1994, in der Fassung der Verordnung BGBl. II Nr. 177/2005 tritt unbeschadet des Abs. 3 mit Ablauf des 31. Mai 2015 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2015 im Lehrberuf Stukkateur und Trockenausbauer ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung im Lehrberuf Stukkateur und Trockenausbauer auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Stukkateur und Trockenausbauer gemäß der in Abs. 2 angeführten Ausbildungsordnung zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Stuckateur/in und Trockenausbauer/in gemäß dieser Verordnung voll anzurechnen.
-Version since 2015-06-01
+Version since 2015-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170650)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. III Nr. 40/2022. [in force today (official)](ht
 
 ## Art. 1 Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen
 Die Kundmachung des Beschlusses der Versammlung des Verbandes für die internationale Zusammenarbeit auf dem Gebiet des Patentwesens vom 8. Oktober 2021, mit dem die Ausführungsordnung zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (BGBl. Nr. 348/1979 idF BGBl. III Nr. 132/2002, zuletzt geändert durch BGBl. III Nr. 48/2020) mit Wirkung ab dem 1. Juli 2022 geändert wird, hat dadurch zu erfolgen, dass dieser Beschluss in der Bibliothek des Österreichischen Patentamtes zur öffentlichen Einsicht aufgelegt wird.
-Version since 2022-03-11
+Version since 2022-03-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243715)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

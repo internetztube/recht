@@ -20,18 +20,18 @@ Berücksichtigung von Belastungen der Abwasserreinigungsanlage durch interne Rü
 - 3. Speicherung und Reinigung von Mischwasser in der Abwasserreinigungsanlage entsprechend § 3 Abs. 3 AAEV;
 - 4. Einbringung von Senkgrubenräumgut und/oder Fäkalschlamm aus Kleinkläranlagen in eine öffentliche Abwasseranlage ausschließlich im Wege von Übernahmestationen; Berücksichtigung der zusätzlichen Belastung einer Abwasserreinigungsanlage durch Räumgut und Fäkalschlamm bei der Bemessung;
 - 5. innerbetriebliche Sicherstellung von Vorkehrungen zur Aufrechterhaltung der Nitrifikationsvorgänge auch in jenen Jahreszeiten, in denen zufolge niedriger Abwassertemperaturen die Einhaltung der Emissionsbegrenzung für Ammonium – Stickstoff nicht erforderlich ist.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214696)
 
 ## § 2 1. AEV für kommunales Abwasser
 § 2. (1) Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist die Bewilligungsfrist für den Parameter Ammonium oder für einen sonstigen gemäß § 4 Abs. 3 AAEV vorgeschriebenen gefährlichen Abwasserinhaltsstoff der Anlage B der AAEV gesondert zu begrenzen; die Frist darf zehn Jahre nicht überschreiten.
 (2) Wird in einer Mischung von Abwasser gemäß § 1 Abs. 1 mit sonstigem Abwasser, welche dem Geltungsbereich dieser Verordnung zugeordnet werden kann, die Emissionsbegrenzung für einen gefährlichen Abwasserinhaltsstoff gesondert befristet, so darf die Frist gleichfalls zehn Jahre nicht überschreiten.
-Version since 1996-05-08
+Version since 1996-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139572)
 
 ## § 3 1. AEV für kommunales Abwasser
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 mit einem Bemessungswert von größer als 1 000 EW60 in ein Fließgewässer ist unter Beachtung von § 3 Abs. 10 AAEV anhand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Eine Abwassereinleitung gemäß § 1 Abs. 1 mit einem Bemessungswert von nicht größer als 1 000 EW60 in ein Fließgewässer ist unter Beachtung von § 3 Abs. 10 AAEV anhand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe zu beurteilen. Die höchstzulässige Stundenfracht eines Abwasserinhaltsstoffes ergibt sich durch Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden maximalen Stundenabwassermenge.
 (3) Als maximale Tagesabwassermenge nach Abs. 1 oder maximale Stundenabwassermenge nach Abs. 2 gilt jene Wassermenge, die bei der wasserrechtlichen Bewilligung als Bemessungswassermenge für die Abwasserreinigungsanlage ausgewiesen wird.
-Version since 1996-05-08
+Version since 1996-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139573)
 
 ## § 4 1. AEV für kommunales Abwasser
 § 4. (1) Die Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -48,7 +48,7 @@ Z 2.2 gilt als eingehalten, wenn in Abhängigkeit von der Gesamtanzahl der gezog
 (4) Für einen gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebenen Abwasserparameter oder einen im Abwasser gemäß § 1 Abs. 1 auf Grund nichtkommunaler Einleitungen enthaltenen Inhaltsstoff (Abwassermischung entsprechend § 4 Abs. 5 AAEV) sind gleichfalls bei der Eigenüberwachung Abs. 2 Z 2 und bei der Fremdüberwachung Abs. 3 Z 2 anzuwenden.
 (5) Bei der wasserrechtlichen Bewilligung einer Abwassereinleitung gemäß § 1 Abs. 1 ist zur Überwachung der Einhaltung der Festlegungen der Anlage A die Mindestanzahl der Abwasserprobenahmen pro Untersuchungsjahr für die Eigenüberwachung gemäß Anlage C vorzuschreiben. Für die Fremdüberwachung ist eine Mindestanzahl der Abwasserprobenahmen pro Untersuchungsjahr gemäß Anlage D vorzuschreiben. Die Probenahmen sind in regelmäßigen Zeitintervallen verteilt über das gesamte Untersuchungsjahr vorzunehmen und müssen auch die Zeitpunkte mit hoher Belastung der Abwasserreinigungsanlage erfassen. Die Probenahme für die Fremdüberwachung ist jeweils zu einem Zeitpunkt vorzunehmen, an dem auch eine Probenahme für die Eigenüberwachung erfolgt. Die gemeinsame Probenahme und -konservierung für Eigenüberwachung und Fremdüberwachung ist zulässig.
 (6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214697)
 
 ## § 5 1. AEV für kommunales Abwasser
 § 5. (1) Abwassereinleitungen gemäß § 1 Abs. 1 mit einem Bemessungswert von größer als 2 000 EW60, die an dem in BGBl. Nr. 554/1992 festgelegten Zeitpunkt des Inkrafttretens der jeweils maßgeblichen Emissionsregelung, das sind die in Abs. 2 genannten Stichtage, rechtmäßig bestanden, haben beim Parameter Gesamt – Phosphor innerhalb von sechs Jahren, bei den sonstigen Parametern innerhalb von zehn Jahren – berechnet von dem in Abs. 2 genannten Zeitpunkt – den Emissionsbegrenzungen der Anlage A (bei einem gemäß § 4 Abs. 3 AAEV zusätzlich vorgeschriebenen Parameter der entsprechenden Emissionsbegrenzung der Anlage A Spalte I der AAEV) zu entsprechen.
@@ -60,11 +60,11 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 (3a) Unbeschadet der Abs. 1 bis 3 muss Abwasser gemäß § 1 Abs. 1 aus einer Abwasserreinigungsanlage mit einem Bemessungswert von größer als 15 000 EW60 vor der Einleitung in ein Gewässer einer Zweitbehandlung oder gleichwertigen Behandlung gemäß Artikel 4 Abs. 3 der Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, bis 31. Dezember 2000 unterzogen werden.
 (4) Die Verordnung des Bundesministers für Land- und Forstwirtschaft über die Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Siedlungsgebiete (1. AEV für kommunales Abwasser, BGBl. Nr. 180/1991) sowie BGBl. Nr. 554/1992 und Abschnitt II des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
 (5) § 1 Abs. 1, § 4 Abs. 6, Anlage A Z 2.1 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage E außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214698)
 
 ## § 6 1. AEV für kommunales Abwasser
 § 6. Durch diese Verordnung wird die Richtlinie 91/271/EWG über die Behandlung von kommunalem Abwasser, ABl. Nr. L 135 vom 30. Mai 1991, S. 40, in der Fassung der Richtlinie 98/15/EG, ABl. Nr. L 067 vom 7. März 1998, S. 29, umgesetzt.
-Version since 2000-12-15 (BGBl. II Nr. 392/2000)
+Version since 2000-12-15 (BGBl. II Nr. 392/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013238)
 
 ## Anl. 1 1. AEV für kommunales Abwasser
 **Anlage A**
@@ -111,7 +111,7 @@ Die Abwasserprobe für die Bestimmung der Ablauffracht ist vom Ablauf der letzte
 - d) Die Festlegung eines Emissionswertes ist nicht erforderlich; § 4 Abs. 3 zweiter Satz AAEV ist nicht anzuwenden.
 - e) Die Festlegung gilt für eine Abwasserreinigungsanlage mit einem Bemessungswert von größer als 1 000 EW60. Für eine Abwasserreinigungsanlage mit einem Bemessungswert von nicht größer als 1 000 EW60 gilt Fußnote d).
 - f) Für eine Abwasserreinigungsanlage mit einem Bemessungswert von größer als 10 000 EW60 im Einzugsgebiet eines nationalen oder internationalen Sees gilt eine Emissionsbegrenzung von 0,5 mg/l.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214699)
 
 ## Anl. 2 1. AEV für kommunales Abwasser
 **Anlage B**
@@ -145,7 +145,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 | 351–365 (366) | 25 |
   - a) Gesamtanzahl der gezogenen Proben pro Untersuchungsjahr.
   - b) Anzahl der Proben pro Untersuchungsjahr, bei denen Überschreitungen zulässig sind.
-Version since 1996-05-08
+Version since 1996-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139577)
 
 ## Anl. 3 1. AEV für kommunales Abwasser
 **Anlage C**
@@ -160,7 +160,7 @@ Version since 1996-05-08
 | 6. Gesamt – P | – | 52 | 104 | 260 |
 | a) |
 a) Bei Abwasserreinigungsanlagen mit einem Bemessungswert von größer als 1 000 EW60.
-Version since 1996-05-08
+Version since 1996-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139578)
 
 ## Anl. 4 1. AEV für kommunales Abwasser
 **Anlage D**
@@ -173,7 +173,7 @@ Version since 1996-05-08
 - 1. Bei einer Abwasserreinigungsanlage der Größenklasse I der Anlage A hat die jährliche Probenahme durch die Fremdüberwachung selbst zu erfolgen.
 - 2. Bei einer Abwasserreinigungsanlage der Größenklassen II bis IV der Anlage A hat die Probenahme zumindest einmal pro Untersuchungsjahr durch die Fremdüberwachung selbst zu erfolgen. Dabei ist zu überprüfen, ob die Einrichtungen zur Abwasserprobenahme und -konservierung ordnungsgemäß installiert, gewartet und betrieben sind; bei einer Abwasserreinigungsanlage der Größenklasse II größer als 1 000 EW60, III oder IV der Anlage A ist auch die Einrichtung zur Abwassermengenmessung diesbezüglich zu überprüfen.
 - 3. Die jährlich einmalige Probenahme gemäß Z 1 und 2 im Rahmen der Fremdüberwachung hat zu einem Zeitpunkt zu erfolgen, an dem die Abwasserreinigungsanlage mit hohen Zulaufschmutzfrachten des ungereinigten Abwassers (§ 1 Abs. 4 Z 2) belastet ist.
-Version since 1996-05-08
+Version since 1996-05-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12139579)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

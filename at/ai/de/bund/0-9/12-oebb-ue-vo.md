@@ -12,13 +12,13 @@ Angern; Erneuerung und Verstärkung Unterwerk
 Hohenau; Errichtung Unterwerk
 **Restliche Strecken**
 Linz Urfahr – Aigen Schlägl; nahverkehrsgerechter Ausbau Mühlkreisbahn (Phase1) St. Margrethen – Lauterach; Attraktivierung (Phase 1)
-Version since 2004-05-07
+Version since 2004-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052057)
 
 ## § 2 12. ÖBB-Ü-VO
 § 2. Den Österreichischen Bundesbahnen werden folgende Eisenbahninfrastrukturvorhaben zur Durchführung übertragen, wobei sich nach den von den Österreichischen Bundesbahnen glaubhaft gemachten Plänen ein Kostenvolumen (für Fremdleistungen und Entnahmen aus dem Dienstgütervorrat) auf Preisbasis 1. Jänner 2004 in der Höhe von insgesamt 165,300 Millionen Euro ergibt:
 **Donauachse**
 Salzburg Hbf. – Staatsgrenze nächst Freilassing; Streckenausbau Wien Zvbf.; Errichtung Ostschleife
-Version since 2004-05-07
+Version since 2004-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052058)
 
 ## § 3 12. ÖBB-Ü-VO
 § 3. Den Österreichischen Bundesbahnen werden folgende Eisenbahninfrastrukturvorhaben zur Planung und Durchführung übertragen, wobei sich nach den von den Österreichischen Bundesbahnen glaubhaft gemachten Plänen ein Kostenvolumen (für Fremdleistungen und Entnahmen aus dem Dienstgütervorrat) auf Preisbasis 1. Jänner 2004 in der Höhe von insgesamt 174,190 Millionen Euro ergibt:
@@ -57,7 +57,7 @@ Reinvestition Umformerwerke (2004)
 Reinvestition Unterwerke (2004)
 Telekom, diverse Vorhaben und Programme (2004)
 Vorsorge für Unvorhergesehenes und Unbekanntes (2004) Wasser- und Kanalanschlüsse (2004)
-Version since 2004-05-07
+Version since 2004-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40052059)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

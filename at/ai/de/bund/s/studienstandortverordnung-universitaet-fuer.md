@@ -11,11 +11,11 @@ Ordinance, first published BGBl. II Nr. 317/2003. [in force today (official)](ht
 | Magisterstudium Kulturtechnik und Wasserwirtschaft, Magisterstudium Wasserwirtschaft und Umwelt, Magisterstudium Landmanagement, Infrastruktur und Bautechnik | 4 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
 | Lebensmittel- und Biotechnologie | Bakkalaureatsstudium Lebensmittel- und Biotechnologie | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
 | Magisterstudium Lebensmittelwissenschaft und -technologie, Magisterstudium Biotechnologie | 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-Version since 2003-07-12
+Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042237)
 
 ## § 2 Studienstandortverordnung Universität für Bodenkultur Wien
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2003-07-12
+Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042238)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

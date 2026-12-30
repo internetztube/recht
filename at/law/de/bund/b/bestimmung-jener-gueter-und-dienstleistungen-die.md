@@ -4,6 +4,8 @@ short: "Bestimmung jener Güter und Dienstleistungen, die nach dem BG über die 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 208/2001"
 source_id: "20001352"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001352"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

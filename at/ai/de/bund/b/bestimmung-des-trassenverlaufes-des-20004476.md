@@ -9,7 +9,7 @@ Die Trasse des Abschnittes St. Andrä-Aich beginnt im Lavanttal bei km 75,630, w
 - 3.) Bei der Erlassung der Verordnung wurden die Ergebnisse der Umweltverträglichkeitsprüfung (Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, Ergebnis der öffentlichen Erörterung) gemäß § 24 h Abs. 3 UVP-G berücksichtigt.
 Die Umweltverträglichkeitserklärung und das Umweltverträglichkeitsgutachten sowie das Protokoll der öffentlichen Erörterung liegen bei den im Abs. 2 genannten Standortgemeinden zur öffentlichen Einsicht auf.
 Eine Veröffentlichung der wesentlichen Entscheidungsgründe im Sinne des § 24h UVP-G erfolgt im Anschluss an die Verlautbarung dieser Verordnung in einer Ausgabe der Wiener Zeitung, der Kleinen Zeitung und der Kronen Zeitung und wird in den im Abs. 2 genannten Standortgemeinden zur öffentlichen Einsicht aufgelegt werden.
-Version since 2005-12-24
+Version since 2005-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073165)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

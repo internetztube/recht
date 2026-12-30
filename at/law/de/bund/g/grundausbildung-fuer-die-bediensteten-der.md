@@ -4,6 +4,8 @@ short: "Grundausbildung für die Bediensteten der Entlohnungsgruppe v1 im Planst
 type: "verordnungen"
 first_published: "BGBl. II Nr. 129/2011"
 source_id: "20007252"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007252"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

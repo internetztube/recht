@@ -9,7 +9,7 @@ Der gegenständliche Abschnitt beginnt im Anschluss an die S 2 Wiener Nordrand S
 Im einzelnen ist der Verlauf der Trasse aus dem Verordnungsplan (Planzeichen S1/58-03 im Maßstab 1:2000) zu ersehen. Die Festlegung der Straßenachsen erfolgt auf Grundlage des von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft (ASFINAG) als Projektwerberin im November 2004 eingereichten Projektes.
 Der vorgenannte Verordnungsplan, die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. BMVIT-312.401/0115-II/ST-ALG/2005, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Niederösterreichischen Landesregierung und in den Gemeinden Deutsch Wagram, Gerasdorf bei Wien, Pillichsdorf, Wolkersdorf, Großebersdorf und Hagenbrunn in den Gemeindeämtern zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2006-02-23
+Version since 2006-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40075563)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

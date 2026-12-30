@@ -24,17 +24,17 @@ State law, first published LGBl. Nr. 67/2015. [in force today (official)](https:
     - 7. Zu Abs. 1 Z 7: Tourismusverband Podersdorf am See
     - 8. Zu Abs. 1 Z 8: Tourismusverband Freistadt Rust
     - 9. Zu Abs. 1 Z 9: Tourismusverband St. Andrä am Zicksee
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017618)
 
 ## § 2 TV-VO-TOURISMUSGEMEINDEN
 **§ 2**
 Die örtlichen Tourismusverbände in den Gemeinden Frauenkirchen, Illmitz, Mörbisch am See, Neusiedl am See, Pamhagen, Parndorf, Podersdorf am See, Rust und Sankt Andrä am Zicksee werden aufgelöst.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017619)
 
 ## § 3 TV-VO-TOURISMUSGEMEINDEN
 **§ 3**
 Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40017620)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,7 +10,7 @@ Siehe die Bekanntmachung BGBl. II Nr. 201/2002.“
 3. In Anlage A zur Verordnung des Bundesministers für Unterricht und Kunst über die Lehrpläne der allgemein bildenden höheren Schulen; Bekanntmachung der Lehrpläne für den Religionsunterricht, BGBl. Nr. 88/1985, zuletzt geändert durch die Verordnung BGBl. II Nr. 133/2000, lautet im fünften Teil (Lehrpläne für den Religionsunterricht des Gymnasiums, des Realgymnasiums und des Wirtschaftskundlichen Realgymnasiums) lit. b (Evangelischer Religionsunterricht) sublit. aa (Pflichtgegenstand Evangelischer Religionsunterricht) der die Unterstufe betreffende Teil:
 **„Unterstufe**
 Siehe die Bekanntmachung BGBl. II Nr. 201/2002.“
-Version since 2002-09-01
+Version since 2002-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40031054)
 
 ## Anl. 1 Lehrplan – Evangelischer Religionsunterricht an Hauptschulen
 **Anlage**
@@ -164,7 +164,7 @@ Kernbereich 2
 Kernbereich 3
 - – Glaube und Wissenschaft
 - – Religiöser Fundamentalismus
-Version since 2020-09-01 (BGBl. II Nr. 395/2019)
+Version since 2020-09-01 (BGBl. II Nr. 395/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219795)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

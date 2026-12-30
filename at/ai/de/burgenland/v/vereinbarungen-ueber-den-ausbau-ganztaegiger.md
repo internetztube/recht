@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 71/2014. [in force today (official)](https:
 Die Vereinbarung gemäß Art. 15a B-VG über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, wird wie folgt geändert:
 1. Dem Art. 4 Abs. 2 wird angefügt:
 „Die für das Jahr 2014 vorgesehenen Mittel in der Höhe von 37,6 Mio. Euro können auch für Infrastrukturmaßnahmen verwendet werden, wobei 50.000,00 Euro als einmalige Zahlung pro Gruppe nicht überschritten werden dürfen.“
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016897)
 
 ## Art. 2 VEREINBARUNGEN-UEBER-DEN-AUSBAU-GANZTAEGIGER
 **Artikel 2**
@@ -68,7 +68,7 @@ Die Vereinbarung gemäß Art. 15a B-VG über den weiteren Ausbau ganztägiger Sc
 | Vorarlberg | 5.168.728,18 € | 2.410.084,32 € |
 | Wien | 15.953.084,29 € | 3.280.835,28 € |
 | Österreich | 103.453.745,67 € | 40.787.345,67 €“ |
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016898)
 
 ## Art. 3 VEREINBARUNGEN-UEBER-DEN-AUSBAU-GANZTAEGIGER
 **Artikel 3**
@@ -79,7 +79,7 @@ Version since 2015-01-01
 (5) Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Artikel 15a B-VG, mit der bisherige Vereinbarungen über den Ausbau ganztägiger Schulformen geändert werden am 11. Dezember 2014 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
 Diese Vereinbarung ist gemäß ihrem Art. 3 Abs. 1 mit 15. November 2014 zwischen dem Bund und den Ländern Kärnten, Niederösterreich, Oberösterreich, Salzburg, Steiermark, Tirol und Wien in Kraft getreten. Gegenüber dem Land Vorarlberg ist die Vereinbarung gemäß ihrem Art. 3 Abs. 3 mit 1. Dezember 2014 wirksam geworden. Gegenüber dem Land Burgenland wird die Vereinbarung gemäß ihrem Art. 3 Abs. 3 mit 1. Jänner 2015 wirksam.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40016899)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

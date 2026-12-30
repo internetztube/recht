@@ -4,6 +4,8 @@ short: "Übereinkommen (Nr. 21) über die Vereinfachung der Aufsicht über die A
 type: "kundmachungen"
 first_published: "BGBl. III Nr. 146/2018"
 source_id: "20010325"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010325"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

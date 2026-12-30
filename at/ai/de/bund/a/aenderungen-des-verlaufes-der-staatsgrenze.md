@@ -6,7 +6,7 @@ Federal act, first published BGBl. I Nr. 117/2004. [in force today (official)](h
 § 1. Im Sinne dieses Bundesgesetzes sind
 - 1. Staatsgrenze: die Staatsgrenze zwischen der Republik Österreich und der Tschechischen Republik
 - 2. Anlage: eine der Anlagen 1 bis 10 zum Vertrag zwischen der Republik Österreich und der Tschechischen Republik vom 26. Oktober 2001 über Änderungen des Verlaufes der gemeinsamen Staatsgrenze.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097015)
 
 ## § 2 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
 **Änderungen des Verlaufes der Staatsgrenze in den Sektionen II, III, IV, VI und X**
@@ -22,13 +22,13 @@ Version since 2008-01-01 (BGBl. I Nr. 2/2008)
 - 9. in der Sektion VI vom Grenzzeichen VI/51 bis zum Grenzzeichen VI/52-3 – Braunschlägerbach (österreichische Gemeinde Reingers, politischer Bezirk Gmünd, einerseits und tschechische GeBGBl. meinde Stare Mesto pod Landstejnem, Bezirk Jindrichuv Hradec, andererseits) durch die Anlage 9;
 - 10. in der Sektion X vom Grenzzeichen X/27-1 bis zum Grenzzeichen X/27-2 – gemeinsamer Grenzweg (österreichische Gemeinde Bernhardsthal, politischer Bezirk Mistelbach, einerseits und tschechische Gemeinde Valtice, Bezirk Breclav, andererseits) durch die Anlage 10;
 (2) Spätere Veränderungen der Lage der in den Anlagen genannten Grenzgewässer und Grenzgräben haben auf den Verlauf der Staatsgrenze keinen Einfluss.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097016)
 
 ## § 3 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
 **In-Kraft-Treten und Vollziehung**
 § 3. (1) Dieses Bundesgesetz tritt – vorbehaltlich der zur Wirksamkeit seines § 2 erforderlichen übereinstimmenden Verfassungsgesetze der Länder Oberösterreich und Niederösterreich – zum gleichen Zeitpunkt in Kraft wie der Vertrag zwischen der Republik Österreich und der Tschechischen Republik über Änderungen des Verlaufes der gemeinsamen Staatsgrenze vom 26. Oktober 2001.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097017)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

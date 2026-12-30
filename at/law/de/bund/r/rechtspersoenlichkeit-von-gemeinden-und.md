@@ -4,6 +4,8 @@ short: "Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen 
 type: "kundmachungen"
 first_published: "BGBl. Nr. 450/1971"
 source_id: "10009323"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009323"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

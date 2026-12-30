@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 204/2009. [in force today (official)](ht
 (2) Der Lehrbetrieb hat neben dem Allgemeinen Teil zumindest einen Schwerpunkt zu vermitteln. Eine Zusatzausbildung in einzelnen Fertigkeiten und Kenntnissen anderer Schwerpunkte ist möglich.
 (3) Die Schwerpunktausbildung ist jedenfalls im Lehrvertrag durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 (4) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106686)
 
 ## § 2 Keramiker/in-Ausbildungsordnung
 **Berufsprofil**
@@ -49,7 +49,7 @@ Version since 2009-07-01
   - h) Trocknen und Brennen,
   - i) Prüfen der Produkte auf Fehler,
   - j) Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106687)
 
 ## § 3 Keramiker/in-Ausbildungsordnung
 **Berufsbild**
@@ -113,7 +113,7 @@ Version since 2009-07-01
 | 6. | – | Wartung, Pflege und einfache Instandhaltung der Formgebungsmaschinen |
 | 7. | – | Protokollierung und grafische Auswertung von Arbeitsergebnissen sowie deren Dokumentation auch unter Anwendung der betriebsspezifischen EDV |
 (3) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist ( unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben ( auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106688)
 
 ## § 4 Keramiker/in-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -123,7 +123,7 @@ Version since 2009-07-01
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 Theoretische Prüfung
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106689)
 
 ## § 5 Keramiker/in-Ausbildungsordnung
 **Allgemeine Bestimmungen**
@@ -131,7 +131,7 @@ Version since 2009-07-01
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106690)
 
 ## § 6 Keramiker/in-Ausbildungsordnung
 **Fachkunde**
@@ -143,7 +143,7 @@ Version since 2009-07-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je vier Fragen zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106691)
 
 ## § 7 Keramiker/in-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -156,7 +156,7 @@ Version since 2009-07-01
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 Praktische Prüfung
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106692)
 
 ## § 8 Keramiker/in-Ausbildungsordnung
 **Prüfarbeit**
@@ -168,7 +168,7 @@ Version since 2009-07-01
 - 1. Fachgerechte Ausführung,
 - 2. Sauberkeit und Exaktheit der Ausführung,
 - 3. Verwenden der richtigen Werkzeuge, Geräte und Maschinen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106693)
 
 ## § 9 Keramiker/in-Ausbildungsordnung
 **Fachgespräch**
@@ -176,14 +176,14 @@ Version since 2009-07-01
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Im Fachgespräch soll der Prüfling zeigen, dass er fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung dieses Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und der Schwerpunktausbildung des Prüflings zu entsprechen. Hierbei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutzmaßnahmen und Entsorgungsmaßnahmen sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106694)
 
 ## § 10 Keramiker/in-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106695)
 
 ## § 11 Keramiker/in-Ausbildungsordnung
 **Schlussbestimmungen**
@@ -192,7 +192,7 @@ Version since 2009-07-01
 (3) Die Prüfungsordnungen für den Lehrberuf Keramiker, BGBl. Nr. 208/1976, in der Fassung der Verordnung BGBl. Nr. 162/1984, für den Lehrberuf Porzellanformer, BGBl. Nr. 164/1984, und für den Lehrberuf Kerammodelleur, BGBl. Nr. 163/1984, treten unbeschadet Abs. 4 mit Ablauf des 30. Juni 2009 außer Kraft.
 (4) Lehrlinge, die am 30. Juni 2009 im Lehrberuf Keramiker, Porzellanformer oder Kerammodelleur ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß den in Abs. 3 angeführten Prüfungsordnungen antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Keramiker, Porzellanformer oder Kerammodelleur gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Keramiker/in gemäß dieser Verordnung voll anzurechnen.
-Version since 2009-07-01
+Version since 2009-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40106696)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

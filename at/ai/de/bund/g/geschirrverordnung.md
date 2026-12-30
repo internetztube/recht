@@ -6,7 +6,7 @@ Federal act, first published BGBl. Nr. 258/1960. [in force today (official)](htt
 § 1. Den in dieser Verordnung enthaltenen Verboten und Beschränkungen unterliegen
 - a) alle Geschirre und Geräte, die zur Gewinnung, Herstellung, Aufnahme, Aufbewahrung oder zum Transport von Lebensmitteln bestimmt sind, soweit sie mit Lebensmitteln in unmittelbare Berührung kommen,
 (Anm.: lit. b aufgehoben durch BGBl. Nr. 823/1994)
-Version since 1994-10-13 (BGBl. Nr. 823/1994)
+Version since 1994-10-13 (BGBl. Nr. 823/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130808)
 
 ## § 2 Geschirrverordnung
 § 2. (1) Es ist verboten, Geschirre und Geräte aus
@@ -19,7 +19,7 @@ herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
 (3) Es ist verboten, Mahlvorrichtungen mit einer Mahlfläche aus Blei oder bleihaltigen Stoffen für die Bearbeitung von Lebensmitteln herzustellen oder die Mahlfläche mit Blei oder bleihaltigen Stoffen zuzurichten und solche Mahlvorrichtungen gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
 (4) Die Herstellung, das gewerbsmäßige Feilhalten, Verkaufen oder Gebrauchen von Kochgeschirren und Küchengeräten aus Zink, Zinklegierungen oder verzinktem Metall ist verboten. Der gewerbsmäßige Gebrauch von sonstigen Geräten aus Zink, Zinklegierungen oder verzinktem Metall ist beschränkt auf Armaturen aus Zink, Zinklegierungen oder verzinktem Eisen an Speiseölbehältnissen, verzinkte Eisenbehältnisse für Wasser, Feinspiritus, Stärkesirup oder Backmalz, auf verzinkte eiserne Laufrohre in Mühlenbetrieben, auf verzinkte Eisenbehälter oder verzinkte eiserne Geräte für die Herstellung von Braumalz, ferner auf Körbe aus verzinktem Eisendraht zur Aufnahme von fertigen Backwaren (Brot, Semmeln u. dgl.) sowie von Gemüse mit Ausnahme von Tomaten; es ist verboten, derartige Behältnisse ohne Hinweis auf den beschränkten Verwendungszweck gewerbsmäßig in Verkehr zu setzen.
 (5) Es ist verboten, Behältnisse der im Abs. 4 bezeichneten Beschaffenheit beim Verkehr mit Backwaren (Brot, Semmeln u. dgl.) und Gemüse zu anderen Zwecken als zum Feilhalten oder zum kurzfristigen Transport dieser Lebensmittel zu verwenden.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130809)
 
 ## § 3 Geschirrverordnung
 § 3. Es ist verboten, Geschirre und Geräte herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen,
@@ -31,7 +31,7 @@ an die betreffende Säure abgibt,
 - b) deren Überzug (zum Beispiel Glasur oder Email) mit der Unterlage nicht gut verschmolzen ist oder von dieser leicht absplittert,
 (Anm.: lit. c aufgehoben durch BGBl. Nr. 893/1993)
 - d) von deren Oberfläche Glasteilchen (insbesondere auch Überglas) leicht absplittern.
-Version since 1993-12-24 (BGBl. Nr. 893/1993)
+Version since 1993-12-24 (BGBl. Nr. 893/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130810)
 
 ## § 4 Geschirrverordnung
 § 4. (1) Es ist verboten, Geschirre und Geräte
@@ -41,7 +41,7 @@ Version since 1993-12-24 (BGBl. Nr. 893/1993)
 (2) Von dem im Abs. 1 lit. a und c enthaltenen Verbot sind Milchkannen und ähnliche Gefäße ausgenommen, die aus technologischen Gründen einen stärker bleihaltigen Zinnüberzug mit jedoch höchstens 1,5 v. H. Blei aufweisen.
 (3) Von dem im Abs. 1 lit. b enthaltenen Verbot ist die Verwendung von Zinnlot, das bis zu 50 v. H. Blei enthält, für die Außen- bzw. Zwischenlötung (Folienlötung) von Konservendosen unter der Voraussetzung ausgenommen, daß nur geringe technologisch unvermeidbare Mengen dieses Zinnlots in unmittelbare Berührung mit Lebensmitteln kommen können.
 (4) Unter technisch reinem Zinn im Sinne des Abs. 1 lit. a ist Zinn zu verstehen, das höchstens 1 v. H. gesundheitsschädliche Verunreinigungen einschließlich Blei enthält.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130811)
 
 ## § 5 Geschirrverordnung
 § 5. (1) Es ist verboten, zum Verkauf bestimmte Lebensmittel
@@ -50,30 +50,30 @@ Version since 1975-07-01 (BGBl. Nr. 86/1975)
 - c) in Konservendosen, Tuben und ähnlichen Behältnissen, die mit Verschlüssen versehen sind, deren Vernierung der in lit. b geforderten Beschaffenheit widerspricht,
 aufzubewahren oder zu verpacken.
 (2) Die Aufbewahrung oder Verpackung zum Verkauf bestimmter Lebensmittel in antimonhaltigen Zinntuben oder antimonhaltigen Zinnfolien ist verboten. Dieses Verbot gilt jedoch nicht für Käse, soweit der Antimongehalt der Zinntuben oder -folien 3 v. H. nicht überschreitet und der Käse durch eine Schutzschicht von Papier oder durch eine andere gesundheitsunschädliche Schichte auf der Innenseite der Tuben oder Folien geschützt ist.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130812)
 
 ## § 6 Geschirrverordnung
 § 6. (1) Es ist verboten, zur Herstellung von Geschirren und Geräten Kupfer mit gesundheitsschädlichen Verunreinigungen von mehr als 0,5 v. H. zu verwenden; hiebei darf der Arsengehalt 0,03 v. H. nicht überschreiten.
 (2) Der gewerbsmäßige Gebrauch von Geschirren und Geräten aus Kupfer oder Kupferlegierungen ist verboten, wenn nicht gewährleistet ist, daß eine Abgabe von Kupferverbindungen in einem gesundheitsgefährdenden Ausmaß an das Lebensmittel ausgeschlossen ist.
 (3) Es ist verboten, Geschirre und Geräte aus Kupfer oder Kupferlegierungen gewerbsmäßig zu verwenden, wenn sie an der mit Lebensmitteln unmittelbar in Berührung kommenden Fläche nicht so blank (frei von löslichen Kupferverbindungen) als technisch möglich gehalten werden.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130813)
 
 ## § 7 Geschirrverordnung
 § 7. (1) Es ist verboten, Geschirre und Geräte aus Kautschuk oder synthetischem Kautschuk, der Blei oder mehr als 1 v. H. Zink enthält oder bei 24stündiger Einwirkung von 4 v. H. Weinsäure bei Zimmertemperatur Antimon an die Weinsäure abgibt, herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
 (2) Verboten ist insbesondere die Herstellung, das gewerbsmäßige Feilhalten oder Verkaufen von Saugringen, Warzenhütchen, Mundstücken für Saugflaschen sowie die Herstellung, das gewerbsmäßige Feilhalten, Verkaufen oder Gebrauchen von Schläuchen für flüssige Lebensmittel, von Dichtungsringen (für Konservendosen, Koch- und Eßgeschirre, Speisenbehälter) aus Kautschuk von der im Abs. 1 bezeichneten Beschaffenheit.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130814)
 
 ## § 8 Geschirrverordnung
 § 8. Es ist verboten, Geschirre und Geräte aus Kautschuk oder Kunststoffen herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen, wenn sie die Lebensmittel in einer Weise verändern, daß diese die menschliche Gesundheit gefährden können.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130815)
 
 ## § 10 Geschirrverordnung
 § 10. Die Bestimmungen der Verordnung der Ministerien des Innern und des Handels vom 13. Oktober 1897, RGBl. Nr. 237, betreffend die Verwendung von Druckapparaten beim gewerbsmäßigen Ausschank des Bieres, in der Fassung der Verordnung vom 11. Juli 1905, RGBl. Nr. 112, werden durch diese Verordnung nicht berührt.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130817)
 
 ## § 11 Geschirrverordnung
 § 11. Diese Verordnung tritt am 1. Jänner 1961 in Kraft.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130818)
 
 ## § 12 Geschirrverordnung
 § 12. Mit dem Wirksamwerden dieser Verordnung treten außer Kraft:
@@ -81,7 +81,7 @@ Version since 1975-07-01 (BGBl. Nr. 86/1975)
 - b) die Verordnung der Ministerien des Innern, der Justiz und des Handels vom 29. Juni 1906, RGBl. Nr. 132, mit welcher die §§ 1 (Punkt 4) und 2 der Ministerialverordnung vom 13. Oktober 1897, RGBl. Nr. 235, ergänzt werden;
 - c) Artikel I der Verordnung des Bundesministeriums für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien vom 10. November 1928, BGBl. Nr. 321, womit die Verordnungen vom 13. Oktober 1897, RGBl. Nr. 235, betreffend die Erzeugung oder Zurichtung von Eß- und Trinkgeschirren, dann von Geschirren und Geräten, die zur Aufbewahrung von Lebensmitteln oder zur Verwendung bei denselben bestimmt sind, sowie über den Verkehr mit denselben, und vom 17. Juli 1906, RGBl. Nr. 142, betreffend die Verwendung von Farben und gesundheitsschädlichen Stoffen bei Erzeugung von Lebensmitteln (Nahrungs- und Genußmitteln) und Gebrauchsgegenständen sowie über den Verkehr mit derart hergestellten Lebensmitteln und Gebrauchsgegenständen abgeändert beziehungsweise ergänzt werden;
 - d) die Verordnung der Bundesministerien für soziale Verwaltung, für Justiz sowie für Handel und Wiederaufbau vom 30. April 1948, BGBl. Nr. 103, betreffend die Verwendung von zinkhaltigem Kautschuk im Lebensmittelverkehr.
-Version since 1975-07-01 (BGBl. Nr. 86/1975)
+Version since 1975-07-01 (BGBl. Nr. 86/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12130819)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

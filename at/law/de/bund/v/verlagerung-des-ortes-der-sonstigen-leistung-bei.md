@@ -4,6 +4,8 @@ short: "Verlagerung des Ortes der sonstigen Leistung bei Telekommunikationsdiens
 type: "verordnungen"
 first_published: "BGBl. II Nr. 383/2003"
 source_id: "20002893"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002893"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

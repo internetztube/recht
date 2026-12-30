@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 77/2013. [in force today (official)](htt
 § 1. (1) Diese Verordnung regelt die näheren Bestimmungen der Verrechnung für den Betrieb der IKT-Lösungen und IT-Verfahren für das Haushalts- und Rechnungswesen des Bundes.
 (2) Diese Verordnung gilt für die Organe der Haushaltsführung des Bundes nach § 5 Abs. 1 BHG 2013.
 (3) Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat eine Richtlinie über die Leistungsverrechnung für den IT-Betrieb des Haushalts- und Rechnungswesens des Bundes nach Abs. 1 zu erlassen. Bei Änderungen des Bundesministeriengesetzes 1986 (BMG), BGBl. Nr. 76/1986, sowie sonstigen Reorganisationen, die die Leistungsempfänger betreffen, ist die Richtlinie anzupassen.
-Version since 2013-03-23
+Version since 2013-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148821)
 
 ## § 2 LVRW-V
 **Verrechnung der Leistungen des IT-Betriebes des Haushalts- und Rechnungswesens des Bundes**
@@ -22,7 +22,7 @@ Version since 2013-03-23
 3. Datenvolumen, welches über die Schnittstellen abgewickelt wird und
 4. Häufigkeit des Datentransfers an den Schnittstellen.
 (4) Die Verrechnung der Kosten der Leistungen im Zusammenhang mit der Inanspruchnahme von IT-Verfahren und IT-Anwendungen des Haushalts- und Rechnungswesens des Bundes durch die BHAG hat differenziert nach der Art und Anzahl der Anwender zu erfolgen.
-Version since 2013-03-23
+Version since 2013-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148822)
 
 ## § 3 LVRW-V
 **Leistungsentgelt**
@@ -30,12 +30,12 @@ Version since 2013-03-23
 (2) In Bezug auf das monatliche Entgelt nach Abs. 1 können von der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen auch unterjährig Anpassungen durchgeführt werden.
 (3) Änderungen in Bezug auf die Anzahl der IT-Anwendungen oder Schnittstellen sowie unterjährige Anpassungen in Bezug auf das monatliche Entgelt (Abs. 2) sind im Zuge der Jahresendeabrechnung zu berücksichtigen und den haushaltsleitenden Organe nach § 5 Abs. 1 BHG 2013 bzw. nach deren Maßgabe den Leiterinnen oder Leitern der haushaltsführenden Stellen als Gutschrift oder Nachzahlung zu verrechnen.
 (4) Die Ausstellung der Rechnungen an die Organe der Haushaltsführung des Bundes nach § 5 Abs. 1 BHG 2013 betreffend die Leistungsverrechnung nach § 2 hat durch die BRZ GmbH als Zahlstelle zu erfolgen.
-Version since 2013-03-23
+Version since 2013-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148823)
 
 ## § 4 LVRW-V
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2013-03-23
+Version since 2013-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148824)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

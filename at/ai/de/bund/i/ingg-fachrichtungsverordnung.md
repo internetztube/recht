@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 74/2017. [in force today (official)](htt
 
 ## § 1 IngG-Fachrichtungsverordnung
 § 1. Diese Verordnung legt gemäß § 3 Abs. 1 Ingenieurgesetz 2017 die technischen und gewerblichen Fachrichtungen gemäß § 2 Z 1 lit. a Ingenieurgesetz 2017 sowie Tätigkeiten, die als Praxistätigkeit auf technischem Gebiet anzurechnen sind, für die Erlangung der Qualifikationsbezeichnung „Ingenieur“ bzw. „Ingenieurin“ fest.
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191643)
 
 ## § 2 IngG-Fachrichtungsverordnung
 § 2. Folgende technische und gewerbliche Fachrichtungen für Reife- und Diplomprüfungen und Diplomprüfungen sind im Zertifizierungsverfahren anzuerkennen:
@@ -69,7 +69,7 @@ d) Material- und Umwelttechnologie
   - l) Wirtschaftsingenieure-Informationstechnologie und Smart Production
   - m) Wirtschaftsingenieure-Produktmanagement und Future Tecs
   - n) Wirtschaftsingenieurwesen
-Version since 2022-09-01 (BGBl. II Nr. 310/2022)
+Version since 2022-09-01 (BGBl. II Nr. 310/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246786)
 Decisions (1 of 1):
 - [VwGH Ra 2026/04/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/09/JWT_2026040085_20260925L00.md) 2026-09-25: … erordnung, BGBl. II Nr. 310/2022, sind im Rahmen des Zertifizierungsverfahrens Praxistätigkeiten in wesentlichem Ausmaß aus zumindest einem der nachfolgend genannten Arbeitsbereiche in einem Berufsfeld, das einer der in § 2 IngG-Fachrichtungsverordnung genannten Fachrichtungen entspricht, nachzuweisen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IngG-Fachrichtungsverordnung%20%C2%A72)
@@ -89,7 +89,7 @@ Decisions (1 of 1):
 | Betriebswirtschaft und Unternehmensführung | – Entwicklung eines Businessplans sowie mittel- und langfristiger Geschäftspläne, – Ermittlung des Investitions- und Finanzbedarfs des Unternehmens, Einschätzen der finanziellen Ressourcen und Auswahl adäquater Finanzierungswege, – Implementieren betrieblicher Aufbau- sowie Ablaufstrukturen und -prozesse, – Erstellen eines Marketingplans bzw. dessen Entwicklung mit Fachexperten bzw. Fachexpertinnen sowie Einsetzen von Marketing- und PR-Instrumenten, – Planung des Personalbedarfs und Anwendung angemessener Methoden der Personalbeschaffung, – Führung von Mitarbeitern bzw. Mitarbeiterinnen und Förderung von deren Entwicklung zu eigenständig agierenden Fachleuten in ihren Bereichen, – Durchführung betriebsspezifischer Kostenkalkulationen, – Ermittlung betrieblicher Kennzahlen und Einbeziehung dieser in unternehmerische Entscheidungen, – Durchführung von Kostenkontrollen, Planung erforderlicher betrieblicher Maßnahmen sowie Minimieren der Auswirkungen möglicher Abweichungen. |
 | Beratung und Consulting | – Mitwirkung bei der Analyse von technischen Problemstellungen durch die selbstständige Beschaffung bzw. Ermittlung von Informationen, – Aufzeigen von Lösungsmöglichkeiten, die der Erreichung des Projektzieles bzw. der Kundenvorgaben entsprechen, unter Einbeziehung von technischem und betriebswirtschaftlichem Wissen gegebenenfalls in Kooperation mit dem Projektteam, – Präsentation, Erläuterung dieser Lösungsmöglichkeiten für die Kunden bzw. Kundinnen sowie Aufzeigen der Auswirkungen, – Beratung und Unterstützung der Kunden und Kundinnen bei der Umsetzung der Maßnahmen. |
 | Lehr- und Vortragstätigkeit | – Festlegung der Schulungsziele auf Basis einer Bedarfsanalyse, – Inhaltliche und methodische Planung der Schulung, – Erstellung zielgruppenadäquater Schulungsunterlagen, – Vermittlung technischen Wissens und technischer Fertigkeiten, – Kontrolle der Erreichung der Schulungsziele, – Feedback geben an Lernende; Einholen von Feedback von Lernenden. |
-Version since 2022-08-24 (BGBl. II Nr. 310/2022)
+Version since 2022-08-24 (BGBl. II Nr. 310/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246787)
 Decisions (1 of 1):
 - [VwGH Ra 2026/04/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/09/JWT_2026040085_20260925L00.md) 2026-09-25: Dem sei entgegen zu halten, dass die Tätigkeit als Rechtsanwaltsanwärter keinem der in § 3 IngG-Fachrichtungsverordnung aufgezählten Arbeitsbereiche unterfalle.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IngG-Fachrichtungsverordnung%20%C2%A73)
@@ -97,7 +97,7 @@ Decisions (1 of 1):
 ## § 4 IngG-Fachrichtungsverordnung
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2017 in Kraft.
 (2) § 2 in der Fassung der Verordnung BGBl. II Nr. 310/2022 tritt mit 1. September 2022 in Kraft.
-Version since 2022-08-24 (BGBl. II Nr. 310/2022)
+Version since 2022-08-24 (BGBl. II Nr. 310/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246788)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

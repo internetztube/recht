@@ -4,6 +4,8 @@ short: "Abkürzung, Name und Emblem der Europäischen Fischereiaufsichtsagentur 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 388/2013"
 source_id: "20008675"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008675"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

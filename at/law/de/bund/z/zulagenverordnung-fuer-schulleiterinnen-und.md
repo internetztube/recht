@@ -4,6 +4,8 @@ short: "Zulagenverordnung für Schulleiterinnen und Schulleiter an höheren land
 type: "verordnungen"
 first_published: "BGBl. II Nr. 174/2023"
 source_id: "20012279"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012279"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

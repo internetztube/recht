@@ -6,17 +6,17 @@ Ordinance, first published BGBl. II Nr. 382/2008. [in force today (official)](ht
 **Anwendungsbereich**
 § 1. (1) Begünstigte im Sinne dieser Verordnung sind Kreditinstitute und Versicherungsunternehmen, während sie diese Leistungen gemäß IBSG oder FinStaG in Anspruch nehmen.
 (2) Sofern der Bundesminister für Finanzen von den Instrumenten des § 2 Abs. 1 FinStaG und des § 1 Abs. 4 IBSG Gebrauch macht, sind die diesbezüglichen Vereinbarungen mit den Begünstigten nach den Bestimmungen dieser Verordnung abzuschließen, wobei diese während des gesamten Zeitraumes, innerhalb dessen die Maßnahme wirksam ist, einzuhalten sind.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102240)
 
 ## § 2 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Nachhaltigkeit**
 § 2. Der Begünstigte hat seine Geschäftspolitik auf Nachhaltigkeit auszurichten. Dabei ist erforderlichenfalls vorzusehen, dass mit besonderen Risiken, einschließlich der in Anhang V der Richtlinie 48/2006/EG des Europäischen Parlamentes und des Rates vom 14. Juni 2006 über die Aufnahme und Ausübung der Tätigkeit der Kreditinstitute, Abl. Nr. L 177, bezeichneten Risiken, verbundene Geschäfte oder Geschäfte in bestimmten Produkten oder Märkten reduziert oder aufgegeben werden.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102241)
 
 ## § 3 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Mittelverwendung**
 § 3. Der Begünstigte ist zu verpflichten, entsprechend seinem Geschäftsgegenstand die ihm durch die Maßnahme zugeführten Mittel auch zur Kreditvergabe oder für Kapitalanlagen zu marktüblichen Konditionen für die Wirtschaft zu verwenden, wobei insbesondere die Kreditversorgung kleiner und mittlerer Unternehmen sowie die Versorgung mit Hypothekarkrediten von Haushalten zu erfolgen haben. Gehört der Begünstigte einem Konzern an und liegen die Gründe für den Rekapitalisierungsbedarf zumindest teilweise in der wirtschaftlichen Lage eines oder mehrerer Tochterunternehmen, so kann die Verwendung von durch die Maßnahme zugeführten Mitteln bei den betreffenden Tochterunternehmen vertraglich vorgesehen werden.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102242)
 
 ## § 4 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Vergütungen**
@@ -28,27 +28,27 @@ Version since 2008-10-31
   - b) die Erforderlichkeit eines marktkonformen Entgelts, um für die nachhaltige wirtschaftliche Entwicklung besonders geeignete Personen beschäftigen zu können.
 - 3. Weiters darf der Begünstigte bestehende Zielvereinbarungen, Regelungen in Zusammenhang mit Aktienoptionsprogrammen sowie sonstige Regelungen für erfolgsabhängige Vergütungen nicht nachträglich zugunsten seiner Organe, Angestellten oder wesentlichen Erfüllungsgehilfen ändern. Im Rahmen der zivilrechtlichen Möglichkeiten sind Aktienoptionsprogramme zugunsten der Organe oder wesentlichen Erfüllungsgehilfen während der Inanspruchnahme der Instrumente des § 2 Abs. 1 Z 3 2. Fall, Z 4 bis 6 FinStaG außer Kraft zu setzen.
 (3) Der Begünstigte ist zu verpflichten, im Rahmen der zivilrechtlichen Möglichkeiten von Organen und leitenden Angestellten, die im Rahmen der bisherigen Geschäftspolitik und des Risikomanagements maßgeblich und nachteilig zur wirtschaftlichen Lage des Begünstigten beigetragen haben, auch bereits erhaltene Vergütungen in angemessenem Ausmaß rückzufordern, sofern die Vergütungen nicht gemäß Abs. 2 angemessen gewesen wären und im Ausmaß objektiv erheblich sind. Die Rückforderung kann unterbleiben, soweit dies auf Grund der wirtschaftlichen Lage der betreffenden Person unbillig wäre oder die Rückforderung wegen rechtlicher Aussichtslosigkeit, Verfahrensdauer oder Kosten für den Begünstigten unwirtschaftlich wäre. Der Verzicht auf eine Rückforderung ist dem Bundesminister für Finanzen bekannt zu geben und die Umstände hiefür glaubhaft zu machen.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102243)
 
 ## § 5 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Eigenmittelausstattung**
 § 5. Haftungsübernahmen nach § 2 Abs. 1 Z 1 und 2 FinStaG sowie nach § 1 Abs. 4 IBSG setzen eine angemessene Eigenmittelausstattung des Begünstigten voraus, es sei denn, dass die Haftungsübernahme zu dem Zweck erfolgt, die Eigenmittel zu erhöhen.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102244)
 
 ## § 6 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Gewinnausschüttungen**
 § 6. Dividenden oder sonstige Gewinnanteile dürfen bei der Inanspruchnahme von Instrumenten gemäß § 2 Abs. 1 Z 1 bis 6 FinStaG – sofern diese nicht vertraglich oder gesetzlich geschuldet sind – an die Eigentümer des Begünstigten nur im angemessenen Ausmaß unter Bedachtnahme auf die Ertragslage des Begünstigten ausgeschüttet werden. Der Begünstigte darf auch sonst keine vertraglich oder gesetzlich nicht geschuldeten Leistungen wie etwa den Rückkauf von Aktien oder Kapitalherabsetzungen – sofern diese nicht Sanierungszwecken dienen oder im Rahmen üblicher Kapitalmarktkonstruktionen erfolgen – an seine Gesellschafter erbringen.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102245)
 
 ## § 7 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Arbeitsplätze**
 § 7. Der Begünstigte hat auf die Erhaltung der Arbeitsplätze in seinem Unternehmen angemessen Bedacht zu nehmen. Über Maßnahmen, die maßgebliche Auswirkungen auf Arbeitsplätze haben, ist der Gesellschaft nach § 3 Abs. 5 FinStaG zu berichten.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102246)
 
 ## § 8 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Vermeidung von Wettbewerbsverzerrungen**
 § 8. Zur Vermeidung von allenfalls drohenden Wettbewerbsverzerrungen durch Maßnahmen nach dem IBSG und dem FinStaG sind dem Begünstigten Bedingungen für die Geschäftstätigkeit aufzuerlegen, die geeignet erscheinen, derartigen Wettbewerbsverzerrungen entgegen zu wirken.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102247)
 
 ## § 9 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Entgelte**
@@ -61,17 +61,17 @@ Version since 2008-10-31
 (5) Für Maßnahmen gemäß § 2 Abs. 1 Z 3 bis 6 FinStaG ist im Rahmen der bankenrechtlichen Vorschriften jedenfalls ein Entgelt zu vereinbaren. Darüber hinaus sollen bei solchen Maßnahmen Besserungsvereinbarungen abgeschlossen werden, wobei davon in begründeten Fällen abgegangen werden kann.
 (6) In Zusammenhang mit Maßnahmen gemäß § 2 Abs. 1 Z 3 bis 6 FinStaG ist ein Rückführungsrecht für den Begünstigten und der Gesellschaft nach § 3 Abs. 5 FinStaG nach einer gewissen Frist zu vereinbaren.
 (7) Von Abs. 1 bis 7 kann im Einzelfall abgewichen werden, wenn dies auf Grund der wirtschaftlichen Lage des Begünstigten unzweckmäßig wäre oder mit den Zielen der Rekapitalisierungsmaßnahme nicht vereinbar wäre.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102248)
 
 ## § 10 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Information**
 § 10. Der Begünstigte hat dem Bundesminister für Finanzen oder einem von ihm Beauftragten, insbesondere der Gesellschaft gemäß § 3 Abs. 5 FinStaG, jederzeit Auskünfte zu erteilen, Buch- und Betriebsprüfung zu ermöglichen und sämtliche Unterlagen vorzulegen. Auskünfte sind an den Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler zu erteilen.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102249)
 
 ## § 11 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Verpflichtungserklärung**
 § 11. Soweit in dieser Verordnung vorgesehene Bedingungen und Auflagen nicht durch vertragliche Regelungen mit dem Begünstigten sichergestellt werden können, und soweit die persönliche Mitwirkung von organschaftlichen Vertretern des Begünstigten zur Erreichung der in dieser Verordnung und der im FinStaG und in § 1 Abs. 4 IBSG geregelten Maßnahmenzwecke erforderlich ist, ist vom Begünstigten eine Verpflichtungserklärung zu verlangen, in welche die jeweiligen Bedingungen und Auflagen aufzunehmen sind, und die von allen organschaftlichen Vertretern des Begünstigten zu unterfertigen ist. Solche Verpflichtungserklärungen können insbesondere die Erteilung von Auskünften betreffen, die zu einem Zeitpunkt erforderlich sind, wenn die betreffende Person keine Organfunktion bei dem Begünstigten mehr ausübt.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102250)
 
 ## § 12 Maßnahmen nach dem Finanzmarktstabilitätsgesetz und dem Interbankmarktstärkungsgesetz
 **Abwicklung**
@@ -82,7 +82,7 @@ Version since 2008-10-31
 (5) Die Gesellschaft gemäß § 3 Abs. 5 FinStaG hat die in dieser Verordnung festgelegten Regelungen und Grundsätze hinsichtlich der ihr übertragenen Anteils- und Vermögensrechte zu erfüllen und die hierfür erforderlichen Maßnahmen von sich aus zu setzen, ohne dass es hierfür gesonderter Aufträge des Bundesministers für Finanzen im Einzelfall bedarf.
 (6) Der Bundesminister für Finanzen hat den Bundeskanzler über Vereinbarungen über Maßnahmen gemäß FinStaG zu informieren, auch wenn diese nicht den Erwerb von Eigentumsrechten oder sonstige Maßnahmen betreffen, über die gemäß § 2 Abs. 1 Z 4 bis 6 oder Abs. 2 das Einvernehmen herzustellen ist.
 (7) Die Gesellschaft gemäß § 3 Abs. 5 FinStaG hat dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler alle erforderlichen Informationen im Zusammenhang mit Rekapitalisierungsmaßnahmen zu erteilen. Im übrigen ist die Gesellschaft, sowie ihre Organe und Bediensteten Organen von Behörden gemäß § 38 Abs. 1 des Bankwesengesetzes gleichzuhalten.
-Version since 2008-10-31
+Version since 2008-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102251)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

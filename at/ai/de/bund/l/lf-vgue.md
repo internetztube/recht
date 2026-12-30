@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 54/2024. [in force today (official)](htt
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für die Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern, für die Untersuchungen im Sinne des Unterabschnittes 20f des LAG vorgesehen sind.
 (2) Soweit in dieser Verordnung auf Bundesgesetze oder auf andere Verordnungen des Bundes verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260509)
 
 ## § 2 LF-VGÜ
 **Eignungs- und Folgeuntersuchungen gemäß § 240 LAG**
@@ -46,7 +46,7 @@ Version since 2024-06-01
 - 1. die Arbeitsstoffbelastung im Organismus der untersuchten Arbeitnehmerinnen und Arbeitnehmer in drei aufeinander folgenden Untersuchungen die Referenzwerte der jeweiligen Arbeitsstoffe für Erwachsene (www.arbeitsinspektion.gv.at) nicht überschreitet oder
 - 2. das durchschnittliche tägliche Expositionsausmaß maximal 1/20 des TRK-Werts (als Tagesmittelwert) entspricht, wobei dies durch eine repräsentative Messung im Sinne des 5. Abschnittes der GKV in Verbindung mit § 1 LF-GKV zu belegen ist. Dies gilt nicht für Arbeitsstoffe, die gemäß Anhang I (Stoffliste) der GKV in Spalte 12 mit „H“ gekennzeichnet sind.
 (6) Abs. 1 ist weiters nicht anzuwenden, wenn durch eine Bewertung nach dem Stand der Technik unter Berücksichtigung von Vergleichsdaten (insbesondere Angaben von Herstellerinnen bzw. Herstellern und Inverkehrbringerinnen bzw. Inverkehrbringer, Berechnungsverfahren sowie Messergebnisse vergleichbarer Arbeitsplätze) repräsentativ für den jeweiligen Arbeitsplatz nachgewiesen wird, dass das durchschnittliche tägliche Expositionsausmaß maximal die Hälfte des MAK-Werts bzw. 1/20 des TRK-Werts beträgt.
-Version since 2024-12-03 (BGBl. II Nr. 330/2024)
+Version since 2024-12-03 (BGBl. II Nr. 330/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266724)
 
 ## § 3 LF-VGÜ
 **Eignungs- und Folgeuntersuchungen gemäß § 224 LAG**
@@ -55,13 +55,13 @@ Version since 2024-12-03 (BGBl. II Nr. 330/2024)
 - 2. Tätigkeiten im Rahmen von Gasrettungsdiensten;
 - 3. Tätigkeiten, bei denen eine den Organismus besonders belastende Hitze im Sinne des Art. VII Abs. 2 Z 2 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, zuletzt geändert durch BGBl. I Nr. 214/2022, vorliegt. Als Beurteilungszeitraum für die Untersuchungspflicht gilt ein Arbeitstag, an dem die Arbeitnehmerin bzw. der Arbeitnehmer dieser Einwirkung ausgesetzt ist.
 (2) Einrichtungen im Sinne des Abs. 1 Z 2 sind besondere betriebliche Einrichtungen zur Leistung Erster Hilfe oder Rettung von Arbeitnehmerinnen und Arbeitnehmer in Fällen, in denen die Arbeitnehmerinnen und Arbeitnehmer infolge besonderer Ereignisse der Einwirkung gesundheitsgefährdender oder sonst für die Atmung nicht geeigneter Gase, Dämpfe oder Stäube ausgesetzt sind.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260511)
 
 ## § 4 LF-VGÜ
 **Eignungs- und Folgeuntersuchungen bei Herabsetzung der Sauerstoffkonzentration zur Brandvermeidung**
 § 4. (1) Arbeitnehmerinnen und Arbeitnehmer dürfen in Räumen, in denen die Sauerstoffkonzentration zum Zweck der Brandvermeidung unter 17 Volumsprozent, nicht jedoch unter 15 Volumsprozent, herabgesetzt ist, nur beschäftigt werden, wenn vor Aufnahme der Tätigkeit Eignungsuntersuchungen durchgeführt wurden und bei Fortdauer der Tätigkeit in Zeitabständen von zwei Jahren Folgeuntersuchungen durchgeführt werden.
 (2) Eignungs- und Folgeuntersuchungen gemäß Abs. 1 sind von vom Bundesminister für Arbeit und Wirtschaft ermächtigten Ärztinnen bzw. Ärzten in dem in der Anlage 2 der Verordnung über die Gesundheitsüberwachung am Arbeitsplatz 2020 (VGÜ), BGBl. II Nr. 27/1997, in den Untersuchungsrichtlinien festgelegten Umfang durchzuführen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260512)
 
 ## § 5 LF-VGÜ
 **Untersuchungen bei Lärmeinwirkung gemäß § 240 Abs. 2 LAG**
@@ -72,7 +72,7 @@ Version since 2024-06-01
 (3) Wenn die Ermittlung und Beurteilung der Gefahren oder die Bewertungen und Messungen der Lärmexposition oder Gesundheitsbeschwerden von Arbeitnehmerinnen und Arbeitnehmer auf ein Gesundheitsrisiko hindeuten und die Exposition der Arbeitnehmerinnen und Arbeitnehmer die nachstehenden Auslösewerte für Lärm überschreitet, müssen Arbeitgeberinnen bzw. Arbeitgeber dafür sorgen, dass die Arbeitnehmerinnen und Arbeitnehmer sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer besonderen Untersuchung unterziehen können. Diese Untersuchungen dürfen nur von gemäß § 56 ArbeitnehmerInnenschutzgesetz – ASchG, BGBl. Nr. 450/1994, ermächtigten Arbeitsmedizinerinnen und Arbeitsmedizinern im Sinne des § 247 LAG vorgenommen werden (§ 240 Abs. 10 LAG). Die Auslösewerte betragen:
 - 1. LA,EX,eh = 80 dB, sofern nicht die Lärmexposition von einem Arbeitstag zum anderen erheblich schwankt und die wöchentliche Lärmexposition LA,EX,eh 40h von 80 dB nicht überschritten wird, oder
 - 2. ppeak = 112 Pa (entspricht: LC,peak = 135 dB).
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260513)
 
 ## § 6 LF-VGÜ
 **Sonstige besondere Untersuchungen gemäß § 240 Abs. 3 LAG**
@@ -90,7 +90,7 @@ Version since 2024-06-01
 - 2. die in mindestens 30 Nächten im Kalenderjahr Nachtarbeit leisten,
 sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer allgemeinen ärztlichen Untersuchung unterziehen können. Als Nachtarbeit gilt eine Tätigkeit von mindestens drei Stunden im Zeitraum zwischen 22 und 6 Uhr.
 (4) Sonstige besondere Untersuchungen gemäß Abs. 1 und 3 dürfen nur von Ärztinnen bzw. Ärzten vorgenommen werden, die den Anforderungen für Arbeitsmedizinerinnen bzw. -medizinern gemäß § 247 Abs. 2 LAG entsprechen.
-Version since 2026-03-06 (BGBl. II Nr. 45/2026)
+Version since 2026-03-06 (BGBl. II Nr. 45/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276520)
 
 ## § 7 LF-VGÜ
 **Gemeinsame Bestimmungen**
@@ -103,20 +103,20 @@ Version since 2026-03-06 (BGBl. II Nr. 45/2026)
 (7) Untersuchungen im Sinne dieser Verordnung sind vorrangig von gemäß § 247 LAG bestellten Arbeitsmedizinerinnen bzw. Arbeitsmedizinern durchzuführen. Arbeitgeberinnen bzw. Arbeitgeber müssen den untersuchenden Ärztinnen und Ärzten Zugang zu den Arbeitsplätzen der zu untersuchenden Arbeitnehmerinnen und Arbeitnehmer gewähren und alle erforderlichen Informationen über die Arbeitsplätze zur Verfügung stellen. Die untersuchenden Ärztinnen und Ärzte haben sich jedenfalls Kenntnis von den konkreten Arbeitsbedingungen der zu untersuchenden Arbeitnehmerin bzw. des zu untersuchenden Arbeitnehmers zu verschaffen. Dies kann durch Besichtigung des jeweiligen Arbeitsplatzes und/oder durch Einholung der zur Beurteilung und Beratung erforderlichen Informationen über den Arbeitsplatz erfolgen.
 (8) Die Übermittlung von Befund und Beurteilung kann im Sinne des § 240 Abs. 20 LAG elektronisch über verschlüsselte Verbindungen übermittelt werden. Die untersuchende Ärztin bzw. der untersuchende Arzt hat Befund und Beurteilung mit einer qualifizierten elektronischen Signatur zu versehen.
 (9) Zur Gewährleistung der Datensicherheit ist für die Land- und Forstwirtschaftsinspektion sicherzustellen, dass der Zugriff auf Befund und Beurteilung nur ihr und beauftragten Ärztinnen bzw. Ärzten möglich ist. Es ist sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um eine Vernichtung, Veränderung oder Abfrage der Daten durch unberechtigte Benutzerinnen bzw. Benutzer oder Systeme zu verhindern. Alle durchgeführten Verarbeitungsvorgänge, wie insbesondere Eintragungen, Änderungen, Abfragen und Übermittlungen sind im notwendigen Ausmaß zu protokollieren. Diese Daten sind zehn Jahre lang aufzubewahren. Am Jahresende des zehnten Jahres sind diese zu löschen. Wurde die Aufbewahrungsfrist auf Grund einer arbeitsmedizinischen Begründung über die Zehnjahresfrist hinaus verlängert, so sind die Protokolldaten zu diesen Einzelfällen entsprechend der festgelegten Frist aufzubewahren.
-Version since 2024-12-03 (BGBl. II Nr. 330/2024)
+Version since 2024-12-03 (BGBl. II Nr. 330/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266726)
 
 ## § 8 LF-VGÜ
 **Ermittlung und Beurteilung der Gefahren**
 § 8. (1) Die Arbeitgeberin bzw. der Arbeitgeber hat auf Grundlage der Ermittlung und Beurteilung der Gefahren einschließlich der Ergebnisse von Messungen und Bewertungen und in den Fällen des § 240 Abs. 1 LAG unter der Voraussetzung, dass die Gefahr des Entstehens einer Berufskrankheit besteht, festzulegen, ob eine Untersuchung im Sinne dieser Verordnung für einen bestimmten Arbeitsbereich, Arbeitsplatz oder einen bestimmten Arbeitsvorgang erforderlich ist. Erforderlichenfalls ist das Sicherheits- und Gesundheitsschutzdokument im Sinne der § 2 Abs. 2 Z 1 und § 3 LF-DOK-VO, BGBl. II Nr. 47/2024, entsprechend anzupassen.
 (2) Wird im Rahmen der Gesundheitsüberwachung eine Gesundheitsbeeinträchtigung festgestellt, die nach Auffassung der untersuchenden Ärztin oder des untersuchenden Arztes auf Einwirkungen am Arbeitsplatz zurückzuführen ist, so hat die Arbeitgeberin bzw. der Arbeitgeber die Ermittlung und Beurteilung der Gefahren für den Arbeitsplatz der untersuchten Arbeitnehmerin bzw. des untersuchten Arbeitnehmers zu überprüfen. Dies ist jedenfalls erforderlich, wenn die Beurteilung der gesundheitlichen Eignung bei Durchführung von Eignungs- und Folgeuntersuchungen gemäß § 240 Abs. 10 LAG auf „nicht geeignet“ oder „geeignet mit Verkürzung des Zeitabstandes bis zur Folgeuntersuchung“ lautet.
 (3) Die untersuchende Ärztin bzw. der untersuchende Arzt muss die Arbeitgeberin bzw. den Arbeitgeber nachweislich über das Ergebnis der Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren in Kenntnis setzen. Der untersuchenden Ärztin bzw. dem untersuchenden Arzt ist Einsicht in das gemäß Abs. 1 letzter Satz angepasste Sicherheits- und Gesundheitsschutzdokument zu gewähren.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260516)
 
 ## § 9 LF-VGÜ
 **Gesundheitliche Eignung**
 § 9. (1) Eine Beschäftigung von Arbeitnehmerinnen und Arbeitnehmern mit Tätigkeiten, bei denen die Gefahr einer Berufskrankheit besteht, ist nicht zulässig, wenn durch ein von der Arbeitnehmerin bzw. dem Arbeitnehmer vorgelegtes ärztliches Zeugnis nachgewiesen wird, dass ihr bzw. sein Gesundheitszustand eine derartige Tätigkeit nicht zulässt.
 (2) Dies gilt nicht für Tätigkeiten unter Einwirkung gemäß § 2 Abs. 1.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260517)
 
 ## § 10 LF-VGÜ
 **Information der Arbeitnehmerinnen und Arbeitnehmer**
@@ -125,12 +125,12 @@ Version since 2024-06-01
 - 2. ob es sich um sonstige besondere Untersuchungen handelt, denen sich Arbeitnehmerinnen und Arbeitnehmer auf eigenen Wunsch unterziehen können, und
 - 3. über die Zeitabstände der Folgeuntersuchungen bzw. der wiederkehrenden Untersuchungen.
 (2) Wenn bei einer Untersuchung gemäß § 5 Abs. 3 oder gemäß § 6 Abs. 1 Z 2 bis 7 bei einer Arbeitnehmerin bzw. einem Arbeitnehmer eine die Gesundheit schädigende Auswirkung festgestellt wurde, sind Arbeitgeberinnen und Arbeitgeber, die davon Kenntnis haben, verpflichtet, alle anderen in ähnlicher Weise exponierten Arbeitnehmerinnen und Arbeitnehmer verstärkt über die Möglichkeit solcher Untersuchungen zu informieren.
-Version since 2026-03-06 (BGBl. II Nr. 45/2026)
+Version since 2026-03-06 (BGBl. II Nr. 45/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276521)
 
 ## § 11 LF-VGÜ
 **Ausnahme**
 § 11. Gemäß § 431 Abs. 1 LAG wird folgende Ausnahme von § 240 Abs. 2 LAG hinsichtlich gesundheitsgefährdender Lärmeinwirkung festgelegt: Arbeitnehmerinnen und Arbeitnehmer dürfen mit Tätigkeiten, die mit gesundheitsgefährdender Lärmeinwirkung verbunden sind, auch beschäftigt werden, wenn Tonschwellenaudiogramme im Rahmen der Untersuchungen gemäß § 240 Abs. 1 von qualifizierten Bediensteten der Träger der Unfallversicherung unter der Verantwortung einer Ärztin bzw. eines Arztes durchgeführt werden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260519)
 
 ## § 12 LF-VGÜ
 **Schlussbestimmungen**
@@ -148,7 +148,7 @@ Version since 2024-06-01
 - 9. Wien: Verordnung der Wiener Landesregierung über die Gesundheitsüberwachung in land- und forstwirtschaftlichen Betrieben (Wiener Verordnung Gesundheitsüberwachung in der Land- und Forstwirtschaft – Wr. VGÜ Land- und Forstwirtschaft), LGBl. Nr. 16/2002.
 (4) § 2 Abs. 3 Z 2, Abs. 4 Z 1 und Abs. 5 Z 2, § 6 Abs. 1 Z 1, 5 und 6 sowie § 7 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 330/2024 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (5) Der Titel der Verordnung, § 6 Abs. 1 Z 6 und 7 und § 10 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 45/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-03-06 (BGBl. II Nr. 45/2026)
+Version since 2026-03-06 (BGBl. II Nr. 45/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276522)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

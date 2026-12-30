@@ -4,6 +4,8 @@ short: "Genehmigung der Begründung von Vorbelastungen durch den Bundesminister 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 77/2026"
 source_id: "20013258"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013258"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

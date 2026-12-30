@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 269/2002. [in force today (official)](ht
 Lehrberuf Schädlingsbekämpfer
 § 1. (1) Der Lehrberuf Schädlingsbekämpfer ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Schädlingsbekämpfer oder Schädlingsbekämpferin) zu bezeichnen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032480)
 
 ## § 2 Schädlingsbekämpfer-Ausbildungsordnung
 Berufsprofil
@@ -20,7 +20,7 @@ Berufsprofil
 - 7. Bauteile, Einrichtungsgegenstände, Bodenbeläge, Raumluft nach einer Schädlingsbekämpfung dekontaminieren,
 - 8. Vorbeugungs- und Bekämpfungsmaßnahmen gegen Schädlingsbefall durchführen,
 - 9. Kunden über den Einsatz, die Auswirkungen und die Sicherheitsmaßnahmen einer Schädlingsbekämpfung informieren.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032481)
 
 ## § 3 Schädlingsbekämpfer-Ausbildungsordnung
 Berufsbild
@@ -299,7 +299,7 @@ ____________________________________________________________________
 wesentliche einschlägige Weiterbildungsmaßnahmen
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032482)
 
 ## § 4 Schädlingsbekämpfer-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -308,7 +308,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Fachrechnen und Umweltschutz.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032483)
 
 ## § 5 Schädlingsbekämpfer-Ausbildungsordnung
 Praktische Prüfung
@@ -329,7 +329,7 @@ Prüfarbeit
 - 1. fachgerechtes Auswählen der jeweils notwendigen Bekämpfungsmethode,
 - 2. fachgerechtes Anwenden der Maschinen, Geräte, Werkzeuge und Schädlingsbekämpfungsmittel sowie umweltschonender Einsatz und umweltgerechte Entsorgung der Bekämpfungsmittel,
 - 3. fachgerechte Arbeitsausführung.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032484)
 
 ## § 6 Schädlingsbekämpfer-Ausbildungsordnung
 Fachgespräch
@@ -337,7 +337,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hiebei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Maschinen, Geräte, Schädlingsbekämpfungsmittel, Arbeitsbehelfe und Exponate von Schadbildern heranzuziehen. Fragen über Erste-Hilfe-Maßnahmen, einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung, über die einschlägigen Umweltschutz- und Entsorgungsmaßnahmen sowie über Hygiene sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032485)
 
 ## § 7 Schädlingsbekämpfer-Ausbildungsordnung
 Theoretische Prüfung
@@ -346,7 +346,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032486)
 
 ## § 8 Schädlingsbekämpfer-Ausbildungsordnung
 Fachrechnen
@@ -354,7 +354,7 @@ Fachrechnen
 (2) Das Verwenden von Rechenbehelfen ist zulässig.
 (3) Die Aufgabe ist so zu stellen, dass sie in der Regel in 30 Minuten durchgeführt werden kann.
 (4) Die Prüfung ist nach 40 Minuten zu beenden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032487)
 
 ## § 9 Schädlingsbekämpfer-Ausbildungsordnung
 Fachkunde
@@ -371,7 +371,7 @@ Fachkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je drei Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032488)
 
 ## § 10 Schädlingsbekämpfer-Ausbildungsordnung
 Umweltschutz
@@ -383,14 +383,14 @@ Umweltschutz
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich je drei Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 30 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 40 Minuten zu beenden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032489)
 
 ## § 11 Schädlingsbekämpfer-Ausbildungsordnung
 Wiederholungsprüfung
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die Wiederholungsprüfung auf die mit "Nicht genügend" bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlussprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als drei Gegenstände mit "Nicht genügend" bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlussprüfung abgelegt werden.
-Version since 2002-06-29
+Version since 2002-06-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032490)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

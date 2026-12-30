@@ -4,6 +4,8 @@ short: "Kündigung des Handels- und Zahlungsabkommens zwischen der Republik Öst
 type: "kundmachungen"
 first_published: "BGBl. Nr. 268/1996"
 source_id: "10007767"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007767"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

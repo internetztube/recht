@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung § 1, Wort- und Zeichenfolgen in § 3 Abs. 1, Abs. 1 Z 2 
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 327/2021"
 source_id: "20011610"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011610"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 228/2000. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für die Zulassung von Einrichtungen, die Seeleute ausbilden.
-Version since 2015-02-24 (BGBl. II Nr. 29/2015)
+Version since 2015-02-24 (BGBl. II Nr. 29/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169302)
 
 ## § 2 STCW-Verordnung
 **Begriffsbestimmungen**
@@ -39,7 +39,7 @@ Version since 2015-02-24 (BGBl. II Nr. 29/2015)
 - 25. „Seefahrtzeit“: Dienst an Bord eines Schiffes, der für die Erteilung eines Befähigungszeugnisses oder eines sonstigen Eignungsnachweises maßgebend ist;
 - 26. „Drittland“: Staat, der nicht Mitglied der Europäischen Union ist;
 - 27. „Monat“: ein Kalendermonat oder 30 Tage aus Zeiträumen von weniger als einem Monat.
-Version since 2015-02-24 (BGBl. II Nr. 29/2015)
+Version since 2015-02-24 (BGBl. II Nr. 29/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169303)
 
 ## § 9 STCW-Verordnung
 **3. Teil**
@@ -48,7 +48,7 @@ Version since 2015-02-24 (BGBl. II Nr. 29/2015)
 § 9. (1) Die gewerbsmäßige Ausbildung von Seeleuten bedarf einer Bewilligung. Die Bewilligung darf nur erteilt werden, wenn die Bestimmungen dieses Teiles eingehalten werden.
 (2) Der Standort des Ausbildungsunternehmens hat sich im Inland zu befinden.
 (3) Die in § 3 vorgesehene Ausbildung erfolgt in einer Form, die zur Vermittlung der im Anhang I STCW-Richtlinie geforderten theoretischen Kenntnisse und praktischen Fähigkeiten insbesondere für den Einsatz der Rettungs- und Brandbekämpfungsausrüstung geeignet ist.
-Version since 2000-07-21
+Version since 2000-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009680)
 
 ## § 10 STCW-Verordnung
 **Qualitätsnormen**
@@ -61,7 +61,7 @@ Version since 2000-07-21
 - 3. rechtzeitig Maßnahmen zur Behebung von Mängeln getroffen werden;
 - 4. alle einschlägigen Bestimmungen des STCW-Übereinkommens und des STCW-Codes einschließlich der Änderungen über das Qualitatssicherungssystem überwacht werden.
 (5) Über die Evaluierung gemäß Abs. 4 wird der Europäischen Kommission unter Verwendung des in Abschnitt A-I/7 des STCW-Codes festgelegten Formats binnen sechs Monaten nach ihrem Abschluss ein Bericht übermittelt.
-Version since 2015-02-24 (BGBl. II Nr. 29/2015)
+Version since 2015-02-24 (BGBl. II Nr. 29/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169304)
 
 ## § 11 STCW-Verordnung
 **Verwendung von Simulatoren**
@@ -70,7 +70,7 @@ Version since 2015-02-24 (BGBl. II Nr. 29/2015)
 - 2. die Befähigungsbewertung mit Hilfe eines Simulators gemäß Teil A des STCW-Codes;
 - 3. der mit Hilfe eines Simulators geführte praktische Nachweis des Fortbestands der beruflichen Befähigung gemäß Teil A des STCW-Codes.
 (Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 29/2015)
-Version since 2015-02-24 (BGBl. II Nr. 29/2015)
+Version since 2015-02-24 (BGBl. II Nr. 29/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169305)
 
 ## § 12 STCW-Verordnung
 **Anforderungen an Ausbildungseinrichtungen**
@@ -91,7 +91,7 @@ Version since 2015-02-24 (BGBl. II Nr. 29/2015)
 - 4. über praktische Bewertungserfahrung verfügen und,
 - 5. falls die Bewertung unter Einsatz von Simulatoren erfolgt, unter der Leitung und zur Zufriedenheit eines erfahrenen Prüfers praktische Erfahrungen mit dem betreffenden Simulatortyp erlangt haben.
 (7) Für die Anerkennung von Ausbildungskursen, Ausbildungseinrichtungen oder Abschlüssen entsprechender Einrichtungen gelten für die Qualifikation und Erfahrung von Ausbildern und Prüfern die Qualitätsanforderungen gemäß § 10. Die Anforderungen an Qualifikation, Erfahrung und Qualität schließen unter anderem angemessene Schulung in Unterrichtstechniken, Ausbildungs- und Bewertungsmethoden und -praktiken ein und haben allen einschlägigen Anforderungen der Abs. 4 bis 6 zu entsprechen.
-Version since 2000-07-21
+Version since 2000-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009683)
 
 ## § 16 STCW-Verordnung
 **5. Teil**
@@ -100,7 +100,7 @@ Version since 2000-07-21
 § 16. (1) Die auf Grund der Bestimmungen der Verordnung über die Ausbildung, die Erteilung von Befähigungszeugnissen und den Wachdienst von Seeleuten (STCW-Verordnung), BGBl. II Nr. 228/2000 in der Fassung der Verordnung BGBl. II Nr. 346/2005,vor Inkrafttreten dieser Verordnung ausgestellten Befähigungszeunisse und Vermerke gelten nach Maßgabe allfälliger Befristungen weiter.
 (2) Die Behörde hat ein Verzeichnis aller vor Inkrafttreten dieser Verordnung ausgestellten, abgelaufenen oder erneuerten, ausgesetzten aufgehobenen oder als verloren oder vernichtet gemeldeten Befähigungszeugnisse und Fachkundenachweise und Vermerke für Kapitäne, Offiziere und gegebenenfalls Schiffsleute sowie der ausgestellten Ausnahmegenehmigungen zu führen.
 (3) Auf Ersuchen sind Mitgliedstaaten der Europäischen Union, anderen Vertragsparteien des STCW-Übereinkommens oder Unternehmen Informationen über den Status der Befähigungszeugnisse, Vermerke und Ausnahmegenehmigungen zur Verfügung zu stellen, wenn dies zur Überprüfung der Echtheit und Gültigkeit von Befähigungszeugnissen oder Fachkundenachweisen, die einem Kapitän oder Offizier gemäß Anhang I Regeln V/1-1 und V/1-2 des STCW-Übereinkommens erteilt wurden, erforderlich ist, und Seeleute ihnen diese mit der Absicht vorgelegt haben, eine Anerkennung nach Regel I/10 des STCW-Übereinkommens oder eine Verheuerung zu erlangen. Ab 1. Jänner 2017 sind diese Informationen in elektronischer Form zu übermitteln.
-Version since 2015-02-24 (BGBl. II Nr. 29/2015)
+Version since 2015-02-24 (BGBl. II Nr. 29/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169306)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

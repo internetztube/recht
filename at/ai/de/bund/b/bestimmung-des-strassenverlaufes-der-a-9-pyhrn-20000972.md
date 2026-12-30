@@ -10,7 +10,7 @@ Zl. 814 509/44-III/6/00 vom 9. August 2000 betreffend die Grünbrücke Hinterbur
 Die vorgenannten Planunterlagen, Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. 814 509/48-III/6/00 vom 5. Oktober 2000, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Umweltverträglichkeitsprüfung (insbesondere Umweltverträglichkeitserklärung, Umweltverträglichkeitsgutachten, Stellungnahmen, Ergebnis der öffentlichen Erörterung) und der daraus resultierenden Auflagen - soweit sie nicht in die Zuständigkeit der “mitwirkenden” Behörden im Sinne des UVP-G fallen - enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion III, Abteilung 6, Zimmer 81, im Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Oberösterreichischen Landesregierung sowie bei der Gemeinde Micheldorf in Oberösterreich zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung BGBl. Nr. 438/1978 von km 20,00 bis km 21,19 abgeändert.
-Version since 2000-11-08
+Version since 2000-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012512)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

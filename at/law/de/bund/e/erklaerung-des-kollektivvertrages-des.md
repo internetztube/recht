@@ -4,6 +4,8 @@ short: "Erklärung des Kollektivvertrages des Österreichischen Roten Kreuzes 20
 type: "verordnungen"
 first_published: "BGBl. II Nr. 293/2026"
 source_id: "20013309"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013309"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

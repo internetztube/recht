@@ -15,7 +15,7 @@ Sie ist nicht auf Militärseelsorger und Musikoffiziere anzuwenden.
 (2) Die Zuordnung zu den einzelnen Verwendungen nach Abs. 1 sowie zu den jeweiligen Fachgebieten innerhalb der Verwendungen nach Abs. 1 Z 2 und 3 hat nach Maßgabe der Aufgaben des Arbeitsplatzes des Bediensteten durch die Dienstbehörde zu erfolgen.
 (3) Für den Generalstabsdienst (GStbD) gelten die Bestimmungen über die Verwendung in einer Funktion der Höheren Militärischen Führung nach Z 12.13a der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2020.
 (4) Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, alle Geschlechter gleichermaßen.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231268)
 
 ## § 2 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Ziele**
@@ -27,7 +27,7 @@ Version since 2021-02-11
 - 5. Erwerb von sozial-kommunikativen und methodischen Kompetenzen zur Aufgabenerfüllung und die
 - 6. Einbeziehung der Kenntnisse und Erfahrungen vorhergehender Ausbildungen.
 (2) Fachbezogenes Expertenwissen kann auch gemeinsam mit dem Fachhochschul-Masterstudiengang „Militärische Führung“ erworben werden.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231269)
 
 ## § 3 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Aufbau der Grundausbildung und Ausbildungsformen**
@@ -39,7 +39,7 @@ Version since 2021-02-11
 (2) Die allgemeine Einführungsphase dient der strukturierten Einarbeitung am Arbeitsplatz und der Vermittlung von Kenntnissen über ressortspezifische allgemeine Themen sowie über die Grundstrukturen des Ressortbereiches einschließlich des Bundesheeres. Sie hat der theoretischen Ausbildung und der praktischen Verwendung möglichst voranzugehen.
 (3) Die theoretische Ausbildung ist modular aufzubauen. Die Anzahl und der Umfang der in den jeweiligen Verwendungen nach § 1 Abs. 1 zu absolvierenden Module ergibt sich nach Maßgabe des für jeden Bediensteten festzulegenden Ausbildungsplans nach § 5 Abs. 3 und 4 sowie aus der Anlage. Die Module können in beliebiger Reihenfolge absolviert werden.
 (4) Die Grundausbildung oder Teile davon können in Form von Lehrgängen, Seminaren, Hospitation, Rotationsarbeitsplätzen, e-learning/mobile learning oder Selbststudium gestaltet werden.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231270)
 
 ## § 4 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Praktische Verwendung**
@@ -47,7 +47,7 @@ Version since 2021-02-11
 (2) Die Gesamtdauer der praktischen Verwendung hat mindestens ein und höchstens zwei Monate zu betragen.
 (3) Die Teilnahme an geeigneten nationalen und internationalen Übungen zur Ermöglichung eines praxisorientierten Einblicks in die Aufgaben- und Tätigkeitsfelder militärischer Stäbe ist auch gemeinsam mit dem Fachhochschul-Masterstudiengang „Militärische Führung“ zulässig. Die Dauer solcher Übungen ist auf die Gesamtdauer nach Abs. 2 anzurechnen.
 (4) Für Bedienstete, bei denen aufgrund der spezifischen Verwendung die Durchführung eines Fachmoduls aufgrund der geringen Zahl an Teilnehmenden nicht zweckmäßig ist, kann stattdessen im Ausbildungsplan eine erweiterte praktische Verwendung festgelegt werden. In diesen Fällen hat die Gesamtdauer der praktischen Verwendung abweichend von Abs. 2 mindestens zwei und höchstens vier Monate zu umfassen.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231271)
 
 ## § 5 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Ausbildungsverantwortliche Stelle und Ausbildungsplan**
@@ -66,14 +66,14 @@ Version since 2021-02-11
 - 3. die positive Absolvierung der den Verwendungen nach § 1 Abs. 1 zugeordneten theoretischen Module nach der Anlage,
 - 4. die Absolvierung der praktischen Verwendung und
 - 5. die positiv bewertete Haus- oder Projektarbeit.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231272)
 
 ## § 6 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Prüfungsordnung**
 § 6. (1) Die Dienstprüfung ist, sofern nicht im Folgenden ausdrücklich anderes bestimmt ist, für jedes Modul nach der Anlage als Teilprüfung schriftlich vor Einzelprüfern abzulegen. Die Wiederholungsprüfungen sind jeweils innerhalb von drei Monaten zu ermöglichen.
 (2) Über die Lehrinhalte der Wahlmodule sowie Zielsetzungen der praktischen Verwendung sind, sofern nicht ausdrücklich anderes bestimmt ist, keine Prüfungen abzulegen. In diesen Fällen ist lediglich die Teilnahme zu bestätigen. Dabei sind mindestens zehn Ausbildungstage in zumindest zwei Wahlmodulen zu absolvieren.
 (3) Haus- und Projektarbeiten sind von Einzelprüfern zu beurteilen. Bei negativer Beurteilung ist eine Überarbeitung in einem Zeitraum von drei Monaten zu ermöglichen.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231273)
 
 ## § 7 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Sonderbestimmungen für bestimmte Verwendungen**
@@ -115,7 +115,7 @@ Diese sind unter Berücksichtigung des § 13 Abs. 1 lit. d und e der BEV-Grundau
 - 1. Allgemeine veterinärdienstliche Grundlagen,
 - 2. Gesetzliche Grundlagen des Veterinärdienstes und
 - 3. Veterinärdienstlicher Fachbereich.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231274)
 
 ## § 8 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Prüfungsorgane**
@@ -124,12 +124,12 @@ Version since 2021-02-11
 - 2. der erforderlichen Anzahl an weiteren Mitgliedern.
 (2) Die weiteren Mitglieder sind aus dem Kreis der Beamten der Verwendungsgruppe M BO 1 oder gleichwertiger Verwendungsgruppen oder der vergleichbaren Vertragsbediensteten oder der sonstigen im entsprechenden Prüfungsfach anerkannten Personen für die Dauer von fünf Jahren zu bestellen. Bei Bedarf ist die Prüfungskommission für den Rest der jeweiligen Funktionsdauer um weitere Mitglieder zu ergänzen.
 (3) Die Prüfer in den Prüfungsfächern nach § 7 Abs. 1 Z 1 bis 4 sowie § 7 Abs. 2 Z 3 bis 6 müssen rechtskundig sein.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231275)
 
 ## § 9 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Anrechnung auf die Grundausbildung**
 § 9. Die erforderlichen Kenntnisse in den Prüfungsfächern des Moduls Öffentlicher Dienst und Verwaltung nach § 7 Abs. 1 sind durch den erfolgreichen Abschluss einer Truppenoffiziersausbildung oder einer abgeschlossenen Grundausbildung für die Verwendungsgruppen A 1 oder A 2 im Ressortbereich des Bundesministeriums für Landesverteidigung nach den zum Zeitpunkt des jeweiligen Abschlusses geltenden Verordnungen jedenfalls nachgewiesen.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231276)
 
 ## § 10 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Übergangsbestimmungen**
@@ -139,19 +139,19 @@ Version since 2021-02-11
 - 2. Internationales Krisenmanagement dem Modul Operative Führung nach der Anlage und
 - 3. Führungs- und Managementinstrumente als Wahlmodul nach der Anlage.
 (3) Auf Wiederholungs- und Ersatzprüfungen von Dienstprüfungen, die vor dem 31. Dezember 2020 als Gesamtprüfungen vor einem Prüfungssenat abzulegen waren, sind bis 31. Dezember 2022 die entsprechenden Prüfungsordnungen der Grundausbildungsverordnung BMLVS – M BO 1 2014 weiter anzuwenden.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231277)
 
 ## § 11 Grundausbildungsverordnung BMLV – M BO 1 2021
 **In- und Außerkrafttreten**
 § 11. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig treten außer Kraft
 - 1. die Grundausbildungsverordnung BMLVS – M BO 1 2014, BGBl. II Nr. 433/2013, in der Fassung der Verordnung BGBl. II Nr. 408/2019 und
 - 2. die Generalstabsausbildungsverordnung 2013, BGBl. II Nr. 274/2013.
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231278)
 
 ## Anl. 1 Grundausbildungsverordnung BMLV – M BO 1 2021
 **Anlage**
 (Anm.: Anlage wurde als PDF dokumentiert)
-Version since 2021-02-11
+Version since 2021-02-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231279)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

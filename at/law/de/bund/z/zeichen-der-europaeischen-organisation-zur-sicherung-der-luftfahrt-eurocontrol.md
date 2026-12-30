@@ -4,6 +4,8 @@ short: "Zeichen der Europäischen Organisation zur Sicherung der Luftfahrt (EURO
 type: "kundmachungen"
 first_published: "BGBl. Nr. 119/1970"
 source_id: "10002165"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002165"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

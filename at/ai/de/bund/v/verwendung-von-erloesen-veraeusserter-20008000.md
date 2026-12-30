@@ -4,15 +4,15 @@ Ordinance, first published BGBl. II Nr. 315/2012. [in force today (official)](ht
 
 ## Art. 1 § 1 Verwendung von Erlösen veräußerter Ehrengeschenke
 § 1. Vereinnahmte Erlöse aus Veräußerungen von Ehrengeschenken, die Bediensteten im Bereich des Bundesministeriums für Inneres übergeben wurden, hat die Bundesministerin für Inneres zur Linderung von Notlagen zu verwenden, in die Bedienstete im Bereich des Bundesministeriums für Inneres unverschuldet geraten sind.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142537)
 
 ## Art. 1 § 2 Verwendung von Erlösen veräußerter Ehrengeschenke
 § 2. Auf Grund des § 1 erwächst niemandem ein Rechtsanspruch.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142538)
 
 ## Art. 1 § 3 Verwendung von Erlösen veräußerter Ehrengeschenke
 § 3. Diese Verordnung tritt mit 1. Oktober 2012 in Kraft.
-Version since 2012-10-01
+Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142539)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

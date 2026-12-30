@@ -29,7 +29,7 @@ Das Burgenländische Pflichtschulgesetz 1995 - Bgld. PflSchG 1995, LGBl. Nr. 36/
 **Änderung des Burgenländischen Landeslehrerinnen und -lehrer Diensthoheitsgesetzes 1995**
 Das Burgenländische Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 - Bgld. LDHG, LGBl. Nr. 62/1995, in der Fassung des Gesetzes LGBl. Nr. 86/2024, wird wie folgt geändert:
 (Anm.: Änderung wurden in das Gesetz eingearbeitet).
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028888)
 
 ## Art. 2 BILDUNGSDIREKTION-ZUSTAENDIGKEITEN-UEBERTRAGUNGS
 **2. Abschnitt**
@@ -39,7 +39,7 @@ Version since 2026-01-01
 (3) Verordnungen in den im Abs. 2 umschriebenen Angelegenheiten können von der Bildungsdirektion für Burgenland bereits von dem der Kundmachung dieses Landesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 (4) Die für die Übernahme der in Abs. 2 umschriebenen Angelegenheiten erforderlichen personellen und organisatorischen Maßnahmen können ebenfalls bereits vor dem der Kundmachung dieses Landesgesetzes folgenden Tag an gesetzt werden.
 (5) Die im Zeitpunkt des Inkrafttretens des Gesetzes LGBl. Nr. 99/2025 gemäß §§ 80 ff Burgenländisches Landwirtschaftliches Schulgesetz, LGBl. Nr. 30/1985, in der Fassung des Gesetzes LGBl. Nr. 13/2022, bestellten Mitglieder und Ersatzmitglieder des land- und forstwirtschaftlichen Schulbeirates bleiben für die restliche Dauer der Funktionsperiode bis zur Bestellung der neuen Mitglieder und Ersatzmitglieder im Amt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028890)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

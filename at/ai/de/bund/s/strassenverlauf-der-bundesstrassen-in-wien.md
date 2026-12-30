@@ -195,7 +195,7 @@ B 305 Wiener Nordostrand Straße
 Die in eckiger Klammer stehenden Zahlen bezeichnen die noch nicht gebauten Straßenteile, wobei jeweils die Nummer der Bundesstraße mit einer Ordnungszahl für diesen Straßenzug angegeben ist.
 Im Einzelnen ist der Verlauf der Bundesstraßen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten und beim Amt der Wiener Landesregierung (MA 18 und MA 28) aufliegenden Planunterlagen im Maßstab 1 : 25 000 zu ersehen.
 Durch diese Verordnung wird die Verordnung vom 24. Juli 1987, BGBl. Nr. 387, aufgehoben.
-Version since 2001-08-11
+Version since 2001-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40021212)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

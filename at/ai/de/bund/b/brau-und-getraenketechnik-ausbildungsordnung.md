@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 479/2005. [in force today (official)](ht
 Lehrberuf Brau- und Getränketechnik
 § 1. (1) Der Lehrberuf Brau- und Getränketechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Brau- und Getränketechniker oder Brau- und Getränketechnikerin) zu bezeichnen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073276)
 
 ## § 2 Brau- und Getränketechnik-Ausbildungsordnung
 Berufsprofil
@@ -22,7 +22,7 @@ Berufsprofil
 - 9. Geräte, Maschinen und Anlagen warten sowie einfache Instandhaltungsarbeiten durchführen,
 - 10. Berechnungen physikalischer und chemischer Natur durchführen,
 - 11. Technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073277)
 
 ## § 3 Brau- und Getränketechnik-Ausbildungsordnung
 Berufsbild
@@ -291,11 +291,11 @@ ____________________________________________________________________
 Vorschriften
 ____________________________________________________________________
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbst gesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073278)
 
 ## § 4 Brau- und Getränketechnik-Ausbildungsordnung
 § 4. Jene Berufsbildpositionen welche vom Lehrbetrieb nicht zu erfüllen sind, sind im Rahmen eines Ausbildungsverbundes durchzuführen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073279)
 
 ## § 5 Brau- und Getränketechnik-Ausbildungsordnung
 Lehrabschlussprüfung
@@ -304,7 +304,7 @@ Gliederung
 (2) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik, Rohstoffkunde sowie Technologie.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073280)
 
 ## § 6 Brau- und Getränketechnik-Ausbildungsordnung
 Praktische Prüfung
@@ -318,7 +318,7 @@ Prüfarbeit
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der Geräte, Maschinen und Anlagen,
 - 4. fachgerechtes Anwenden von Hygienemaßnahmen, Umweltschutzmaßnahmen und Arbeitsschutzmaßnahmen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073281)
 
 ## § 7 Brau- und Getränketechnik-Ausbildungsordnung
 Fachgespräch
@@ -326,7 +326,7 @@ Fachgespräch
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen. Der Prüfling hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und dem Tätigkeitsgebiet des Lehrbetriebes des Prüflings zu entsprechen. Hierbei sind Materialproben, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Hygienevorschriften, Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfling 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073282)
 
 ## § 8 Brau- und Getränketechnik-Ausbildungsordnung
 Theoretische Prüfung
@@ -335,7 +335,7 @@ Allgemeine Bestimmungen
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anlässlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073283)
 
 ## § 9 Brau- und Getränketechnik-Ausbildungsordnung
 Angewandte Mathematik
@@ -348,7 +348,7 @@ Angewandte Mathematik
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073284)
 
 ## § 10 Brau- und Getränketechnik-Ausbildungsordnung
 Rohstoffkunde
@@ -360,7 +360,7 @@ Rohstoffkunde
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073285)
 
 ## § 11 Brau- und Getränketechnik-Ausbildungsordnung
 Technologie
@@ -369,24 +369,24 @@ Technologie
 - 2. Arbeitsablauf in der Fruchtsaft- bzw. Limonadenherstellung.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073286)
 
 ## § 12 Brau- und Getränketechnik-Ausbildungsordnung
 Wiederholungsprüfung
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Wenn bis zu drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken.
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073287)
 
 ## § 13 Brau- und Getränketechnik-Ausbildungsordnung
 Eingeschränkte Zusatzprüfung
 § 13. Nach erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Brauer und Mälzer kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Brau- und Getränketechnik abgelegt werden. Diese erstreckt sich in den Gegenständen Prüfarbeit und Fachgespräch schwerpunktmäßig auf die Themen der Getränketechnik.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073288)
 
 ## § 14 Brau- und Getränketechnik-Ausbildungsordnung
 Verhältniszahlen
 § 14. Die Verhältniszahlen sind im § 8 Abs. 3 bis Abs. 8 des Berufsausbildungsgesetzes festgelegt. Als fachlich einschlägig ausgebildete Personen gelten neben dem Lehrberechtigten (Betriebsinhaber; bei Gesellschaften der Geschäftsführer) jene, die eine fachlich einschlägige Ausbildung im Lehrberuf Brauer und Mälzer bzw. in einem verwandten Lehrberuf, oder eine einschlägige schulische Berufsausbildung absolviert haben bzw. auch Personen die eine zumindest dreijährige einschlägige Praxis nachweisen können.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073289)
 
 ## § 15 Brau- und Getränketechnik-Ausbildungsordnung
 In-Kraft-Treten und Schlussbestimmungen
@@ -395,7 +395,7 @@ In-Kraft-Treten und Schlussbestimmungen
 (3) Die Prüfungsordnung für den Lehrberuf Brauer und Mälzer, BGBl. Nr. 672/1974, zuletzt geändert durch die Verordnung BGBl. Nr. 586/1992 und die Kundmachung BGBl. Nr. 163/1993, tritt unbeschadet Abs. 4 mit Ablauf des 31. Dezember 2005 außer Kraft.
 (4) Lehrlinge, die am 31. Dezember 2005 im Lehrberuf Brauer und Mälzer ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten jener Lehrlinge, welche sich am 31. Dezember 2005 im ersten Lehrjahr im Lehrberuf Brauer und Mälzer gemäß den in Abs. 2 angeführten Ausbildungsvorschriften befinden, sind auf die Lehrzeit im Lehrberuf Brau- und Getränketechnik voll anzurechnen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073290)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

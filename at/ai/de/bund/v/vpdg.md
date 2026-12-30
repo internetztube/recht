@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 77/2016. [in force today (official)](ht
 ## § 1 VPDG
 **Umsetzung von Unionsrecht und einer qualifizierten Vereinbarung**
 § 1. Mit diesem Bundesgesetz werden die Richtlinie (EU) 2016/881 zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 146 vom 03.06.2016 S. 8, und das multilaterale Regierungsübereinkommen über den Austausch länderbezogener Berichte in österreichisches Recht umgesetzt.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186002)
 
 ## § 2 VPDG
 **Begriffsbestimmungen**
@@ -26,7 +26,7 @@ Version since 2016-08-02
 - 9. „Zuständiges Finanzamt“ bei Körperschaften jenes Finanzamt, welches für die Erhebung der Körperschaftsteuer zuständig ist bzw. bei Personengesellschaften jenes Finanzamt, welches für die Feststellung von Einkünften zuständig ist.
 - 10. „Qualifizierte Vereinbarung“ eine Vereinbarung mit den bevollmächtigten Vertretern eines Staates oder Gebietes, der bzw. das Vertragspartei eines internationalen Übereinkommens über die gegenseitige Amtshilfe in Steuersachen ist und welche die beteiligten Staaten oder Gebiete zum automatischen Austausch der länderbezogenen Berichte verpflichtet.
 - 11. „Vertretende Muttergesellschaft“ eine Geschäftseinheit einer multinationalen Unternehmensgruppe, die von dieser als alleinige Vertreterin der obersten Muttergesellschaft benannt wurde, um den länderbezogenen Bericht im Ansässigkeitsstaat dieser Geschäftseinheit im Namen der multinationalen Unternehmensgruppe vorzulegen, sofern zumindest eine der in § 5 Abs. 1 genannten Voraussetzungen erfüllt ist und diese Geschäftseinheit alle Informationen erhalten oder einholen kann, die für die Vorlage des länderbezogenen Berichts im Sinne des § 4 erforderlich sind.
-Version since 2020-07-01 (BGBl. I Nr. 104/2019)
+Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218010)
 Decisions (1 of 1):
 - [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Gemäß § 61 Abs. 1 Z 3 BAO in der Ende 2022 gültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG)“ zuständig gewesen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A72)
@@ -37,7 +37,7 @@ Decisions (1 of 1):
 (2) Eine in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe hat ein Master File sowie ein Local File zu erstellen, wenn in den beiden vorangegangenen Wirtschaftsjahren die Umsatzerlöse den Betrag von 50 Millionen Euro überschritten haben. Diese Pflichten entfallen ab dem folgenden Wirtschaftsjahr, wenn die Umsatzerlöse in zwei aufeinanderfolgenden Wirtschaftsjahren die maßgeblichen Beträge nicht mehr überschritten haben.
 (3) Ungeachtet des Abs. 2 ist eine in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe auf Ersuchen des zuständigen Finanzamtes zur Vorlage eines Master File verpflichtet, wenn nach den Bestimmungen eines anderen Staates oder Gebietes durch eine dort ansässige Geschäftseinheit ein Master File zu erstellen ist.
 (4) Neben diesem Bundesgesetz bestehende Dokumentationspflichten bleiben unberührt. Das zuständige Finanzamt kann zusätzliche Unterlagen zur Vorlage anfordern, die für die Ermittlung und Prüfung der angemessenen gruppeninternen Verrechnungspreisgestaltung erforderlich sind.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186004)
 
 ## § 4 VPDG
 **Pflicht zur Übermittlung des länderbezogenen Berichts**
@@ -45,7 +45,7 @@ Version since 2016-08-02
 - 1. die oberste Muttergesellschaft, wenn diese in Österreich ansässig ist, oder
 - 2. eine in Österreich ansässige Geschäftseinheit, die in die Verpflichtungen einer obersten Muttergesellschaft eingetreten ist.
 Jede in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe im Sinne des § 3 Abs. 1 hat dem zuständigen Finanzamt spätestens bis zum letzten Tag des berichtspflichtigen Wirtschaftsjahres mitzuteilen, ob sie oberste Muttergesellschaft oder vertretende Muttergesellschaft ist. Eine in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe im Sinne des § 3 Abs. 1, die weder oberste Muttergesellschaft noch vertretende Muttergesellschaft oder eine aufgrund von § 5 Abs. 2 eingetretene Geschäftseinheit ist, hat dem zuständigen Finanzamt spätestens bis zum letzten Tag des Wirtschaftsjahres, für das berichtet werden soll, die Identität und die Ansässigkeit der berichtenden Geschäftseinheit mitzuteilen.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186005)
 Decisions (1 of 1):
 - [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Dies gelte umso mehr, wenn das FAG schon zuvor über die Meldung iSd § 4 VPDG auf diese Tatsache aufmerksam gemacht worden und es ihm damit grundsätzlich bekannt sei, dass eine bestimmte Gesellschaft Geschäftseinheit einer multinationalen Unternehmensgruppe sei.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A74)
@@ -64,7 +64,7 @@ Decisions (1 of 1):
 - 4. dem Ansässigkeitsstaat der vertretenden Muttergesellschaft wurde von dieser spätestens am letzten Tag des Wirtschaftsjahres, für das berichtet werden soll, mitgeteilt, dass sie die vertretende Muttergesellschaft ist, und
 - 5. das zuständige Finanzamt hat spätestens am letzten Tag des Wirtschaftsjahres, für das berichtet werden soll, eine Mitteilung über die Identität und Ansässigkeit der Geschäftseinheit, die in die Pflicht zur Übermittlung der länderbezogenen Berichte eintritt, erhalten.
 (4) Eine Geschäftseinheit hat zur Erfüllung ihrer Berichtspflicht alle erforderlichen Informationen von der obersten Muttergesellschaft einzuholen. Stellt die oberste Muttergesellschaft die Informationen nicht bereit, hat die Geschäftseinheit dies ihrem zuständigen Finanzamt zu melden und einen länderbezogenen Bericht mit allen verfügbaren Informationen vorzulegen.
-Version since 2016-12-31 (BGBl. I Nr. 117/2016)
+Version since 2016-12-31 (BGBl. I Nr. 117/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40189606)
 
 ## § 6 VPDG
 **Master File**
@@ -75,7 +75,7 @@ Version since 2016-12-31 (BGBl. I Nr. 117/2016)
 - – Dokumentation der unternehmensgruppeninternen Finanztätigkeiten,
 - – Dokumentation der Finanzanlage- und Steuerpositionen.
 (2) Der Bundesminister für Finanzen wird ermächtigt, den Inhalt des Master File mit Verordnung näher festzulegen.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186007)
 
 ## § 7 VPDG
 **Local File**
@@ -84,13 +84,13 @@ Version since 2016-08-02
 - – Dokumentation der wesentlichen unternehmensgruppeninternen Geschäftsvorfälle,
 - – Finanzinformationen.
 (2) Der Bundesminister für Finanzen wird ermächtigt, den Inhalt des Local File mit Verordnung näher festzulegen.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186008)
 
 ## § 8 VPDG
 **Übermittlung der Dokumentation**
 § 8. (1) Der länderbezogene Bericht ist spätestens zwölf Monate nach dem letzten Tag des betreffenden Wirtschaftsjahres an das zuständige Finanzamt der obersten Muttergesellschaft oder der eingetretenen Geschäftseinheit zu übermitteln. Die Übermittlung hat elektronisch im Wege von FinanzOnline zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, das Verfahren der elektronischen Übermittlung mit Verordnung festzulegen.
 (2) Das Master- und das Local File sind ab dem Zeitpunkt der Abgabe der Erklärung zur Körperschaftsteuer bzw. der Steuererklärung bei Feststellung von Einkünften dem zuständigen Finanzamt auf dessen Ersuchen innerhalb von 30 Tagen zu übermitteln.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186009)
 Decisions (1 of 1):
 - [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … ültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG)“ zuständig gewesen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A78)
@@ -98,24 +98,24 @@ Decisions (1 of 1):
 ## § 9 VPDG
 **Kontrolle der Einhaltung der Übermittlungspflichten**
 § 9. Die Kontrolle der Einhaltung des § 8 obliegt dem zuständigen Finanzamt. Hierbei sind die für die Erhebung der Abgaben geltenden Bestimmungen, wie insbesondere die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, sinngemäß anzuwenden.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186010)
 
 ## § 10 VPDG
 **Dokumentationssprache**
 § 10. (1) Die gesamte Dokumentation ist in einer im Abgabenverfahren zugelassenen Amtssprache oder in englischer Sprache zu führen.
 (2) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung das Führen von Teilen des länderbezogenen Berichts in englischer Sprache vorzusehen.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186011)
 
 ## § 11 VPDG
 **Übermittlung länderbezogener Berichte an ausländische Behörden**
 § 11. (1) Die Übermittlung der länderbezogenen Berichte erfolgt grundsätzlich jährlich spätestens 15 Monate nach dem letzten Tag des betreffenden Wirtschaftsjahres durch den Bundesminister für Finanzen. Die erste Übermittlung der länderbezogenen Berichte erfolgt jedoch spätestens 18 Monate nach dem letzten Tag des Wirtschaftsjahres, das am oder nach dem 1. Jänner 2016 beginnt.
 (2) Die Übermittlung im Sinne des Abs. 1 erfolgt an die Staaten oder Gebiete sämtlicher Geschäftseinheiten, die in den länderbezogenen Berichten aufscheinen.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186012)
 
 ## § 12 VPDG
 **Weiterleitung ausländischer länderbezogener Berichte an die zuständigen Abgabenbehörden**
 § 12. Von ausländischen Behörden eingehende länderbezogene Berichte werden vom Bundesminister für Finanzen an die zuständigen Abgabenbehörden weiter geleitet.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186013)
 Decisions (1 of 1):
 - [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … m, dass die oberste Muttergesellschaft diese elektronisch bei der Finanzverwaltung ihres Ansässigkeitsstaats einreicht, die sie elektronisch an den österreichischen Bundesminister für Finanzen übermittelt, der sie gemäß § 12 VPDG seinerseits an die zuständigen Abgabenbehörden weiterleitet.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A712)
@@ -123,19 +123,19 @@ Decisions (1 of 1):
 ## § 13 VPDG
 **Verweise auf andere Bundesgesetze**
 § 13. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186014)
 
 ## § 14 VPDG
 **Vollziehung**
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186015)
 
 ## § 15 VPDG
 **Zeitlicher Anwendungsbereich**
 § 15. (1) Die zu erstellende Dokumentation bezieht sich auf Wirtschaftsjahre ab dem 1. Jänner 2016. Im Falle des Eintritts in die Pflicht zur Übermittlung des länderbezogenen Berichts im Sinne des § 5 Abs. 2 können sich die zu übermittelnden Informationen auf Wirtschaftsjahre ab dem 1. Jänner 2017 beziehen.
 (2) § 2 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (3) Die Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2025 tritt mit 1. Jänner 2026 in Kraft.
-Version since 2025-12-24 (BGBl. I Nr. 96/2025)
+Version since 2025-12-24 (BGBl. I Nr. 96/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273337)
 
 ## Anl. 1 VPDG
 **Anlage 1**
@@ -143,20 +143,20 @@ Version since 2025-12-24 (BGBl. I Nr. 96/2025)
 | Name of the MNE group / Name der multinationalen Unternehmensgruppe: Fiscal year concerned / Betrachtetes Wirtschaftsjahr: Currency used / Verwendete Währung: |
 | Tax Juris-diction / Staaten oder Gebiete | Revenues Erträge | Profit (Loss) before Income Tax / Vorsteuer-gewinn (-verlust) | Income Tax Paid (on Cash Basis) / gezahlte Ertragsteuern (auf Kassenbasis) | Income Tax Accrued – Current Year / Noch zu zahlende Ertrag-steuer (laufendes Jahr) | Stated Capital / Ausge-wiesenes Kapital | Accumulated Earnings / Einbehaltener Gewinn | Number of Employees / Beschäftigten-zahl | Tangible Assets other than Cash and Cash Equivalents / Materielle Vermögenswerte / (ohne flüssige Mittel) |
 | Unrelated party / Fremde Unter-nehmen | Related party / nahe-stehende Unter-nehmen | Total / Insgesamt |
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186018)
 
 ## Anl. 2 VPDG
 **Anlage 2**
 **List of all the Constituent Entities of the MNE group included in each aggregation per tax jurisdiction / Auflistung aller Geschäftseinheiten der multinationalen Unternehmensgruppe, die in den verschiedenen Gesamtangaben erfasst sind, nach Staaten und Gebieten**
 /Dokumente/Bundesnormen/NOR40273338/hauptdokument.img1is.png
-Version since 2026-01-01 (BGBl. I Nr. 96/2025)
+Version since 2026-01-01 (BGBl. I Nr. 96/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273338)
 
 ## Anl. 3 VPDG
 **Anlage 3**
 **Additional Information / Zusätzliche Informationen**
 | Name of the MNE group / Name der multinationalen Unternehmensgruppe: Fiscal year concerned / Betrachtetes Wirtschaftsjahr: |
 | Please include any further brief information or explanation you consider necessary or that would facilitate the understanding of the compulsory information provided in the Country-by-Country Report / Bitte geben Sie hier kurz alle weiteren Informationen oder Erläuterungen an, die Sie für notwendig erachten oder die das Verständnis der vorgeschriebenen Informationen im länderbezogenen Bericht erleichtern können. |
-Version since 2016-08-02
+Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186020)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,14 +7,14 @@ Ordinance, first published BGBl. II Nr. 43/2026. [in force today (official)](htt
 **Allgemeine Bestimmungen**
 **Gegenstand**
 § 1. Diese Verordnung regelt die nähere Vorgangsweise und Darstellung der Abschätzung der Auswirkungen auf das Klima von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013 im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276501)
 
 ## § 2 WFA-KlimaV
 **Geltungsbereich**
 § 2. Haushaltsleitende Organe, in deren Wirkungsbereich ein Entwurf für ein Regelungsvorhaben oder ein Vorhaben gemäß § 58 Abs. 2 BHG 2013 ausgearbeitet wird, haben gemäß § 5 Abs. 7 der WFA-Grundsatz-Verordnung (WFA-GV), BGBl. II Nr. 489/2012, in der Fassung der Verordnung BGBl. II Nr. 42/2026, die Auswirkungen auf das Klima abzuschätzen und zu prüfen. Davon umfasst sind Auswirkungen auf
 - 1. zukünftige Treibhausgasemissionen und gegebenenfalls Kohlenstoffspeicherung sowie
 - 2. die Anpassungsfähigkeit an die Auswirkungen des Klimawandels.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276502)
 
 ## § 3 WFA-KlimaV
 **Begriffsbestimmungen**
@@ -23,7 +23,7 @@ Version since 2026-01-01
 - 2. Tonne Kohlenstoffdioxid-Äquivalent ist eine Tonne Kohlenstoffdioxid (CO2) oder eine Menge eines anderen Treibhausgases gemäß Z 1 mit einem äquivalenten Treibhauspotenzial;
 - 3. WFA-Klimachecktool ist das von der Bundesministerin oder vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zur Verfügung gestellte Instrument zur Abschätzung der Auswirkungen eines Regelungsvorhabens oder eines sonstigen Vorhabens auf die zukünftigen Treibhausgasemissionen und die Kohlenstoffspeicherung gemäß der nationalen Treibhausgasinventur;
 - 4. Treibhausgas „Lock-in“ Effekt ist eine Situation, in der Regelungsvorhaben oder sonstige Vorhaben des Bundes dazu führen, dass Strukturen geschaffen, beibehalten oder gefördert werden, die treibhausgaswirksame negative Effekte verursachen, fördern oder festigen und einen Umstieg auf klimaneutrale Systeme erschweren.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276503)
 
 ## § 4 WFA-KlimaV
 **2. Abschnitt**
@@ -32,7 +32,7 @@ Version since 2026-01-01
 § 4. (1) Die Abschätzung der Auswirkungen auf das Klima ist im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 Abs. 2 BHG 2013 vorzunehmen.
 (2) Bei der Abschätzung und Darstellung der Auswirkungen auf das Klima ist auf die unterschiedlichen Auswirkungen auf die verschiedenen Geschlechter Rücksicht zu nehmen.
 (3) Bei der Beurteilung der Auswirkung eines Regelungsvorhabens oder eines sonstigen Vorhabens sind neben den Auswirkungen auf den derzeitigen Zustand des Klimasystems auch die durch das weitere Voranschreiten des Klimawandels (dynamischer Verlauf) zu erwartenden Gegebenheiten zu beachten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276504)
 
 ## § 5 WFA-KlimaV
 **Prüfung der Betroffenheit**
@@ -41,47 +41,47 @@ Version since 2026-01-01
 - 2. die Anpassungsfähigkeit an die Auswirkungen des Klimawandels
 verursacht.
 (2) Die Klimacheck-Servicestelle (§ 10) hat die Angaben gemäß Abs. 1 auf ihre Richtigkeit und Plausibilität zu überprüfen. Das jeweilige haushaltsleitende Organ ist über allfällige Zweifel, die sich im Rahmen der Überprüfung der Richtigkeit und Plausibilität ergeben, in Kenntnis zu setzen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276505)
 
 ## § 6 WFA-KlimaV
 **Vereinfachte Abschätzung der Auswirkungen auf das Klima**
 § 6. Im Rahmen der vereinfachten Abschätzung der Auswirkungen auf das Klima ist nach den Vorgaben der Anlage 1 zu prüfen, ob die Wirkungsdimension Klima voraussichtlich wesentlich betroffen ist.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276506)
 
 ## § 7 WFA-KlimaV
 **Vertiefende Abschätzung der Auswirkungen auf das Klima**
 § 7. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen Auswirkungen auf das Klima nach den Vorgaben der Anlage 2 zu prüfen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276507)
 
 ## § 8 WFA-KlimaV
 **Ergebnisdarstellung**
 § 8. (1) Die Abschätzung der Auswirkungen auf das Klima ist im Rahmen der wirkungsorientierten Folgenabschätzung in einem eigenen Abschnitt „Auswirkungen auf das Klima“ darzustellen und zu erläutern.
 (2) Bei der Darstellung der Auswirkungen auf zukünftige Treibhausgasemissionen und Kohlenstoffspeicherungen ist gesondert aufzugliedern und zu erläutern, ob diese aus Tätigkeiten gemäß Anhang I der Richtlinie 2003/87/EG über ein System für den Handel mit Treibhausgasemissionszertifikaten in der Union und zur Änderung der Richtlinie 96/61/EG, ABl. Nr. L 275 vom 25.10.2003 S. 32 resultieren oder der Verordnung (EU) 2018/841 über die Einbeziehung der Emissionen und des Abbaus von Treibhausgasen aus Landnutzung, Landnutzungsänderungen und Forstwirtschaft in den Rahmen für die Klima- und Energiepolitik bis 2030, ABl. Nr. L 156 vom 19.06.2018 S. 1 oder der Verordnung (EU) 2018/842 zur Festlegung verbindlicher nationaler Jahresziele für die Reduzierung der Treibhausgasemissionen im Zeitraum 2021 bis 2030 als Beitrag zu Klimaschutzmaßnahmen zwecks Erfüllung der Verpflichtungen aus dem Übereinkommen von Paris, ABl. Nr. L 156 vom 19.06.2018 S. 26 unterliegen.
 (3) Die Klimacheck-Servicestelle, unterstützt durch das Umweltbundesamt, hat fachliche Unterstützung zur Abschätzung und Darstellung sowie zur Anwendung des WFA-Klimachecktools anzubieten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276508)
 
 ## § 9 WFA-KlimaV
 **Zeitpunkt der Durchführung**
 § 9. Für den Zeitpunkt und den Ablauf der Abschätzung der Auswirkungen auf das Klima ist bei Entwürfen für Rechtsvorschriften des Bundes die Bestimmung des § 9 WFA-GV und bei Vorhaben gemäß § 58 Abs. 2 BHG 2013 und bei sonstigen rechtssetzenden Maßnahmen grundsätzlicher Art von erheblicher finanzieller Bedeutung gemäß § 16 Abs. 2 BHG 2013 die Bestimmung des § 10 WFA-GV anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276509)
 
 ## § 10 WFA-KlimaV
 **Klimacheck-Servicestelle und Anwendung methodischer Instrumente**
 § 10. (1) Die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft hat mit Beteiligung des Umweltbundesamts eine Klimacheck-Servicestelle einzurichten, deren fachliche Expertise bei der Abschätzung und Darstellung der Auswirkungen auf das Klima herangezogen werden kann. Die Klimacheck-Servicestelle stellt, auf Basis der besten aktuell verfügbaren wissenschaftlichen Erkenntnisse und unter Einbeziehung des Bundesministers oder der Bundesministerin für Finanzen, ein WFA-Klimachecktool samt Leitfaden für die Abschätzung und Darstellung der Auswirkungen auf das Klima bereit, aktualisiert regelmäßig die verwendeten Datengrundlagen und sichert die Qualität des Instruments samt Leitfaden.
 (2) Die Klimacheck-Servicestelle hat laufend die Anwendung des Instruments und des Leitfadens sowie die Qualität, Plausibilität und Vollständigkeit der Abschätzungen zu prüfen, nimmt dazu Stellung und hat den Anwenderinnen und Anwendern der WFA Unterstützung anzubieten.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276510)
 
 ## § 11 WFA-KlimaV
 **3. Abschnitt**
 **Schlussbestimmungen**
 **Interne Evaluierung**
 § 11. Bei einer internen Evaluierung gemäß § 11 WFA-GV sind die tatsächlichen Auswirkungen von Regelungsvorhaben und Vorhaben gemäß § 58 Abs. 2 BHG 2013 auf das Klima zu ermitteln und mit den Annahmen der Abschätzung der Auswirkungen auf das Klima in der wirkungsorientierten Folgenabschätzung zu vergleichen. Eine interne Evaluierung ist jedenfalls durchzuführen, wenn wesentliche Auswirkungen auf das Klima gemäß § 7 Z 3WFA-GV vorliegen. Für den Zeitpunkt und die Durchführung der internen Evaluierung der Auswirkungen auf das Klima ist § 11 WFA-GV anzuwenden. Wesentliche Abweichungen gegenüber den in der wirkungsorientierten Folgenabschätzung dargestellten Auswirkungen sind darzustellen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276511)
 
 ## § 12 WFA-KlimaV
 **Inkrafttreten**
 § 12. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276512)
 
 ## Anl. 1 WFA-KlimaV
 **Anlage 1 zu § 6**
@@ -90,7 +90,7 @@ Version since 2026-01-01
 | Wirkungsdimension Klima | Fragen |
 | Treibhausgase | Hat das Vorhaben Auswirkungen auf die zukünftigen Treibhausgasemissionen oder die Kohlenstoffspeicherung in Österreich? |
 | Anpassungsfähigkeit | Hat das Vorhaben Auswirkungen auf die Fähigkeit von Umwelt, Gesellschaft, Arbeitswelt und Wirtschaft sich gegenüber den Folgen des Klimawandels anzupassen? (zB: Hitze, Trockenheit, Überschwemmungen, Extremwetterereignisse) |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276513)
 
 ## Anl. 2 WFA-KlimaV
 **Anlage 2 zu § 7**
@@ -113,7 +113,7 @@ Version since 2026-01-01
 | Raumordnung | Welche Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben auf die Anpassungsfähigkeit oder die Anfälligkeit von Bereichen der Raumordnung bezüglich den Folgen des Klimawandels? | Welche spezifischen Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben beispielsweise auf: a) Nutzungskonflikte von Fläche (zum Beispiel Raumnutzungsansprüche zwischen Energieinfrastruktur, Biodiversität, Retentionsflächen etc.)? b) natürliche Bodenfunktionen und damit auf die Stärkung bzw. Schwächung der Widerstandsfähigkeit gegenüber den Folgen des Klimawandels? c) den Schutz von Siedlungsraum vor Naturgefahren? |
 | Arbeit und Wirtschaft | Welche Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben auf die Anpassungsfähigkeit oder die Anfälligkeit der Wirtschaft sowie der Arbeitswelt gegenüber den Folgen des Klimawandels? | Welche spezifischen Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben auf die Anfälligkeit oder Anpassungsfähigkeit der Wirtschaft beispielsweise im Zusammenhang mit: a) Arbeitsbedingungen und -sicherheit bei Hitze? b) der Sicherheit von Wertschöpfungsketten gegenüber den Folgen des Klimawandels? c) der Sicherheit von betrieblicher Infrastruktur gegenüber Extremwetterereignissen und Naturgefahren? |
 | Städte | Welche Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben auf die Anpassungsfähigkeit oder die Anfälligkeit von Städten und urbanen Gebieten bezüglich der Folgen des Klimawandels? | Welche spezifischen Auswirkungen hat das Regelungsvorhaben oder das sonstige Vorhaben auf die Anfälligkeit oder Anpassungsfähigkeit von Städten beispielsweise im Zusammenhang mit: a) der Hitzeanfälligkeit, insbesondere durch Zunahme der Hitzetage und Tropennächte? b) Veränderungen der urbanen Pflanzen- und Tierwelt und Ausbreitung von invasiven Arten? c) dem Risiko von Naturgefahren und Extremwetterereignissen in urbanen Gebieten, insbesondere Starkregenereignissen? |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276514)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

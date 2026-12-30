@@ -4,6 +4,8 @@ short: "Tragen der Dienstbekleidung und Verwenden der dienstlichen Ausrüstungss
 type: "verordnungen"
 first_published: "BGBl. II Nr. 276/2008"
 source_id: "20005919"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005919"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

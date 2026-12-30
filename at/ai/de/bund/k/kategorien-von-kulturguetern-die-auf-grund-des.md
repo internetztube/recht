@@ -50,33 +50,33 @@ unter 50 000 Euro.
 Spielzeug und Spiele (Kapitel 95), Gegenstände aus Glas (7013), Goldschmiedearbeiten (7114), Möbel und Einrichtungsgegenstände (Kapitel 94), optische, fotografische und kinematografische Instrumente (Kapitel 90), Musikinstrumente (Kapitel 92), Uhrmacherwaren (Kapitel 91), Holzwaren (Kapitel 44), keramische Waren (Kapitel 69), Tapisserien (5805 00 00), Teppiche (Kapitel 57), Tapeten (4814), Waffen (Kapitel 93).
   - b) Alle sonstigen Antiquitäten, soweit diese höchstens 100 Jahre alt sind.
 Wenn Kulturgut der Warengruppen gemäß a) wenigstens 50 Jahre und alle sonstigen Antiquitäten gemäß b) mehr als 100 Jahre alt sind, Wertgrenze für Bewilligungsfreiheit: unter 50 000 Euro.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002314)
 
 ## Art. 2 Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes für die Ausfuhr keiner Bewilligung bedürfen
 **Artikel II**
 Die Werke lebender Künstler und solcher Künstler, seit deren Tod noch nicht 20 Jahre vergangen sind, benötigen für die Ausfuhr auch in jenen Fällen, in denen sie auf Grund der Bestimmungen des Artikels I einer Bewilligung bedürfen würden, keiner Bewilligung, außer es handelt sich um Kulturgut im Sinne des Artikels III oder um Archivalien gemäß § 25 DMSG (§ 16 Abs. 1 Z 3 DMSG) (§ 16 Abs. 4 DMSG).
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002315)
 
 ## Art. 3 Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes für die Ausfuhr keiner Bewilligung bedürfen
 **Artikel III**
 Die Bewilligungsfreiheit gemäß Artikel I und II gilt nicht für Kulturgut, das unter Denkmalschutz steht oder hinsichtlich dessen zumindest ein Unterschutzstellungsverfahren bereits eingeleitet wurde (§ 16 Abs. 1 Z 1 DMSG).
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002316)
 
 ## Art. 4 Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes für die Ausfuhr keiner Bewilligung bedürfen
 **Artikel IV**
 Die Erfüllung der Voraussetzungen im Hinblick auf den finanziellen Wert (im Inland) und die Bestimmung des Alters richten sich nach dem Tag des Antrages auf Erteilung einer Bewilligung (§ 17 DMSG) oder der Ausstellung einer Bestätigung (§ 18 DMSG) oder – wenn solche Anträge nicht gestellt werden – nach dem Tag der tatsächlichen Ausfuhr. Sollte die Entscheidung über die Anträge zu einem Zeitpunkt erfolgen, an dem der Wert des Kulturgutes niedriger ist als am Tag des Antrages oder das Alter in relevanter Weise höher, dann sind die Werte bzw. das Alter zum Zeitpunkt der Entscheidung maßgebend.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002317)
 
 ## Art. 5 Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes für die Ausfuhr keiner Bewilligung bedürfen
 **Artikel V**
 Der Umrechnungsfaktor zu den im Artikel I genannten Werten beträgt:
 1 Euro = 13,7603 S, wobei Schillingbeträge auf das nächste volle 10 000 aufzurunden sind.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002318)
 
 ## Art. 6 Kategorien von Kulturgütern die auf Grund des Denkmalschutzgesetzes für die Ausfuhr keiner Bewilligung bedürfen
 **Artikel VI**
 Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002319)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

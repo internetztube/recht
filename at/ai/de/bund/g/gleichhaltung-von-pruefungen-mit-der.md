@@ -25,7 +25,7 @@ Ordinance, first published BGBl. II Nr. 262/1998. [in force today (official)](ht
 - 19. die Befähigungsprüfung für das Gewerbe der Technischen Büros,
 - 20. die Befähigungsprüfung für das Gewerbe der Unternehmensberater einschließlich der Unternehmensorganisatoren,
 - 21. die Befähigungsprüfung für das Gastgewerbe.
-Version since 2005-12-31 (BGBl. II Nr. 478/2005)
+Version since 2005-12-31 (BGBl. II Nr. 478/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073272)
 
 ## § 2 Gleichhaltung von Prüfungen mit der Ausbilderprüfung
 § 2. Die nachstehend angeführten erfolgreich abgeschlossenen Ausbildungen sind dem Ausbilderkurs gemäß § 29g des Berufsausbildungsgesetzes gleichgehalten:
@@ -33,11 +33,11 @@ Version since 2005-12-31 (BGBl. II Nr. 478/2005)
 - 2. Die Ausbildung an den Werkmeisterschulen oder an den Bauhandwerkerschulen, sofern nachgewiesen wird, dass ein Unterricht im Ausmaß von mindestens 40 Unterrichtseinheiten in den Bereichen Berufspädagogik, Mitarbeiterführung und Kommunikation erteilt wurde,
 - 3. die Ausbildung an den Meisterschulen für deren erfolgreichen Abschluß gemäß den Bestimmungen vor Inkrafttreten der Schulorganisationsgesetz-Novelle BGBl. I Nr. 20/1998 keine Abschlußprüfung abzulegen war,
 - 4. die Ausbildung an den Meisterklassen.
-Version since 2005-12-31 (BGBl. II Nr. 478/2005)
+Version since 2005-12-31 (BGBl. II Nr. 478/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40073273)
 
 ## § 3 Gleichhaltung von Prüfungen mit der Ausbilderprüfung
 § 3. Die Verordnung über die Gleichhaltung von Prüfungen mit der Ausbilderprüfung und über die Gleichhaltung von Ausbildungen mit dem Ausbilderkurs, BGBl. II Nr. 354/1997, tritt mit Ablauf des Tages der Kundmachung dieser Verordnung außer Kraft.
-Version since 1998-08-12
+Version since 1998-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090739)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -9,7 +9,7 @@ G 186/88-7, dem Bundeskanzler zugestellt am 2. Mai 1989,
 - 2. ausgesprochen, daß § 5 Abs. 4 des Kleingartengesetzes, BGBl. Nr. 6/1959, in der Fassung vor Inkrafttreten des Bundesgesetzes BGBl. Nr. 78/1987 verfassungswidrig war.
 (2) Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.
 (3) Die Aufhebung des § 5 Abs. 3 zweiter Satz des Kleingartengesetzes tritt mit Ablauf des 7. März 1990 in Kraft.
-Version since 1989-06-01
+Version since 1989-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012939)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

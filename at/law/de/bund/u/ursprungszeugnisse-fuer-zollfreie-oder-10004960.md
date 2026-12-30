@@ -4,6 +4,8 @@ short: "Ursprungszeugnisse für zollfreie oder zollermäßigte Einfuhr - Kündig
 type: "kundmachungen"
 first_published: "BGBl. Nr. 219/1995"
 source_id: "10004960"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004960"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

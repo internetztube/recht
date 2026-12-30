@@ -5,7 +5,7 @@ Federal act, first published BGBl. I Nr. 9/2021. [in force today (official)](htt
 ## § 1 SchulDigiG
 **Zweck**
 § 1. Zweck dieses Bundesgesetzes ist es, den Unterricht aller Schülerinnen und Schüler ab der 5. Schulstufe in allen Schularten (Schulformen und Fachrichtungen) mit gesetzlich geregelter Schulartbezeichnung Informations- und Kommunikationstechnologie-gestützt durchführen zu können (IKT-gestützter Unterricht). Ziel ist die Schaffung der pädagogischen didaktischen und technischen Voraussetzungen.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229755)
 
 ## § 2 SchulDigiG
 **Maßnahmen**
@@ -18,7 +18,7 @@ Version since 2021-01-08
   - b) der Betreuung und Wartung der digitalen Endgeräte gemäß Z 1.
 (2) Ein Digitalisierungskonzept ist ein Entwicklungs- und Umsetzungsplan zur Nutzung digitaler Technologien und Medien im Rahmen des IKT-gestützten Unterrichts sowie der Schul-, Personal- und Unterrichtsentwicklung. Er umfasst kurz-, mittel- und langfristige Entwicklungsziele und Maßnahmen.
 (3) Den Ländern als Dienstgeber der Landeslehrpersonen werden in den Schuljahren 2021/22 und 2022/23 drei Endgeräte je erstmals teilnehmender Klasse an Schulen gemäß Abs. 1 für Landeslehrpersonen zur Verfügung gestellt. Die zur Verfügung gestellten Endgeräte gehen in das Eigentum des Landes über. Die Anzahl der Schulen, die über ein Digitalisierungskonzept verfügen, der Schülerinnen und Schüler sowie der Lehrpersonen je Schule ist durch die Schulbehörde bis zum 15. April eines Jahres für das nächstfolgende Schuljahr bekannt zu geben. Die Aufgaben der Schulerhalter bleiben davon unberührt.
-Version since 2021-09-01 (BGBl. I Nr. 52/2022)
+Version since 2021-09-01 (BGBl. I Nr. 52/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40243211)
 
 ## § 3 SchulDigiG
 **Verfügungsermächtigung**
@@ -26,7 +26,7 @@ Version since 2021-09-01 (BGBl. I Nr. 52/2022)
 - 1. durch Übertragung des Eigentums an digitalen Endgeräten und
 - 2. durch Einräumung der Nutzungsrechte der vorinstallierten Betriebssysteme und Anwendungen
 an Begünstigte gemäß § 4 oder Länder zu verfügen. Die Verfügung hat gegenüber den Begünstigten gemäß § 4 nach den Bestimmungen des § 5 und § 6 sowie gegenüber einem Land unentgeltlich zu erfolgen und kann von Bedingungen und Zusagen abhängig gemacht werden.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229757)
 
 ## § 4 SchulDigiG
 **Begünstigte**
@@ -40,7 +40,7 @@ Im Schuljahr 2021/22 können auch Schülerinnen und Schüler der 6. Schulstufe v
 - 3. wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (gemäß § 29 Abs. 5 SchUG)
 als außerordentliche Schüler geführt werden.
 (3) Begünstigte können im Schuljahr 2022/23 auch Schülerinnen und Schüler der 6. bis 8. Schulstufe sein, die eine schulstufenübergreifende Klasse besuchen, für welche ein digitales Endgerät für die Teilnahme am Unterricht dieser Klasse notwendig ist, wenn bisher kein Eigentumsübergang gemäß § 5 erfolgt ist.
-Version since 2022-09-01 (BGBl. I Nr. 185/2022)
+Version since 2022-09-01 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248424)
 
 ## § 5 SchulDigiG
 **Eigentumsübergang und Eigenanteil**
@@ -59,7 +59,7 @@ lebt oder
 vorliegt oder
 - 4. wenn eine volle Erziehung im Sinne der Kinder- und Jugendhilfegesetze der Bundesländer gewährt worden ist.
 Die Erziehungsberechtigen haben ab dem Schuljahr 2022/23 den Antrag auf Befreiung vom Eigenanteil bis zum Ende des jeweiligen Unterrichtsjahres zu stellen und das Vorliegen von Tatsachen gemäß Z 1 bis Z 4 durch Vorlage eines amtlichen, insbesondere auf elektronischem Wege einzubringenden, Dokumentes, insbesondere eines Bescheides, den Bezug der Beihilfe, Mindestsicherung oder Sozialhilfe, Ausgleichszulage oder Notstandshilfe der mit der Abwicklung betrauten Stelle nachzuweisen.
-Version since 2026-01-01 (BGBl. I Nr. 152/2023)
+Version since 2026-01-01 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257292)
 
 ## § 6 SchulDigiG
 **Fernverwaltung**
@@ -68,22 +68,22 @@ Version since 2026-01-01 (BGBl. I Nr. 152/2023)
 - 2. Zur Gewährleistung der Unterrichtsziele können Lehrpersonen während des IKT-gestützten Unterrichts mittels Fernverwaltung auf die Geräte der jeweiligen Schülerinnen und Schüler zugreifen. Diese Fernverwaltung ist so auszugestalten, dass sie nicht unbemerkt durch die Schülerin oder den Schüler stattfinden kann.
 - 3. Bei Maßnahmen gemäß Z 1 und 2 sind die die Bestimmungen der §§ 79e bis 79h BDG sinngemäß auch für Schülerinnen und Schüler anzuwenden.
 Die Festlegung der Erfordernisse für die technisch organisatorischen Maßnahmen gemäß Z 1 bis Z 3 kann durch eine Verordnung des Bundesministers für Bildung, Wissenschaft und Forschung, insbesondere von Maßnahmen zur sicheren Authentifizierung und sicheren Datenübertragung auf Endgeräten, Mindestanforderungen an die eingesetzte Hostingumgebung sowie Leitlinien für von den Bildungseinrichtungen festzulegenden IKT-Nutzungsbedingungen erfolgen.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229760)
 
 ## § 7 SchulDigiG
 **Beauftragung**
 § 7. Der Bundesminister für Bildung, Wissenschaft und Forschung kann die „OeAD (Österreichischer Austauschdienst-Gesellschaft mit beschränkter Haftung – Austrian Agency for International Cooperation in Education and Research (OeAD-GmbH))“ insbesondere für Koordinierungs-, Monitoring- und Informationsaufgaben beauftragen. Die OeAD-GmbH ist diesbezüglich Auftragsverarbeiterin gemäß Art. 4 Z 8 DSGVO für den Bundesminister.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229761)
 
 ## § 8 SchulDigiG
 **Evaluierung**
 § 8. Der Bundesminister für Bildung, Wissenschaft und Forschung hat gemeinsam mit dem Bundesminister für Finanzen den Einsatz digitaler Endgeräte und des IT-gestützten Unterrichts aufgrund dieses Bundesgesetzes bis spätestens Ende 2024 zu evaluieren.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229762)
 
 ## § 9 SchulDigiG
 **Verweis auf andere Bundesgesetze**
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229763)
 
 ## § 10 SchulDigiG
 **Inkrafttreten und Außerkrafttreten**
@@ -95,12 +95,12 @@ Version since 2021-01-08
 (4) In der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten in Kraft:
 - 1. § 5 Abs. 3 Z 3 und 4 in der Fassung des Art. 1 Z 1 des genannten Bundesgesetzes mit 1. Jänner 2024;
 - 2. § 5 Abs. 3 Z 3 lit. a in der Fassung des Art. 1 Z 2 des genannten Bundesgesetzes mit 1. Jänner 2026.
-Version since 2023-12-23 (BGBl. I Nr. 152/2023)
+Version since 2023-12-23 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257252)
 
 ## § 11 SchulDigiG
 **Vollziehung**
 § 11. Mit der Vollziehung wird der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich § 8 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
-Version since 2021-01-08
+Version since 2021-01-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229765)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

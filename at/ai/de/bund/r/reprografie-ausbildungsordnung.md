@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 341/1999. [in force today (official)](ht
 **Lehrberuf in der Medienwirtschaft**
 § 1. (1) In der Medienwirtschaft ist der Lehrberuf Reprografie mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlußprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Reprograf oder Reprografin) zu bezeichnen.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000289)
 
 ## § 2 Reprografie-Ausbildungsordnung
 **Berufsprofil**
@@ -22,7 +22,7 @@ Version since 1999-09-18
 - 9. Druck- und Vervielfältigungserzeugnisse nachbearbeiten und als Endprodukt herstellen,
 - 10. technische Daten über den Arbeitsablauf und die Arbeitsergebnisse erfassen und dokumentieren,
 - 11. Kunden betreuen und beraten.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000290)
 
 ## § 3 Reprografie-Ausbildungsordnung
 **Berufsbild**
@@ -61,7 +61,7 @@ Version since 1999-09-18
 | 31. | Kenntnis der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 des Berufsausbildungsgesetzes) |
 | 32. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist – unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben – auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000291)
 
 ## § 4 Reprografie-Ausbildungsordnung
 **Lehrabschlußprüfung**
@@ -70,7 +70,7 @@ Version since 1999-09-18
 (2) Die praktische Prüfung umfaßt die Gegenstände Prüfarbeit und Fachgespräch.
 (3) Die theoretische Prüfung umfaßt die Gegenstände Fachkunde und Fachrechnen.
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000292)
 
 ## § 5 Reprografie-Ausbildungsordnung
 **Praktische Prüfung**
@@ -89,7 +89,7 @@ Version since 1999-09-18
 - 2. fachgerechte Ausführung,
 - 3. zweckentsprechender optischer Eindruck,
 - 4. fachgerechtes Verwenden der richtigen Maschinen, Geräte und Materialien.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000293)
 
 ## § 6 Reprografie-Ausbildungsordnung
 **Fachgespräch**
@@ -97,7 +97,7 @@ Version since 1999-09-18
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüflings festzustellen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Hiebei sind Materialproben, Werkzeuge, Demonstrationsobjekte oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen zu führen.
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 30 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000294)
 
 ## § 7 Reprografie-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -106,7 +106,7 @@ Version since 1999-09-18
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlußprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüflingen anläßlich der Aufgabenstellung getrennt zu erläutern.
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000295)
 
 ## § 8 Reprografie-Ausbildungsordnung
 **Fachkunde**
@@ -119,7 +119,7 @@ Version since 1999-09-18
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000296)
 
 ## § 9 Reprografie-Ausbildungsordnung
 **Fachrechnen**
@@ -131,19 +131,19 @@ Version since 1999-09-18
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Richtlinien ist zulässig.
 (3) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000297)
 
 ## § 10 Reprografie-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlußprüfung kann wiederholt werden.
 (2) Wenn bis zu zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die Wiederholungsprüfung auf die mit „Nicht genügend“ bewerteten Gegenstände zu beschränken. Die Prüfungskommission hat in diesem Fall unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen festzusetzen, wann innerhalb des Zeitraumes von drei bis sechs Monaten nach der nichtbestandenen Lehrabschlußprüfung frühestens die Wiederholungsprüfung abgelegt werden kann.
 (3) Wenn mehr als zwei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen. In diesem Fall kann die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung abgelegt werden.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000298)
 
 ## § 11 Reprografie-Ausbildungsordnung
 **Eingeschränkte Zusatzprüfung**
 § 11. Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Medienfachmann – Mediendesign oder im Lehrberuf Medienfachmann – Medientechnik oder im Lehrberuf Druckvorstufentechniker kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Reprografie abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gilt § 6 sinngemäß.
-Version since 1999-09-18
+Version since 1999-09-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40000299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

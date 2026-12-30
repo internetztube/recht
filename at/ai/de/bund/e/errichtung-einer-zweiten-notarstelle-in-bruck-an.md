@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 267/1999. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Bruck an der Leitha
 Im Sprengel des Landesgerichtes Korneuburg wird mit Wirksamkeit vom 1. Jänner 2000 eine weitere Notarstelle mit dem Amtssitz in Bruck an der Leitha errichtet.
-Version since 1999-08-11
+Version since 1999-08-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040692)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

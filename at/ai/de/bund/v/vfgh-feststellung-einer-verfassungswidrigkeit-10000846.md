@@ -9,7 +9,7 @@ G 12/86-11, V 1, 2/86-11, dem Bundesminister für Handel, Gewerbe und Industrie 
 S 77), vom 16. Dezember 1972 (kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 2/1973, S 28 ff.), vom 11. Dezember 1976 (kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 2/1977, S 50) und vom 27. März 1982 (kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 6/1982, S 155) sowie
 - 2. der Beschluß des Kammertages der Kammer der Wirtschaftstreuhänder vom 12. Dezember 1981, betreffend die Festsetzung der Grundgebühr und der Umsatzgebühr für das Jahr 1982 (kundgemacht im Amtsblatt der Kammer der Wirtschaftstreuhänder Nr. 1/1982, S 16)
 gesetzwidrig waren.
-Version since 1986-09-10
+Version since 1986-09-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12011505)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

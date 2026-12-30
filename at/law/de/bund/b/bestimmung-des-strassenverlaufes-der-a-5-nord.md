@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 5 Nord Autobahn, Abschnitt Eibesb
 type: "verordnungen"
 first_published: "BGBl. II Nr. 131/2005"
 source_id: "20004082"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004082"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

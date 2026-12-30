@@ -4,6 +4,8 @@ short: "Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Ve
 type: "verordnungen"
 first_published: "BGBl. Nr. 1027/1994"
 source_id: "10012455"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012455"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

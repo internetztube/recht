@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 12/2017. [in force today (official)](https:
 **§ 1**
 **Anwendungsbereich**
 Diese Verordnung gilt für den Anwendungsbereich des Burgenländischen Bedienstetenschutzgesetzes 2001 - Bgld. BSchG 2001, LGBl. Nr. 37/2001, für Tätigkeiten, bei denen die Bediensteten während ihrer Arbeit einer Einwirkung durch elektromagnetische Felder ausgesetzt sind oder ausgesetzt sein können.
-Version since 2017-03-24
+Version since 2017-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018791)
 
 ## § 2 Bgld. VEMF
 **§ 2**
@@ -25,25 +25,25 @@ Version since 2017-03-24
 | des ArbeitnehmerInnenschutz-gesetzes (ASchG) verwiesen wird, | Bgld. BSchG 2001 zu verstehen sind, |
 - 3. an die Stelle der Worte „Arbeitnehmer/in“ und „Arbeitnehmer/innen“ das Wort „Bedienstete“ und an die Stelle der Worte „Arbeitgeber/in“ und „Arbeitgeber/innen“ das Wort „Dienstgeber“ in der jeweils richtigen grammatikalischen Form tritt.
 (2) Verweise auf die VEMF beziehen sich auf die im Abs. 1 angeführte Fassung.
-Version since 2017-03-24
+Version since 2017-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018792)
 
 ## § 3 Bgld. VEMF
 **§ 3**
 **Abweichungen von Bestimmungen der Verordnung**
 Es wird festgestellt, dass Abweichungen gemäß § 95 Abs. 2 Bgld. BSchG 2001 von den Bestimmungen der gegenständlichen Verordnung nicht zulässig sind.
-Version since 2017-03-24
+Version since 2017-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018793)
 
 ## § 4 Bgld. VEMF
 **§ 4**
 **Umsetzungshinweise**
 Durch diese Verordnung wird die Richtlinie 2013/35/EU über Mindestvorschriften zum Schutz von Sicherheit und Gesundheit der Arbeitnehmer vor der Gefährdung durch physikalische Einwirkungen (elektromagnetische Felder) (20. Einzelrichtlinie im Sinne des Artikels 16 Absatz 1 der Richtlinie 89/391/EWG) und zur Aufhebung der Richtlinie 2004/40/EG, ABl. Nr. L 179 vom 29.06.2013 S. 1, in der Fassung der Berichtigung ABl. Nr. L 120 vom 13.05.2015 S. 62, umgesetzt.
-Version since 2017-03-24
+Version since 2017-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018794)
 
 ## § 5 Bgld. VEMF
 **§ 5**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2017-03-24
+Version since 2017-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018795)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

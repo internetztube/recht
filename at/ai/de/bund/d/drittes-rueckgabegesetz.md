@@ -10,7 +10,7 @@ Federal act, first published BGBl. Nr. 208/1949. [in force today (official)](htt
 - b) Ansprüche aus dem Dienstverhältnis im Zusammenhang mit dessen Auflösung
 - c) auf Grund eines Dienstvertrages, einer Dienst- oder Pensionsordnung zustehende Ruhe- oder Versorgungsgenußansprüche
 ganz oder teilweise verloren haben.
-Version since 1949-09-14
+Version since 1949-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003769)
 
 ## § 2 Drittes Rückgabegesetz
 § 2. (1) Die Bestimmungen dieses Bundesgesetzes gelten nicht für Ansprüche der im § 1 bezeichneten Art, soweit auf diese
@@ -18,7 +18,7 @@ Version since 1949-09-14
 - b) die Vorschriften der §§ 46 bis 48 des Sozialversicherungs-Überleitungsgesetzes vom 12. Juni 1947, B. G. Bl. Nr. 142, in der im Zeitpunkt des Inkrafttretens des vorliegenden Bundesgesetzes geltenden Fassung
 Anwendung finden.
 (2) Ansprüche der im § 1 bezeichneten Art von Arbeitern in der Land- und Forstwirtschaft werden durch ein besonderes Bundesgesetz geregelt.
-Version since 1949-09-14
+Version since 1949-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003770)
 
 ## § 3 Drittes Rückgabegesetz
 § 3. (1) Verlorene Ansprüche im Sinne des § 1 sind nach Maßgabe und in sinngemäßer Anwendung der Bestimmungen der §§ 4 bis 7 des Siebenten Rückstellungsgesetzes vom 14. Juli 1949, B. G. Bl. Nr. 207, zu erfüllen.
@@ -26,15 +26,15 @@ Version since 1949-09-14
 1. Die Verpflichtung der unter § 8, Abs. (1), Z. 3, genannten Personen besteht, wenn sie zur Rückgabe des Unternehmens verpflichtet worden sind, unbeschadet der in § 8 des Rückgabegesetzes vom 6. Februar 1947, B. G. Bl. Nr. 55, vorgesehenen Regelung der Ersatzansprüche.
 2. In den Fällen des § 8, Abs. (3), können die dort bezeichneten Ansprüche gegen den Bund geltend gemacht werden.
 3. Unter „gesetzlichen Kündigungsfristen“ sind Kündigungsfristen zu verstehen, die nach den am 5. März 1933 geltenden gesetzlichen Vorschriften einzuhalten waren.
-Version since 1949-09-14
+Version since 1949-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003771)
 
 ## § 4 Drittes Rückgabegesetz
 § 4. Ansprüche nach diesem Bundesgesetz können, soweit sie bei Inkrafttreten desselben fällig sind, nur innerhalb zweier Jahre ab seinem Inkrafttreten, sonst nur innerhalb zweier Jahre ab Fälligkeit gerichtlich geltend gemacht werden. Diese Frist kann durch Verordnung des Bundesministeriums für soziale Verwaltung verlängert werden.
-Version since 1949-09-14
+Version since 1949-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003772)
 
 ## § 5 Drittes Rückgabegesetz
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung betraut.
-Version since 1949-09-14
+Version since 1949-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003773)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

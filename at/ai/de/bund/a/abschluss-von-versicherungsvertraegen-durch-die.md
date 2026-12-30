@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 26/2013. [in force today (official)](htt
 **Allgemeines**
 § 1. (1) Diese Verordnung regelt den Abschluss von Versicherungsverträgen durch Organe des Bundes.
 (2) Für Bestandteile des Bundesvermögens gilt der Grundsatz der Nichtversicherung.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146544)
 
 ## § 2 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Ausnahmen vom Grundsatz der Nichtversicherung**
@@ -18,7 +18,7 @@ Version since 2013-01-01
 - 4. durch den Abschluss einer Versicherung die Ziele gemäß § 2 Abs. 1 BHG 2013 in höherem Maße als bei Nichtversicherung erfüllt werden.
 (2) Besonders wertvoll ist ein Bestandteil des Bundesvermögens, wenn dieser einen besonderen ideellen Wert darstellt, nicht wiederbeschafft werden kann oder zwar wiederbeschafft werden kann, aber sein gemeiner Wert gemäß § 10 des Bewertungsgesetzes 1955 (BewG. 1955), BGBl. I Nr. 148, eine Million Euro übersteigt.
 (3) Die Ziele gemäß § 2 Abs. 1 BHG 2013 sind insbesondere dann als in höherem Maße erfüllt anzusehen, wenn der Abschluss eines Versicherungsvertrages zum klaren, überwiegenden wirtschaftlichen Vorteil des Bundes im Einzelfall erfolgt oder besondere Umstände den Abschluss eines solchen Vertrages geboten erscheinen lassen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146545)
 
 ## § 3 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **2. Abschnitt**
@@ -28,14 +28,14 @@ Version since 2013-01-01
 (2) In jenen Fällen, in denen bei Liegenschaften, Gebäuden und Superädifikaten im Eigentum des Bundes die Hälfte oder weniger als die Hälfte der Versicherungsprämie überwälzt werden kann, entscheidet die Bundesministerin für Finanzen oder der Bundesminister für Finanzen über entsprechenden Vorschlag des zuständigen haushaltsleitenden Organs (§ 6 BHG 2013) über den Abschluss einer Versicherung.
 (3) Die Aufteilung der Tragung der Versicherungsprämie hat – sofern keine abweichenden gesetzlichen oder vertraglichen Bestimmungen bestehen – in sinngemäßer Anwendung des § 17 MRG zu erfolgen und ist nach den Nutzflächen, den Nutzwerten oder der Verursachung festzulegen.
 (4) Werden Liegenschaften, Gebäude und Superädifikate im Eigentum des Bundes von einem oder mehreren Ländern zu mehr als 50 Prozent benützt, gelten hinsichtlich der Versicherung die zwischen dem Bund und dem jeweiligen Land oder den jeweiligen Ländern getroffenen Vereinbarungen über die Erhaltung und Verwaltung.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146546)
 
 ## § 4 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Versicherung von Kraftfahrzeugen des Bundes**
 § 4. (1) Für Kraftfahrzeuge des Bundes ist gemäß § 59 des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 1967/267 idF BGBl. I Nr. 50/2012, im Sinne des § 2 Abs. 1 Z 4 eine Kraftfahrzeug-Haftpflichtversicherung abzuschließen.
 (2) Beim Abschluss von Kraftfahrzeug-Haftpflichtversicherungen können, sofern dies für den Bund voraussichtlich die wirtschaftlichere Vorgangsweise darstellt, Tarife vereinbart werden, die das Bonus-Malus-System beinhalten.
 (3) Voll- und Teilkasko- sowie Insassenunfallversicherungen für Kraftfahrzeuge des Bundes dürfen nur nach Maßgabe des § 2 Abs. 1 abgeschlossen werden.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146547)
 
 ## § 5 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **3. Abschnitt**
@@ -48,42 +48,42 @@ Version since 2013-01-01
 - 2. dies durch die Haushaltsvorschriften, insbesondere durch die Bestimmungen der aufgrund der § 16 Abs. 2, § 58 Abs. 1 und 2, § 60 Abs. 6, § 61 Abs. 2, § 69 Abs. 4 und § 71 Abs. 1 Z 3 lit. b BHG 2013 von der Bundesministerin für Finanzen oder vom Bundesminister für Finanzen zu erlassenden Verordnung (Vorhabensverordnung) in Ansehung des jährlichen Prämienaufwandes angeordnet ist oder
 - 3. Zweifel über das Vorliegen der für allfällige Ausnahmen vom Grundsatz der Nichtversicherung erforderlichen Voraussetzungen gemäß § 2 Abs. 1 bestehen.
 (4) Sofern nicht ein Vergabeverfahren gemäß dem Bundesvergabegesetz 2006 (BVergG 2006), BGBl. I Nr. 17/2006, durchzuführen ist, sind vor Abschluss eines Versicherungsvertrages Angebote oder unverbindliche Preisauskünfte von mindestens drei zum Geschäftsbetrieb in Österreich berechtigten Versicherungsunternehmen einzuholen. Die eingeholten Angebote und unverbindlichen Preisauskünfte sind aktenmäßig zu dokumentieren.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146548)
 
 ## § 6 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Überprüfung von Versicherungsverträgen**
 § 6. Abgeschlossene Versicherungsverträge sind periodisch, mindestens jährlich, jedenfalls aber vor einer allfälligen Verlängerung auf die Notwendigkeit und Zweckmäßigkeit ihrer Aufrechterhaltung zu überprüfen und das diesbezügliche Ergebnis aktenmäßig zu dokumentieren. Entbehrlich gewordene Versicherungsverträge sind zum nächstmöglichen Termin aufzukündigen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146549)
 
 ## § 7 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **4. Abschnitt**
 **Versicherung von bundesfremdem Vermögen**
 **Versicherung von nicht bundeseigenen Vermögensbestandteilen**
 § 7. Die Bestimmungen der §§ 1 bis 6 gelten sinngemäß für den Abschluss von Versicherungen für im Gewahrsam des Bundes befindliche fremde Sachen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146550)
 
 ## § 8 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Haftung für Leihgaben an den Bund**
 § 8. (1) Für im Rahmen der Bundesverwaltung gelegentlich übernommene, nicht im Eigentum des Bundes stehende unverbrauchbare Sachen zum unentgeltlichen Gebrauch auf eine bestimmte Zeit (Leihgaben) haftet der Bund gemäß §§ 978 bis 980 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811.
 (2) Für den Fall, dass der Haftungsumfang gemäß Abs. 1 im konkreten Anlassfall als nicht ausreichend erachtet wird, können auch Haftungen übernommen werden, die über den Umfang der Bestimmungen der §§ 978 bis 980 ABGB hinausgehen. Im Interesse der Rechtssicherheit und einer für den Bund wirtschaftlich vertretbaren Begrenzung des Haftungsausmaßes ist für derartige (erweiterte) Haftungen des Bundes als Entlehner eine entsprechende Haftungsklausel laut Anlage zu vereinbaren.
 (3) Vor Abgabe einer derartigen Haftungserklärung ist in jedem Fall mit der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen das Einvernehmen herzustellen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146551)
 
 ## § 9 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Versicherungsverträge zugunsten Dritter**
 § 9. Die Bestimmungen der §§ 1 bis 6 gelten sinngemäß für den Abschluss von Versicherungen zugunsten Dritter. Solche Versicherungen dürfen grundsätzlich nicht abgeschlossen werden, wenn bereits ein Versicherungsschutz oder eine sonstige gesetzliche oder vertragliche Haftung anderer Rechtspersonen für derartige Risken besteht.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146552)
 
 ## § 10 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **5. Abschnitt**
 **Schlussbestimmungen**
 § 10. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft. Die Richtlinien für den Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 58 Abs. 5 BHG, AÖF Nr. 148/1992 idF AÖF Nr. 305/1993, treten mit Ablauf des 31. Dezember 2012 außer Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146553)
 
 ## Anl. 1 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **Anlage**
 „Die Republik Österreich, vertreten durch ..., haftet gemäß §§ 978 bis 980 ABGB für die nachstehend angeführten Leihgaben ... jeweils bis zur Höhe des Verkehrswertes im Zeitpunkt der Beschädigung oder des Verlustes, maximal bis zu folgenden für die einzelnen Leihgaben angegebenen Beträgen, und zwar für die Zeit vom ... bis zum Zeitpunkt ihrer Rückgabe an die Leihgeberin oder den Leihgeber (vorgesehen ...). In diesem Umfang wird die Haftung zusätzlich auch für solche Schäden übernommen, die an diesen Leihgaben im obgenannten Zeitraum ohne Verschulden der Leihgeberin oder des Leihgebers oder der Leihnehmerin oder des Leihnehmers entstehen, sofern es sich hiebei nicht um Schäden handelt, die auch ohne Durchführung des Leihvertrages entstanden wären. In diesem Fall hat jedoch die Leihgeberin oder der Leihgeber alle gegebenenfalls gegen Dritte bestehenden Ansprüche auf Ersatz der an der Leihgabe eingetretenen Schäden bis zur Höhe der Ersatzleistung des Bundes an diesen abzutreten. Das gleiche gilt für den Fall des Verlustes der Leihgabe.“
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146554)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

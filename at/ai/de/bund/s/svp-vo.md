@@ -8,7 +8,7 @@ Ordinance, first published BGBl. Nr. 172/1996. [in force today (official)](https
 (2) Die Mindestanzahl der Sicherheitsvertrauenspersonen richtet sich nach der Arbeitnehmerzahl.
 (3) Für die Ermittlung der Arbeitnehmerzahl ist bei der Bestellung von Sicherheitsvertrauenspersonen gemäß § 10 Abs. 2 und 3 ASchG auf den Betrieb abzustellen, für den die Belegschaftsorgane gewählt wurden.
 (4) Für die Ermittlung der Arbeitnehmerzahl ist bei der Bestellung von Sicherheitsvertrauenspersonen gemäß § 10 Abs. 4 ASchG auf die Arbeitsstätte abzustellen. Mehrere auf einem Betriebsgelände gelegene oder sonst im räumlichen Zusammenhang stehende Gebäude eines Arbeitgebers/einer Arbeitgeberin zählen zusammen als eine Arbeitsstätte. Die auf Baustellen und auswärtigen Arbeitsstellen beschäftigten Arbeitnehmer/innen sind einzurechnen.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111403)
 
 ## § 2 SVP-VO
 **Betriebe mit mehreren Arbeitsstätten**
@@ -17,13 +17,13 @@ Version since 1996-07-01
 - 2. Für jede Arbeitsstätte des Betriebes, in der mehr als 50 Arbeitnehmer/innen beschäftigt werden, ist mindestens eine Sicherheitsvertrauensperson zu bestellen.
 - 3. Die gesonderte Bestellung nach Z 2 hat auch zu erfolgen, wenn sich auf Grund der Zahl der Arbeitsstätten insgesamt für den Betrieb eine höhere Anzahl an Sicherheitsvertrauenspersonen ergibt, als der Mindestanzahl nach der Anlage entspricht.
 - 4. Eine Sicherheitsvertrauensperson, die für eine Arbeitsstätte mit mehr als 50 Arbeitnehmer/innen bestellt ist, kann zusätzlich noch die Betreuung von Arbeitsstätten übernehmen, in denen bis zu 50 Arbeitnehmer/innen beschäftigt werden.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111404)
 
 ## § 3 SVP-VO
 **Saisonbetriebe**
 § 3. (1) Bei der Berechnung der Mindestanzahl der Sicherheitsvertrauenspersonen in Saisonbetrieben ist auf die durchschnittliche Arbeitnehmerzahl während jener drei Monate des der Bestellung vorangegangenen Kalenderjahres abzustellen, in denen der höchste Beschäftigtenstand bestand.
 (2) Für eine Neubestellung oder Nachbesetzung außerhalb der Saison gilt abweichend von § 6 und § 7 eine Frist von drei Monaten.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111405)
 
 ## § 4 SVP-VO
 **Auswahl und Qualifikation**
@@ -32,7 +32,7 @@ Version since 1996-07-01
 (2a) Die notwendigen fachlichen Voraussetzungen sind auch erfüllt, wenn eine Sicherheitsvertrauensperson eine Fachausbildung für Sicherheitsfachkräfte (§ 74 ASchG) oder eine arbeitsmedizinische Ausbildung (§ 79 Abs. 2 ASchG) erfolgreich absolviert hat.
 (3) Sicherheitsvertrauenspersonen, die vor ihrer Bestellung keine Ausbildung nach Abs. 2 absolviert haben, ist innerhalb des ersten Jahrs der Funktionsperiode Gelegenheit zu geben, die für ihre Tätigkeit erforderlichen Fachkenntnisse durch eine solche Ausbildung zu erwerben.
 (4) Abs. 3 gilt auch für Betriebsratsmitglieder, die gemäß § 10 Abs. 2 Z 2 ASchG die Aufgaben einer Sicherheitsvertrauensperson übernehmen.
-Version since 2015-01-01 (BGBl. II Nr. 324/2014)
+Version since 2015-01-01 (BGBl. II Nr. 324/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40166319)
 
 ## § 5 SVP-VO
 **Wirkungsbereich**
@@ -40,12 +40,12 @@ Version since 2015-01-01 (BGBl. II Nr. 324/2014)
 (2) Bei der Aufteilung des Wirkungsbereiches der Sicherheitsvertrauenspersonen ist auf die organisatorischen, regionalen und fachlichen Gegebenheiten Bedacht zu nehmen.
 (3) Die Aufteilung des Wirkungsbereiches bedarf der Zustimmung der vorgesehenen Sicherheitsvertrauenspersonen und der zuständigen Belegschaftsorgane. In Arbeitsstätten ohne Belegschaftsorgane bedarf die Aufteilung des Wirkungsbereiches der Zustimmung der vorgesehenen Sicherheitsvertrauenspersonen und der Arbeitnehmer/innen. In der schriftlichen Information der Arbeitnehmer/innen über die beabsichtigte Bestellung gemäß § 10 Abs. 4 Z 2 ASchG ist auch der vorgesehene Wirkungsbereich anzugeben.
 (4) Abs. 3 gilt sinngemäß für die Mitbetreuung weiterer Arbeitsstätten im Sinne des § 2 Z 4.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111407)
 
 ## § 6 SVP-VO
 **Frist für die Bestellung**
 § 6. Die Bestellung von Sicherheitsvertrauenspersonen hat binnen acht Wochen nach Ablauf der vorangegangenen Funktionsperiode zu erfolgen.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111408)
 
 ## § 7 SVP-VO
 **Nachbesetzung und betriebliche Änderungen**
@@ -53,13 +53,13 @@ Version since 1996-07-01
 (2) Die Nachbesetzung gemäß Abs. 1 hat für den Wirkungsbereich der ausgeschiedenen Sicherheitsvertrauensperson zu erfolgen. Die Nachbesetzung hat für den Rest der Funktionsperiode der übrigen Sicherheitsvertrauenspersonen zu erfolgen.
 (3) Wenn alle für eine Arbeitsstätte bzw. einen Betrieb bestellten Sicherheitsvertrauenspersonen während der Funktionsperiode vorzeitig abberufen werden, ihre Funktion zurücklegen oder ihr Arbeitsverhältnis beendet wird, hat eine Neubestellung gemäß § 10 ASchG zu erfolgen.
 (4) Wurden Sicherheitsvertrauenspersonen für eine Arbeitsstätte ohne Belegschaftsorgane gemäß § 10 Abs. 4 ASchG bestellt und werden während ihrer Funktionsperiode Belegschaftsorgane gewählt, so hat eine Neubestellung gemäß § 10 Abs. 2 ASchG zu erfolgen, wenn es die zuständigen Belegschaftsorgane verlangen.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111409)
 
 ## § 8 SVP-VO
 **Vorsitzende**
 § 8. (1) Wurden für eine Arbeitsstätte bzw. einen Betrieb mehrere Sicherheitsvertrauenspersonen bestellt, so können diese aus ihrem Kreis einen Vorsitzenden/eine Vorsitzende wählen.
 (2) Der/die Vorsitzende hat die Aufgabe, für die Zusammenarbeit der Sicherheitsvertrauenspersonen und für die Weitergabe von Informationen zu sorgen und vertritt die Sicherheitsvertrauenspersonen gegenüber den Arbeitgeber/innen und den Behörden.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111410)
 
 ## § 9 SVP-VO
 **Meldung und Information**
@@ -72,7 +72,7 @@ Version since 1996-07-01
 - 6. bei Bestellung gemäß § 10 Abs. 2 oder 3 ASchG auch die Unterschrift eines Vertreters/einer Vertreterin der zuständigen Belegschaftsorgane.
 (2) Außer im Fall einer Nachbesetzung (§ 7 Abs. 1) hat die Mitteilung auch Angaben über die Arbeitnehmerzahl zu enthalten.
 (3) Alle im Wirkungsbereich der Sicherheitsvertrauensperson beschäftigten Arbeitnehmer/innen sind über die Bestellung der Sicherheitsvertrauensperson zu informieren. Die Information hat die in Abs. 1 vorgesehenen Angaben zu enthalten. Diese Information kann auch durch einen Aushang der Mitteilung an das Arbeitsinspektorat an einer für alle Arbeitnehmer/innen leicht zugänglichen Stelle erfolgen.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111411)
 
 ## § 10 SVP-VO
 **Schlußbestimmungen**
@@ -85,7 +85,7 @@ Version since 1996-07-01
 (4) Soweit sich aus Abs. 1 und 2 nicht anderes ergibt, tritt diese Verordnung mit 1. Juli 1996 in Kraft.
 (5) Gemäß § 125 Abs. 8 ASchG wird festgestellt, daß der gemäß § 104 Z 3 ASchG als Bundesgesetz geltende § 3 der Verordnung über Einrichtungen in den Betrieben für die Durchführung des Arbeitnehmerschutzes, BGBl. Nr. 2/1984, in der Fassung BGBl. Nr. 450/1994, mit 30. Juni 1996 außer Kraft tritt.
 (6) § 4 Abs. 2a in der Fassung BGBl. II Nr. 324/2014 tritt mit 1. Jänner 2015 in Kraft.
-Version since 2014-12-03 (BGBl. II Nr. 324/2014)
+Version since 2014-12-03 (BGBl. II Nr. 324/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40166320)
 
 ## Anl. 1 SVP-VO
 **Anlage**
@@ -111,7 +111,7 @@ Version since 2014-12-03 (BGBl. II Nr. 324/2014)
 | 8 601 | 9 400 | 17 |
 | 9 401 | 10 200 | 18 |
 Für je weitere 800 Arbeitnehmer/innen ist jeweils eine zusätzliche Sicherheitsvertrauensperson zu bestellen. Bruchteile von 800 werden für voll gerechnet.
-Version since 1996-07-01
+Version since 1996-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12111413)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

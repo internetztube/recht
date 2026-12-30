@@ -15,18 +15,18 @@ Ordinance, first published BGBl. II Nr. 221/2026. [in force today (official)](ht
 - 7. Betrag gemäß § 31 Abs. 4………………………………………………………………1 151 Euro
 - 8. Mindestbetrag gemäß § 52b Abs. 1………………………………………………………873 Euro
 - 9. Höchstbetrag gemäß § 52b Abs. 1………………………………………………………1 496 Euro
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280201)
 NOTE: in force only until 2027-08-31
 
 ## § 3 Studienbeihilfen-Valorisierungsverordnung 2026
 § 3. Studierende, denen eine Studienbeihilfe für das Sommersemester 2026 und das Wintersemester 2026/27 bewilligt wurde, erhalten ab 1. September 2026 eine Studienbeihilfe in der auf Basis der Beträge gemäß § 1 zu berechnenden Höhe, ohne dass es eines eigenen Antrags bedarf.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280203)
 NOTE: in force only until 2027-08-31
 
 ## § 4 Studienbeihilfen-Valorisierungsverordnung 2026
 § 4. (1) Die §§ 1 und 3 treten mit 1. September 2026 in Kraft.
 (2) § 2 tritt mit 1. Jänner 2027 in Kraft.
-Version since 2026-07-24
+Version since 2026-07-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280204)
 NOTE: in force only until 2027-08-31
 
 ---

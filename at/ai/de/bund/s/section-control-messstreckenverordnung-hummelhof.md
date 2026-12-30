@@ -19,7 +19,7 @@ jeweils bis km 0,19 der Rampe 5 der Anschlussstelle Muldenstraße;
   - a) km 7 sowie von
   - b) km 0,23 der Rampe 5 der Anschlussstelle Wienerstraße
 jeweils bis km 0,50 der Rampe 7 der Anschlussstelle Linz Zentrum.
-Version since 2014-11-14
+Version since 2014-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165630)
 
 ## § 2 Section Control-Messstreckenverordnung Hummelhof 2014
 § 2. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden folgende Abschnitte der Richtungsfahrbahn Unterweitersdorf der A 7 Mühlkreis Autobahn festgelegt:
@@ -35,11 +35,11 @@ jeweils bis km 0,10 der Rampe 1 der Anschlussstelle Wienerstraße oder km 7 der 
   - c) von km 0,00 der Rampe 4 der Anschlussstelle Muldenstraße
 jeweils bis km 0,50 der Rampe 7 der Anschlussstelle Linz Zentrum;
 - 3. die Strecke von km 4,5 der Richtungsfahrbahn bis km 0,21 der Rampe 1 bzw. km 0,19 der Rampe 2 der Anschlussstelle Muldenstraße.
-Version since 2014-11-14
+Version since 2014-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165631)
 
 ## § 3 Section Control-Messstreckenverordnung Hummelhof 2014
 § 3. Der Beginn und das Ende der überwachten Messstrecken sind anzukündigen.
-Version since 2014-11-14
+Version since 2014-11-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165632)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

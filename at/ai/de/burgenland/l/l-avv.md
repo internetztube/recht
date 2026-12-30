@@ -6,7 +6,7 @@ State law, first published LGBl. Nr. 16/2006. [in force today (official)](https:
 **§ 1**
 **Werteinheiten**
 Die Auslandsverwendungszulage und die Zuschüsse, die gemäß § 34 g Abs. 4 Z 1 LBBG 2001 in Pauschalbeträgen festzusetzen sind, werden - soweit im Folgenden nichts anderes bestimmt ist - in Werteinheiten festgesetzt. Eine Werteinheit (WE) entspricht dem Betrag von 83,70 Euro.
-Version since 2025-10-07 (LGBl. Nr. 75/2025)
+Version since 2025-10-07 (LGBl. Nr. 75/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028604)
 
 ## § 2 L-AVV
 **§ 2**
@@ -22,13 +22,13 @@ den ausländischen Dienstort den Mittelpunkt seiner Lebensinteressen im Empfangs
 (6) Der Kinderzuschlag beträgt für jedes Kind
 - 1. vor der Vollendung des 10. Lebensjahres: 1,2 WE zuzüglich 15 % des Zuschlages nach Abs. 4;
 - 2. ab dem vollendeten 10. Lebensjahr: 1,6 WE zuzüglich 20 % des Zuschlages nach Abs. 4.
-Version since 2025-10-07 (LGBl. Nr. 75/2025)
+Version since 2025-10-07 (LGBl. Nr. 75/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028605)
 
 ## § 3 L-AVV
 **§ 3**
 **Kaufkraftausgleichszulage**
 Die Kaufkraftausgleichszulage ist nach dem Verhältnis der Kaufkraft des Euro im Inland zur Kaufkraft des Euro im Gebiet des ausländischen Dienstortes zu bemessen und jeweils für ein Kalenderjahr in einem Prozentsatz des Monatsbezuges, der Sonderzahlung und der Auslandsverwendungszulage festzulegen. Der für das jeweilige Kalenderjahr maßgebliche Prozentsatz der Kaufkraftausgleichszulage ergibt sich aus dem auf zwei Nachkommastellen gerundeten Durchschnitt der im Vorjahr für den jeweiligen ausländischen Dienstort geltenden Hundertsätzen für Kaufkraftausgleichszulagen für Bundesbedienstete. Dieser Durchschnitt ist jeweils zu Beginn eines Kalenderjahres zu ermitteln.
-Version since 2018-01-01 (LGBl. Nr. 26/2018)
+Version since 2018-01-01 (LGBl. Nr. 26/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019889)
 
 ## § 4 L-AVV
 **§ 4**
@@ -40,7 +40,7 @@ Version since 2018-01-01 (LGBl. Nr. 26/2018)
 - 3. Kosten für die Bewachung der Wohnung oder für Sicherheitseinrichtungen, die nicht vom Vermieter selbst zu tragen sind, wenn schwerwiegende Sicherheitsmängel im Wohngebiet des Beamten solche Maßnahmen erfordern.
 Erhöhte Kosten für eine möblierte Wohnung oder für eine Möbelmiete sind nur zu berücksichtigen, wenn es besondere Verhältnisse erfordern oder es in wirtschaftlicher Hinsicht zweckmäßig ist und der Beamte keinen Frachtkostenersatz nach den Bestimmungen des LBBG 2001 beansprucht hat.
 (3) Die Angemessenheit der Wohnung und die Höhe des Wohnkostenzuschusses gemäß § 34 c Abs. 1 LBBG 2001 sind anhand des in der Anlage dargestellten Verfahrens festzustellen.
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006165)
 
 ## § 5 L-AVV
 **§ 5**
@@ -70,7 +70,7 @@ zwingend erforderlich ist;
   - d) das Kind aus einem unter lit. a bis c genannten Grund bereits im früheren ausländischen Dienst- und Wohnort des Beamten eine fremdsprachige Schulausbildung begonnen hat und diese aus Gründen der Kontinuität auch im neuen ausländischen Dienst- und Wohnort des Beamten fortsetzen muss;
   - e) andere Gründe vorliegen, die so schwerwiegend sind, dass sie den unter lit. a bis d genannten Gründen an Bedeutung zumindest gleichkommen.
 (4) Hat der Beamte bei der Wahl der Schule für sein Kind die im Abs. 3 angeführten Grundsätze eingehalten, ist der Ausbildungskostenzuschuss in voller Höhe der im Abs. 2 genannten Kosten zu bemessen. Andernfalls ist der Ausbildungskostenzuschuss höchstens in Höhe jener Kosten zu bemessen, die unter Einhaltung der im Abs. 3 angeführten Grundsätze entstanden wären.
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006166)
 
 ## § 6 L-AVV
 **§ 6**
@@ -79,19 +79,19 @@ Version since 2006-04-01
 - 1. für ein Kind im Vorschulalter monatlich 1,2 WE;
 - 2. für ein Kind in Schul- oder Berufsausbildung monatlich 4,2 WE.
 (2) Muss aus Gründen, die in der Verwendung des Beamten im Ausland liegen und die der Beamte nicht selbst zu vertreten hat, ein in Schul- oder Berufsausbildung stehendes Kind in einem privaten Internat in Österreich untergebracht werden, ist der Kinderzuschuss monatlich in der Höhe eines Sechzehntels der jährlichen privaten Internatskosten, höchstens jedoch in der Höhe von monatlich 6,5 WE festzusetzen.
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006167)
 
 ## § 7 L-AVV
 **§ 7**
 **Ehegattenzuschuss**
 Der Ehegattenzuschuss beträgt monatlich 2,8 WE.
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006168)
 
 ## § 7a L-AVV
 **§ 7a**
 **Ausstattungszuschuss**
 Der Ausstattungszuschuss beträgt 35,0 WE zuzüglich 12,3 WE für den Ehegatten und 2,6 WE für jedes Kind.
-Version since 2018-01-01 (LGBl. Nr. 26/2018)
+Version since 2018-01-01 (LGBl. Nr. 26/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019886)
 
 ## § 8 L-AVV
 **§ 8**
@@ -105,7 +105,7 @@ Version since 2018-01-01 (LGBl. Nr. 26/2018)
 - 4. Kosten für Schulbücher, deren Verwendung die Schule im Rahmen des Unterrichtes zwingend vorschreibt, abzüglich jenes Selbstbehaltes, der auch im Falle des Besuches einer gleichartigen Schule nach dem österreichischen Schulsystem jedenfalls vom Beamten selbst zu tragen wäre;
 - 5. ein zwingend vorgeschriebener Mitglieds- oder Erhaltungskostenbeitrag an den Schulerhalter.
 Nebenkosten jeder Art (zB für außerlehrplanmäßigen Zusatzunterricht, Schulveranstaltungen, Verpflegung, Versicherungen, Überweisungsgebühren) stellen keinen anspruchsbegründenden Aufwand dar.
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006169)
 
 ## § 9 L-AVV
 **§ 9**
@@ -118,11 +118,11 @@ Version since 2006-04-01
 (6) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 37/2021 treten mit 1. Jänner 2021 in Kraft.
 (7) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 44/2022 treten mit 1. Jänner 2022 in Kraft.
 (8) Die §§ 1 und 2 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 75/2025 treten mit 1. Jänner 2025 in Kraft.
-Version since 2025-10-07 (LGBl. Nr. 75/2025)
+Version since 2025-10-07 (LGBl. Nr. 75/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028606)
 
 ## Anl. 1 L-AVV
 **Anlage**
-Version since 2006-04-01
+Version since 2006-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40012678)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

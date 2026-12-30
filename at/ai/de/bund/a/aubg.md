@@ -7,14 +7,14 @@ Federal act, first published BGBl. I Nr. 55/2016. [in force today (official)](ht
 § 1. (1) Ziel dieses Bundesgesetzes ist die Vereinfachung der Verfahren zur Anerkennung ausländischer Bildungsabschlüsse oder Berufsqualifikationen von Drittstaatsangehörigen und Personen, die Bildungsabschlüsse und Berufsqualifikationen in einem Drittstaat erworben haben, sowie die Einführung verfahrensrechtlicher Bestimmungen zur Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen.
 (2) Durch die verfahrensrechtlichen Regelungen dieses Bundesgesetzes soll eine qualifikationsadäquate Beschäftigung von Personen, die ausländische Bildungsabschlüsse oder Berufsqualifikationen erworben haben, am österreichischen Arbeitsmarkt unterstützt und deren Integration am Arbeitsmarkt gefördert werden.
 (3) Dieses Bundesgesetz soll auch für Asylberechtigte, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, einen erleichterten Zugang zu Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen ermöglichen.
-Version since 2022-06-11 (BGBl. I Nr. 76/2022)
+Version since 2022-06-11 (BGBl. I Nr. 76/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244497)
 
 ## § 2 AuBG
 **Anwendungsbereich**
 § 2. (1) Dieses Bundesgesetz ist auf die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen, die in die Gesetzgebungskompetenz des Bundes fallen, anwendbar.
 (2) Dieses Bundesgesetz ist auf die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen anwendbar, soweit die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen in der Fassung der Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35 (im Folgenden: Berufsanerkennungsrichtlinie) nicht anderes bestimmt. Die Bestimmungen der §§ 4 und 5 sind in jedem Fall anwendbar.
 (3) Dieses Bundesgesetz ist auf alle Personen anwendbar, die ausländische Bildungsabschlüsse oder Berufsqualifikationen erworben haben und die über ein Aufenthaltsrecht in Österreich verfügen, das die Aufnahme einer Erwerbstätigkeit nicht ausschließt, oder die beabsichtigen, ein solches Aufenthaltsrecht zu erwerben. Dieses Bundesgesetz ist nicht anwendbar auf Drittstaatsangehörige, die keine Erwerbstätigkeit in Österreich ausüben wollen. Anträge auf Anerkennung oder Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen berechtigen nicht zur Ausübung einer Erwerbstätigkeit und begründen kein Aufenthaltsrecht.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184794)
 
 ## § 3 AuBG
 **Begriffsbestimmungen**
@@ -30,7 +30,7 @@ Version since 2016-07-12
 - 9. Drittstaatsangehörige oder Drittstaatsangehöriger: eine Fremde oder ein Fremder, die oder der nicht Staatsangehörige oder Staatsangehöriger einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder Schweizer Bürgerin oder Bürger ist;
 - 10. im Drittstaat erworbene Bildungsabschlüsse und Berufsqualifikationen: Bildungsabschlüsse und Berufsqualifikationen, die nicht im EWR oder in der Schweiz erworben wurden;
 - 11. Absichtserklärung: eine formlose Erklärung, mit der bestätigt wird, über ein Aufenthaltsrecht in Österreich, das die Aufnahme einer Erwerbstätigkeit nicht ausschließt, zu verfügen oder ein solches erwerben zu wollen.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184795)
 
 ## § 4 AuBG
 **Anerkennungsportal**
@@ -44,7 +44,7 @@ Version since 2016-07-12
 (3) Die jeweils zuständige Behörde oder Stelle ist verpflichtet, dem Österreichischen Integrationsfonds mindestens einmal jährlich die in Abs. 2 genannten Informationen zu übermitteln, erstmalig jedoch innerhalb von 6 Wochen nach Inkrafttreten dieses Bundesgesetzes. Die Informationen in Abs. 2 Z 1 und 4 sind von der in mittelbarer Bundesverwaltung zuständigen Behörde zu übermitteln. Ergeben sich Änderungen in den jeweiligen Materiengesetzen, die die Informationen gemäß Abs. 2 betreffen, so sind diese dem Österreichischen Integrationsfonds innerhalb eines Monats nach Inkrafttreten der gesetzlichen Änderung durch die jeweils zuständige Bundesministerin bzw. den jeweils zuständigen Bundesminister zu übermitteln.
 (4) Der Österreichische Integrationsfonds hat zum Zweck der statistischen Erfassung die Nutzung des Anerkennungsportals jährlich anonymisiert zu erheben. Um zu den berufsspezifischen Ergebnisseiten, die Informationen gemäß Abs. 2 enthalten, zu gelangen, müssen die Nutzerinnen und Nutzer das Herkunftsland der Ausbildung, die abgeschlossene Ausbildung, den ausgeübten Beruf und das Bundesland, in dem der Beruf ausgeübt werden soll, angeben. Diese Daten werden anonymisiert erfasst.
 (5) Der Österreichische Integrationsfonds ist in Wahrnehmung der ihm gemäß § 4 übertragenen Aufgaben dem Bundesminister für Europa, Integration und Äußeres gegenüber weisungsgebunden.
-Version since 2016-12-31
+Version since 2016-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184796)
 
 ## § 5 AuBG
 **Beratungsstellen**
@@ -57,7 +57,7 @@ Version since 2016-12-31
 - 6. Unterstützung der Antragstellerin oder des Antragstellers bei der Stellung von Anträgen auf Anerkennung und Bewertung;
 - 7. Unterstützung bei der Einholung beeideter oder beglaubigter Übersetzungen für die im Verfahren zur Anerkennung und Bewertung erforderlichen Unterlagen.
 (2) Die Beratungsstellen haben die Anzahl, das Alter, das Geschlecht, die Staatsangehörigkeit, das Wohnbundesland oder bei Wohnsitz im Ausland den Wohnsitzstaat sowie den Bildungsstand der beratenen Personen anonymisiert zu erheben und jährlich an den Bundesminister für Arbeit, Soziales und Konsumentenschutz, den Bundesminister für Europa, Integration und Äußeres und den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu übermitteln. Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat diese Informationen sodann zu veröffentlichen.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184797)
 
 ## § 6 AuBG
 **Bewertung**
@@ -69,7 +69,7 @@ Version since 2016-07-12
 (4) Ausländische Prüfungszeugnisse im Anwendungsbereich des Berufsausbildungsgesetzes, die nicht gemäß § 27a Abs. 1 bis 3 BAG gleichgehalten werden können, sind vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bewerten.
 (5) Ausländische Bildungsabschlüsse im Anwendungsbereich des Schulunterrichtsgesetzes sind von der Bundesministerin für Bildung und Frauen zu bewerten.
 (6) Ausländische Studienabschlüsse im Anwendungsbereich des Universitätsgesetzes, des Fachhochschul-Studiengesetzes, des Privatuniversitätengesetzes und des Hochschulgesetzes sowie ausländische Studien, die in Österreich oder von Österreich aus mit der erforderlichen Meldung gemäß § 27 des Hochschul-Qualitätssicherungsgesetzes – HS-QSG, BGBl. I Nr. 74/2011, durchgeführt werden, sind vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bewerten. Im Falle von grenzüberschreitenden Studien gemäß § 27 HS-QSG ist der ausländische Studienteil zu bewerten.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184798)
 Decisions (1 of 1):
 - [OGH 9ObA58/20z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/11/JJT_20201125_OGH0002_009OBA00058_20Z0000_000.md) 2020-11-25: … en“, BGBl III 71/1999) im Rahmen des Anerkennungs- und Bewertungsgesetzes (AuBG) auch ausländische Studien, die in Österreich oder von Österreich aus mit der erforderlichen Meldung gemäß § 27 HS-QSG durchgeführt werden (§ 6 Abs 6 AuBG). Im Anlassfall ist aber nach § 2 DB V nicht entscheidend, ob der deutsche Hochschulabschluss des Klägers im Sinne der genannten Bestimmungen in Österreich (formal) „anzuerkennen“ ist.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AuBG%20%C2%A76)
@@ -78,35 +78,35 @@ Decisions (1 of 1):
 **Angleichung verfahrensrechtlicher Bestimmungen für im Drittstaat erworbene Bildungsabschlüsse und Berufsqualifikationen**
 § 7. (1) Soweit in anderen Bundesgesetzen, die die Anerkennung ausländischer Bildungsabschlüsse oder Berufsqualifikationen regeln, keine kürzere Frist für Verfahren zur Anerkennung vorgesehen ist, sind Anträge, abweichend von § 73 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, innerhalb von vier Monaten ab Einlangen der vollständigen Unterlagen zu erledigen.
 (2) Sofern in anderen Bundesgesetzen, die die Anerkennung ausländischer Bildungsabschlüsse oder Berufsqualifikationen regeln, keine Regelungen über Ausgleichsmaßnahmen vorgesehen sind, sind Ausgleichsmaßnahmen gemäß § 3 Z 8 auch für im Drittstaat erworbene Bildungsabschlüsse und Berufsqualifikationen vorzuschreiben.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184799)
 
 ## § 8 AuBG
 **Besondere Bestimmungen für Asylberechtigte, subsidiär Schutzberechtigte und Vertriebene**
 § 8. Im Anwendungsbereich von Bundesgesetzen, die eine Anerkennung oder Bewertung von ausländischen Bildungsabschlüssen oder Berufsqualifikationen regeln, sowie im Anwendungsbereich von § 19 GewO 1991 gelten für Asylberechtigte, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, folgende besondere Verfahrensbestimmungen, sofern in den Materiengesetzen keine spezielleren und für die Asyl- und subsidiär Schutzberechtigten sowie Drittstaatsangehörigen, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, im Vergleich zu diesen Bestimmungen nicht nachteiligen Regelungen für diese Verfahren vorgesehen sind: Sind Asylberechtige, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, aus von ihnen aufgrund ihrer Fluchtsituation nicht zu vertretenden Gründen nicht in der Lage, die für die Anerkennung und Bewertung ihrer ausländischen Bildungsabschlüsse oder Berufsqualifikationen sowie für das Verfahren zur Berufsberechtigung erforderlichen Unterlagen vorzulegen, sind ihre Qualifikationen durch die zuständigen Behörden in geeigneter Weise zu ermitteln und in Form des entsprechenden Abschlusses für das jeweilige Verfahren zu erledigen. Geeignet erscheinende Verfahren können etwa praktische oder theoretische Prüfungen, Stichprobentests, Arbeitsproben sowie Gutachten von Sachverständigen sein. Die Auswahl des Verfahrens, unter Beachtung allfälliger Vorgaben des jeweiligen Materiengesetzes, liegt im Ermessen der zuständigen Behörde.
-Version since 2022-06-11 (BGBl. I Nr. 76/2022)
+Version since 2022-06-11 (BGBl. I Nr. 76/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244498)
 
 ## § 9 AuBG
 **Mitwirkungspflichten**
 § 9. (1) Die Antragstellerin oder der Antragsteller ist verpflichtet, alle notwendigen Unterlagen vorzulegen sowie alle dazu erforderlichen Auskünfte zu erteilen und am Verfahren aktiv mitzuwirken.
 (2) Kommt die Antragstellerin oder der Antragsteller dieser Mitwirkungspflicht nicht nach und wird hierdurch die Klärung des Sachverhalts erheblich erschwert, kann die zuständige Behörde den Antrag ohne weitere Ermittlungen erledigen.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184801)
 
 ## § 10 AuBG
 **Verwertbarkeit von Anerkennungsbescheiden und Bewertungsgutachten**
 § 10. Anerkennungsbescheide und Bewertungsgutachten sind vom Arbeitsmarktservice für eine zielgerichtete und qualifikationsadäquate Betreuung und Vermittlung von Arbeitskräften mit ausländischen Bildungsabschlüssen oder Berufsqualifikationen zu berücksichtigen.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184802)
 
 ## § 11 AuBG
 **Verweis auf andere Bundesgesetze**
 § 11. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184803)
 
 ## § 12 AuBG
 **Statistische Erfassung**
 § 12. (1) Die Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) hat in ihrer Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, unter Heranziehung der gemäß § 19 Abs. 3 Z 2 des Bildungsdokumentationsgesetzes 2020, BGBl. I Nr. 20/2021, an die Bundesanstalt übermittelten personenbezogenen Daten eine Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen zu führen und jährlich zu veröffentlichen.
 (2) Der Bundesminister für Europa, Integration und Äußeres hat der Bundesanstalt die Kosten für die Erstellung der Statistik über die Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse oder Berufsqualifikationen abzugelten. Der Kostenersatz beträgt für das Kalenderjahr 2017 18 500 Euro und für die einmalige Implementierung 9 250 Euro. Die Beträge für das Jahr 2018 und für die Folgejahre unterliegen einer jährlichen Valorisierung nach dem von der Bundesanstalt veröffentlichten Verbraucherpreisindex plus 0,5%.
 (3) Im Jahr 2019 und in Folge alle drei Jahre sind die Kosten für die Durchführung der Statistiken nach diesem Bundesgesetz einer Evaluierung unter Nachweis der tatsächlichen jährlichen Kosten zu unterziehen und der Kostenersatz bei Bedarf für die Jahre ab 2019 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999, offen zu legen.
-Version since 2021-01-08 (BGBl. I Nr. 20/2021)
+Version since 2021-01-08 (BGBl. I Nr. 20/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230982)
 
 ## § 13 AuBG
 **Vollziehung**
@@ -116,7 +116,7 @@ Version since 2021-01-08 (BGBl. I Nr. 20/2021)
 - 3. des § 6 Abs. 4 und 6 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft und des § 6 Abs. 5 die Bundesministerin für Bildung und Frauen,
 - 4. der übrigen Bestimmungen ist die jeweils zuständige Bundesministerin oder der jeweils zuständige Bundesminister
 betraut.
-Version since 2016-07-12
+Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184805)
 
 ## § 14 AuBG
 **Inkrafttreten und Übergangsbestimmungen**
@@ -125,7 +125,7 @@ Version since 2016-07-12
 (3) Die Bestimmungen dieses Bundesgesetzes sind auf Verfahren zur Anerkennung und Bewertung die bei Inkrafttreten dieses Bundesgesetzes anhängig waren, nicht anzuwenden.
 (4) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 tritt mit 25. Mai 2018 in Kraft.
 (5) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2021-01-08 (BGBl. I Nr. 20/2021)
+Version since 2021-01-08 (BGBl. I Nr. 20/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230983)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

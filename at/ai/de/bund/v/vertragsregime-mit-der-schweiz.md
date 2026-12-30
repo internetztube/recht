@@ -13,7 +13,7 @@ Notice, first published BGBl. Nr. 56/1926. [in force today (official)](https://w
 - g) Übereinkommen vom 6. Mai/17. Dezember 1910, betreffend den Korrespondenzverkehr zwischen dem Eidgenössischen Justiz- und Polizeidepartement und den österreichischen Provinzialbehörden;
 - h) österreichisch-schweizerisches Übereinkommen vom 15. März 1911, betreffend das gegenseitige Rückschubsrecht auf der Eisenbahnlinie St. Margarethen-Bregenz.
 2. Es wird festgestellt, daß das durch die Verordnung des ehemaligen österreichischen Justizministeriums vom 27. Mai 1914 und vom 2. August 1918, beziehungsweise durch die Beschlüsse des schweizerischen Bundesrates vom 10. Juli 1914 und vom 25. Oktober 1918 begründete Gegenseitigkeitsverhältnis auf dem Gebiete des Urheberrechtsschutzes von dem Zeitpunkte der Auflösung der österreichisch-ungarischen Monarchie bis zum Beitritt der Republik Österreich zu der am 13. November 1908 revidierten Berner Übereinkunft zum Schutze von Werken der Literatur und Kunst, das ist bis einschließlich 30. September 1920, bestanden hat.
-Version since 1926-03-23
+Version since 1926-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12001978)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

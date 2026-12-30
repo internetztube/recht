@@ -30,14 +30,14 @@ State law, first published LGBl. Nr. 2/2017. [in force today (official)](https:/
 (4) In Anlage 2 erfolgt in einem Übersichtsplan die deklarative planliche Darstellung der Ausdehnungsfläche der Sanierungsgebiete gemäß Abs. 1 für den Bereich „KG-Grenzen Nord“ im Maßstab 1 : 200.000.
 (5) In Anlage 3 erfolgt in einem Übersichtsplan die deklarative planliche Darstellung der Ausdehnungsfläche der Sanierungsgebiete gemäß Abs. 1 für den Bereich „KG-Grenzen Süd“ im Maßstab 1 : 250.000.
 (6) In Anlage 4 erfolgt in einem Übersichtsplan (Blattschnitt) und 23 Detailplänen (01 - 23) im Maßstab 1 : 5 000 die deklarative planliche Darstellung der Waldflächen gemäß Abs. 1 Z 1 (in der Freistadt Eisenstadt) und gemäß Abs. 1 Z 3 (im Bezirk Eisenstadt Umgebung) entsprechend dem Koordinatenverzeichnis gemäß Abs. 3 (Anlage 1). Diese Waldflächen gehören nicht zum Sanierungsgebiet.
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018662)
 
 ## § 2 IG-L-MASSNAHMENKATALOG-2016
 **§ 2**
 **Maßnahmen für Anlagen**
 (1) Ortsfeste Einrichtungen, die Luftschadstoffe emittieren (Anlagen im Sinne des § 2 Abs. 10 Z 1 IG-L) , welche in den Sanierungsgebieten gemäß § 1 liegen und mit „Heizöl leicht“ gemäß ÖNORM C 1108 „Flüssige Brennstoffe - Rückstandsheizöle - Anforderungen“, Ausgabe 15. April 2018, betrieben werden, müssen anstelle dieses Brennstoffes mit einem emissionsärmeren Brennstoff, zB mit „Heizöl extra leicht“ gemäß ÖNORM C 1109 „Flüssige Brennstoffe - Heizöl extra leicht - Gasöl für Heizzwecke - Anforderungen und Prüfverfahren“, Ausgabe 15. Juli 2019, betrieben werden.
 (2) Abs. 1 ist nur anzuwenden, wenn die Versorgung mit emissionsärmeren Brennstoffen sichergestellt ist und die jeweilige Anlage zum Einsatz emissionsärmerer Brennstoffe geeignet ist.
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026833)
 
 ## § 3 IG-L-MASSNAHMENKATALOG-2016
 **§ 3**
@@ -52,7 +52,7 @@ Version since 2024-08-13 (LGBl. Nr. 50/2024)
 (4) Gülleanlagen in den Sanierungsgebieten gemäß § 1 ab einem gesamtbetrieblichen Fassungsvermögen von 240 m3 müssen wasserdicht sein und sind so auszubilden, dass davon ausgehende gasförmige Emissionen in die Umgebungsluft durch dauerhaft wirksame, vollflächige Abdeckungen vermindert werden. Die Abdeckungen müssen ausreichend widerstandsfähig gegen äußere Einwirkungen sein, die sich aus dem bestimmungsgemäßen Gebrauch ergeben (insbesondere atmosphärische und mechanische Einwirkungen). Durch Vorrichtungen und Manipulation, ausgenommen das Aufmixen vor der Ausbringung, darf die ständige Wirksamkeit der Abdeckung nicht eingeschränkt werden.
 (5) Bestehende Güllelager, die vor dem 1. Jänner 2025 errichtet wurden und bei denen eine Schwimmschicht aus Stroh oder vergleichbaren pflanzlichen Materialien mit einer Mindeststärke von 20 cm gebildet wird, sind von der Abdeckungsverpflichtung gemäß Abs. 4 ausgenommen.
 (6) Soweit in dieser Verordnung nichts anderes bestimmt ist, finden die Regelungen der Ammoniakreduktionsverordnung und der Nitrat-Aktionsprogramm-Verordnung (NAPV) Anwendung.
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026834)
 
 ## § 4 IG-L-MASSNAHMENKATALOG-2016
 **§ 4**
@@ -72,20 +72,20 @@ Version since 2024-08-13 (LGBl. Nr. 50/2024)
 - 9. Heeresfahrzeuge und zivile Fahrzeuge, die Zwecken des Bundesheeres dienen und bei der unmittelbaren Erfüllung von Aufgaben des Bundesheeres gemäß § 2 des Wehrgesetzes 2001 (WG 2001) zum Einsatz kommen, sowie Fahrzeuge ausländischer Truppen, für deren Aufenthalt eine Gestattung nach dem Truppenaufenthaltsgesetz (TrAufG) vorliegt.
 (5) Lastkraftwagen, Sattelkraftfahrzeuge und Sattelzugfahrzeuge, welche vom Fahrverbot gemäß Abs. 1 ausgenommen sind, sind gemäß AbgKlassV, ab 1. Oktober 2017 mit einer Abgasklassen-Kennzeichnungsplakette zu kennzeichnen.
 (6) Lenkerinnen und Lenker von Kraftfahrzeugen, für die Ausnahmetatbestände in Anspruch genommen werden, haben entsprechende Nachweise mitzuführen und diese auf Verlangen der Organe der Straßenaufsicht und der Bundespolizei vorzulegen.
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026835)
 
 ## § 5 IG-L-MASSNAHMENKATALOG-2016
 **§ 5**
 **Maßnahmen für Stoffe, Zubereitungen und Produkte**
 (1) Abstumpfende Streumittel dürfen auf allen für den öffentlichen Fahrzeugverkehr bestimmten Verkehrsflächen in den Sanierungsgebieten gemäß § 1, ausgenommen auf Nebenstraßen mit sehr geringem JDTV ( 1000), nur in einem Korngrößenbereich zwischen 2 und 8 mm verwendet werden. Sie müssen eine kantige Form aufweisen, staubarm und trocken sein und dürfen keine bindigen oder schmierigen Bestandteile enthalten. Darüber hinaus müssen sie von hoher Abriebhärte sein. Die Verwendung von Schlacke, Asche, Quarzsplitt, Quarzsand und Betonrecyclingsplitt als Streumittel ist verboten.
 (2) Sobald aufgebrachte abstumpfende Streumittel für die Sicherheit des öffentlichen Verkehrs, insbesondere in Abhängigkeit von der aktuellen und auch der zukünftig zu erwartenden Witterung, nicht mehr erforderlich sind, sind die für den öffentlichen Verkehr bestimmten Flächen im Sanierungsgebiet durch denjenigen, der die Streuung veranlasst hat, reinigen zu lassen. Bei Fahrbahnen im Ortsgebiet ist während der Reinigung grundsätzlich eine Befeuchtung des Räumgutes durchzuführen (wenn die Witterung es zulässt).
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018666)
 
 ## § 6 IG-L-MASSNAHMENKATALOG-2016
 **§ 6**
 **Wirkung der Maßnahmen**
 Die in den §§ 2 bis 5 angeordneten Maßnahmen wirken direkt und bedürfen keiner gesonderten bescheidmäßigen Anordnung.
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018667)
 
 ## § 7 IG-L-MASSNAHMENKATALOG-2016
 **§ 7**
@@ -99,7 +99,7 @@ Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen und Bundesverord
 - 6. Truppenaufenthaltsgesetz - TrAufG, BGBl. I Nr. 57/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019;
 - 7. Ammoniakreduktionsverordnung, BGBl. II Nr. 395/2022, in der Fassung der Verordnung BGBl. II Nr. 172/2024;
 - 8. Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2023.
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026836)
 
 ## § 8 IG-L-MASSNAHMENKATALOG-2016
 **§ 8**
@@ -111,12 +111,12 @@ Durch diese Verordnung werden
 - 4. die Richtlinie 2004/107/EG über Arsen, Kadmium, Quecksilber, Nickel und polyzyklische aromatische Kohlenwasserstoffe in der Luft, ABl. Nr. L 23 vom 26.01.2005 S. 3, und
 - 5. die Richtlinie 2008/50/EG über Luftqualität und saubere Luft für Europa, ABl. Nr. L 152 vom 11.06.2008 S. 1,
 umgesetzt.
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018669)
 
 ## § 9 IG-L-MASSNAHMENKATALOG-2016
 **§ 9**
 (Anm.: entfallen mit LGBl. Nr. 50/2024)
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026837)
 
 ## § 10 IG-L-MASSNAHMENKATALOG-2016
 **§ 10**
@@ -124,23 +124,23 @@ Version since 2024-08-13 (LGBl. Nr. 50/2024)
 (1) Diese Verordnung tritt an dem der Kundmachung im Landesgesetzblatt für Burgenland folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung, mit der Maßnahmen zur Verringerung der Immission des Luftschadstoffes PM10 nach dem Immissionsschutzgesetz - Luft getroffen werden (IG-L-Maßnahmenkatalog 2007), LGBl. Nr. 31/2006, in der Fassung der Verordnung, LGBl. Nr. 38/2007, außer Kraft.
 (3) § 2 Abs. 1 und 2, § 3 Abs. 2 und 4 bis 6, § 4 Abs. 1, 4 und 5 sowie § 7, die Überschrift des § 10 und die Anlage 4 in der Fassung der Verordnung LGBl. Nr. 50/2024 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 4 Abs. 2 und 3 sowie § 9.
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026838)
 
 ## Anl. 1 IG-L-MASSNAHMENKATALOG-2016
 **Anlage 1**
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018673)
 
 ## Anl. 2 IG-L-MASSNAHMENKATALOG-2016
 **Anlage 2**
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018674)
 
 ## Anl. 3 IG-L-MASSNAHMENKATALOG-2016
 **Anlage 3**
-Version since 2017-01-21
+Version since 2017-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018675)
 
 ## Anl. 4 IG-L-MASSNAHMENKATALOG-2016
 **Anlage 4**
-Version since 2024-08-13 (LGBl. Nr. 50/2024)
+Version since 2024-08-13 (LGBl. Nr. 50/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026839)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

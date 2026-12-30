@@ -4,6 +4,8 @@ short: "Bestimmung des Trassenverlaufes der Hochleistungsstrecke Gloggnitz–Mü
 type: "verordnungen"
 first_published: "BGBl. Nr. 472/1991"
 source_id: "10007171"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007171"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

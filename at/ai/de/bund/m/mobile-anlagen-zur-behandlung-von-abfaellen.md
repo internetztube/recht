@@ -14,11 +14,11 @@ Ordinance, first published BGBl. II Nr. 472/2002. [in force today (official)](ht
 - 7. Siebanlagen, soweit nicht eine Genehmigungspflicht gemäß Z 1 oder 2 besteht;
 - 8. Sichtanlagen, soweit nicht eine Genehmigungspflicht gemäß Z 1 oder 2 besteht;
 - 9. Anlagen zur Behandlung gefährlicher Abfälle, soweit nicht eine Genehmigungspflicht gemäß Z 1 bis 8 besteht.
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037901)
 
 ## § 2 Mobile Anlagen zur Behandlung von Abfällen
 § 2. Durch diese Verordnung wird die Richtlinie 75/442/EWG über Abfälle, ABl. Nr. L 194 vom 25. Juli 1975 S 39, geändert durch die Richtlinie 91/156/EWG, ABl. Nr. L 78 vom 26. März 1991 S 32 und die Entscheidung 96/350/EG, ABl. Nr. L 135 vom 06. Juni 1996 S 32, umgesetzt.
-Version since 2002-12-18
+Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40037902)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,7 +5,7 @@ Ordinance, first published JMVBl. Nr. 36/1887. [in force today (official)](https
 ## Art. 1 Vorgang bei der Bewerbung um Notarstellen, bei der Qualifizierung der Bewerber und Erstattung der Besetzungsvorschläge für Notarstellen
 **An alle Gerichte.**
 Das Justizministerium hat hinsichtlich des Vorganges bei der Bewerbung um Notarstellen, bei der Qualificirung der Bewerber und bei Erstattung der Besetzungsvorschläge für Notarstellen den nachfolgenden Erlass vom 31. October 1887, Z 9172, an alle Notariatskammern gerichtet und bringt den Gerichten denselben mit der Weisung zur Kenntnis, die Angelegenheiten, welche sich auf die Besetzung von Notarstellen beziehen, möglichst zu beschleunigen.
-Version since 1887-12-25
+Version since 1887-12-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40012584)
 
 ## Anl. 1 Vorgang bei der Bewerbung um Notarstellen, bei der Qualifizierung der Bewerber und Erstattung der Besetzungsvorschläge für Notarstellen
 **Erlass des Justizministeriums vom 31. October 1887, Z 9172.**
@@ -34,7 +34,7 @@ Die Notariatskammern werden angewiesen, die Angelegeheiten, welche sich auf die 
 Die Erlässe des Justizministeriums vom 26. Jänner 1876, Z 14935 ex 1875, vom 19. Jänner 1879, Z 729, vom 26. April 1882, Z 6775, und vom 8. Juni 1883, Z 5610, werden hiemit ausser Wirksamkeit gesetzt.
 --------------------------------------------------------------------
 *1) Dasselbe befindet sich auf Seite 218 und 219.
-Version since 1919-03-01 (StGBl. Nr. 95/1919)
+Version since 1919-03-01 (StGBl. Nr. 95/1919), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016162)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

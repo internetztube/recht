@@ -7,7 +7,7 @@ Federal act, first published BGBl. Nr. 761/1992. [in force today (official)](htt
 **(Verfassungsbestimmung)**
 (1) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in Art. II dieses Bundesgesetzes enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden besorgt werden.
 (2) Mit der Vollziehung des Abs. 1 ist die Bundesregierung betraut.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133139)
 
 ## Art. 2 § 1 Preistransparenzgesetz
 **Artikel II**
@@ -18,12 +18,12 @@ Version since 2011-11-22 (BGBl. I Nr. 107/2011)
 verpflichtet ist.
 (2) Der Fachverband der Mineralölindustrie und der Fachverband des Mineralöl- und Brennstoffhandels haben dem Bundesministerium für Wirtschaft, Familie und Jugend jene Informationen zu übermitteln, die zur Erfüllung der Verpflichtungen gemäß Abs. 1 erforderlich sind. Die für die Ermittlung dieser Informationen angewandten Methoden sind dem Bundesministerium für Wirtschaft, Familie und Jugend bekannt zu geben. Die Kostentragung hat durch den Fachverband der Mineralölindustrie und den Fachverband des Mineralöl- und Brennstoffhandels zu erfolgen.
 (3) Die nähere Regelung über die, vom Fachverband der Mineralölindustrie und dem Fachverband des Mineralöl- und Brennstoffhandels gemäß Abs. 2 mitzuteilenden Informationen hat durch Verordnung des Bundesministers für Wirtschaft und Arbeit zu erfolgen. Diese Verordnung hat insbesondere auch den Inhalt und die Form der Informationen sowie den Zeitpunkt, zu dem sie zu erfolgen haben, zu enthalten. Die Verordnung hat weiters Bestimmungen über das Verfahren zu enthalten, das im Fall eines Ersuchens der Europäischen Kommission um ergänzende Informationen anzuwenden ist.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133140)
 
 ## Art. 2 § 1a Preistransparenzgesetz
 § 1a. (1) Der Bundesminister für Wirtschaft, Familie und Jugend kann Betreiber von Tankstellen, die auch Verbrauchern (§ 1 KSchG) Treibstoffe gewerbsmäßig anbieten, durch Verordnung verpflichten, die an ihrem Tankstellenareal ausgezeichneten Treibstoffpreise in die Preistransparenzdatenbank der E‒Control in elektronischer Form einzumelden. In dieser Verordnung können insbesondere Regelungen über die Voraussetzungen für die Meldepflicht im Zusammenhang mit den technischen Ausstattungen und der Betriebsgröße der Tankstellenbetreiber, die Art der erfassten Produkte nach Häufigkeit der Verwendung, Inhalt, Form und Umfang der Meldepflicht sowie der dabei einzuhaltenden Fristen und über Inhalt und Form der Veröffentlichung erfolgen. Die Ausgestaltung der Meldepflicht hat sowohl für die Tankstellenbetreiber als auch für den Betrieb der Datenbank einfach und kostensparend zu sein. Ziel dieser Datenbank ist es, dem Verbraucher zu ermöglichen, die jeweils günstigsten aktuellen Treibstoffpreise in seinem Umkreis feststellen zu können. Schadenersatzansprüche, die nicht auf einer grob fahrlässigen oder vorsätzlichen Falscheintragung durch den Meldepflichtigen beruhen, können nicht geltend gemacht werden.
 (2) Die E-Control hat die Preistransparenzdatenbank nach den Weisungen des Bundesministers für Wirtschaft, Familie und Jugend im Sinne der Vorgaben des Abs. 1 und der darauf erlassenen Verordnungen zu betreiben und im Internet zu veröffentlichen. Der E-Control ist dafür der notwendige Kostenersatz zu leisten.
-Version since 2011-07-28 (BGBl. I Nr. 54/2011)
+Version since 2011-07-28 (BGBl. I Nr. 54/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129905)
 
 ## Art. 2 § 2 Preistransparenzgesetz
 **Transparenz von Gas- und Strompreisen**
@@ -50,7 +50,7 @@ Version since 2011-07-28 (BGBl. I Nr. 54/2011)
 | Gruppe I3 | 10 000 | 100 000 |
 | Gruppe I4 | 100 000 | 1 000 000 |
 | Gruppe I5 | 1 000 000 | ≤ 4 000 000 |
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133141)
 
 ## Art. 2 § 3 Preistransparenzgesetz
 **Transparenz von Maßnahmen zur Regelung der Preisfestsetzung bei Arzneimitteln für den menschlichen Gebrauch**
@@ -58,40 +58,40 @@ Version since 2011-11-22 (BGBl. I Nr. 107/2011)
 (2) Ist während der im Abs. 1 genannten Fristen für die Entscheidung über einen Antrag bei der Behörde, wenn auch nur kurze Zeit, eine wesentlich höhere Anzahl von Preiserhöhungsanträgen anhängig als dies für gewöhnlich der Fall ist, so verlängern sich die im Abs. 1 genannten Fristen für die Entscheidung über diesen Antrag um sechzig Tage. Die Verlängerung ist dem Antragsteller vor Ablauf der Frist mitzuteilen.
 (3) Ergeht innerhalb der im Abs. 1 und 2 genannten Fristen keine Entscheidung, so ist der Antragsteller berechtigt, die beantragte Preiserhöhung vorzunehmen.
 (4) Die Behörde hat wenigstens einmal jährlich im Internet auf der Homepage des für das Gesundheitswesen zuständigen Bundesministeriums eine Liste der Arzneimittel für den menschlichen Gebrauch, für die während des Berichtszeitraums die Preise von der Behörde erhöht wurden, zusammen mit den neuen Preisen die für die betreffenden Arzneimittel verlangt werden können, bekanntzumachen.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133142)
 
 ## Art. 2 § 4 Preistransparenzgesetz
 § 4. (1) Behörde im Sinne des § 3 ist der Bundesminister für soziale Sicherheit und Generationen.
 (2) Soweit § 3 für die Bestimmung von Preisen für Arzneimittel auf Grund von Anträgen nach dem Preisgesetz 1992 nicht eine abweichende Regelung trifft, gelten hiefür das Preisgesetz 1992 und das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51.
-Version since 2002-04-27 (BGBl. I Nr. 72/2002)
+Version since 2002-04-27 (BGBl. I Nr. 72/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030022)
 
 ## Art. 2 § 5 Preistransparenzgesetz
 § 5. (1) Der Bundesminister für Wirtschaft, Familie und Jugend hat der Kommission über die Preise für Arzneimittel und über die Rechtsvorschriften betreffend Preisfestsetzung für Arzneimittel für den menschlichen Gebrauch alle Mitteilungen zu machen, zu denen die Republik Österreich auf Grund der Richtlinie 89/105/EWG des Rates vom 21. Dezember 1988 (ABl. L 40/8 vom 11. 2. 1989 (im folgenden Richtlinie 89/105/EWG)) verpflichtet ist.
 (2) Der Bundesminister für soziale Sicherheit und Generationen hat dem Bundesministerium für Wirtschaft, Familie und Jugend alle für die Erfüllung der Mitteilungspflicht gemäß Abs. 1 erforderlichen Informationen und Unterlagen rechtzeitig zu übermitteln.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133143)
 
 ## Art. 2 § 6 Preistransparenzgesetz
 **Transparenz der Preisauszeichnungsvorschriften**
 § 6. Der Bundesminister für Wirtschaft, Familie und Jugend hat der Kommission die auf dem Gebiet der Preisauszeichnung für Sachgüter und Leistungen erlassenen innerstaatlichen Rechtsvorschriften mitzuteilen, zu deren Mitteilung die Republik Österreich auf Grund der Richtlinie 89/105/EWG und der Richtlinie 90/377/EWG in der Fassung des Anhanges I/XII Energie/4. der Beitrittsakte verpflichtet ist.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133144)
 
 ## Art. 2 § 7 Preistransparenzgesetz
 **Aufzeichnungen der Unternehmen**
 § 7. (1) Unternehmen haben über die Daten oder Informationen, die sie auf Grund einer Verordnung nach diesem Bundesgesetz zu melden oder mitzuteilen haben, übersichtliche und leicht überprüfbare Aufzeichnungen zu führen und gehörig legitimierten Organen der mit der Vollziehung dieses Bundesgesetzes betrauten Behörden während der Geschäftszeit die Einsichtnahme in diese Aufzeichnungen zu gewähren. Die Aufzeichnungen müssen vollständig sein und der Wahrheit entsprechen. Der Bundesminister für Wirtschaft, Familie und Jugend kann Inhalt und Form dieser Aufzeichnungen durch Verordnung näher regeln, soweit dies zur Durchführung dieses Bundesgesetzes erforderlich ist. Diese Aufzeichnungspflicht gilt nicht für Meldungen gemäß § 1a.
 (2) Soweit dies zur Erfüllung der Verpflichtungen der Republik Österreich auf Grund der Entscheidungen 1999/280/EG und 1999/566/EG, der Richtlinie 89/105/EWG und der Richtlinie 90/377/EWG erforderlich ist, sind die Unternehmen zur Auskunft an die mit der Vollziehung dieses Bundesgesetzes betrauten Einrichtungen verpflichtet.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133145)
 
 ## Art. 2 § 8 Preistransparenzgesetz
 **Verbot der Verwendung der Daten für andere Zwecke**
 § 8. (1) Die nach diesem Bundesgesetz zu meldenden und zu übermittelnden Daten dürfen – unbeschadet des Abs. 3 – für andere Zwecke als die Vollziehung dieses Bundesgesetzes nur mit Zustimmung der betroffenen Unternehmen verwendet werden.
 (2) Die Einsichtnahme in die Aufzeichnungen (§ 7 Abs. 1) darf nur für Zwecke gemäß diesem Bundesgesetz erfolgen. Die dabei gewonnenen Daten und sonstigen Kenntnisse dürfen nur im Rahmen der Vollziehung dieses Bundesgesetzes verwendet werden.
 (3) Soweit dies zur Erfüllung ihrer Aufgaben gemäß § 2 WettbG, BGBl I Nr. 62/2002, in der jeweils geltenden Fassung, erforderlich ist, ist die Bundeswettbewerbsbehörde zur Einsichtnahme in die Datenbank iSd § 1a und der aufgrund dieser Bestimmung erlassenen Verordnungen befugt.
-Version since 2011-07-28 (BGBl. I Nr. 54/2011)
+Version since 2011-07-28 (BGBl. I Nr. 54/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129902)
 
 ## Art. 2 § 9 Preistransparenzgesetz
 **Automationsunterstützter Datenverkehr**
 § 9. Daten und Informationen, die auf Grund dieses Bundesgesetzes einer zwischenstaatlichen Organisation oder der EControl zwecks Eingabe in die Preistransparenzdatenbank mitzuteilen oder auf Grund einer nach diesem Bundesgesetz erlassenen Verordnung zu melden oder mitzuteilen sind, dürfen, soweit dies zur Durchführung dieses Bundesgesetzes und der auf seiner Grundlage erlassenen Verordnungen erforderlich ist, automationsunterstützt ermittelt, verarbeitet und übermittelt werden.
-Version since 2011-07-28 (BGBl. I Nr. 54/2011)
+Version since 2011-07-28 (BGBl. I Nr. 54/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129903)
 
 ## Art. 2 § 10 Preistransparenzgesetz
 **Strafbestimmungen**
@@ -100,12 +100,12 @@ Version since 2011-07-28 (BGBl. I Nr. 54/2011)
 - 2. den Bestimmungen des § 7 Abs. 1 über die Pflicht zur Führung von Aufzeichnungen und zur Gewährung der Einsichtnahme in diese oder
 - 3. der Auskunftspflicht gemäß § 7 Abs. 2
 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung erfüllt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 180 €, im Wiederholungsfall mit Geldstrafe bis zu 7 260 € zu bestrafen.
-Version since 2011-07-28 (BGBl. I Nr. 54/2011)
+Version since 2011-07-28 (BGBl. I Nr. 54/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40129904)
 
 ## Art. 2 § 11 Preistransparenzgesetz
 **Schlußbestimmungen**
 § 11. Soweit in diesem Bundesgesetz auf das Abkommen über den Europäischen Wirtschaftsraum (EWR-Abkommen) und auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese Rechtsvorschriften in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 1994-01-01
+Version since 1994-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078282)
 
 ## Art. 2 § 12 Preistransparenzgesetz
 § 12. (1) Dieses Bundesgesetz tritt hinsichtlich
@@ -118,7 +118,7 @@ Version since 1994-01-01
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 3, 4 und 5 Abs. 2 der Bundesminister für soziale Sicherheit und Generationen und
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Familie und Jugend.
-Version since 2011-11-22 (BGBl. I Nr. 107/2011)
+Version since 2011-11-22 (BGBl. I Nr. 107/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133146)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

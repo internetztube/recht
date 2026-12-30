@@ -4,6 +4,8 @@ short: "Ausmaß der Lehrverpflichtung an Höheren land- und forstwirtschaftliche
 type: "verordnungen"
 first_published: "BGBl. II Nr. 52/2018"
 source_id: "20010165"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010165"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

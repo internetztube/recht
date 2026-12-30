@@ -4,6 +4,8 @@ short: "Gestaltung des Hochschullehrganges zur hochschulischen Nachqualifizierun
 type: "verordnungen"
 first_published: "BGBl. II Nr. 447/2012"
 source_id: "20008137"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008137"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

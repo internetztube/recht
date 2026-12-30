@@ -15,11 +15,11 @@ Ordinance, first published BGBl. Nr. 70/1994. [in force today (official)](https:
 - a) als Grundgebühr 5 595 Euro
 - b) zusätzlich zur Gebühr gemäß lit. a für jedes nicht von einer Einschränkung des Akkreditierungsumfanges betroffene Prüf- oder Überwachungsverfahren 36 Euro
 - c) zusätzlich zur Gebühr gemäß lit. a für jeden der im Zertifizierungsumfang ausgewiesenenBereiche (Produkte, Personen, Managementsysteme) 2 180 Euro.
-Version since 2002-01-01 (BGBl. II Nr. 490/2001)
+Version since 2002-01-01 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025177)
 
 ## § 2 AkkGebV
 § 2. § 1 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
-Version since 2001-12-29 (BGBl. II Nr. 490/2001)
+Version since 2001-12-29 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025178)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

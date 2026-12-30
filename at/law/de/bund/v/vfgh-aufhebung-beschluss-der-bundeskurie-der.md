@@ -4,6 +4,8 @@ short: "VfGH-Aufhebung, Beschluss der Bundeskurie der Österreichischen Ärzteka
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 534/2003"
 source_id: "20003032"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003032"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

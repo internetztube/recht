@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 86/2023. [in force today (official)](htt
 - 2. die Einhaltung von Nachhaltigkeitskriterien für Elektrizität, die aus Biomasse-Brennstoffen erzeugt wird und
 - 3. die Überprüfung und Kontrolle der Minderung der Treibhausgasemissionen und der Einhaltung von Nachhaltigkeitskriterien durch Zertifizierungssysteme und Zertifizierungsstellen.
 (2) Die in dieser Verordnung geregelten Nachhaltigkeitskriterien und Kriterien für Treibhausgaseinsparungen gelten für Anlagen auf Basis von fester Biomasse mit einer Gesamtfeuerungswärmeleistung von 20 MW oder mehr, für Anlagen auf Basis von Biogas mit einer Gesamtfeuerungswärmeleistung von 2 MW oder mehr sowie für Anlagen auf Basis von flüssigen Biobrennstoffen.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251952)
 
 ## § 2 BMEN-VO
 **Minderung der Treibhausgasemissionen**
@@ -25,7 +25,7 @@ Als Zeitpunkt der Inbetriebnahme gilt der Zeitpunkt der erstmaligen Erzeugung vo
 (3) Für die Zwecke der Abs. 1 und 2 ist die durch die Verwendung von flüssigen Biobrennstoffen und Biomasse-Brennstoffen erzielte Treibhausgaseinsparung gemäß den in Anhang V und Anhang VI der Richtlinie (EU) 2018/2001 angeführten Methoden zu berechnen.
 (4) Mit festen Siedlungsabfällen produzierte Elektrizität, Wärme oder Kälte unterliegt nicht den in Abs. 1 und 2 festgelegten Kriterien für Treibhausgaseinsparungen.
 (5) Anlagenbetreiber haben Aufzeichnungen über ihre Berechnungen gemäß Abs. 1 und 2 zu führen. Diese Aufzeichnungen sind zumindest für die Dauer von sieben Jahren aufzubewahren.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251953)
 
 ## § 3 BMEN-VO
 **Anlagenspezifische Nachhaltigkeitskriterien für Elektrizität aus Biomasse-Brennstoffen**
@@ -37,7 +37,7 @@ Version since 2023-04-04
 (2) Ausschließlich Elektrizität erzeugende Anlagen werden für die Zwecke des § 6 Abs. 1 EAG nur dann berücksichtigt, wenn sie als Hauptbrennstoff keine fossilen Brennstoffe verwenden und es keine kosteneffiziente Möglichkeit zur Nutzung der Anlage als hocheffiziente Kraft-Wärme-Kopplungsanlage gibt.
 (3) Abs. 1 und 2 gelangen bei Förderungen, die bis zum 25. Dezember 2021 genehmigt wurden, nicht zur Anwendung.
 (4) Für die Zwecke des § 6 Abs. 1 Z 1 EAG gelten Abs. 1 und 2 nur für Anlagen, die nach dem 25. Dezember 2021 den Betrieb aufnehmen oder ab diesem Zeitpunkt auf die Nutzung von Biomasse-Brennstoffen umgestellt werden.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251954)
 
 ## § 4 BMEN-VO
 **Massenbilanzsystem**
@@ -48,7 +48,7 @@ Version since 2023-04-04
 - 4. das Massenbilanzsystem sieht vor, dass die Summe sämtlicher Lieferungen, die dem Gemisch entnommen werden, dieselben Nachhaltigkeitseigenschaften in denselben Mengen hat wie die Summe sämtlicher Lieferungen, die dem Gemisch zugefügt werden, und dass diese Bilanz innerhalb des Bilanzierungszeitraums erreicht wird.
 (2) Der Bilanzierungszeitraum für die Massenbilanz ist vom Betreiber des Zertifizierungssystems festzulegen.
 (3) Bei aus Abfällen erzeugter Elektrizität, Wärme oder Kälte können Anlagenbetreiber ergänzend zum Massenbilanzsystem Aufzeichnungen und Meldungen gemäß § 17 und § 21 Abs. 3 Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, in Verbindung mit der Verordnung über Jahresabfallbilanzen (AbfallbilanzV), BGBl. II Nr. 497/2008, für die Erfüllung der Verpflichtung gemäß Abs. 1 heranziehen. Die Vorgaben der Durchführungsverordnung (EU) 2022/996 über Vorschriften für die Überprüfung in Bezug auf die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen sowie die Kriterien für ein geringes Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 168 vom 27.06.2022 S. 1, bleiben hiervon unberührt.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251955)
 
 ## § 5 BMEN-VO
 **Zertifizierungsysteme und Zertifizierungsstellen**
@@ -56,7 +56,7 @@ Version since 2023-04-04
 (2) Die Überprüfung der Einhaltung der Nachhaltigkeitskriterien und der Kriterien für Treibhausgaseinsparungen sowie die Ausstellung der Zertifikate an Anlagenbetreiber erfolgt durch Zertifizierungsstellen nach Maßgabe des jeweiligen Zertifizierungssystems unter unmittelbarer Anwendung der Durchführungsverordnung (EU) 2022/996.
 (3) Zertifizierungsstellen haben der Umweltbundesamt GmbH jede VorOrtKontrolle so rechtzeitig anzukündigen, dass eine Begleitung durch diese möglich ist. Die Umweltbundesamt GmbH ist dazu berechtigt, die VorOrtKontrolle zu begleiten.
 (4) Zertifizierungsstellen haben Kopien aller ausgestellten Zertifikate sowie die Kontrollberichte mindestens sieben Jahre aufzubewahren.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251956)
 
 ## § 6 BMEN-VO
 **Registrierung von Zertifizierungsstellen**
@@ -71,7 +71,7 @@ Version since 2023-04-04
 (3) Die Registrierung hat das Datum der Registrierung und eine einmalige Registriernummer zu enthalten und ist auf der Homepage der Umweltbundesamt GmbH bekannt zu geben.
 (4) Die Umweltbundesamt GmbH hat die Registrierung zu widerrufen, wenn eine oder mehrere Voraussetzungen gemäß Abs. 1 nicht mehr gegeben sind.
 (5) Für die Zwecke der Registrierung hat die Umweltbundesamt GmbH ein automationsunterstütztes Register einzurichten und zu betreiben. Der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sind auf Anfrage sämtliche im Register erfassten Informationen zu übermitteln.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251957)
 
 ## § 7 BMEN-VO
 **Überwachung der Zertifizierungsstellen**
@@ -83,7 +83,7 @@ Version since 2023-04-04
 soweit dies zur Überwachung der Arbeitsweise der betroffenen Zertifizierungsstelle erforderlich ist.
 (2) Stellt die Umweltbundesamt GmbH bei Begleitung einer VorOrtKontrolle gemäß § 5 Abs. 3 oder bei einer Maßnahme gemäß Abs. 1 Mängel oder sonstige Unregelmäßigkeiten fest, so hat sie den Betreiber des Zertifizierungssystems und die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hierüber zu informieren. Hat die betroffene Zertifizierungsstelle ihren Sitz außerhalb des Bundesgebiets, so hat die Umweltbundesamt GmbH außerdem jene nationale Behörde zu informieren, die die betroffene Zertifizierungsstelle akkreditiert hat.
 (3) Auf Anfrage der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die Umweltbundesamt GmbH Informationen und Unterlagen gemäß Abs. 1 an diese zu übermitteln.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251958)
 
 ## § 8 BMEN-VO
 **Auskunftsrechte und Datenübermittlung**
@@ -95,7 +95,7 @@ Version since 2023-04-04
 - 3. einen Bericht über ihre Erfahrungen mit den von ihnen angewendeten Zertifizierungssystemen, insbesondere zur Einhaltung der Systemvorgaben.
 (4) Soweit es zur Durchführung dieser Verordnung, zur Förderabwicklung gemäß EAG oder zur Berechnung des Anteils von Energie aus erneuerbaren Quellen am Bruttoendenergieverbrauch gemäß der Methodik und den Begriffsbestimmungen der Verordnung (EG) Nr. 1099/2008 über die Energiestatistik, ABl. Nr. L 304 vom 14.11.2008 S. 1, erforderlich ist, dürfen die Umweltbundesamt GmbH und die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sämtliche Auskünfte, Unterlagen und Informationen an die Regulierungsbehörde EnergieControl Austria (EControl), an die EAGFörderabwicklungsstelle und an die Bundesanstalt „Statistik Österreich“ übermitteln.
 (5) Betreiber von Anlagen gemäß § 1 Abs. 2 haben der Umweltbundesamt GmbH bis zum letzten Tag im Februar jeden Jahres erhaltene Zertifikate in Kopie sowie die Mengen an Elektrizität, Wärme oder Kälte, welche unter Einhaltung der Nachhaltigkeitskriterien und Kriterien für Treibhausgaseinsparungen im vorhergehenden Jahr erzeugt wurden, zu übermitteln. Werden Elektrizität, Wärme oder Kälte in Zeiträumen erzeugt, für die kein gültiges Zertifikat vorliegt, so ist dieser Umstand sowie der genaue Zeitraum unverzüglich der Umweltbundesamt GmbH und, bei Inanspruchnahme von Förderungen gemäß § 6 Abs. 1 Z 2 EAG, der EAG-Förderabwicklungsstelle bekannt zu geben.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251959)
 
 ## § 9 BMEN-VO
 **Kostenersatz**
@@ -103,14 +103,14 @@ Version since 2023-04-04
 - 1. Begleitung einer VorOrtKontrolle gemäß § 5 Abs. 3;
 - 2. Registrierung von Zertifizierungsstellen gemäß § 6;
 - 3. Überwachung von Zertifizierungsstellen gemäß § 7.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251960)
 
 ## § 10 BMEN-VO
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Nachhaltigkeitsanforderungen und die Kriterien für Treibhausgaseinsparungen gemäß § 6 Abs. 1 EAG gelten bis zum 29. Dezember 2023 auch dann als erfüllt, wenn die Vorgaben der Durchführungsverordnung (EU) 2022/996 durch einen Anlagenbetreiber mangels anerkannter Zertifizierungssysteme, mangels Verfügbarkeit von Zertifizierungsstellen, mangels Verfügbarkeit zugelassener Auditoren oder mangels Verfügbarkeit von Lieferanten, die eine Selbsterklärung gemäß der Verordnung auf Grundlage des § 16 Abs. 2 des Holzhandelsüberwachungsgesetzes HolzHÜG, BGBl. I Nr. 178/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2021, abgegeben haben oder zertifiziert wurden, innerhalb der Herstellungs- und Lieferkette nicht eingehalten werden können. In diesem Fall ist der Anlagenbetreiber dazu verpflichtet, ein von der Umweltbundesamt GmbH zur Verfügung gestelltes Muster als Nachweis zu verwenden. Dieser Nachweis muss bis zum 29. Dezember 2023 bei der Umweltbundesamt GmbH eingelangt sein. Diese dokumentiert die eingelangten Nachweise und prüft sie auf Plausibilität.
 (3) Abs. 2 gilt sinngemäß hinsichtlich der Vorgaben in Art. 38 Abs. 5 und 6 der Durchführungsverordnung (EU) 2018/2066 über die Überwachung von und die Berichterstattung über Treibhausgasemissionen gemäß der Richtlinie 2003/87/EG und zur Änderung der Verordnung (EU) Nr. 601/2012, ABl. L Nr. 334 vom 31.12.2018 S. 1, für die Emissionsmeldung des Jahres 2023, die im Einklang mit § 9 EZG 2011 bis 31. März 2024 zu übermitteln und gemäß § 10 EZG 2011 zu überprüfen ist.
-Version since 2023-04-04
+Version since 2023-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40251961)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Notice, first published BGBl. II Nr. 116/2000. [in force today (official)](https
 
 ## Art. 1 Studienpläne der Lehrveranstaltung Evangelische Religionspädagogik
 Die in den Anlagen A und B wiedergegebenen Studienpläne für die Lehrveranstaltung Evangelische Religionspädagogik und für die zusätzliche Lehrveranstaltung Evangelische Religionspädagogik an Pädagogischen Akademien wurden vom Evangelischen Oberkirchenrat A. und H. B. erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006917)
 
 ## Anl. 1 Studienpläne der Lehrveranstaltung Evangelische Religionspädagogik
 **Anlage A**
@@ -73,7 +73,7 @@ Themen: Fächerverbindende Studienangebote. Interdisziplinär arbeiten und forsc
 Themenbereiche: Die Welt als Zeichen und die Welt der Zeichen. Aus Erfahrungen lernen. Grenzbereiche menschlicher Existenz. Kreatives Lernen und Lehren. Lineares und laterales Denken. Medien und Umwelt.
 Themen: Betreuung von Diplomarbeiten und Vorbereitungen für die Diplomprüfung.
 Themenbereiche: Forschen – Entwerfen – Diskutieren. Verarbeiten – Umsetzen – Gestalten.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006918)
 
 ## Anl. 2 Studienpläne der Lehrveranstaltung Evangelische Religionspädagogik
 **Anlage B**
@@ -95,7 +95,7 @@ Theologische Fächer im Religionsunterricht der Volksschule, der Sonderschule, d
 Alltagstheologische Stundenentwürfe. Aktuelle Themen der religionspädagogischen Schulpraxis, Lehrübungen.
 6. Semester: (1 Stunde)
 Lehrübungen.
-Version since 2000-04-21
+Version since 2000-04-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006919)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

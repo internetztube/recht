@@ -4,6 +4,8 @@ short: "Grundausbildungsverordnung des Bundesministeriums für Gesundheit und Fr
 type: "verordnungen"
 first_published: "BGBl. II Nr. 338/2016"
 source_id: "20009696"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009696"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

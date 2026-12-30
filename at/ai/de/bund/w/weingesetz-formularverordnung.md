@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 13/2012. [in force today (official)](htt
 (2) Zuständige Stelle im Sinne der Verordnung (EG) Nr. 436/2009 und Behörde im Sinne dieser Verordnung ist die Bundeskellereiinspektion.
 (3) Unter den Anwendungsbereich dieser Verordnung fallen Weinbaubetriebe und Bewirtschafter von Weingärten im Sinn der Landesweinbaugesetze sowie, außerhalb des Anwendungsbereiches von Landesweinbaugesetzen, Betriebe, die eine Gesamtrebfläche von mindestens 500 m² bewirtschaften. Unter den Anwendungsbereich dieser Verordnung fallen weiters Weinhandelsbetriebe, die Wein zum Zweck des Wiederverkaufes in Behältnissen mit einem Nennvolumen von mindestens 60 Litern zukaufen oder aus zugekauften Trauben Wein erzeugen.
 (4) Als Betriebsadresse (Betriebsstätte) ist der Standort des Betriebes, in dem der Wein erzeugt oder in Behältnissen mit einem Nennvolumen von über 60 Litern gelagert wird, oder der Standort des Weingartens anzugeben. Die Zustelladresse ist jene Adresse, an der Sendungen der Bundeskellereiinspektion zugestellt werden können. Dies ist die Betriebsadresse, in Ermangelung einer Zustellmöglichkeit an der Betriebsadresse kann dies auch die Wohnung oder sonstige Unterkunft des Empfängers sein.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135560)
 
 ## § 2 Weingesetz-Formularverordnung
 **Transportbescheinigung, Begleitpapier**
@@ -23,12 +23,12 @@ Version since 2012-01-13
 - 1. gemäß der Verordnung (EWG) Nr. 2719/92 der Kommission zum begleitenden Verwaltungsdokument bei der Beförderung verbrauchssteuerpflichtiger Waren unter Steueraussetzung (ABl. Nr. L 276 vom 19. September 1992, S 1) oder,
 - 2. der Verordnung (EWG) Nr. 3649/92 der Kommission über ein vereinfachtes Begleitdokument für die Beförderung von verbrauchssteuerpflichtigen Waren, die sich bereits im steuerrechtlich freien Verkehr des Abgangsmitgliedsstaats befinden (ABl. Nr. L 369 vom 18. Dezember 1992, S 17)
 zu verwenden sind.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135561)
 
 ## § 3 Weingesetz-Formularverordnung
 **Traubentransporte**
 § 3. Bei der Beförderung von Trauben/Maische gemäß Art. 25 lit. a ii) der VO (EG) Nr. 436/2009 durch den Traubenerzeuger selbst, oder für seine Rechnung durch einen Dritten, der nicht Empfänger ist, ab seinem eigenen Weingarten bis zur Weinbereitungsanlage des Empfängers, die in der gleichen Weinbauzone gelegen ist, kann anstelle einer Transportbescheinigung ein von der Bundeskellereiinspektion herausgegebenes EDV-mäßig verarbeitetes Datenblatt vom Empfänger verwendet werden. Dieses Datenblatt ist jeweils binnen einer Woche ab Montag derjenigen Woche, die dem Tag des Empfanges der Trauben/Maische folgt, vom Empfänger an den für ihn zuständigen Bundeskellerei-inspektor zu übermitteln.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135562)
 
 ## § 4 Weingesetz-Formularverordnung
 **Ausgabe und Weiterleitung der Formblätter**
@@ -40,44 +40,44 @@ Version since 2012-01-13
 (6) Der Empfänger hat bei Import des Weinbauerzeugnisses aus einem Drittland dem zuständigen Bundeskellereiinspektor eine Kopie des Dokumentes VI 1 gemäß Art. 43 Abs. 1 in Zusammenhang mit Anhang IX der Verordnung (EG) Nr. 555/2008 der Kommission mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der Stützungsprogramme, des Handels mit Drittländern, des Produktionspotenzials und der Kontrollen im Weinsektor innerhalb einer Woche zu übermitteln.
 (7) Bei Änderung der Eigentumsverhältnisse ist unabhängig von einem tatsächlichen Transport ebenfalls eine Transportbescheinigung auszustellen.
 (8) Die Formblätter für das Begleitpapier für die Beförderung von Weinbauerzeugnissen und die Transportbescheinigung gemäß Weingesetz 2009 sind nach dem Ende des Kalenderjahres, in dem sie ausgegeben oder weitergeleitet worden sind, mindestens sieben Jahre aufzubewahren. Dies gilt ebenfalls für nicht verwendete, auch unverwendbar gewordene, Formblätter.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135563)
 
 ## § 5 Weingesetz-Formularverordnung
 **2. ABSCHNITT**
 **Sonstige Formblätter**
 **Erntemeldung**
 § 5. Für die Meldung des geernteten Lesegutes zum 30. November (Erntemeldung gemäß § 29 Abs. 1 Weingesetz 2009) ist das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt für die Erntemeldung zu verwenden. Auch Weinbaubetriebe ohne aktuelle Ernte haben eine Erntemeldung (Leermeldung) zu erstatten. Die Erntemeldung kann auch im Wege der Weindatenbank beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstattet werden.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135564)
 
 ## § 6 Weingesetz-Formularverordnung
 **Bestandsmeldung**
 § 6. Für die Meldung der vorhandenen Menge an Wein zum 31. Juli (Bestandsmeldung gemäß § 29 Abs. 2 Weingesetz 2009) ist das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt für die Bestandsmeldung zu verwenden. Auch Weinbautreibende, die sämtliche Trauben verkaufen, keine Trauben zukaufen und über keinen Weinbestand verfügen (Vollablieferer), haben eine Bestandsmeldung (Leermeldung) zu tätigen. Wird am Stammdatenerhebungsblatt gemäß § 9 mitgeteilt, dass in dem auf die Erntemeldung folgenden Jahr kein Bestand vorliegen wird, so ist eine gesonderte Bestandsmeldung nicht erforderlich. Die Bestandsmeldung kann auch im Wege der Weindatenbank beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erstattet werden.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135565)
 
 ## § 7 Weingesetz-Formularverordnung
 **Absichtsmeldung, Mostwäger-Bestätigung**
 § 7. Für die Meldung der Ernte von Lesegut zur Herstellung von Prädikatswein (Absichtsmeldung gemäß § 12 Abs. 3 Weingesetz 2009) ist vom Weinbautreibenden das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt für die Absichtsmeldung zu verwenden. Für die Bestätigung über das Ergebnis der Lesegutkontrolle von Prädikatswein (Mostwäger-Bestätigung gemäß § 12 Abs. 6 Weingesetz 2009) ist das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt für die Mostwägerbestätigung zu verwenden.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135566)
 
 ## § 8 Weingesetz-Formularverordnung
 **Antrag auf Erteilung der staatlichen Prüfnummer**
 § 8. Für den Antrag auf Erteilung der staatlichen Prüfnummer gemäß § 25 Weingesetz 2009 sind das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt diesen Antrag und gegebenenfalls das Fortsetzungsblatt zu verwenden. Die Antragstellung auf Erteilung der staatlichen Prüfnummer kann auch im Wege der Weindatenbank beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgen.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135567)
 
 ## § 9 Weingesetz-Formularverordnung
 **Stammdatenerhebungsblatt**
 § 9. Jeder unter den Anwendungsbereich dieser Verordnung fallende Betrieb hat jährlich das vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegebene Formblatt für die Stammdatenerhebung (Stammdatenerhebungsblatt) mit Stichtag 30. November zu aktualisieren und bis zum 15. Dezember an diejenige Gemeinde abzugeben, in deren Bereich die Betriebsstätte (Betriebsadresse) liegt. Das Stammdatenerhebungsblatt ist ebenfalls abzugeben, wenn sich seit der letzten Erhebung keine Änderungen ergeben haben. Das Stammdatenerhebungsblatt kann auch im Wege der Weindatenbank beim Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft übermittelt werden.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135568)
 
 ## § 10 Weingesetz-Formularverordnung
 **Herausgabe der Formblätter**
 § 10. Die Formblätter für die Transportbescheinigungen, die Begleitpapiere, die Erntemeldungen, die Bestandsmeldungen, die Absichtsmeldungen, die Mostwäger-Bestätigungen, den Antrag auf Erteilung der staatlichen Prüfnummer und das Stammdatenerhebungsblatt werden nach Anhörung der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und der Wirtschaftskammer Österreich vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft herausgegeben.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135569)
 
 ## § 11 Weingesetz-Formularverordnung
 **In-Kraft-Treten**
 § 11. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft. Gleichzeit tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Begleitpapiere und sonstige Formblätter nach dem Weingesetz 1999 (Weingesetz-Formularverordnung), BGBl. II Nr. 512/2002, zuletzt geändert durch die Verordnung BGBl. II Nr. 148/2005, außer Kraft.
-Version since 2012-01-13
+Version since 2012-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40135570)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

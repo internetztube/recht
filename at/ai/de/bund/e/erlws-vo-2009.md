@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 20/2009. [in force today (official)](htt
 
 ## § 1 ErlWS-VO 2009
 § 1. Soweit die jeweiligen Abgabenvorschriften keine abweichenden Regelungen treffen, ist bei allen bundesrechtlich geregelten Abgaben für Zwecke der Bewertung von Renten und dauernden Lasten von einer Erlebenswahrscheinlichkeit auszugehen, die sich aus den in der Anlage ausgewiesenen Sterbewahrscheinlichkeiten ergibt.
-Version since 2009-01-21
+Version since 2009-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104034)
 
 ## § 2 ErlWS-VO 2009
 § 2. Die Sterbewahrscheinlichkeiten gemäß § 1 verschieben sich wie folgt:
@@ -27,7 +27,7 @@ Version since 2009-01-21
   - g) des Jahrganges 1981 und bis einschließlich des Jahrganges 1993 ist die Sterbewahrscheinlichkeit der jeweils um zwei Jahre Jüngeren maßgeblich.
   - h) des Jahrganges 1994 und bis einschließlich des Jahrganges 2010 ist die Sterbewahrscheinlichkeit der jeweils um drei Jahre Jüngeren maßgeblich.
   - i) des Jahrganges 2011 und jünger ist die Sterbewahrscheinlichkeit der jeweils um vier Jahre Jüngeren maßgeblich.
-Version since 2009-01-21
+Version since 2009-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104035)
 
 ## § 3 ErlWS-VO 2009
 § 3. (1) Diese Verordnung ist auf alle Vereinbarungen über Renten und dauernde Lasten anzuwenden, die nach dem 31. Dezember 2008 abgeschlossen werden.
@@ -36,7 +36,7 @@ Version since 2009-01-21
 - 2. die Ermittlung jenes Betrages, ab dessen Überschreitung die Zahlungen für Gegenleistungsrenten als Sonderausgaben oder Werbungskosten abzugsfähig sind,
 - 3. die Ermittlung des Rentenbarwertes zum Zwecke der Ermittlung von Anschaffungskosten für ein Wirtschaftsgut, mit dem außerbetriebliche Einkünfte erzielt werden,
 und überdies vom Wahlrecht gemäß § 124b Z 80 lit. b Einkommensteuergesetz 1988 kein Gebrauch gemacht wird oder kein Antrag gemäß § 124b Z 82 Einkommensteuergesetz 1988 gestellt wurde.
-Version since 2009-01-21
+Version since 2009-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104036)
 
 ## Anl. 1 ErlWS-VO 2009
 **Anlage**
@@ -105,7 +105,7 @@ Version since 2009-01-21
 | 91 | 0,078 333 | 0,058 167 | 119 | 0,877 513 | 0,842 034 |
 | 92 | 0,091 274 | 0,069 910 | 120 | 0,894 982 | 0,862 610 |
 | 93 | 0,106 417 | 0,083 612 |
-Version since 2009-01-21
+Version since 2009-01-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40104037)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

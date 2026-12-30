@@ -4,6 +4,8 @@ short: "Überführung der Versicherungsanstalt des österreichischen Notariates 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 100/2018"
 source_id: "20010532"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010532"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

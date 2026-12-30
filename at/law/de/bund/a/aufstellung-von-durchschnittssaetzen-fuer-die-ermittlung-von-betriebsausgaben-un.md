@@ -4,6 +4,8 @@ short: "Aufstellung von Durchschnittssätzen für die Ermittlung von Betriebsaus
 type: "verordnungen"
 first_published: "BGBl. II Nr. 95/2000"
 source_id: "20000477"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000477"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

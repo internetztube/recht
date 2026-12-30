@@ -9,7 +9,7 @@ Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließl
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 (_________________
 Anm. 1: von km 8,690 bis km 8,995 durch BGBl. Nr. 523/1990 abgeändert)
-Version since 1988-05-18
+Version since 1988-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151282)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

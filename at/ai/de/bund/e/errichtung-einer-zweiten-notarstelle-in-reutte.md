@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 620/1996. [in force today (official)](https
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Reutte
 Im Sprengel des Landesgerichtes Innsbruck wird mit Wirksamkeit vom 1. Februar 1997 eine weitere Notarstelle mit dem Amtssitz in Reutte errichtet.
-Version since 1996-11-13
+Version since 1996-11-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12038295)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

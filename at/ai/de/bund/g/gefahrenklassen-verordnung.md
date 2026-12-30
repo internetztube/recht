@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 239/2002. [in force today (official)](ht
 
 ## § 1 Gefahrenklassen-Verordnung
 § 1. Die unter den Geltungsbereich des Bundesbediensteten-Schutzgesetzes fallenden Dienststellen (Dienststellenteile) werden je nach den in diesen auftretenden Gefährdungen für die Gesundheit der Bediensteten (Gefährdungspotenzial) nach Maßgabe folgender Bestimmungen den Gefahrenklassen I bis III zugeordnet.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032259)
 
 ## § 2 Gefahrenklassen-Verordnung
 § 2. Folgende Dienststellen und Dienststellenteile mit einem hohen Gefährdungspotenzial werden der Gefahrenklasse I zugeordnet:
@@ -31,7 +31,7 @@ Version since 2002-07-01
 - 6. im Bundesministerium für soziale Sicherheit und Generationen
   - a) das Bundesinstitut für Arzneimittel,
   - b) der veterinärmedizinische Grenzbeschaudienst.
-Version since 2006-06-13 (BGBl. II Nr. 221/2006)
+Version since 2006-06-13 (BGBl. II Nr. 221/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079167)
 
 ## § 3 Gefahrenklassen-Verordnung
 § 3. Folgende Dienststellen und Dienststellenteile mit einem mittleren Gefährdungspotenzial werden der Gefahrenklasse II zugeordnet:
@@ -62,16 +62,16 @@ Version since 2006-06-13 (BGBl. II Nr. 221/2006)
   - b) die Bundesprüfanstalt für Kraftfahrzeuge,
   - c) die Flugunfalluntersuchungsstelle;
 - 8. im Bundesministerium für Wirtschaft und Arbeit die Beschussämter.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032261)
 
 ## § 4 Gefahrenklassen-Verordnung
 § 4. Soweit Dienststellen und Dienststellenteile nicht der Gefahrenklasse I oder II zugeordnet sind, werden diese der Gefahrenklasse III (geringes Gefährdungspotenzial) zugeordnet.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032262)
 
 ## § 5 Gefahrenklassen-Verordnung
 § 5. (1) Diese Verordnung tritt mit 1. Juli 2002 in Kraft.
 (2) Die Verordnung über die Zuordnung von Dienststellen und Dienststellenteilen zu Gefahrenklassen (Gefahrenklassen-Verordnung), BGBl. Nr. 637/1995, tritt mit Ablauf des 30. Juni 2002 außer Kraft.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032263)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

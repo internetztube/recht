@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 215/2022. [in force today (official)](ht
 ## § 1 TKA-V
 **Regelungsgegenstand**
 § 1. Diese Verordnung bestimmt die elektronische Form, die von Anbietern von Telekommunikationsdiensten bei der Anzeige von Allgemeinen Geschäftsbedingungen nach § 133 Abs. 1 TKG 2021 einzuhalten ist.
-Version since 2022-06-15
+Version since 2022-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244744)
 
 ## § 2 TKA-V
 **Elektronisches Format**
@@ -16,12 +16,12 @@ Version since 2022-06-15
 - 3. Angaben dazu, ob es sich um eine Neuanzeige oder eine Änderungsanzeige handelt.
 (3) Die Allgemeinen Geschäftsbedingungen und Entgeltbestimmungen sind als PDF/A-Dokument oder PDF/UA-Dokument im Anhang des E-Mails zu übermitteln. Die übermittelten Dokumente haben alle für die Darstellung notwendigen Inhalte zu enthalten, ein Nachladen von externen Datenströmen ist unzulässig. Der Dokumenteninhalt muss orts- und systemunabhängig darstellbar sein.
 (4) Bei Änderungsanzeigen sind die anzeigten Allgemeinen Geschäftsbedingungen oder Entgeltbestimmungen in einem PDF/A-Dokument oder PDF/UA-Dokument zu übermitteln und die geänderten Bestimmungen im Änderungsmodus darzustellen oder anderweitig deutlich und nachvollziehbar kenntlich zu machen. Darüber hinaus ist ein weiteres PDF/A-Dokument oder PDF/UA-Dokument mit jener Version der Allgemeinen Geschäftsbedingungen oder Entgeltbestimmungen, die der Anbieter im Geschäftsverkehr zu verwenden beabsichtigt, zu übermitteln.
-Version since 2022-06-15
+Version since 2022-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244745)
 
 ## § 3 TKA-V
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 15. Juni 2022 in Kraft.
-Version since 2022-06-15
+Version since 2022-06-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40244746)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

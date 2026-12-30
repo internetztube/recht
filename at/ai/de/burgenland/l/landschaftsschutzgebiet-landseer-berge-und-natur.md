@@ -7,13 +7,13 @@ State law, first published LGBl. Nr. 73/2000. [in force today (official)](https:
 **Schutzgebietsgrenzen**
 (1) Teile der freien Landschaft (§ 11 NG 1990) der Gemeinden Kobersdorf, Markt St. Martin, Weingraben, Kaisersdorf und Draßmarkt werden zum Landschaftsschutzgebiet Landseer Berge erklärt.
 (2) Die Grenzen des Landschaftsschutzgebietes sind in der Anlage, die einen wesentlichen Bestandteil dieser Verordnung bildet, dargestellt.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001064)
 
 ## § 2 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 2**
 **Schutzgegenstand**
 Schutzgegenstand ist die naturräumliche Ausstattung des Landschaftsschutzgebietes mit seiner typischen Kulturlandschaft, den Wäldern, Gewässern, Wiesen, der Vegetation und den historischen Denkmalen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001065)
 
 ## § 3 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 3**
@@ -26,7 +26,7 @@ Zweck der Festlegung dieses Landschaftsschutzgebietes ist es, die Leistungsfähi
 - 5. die geschlossenen Waldgebiete zu erhalten und zu sichern,
 - 6. stehenden und fließenden Gewässern, in denen die Leistungsfähigkeit des Naturhaushaltes beeinträchtigt ist, ihre natürliche Funktionsfähigkeit wiederzugeben und
 - 7. die besondere Bedeutung der Region für die Erholung der Bevölkerung oder den Tourismus zu wahren und Landschaftsteile mit Kulturdenkmalen vor Beeinträchtigungen zu schützen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001066)
 
 ## § 4 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 4**
@@ -40,7 +40,7 @@ Version since 2001-01-01
 - 5. landschaftsbestimmende Bäume zu beseitigen;
 - 6. Aufforstungen an Randbereichen von Wäldern mit nicht standortgerechten Baumarten durchzuführen, soferne der Landschaftscharakter nachteilig beeinträchtigt wird;
 - 7. den Boden im Bereich eines 1,5 m breiten Gewässerschutzstreifens entlang deren Böschungskante zu verändern oder zu nutzen sowie diese Gewässerschutzstreifen durch künstliche Rinnen oder Furchen zu durchbrechen; ausgenommen ist die rechtmäßige und notwendige Instandsetzung und Wartung von Uferbereichen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001067)
 
 ## § 5 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 5**
@@ -48,7 +48,7 @@ Version since 2001-01-01
 Unbeschadet der Bestimmungen des NG 1990 bedürfen folgende Vorhaben auf Flächen gemäß § 81 Abs. 5 leg. cit. einer Bewilligung der Landesregierung:
 - 1. die Errichtung und Änderung von Bauvorhaben aller Art, insbesondere von Straßen und Wegen, die nicht den Bestimmungen des Forstgesetzes BGBl. Nr. 440/1975, idF BGBl. Nr. 419/1996 unterliegen;
 - 2. das Aufforsten von Grundstücksflächen, die nicht den Bestimmungen des Forstgesetzes BGBl. Nr. 440/1975, idF BGBl. Nr. 419/1996 unterliegen.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001068)
 
 ## § 6 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 6**
@@ -57,36 +57,36 @@ Version since 2001-01-01
 (2) Bewilligungen in Verfahren nach § 5 sind von der Landesregierung zu erteilen, wenn
 - 1. die Voraussetzungen des § 6 Abs. 1 bis 4 NG 1990 gegeben sind und
 - 2. der Schutzgegenstand (§ 2) sowie der Schutzzweck (§ 3) nicht nachteilig beeinträchtigt wird oder dies nicht zu erwarten ist.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001069)
 
 ## § 7 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 7**
 **Landwirtschaftliche Nutzung**
 (1) Die zeitgemäße, nachhaltige land- und forstwirtschaftliche Nutzung bleibt unbeschadet des Abs. 2 von den Bestimmungen des § 4 Abs. 2 Z 2, 3 und 5 unberührt, soferne die Einhaltung der Verbote dieser Nutzung entgegensteht. Die rechtmäßige Ausübung der Jagd und Fischerei wird durch diese Verordnung nicht eingeschränkt.
 (2) Die Bestimmungen des § 4 Abs. 2 Z 4 und 7 finden auf Flächen Anwendung, für die gemäß den Richtlinien des Landschaftspflegefonds (§ 75 NG 1990) oder sonstigen Programmen des Landes, des Bundes und der Europäischen Union Förderungen zum Zwecke der Erhaltung oder Pflege von Grünflächen beantragt und gewährt werden.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001070)
 
 ## § 8 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 8**
 **Entwicklungs-, Sanierungs- und Pflegekonzept**
 Für das Landschaftsschutzgebiet ist ein Entwicklungs-, Sanierungs- und Pflegekonzept mit einer Zonierung der durch unterschiedliche Nutzungsansprüche gekennzeichneten Landschaftsteile anzustreben.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001071)
 
 ## § 9 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 9**
 **Naturpark Landseer Berge**
 Das Landschaftsschutzgebiet Landseer Berge erhält die Bezeichnung „Naturpark Landseer Berge“.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001072)
 
 ## § 10 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 10**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001073)
 
 ## Anl. 1 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **Anlage**
-Version since 2001-01-01
+Version since 2001-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001074)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -21,31 +21,31 @@ an den Bund, vertreten durch das Bundesministerium für Justiz, zu bezahlen.
 | Tirol | 699 628,86 Euro | 1 043 329,09 Euro |
 | Vorarlberg | 345 734,68 Euro | 515 580,57 Euro |
 | Wien | 2 166 169,28 Euro | 3 230 323,32 Euro |
-Version since 2017-07-12 (LGBl. Nr. 54/2017)
+Version since 2017-07-12 (LGBl. Nr. 54/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019510)
 
 ## Art. 2 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 2**
 **Zahlungen der einzelnen Länder**
 Die Zahlungen der einzelnen Länder gemäß Art. 1 Abs. 2 sind in zwei gleich großen Raten jeweils am 30. Juni und am 31. Dezember des jeweiligen Kalenderjahres fällig und auf das vom Bundesministerium für Justiz bekanntgegebene Konto zu überweisen.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009256)
 
 ## Art. 3 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 3**
 **Inkrafttreten**
 Diese Vereinbarung tritt mit Einlangen der Mitteilungen aller Vertragsparteien beim Bundesministerium für Justiz, dass die nach der Bundesverfassung bzw. nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind, mit 1.1.2009 in Kraft.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009257)
 
 ## Art. 4 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 4**
 **Geltungsdauer, Kündigung**
 Diese Vereinbarung wird für den Zeitraum 1.1.2009 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017, BGBl. I Nr. 116/2016 geschlossen. Die Vertragsparteien verzichten für diesen Zeitraum auf ihr Recht, die Vereinbarung zu kündigen.
-Version since 2017-07-12 (LGBl. Nr. 54/2017)
+Version since 2017-07-12 (LGBl. Nr. 54/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40019511)
 
 ## Art. 5 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 5**
 **Mitteilungen**
 Das Bundesministerium für Justiz hat die Vertragsparteien unverzüglich in Kenntnis zu setzen, sobald alle Mitteilungen gemäß Art. 3 eingelangt sind.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009259)
 
 ## Art. 6 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 6**
@@ -53,7 +53,7 @@ Version since 2009-01-01
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundesministerium für Justiz hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat die Vereinbarung gemäß Art. 15a B-VG über die Abgeltung stationärer medizinischer Versorgungsleistungen von öffentlichen Krankenanstalten für Insassen von Justizanstalten am 11. Dezember 2008 gemäß Art. 81 Abs. 3 L-VG zur Kenntnis genommen.
 Diese Vereinbarung tritt gemäß ihrem Art. 3 am 1. Jänner 2009 in Kraft.
-Version since 2009-01-01
+Version since 2009-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009260)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

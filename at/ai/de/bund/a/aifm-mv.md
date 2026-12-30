@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 266/2015. [in force today (official)](ht
 ## § 1 AIFM-MV
 **Gegenstand**
 § 1. Diese Verordnung legt nähere Kriterien im Hinblick auf die Informationspflichten von Alternativen Investmentfonds Managern (AIFM) gemäß den §§ 1 Abs. 5 Z 4, 22 Abs. 1, 2 und 4 AIFMG und gemäß Art. 2 bis 5, 110 und 111 der Delegierten Verordnung (EU) Nr. 231/2013 zur Ergänzung der Richtlinie 2011/61/EU des Europäischen Parlaments und des Rates im Hinblick auf Ausnahmen, die Bedingungen für die Ausübung der Tätigkeit, Verwahrstellen, Hebelfinanzierung, Transparenz und Beaufsichtigung, ABl. Nr. L 83 vom 22.03.2013 S. 1, sowie die Art der Übermittlung der Informationen fest.
-Version since 2015-10-01
+Version since 2015-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174815)
 
 ## § 2 AIFM-MV
 **Meldepflicht**
@@ -14,7 +14,7 @@ Version since 2015-10-01
 (3) Vierteljährliche Meldungen gemäß § 22 Abs. 1, 2 und 4 AIFMG in Verbindung mit Art. 110 Abs. 1, 2 und 3 lit. b und c, 5 bis 7, Art. 111 und Anhang IV der Delegierten Verordnung (EU) Nr. 231/2013 sind der FMA zu den Stichtagen 31. März, 30. Juni, 30. September und 31. Dezember zu übermitteln.
 (4) Entsprechend der Regelung des Art. 110 Abs. 1 zweiter Satz der Delegierten Verordnung (EU) Nr. 231/2013 sind diese Informationen möglichst rasch und spätestens einen Monat nach den in Abs. 1 bis 3 genannten Stichtagen vorzulegen. Ist der Alternative Investmentfonds (AIF) ein Dachfonds, wird dieser Zeitraum um 15 Tage verlängert.
 (5) Die Meldepflicht gemäß dieser Verordnung beginnt für AIFM mit dem ersten Tag des ihrer Konzessionierung oder Registrierung nachfolgenden Quartals. Die Meldepflicht gemäß dieser Verordnung beginnt für AIF mit dem ersten Tag des der Auflage nachfolgenden Quartals.
-Version since 2020-01-01 (BGBl. II Nr. 351/2019)
+Version since 2020-01-01 (BGBl. II Nr. 351/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219360)
 
 ## § 3 AIFM-MV
 **Zusätzliche Meldeinhalte**
@@ -29,18 +29,18 @@ Version since 2020-01-01 (BGBl. II Nr. 351/2019)
 - 4. Angaben zur Sensitivität des jeweiligen AIF-Portfolios im Falle von Rohstoffpreisänderungen.
 (3) AIFM, die AIF verwalten, für welche die in Abs. 2 Z 1 angeführte Risikokennzahl nicht anwendbar ist oder die in Bezug auf die in Abs. 2 Z 2 bis 4 angeführten Risikokennzahlen den Wert Null angeben, haben dies in Bezug auf diese AIF im jeweiligen Bemerkungsfeld der Risikokennzahl zu begründen.
 (4) AIFM, die der FMA für einen nicht in der Union vertriebenen Nicht-EU-Master-AIF die in § 22 Abs. 1 AIFMG in Verbindung mit Art. 110 Abs. 1 und 6 und Anhang IV der Delegierten Verordnung (EU) Nr. 231/2013 festgelegten Informationen übermitteln, haben bei jeder Meldung zusätzlich die Informationen gemäß § 22 Abs. 2 AIFMG in Verbindung mit Art. 110 Abs. 2 und 6 und Anhang IV der Delegierten Verordnung (EU) Nr. 231/2013 zu übermitteln, sofern einer der Feeder-AIF des Nicht-EU-Master-AIF ein EU-AIF oder ein in der Union vertriebener Nicht-EU-AIF ist.
-Version since 2015-10-01
+Version since 2015-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174817)
 
 ## § 4 AIFM-MV
 **Meldeformat**
 § 4. Die Meldungen sind im Extensible Markup Language (XML) – Format zu übermitteln. Die Meldungen sind anhand der XML Schema Definition (XSD) – Vorgaben der FMA zu erstellen.
-Version since 2015-10-01
+Version since 2015-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174818)
 
 ## § 5 AIFM-MV
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. Oktober 2015 in Kraft. Sie ist erstmals auf Meldungen zum Stichtag 31. Dezember 2015 anzuwenden.
 (2) § 2 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 351/2019 tritt mit 1. Jänner 2020 in Kraft und ist erstmalig auf Meldungen zum Stichtag 31. März 2020 anzuwenden.
-Version since 2019-11-27 (BGBl. II Nr. 351/2019)
+Version since 2019-11-27 (BGBl. II Nr. 351/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219361)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

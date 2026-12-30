@@ -20,7 +20,7 @@ Die Bestimmungen der §§ 1 und 2 des Aufhebungs- und Einstellungsgesetzes haben
 - o) Verordnung über die Anmeldung des Vermögens von Juden vom 26. April 1938, Deutsches R.G.Bl. I S. 414,
 - p) Verordnung gegen die Unterstützung der Tarnung jüdischer Gewerbebetriebe vom 22. April 1938, Deutsches R.G.Bl. I S. 404
 - q) Verordnung über die Behandlung von Vermögen der Angehörigen des ehemaligen polnischen Staates vom 17. September 1940, Deutsches R.G.Bl. I S. 1270.
-Version since 1945-09-16
+Version since 1945-09-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40027763)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

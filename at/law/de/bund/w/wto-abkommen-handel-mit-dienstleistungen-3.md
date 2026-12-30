@@ -4,6 +4,8 @@ short: "WTO-Abkommen – Handel mit Dienstleistungen (3. Protokoll) – Kundmach
 type: "verordnungen"
 first_published: "BGBl. III Nr. 43/1998"
 source_id: "10007974"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007974"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

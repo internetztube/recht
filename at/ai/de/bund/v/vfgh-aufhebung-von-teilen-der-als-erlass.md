@@ -9,7 +9,7 @@ V 105/05-7, der Bundesministerin für Gesundheit und Frauen zugestellt am 22. M�
 - 2. der neunte Absatz („Es wird angeregt, als Sachverständige die Mitglieder der Abschlussprüfungskommission gemäß § 47 Abs. 1 MMHm-AV heranzuziehen.“),
 - 3. der zehnte Absatz („Im Rahmen des Gutachtens sind Kenntnisse und Fertigkeiten der Lehrinhalte der Anlage 8 – insbesondere die Inhalte der Unterrichtsfächer ‚9. Massagetechniken zu Heilzwecken’ und ‚3. Pathologie’ – als wesentliche Kriterien einer qualifizierten Leistungserbringung zu überprüfen.“) sowie
 - 4. die Wortfolge „bzw. die den Anforderungen der Sachverständigen nicht entsprochen haben“ im elften Absatz.
-Version since 2006-06-02
+Version since 2006-06-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079077)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

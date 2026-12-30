@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse bestehend aus zwei baulich getrennten Rich
 Im Einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Rampen der Anschlussstelle Röthelstein aus den beim Bundesministerium für Verkehr, Innovation und Technologie, beim Amt der Steiermärkischen Landesregierung sowie bei den Gemeinden Pernegg an der Mur und Röthelstein aufliegenden Planunterlagen (Verordnungsplan, Plan Nr. 991384/R1813/0-435/S1E im Maßstab 1 : 2 000) zu ersehen. - Die Festlegung der Straßenachsen erfolgte auf Grundlage des vom Bundesministerium für Verkehr, Innovation und Technologie genehmigten Einreichprojektes 2000. Dieses Einreichprojekt sowie die Beilage zu Zl. 316435/6-III/6/02 vom 18. April 2002, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe enthält, liegen gemeinsam mit dem Verordnungsplan zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung des Bundesministers für Bauten und Technik, BGBl. Nr. 92/1978, betreffend den Straßenverlauf der S 35 Brucker Schnellstraße von km 11,45 bis km 15,414 abgeändert.
-Version since 2002-05-18
+Version since 2002-05-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40030670)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

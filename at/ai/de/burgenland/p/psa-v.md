@@ -16,7 +16,7 @@ State law, first published LGBl. Nr. 41/2022. [in force today (official)](https:
 - 6. Selbstverteidigungs- und Abschreckungsmittel,
 - 7. tragbare Geräte zur Feststellung und Signalisierung von Risiken und Schadstoffen,
 - 8. Sehhilfen an Bildschirmarbeitsplätzen im Sinne der Bildschirmarbeitsverordnung - BS-V, BGBl. II Nr. 124/1998, soweit der Sehhilfe keine zusätzliche Schutzfunktion zukommt.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024701)
 
 ## § 2 Bgld. PSA-V
 **§ 2**
@@ -30,7 +30,7 @@ Version since 2022-06-08
 Zu den Bedingungen im Sinne der Z 2 zählen die im Rahmen der Gefahrenbeurteilung festgestellte Gefährdungs- und Belastungssituation, insbesondere das Ausmaß der Gefährdung oder Belastung und ihre Häufigkeit, die spezifischen Merkmale des Arbeitsplatzes und der ausgeübten Tätigkeit sowie die Leistungswerte der persönlichen Schutzausrüstung. Es dürfen nur Arbeitsmittel eingesetzt werden, die nach dem Stand der Technik die Gesundheit und die Sicherheit der Bediensteten so gering wie möglich gefährden.
 (3) Beim Erwerb persönlicher Schutzausrüstungen durch den Dienstgeber, die nach den für sie geltenden Rechtsvorschriften gekennzeichnet sind, kann der Dienstgeber, sofern er über keine anderen Kenntnisse verfügt, davon ausgehen, dass diese persönlichen Schutzausrüstungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen den für sie im Zeitpunkt des Inverkehrbringens geltenden Rechtsvorschriften über Sicherheits- und Gesundheitsanforderungen entsprechen.
 (4) Erfordern verschiedene Gefahren den gleichzeitigen Einsatz mehrerer persönlicher Schutzausrüstungen, so müssen diese Ausrüstungen aufeinander abgestimmt und ihre Schutzwirkung gegenüber den betreffenden Gefahren gewährleistet sein.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024702)
 
 ## § 3 Bgld. PSA-V
 **§ 3**
@@ -41,7 +41,7 @@ Version since 2022-06-08
 - 3. die Bewertung der Eigenschaften der entsprechend verfügbaren persönlichen Schutzausrüstungen im Vergleich mit den nach Z 2 festgelegten Eigenschaften.
 Bei der Durchführung dieser Bewertung und der Auswahl der persönlichen Schutzausrüstungen sind hinsichtlich ihrer Beschaffenheit auch die besonderen Anforderungen nach § 5 zu berücksichtigen.
 (2) Der Dienstgeber hat die Bewertung nach Abs. 1 bei einer Änderung der für sie maßgeblichen Kriterien zu wiederholen.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024703)
 
 ## § 4 Bgld. PSA-V
 **§ 4**
@@ -50,26 +50,26 @@ Version since 2022-06-08
 (2) Der Dienstgeber hat den Bediensteten für die Benutzung von persönlichen Schutzausrüstungen erforderlichenfalls eine verständliche Bedienungsanleitung zur Verfügung zu stellen. Die Bediensteten haben die persönliche Schutzausrüstung gemäß der Bedienungsanleitung zu prüfen und an dem dafür vorgesehenen Platz zu lagern.
 (3) Persönliche Schutzausrüstungen müssen für den persönlichen Gebrauch durch eine Bedienstete oder einen Bediensteten bestimmt sein. Erfordern die Umstände eine Benutzung durch verschiedene Personen, so hat der Dienstgeber dafür Vorsorge zu treffen, dass sich für die einzelnen Benutzerinnen und Benutzer dadurch keine Gesundheits- oder Hygieneprobleme ergeben.
 (4) Der Dienstgeber hat durch geeignete Lagerung und ausreichende Reinigungs-, Wartungs-, Reparatur- und Ersatzmaßnahmen ein gutes Funktionieren der persönlichen Schutzausrüstungen und einwandfreie hygienische Bedingungen zu gewährleisten. Dabei sind insbesondere die Informationen der Hersteller und der Inverkehrbringer über die Verwendung der persönlichen Schutzausrüstungen zu berücksichtigen.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024704)
 
 ## § 5 Bgld. PSA-V
 **§ 5**
 **Anwendung der Verordnung persönliche Schutzausrüstung**
 (1) Hinsichtlich der Anforderungen an die zum Schutz der Augen und des Gesichts, des Gehörs, der Atmungsorgane, des Kopfes, der Gliedmaßen, des Körpers, zur Sicherung gegen Absturz und bei Arbeiten bei Gewässern vom Dienstgeber zur Verfügung zu stellenden persönlichen Schutzausrüstungen und ihre Benutzung sind die §§ 3 bis 16 der Verordnung Persönliche Schutzausrüstung - PSA-V, BGBl. II Nr. 77/2014, mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle des Wortes „Arbeitnehmer/innen“ jeweils das Wort „Bedienstete“ in der jeweils grammatikalisch richtigen Form und an die Stelle des Wortes „Arbeitgeber/innen“ jeweils das Wort „Dienstgeber“ in der jeweils grammatikalisch richtigen Form, tritt.
 (2) Die in § 2 Abs. 1, 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 1, § 6 Abs. 5, 7 und 9 der Verordnung Persönliche Schutzausrüstung - PSA-V, BGBl. II Nr. 77/2014enthaltenen Verweisungen auf §§ 4, 5, 7 Z 9, §§ 12, 13, 14, 69 und70 des ArbeitnehmerInnenschutzgesetzes - ASchG, BGBl. Nr. 450/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018, sind als Verweisungen auf die jeweils entsprechenden Bestimmungen der §§ 5 Z 9, 11, 12,, §§ 6, 7, 8, 66 und 67 Bgld. BSchG 2001 zu verstehen.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024705)
 
 ## § 6 Bgld. PSA-V
 **§ 6**
 **Umsetzungshinweis**
 Durch diese Verordnung wird die Richtlinie 89/656/EWG über Mindestvorschriften für Sicherheit und Gesundheitsschutz bei Benutzung persönlicher Schutzausrüstungen durch Arbeitnehmer bei der Arbeit, ABl. Nr. L 393 vom 30.12.1989 S. 18, in der Fassung der Richtlinie 2019/1832/EU, ABl. Nr. L 279 vom 31.10.2019 S. 35, umgesetzt.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024706)
 
 ## § 7 Bgld. PSA-V
 **§ 7**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2022-06-08
+Version since 2022-06-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40024707)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

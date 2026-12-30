@@ -14,7 +14,7 @@ Die Bestimmungen der lit. c), d), e) und f) des Artikels 18 finden Anwendung auf
 **Artikel 3**
 Die Bestimmungen der lit. c), d) und e) des Artikels 18 finden Anwendung auf alle auf Zeit ernannten Beamten des Europarates, mit Ausnahme derjenigen, die die Staatsangehörigkeit des Staates besitzen, in dem sie ihre Funktionen ausüben, und die vor der Übernahme ihrer Funktionen in diesem Staat ihren gewöhnlichen Aufenthalt hatten.
 Straßburg, am 18. Jänner 1954
-Version since 1965-08-04
+Version since 1965-08-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006518)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

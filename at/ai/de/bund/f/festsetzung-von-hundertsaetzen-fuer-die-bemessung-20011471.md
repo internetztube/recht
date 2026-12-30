@@ -38,12 +38,12 @@ Ordinance, first published BGBl. II Nr. 61/2021. [in force today (official)](htt
 | Dakar | 19 | Lima | – | Querétaro | – | Washington | 9 |
 | Damaskus | – | Lissabon | 2 | Rabat | – | Wilna | 4 |
 | Den Haag | 13 | London | 7 | Riga | 9 | Zürich | 49 |
-Version since 2021-02-09
+Version since 2021-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231261)
 
 ## § 2 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – Februar 2021
 § 2. Für nachstehend angeführten Dienstort im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Jänner 2021 wie folgt festgesetzt:
 | Prag | 6 |
-Version since 2021-02-09
+Version since 2021-02-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231262)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

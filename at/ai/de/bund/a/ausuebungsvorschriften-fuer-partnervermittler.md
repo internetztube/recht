@@ -6,17 +6,17 @@ Ordinance, first published BGBl. Nr. 434/1987. [in force today (official)](https
 § 1. (1) Diese Verordnung gilt für Gewerbetreibende, die die Tätigkeiten einer Partnervermittlung ausüben.
 (2) Die Tätigkeiten einer Partnervermittlung im Sinne dieser Verordnung sind das Sammeln und die Bekanntgabe von Informationen (zB Name, Adresse, persönliche Eigenschaften, Vorlieben, Beruf, Einkommen, Vermögensverhältnisse) von und über Personen, die eine private Partnerschaft mit anderen Personen einzugehen wünschen, und die Weitergabe derartiger Informationen an Partnersuchende.
 (3) Diese Verordnung gilt nicht für Partnervermittlungen, bei denen die Personen, die sich Partnersuchenden als Partner anbieten, für ihre Tätigkeit als Partner ein Entgelt fordern oder entgegennehmen, wobei es keinen Unterschied macht, ob das Entgelt vom Partnervermittler, von der Person, die den Partner gesucht hat, oder von einer sonstigen Person gefordert oder entgegengenommen wird.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075290)
 
 ## § 2 Ausübungsvorschriften für Partnervermittler
 § 2. (1) Bei der Gewerbeausübung, insbesondere bei Ankündigungen, haben die Gewerbetreibenden unmißverständlich darauf hinzuweisen, daß sie das Gewerbe der Partnervermittlung ausüben.
 (2) Bei einer Mehrzahl von die Gewerbeausübung betreffenden Inseraten eines Partnervermittlers in periodischen Druckwerken muß nicht jedes Inserat den Hinweis gemäß Abs. 1 enthalten; solche Inserate müssen jedoch erkennen lassen, daß sie von ein und demselben das Gewerbe der Partnervermittlung ausübenden Gewerbetreibenden stammen und müssen außerdem unmittelbar aneinandergereiht werden.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075291)
 
 ## § 3 Ausübungsvorschriften für Partnervermittler
 § 3. (1) Gewerbetreibende dürfen eine Ankündigung, daß Partner gesucht werden, nur dann machen, wenn tatsächlich ein Partnersuchender vorhanden ist, der den Gewerbetreibenden mit der Partnersuche beauftragt hat.
 (2) Der Gewerbetreibende hat die Belege zum Nachweis, daß bei einer Ankündigung Abs. 1 eingehalten wurde, durch mindestens ein Jahr ab der Veröffentlichung der Ankündigung, jedenfalls aber bis zum Ende des Vertragsverhältnisses, aufzubewahren.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075292)
 
 ## § 4 Ausübungsvorschriften für Partnervermittler
 § 4. (1) Wird von einem Gewerbetreibenden ein Partnervermittlungsvertrag außerhalb eines Standortes seines Gewerbes geschlossen, so hat er in diesem Vertrag mit dem Partnersuchenden zu vereinbaren,
@@ -25,11 +25,11 @@ Version since 1987-10-01
 - 3. daß die Frage, wann die Bedenkzeit beginnt, gemäß der Regelung im zweiten Satz des § 3 Abs. 1 des Konsumentenschutzgesetzes zu beurteilen ist,
 - 4. daß der Partnersuchende schon innerhalb der Bedenkzeit schriftlich und im Postwege, jedoch nicht auf einem bereits anläßlich des Abschlusses des Partnervermittlungsvertrages überlassenen Vertragsformular, Leistungen des Gewerbetreibenden anfordern kann, wobei durch diese Anforderung das in den Z 1 bis 3 geregelte Recht zum Widerruf der Vertragserklärung erlischt und der Partnervermittlungsvertrag als mit Wirkung zum Zeitpunkt des Vertragsabschlusses zustande gekommen gilt.
 (2) Gibt der Partnersuchende die Vertragserklärung außerhalb eines Standortes des Gewerbes ab, so hat der Gewerbetreibende den Partnersuchenden nachweislich über die Möglichkeit des Widerrufs der Vertragserklärung innerhalb der Bedenkzeit sowie über das ihm allenfalls gemäß § 3 des Konsumentenschutzgesetzes zustehende Rücktrittsrecht zu belehren.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075293)
 
 ## § 5 Ausübungsvorschriften für Partnervermittler
 § 5. Der Gewerbetreibende hat den Partnervermittlungsvertrag mit dem Partnersuchenden schriftlich abzuschließen und hat dem Partnersuchenden eine Ausfertigung des Vertrages anläßlich des Vertragsabschlusses nachweislich auszuhändigen.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075294)
 
 ## § 6 Ausübungsvorschriften für Partnervermittler
 § 6. (1) Der Gewerbetreibende darf mit einem Partnersuchenden nur dann einen Partnervermittlungsvertrag abschließen, wenn in diesem Vertrag
@@ -40,7 +40,7 @@ Version since 1987-10-01
 - 5. das vom Partnersuchenden an den Gewerbetreibenden zu entrichtende Entgelt zahlenmäßig festgelegt wird und vereinbart wird, daß durch dieses Entgelt alle durch den Gewerbetreibenden auf Grund des Partnervermittlungsvertrages zu erbringenden Leistungen abgegolten werden.
 (2) Wird der Partnervermittlungsvertrag als Abzahlungsgeschäft oder als diesem gleichgestelltes Geschäft (§§ 16 ff. des Konsumentenschutzgesetzes) abgeschlossen, so hat der Gewerbetreibende einen Ratenbrief gemäß § 24 des Konsumentenschutzgesetzes zu errichten; hiebei hat er auch den gemäß § 21 Abs. 6 des Kreditwesengesetzes, BGBl. Nr. 63/1979, in der Fassung des Bundesgesetzes BGBl. Nr. 325/1986 zu ermittelnden Jahreszinssatz im Ratenbrief ersichtlich zu machen.
 (3) Der Gewerbetreibende hat den Partnersuchenden ausdrücklich zu befragen, welche bei einem Partner gegebenen Umstände eine Partnerschaft ausschließen. Werden vom Partnersuchenden solche Umstände geltend gemacht, so sind sie im Partnervermittlungsvertrag festzuhalten.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075295)
 
 ## § 7 Ausübungsvorschriften für Partnervermittler
 § 7. (1) Der Gewerbetreibende hat Informationen über Partnersuchende zum Zwecke der Partnersuche nachweislich schriftlich weiterzugeben. Diese Informationen haben zu beinhalten:
@@ -50,11 +50,11 @@ Version since 1987-10-01
 (2) Handelt es sich um eine Partnervermittlung, die keine Partnersuche für eine Ehe oder Lebensgemeinschaft zum Gegenstand hat, so sind die Informationen gemäß Abs. 1 Z 1 nur insoweit weiterzugeben, als sie für die gewünschte Partnerschaft von Bedeutung sind.
 (3) Die Informationen gemäß Abs. 1 Z 1 hat der Gewerbetreibende auf Grund der Angaben des Partnersuchenden zu erstellen; offensichtlich falsche Daten sind vom Partnervermittler zu berichtigen.
 (4) Es können nur jene Informationen gemäß Abs. 1 Z 1 weitergegeben werden und jene eine Partnerschaft ausschließenden Umstände (§ 6 Abs. 3) Berücksichtigung finden, welche dem Partnervermittler anläßlich des Vertragsabschlusses vom Partnersuchenden bekanntgegeben wurden. Änderungen, die die Informationen gemäß Abs. 1 Z 1 betreffen, hat der Gewerbetreibende zu berücksichtigen, wenn der Partnersuchende diese nachweislich bekanntgibt.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075296)
 
 ## § 8 Ausübungsvorschriften für Partnervermittler
 § 8. Diese Verordnung tritt mit 1. Oktober 1987 in Kraft.
-Version since 1987-10-01
+Version since 1987-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12075297)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

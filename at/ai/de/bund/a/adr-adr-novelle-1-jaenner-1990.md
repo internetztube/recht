@@ -7,7 +7,7 @@ Die Vereinbarung zwischen dem Bundesminister für öffentliche Wirtschaft und Ve
 Das Bundesministerium für öffentliche Wirtschaft und Verkehr hat dem Widerruf mit 24.September 1990 zugestimmt; die Vereinbarung ist demgemäß mit diesem Datum außer Kraft getreten.
 ---------------------------------------------------------------------
 *1) Kundgemacht in BGBl. Nr. 60/1990
-Version since 1990-11-30
+Version since 1990-11-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12152393)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

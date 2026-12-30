@@ -29,16 +29,16 @@ Ordinance, first published BGBl. II Nr. 105/2019. [in force today (official)](ht
 | 0845 | Bio Data Science | Technische Wissenschaften |
 | 0846 | Advanced Nursing Practice | Sozial- und Wirtschaftswissenschaften |
 | 0847 | Angewandte Gesundheitswissenschaften | Sozial- und Wirtschaftswissenschaften |
-Version since 2019-04-27
+Version since 2019-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214052)
 
 ## § 2 Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen zu Doktoratsstudien
 § 2. Wird nur die Bezeichnung eines in § 1 genannten Fachhochschul-Studienganges geändert, so hat der jeweils zuständige Erhalter des Studienganges die Gleichwertigkeit des Studiums mit dem Studium der bisherigen Bezeichnung den Universitäten zu bestätigen.
-Version since 2019-04-27
+Version since 2019-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214053)
 
 ## § 3 Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen zu Doktoratsstudien
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit dem auf die Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
-Version since 2019-04-27
+Version since 2019-04-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214054)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

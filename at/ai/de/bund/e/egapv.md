@@ -5,12 +5,12 @@ Ordinance, first published BGBl. II Nr. 348/2011. [in force today (official)](ht
 ## § 1 (EGAPV)
 § 1. (1) Das Ergebnis der Prüfung gemäß § 14 Abs. 3 des E-Geldgesetzes 2010 ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss entsprechend der in der Anlage vorgesehenen Gliederung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen.
 (2) Die Übermittlung der Anlage zum Prüfungsbericht über den Jahresabschluss gemäß § 14 Abs. 3 des E-Geldgesetzes 2010 hat innerhalb von sechs Monaten nach Abschluss des Geschäftsjahres unter Zugrundelegung der FMA-Incoming-Plattformverordnung – FMA-IPV, BGBl. II Nr. 184/2010, sowie im Rahmen des Meldewesens in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank zu erfolgen.
-Version since 2011-10-31
+Version since 2011-10-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40132571)
 
 ## § 2 (EGAPV)
 § 2. (1) Feststellungen sind in der Anlage jeweils unter Angabe der einschlägigen Gesetzesreferenzen in den dafür gekennzeichneten Feldern darzustellen. Dies gilt ebenso für die Darstellung wesentlicher Wahrnehmungen, sofern diese mit einer einschlägigen gesetzlichen Bestimmung in Verbindung gebracht werden können.
 (2) Soweit in der Anlage enthaltene Prüfmodule auf ein E-Geld-Institut nicht zutreffen, ist dieser Umstand im betroffenen Prüfmodul mit „nicht anwendbar“, „keine Geschäftsfälle“ oder einer gleichwertigen Kennzeichnung darzustellen und zu erläutern.
-Version since 2015-11-19 (BGBl. II Nr. 345/2015)
+Version since 2015-11-19 (BGBl. II Nr. 345/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40175989)
 
 ## § 3 (EGAPV)
 § 3. (1) Diese Verordnung ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2011 enden.
@@ -18,7 +18,7 @@ Version since 2015-11-19 (BGBl. II Nr. 345/2015)
 (3) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 94/2017 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2017 enden.
 (4) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 197/2018 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2018 enden.
 (5) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 143/2026 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 30. Dezember 2026 enden.
-Version since 2026-06-19 (BGBl. II Nr. 143/2026)
+Version since 2026-06-19 (BGBl. II Nr. 143/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278552)
 
 ## Anl. 1 (EGAPV)
 **Anlage gemäß § 14 Abs. 3 E-Geldgesetz 2010 zum Prüfungsbericht (AzP)**
@@ -122,7 +122,7 @@ Zusammenfassende Kurzdarstellung der Gesamtsituation des E-Geld-Instituts (insbe
 | 17. Beachtung von sonstigen wesentlichen Rechtsvorschriften |
 | Wahrnehmungen des Abschlussprüfers in Zusammenhang mit der Beachtung sonstiger Vorschriften des E-Geldgesetzes 2010, des ZaDiG 2018, des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, der Verordnung (EU) Nr. 575/2013, ABl. Nr. L 176 vom 27.06.2013 S. 1, und anderer für E-Geld-Institute wesentlicher Rechtsvorschriften: | Gesetzesreferenz |
 | 17.1. |
-Version since 2026-06-19 (BGBl. II Nr. 143/2026)
+Version since 2026-06-19 (BGBl. II Nr. 143/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278553)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

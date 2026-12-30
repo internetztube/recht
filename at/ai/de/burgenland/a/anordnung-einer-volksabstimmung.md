@@ -46,17 +46,17 @@ Wird eine Planstelle in einem Bereich besetzt, auf den das Landespersonalvertret
 § 13. (1) Dieses Gesetz ist nicht anzuwenden, wenn die Landesregierung im Falle eines dringenden Personalbedarfes zur Vermeidung von Beeinträchtigungen des Dienstbetriebes Aufnahmen befristet für die Höchstdauer von einem Jahr vornimmt.
 (2) Die Bestimmungen dieses Gesetzes finden ferner keine Anwendung für die Aufnahme der in den Art. 14 Abs. 2 und 14a Abs. 3 lit. b B-VG genannten Personen.
 § 14. Dieses Gesetz tritt mit 1. Jänner 1988 in Kraft."
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003133)
 
 ## Art. 2 ANORDNUNG-EINER-VOLKSABSTIMMUNG
 Artikel II
 Als Tag der Abstimmung wird der 24. Jänner 1988 festgesetzt.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003134)
 
 ## Art. 3 ANORDNUNG-EINER-VOLKSABSTIMMUNG
 Artikel III
 Als Tag, der als Stichtag gilt, wird der 14. Oktober 1987 bestimmt.
-Version since 1988-01-01
+Version since 1988-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003135)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

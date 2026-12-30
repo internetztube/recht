@@ -10,24 +10,24 @@ B) (Anm.: Änderung der Zivilprozessordnung, RGBl. Nr. 113/1895)
 C) (Anm.: Änderung des Gesetzes über das Mahnverfahren, RGBl. Nr. 67/1873)
 D) Das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, womit zur Durchführung des Artikels 9 des Staatsgrundgesetzes vom 21. Dezember 1867, R. G. Bl. Nr. 144, über die richterliche Gewalt, das Klagerecht der Parteien wegen der von richterlichen Beamten in Ausübung ihrer amtlichen Wirksamkeit zugefügten Rechtsverletzungen geregelt wird.
 E) (Anm.: Änderung der Exekutionsordnung, RGBl. Nr. 79/1896)
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024990)
 
 ## Art. 2 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel II.**
 In den durch § 27 der Verordnung über das Patent- und Gebrauchsmusterrecht vom 27. Juli 1940, Deutsches R. G. Bl. I S. 1050, dem Landesgericht Wien zugewiesenen Patentstreitsachen tritt an die Stelle dieses Gerichtshofes das Handelsgericht Wien. Es entscheidet in Patentstreitsachen ohne Rücksicht auf den Streitwert durch Senat.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024991)
 
 ## Art. 3 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel III.**
 (1) Die Vorschriften der Gesetze zur Vereinheitlichung der Fideikommißauflösung vom 26. Juni 1935, Deutsches R. G. Bl. I S. 785 (G. Bl. f. d. L. Ö. Nr. 479/1938), und über das Erlöschen der Familienfideikommisse und sonstiger gebundener Vermögen vom 6. Juli 1938, Deutsches R. G. Bl. I S. 825 (G. Bl. f. d. L. Ö. Nr. 254/1938), sowie der weiteren zur Ergänzung und Durchführung dieser Gesetze erlassenen Verordnungen treten, soweit sie durch die unter Artikel VIII, Abs. (2), angeführten Vorschriften abgeändert oder aufgehoben worden sind, wieder in Kraft.
 (2) Die durch § 52 der Zweiten Kriegsmaßnahmenverordnung vom 27. September 1944, Deutsches R. G. Bl. I S. 229, dem Oberlandesgerichte Wien entzogenen Zuständigkeiten werden wiederhergestellt.
 (3) Für die Anfechtung der Entscheidungen des Oberlandesgerichtes Wien und für das Rechtsmittelverfahren gelten die Grundsätze des Verfahrens außer Streitsachen. Über die Rechtsmittel entscheidet der Oberste Gerichtshof.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024992)
 
 ## Art. 4 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel IV.**
 Die Bestimmungen auf dem Gebiete der bürgerlichen Rechtspflege über die Zuständigkeiten der Oberlandesgerichte in erster Instanz treten, soweit sie durch § 5 der Verordnung zur weiteren Überleitung der Rechtspflege vom 28. Februar 1939, Deutsches R. G. Bl. I S. 358 (G. Bl. f. d. L. Ö. Nr. 307/1939), und die §§ 15 und 53 der Zweiten Kriegsmaßnahmenverordnung vom 27. September 1944, Deutsches R. G. Bl. I S. 229, abgeändert worden sind, wieder in Kraft.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024993)
 
 ## Art. 5 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel V.**
@@ -38,7 +38,7 @@ Die Bestimmungen über Rechtsmittel in bürgerlichen Rechtssachen, soweit sie du
 - 4.) in der Konkursordnung und Ausgleichsordnung vom 10. Dezember 1914, R. G. Bl. Nr. 337;
 - 5.) im Mietengesetz vom 7. Dezember 1922, B. G. Bl. Nr. 872;
 - 6.) in der Verordnung über Jugendwohlfahrt vom 20. März 1940, Deutsches R. G. Bl. I S. 519.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024994)
 
 ## Art. 6 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel VI.**
@@ -53,12 +53,12 @@ Die Bestimmungen nachfolgender Gesetze und Verordnungen, soweit sie durch die im
 (Anm.: Es folgt die Änderung der §§ 4 und 6)
 5.) des Gesetzes über eine Bereinigung alter Schulden in der Fassung der Bekanntmachung vom 3. September 1940, Deutsches R. G. Bl. I S. 1209;
 (Anm.: Es folgt die Änderung des § 18)
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024995)
 
 ## Art. 7 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel VII.**
 In den im Artikel I unter A) bis C) und E) angeführten Gesetzen und Verordnungen treten an die Stelle der dort vorgesehenen Beträge in Schillingen gleich hohe Beträge in Reichsmark.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024996)
 
 ## Art. 8 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel VIII.**
@@ -84,75 +84,75 @@ Version since 1945-10-13
 - 18.) die §§ 9, 11 und 12 der Durchführungsverordnung zur Kriegsmaßnahmenverordnung und der Kriegsbeschwerdeverordnung vom 12. Mai 1943, Deutsches R. G. Bl. I S. 292;
 - 19.) Artikel I, Z. II und III, der Verordnung zur Ergänzung der Verordnung über die Behandlung von Geboten in der Zwangsversteigerung und sonstiger Vorschriften über die Zwangsvollstreckung vom 27. Jänner 1944, Deutsches R. G. Bl. I S. 47;
 - 20.) die §§ 1 bis 12, 14, 15, 17 bis 21, 24 bis 27, 31, 36 bis 44, 47, 49 bis 53, 57, 60, 61 bis 63, 65 bis 72 der Zweiten Kriegsmaßnahmenverordnung vom 27. September 1944, Deutsches R. G. Bl. I S. 229.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024997)
 
 ## Art. 9 § 1 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel IX.**
 § 1. (1) Die durch Artikel I und III bis VI in Geltung gesetzten oder abgeänderten Vorschriften sind auch auf anhängige Verfahren anzuwenden.
 (2) Die nach den bisher in Geltung gestandenen Vorschriften zuständigen Gerichte haben anhängige Rechtssachen, in denen sie nicht mehr zuständig sind, an die nunmehr zuständigen Gerichte zu überweisen. Die Bestimmungen der §§ 41 und 44 JN. sind hiebei in allen bürgerlichen Rechtssachen sinngemäß anzuwenden. Für die Berufungsgerichte gelten jedoch die Vorschriften der §§ 474, Abs. (1), und 479, Abs. (2), ZPO. sinngemäß.
 (3) Das bisher zuständige Gericht hat noch Zwischenentscheidungen und das Verfahren vor ihm beendende Entscheidungen zu erlassen, wenn sie ohne weitere Verhandlung oder Erhebung ergehen können.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024998)
 
 ## Art. 9 § 2 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 2. (1) In bürgerlichen Rechtsstreitigkeiten bleiben die Gerichte erster Instanz zuständig, wenn die Rechtshängigkeit der Streitsache bereits begründet ist (§ 232 ZPO.). Dies gilt jedoch nicht für Patentstreitsachen.
 (2) Gerichte zweiter Instanz bleiben zuständig, wenn schon eine mündliche Berufungsverhandlung stattgefunden hat oder über ein vorgelegtes Rechtsmittel ohne weitere Verhandlung oder Erhebung entschieden werden kann.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12024999)
 
 ## Art. 9 § 3 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 3. Hat ein Gerichtshof erster Instanz in einer bürgerlichen Rechtssache, für die jetzt ein Bezirksgericht zuständig ist, entschieden, so bleibt die Zuständigkeit des Oberlandesgerichtes zur Erledigung des Rechtsmittels aufrecht, wenn auch die Voraussetzungen nach § 2, Abs. (2), nicht vorliegen.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025000)
 
 ## Art. 9 § 4 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 4. An die Stelle des Reichsgerichtes tritt in allen bürgerlichen Rechtssachen der Oberste Gerichtshof.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025001)
 
 ## Art. 9 § 5 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 5. (1) Übersteigt der Wert des Streitgegenstandes in einem Rechtsstreit 150 RM, nicht aber 500 RM, so ist § 453, Abs. (1), ZPO. sinngemäß anzuwenden und die allenfalls schon geschlossene Verhandlung wieder zu eröffnen. Ist ein Urteil erster Instanz bereits ergangen, so bleibt es weiterhin bei der Anwendung der Vorschriften für Bagatellsachen.
 (2) In Rechtsstreitigkeiten, die bei Gerichtshöfen erster Instanz anhängig sind, hat der Einzelrichter auch dann das weitere Verfahren durchzuführen, wenn der Wert des Streitgegenstandes 50.000 RM übersteigt.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025002)
 
 ## Art. 9 § 6 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 6. (1) Rechtsmittelfristen, die noch nicht abgelaufen sind, beginnen nach den nunmehr geltenden Vorschriften mit dem Tag des Inkrafttretens dieses Gesetzes.
 (2) Innerhalb dieser Fristen können nur nach den nunmehr geltenden Vorschriften zulässige Rechtsmittel erhoben werden.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025003)
 
 ## Art. 9 § 7 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 7. (1) Entscheidungen des Reichsgerichtes in bürgerlichen Rechtssachen, in denen ein Gericht erster oder zweiter Instanz im Gebiete der Republik Österreich eingeschritten ist, sind unwirksam, wenn sie nach dem 27. April 1945 erlassen worden sind.
 (2) Entscheidungen in bürgerlichen Rechtssachen, die vom Reichsgerichte vor diesem Zeitpunkte gefällt worden sind, jedoch dem Gerichte erster Instanz nicht spätestens am 1. Okober 1945 zukommen, haben ebenfalls keine Wirkung.
 (3) Hat das Reichsgericht über ein bereits erhobenes Rechtsmittel noch nicht entschieden oder ist die Entscheidung des Reichsgerichtes nach Abs. (1) oder (2) unwirksam, so ist das Rechtsmittel dem Obersten Gerichtshof zur Entscheidung vorzulegen. Dieser hat die nunmehr geltenden Vorschriften anzuwenden und selbst zu prüfen, ob die Voraussetzungen des § 500, Abs. (2), ZPO. für die Zulässigkeit der Revision vorliegen.
 (4) In Angelegenheiten nach der Verordnung über die Vertragshilfe des Richters in Energiewirtschaftssachen vom 1. April 1940, Deutsches R. G. Bl. I S. 577, obliegt die Entscheidung erster Instanz an Stelle des Reichsgerichtes dem nunmehr zuständigen Oberlandesgericht.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025004)
 
 ## Art. 9 § 8 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 8. (1) Hat das Reichsgericht über eine gemäß § 2 der Zweiten Kriegsmaßnahmenverordnung vom 27. September 1944, Deutsches R. G. Bl. I S. 229, vorgelegte Revision noch nicht entschieden oder ist die ergangene Entscheidung des Reichsgerichtes gemäß § 7, Abs. (1) oder (2), unwirksam, so ist das Revisionsverfahren nicht fortzusetzen. Dem Rechtsmittelwerber steht nunmehr die Berufung zu. Hievon sind die Beteiligten vom Gericht erster Instanz zu verständigen. Die Berufungsfrist beginnt mit der Zustellung dieser Verständigung an den bisherigen Revisionswerber. Nach Einlangen der Berufung sind die §§ 468 ff. ZPO. anzuwenden.
 (2) Wird die Berufung nicht rechtzeitig erhoben, so erwächst die Entscheidung im Zeitpunkt der Zustellung der Verständigung an den Revisionswerber in Rechtskraft.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025005)
 
 ## Art. 9 § 9 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 9. Hat das Reichsgericht über einen gemäß §§ 9 und 10 der Zweiten Kriegsmaßnahmenverordnung vom 27. September 1944, Deutsches R. G. Bl. I S. 229, erhobenen Rekurs noch nicht entschieden oder ist die Entscheidung des Reichsgerichtes gemäß § 7, Abs. (1) oder (2), unwirksam, so hat das Gericht zweiter Instanz über den Rekurs zu entscheiden. Das Gericht erster Instanz hat vor der Vorlage des Rechtsmittels den Rekurswerber zu verständigen, daß die in § 10 der genannten Verordnung vorgesehene Beschränkung auf den Rekursgrund der Verletzung des Gesetzes weggefallen ist und daß ihm freisteht, den Rekurs zu ergänzen; hiebei hat das Gericht ihm eine angemessene Frist zu bestimmen.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025006)
 
 ## Art. 9 § 10 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 10. (1) Dem Reichsgericht oder anderen ausländischen Gerichten oder Behörden übersendete Akten über bürgerliche Rechtssachen sind auf Antrag eines Beteiligten zu erneuern, wenn sie nicht spätestens am 1. Oktober 1945 dem Gericht erster Instanz zukommen.
 (2) Die Bestimmungen der §§ 20 bis 33 der Verordnung des Bundeskanzleramtes im Einvernehmen mit dem Bundesministerium für Finanzen vom 9. August 1927 über die infolge des Brandes des Justizpalastes erforderlichen Maßnahmen, B. G. Bl. Nr. 248, sind sinngemäß anzuwenden.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025007)
 
 ## Art. 9 § 11 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 11. Die Vorschriften der §§ 7 und 10 des Artikels IX gelten sinngemäß für die in Artikel III bezeichneten Rechtssachen, und zwar auch für die Entscheidungen des Reichsministers der Justiz, die nunmehr das Staatsamt für Justiz zu erlassen hat.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025008)
 
 ## Art. 9 § 12 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 12. Ist ein Verfahren in bürgerlichen Rechtssachen auf Grund einer gemäß Artikel VIII aufgehobenen Vorschrift als nicht kriegsdringlich zurückgestellt, unterbrochen, ausgesetzt oder aufgeschoben worden oder ist das Ruhen des Verfahrens angeordnet worden, so ist es auf Antrag fortzusetzen. Betrifft das Verfahren keine Prozeß- oder Exekutionssache, so kann es auch von Amts wegen fortgesetzt werden.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025009)
 
 ## Art. 9 § 13 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 13. (1) Für anhängige Exekutionsverfahren und Verfahren bei Erlassung einer einstweiligen Verfügung, bleibt es bei der bisherigen Zuständigkeit.
 (2) Das Gericht, bei dem ein Rechtsstreit und ein Verfahren bei Erlassung einer einstweiligen Verfügung gemäß § 387, Abs. (1), EO. anhängig ist, hat bei Überweisung der Streitsache an das nunmehr zuständige Gericht die andere Rechtssache mit zu überweisen. § 1, Abs. (3), ist auf die die einstweilige Verfügung betreffende Rechtssache sinngemäß anzuwenden und eine schon bewilligte einstweilige Verfügung vom bisher zuständigen Gerichte noch zu vollziehen, wenn sonst der Erfolg der einstweiligen Verfügung voraussichtlich vereitelt würde.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025010)
 
 ## Art. 9 § 14 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 § 14. Die auf Grund der Verordnung vom 5. Jänner 1939, Deutsches R. G. Bl. I S. 23, vor den NS-Rechtsbetreuungsstellen abgeschlossenen Vergleiche bleiben Exekutionstitel im Sinne des § 1 EO.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025011)
 
 ## Art. 10 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel X.**
@@ -160,17 +160,17 @@ Version since 1945-10-13
 - 2.) Die Wiedereinsetzung in den vorigen Stand darf jedoch in einem Wiedereinsetzungsverfahren nicht bewilligt werden, wenn sie schon einmal gegen eine Versäumung in diesem Verfahren gewährt wurde.
 - 3.) In den in der ZPO. nicht geregelten Verfahren findet sie nur gegen die Versäumung von Fristen statt.
 - 4.) Wird die Wiedereinsetzung auf Grund dieser Bestimmungen bewilligt, so entfällt die Kostenersatzpflicht nach § 154 ZPO.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025012)
 
 ## Art. 11 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel XI.**
 Das Staatsamt für Justiz wird ermächtigt, durch Verordnung bei der Rückführung der Verfahrensgesetze auf den Stand vom 13. März 1938 sich etwa ergebende Unstimmigkeiten zu beseitigen, die durch die Zustellungsverordnung vom 9. Oktober 1940, Deutsches R. G. Bl. I S. 1340, abgeänderten Vorschriften der §§ 101 bis 111 und 114 ZPO. nach dem Stande vom 13. März 1938 mit den allenfalls zweckmäßig erscheinenden Änderungen wiederherzustellen, seit dem 13. März 1938 auf den Gebieten des Verfahrensrechtes, der Gerichtsorganisation und der Geschäftsordnung erlassene Allgemeine Verfügungen mit Erlaß aufzuheben oder abzuändern und im Zweifelsfalle kundzumachen, ob weitere Vorschriften, die in Artikel VIII, Abs. (2), nicht namentlich angeführt sind, als fortbestehend oder als aufgehoben anzusehen sind.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025013)
 
 ## Art. 12 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel XII.**
 Mit der Vollziehung des Gesetzes ist das Staatsamt für Justiz betraut.
-Version since 1945-10-13
+Version since 1945-10-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12025014)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

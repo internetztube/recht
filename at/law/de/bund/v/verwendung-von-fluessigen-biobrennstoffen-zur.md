@@ -4,6 +4,8 @@ short: "Verwendung von flüssigen Biobrennstoffen zur Minderung der Treibhausgas
 type: "verordnungen"
 first_published: "BGBl. II Nr. 15/2015"
 source_id: "20009081"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009081"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

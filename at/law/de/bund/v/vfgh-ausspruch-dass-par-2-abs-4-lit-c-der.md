@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 2 Abs. 4 lit. c der Schulleiter-Zulagenverordnun
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 104/2010"
 source_id: "20006743"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006743"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

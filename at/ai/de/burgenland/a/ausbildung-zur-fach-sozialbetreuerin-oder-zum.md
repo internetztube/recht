@@ -11,7 +11,7 @@ State law, first published LGBl. Nr. 82/2013. [in force today (official)](https:
 - 2. Fach-Sozialbetreuerin oder Fach-Sozialbetreuer mit dem Schwerpunkt Behindertenarbeit (Fach-Sozialbetreuerin BA oder Fach-Sozialbetreuer BA);
 - 3. Fach-Sozialbetreuerin oder Fach-Sozialbetreuer mit dem Schwerpunkt Behindertenbegleitung (Fach-Sozialbetreuerin BB oder Fach-Sozialbetreuer BB).
 (3) Regelungen des Bundes über die Ausbildung zu Gesundheits- und Krankenpflegeberufen bleiben unberührt.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015361)
 
 ## § 2 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 2**
@@ -25,7 +25,7 @@ Version since 2013-12-24
 - 5. für die Ausbildung geeignete Räumlichkeiten sowie entsprechende Lehrmittel zur Verfügung stehen und
 - 6. die Möglichkeit der Fortbildung und Ergänzungsausbildung gewährleistet ist.
 (3) Der Bescheid hat neben der Entscheidung über den Antrag die erforderlichen Auflagen zu enthalten.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028589)
 
 ## § 3 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 3**
@@ -34,13 +34,13 @@ Version since 2025-09-27 (LGBl. Nr. 73/2025)
 (2) Den mit der Durchführung der Aufsicht beauftragten Personen sind die zur Ausübung der Aufsicht erforderlichen Auskünfte zu erteilen. Es ist jederzeit der Zutritt zu den Räumlichkeiten und sonstigen Anlagen der Einrichtung zu gestatten und ihnen Einsicht in die erforderlichen Unterlagen zu gewähren.
 (3) Das Ergebnis der Überprüfung ist der Rechtsträgerin oder dem Rechtsträger der Einrichtung mitzuteilen.
 (4) Werden bei der Überprüfung Mängel festgestellt, ist der Rechtsträgerin oder dem Rechtsträger der Einrichtung die Behebung der Mängel binnen einer angemessenen Frist bescheidmäßig vorzuschreiben. Werden die festgestellten Mängel trotz Mahnung und Setzung einer angemessenen Nachfrist nicht behoben, ist die Bewilligung mit Bescheid zu entziehen.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015363)
 
 ## § 4 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 4**
 **Ausbildungsziele**
 Die theoretische und praktische Ausbildung hat darauf abzuzielen, dass Fach-Sozialbetreuerinnen oder Fach-Sozialbetreuer in die Lage versetzt werden, auf Grund ihres umfänglichen Wissens um die vielfältigen Aspekte eines Lebens mit Benachteiligung eine breite Palette an Möglichkeiten der Begleitung, Unterstützung und Hilfe zu realisieren, und zwar in allen Fragen der Daseinsgestaltung, von Alltagsbewältigung bis zur Sinnfindung.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015364)
 
 ## § 5 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 5**
@@ -52,7 +52,7 @@ Version since 2013-12-24
 (5) Eine Unterrichtseinheit (UE) im Rahmen der theoretischen Ausbildung umfasst 50 Minuten.
 (6) Die regelmäßige Teilnahme an der theoretischen und praktischen Ausbildung ist verpflichtend. Es dürfen nicht mehr Fehlzeiten als 10% der gesamten Ausbildungsdauer und nicht mehr als 20% in einem der Wissensgebiete gemäß § 6 vorliegen.
 (7) Die Ausbildung ist auf einen Zeitraum von mindestens zwei Jahren aufzuteilen.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028590)
 
 ## § 6 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 6**
@@ -74,7 +74,7 @@ Das Modul beinhaltet alle medizinisch-pflegerischen Gegenstände der Pflegeassis
 Das Modul deckt 25 Stunden der Pflegeassistenz-Ausbildung ab.
 für spezifische Ausbildungsschwerpunkte:
 8. Sozialbetreuung A/F/BA 80 UE (Schwerpunkt BB: 280 UE)
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028591)
 
 ## § 7 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 7**
@@ -87,7 +87,7 @@ Version since 2025-09-27 (LGBl. Nr. 73/2025)
 - 2. Anzahl und Inhalt der geleisteten Praktikumsstunden;
 - 3. Art des Praktikums (ambulant, teilstationär, stationär) und
 - 4. die Beurteilung, ob der angestrebte Erfolg erreicht wurde oder nicht.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015367)
 
 ## § 8 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 8**
@@ -95,7 +95,7 @@ Version since 2013-12-24
 (1) Prüfungen, die im Rahmen einer gesetzlich geregelten oder staatlich anerkannten Ausbildung in einem Sozialbetreuungsberuf oder Gesundheitsberuf erfolgreich absolviert wurden, sind in einem theoretischen Ausbildungsfach insoweit anzurechnen, als sie nach Inhalt und Umfang gleichwertig sind. Eine Anrechnung befreit im anerkannten Ausmaß von der Teilnahme am Lehrgang.
 (2) Praktika, die im Rahmen einer gesetzlich geregelten oder staatlich anerkannten Ausbildung in einem Sozialbetreuungsberuf oder Gesundheitsberuf erfolgreich absolviert wurden, sind auf die praktische Ausbildung in jenem Umfang anzurechnen, als diese unter Anleitung und Aufsicht entsprechender Fachkräfte die erforderlichen praktischen Kenntnisse und Fertigkeiten vermittelt haben.
 (3) Die Ausbildungsleiterin oder der Ausbildungsleiter hat vor Beginn der Ausbildung auf Antrag einer Ausbildungsteilnehmerin oder eines Ausbildungsteilnehmers über die Anrechnung von Prüfungen und Praktika gemäß Abs. 1 und 2 zu entscheiden.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015368)
 
 ## § 9 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 9**
@@ -116,13 +116,13 @@ Die mündliche Fachprüfung darf zweimal wiederholt werden.
 - 1. die Bestätigung der Erfüllung der Teilnahmepflicht;
 - 2. das Vorliegen der Bestätigung, dass das Praktikum positiv abgeschlossen wurde.
 (8) Die Beurteilung hat durch „mit Erfolg bestanden“ oder „nicht bestanden“ zu erfolgen.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015369)
 
 ## § 10 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 10**
 **Qualifikationsnachweis**
 Die Rechtsträgerin oder der Rechtsträger der Ausbildungseinrichtung hat ein Zeugnis, in dem bestätigt wird, dass die Ausbildungsteilnehmerin oder der Ausbildungsteilnehmer die gesamte Ausbildung zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer erfolgreich absolviert hat, und einen Ausbildungsnachweis, der das Ausmaß der Unterrichtseinheiten und Praktikumsstunden in den jeweiligen Unterrichtsfächern und Praktikumsbereichen beinhaltet, auszustellen und beides mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015370)
 
 ## § 11 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 11**
@@ -130,7 +130,7 @@ Version since 2013-12-24
 (1) Ist eine Ausbildungsteilnehmerin oder ein Ausbildungsteilnehmer durch Krankheit oder aus anderen wichtigen Gründen, wie insbesondere Geburt eines Kindes, Erkrankung oder Tod eines Kindes, Wahlkindes oder Pflegekindes oder sonstiger naher Angehöriger, am Antritt zur Fachprüfung verhindert, hat sie oder er die Fachprüfung zum ehest möglichen Termin nachzuholen.
 (2) Tritt eine Ausbildungsteilnehmerin oder ein Ausbildungsteilnehmer zu der Fachprüfung nicht an, obwohl kein Verhinderungsgrund nach Abs. 1 vorliegt, ist der Nichtantritt einem „nicht bestanden“ gleichzusetzen.
 (3) Über das Vorliegen eines Verhinderungsgrundes gemäß Abs. 1 entscheidet die Prüfungskommission nach Glaubhaftmachung durch die Ausbildungsteilnehmerin oder den Ausbildungsteilnehmer.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015371)
 
 ## § 12 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 12**
@@ -146,7 +146,7 @@ Version since 2013-12-24
 (2) Das Protokoll ist von allen Mitgliedern der Prüfungskommission zu unterzeichnen.
 (3) Die Prüfungsprotokolle sind von der Ausbildungseinrichtung mindestens 50 Jahre aufzubewahren.
 (4) Die geprüften Personen haben das Recht, in ihr Prüfungsprotokoll Einsicht zu nehmen.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015372)
 
 ## § 13 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 13**
@@ -158,7 +158,7 @@ Version since 2013-12-24
 - 4. bei schwerwiegenden gesundheitlichen, persönlichen oder familiären Gründen.
 (2) Über das Vorliegen eines besonders berücksichtigungswürdigen Umstandes entscheidet die Ausbildungsleiterin oder der Ausbildungsleiter. Vor der Entscheidung ist der oder dem Auszubildenden Gelegenheit zur Stellungnahme zu geben.
 (3) Die oder der Auszubildende ist nach Beendigung der Unterbrechung berechtigt, die Ausbildung zum ehestmöglichen Zeitpunkt fortzusetzen. Der Zeitpunkt der Fortsetzung ist von der Ausbildungsleiterin oder dem Ausbildungsleiter nach den bestehenden organisatorischen Möglichkeiten festzusetzen. Die Ausbildung ist in jenem Stand fortzusetzen, in dem sie unterbrochen wurde.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028592)
 
 ## § 14 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 14**
@@ -168,7 +168,7 @@ Version since 2025-09-27 (LGBl. Nr. 73/2025)
 (3) Die Leistungen der Teilnehmerinnen und Teilnehmer sind gemäß § 9 zu beurteilen.
 (4) Wird ein Anpassungslehrgang mit „nicht bestanden“ beurteilt, darf er höchstens einmal wiederholt werden. Nach erfolglosem Ausschöpfen der Wiederholungsmöglichkeit ist eine nochmalige Absolvierung des Anpassungslehrganges nicht zulässig.
 (5) Über den erfolgreich absolvierten Anpassungslehrgang ist eine Bestätigung auszustellen, die die Beurteilung des Anpassungslehrganges zu enthalten hat. Die Bestätigung ist von der Ausbildungsleiterin oder dem Ausbildungsleiter zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028593)
 
 ## § 15 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 15**
@@ -181,20 +181,20 @@ Version since 2025-09-27 (LGBl. Nr. 73/2025)
 (6) Tritt eine zu prüfende Person zu der Eignungsprüfung nicht an, obwohl kein Verhinderungsgrund nach Abs. 5 vorliegt, ist der Nichtantritt einem „nicht bestanden“ gleichzusetzen.
 (7) Über das Vorliegen eines Verhinderungsgrundes gemäß Abs. 5 entscheidet die Prüfungskommission nach Glaubhaftmachung durch die Ausbildungsteilnehmerin oder den Ausbildungsteilnehmer.
 (8) Die Bestimmungen des § 12 über die Führung eines Protokolls gelten sinngemäß.
-Version since 2013-12-24
+Version since 2013-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015375)
 
 ## § 16 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 16**
 **Fortbildung**
 Innerhalb von zwei Jahren nach Abschluss der Ausbildung oder des Anpassungslehrganges sind mindestens 32 Stunden Fortbildung zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und Fähigkeiten zu absolvieren.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028594)
 
 ## § 17 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 17**
 **Inkrafttreten**
 (1) Die Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 2 Abs. 2, § 5 Abs. 1, 3 und 4, § 6 Z 1, 2, 3, 4, 5 und 7, § 13 Abs. 1, § 14 Abs. 1 sowie § 16 in der Fassung der Verordnung LGBl. Nr. 73/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-09-27 (LGBl. Nr. 73/2025)
+Version since 2025-09-27 (LGBl. Nr. 73/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028595)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

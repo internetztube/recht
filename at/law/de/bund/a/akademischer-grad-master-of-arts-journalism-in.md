@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Arts (Journalism in Print, Radio, Televis
 type: "verordnungen"
 first_published: "BGBl. II Nr. 211/2003"
 source_id: "20002671"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002671"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

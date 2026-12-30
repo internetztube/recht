@@ -27,17 +27,17 @@ Ordinance, first published BGBl. II Nr. 168/2026. [in force today (official)](ht
   - 1. Hinweise auf möglicherweise verwirklichte Tatbestände im Sinne des § 41 Abs. 1 APAG
   - 2. Prüfhemmnisse und deren Auswirkungen im Sinne des § 34 Abs. 2 APAG
   - 3. Sonstige Anmerkungen des Qualitätssicherungsprüfers
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278963)
 
 ## § 2 APAB-QPBV
 § 2. (1) Der schriftliche Prüfbericht hat sich an dem auf der Website der APAB veröffentlichten Musterprüfbericht zu orientieren.
 (2) Im Prüfbericht gemäß § 1 getroffene Feststellungen haben neben der Beschreibung des festgestellten Mangels jedenfalls die Angabe der einschlägigen Norm(en) für die getroffene Feststellung (gesetzliche Bestimmungen sowie nationale und internationale Standards und Berufsgrundsätze) sowie die Einstufung der Schwere der getroffenen Feststellung in die Kategorien „geringfügiger Mangel“, „erheblicher Mangel“ und „wesentlicher Mangel“ zu enthalten.
 (3) Unter dem Punkt „Anregungen“ können Vorschläge zur Beseitigung der festgestellten Mängel angegeben werden.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278964)
 
 ## § 3 APAB-QPBV
 § 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft; zugleich tritt die APAB-Qualitätssicherungsprüfberichtsverordnung, BGBl. II Nr. 371/2017, außer Kraft.
-Version since 2026-07-03
+Version since 2026-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278965)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

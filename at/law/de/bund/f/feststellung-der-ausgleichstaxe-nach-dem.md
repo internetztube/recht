@@ -4,6 +4,8 @@ short: "Feststellung der Ausgleichstaxe nach dem Behinderteneinstellungsgesetz f
 type: "verordnungen"
 first_published: "BGBl. II Nr. 280/2025"
 source_id: "20013040"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013040"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

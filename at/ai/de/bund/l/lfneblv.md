@@ -5,17 +5,17 @@ Ordinance, first published BGBl. II Nr. 201/2012. [in force today (official)](ht
 ## § 1 LFNebLV
 **Leitung mehrtägiger Schulveranstaltungen**
 § 1. Die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer und Nächtigung ist im Ausmaß von 4,33 Stunden der Lehrverpflichtungsgruppe III für die Woche, in der die jeweilige Schulveranstaltung endet, in die Lehrverpflichtung einzurechnen.
-Version since 2012-06-13
+Version since 2012-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140342)
 
 ## § 2 LFNebLV
 **Verwendung an Lehreinrichtungen oder Versuchsanstalten**
 § 2. Die Verwendung der Lehrpersonen an mit land- und forstwirtschaftlichen Lehranstalten des Bundes organisatorisch verbundenen Lehreinrichtungen (wie Lehrbetrieb, Lehrforst, Lehrhaushalt, Kellerei) oder an Versuchsanstalten, soweit diese Tätigkeiten im Rahmen einer bestehenden Diensteinteilung vorgesehen sind, ist für zwei tatsächlich geleistete Stunden als eine Werteinheit in die Lehrverpflichtung einzurechnen.
-Version since 2012-06-13
+Version since 2012-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140343)
 
 ## § 3 LFNebLV
 **Tätigkeit als Werkstättenleiter oder Werkstättenleiterin**
 § 3. Die Tätigkeit als Werkstättenleiter oder Werkstättenleiterin ist je Schule im Ausmaß von einer Werteinheit pro organisatorisch und tatsächlich vorgesehener Lehrwerkstätte in die Lehrverpflichtung einzurechnen.
-Version since 2012-06-13
+Version since 2012-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140344)
 
 ## § 4 LFNebLV
 **Verwendung als Erziehungsleiter oder Erziehungsleiterin**
@@ -29,7 +29,7 @@ Version since 2012-06-13
 8 Wochenstunden der Lehrverpflichtungsgruppe III bis 350 Internatsschüler,
 9 Wochenstunden der Lehrverpflichtungsgruppe III bis 400 Internatsschüler,
 10 Wochenstunden der Lehrverpflichtungsgruppe III ab 401 Internatsschülern
-Version since 2012-06-13
+Version since 2012-06-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140345)
 
 ## § 5 LFNebLV
 **Betreuung von IT-Arbeitsplätzen**
@@ -59,7 +59,7 @@ Die Anzahl der Schülerinnen und Schüler bemisst sich für das jeweilige Schulj
 (4) Für die pädagogisch-fachliche Betreuung von im Unterricht verwendeten Lernplattformen (LMS-Systemen) wie beispielsweise Moodle oder dotLRN gebührt, wenn mindestens die Hälfte der Schülerinnen und Schüler sowie der Lehrpersonen eines Schulstandortes mit LMS-Systemen verwaltet werden, eine Einrechnung in die Lehrverpflichtung von 1,105 Werteinheiten.
 (5) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3, 3a und 4 gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 ergebenden Einrechnungen.
 (6) Sind an einer Schule mehrere Lehrpersonen mit der pädagogisch-fachlichen Betreuung von IT-Arbeitsplätzen befasst, so sind die Einrechnungen auf diese Lehrpersonen unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
-Version since 2025-05-29 (BGBl. II Nr. 100/2025)
+Version since 2025-05-29 (BGBl. II Nr. 100/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269506)
 
 ## § 6 LFNebLV
 **Inkrafttreten; Außerkrafttreten**
@@ -69,7 +69,7 @@ Version since 2025-05-29 (BGBl. II Nr. 100/2025)
 (4) § 5 in der Fassung der Verordnung BGBl. II Nr. 144/2015 tritt mit Ablauf des 31. August 2015 außer Kraft.
 (5) § 5 in der Fassung der Verordnung BGBl. II Nr. 105/2016 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (6) § 5 Abs. 3a und 5 in der Fassung der Verordnung BGBl. II Nr. 100/2025 treten mit dem der Kundmachung der Verordnung folgenden Tag in Kraft.
-Version since 2025-05-29 (BGBl. II Nr. 100/2025)
+Version since 2025-05-29 (BGBl. II Nr. 100/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269507)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

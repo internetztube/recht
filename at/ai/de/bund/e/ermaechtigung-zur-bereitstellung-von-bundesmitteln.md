@@ -15,15 +15,15 @@ Federal act, first published BGBl. I Nr. 132/2024. [in force today (official)](h
 - 5. Auszahlungsbedingungen und Kontrolle der bestimmungsgemäßen Verwendung der Bundesmittel,
 - 6. Einstellung und Rückforderung der Bundesmittel,
 - 7. Möglichkeit der Rückzahlung der Bundesmittel (Absatz 4).
-Version since 2024-07-23
+Version since 2024-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264199)
 
 ## § 2 Ermächtigung zur Bereitstellung von Bundesmitteln für die Errichtung des Infrastrukturprojektes WAG Teil-Loop
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen als der für Angelegenheiten des Bergwesens zuständige Bundesminister betraut.
-Version since 2024-07-23
+Version since 2024-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264200)
 
 ## § 3 Ermächtigung zur Bereitstellung von Bundesmitteln für die Errichtung des Infrastrukturprojektes WAG Teil-Loop
 § 3. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2024-07-23
+Version since 2024-07-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40264201)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

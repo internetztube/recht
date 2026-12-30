@@ -7,12 +7,12 @@ Ordinance, first published BGBl. II Nr. 17/2023. [in force today (official)](htt
 **Allgemeine Vorschriften**
 **Zweck**
 § 1. Diese Verordnung konkretisiert die an die FMA zu erstattenden Stammdatenmeldungen gemäß § 47 Abs. 1 und 2 WPFG. Diese Verordnung dient der Festlegung der Meldestichtage, der Meldezeiträume, der Art der Übermittlung, der Gliederungen und der Inhalte der Meldungen über unternehmensbezogene Stammdaten.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250683)
 
 ## § 2 WPF-StDMV
 **Anwendungsbereich**
 § 2. Wertpapierfirmen gemäß § 3 WAG 2018 haben Meldungen gemäß § 47 Abs. 1 und 2 WPFG nach Maßgabe dieser Verordnung und unbeschadet der Vorschriften zur technischen Art der Übermittlung gemäß der FMA-IPV zu erstatten.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250684)
 
 ## § 3 WPF-StDMV
 **2. Abschnitt**
@@ -22,7 +22,7 @@ Version since 2023-02-01
 (2) Die Meldelage einen Monat nach Ablauf des relevanten Meldezeitraums gemäß § 47 Abs. 1 und 2 WPFG wird von der FMA zur Meldung zum Meldestichtag konsolidiert. Dabei gilt
 - 1. für kleine und nicht verflochtene Wertpapierfirmen gemäß Art. 12 der Verordnung (EU) 2019/2033 als Meldezeitraum das Kalenderjahr und als Meldestichtag der Jahresultimo, auf den anhand der gemeldeten Daten zum Wirksamwerden konsolidiert wird, und
 - 2. für sonstige Wertpapierfirmen als Meldezeitraum das Kalendervierteljahr und als Meldestichtag der Quartalsultimo, auf den anhand der gemeldeten Daten zum Wirksamwerden konsolidiert wird.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250685)
 
 ## § 4 WPF-StDMV
 **Meldeinhalte**
@@ -30,7 +30,7 @@ Version since 2023-02-01
 - 1. die Wertpapierfirma selbst gemäß Anlage 1;
 - 2. die österreichische Wertpapierfirmengruppe gemäß Anlage 2, sofern sie Adressaten der konsolidierten Beaufsichtigung gemäß § 38 Abs. 1 WPFG sind;
 - 3. das Mutterunternehmen einer Wertpapierfirmengruppe gemäß Anlage 3, sofern sie Adressaten der konsolidierten Beaufsichtigung gemäß § 38 Abs. 1 WPFG sind, während das Mutterunternehmen eine nicht-österreichische Mutterwertpapierfirma, eine Mutterinvestmentholdinggesellschaft oder eine gemischte Mutterfinanzholdinggesellschaft ist.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250686)
 
 ## § 5 WPF-StDMV
 **3. Abschnitt**
@@ -42,18 +42,18 @@ Version since 2023-02-01
 - 3. soweit auf die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, verwiesen wird, ist diese in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60 anzuwenden;
 - 4. soweit auf die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, verwiesen wird, ist diese in der Fassung der Verordnung (EU) 2022/2036, ABl. Nr. L 275 vom 25.10.2022 S. 1, anzuwenden;
 - 5. soweit auf die FMA-Incoming-Plattformverordnung – FMA-IPV, BGBl. II Nr. 184/2010, verwiesen wird, ist diese in ihrer jeweils gültigen Fassung anzuwenden.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250687)
 
 ## § 6 WPF-StDMV
 **Sprachliche Gleichbehandlung**
 § 6. Die Bezeichnungen natürlicher Personen in dieser Verordnung beziehen sich auf Personen jeglichen Geschlechts.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250688)
 
 ## § 7 WPF-StDMV
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. Februar 2023 in Kraft.
 (2) Wertpapierfirmen, die mit Inkrafttreten dieser Verordnung unter ihren Anwendungsbereich fallen, haben die erstmalige Meldung der Stammdaten gemäß § 4 binnen eines Monats ab Inkrafttreten dieser Verordnung einzubringen. Wertpapierfirmen, die mit Konzessionserteilung gemäß § 3 WAG 2018 unter den Anwendungsbereich dieser Verordnung fallen, einschließlich derjenigen, deren Berechtigung vom Bankwesengesetz – BWG, BGBl. Nr. 532/1993, auf das WAG 2018 überführt wird, haben die erstmalige Meldung der Stammdaten gemäß § 4 binnen eines Monats ab Anwendbarkeit dieser Verordnung auf sie einzubringen. Wertpapierfirmen, die zuvor der Meldepflicht gemäß der Stammdatenmeldungsverordnung 2016 – StDMV 2016, BGBl. II Nr. 371/2016, unterfielen, kann unter Berücksichtigung der nach dieser Verordnung gemeldeten Stammdaten von der FMA eine angemessene abweichende Frist für die erstmalige Meldung gesetzt werden.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250689)
 
 ## Anl. 1 WPF-StDMV
 **Anlage 1**
@@ -122,7 +122,7 @@ wobei gilt:
 - 13. „CT“ ist ein Marktrisikoansatz unter Berücksichtigung extremer Bedingungen (Conditional Tail Expectation, CT expectation);
 - 14. “LDP” ist ein Modell in Bezug auf Portfolios, für die keine oder nur sehr geringe Ausfalldaten vorliegen (Low Default Portfolios, LDP);
 - 15. „HDP“ ist ein Modell in Bezug auf Portfolios mit hohem Ausfallrisiko (High Default Portfolios, HDP).
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250691)
 
 ## Anl. 2 WPF-StDMV
 **Anlage2**
@@ -157,7 +157,7 @@ Version since 2023-02-01
 | IV.6. | IM für Marktrisiko | [(VaR, SVaR); (VaR, SVaR, IRC); (VaR, SVaR, IRC, CT)] |
 | IV.7. | genehmigtes internes Modell für das Kreditrisiko | 1. Ausprägung: LDP [j; n] 2. Ausprägung: HDP [j; n] |
 wobei für die Ausprägungen die Vorgaben gemäß Anlage 1 Teil V gelten.
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250693)
 
 ## Anl. 3 WPF-StDMV
 **Anlage 3**
@@ -186,7 +186,7 @@ Version since 2023-02-01
 | III.3. | Unternehmenscodetyp des obersten Mutterunternehmens im EWR | [LEI; NC], wobei gilt (1) „LEI“ für LEI-Code; (2) „NC“ für Nationaler Code |
 | III.4. | Unternehmenscode (LEI-Code oder hilfsweise Nationaler Code) des obersten Mutterunternehmens im EWR | alphanumerisch (gemäß ISO 17442:2012, wenn zutreffend) |
 | III.5. | Ist das Unternehmen das Mutterunternehmen für den Gruppenkapitaltest? | [j; n] |
-Version since 2023-02-01
+Version since 2023-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250695)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,7 +20,7 @@ Die Feuer dürfen auch jeweils am Wochenende vor und am Wochenende nach den oben
 (3) Das Verbrennen von Rebholz ist in schwer zugänglichen Lagen im Monat April erlaubt.
 (4) Das Abbrennen von Stroh auf Stoppelfeldern ist zulässig, wenn dies nachweislich zum Anbau von Wintergetreide oder Raps unbedingt erforderlich ist, sofern eine Verrottung des Strohs im Boden nachweislich auf Grund von Trockenheit nicht zu erwarten ist. Diese schriftlichen Nachweise sind seitens jener Person, die das Verbrennen beabsichtigt, vor dem Verbrennen einzuholen und spätestens am Tag vor dem beabsichtigten Abbrennen an die zuständige Bezirksverwaltungsbehörde zu übermitteln. Das Datum des beabsichtigten Abbrennens ist auf dem Nachweis anzugeben.
 (5) Die Erstellung bzw. das Einholen der Nachweise gemäß Abs. 1 Z 1 und Abs. 4 kann auch von Gemeinden oder Weinbauvereinen in die Wege geleitet werden.
-Version since 2011-04-02
+Version since 2011-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011925)
 
 ## § 2 Bgld. VVAV
 **§2**
@@ -34,7 +34,7 @@ Version since 2011-04-02
 (4) Zum Entzünden des Feuers dürfen nur zugelassene Anzündhilfen verwendet werden. Die Verwendung von leicht flüchtigen oder wassergefährdenden Stoffen wie zB Diesel- oder Heizöl, Altöl, Alkohol, Benzin oder Spiritus als Brandbeschleuniger zum Entzünden oder zur Aufrechterhaltung des Feuers ist verboten.
 (5) Es ist zu vermeiden, dass Rauchentwicklung zu Beeinträchtigungen der Sicht auf benachbarten Straßen führt.
 (6) Alle Sicherheitsvorkehrungen sind während des gesamten Abbrandvorganges einzuhalten. Für die Einhaltung der Sicherheitsvorkehrungen ist die Aufsichtsperson gemäß Abs. 1 verantwortlich.
-Version since 2011-04-02
+Version since 2011-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011926)
 
 ## § 3 Bgld. VVAV
 **§3**
@@ -43,19 +43,19 @@ Ausnahmen gemäß §1 gelten nicht:
 - 1. in einem Ozonüberwachungsgebiet im Sinne des §1 des Ozongesetzes, BGBl.Nr.210/1992, im Fall der Überschreitung der Ozon-Informations- oder Alarmschwelle. Der Zeitraum der Überschreitung wird durch die Verlautbarung durch den Landeshauptmann nach §8 des Ozongesetzes und die Verlautbarung der Entwarnung nach §10 des Ozongesetzes bestimmt;
 - 2. in einem Gebiet, in dem Alarmwerte gemäß Anlage 4 des Immissionsschutzgesetzes-Luft, BGBl.I Nr.115/1997, in der Fassung des Gesetzes, BGBl.I Nr.77/2010, überschritten sind;
 - 3. wenn die Feinstaubgrenzwerte (PM10 TMW) gemäß Immissionsschutzgesetz-Luft am Vortag überschritten waren.
-Version since 2011-04-02
+Version since 2011-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011927)
 
 ## § 4 Bgld. VVAV
 **§4**
 **Verhältnis zu anderen Rechtsvorschriften**
 Bestehende bundes- und landesgesetzliche Regelungen werden durch diese Verordnung nicht berührt.
-Version since 2011-04-02
+Version since 2011-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011928)
 
 ## § 5 Bgld. VVAV
 **§5**
 **Inkrafttreten**
 Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2011-04-02
+Version since 2011-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40011929)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -5,17 +5,17 @@ State law, first published LGBl. Nr. 65/2000. [in force today (official)](https:
 ## § 1 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN-0065
 **§ 1**
 Die Wahl des Burgenländischen Landtages wird ausgeschrieben.
-Version since 2000-09-27
+Version since 2000-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40000975)
 
 ## § 2 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN-0065
 **§ 2**
 Als Wahltag wird der 3. Dezember 2000 festgesetzt.
-Version since 2000-09-27
+Version since 2000-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40000976)
 
 ## § 3 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN-0065
 **§ 3**
 Als Stichtag wird der 26. September 2000 bestimmt.
-Version since 2000-09-27
+Version since 2000-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40000977)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

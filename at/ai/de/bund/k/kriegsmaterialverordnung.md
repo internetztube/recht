@@ -38,11 +38,11 @@ Ordinance, first published BGBl. Nr. 624/1977. [in force today (official)](https
   - b) Rümpfe, Türme, Brücken und atomare Antriebsaggregate für Kriegsmaterial der lit. a.
 **V. Maschinen und Anlagen**
 Maschinen und Anlagen, die ausschließlich zur Erzeugung von Kriegsmaterial geeignet sind.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008980)
 
 ## § 2 Kriegsmaterialverordnung
 § 2. Diese Verordnung tritt mit 1. Jänner 1978 in Kraft.
-Version since 1978-01-01
+Version since 1978-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008981)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

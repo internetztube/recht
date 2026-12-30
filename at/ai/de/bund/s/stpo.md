@@ -22,125 +22,128 @@ Open the part you need:
 - [§ 46 to § 47a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/14.md): Ausschließung von Geschworenen, Schöffen und Protokollführern · Befangenheit von Kriminalpolizei und Staatsanwaltschaft · 5. Abschnitt
 - [§ 48 to § 50](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/15.md): 3. Hauptstück · 2. Abschnitt · Rechtsbelehrung
 - [§ 51 to § 53](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/16.md): Akteneinsicht · Verfahren bei Akteneinsicht
-- [§ 54 to § 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/17.md): Verbot der Veröffentlichung · Beweisanträge · Übersetzungshilfe · 3. Abschnitt
-- [§ 58 to § 61](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/18.md): Bevollmächtigung des Verteidigers · Ausschluss des Verteidigers · Beigebung eines Verteidigers
-- [§ 62 to § 65](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/19.md): Bestellung eines Verteidigers · Fristenlauf · 4. Abschnitt · 4. Hauptstück
-- [§ 66 to § 67](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/20.md): 2. Abschnitt · Besondere Schutzbedürftigkeit von Opfern · Prozessbegleitung · Privatbeteiligung
-- [§ 68 to § 70](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/21.md): Akteneinsicht · Privatrechtliche Ansprüche · Recht auf Information
-- [§ 71 to § 73](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/22.md): 3. Abschnitt · Subsidiarankläger · 4. Abschnitt
-- [§ 74 to § 76](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/23.md): 5. Hauptstück · Berichtigen, Löschen und Sperren personenbezogener Daten · 2. Abschnitt
-- [§ 77 to § 80](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/24.md): Akteneinsicht · 3. Abschnitt · Anzeige- und Anhalterecht
-- [§ 81 to § 83](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/25.md): 4. Abschnitt · Zustellung · Arten der Zustellung
-- [§ 84 to § 87](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/26.md): Fristen · 5. Abschnitt · Beschlüsse · Beschwerden
-- [§ 88 to § 90](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/27.md): Verfahren über Beschwerden · Verfahren vor dem Rechtsmittelgericht · 6. Abschnitt
-- [§ 91 to § 94](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/28.md): 2. TEIL · Ermächtigung zur Strafverfolgung · 2. Abschnitt · Ordnungsstrafen
-- [§ 95 to § 98](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/29.md): 3. Abschnitt · Protokoll · Ton- und Bildaufnahme · 7. Hauptstück
-- [§ 99 to § 101](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/30.md): 2. Abschnitt · Berichte · Berichte an die WKStA · 3. Abschnitt
-- [§ 102 to § 104](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/31.md): Anordnungen und Genehmigungen · Ermittlungen · 4. Abschnitt
-- [§ 105 to § 107](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/32.md): Bewilligung von Zwangsmitteln · Einspruch wegen Rechtsverletzung
-- [§ 108 to § 110](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/33.md): Antrag auf Einstellung · 8. Hauptstück · Sicherstellung
-- [§ 111 to § 112a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/34.md)
-- [§ 113 to § 115a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/35.md): Beschlagnahme · Verwertung sichergestellter oder beschlagnahmter Vermögenswerte
-- [§ 115b to § 115j](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/36.md): Beschlagnahme von Datenträgern und Daten · Aufbereitung von Daten · Auswertung von Daten
-- [§ 115k to § 117](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/37.md): Verwahrung von Datenträgern und Daten · Rechtsschutz · Auskunft aus dem Kontenregister und Auskunft über Bankkonten und Bankgeschäfte · 2. Abschnitt
-- [§ 118 to § 121](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/38.md): Identitätsfeststellung · Durchsuchung von Orten und Gegenständen sowie von Personen
-- [§ 122 to § 124](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/39.md): Körperliche Untersuchung · Molekulargenetische Untersuchung
-- [§ 125 to § 127](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/40.md): 3. Abschnitt · Sachverständige und Dolmetscher
-- [§ 128 to § 131](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/41.md): Leichenbeschau und Obduktion · 4. Abschnitt · Observation · Verdeckte Ermittlung
-- [§ 132 to § 134](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/42.md): Scheingeschäft · Gemeinsame Bestimmungen · 5. Abschnitt
-- [§ 135 to § 136](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/43.md): Beschlagnahme von Briefen, Auskunft über Stamm- und Zugangsdaten, Auskunft über Daten einer Nachrichtenübermittlung, Lokalisierung einer technischen Einrichtung, Anlassdatenspeicherung und Überwachung von Nachrichten · Optische und akustische Überwachung von P …
-- [§ 137 to § 139](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/44.md): Gemeinsame Bestimmungen
-- [§ 140 to § 142](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/45.md): 6. Abschnitt · Durchführung
-- [§ 143 to § 145](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/46.md): Mitwirkungspflicht · 7. Abschnitt · 8. Abschnitt
-- [§ 147 to § 150](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/47.md): Schadenersatz · 9. Abschnitt · Durchführung der Tatrekonstruktion
-- [§ 151 to § 154](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/48.md): 10. Abschnitt · Erkundigungen · Vernehmungen · Zeuge und Wahrheitspflicht
-- [§ 155 to § 157](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/49.md): Verbot der Vernehmung als Zeuge · Aussagebefreiung · Aussageverweigerung
-- [§ 158 to § 161](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/50.md): Information und Nichtigkeit · Durchführung der Vernehmung
-- [§ 162 to § 164](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/51.md): Anonyme Aussage · Gegenüberstellung · Vernehmung des Beschuldigten
-- [§ 165 to § 167](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/52.md): Kontradiktorische Vernehmung des Beschuldigten oder eines Zeugen · Beweisverbot · 9. Hauptstück
-- [§ 168 to § 171](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/53.md): Fahndung · 2. Abschnitt · Anordnung
-- [§ 172 to § 173](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/54.md): Durchführung · Sicherheitsleistung · 3. Abschnitt
-- [§ 173a to § 175](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/55.md): Hausarrest · Verhängung der Untersuchungshaft · Haftfristen
-- [§ 176 to § 178](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/56.md): Haftverhandlung · Aufhebung der Untersuchungshaft · Höchstdauer der Untersuchungshaft
-- [§ 179 to § 181a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/57.md): Vorläufige Bewährungshilfe · Kaution · Flucht
-- [§ 182 to § 184](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/58.md): 4. Abschnitt · Haftort · Ausführungen
-- [§ 185 to § 187](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/59.md): Getrennte Anhaltung · Kleidung und Bedarfsgegenstände · Arbeit und Arbeitsvergütung
-- [§ 188 to § 191](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/60.md): Verkehr mit der Außenwelt · Zuständigkeit für Entscheidungen · 3. TEIL · Einstellung wegen Geringfügigkeit
-- [§ 192 to § 194](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/61.md): Einstellung bei mehreren Straftaten · Fortführung des Verfahrens · Verständigungen
-- [§ 195 to § 196a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/62.md): Antrag auf Fortführung · Beitrag zu den Kosten der Verteidigung im Ermittlungsverfahren
-- [§ 197 to § 198](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/63.md): Abbrechung des Ermittlungsverfahrens gegen Abwesende und gegen unbekannte Täter · 10a. Hauptstück · Verständigungen · Antrag auf Verfolgung · 11. Hauptstück
-- [§ 199 to § 201](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/64.md): Zahlung eines Geldbetrages · Gemeinnützige Leistungen
-- [§ 202 to § 204](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/65.md): Probezeit · Tatausgleich
-- [§ 205 to § 207](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/66.md): Nachträgliche Fortsetzung des Strafverfahrens · Rechte und Interessen der Opfer · Information des Beschuldigten
-- [§ 208 to § 209a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/67.md): Gemeinsame Bestimmungen · Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft
-- [§ 209b to § 211](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/68.md): Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft im Zusammenhang mit einer kartellrechtlichen Zuwiderhandlung · 4. TEIL · 2. Abschnitt
-- [§ 212 to § 214](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/69.md): Einspruch gegen die Anklageschrift · Verfahren vor dem Oberlandesgericht
-- [§ 215 to § 221](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/70.md): 13. Hauptstück
-- [§ 222 to § 227](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/71.md)
-- [§ 228 to § 232](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/72.md): 14. Hauptstück · 2. Amtsverrichtungen des Vorsitzenden und des Schöffengerichts während der Hauptverhandlung
-- [§ 233 to § 236a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/73.md)
-- [§ 237 to § 240](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/74.md): 3. Beginn der Hauptverhandlung
-- [§ 240a to § 243](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/75.md)
-- [§ 244 to § 247](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/76.md): 4. Vernehmung des Angeklagten · 5. Beweisverfahren
-- [§ 247a to § 250](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/77.md)
-- [§ 251 to § 254](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/78.md)
-- [§ 255 to § 258](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/79.md): 6. Vorträge der Parteien · 7. Urteil des Gerichtshofes
-- [§ 259 to § 262](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/80.md)
-- [§ 263 to § 265c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/81.md)
-- [§ 266 to § 269](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/82.md): 8. Verkündung und Ausfertigung des Urteiles
-- [§ 270 to § 271](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/83.md): 9. Protokollführung
-- [§ 271a to § 275](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/84.md): 10. Vertagung der Hauptverhandlung
-- [§ 276 to § 279](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/85.md): 11. Zwischenfälle
-- [§ 280 to § 282](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/86.md): II. Rechtsmittel gegen das Urteil
-- [§ 283 to § 285a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/87.md): 1. Verfahren bei Nichtigkeitsbeschwerden
-- [§ 285b to § 285e](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/88.md)
-- [§ 285f to § 287](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/89.md)
-- [§ 288 to § 290](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/90.md)
-- [§ 291 to § 293](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/91.md)
-- [§ 294 to § 296a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/92.md): 2. Verfahren bei Berufungen · 3. Gemeinsame Bestimmung
-- [§ 297 to § 304](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/93.md): 5. TEIL · II. Hauptverhandlung vor dem Geschworenengerichte · 2. Beginn der Hauptverhandlung
-- [§ 305 to § 310](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/94.md): 3. Beweisverfahren · 4. Fragestellung an die Geschworenen
-- [§ 311 to § 315](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/95.md)
-- [§ 316 to § 320](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/96.md): 5. Vorträge der Parteien; Schluß der Verhandlung · 6. Wahl des Obmannes der Geschworenen; Rechtsbelehrung durch den Vorsitzenden
-- [§ 321 to § 324](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/97.md): 7. Beratung und Abstimmung der Geschworenen
-- [§ 325 to § 329](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/98.md)
-- [§ 330 to § 333](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/99.md): 8. Verbesserung des Wahrspruches der Geschworenen
-- [§ 334 to § 337](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/100.md): 9. Weiteres Verfahren bis zur gemeinsamen Beratung über die Strafe
-- [§ 338 to § 341](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/101.md): 10. Gemeinsame Beratung über die Strafe · 11. Verkündung des Wahrspruches und des Urteiles
-- [§ 342 to § 345](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/102.md): 12. Ausfertigung des Urteiles, Protokollführung · III. Rechtsmittel gegen Urteile der Geschworenengerichte
-- [§ 346 to § 352](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/103.md): 16. Hauptstück
-- [§ 353 to § 356](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/104.md)
-- [§ 357 to § 362](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/105.md)
-- [§ 363 to § 363c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/106.md): II. Erneuerung des Strafverfahrens
-- [§ 364 to § 368](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/107.md): III. Wiedereinsetzung in den vorigen Stand · 17. Hauptstück
-- [§ 369 to § 373a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/108.md)
-- [§ 373b to § 378](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/109.md)
-- [§ 379 to § 387](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/110.md): 18. Hauptstück
-- [§ 388 to § 390a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/111.md)
-- [§ 391 to § 394](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/112.md): Beitrag zu den Kosten der Verteidigung
-- [§ 395 to § 401a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/113.md): 19. Hauptstück
-- [§ 402 to § 409b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/114.md)
-- [§ 410 to § 428](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/115.md): 20. Hauptstück · Abwesenheitsverfahren
-- [§ 429 to § 431](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/116.md): 21. Hauptstück · Besonderheiten des Verfahrens · Vorläufige Unterbringung
-- [§ 432 to § 434c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/117.md): Ort der vorläufigen Unterbringung · Vollzug der vorläufigen Unterbringung · Antrag auf Unterbringung · Entscheidung durch Urteil · Gleichwertigkeit von Anklage und Antrag auf Unterbringung · Rechte des gesetzlichen Vertreters
-- [§ 434d to § 435](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/118.md): Besonderheiten der Hauptverhandlung · Verfahren vor dem Landesgericht als Geschworenengericht · Rechtsmittel · Verfahren beim vorläufigen Absehen vom Vollzug der Unterbringung · 2. Abschnitt
-- [§ 437 to § 441](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/119.md)
-- [§ 442 to § 445a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/120.md): 3. Abschnitt
-- [§ 446 to § 450](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/121.md): 4. Abschnitt · 22. Hauptstück · 1. Abschnitt
-- [§ 451 to § 458](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/122.md)
-- [§ 463 to § 466](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/123.md): 2. Abschnitt
-- [§ 467 to § 470](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/124.md)
-- [§ 471 to § 475](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/125.md)
-- [§ 476 to § 480](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/126.md)
-- [§ 483 to § 488](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/127.md): 23. Hauptstück
-- [§ 489 to § 492](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/128.md): 23a. Hauptstück · 24. Hauptstück
-- [§ 493 to § 494a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/129.md): II. Erteilung von Weisungen und Anordnung der Bewährungshilfe · III. Widerruf einer bedingten Nachsicht
-- [§ 494b to § 497](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/130.md): IV. Endgültige Nachsicht
-- [§ 498 to § 509](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/131.md): V. Gemeinsame Bestimmungen · 25. Hauptstück · 26. Hauptstück
-- [§ 510 to § 513](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/132.md)
-- [§ 514](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/133.md): 6. TEIL
-- [§ 515 to Art. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/134.md): Verweisungen · Übergangsbestimmungen · Umsetzung von Richtlinien der Europäischen Union · Vollziehung · Artikel 1 · Artikel 3 · Artikel 4 · Artikel 5
-- [Art. 6 to Art. 115](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/135.md): Artikel VI · Artikel VII · Artikel X · Artikel 12 · Artikel 13 · Artikel XX · Artikel 33 · 7. Hauptstück · Artikel 115
+- [§ 54 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/17.md): Verbot der Veröffentlichung · Beweisanträge · Übersetzungshilfe
+- [§ 57 to § 60](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/18.md): 3. Abschnitt · Bevollmächtigung des Verteidigers · Ausschluss des Verteidigers
+- [§ 61 to § 63](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/19.md): Beigebung eines Verteidigers · Bestellung eines Verteidigers · Fristenlauf
+- [§ 64 to § 66](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/20.md): 4. Abschnitt · 4. Hauptstück · 2. Abschnitt
+- [§ 66a to § 68](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/21.md): Besondere Schutzbedürftigkeit von Opfern · Prozessbegleitung · Privatbeteiligung · Akteneinsicht
+- [§ 69 to § 71](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/22.md): Privatrechtliche Ansprüche · Recht auf Information · 3. Abschnitt
+- [§ 72 to § 74](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/23.md): Subsidiarankläger · 4. Abschnitt · 5. Hauptstück
+- [§ 75 to § 77](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/24.md): Berichtigen, Löschen und Sperren personenbezogener Daten · 2. Abschnitt · Akteneinsicht
+- [§ 78 to § 81](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/25.md): 3. Abschnitt · Anzeige- und Anhalterecht · 4. Abschnitt
+- [§ 82 to § 85](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/26.md): Zustellung · Arten der Zustellung · Fristen · 5. Abschnitt
+- [§ 86 to § 88](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/27.md): Beschlüsse · Beschwerden · Verfahren über Beschwerden
+- [§ 89 to § 91](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/28.md): Verfahren vor dem Rechtsmittelgericht · 6. Abschnitt · 2. TEIL
+- [§ 92 to § 95](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/29.md): Ermächtigung zur Strafverfolgung · 2. Abschnitt · Ordnungsstrafen · 3. Abschnitt
+- [§ 96 to § 98](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/30.md): Protokoll · Ton- und Bildaufnahme · 7. Hauptstück
+- [§ 99 to § 101](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/31.md): 2. Abschnitt · Berichte · Berichte an die WKStA · 3. Abschnitt
+- [§ 102 to § 104](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/32.md): Anordnungen und Genehmigungen · Ermittlungen · 4. Abschnitt
+- [§ 105 to § 107](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/33.md): Bewilligung von Zwangsmitteln · Einspruch wegen Rechtsverletzung
+- [§ 108 to § 110](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/34.md): Antrag auf Einstellung · 8. Hauptstück · Sicherstellung
+- [§ 111 to § 112a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/35.md)
+- [§ 113 to § 115a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/36.md): Beschlagnahme · Verwertung sichergestellter oder beschlagnahmter Vermögenswerte
+- [§ 115b to § 115j](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/37.md): Beschlagnahme von Datenträgern und Daten · Aufbereitung von Daten · Auswertung von Daten
+- [§ 115k to § 117](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/38.md): Verwahrung von Datenträgern und Daten · Rechtsschutz · Auskunft aus dem Kontenregister und Auskunft über Bankkonten und Bankgeschäfte · 2. Abschnitt
+- [§ 118 to § 121](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/39.md): Identitätsfeststellung · Durchsuchung von Orten und Gegenständen sowie von Personen
+- [§ 122 to § 124](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/40.md): Körperliche Untersuchung · Molekulargenetische Untersuchung
+- [§ 125 to § 127](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/41.md): 3. Abschnitt · Sachverständige und Dolmetscher
+- [§ 128 to § 131](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/42.md): Leichenbeschau und Obduktion · 4. Abschnitt · Observation · Verdeckte Ermittlung
+- [§ 132 to § 134](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/43.md): Scheingeschäft · Gemeinsame Bestimmungen · 5. Abschnitt
+- [§ 135 to § 136](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/44.md): Beschlagnahme von Briefen, Auskunft über Stamm- und Zugangsdaten, Auskunft über Daten einer Nachrichtenübermittlung, Lokalisierung einer technischen Einrichtung, Anlassdatenspeicherung und Überwachung von Nachrichten · Optische und akustische Überwachung von P …
+- [§ 137 to § 138](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/45.md): Gemeinsame Bestimmungen
+- [§ 139 to § 141](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/46.md): 6. Abschnitt
+- [§ 142 to § 144](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/47.md): Durchführung · Mitwirkungspflicht · 7. Abschnitt
+- [§ 145 to § 149](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/48.md): 8. Abschnitt · Schadenersatz · 9. Abschnitt
+- [§ 150 to § 152](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/49.md): Durchführung der Tatrekonstruktion · 10. Abschnitt · Erkundigungen
+- [§ 153 to § 156](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/50.md): Vernehmungen · Zeuge und Wahrheitspflicht · Verbot der Vernehmung als Zeuge · Aussagebefreiung
+- [§ 157 to § 159](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/51.md): Aussageverweigerung · Information und Nichtigkeit
+- [§ 160 to § 163](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/52.md): Durchführung der Vernehmung · Anonyme Aussage · Gegenüberstellung
+- [§ 164 to § 166](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/53.md): Vernehmung des Beschuldigten · Kontradiktorische Vernehmung des Beschuldigten oder eines Zeugen · Beweisverbot
+- [§ 167 to § 170](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/54.md): 9. Hauptstück · Fahndung · 2. Abschnitt
+- [§ 171 to § 172a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/55.md): Anordnung · Durchführung · Sicherheitsleistung
+- [§ 173 to § 173a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/56.md): 3. Abschnitt · Hausarrest
+- [§ 174 to § 176](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/57.md): Verhängung der Untersuchungshaft · Haftfristen · Haftverhandlung
+- [§ 177 to § 179](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/58.md): Aufhebung der Untersuchungshaft · Höchstdauer der Untersuchungshaft · Vorläufige Bewährungshilfe
+- [§ 180 to § 182](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/59.md): Kaution · Flucht · 4. Abschnitt
+- [§ 183 to § 185](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/60.md): Haftort · Ausführungen · Getrennte Anhaltung
+- [§ 186 to § 188](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/61.md): Kleidung und Bedarfsgegenstände · Arbeit und Arbeitsvergütung · Verkehr mit der Außenwelt
+- [§ 189 to § 192](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/62.md): Zuständigkeit für Entscheidungen · 3. TEIL · Einstellung wegen Geringfügigkeit · Einstellung bei mehreren Straftaten
+- [§ 193 to § 195](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/63.md): Fortführung des Verfahrens · Verständigungen · Antrag auf Fortführung
+- [§ 196 to § 197b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/64.md): Beitrag zu den Kosten der Verteidigung im Ermittlungsverfahren · Abbrechung des Ermittlungsverfahrens gegen Abwesende und gegen unbekannte Täter · 10a. Hauptstück · Verständigungen
+- [§ 197c to § 200](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/65.md): Antrag auf Verfolgung · 11. Hauptstück · Zahlung eines Geldbetrages
+- [§ 201 to § 203](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/66.md): Gemeinnützige Leistungen · Probezeit
+- [§ 204 to § 206](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/67.md): Tatausgleich · Nachträgliche Fortsetzung des Strafverfahrens · Rechte und Interessen der Opfer
+- [§ 207 to § 209](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/68.md): Information des Beschuldigten · Gemeinsame Bestimmungen
+- [§ 209a to § 210](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/69.md): Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft · Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft im Zusammenhang mit einer kartellrechtlichen Zuwiderhandlung · 4. TEIL
+- [§ 211 to § 214](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/70.md): 2. Abschnitt · Einspruch gegen die Anklageschrift · Verfahren vor dem Oberlandesgericht
+- [§ 215 to § 221](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/71.md): 13. Hauptstück
+- [§ 222 to § 227](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/72.md)
+- [§ 228 to § 232](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/73.md): 14. Hauptstück · 2. Amtsverrichtungen des Vorsitzenden und des Schöffengerichts während der Hauptverhandlung
+- [§ 233 to § 236a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/74.md)
+- [§ 237 to § 240](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/75.md): 3. Beginn der Hauptverhandlung
+- [§ 240a to § 243](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/76.md)
+- [§ 244 to § 247](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/77.md): 4. Vernehmung des Angeklagten · 5. Beweisverfahren
+- [§ 247a to § 250](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/78.md)
+- [§ 251 to § 254](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/79.md)
+- [§ 255 to § 258](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/80.md): 6. Vorträge der Parteien · 7. Urteil des Gerichtshofes
+- [§ 259 to § 262](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/81.md)
+- [§ 263 to § 265c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/82.md)
+- [§ 266 to § 269](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/83.md): 8. Verkündung und Ausfertigung des Urteiles
+- [§ 270 to § 271](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/84.md): 9. Protokollführung
+- [§ 271a to § 274](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/85.md): 10. Vertagung der Hauptverhandlung
+- [§ 275 to § 277](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/86.md): 11. Zwischenfälle
+- [§ 278 to § 281](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/87.md): II. Rechtsmittel gegen das Urteil
+- [§ 281a to § 284](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/88.md): 1. Verfahren bei Nichtigkeitsbeschwerden
+- [§ 285 to § 285c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/89.md)
+- [§ 285d to § 285j](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/90.md)
+- [§ 286 to § 288a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/91.md)
+- [§ 289 to § 292](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/92.md)
+- [§ 293 to § 295](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/93.md): 2. Verfahren bei Berufungen
+- [§ 296 to § 302](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/94.md): 3. Gemeinsame Bestimmung · 5. TEIL · II. Hauptverhandlung vor dem Geschworenengerichte
+- [§ 303 to § 309](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/95.md): 2. Beginn der Hauptverhandlung · 3. Beweisverfahren
+- [§ 310 to § 313](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/96.md): 4. Fragestellung an die Geschworenen
+- [§ 314 to § 318](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/97.md): 5. Vorträge der Parteien; Schluß der Verhandlung
+- [§ 319 to § 322](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/98.md): 6. Wahl des Obmannes der Geschworenen; Rechtsbelehrung durch den Vorsitzenden
+- [§ 323 to § 326](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/99.md): 7. Beratung und Abstimmung der Geschworenen
+- [§ 327 to § 330](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/100.md)
+- [§ 331 to § 334](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/101.md): 8. Verbesserung des Wahrspruches der Geschworenen · 9. Weiteres Verfahren bis zur gemeinsamen Beratung über die Strafe
+- [§ 335 to § 338](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/102.md): 10. Gemeinsame Beratung über die Strafe
+- [§ 339 to § 343](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/103.md): 11. Verkündung des Wahrspruches und des Urteiles · 12. Ausfertigung des Urteiles, Protokollführung
+- [§ 344 to § 350](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/104.md): III. Rechtsmittel gegen Urteile der Geschworenengerichte
+- [§ 351 to § 354](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/105.md): 16. Hauptstück
+- [§ 355 to § 358](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/106.md)
+- [§ 360 to § 363a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/107.md): II. Erneuerung des Strafverfahrens
+- [§ 363b to § 365](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/108.md): III. Wiedereinsetzung in den vorigen Stand · 17. Hauptstück
+- [§ 366 to § 372](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/109.md)
+- [§ 373 to § 375](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/110.md)
+- [§ 376 to § 380](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/111.md): 18. Hauptstück
+- [§ 381 to § 389](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/112.md)
+- [§ 390 to § 391](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/113.md)
+- [§ 393 to § 394](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/114.md): Beitrag zu den Kosten der Verteidigung
+- [§ 395 to § 399](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/115.md): 19. Hauptstück
+- [§ 400 to § 409](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/116.md)
+- [§ 409a to § 412](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/117.md): 20. Hauptstück
+- [§ 427 to § 430](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/118.md): Abwesenheitsverfahren · 21. Hauptstück · Besonderheiten des Verfahrens
+- [§ 431 to § 433](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/119.md): Vorläufige Unterbringung · Ort der vorläufigen Unterbringung · Vollzug der vorläufigen Unterbringung
+- [§ 434 to § 434f](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/120.md): Antrag auf Unterbringung · Entscheidung durch Urteil · Gleichwertigkeit von Anklage und Antrag auf Unterbringung · Rechte des gesetzlichen Vertreters · Besonderheiten der Hauptverhandlung · Verfahren vor dem Landesgericht als Geschworenengericht · Rechtsmittel
+- [§ 434g to § 438](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/121.md): Verfahren beim vorläufigen Absehen vom Vollzug der Unterbringung · 2. Abschnitt
+- [§ 439 to § 443](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/122.md): 3. Abschnitt
+- [§ 444 to § 446](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/123.md)
+- [§ 446a to § 451](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/124.md): 4. Abschnitt · 22. Hauptstück · 1. Abschnitt
+- [§ 455 to § 463](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/125.md): 2. Abschnitt
+- [§ 464 to § 467](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/126.md)
+- [§ 468 to § 471](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/127.md)
+- [§ 473 to § 476](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/128.md)
+- [§ 478 to § 483](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/129.md): 23. Hauptstück
+- [§ 484 to § 489](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/130.md)
+- [§ 490 to § 492](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/131.md): 23a. Hauptstück · 24. Hauptstück
+- [§ 493 to § 494a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/132.md): II. Erteilung von Weisungen und Anordnung der Bewährungshilfe · III. Widerruf einer bedingten Nachsicht
+- [§ 494b to § 497](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/133.md): IV. Endgültige Nachsicht
+- [§ 498 to § 509](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/134.md): V. Gemeinsame Bestimmungen · 25. Hauptstück · 26. Hauptstück
+- [§ 510 to § 513](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/135.md)
+- [§ 514](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/136.md): 6. TEIL
+- [§ 515 to Art. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/137.md): Verweisungen · Übergangsbestimmungen · Umsetzung von Richtlinien der Europäischen Union · Vollziehung · Artikel 1 · Artikel 3 · Artikel 4
+- [Art. 5 to Art. 115](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stpo/138.md): Artikel 5 · Artikel VI · Artikel VII · Artikel X · Artikel 12 · Artikel 13 · Artikel XX · Artikel 33 · 7. Hauptstück · Artikel 115
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

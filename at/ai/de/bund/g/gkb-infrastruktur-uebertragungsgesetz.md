@@ -5,15 +5,15 @@ Federal act, first published BGBl. I Nr. 95/2023. [in force today (official)](ht
 ## § 1 GKB-Infrastruktur-Übertragungsgesetz
 § 1. (1) Die Graz-Köflacher Bahn und Busbetrieb GmbH hat ihren Teilbetrieb Infrastruktur unter Beibehaltung ihres Fortbestandes als übertragende Gesellschaft abzuspalten und im Wege der Gesamtrechtsnachfolge an die ÖBBInfrastruktur AG als übernehmende Gesellschaft zu übertragen; die ÖBBInfrastruktur AG hat diesen Teilbetrieb zu übernehmen (Abspaltung zur Aufnahme). Hiezu ist ein Spaltungs- und Übernahmsvertrag aufzustellen und abzuschließen. Der Inhalt des Spaltungs- und Übernahmevertrags kann durch eine Weisung des Alleingesellschafters der Graz-Köflacher Bahn und Busbetrieb GmbH näher bestimmt werden. Der Teilbetrieb Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH ist gem. § 1c des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, jener Teil des integrierten Eisenbahnunternehmens GKB, der die Funktion des Eisenbahninfrastrukturunternehmens gem. § 1a EisbG ausübt.
 (2) Bestimmungen des Bundesgesetzes über die Spaltung von Kapitalgesellschaften, BGBl. Nr. 304/1996, sind mit der Maßgabe anzuwenden, dass keine Gewährung von Anteilen der ÖBBInfrastruktur AG an die Republik Österreich als alleinige Anteilsinhaberin der übertragenden GrazKöflacher Bahn und Busbetrieb GmbH erfolgt.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254615)
 
 ## § 2 GKB-Infrastruktur-Übertragungsgesetz
 § 2. Die §§ 7 bis 18 des Bundesgesetzes gegen Kartelle und andere Wettbewerbsbeschränkungen, BGBl I Nr. 61/2005, gelten nicht für die Übertragung des Teilbetriebes Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH an die ÖBBInfrastruktur AG.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254616)
 
 ## § 3 GKB-Infrastruktur-Übertragungsgesetz
 § 3. Die Übertragung des Teilbetriebes Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH an die ÖBBInfrastruktur AG bedarf keiner Genehmigung nach § 25 EisbG.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254617)
 
 ## § 4 GKB-Infrastruktur-Übertragungsgesetz
 § 4. (1) Mit der Übertragung des Teilbetriebs Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH an die ÖBBInfrastruktur AG tritt die ÖBBInfrastruktur AG als Arbeitgeberin in die zum Zeitpunkt des Betriebsübergangs bestehenden Arbeitsverhältnisse mit allen Rechten und Pflichten ein. Darüber hinaus bleiben die zum Zeitpunkt der Übertragung des Teilbetriebs Infrastruktur bestehenden in einem Kollektivvertrag oder in einer Betriebsvereinbarung vereinbarten Arbeits- und Entgeltbedingungen, einschließlich eines allfällig bestehenden besonderen Kündigungs- und Entlassungsschutzes, für Arbeitnehmerinnen und Arbeitnehmer, deren Arbeitsverhältnisse auf die ÖBBInfrastruktur AG übergehen, nach dem Betriebsübergang als Einzelvertrag aufrecht. Davon ist auch das zum Zeitpunkt der Übertragung mit der Dienstnehmerin bzw.dem Dienstnehmer der Graz-Köflacher Bahn und Busbetrieb GmbH vereinbarte Ausmaß der Normalarbeitszeit (§ 3 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969) umfasst, unabhängig davon, ob für die ÖBBInfrastruktur AG durch Kollektivvertrag oder Betriebsvereinbarung eine davon abweichende Normalarbeitszeit normiert ist. § 3 Abs. 1 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, ist in diesem Fall nicht anzuwenden. Sofern nach Übertragung des Teilbetriebs durch Kollektivertrag für die ÖBBInfrastruktur AG eine Verkürzung der wöchentlichen Normalarbeitszeit festgelegt wird, ist diese verhältnismäßig zu berücksichtigen. Andere günstigere Bestimmungen in Kollektivverträgen und Betriebsvereinbarungen der ÖBBInfrastruktur AG sind nach dem Betriebsübergang auf die übergegangenen Arbeitsverhältnisse anzuwenden. Diesbezüglich ist § 3 Abs. 2 ArbVG sinngemäß anzuwenden. Für Arbeitsverhältnisse, die im Zeitpunkt der Übertragung des Teilbetriebes Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH auf die ÖBBInfrastruktur AG dem ArbeiterAbfertigungsgesetz, BGBl. Nr. 107/1979, oder dem Angestelltengesetz, BGBl. Nr. 292/1921, unterliegen, sind diese Gesetze auch nach Übergang der Arbeitsverhältnisse anzuwenden.
@@ -25,23 +25,23 @@ Version since 2023-07-21
 (7) Der im Teilbetrieb Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH eingerichtete Betriebsrat bleibt nach der Übertragung des Teilbetriebesbis zur nächsten Wahl des Betriebsrates der ÖBBInfrastruktur AG bestehen. Hinsichtlich der ihm zustehenden Rechte und Pflichten gelten die Bestimmungen des ArbVG.
 (8) Die in diesem Gesetz den Arbeitnehmerinnen und Arbeitnehmer eingeräumten Rechte bleiben auch dann aufrecht, wenn weitere zukünftige Betriebsübergänge erfolgen.
 (9) Sofern die in diesem Bundesgesetz enthaltenen arbeitsrechtlichen Regelungen nichts anderes bestimmen, ist das Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, anzuwenden.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254618)
 
 ## § 5 GKB-Infrastruktur-Übertragungsgesetz
 § 5. Im Falle einer Kündigung des mittelfristigen Investitions- und Erhaltungsprogramms für die Graz-Köflacher Bahn und Busbetrieb GmbH gem. § 4 des Privatbahngesetzes 2004, BGBl. I Nr. 39/2004, erfolgt die Finanzierung des Teilbetriebs Infrastruktur der Graz-Köflacher Bahn und Busbetrieb GmbH im Wege des § 42 des Bundesbahngesetzes, BGBl. Nr. 825/1992.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254619)
 
 ## § 6 GKB-Infrastruktur-Übertragungsgesetz
 § 6. Die in diesem Bundesgesetz geregelte Abspaltung und die damit im Zusammenhang stehenden Rechtsgeschäfte oder rechtsgeschäftlichen Erklärungen sowie sonstige Rechtsgeschäfte oder rechtsgeschäftliche Erklärungen, die aufgrund der Abspaltung in der Folge abzuschließen sind, sind von Bundesverwaltungsabgaben, Gerichts- und Justizverwaltungsabgaben, Gebühren und anderen bundesgesetzlich geregelten Abgaben mit Ausnahme der Körperschaftsteuer und der Umsatzsteuer befreit.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254620)
 
 ## § 7 GKB-Infrastruktur-Übertragungsgesetz
 § 7. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254621)
 
 ## § 8 GKB-Infrastruktur-Übertragungsgesetz
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2023-07-21
+Version since 2023-07-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40254622)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

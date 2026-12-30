@@ -17,25 +17,25 @@ Ordinance, first published BGBl. Nr. 449/1978. [in force today (official)](https
   - cc) über den Nachweis der Beherrschung des Lehrstoffes eines bestimmten Unterrichtsgegenstandes in einer bestimmten Schulstufe dreißig Jahre nach abgelegter Prüfung,
   - dd) über die nicht erfolgreiche Prüfung jedoch drei Jahre nach Abschluß der Prüfung.
 Beilagen zu den in sublit. aa bis cc genannten Prüfungen jedoch nur drei Jahre nach Abschluß der Prüfung, sofern diese nicht allein die Prüfungsgebiete sowie die Beurteilungen in den Prüfungsgebieten sowie allfällige Gesamtbeurteilungen belegen.
-Version since 2016-09-01 (BGBl. II Nr. 350/2017)
+Version since 2016-09-01 (BGBl. II Nr. 350/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199377)
 NOTE: in force only until 2076-08-31
 
 ## § 2 Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 **Aufzeichnungen, die den Inhalt mehrerer in § 1 genannten Aufzeichnungen enthalten**
 § 2. Soweit eine Aufzeichnung den Inhalt mehrerer im § 1 genannter Aufzeichnungen enthält, ist die jeweils längste Aufbewahrungsfrist anzuwenden.
-Version since 2016-09-01 (BGBl. II Nr. 350/2017)
+Version since 2016-09-01 (BGBl. II Nr. 350/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199378)
 NOTE: in force only until 2076-08-31
 
 ## § 3 Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 **Auflassung einer Schule**
 § 3. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen, in deren Schulsprengel der Schulsprengel der aufzulassenden Schule im überwiegenden Ausmaß eingegliedert wird. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen.
-Version since 2016-09-01 (BGBl. II Nr. 350/2017)
+Version since 2016-09-01 (BGBl. II Nr. 350/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199379)
 NOTE: in force only until 2076-08-31
 
 ## § 4 Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 **Aufbewahrungsfristen für in dieser Verordnung nicht genannte Aufzeichnungen**
 § 4. Die Festlegung der Aufbewahrungsfristen für Erziehungsbögen, Gesundheitsblätter sowie in dieser Verordnung nicht genannte Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, obliegt der zuständigen Schulbehörde.
-Version since 2016-09-01 (BGBl. II Nr. 350/2017)
+Version since 2016-09-01 (BGBl. II Nr. 350/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199380)
 NOTE: in force only until 2076-08-31
 
 ## § 5 Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
@@ -43,7 +43,7 @@ NOTE: in force only until 2076-08-31
 § 5. (1) Diese Verordnung tritt mit 1. September 1978 in Kraft.
 (2) § 1 samt Überschrift, die Überschrift des § 2, die §§ 3 und 4 samt Überschriften sowie die Überschrift des § 5 in der Fassung der Verordnung BGBl. II Nr. 350/2017 treten mit 1. September 2016 in Kraft.
 (3) Diese Verordnung tritt mit Ablauf des 31. August 2076 außer Kraft.
-Version since 2017-12-05 (BGBl. II Nr. 350/2017)
+Version since 2017-12-05 (BGBl. II Nr. 350/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199382)
 NOTE: in force only until 2076-08-31
 
 ---

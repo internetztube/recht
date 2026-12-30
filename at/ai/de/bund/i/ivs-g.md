@@ -6,8 +6,8 @@ Federal act, first published BGBl. I Nr. 38/2013. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ivs-g/1.md): 1. Abschnitt · Begriffsbestimmungen · Grundsätze für die Einführung intelligenter Verkehrssysteme · Vorrangige Bereiche · Vorrangige Maßnahmen · Europäische Zusammenarbeit · 2. Abschnitt · Verfügbarkeit von Daten und Einführung von Diensten · Bereitstellung vo …
-- [§ 15 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ivs-g/2.md): Datenschutz · Haftung · Strafbestimmung · 3. Abschnitt · Verkehrstelematikbericht · Beirat für intelligente Verkehrssysteme · 4. Abschnitt · Verweisungen · Inkrafttreten · Vollziehung
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ivs-g/1.md): 1. Abschnitt · Begriffsbestimmungen · Grundsätze für die Einführung intelligenter Verkehrssysteme · Vorrangige Bereiche · Vorrangige Maßnahmen · Europäische Zusammenarbeit · 2. Abschnitt · Verfügbarkeit von Daten und Einführung von Diensten · Bereitstellung vo …
+- [§ 14 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ivs-g/2.md): IVSAnwendungen der öffentlichen Hand · Datenschutz · Haftung · Strafbestimmung · 3. Abschnitt · Verkehrstelematikbericht · Beirat für intelligente Verkehrssysteme · 4. Abschnitt · Verweisungen · Inkrafttreten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

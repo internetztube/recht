@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 62/1999. [in force today (official)](htt
 ## § 1 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 1. (1) Für die in § 15 Z 7 lit. b bis d und Z 10 des Maß- und Eichgesetzes (MEG), BGBl. Nr. 152/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 72/2017 angeführten Elektrizitätszähler und elektrischen Tarifgeräte wird die dort festgelegte Nacheichfrist um jeweils fünf Jahre verlängert, wenn die Richtigkeit der Elektrizitätszähler bzw. elektrischen Tarifgeräte vor Ablauf der Gültigkeit der Eichung durch eine Stichprobenprüfung gemäß dieser Verordnung nachgewiesen worden ist.
 (2) In der Folge wird zwischen elektrischen Tarifgeräten zur Messung von elektrischer Energie in Ladeeinrichtungen für Elektrofahrzeuge (Ladetarifgeräte) und anderen elektrischen Tarifgeräten unterschieden. Sind mehrere Ladetarifgeräte in einer Ladeeinrichtung zusammengefasst, so gilt die Gesamtheit der Ladetarifgeräte einschließlich der zugeordneten Einrichtung bzw. Einrichtungen zur Energiemessung (in der Folge als Gesamtheit bezeichnet) als ein Element des Stichprobenumfangs.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274306)
 
 ## § 2 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 2. (1) Das Verfahren zur Verlängerung der Nacheichfrist von Elektrizitätszählern, elektrischen Tarifgeräten oder Ladetarifgeräten ist beim Bundesamt für Eich- und Vermessungswesen (BEV) zu beantragen und wird nach der im Anhang beschriebenen Methode vorgenommen.
@@ -16,37 +16,37 @@ Version since 2025-12-24 (BGBl. II Nr. 317/2025)
 - 4. Zusammenfassung der Ergebnisse (falls zutreffend aufgeteilt nach den verschiedenen Prüfvorgaben gemäß Tabelle 1 oder 2 des Anhangs);
 - 5. Gesamtergebnis betreffend die Einhaltung der Anforderungen gemäß § 1.
 (3) Wird im Antrag keine für die technischen Prüfungen ermächtigte Eichstelle angeführt, so hat die technische Prüfung durch das BEV zu erfolgen. Der Antragsteller hat in diesem Fall im Antrag für Ladetarifgeräte den Ort der Prüfung und für Elektrizitätszähler und andere elektrische Tarifgeräte einen geeigneten Prüfstand bekanntzugeben, an dem die technische Prüfung durchgeführt werden soll. Das BEV hat sich von der Eignung des Prüfstandes vor dem Beginn der Prüfungen zu überzeugen.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274307)
 
 ## § 3 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 3. (1) Die Stichprobenprüfung erfolgt auf Antrag der für die Elektrizitätszähler, elektrischen Tarifgeräte oder Ladetarifgeräte verantwortlichen Stelle. Mehrere Stellen können sich zur Bildung eines Loses von Elektrizitätszählern, elektrischen Tarifgeräten oder Ladetarifgeräten zusammenschließen, wenn eine Gesamtverantwortliche bzw. ein Gesamtverantwortlicher für die Abwicklung des Verfahrens genannt wird.
 (2) Der Antragsteller hat dem BEV alle erforderlichen Informationen über die zur Stichprobenprüfung eingereichten Lose auch in elektronischer Form zu übermitteln.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274308)
 
 ## § 4 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 4. (1) Die Verlängerung der Nacheichfrist erstreckt sich auf alle zu einem Los zusammengefassten Elektrizitätszähler, elektrischen Tarifgeräte oder Ladetarifgeräte.
 (2) Die Verlängerung der Nacheichfrist beginnt mit Ablauf des Kalenderjahres, in dem die Stichprobenprüfung durchgeführt wurde und endet unabhängig vom Jahr der Konformitätskennzeichnung oder der letzten Eichung für das gesamte Los nach Ablauf von fünf Jahren.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274309)
 
 ## § 5 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 5. Die Verlängerung der Nacheichfrist nach § 1 ist im Amtsblatt für das Eichwesen kundzumachen.
-Version since 1999-03-01
+Version since 1999-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12159476)
 
 ## § 5a Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 5a. (1) Die Verordnung BGBl. II Nr. 491/2020 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, mit der Notifikationsnummer 2020/182/A notifiziert.
 (2) Die Verordnung BGBl. II Nr. 317/2025 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, mit der Notifikationsnummer 2025/0389/AT notifiziert.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274310)
 
 ## § 5b Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 5b. Elektrizitätszähler ohne und mit Zusatzeinrichtungen oder Tarifeinrichtungen sowie elektrische Tarifgeräte in Verbindung mit Elektrizitätszählern gemäß § 2 Z 4 der Beglaubigungsstellenverordnung BGBl. II Nr. 809/1994 in der Fassung vor der Verordnung BGBl. II Nr. 93/2004, die gemäß § 16 Abs. 2 der Eichstellenverordnung in der Fassung BGBl. II Nr. 93/2004 ein gültiges Beglaubigungszeichen tragen, gelten als geeichte Messgeräte. Die Bestimmungen über die Verlängerung der Nacheichfrist sind für solche Zähler und Tarifgeräte gleichermaßen anzuwenden.
-Version since 2020-11-21 (BGBl. II Nr. 491/2020)
+Version since 2020-11-21 (BGBl. II Nr. 491/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227421)
 
 ## § 6 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 6. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Monatsersten in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über die Verlängerung der Nacheichfrist für Elektrizitätszähler, BGBl. Nr. 622/1996, außer Kraft.
 (3) § 1, § 2, § 3, § 4, § 5a, § 5b sowie die Punkte 2.2., 2.4., 3.1., 3.5., 3.6., 3.8., 5.1.1., 5.2., 5.3.1., 5.4. und 6. des Anhangs in der Fassung der Verordnung BGBl. II Nr. 491/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Der Titel, § 1 Abs. 1 und 2, § 2 Abs. 1, Abs. 2 Z 3 sowie Abs. 3, § 3 Abs. 1, § 4 Abs. 1, § 5a Abs. 1 und 2 sowie die Punkte 2.1., 2.4., 3.1., 3.1.1. bis 3.1.4, 5.1.1., 5.3. und 5.3.3. des Anhangs in der Fassung der Verordnung BGBl. II Nr. 317/2025 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274311)
 
 ## Anl. 1 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 **Anhang**
@@ -122,7 +122,7 @@ _________________________
 **) In den Zeilen „zweite Stichprobe“ bezieht sich die Anzahl der fehlerhaften Geräte jeweils auf den kumulativen Stichprobenumfang.
 | 6. | Prüfergebnis |
 | Das Prüfergebnis ist in Form eines Ergebnisberichtes zu dokumentieren. Die gesamte Prüfung gemäß Abschnitt 5 dieses Anhanges (alle Prüfschritte) muss nachvollziehbar sein. Die Verwendung von Reservezählern ist schriftlich zu begründen. |
-Version since 2025-12-24 (BGBl. II Nr. 317/2025)
+Version since 2025-12-24 (BGBl. II Nr. 317/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274312)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

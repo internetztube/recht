@@ -7,7 +7,7 @@ Federal act, first published BGBl. Nr. 189/1962. [in force today (official)](htt
 (1) Zwecks Aufbringung von Mitteln zur Errichtung und zum Betrieb der Hochschule für Sozial- und Wirtschaftswissenschaften in Linz (§ 6 lit. k des Hochschul-Organisationsgesetzes, BGBl. Nr. 154/1955, in der Fassung des Bundesgesetzes BGBl. Nr. 188/1962), im folgenden kurz als „Hochschule“ bezeichnet, wird ein Linzer Hochschulfonds, im folgenden kurz als „Fonds“ bezeichnet, mit dem Sitze in Linz errichtet.
 (2) Der Fonds besitzt Rechtspersönlichkeit.
 (3) Er untersteht der Aufsicht des Bundesministeriums für Unterricht. Die Organe des Fonds sind verpflichtet, dem Bundesministerium für Unterricht Einsicht in die Gebarung des Fonds zu gewähren sowie alle gewünschten Auskünfte zu erteilen. Das Bundesministerium für Unterricht kann die Ausführung von Beschlüssen der Organe des Fonds, die den Bestimmungen dieses Bundesgesetzes oder anderen Rechtsvorschriften widersprechen, einstellen.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118396)
 
 ## § 2 Errichtung des Linzer Hochschulfonds
 **§ 2. Organe.**
@@ -17,7 +17,7 @@ Version since 1962-10-01
 (4) Der Vorstand ist vom Kuratorium aus dem Kreise seiner Mitglieder zu wählen.
 (5) Das Nähere über die Tätigkeit des Fonds und seiner Organe ist in einem Statut zu regeln, das vom Landeshauptmann von Oberösterreich nach Anhörung des Bürgermeisters der Stadtgemeinde Linz und mit Genehmigung des Bundesministeriums für Unterricht zu erlassen ist. Die Genehmigung ist zu erteilen, wenn die Bestimmungen des Statuts eine den Bestimmungen dieses Bundesgesetzes entsprechende Tätigkeit der Organe des Fonds sicherstellen.
 (6) Das Statut hat vorzusehen, daß das Kuratorium bei allen Angelegenheiten, die eine dauernde Belastung des Fonds mit sich bringen, mitzuwirken hat und vor einer Änderung des Statuts zu hören ist.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118397)
 
 ## § 3 Errichtung des Linzer Hochschulfonds
 **§ 3. Mittel.**
@@ -32,7 +32,7 @@ Version since 1962-10-01
 - a) die Mehrausgaben durch eine Änderung gesetzlicher Vorschriften entstehen, oder
 - b) durch eine allgemeine Änderung der Besoldung des Personals der Hochschulen hervorgerufen werden, oder
 - c) besondere Ausgaben für die Hochschule vom Fonds nachträglich bewilligt werden.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118398)
 
 ## § 4 Errichtung des Linzer Hochschulfonds
 **§ 4. Mitwirkung an der Verwaltung der Hochschule.**
@@ -45,7 +45,7 @@ Version since 1962-10-01
 - d) vor der Stellung von Anträgen betreffend die Errichtung, Benennung, Umgrenzung und Auflassung von Lehrkanzeln und Instituten (§ 52 Abs. 2 lit. o und p des Hochschul-Organisationsgesetzes);
 - e) vor der Beschlußfassung über Ort, Zeit, Stundenplan und Zulassungsbedingungen von Hochschulkursen (§ 52 Abs. 2 lit. s des Hochschul-Organisationsgesetzes).
 (4) Der Leiter der Bibliothek ist nach Anhörung des Fonds zu bestellen. § 61 Abs. 2 des Hochschul-Organisationsgesetzes bleibt unberührt.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118399)
 
 ## § 5 Errichtung des Linzer Hochschulfonds
 **§ 5. Veränderung in den Rechten und Pflichten.**
@@ -54,24 +54,24 @@ Version since 1962-10-01
 (3) Mit dem gleichen Zeitpunkt sind die Bestimmungen des § 4 Abs. 3 nur noch in den Fällen des Abs. 5 anzuwenden, die übrigen Bestimmungen des § 4 treten außer Kraft.
 (4) Der Fonds ist jedoch verpflichtet, auch nach diesem Zeitpunkt der Hochschule die Benützung der bisher zur Verfügung gestellten Grundstücke, Gebäude und Gegenstände einzuräumen. Das Nähere ist in einem Vertrag zwischen dem Fonds und dem Bund zu vereinbaren.
 (5) Soweit Verpflichtungen des Fonds entfallen (Abs. 1) oder erlöschen (Abs. 2) ist er berechtigt, durch freiwillige Leistungen die Hochschule zu fördern. Insbesondere ist der Fonds berechtigt, durch freiwillige Leistungen zum Ausbau der Hochschule durch Errichtung von Fakultäten beizutragen. Die Bestimmung des § 3 Abs. 7 2. Satz gilt sinngemäß.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118400)
 
 ## § 6 Errichtung des Linzer Hochschulfonds
 **§ 6. Austragung von Streitigkeiten.**
 Für Streitigkeiten, die sich aus den Bestimmungen der §§ 3 und 5 dieses Bundesgesetzes ergeben, sind die ordentlichen Gerichte zuständig.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118401)
 
 ## § 7 Errichtung des Linzer Hochschulfonds
 **§ 7. Abgabenrechtliche Bestimmungen.**
 Der Fonds ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, unentgeltliche Zuwendungen an den Fonds unterliegen nicht der Erbschafts(Schenkungs)steuer.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118402)
 
 ## § 8 Errichtung des Linzer Hochschulfonds
 **§ 8. Übergangs- und Schlußbestimmungen.**
 (1) Dieses Bundesgesetz tritt mit 1. Oktober 1962 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können schon von dem auf seine Kundmachung folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme des § 7 ist das Bundesministerium für Unterricht betraut, in den Angelegenheiten mit finanzieller Auswirkung für den Bund jedoch im Einvernehmen mit dem Bundesministerium für Finanzen; mit der Vollziehung des § 7 ist das Bundesministerium für Finanzen betraut.
-Version since 1962-10-01
+Version since 1962-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12118403)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Bereinigung der Eigentumsverhältnisse des im Gewahrsam des Bundesdenkma
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 294/1969"
 source_id: "10009305"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009305"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

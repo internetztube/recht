@@ -19,7 +19,7 @@ Ordinance, first published BGBl. II Nr. 593/2021. [in force today (official)](ht
 - 11. Vienna Economic Forum (VEF), Wien;
 (Anm.: Z 12 aufgehoben durch BGBl. II Nr. 171/2026)
 - 13. World Institute for Nuclear Security – Weltweites Institut für Nukleare Sicherheit (WINS), Wien.
-Version since 2026-07-04 (BGBl. II Nr. 171/2026)
+Version since 2026-07-04 (BGBl. II Nr. 171/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278985)
 
 ## § 2 INROV
 **Quasi-Internationale Organisationen**
@@ -35,12 +35,12 @@ Version since 2026-07-04 (BGBl. II Nr. 171/2026)
 (Anm.: Z 7 aufgehoben durch BGBl. II Nr. 171/2026)
 - 8. The Global Initiative – Verein gegen transnationale organisierte Kriminalität, Wien;
 - 9. Vienna Center for Disarmament and Non-Proliferation – Wiener Zentrum für Abrüstung und Non-Proliferation (VCDNP), Wien.
-Version since 2026-07-04 (BGBl. II Nr. 171/2026)
+Version since 2026-07-04 (BGBl. II Nr. 171/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40278986)
 
 ## § 3 INROV
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
-Version since 2022-01-01
+Version since 2022-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240389)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

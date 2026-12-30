@@ -4,6 +4,8 @@ short: "Gemeinsame Vertretung der Rechte der Besitzer von auf Inhaber lautenden 
 type: "bundesgesetze"
 first_published: "RGBl. Nr. 49/1874"
 source_id: "10001683"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001683"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

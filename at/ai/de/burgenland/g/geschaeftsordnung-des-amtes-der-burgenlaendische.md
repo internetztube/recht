@@ -7,14 +7,14 @@ State law, first published LGBl. Nr. 59/2023. [in force today (official)](https:
 **Aufgaben des Amtes der Landesregierung**
 (1) Das Amt der Landesregierung besorgt als Hilfsorgan die Geschäfte des selbständigen Wirkungsbereichs des Landes einschließlich der Privatwirtschaftsverwaltung, die Geschäfte der mittelbaren Bundesverwaltung und nach Maßgabe des Art. 104 Abs. 2 B-VG die Geschäfte der Verwaltung des Bundesvermögens (Auftragsverwaltung).
 (2) Auf Grund besonderer gesetzlicher Vorschriften ist das Amt der Landesregierung auch selbständige Verwaltungsbehörde in Unterordnung unter die Landesregierung, den Landeshauptmann oder als Agrarbehörde. Darüber hinaus ist das Amt der Landesregierung auch Geschäftsapparat (Geschäftsstelle) von Sonderbehörden, von Organen besonderer juristischer Personen des öffentlichen Rechts sowie von Fachorganen, Beiräten, Kommissionen und ähnlichen Beratungs- und Begutachtungsgremien.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025807)
 
 ## § 2 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 2**
 **Vorstand des Amtes der Landesregierung**
 (1) Der Landeshauptmann ist der Vorstand des Amtes der Landesregierung.
 (2) Der Landeshauptmann wird auch in allen ihm in dieser Eigenschaft zukommenden Obliegenheiten durch den Landeshauptmann-Stellvertreter vertreten.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025808)
 
 ## § 3 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 3**
@@ -26,7 +26,7 @@ Version since 2023-10-01
 (5) Der Landesamtsdirektor ist berechtigt, hinsichtlich des erforderlichen Amtssachaufwandes, die notwendigen Bestellungen durchzuführen und demgemäß im Rahmen der vom Landtag hiefür bewilligten Kredite Zahlungsaufträge zu fertigen. Diese Berechtigung kann vom Landesamtsdirektor an geeignete Bedienstete delegiert werden.
 (6) Unbeschadet der vorstehenden Aufgaben kann der Landesamtsdirektor vom Landeshauptmann oder von der Landesregierung mit der Erledigung von besonders wichtigen oder vertraulich zu behandelnden Angelegenheiten betraut werden.
 (7) Der Landesamtsdirektor kann sich die Erledigung von Aufgaben für ein bestimmtes Sachgebiet oder im Einzelfall vorbehalten. Das zuständige Mitglied der Landesregierung ist hievon zu verständigen.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025809)
 
 ## § 4 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 4**
@@ -36,7 +36,7 @@ Version since 2023-10-01
 (2) Die Abteilungen des Amtes der Landesregierung besorgen die ihnen zugewiesenen Geschäfte des selbständigen Wirkungsbereichs des Landes einschließlich der Privatwirtschaftsverwaltung unter der fachlichen Leitung und nach Weisung der einzelnen Mitglieder der Landesregierung. Fachlich weisungsbefugt in diesen Angelegenheiten ist dasjenige Mitglied der Landesregierung, welchem die betreffenden Agenden nach der Referatseinteilung (§ 3 der Geschäftsordnung der Burgenländischen Landesregierung LGBl. Nr. 35/2015, in der Fassung der Verordnung LGBl. Nr. 92/2022) zur Bearbeitung zugewiesen sind. War die Angelegenheit Gegenstand der Beschlussfassung der Landesregierung, so ist dieser Beschluss für die Bearbeitung der Angelegenheit maßgebend.
 (3) Die Geschäfte der mittelbaren Bundesverwaltung und der Auftragsverwaltung werden von den zuständigen Abteilungen unter der fachlichen Leitung und nach Weisung des Landeshauptmannes bzw. der im Namen des Landeshauptmannes handelnden Mitgliedern der Landesregierung besorgt.
 (4) Weisungen an die Abteilung ergehen an den Abteilungsvorstand, bei dessen Abwesenheit an seinen Stellvertreter; im Falle der Abwesenheit beider sowie gegebener Dringlichkeit an jeden anwesenden Bediensteten. Wird eine Weisung bei Vorliegen der Tatbestandsvoraussetzungen des ersten Satzes ausnahmsweise an nicht unmittelbar nachgeordnete Bedienstete gerichtet, haben die angewiesenen Bediensteten unverzüglich ihre unmittelbaren Vorgesetzten in Kenntnis zu setzen.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025810)
 
 ## § 4a GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 4a**
@@ -46,7 +46,7 @@ Version since 2023-10-01
 (3) Dem Gruppenvorstand obliegt die fachliche Koordination der den Abteilungen zugewiesenen Geschäfte innerhalb der Gruppe sowie die Unterstützung des Landesamtsdirektors bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Gruppe. Zu diesem Zweck hat er insbesondere für den geregelten, einheitlichen und den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit entsprechenden Geschäftsgang in der Gruppe zu sorgen. Dabei hat er auf Gruppen- oder Abteilungsebene einen den Anforderungen der Gruppe sowie der ihr unterstellten Abteilungen entsprechenden adäquaten Einsatz von Instrumenten der Qualitätssicherung (wie zB Kennzahlensysteme, Prozessmanagement, Controlling und geeignete Methoden der Kosten- und Leistungsrechnung) sicherzustellen und ein angemessenes internes Kontroll- und Risikomanagementsystem einzurichten. Der Gruppenvorstand kann in seinem Zuständigkeitsbereich auch Vorlagepflichten für Eingangs- und Ausgangsstücke festlegen.
 (4) Der Gruppenvorstand kann sich in Angelegenheiten, die nach der Geschäftseinteilung des Amtes der Landesregierung den Abteilungen und Dienststellen der Gruppe zur Besorgung zugewiesen und von besonderer Bedeutung sind, die Erledigung vorbehalten. Das zuständige Mitglied der Landesregierung ist hiervon zu verständigen.
 (5) Die Bestimmungen des § 5 Abs. 4 gelten sinngemäß für die Gruppenvorstände.
-Version since 2026-01-01 (LGBl. Nr. 89/2025)
+Version since 2026-01-01 (LGBl. Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028773)
 
 ## § 5 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 5**
@@ -55,7 +55,7 @@ Version since 2026-01-01 (LGBl. Nr. 89/2025)
 (2) Der Abteilungsvorstand hat den Dienstbetrieb der Abteilung zu leiten und den Landesamtsdirektor und den Gruppenvorstand bei der Besorgung der Angelegenheiten des inneren Dienstes im Bereich der Abteilung zu unterstützen. Er hat die von der Abteilung zu besorgenden Aufgaben, soweit er diese nicht selbst erledigt, auf die Bediensteten aufzuteilen und für die rechtzeitige und sachgemäße Besorgung dieser Aufgaben nach den Grundsätzen der Gesetzmäßigkeit, der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit zu sorgen. Zu diesem Zweck hat er einen entsprechenden adäquaten Einsatz von Instrumenten der Qualitätssicherung (wie zB Kennzahlensysteme, Prozessmanagement, Controlling und geeignete Methoden der Kosten- und Leistungsrechnung) sicherzustellen und ein angemessenes internes Kontroll- und Risikomanagementsystem einzurichten. Der Abteilungsvorstand kann die Aufgaben auf die Bediensteten im Einzelfall oder nach im Voraus festgelegten Aufgabengebieten aufteilen. Erfolgt die Aufteilung nach im Voraus festgelegten Aufgabengebieten, so sind diese vom Abteilungsvorstand für die einzelnen Bediensteten schriftlich festzulegen.
 (3) Unbeschadet der Überwachung durch sonstige Vorgesetzte obliegt jedem unmittelbar Vorgesetzen die Kontrolle der Aufgabenbesorgung unter Bedachtnahme auf die festgelegten Ziele sowie die Überwachung der Einhaltung der allgemeinen Dienstpflichten.
 (4) Sofern die Abteilung in weitere Gliederungseinheiten (zB Hauptreferate, Referate) sowie allfällige nachgeordnete Dienststellen und Außenstellen gegliedert ist, gelten die Abs. 1 bis 3 sinngemäß für die jeweiligen Leiter der weiteren Gliederungseinheiten.
-Version since 2026-01-01 (LGBl. Nr. 89/2025)
+Version since 2026-01-01 (LGBl. Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028774)
 
 ## § 6 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 6**
@@ -70,21 +70,21 @@ Für jede Abteilung ist ein Organisationshandbuch zu erstellen. Im Organisations
 - 7. die Befugnisse und Verantwortungsbereiche der Leiter der weiteren Gliederungseinheiten (zB Hauptreferate, Referate) sowie allfälliger nachgeordneter Dienststellen und Außenstellen,
 - 8. Vorbehalte gemäß § 4a Abs. 4, sowie
 - 9. Vertretungsbefugnisse.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025813)
 
 ## § 7 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 7**
 **Informations- und Beteiligungspflicht**
 (1) Die Organe des Amtes der Landesregierung und die Organe der dem Amt der Landesregierung nachgeordneten Dienststellen haben ihre vorgesetzten Organe über alle Umstände, die für deren Amtsführung wichtig sein können, in Kenntnis zu setzen. Dies betrifft insbesondere außergewöhnliche Vorfälle und Ereignisse, welche über den Rahmen des üblichen Verwaltungsgeschehens hinausgehen und unter Umständen besondere Maßnahmen erforderlich machen.
 (2) Betrifft ein Geschäftsstück eine Angelegenheit, die mehrere Abteilungen berührt, sind diese Abteilungen mitzubefassen. Federführend ist jene Abteilung, in deren Aufgabengebiet die Angelegenheit in der Hauptsache fällt. Ergeben sich bei der Auslegung der Geschäftseinteilung des Amtes der Landesregierung Meinungsverschiedenheiten über die Abgrenzung der Zuständigkeiten zwischen den Abteilungen, entscheidet der Landesamtsdirektor, von welcher Abteilung bzw. Gruppe die Angelegenheit zu besorgen ist; bei Auslegungsfragen innerhalb der Gruppe, kann der Gruppenvorstand in seinem Zuständigkeitsbereich entscheiden.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025814)
 
 ## § 8 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 8**
 **Zuteilung der Geschäftsstücke**
 (1) Die beim Amt der Landesregierung einlangenden Geschäftsstücke werden, unbeschadet der Bestimmung des § 3 Abs. 4, nach der Geschäftseinteilung des Amtes der Landesregierung auf die einzelnen Abteilungen aufgeteilt, sofern nicht seitens des Landesamtsdirektors eine abweichende Verfügung getroffen wird.
 (2) Ergeben sich bei der Zuteilung von Einlaufstücken im Hinblick auf den in der Geschäftseinteilung des Amtes der Landesregierung bestimmten Wirkungsbereich der Abteilungen innerhalb der Gruppe Zweifel, so ist das Einlaufstück dem Gruppenvorstand vorzulegen, der über die Zuteilung entscheidet. Im Falle eines gruppenübergreifenden Zuständigkeitskonflikts entscheidet endgültig der Landesamtsdirektor.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025815)
 
 ## § 9 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 9**
@@ -96,7 +96,7 @@ Version since 2023-10-01
 - 3. die Leiterin oder der Leiter und die Mitglieder.
 Das Ausmaß der Tätigkeit der Mitglieder für Aufgaben der Arbeitsgruppe oder des Projektes ist bei Bedarf festzuhalten.
 (3) Die Bestimmungen der Abs. 1 und 2 gelten sinngemäß für die Einrichtung von Stabsorganisationen.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025816)
 
 ## § 10 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 10**
@@ -106,31 +106,31 @@ Version since 2023-10-01
 (2) Der Abteilungsvorstand ist zur Genehmigung der Geschäftsstücke seiner Abteilung innerhalb der ihm vom zuständigen Mitglied der Landesregierung übertragenen Befugnis berechtigt. Er hat jene Geschäftsstücke, deren Genehmigung außerhalb dieser Befugnis liegt, nach vorbereitender Bearbeitung abzuzeichnen und sodann an das zuständige Mitglied der Landesregierung zu leiten. Der Abteilungsvorstand kann im Interesse einer raschen und zweckmäßigen Geschäftsbehandlung geeigneten Bediensteten die Genehmigung von Geschäftsstücken im Bereich der von ihnen zu besorgenden Aufgaben übertragen. Eine solche Übertragung bedarf der Schriftform. Sofern die Abteilung in weitere Gliederungseinheiten (zB Hauptreferate, Referate) sowie allfällige nachgeordnete Dienststellen und Außenstellen gegliedert ist, kann der Abteilungsvorstand zudem die Leiter der jeweiligen weiteren Gliederungseinheiten ermächtigen, mit seiner Zustimmung die Befugnis zur Genehmigung von Geschäftsstücken an geeignete Bedienstete dieser Gliederungseinheit zu übertragen. Eine solche Übertragung bedarf außer in dringenden Ausnahmefällen der Schriftform. Eine mündliche Erteilung ist ehestmöglich schriftlich festzuhalten.
 (3) Die Formen der Fertigung sind vom Landesamtsdirektor in der Büroordnung festzulegen.
 (4) Die Bestimmungen des Abs. 2 gelten sinngemäß für den Landesamtsdirektor und die Gruppenvorstände.
-Version since 2026-01-01 (LGBl. Nr. 89/2025)
+Version since 2026-01-01 (LGBl. Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028775)
 
 ## § 11 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 11**
 **Bundesrechnungsdienst**
 Soweit das Amt der Landesregierung Angelegenheiten der mittelbaren Bundesverwaltung zu vollziehen hat, gelten für diese die Bundesvorschriften über die Buchhaltung, Gebarung und Verrechnung.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025818)
 
 ## § 12 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 12**
 **Elektronisches Aktensystem, Büroordnung**
 Für die Aktenführung und den Kanzleidienst gilt die vom Landesamtsdirektor zu erlassende Büroordnung.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025819)
 
 ## § 13 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 13**
 **Geschlechtsspezifische Begriffe und Bezeichnungen**
 Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen schließen alle Geschlechter gleichermaßen ein.
-Version since 2023-10-01
+Version since 2023-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025820)
 
 ## § 13a GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 13a**
 **Ausnahme vom Anwendungsbereich**
 Die vorstehenden Bestimmungen gelten nicht für Eigenbetriebe, soweit laut Statuten eigene Regelungen getroffen worden sind und nicht Agenden der Hoheitsverwaltung vollzogen werden.
-Version since 2026-01-01 (LGBl. Nr. 89/2025)
+Version since 2026-01-01 (LGBl. Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028779)
 
 ## § 14 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 14**
@@ -138,7 +138,7 @@ Version since 2026-01-01 (LGBl. Nr. 89/2025)
 (1) Diese Verordnung tritt mit 1. Oktober 2023 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 13. April 2016, mit der die Geschäftsordnung des Amtes der Burgenländischen Landesregierung erlassen wird (GeOA), LGBl. Nr. 36/2016, in der Fassung der Verordnung LGBl. Nr. 67/2019, außer Kraft.
 (3) § 4a Abs. 3 und 5, § 5 Abs. 2, § 10 Abs. 4 und § 13a in der Fassung der Verordnung LGBl. Nr. 89/2025 treten mit 1. Jänner 2026 in Kraft.
-Version since 2025-11-26 (LGBl. Nr. 89/2025)
+Version since 2025-11-26 (LGBl. Nr. 89/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028776)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

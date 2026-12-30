@@ -19,14 +19,14 @@ Ordinance, first published BGBl. II Nr. 15/2009. [in force today (official)](htt
 - 3. Geschlecht,
 - 4. Verwendungsgruppe zum Zeitpunkt der Pensionierung und
 - 5. organisatorische Zugehörigkeit vor der Pensionierung.
-Version since 2009-01-16
+Version since 2009-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103986)
 
 ## § 2 PDÜV
 **Art der Übermittlung**
 § 2. Die Auswertungen nach § 1 werden zur Verfügung gestellt
 - 1. durch Abfragen im Personalmanagementverfahren des Bundes einschließlich des Managementinformationssystems (MIS) durch dafür berechtigte Bedienstete des Bundeskanzleramtes und des Bundesministeriums für Finanzen oder,
 - 2. wenn die Versicherungsanstalt im Rahmen ihrer Zuständigkeit nach § 1 Abs. 1 Z 1 bis 3 BPAÜG ein anderes als das in Z 1 genannte Verfahren verwendet, durch monatliche elektronische Übermittlung der Daten in den zu diesem Zeitpunkt existierenden Datenstrukturen in geeigneter Form durch die Versicherungsanstalt.
-Version since 2009-01-16
+Version since 2009-01-16, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40103987)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

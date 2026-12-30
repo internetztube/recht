@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 487/2013. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Zweck**
 § 1. Diese Verordnung dient der Umsetzung der Richtlinie 2013/36/EU in das österreichische Recht. Sie regelt die Mindestanforderungen zum Zwecke der ordnungsgemäßen Erfassung, Steuerung, Überwachung und Begrenzung der Risikoarten gemäß § 39 Abs. 2b BWG.
-Version since 2021-10-15 (BGBl. II Nr. 431/2021)
+Version since 2021-10-15 (BGBl. II Nr. 431/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238227)
 
 ## § 2 KI-RMV
 **Anwendungsbereich**
@@ -15,7 +15,7 @@ Version since 2021-10-15 (BGBl. II Nr. 431/2021)
 (2) Kreditinstitutsgruppen gemäß § 30 BWG, institutsbezogene Sicherungssysteme gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 sowie die Zentralorganisation eines Kreditinstitute-Verbundes gemäß § 30a BWG haben die Anforderungen dieser Verordnung auf konsolidierter Basis zu erfüllen.
 (3) § 12 (Liquiditätsrisiko) gilt ebenso für das Zentralinstitut eines Liquiditätsverbundes gemäß § 27a BWG. Zentralinstitute haben dabei sämtliche Risiken, die sich aus dem System des gemeinsamen Liquiditätsausgleichs ergeben können, in das Liquiditätsrisikomanagement einzubeziehen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 431/2021)
-Version since 2025-01-17 (BGBl. II Nr. 316/2024)
+Version since 2025-01-17 (BGBl. II Nr. 316/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266324)
 
 ## § 3 KI-RMV
 **Allgemeine Prinzipien zum Risikomanagement**
@@ -27,7 +27,7 @@ Version since 2025-01-17 (BGBl. II Nr. 316/2024)
 (6) Kreditinstitute haben die im Rahmen der Verfahren zur Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken getätigten Maßnahmen angemessen und nachvollziehbar zu dokumentieren.
 (7) Die Verfahren zur Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken haben auch das konkrete Risiko, das sich aus dem jeweiligen individuellen Geschäftsmodell ergibt, zu umfassen. Hierbei sind auch die Auswirkungen von Diversifizierungsstrategien zu berücksichtigen. Die Risiken, die sich aus dem individuellen Geschäftsmodell ergeben, sind angemessen und nachvollziehbar zu dokumentieren.
 (8) Kreditinstitute haben bei Erfassung, Beurteilung, Steuerung und Überwachung der bankgeschäftlichen und bankbetrieblichen Risiken die Ergebnisse interner Stresstests zu berücksichtigen.
-Version since 2014-10-01 (BGBl. II Nr. 235/2014)
+Version since 2014-10-01 (BGBl. II Nr. 235/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164846)
 
 ## § 4 KI-RMV
 **Begriffsbestimmungen**
@@ -51,7 +51,7 @@ Version since 2014-10-01 (BGBl. II Nr. 235/2014)
 - 10. Operationelles Risiko: das operationelle Risiko im Sinne des Art. 4 Abs. 1 Nr. 52 der Verordnung (EU) Nr. 575/2013;
 - 11. Verschuldung: Verschuldung im Sinne des Art. 4 Abs. 1 Nr. 93 der Verordnung (EU) Nr. 575/2013;
 - 12. Risiko einer übermäßigen Verschuldung: das Risiko einer übermäßigen Verschuldung im Sinne des Art. 4 Abs. 1 Nr. 94 der Verordnung (EU) Nr. 575/2013.
-Version since 2021-10-15 (BGBl. II Nr. 431/2021)
+Version since 2021-10-15 (BGBl. II Nr. 431/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238229)
 
 ## § 5 KI-RMV
 **2. Abschnitt**
@@ -64,12 +64,12 @@ Version since 2021-10-15 (BGBl. II Nr. 431/2021)
 - 2. für die Erkennung und Verwaltung von Problemkrediten;
 - 3. für die Vornahme adäquater Wertberichtigungen und Rückstellungen.
 (4) Kreditinstitute haben ihre Kreditportfolios unter Berücksichtigung ihrer allgemeinen Kreditstrategie angemessen zu diversifizieren. Hierbei haben sie insbesondere auf ihre Zielmärkte abzustellen.
-Version since 2014-10-01 (BGBl. II Nr. 235/2014)
+Version since 2014-10-01 (BGBl. II Nr. 235/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164847)
 
 ## § 6 KI-RMV
 **Restrisiko aus kreditrisikomindernden Techniken**
 § 6. Kreditinstitute haben mittels schriftlicher Grundsätze und Verfahren das Risiko, dass die eingesetzten anerkannten Kreditrisikominderungstechniken sich als weniger wirksam erweisen könnten als erwartet, zu erfassen und zu steuern.
-Version since 2014-10-01 (BGBl. II Nr. 235/2014)
+Version since 2014-10-01 (BGBl. II Nr. 235/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164848)
 
 ## § 7 KI-RMV
 **Konzentrationsrisiko**
@@ -80,13 +80,13 @@ Version since 2014-10-01 (BGBl. II Nr. 235/2014)
 - 4. das Konzentrationsrisiko aus großen indirekten Kreditrisiken;
 - 5. das Konzentrationsrisiko im Rahmen der Veranlagung von Vermögenswerten, aus Finanzierungsquellen und Fälligkeitskonzentrationen sowie
 - 6. das Konzentrationsrisiko aus korrelierenden Risikofaktoren.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160086)
 
 ## § 8 KI-RMV
 **Verbriefungsrisiko**
 § 8. (1) Kreditinstitute haben das Verbriefungsrisiko mittels angemessener Grundsätze und Verfahren zu erfassen und zu steuern. Die Kreditinstitute haben zu gewährleisten, dass die wirtschaftliche Substanz der Verbriefung in der Risikobewertung und den Entscheidungen der Geschäftsleitung in vollem Umfang zum Ausdruck kommt.
 (2) Kreditinstitute, die Originator revolvierender Verbriefungen mit Klauseln über eine vorzeitige Rückzahlung sind, haben über Liquiditätspläne zu verfügen, die den Auswirkungen sowohl einer planmäßigen wie auch einer vorzeitigen Rückzahlung Rechnung tragen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160087)
 
 ## § 9 KI-RMV
 **Marktrisiko**
@@ -95,13 +95,13 @@ Version since 2014-01-01
 (3) Kreditinstitute haben sicherzustellen, dass das interne Kapital erhebliche Marktrisiken, die keiner Eigenmittelanforderung unterliegen, angemessen abdeckt.
 (4) Kreditinstitute, die bei der Berechnung der Eigenmittelanforderungen für das Positionsrisiko gemäß Teil 3 Titel IV Kapitel 2 der Verordnung (EU) Nr. 575/2013 ihre Positionen in einer oder mehreren Aktien eines Aktienindexes gegen eine oder mehrere Positionen im Aktienindex-Future oder einem anderen Aktienindex-Produkt aufrechnen, haben über genügend internes Kapital zur Deckung des Basisrisikos von Verlusten für den Fall zu verfügen, dass der Wert des Terminkontrakts oder des anderen Produkts sich nicht völlig gleichläufig mit dem der zugrunde liegenden Aktien entwickelt. Kreditinstitute haben ebenfalls über genügend internes Kapital zu verfügen, wenn sie entgegengesetzte Positionen in Aktienindex-Terminkontrakten halten, deren Laufzeit oder Zusammensetzung nicht übereinstimmen.
 (5) Kreditinstitute, die das Verfahren nach Art. 345 der Verordnung (EU) Nr. 575/2013 nutzen, haben sicherzustellen, dass sie über ausreichend internes Kapital zur Deckung des Verlustrisikos verfügen, das zwischen dem Zeitpunkt, zu dem die Verpflichtung eingegangen wird, und dem nächsten Arbeitstag besteht.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160088)
 
 ## § 11 KI-RMV
 **Operationelles Risiko**
 § 11. (1) Kreditinstitute haben zur Beurteilung und Steuerung ihrer operationellen Risiken, einschließlich des Modellrisikos und des mit einer Auslagerung verbundenen Risikos, und zur Absicherung gegen selten eintretende Ereignisse mit gravierenden Folgen auf geeignete Grundsätze und Verfahren zurückzugreifen. Bedeutende Schadensfälle sind hinsichtlich ihrer Ursachen zu analysieren und die Ergebnisse zu dokumentieren.
 (2) Kreditinstitute haben über angemessene Notfall- und Geschäftsfortführungsleitlinien und -pläne zu verfügen, einschließlich IKT-Geschäftsfortführungsleitlinien und -plänen sowie IKT-Reaktions- und Wiederherstellungsplänen gemäß Art. 11 der Verordnung (EU) 2022/2554 in Bezug auf die von ihnen genutzte Technologie zur Übermittlung von Informationen, und dafür zu sorgen, dass diese Pläne und Leitlinien gemäß Art. 11 der Verordnung (EU) 2022/2554 eingerichtet, verwaltet und getestet werden, damit Institute bei einer schwerwiegenden Betriebsunterbrechung geschäftlich tätig bleiben und Verluste in Folge einer solchen Unterbrechung begrenzen können.
-Version since 2025-01-17 (BGBl. II Nr. 316/2024)
+Version since 2025-01-17 (BGBl. II Nr. 316/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266325)
 
 ## § 12 KI-RMV
 **Liquiditätsrisiko**
@@ -117,14 +117,14 @@ Version since 2025-01-17 (BGBl. II Nr. 316/2024)
 (10) Kreditinstitute haben die möglichen Auswirkungen von institutsspezifischen, marktweiten und kombinierten Stresstests zu berücksichtigen. Dabei sind unterschiedliche Zeithorizonte und unterschiedlich schwere Krisensituationen einzubeziehen.
 (11) Kreditinstitute haben ihre Strategien, internen Grundsätze und Limit-Systeme für das Liquiditätsrisiko auf Basis der Ergebnisse der Stresstests nach Abs. 9 zu evaluieren und gegebenenfalls anzupassen.
 (12) Kreditinstitute haben wirkungsvolle Notfallkonzepte, welche die Ergebnisse der Stresstests nach Abs. 9 berücksichtigen, zu erstellen. Die Notfallkonzepte müssen konkrete Durchführungsmaßnahmen inkludieren und geeignet sein, für den Fall von Liquiditätskrisen etwaige Liquiditätsengpässe auch bei Zweigniederlassungen in einem anderen Mitgliedstaat zu überwinden. Die Konzepte haben quantitative Einschätzungen hinsichtlich der im Stressfall zu erwartenden Zu- und Abflüsse von liquiden Mitteln zu inkludieren. Diese Konzepte sind regelmäßig, mindestens jedoch jährlich, zu überprüfen sowie auf Basis der Ergebnisse der Stresstests nach Abs. 9 zu evaluieren und gegebenenfalls anzupassen. Kreditinstitute haben die notwendigen operativen Maßnahmen präventiv zu implementieren und zu testen, damit die Notfallkonzepte im Krisenfall unverzüglich umgesetzt werden können. Dem Leitungsorgan ist über die Überprüfung der Konzepte sowie deren Aktualisierung zu berichten. Das Leitungsorgan hat die Notfallkonzepte, ihre Aktualisierung sowie die sich daraus ergebenden Anpassungen der internen Grundsätze und Verfahren zu billigen.
-Version since 2014-10-01 (BGBl. II Nr. 235/2014)
+Version since 2014-10-01 (BGBl. II Nr. 235/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164850)
 
 ## § 13 KI-RMV
 **Risiko einer übermäßigen Verschuldung**
 § 13. (1) Kreditinstitute haben über Grundsätze und Verfahren zur Ermittlung, Steuerung und Überwachung des Risikos einer übermäßigen Verschuldung zu verfügen.
 (2) Als Indikatoren für das Risiko einer übermäßigen Verschuldung sind jedenfalls die nach Art. 429 der Verordnung (EU) Nr. 575/2013 ermittelte Verschuldungsquote und Inkongruenzen zwischen Vermögenswerten und Verbindlichkeiten heranzuziehen. Kreditinstitute haben im Hinblick auf das Risiko einer übermäßigen Verschuldung einer Reihe unterschiedlicher Krisensituationen standhalten zu können.
 (3) Kreditinstitute haben das Risiko einer übermäßigen Verschuldung präventiv zu überwachen und zu diesem Zweck der potenziellen Erhöhung dieses Risikos, zu der es durch erwartete oder realisierte Verluste und der dadurch bedingten Verringerung der Eigenmittel je nach geltenden Rechnungslegungsvorschriften kommen kann, gebührend Rechnung zu tragen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160092)
 
 ## § 14 KI-RMV
 **Verweise**
@@ -134,7 +134,7 @@ Version since 2014-01-01
 - 3. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2024/1623, ABl. Nr. L 2024/1623 vom 19.06.2024;
 - 4. Investmentfondsgesetz 2011 – InvFG 2011, BGBl. I Nr. 77/2011, in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2024;
 - 5. Verordnung (EU) 2022/2554 über die digitale operationale Resilienz im Finanzsektor und zur Änderung der Verordnungen (EG) Nr. 1060/2009, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 909/2014 und (EU) 2016/1011, ABl. Nr. L 333 vom 27.12.2022 S. 1, in der Stammfassung.
-Version since 2025-01-17 (BGBl. II Nr. 316/2024)
+Version since 2025-01-17 (BGBl. II Nr. 316/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266326)
 
 ## § 15 KI-RMV
 **3. Abschnitt**
@@ -144,7 +144,7 @@ Version since 2025-01-17 (BGBl. II Nr. 316/2024)
 (2) § 2 Abs. 1, § 3 Abs. 1, § 5 Abs. 1 und 2, § 6, § 10, § 12 Abs. 1 und § 14 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 235/2014 treten mit 1. Oktober 2014 in Kraft.
 (3) § 1, § 2 Abs. 1, § 4 Z 2, § 11 Abs. 1 erster Satz und § 14 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 431/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 4, § 4 Z 9 und § 10 samt Überschrift treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 431/2021 außer Kraft.
 (4) § 2 Abs. 1, § 11 Abs. 2 und § 14 in der Fassung der Verordnung BGBl. II Nr. 316/2024 treten mit 17. Jänner 2025 in Kraft.
-Version since 2024-11-21 (BGBl. II Nr. 316/2024)
+Version since 2024-11-21 (BGBl. II Nr. 316/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266327)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,13 +8,13 @@ Diese Verordnung gilt für Einleitungen von kommunalem (häuslichem) Abwasser au
 - 1. mit einer maximalen täglichen Schmutzfracht von nicht größer als 10 EW60, oder
 - 2. mit einer maximalen täglichen Schmutzfracht von größer als 10 EW60 bis nicht größer als 50 EW60 Belastung, für die nach verlässlichen konkreten Planungen und Rechtsvorschriften der Gemeinde, eines Verbandes oder des Landes der Anschluss an eine öffentliche Kanalisation zu erwarten ist,
 wenn die Abwasserreinigungsanlagen am 1. Juli 1990 bestanden sowie ordnungsgemäß betrieben und instandgehalten werden.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006023)
 
 ## § 2 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 2**
 (1) Einleitungen im Sinne von § 1 dieser Verordnung sind bis 31. Dezember 2010 von der Bewilligungspflicht gemäß § 32 WRG 1959 ausgenommen, wenn sie außerhalb von geschlossenen Siedlungsgebieten liegen.
 (2) Einleitungen im Sinne von § 1 dieser Verordnung in einem geschlossenen Siedlungsgebiet, in dem häusliche Abwässer mit einer maximalen täglichen Schmutzfracht von insgesamt weniger als 2000 EW60 anfallen und nach verlässlichen konkreten Planungen und Rechtsvorschriften der Gemeinde, eines Verbandes oder des Landes der Anschluss an eine öffentliche Kanalisation zu erwarten ist, sind bis 31. Dezember 2008 von der Bewilligungspflicht gemäß § 32 WRG 1959 ausgenommen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006024)
 
 ## § 3 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 3**
@@ -32,24 +32,24 @@ Goberling und Dornau ..................................................... bis 3
 - 4. Gemeinde Hackerberg ..................................................... bis 31. Dezember 2006
 - 5. Gemeinde Deutsch Schützen - Eisenberg: Eisenberg ...... bis 31. Dezember 2012
 - 6. Gemeinde Forchtenstein: Neustift und Rosalia . .............. bis 31. Dezember 2012
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006025)
 
 ## § 4 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 4**
 (1) Als geschlossenes Siedlungsgebiet im Sinne dieser Verordnung ist ein Gebiet mit mindestens zehn Objekten in räumlicher Nähe zueinander zu verstehen. Räumliche Nähe liegt vor, wenn das Ausmaß der Flächen, in denen die Objekte gelegen sind, das Produkt aus „Anzahl der Objekte x 2500 m2“ nicht überschreitet.
 (2) Zwei oder mehrere eng benachbarte geschlossene Siedlungsgebiete sind als ein geschlossenes Siedlungsgebiet zu betrachten, wenn deren kürzeste Entfernung (bezogen auf die zu äußerst gelegenen Objekte) weniger als 300 m beträgt.
 (3) Als Objekt gelten Wohnhäuser, Betriebe und sonstige Gebäude, in denen Abwässer anfallen.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006026)
 
 ## § 5 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 5**
 Ist der Anschluss an eine öffentliche Kanalisation vor Ablauf der in §§ 2 und 3 genannten Fristen möglich, endet die Ausnahme von der Bewilligungspflicht mit dem Zeitpunkt, ab dem diese Anschlussmöglichkeit besteht.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006027)
 
 ## § 6 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 6**
 Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
-Version since 2006-01-01
+Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006028)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

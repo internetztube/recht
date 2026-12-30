@@ -4,6 +4,8 @@ short: "Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 an
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 55/2020"
 source_id: "20011206"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011206"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 118/2019. [in force today (official)](ht
 - 1. gemäß Art. 42 der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2016/1033, ABl. Nr. L 175 vom 30.06.2016 S. 1, und der Berichtigung ABl. Nr. L 278 vom 27.10.2017 S. 54, nach Maßgabe von § 90 Abs. 3 Z 15 in Verbindung mit Abs. 8 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018), BGBl. I Nr. 107/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018, und
 - 2. gemäß Art. 17 Abs. 1 der Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 358 vom 13.12.2014 S. 50 und der Verordnung (EU) 2016/2340, ABl. Nr. L 354 vom 23.12.2016 S. 35, nach Maßgabe von § 4 Abs. 3 und 4 des PRIIP-Vollzugsgesetzes, BGBl. I Nr. 15/2018, in der Fassung der Berichtigung BGBl. I Nr. 27/2019,
 soweit diese nicht durch Bescheid festgesetzt werden.
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214392)
 
 ## § 2 FMA-PIV
 **Begriffsbestimmungen**
@@ -23,7 +23,7 @@ Version since 2019-05-15
   - a) Das finanzielle Differenzgeschäft erfüllt nicht zugleich die Voraussetzungen einer Option, eines Terminkontraktes (Future), eines Swaps oder eines außerbörslichen Zinstermingeschäftes (Forward Rate Agreement) und
   - b) das finanzielle Differenzgeschäft muss in bar ausgeglichen werden oder es kann nach Wahl einer der Parteien bar ausgeglichen werden, ohne dass ein Ausfall oder ein anderes Beendigungsereignis vorliegt.
 - 4. Virtuelle Währung ist eine virtuelle Währung gemäß Art. 3 Nr. 18 der Richtlinie (EU) 2015/849 zur Verhinderung der Nutzung des Finanzsystems zum Zwecke der Geldwäsche und der Terrorismusfinanzierung, zur Änderung der Verordnung (EU) Nr. 648/2012 und zur Aufhebung der Richtlinie 2005/60/EG und der Richtlinie 2006/70/EG, ABl. Nr. L 141 vom 05.06.2015 S. 73, in der Fassung der Richtlinie (EU) 2018/843, ABl. Nr. L 156 vom 19.06.2018 S. 43.
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214393)
 
 ## § 3 FMA-PIV
 **Verbote und Beschränkungen**
@@ -50,18 +50,18 @@ Version since 2019-05-15
   - a) die realisierten Gewinne des Privatkunden auf sämtliche bereitgestellte finanzielle Differenzgeschäfte und
   - b) die Bereitstellung von Informations- und Rechercheinstrumenten, sofern sich diese auf finanzielle Differenzgeschäfte beziehen;
 - 5. der Anbieter übermittelt dem Privatkunden weder direkt noch indirekt eine Mitteilung zur Vermarktung, zum Vertrieb oder zum Verkauf eines finanziellen Differenzgeschäftes und veröffentlicht auch keine derartigen Informationen in einer für einen Privatkunden zugänglichen Weise, es sei denn die Mitteilung oder Information enthält eine Risikowarnung gemäß Anlage 1.
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214394)
 
 ## § 4 FMA-PIV
 **Zeitlicher und örtlicher Anwendungsbereich**
 § 4. (1) § 3 Abs. 1 ist auf binäre Optionen anwendbar, die ab dem 30. Mai 2019 in oder aus Österreich vermarktet, vertrieben oder verkauft werden.
 (2) § 3 Abs. 2 ist auf finanzielle Differenzgeschäfte anwendbar, die ab dem 30. Mai 2019 in oder aus Österreich vermarktet, vertrieben oder verkauft werden.
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214395)
 
 ## § 5 FMA-PIV
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 15. Mai 2019 in Kraft.
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214396)
 
 ## Anl. 1 FMA-PIV
 **Anlage 1**
@@ -104,7 +104,7 @@ zulässig.
 **7. Abschnitt**
 **Zeichenbegrenzte anbieterspezifische Standardrisikowarnung**
 | Großteils verlieren CFD-Privatkundenkonten Geld! |
-Version since 2019-05-15
+Version since 2019-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214397)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

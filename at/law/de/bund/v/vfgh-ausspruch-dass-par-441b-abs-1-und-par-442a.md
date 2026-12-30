@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 441b Abs. 1 und § 442a ASVG verfassungswidrig w
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 96/2003"
 source_id: "20002990"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002990"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

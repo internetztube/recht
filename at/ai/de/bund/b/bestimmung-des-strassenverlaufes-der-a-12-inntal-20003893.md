@@ -8,7 +8,7 @@ Die neu herzustellende Talröhre des Roppener Tunnels liegt im oberen Inntal und
 Im einzelnen ist der Verlauf der neu herzustellenden Talröhre aus dem Verordnungsplan (Plan Nr. RT2R - 1028-00-00 im Maßstab 1:2.500) zu ersehen. Die Festlegung der Straßenachsen erfolgt auf Grundlage des von der Autobahnen- und Schnellstraßen- Finanzierungs-AG als Projektwerberin im Juni 2003 eingereichten Projektes.
 Der vorgenannte Verordnungsplan und die Projektsunterlagen sowie die Beilage (Darlegung der wesentlichen Entscheidungsgründe) zum Erlass Zl. 318.512/4-II/ST3-04 liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Tiroler Landesregierung sowie bei den Gemeinden Roppen, Karrösten, Karres und Imst zur öffentlichen Einsicht auf.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
-Version since 2005-01-13
+Version since 2005-01-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40061776)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem - Europäisches Zentrum für die Prävention
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 332/2008"
 source_id: "20005998"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005998"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -14,7 +14,7 @@ Evangelische Jugend Steiermark
 Evangelische Jugend Wien
 Evangelische Jugend H. B.
 3. Die Evangelische Pfarrgemeinde A. B. Bad Tatzmannsdorf wurde mit Wirkung vom 26. Februar 1996 aus der Evangelischen Tochtergemeinde A. B. Bad Tatzmannsdorf, bisher zugehörig zur Evangelischen Pfarrgemeinde A. B. Oberschützen, der Evangelischen Tochtergemeinde A. B. Sulzriegel und dem Seelsorgesprengel Jormannsdorf-Ost, beide bisher zugehörig zur Evangelischen Pfarrgemeinde A. B. Stadtschlaining errichtet, bzw. anerkannt, wobei die bisherigen Tochtergemeinden, erweitert um den Seelsorgesprengel Jormannsdorf-Ost, das Gebiet der Pfarrgemeinde bilden. Diese genießt gem. § 4 Abs. 1 leg. cit. die Stellung einer Körperschaft des öffentlichen Rechts.
-Version since 1996-04-13
+Version since 1996-04-13, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12126233)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

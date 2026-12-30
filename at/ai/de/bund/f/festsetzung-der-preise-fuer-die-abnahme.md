@@ -12,12 +12,12 @@ zum Gegenstand.
 (2) Diese Verordnung gilt hinsichtlich Neuanlagen gemäß den §§ 4 bis 10 nur für jene, für die bis 31. Dezember 2004 alle für die Errichtung notwendigen Genehmigungen in erster Instanz vorliegen, und die,
 - 1. wenn sie auf Basis von Photovoltaik (§ 4), Windkraft (§ 5), Geothermie (§ 6) oder Klärgas (§ 10) betrieben werden, bis 30. Juni 2006 in Betrieb gehen,
 - 2. wenn sie auf Basis von fester Biomasse und Abfällen mit hohem biogenen Anteil (§ 7), von flüssiger Biomasse (§ 8) oder Biogas (§ 9) betrieben werden, bis 31. Dezember 2007 in Betrieb gehen.
-Version since 2005-08-13 (BGBl. II Nr. 254/2005)
+Version since 2005-08-13 (BGBl. II Nr. 254/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067422)
 
 ## § 2 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Geltungsdauer der Preise**
 § 2. Die in dieser Verordnung enthaltenen Preise (Tarife) für Neuanlagen (§ 5 Abs. 1 Z 13 Ökostromgesetz), gelten für die Abnahme elektrischer Energie durch Ökobilanzgruppenverantwortliche für einen Zeitraum von 13 Jahren ab Inbetriebnahme der Anlage.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038168)
 
 ## § 3 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Kleinwasserkraftwerksanlagen**
@@ -46,24 +46,24 @@ Version since 2003-01-01
 | übersteigenden Strommengen, die in das öffentliche Netz eingespeist werden | 3,78 Cent/kWh. |
 (4) Die Erhöhung des Regelarbeitsvermögens ist durch das Gutachten eines Ziviltechnikers nachzuweisen.
 (5) Die Mehraufwendungen der Ökobilanzgruppenverantwortlichen für Kleinwasserkraftwerksanlagen dürfen das sich gemäß § 22 Abs. 3 Ökostromgesetz ergebende Förderungsvolumen für Kleinwasserkraftwerksanlagen nicht übersteigen. Kann mit diesem Förderungsvolumen nicht das Auslangen gefunden werden, sind alle Preise gemäß Abs. 1 zu kürzen, wobei der sich aus den Preisen abzüglich des Marktpreises ergebende Differenzbetrag im selben Verhältnis zu kürzen ist. Allfällige Kürzungen haben ausgehend von den Werten des Vorjahres jeweils für ein Kalenderjahr nach bescheidmäßiger Genehmigung durch den Bundesminister für Wirtschaft und Arbeit zu erfolgen.
-Version since 2008-01-01 (BGBl. II Nr. 254/2005)
+Version since 2008-01-01 (BGBl. II Nr. 254/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067426)
 
 ## § 4 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Photovoltaik**
 § 4. Die Preise für die Abnahme elektrischer Energie aus Photovoltaikanlagen (Neuanlagen), werden wie folgt festgesetzt:
 - 1. für Anlagen bis zu einer Engpassleistung von 20 kWpeak 60 Cent/kWh;
 - 2. für Anlagen mit einer Engpassleistung größer als 20 kWpeak 47 Cent/kWh.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038171)
 
 ## § 5 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Windkraftanlagen**
 § 5. Als Preis für die Abnahme elektrischer Energie aus Windkraftanlagen, denen nach dem 31. Dezember 2002 die für die Errichtung erforderlichen Genehmigungen erteilt worden sind, wird ein Betrag von 7,80 Cent/kWh festgesetzt.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038172)
 
 ## § 6 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Geothermie (Neuanlagen)**
 § 6. Als Preis für die Abnahme elektrischer Energie aus Geothermie wird ein Betrag von 7,00 Cent/kWh festgesetzt.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038173)
 
 ## § 7 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus fester Biomasse und Abfällen mit hohem biogenen Anteil (Neuanlagen)**
@@ -91,7 +91,7 @@ fünfstelligen Schlüsselnummern der Tabelle 1 und 2 der Anlage zu
 | § 5 Abs. 1 Z 5 Ökostromgesetz: | 3,00 Cent/kWh; |
 - 5. bei Kombination aus Ziffer 1, 2, 3 oder 4, kommt ein anteiliger Tarif nach den eingesetzten Brennstoffmengen, bezogen auf die Brennstoffwärmeleistung zur Anwendung.
 (4) Als Deckungsbeitrag für die Aufwendungen, die den Ökobilanzgruppenverantwortlichen durch die Abnahme von Ökoenergie zu den gemäß Abs. 1 Z 1 festgesetzten Preise entstehen, sind den Ökobilanzgruppenverantwortlichen aus den gemäß § 22 Abs. 4 in Verbindung mit § 30 Ökostromgesetz vereinnahmten Mittel, von den Ländern 1,5 Cent/kWh zur Verfügung zu stellen. Für die Aufwendungen der Ökobilanzgruppenverantwortlichen durch die Abnahme von elektrischer Energie zu den gemäß Abs. 1 Z 2 festgesetzten Preisen, haben die Länder aus diesen Mitteln einen Kostenbeitrag in Höhe von 0,5 Cent/kWh zur Verfügung zu stellen.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038174)
 
 ## § 8 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus flüssiger Biomasse**
@@ -99,7 +99,7 @@ Version since 2003-01-01
 - 1. für Anlagen bis zu einer Engpassleistung von 200 kW mit 13,00 Cent/kWh und
 - 2. für Anlagen mit einer Engpassleistung über 200 kW mit 10,00 Cent/kWh
 festgesetzt.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038175)
 
 ## § 9 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Biogas**
@@ -110,7 +110,7 @@ Version since 2003-01-01
 | 4. für Anlagen mit einer Engpassleistung von mehr als 1 MW | 10,30 Cent/kWh. |
 (2) Bei Einsatz von Biogas bei Kofermentation werden die in Abs. 1 festgesetzten Preise um 25% reduziert.
 (3) Als Preise für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen (Neuanlagen), die unter Einsatz des Energieträgers Biogas betrieben werden, werden nach der eingesetzten Biogasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung festgesetzt.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038176)
 
 ## § 10 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Festsetzung der Preise für Ökostrom aus Deponie- und Klärgas**
@@ -118,13 +118,13 @@ Version since 2003-01-01
 | 1. bis zu einer Engpassleistung von 1 MW | 6,00 Cent/kWh; |
 | 2. bei einer Engpassleistung über 1 MW | 3,00 Cent/kWh. |
 (2) Die Preise für die Abnahme elektrischer Energie aus Hybrid- und Mischfeuerungsanlagen (Neuanlagen), die Deponie- und Klärgas als Energieträger verwenden, werden nach der eingesetzten Gasmenge anteilig entsprechend Abs. 1, bezogen auf die Brennstoffwärmeleistung, festgesetzt.
-Version since 2003-01-01
+Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038177)
 
 ## § 11 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **In-Kraft-Treten und Außer-Kraft-Treten**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2003 in Kraft.
 (2) § 3 Abs. 1 tritt mit Ablauf des 31. Dezember 2008 außer Kraft.
-Version since 2005-08-13 (BGBl. II Nr. 254/2005)
+Version since 2005-08-13 (BGBl. II Nr. 254/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067427)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

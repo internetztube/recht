@@ -7,24 +7,24 @@ Ordinance, first published BGBl. II Nr. 170/2025. [in force today (official)](ht
 **Allgemeine Bestimmungen**
 **Zweck**
 § 1. Diese Verordnung dient der Festlegung der Meldestichtage, Meldeintervalle, Gliederung und Inhalte von Meldungen durch Emittenten vermögenswertereferenzierter Token und Emittenten von E-Geld-Token gemäß § 10 Abs. 1 und 2 MiCA-VVG.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271238)
 
 ## § 2 MiCAR-E-MV
 **Anwendungsbereich**
 § 2. Der Meldung von unternehmensbezogenen Stammdaten sowie sonstigen unternehmensbezogenen Daten nach den Bestimmungen dieser Verordnung unterliegt jede Person mit Sitz im Inland (meldepflichtige Person), die
 - 1. gemäß Art. 16 Abs. 1 der Verordnung (EU) 2023/1114 berechtigt ist, einen vermögenswertereferenzierten Token in der Union öffentlich anzubieten oder die Zulassung vermögenswertereferenzierter Token zum Handel zu beantragen;
 - 2. gemäß Art. 48 Abs. 1 der Verordnung (EU) 2023/1114 berechtigt ist, einen E-Geld-Token in der Union öffentlich anzubieten oder die Zulassung von E-Geld-Token zum Handel zu beantragen.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271239)
 
 ## § 3 MiCAR-E-MV
 **Meldekonventionen**
 § 3. Beträge sind in Einer kaufmännisch gerundet anzugeben. Prozentsätze sind kaufmännisch gerundet mit vier Nachkommastellen zu melden. Zur Umrechnung von Fremdwährungsnomina ist der EZB-Kassakurs am Meldestichtag zu verwenden.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271240)
 
 ## § 4 MiCAR-E-MV
 **Meldeweg**
 § 4. Meldungen von meldepflichtigen Personen gemäß § 2 Z 1 und Z 2 sind ausschließlich an die Oesterreichische Nationalbank zu erstatten.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271241)
 
 ## § 5 MiCAR-E-MV
 **2. Abschnitt**
@@ -36,7 +36,7 @@ Version since 2025-07-31
 - 3. Abweichend von Z 1 hat die Meldung des Mitarbeiterstandes ausschließlich zum Jahresultimo bis spätestens 31. Jänner des Folgejahres zu erfolgen. Eine Anzeige der unterjährigen Veränderung hat abweichend von Z 2 nicht zu erfolgen.
 (2) Die Meldung von sonstigen unternehmensbezogenen Daten gemäß § 6 Abs. 3 ist jeweils zum Stichtag 31. März, 30. Juni, 30. September und 31. Dezember zu erstellen und unverzüglich, spätestens bis zum jeweils 12. Mai, 11. August, 11. November und 11. Februar, zu übermitteln. Die Meldungen von sonstigen unternehmensbezogenen Daten gemäß § 6 Abs. 3 können auf Basis ungeprüfter Zahlen übermittelt werden. Liegen geprüfte Zahlen vor und weichen diese von den übermittelten ungeprüften Zahlen ab, sind die revidierten geprüften Zahlen unverzüglich nachzureichen. Ungeprüfte Zahlen im Sinne dieser Bestimmung sind Zahlen, die nicht Gegenstand des Prüfungsurteils eines externen Abschlussprüfers sind, während geprüfte Zahlen von einem externen Abschlussprüfer, der ein Prüfungsurteil abgibt, geprüft wurden.
 (3) Für die ergänzenden Meldungen zur Abdeckung europäischer Meldeanforderungen ist die Meldung gemäß § 7 jeweils zum Stichtag 31. März, 30. Juni, 30. September und 31. Dezember zu erstellen und unverzüglich, spätestens bis zum jeweils 12. Mai, 11. August, 11. November und 11. Februar, zu übermitteln.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271242)
 
 ## § 6 MiCAR-E-MV
 **Meldungen von Personen mit Zulassung gemäß Art. 21 der Verordnung (EU) 2023/1114**
@@ -50,7 +50,7 @@ Version since 2025-07-31
 - 2. Angaben zur Gewinn- und Verlustrechnung gemäß
   - a) Anlage 1 Abschnitt 2 Unterabschnitt B.1 bei Anwendung des Gesamtkostenverfahrens gemäß § 231 Abs. 2 UGB oder
   - b) Anlage 1 Abschnitt 2 Unterabschnitt B.2 bei Anwendung des Umsatzkostenverfahrens gemäß § 231 Abs. 3 UGB.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271243)
 
 ## § 7 MiCAR-E-MV
 **Ergänzende Meldungen zur Abdeckung europäischer Meldeanforderungen**
@@ -72,7 +72,7 @@ zu übermitteln.
 (8) Ergänzende Informationen zur Klassifikation und Identifikation gemeldeter vermögenswertereferenzierter Token und E-Geld-Token sind gemäß der Anlage 2 Abschnitt 6 von meldepflichtigen Personen gemäß § 2 Z 1 und 2 zu übermitteln.
 (9) Für Meldungen gemäß § 7 Abs. 2 bis 6 gilt, dass die Meldepflicht erlischt, wenn der Ausgabewert an drei aufeinanderfolgenden Meldestichtagen gemäß § 5 Abs. 3 100 Millionen Euro unterschreitet.
 (10) Für Meldungen gemäß § 7 Abs. 1 bis 8 gilt, dass Meldebögen für jeden vermögenswertreferenzierten Token oder E-Geld-Token, der den Meldepflichten unterliegt, getrennt zu übermitteln sind.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271244)
 
 ## § 8 MiCAR-E-MV
 **3. Abschnitt**
@@ -83,29 +83,29 @@ Version since 2025-07-31
 - 1. Soweit auf Bestimmungen des MiCA-Verordnung-Vollzugsgesetzes – MiCA-VVG, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2024 anzuwenden;
 - 2. soweit auf Bestimmungen der Verordnung (EU) 2023/1114 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2023/1114 über Märkte für Kryptowerte und zur Änderung der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 1095/2010 sowie der Richtlinien 2013/36/EU und (EU) 2019/1937, ABl. Nr. L 150 vom 09.06.2023 S. 40, geändert durch Verordnung (EU) 2023/2869 zur Änderung bestimmter Verordnungen in Bezug auf die Einrichtung und die Funktionsweise des zentralen europäischen Zugangsportals, ABl. Nr. L 2023/2869 vom 20.12.2023, in der Fassung der Berichtigung ABl. Nr. L 2024/90658 vom 30.10.2024;
 - 3. soweit auf Bestimmungen des Unternehmensgesetzbuchs – UGB, dRGBl. S. 219/1897, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2024 anzuwenden.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271245)
 
 ## § 9 MiCAR-E-MV
 **Sprachliche Gleichbehandlung**
 § 9. Soweit in dieser Verordnung personenbezogene Bezeichnungen angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271246)
 
 ## § 10 MiCAR-E-MV
 **In- und Außerkrafttreten**
 § 10. Diese Verordnung tritt mit 31. Juli 2025 in Kraft und ist erstmals auf Meldungen anzuwenden, deren Meldestichtag nach dem 31. Juli 2025 liegt.
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271247)
 
 ## Anl. 1 MiCAR-E-MV
 **Anlage 1**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Meldestichtage, Meldeintervalle, Gliederung und Inhalte von Meldungen gemäß der Verordnung (EU) 2023/1114 über Märkte für Kryptowerte betreffend Emittenten vermögenswertereferenzierter Token und Emittenten von E-Geld-Token (MiCAR-Emittenten-Meldeverordnung – MiCAR-E-MV)**
 (Anm.: Anlage 1 als PDF dokumentiert)
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271251)
 
 ## Anl. 2 MiCAR-E-MV
 **Anlage 2**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über Meldestichtage, Meldeintervalle, Gliederung und Inhalte von Meldungen gemäß der Verordnung (EU) 2023/1114 über Märkte für Kryptowerte betreffend Emittenten vermögenswertereferenzierter Token und Emittenten von E-Geld-Token (MiCAR-Emittenten-Meldeverordnung – MiCAR-E-MV)**
 (Anm.: Anlage 2 als PDF dokumentiert)
-Version since 2025-07-31
+Version since 2025-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271254)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

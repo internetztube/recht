@@ -14,7 +14,7 @@ Federal act, first published BGBl. I Nr. 219/2022. [in force today (official)](h
 - 6. die Internationalisierung und Professionalisierung der österreichischen Filmbranche,
 - 7. die Schaffung von Anreizen zu ökologischer Filmproduktion und
 - 8. die Leistung eines Beitrags zur Chancengleichheit aller Geschlechter in der Filmbranche.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250046)
 
 ## § 2 Filmstandortgesetz 2023
 **Förderungsgegenstand**
@@ -35,7 +35,7 @@ Version since 2023-01-01
   - b) die einen pornografischen Schwerpunkt aufweisen oder
   - c) die die Menschenwürde verletzen oder zu Hass oder Gewalt gegen eine Gruppe von Personen oder gegen ein Mitglied einer Gruppe auf Grund des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Orientierung aufstacheln.
 - 2. Wirtschafts- und Werbefilme, gefilmte Theater- und Musikaufführungen, Sportübertragungen, Talk-, Gewinn- und Castingshows, Fernsehinterviews, TVWettbewerbe und -Lotterien sowie Nachrichten- und Informationssendungen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250047)
 
 ## § 3 Filmstandortgesetz 2023
 **Allgemeine Förderungsvoraussetzungen**
@@ -45,7 +45,7 @@ Version since 2023-01-01
 (2) Gefördert werden können nur Filme, Serien und Serienfolgen mit kulturellem Inhalt. Der kulturelle Inhalt wird auf der Grundlage der Kriterien geprüft, die in den Förderungsrichtlinien festgelegt sind. Als geeignetes Verfahren zur Feststellung des kulturellen Inhalts wird die Durchführung eines Eigenschaftstestes festgelegt, der in den Förderungsrichtlinien näher bestimmt wird.
 (3) Die besonderen Voraussetzungen für die Gewährung von Förderungen sind in den Förderungs-richtlinien „FISA+“ gemäß § 7 näher festzulegen.
 (4) Förderungen sind stets an den Nachweis der widmungsgemäßen und der die Grundsätze sparsamer und zweckmäßiger Wirtschaftsführung beachtender Verwendung zu binden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250048)
 
 ## § 4 Filmstandortgesetz 2023
 **Besondere Förderungsvoraussetzungen für internationale Filme, Serien und Serienfolgen**
@@ -54,7 +54,7 @@ Version since 2023-01-01
 (3) Als Produktionsdienstleistungsunternehmen kommen Förderungswerbende nur in Betracht, wenn die Unternehmen eine filmwirtschaftliche Spezialisierung in den Bereichen audiovisueller Bild- und Tonpostproduktion, Animation und digitaler Filmeffekte (VFX) oder Filmmusik im Zeitpunkt der Antragstellung nachweisen können.
 (4) Förderungen für internationale Filme, Serien und Serienfolgen können mit Förderungen anderer Institutionen oder Gebietskörperschaften, mit Ausnahme von Förderungen aus Bundesmitteln, kumuliert werden.
 (5) Nicht als internationale Filme, Serien und Serienfolgen nach diesem Paragraphen gelten solche, welche die Voraussetzungen zur Erlangung einer Bescheinigung als österreichischer Film bzw. österreichische Serie erfüllen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250049)
 
 ## § 5 Filmstandortgesetz 2023
 **Besondere Förderungsvoraussetzungen für österreichische, nicht im Auftrag von Mediendiensteanbietern hergestellte Filme, Serien und Serienfolgen**
@@ -63,12 +63,12 @@ Version since 2023-01-01
 (3) Förderungen für österreichische Filme, Serien und Serienfolgen können mit Förderungen anderer Institutionen oder Gebietskörperschaften kumuliert werden. Eine Kumulierung mit Förderungen aus Bundesmitteln, insbesondere durch den Fernsehfonds Austria, ist grundsätzlich ausgeschlossen. Ausgenommen davon sind Filme, Serien und Serienfolgen, wenn diese die Voraussetzungen gemäß § 27 Abs. 6 des KommAustriaGesetzes (KOG), BGBl. I Nr. 32/2001, sowie die Förderrichtlinien des Fernsehfonds Austria erfüllen.
 (4) Österreichische Filme, Serien und Serienfolgen sind kommerziell zu verwerten.
 (5) Als österreichische Filme, Serien und Serienfolgen nach diesem Paragraphen gelten solche, welche die Voraussetzungen zur Erlangung einer Bescheinigung als österreichischer Film bzw. österreichische Serie erfüllen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250050)
 
 ## § 6 Filmstandortgesetz 2023
 **Aufbringung der Mittel und Verwendung**
 § 6. Zur Durchführung der Förderungsmaßnahmen im Rahmen dieses Bundesgesetzes und der Förderungsrichtlinien „FISA+“ werden der Austria Wirtschaftsservice Gesellschaft m.b.H. (im Folgenden „AWS“) und der Austrian Business Agency Österreichische Industrieansiedelungs- und WirtschaftswerbungsgmbH (im Folgenden „ABA“) die Mittel nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel zur Verfügung gestellt. Die Mittel setzen sich aus den operativen Mitteln sowie aus jenen Zuwendungen an AWS und ABA zusammen, die zur Abdeckung der im Rahmen der gesetzlichen Aufgabenerfüllung entstandenen Kosten dienen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250051)
 
 ## § 7 Filmstandortgesetz 2023
 **Förderungsrichtlinien**
@@ -91,13 +91,13 @@ Version since 2023-01-01
 - 12. Voraussetzungen für die Unabhängigkeit der Förderungswerbenden von Mediendiensteanbietern und
 - 13. Voraussetzungen für Widerruf und Rückzahlung der Förderung.
 (3) Die Höhe der Förderung ist grundsätzlich mittels eines Beitragssatzes von den in Österreich getätigten produktionsbezogenen Aufwendungen (förderbaren Kosten) oder pauschaliert festzulegen und in den Förderungsrichtlinien unter Bedachtnahme auf die Ziele dieses Bundesgesetzes (§ 1 Abs. 2) im Detail zu regeln.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250052)
 
 ## § 8 Filmstandortgesetz 2023
 **Abwicklung der Förderung und Aufgaben der AWS**
 § 8. (1) Der Bundesminister für Arbeit und Wirtschaft hat die AWS mit der Abwicklung der Förderungsmaßnahmen nach diesem Bundesgesetz im Namen und auf Rechnung des Bundes zu beauftragen.
 (2) Die Vergabe der Förderungsmittel hat durch die AWS nach Maßgabe der Förderungsrichtlinien „FISA+“ zu erfolgen. Die Abwicklung der Förderungsmaßnahmen durch die AWS hat die Prüfung sämtlicher Förderungsvoraussetzungen, insbesondere die Feststellung des kulturellen Inhalts und wirtschaftlicher Kriterien zu beinhalten. Die AWS hat die administrative Abwicklung der Förderung ab Antragstellung bis zur Auszahlung der Förderungsmittel zu verantworten. Die Förderentscheidung hat die AWS im Rahmen des jeweils gültigen Bundesfinanzrahmengesetzes auf Basis einer Liquiditätsplanung zu treffen. Die Auszahlung der Fördermittel hat bedarfsgerecht durch die AWS nach Maßgabe der zur Verfügung gestellten operativen Mittel gemäß § 6 zu erfolgen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250053)
 
 ## § 9 Filmstandortgesetz 2023
 **Aufgaben der ABA**
@@ -108,7 +108,7 @@ Version since 2023-01-01
 - 4. Betreuung, Begleitung und Unterstützung von Förderungswerbenden vor Antragstellung einer Förderung sowie vor und während der Dreharbeiten;
 - 5. Koordination mit den regionalen Organisationen („Film Commissions“) bei der Durchführung des jeweiligen FISA+ Projekts.
 (2) Die ABA hat im Rahmen der Durchführung ihrer Aufgaben nach diesem Bundesgesetz die Bestimmungen der DSGVO und des DSG einzuhalten.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250054)
 
 ## § 10 Filmstandortgesetz 2023
 **Datenschutz**
@@ -119,7 +119,7 @@ Version since 2023-01-01
 (2) Förderungswerbenden ist zur Kenntnis zu bringen, dass es dazu kommen kann, dass personenbezogene Daten insbesondere an Organe und Beauftragte des Rechnungshofes (insbesondere gemäß § 3 Abs. 2, § 4 Abs. 1 und § 13 Abs. 3 des Rechnungshofgesetzes 1948 (RHG), BGBl. Nr. 144/1948), des Bundesministeriums für Finanzen (insbesondere gemäß §§ 57 bis 61 und 47 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009) und der Europäischen Union nach den EUrechtlichen Bestimmungen übermittelt oder offengelegt werden müssen.
 (3) Ist die Förderungswerbende oder der Förderungswerbende eine natürliche Person, hat der Förderungsantrag und der Förderungsvertrag eine Information zur Datenverarbeitung gemäß Art. 13 und 14 DSGVO (Datenverarbeitungsauskunft) zu enthalten. Wird der Förderungsantrag formlos von dem Förderungswerbenden oder der Förderungswerbenden eingebracht, ist dem Förderungswerbenden oder der Förderungswerbenden die Datenverarbeitungsauskunft unverzüglich nachweislich zur Kenntnis zu bringen.
 (4) Förderungswerbende haben zu bestätigen, dass die Offenlegung von Daten natürlicher Personen gegenüber dem Bund bzw. der Abwicklungsstelle in Übereinstimmung mit den Bestimmungen der DSGVO erfolgt und die betroffenen Personen vom Förderungswerbenden über die Datenverarbeitung der haushaltsführenden Stelle oder der Abwicklungsstelle (Datenverarbeitungsauskunft gemäß Abs. 3) informiert werden oder wurden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250055)
 
 ## § 11 Filmstandortgesetz 2023
 **Widerruf bzw. Rückzahlung einer Förderung**
@@ -128,12 +128,12 @@ Version since 2023-01-01
 - 2. Auflagen oder Bedingungen, unter denen eine Förderung gewährt wurde, nicht erfüllt werden oder
 - 3. der Grund für eine Förderung weggefallen ist.
 Nähere Modalitäten sind in den Richtlinien gemäß § 7 zu regeln.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250056)
 
 ## § 12 Filmstandortgesetz 2023
 **Evaluierung**
 § 12. Die Förderungsmaßnahmen „FISA+“ sind im Jahr 2027 und in weiterer Folge im Abstand von jeweils fünf Jahren einer Evaluierung zu unterziehen, in deren Rahmen zu prüfen ist, ob durch die Förderungsmaßnahmen die Ziele der Förderungsrichtlinien erreicht wurden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250057)
 
 ## § 13 Filmstandortgesetz 2023
 **Schlussbestimmungen**
@@ -141,7 +141,7 @@ Version since 2023-01-01
 (2) Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft sind österreichischen Staatsbürgerinnen und Staatsbürgern gleichgestellt.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Wirtschaft betraut. Hinsichtlich § 7 Abs. 1 ist das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250058)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

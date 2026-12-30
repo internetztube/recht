@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 487/2021. [in force today (official)](ht
 ## § 1 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Unternehmer und Unternehmervereinigungen, die von der Möglichkeit nach § 11b Abs. 1 oder Abs. 2 des Wettbewerbsgesetzes – WettbG, BGBl. I Nr. 62/2002, Gebrauch machen.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239072)
 
 ## § 2 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Ersuchen um Kronzeugenbehandlung**
@@ -19,7 +19,7 @@ Version since 2021-11-25
 - 6. sämtliche weitere Beweismittel für die mutmaßliche Zuwiderhandlung, die sich im Besitz des ersuchenden Unternehmers oder der ersuchenden Unternehmervereinigung befinden oder zu denen sie Zugriff haben,
 - 7. detaillierte Erläuterungen zu den im Rahmen des Einbringens beigebrachten Beweismitteln und
 - 8. Informationen über bisherige oder etwaige künftige Ersuchen um Kronzeugenbehandlung im Zusammenhang mit der mutmaßlichen Zuwiderhandlung bei anderen europäischen Wettbewerbsbehörden oder Wettbewerbsbehörden von Drittländern.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239073)
 
 ## § 3 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Marker**
@@ -32,7 +32,7 @@ Version since 2021-11-25
 - 5. die Dauer und die Art der mutmaßlichen Zuwiderhandlung und
 - 6. Informationen über bisherige oder etwaige künftige Ersuchen um Kronzeugenbehandlung im Zusammenhang mit der mutmaßlichen Zuwiderhandlung bei anderen europäischen Wettbewerbsbehörden oder Wettbewerbsbehörden von Drittländern.
 (3) Hat der ersuchende Unternehmer oder die ersuchende Unternehmervereinigung das Ersuchen um Setzen eines Markers innerhalb der von der Bundeswettbewerbsbehörde zu setzenden angemessenen Frist nach Maßgabe der jeweils maßgeblichen Beweisschwellen unter Vorlage der Informationen und Beweismittel im Sinne des § 2 Abs. 2 vervollständigt, gelten sämtliche beigebrachten Informationen und Beweismittel als Ersuchen im Sinne des § 2 Abs. 1 und als zu dem Zeitpunkt eingebracht, zu dem das Ersuchen um Setzen eines Markers nach Abs. 1 ursprünglich eingebracht wurde.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239074)
 
 ## § 4 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Kurzantrag**
@@ -47,13 +47,13 @@ Version since 2021-11-25
 (3) Die Bundeswettbewerbsbehörde prüft, ob sie von einem anderen Unternehmer oder einer anderen Unternehmervereinigung im Zusammenhang mit derselben mutmaßlichen Zuwiderhandlung bereits einen Kurzantrag oder ein Ersuchen um ein Vorgehen nach § 11b WettbG erhalten hat. Ist dies nicht der Fall und sind die Angaben im Sinne des Abs. 2 vollständig, so teilt dies die Bundeswettbewerbsbehörde dem ersuchenden Unternehmer oder der ersuchenden Unternehmervereinigung mit.
 (4) Sofern die Europäische Kommission mitteilt, dass sie den Fall weder insgesamt noch in Teilen weiterzuverfolgen beabsichtigt, hat die Bundeswettbewerbsbehörde eine angemessene Frist zu setzen, vor deren Ablauf der Kurzantrag um die zur Erfüllung der Beweisanforderungen des § 11b Abs. 1 oder 2 WettbG erforderlichen Informationen und Beweismittel zu ergänzen ist. Vor diesem Zeitpunkt kann die Bundeswettbewerbsbehörde Klarstellungen nur zu den im Kurzantrag eingebrachten Informationen verlangen. Nur sofern dies zur Abgrenzung oder Zuweisung des Falls unbedingt erforderlich ist, kann die Bundeswettbewerbsbehörde bereits vorzeitig jene Informationen und Beweismittel anfordern, welche für ein Ersuchen um ein Vorgehen nach § 11b Abs. 1 oder 2 WettbG von dem Unternehmer oder der Unternehmervereinigung vorzulegen sind.
 (5) Hat der ersuchende Unternehmer oder die ersuchende Unternehmervereinigung den Kurzantrag innerhalb der Frist gemäß Abs. 4 unter Vorlage der Informationen und Beweismittel im Sinne des § 2 Abs. 2 vervollständigt und erfasst dieser dieselben betroffenen Produkte und Gebiete sowie dieselbe Dauer der mutmaßlichen Zuwiderhandlung wie das bei der Kommission gestellte, allenfalls aktualisierte Ersuchen um Kronzeugenbehandlung, so gelten sämtliche beigebrachten Informationen und Beweismittel als zu dem Zeitpunkt eingebracht, zu dem der Kurzantrag gestellt wurde.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239075)
 
 ## § 5 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Form der Ersuchen**
 § 5. (1) Ersuchen um ein Vorgehen der Bundeswettbewerbsbehörde nach § 11b Abs. 1 oder Abs. 2 WettbG, Ersuchen um Setzen eines Markers und Kurzanträge können in deutscher oder englischer Sprache schriftlich oder mündlich oder in anderer Weise, sodass der ersuchende Unternehmer oder die ersuchende Unternehmervereinigung die eingereichten Erklärungen nicht in Besitz, in Verwahrung oder unter ihre Kontrolle nehmen muss, eingebracht werden. Die Bundeswettbewerbsbehörde kann eine Übersetzung ins Deutsche verlangen.
 (2) Die Bundeswettbewerbsbehörde bestätigt ehestmöglich dem ersuchenden Unternehmer oder der ersuchenden Unternehmervereinigung den Empfang des Ersuchens um ein Vorgehen nach § 11b WettbG oder des Ersuchens um Setzen eines Markers oder des Kurzantrags schriftlich unter Angabe des Datums und der Uhrzeit. Die Bundeswettbewerbsbehörde übermittelt eine Abschrift dieser Bestätigung unverzüglich an den Bundeskartellanwalt.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239076)
 
 ## § 6 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Kooperationsverpflichtung**
@@ -64,7 +64,7 @@ Version since 2021-11-25
 - 4. Geheimhaltung der Tatsache des Ersuchens um Kronzeugenbehandlung, des Ersuchens um Setzen eines Markers oder Kurzantrags, des Inhalts des Ersuchens sowie Kurzantrags, der Erwägung eines Ersuchens und der Zusammenarbeit mit der Bundeswettbewerbsbehörde vor den anderen an der Zuwiderhandlung beteiligten Unternehmern oder Unternehmervereinigungen sowie vor Dritten, mit Ausnahme der Offenlegung gegenüber anderen europäischen Wettbewerbsbehörden oder Wettbewerbsbehörden von Drittländern, bis und insoweit die Bundeswettbewerbsbehörde den ersuchenden Unternehmer oder die ersuchende Unternehmervereinigung von dieser Verpflichtung entbindet;
 - 5. Vorlage eidesstattlicher Erklärungen von allen aktuellen Mitarbeitern und soweit möglich und tunlich auch von früheren Mitarbeitern, die an den kartellrechtlichen Zuwiderhandlungen beteiligt waren, hinsichtlich ihres Wissens über das Kartell und ihrer spezifischen Rolle im Kartell und
 - 6. Abgabe einer Einverständniserklärung für die Kontaktaufnahme zu anderen Wettbewerbsbehörden, sofern der ersuchende Unternehmer oder die ersuchende Unternehmervereinigung Kronzeugenersuchen in anderen Jurisdiktionen außerhalb der Europäischen Union gestellt haben.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239077)
 
 ## § 7 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Geldbußenermäßigung**
@@ -72,7 +72,7 @@ Version since 2021-11-25
 (2) Der Umfang der Reduktion der Geldbuße innerhalb der jeweilig anzuwendenden Bandbreite bestimmt sich nach dem Zeitpunkt im Ermittlungsverfahren, zu dem die Informationen und Beweismittel, die die Voraussetzung des erheblichen Mehrwerts nach Abs. 1 erfüllen, vorgelegt wurden, sowie dem Ausmaß des mit den Informationen und Beweismitteln verbundenen Mehrwerts.
 (3) Werden der Bundeswettbewerbsbehörde von Unternehmern oder Unternehmervereinigungen in diesem Zusammenhang Informationen und Beweismittel vorgelegt, die es ermöglichen, zusätzliche Tatsachen festzustellen, um höhere Geldbußen zu beantragen, so werden diese zusätzlichen Tatsachen dem vorlegenden Unternehmer oder der vorlegenden Unternehmervereinigung gegenüber bei der Beantragung der geminderten Geldbuße nicht berücksichtigt.
 (4) In einem auf ihrer Website zu veröffentlichenden Handbuch informiert die Bundeswettbewerbsbehörde über die technische Abwicklung und die Geldbußenreduktionen, die sie bei der Beantragung einer geminderten Geldbuße im Hinblick auf die Reihenfolge der ersuchenden Unternehmer oder ersuchenden Unternehmervereinigungen anzuwenden beabsichtigt.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239078)
 
 ## § 8 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Mitteilung über Kronzeugenstatus**
@@ -80,22 +80,22 @@ Version since 2021-11-25
 (2) Bei einem Ersuchen im Sinne des § 3 gibt die Bundeswettbewerbsbehörde ihre Mitteilung im Sinne des Abs. 1 nach Vervollständigung des Ersuchens auf Setzen eines Markers ehestmöglich ab.
 (3) Bei einem Kurzantrag im Sinne des § 4 und nach Klärung der Zuständigkeit durch die Europäische Kommission gibt die Bundeswettbewerbsbehörde ihre Mitteilung im Sinne des Abs. 1 nach Vervollständigung des Kurzantrags ehestmöglich ab.
 (4) Die Bundeswettbewerbsbehörde übermittelt ihre Mitteilung unverzüglich dem Bundeskartellanwalt.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239079)
 
 ## § 9 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Personenbezogene Bezeichnungen**
 § 9. Personenbezogene Bezeichnungen in dieser Verordnung beziehen sich auf alle Geschlechtsformen in gleicher Weise.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239080)
 
 ## § 10 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Verweisungen**
 § 10. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239081)
 
 ## § 11 Anwendung der Kronzeugenregelung des Wettbewerbsgesetzes
 **Inkrafttreten**
 § 11. Diese Verordnung in der Fassung des Bundesgesetzblattes BGBl. II Nr. 487/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-11-25
+Version since 2021-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40239082)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

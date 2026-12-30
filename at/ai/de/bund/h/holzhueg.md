@@ -15,7 +15,7 @@ Federal act, first published BGBl. I Nr. 178/2013. [in force today (official)](h
   - b) der Durchführungsverordnung (EU) Nr. 607/2012 über die detaillierten Bestimmungen für die Sorgfaltspflichtregelung und die Häufigkeit und Art der Kontrollen der Überwachungsorganisationen gemäß der Verordnung (EU) Nr. 995/2010 über die Verpflichtung von Marktteilnehmern, die Holz und Holzerzeugnisse in Verkehr bringen, ABl. Nr. L 177 vom 07.07.2012 S. 16, und
 - 5. der Richtlinie 2018/2001/EU zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82.
 (2) Für dieses Bundesgesetz gelten die Begriffsbestimmungen der in Abs. 1 genannten Rechtsakte. Als Drittstaat gilt jeder Staat, der nicht Mitgliedstaat der Europäischen Union ist oder den Mitgliedstaaten der Europäischen Union gleichgestellt ist.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235932)
 
 ## § 2 HolzHÜG
 **Behörden**
@@ -28,7 +28,7 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 nach Österreich verbracht werden;
 - 2. die Bezirksverwaltungsbehörde bezüglich der in § 1 Abs. 1 Z 3 und 4 genannten Rechtsakte, sofern nicht die Zuständigkeit des Bundesamtes für Wald nach Z 1 lit. b gegeben ist.
 (2) Das Bundesamt für Wald ist weiters der Ansprechpartner der Europäischen Kommission im Sinne des Art. 7 Abs. 1 der Verordnung (EG) Nr. 2173/2005.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154479)
 
 ## § 3 HolzHÜG
 **Mitwirkung des Zollamtes Österreich und sonstiger Behörden**
@@ -47,7 +47,7 @@ zu informieren,
 - 5. Holzprodukte nur nach Maßgabe des Art. 11 Abs. 2 der Verordnung (EG) Nr. 1024/2008 dem zollrechtlich freien Verkehr zu überlassen.
 (3) Das Bundesamt für Wald hat dem Zollamt Österreich zur Erfüllung dessen Aufgabe nach Abs. 2 Z 2 lit. b die Kriterien eines sehr hohen Risikos illegalen Einschlags von Holz und Holzerzeugnissen mitzuteilen.
 (4) Die mit der Vollziehung der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1158/2012, ABl. Nr. L 339 vom 12.12.2012 S. 1 befassten Behörden wirken nach § 11 Abs. 3 bei der Vollziehung dieses Bundesgesetzes mit.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235933)
 
 ## § 4 HolzHÜG
 **2. Abschnitt**
@@ -58,7 +58,7 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 - 1. Maßnahmen nach den §§ 5 bis 8 zu treffen,
 - 2. über jede Amtshandlung eine Niederschrift und über eine vorläufige Beschlagnahme eine Bescheinigung anzufertigen und jeweils eine Ausfertigung den von der Amtshandlung Betroffenen auszufolgen und
 - 3. eine vorläufige Beschlagnahme unverzüglich der zuständigen Bezirksverwaltungsbehörde anzuzeigen.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235934)
 
 ## § 5 HolzHÜG
 **Erteilung eines Verfügungsverbots**
@@ -68,13 +68,13 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
   - a) entgegen Art. 4 Abs. 1 oder
   - b) entgegen Art. 4 Abs. 2 in Verbindung mit Art. 6 dieser Verordnung und Art. 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012
 in Verkehr gebracht werden oder wurden.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235935)
 
 ## § 6 HolzHÜG
 **Prüfung, Probenahme, Untersuchung und Begutachtung**
 § 6. (1) Die zuständigen Behörden nach § 2 Abs. 1 können Ladungen von Holzprodukten nach § 5 Z 1 oder Holz und Holzerzeugnisse nach § 5 Z 2 prüfen und dabei unentgeltlich Proben im erforderlichen Ausmaß entnehmen, untersuchen und begutachten. Solche Prüfungen können auch ohne Vorliegen eines Zweifels im Sinne des § 5 Z 1 oder eines Verdachts im Sinne des § 5 Z 2 erfolgen.
 (2) Für die Durchführung von Untersuchungen und die Erstellung von Gutachten können geeignete Anstalten, sonstige Einrichtungen oder sachkundige Personen als Sachverständige herangezogen werden.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235936)
 
 ## § 7 HolzHÜG
 **Anordnung der Verbringung in einen Drittstaat**
@@ -83,18 +83,18 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 - 1. entgegen Art. 4 Abs. 1 oder
 - 2. entgegen Art. 4 Abs. 2 in Verbindung mit Art. 6 dieser Verordnung und Art. 2 bis 5 der Durchführungsverordnung (EU) Nr. 607/2012
 in Verkehr gebracht werden oder wurden, hat das Bundesamt für Wald mit Bescheid oder bei Gefahr im Verzug unmittelbar anzuordnen, dass der Einführer, sofern er nicht innerhalb eines Monats die legale Herkunft der Holzes bzw. der Holzerzeugnisse im Sinn des Art. 2 Buchstabe f der Verordnung (EU) Nr. 995/2010 nachweist, das Holz bzw. die Holzerzeugnisse unverzüglich und nachweislich in einen Drittstaat zu verbringen hat.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235937)
 
 ## § 8 HolzHÜG
 **Anordnung der Vernichtung**
 § 8. Wenn die Verbringung gemäß § 7 mit unverhältnismäßigen Kosten verbunden wäre, hat das Bundesamt für Wald dem Einführer die nachweisliche Vernichtung der Holzprodukte, des Holzes oder der Holzerzeugnisse mit Bescheid oder bei Gefahr im Verzug unmittelbar anzuordnen, sofern nicht deren Beschlagnahme oder Verfall erfolgt ist.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154485)
 
 ## § 9 HolzHÜG
 **Kosten- und Gefahrtragung**
 § 9. (1) Die mit Maßnahmen gemäß den §§ 5 bis 8 verbundenen Kosten, dies gegebenenfalls in Form von Gebühren nach § 13, sowie die Gefahr des Verbringens nach § 7 hat der Einführer oder Marktteilnehmer zu tragen.
 (2) Abweichend von Abs. 1 sind die mit Maßnahmen gemäß § 6 Abs. 1 letzter Satz verbundenen Kosten von der Behörde zu tragen, wenn Zuwiderhandlungen gegen die in § 1 Abs. 1 Z 3 und 4 genannten Rechtsakte nicht festgestellt werden.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154486)
 
 ## § 10 HolzHÜG
 **Auskunfts-, Unterstützungs- und Duldungspflichten**
@@ -106,7 +106,7 @@ Version since 2013-08-07
 - 5. die Besichtigung, Begutachtung und unentgeltliche Entnahme von Proben zu gestatten, und
 - 6. zur Probenahme Personen, die mit den Betriebsverhältnissen vertraut sind, sowie erforderliche Geräte, auch zur Entladung der Holzprodukte aus Transportmitteln, zur Verfügung zu stellen.
 (2) Bedienstete der Europäischen Kommission oder des Bundesministeriums für Landwirtschaft, Regionen und Tourismus können die Kontrollorgane bei ihren Kontrolltätigkeiten begleiten.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235938)
 
 ## § 11 HolzHÜG
 **Datenverkehr**
@@ -114,7 +114,7 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 (2) Die Behörden nach § 2 Abs. 1 und § 3 sind berechtigt, der Europäischen Kommission und den zuständigen Behörden anderer Mitgliedstaaten der Europäischen Union oder von Drittstaaten alle für die Durchführung der in § 1 genannten Rechtsakte unionsrechtlich notwendigen Informationen, einschließlich personenbezogener Daten, zu übermitteln.
 (3) Die Behörden nach § 2 Abs. 1, die mit der Vollziehung der Verordnung (EG) Nr. 338/97 befassten Behörden, die Verwaltungsgerichte und die ordentlichen Gerichte haben einander Informationen, einschließlich personenbezogener Daten, die für die Durchführung der in § 1 genannten Rechtsakte sowie die Vollziehung dieses Bundesgesetzes erforderlich sind, zur Verfügung zu stellen. Insbesondere sind dem Bundesamt für Wald und dem Bundesminister bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus Bescheide und Erkenntnisse zuzustellen sowie dem Bundesamt für Wald auf Anforderung alle Informationen, einschließlich personenbezogener Daten, der in Folge ihrer Anzeigen von den Bezirksverwaltungsbehörden und den Verwaltungsgerichten durchgeführten Verfahren mitzuteilen.
 (4) Für den Datenaustausch und die Erfassung der in den FLEGTGenehmigungen enthaltenen Daten sowie zur Durchführung der Verordnung (EU) Nr. 995/2010 können die Behörden nach § 2 Abs. 1 und das Zollamt Österreich elektronische Systeme einsetzen.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235939)
 
 ## § 12 HolzHÜG
 **Berichte an die Europäische Union**
@@ -124,7 +124,7 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 zu erstellen. Die Entwürfe dieser Berichte sind dem Bundesminister bzw. der Bundesministerin für Landwirtschaft, Regionen und Tourismus so zeitgerecht vorzulegen, dass diese geprüft und erforderlichenfalls geändert werden können.
 (2) Der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus hat die Berichte nach Abs. 1 an die Europäische Kommission zu übermitteln und im Internet zu veröffentlichen.
 (3) Die Behörden nach § 2 Abs. 1 Z 2 und § 3 haben dem Bundesamt für Wald die zur Erstellung der in Abs. 1 genannten Berichte erforderlichen Informationen zeitgerecht zur Verfügung zu stellen.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235940)
 
 ## § 13 HolzHÜG
 **Gebühren**
@@ -136,7 +136,7 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 und
 - 2. bezüglich der in § 1 Abs. 1 Z 3 und 4 genannten Rechtsakte im Fall der Feststellung von Zuwiderhandlungen gegen diese Rechtsakte
 zu entrichten. Zu den Tätigkeiten des Bundesamtes für Wald in Vollziehung dieses Gesetzes zählen auch Tätigkeiten in Verfahren der Bezirksverwaltungsbehörden und Verwaltungsgerichte.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235941)
 
 ## § 14 HolzHÜG
 **3. Abschnitt**
@@ -161,14 +161,14 @@ zu bestrafen.
 (3) Wer eine Verwaltungsübertretung nach Abs. 1 Z 1 oder 2 vorsätzlich begeht und wegen einer solchen Tat schon zumindest einmal bestraft wurde, ist mit Geldstrafe von 2 000 € bis zu 100 000 € zu bestrafen.
 (4) Eine Person ist gemäß Abs. 1 bis 3 nicht zu bestrafen, wenn die Tat nach einer anderen Verwaltungsbestimmung mit strengerer Strafe bedroht ist.
 (5) § 33a des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52/1991, ist nicht anzuwenden.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235942)
 
 ## § 15 HolzHÜG
 **Beschlagnahme und Verfall**
 § 15. (1) Die Bezirksverwaltungsbehörde kann bei einer Verwaltungsübertretung nach § 14 im Straferkenntnis die Strafe des Verfalls der Holzprodukte nach der Verordnung (EG) Nr. 2173/2005 oder des Holzes und der Holzerzeugnisse nach der Verordnung (EU) Nr. 995/2010, die Gegenstand des Verfahrens sind, aussprechen und zur Sicherung des Verfalls deren Beschlagnahme anordnen.
 (2) Die Anordnung des Erlags eines Geldbetrages an Stelle der Beschlagnahme ist nicht zulässig.
 (3) Verfallene Holzprodukte sowie verfallenes Holz oder verfallene Holzerzeugnisse sind nutzbringend zu verwerten, sofern dies wirtschaftlich erscheint und nicht nach der Verordnung (EG) Nr. 338/97 vorzugehen ist. Anderenfalls sind diese auf Kosten des früheren Eigentümers zu vernichten.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154492)
 
 ## § 16 HolzHÜG
 **Verordnungsermächtigungen**
@@ -177,7 +177,7 @@ Version since 2013-08-07
 - 2. Durchsetzung der Verpflichtungen der Marktteilnehmer nach Art. 4 der Verordnung (EU) Nr. 995/2010, auch in Verbindung mit deren Ergänzungs- und Durchführungsbestimmungen nach § 1 Abs. 1 Z 4
 erforderlich ist, durch Verordnung insbesondere nähere Regelungen über die Durchführung von Untersuchungen, einschließlich der Probenahmen und Analysemethoden, und über Einzelheiten der Auskunfts-, Unterstützungs- und Duldungspflichten erlassen.
 (2) Der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann im Einvernehmen mit dem Bundesminister bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie durch Verordnung für Maßnahmen im Bereich der Nutzung von Energie aus erneuerbaren Quellen gemäß der Richtlinie 2018/2001/EU zur Förderung der Nutzung von Energie aus erneuerbaren Quellen, ABl. Nr. L 328 vom 21.12.2018 S. 82, die näheren Details zu den Nachhaltigkeitskriterien und Kriterien für Treibhausgaseinsparungen sowie deren Überprüfung und Kontrolle für den Bereich der forstwirtschaftlichen Biomasse festlegen.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235943)
 
 ## § 17 HolzHÜG
 **Vollzugsklausel**
@@ -186,23 +186,23 @@ Version since 2021-07-28 (BGBl. I Nr. 167/2021)
 - 2. des § 13 der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit dem Bundesminister bzw. der Bundesministerin für Finanzen und
 - 3. der sonstigen Bestimmungen der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus
 betraut.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235944)
 
 ## § 18 HolzHÜG
 **Sprachliche Gleichbehandlung**
 § 18. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154495)
 
 ## § 19 HolzHÜG
 **Bezugnahme auf Rechtsvorschriften**
 § 19. Verweise in diesem Bundesgesetz auf andere Bundesgesetze oder unmittelbar anwendbares Recht der Europäischen Union sind als Verweise auf die jeweils geltende Fassung zu verstehen.
-Version since 2013-08-07
+Version since 2013-08-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154496)
 
 ## § 20 HolzHÜG
 **Inkrafttreten**
 § 20. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 1 Abs. 1, die Überschrift von § 3 und dessen Abs. 1 bis 4, § 4 Abs. 2 Z 1 bis 3, § 5, § 6 Abs. 1, § 7 Abs. 2, § 10 Abs. 1 Z 3 bis 6 und Abs. 2, § 11 Abs. 1, 3 und 4, § 12 Abs. 1 und 2, § 13, § 14 Abs. 1 Z 6 bis 10, § 14 Abs. 2 Z 1 und 2, Abs. 3 und 5, § 16 Abs. 1 und 2 samt Überschrift sowie § 17 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
-Version since 2021-07-28 (BGBl. I Nr. 167/2021)
+Version since 2021-07-28 (BGBl. I Nr. 167/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235945)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

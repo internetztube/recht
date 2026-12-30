@@ -7,7 +7,7 @@ Die Anschlußstelle „Ausstellungszentrum (Ausbau)“ der A 1 West Autobahn wir
 Die neu herzustellende Abfahrtsrampe zur Erweiterung der bestehenden Dreiviertel-Anschlußstelle beginnt bei AB-km 290,50 und stellt die Verbindung zum untergeordneten Straßennetz her.
 Im einzelnen ist der Verlauf der neu herzustellenden Abfahrtsrampe sowie der bereits bestehenden Zu- und Abfahrtsrampen dieser Anschlußstelle aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Salzburger Landesregierung sowie bei der Stadt Salzburg aufliegenden Planunterlagen im Maßstab 1:1000 zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1998-09-25
+Version since 1998-09-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12158828)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

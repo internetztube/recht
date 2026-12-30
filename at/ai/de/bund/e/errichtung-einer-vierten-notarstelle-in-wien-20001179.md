@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 84/2001. [in force today (official)](htt
 
 ## Art. 1 Errichtung einer vierten Notarstelle in Wien-Neubau
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Wien wird mit Wirksamkeit vom 1. April 2001 eine weitere Notarstelle mit dem Amtssitz in Wien-Neubau errichtet.
-Version since 2001-02-17
+Version since 2001-02-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40016470)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

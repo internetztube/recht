@@ -5,12 +5,12 @@ State law, first published LGBl. Nr. 47/1979. [in force today (official)](https:
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0415
 **§ 1**
 Der Gemeinde St. Martin an der Raab wird das Recht zur Führung der Bezeichnung „Marktgemeinde” verliehen.
-Version since 1979-09-01
+Version since 1979-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006236)
 
 ## § 2 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0415
 **§ 2**
 Diese Verordnung tritt mit 1. September 1979 in Kraft.
-Version since 1979-09-01
+Version since 1979-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40006237)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

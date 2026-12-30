@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 190/2026. [in force today (official)](ht
 - 1. auf der Richtungsfahrbahn Villach (Fahrtrichtung Süden) zwischen dem Knoten Salzburg (Abzweigung der A 10 Tauern Autobahn von der A 1 West Autobahn) und dem Knoten Villach an allen Samstagen vom 11. Juli 2026 bis einschließlich 8. August 2026 sowie an allen Samstagen vom 22. August 2026 bis einschließlich 5. September 2026 jeweils in der Zeit von 7 bis 15 Uhr;
 - 2. auf der Richtungsfahrbahn Salzburg (Fahrtrichtung Norden) zwischen dem Knoten Villach und dem Knoten Salzburg an allen Samstagen vom 18. Juli 2026 bis einschließlich 8. August 2026 sowie an allen Samstagen vom 22. August 2026 bis einschließlich 19. September 2026 jeweils in der Zeit von 7 bis 15 Uhr,
 verboten.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279329)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Sommer-Fahrverbotskalender A 10 2026
@@ -26,12 +26,12 @@ NOTE: in force only until 2026-12-31
 - 4. Fahrten, die ausschließlich der Beförderung von frischem Obst und Gemüse, frischer Milch und frischen Milcherzeugnissen, frischem Fleisch und frischen Fleischerzeugnissen, frischem Fisch und frischen Fischerzeugnissen, lebenden Fischen, Eiern, frischen Pilzen, frischen Back- und Konditorwaren, frischen Kräutern als Topfpflanzen oder geschnitten, und von genussfertigen Lebensmittelzubereitungen dienen sowie damit verbundene Leerfahrten oder Rückfahrten zur Beförderung von Transporthilfsmitteln und Verpackungen der vorgenannten Gütergruppen; bei der Beförderung ist ein Frachtbrief bzw. eine Ladeliste für die einzelnen Entladestellen mitzuführen und bei Kontrollen vorzuweisen; der Status der Beladung (Menge) hat zu Beginn und während einer Beförderung jederzeit nachvollziehbar zu sein;
 - 5. Fahrten, die ausschließlich der Beförderung von Gütern von oder zu Flughäfen (§ 64 Luftfahrtgesetz) oder Militärflugplätzen dienen, die gemäß § 62 Abs. 3 des Luftfahrtgesetzes für Zwecke der Zivilluftfahrt benützt werden;
 - 6. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279330)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Sommer-Fahrverbotskalender A 10 2026
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.
-Version since 2026-07-11
+Version since 2026-07-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279331)
 NOTE: in force only until 2026-12-31
 
 ---

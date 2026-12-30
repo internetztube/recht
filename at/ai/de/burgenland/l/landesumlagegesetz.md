@@ -5,25 +5,25 @@ State law, first published LGBl. Nr. 73/1993. [in force today (official)](https:
 ## § 1 LANDESUMLAGEGESETZ
 **§ 1**
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004871)
 
 ## § 2 LANDESUMLAGEGESETZ
 **§ 2**
 Die Höhe der Landesumlage wird für die Jahre 2024 bis 2028 mit jeweils 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
-Version since 2024-01-01 (LGBl. Nr. 15/2024)
+Version since 2024-01-01 (LGBl. Nr. 15/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40026263)
 
 ## § 3 LANDESUMLAGEGESETZ
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
 (2) Die Finanzkraft wird nach § 27 Abs. 2 Z 2 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, ermittelt.
 (3) Eine rechnungsmäßig unter Null sinkende Finanzkraft ist gleich Null zu setzen.
-Version since 2024-01-01 (LGBl. Nr. 103/2024)
+Version since 2024-01-01 (LGBl. Nr. 103/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027466)
 
 ## § 4 LANDESUMLAGEGESETZ
 **§ 4**
 (1) Die Landesumlage ist in monatlichen Teilbeträgen von den den Gemeinden gebührenden monatlichen Vorschüssen auf die ihnen zustehenden Ertragsanteile (§ 2) einzubehalten.
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12004872)
 
 ## § 5 LANDESUMLAGEGESETZ
 **§ 5**
@@ -43,7 +43,7 @@ Version since 1993-01-01
 (14) § 2 in der Fassung der Novelle LGBl. Nr. 24/2022 tritt mit 1. Jänner 2022 in Kraft.
 (15) § 2 in der Fassung der Novelle LGBl. Nr. 15/2024 tritt mit 1. Jänner 2024 in Kraft.
 (16) § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 103/2024 tritt mit 1. Jänner 2024 in Kraft.
-Version since 2024-01-01 (LGBl. Nr. 103/2024)
+Version since 2024-01-01 (LGBl. Nr. 103/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40027467)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

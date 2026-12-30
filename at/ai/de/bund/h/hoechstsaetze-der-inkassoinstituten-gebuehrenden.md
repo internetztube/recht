@@ -4,7 +4,7 @@ Ordinance, first published BGBl. Nr. 141/1996. [in force today (official)](https
 
 ## § 1 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 1. Für die den Inkassoinstituten für ihre Tätigkeiten bei der Einziehung fremder Forderungen gebührenden Vergütungen werden in den §§ 2 und 3 folgende Höchstbeträge festgelegt.
-Version since 1996-03-28
+Version since 1996-03-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12087605)
 
 ## § 2 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 2. Die Auftraggebergebühr darf jenen Höchstbetrag, der sich aus der Summe der nachstehenden Höchstsätze für vom Auftraggeber zu begleichende Vergütungen ergibt, nicht übersteigen:
@@ -23,7 +23,7 @@ bei erst nach wiederholten Interventionen und vergeblichen Inkassoversuchen zur 
   - b) wenn sich die zum Einzug übergebene Forderung als nicht bestehend erweist:
 bei nicht ausgeklagten Forderungen bis zu 20 vH der Forderung,
 bei erst nach wiederholten Interventionen und vergeblichen Inkassoversuchen zur Einbringung gebrachten Forderungen, verjährten Forderungen, Konkursforderungen oder Forderungen gegen Schuldner, die das eigenhändig unterschriebene Vermögensverzeichnis abgegeben haben, bis zu 50 vH der Forderung.
-Version since 2002-01-01 (BGBl. II Nr. 490/2001)
+Version since 2002-01-01 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025240)
 
 ## § 3 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 3. Die Schuldnergebühr darf jenen Höchstbetrag, der sich aus der Summe der nachstehenden Höchstsätze für vom säumigen Schuldner zu begleichende Vergütungen ergibt, nicht übersteigen:
@@ -59,16 +59,16 @@ bei Entfernungen über 100 km bis zu 38,52 Euro zuzüglich Reisekosten.
 | über 19 Euro bis 73 Euro .......................................................................... | bis zu 4,36 Euro |
 | über 73 Euro bis 364 Euro ........................................................................ | bis zu 10,17 Euro |
 | über 364 Euro ............................................................................................ | bis zu 20,35 Euro |
-Version since 2002-01-01 (BGBl. II Nr. 490/2001)
+Version since 2002-01-01 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025241)
 
 ## § 4 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 4. (1) In den sich aus den §§ 2 und 3 ergebenden Höchstbeträgen ist die Umsatzsteuer nicht enthalten.
 (2) Die in Eurobeträgen ausgewiesenen Gebührensätze erhöhen oder vermindern sich in jenem Ausmaß, in dem der Jahresdurchschnitt des VPI 1986 (Basis Jahresdurchschnitt 1994 = 100%) oder ein an seine Stelle tretender Index von der jeweils letzten vom Statistischen Zentralamt veröffentlichten Jahresdurchschnittszahl abweicht.
-Version since 2002-01-01 (BGBl. II Nr. 490/2001)
+Version since 2002-01-01 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025242)
 
 ## § 5 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 5. § 2 Z 1 bis 3, § 3 Z 1 bis 6 und § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 490/2001 treten mit 1. Jänner 2002 in Kraft.
-Version since 2001-12-29 (BGBl. II Nr. 490/2001)
+Version since 2001-12-29 (BGBl. II Nr. 490/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025243)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

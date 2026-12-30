@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 188/2026. [in force today (official)](ht
 ## § 1 Standardprüfszenarien-V
 **Regelungsgegenstand**
 § 1. Diese Verordnung legt Standardprüfszenarien gemäß § 48 Abs. 1 Elektrizitätswirtschaftsgesetz (ElWG) fest, die zur Prüfung der Pflichten betreffend das Risikomanagement der Lieferanten gemäß § 47 ElWG herangezogen werden.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279311)
 
 ## § 2 Standardprüfszenarien-V
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2026-09-01
 - 4. „Marktpreise“ die Preise für sämtliche Produkte an Großhandelsmärkten für das jeweilige Gut, die für den Lieferanten im Rahmen seiner Beschaffungs- und Absatzprognose relevant sind,
 - 5. „Stichtag“ der jeweils für die Meldung an die Regulierungsbehörde gemäß § 47 Abs. 3 ElWG herangezogene Tag des Datenstandes.
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279312)
 
 ## § 3 Standardprüfszenarien-V
 **Standardprüfszenarien**
@@ -28,17 +28,17 @@ Version since 2026-09-01
 - 3. für CO2-Zertifikate: der EEX EUA Future, welcher für Dezember des jeweiligen Jahres gehandelt wird.
 (4) Standardprüfszenarien in Bezug auf die Güter Gas und CO2-Zertifikate sind nur von jenen Lieferanten anzuwenden, die mit Gas oder CO2-Zertifikaten handeln.
 (5) Die Standardprüfszenarien 1 bis 9 gehen von einer sofortigen und dauerhaft bestehenden prozentualen Veränderung der Marktpreise um den festgelegten Prozentwert zum Stichtag aus. Der Lieferant hat für die Güter Strom und Gas hinsichtlich der Standardprüfszenarien 1 bis 9 zusätzlich eine Variante der Veränderung der Marktpreise auf den festgelegten Wert über einen Zeitraum von 30 Handelstagen ab dem Stichtag mit einem Variationskoeffizienten von 0,3 zu berechnen. Der Variationskoeffizient ist auf die Veränderung der täglich gehandelten Marktpreise zu beziehen. Veränderungen der Marktpreise im Laufe eines Tages sind hingegen nicht durch den Variationskoeffizienten zu erfassen. Die Berechnung der Variante gemäß diesem Absatz hat nur zu erfolgen, sofern beim Lieferanten die Volatilität einen Parameter für die Berechnung der Sicherheiten darstellt.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279313)
 
 ## § 4 Standardprüfszenarien-V
 **Verweisungen**
 § 4. Soweit in dieser Verordnung auf das ElWG verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2025 anzuwenden.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279314)
 
 ## § 5 Standardprüfszenarien-V
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 1. September 2026 in Kraft.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279315)
 
 ## Anl. 1 Standardprüfszenarien-V
 **Anlage 1**
@@ -51,7 +51,7 @@ Version since 2026-09-01
 | 5 | 0% | +50% | 5a) -50% 5b) +200% |
 | 6 | +200% | -50% | 6a) -50% 6b) +200% |
 | 7 | -50% | +100% | 7a) -50% 7b) +200% |
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279316)
 
 ## Anl. 2 Standardprüfszenarien-V
 **Anlage 2**
@@ -77,7 +77,7 @@ den Mittelwert der Settlement-Preise des jeweiligen Referenzprodukts über den B
 /Dokumente/Bundesnormen/NOR40279317/hauptdokument.img8is.png
 die größte prozentuale Abweichung nach unten für das jeweilige Referenzprodukt im Beobachtungszeitraum beschreibt.
 Sollte ein Produkt von der EEX nicht mehr veröffentlicht werden, so werden vergleichbare Notierungen der EEX oder einer anderen relevanten Strombörse herangezogen.
-Version since 2026-09-01
+Version since 2026-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279317)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

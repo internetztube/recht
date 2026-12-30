@@ -10,7 +10,7 @@ Federal act, first published BGBl. I Nr. 157/2015. [in force today (official)](h
 - 2. von Maßnahmen zur Schaffung energieeffizienten Wohnraums im Neubau oder Altbestand
 dienen.
 (3) Kreditvergaben an Gebietskörperschaften gemäß den Vorschriften dieses Bundesgesetzes dürfen ausschließlich für die Finanzierung siedlungsbezogener Wohninfrastruktur erfolgen.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177663)
 
 ## § 2 WBIB-G
 **Einrichtung und Führung der Geschäfte der WBIB**
@@ -33,7 +33,7 @@ sein.
 - 7. die Voraussetzungen für die Rückforderung der gewährten Mittel,
 - 8. die Vertragsauflösungsgründe und
 - 9. den Gerichtsstand.
-Version since 2016-01-01
+Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40177664)
 
 ## § 3 WBIB-G
 **Vergabe von Finanzierungs- und Förderungsmitteln**
@@ -48,7 +48,7 @@ zu finanzieren.
 (3) Darüber hinaus kann die WBIB aufgrund besonderer gesetzlicher Regelung oder aufgrund privatrechtlicher Vereinbarung mit einer Gebietskörperschaft, in einem die Geschäftstätigkeit gemäß Abs. 1 nicht überwiegenden Ausmaß als Abwicklungsstelle für öffentliche Förderungen zugunsten wohnbaubezogener Maßnahmen auch an andere als in § 1 Abs. 2 genannte Finanzierungs- und Förderungswerber tätig werden.
 (4) Gemeinsame Finanzierungen und Förderungen nach den Abs. 1 bis 3 sowie mit den Zielsetzungen dieses Gesetzes entsprechenden Förderungsmaßnahmen anderer Rechtsträger für dasselbe Projekt sind zulässig.
 (5) Durch dieses Bundesgesetz wird kein Rechtsanspruch eines Finanzierungs- und Förderungswerbers auf Gewährung einer Finanzierung oder Förderung begründet.
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201336)
 
 ## § 4 WBIB-G
 **Voraussetzungen**
@@ -57,7 +57,7 @@ Version since 2018-05-17 (BGBl. I Nr. 30/2018)
 (Anm.: Abs. 3 und 4 aufgehoben durch Art. 2 Z 2 und 3, BGBl. I Nr. 30/2018)
 (5) Die WBIB hat darüber hinaus vorzusehen, dass insgesamt pro Kalenderjahr durchschnittlich mindestens 5 vH für den Bau von Heimen, insbesondere für Schüler, Lehrlinge und Studenten zur Verfügung stehen.
 (6) Die nähere Ausgestaltung der Abs. 1 bis 4 erfolgt in den Richtlinien gemäß § 5. Die WBIB hat im Rahmen der Kreditvergabe mit dem Finanzierungs- und Förderwerber die Einhaltung der Abs. 1 und 2 zu vereinbaren sowie in den Dienstleistungsvereinbarungen gemäß § 2 Abs. 4 die Aufnahme einer solchen Vereinbarung durch die Dienstleister vorzusehen.
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201337)
 
 ## § 5 WBIB-G
 **Richtlinien**
@@ -80,7 +80,7 @@ Version since 2018-05-17 (BGBl. I Nr. 30/2018)
 - 10. Transparenz und Überwachung sowie
 - 11. den Gerichtsstand.
 (Anm.: Abs. 3 aufgehoben durch Art. 2 Z 4c, BGBl. I Nr. 30/2018)
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201338)
 
 ## § 6 WBIB-G
 **Beirat**
@@ -89,13 +89,13 @@ Version since 2018-05-17 (BGBl. I Nr. 30/2018)
 (3) Der Beirat hat sich nach Konstituierung eine von der Bundesministerin für Digitalisierung und Wirtschaftsstandort zu genehmigende Geschäftsordnung zu geben, worin jedenfalls seine Einsichts- und Prüfungsrechte im Hinblick auf von der WBIB finanzierte und geförderte Projekte, je nach Art der Finanzierung oder Förderung, festzulegen sind. Diese Rechte umfassen jedoch nicht die Genehmigung der einzelnen Projektfinanzierungen.
 (4) Der Beirat hat unter Einbeziehung der Geschäftsführung mindestens zweimal pro Kalenderjahr zu tagen. Die WBIB hat dem Beirat mindestens 14 Tage vor jeder Sitzung eine Vorschau der geplanten Kreditvergaben vorzulegen und in den Sitzungen über alle umgesetzten Projekte zu berichten. Mindestens einmal im Kalenderjahr hat die WBIB dem Beirat einen Fortschrittsbericht vorzulegen, welcher von der Bundesministerin für Digitalisierung und Wirtschaftsstandort an die Bundesregierung zu übermitteln ist.
 (5) Sofern es zur Sicherstellung einer effizienten Zielerreichung, insbesondere im Hinblick auf regionale und soziale Schwerpunktsetzungen erforderlich ist, hat die Geschäftsführung der WBIB, im Einvernehmen mit dem Beirat, zu den Sitzungen des Beirats auch weitere Vertreter der Länder, insbesondere je nach Lage der zu bebauenden Liegenschaften und Baulichkeiten, und der Sozialpartner hinzuzuziehen.
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201339)
 
 ## § 9 WBIB-G
 **Abgaben- und Gebührenbefreiungen**
 § 9. (1) Die erforderlichen Rechtsgeschäfte der WBIB gemäß § 3 Abs. 1 und 3 sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlassten Eingaben sind von den Stempelgebühren befreit.
 (2) Für von der WBIB vergebene Finanzierungen und Förderungen sind § 53 Abs. 3 und 4 Wohnbauförderungsgesetz 1984, BGBl. Nr. 482/1984, und § 42 Abs. 3 Wohnhaussanierungsgesetz, BGBl. Nr. 483/1984, sinngemäß anzuwenden.
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201340)
 
 ## § 10 WBIB-G
 **Schlussbestimmungen**
@@ -110,7 +110,7 @@ Version since 2018-05-17 (BGBl. I Nr. 30/2018)
 - 1. eine Verlängerung der in Abs. 4 genannten Frist um weitere höchstens sechs Monate anzuordnen,
 - 2. im Einvernehmen mit dem Bundesminister für Finanzen nähere Regelungen für den Fall vorzusehen, dass binnen aufrechter Frist gem. Abs. 4 (oder gegebenenfalls Z 1) zwei oder mehrere auf die Einrichtung einer WBIB gemäß § 2 gerichtete Anträge auf eine Bankkonzession gemäß § 1 in Verbindung mit § 3 Abs. 1 Z 11 Bankwesengesetz bei der Finanzmarktaufsichtsbehörde einlangen, wobei insbesondere die jeweilige Höhe des von den Antragstellern tatsächlich eingezahlten Eigenkapitals zu berücksichtigen ist.
 (6) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 9 Abs. 1 der Bundesminister für Finanzen, hinsichtlich des § 5 die Bundesministerin für Digitalisierung und Wirtschaftsstandort im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 9 Abs. 2 der Bundesminister für Verfassung, Reformen, Deregulierung und Justiz gemeinsam mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut.
-Version since 2018-05-17 (BGBl. I Nr. 30/2018)
+Version since 2018-05-17 (BGBl. I Nr. 30/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40201341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

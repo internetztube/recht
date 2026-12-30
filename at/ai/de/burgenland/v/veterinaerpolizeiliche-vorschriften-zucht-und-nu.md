@@ -18,7 +18,7 @@ Der Dünger darf erst nach seiner vorherigen Desinfektion mit Kalkmilch aus der 
 Zum Transport von Zucht- und Nutzrindern im Handelsverkehre dürfen nur vorschriftsgemäß gereinigte und desinfizierte Wagen und Geräte verwendet werden.
 In die Handelsstätte dürfen nur Zucht- und Nutzrinder eigestellt werden; das Überstellen von Zucht- und Nutzrindern, die für die betreffende Handelsstätte bestimmt sind, in andere Höfe oder Stallungen ist verboten.
 V. Übertretungen dieser sofort in Kraft tretenden Verordnung werden nach den Strafbestimmungen des eingangs bezogenen Gesetzes geahndet.
-Version since 1936-04-10
+Version since 1936-04-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12000193)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

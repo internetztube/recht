@@ -5,7 +5,7 @@ State law, first published LGBl. Nr. 18/2012. [in force today (official)](https:
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN
 **§ 1**
 Die Gemeindegrenze zwischen den Gemeinden Bocksdorf, Heugraben und Kukmirn wird nach Maßgabe des § 2 geändert.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013180)
 
 ## § 2 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN
 **§ 2**
@@ -13,13 +13,13 @@ Version since 2013-01-01
 (2) Die neue Gemeindegrenze im zweiten Teilbereich zwischen den Gemeinden Bocksdorf (KG 31001 Bocksdorf) und Heugraben (KG 31019 Heugraben) verläuft vom unverändert gebliebenen Grenzpunkt Nr. 7603 KG Bocksdorf jeweils geradlinig über den Grenzpunkt der KG Heugraben Nr. 12244 bis zum unverändert gebliebenen Grenzpunkt Nr. 247 der KG Bocksdorf sowie weiter vom Grenzpunkt Nr. 12243 KG Heugraben jeweils geradlinig über die Grenzpunkte der KG Heugraben Nr. 12794, 13232, 13231, 13230, 12796 bis zum unverändert gebliebenen Grenzpunkt Nr. 4419 der KG Heugraben.
 (3) Die neue Gemeindegrenze zwischen den Gemeinden Kukmirn (KG 31007 Eisenhüttl) und Heugraben (KG 31019 Heugraben) verläuft vom unverändert gebliebenen Grenzpunkt Nr. 12738 KG Rohr im Burgenland jeweils geradlinig über die Grenzpunkte der KG Heugraben Nr. 12227, 13326, 13325, 12226, 12223, 12221, 12220, 13322, 13321, 13320, 12215, 12212, 13319, 12209, 12947, 12946, 13309, 12202, 12200, 13308, 12197, 13307, 12195, 13306, 13305, 11853, 13304, 11852, 11844, 13303, 11784, 4901, 11778, 11777, 4902 weiter über die Grenzpunkte der KG Eisenhüttl Nr. 9693, 12230, 12231, 12451, 12232, 12233, 12709, 12710, 12454, 12455, 12711 weiter über die Grenzpunkte der KG Heugraben Nr. 12959, 12919, 13275, 13274, 12920, 13273, 12921, 13272, 13271, 13270, 13269, 13268, 12922, 12923, 13089, 12956, 12924, 12925, 12926, 13266 weiter über die Grenzpunkte der KG Eisenhüttl Nr. 8486, 7717, 11643, 11642 weiter über den Grenzpunkt der KG Heugraben Nr. 13561 weiter über die Grenzpunkte der KG Eisenhüttl Nr. 7719, 11006, 7721, 7723, 7725, 7727 bis zum unverändert gebliebenen Grenzpunkt Nr. 231 der KG Eisenhüttl sowie weiter vom unverändert gebliebenen Grenzpunkt Nr. 7731 der KG Eisenhüttl jeweils geradlinig über die Grenzpunkte der KG Eisenhüttl Nr. 7729, 7735 bis zum unverändert gebliebenen Grenzpunkt Nr. 199 der KG Eisenhüttl.
 (4) Der neue Grenzverlauf und die Koordinaten der Grenzpunkte, die im Gauß-Krüger-System berechnet und im Koordinatenverzeichnis des Amtes der Burgenländischen Landesregierung, Abteilung 4b - Hauptreferat Agrartechnik, ausgewiesen sind, sind zu Abs. 1 und 2 in der Anlage 1 und zu Abs. 3 in der Anlage 2 ersichtlich.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013181)
 
 ## § 3 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN
 **§ 3**
 (1) Die Verordnung LBGl. Nr. 18/2012 tritt mit dem der Kundmachung im Landesgesetzblatt für das Burgenland folgenden 1. Jänner in Kraft.
 (2) Die im § 2 Abs. 4 genannten Anlagen werden gemäß § 6 Bgld. Verlautbarungsgesetz 1990, LGBl. Nr. 17/1991, kundgemacht und sind für die Dauer ihrer Wirksamkeit bei der Gemeinde Bocksdorf, bei der Gemeinde Heugraben, bei der Marktgemeinde Kukmirn, bei der Bezirkshauptmannschaft Güssing und bei der für Gemeindewesen zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen. Ohne Auswirkungen auf die Kundmachung sind sie auch im Internet unter http://e-government.bgld.gv.at/landesrecht abrufbar.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40013182)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

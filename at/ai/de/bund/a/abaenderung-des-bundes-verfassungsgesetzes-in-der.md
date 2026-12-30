@@ -5,12 +5,12 @@ Federal constitutional act, first published BGBl. Nr. 215/1962. [in force today 
 ## Art. 1 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel I.**
 (Anm.: Änderung des B-VG, BGBl. Nr. 1/1930.)
-Version since 1962-07-18
+Version since 1962-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006105)
 
 ## Art. 3 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel III.**
 Abweichend von den Bestimmungen des Artikels 14 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes ist Bundessache die Gesetzgebung und die Vollziehung in den Angelegenheiten des Bundes-Blindenerziehungsinstitutes in Wien, des Bundesinstitutes für Gehörlosenbildung in Wien und der Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
-Version since 2019-01-01 (BGBl. I Nr. 138/2017)
+Version since 2019-01-01 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196826)
 
 ## Art. 4 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel IV.**
@@ -21,12 +21,12 @@ Version since 2019-01-01 (BGBl. I Nr. 138/2017)
 - b) Alle im freien Ermessen liegenden Personalmaßnahmen über die im Abs. 1 genannten Lehrer, die finanzielle Auswirkungen nach sich ziehen. Das zuständige Bundesministerium hat jedoch im Einvernehmen mit dem Bundesministerium für Finanzen jene im freien Ermessen liegenden Personalmaßnahmen festzustellen, die ihrer Geringfügigkeit wegen ohne eine solche Zustimmung getroffen werden können.
 (4) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, haben sich die Länder bei der Vollziehung gemäß Art. 14 Abs. 2 des Bundes-Verfassungsgesetzes des vom Bund bereitgestellten und betriebenen IT-Verfahrens für das Personalmanagement zu bedienen. Die Länder haben laufend zusätzlich zu den Daten, die für die Besoldung der in Abs. 1 genannten Lehrer erforderlich sind und im IT-Verfahren für das Personalmanagement direkt erfasst werden, Daten zu den Lehrfächerverteilungen dieser Lehrer und zur äußeren Schulorganisation automationsunterstützt zu erfassen und für die Übernahme in das vom Bund bereitgestellte IT-Verfahren für das Personalmanagement zur Verfügung zu stellen. Der Bund kann diese Daten zum Zweck des Budget-, Personal- und Bildungscontrollings uneingeschränkt einsehen und weiter verarbeiten.
 (5) Werden die vom Bund gemäß Abs. 1 zur Kostentragung der Besoldung der Lehrer für öffentliche Pflichtschulen zur Verfügung gestellten Mittel aufgrund des Entfalls von Verminderungen der Unterrichtsverpflichtung ansonsten vorgesehener Schulleitungen an einzelnen Standorten im Rahmen eines Schulclusters nicht ausgeschöpft, können diese für die Tragung der Personalkosten des administrativen und sonstigen pädagogischen Personals im Schuldienst verwendet werden. Die Länder und Gemeinden können sich einer vom Bund im Rahmen der Privatwirtschaftsverwaltung gegründeten Einrichtung zur Bereitstellung administrativen und sonstigen pädagogischen Personals im Schuldienst bedienen; eine Verpflichtung zur Gründung einer solchen Einrichtung besteht für den Bund nicht.
-Version since 2019-01-01 (BGBl. I Nr. 138/2017)
+Version since 2019-01-01 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196827)
 
 ## Art. 6 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel VI.**
 Im Rahmen der Gewährung von Subventionen zum Personalaufwand konfessioneller Privatschulen obliegt es nach Maßgabe der gesetzlichen Vorschriften dem zuständigen Bundesminister, die Aufteilung der diesen Schulen zur Verfügung zu stellenden Lehrerdienstposten auf die einzelnen Schulen vorzunehmen. Die Gebietskörperschaft, welche die Diensthoheit über die Lehrer für die entsprechenden öffentlichen Schulen ausübt, ist verpflichtet, nach Maßgabe der bundesgesetzlichen Vorschriften über die Subventionierung die Zuweisung der einzelnen Lehrer an die Schulen durchzuführen.
-Version since 1962-07-18
+Version since 1962-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006110)
 
 ## Art. 8 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel VIII.**
@@ -35,23 +35,23 @@ Version since 1962-07-18
 - b) des durch dieses Bundesverfassungsgesetz nicht erfaßten Erziehungswesens im Sinne des Artikels 14 des Bundes-Verfassungsgesetzes in der Fassung von 1929 in seiner vor dem Inkrafttreten dieses Bundesverfassungsgesetzes in Geltung gestandenen Fassung
 können Änderungen der Gesetzeslage bis zu einer anderweitigen bundesverfassungsgesetzlichen Regelung nur durch übereinstimmende Gesetze des Bundes und der Länder bewirkt werden; auf dem Gebiete der Vollziehung in diesen Angelegenheiten verbleibt es bis dahin bei der im Zeitpunkt des Inkrafttretens des vorliegenden Bundesverfassungsgesetzes bestehenden Rechtslage.
 (2) Die Bestimmungen des Artikels 11 Abs. 2 bis 5 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gelten auch für die im Abs. 1 bezeichneten Angelegenheiten.
-Version since 1962-07-18
+Version since 1962-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006112)
 
 ## Art. 9 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel IX.**
 Die Kompetenzbestimmungen der §§ 2 und 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, werden durch dieses Bundesverfassungsgesetz nicht berührt.
-Version since 1962-07-18
+Version since 1962-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006113)
 
 ## Art. 11 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel XI.**
 (1) In der Fassung des Bundesgesetzes BGBl. I Nr. 164/2013 treten Art. III Abs. 1 sowie Art. IV Abs. 3 in der Fassung des Schulbehörden – Verwaltungsreformgesetzes 2013, BGBl. I Nr. 164/2013, mit dem der Kundmachung des genannten Bundesgesetzes im Bundesgesetzblatt folgenden Tag in Kraft. In Art. III treten die Absatzbezeichnungen „(1)“ und Abs. 2 mit Ablauf des 31. Juli 2014 außer Kraft.
 (2) Art. III, IV Abs. 1 und Abs. 3 lit. a sowie Art. IV Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft. Gleichzeitig tritt Art. II außer Kraft.
-Version since 2017-09-16 (BGBl. I Nr. 138/2017)
+Version since 2017-09-16 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196828)
 
 ## Art. 12 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel XII.**
 Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
-Version since 1962-07-18
+Version since 1962-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006116)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

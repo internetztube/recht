@@ -7,11 +7,11 @@ Ordinance, first published BGBl. II Nr. 229/2009. [in force today (official)](ht
 - 1. „Nutztiere“: Rinder, Schweine, Schafe, Ziegen, Einhufer (Equiden), Geflügel und Kaninchen, welche als Haustiere gehalten werden, sowie wildlebende Tiere der genannten Arten und wildlebende Wiederkäuer, sofern sie in einem Betrieb aufgezogen worden sind oder gehalten werden und zur Gewinnung von Lebensmitteln oder von für die Anwendung am oder im menschlichen Körper bestimmten Produkten dienen;
 - 2. „Tiere der Aquakultur“: Fischereierzeugnisse, die in Anlagen erzeugt werden und bis zum Zeitpunkt ihrer Vermarktung zum späteren Genuss für Menschen in solchen Anlagen aufgezogen werden; als Aquakulturerzeugnisse gelten ferner Meeres- und Süßwasserfische sowie Krebstiere, die als Jungtiere in ihrer natürlichen Umgebung gefangen und anschließend gehalten werden, bis sie die für den Verzehr geforderte Vermarktungsgröße erreicht haben. Keine Aquakulturerzeugnisse sind dagegen in ihrer natürlichen Umgebung gefangene und bis zum späteren Verkauf gehaltene Fische und Krebstiere von entsprechender Vermarktungsgröße, wenn sie lediglich am Leben gehalten werden und nicht an Größe und Gewicht zunehmen sollen;
 - 3. „tierzüchterische Behandlung“: Verabreichung einer zugelassenen Veterinärarzneispezialität oder Arzneispezialität an ein einzelnes Nutztier zur Brunstsynchronisation oder zur Vorbereitung von Spender- und Empfängertieren auf die Implantation von Embryonen, nachdem das Tier von einer Tierärztin/einem Tierarzt untersucht worden ist, sowie die Verabreichung einer zugelassenen Veterinärarzneispezialität oder Arzneispezialität an Tiere der Aquakultur zur sexuellen Inversion auf Verschreibung einer Tierärztin/eines Tierarztes und unter deren/dessen Aufsicht.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268024)
 
 ## § 2 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 2. Das Bereitstellen auf den Markt von Tierarzneimitteln, die Stoffe des Anhangs enthalten, zur Anwendung an Nutztieren oder an Tieren der Aquakultur, ist verboten.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268025)
 
 ## § 3 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 3. § 2 gilt nicht für das Bereitstellen auf dem Markt von zugelassenen, zu therapeutischen Zwecken bestimmten Veterinärarzneispezialitäten, die
@@ -19,13 +19,13 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 - 2. Allyltrenbolon enthalten und zur oralen Behandlung von Fruchtbarkeitsstörungen bei Equiden bestimmt sind, oder
 - 3. β-Agonisten enthalten und zur Behandlung von Atemstörungen, Hufrollenerkrankung, Hufrehe oder Induktion von Tokolyse bei Equiden bestimmt sind, oder
 - 4. ß-Agonisten enthalten und durch Injektion zur Induktion der Tokolyse bei weiblichen Rindern zum Zeitpunkt des Abkalbens bestimmt sind.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268026)
 
 ## § 4 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 4. § 2 gilt nicht für das Bereitstellen auf dem Markt von zugelassenen, zur tierzüchterischen Behandlung bestimmten Veterinärarzneispezialitäten, die
 - 1. Stoffe mit östrogener (andere als 17-ß-Östradiol und seine esterartigen Derivate), androgener oder gestagener Wirkung enthalten und zur Anwendung an Nutztieren bestimmt sind, oder
 - 2. Stoffe mit androgener Wirkung enthalten und zur Anwendung an Brütlingen und Setzlingen in der Aquakultur während der ersten drei Monate zur sexuellen Inversion bestimmt sind.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268027)
 
 ## § 5 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 5. (1) Die Ausnahmen der §§ 3 und 4 vom Verbot des Bereitstellen auf dem Markt (Anm. 1) gemäß § 2 gelten nicht für Tierarzneimittel oder Arzneimittel mit hormonaler Wirkung,
@@ -34,19 +34,19 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 (2) Die Ausnahmen des § 3 vom Verbot des Bereitstellen auf dem Markt (Anm. 1) gemäß § 2 gelten nicht für Tierarzneimittel, die ß-Agonisten enthalten, deren Wartezeit mehr als 28 Tage beträgt.
 (______________
 Anm. 1: Art. 10 Z 5 der Novelle BGBl. II Nr. 10/2025 lautet: „In § 5 wird das Wort „Inverkehrbringen“ durch die Wortfolge „Bereitstellen auf dem Markt“ und dem Wort „Arzneimittel“ die Wortfolge „Tierarzneimittel oder“ vorangestellt.“. Offensichtlich gemeint ist das Wort „Inverkehrbringens“.)
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268028)
 
 ## § 6 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 6. Durch diese Verordnung wird die Richtlinie 96/22/EG über das Verbot der Verwendung bestimmter Stoffe mit hormonaler bzw. thyreostatischer Wirkung und von ß-Agonisten in der tierischen Erzeugung, ABl. Nr. L 125 vom 23.05.1996, S. 3, zuletzt geändert durch die Richtlinie 2008/97/EG, ABl. Nr. L 318 vom 28.11.2008, S. 9, umgesetzt.
-Version since 2009-07-18
+Version since 2009-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108634)
 
 ## § 7 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 7. Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bundesministerin für Gesundheit und Frauen betreffend das Verbot des Inverkehrbringens von Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten, BGBl. II Nr. 430/2004, außer Kraft.
-Version since 2009-07-18
+Version since 2009-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108635)
 
 ## § 8 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 8. Der Titel, § 1 Z 3 sowie die §§ 2 bis 5 in der Fassung BGBl. II Nr. 10/2025, treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268029)
 
 ## Anl. 1 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 **Anhang**
@@ -55,7 +55,7 @@ Thyreostatische Stoffe,
 17-β-Östradiol und seine esterartigen Derivate,
 Beta-Agonisten,
 Stoffe mit östrogener, androgener oder gestagener Wirkung.
-Version since 2009-07-18
+Version since 2009-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108636)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

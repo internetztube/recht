@@ -9,7 +9,7 @@ State law, first published LGBl. Nr. 51/1999. [in force today (official)](https:
 **Gegenstand der Vereinbarung**
 (1) Die Vertragsparteien kommen überein, die Verwendbarkeit von Bauprodukten, für die europäische technische Spezifikation nicht vorliegen (Abschnitt II), und von Bauprodukten, für die europäische technische Spezifikation vorliegen (Abschnitt III), im Sinne dieser Vereinbarung zu regeln.
 (2) Abschnitt II dieser Vereinbarung gilt nur für Bauprodukte, die in Serie oder serienähnlich hergestellt werden.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007393)
 
 ## Art. 2 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 2**
@@ -17,7 +17,7 @@ Version since 1999-08-17
 (1) Regelwerke sind europäische technische Spezifikationen im Sinne der Richtlinie über die Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedsstaaten über Bauprodukte (Richtlinie 89/106/EWG; Bauproduktenrichtlinie) sowie nationale technische Bestimmungen der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum, wie z. B. technische Normen, technische Richtlinien oder Verwendungsgrundsätze des Österreichischen Institutes für Bautechnik, wenn diese in den Baustofflisten nach Art. 4 oder nach Art. 12 angeführt sind.
 (2) Die Verwendbarkeit eines Bauproduktes ist gegeben, wenn es entsprechend den gesetzlichen Anforderungen zumindest eine Verwendungsmöglichkeit im Wirkungsbereich jeder Vertragspartei gibt.
 (3) Im übrigen gelten die Begriffsbestimmungen des Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Zusammenarbeit im Bauwesen. Abschnitt II Regelung der Verwendbarkeit von Bauprodukten, für die europäische technische Spezifikationen nicht vorliegen
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007394)
 
 ## Art. 3 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 3**
@@ -28,7 +28,7 @@ Version since 1999-08-17
 für Bautechnik gemäß Art. 6 Abs. 2 oder Art. 7 lit. b die Verwendbarkeit bestätigt
 und sie das Einbauzeichen gemäß Art. 10 tragen.
 (2) Bauprodukte, die nicht in der Baustoffliste ÖA angeführt sind, dürfen nur verwendet werden, wenn dies im Einklang mit den Verwendungsbestimmungen für Bauprodukte jener Vertragspartei steht, in deren Wirkungsbereich das Bauprodukt verwendet werden soll.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007395)
 
 ## Art. 4 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 4**
@@ -40,7 +40,7 @@ Version since 1999-08-17
 - c) Geltungsdauer des Übereinstimmungsnachweises,
 - d) Maßnahmen nach Art. 5 Abs. 3, lit. b oder c,
 - e) Bestimmung, daß ein Übereinstimmungszeugnis nur von einer Zulassungs- oder Zertifizierungsstelle einer Vertragspartei ausgestellt werden darf.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007396)
 
 ## Art. 5 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 5**
@@ -58,7 +58,7 @@ Für ausländische Bauprodukte aus den Mitgliedsstaaten der EU oder den sonstige
 - a) der Unternehmenssitz des Herstellers oder seines bevollmächtigten Vertreters, der die Übereinstimmungserklärung abgibt, oder
 - b) der Sitz der ermächtigten Stelle, die das Übereinstimmungszeugnis ausstellt, befindet.
 (5) Die Vertragsparteien erkennen Übereinstimmungszeugnisse (Abs. 1 lit. b), die nach den Rechtsvorschriften einer anderen Vertragspartei ausgestellt wurden, auch für ihren Zuständigkeitsbereich an.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007397)
 
 ## Art. 6 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 6**
@@ -66,7 +66,7 @@ Version since 1999-08-17
 (1) Eine Übereinstimmungserklärung gemäß Art. 5 Abs. 1 lit. a darf von einem Hersteller nur dann abgegeben werden, wenn dies in der Baustoffliste ÖA vorgesehen ist und wenn das Bauprodukt mit den Bestimmungen der Baustoffliste ÖA übereinstimmt sowie die Anforderungen dieser Vereinbarung erfüllt werden.
 (2) Weicht ein Bauprodukt mehr als nur unwesentlich von den Bestimmungen der Baustoffliste ÖA ab, so darf der Hersteller die Übereinstimmungserklärung nur dann abgeben, wenn ein Gutachten des Österreichischen Institutes für Bautechnik vorliegt, daß das Bauprodukt verwendbar ist.
 (3) Die Vertragsparteien können mit der Aufgabe der Überprüfung der Richtigkeit der Übereinstimmungserklärung das Österreichische Institut für Bautechnik betrauen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007398)
 
 ## Art. 7 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 7**
@@ -74,7 +74,7 @@ Version since 1999-08-17
 Ein Übereinstimmungszeugnis gemäß Art. 5 Abs. 1 lit. b ist von einer hiefür ermächtigten Stelle (Art. 8) zu erteilen,
 - a) wenn dies für das Bauprodukt in der Baustoffliste ÖA vorgesehen ist und das Bauprodukt mit den Bestimmungen der Baustoffliste ÖA übereinstimmt sowie die Anforderungen dieser Vereinbarung erfüllt werden, oder
 - b) bei Bauprodukten, die mehr als unwesentlich von den Bestimmungen der Baustoffliste ÖA abweichen, wenn ein Gutachten des Österreichischen Institutes für Bautechnik vorliegt, daß das Bauprodukt verwendbar ist.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007412)
 
 ## Art. 8 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 8**
@@ -91,7 +91,7 @@ Version since 1999-08-17
 (4) Sämtliche Kosten für das Ermächtigungsverfahren durch das OIB hat der Antragsteller unabhängig vom Ausgang des Verfahrens zu tragen. Die Kosten sind vom Österreichischen Institut für Bautechnik bescheidmäßig vorzuschreiben.
 (5) Die Vertragsparteien betrauen das Österreichische Institut für Bautechnik mit der Aufsicht über die nach den Abs. 2 bis 4 ermächtigten Stellen. Bei Vorliegen wichtiger Gründe, wie insbesonder e Strafanzeigen, Beschwerden, begründeter Verdacht des Wegfalls einer Voraussetzung zur Ermächtigung, kann das Österreichische Institut für Bautechnik die ermächtigte Stelle prüfen und, wenn die übertragenen Aufgaben nicht ordnungsgemäß erfüllt werden, die Ermächtigung abändern oder widerrufen. Ergibt das Überprüfungsverfahren die Notwendigkeit einer Abänderung oder Entziehung der Ermächtigung, so sind die Kosten für dieses Verfahren von der ermächtigten Stelle zu tragen.
 (6) Die ermächtigte Stelle hat dem Österreichischen Institut für Bautechnik jährlich bis spätestens zum 31. März einen Geschäftsbericht über das abgelaufene Kalenderjahr vorzulegen. Darin sind alle im Berichtsjahr ausgestellten Übereinstimmungszeugnisse unter Angabe des Antragstellers, des Bauproduktes, des Herstellers und der Geltungsdauer aufzulisten und weiter die Dauer der durchgeführten Verfahren anzugeben. Außerdem ist der jeweils geltende Entgeltstarif dem OIB vorzulegen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007399)
 
 ## Art. 9 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 9**
@@ -99,7 +99,7 @@ Version since 1999-08-17
 (1) Die ermächtigte Stelle hat aufgrund eines Antrages und auf Basis der erforderlichen Unterlagen, insbesondere der Prüfzeugnisse bzw. Überwachungsberichte, die Erfüllung der Anforderungen dieser Vereinbarung sowie die Übereinstimmung des Bauproduktes mit den Bestimmungen der Baustoffliste ÖA zu prüfen.
 (2) Ergibt die Prüfung nach Abs. 1 die Übereinstimmung mit den Bestimmungen der Baustoffliste ÖA oder eine nur unwesentliche Abweichung, so hat die ermächtigte Stelle hierüber das Übereinstimmungszeugnis auszustellen. Dieses Zeugnis berechtigt den Hersteller zur Anbringung des Einbauzeichens (Art. 10).
 (3) Ergibt die Prüfung nach Abs. 1, daß das jeweilige Bauprodukt mehr als nur unwesentlich von den Bestimmungen der Baustoffliste ÖA abweicht, so darf ein Übereinstimmungszeugnis nur dann ausgestellt werden, wenn ein die Verwendbarkeit nachweisendes Gutachten des Österreichischen Institutes für Bautechnik (Art. 7 lit. b) vorliegt. Andernfalls ist dem Antragsteller formlos mitzuteilen, daß kein Übereinstimmungszeugnis ausgestellt werden kann, und ihm zugleich Gelegenheit zu geben, binnen einer angemessenen festzusetzenden Frist Stellung zu nehmen bzw. ergänzende Unterlagen vorzulegen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007400)
 
 ## Art. 10 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 10**
@@ -107,7 +107,7 @@ Version since 1999-08-17
 (1) Hat ein Hersteller für ein Bauprodukt eine Übereinstimmungserklärung (Art. 6) abgegeben oder ein Übereinstimmungszeugnis ausgestellt erhalten (Art. 7), so ist er berechtigt, zur Kennzeichnung seines Bauproduktes das Einbauzeichen a m Bauprodukt selbst, seiner Verpackung oder den Begleitpapieren anzubringen.
 (2) Ein Bauprodukt, das das Einbauzeichen trägt, hat die widerlegbare Vermutung für sich, daß es nach den Bestimmungen dieser Vereinbarung verwendbar ist.
 (3) Nähere Bestimmungen zum Einbauzeichen werden von den Vertragsparteien unter Berücksichtigung des Anhanges dieser Vereinbarung erlassen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007401)
 
 ## Art. 11 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Abschnitt III**
@@ -117,7 +117,7 @@ Version since 1999-08-17
 (1) Bauprodukte, für die europäische technische Spezifikationen vorliegen, dürfen verwendet werden, wenn
 - a) sie einer harmonisierten europäischen Norm oder einer anerkannten nationalen Norm und den in der Baustoffliste ÖE (Art. 12) kundgemachten Leistungsanforderungen und Verwendungsbestimmungen der Vertragsparteien entsprechen oder nur unwesentlich davon abweichen, oder
 - b) eine gültige europäische technische Zulassung für sie vorliegt und sie den für sie geltenden Leistungsanforderungen oder Verwendungsbestimmungen der Vertragsparteien entsprechen und sie das CE-Kennzeichen tragen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007402)
 
 ## Art. 12 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 12**
@@ -127,7 +127,7 @@ Version since 1999-08-17
 - a) Verwendungszweck,
 - b) zu erfüllende Klassen und Leistungsstufen, die in der betreffenden europäischen technischen Spezifikation, in den Grundlagendokumenten, in einer Zulassungsleitlinie oder in anderen Vorschriften zur Umsetzung von Richtlinien der Europäischen Gemeinschaft enthalten sind, dies allenfalls in Abhängigkeit vom Verwendungszweck oder von geografischen, klimatischen und lebensgewohnheitlichen Bedingungen entsprechend den Bestimmungen der Vertragsparteien,
 - c) Leistungsanforderungen und Verwendungsbestimmungen der Vertragsparteien in Zusammenhang mit Vorschriften, die außerhalb des Anwendungsbereiches der Bauproduktenrichtlinie liegen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007403)
 
 ## Art. 13 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Abschnitt IV**
@@ -135,19 +135,19 @@ Version since 1999-08-17
 **Artikel 13**
 **Durchsetzung**
 Die Vertragsparteien sehen die zur Durchsetzung der in Umsetzung dieser Vereinbarung erlassenen Rechtsvorschriften notwendigen Sanktionen vor.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007404)
 
 ## Art. 14 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 14**
 **Verfahrensvorschriften**
 Bei der Durchführung von Verwaltungsverfahren durch das Österreichische Institut für Bautechnik ist, soweit in dieser Vereinbarung nichts anderes bestimmt ist, das Allgemeine Verwaltungsverfahrensgesetz 1991 sinngemäß anzuwenden. Dasselbe gilt für Verwaltungsverfahren des Österreichischen Institutes für Bautechnik auf Basis der Vereinbarung gemäß Art. 15a B-VG über die Zusammenarbeit im Bauwesen.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007405)
 
 ## Art. 15 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 15**
 **Österreichische technische Zulassung**
 Art. 19 der Vereinbarung gemäß Art. 15a B-VG über die Zusammenarbeit im Bauwesen gilt mit der Maßgabe, daß eine österreichische technische Zulassung nur für Bauprodukte erteilt werden darf, die nicht in der Baustoffliste ÖA (Art. 4) angeführt sind.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007406)
 
 ## Art. 16 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Abschnitt V**
@@ -156,32 +156,32 @@ Version since 1999-08-17
 **Inkrafttreten, Übergangsregelungen**
 (1) Die Vereinbarung tritt einen Monat nach dem Tag in Kraft, an dem beim Depositar die schriftliche Mitteilung aller Vertragsparteien eingelangt ist, daß die nach den verfassungsrechtlichen Bestimmungen notwendigen Voraussetzungen für das Inkrafttreten der Vereinbarung erfüllt sind.
 (2) Die Vertragsparteien kommen überein, einen einheitlichen Zeitpunk t des Inkrafttretens der Umsetzungsvorschriften zu vereinbaren.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007407)
 
 ## Art. 17 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 17**
 **Kündigung**
 (1) Die Vereinbarung kann von jeder Vertragspartei unter Einhaltung einer Frist von sechs Monaten zum Ende eines Kalenderjahres gekündigt werden.
 (2) Die Kündigung einer Vertragspartei berührt nicht die Rechtsbeziehung der anderen Vertragsparteien untereinander.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007408)
 
 ## Art. 18 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 18**
 **Anpassung und gegenseitige Information**
 (1) Die Vertragsparteien verpflichten sich, bei maßgeblichen Änderungen der Sachverhalte oder internationaler Vorschriften Verhandlungen über eine Änderung der Vereinbarung aufzunehmen.
 (2) Die Vertragsparteien gewähren einander vor der Erlassung von Rechtsvorschriften zur Umsetzung dieser Vereinbarung Gelegenheit zur Stellungnahme.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007409)
 
 ## Art. 19 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Artikel 19**
 **Ausfertigung, Mitteilung**
 (1) Die Urschrift dieser Vereinbarung wird von der Verbindungsstelle der Bundesländer beim Amt der Niederösterreichischen Landesregierung verwahrt. Der Depositar übermittelt jeder Vertragspartei eine von ihm beglaubigte Abschrift der Vereinbarung.
 (2) Alle die Vereinbarung betreffenden rechtserheblichen Mitteilungen sind an den Depositar zu richten. Sie gelten als im Zeitpunkt des Einlangens beim Depositar abgegeben. Der Depositar hat jede Vertragspartei von diesen Mitteilungen zu benachrichtigen. Kraft.
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007410)
 
 ## Anl. 1 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Anhang**
-Version since 1999-08-17
+Version since 1999-08-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12007411)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

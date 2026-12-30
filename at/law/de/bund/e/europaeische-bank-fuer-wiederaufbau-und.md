@@ -4,6 +4,8 @@ short: "Europäische Bank für Wiederaufbau und Entwicklung (EBRD) - Kapitalante
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 750/1996"
 source_id: "10005020"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005020"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

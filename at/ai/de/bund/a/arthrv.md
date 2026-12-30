@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 57/2026. [in force today (official)](htt
 **Geltungsbereich**
 § 1. (1) Diese Verordnung bestimmt Maßnahmen im Sinne von § 2 Abs. 1 Z 1 des Artenhandelsgesetzes 2009 für den Handel mit aufgrund ihrer Listung in Anhang I des Übereinkommens im Sinne von § 2 Z 8 für von der Ausrottung bedroht erklärten Tierarten, die zur Erfüllung von Verpflichtungen gemäß dem Recht der Europäischen Union und des Übereinkommens notwendig sind. Sie gilt für Zuchtbetriebe, die Exemplare von Tierarten im Sinne von § 2 Z 9 zum Zweck der kommerziellen Ausfuhr aus der Europäischen Union in Gefangenschaft züchten.
 (2) Diese Verordnung gilt für Zuchtbetriebe, die ihren Sitz im Sinne von § 10 des IPR-Gesetzes, BGBl. Nr. 304/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022, im Hoheitsgebiet der Republik Österreich haben.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276657)
 
 ## § 2 ArtHRV
 **Begriffsbestimmungen**
@@ -20,7 +20,7 @@ Version since 2026-03-18
 - 7. „Population“: im Sinne von Art. 2 Buchstabe l der Verordnung (EG) Nr. 338/97: eine biologisch oder geographisch abgegrenzte Zahl von Individuen.
 - 8. „Übereinkommen“: das Washingtoner Artenschutzübereinkommen über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen, BGBl. Nr. 188/1982, in der Fassung der Entscheidung auf der 19. Vertragsstaatenkonferenz (CoP19), Verordnung (EU) 2023/966 zur Änderung der Verordnung (EG) Nr. 338/97 zur Berücksichtigung der auf der 19. Tagung der Konferenz der Vertragsparteien des Übereinkommens über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen angenommenen Änderungen, ABl. Nr. L 133 vom 17.05.2023, S. 1.
 - 9. „von der Ausrottung bedrohte Tierarten“: jene Tierarten, die in Anhang I des Übereinkommens angeführt sind.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276658)
 
 ## § 3 ArtHRV
 **Registrierung von Zuchtbetrieben**
@@ -36,31 +36,31 @@ Version since 2026-03-18
 - 2. mit der Beantwortung von anderen fachlich zu beurteilenden Fragen
 zu beauftragen.
 (5) Auch nach erfolgter Registrierung durch das Sekretariat im Sinne von § 4 Abs. 3 können die Behörde gemäß § 13 Abs. 1 des Artenhandelsgesetzes 2009 und die wissenschaftliche Behörde gemäß § 13 Abs. 3 des Artenhandelsgesetz 2009 Kontrollen durchführen, um zu überprüfen, ob die Voraussetzungen für die Registrierung noch gegeben sind. Sollten dabei Mängel festgestellt werden, ist die Vollzugsbehörde berechtigt, die Registrierung von Amts wegen mit Bescheid zu entziehen, diese Änderungen an das Sekretariat des Übereinkommens zu melden und die Streichung des Betriebes aus dem Register der Zuchtbetriebe des Übereinkommens zu beantragen.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276659)
 
 ## § 4 ArtHRV
 **Zeitpunkt der Registrierung**
 § 4. (1) Über die nationale Registrierung entscheidet die gemäß § 13 Abs. 1 des Artenhandelsgesetzes 2009 zuständige Behörde mit Bescheid auf Grundlage des gemäß § 3 Abs. 4 erstellten Gutachtens.
 (2) Nach Eintritt der Rechtskraft des stattgebenden Bescheides über die nationale Registrierung wird der Registrierungsantrag an das Sekretariat des Übereinkommens weitergeleitet. Trotz national stattgebenden Bescheides besteht kein Anspruch auf internationale Registrierung durch das Sekretariat des Übereinkommens.
 (3) Die Registrierung tritt erst mit Ablauf des Tages der Veröffentlichung der internationalen Registrierung im öffentlich zugänglichen Register der Zuchtbetriebe des Übereinkommens in Kraft. Ab diesem Zeitpunkt können Anträge auf Genehmigungen mit Herkunftscode D im Sinne von Anhang IX Nummer 2 der Verordnung (EG) Nr. 865/2006 gestellt werden.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276660)
 
 ## § 5 ArtHRV
 **Kennzeichnung**
 § 5. Registrierte Zuchtbetriebe haben den gesamten Zuchtstock und sämtliche im Handel befindliche Exemplare entsprechend der Arten-Kennzeichnungsverordnung 2013, BGBl. II Nr. 300/2013, und entsprechend Kapitel XVI der Verordnung (EG) Nr. 865/2006 zu kennzeichnen.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276661)
 
 ## § 6 ArtHRV
 **Verweisungen**
 § 6. (1) Soweit in dieser Verordnung auf Bestimmungen des Artenhandelsgesetzes 2009, BGBl. I Nr. 16/2010, verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in dieser Verordnung auf Bestimmungen der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, verwiesen wird, sind diese in der Fassung der Verordnung (EU) 2023/966 zur Änderung der Verordnung (EG) Nr. 338/97 zur Berücksichtigung der auf der 19. Tagung der Konferenz der Vertragsparteien des Übereinkommens über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen angenommenen Änderungen, ABl. Nr. L 133 vom 17.05.2023 S. 1, anzuwenden.
 (3) Soweit in dieser Verordnung auf Bestimmungen der Verordnung (EG) Nr. 865/2006 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wild lebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 166 vom 19.06.2006 S. 1, verwiesen wird, sind diese in der Fassung der Verordnung (EU) 2025/130 zur Änderung der Verordnung (EG) Nr. 865/2006 hinsichtlich der Entwicklungen im Rahmen des Übereinkommens über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen sowie der Möglichkeit, rückwirkend Genehmigungen zu erteilen, ABl. Nr. L 2025/130 vom 29.01.2025 S. 1, anzuwenden.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276662)
 
 ## § 7 ArtHRV
 **Inkrafttreten**
 § 7. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276663)
 
 ## Anl. 1 ArtHRV
 **Anlage 1**
@@ -133,7 +133,7 @@ Beschreibung der Einrichtung zur Unterbringung des vorhandenen und zu erwartende
 (falls möglich auf Deutsch und Englisch)
 | Deutsch | Englisch |
 | Beschreibung, wie ein Betrieb in allen Phasen geführt wird, um sicherzustellen, dass die Tiere auf eine humane (nicht grausame) Weise behandelt werden (falls möglich auf Deutsch und Englisch) Describe how the operation is carried out at all stages to ensure that animals are treated in a humane (non-cruel) manner |
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276664)
 
 ## Anl. 2 ArtHRV
 **Anlage 2**
@@ -148,7 +148,7 @@ Version since 2026-03-18
 - 4. Leistung eines fortlaufenden sinnvollen Beitrags im Hinblick auf die Erhaltungsbedürfnisse der betreffenden Art und
 - 5. alle Erledigungen, Bewilligungen und Meldungen, die die Exemplare des verfahrensgegenständlichen Zuchtstocks betreffen, die auf Grundlage des Tierschutzgesetzes (TSchG), BGBl. I Nr. 118/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2024 oder, die auf Grundlage der auf Basis des Tierschutzgesetzes erlassenen Verordnungen ergangen sind und
 - 6. Nachweis des Tierseuchenausschlusses bei erhöhter Mortalitätsrate, wenn gemäß der Verordnung (EU) 2018/1882 über die Anwendung bestimmter Bestimmungen zur Seuchenprävention und -bekämpfung auf Kategorien gelisteter Seuchen und zur Erstellung einer Liste von Arten und Artengruppen, die ein erhebliches Risiko für die Ausbreitung dieser gelisteten Seuchen darstellen, ABl. Nr. L 308 vom 04.12.2018 S. 21, in der Fassung der Verordnung (EU) 2024/216 zur Änderung des Anhangs der Durchführungsverordnung (EU) 2018/1882 betreffend gelistete Wassertierseuchen und die Liste der Arten und Artengruppen, die ein erhebliches Risiko für die Ausbreitung dieser gelisteten Seuchen darstellen, ABl. Nr. L 2024/216 vom 12.01.2024 S. 1, für die Tierart relevant.
-Version since 2026-03-18
+Version since 2026-03-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276665)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

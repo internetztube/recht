@@ -9,14 +9,14 @@ Ordinance, first published BGBl. II Nr. 201/2017. [in force today (official)](ht
 - 1. zu deren Abschluss die Ökostromabwicklungsstelle nach Maßgabe des § 17 ÖSG 2012 verpflichtet ist und
 - 2. für die im Zeitraum ab dem 1. Oktober 2017 bis zum 31. Dezember 2017 ein Antrag auf Kontrahierung zu Nachfolgetarifen bei der Ökostromabwicklungsstelle gestellt wurde.
 (3) Für Anlagen oder Anlagenteile, für welche bereits einmal ein Nachfolgetarifvertrag mit der Ökostromabwicklungsstelle abgeschlossen wurde, gelten der Tarif und die Laufzeit gemäß den Konditionen des erstmaligen Vertragsabschlusses, ausgenommen für Anlagen gemäß § 17 Abs. 3 1. Satz ÖSG 2012.
-Version since 2017-08-01
+Version since 2017-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195890)
 
 ## § 2 NFT-VO 2017
 **Kontrahierungsvoraussetzungen**
 § 2. (1) Die in der Verordnung bestimmten Nachfolgetarife sind nur dann zu gewähren, wenn mit dem Antragsteller nach erfolgter Reihung gemäß § 17 Abs. 6 und 7 ÖSG 2012 ein Vertrag zur Abnahme von elektrischer Energie aus der Biogasanlage abgeschlossen wird. Für die einmalige Verlängerung des Nachfolgetarifvertrages gelten die Voraussetzungen des § 14 Abs. 8 ÖSG 2012.
 (2) Die Erreichung des Brennstoffnutzungsgrades ist bei Antragstellung durch ein Gutachten, ausgestellt von einem Wirtschaftsprüfer, einem Ziviltechniker oder einem allgemein beeideten und gerichtlich zertifizierten Sachverständigen oder einem technischen Büro aus den Fachgebieten Elektrotechnik, Maschinenbau, Feuerungstechnik oder Chemie, nachzuweisen. Außerdem ist die Erreichung des Brennstoffnutzungsgrades für jedes abgeschlossene Kalenderjahr bis spätestens 31. März des Folgejahres der Ökostromabwicklungsstelle nachzuweisen. Dieser Nachweis ist insbesondere durch den Einbau eines dem Stand der Technik entsprechenden Wärmemengenzählers sowie durch die messtechnische Erfassung der genutzten Wärmemenge zu erbringen.
 (3) Bei Antragstellung sind der Ökostromabwicklungsstelle überdies die technischen Parameter der Anlage in Bezug auf die Lager- und Speicherkapazität sowie die Regelbarkeit des Fermentationsprozesses zu übermitteln.
-Version since 2017-08-01
+Version since 2017-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195891)
 
 ## § 3 NFT-VO 2017
 **Höhe der Nachfolgetarife**
@@ -27,12 +27,12 @@ Version since 2017-08-01
 - d) bei einem Brennstoffnutzungsgrad von über 67,5% 18,57 Cent/kWh.
 (2) Der Nachfolgetarif ist mit der Höhe der bisherigen Vergütung begrenzt, es sei denn, die Anlage wurde im Hinblick auf die Erreichung eines erhöhten Brennstoffnutzungsgrades ertüchtigt.
 (3) Als Voraussetzung für die Inanspruchnahme des Nachfolgetarifs ist vom Anlagenbetreiber ein Konzept vorzulegen, wie die Anlage nach dem 20. Betriebsjahr Ökostrom ohne Inanspruchnahme von Förderungen erzeugen kann. Die Ökostromabwicklungsstelle hat die Angaben zu prüfen. Die Gewährung eines Nachfolgetarifs ist zu versagen, wenn dieser Nachweis nicht erbracht wird.
-Version since 2017-08-01
+Version since 2017-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195892)
 
 ## § 4 NFT-VO 2017
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2017-08-01
+Version since 2017-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195893)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 138/2006. [in force today (official)](ht
 § 1. (1) Prüfungen sind von der Landesregierung nach Bedarf, jedenfalls aber mindestens einmal im Kalenderhalbjahr abzuhalten.
 (2) Der Fremde, der die Verleihung der österreichischen Staatsbürgerschaft beantragt hat (Staatsbürgerschaftswerber), ist mindestens acht Wochen vor dem Prüfungstermin über die Zeit und den Ort der Prüfung sowie über die Abgrenzung des Prüfungsstoffs (§ 2) nachweislich in Kenntnis zu setzen.
 (3) Abweichend von den Abs. 1 und 2 kann die Landesregierung im Einvernehmen mit dem Staatsbürgerschaftswerber auch einen anderen Prüfungstermin festlegen. Sie hat ihn über diese Möglichkeit zu informieren. Im Fall der einvernehmlichen Festlegung des Prüfungstermins hat sie dem Staatsbürgerschaftswerber die Abgrenzung des Prüfungsstoffs (§ 2) und den Ort der Prüfung bekannt zu geben.
-Version since 2006-04-04
+Version since 2006-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076907)
 
 ## § 2 StbP-V
 **Prüfungsgebiete und Prüfungsstoff**
@@ -17,7 +17,7 @@ Version since 2006-04-04
 - 3. Prüfungsgebiet 3: Grundkenntnisse über die Geschichte des Bundeslandes.
 (2) Die Prüfungsgebiete 1 und 2 bilden die Prüfungsstoffabgrenzung I (§ 10a Abs. 6 StbG) und umfassen die in der Anlage A festgelegten Themenbereiche.
 (3) Das Prüfungsgebiet 3 bildet die Prüfungsstoffabgrenzung II (§ 10a Abs. 7 StbG) und umfasst die nach der Verordnung der jeweiligen Landesregierung festgelegten Themenbereiche.
-Version since 2013-11-01 (BGBl. II Nr. 260/2013)
+Version since 2013-11-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155824)
 
 ## § 3 StbP-V
 **Prüfungsbogen, Prüfungsfragen und Prüfungsart**
@@ -25,7 +25,7 @@ Version since 2013-11-01 (BGBl. II Nr. 260/2013)
 (2) Die Prüfungsfragen und -antworten sind so zu formulieren, dass vom Prüfungsteilnehmer unter den vier vorgegebenen Antwortmöglichkeiten die jeweils richtige Antwort oder die jeweils richtigen Antworten erkannt werden müssen. Hat der Prüfungsteilnehmer die Prüfungsfrage vollständig richtig beantwortet, erhält er dafür einen Punkt, bei nur teilweise richtiger Beantwortung im Falle mehrfacher richtiger Antwortmöglichkeiten, erhält er die entsprechenden Teilpunkte. Hat der Prüfungsteilnehmer eine falsche Antwort ausgewählt, wird die Prüfungsfrage mit null Punkten bewertet.
 (3) Um die selbständige Beantwortung der Fragen durch die einzelnen Prüfungsteilnehmer zu gewährleisten, können für den jeweiligen Prüfungstermin auch mehrere unterschiedliche Prüfungsbögen verwendet werden.
 (4) Bei der Zusammenstellung der Prüfungsfragen ist darauf Bedacht zu nehmen, dass den Prüfungsteilnehmern für die Beantwortung ein Zeitraum von zwei Stunden zur Verfügung steht (§ 4 Abs. 2).
-Version since 2013-11-01 (BGBl. II Nr. 260/2013)
+Version since 2013-11-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155825)
 
 ## § 4 StbP-V
 **Durchführung der Prüfung**
@@ -35,7 +35,7 @@ Version since 2013-11-01 (BGBl. II Nr. 260/2013)
 (4) Aufsichtsorgane in der erforderlichen Zahl haben für den geordneten Ablauf der Prüfung zu sorgen. Das leitende Aufsichtsorgan hat ein Prüfungsprotokoll zu führen, in das der Ort und die Zeit der Prüfung, die Namen der Aufsichtsorgane, die Namen der Prüfungsteilnehmer, die gestellten Prüfungsfragen, die Anzahl der abgegebenen oder bei automationsunterstützter Beantwortung, die Anzahl der übermittelten Prüfungsbögen sowie allfällige besondere Vorkommnisse aufzunehmen sind.
 (5) Die Prüfungsbögen sind spätestens nach Ablauf der Prüfungsdauer (Abs. 2) an die Aufsichtsorgane zu übergeben oder bei automationsunterstützter Beantwortung an diese zu übermitteln.
 (6) Die Beantwortung der Prüfungsfragen durch den Prüfungsteilnehmer mit fremder Hilfe oder unter Verwendung von Hilfsmitteln sowie eine verspätete Abgabe oder Übermittlung des Prüfungsbogens sind im Prüfungsprotokoll zu vermerken.
-Version since 2013-11-01 (BGBl. II Nr. 260/2013)
+Version since 2013-11-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155826)
 
 ## § 5 StbP-V
 **Beurteilung und Prüfungszeugnis**
@@ -45,7 +45,7 @@ Version since 2013-11-01 (BGBl. II Nr. 260/2013)
 - 2. in Summe zumindest zwei Drittel der zu erreichenden Punkteanzahl
 aufweisen. Alle übrigen Prüfungsarbeiten einschließlich derer, die mit fremder Hilfe oder unter Verwendung von Hilfsmitteln angefertigt worden sind, und jener, die verspätet abgegeben worden sind, sind mit „Nicht bestanden“ zu beurteilen.
 (3) Den Prüfungsteilnehmern, deren Prüfungsarbeiten mit „Bestanden“ beurteilt worden sind, ist jeweils ein dem Muster der Anlage B entsprechendes Prüfungszeugnis auszustellen und zu übermitteln. Prüfungsteilnehmer, deren Prüfungsarbeiten mit „Nicht bestanden“ beurteilt worden sind, sind darüber in Kenntnis zu setzen und auf die Möglichkeit von Wiederholungsprüfungen (§ 6) hinzuweisen.
-Version since 2013-11-01 (BGBl. II Nr. 260/2013)
+Version since 2013-11-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155827)
 
 ## § 6 StbP-V
 **Wiederholungsprüfungen**
@@ -53,22 +53,22 @@ Version since 2013-11-01 (BGBl. II Nr. 260/2013)
 (2) Die Landesregierung hat den Termin der Wiederholungsprüfung im Einvernehmen mit dem Staatsbürgerschaftswerber festzulegen und ihm den Ort der Prüfung bekannt zu geben.
 (3) Für die Durchführung von Wiederholungsprüfungen gelten die §§ 2 bis 5 sinngemäß.
 (4) Der Ablauf der Frist gemäß § 8 Verwaltungsgerichtsverfahrensgesetz (VwGVG), BGBl. I Nr. 33/2013, zur Entscheidung über die Verleihung der Staatsbürgerschaft wird durch nicht bestandene Prüfungen und Wiederholungsprüfungen gemäß Abs. 1 nicht gehemmt.
-Version since 2014-01-01 (BGBl. II Nr. 260/2013)
+Version since 2014-01-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155829)
 
 ## § 7 StbP-V
 **Sprachliche Gleichbehandlung**
 § 7. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2006-04-04
+Version since 2006-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076913)
 
 ## § 8 StbP-V
 **Übergangsbestimmungen**
 § 8. Prüfungen, die zwischen dem 1. September und dem 31. Oktober 2013 mit „Nicht bestanden“ beurteilt worden sind, können bis zum 31. Dezember 2013 nach den Bestimmungen der Staatsbürgerschaftsprüfungs-Verordnung in der Fassung BGBl. II Nr. 138/2006 wiederholt werden. Darüber hinaus bleibt die Möglichkeit zur Ablegung von Wiederholungsprüfungen gemäß § 6 in der Fassung BGBl. II Nr. 260/2013 unberührt.
-Version since 2013-11-01 (BGBl. II Nr. 260/2013)
+Version since 2013-11-01 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155830)
 
 ## § 9 StbP-V
 **Inkrafttreten**
 § 9. Die §§ 2 Abs. 1 Z 1, 3 Abs.1 und 2, 4 Abs. 4 bis 6, 5 Abs. 2 Z 2 und der Schlusssatz, § 6 Abs. 1 und 1a sowie § 8 in der Fassung BGBl. II Nr. 260/2013 treten mit 1. November 2013 in Kraft. § 6 Abs. 1a in der Fassung BGBl. II Nr. 260/2013 tritt mit Ablauf des 31. Dezember 2013 außer Kraft. § 6 Abs. 4 in der Fassung BGBl. II Nr. 260/2013 tritt mit 1. Jänner 2014 in Kraft.
-Version since 2013-09-06 (BGBl. II Nr. 260/2013)
+Version since 2013-09-06 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155831)
 
 ## Anl. 1 StbP-V
 **Anlage A**
@@ -104,12 +104,12 @@ Themenbereiche:
 **C. Methodische und didaktische Grundsätze**
 Bei den genannten Themenbereichen handelt es sich um sehr umfangreiche Wissensgebiete, sodass im Hinblick auf den Zweck der Prüfung bei der Zusammenstellung der Prüfungsfragen ausschließlich auf den Erwerb von Grundkenntnissen Rücksicht zu nehmen ist. Der Staatsbürgerschaftswerber soll lediglich über einen Überblick über die demokratische Ordnung und die sich daraus ableitbaren Grundprinzipien sowie die Geschichte Österreichs verfügen.
 Der inhaltliche Schwerpunkt wäre hier auf die Zweite Republik, das bestehende politische System, die außenpolitische Orientierung Österreichs und die Möglichkeit der politischen Mitbestimmung und Mitverantwortung des einzelnen Staatsbürgers zu legen. Darüber hinaus sollte der Staatsbürgerschaftswerber einen Überblick über die Europäische Integration, insbesondere über die Mitgliedschaft Österreichs in der Europäischen Union, und die Grundwerte eines europäischen demokratischen Staates und seiner Gesellschaft erhalten.
-Version since 2013-09-06 (BGBl. II Nr. 260/2013)
+Version since 2013-09-06 (BGBl. II Nr. 260/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155832)
 
 ## Anl. 2 StbP-V
 **Anlage B**
 (Anm.: Anlage B ist als PDF dokumentiert.)
-Version since 2006-04-04
+Version since 2006-04-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076915)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

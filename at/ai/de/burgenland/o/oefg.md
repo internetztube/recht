@@ -8,7 +8,7 @@ State law, first published LGBl. Nr. 40/2007. [in force today (official)](https:
 (1) Das Land Burgenland richtet den Burgenländischen Ökoenergiefonds als Fonds nach dem Burgenländischen Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, ein, welcher zur Förderung von erneuerbaren Energieträgern, zur Förderung von neuen Technologien zur Ökostromerzeugung sowie zur Steigerung der Energieeffizienz im Burgenland dient.
 (2) Der Burgenländische Ökoenergiefonds, dessen Wirkungsbereich sich auf den Raum des Burgenlands erstreckt, hat seinen Sitz in Eisenstadt.
 (3) Der Burgenländische Ökoenergiefonds wird auf unbestimmte Zeit errichtet.
-Version since 2007-06-26
+Version since 2007-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007859)
 
 ## § 2 Bgld. ÖFG
 **§ 2**
@@ -26,7 +26,7 @@ Version since 2007-06-26
 - 4. Reihungskriterien, wie zB der Beitrag zur Reduktion der klimarelevanten Emissionen, die Wirtschaftlichkeit des Projekts, die Berücksichtigung sonstiger gewährter oder zugesagter Förderungen und
 - 5. Voraussetzungen für die Rückerstattung gewährter Fördermittel.
 (5) Diese Richtlinien sind im Landesamtsblatt für das Burgenland zu veröffentlichen.
-Version since 2017-03-17 (LGBl. Nr. 9/2017)
+Version since 2017-03-17 (LGBl. Nr. 9/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018746)
 
 ## § 3 Bgld. ÖFG
 **§ 3**
@@ -37,7 +37,7 @@ Version since 2017-03-17 (LGBl. Nr. 9/2017)
 - 3. zwei Rechnungsprüferinnen oder Rechnungsprüfern.
 (2) Die erstmalige Bestellung der Organe nach Abs. 1 erfolgt durch die Behörde gemäß § 22 Burgenländisches Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995.
 (3) Die Funktionsperiode beträgt fünf Jahre.
-Version since 2007-06-26
+Version since 2007-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007861)
 
 ## § 4 Bgld. ÖFG
 **§ 4**
@@ -58,14 +58,14 @@ Version since 2007-06-26
 (5) Der Vorstand fasst seine Beschlüsse in nicht öffentlicher Sitzung mit einfacher Mehrheit und ist beschlussfähig, wenn mehr als die Hälfte der Mitglieder anwesend ist.
 (6) Der Vorstand kann sich eine Geschäftsordnung geben.
 (7) Der Vorstand ist von der oder dem Vorsitzenden nach Bedarf zu Sitzungen einzuberufen. Die Sitzungen sind nicht öffentlich.
-Version since 2019-04-10 (LGBl. Nr. 27/2019)
+Version since 2019-04-10 (LGBl. Nr. 27/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020784)
 
 ## § 5 Bgld. ÖFG
 **§ 5**
 **Administratorin oder Administrator des Burgenländischen Ökoenergiefonds**
 (1) Die Administratorin oder der Administrator des Ökoenergiefonds ist eine Landesbedienstete oder ein Landesbediensteter jener Abteilung des Amtes der Landesregierung, welche für die Angelegenheiten der Wohnbauförderung zuständig ist und vom Land Burgenland namhaft gemacht wird.
 (2) Der Burgenländische Ökoenergiefonds wird von der Administratorin oder vom Administrator nach außen vertreten und führt die gesamten Geschäfte des Burgenländischen Ökoenergiefonds.
-Version since 2017-03-17 (LGBl. Nr. 9/2017)
+Version since 2017-03-17 (LGBl. Nr. 9/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40018748)
 
 ## § 6 Bgld. ÖFG
 **§ 6**
@@ -75,26 +75,26 @@ Version since 2017-03-17 (LGBl. Nr. 9/2017)
 - 2. eine Landesbedienstete oder ein Landesbediensteter jener Abteilung des Amtes der Landesregierung, welche für Finanzen und Buchhaltung zuständig ist.
 (2) Die Rechnungsprüferinnen oder Rechnungsprüfer haben die Gebarung des Burgenländischen Ökoenergiefonds laufend, wenigstens jedoch einmal zum Jahresabschluss, zu prüfen. Die erforderliche Einsichtnahme in alle Bücher ist ihnen jederzeit zu gestatten.
 (3) Die Rechnungsprüferinnen oder Rechnungsprüfer haben dem Vorstand einen Bericht über das Ergebnis der Rechnungsprüfung vorzulegen.
-Version since 2007-06-26
+Version since 2007-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007864)
 
 ## § 7 Bgld. ÖFG
 **§ 7**
 **Kuratorin oder Kurator des Burgenländischen Ökoenergiefonds**
 Zur Kuratorin oder zum Kurator des Burgenländischen Ökoenergiefonds wird die Landeshauptfrau oder der Landeshauptmann bestellt. Mit der erstmaligen Bestellung der Organe des Burgenländischen Ökoenergiefonds durch die Behörde gemäß § 22 Burgenländisches Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, erlischt die Tätigkeit der Kuratorin oder des Kurators.
-Version since 2007-06-26
+Version since 2007-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007865)
 
 ## § 8 Bgld. ÖFG
 **§ 8**
 **Auflösung des Burgenländischen Ökoenergiefonds**
 Der Burgenländische Ökoenergiefonds ist aufzulösen, wenn einer der im § 20 Burgenländischen Stiftungs- und Fondsgesetz, LGBl. Nr. 37/1995, genannten Auflösungsgründe eintritt. Ein sonstiges, bei Auflösung des Burgenländischen Ökoenergiefonds noch vorhandenes, Fondsvermögen ist auf einen gemeinnützigen Rechtsträger zu übertragen, der ähnliche Zwecke wie dieser Fonds verfolgt.
-Version since 2007-06-26
+Version since 2007-06-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007866)
 
 ## § 9 Bgld. ÖFG
 **§ 9**
 **Inkrafttreten**
 (1) § 2 Abs. 1 Z 1, § 4 Abs. 1 Z 2, 5 bis 7 und § 5 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 9/2017 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) § 4 Abs. 1 Z 1 und Z 2 treten in der Fassung des Gesetzes LGBl. Nr. 27/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2019-04-10 (LGBl. Nr. 27/2019)
+Version since 2019-04-10 (LGBl. Nr. 27/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40020785)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

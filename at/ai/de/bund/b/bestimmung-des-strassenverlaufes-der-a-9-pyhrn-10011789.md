@@ -7,7 +7,7 @@ Der Straßenverlauf eines Abschnittes der A 9 Pyhrn Autobahn wird im Bereich der
 Die neu herzustellende Straßentrasse beginnt bei km 134,24 im Anschluß an den mit Verordnung vom 24. Juli 1980, BGBl. Nr. 352, bestimmten Abschnitt „Gaishorn-Wald“, verläuft sodann nördlich der bestehenden B 113 Schoberpaß Straße, durchörtert den Pretallerkogel und endet bei km 141,90 an dem mit Verordnung vom 6. August 1985, BGBl. Nr. 354, bestimmten Abschnitt „Kalwang-Mautern“.
 Im einzelnen ist der Verlauf der neu herzustellenden Trasse aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Steiermärkischen Landesregierung sowie bei den Gemeinden Wald am Schoberpaß und Kalwang aufliegenden Planunterlagen (Plan Nr. A 9-34 a/1 im Maßstab 1 : 2 000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1988-01-09
+Version since 1988-01-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151242)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

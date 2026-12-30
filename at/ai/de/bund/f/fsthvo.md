@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 63/2012. [in force today (official)](htt
 sowie
 - 2. die Ausgestaltung eines Tierschutz-Kennzeichens und
 - 3. die Kostentragung für die Inanspruchnahme der Fachstelle.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137054)
 
 ## § 2 FstHVO
 **Begriffsbestimmungen**
@@ -25,7 +25,7 @@ Version since 2012-03-10
 - 7. Heimtierzubehör: in der Heimtierhaltung eingesetzte Einzelteile oder Geräte;
 - 8. Technische Ausrüstung: alle in der Tierhaltung und im Umgang mit Tieren eingesetzte bau- oder aufstallungstechnische oder verfahrenstechnische Einzelteile und Geräte;
 - 9. neuartig: neuartig sind Aufstallungssysteme und technische Ausrüstungen, die zum Zeitpunkt des Inkrafttretens dieser Verordnung bei der Tierhaltung in Österreich nicht eingesetzt waren oder die sich in ihrer Gesamtheit oder hinsichtlich eines oder mehrerer einzelner Teile von bestehenden Systemen oder Ausrüstungen unterscheiden, sodass die Funktionsbereiche für oder die Nutzung durch die Tiere verändert wird.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137055)
 
 ## § 3 FstHVO
 **Tierschutz-Kennzeichen**
@@ -33,7 +33,7 @@ Version since 2012-03-10
 (2) Das Muster des Tierschutz-Kennzeichens ist auf der Homepage der Fachstelle zu veröffentlichen.
 (3) Das Muster des Tierschutz-Kennzeichens muss einen Platzhalter für die Prüfnummer beinhalten.
 (4) Bei Ausweisung eines Produkts mit dem Tierschutz-Kennzeichen ist dieses mit einer von der Fachstelle zu vergebenden Prüfnummer zu versehen, um es einem bestimmten von der Fachstelle begutachteten Produkt zuordnen zu können. Es darf nur im Zusammenhang mit dem bestimmten - von der Fachstelle positiv bewerteten - Produkt verwendet werden.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137056)
 
 ## § 4 FstHVO
 **Einrichtung der Fachstelle**
@@ -41,7 +41,7 @@ Version since 2012-03-10
 (2) Der Fachstelle kommt insoweit Rechtspersönlichkeit zu, als sie im Rahmen der Erbringung dieser Leistungen berechtigt ist, im eigenen Namen Verträge zu schließen und Vermögen und Rechte zu erwerben.
 (3) Die Leiterin oder der Leiter der Fachstelle wird auf Grundlage eines nach objektiven Kriterien durchzuführenden Auswahlverfahrens von der Bundesministerin oder vom Bundesminister für Gesundheit bestellt.
 (4) Sofern es die Erfüllung der fachlichen Aufgaben gemäß § 18 TSchG zulässt, kann die Fachstelle auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereichs Leistungen erbringen.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137057)
 
 ## § 5 FstHVO
 **Aufgabenbereich**
@@ -57,12 +57,12 @@ Version since 2012-03-10
 - 3. Details über die Mindestinhalte des Gutachtens,
 - 4. der Kostensätze für die Erstellung des Gutachtens gemäß § 9
 zu erarbeiten.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137058)
 
 ## § 6 FstHVO
 **Richtlinien**
 § 6. Die im § 5 Abs. 3 angeführten Richtlinien sind von der Fachstelle binnen eines Jahres nach Inkrafttreten dieser Verordnung der Bundesministerin oder dem Bundesminister für Gesundheit zur Genehmigung vorzulegen, soweit diese landwirtschaftliche Nutztiere betreffen, sind diese im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Land- und Forstwirtschaft, Umwelt- und Wasserwirtschaft zu genehmigen. Nach der Genehmigung sind die Richtlinien unverzüglich auf der Homepage der Fachstelle zu veröffentlichen.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137059)
 
 ## § 7 FstHVO
 **Prüfung eines Produktes und Erstellung eines Gutachtens**
@@ -86,7 +86,7 @@ Die Fachstelle ist berechtigt, jederzeit für die Erstellung des Gutachtens erfo
 (6) Die Leiterin bzw. der Leiter und das Personal der Fachstelle sind verpflichtet, über alle vertraulichen Informationen, die ihnen im Rahmen ihrer Tätigkeit bekannt werden, Verschwiegenheit zu wahren.
 (7) Die Fachstelle ist verpflichtet, den mit der Vollziehung des Tierschutzgesetzes und des Tiertransportgesetzes betrauten Behörden die nötigen Auskünfte zu erteilen und die zur Feststellung des Sachverhalts allenfalls notwendigen Unterlagen zur Verfügung zu stellen.
 (8) Mit ausdrücklicher Zustimmung der Antragstellerin oder des Antragstellers im Sinne des § 4 Z 14 Datenschutzgesetz 2000 ist der Inhalt der Gutachten auf der Homepage der Fachstelle zu veröffentlichen. Darüber hinaus sind die Bundesministerin oder der Bundesminister für Gesundheit sowie - im Hinblick auf Produkte für landwirtschaftliche Nutztiere - auch die Bundesministerin oder der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die geprüften Produkte und das Gutachten zu informieren.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137060)
 
 ## § 8 FstHVO
 **Einrichtungen zur Durchführung praktischer Prüfungen**
@@ -102,17 +102,17 @@ Version since 2012-03-10
 - 3. ist zur Verschwiegenheit und Geheimhaltung verpflichtet; Kommunikation nach außen sowie etwaige Veröffentlichungen über Projekte dürfen nur nach Rücksprache und ausdrücklicher Erlaubnis durch die Fachstelle und die Antragstellerin oder den Antragsteller erfolgen,
 - 4. hat sicherzustellen, dass die Tiere entsprechend überwacht werden und die Prüfung abzubrechen, wenn das Wohlbefinden der Tiere beeinträchtigt wird.
 (4) Die Leiterin bzw. der Leiter der Einrichtung sowie das mit der Prüfung betraute Personal sind verpflichtet, über alle vertraulichen Informationen, die ihnen im Rahmen ihrer Tätigkeit bekannt werden, Verschwiegenheit zu wahren.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137061)
 
 ## § 9 FstHVO
 **Kostentragung für das Gutachten**
 § 9. Die Antragstellerin oder der Antragsteller hat neben den Kosten der praktischen Prüfung (§ 7 Abs. 3) auch die Kosten des Gutachtens zu tragen. Die Kosten für die Erstellung des Gutachtens richten sich nach den in den Richtlinien gemäß § 5 Abs. 3 Z 4 festgelegten Kostensätzen und sind im Voraus zu entrichten.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137062)
 
 ## § 10 FstHVO
 **Beschwerdemöglichkeit**
 § 10. Hat die Antragstellerin oder der Antragsteller Einwände gegen das Gutachten, kann sie oder er eine begründete Mitteilung an die Fachstelle übermitteln. Die Fachstelle hat das Produkt auf Kosten der Antragstellerin oder des Antragstellers durch eine andere Gutachterin oder einen anderen Gutachter der Fachstelle bewerten zu lassen. Gegen das Gutachten der Fachstelle über die neuerliche Bewertung besteht keine weitere Beschwerdemöglichkeit.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137063)
 
 ## § 11 FstHVO
 **Allgemeine Grundsätze**
@@ -121,7 +121,7 @@ Version since 2012-03-10
 (3) Alle Bücher und Belege sind zehn Jahre ab Übermittlung des Gutachtens sicher und geordnet aufzubewahren, wobei zur Aufbewahrung auch geeignete Bild- und Datenträger verwendet werden können, wenn die vollständige, geordnete, inhaltsgleiche, urschriftgetreue und überprüfbare Wiedergabe bis zum Ablauf der Aufbewahrungsfrist jederzeit gewährleistet ist. Die Beschreibung der Systeme, das Gutachten und die Prüfnummer sind 30 Jahre aufzubewahren.
 (4) Die Leiterin oder der Leiter der Fachstelle hat die Grundsätze der Rechtmäßigkeit, Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 (5) Die Leiterin oder der Leiter der Fachstelle übt die Dienst- und Fachaufsicht über das Fachstellenpersonal aus. Sie oder er hat für die Anstellung des für die Erfüllung der Aufgaben der Fachstelle notwendigen Personals Sorge zu tragen.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137064)
 
 ## § 12 FstHVO
 **Finanzplan**
@@ -129,19 +129,19 @@ Version since 2012-03-10
 (2) Im Finanzplan sind sämtliche im folgenden Jahr zu erwartenden Einnahmen und voraussichtlich zu leistenden Ausgaben der Fachstelle voneinander getrennt in voller Höhe (brutto) aufzunehmen. Die Voranschlagsbeträge sind zu errechnen, wenn dies nicht möglich ist, zu schätzen.
 (3) Der Finanzplan für das folgende Finanzjahr (einschließlich des Personalplans) ist samt Erläuterungen dem Bundesministerium für Gesundheit bis 30. Juni des laufenden Jahres zur Genehmigung vorzulegen. Soweit dies zur Erstellung des Bundeshaushalts erforderlich erscheint, hat die Fachstelle auf Aufforderung der Bundesministerin oder des Bundesministers für Gesundheit vor dem im ersten Satz genannten Termin eine Schätzung des Mittelbedarfs vorzulegen.
 (4) Der Finanzplan bedarf vor seinem Wirksamwerden der Zustimmung der Bundesministerin oder des Bundesministers für Gesundheit. Die Zustimmung gilt als erteilt, wenn sie nicht bis 31. Oktober des laufenden Jahres versagt wird.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137065)
 
 ## § 13 FstHVO
 **Kostentragung für die Fachstelle**
 § 13. Der für die Errichtung und Inbetriebnahme der Fachstelle in den ersten drei Jahren anfallende Mittelbedarf wird durch das Bundesministerium für Gesundheit bis zu einer Höchstgrenze von 320.000,-- € für das Jahr 2012 sowie jeweils 250.000,-- € für die Jahre 2013 und 2014 getragen. Die Mittel werden auf Grund der im Finanzplan für das jeweilige Jahr veranschlagten Höhe - unter Beachtung der oben genannten Grenzen - in Teilbeträgen im Vorhinein bis 31. Mai des jeweiligen Jahres durch das Bundesministerium für Gesundheit ausbezahlt.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137066)
 
 ## § 14 FstHVO
 **Jahresabschluss**
 § 14. (1) Die Leiterin oder der Leiter der Fachstelle hat bis 31. März des Folgejahres der Bundesministerin oder dem Bundesminister für Gesundheit einen Jahresabschluss sowie einen Tätigkeitsbericht vorzulegen.
 (2) Die zahlenmäßigen Nachweise müssen durch Originalbelege erfolgen und eine nachweisbare Aufgliederung aller mit der Fachstellentätigkeit in Verbindung stehenden Einnahmen und Ausgaben umfassen.
 (3) Mit dem Nachweis der ordnungsgemäßen Geschäftsführung hat die Bundesministerin oder der Bundesminister für Gesundheit die Leiterin oder den Leiter der Fachstelle zu entlasten.
-Version since 2012-03-10
+Version since 2012-03-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40137067)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

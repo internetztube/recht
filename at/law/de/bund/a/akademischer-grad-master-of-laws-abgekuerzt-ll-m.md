@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Laws“, abgekürzt „LL.M.“, Universi
 type: "verordnungen"
 first_published: "BGBl. II Nr. 291/2002"
 source_id: "20002103"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002103"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -17,17 +17,17 @@ Federal act, first published BGBl. I Nr. 85/2018. [in force today (official)](ht
 | Vorarlberg | 4,60% | 15.626.600,00 € | 4.428.332,80 € | 11.198.267,20 € |
 | Wien | 16,61% | 56.465.700,00 € | 21.240.122,14 € | 35.225.577,86 € |
 | GESAMT | 100,00% | 340.000.000,00 € | 100.000.000,00 € | 240.000.000,00 € |
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210385)
 
 ## § 2 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Gemeinden, Städte, Sozialfonds, Sozialhilfeverbände**
 § 2. Die Länder sind im Sinne des § 13 F-VG 1948 verpflichtet, die Gemeinden, Städte, Sozialfonds und Sozialhilfeverbände mit den Mitteln gemäß § 1 entsprechend dem Verhältnis zu ihren tatsächlich getragenen Nettoausgaben im Jahr 2018 zu beteilen, jedenfalls aber in Höhe der durch die Abschaffung des Pflegeregresses mit der ASVG-Novelle BGBl. I Nr. 125/2017 tatsächlich entstandenen zusätzlichen finanziellen Ausgaben, soweit sie einer sparsamen, wirtschaftlichen und zweckmäßigen Vollziehung entsprechen. Die Länder sind verpflichtet, die gemäß § 1 zur Verfügung gestellten Mittel an die Gemeinden, Städte, Sozialfonds und Sozialhilfeverbände transparent und zeitnah zur Verfügung zu stellen.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210386)
 
 ## § 3 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Anweisung der Mittel**
 § 3. Die Mittel gemäß § 1 werden entsprechend der im Gesetz festgelegten Aufteilung im Dezember 2018 zur Anweisung gebracht und unterliegen einer Endabrechnung im Folgejahr.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210387)
 
 ## § 4 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Endabrechnung**
@@ -36,7 +36,7 @@ Version since 2018-12-22
 (3) Die Abrechnungsunterlagen sind bis spätestens 31. März 2019 entsprechend der Anlage 1 von den Ländern zu erstellen und der Abwicklungsstelle zu übermitteln.
 (4) Die Länder sind verpflichtet, die tatsächlichen Kosten mit allen erforderlichen Unterlagen, aus denen sich die finanziellen Auswirkungen ergeben, in geeigneter Weise nachzuweisen.
 (5) Die Abwicklungsstelle gemäß § 5 hat das Recht, die gemeldeten Kosten in geeigneter Weise zu prüfen. Die Länder sind verpflichtet, die Abwicklungsstelle dabei zu unterstützen.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210388)
 
 ## § 5 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Abwicklung**
@@ -44,12 +44,12 @@ Version since 2018-12-22
 (2) Die Abwicklungsstelle hat nach Abschluss der Abrechnung dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesministerium für Finanzen bis spätestens 30. Juni 2019 zu berichten.
 (3) Die Entscheidungsbefugnis über die Gewährung der Mittel gemäß § 1 nach Durchführung der Endabrechnung durch die Abwicklungsstelle obliegt der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen.
 (4) Im Jahr 2018 zu viel gewährte Mittel sind dem Bund zurückzuzahlen.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210389)
 
 ## § 6 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210390)
 
 ## Anl. 1 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen
 **Anlage 1**
@@ -88,7 +88,7 @@ Für die Endabrechnung werden diese miteinander verglichen und die Summe der Meh
 | + | Differenz (31.10.2018-30.11.2018)* | Nettokosten pro Tag pro Person * | 61 Tage |
 | + | Differenz (30.11.2018-31.12.2018)* | Nettokosten pro Tag pro Person * | 31 Tage |
 | = | Mehrkosten aufgrund des Umstiegs von Selbstzahlerinnen und Selbstzahlern auf Sozialhilfe in stationärer Langzeitpflege |
-Version since 2018-12-22
+Version since 2018-12-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210392)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

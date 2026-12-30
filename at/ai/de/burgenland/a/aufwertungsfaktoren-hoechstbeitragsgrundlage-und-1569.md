@@ -53,26 +53,26 @@ Bei der Bemessung von Ruhebezügen, die erstmals im Kalenderjahr 2026 gebühren,
 | 2023 | 1,147 |
 | 2024 | 1,046 |
 | 2025 | 1,000 |
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029233)
 
 ## § 2 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-1569
 **§ 2**
 **Höchstbeitragsgrundlage**
 Die tägliche Höchstbeitragsgrundlage gemäß § 19 Abs. 4 LBPG 2002 beträgt 231,00 Euro für das Kalenderjahr 2026.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029240)
 
 ## § 3 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-1569
 **§ 3**
 **Geringfügigkeitsgrenze**
 Die Geringfügigkeitsgrenze gemäß § 17 Abs. 4 Z 1 LBPG 2002 beträgt 551,10 Euro für das Kalenderjahr 2026.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029234)
 
 ## § 4 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-1569
 **§ 4**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt rückwirkend mit 1. Jänner 2026 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung, mit der die Aufwertungsfaktoren, die Höchstbeitragsgrundlage und die Geringfügigkeitsgrenze in ruhe- und versorgungsrechtlichen Angelegenheiten für das Jahr 2025 festgesetzt werden, LGBl. Nr. 38/2025, außer Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40029235)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

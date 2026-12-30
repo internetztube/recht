@@ -49,15 +49,15 @@ Ordinance, first published BGBl. Nr. 813/1992. [in force today (official)](https
 - 33. Unternehmer, die Sportgeräte und Sportausrüstung, wie insbesondere Schi, Schischuhe, Eislaufschuhe, Fahrräder oder Windsurfgeräte vermieten, warten oder reparieren,
 - 34. Vermittler von Privatverkäufen,
 - 35. Betreiber von Wechselstuben.
-Version since 2001-04-01 (BGBl. II Nr. 130/2001)
+Version since 2001-04-01 (BGBl. II Nr. 130/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017522)
 
 ## § 2 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 § 2. Friseure, Textilreiniger, Kosmetiker, Fußpfleger, Masseure, Betreiber von Fitnesscentern und Schlankheitsstudios hinsichtlich der Zurverfügungstellung von Fitness- und Schlankheitsgeräten und Betreiber von Wechselstuben haben die Preise für ihre typischen Leistungen so auszuzeichnen, dass sie sowohl innerhalb als auch von ausserhalb der Betriebsstätte deutlich lesbar sind.
-Version since 2001-04-01 (BGBl. II Nr. 130/2001)
+Version since 2001-04-01 (BGBl. II Nr. 130/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017523)
 
 ## § 3 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 § 3. Betreiber von Theaterkartenbüros haben auf einem Aushang in den für den Verkehr mit Privatpersonen bestimmten Räumen die Vergütungen, die sie für die im § 281 Abs. 1 GewO 1994 angeführten Tätigkeiten verrechnen, in Prozentsätzen der Kassenpreise (§ 281 Abs. 2 GewO 1994) auszuzeichnen.
-Version since 2001-04-01 (BGBl. II Nr. 130/2001)
+Version since 2001-04-01 (BGBl. II Nr. 130/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017524)
 
 ## § 4 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 § 4. Rauchfangkehrer haben
@@ -65,7 +65,7 @@ Version since 2001-04-01 (BGBl. II Nr. 130/2001)
   - a) eine detaillierte Auflistung der einzelnen Rechnungspositionen vorzunehmen,
   - b) einen Hinweis anzubringen, daß der Kunde den für ihn zutreffenden Tarif auf Wunsch bei ihnen beziehen kann,
 - 2. für Leistungen, für die keine Höchsttarife behördlich festgesetzt sind, den Preis je Regiestunde in den für den Verkehr mit den Kunden bestimmten Räumen auszuzeichnen.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078867)
 
 ## § 5 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 **Preisauszeichnung für Treibstoffe bei Tankstellen**
@@ -73,21 +73,21 @@ Version since 1993-01-01
 (1a) Durch Veränderungen der Treibstoffpreise, insbesondere wenn diese mehrmals täglich erfolgen, dürfen Verbraucher nicht irregeführt werden. Dies gilt auch für die Werbung hiefür, wenn der in der Werbung angegebene Preis nicht mit dem bei der Tankstelle verlangten Preis übereinstimmt.
 (2) Ist die Auszeichnung der Preise auf die im Abs. 1 bezeichnete Art nach anderen Rechtsvorschriften unzulässig, so sind die im Abs. 1 genannten Preise derart auszuzeichnen, daß sie die in den Tankstellenbereich einfahrenden motorisierten Straßenbenützer vom Fahrzeug aus leicht lesen und zuordnen können.
 (3) Werden die Preise auch außerhalb des Tankstellenareals in unmittelbarer Nähe der Zufahrt zur Tankstelle ausgezeichnet, so hat dies ebenfalls den Erfordernissen der Abs. 1 und Abs. 1a zu entsprechen.
-Version since 2008-09-05 (BGBl. II Nr. 312/2008)
+Version since 2008-09-05 (BGBl. II Nr. 312/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40101503)
 
 ## § 6 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 § 6. Der § 5 findet keine Anwendung auf Tankstellen, die in Verbindung mit einer Garage betrieben werden, wenn von dieser Tankstelle Treibstoff nur an Benützer der Garage abgegeben wird und überdies keine Werbung für den Vertrieb von Treibstoffen, insbesondere auch nicht durch die Hinweistafel „Tankstelle“, erfolgt.
-Version since 1993-01-01
+Version since 1993-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12078869)
 
 ## § 7 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 **Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
 (2) Die §§ 1 bis 3 und 8 in der Fassung der Verordnung BGBl. II Nr. 130/2001 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2001-03-24 (BGBl. II Nr. 130/2001)
+Version since 2001-03-24 (BGBl. II Nr. 130/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017525)
 
 ## § 8 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 § 8. Die in dieser Verordnung verwendeten Bezeichnungen der Unternehmer sind geschlechtsneutral zu verstehen.
-Version since 2001-04-01 (BGBl. II Nr. 130/2001)
+Version since 2001-04-01 (BGBl. II Nr. 130/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40017526)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -8,7 +8,7 @@ Folgende Aufgabenbereiche werden mit Wirksamkeit vom 3. März 2025 gemäß Art. 
 - 2. Ausfuhrförderungs- und Ausfuhrfinanzierungspolitik
 - 3. Kapitalmarktrecht, FinTech und Finanzbildung
 - 4. Doppelbesteuerungsabkommen
-Version since 2025-03-07
+Version since 2025-03-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268734)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

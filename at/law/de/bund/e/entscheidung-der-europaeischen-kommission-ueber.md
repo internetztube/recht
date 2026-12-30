@@ -4,6 +4,8 @@ short: "Entscheidung der Europäischen Kommission über eine Ausnahme der Schwer
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 143/2001"
 source_id: "20001287"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001287"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

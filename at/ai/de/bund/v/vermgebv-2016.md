@@ -56,12 +56,12 @@ Für Anbringen, die auf automationsunterstütztem Weg gemäß § 17 Vermessungsv
 - Post Nr. 06 von 16,00 Euro auf 11,20 Euro
 - Post Nr. 19 von 97,00 Euro auf 67,90 Euro
 - Post Nr. 20 von 17,00 Euro auf 11,90 Euro
-Version since 2018-10-01 (BGBl. II Nr. 236/2018)
+Version since 2018-10-01 (BGBl. II Nr. 236/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207272)
 
 ## § 2 VermGebV 2016
 § 2. (1) Diese Verordnung tritt am 1. Dezember 2016 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Vermessungsgebührenverordnung 2011, BGBl. II Nr. 332/2011, außer Kraft.
 (2) § 1 Tarif C in der Fassung der Verordnung BGBl. II Nr. 236/2018 tritt am 1. Oktober 2018 in Kraft.
-Version since 2018-09-07 (BGBl. II Nr. 236/2018)
+Version since 2018-09-07 (BGBl. II Nr. 236/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207273)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

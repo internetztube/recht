@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 1 Z 2 lit. e sowie § 2 der Verordnung des Magis
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 145/2021"
 source_id: "20011511"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011511"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

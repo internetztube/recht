@@ -18,7 +18,7 @@ erlangte am 30. Juli 1971 auch für den staatlichen Bereich Rechtswirksamkeit.
 4. Die Umwandlung (Erhebung)
 der Evangelischen Tochtergemeinde A. B. Stadl-Paura-Lambach zur Evangelischen Pfarrgemeinde A. B. Stadl-Paura mit dem Sitz in 4651 Stadl-Paura, Maximilian Pagl-Straße 24,
 erlangte am 2. August 1971 auch für den staatlichen Bereich Rechtswirksamkeit.
-Version since 1971-12-29
+Version since 1971-12-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40006959)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

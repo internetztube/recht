@@ -15,29 +15,29 @@ Ordinance, first published BGBl. Nr. 97/1992. [in force today (official)](https:
 - 2. Kulturpilze und
 - 3. Rundholz und Holz, das ganz oder teilweise die natürliche Rundung seiner Mantelfläche behalten hat, mit oder ohne Rinde, sowie zerkleinertes berindetes Holz und Rinde.
 (4) Schadorganismen sind Tiere, Pflanzen sowie Mikroorganismen in allen Entwicklungsstadien, einschließlich Viren und ähnlicher Krankheitserreger, die zu schützende Pflanzen oder zu schützende Pflanzenerzeugnisse schädigen können.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135773)
 
 ## § 2 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 § 2. (1) Stoffe und Zubereitungen mit Stoffen, die in der Anlage 1 genannt sind, dürfen als Pflanzenschutzmittel nicht verwendet werden.
 (2) Pflanzenschutzmittel, die aus einem in Anlage 1 genannten Stoff bestehen oder einen solchen Stoff enthalten, dürfen weder hergestellt noch in Verkehr gesetzt werden.
 (3) Vom Verbot des Abs. 2 ausgenommen ist die Ausfuhr in die in der Staatenverordnung, BGBl. Nr. 5/1989, genannten Staaten, sofern Bestimmungen des jeweiligen Einfuhrstaates nicht entgegenstehen. Die Mitteilungspflicht des § 16 Abs. 4 ChemG bleibt unberührt.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135774)
 
 ## § 3 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 § 3. (1) Stoffe und Zubereitungen mit Stoffen, die in der Anlage 2 genannt sind, dürfen als Pflanzenschutzmittel für andere als die in dieser Anlage jeweils angegebenen Zwecke nicht verwendet werden.
 (2) In der Kennzeichnung von Pflanzenschutzmitteln, die aus einem in Anlage 2 genannten Stoff bestehen oder einen solchen Stoff enthalten, ist auf die zulässigen Verwendungszwecke und auf das Verbot sonstiger Verwendung hinzuweisen. Dieser Kennzeichnungspflicht haben Hersteller und Importeure solcher Pflanzenschutzmittel ab 1. Mai 1992, alle sonstigen Inverkehrsetzer ab 1. August 1992 nachzukommen.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135775)
 
 ## § 4 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 § 4. (1) Atrazin und Zubereitungen, die Atrazin enthalten, dürfen nicht für die in § 1 Abs. 1 Z 2 und 3 angegebenen Zwecke verwendet werden. Für andere Zwecke dürfen sie bis 31. Dezember 1993 nur bis zu einer jährlichen Menge von 0,5 kg Atrazin pro Hektar verwendet werden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 903/1994)
 (3) In der Kennzeichnung von Atrazin und von Zubereitungen, die Atrazin enthalten, ist auf das Verbot der Verwendung als Totalherbizid und auf die Beschränkung des Abs. 1 zweiter Satz hinzuweisen. Dieser Kennzeichnungspflicht haben Hersteller und Importeure von Atrazin ab 1. Mai 1992, alle sonstigen Inverkehrsetzer ab 1. August 1992 nachzukommen.
-Version since 1994-11-22 (BGBl. Nr. 903/1994)
+Version since 1994-11-22 (BGBl. Nr. 903/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12137997)
 
 ## § 5 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 **Übergangsbestimmung**
 § 5. Die in Anlage 1 besonders bezeichneten Stoffe dürfen noch bis 31. Juli 1992 hergestellt und in Verkehr gesetzt und noch bis 31. Dezember 1992 verwendet werden.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135777)
 
 ## Anl. 1 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 **Anlage 1**
@@ -132,7 +132,7 @@ Trichlorethylen
 Trichlortrinitrobenzol
 ______________________
 *) Herstellung und Inverkehrsetzen noch zulässig bis 31. Juli 1992, Verwendung noch zulässig bis 31. Dezember 1992.
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135778)
 
 ## Anl. 2 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 **Anlage 2**
@@ -142,7 +142,7 @@ Version since 1992-02-21
 | Daminozid | Zierpflanzenbau |
 | /Dokumente/Bundesnormen/NOR12135779/image001.png -HCH (Lindan) mit mindestens 99,5% Reinheit | gewerbliche Saatgutbehandlung im Ackerbau |
 | 8-Hydroxychinolin und seine Salze | Rebveredelung im Weinbau |
-Version since 1992-02-21
+Version since 1992-02-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12135779)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

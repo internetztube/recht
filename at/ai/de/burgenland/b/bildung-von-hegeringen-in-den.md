@@ -69,13 +69,13 @@ Hegering IV
 - - Eigenjagd F.E. Familien-Privatstiftung Eisenstadt Esterhazy I Breitenbrunn See
 - - Genossenschaftsjagd Oggau am See
 - - Eigenjagd Bistum Raab
-Version since 2009-06-24
+Version since 2009-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009344)
 
 ## § 2 BILDUNG-VON-HEGERINGEN-IN-DEN
 **§ 2**
 (1) Diese Verordnung tritt an dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung der Bezirkshauptmannschaft Eisenstadt-Umgebung betreffend die Bildung von Hegeringen im Verwaltungsbezirk Eisenstadt-Umgebung vom 24. Feber 1971, Zl.: IX-J-19/1-1970, außer Kraft.
-Version since 2009-06-24
+Version since 2009-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40009345)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

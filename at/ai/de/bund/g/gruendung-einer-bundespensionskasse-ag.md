@@ -14,39 +14,39 @@ Federal act, first published BGBl. I Nr. 127/1999. [in force today (official)](h
 beschränkt.
 (4) Die Anteile an der Gesellschaft stehen zu 100% im Eigentum des Bundes. Die Ausübung der Gesellschafterrechte an der Gesellschaft für den Bund obliegt dem Bundesminister für Finanzen.
 (5) Der Bundesminister für Finanzen wird ermächtigt, die Anteile des Bundes an der Gesellschaft ganz oder teilweise bestmöglich zu veräußern, wobei die Umwandlung in eine überbetriebliche Pensionskasse gemäß § 4 des Pensionskassengesetzes zulässig ist. Im Fall der Veräußerung müssen 25% der Anteile direkt oder indirekt beim Bund verbleiben.
-Version since 2009-01-01 (BGBl. I Nr. 73/2009)
+Version since 2009-01-01 (BGBl. I Nr. 73/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108492)
 
 ## § 2 Gründung einer Bundespensionskasse AG
 **Datenschutz**
 § 2. (1) Die Übermittlung der zur Erfüllung des Pensionskassengeschäftes notwendigen personenbezogenen Daten an die Gesellschaft ist zulässig.
 (2) Die Gesellschaft ist als Verantwortlicher gemäß Art. 4 Z 7 DSGVO berechtigt, die zur Erfüllung und zum Zweck des Pensionskassengeschäftes erforderlichen personenbezogenen Daten zu verarbeiten sowie sich dazu eines oder mehrerer Auftragsverarbeiter gemäß Art. 4 Z 8 in Verbindung mit Art. 28 DSGVO zu bedienen
-Version since 2018-06-15 (BGBl. I Nr. 34/2018)
+Version since 2018-06-15 (BGBl. I Nr. 34/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40203195)
 
 ## § 3 Gründung einer Bundespensionskasse AG
 **Beratung und Vertretung durch die Finanzprokuratur**
 § 3. Die Gesellschaft ist berechtigt, die Beratung und Vertretung durch die Finanzprokuratur gegen Entgelt in Anspruch zu nehmen, solange der Bund an der Gesellschaft zumindest mehrheitlich beteiligt ist.
-Version since 1999-08-01
+Version since 1999-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092152)
 
 ## § 3a Gründung einer Bundespensionskasse AG
 § 3a. Ist durch eine Bekanntgabe der Information gemäß Art. 22a Abs. 3 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, und dem Informationsfreiheitsgesetz – IFG, BGBl. I Nr. 5/2024, die Wettbewerbsfähigkeit der Bundespensionskasse AG, insbesondere der Schutz von Berufs-, Geschäfts- oder Betriebsgeheimnissen, konkret gefährdet oder ist ein vergleichbarer Zugang zu Informationen bereits in anderer Form gesetzlich sichergestellt, kommen die Informationspflichten selbiger nicht zur Anwendung.
-Version since 2025-09-01 (BGBl. I Nr. 50/2025)
+Version since 2025-09-01 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271430)
 
 ## § 4 Gründung einer Bundespensionskasse AG
 **Befreiung von Abgaben**
 § 4. Alle Vorgänge gemäß diesem Bundesgesetz im Zusammenhang mit der Gründung der Gesellschaft sowie die mit dieser im Zusammenhang stehenden Vermögensübertragungen und Übertragungen von Rechten, Forderungen und Verbindlichkeiten auf die Gesellschaft sind von allen bundesgesetzlich geregelten Abgaben befreit.
-Version since 1999-08-01
+Version since 1999-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092153)
 
 ## § 5 Gründung einer Bundespensionskasse AG
 **Verweis auf andere Bundesgesetze**
 § 5. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 1999-08-01
+Version since 1999-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092154)
 
 ## § 6 Gründung einer Bundespensionskasse AG
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. Hinsichtlich des § 4, soweit dieser Gerichts- und Justizverwaltungsgebühren betrifft, der Bundesminister für Justiz,
 - 2. im Übrigen der Bundesminister für Finanzen.
-Version since 1999-08-01
+Version since 1999-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12092155)
 
 ## § 7 Gründung einer Bundespensionskasse AG
 **Inkrafttreten**
@@ -55,7 +55,7 @@ Version since 1999-08-01
 (3) § 1 Abs. 3 Z 2 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2009 treten mit 1. Jänner 2009 in Kraft.
 (4) § 2 Abs. 2 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 34/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) § 3a in der Fassung des Informationsfreiheits-Anpassungsgesetzes, BGBl. I Nr. 50/2025, tritt mit 1. September 2025 in Kraft.
-Version since 2025-07-25 (BGBl. I Nr. 50/2025)
+Version since 2025-07-25 (BGBl. I Nr. 50/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40271429)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -10,7 +10,7 @@ Folgende Arten werden unterschieden:
 - 3. beschichtete Zellglasfolien mit einer aus Kunststoff bestehenden Beschichtung.
 (2) Zellglasfolie ist eine dünne Folie, die aus raffinierten Zellulose aus nicht wiederverarbeitetem Holz oder nicht wiederverarbeiteter Baumwolle hergestellt wird. Die Folie darf auf einer oder auf beiden Seiten beschichtet sein.
 (3) Diese Verordnung gilt nicht für Kunstdärme aus regenerierter Zellulose.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069311)
 
 ## § 2 Zellglasfolien-Verordnung
 § 2. (1) Bei der Herstellung von Zellglasfolien gemäß § 1 Abs. 1 Z 1 und 2 dürfen in der Masse oder auf der Oberfläche nur die in der Anlage genannten Stoffe unter Einhaltung der dort angeführten Einschränkungen eingesetzt werden.
@@ -18,28 +18,28 @@ Version since 2005-09-10 (BGBl. II Nr. 298/2005)
 (3) Bei der Herstellung von Zellglasfolien gemäß § 1 Abs. 1 Z 3 dürfen vor der Beschichtung nur die in der Anlage genannten Stoffe unter Einhaltung der dort angeführten Einschränkungen eingesetzt werden.
 (4) Bei der Herstellung der auf die in § 1 Abs. 1 Z 3 genannten Zellglasfolien anzubringenden Beschichtungen dürfen nur die in den Anlagen 1 bis 5 der Kunststoffverordnung 2003, BGBl. II Nr. 476/2003, in der jeweils geltenden Fassung, genannten Stoffe unter Einhaltung der dort angeführten Einschränkungen eingesetzt werden.
 (5) Unbeschadet des Abs. 3 müssen Gebrauchsgegenstände, die aus Zellglasfolie gemäß § 1 Abs. 1 Z 3 hergestellt sind, den Bestimmungen des § 8 Abs. 1, § 9 Abs. 1, 2 und 3 sowie der Anlage 1 Allgemeiner Teil Z 9 der Kunststoffverordnung 2003 entsprechen.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069312)
 
 ## § 3 Zellglasfolien-Verordnung
 § 3. Die bedruckte Seite von Zellglasfolie darf nicht mit Lebensmitteln oder Nahrungsergänzungsmitteln in Berührung kommen.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069313)
 
 ## § 4 Zellglasfolien-Verordnung
 § 4. (1) Gebrauchsgegenständen, die aus Zellglasfolie hergestellt sind, muss auf allen Vermarktungsstufen, außer im Einzelhandel, eine schriftliche Erklärung beigefügt sein, in welcher bescheinigt wird, dass sie den für sie geltenden Vorschriften entsprechen. Diese Erklärung ist vom Hersteller oder von einem in der Europäischen Gemeinschaft niedergelassenen Vertreiber auszustellen.
 (2) Abs. 1 gilt nicht für Gebrauchsgegenstände aus Zellglasfolie, die aufgrund ihrer Beschaffenheit eindeutig dazu bestimmt sind, mit Lebensmitteln oder Nahrungsergänzungsmitteln in Berührung zu kommen.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069314)
 
 ## § 5 Zellglasfolien-Verordnung
 § 5. (1) Mit Inkrafttreten dieser Verordnung tritt die Verordnung über das Verbot oder die Beschränkung von Stoffen für bestimmte Gebrauchsgegenstände, BGBl. Nr. 541/1985, außer Kraft.
 (2) Zellglasfolien, die nicht der Verordnung BGBl. II Nr. 298/2005 entsprechen, sondern den bisher geltenden Bestimmungen, soweit es nicht § 4 betrifft, dürfen noch bis 28. Jänner 2006 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069315)
 
 ## § 6 Zellglasfolien-Verordnung
 § 6. Durch diese Verordnung werden folgende Richtlinien in österreichisches Recht umgesetzt:
 - – Richtlinie 93/10/EWG der Kommission über Materialien und Gegenstände aus Zellglasfolien, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 93 vom 17. April 1993),
 - – Richtlinie 93/111/EG der Kommission über Materialien und Gegenstände aus Zellglasfolien, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 310 vom 14. Dezember 1993),
 - – Richtlinie 2004/14/EG der Kommission zur Änderung der Richtlinie 93/10/EWG über Materialien und Gegenstände aus Zellglasfolien, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen (ABl. Nr. L 27 vom 30. Jänner 2004).
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069316)
 
 ## Anl. 1 Zellglasfolien-Verordnung
 **Anlage**
@@ -48,7 +48,7 @@ Version since 2005-09-10 (BGBl. II Nr. 298/2005)
 - – Die üblichen technischen Bezeichnungen sind in eckigen Klammern angegeben.
 - – Die verwendeten Stoffe müssen von guter technischer Qualität sein und handelsüblichen Reinheitskriterien genügen.
 - – Sind in dieser Anlage Lebensmittel angegeben, so sind im Sinne von § 1 Lebensmittel oder Nahrungsergänzungsmittel zu verstehen.
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069317)
 
 ## Anl. 2 Zellglasfolien-Verordnung
 **Anlage**
@@ -121,7 +121,7 @@ Version since 2005-09-10 (BGBl. II Nr. 298/2005)
 | 5. Lösungsmittel | Die Gesamtmenge der Substanzen darf 0,6 mg/dm2 des Lacks auf der Berührungsfläche mit den Lebensmitteln nicht überschreiten |
 | – Butylacetat – Ethylacetat – Isobutylacetat – Isopropylacetat – Propylacetat – Aceton – 1-Butanol – Ethanol – 2-Butanol – 2-Propanol – 1-Propanol – Cyclohexan – Ethylenglykolmonobutylether – Ethylenglykolmonobutyl-etheracetat – Methylethylketon – Methylisobutylketon – Tetrahydrofuran |
 | – Toluol | Nicht mehr als 0,06 mg/dm2 des Lacks auf der Berührungsfläche mit den Lebensmitteln |
-Version since 2005-09-10 (BGBl. II Nr. 298/2005)
+Version since 2005-09-10 (BGBl. II Nr. 298/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40069318)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

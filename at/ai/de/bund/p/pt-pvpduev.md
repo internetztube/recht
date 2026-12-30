@@ -30,7 +30,7 @@ zur Verfügung zu stellen.
 - 6. Rechtsgrundlage der Versetzung oder des Übertritts in den Ruhestand oder des Versorgungsanspruchs (z.B. § 14 oder § 15 oder § 15 in Verbindung mit § 236b des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, oder § 14 des Pensionsgesetzes 1965 (PG 1965), BGBl. Nr. 340,
 - 7. Pensionsart (z.B. Ruhebezug, Witwen- oder Witwerversorgungsbezug, Waisenversorgungsbezug),
 - 8. die monatliche Pensionshöhe, aufgegliedert in die jeweiligen Bezugsbestandteile (brutto).
-Version since 2011-02-23
+Version since 2011-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127458)
 
 ## § 2 PT-PVPDÜV
 **Art der Übermittlung**
@@ -40,7 +40,7 @@ Version since 2011-02-23
 - 3. die in § 1 Abs. 4 und 5 genannten Daten in einem mit der Bundesministerin bzw. dem Bundesminister für Finanzen zu vereinbarenden Datenformat elektronisch durch zwei anonymisierte Individualdatensätze je Person,
   - a) der erste Datensatz nach dem Geburtsmonat und -jahr sortiert und die in § 1 Abs. 5 Z 1 bis 7 angeführten Datenarten umfassend,
   - b) der zweite Datensatz nach der Pensionshöhe sortiert und die in § 1 Abs. 5 Z 4 bis 8 angeführten Datenarten umfassend.
-Version since 2011-02-23
+Version since 2011-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127459)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

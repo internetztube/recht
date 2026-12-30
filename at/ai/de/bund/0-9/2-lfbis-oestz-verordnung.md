@@ -9,17 +9,17 @@ Ordinance, first published BGBl. Nr. 412/1984. [in force today (official)](https
 - 2. Anschrift des Betriebes,
 - 3. Name des Betriebsinhabers.
 (3) Die Stammdatei des LFBIS hat auch die Herkunft und den Zeitpunkt der Ermittlung der Stammdaten zu enthalten.
-Version since 1984-11-01
+Version since 1984-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12133332)
 
 ## § 2 2. LFBIS-ÖStZ-Verordnung
 § 2. Das ÖStZ hat die unter § 1 Abs. 2 und 3 fallenden Daten im direkten Zugriff
 - 1. dem Bundesminister für Land- und Forstwirtschaft zu überlassen,
 - 2. der Landesregierung und der Landwirtschaftskammer zu übermitteln, soweit diese Daten zur Wahrnehmung der diesen Rechtsträgern gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
-Version since 1984-11-01
+Version since 1984-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12133333)
 
 ## § 3 2. LFBIS-ÖStZ-Verordnung
 § 3. Das ÖStZ hat Daten im Sinne des § 3 des LFBIS-Gesetzes, zu deren Übermittlung der Bundesminister für Land- und Forstwirtschaft gemäß § 9 Abs. 2 des LFBIS-Gesetzes verpflichtet ist, an die Landesregierung und die Landwirtschaftskammer zu übermitteln.
-Version since 1984-11-01
+Version since 1984-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12133334)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

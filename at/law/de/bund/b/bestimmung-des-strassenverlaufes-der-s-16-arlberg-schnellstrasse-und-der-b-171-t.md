@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße und der
 type: "verordnungen"
 first_published: "BGBl. Nr. 658/1995"
 source_id: "10012537"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012537"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

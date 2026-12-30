@@ -4,6 +4,8 @@ short: "Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse 
 type: "bundesgesetze"
 first_published: "BGBl. I Nr. 121/2000"
 source_id: "20001026"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001026"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

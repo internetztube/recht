@@ -35,7 +35,7 @@ UNTER HINWEIS AUF Artikel 103 der Charta der Vereinten Nationen, TÄTIG WERDEND 
 - 11. ERKLÄRT, daß die Vereinten Nationen, die Sonderorganisationen und anderen internationalen Organisationen im System der Vereinten Nationen gehalten sind, die erforderlichen Maßnahmen zu ergreifen, um den Bestimmungen der Resolution 661 (1990) und dieser Resolution Wirksamkeit zu verleihen;
 - 12. BESCHLIESST, für den Fall, daß die Resolution 661 (1990) oder diese Resolution durch einen Staat oder dessen Staatsangehörige oder von seinem Hoheitsgebiet aus umgangen werden sollte, gegen den betreffenden Staat gerichtete Maßnahmen zur Verhinderung einer solchen Umgehung in Erwägung zu ziehen;
 - 13. ERKLÄRT ERNEUT, daß das Vierte Genfer Abkommen auf Kuwait Anwendung findet und daß Irak als Hohe Vertragspartei des Abkommens verpflichtet ist, allen seinen Bestimmungen voll nachzukommen und daß Irak nach dem Abkommen insbesondere verantwortlich ist für von ihm begangene schwere Verletzungen desselben, in gleicher Weise wie Einzelpersonen, die schwere Verletzungen des Abkommens begehen oder anordnen.
-Version since 1990-10-05
+Version since 1990-10-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12013376)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 13 des Regionalradiogesetzes verfassungswidrig w
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 98/2000"
 source_id: "20000863"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000863"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

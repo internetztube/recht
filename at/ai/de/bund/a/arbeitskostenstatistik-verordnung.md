@@ -10,13 +10,13 @@ Ordinance, first published BGBl. II Nr. 126/2006. [in force today (official)](ht
 - 3. der Verordnung (EG) Nr. 698/2006 zur Durchführung der Verordnung (EG) Nr. 530/1999 hinsichtlich der Qualitätsbewertung der Statistik über die Struktur der Arbeitskosten und der Verdienste und
 - 4. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union
 gemäß dieser Verordnung Erhebungen durchzuführen und die entsprechenden Arbeitskostenstatistiken zu erstellen.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193943)
 
 ## § 2 Arbeitskostenstatistik-Verordnung
 **Berichtszeitraum, Periodizität**
 § 2. (1) Berichtszeitraum ist, beginnend mit dem Jahr 2004, jedes vierte Kalenderjahr (Berichtsjahr). Ist das Wirtschaftsjahr einer statistischen Einheit mit dem Kalenderjahr nicht ident, ist das letzte vor dem 31. Dezember des jeweiligen Berichtsjahres abgeschlossene Wirtschaftsjahr heranzuziehen.
 (2) Erhebungsstichtag ist der 30. September des jeweiligen Berichtsjahres.
-Version since 2006-03-23
+Version since 2006-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077065)
 
 ## § 3 Arbeitskostenstatistik-Verordnung
 **Statistische Einheiten, Erhebungsmasse**
@@ -33,7 +33,7 @@ die zum Erhebungsstichtag mindestens zehn unselbständig Beschäftigte aufweisen
 (4) Eine Körperschaft öffentlichen Rechts ist eine juristische Person, die durch ein Gesetz oder durch eine Verordnung geschaffen wurde. Zu den Körperschaften öffentlichen Rechts gehören auch Fonds und Anstalten öffentlichen Rechts und gesetzlich anerkannte Religionsgemeinschaften und deren Einrichtungen.
 (5) Ein Verband von Körperschaften öffentlichen Rechts ist ein Zusammenschluss mehrerer Körperschaften öffentlichen Rechts, die sich vertraglich zur gemeinsamen Durchführung einer Tätigkeit gemäß den Abteilungen 36 bis 39 der Systematik der Wirtschaftstätigkeiten – ÖNACE 2008 oder zu einer mit einer solchen Tätigkeit verbundenen Dienstleistung verpflichtet haben und diese Tätigkeit selbständig und regelmäßig verrichten.
 (6) Von der Wirtschaftstätigkeit gemäß Abs. 1 sind die Privatzimmervermietung gemäß § 2 Abs. 1 Z 9 GewO 1994 und der Buschenschank gemäß § 2 Abs. 9 GewO 1994 ausgenommen.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193928)
 
 ## § 4 Arbeitskostenstatistik-Verordnung
 **Erhebungsgegenstände und -merkmale**
@@ -42,7 +42,7 @@ Version since 2017-06-28 (BGBl. II Nr. 166/2017)
 - 2. über die statistischen Einheiten gemäß § 3 Abs. 1, die schwerpunktmäßig eine Wirtschaftstätigkeit gemäß Abteilungen 45 bis 82 und 85 bis 96 der ÖNACE 2008 verrichten, die Merkmale gemäß Anlage, jedoch ohne die Merkmale unter Z 3.1 und Z 3.2;
 - 3. soweit den statistischen Einheiten gemäß § 3 Abs. 1 örtliche Einheiten (Arbeitsstätten) angehören, die schwerpunktmäßig verschiedene Tätigkeiten gemäß Abteilungen der ÖNACE 2008 verrichten, für diese örtlichen Einheiten die Merkmale gemäß Anlage Z 1.1. bis 1.3, 1.6, 2.2, 2.3, 2.5, 4.1.1, 4.1.1.1, 4.1.1.8, 4.1.1.9 und 4.2.1.
 (2) Örtliche Einheiten (Arbeitsstätten) sind Einheiten gemäß Abschnitt III lit. F des Anhangs der Verordnung (EWG) Nr. 696/1993.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193929)
 
 ## § 5 Arbeitskostenstatistik-Verordnung
 **Erhebungsarten**
@@ -54,18 +54,18 @@ Version since 2017-06-28 (BGBl. II Nr. 166/2017)
 - 5. das Merkmal gemäß Anlage Z 4.2.1 sowie für die örtlichen Einheiten (Arbeitsstätten) gemäß § 4 Abs. 1 Z 3 die Merkmale gemäß Anlage Z 2.2, 2.3, 2.5, 4.1.1, 4.1.1.1, 4.1.1.8, 4.1.1.9 und 4.2.1 durch Verwendung der vom Bundesministerium für Finanzen nach der Steuerstatistik-Verordnung übermittelten und gemäß § 15 Abs. 1 des Bundesstatistikgesetzes 2000 anonymisierten Daten der Lohnzettel;
 - 6. die übrigen Merkmale gemäß § 4 durch Befragung bei den statistischen Einheiten gemäß § 3 Abs. 1.
 (2) Die gemäß Abs. 1 Z 1 bis 5 zu erhebenden Daten sind durch die aufgrund der Verordnung über die Konjunkturstatistik im Produzierenden Bereich, der Leistungs- und Strukturstatistik-Verordnung und der Steuerstatistik-Verordnung erhobenen Daten sowie durch Einsatz statistischer Methoden und Anwendung geeigneter statistischer Schätzverfahren zu ergänzen und auf die örtlichen Einheiten gemäß § 4 Abs. 1 Z 3 aufzuteilen. Nur soweit dadurch die erforderliche Qualität der Arbeitskostenstatistik nicht sichergestellt werden kann, ist die Befragung gemäß Abs. 1 Z 6 zulässig.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193930)
 
 ## § 6 Arbeitskostenstatistik-Verordnung
 **Auswahl der Stichprobe**
 § 6. (1) Die Bundesanstalt hat in einem Zufallsverfahren aus dem Register der statistischen Einheiten gemäß § 25a des Bundesstatistikgesetzes 2000 die statistischen Einheiten gemäß § 3 Abs. 1 zum Erhebungsstichtag auszuwählen.
 (2) Die Bundesanstalt hat bei der Auswahl und bei der Festlegung des Umfangs der Stichprobe zu berücksichtigen, dass die in den Verordnungen gemäß § 1 festgelegten Qualitätserfordernisse, insbesondere die Erfordernisse des Art. 10 der Verordnung (EG) Nr. 530/1999, gewährleistet sind.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193931)
 
 ## § 7 Arbeitskostenstatistik-Verordnung
 **Erhebungsunterlagen**
 § 7. Die Bundesanstalt hat die Erhebungsformulare einheitlich für das Bundesgebiet bereitzustellen.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193932)
 
 ## § 8 Arbeitskostenstatistik-Verordnung
 **Auskunftspflicht; Mitwirkungspflicht der Auskunftspflichtigen**
@@ -73,7 +73,7 @@ Version since 2017-06-28 (BGBl. II Nr. 166/2017)
 (2) Zur Auskunftserteilung sind jene natürlichen oder juristischen Personen sowie eingetragene Personengesellschaften verpflichtet, die im eigenen Namen eine gemäß § 6 ausgewählte statistische Einheit führen oder für eine solche verantwortlich zeichnen.
 (3) Die Auskunftspflichtigen gemäß Abs. 2 sind verpflichtet, die von der Bundesanstalt bereitgestellten Erhebungsformulare vollständig und nach bestem Wissen auszufüllen und diese der Bundesanstalt bis zum 25. Mai des dem Berichtsjahr folgenden Jahres zu übermitteln.
 (4) Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen für eine elektronische Meldung gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Sind die technischen Voraussetzungen für eine elektronische Meldung beim Auskunftspflichtigen nicht vorhanden, so hat der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der Bundesanstalt Statistik Österreich schriftlich mitzuteilen und die ihm aus diesem Grund übermittelten Erhebungsformulare in Papierform bis zum 25. Mai des dem Berichtsjahr folgenden Jahres der Bundesanstalt Statistik Österreich postalisch zu übermitteln.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193933)
 
 ## § 9 Arbeitskostenstatistik-Verordnung
 **Pflichten der Inhaber von Verwaltungsdaten**
@@ -82,23 +82,23 @@ Version since 2017-06-28 (BGBl. II Nr. 166/2017)
 - 2. § 5 Abs. 1 Z 3 von der Bauarbeiter-Urlaubs- und Abfertigungskasse,
 - 3. § 5 Abs. 1 Z 4 von den Finanzbehörden durch die Bundesrechenzentrum GmbH als deren Dienstleister gemäß § 10 des Datenschutzgesetzes 2000,
 innerhalb von acht Wochen der Bundesanstalt kostenlos auf elektronischen Datenträgern oder im Wege eines Netzwerkverbundes mit der Bundesanstalt zur Verfügung zu stellen. Die Übermittlung von personenbezogenen Daten hat bei natürlichen Personen unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (bPK-AS) (Teil 1 der Anlage zu § 3 Abs. 1 E-Gov-BerAbgrV) und bei nicht natürlichen Personen unter Verwendung der Stammzahl (§ 6 Abs. 3 E-GovG) ohne Namen der Betroffenen zu erfolgen.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193934)
 
 ## § 10 Arbeitskostenstatistik-Verordnung
 **Informationen über Erhebungszweck, Datenschutz sowie Auskunfts- und Mitwirkungspflichten**
 § 10. (1) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen gemäß § 8 Abs. 2 über den Erhebungszweck und die getroffenen Datenschutzmaßnahmen zu informieren.
 (2) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193935)
 
 ## § 11 Arbeitskostenstatistik-Verordnung
 **Veröffentlichung der Ergebnisse**
 § 11. Die Bundesanstalt hat die Hauptergebnisse der Erhebung binnen 15 Monaten nach dem Einsendetermin gemäß § 8 Abs. 3 der Öffentlichkeit im Internet kostenlos zur Verfügung zu stellen und in gedruckter Form zu veröffentlichen. Der Umfang der gedruckten Veröffentlichung sowie der unentgeltlich verfügbaren Internetversion hat den im Bereich der bevölkerungs- und sozialstatistischen Veröffentlichungen der Bundesanstalt üblichen Standards zu entsprechen und zudem einen ausführlichen Bericht über die Datenqualität samt der zum Verständnis erforderlichen Begriffs- und Konzepterläuterungen (Metadaten) zu enthalten.
-Version since 2006-03-23
+Version since 2006-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077074)
 
 ## § 12 Arbeitskostenstatistik-Verordnung
 **Verwendung der geschlechtsspezifischen Form**
 § 12. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für beide Geschlechter.
-Version since 2006-03-23
+Version since 2006-03-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077075)
 
 ## § 13 Arbeitskostenstatistik-Verordnung
 **Verweisungen**
@@ -122,7 +122,7 @@ Version since 2006-03-23
 - 17. EGovernment-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV), BGBl. II Nr. 289/2004, in der Fassung der Verordnung BGBl. II Nr. 213/2013;
 - 18. EGovernment-Gesetz (E-GovG), BGBl. I Nr. 10/2004, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2016;
 - 19. Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2017.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193936)
 
 ## Anl. 1 Arbeitskostenstatistik-Verordnung
 **Anlage**
@@ -204,7 +204,7 @@ Version since 2017-06-28 (BGBl. II Nr. 166/2017)
     - 4.3.2 Steuern und Abgaben;
     - 4.3.3 Sonstige Aufwendungen;
   - 4.4 Lohnkostenbezogene Zuschüsse.
-Version since 2017-06-28 (BGBl. II Nr. 166/2017)
+Version since 2017-06-28 (BGBl. II Nr. 166/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193937)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

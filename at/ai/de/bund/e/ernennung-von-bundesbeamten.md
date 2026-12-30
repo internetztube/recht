@@ -61,23 +61,23 @@ Other, first published BGBl. Nr. 54/1995. [in force today (official)](https://ww
 (3) Die von den Mitgliedern der Bundesregierung mit der Ernennung betrauten Stellen haben die Ernennung im Namen des zuständigen Mitgliedes der Bundesregierung vorzunehmen.
 (________________
 Anm. 1: Die zweite Anweisung der Novelle BGBl. II Nr. 245/2018 lautet „Art. I Abs. 1 Z 4 lit. b und c lautet: „4. ...“.“ Gemeint war wohl: „Art. I Abs. 1 Z 4 lautet: „4. ...“.“)
-Version since 2018-09-15 (BGBl. II Nr. 245/2018)
+Version since 2018-09-15 (BGBl. II Nr. 245/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207637)
 
 ## Art. 2 Ernennung von Bundesbeamten
 **Artikel II**
 Auf Grund des Art. 125 Abs. 1 B-VG ermächtige ich bis auf Widerruf den Präsidenten des Rechnungshofes, unbeschadet des diesem schon nach Art. 125 Abs. 2 B-VG zustehenden Rechtes zur Ernennung von Hilfskräften, die Beamten des Rechnungshofes auf die im Art. I Abs. 1 Z 1 und 8 umschriebenen Planstellen zu ernennen.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015377)
 
 ## Art. 3 Ernennung von Bundesbeamten
 **Artikel III**
 Auf Grund des Art. 148h Abs. 1 B-VG ermächtige ich bis auf Widerruf den Vorsitzenden der Volksanwaltschaft, Beamte der Volksanwaltschaft auf die im Art. I Abs. 1 Z 1 und 8 umschriebenen Planstellen zu ernennen.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015378)
 
 ## Art. 4 Ernennung von Bundesbeamten
 **Artikel IV**
 (1) Diese Entschließung tritt mit 1. Jänner 1995 in Kraft.
 (2) Mit Ablauf des 31. Dezember 1994 treten die Entschließung des Bundespräsidenten betreffend die Ausübung des Rechtes zur Ernennung von Bundesbeamten, BGBl. Nr. 312/1924, zuletzt geändert durch die Entschließung BGBl. Nr. 733/1993, sowie die Entschließung des Bundespräsidenten betreffend die Ausübung des Rechtes zur Ernennung von Beamten der Volksanwaltschaft, BGBl. Nr. 586/1977, außer Kraft.
-Version since 1995-01-01
+Version since 1995-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015379)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Ursprungszeugnisse für zollfreie oder zollermäßigte Einfuhr - Kündig
 type: "kundmachungen"
 first_published: "BGBl. Nr. 882/1994"
 source_id: "10004886"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004886"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

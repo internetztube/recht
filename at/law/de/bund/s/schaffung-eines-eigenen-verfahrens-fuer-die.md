@@ -4,6 +4,8 @@ short: "Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren V
 type: "verordnungen"
 first_published: "BGBl. Nr. 279/1995"
 source_id: "10004977"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004977"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

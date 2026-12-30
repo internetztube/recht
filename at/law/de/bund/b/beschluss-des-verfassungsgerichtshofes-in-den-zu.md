@@ -4,6 +4,8 @@ short: "Beschluss des Verfassungsgerichtshofes in den zu den Zahlen E 945/2016, 
 type: "kundmachungen"
 first_published: "BGBl. I Nr. 57/2016"
 source_id: "20009589"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009589"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

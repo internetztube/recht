@@ -49,17 +49,17 @@ Ordinance, first published BGBl. II Nr. 168/2017. [in force today (official)](ht
   - b) Maßnahmen,
   - c) Risikoindikatoren.
 (2) Die Elemente der in Abs. 1 genannten Daten sind im Anlage 1 festgelegt.
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193944)
 
 ## § 2 ZIS-ANS-V
 **Verzeichnis schwerer Zuwiderhandlungen (§ 119j ZollR-DG)**
 § 2. Im Aktennachweissystem dürfen nur Daten aus Ermittlungsakten verarbeitet werden, die eine im Anlage 2 angeführte schwere Zuwiderhandlung gegen Rechtsvorschriften betreffen.
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193945)
 
 ## § 3 ZIS-ANS-V
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 1. Mai 2017 in Kraft.
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193946)
 
 ## Anl. 1 ZIS-ANS-V
 **Anlage 1**
@@ -266,7 +266,7 @@ Beigefügte sachdienliche Dokumente
 - — Aktenzeichen
 Einzelheiten zu Betrugstrends
 Einzelheiten zur Verfügbarkeit von Fachwissen
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193947)
 
 ## Anl. 2 ZIS-ANS-V
 **Anlage 2**
@@ -326,7 +326,7 @@ Version since 2017-05-01
 | § 31a Abs. 4 in Verbindung mit § 27 Abs. 5 und § 31a Abs. 3 |
 | § 32 SMG | Unerlaubter Umgang mit Drogenausgangsstoffen | § 32 Abs. 3 |
 | § 11 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2008 | § 11 Abs. 2 und 3 |
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193948)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

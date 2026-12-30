@@ -13,7 +13,7 @@ Ordinance, first published BGBl. Nr. 257/1977. [in force today (official)](https
 - b) Fachzeichnen.
 Die Prüfung in den Gegenständen a) und b) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl Nr. 170/1974 nachgewiesen hat.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071675)
 
 ## § 2 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker
 **Durchführung der praktischen Prüfung**
@@ -29,7 +29,7 @@ Sauberkeit der Ausführung,
 Handfertigkeit,
 Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit,
 Musterkonformität.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071676)
 
 ## § 3 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker
 **Durchführung der theoretischen Prüfung**
@@ -46,27 +46,27 @@ Bindungslehre.
 (6) Die Aufgaben sind so zu stellen, daß sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung in diesem Gegenstand ist nach 80 Minuten zu beenden.
 (7) Die Prüfung im Gegenstand „Fachzeichnen“ hat die Anfertigung von zwei einfachen Stickmustern zu umfassen.
 (8) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071677)
 
 ## § 4 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als zwei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071678)
 
 ## § 5 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Maschinsticker kann eine Zusatzprüfung im Lehrberuf Gold-, Silber- und Perlensticker abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (2) Für die Zusatzprüfung gilt § 2 sinngemäß.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071679)
 
 ## § 6 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Gold-, Silber- und Perlensticker ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
 (2) Diese Verordnung tritt mit 1. Juni 1977 in Kraft.
 (3) Hinsichtlich der Personen, die vor dem 1. Juni 1977 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben, und die bis 30. November 1977 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Dezember 1977 in Kraft.
-Version since 1977-06-01
+Version since 1977-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12071680)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

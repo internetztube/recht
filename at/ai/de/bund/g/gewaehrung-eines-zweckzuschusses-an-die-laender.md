@@ -9,7 +9,7 @@ Federal act, first published BGBl. I Nr. 140/2022. [in force today (official)](h
 - 1. öffentlichen Verkehr (hierzu zählen insbesondere der Angebotsausbau),
 - 2. Ladeinfrastruktur für EMobilität, sofern diese ausschließlich Strom aus erneuerbaren Energieträgern als Antriebsenergie für Elektrofahrzeuge bereitstellt,
 - 3. Errichtung, Sanierung und Instandhaltung von Radverkehrs- und Fußwegen.
-Version since 2022-07-29
+Version since 2022-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246510)
 
 ## § 2 Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 § 2. Der Zweckzuschuss wird vom Bund bis 31. Juli 2022 überwiesen. Die Aufteilung des Zweckzuschusses erfolgt in folgendem Verhältnis (in Millionen Euro):
@@ -23,19 +23,19 @@ Version since 2022-07-29
 | Vorarlberg | 22,861 |
 | Wien | 106,052 |
 | Summe | 500,000 |
-Version since 2022-07-29
+Version since 2022-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246511)
 
 ## § 3 Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 § 3. Insoweit die Länder den Zweckzuschuss für Leistungen nach § 4 des Transparenzdatenbankgesetzes 2012, BGBl. I Nr. 99/2012 in der jeweils geltenden Fassung, weiterverwenden, sind Leistungsangebote in der Transparenzdatenbank anzulegen und Mitteilungen in die Transparenzdatenbank vorzunehmen.
-Version since 2022-07-29
+Version since 2022-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246512)
 
 ## § 4 Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 § 4. Die Länder berichten dem Bund bis 31. Dezember 2024 über die Verwendung der Mittel.
-Version since 2022-07-29
+Version since 2022-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246513)
 
 ## § 5 Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2022-07-29
+Version since 2022-07-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246514)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 569/1992. [in force today (official)](https://
 
 ## Art. 1 VfGH-Ausspruch, dass § 28 Abs. 1 Z 1 lit. a des Ausländerbeschäftigungsgesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 26. Juni 1992, G 112/92-5, dem Bundeskanzler zugestellt am 18. August 1992, ausgesprochen, daß § 28 Abs. 1 Z 1 lit. a des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990 bis zum Ablauf des 31. Dezember 1990 verfassungswidrig war.
-Version since 1992-09-09
+Version since 1992-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014076)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

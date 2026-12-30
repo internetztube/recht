@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 116/2010. [in force today (official)](ht
 ## § 1 BANU – V
 **Unterteilungen der Benützungsarten**
 § 1. Benützungsarten nach § 10 Abs. 1 VermG werden in die im § 2 angeführten Nutzungen unterteilt. Die Nutzungen sind Informationen über den Naturzustand auf der Erdoberfläche. Rechtliche Zusatzinformationen gem. § 3 beschreiben Rechtszustände der Nutzungen.
-Version since 2012-05-07
+Version since 2012-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117346)
 
 ## § 2 BANU – V
 **Definitionen der Benützungsarten und Nutzungen**
@@ -40,7 +40,7 @@ Version since 2012-05-07
 - 9. „Fels- und Geröllflächen“ sind vegetationslose Flächen mit gewachsenem Fels oder lockerem Gestein.
 - 10. „Vegetationsarme Flächen“ sind Flächen mit bodendeckender Vegetation außerhalb des land-, forst- oder almwirtschaftlichen Bereiches (zumeist im Hochgebirge).
 - 11. „Gletscher“ sind ganzjährig von Eis bedeckte Flächen.
-Version since 2012-05-07
+Version since 2012-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117347)
 
 ## § 3 BANU – V
 **Definitionen der rechtlichen Zusatzinformationen**
@@ -49,7 +49,7 @@ Version since 2012-05-07
 (3) „Rechtlich kein Weingarten“ (rechtlicher Zusatz zur Benützungsart Weingarten) ist eine mit Weinreben bestockte Fläche, auf der gemäß den Weinbaugesetzen der Länder Weinbau nicht gestattet ist.
 (4) „Rechtlich Wald“ (rechtlicher Zusatz zu einer anderen Benützungsart oder Nutzung) ist eine Fläche verschiedenster Nutzung, die im Sinne des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der jeweils geltenden Fassung, als Wald gilt (zB Flächen mit befristeter Rodungsbewilligung).
 (5) „Rechtlich nicht Wald“ (rechtlicher Zusatz zur Benützungsart Wald) ist eine Fläche der Benützungsart Wald, die im Sinne des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der jeweils geltenden Fassung, nicht als Wald gilt (zB Flächen nach § 1a Abs. 4 des Forstgesetzes 1975, BGBl. Nr. 440/1975).
-Version since 2012-05-07
+Version since 2012-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117348)
 
 ## § 4 BANU – V
 **Richtwerte für Mindestflächen**
@@ -59,7 +59,7 @@ Version since 2012-05-07
 (4) Wald wird ab einer Mindestbreite von 10 m und einer Mindestgröße von 1 000 m² dargestellt.
 (5) Die übrigen Benützungsarten oder Nutzungen werden im Kataster ausgewiesen, wenn eine zusammenhängende Fläche gleicher Benützungsart oder gleicher Nutzung größer als 200 m² ist.
 (6) Sind Grundstücke kleiner als die für die Ausweisung der Benützungsart oder Nutzung festgelegte Mindestfläche, so wird dennoch die überwiegende Benützungsart oder Nutzung ausgewiesen.
-Version since 2012-05-07
+Version since 2012-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117349)
 
 ## § 5 BANU – V
 **Darstellung im Kataster**
@@ -67,12 +67,12 @@ Version since 2012-05-07
 (2) Flächen gleicher rechtlicher Zusatzinformation werden in der DKM gesondert dargestellt und mit einem Rechtssymbol versehen.
 (3) Die Flächensumme der Teilflächen gleicher Nutzung sowie gleicher rechtlicher Zusatzinformation und die Flächensumme der Benützungsarten auf einem Grundstück werden im Grundstücksverzeichnis ersichtlich gemacht.
 (4) Die Darstellung der Nutzungssymbole und Rechtssymbole hat entsprechend dem im Anhang der Vermessungsverordnung 2010 – VermV, BGBl. II Nr. 115/2010, festgelegten Zeichenschlüssel zu erfolgen.
-Version since 2012-05-07
+Version since 2012-05-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117350)
 
 ## § 6 BANU – V
 **Inkrafttreten**
 § 6. Diese Verordnung tritt mit dem Tag in Kraft, an dem die elektronische Umschreibung der Daten des Grundbuchs gemäß § 2a GUG erfolgt. Die Änderung der bestehenden Benützungsarten im Kataster auf die Benützungsarten und Nutzungen gemäß dieser Verordnung hat bis spätestens 1. Jänner des darauf folgenden Jahres zu erfolgen.
-Version since 2012-05-07 (BGBl. II Nr. 242/2010)
+Version since 2012-05-07 (BGBl. II Nr. 242/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121083)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

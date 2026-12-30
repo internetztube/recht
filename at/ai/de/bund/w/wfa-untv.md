@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 492/2012. [in force today (official)](ht
 **Gegenstand**
 § 1. (1) Diese Verordnung regelt die Abschätzung der wirtschaftspolitischen Auswirkungen auf Unternehmen, insbesondere kleine und mittlere Unternehmen (KMU), im Rahmen der wirkungsorientierten Folgenabschätzung gemäß § 17 BHG 2013.
 (2) Sie enthält methodische Vorgaben zur vereinfachten und zur vertiefenden Abschätzung der Auswirkungen von Regelungsvorhaben und von Vorhaben von außerordentlicher finanzieller Bedeutung gemäß § 58 Abs. 2 BHG 2013.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146051)
 
 ## § 2 WFA-UntV
 **Begriffsbestimmungen**
@@ -24,22 +24,22 @@ Zu berücksichtigen sind nur solche im statistischen Unternehmensregister (§ 25
 (5) Innovation bedeutet die Umsetzung von Ideen in neue Produkte, Dienstleistungen oder Verfahren. Innovationsfähigkeit ist die Fähigkeit von Unternehmen, Innovationen hervorzubringen und diese umzusetzen.
 (6) Internationalisierung ist die grenzüberschreitende Geschäftstätigkeit von Unternehmen und umfasst insbesondere Kontakte zu ausländischen Geschäftspartnern, Niederlassungen im Ausland usw.
 (7) Unter Finanzmittel sind entweder Fremdmittel (z. B. Kredite, öffentliche Zuschüsse) oder Eigenmittel (z. B. Beteiligungskapital, Rücklagen) zu verstehen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146052)
 
 ## § 3 WFA-UntV
 **Vereinfachte Abschätzung**
 § 3. Im Rahmen der vereinfachten Abschätzung ist nach den Vorgaben in Anlage 1 zu prüfen, ob Unternehmen voraussichtlich wesentlich betroffen sind. Dafür sind die entsprechenden Wesentlichkeitskriterien der WFA-Grundsatzverordnung (WFA-GV) heranzuziehen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146053)
 
 ## § 4 WFA-UntV
 **Vertiefende Abschätzung**
 § 4. Im Rahmen der vertiefenden Abschätzung sind die voraussichtlich wesentlichen Auswirkungen auf Unternehmen nach den Vorgaben in Anlage 2 genauer zu prüfen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146054)
 
 ## § 5 WFA-UntV
 **Inkrafttreten**
 § 5. Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146055)
 
 ## Anl. 1 WFA-UntV
 **Anlage 1 zu § 3**
@@ -48,7 +48,7 @@ Die vereinfachte Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Wirkungsdimension Unternehmen | Fragen: Hat die Regelung/das Vorhaben Auswirkungen auf |
 | 1. Finanzielle Auswirkungen auf Unternehmen | Unternehmen, da diesen zusätzliche Kosten (kein Verwaltungsaufwand!) entstehen, bzw. sich für diese Einsparungen oder zusätzliche Erlöse ergeben, insbesondere hinsichtlich - Abgaben (zB Steuern oder Gebühren) oder - Kosten- und Erlösstruktur oder - Zugang zu Finanzmitteln? |
 | 2. Auswirkungen auf die Phasen des Unternehmenszyklus | Unternehmen bezüglich - der einzelnen Phasen des Unternehmenszyklus oder - der Innovationsfähigkeit oder - der Internationalisierung? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146056)
 
 ## Anl. 2 WFA-UntV
 **Anlage 2 zu § 4**
@@ -57,7 +57,7 @@ Die vertiefende Abschätzung umfasst die Beantwortung der folgenden Fragen:
 | Auswirkungen der Regelung/des Vorhabens | Vertiefende Fragen |
 | Finanzielle Auswirkungen auf Unternehmen | Sind neue oder geänderte Abgaben (zB Steuern oder Gebühren) für Unternehmen vorgesehen? Ergeben sich Auswirkungen für Unternehmen, welche sich unmittelbar in der Kosten- oder Erlösstruktur niederschlagen (z. B. zusätzliche Kosten durch erforderliche Investitionsmaßnahmen oder zusätzliche Erlöse durch erhöhten Absatz oder höhere Preise)? Ergeben sich Auswirkungen auf den Zugang zu Finanzmitteln für Unternehmen? |
 | Auswirkungen auf Phasen des Unternehmenszyklus/Innovationsfähigkeit/Internationalisierung? | Ergeben sich Auswirkungen auf die einzelnen Phasen des Unternehmenszyklus (zB in Form von Einfluss auf die Entscheidung, den Schritt in die Selbständigkeit zu setzen, den Ablauf oder die Dauer einer Unternehmensgründung oder die Übertragung oder Übernahme von Unternehmen) bzw. die Innovationsfähigkeit oder die Internationalisierung von Unternehmen? |
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40146057)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

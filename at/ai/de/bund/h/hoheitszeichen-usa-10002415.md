@@ -65,7 +65,7 @@ Emblem „Administrative Office of the United States Courts“
 Emblem „International Trade Commission“
 Emblem „Veterans Administration“
 das Siegel des Vizepräsidenten der Vereinigten Staaten sowie die einzelnen Siegel aller 50 Bundesstaaten der USA.
-Version since 1978-06-14
+Version since 1978-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12031244)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

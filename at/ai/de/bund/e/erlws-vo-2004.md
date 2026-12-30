@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 627/2003. [in force today (official)](ht
 
 ## § 1 ErlWS-VO 2004
 § 1. Soweit die jeweiligen Abgabenvorschriften keine abweichenden Regelungen treffen, ist bei allen bundesrechtlich geregelten Abgaben für Zwecke der Bewertung von Renten und dauernden Lasten von einer Erlebenswahrscheinlichkeit auszugehen, die sich aus den in der Anlage ausgewiesenen Sterbewahrscheinlichkeiten ergibt.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048613)
 
 ## § 2 ErlWS-VO 2004
 § 2. Die Sterbewahrscheinlichkeiten gemäß § 1 verschieben sich wie folgt:
@@ -21,7 +21,7 @@ Version since 2003-12-31
   - d) des Jahrganges 1968 und bis einschließlich des Jahrganges 1980 ist die Sterbewahrscheinlichkeit der jeweils um zwei Jahre Jüngeren maßgeblich,
   - e) des Jahrganges 1981 und bis einschließlich des Jahrganges 1993 ist die Sterbewahrscheinlichkeit der jeweils um drei Jahre Jüngeren maßgeblich,
   - f) des Jahrganges 1994 und jünger ist die Sterbewahrscheinlichkeit der jeweils um vier Jahre Jüngeren maßgeblich.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048614)
 
 ## § 3 ErlWS-VO 2004
 § 3. (1) Diese Verordnung ist auf alle Vereinbarungen über Renten und dauernde Lasten anzuwenden, die nach dem 31. Dezember 2003 abgeschlossen werden.
@@ -30,14 +30,14 @@ Version since 2003-12-31
 - 2. die Ermittlung jenes Betrages, ab dessen Überschreitung die Zahlungen für Gegenleistungsrenten als Sonderausgaben oder Werbungskosten abzugsfähig sind,
 - 3. die Ermittlung des Rentenbarwertes zum Zwecke der Ermittlung von Anschaffungskosten für ein Wirtschaftsgut, mit dem außerbetriebliche Einkünfte erzielt werden,
 und überdies kein Antrag gemäß § 124b Z 80 lit. b oder § 124b Z 82 jeweils des Einkommensteuergesetzes 1988 auf anderwertige Barwertberechnung gestellt wurde.
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048615)
 
 ## Anl. 1 ErlWS-VO 2004
 **Anlage**
 /Dokumente/Bundesnormen/NOR40048616/hauptdokument.img1is.png
 /Dokumente/Bundesnormen/NOR40048616/hauptdokument.img2is.png
 /Dokumente/Bundesnormen/NOR40048616/hauptdokument.img3is.png
-Version since 2003-12-31
+Version since 2003-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40048616)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "PD-Schulleitungs-Zulagenverordnung für höhere land- und forstwirtschaf
 type: "verordnungen"
 first_published: "BGBl. II Nr. 174/2023"
 source_id: "20012280"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012280"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

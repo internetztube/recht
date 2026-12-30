@@ -4,6 +4,8 @@ short: "Prüfungs- und Gewährzeichen für zum Export bestimmte Weltklasseproduk
 type: "kundmachungen"
 first_published: "BGBl. Nr. 337/1996"
 source_id: "10003419"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003419"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

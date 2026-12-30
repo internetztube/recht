@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 67/2013. [in force today (official)](htt
 ## § 1 BDRV
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 5 für bereits genehmigte gewerbliche Betriebsanlagen zum Betrieb von Tankstellen.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148561)
 
 ## § 2 BDRV
 **Begriffsbestimmungen**
@@ -21,7 +21,7 @@ Version since 2013-03-01
 - 9. Ottokraftstoffe sind Erdölderivate mit Zusätzen oder ohne Zusätze sowie Kraftstoffgemische mit vergleichbaren Eigenschaften, deren Dampfdruck (nach Reid) mindestens 27,6 Kilopascal beträgt, mit Ausnahme von verflüssigtem Erdölgas (LPG);
 - 10. Ständige Wohnräume sind Räume, die nicht nur der vorübergehenden Befriedigung individueller Wohnbedürfnisse von Menschen dienen;
 - 11. Tankstellen sind Anlagen zur Abgabe von Ottokraftstoff aus ortsfesten Lagerbehältern an Kraftstofftanks von Kraftfahrzeugen.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148562)
 
 ## § 3 BDRV
 **Technische Ausstattung**
@@ -43,35 +43,35 @@ sofern nur validierte Analysenmethoden verwendet werden, ein Qualitätssicherung
 (7) Das Benzindampf-Rückgewinnungssystem muss vom Betriebsanlageninhaber mindestens ein Mal monatlich auf augenscheinliche Mängel und Funktionsfähigkeit nachweislich geprüft werden. Darüber müssen Aufzeichnungen geführt werden, die in der Betriebsanlage mindestens drei Jahre derart aufbewahrt werden müssen, dass sie den behördlichen Organen jederzeit zur Einsicht vorgelegt werden können.
 (8) Im Bereich der Zapfsäulen muss in geeigneter Weise (wie beispielsweise durch ein Schild oder einen Aufkleber) gut sichtbar auf das Vorhandensein des Benzindampf-Rückgewinnungssystems im Sinne des Abs. 1 hingewiesen sein.
 (9) Tankstellen, deren Jahresdurchsatz mehr als 3000 m3 Benzin beträgt, müssen mit einem automatischen Überwachungssystem gemäß § 2 Z 1 ausgestattet sein.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148563)
 
 ## § 4 BDRV
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148564)
 
 ## § 5 BDRV
 **Übergangsbestimmungen**
 § 5. (1) Im Zeitpunkt des Inkrafttretens der Verordnung bereits genehmigte Betriebsanlagen zum Betrieb von Tankstellen im Sinne des § 3 Abs. 1 müssen dem § 3 in dem Zeitpunkt entsprechen, in dem wesentliche Änderungen der Lagerbehälter oder damit in Verbindung stehender Einrichtungen (wie beispielsweise Neuverlegung von Lagerbehältern und zugehörigen Rohrleitungen oder Installation von ab dem Inkrafttreten der Verordnung neu in Verkehr gebrachten Zapfsäulen) durchgeführt werden.
 (2) Im Zeitpunkt des Inkrafttretens der Verordnung bereits genehmigte Betriebsanlagen zum Betrieb von Tankstellen, deren Jahresdurchsatz mehr als 3000 m3 Benzin beträgt, müssen dem § 3 bis spätestens 31. Dezember 2018 entsprechen.
 (3) Inhaber von im Zeitpunkt des Inkrafttretens der Verordnung bereits genehmigten Betriebsanlagen zum Betrieb von Tankstellen müssen bis zu dem Zeitpunkt, zu dem wesentliche Änderungen im Sinne des Abs. 1 durchgeführt werden, das vorhandene System zur Benzindampf-Rückgewinnung in Abständen von zwei Jahren im Sinne der Anlage zur Verordnung über die Ausstattung von Tankstellen mit Gaspendelleitungen, BGBl. Nr. 793/1992, prüfen lassen, es sei denn, im für die Betriebsanlage geltenden Bescheid ist eine kürzere Frist vorgeschrieben.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148565)
 
 ## § 6 BDRV
 **Außerkrafttreten**
 § 6. (1) Die Verordnung über die Ausstattung von Tankstellen mit Gaspendelleitungen tritt mit dem im § 4 vorgesehenen Zeitpunkt außer Kraft.
 (2) Auf Betriebsanlagen gemäß § 5 sind die jeweils in Betracht kommenden Bestimmungen der Verordnung über die Ausstattung von Tankstellen mit Gaspendelleitungen bis spätestens zu den im § 5 genannten Zeitpunkten weiter anzuwenden.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148566)
 
 ## § 7 BDRV
 **Geschlechtsneutrale Bezeichnung**
 § 7. Die in dieser Verordnung verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148567)
 
 ## § 8 BDRV
 **Umsetzungshinweis**
 § 8. Durch diese Verordnung wird die Richtlinie 2009/126/EG über Phase II der Benzindampf-Rückgewinnung beim Betanken von Kraftfahrzeugen an Tankstellen, ABl. Nr. L 285 vom 31.10.2009 S. 36, umgesetzt.
-Version since 2013-03-01
+Version since 2013-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40148568)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

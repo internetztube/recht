@@ -18,7 +18,7 @@ Im Rahmen der Z 1 bis 3 sind gemeinschaftserzieherische Aufgaben wahrzunehmen. W
 - 4. Berufspraktische Tage bzw. Berufspraktische Wochen,
 - 5. Sportwochen (zB Wintersportwochen, Sommersportwochen),
 - 6. Projektwochen (zB Wien-Aktion, Musikwochen, Ökologiewochen, Intensivsprachwochen, Kreativwochen, Schüleraustausch, Fremdsprachenwochen, Abschlußlehrfahrten).
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191951)
 Decisions (1 of 1):
 - [OGH 1Ob296/03s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/10/JJT_20041012_OGH0002_0010OB00296_03S0000_000.md) 2004-10-12 [before current version]: Dass die Veranstaltung eines Kajak-Kurses grundsätzlich der Zielsetzung von Sportwochen, die körperliche Ertüchtigung der Schüler herbeizuführen (§ 1 Abs 1 Z 3 SchVV), entsprach, kann nicht zweifelhaft sein.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A71)
@@ -47,7 +47,7 @@ Bei Veranstaltungen bis zu einem Tag kann der Schulleiter, bei mehrtägigen Vera
 - 3. die Art und den Inhalt der Veranstaltung
 Bedacht zu nehmen ist. Weiters sind die Grundsätze der Sparsamkeit, der Wirtschaftlichkeit und der Zweckmäßigkeit zu beachten.
 (6) Die Leistung Erster Hilfe muß gewährleistet sein.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191952)
 Decisions (1 of 1):
 - [OGH 1Ob54/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/05/JJT_20240527_OGH0002_0010OB00054_24H0000_000.md) 2024-05-27: 3. Bei der Planung von Schulveranstaltungen ist gemäß § 2 Abs 1 SchVV vor allem auch auf die Sicherheit der Schüler Bedacht zu nehmen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A72)
@@ -57,7 +57,7 @@ Decisions (1 of 1):
 § 3. (1) Kostenbeiträge dürfen nur für Fahrt (einschließlich Aufstiegshilfen), Nächtigung, Verpflegung, Eintritte, Kurse, Vorträge, Arbeitsmaterialien, die leihweise Überlassung von Gegenständen, Kosten im Zusammenhang mit der Erkrankung eines Schülers sowie für Versicherungen eingehoben werden.
 (2) Die durch eine Schulveranstaltung den Erziehungsberechtigten voraussichtlich erwachsenden Kosten sind diesen unter Bedachtnahme auf gewährte oder mögliche Unterstützungsbeiträge rechtzeitig bekanntzugeben. Über die von den Erziehungsberechtigten zu tragenden Kosten für mehrtägige Veranstaltungen entscheidet das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß.
 (3) Vereinbarungen zB mit Beherbergungsbetrieben oder Transportunternehmen sollen die Bezeichnung der Schulveranstaltung und ihre konkrete Zielsetzung sowie Regelungen für den Rücktrittsfall enthalten.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125988)
 Decisions (1 of 1):
 - [OGH 1Ob296/03s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/10/JJT_20041012_OGH0002_0010OB00296_03S0000_000.md) 2004-10-12: Darauf, dass von den Schülern bzw deren Erziehungsberechtigten für die im Rahmen der Schulveranstaltung entstehenden Kosten wie für Fahrt, Nächtigung, Verpflegung und Kurse gemäß § 3 Abs 1 SchVV Kostenbeiträge zu leisten waren, kommt es bei dieser Sachlage nicht entscheidend an, vermag doch auch sonst die Tatsache, dass für die als hoheitlich zu wertenden Leistungen Entgelte zu entrichten sind, wie etwa das Entgelt für die Transportbegleitung (vgl SZ …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A73)
@@ -67,7 +67,7 @@ Decisions (1 of 1):
 § 4. Schulveranstaltungen sind:
 - 1. Veranstaltungen bis zu einem Tag und
 - 2. mehrtägige Veranstaltungen.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125989)
 
 ## § 5 SchVV
 **2. Abschnitt**
@@ -83,19 +83,19 @@ Version since 1995-09-01
 | ab der 9. Schulstufe (außer Polytechnische Schule, Berufsvorbereitungsjahr und Berufsschule) | je Schulstufe 9 | je Schulstufe 4 |
 (2) Abweichend von Abs. 1 darf in der 3. und in der 4. Schulstufe sowie in der Berufsschule jeweils höchstens eine bis zu fünf Stunden dauernde Veranstaltung länger als fünf Stunden dauern, wenn aus regionalen Gründen und im Hinblick auf die Aufgabenstellung der Veranstaltung sowie in bezug auf den Lehrplan mit der Dauer von fünf Stunden das Auslangen nicht gefunden werden kann.
 (3) Wenn mit dem gemäß Abs. 1 zur Verfügung stehenden Ausmaß nicht das Auslangen gefunden wird, können solche Veranstaltungen im Rahmen des gemäß § 8 für mehrtägige Schulveranstaltungen zur Verfügung stehenden und noch nicht konsumierten Ausmaßes durchgeführt werden.
-Version since 2024-11-01 (BGBl. II Nr. 298/2024)
+Version since 2024-11-01 (BGBl. II Nr. 298/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266106)
 
 ## § 6 SchVV
 **Entscheidung über die Durchführung**
 § 6. Ziel, Inhalt und Dauer von Veranstaltungen bis zu einem Tag sind vom Schulleiter oder den von ihm bestimmten Lehrern festzulegen. Auf das Recht des Klassen- oder Schulforums bzw. des Schulgemeinschaftsausschusses (§ 63a Abs. 2 Z 2 lit. c und § 64 Abs. 2 Z 2 lit. c des Schulunterrichtsgesetzes) sowie der Schüler (§§ 57a und 58 des Schulunterrichtsgesetzes) ist Bedacht zu nehmen.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125991)
 
 ## § 7 SchVV
 **Richtlinien für die Durchführung**
 § 7. (1) Die Schüler und die Erziehungsberechtigten sind rechtzeitig vor Beginn der Veranstaltung über die näheren Umstände zu informieren (zB konkrete Dauer, allfälliger Treffpunkt außerhalb der Schule, Fahrpläne, Ausrüstungsgegenstände, Bekleidung, finanzielles Erfordernis).
 (2) Auf die Gewährleistung der Sicherheit der Schüler ist besonders zu achten. Ein sicherheitsorientiertes Verhalten der Schüler ist anzustreben.
 (3) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125992)
 
 ## § 8 SchVV
 **3. Abschnitt**
@@ -112,13 +112,13 @@ Version since 1995-09-01
 | ab der 9. Schulstufe (außer Polytechnische Schule, Berufsvorbereitungsjahr, einjährige und zweijährige Fachschule für wirtschaftliche Berufe und Berufsschule) | je Schulstufe 6 (an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung zusätzlich 6 mit Schwerpunktbezug), wobei eine Zusammenfassung unter Anrechnung auf das Gesamtausmaß zulässig ist |
 Von den mehrtägigen Schulveranstaltungen ist im Zeitraum der 5. bis 8. Schulstufe sowie im Zeitraum ab der 9. Schulstufe jeweils mindestens eine Veranstaltung bewegungsorientiert durchzuführen. Wenn bei gemeinsamem Angebot (Unterricht) von Schulstufen oder zumindest zeitweise schulstufenübergreifendem Unterricht Schülerinnen und Schüler der 3. oder 4. Schulstufe einer Klasse oder Gruppe angehören, so dürfen alle Schülerinnen und Schüler dieser Klasse oder Gruppe an mehrtägigen Schulveranstaltungen der Schülerinnen und Schüler der 3. bzw. 4. Schulstufe teilnehmen. An Polytechnischen Schulen und im Berufsvorbereitungsjahr können insgesamt bis zu 10 Kalendertage für Berufspraktische Tage bzw. Berufspraktische Wochen verwendet werden.
 (2) Sofern für die Durchführung von Auslandsveranstaltungen mit dem auf Grund des Abs. 1 zur Verfügung stehendem Ausmaß nicht das Auslangen gefunden wird, kann die zuständige Schulbehörde im Rahmen der zur Verfügung stehenden finanziellen und personellen Möglichkeiten ab der 9. Schulstufe (außer Polytechnische Schule und Berufsvorbereitungsjahr) insgesamt bis zu 15 Kalendertage zusätzlich bewilligen.
-Version since 2024-11-01 (BGBl. II Nr. 298/2024)
+Version since 2024-11-01 (BGBl. II Nr. 298/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266107)
 
 ## § 9 SchVV
 **Entscheidung über die Durchführung**
 § 9. (1) Über Ziel, Inhalt, Dauer und allenfalls erforderliche Durchführungsbestimmungen von mehrtägigen Veranstaltungen gemäß § 4 Z 2 entscheidet das Klassen- oder Schulforum bzw. der Schulgemeinschaftsausschuß gemäß § 63a und § 64 des Schulunterrichtsgesetzes.
 (2) Die Einbeziehung einer Klasse in eine mehrtägige Veranstaltung setzt die Teilnahme von zumindest 70% der Schüler der Klasse voraus. Sofern sich die Schulveranstaltung hauptsächlich auf Unterrichtsgegenstände bezieht, die in Schülergruppen unterrichtet werden, setzt die Einbeziehung einer Schülergruppe in eine mehrtägige Veranstaltung die Teilnahme von zumindest 70% der Schüler dieser Gruppe voraus. Mit Bewilligung der zuständigen Schulbehörde kann die Prozentzahl unterschritten werden, sofern wegen der gerechtfertigten Nichtteilnahme von Schülern die Durchführung der Veranstaltung nicht gewährleistet ist und kein Mehraufwand verursacht wird.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191954)
 
 ## § 10 SchVV
 **Richtlinien für die Durchführung**
@@ -127,7 +127,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 (3) Auf die Gewährleistung der Sicherheit der Schüler ist besonders zu achten. Ein sicherheitsorientiertes Verhalten der Schüler ist anzustreben. Auf spezielle Gewohnheiten, Gebräuche und Gefahren, die mit dem Besuch eines auswärtigen Reisezieles verbunden sind, ist hinzuweisen.
 (4) Die Schüler sind auf relevante Rechtsvorschriften wie zB Schulunterrichtsrecht, Jugendschutz, Straßenverkehrsordnung, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften hinzuweisen. Auf die Einhaltung dieser relevanten Rechtsvorschriften ist zu achten.
 (5) Stört ein Schüler den geordneten Ablauf einer Schulveranstaltung in schwerwiegender Weise oder wird durch sein Verhalten die eigene oder die körperliche Sicherheit der anderen Teilnehmer gefährdet, so kann der Leiter der Schulveranstaltung den Schüler von der weiteren Teilnahme an der Schulveranstaltung ausschließen. In diesem Fall sind der Schulleiter und die Erziehungsberechtigten des betreffenden Schülers unverzüglich in Kenntnis zu setzen. Die Erziehungsberechtigten sind vor der Durchführung einer mehrtägigen Schulveranstaltung verpflichtet, eine Erklärung darüber abzugeben, ob sie im Falle des Ausschlusses ihres Kindes mit dessen Heimfahrt ohne Begleitung einverstanden sind, oder für eine Beaufsichtigung während der Heimfahrt Sorge tragen werden.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125995)
 Decisions (1 of 1):
 - [OGH 1Ob54/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/05/JJT_20240527_OGH0002_0010OB00054_24H0000_000.md) 2024-05-27: Nach § 10 Abs 2 SchVV ist bei der Auswahl der Unterkünfte das Vorhandensein geeigneter Aufenthaltsräume sowie ausreichender sanitärer Anlagen zu beachten. § 10 Abs 3 SchVV betont ganz allgemein, dass auf die Gewährleistung der Sicherheit der Schüler im Zusammenhang mit der Durchfü …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A710)
@@ -137,12 +137,12 @@ Decisions (1 of 1):
 **Schlußbestimmungen**
 **Übergangsbestimmung**
 § 11. Bereits für das Schuljahr 1995/96 festgelegte Schulveranstaltungen dürfen auch dann durchgeführt werden, wenn diese die in den §§ 5 und 8 vorgesehenen Ausmaße überschreiten und die finanzielle Bedeckung gegeben ist.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125996)
 
 ## § 11a SchVV
 **Verweise**
 § 11a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191956)
 
 ## § 12 SchVV
 **Inkrafttreten**
@@ -150,12 +150,12 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 (2) § 1 Abs. 1, § 2 Abs. 4, § 8 Abs. 2, § 9 Abs. 2, § 11a samt Überschrift und § 12 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 90/2017 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (3) § 8 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 127/2024 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
 (4) § 5 Abs. 1 sowie § 8 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 298/2024 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
-Version since 2024-11-01 (BGBl. II Nr. 298/2024)
+Version since 2024-11-01 (BGBl. II Nr. 298/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266108)
 
 ## § 13 SchVV
 **Außerkrafttreten**
 § 13. Mit dem Inkrafttreten dieser Verordnung treten die Verordnung BGBl. Nr. 397/1990, in der Fassung der Verordnung BGBl. Nr. 137/1991, sowie die Anlagen zu dieser Verordnung außer Kraft.
-Version since 1995-09-01
+Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125998)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "Abkürzungen, Bezeichnungen und Emblem des Rates für gegenseitige Wirts
 type: "kundmachungen"
 first_published: "BGBl. Nr. 97/1980"
 source_id: "10002481"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002481"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

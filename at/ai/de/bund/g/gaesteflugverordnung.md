@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 49/2017. [in force today (official)](htt
 **Gegenstand**
 § 1. (1) Mit dieser Verordnung wird festgelegt, in welchen Fällen der Betrieb von Luftfahrzeugen durch Personen mit ausländischer Erlaubnis für die in § 25 Luftfahrtgesetz – LFG, BGBl. Nr. 253/1957, beschriebenen Tätigkeiten auch ohne eine Anerkennung der ausländischen Erlaubnis gemäß § 40 LFG und gegebenenfalls ohne Anerkennung der ausländischen Bestätigung über die zulässigen Verwendung im Fluge gemäß § 18 Abs. 1 Z 1 LFG erfolgen darf.
 (2) Zwischenstaatliche Vereinbarungen oder unionsrechtliche Bestimmungen, welche die in Abs. 1 angeführten Sachverhalte regeln, bleiben unberührt.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191287)
 
 ## § 2 Gästeflugverordnung
 **Ultraleichtluftfahrzeuge**
@@ -22,7 +22,7 @@ Version since 2017-03-01
 - 1. Flüge zur entgeltlichen Beförderung,
 - 2. Erprobungs- und Testflüge sowie
 - 3. Flüge mit Experimentalluftfahrzeugen.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191288)
 
 ## § 3 Gästeflugverordnung
 **Fallschirme**
@@ -50,7 +50,7 @@ Version since 2017-03-01
 - 20. Tschechische Republik,
 - 21. Ungarn und
 - 22. Vereinigtes Königreich Großbritannien und Nordirland.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191289)
 
 ## § 4 Gästeflugverordnung
 **Hänge- und Paragleiter**
@@ -76,17 +76,17 @@ Version since 2017-03-01
 - 18. Ukraine,
 - 19. Ungarn und
 - 20. Vereinigtes Königreich Großbritannien und Nordirland.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191290)
 
 ## § 5 Gästeflugverordnung
 **Verweise**
 § 5. Soweit in dieser Verordnung auf Bestimmungen in anderen Bundesgesetzen oder Verordnungen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191291)
 
 ## § 6 Gästeflugverordnung
 **Inkrafttreten und Übergangsbestimmungen**
 § 6. Diese Verordnung tritt mit 1. März 2017 in Kraft.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191292)
 
 ## Anl. 1 Gästeflugverordnung
 **Anlage**
@@ -122,7 +122,7 @@ Bewilligung der Funkanlagen entsprechend den Regelungen des Registerstaates.
 Eine zuständige Behörde oder gleichwertige ermächtigte Organisation des Registerstaates muss vorhanden sein und in luftfahrtüblicher Weise (AIP) veröffentlicht sein. Im Anlassfall muss es der in Österreich zuständigen Behörde möglich sein, sicherheitsrelevante Informationen über den Betrieb in Österreich auszutauschen.
 **Grundbedingungen und Grenzen auf deren Basis die Mindestanforderungen erstellt wurden**
 Alle Auflagen und Betriebseinschränkungen der Betriebsregelungen des Registerstaates gelten auch beim Betrieb im österreichischen Luftraum.
-Version since 2017-03-01
+Version since 2017-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191293)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

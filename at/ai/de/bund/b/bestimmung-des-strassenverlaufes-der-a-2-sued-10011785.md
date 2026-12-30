@@ -8,7 +8,7 @@ Die neu herzustellende Straßentrasse zweigt bei km 291,667 von dem bereits mit 
 Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Kärntner Landesregierung sowie bei der Stadtgemeinde Völkermarkt aufliegenden Planunterlagen (Plan Nr. 100 252/1 im Maßstab 1 : 2 880) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
 Durch diese Verordnung wird die Verordnung vom 28. August 1980, BGBl. Nr. 406, von km 291,667 bis km 294,613 abgeändert.
-Version since 1988-01-30
+Version since 1988-01-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12151246)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

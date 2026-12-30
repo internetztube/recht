@@ -7,18 +7,18 @@ Federal act, first published BGBl. Nr. 318/1975. [in force today (official)](htt
 **Private höhere land- und forstwirtschaftliche Lehranstalten, private Anstalten für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen und private Fachschulen für die Ausbildung von Forstpersonal**
 § 1. Die Bestimmungen des Privatschulgesetzes, BGBl. Nr. 244/1962, in der Fassung des Bundesgesetzes BGBl. Nr. 290/1972 gelten für die privaten höheren land- und forstwirtschaftlichen Lehranstalten, die privaten Anstalten für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen und die privaten Fachschulen für die Ausbildung von Forstpersonal mit folgender Abweichung:
 (Zu § 23 Privatschulgesetz) Zuständige Schulbehörde ist der Bundesminister für Unterricht und Kunst. Alle nach Abschnitt I des vorliegenden Bundesgesetzes in Betracht kommenden Anzeigen und Ansuchen sind beim Bundesministerium für Unterricht und Kunst einzubringen.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119947)
 
 ## § 2 Land- und forstwirtschaftliches Privatschulgesetz
 § 2. (Anm.: betrifft eine andere Rechtsvorschrift)
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119948)
 
 ## § 3 Land- und forstwirtschaftliches Privatschulgesetz
 **ABSCHNITT II**
 **Subventionierung von privaten land- und forstwirtschaftlichen Berufs- und Fachschulen A. Subventionierung von konfessionellen land- und forstwirtschaftlichen Berufs- und Fachschulen Geltungsbereich**
 § 3. (1) Den gesetzlich anerkannten Kirchen und Religionsgesellschaften sind nach Maßgabe der Bestimmungen dieses Abschnittes für die mit dem Öffentlichkeitsrecht ausgestatteten konfessionellen land- und forstwirtschaftlichen Berufsschulen und land- und forstwirtschaftlichen Fachschulen, soweit sie nicht unter § 1 fallen, Subventionen zum Personalaufwand zu gewähren.
 (2) Unter konfessionellen Schulen sind die von einer gesetzlich anerkannten Kirche oder Religionsgesellschaft oder einer ihrer Einrichtungen erhaltenen Schulen sowie jene von Vereinen, Stiftungen und Fonds erhaltenen Schulen zu verstehen, die von der zuständigen kirchlichen (religionsgesellschaftlichen) Oberbehörde als konfessionelle Schulen anerkannt werden.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119949)
 
 ## § 4 Land- und forstwirtschaftliches Privatschulgesetz
 **Ausmaß der Subventionen**
@@ -31,7 +31,7 @@ Version since 1975-09-01
 - b) im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
 ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich anerkannten Kirche oder Religionsgesellschaft so zu behandeln, als ob ihr das Öffentlichkeitsrecht bereits verliehen worden wäre. Wird das Öffentlichkeitsrecht jedoch nicht verliehen, so hat die gesetzlich anerkannte Kirche oder Religionsgesellschaft dem Bund den durch die Subventionierung entstandenen Aufwand zu ersetzen.
 (6) Die Feststellung der den einzelnen konfessionellen Schulen zukommenden Lehrerdienstposten wird mit Beginn des auf die Einbringung des Antrages gemäß Abs. 2 und die Änderung der maßgeblichen Voraussetzungen folgenden Monatsersten wirksam, sofern der Antrag jedoch für ein bevorstehendes Schuljahr oder einen bevorstehenden Teil eines Schuljahres vorgelegt wird, frühestens mit Beginn des Schuljahres bzw. des Teiles des Schuljahres.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119950)
 
 ## § 5 Land- und forstwirtschaftliches Privatschulgesetz
 **Art der Subventionierung**
@@ -39,13 +39,13 @@ Version since 1975-09-01
 (2) Ist die Zuweisung eines Lehrers nach Abs. 1 nicht möglich, so hat der Bund für den unterrichtenden Lehrer eine Vergütung in der Höhe der Entlohnung zu leisten, die diesem Lehrer zustehen würde, wenn er Landesvertragslehrer wäre. Erfüllt dieser Lehrer die Anstellungserfordernisse nicht, so ist die Vergütung in der Höhe der Entlohnung festzusetzen, die in gleichartigen Fällen in der Regel Landesvertragslehrern gegeben wird. Der Bund hat auch die für einen solchen Lehrer für den Dienstgeber auf Grund gesetzlicher Vorschriften anfallenden Leistungen bis zu der der Vergütung entsprechenden Höhe zu ersetzen. Durch die Zahlung der Vergütung wird ein Dienstverhältnis zum Bund nicht begründet.
 (3) Die Vergütung gemäß Abs. 2 ist an den unterrichtenden Lehrer auszuzahlen. Sofern der Lehrer jedoch Angehöriger eines Ordens oder einer Kongregation der katholischen Kirche ist und die Schule, an der er unterrichtet, von diesem Orden oder dieser Kongregation erhalten wird, ist die Vergütung an den Schulerhalter zu zahlen.
 (4) Wird einer konfessionellen Schule das Öffentlichkeitsrecht rückwirkend verliehen und wurde kein Antrag gemäß § 4 Abs. 5 gestellt, ist der in Betracht kommenden gesetzlich anerkannten Kirche oder Religionsgesellschaft für diese Schule der Lehrerpersonalaufwand zu ersetzen, den der Schulerhalter für die dort unterrichtenden Lehrer geleistet hat, höchstens jedoch im Ausmaß des Betrages, der bei Anwendung der Abs. 2 und 3 bezahlt worden wäre.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119951)
 
 ## § 6 Land- und forstwirtschaftliches Privatschulgesetz
 **Grenzen der Zuweisung lebender Subventionen**
 § 6. (1) Den unter § 3 fallenden Schulen dürfen nur solche Lehrer als lebende Subvention zugewiesen werden, die sich damit einverstanden erklären und deren Zuweisung an die betreffende Schule die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde beantragt oder gegen deren Zuweisung sie keinen Einwand erhebt.
 (2) Die Zuweisung ist aufzuheben, wenn der Lehrer dies beantragt oder wenn die zuständige kirchliche (religionsgesellschaftliche) Oberbehörde die weitere Verwendung des Lehrers an der betreffenden Schule aus religiösen Gründen als untragbar erklärt und aus diesem Grunde die Aufhebung der Zuweisung bei der zuständigen Dienstbehörde beantragt.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119952)
 
 ## § 7 Land- und forstwirtschaftliches Privatschulgesetz
 **B. Subventionierung sonstiger privater land- und forstwirtschaftlicher Berufs- und Fachschulen Voraussetzungen**
@@ -57,16 +57,16 @@ Version since 1975-09-01
 (2) Die Subventionierung kann bestehen
 - a) in der Form von Geldleistungen an den Privatschulerhalter oder
 - b) sofern das Land der Privatschule land- und forstwirtschaftliche Landeslehrer oder land- und forstwirtschaftliche Landesvertragslehrer zur Verfügung stellt, in der Form von Geldleistungen an das Land höchstens im Ausmaß der Leistungen des Bundes, die der Bund für derartige Lehrer leisten würde, wenn die Schule eine öffentliche Schule wäre.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119953)
 
 ## § 8 Land- und forstwirtschaftliches Privatschulgesetz
 **ABSCHNITT III**
 § 8. Dieses Bundesgesetz tritt mit 1. September 1975 in Kraft.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119954)
 
 ## § 9 Land- und forstwirtschaftliches Privatschulgesetz
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst betraut.
-Version since 1975-09-01
+Version since 1975-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12119955)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

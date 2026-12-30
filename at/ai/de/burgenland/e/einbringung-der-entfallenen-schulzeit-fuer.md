@@ -21,12 +21,12 @@ State law, first published LGBl. Nr. 20/2020. [in force today (official)](https:
 - 13. „Metalltechnik“
 und alle Doppellehren zu den oben genannten Lehrberufen.
 (3) Ist die Einbringung der Schulzeit gemäß Abs. 1 für Lehrlinge der in Abs. 2 genannten Lehrberufe nicht möglich oder nicht ausreichend, so sind für die Einbringung der schulfrei erklärten Tage nach Möglichkeit Samstage, Abteilungsunterricht im vierten Lehrgang oder zwei Wochen der Hauptferien im Schuljahr 2019/2020 heranzuziehen.
-Version since 2020-04-02
+Version since 2020-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022246)
 
 ## § 2 EINBRINGUNG-DER-ENTFALLENEN-SCHULZEIT-FUER
 **§ 2**
 Diese Verordnung LGBl. Nr. 20/2020 tritt mit dem Tag ihrer Kundmachung im Landesgesetzblatt in Kraft.
-Version since 2020-04-02
+Version since 2020-04-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40022247)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

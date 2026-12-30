@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 129/2016. [in force today (official)](ht
 **Lehrberuf Milchtechnologie**
 § 1. (1) Der Lehrberuf Milchtechnologie ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Milchtechnologe oder Milchtechnologin) zu bezeichnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181400)
 
 ## § 2 Milchtechnologie-Ausbildungsordnung
 **Berufsprofil**
@@ -19,7 +19,7 @@ Version since 2016-06-01
 - 6. Durchführen von berufsspezifischen Berechnungen sowie Anwenden von Rezepturen und Ansetzen von Mischungen,
 - 7. Mitarbeit beim Erfassen, Auswerten und Beurteilen von Betriebsdaten und Prozessaufzeichnungen,
 - 8. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Hygienevorschriften, Normen und Umweltstandards.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181401)
 
 ## § 3 Milchtechnologie-Ausbildungsordnung
 **Berufsbild**
@@ -78,7 +78,7 @@ Version since 2016-06-01
 | 45. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 46. | Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 (2) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, zu entsprechen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181402)
 
 ## § 4 Milchtechnologie-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -87,7 +87,7 @@ Version since 2016-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Fachkunde, Spezielle Fachkunde und Angewandte Mathematik.
 (3) Die theoretische Prüfung entfällt, wenn der/die Prüfungskandidat/in das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181403)
 
 ## § 5 Milchtechnologie-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -95,7 +95,7 @@ Version since 2016-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/innen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/innen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181404)
 
 ## § 6 Milchtechnologie-Ausbildungsordnung
 **Fachkunde**
@@ -107,7 +107,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181405)
 
 ## § 7 Milchtechnologie-Ausbildungsordnung
 **Spezielle Fachkunde**
@@ -118,7 +118,7 @@ Version since 2016-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich fünf Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 45 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181406)
 
 ## § 8 Milchtechnologie-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -130,7 +130,7 @@ Version since 2016-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181407)
 
 ## § 9 Milchtechnologie-Ausbildungsordnung
 **Praktische Prüfung**
@@ -148,7 +148,7 @@ Version since 2016-06-01
 - 2. ordnungsgemäße Dokumentation,
 - 3. fachgerechtes Handhaben der Maschinen, Geräte und Arbeitsbehelfe,
 - 4. Genauigkeit der Untersuchungsergebnisse.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181408)
 
 ## § 10 Milchtechnologie-Ausbildungsordnung
 **Fachgespräch**
@@ -156,13 +156,13 @@ Version since 2016-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des/der Prüfungskandidaten/in festzustellen. Der/die Prüfungskandidat/in hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des/der Prüfungskandidaten/in zu entsprechen. Hierbei sind Produktproben, Demonstrationsobjekte, Fließschemata oder Diagramme heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen, Hygienemaßnahmen und Unfallverhütung sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181409)
 
 ## § 11 Milchtechnologie-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181410)
 
 ## § 12 Milchtechnologie-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -171,7 +171,7 @@ Version since 2016-06-01
 (3) Die Prüfungsordnung für den Lehrberuf Molkereifachmann, BGBl. Nr. 418/1993, tritt unbeschadet Abs. 4 mit Ablauf des 31. Mai 2016 außer Kraft.
 (4) Lehrlinge, die am 31. Mai 2016 im Lehrberuf Molkereifachmann ausgebildet werden, können gemäß den in Abs. 2 angeführten Ausbildungsvorschriften bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung gemäß der in Abs. 3 angeführten Prüfungsordnung antreten.
 (5) Die Lehrzeiten, die im Lehrberuf Molkereifachmann gemäß den in Abs. 2 angeführten Ausbildungsvorschriften zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Milchtechnologie voll anzurechnen.
-Version since 2016-06-01
+Version since 2016-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181411)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

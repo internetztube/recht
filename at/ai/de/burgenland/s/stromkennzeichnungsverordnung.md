@@ -7,7 +7,7 @@ State law, first published LGBl. Nr. 18/2002. [in force today (official)](https:
 **Allgemeines**
 (1) Stromhändler und sonstige Lieferanten (§ 7 Z 23 ElWOG, BGBl. I Nr. 143/1998 i.d.F. BGBl. I Nr. 121/2000), die Endverbraucher im Burgenland beliefern, sind verpflichtet, auf der Stromrechnung, die einem Endverbraucher zugeht, den Anteil an den verschiedenen Primärenergieträgern auszuweisen, auf Basis derer die von ihnen gelieferte elektrische Energie erzeugt worden ist. Diese Verpflichtung gilt für die ab dem 1. Oktober 2001 gelieferte elektrische Energie.
 (2) Diese Verordnung legt nähere Bestimmungen hinsichtlich der Art und des Umfangs der Kennzeichnung und die Vorgangsweise hinsichtlich jener gelieferten elektrischen Energie, die keinem bestimmten Primärenergieträger zuordenbar ist, sowie die Überwachung der Richtigkeit der Angaben der Stromhändler und sonstigen Lieferanten fest.
-Version since 2002-02-01
+Version since 2002-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002364)
 
 ## § 2 STROMKENNZEICHNUNGSVERORDNUNG
 **§ 2**
@@ -33,7 +33,7 @@ Version since 2002-02-01
 | * nicht zutreffendes streichen | 100 % Gesamt |
 (6)Unter „sonstigen Primärenergieträgern” sind jene bekannten Energieträger zu verstehen, die keinen anderen in § 44 Abs. 7 ElWG 2001 aufgezählten Primärenergieträgern entsprechen.
 (7) Andere Vermerke oder Hinweise auf der Stromrechnung dürfen nicht zur Verwechslung mit der Kennzeichnung führen.
-Version since 2002-02-01
+Version since 2002-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002365)
 
 ## § 3 STROMKENNZEICHNUNGSVERORDNUNG
 **§ 3**
@@ -43,21 +43,21 @@ Version since 2002-02-01
 (3) Herkunftsnachweise müssen Angaben zu den Primärenergieträgern, mit den die elektrische Energie erzeugt worden ist, zum Ort der Erzeugung sowie über Namen und Anschrift des Erzeugers enthalten. Die Herkunftsnachweise sind von einer nach dem Akkreditierungsgesetz, BGBl. Nr. 468/1992 i.d.F. BGBl. Nr. 430/1996, zugelassenen Prüf-, Überwachungs- oder Zertifizierungsstelle zu bestätigen. § 3 Akkreditierungsgesetz gilt sinngemäß. Ausländische Stromhändler und sonstige Lieferanten haben zusätzlich eine Darstellung ihrer Gesamtstromaufbringung mit dem Nachweis zu erbringen, dass die dem Herkunftsnachweis zugrunde gelegte Strommenge diesem Aufbringungsweg gefolgt ist.
 (4) Stromhändler und sonstige Lieferanten, die die Kennzeichnung nach dem Produktmix vornehmen, müssen dies gesondert gemäß Abs. 1 darstellen und gemäß Abs. 2 prüfen lassen. In der Darstellung ist anzugeben, wie viele Kunden mit welcher Menge, gegliedert nach dem Primärenergieträger gemäß § 44 Abs. 7 ElWG 2001, beliefert worden sind. Händler- und Produktmix müssen mit der Gesamtmenge, die für die Belieferung von Kunden erforderlich war, übereinstimmen.
 (5) Die Dokumentation, die spätestens vier Monate nach Ablauf des Geschäftsjahres oder des tatsächlichen Lieferzeitraumes erstellt und geprüft sein muss, ist auf die Dauer eines Jahres aufzubewahren und zur Einsicht durch Endverbraucher am Sitz (Hauptwohnsitz) des Stromhändlers oder des sonstigen Lieferanten oder, sofern der Sitz des Stromhändlers im Ausland liegt, am Sitz des Zustellungsbevollmächtigten (§ 44 Abs.1 ElWG 2001) bereitzuhalten.
-Version since 2002-02-01
+Version since 2002-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002366)
 
 ## § 4 STROMKENNZEICHNUNGSVERORDNUNG
 **§ 4**
 **Überwachung, Kosten**
 (1) Stromhändler und sonstige Lieferanten haben auf Verlangen der Behörde innerhalb angemessener Frist die gemäß § 3 erforderlichen Nachweise und Unterlagen vorzulegen.
 (2) Kosten, die den Stromhändlern und sonstigen Lieferanten aufgrund der Kennzeichnung entstehen, sind von ihnen selbst zu tragen.
-Version since 2002-02-01
+Version since 2002-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002367)
 
 ## § 5 STROMKENNZEICHNUNGSVERORDNUNG
 **§ 5**
 **Übergangsbestimmung, Inkrafttreten**
 (1) In der ersten geprüften Dokumentation kann eine rechnerische Zuordnung der nachweislich in Österreich vor dem 1. Oktober 2001 gekauften Mengen auf der Grundlage des aktuellen Gesamterzeugungsmix nach UCTE erfolgen. § 2 Abs. 4 gilt sinngemäß.
 (2) Diese Verordnung tritt an dem Monatsersten in Kraft, der der Kundmachung folgt.
-Version since 2002-02-01
+Version since 2002-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40002368)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

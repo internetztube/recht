@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 490/2022. [in force today (official)](ht
 **1. Abschnitt**
 **Nachweispflicht eines freigestellten Plattformbetreibers**
 § 1. Das Finanzamt Österreich hat auf Antrag eines Plattformbetreibers oder Parteienvertreters (§ 2 Abs. 2 FinanzOnline-Verordnung 2006, BGBl. II Nr. 97/2006) festzustellen (§ 92 Abs. 1 lit. b BAO), dass es sich bei diesem um einen freigestellten Plattformbetreiber (§ 4 Abs. 3 des Digitale Plattformen-Meldepflichtgesetzes – DPMG, BGBl. I Nr. 108/2022) handelt, wenn durch den Plattformbetreiber der Nachweis erbracht worden ist, dass das gesamte Geschäftsmodell der Plattform derart konzipiert ist, dass sie nicht über meldepflichtige Anbieter verfügt. Die Feststellung kann jeweils nur für jenen Meldezeitraum, der bei Ablauf der Antragsfrist der Freistellung vorangegangen ist, getroffen werden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249566)
 
 ## § 2 DPMG-Durchführungsverordnung
 § 2. (1) Berechtigt zur Stellung eines Antrags nach § 1 sind Plattformbetreiber, die nach Maßgabe des § 14 DPMG grundsätzlich zur Meldung an das Finanzamt Österreich verpflichtet wären. Der Antrag ist elektronisch über FinanzOnline (https://finanzonline.bmf.gv.at/fon/) im Portal für digitale Plattformen zu stellen.
@@ -22,7 +22,7 @@ Version since 2023-01-01
 - 9. Name und Anschrift des Parteienvertreters, sofern ein solcher bevollmächtigt wurde.
 (3) Dem Antrag sind die Unterlagen beizufügen, die eine Überprüfung der Erfordernisse gemäß § 2 Abs. 2 durch das Finanzamt Österreich ermöglichen.
 (4) Die Informationen gemäß Abs. 2 können in deutscher oder englischer Sprache übermittelt werden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249567)
 
 ## § 3 DPMG-Durchführungsverordnung
 **2. Abschnitt**
@@ -31,19 +31,19 @@ Version since 2023-01-01
 (2) Der Antrag hat die in § 8 Abs. 1 DPMG angeführten Daten zu enthalten. Wurde dem registrierungspflichtigen Plattformbetreiber bereits eine individuelle Identifikationsnummer erteilt, ist diese im Antrag anzugeben.
 (3) Jede Änderung (§ 8 Abs. 2 DPMG) einer in der Registrierung enthaltenen Information im Sinne des § 8 Abs. 1 Z 1 bis 6 DPMG ist elektronisch über FinanzOnline (Grunddaten) mitzuteilen. Jede Änderung einer in der Registrierung enthaltenen Information im Sinne des § 8 Abs. 1 Z 7 DPMG ist elektronisch über FinanzOnline (https://finanzonline.bmf.gv.at/fon/) im Portal für digitale Plattformen zu stellen.
 (4) Der Antrag kann in deutscher oder englischer Sprache übermittelt werden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249568)
 
 ## § 4 DPMG-Durchführungsverordnung
 **3. Abschnitt**
 **Elektronische Übermittlung der Meldung**
 § 4. Die gemäß § 14 Abs. 1 DPMG zur Meldung verpflichteten digitalen Plattformbetreiber oder Parteienvertreter (§ 2 Abs. 2 FOnV 2006) haben die elektronische Übermittlung der in § 13 DPMG genannten Informationen über FinanzOnline im Portal für digitale Plattformen im Weg eines Webservice durchzuführen. Die dafür erforderlichen organisatorischen und technischen Spezifikationen (z. B. XML-Struktur; WSDL) sind auf der Website des Bundesministeriums für Finanzen (https://www.bmf.gv.at) abrufbar sowie im Portal für digitale Plattformen verfügbar.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249569)
 
 ## § 5 DPMG-Durchführungsverordnung
 **4. Abschnitt**
 **Nachweispflichten bei einer Befreiung von der Meldepflicht**
 § 5. Das Finanzamt Österreich hat darüber zu informieren, dass es sich bei einem Plattformbetreiber um einen von der Meldepflicht der Informationen nach § 14 DPMG befreiten Plattformbetreiber handelt, sofern der Plattformbetreiber den Nachweis gemäß § 16 Abs. 1 oder 2 DPMG erbringt und die sonstigen Voraussetzungen des § 16 Abs. 1 oder 2 DPMG erfüllt sind.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249570)
 
 ## § 6 DPMG-Durchführungsverordnung
 § 6. (1) Plattformbetreiber, die nach Maßgabe des § 14 DPMG grundsätzlich zur Meldung an das Finanzamt Österreich verpflichtet wären, können den Nachweis gemäß § 16 Abs. 1 und 2 DPMG erbringen.
@@ -57,17 +57,17 @@ Version since 2023-01-01
 - 2. die Auswahl des Mitgliedstaats, in dem die Meldepflicht nachweislich erfüllt wird.
 (4) Dem Nachweis gemäß Abs. 3 sind die erforderlichen Unterlagen beizufügen.
 (5) Die Informationen gemäß Abs. 2 und 3 können in deutscher oder englischer Sprache übermittelt werden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249571)
 
 ## § 7 DPMG-Durchführungsverordnung
 **5. Abschnitt**
 **Schlussbestimmungen**
 § 7. Soweit in dieser Verordnung auf Bestimmungen anderer Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249572)
 
 ## § 8 DPMG-Durchführungsverordnung
 § 8. Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
-Version since 2023-01-01
+Version since 2023-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40249573)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

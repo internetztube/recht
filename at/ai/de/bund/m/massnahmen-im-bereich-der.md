@@ -5,7 +5,7 @@ Federal act, first published BGBl. Nr. 826/1992. [in force today (official)](htt
 ## § 1 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 1. (1) Die Autobahnen- und Schnellstraßen-Aktiengesellschaft, die Pyhrn Autobahn Aktiengesellschaft, die Tauernautobahn Aktiengesellschaft und die Wiener Bundesstraßen Aktiengesellschaft werden unter Ausschluß der Abwicklung zu einer neuen Aktiengesellschaft verschmolzen (§ 233 Aktiengesetz 1965). Die Verschmelzung erfolgt mit Wirkung vom 1. Jänner 1993.
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 das Aktiengesetzes 1965 ist nicht zu bestellen.
-Version since 1993-09-18 (BGBl. Nr. 639/1993)
+Version since 1993-09-18 (BGBl. Nr. 639/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154388)
 
 ## § 2 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 2. (1) Die neue Gesellschaft führt den Namen „Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft“ und hat ihren Sitz in Salzburg. Ihr Grundkapital beträgt 1 444 Millionen Schilling.
@@ -14,29 +14,29 @@ Version since 1993-09-18 (BGBl. Nr. 639/1993)
 (4) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
 (5) Die Gesellschaft kann durch Beschluss der Hauptversammlung in eine Gesellschaft mit beschränkter Haftung umgewandelt werden.
 (6) Die Gesellschaft und die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft können unter Ausschluss der Abwicklung verschmolzen werden.
-Version since 2002-03-30 (BGBl. I Nr. 50/2002)
+Version since 2002-03-30 (BGBl. I Nr. 50/2002), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40028924)
 
 ## § 3 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 3. (1) Die Arlberg Straßentunnel Aktiengesellschaft und die Brenner Autobahn Aktiengesellschaft werden gleichfalls unter Ausschluß der Abwicklung zu einer neuen Aktiengesellschaft verschmolzen (§ 233 Aktiengesetz 1965). Die Verschmelzung erfolgt mit Wirkung vom 1. Jänner 1993.
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 des Aktiengesetzes 1965 ist nicht zu bestellen.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153344)
 
 ## § 4 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 4. (1) Die nach § 3 geschaffene neue Gesellschaft führt den Namen Alpen Straßen Aktiengesellschaft und hat ihren Sitz in Innsbruck. Ihr Grundkapital beträgt 600 Millionen Schilling.
 (2) Aktien an der Alpen Straßen Aktiengesellschaft sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und den Ländern Tirol und Vorarlberg, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 3 genannten Gesellschaften entspricht. § 2 Abs. 3 gilt sinngemäß.
 (3) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
 (4) Die Gesellschaft und die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft können unter Ausschluss der Abwicklung verschmolzen werden.
-Version since 2005-01-01 (BGBl. I Nr. 174/2004)
+Version since 2005-01-01 (BGBl. I Nr. 174/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40061709)
 
 ## § 5 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 5. (1) Die Hauptversammlung der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Hauptversammlung der Alpen Straßen Aktiengesellschaft haben jeweils die Satzung der Gesellschaft festzulegen, ohne daß es einer Zustimmung der Hauptversammlungen der sich vereinigenden Gesellschaften bedarf.
 (2) Der Vorstand der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft beziehungsweise der Vorstand der Alpen Straßen Aktiengesellschaft haben die Gesellschaft bei dem Gericht, in dessen Sprengel sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden.
 (3) Die Wählbarkeit als Vorsitzender des Aufsichtsrates ist den von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nominierten Vertretern vorbehalten. Die Zuständigkeit der Hauptversammlung zur Entscheidung über Fragen der Geschäftsführung gemäß § 103 Abs. 2 Aktiengesetz 1963 tritt bereits über Verlangen der Mehrheit der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nominierten Aufsichtsratsmitglieder ein.
-Version since 1997-01-01 (BGBl. I Nr. 113/1997)
+Version since 1997-01-01 (BGBl. I Nr. 113/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157538)
 
 ## § 6 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 6. Auf die Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Alpen Straßen Aktiengesellschaft sind die für Aktiengesellschaften allgemein geltenden gesetzlichen Bestimmungen anzuwenden, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153347)
 
 ## § 7 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 7. (1) Der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft kommen alle Aufgaben zu, welche den in § 1 genannten Aktiengesellschaften
@@ -54,39 +54,39 @@ zukommen.
 zukommen.
 (3) Den Gesellschaften obliegt weiters die Unterstützung des Bundes bei der Erstellung von Konzepten über die künftige Bemautung des hochrangigen Straßennetzes sowie eines einheitlichen Erhaltungskonzeptes.
 (4) Die Gesellschaften (§§ 1 und 3) können sich von der Finanzprokuratur gemäß dem Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
-Version since 1993-09-18 (BGBl. Nr. 639/1993)
+Version since 1993-09-18 (BGBl. Nr. 639/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12154389)
 
 ## § 8 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 8. (1) Den Gesellschaften (§§ 1 und 3) ist die Einhebung des Benützungsentgeltes an künftigen Mautstrecken (Artikel IV § 9 und Artikel VIII § 1 des ASFINAG-Gesetzes in der Fassung der ASFINAG-Gesetz-Novelle 1991, BGBl. Nr. 419) zu übertragen. Den Gesellschaften (§§ 1 und 3) kann auch gemäß Artikel VIII § 4 der ASFINAG-Gesetz-Novelle 1991 die Errichtung und Erhaltung einzelner Bundesstraßenstrecken übertragen und das von ihr einzuhebende Benützungsentgelt überlassen werden.
 (2) Mit der Einhebung des Benützungsentgeltes (Abs. 1) wird den Gesellschaften (§§ 1 und 3) auch die bauliche und betriebliche Erhaltung im wirtschaftlich und betrieblich zweckmäßigen Umfang übertragen.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153349)
 
 ## § 9 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 9. Den Gesellschaften (§§ 1 und 3) kann die Errichtung, Erhaltung und Verwaltung von Bundesautobahnen und Bundesschnellstraßen (Verzeichnisse 1 und 2 des Bundesstraßengesetzes 1971, BGBl. Nr. 286, zuletzt geändert durch BGBl. Nr. 420/1992) einschließlich der für deren Betrieb erforderlichen Anlagen durch Verordnung übertragen werden. In der Verordnung ist ein unmittelbarer Kostenersatz durch den Bund vorzusehen, soweit nicht eine Deckung aus laufenden Mauteinnahmen aus der übertragenen Strecke gegeben ist.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153350)
 
 ## § 10 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 10. (1) Die Gesellschaften (§§ 1 und 3) sind nach betriebswirtschaftlichen Grundsätzen unter Wahrung des öffentlichen Interesses zu führen.
 (2) Die Gesellschaften (§§ 1 und 3) haben ein Erhaltungskonzept auszuarbeiten; eine Kostenrechnung für den Bereich der Erhaltung und Verwaltung ist vorzusehen. Ferner haben die Gesellschaften der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft jährlich zeitgerecht Kostenpläne für die Planung, den Bau, die Erhaltung und die Verwaltung zur Genehmigung vorzulegen.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten hat gegenüber den Gesellschaften (§§ 1 und 3) die für die technische Durchführung sowie die bei der Vergabe von öffentlichen Bauaufträgen (insbesondere die Vergabeordnung für öffentliche Bauaufträge einschließlich der Bestimmungen über die Vergabekontrollkommission) geltenden Grundsätze entsprechend den im Bereich der Wirtschaftsverwaltung des Bundes anzuwendenden Vorschriften festzulegen.
 (4) Der (Anm.: richtig: Die) Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat den Gesellschaften (§§ 1 und 3) gegenüber die erforderlichen Zielvorgaben zu setzen, eine begleitende Kontrolle hinsichtlich der Maßnahmen der Gesellschaften einschließlich der Planungsmaßnahmen durchzuführen sowie eine Koordinierung der Tätigkeit der Gesellschaften (§§ 1 und 3) vorzunehmen.
-Version since 1997-01-01 (BGBl. I Nr. 113/1997)
+Version since 1997-01-01 (BGBl. I Nr. 113/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157539)
 
 ## § 11 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 11. Der Bundesminister für wirtschaftliche Angelegenheiten ist berechtigt, von den Gesellschaften (§§ 1 und 3) Auskünfte über ihre Tätigkeit zu verlangen. Die Satzung hat die Organe der Gesellschaften (§§ 1 und 3) zur Auskunftserteilung zu verpflichten.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153352)
 
 ## § 12 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 12. (1) Zur Erfüllung ihrer Aufgaben erhalten die Gesellschaften (§§ 1 und 3)
 - a) Geldzuweisungen durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nach Maßgabe des ASFINAG-Gesetzes BGBl. Nr. 591/1982 in seiner jeweils geltenden Fassung,
 - b) die nach Artikel VIII § 4 des ASFINAG-Gesetzes in der Fassung der ASFINAG-Gesetz-Novelle 1991, BGBl. Nr. 419/1991, überlassenen Benützungsentgelte.
 (2) Die Gesellschaften (§§ 1 und 3) sind berechtigt, nicht rückzahlbare Zuschüsse, die für die Zwecke des Baues und der Erhaltung der durch dieses Bundesgesetz betroffenen Bundesstraßen von wem immer gewährt werden, entgegenzunehmen.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153353)
 
 ## § 13 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 13. (1) Die auf Grund der Verschmelzung nach den §§ 1 und 3 verwirklichten Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Die Verschmelzung nach den §§ 1 und 3 gilt nicht als steuerbarer Umsatz im Sinne des Umsatzsteuergesetzes 1972.
 (2) (Grundsatzbestimmung) Auf Grund von bundesgesetzlichen Bestimmungen eingehobene Entgelte oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Die Ausführungsgesetze der Länder sind binnen sechs Monaten vom Tag des Inkrafttretens des Bundesfinanzgesetzes 1995, BGBl. Nr. 283, zu erlassen.
-Version since 1997-01-01 (BGBl. I Nr. 113/1997)
+Version since 1997-01-01 (BGBl. I Nr. 113/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157540)
 
 ## § 14 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 14. (1) Durch Inkrafttreten dieses Bundesgesetzes werden
@@ -99,16 +99,16 @@ Version since 1997-01-01 (BGBl. I Nr. 113/1997)
 - g) das Bundesgesetz betreffend die Errichtung einer Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien, BGBl. Nr. 372/1985, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 175/1989
 abgeändert.
 (2) Die Bestimmungen des ASFINAG-Gesetzes, BGBl. Nr. 591/1982, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 419/1991, gelten sinngemäß für die Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Alpen Straßen Aktiengesellschaft und bleiben im übrigen unberührt.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153355)
 
 ## § 16 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des § 9 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 2 Abs. 3, des § 4 Abs. 2 letzter Satz und des § 12 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und hinsichtlich des § 13 der Bundesminister für Finanzen betraut.
-Version since 1992-12-30
+Version since 1992-12-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12153357)
 
 ## § 17 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 17. (1) Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
 (2) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 174/2004 tritt am 1. Jänner 2005 in Kraft.
-Version since 2005-01-01 (BGBl. I Nr. 174/2004)
+Version since 2005-01-01 (BGBl. I Nr. 174/2004), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40061710)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

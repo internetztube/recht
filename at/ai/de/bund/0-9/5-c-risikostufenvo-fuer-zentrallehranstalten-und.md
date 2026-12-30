@@ -22,7 +22,7 @@ Ordinance, first published BGBl. II Nr. 462/2021. [in force today (official)](ht
   - b) Höhere Bundeslehranstalt für Landwirtschaft Ursprung, 5161 Elixhausen, Ursprungstraße 4, SKZ 503730,
   - c) Private Höhere Lehranstalt für Landwirtschaft des Schulträgervereins Marienberg, 6845 Hohenems, Rheinhofstraße 16, SKZ 803720,
   - d) Höhere Bundeslehr-und Forschungsanstalt für Gartenbau Schönbrunn und Österreichische Bundesgärten, 1130 Wien, Grünbergstraße 24, SKZ 913710.
-Version since 2021-11-15
+Version since 2021-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238849)
 
 ## § 2 5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten sowie die Forstfachschule des Bundes
 **Risikostufe 2 unter Anwendung einzelner Maßnahmen in Risikostufe 3**
@@ -35,7 +35,7 @@ Version since 2021-11-15
   - a) Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft Raumberg-Gumpenstein, 8952 Irdning-Donnersbachtal, Raumberg 38, SKZ 612730,
   - b) Höhere Bundeslehranstalt für Forstwirtschaft, 8600 Bruck an der Mur, Dr.-Theodor-Körner-Straße 44, SKZ 621710,
   - c) Private Höhere Lehranstalt für Landwirtschaft und Ernährung des Schulvereins der Grazer Schulschwestern, 8020 Graz, Georgigasse 84a, SKZ 601790.
-Version since 2021-11-15
+Version since 2021-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238850)
 
 ## § 3 5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten sowie die Forstfachschule des Bundes
 **Risikostufe 3**
@@ -60,12 +60,12 @@ Version since 2021-11-15
   - e) Höhere landwirtschaftliche Bundeslehranstalt, 4490 Sankt Florian, Fernbach 37, SKZ 410730,
   - f) Höhere Bundeslehr- und Forschungsanstalt für Landwirtschaft und Ernährung sowie Lebensmittel- und Biotechnologie in Tirol, 6200 Strass im Zillertal, Rotholz 50, SKZ 709760.
 - 4. die Forstfachschule des Bundes Traunkirchen, 4801 Traunkirchen, Forstpark 1, SKZ 407740.
-Version since 2021-11-15
+Version since 2021-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238851)
 
 ## § 4 5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten sowie die Forstfachschule des Bundes
 **Inkrafttreten**
 § 4. Diese Verordnung tritt mit 15. November 2021 in Kraft.
-Version since 2021-11-15
+Version since 2021-11-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40238852)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

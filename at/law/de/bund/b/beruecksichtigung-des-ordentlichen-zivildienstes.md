@@ -4,6 +4,8 @@ short: "Berücksichtigung des ordentlichen Zivildienstes in der Grundausbildung 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 100/2012"
 source_id: "20007756"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007756"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

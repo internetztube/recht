@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 8 Innkreis Autobahn im Bereich de
 type: "verordnungen"
 first_published: "BGBl. Nr. 464/1991"
 source_id: "10012025"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012025"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

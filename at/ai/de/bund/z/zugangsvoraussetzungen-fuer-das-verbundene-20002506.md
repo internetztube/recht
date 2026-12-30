@@ -28,7 +28,7 @@ Ordinance, first published BGBl. II Nr. 91/2003. [in force today (official)](htt
 - 9. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Tischlerei oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102650)
 
 ## § 2 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 2. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Modellbauer (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:
@@ -50,7 +50,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 7. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Modellbauer oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102651)
 
 ## § 3 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 3. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Bootbauer (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:
@@ -68,7 +68,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Bootbauer oder in einem mindestens zweijährig verwandten Lehrberuf und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102652)
 
 ## § 4 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 4. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Binder (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:
@@ -86,7 +86,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 6. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Binder oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102653)
 
 ## § 5 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 5. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Drechsler (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:
@@ -108,7 +108,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 7. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Drechsler oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102654)
 
 ## § 6 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 6. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Bildhauer (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:
@@ -133,7 +133,7 @@ Version since 2008-11-22 (BGBl. II Nr. 399/2008)
 - 8. Zeugnisse über
   - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Holz- und Steinbildhauer oder in einem mindestens zweijährig verwandten Lehrberuf oder den erfolgreichen Besuch einer mindestens dreijährigen berufsbildenden Schule, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
   - b) eine nachfolgende ununterbrochene, mindestens fünfjährige fachspezifische Tätigkeit in leitender Stellung (§ 18 Abs. 3 GewO 1994).
-Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102655)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

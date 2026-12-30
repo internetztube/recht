@@ -472,7 +472,7 @@ Notice, first published BGBl. II Nr. 132/2008. [in force today (official)](https
 | Evangelisches Haus Hadersdorf – WOBES |
 | Mauerbachstraße 34 |
 | 1140 Wien |
-Version since 2024-12-19 (BGBl. II Nr. 380/2024)
+Version since 2024-12-19 (BGBl. II Nr. 380/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267327)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

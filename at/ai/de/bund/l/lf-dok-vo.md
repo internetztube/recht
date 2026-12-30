@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 47/2024. [in force today (official)](htt
 § 1. (1) Das Sicherheits- und Gesundheitsschutzdokument im Sinne des § 188 LAG ist übersichtlich zu gestalten. Gleichartige Arbeitsplätze oder Arbeitsvorgänge oder Gefahrenbereiche können zusammengefasst dokumentiert werden. Die für eine Arbeitsstätte erstellten Sicherheits- und Gesundheitsschutzdokumente sind möglichst einheitlich zu gestalten.
 (2) Die Dokumentation kann auch in graphischer Form erfolgen, soweit dies zweckmäßig ist, insbesondere durch Verwendung von Symbolen, Plänen, Layouts und Skizzen.
 (3) Die Dokumentation kann auch automationsunterstützt erfolgen. Es muss gewährleistet sein, dass alle Berechtigten Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten haben. Ist der ausreichende Zugang nicht auf andere Weise gewährleistet, muss ein Ausdruck der Sicherheits- und Gesundheitsschutzdokumente zur Einsichtnahme aufliegen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260398)
 
 ## § 2 LF-DOK-VO
 **Inhalt**
@@ -31,18 +31,18 @@ Version since 2024-06-01
 (4) Werden in dem Bereich, auf den sich das Sicherheits- und Gesundheitsschutzdokument bezieht, gefährliche Arbeitsstoffe verwendet, für die Grenzwerte im Sinne des § 228 LAG gelten, sind im Dokument auch die zur Anwendung kommenden MAK-Werte oder TRK-Werte anzuführen.
 (5) Werden bei der Festlegung von Maßnahmen zur Gefahrenverhütung ÖNORMEN, harmonisierte europäische Normen (EN oder ÖNORM EN), ÖVE-Vorschriften, Unfallverhütungsvorschriften, technische Richtlinien oder sonstige anerkannte Regeln der Technik zugrunde gelegt, sind diese im Sicherheits- und Gesundheitsschutzdokument anzuführen.
 (6) Die Sicherheits- und Gesundheitsschutzdokumente für Arbeitsstätten, in denen nicht mehr als zehn Arbeitnehmerinnen und Arbeitnehmer regelmäßig beschäftigt werden und in denen keine Gefahren bestehen, für die Schutzmaßnahmen festzulegen sind, können entsprechend der Anlage zu dieser Verordnung gestaltet werden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260399)
 
 ## § 3 LF-DOK-VO
 **Überprüfung und Anpassung**
 § 3. (1) Bei einer Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren oder der Maßnahmen zur Gefahrenverhütung im Sinne des § 187 Abs. 6 und 7 LAG muss auch eine Anpassung des Sicherheits- und Gesundheitsschutzdokumentes erfolgen.
 (2) Aus dem Sicherheits- und Gesundheitsschutzdokument muss sich ergeben, wer die Überprüfung und Anpassung der Ermittlung und Beurteilung der Gefahren vorgenommen hat, wann sie erfolgt sind und auf welchen Bereich sie sich beziehen.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260400)
 
 ## § 4 LF-DOK-VO
 **Zuständige Personen**
 § 4. Aus dem Sicherheits- und Gesundheitsschutzdokument muss sich ergeben, welche Personen innerbetrieblich oder welche innerbetriebliche Stelle nähere Auskünfte über Personen und Dienste mit besonderen Aufgaben auf diesem Gebiet erteilt.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260401)
 
 ## § 5 LF-DOK-VO
 **Schlussbestimmungen**
@@ -58,7 +58,7 @@ Version since 2024-06-01
 - 8. Vorarlberg: § 3 der Verordnung der Agrarbezirksbehörde über die Sicherheits- und Gesundheitsschutzkennzeichnung, die Sicherheits- und Gesundheitsdokumente und die Gesundheitsüberwachung in der Land- und Forstwirtschaft, ABl. Nr. 37/2000;
 - 9. Wien: Verordnung der Wiener Landesregierung über die Sicherheits- und Gesundheitsschutzdokumente für land- und forstwirtschaftliche Betriebe, LGBl. Nr. 38/2000.
 (3) Soweit in dieser Verordnung auf Bundesgesetze oder auf andere Verordnungen des Bundes verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260402)
 
 ## Anl. 1 LF-DOK-VO
 **Anlage**
@@ -71,7 +71,7 @@ Version since 2024-06-01
 Bei der Gefahrenermittlung und -beurteilung (§ 187 LAG) wurden keine Gefährdungen von Arbeitnehmerinnen und Arbeitnehmern festgestellt, für die Schutzmaßnahmen festzulegen wären.
 | Ermittlung durchgeführt von: |
 | Datum, Unterschrift: |
-Version since 2024-06-01
+Version since 2024-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260403)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

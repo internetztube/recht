@@ -14,7 +14,7 @@ State law, first published LGBl. Nr. 28/1991. [in force today (official)](https:
 - c) „Exemplar“ ein Tier oder eine Pflanze einer Art, lebend oder tot, auch konserviert;
 - d) „Teil“ ein ohne weiteres erkennbarer Teil eines Exemplars;
 - e) „Erzeugnis“ ein ohne weiteres erkennbares Erzeugnis aus einem Exemplar oder einem Teil.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003907)
 
 ## § 2 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 2**
@@ -38,14 +38,14 @@ Bescheinigungen auszustellen.
 (4) Bescheinigungen haben den Titel des Übereinkommens, eine Kontrollnummer, die Art und die Nummer des Kennzeichens (§ 5 Abs. 4) sowie die Feststellung der nach Abs. 2 verfahrenserheblichen Tatsachen zu enthalten.
 (5) Bescheinigungen können unter Bedingungen oder Auflagen oder befristet ausgestellt werden, wenn dies zur Vermeidung ihrer mißbräuchlichen Verwendung, zur Verhinderung tierquälerischer Handlungen oder zur Erzielung einer artgerechten Haltung erforderlich ist.
 (6) Anträge auf Ausstellung einer Bescheinigung haben Angaben über die betreffenden Tiere oder Pflanzen und einen Beleg über deren Herkunft zu enthalten. Sind zur Beurteilung des Sachverhaltes weitere Belege erforderlich, so sind auch diese beizubringen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003908)
 
 ## § 3 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 3**
 **Begutachtung durch Sachverständige**
 (1) Bescheinigungen gemäß § 2 Abs. 2 Z 1, 4, 5, 7 und 8 dürfen nur nach Vorliegen eines Gutachtens der der Behörde zur Verfügung stehenden amtlichen Sachverständigen bzw. der mit Rücksicht auf die Besonderheit des Falles bestellten Sachverständigen ausgestellt werden.
 (2) Über Antrag sind Bescheinigungswerber nach § 2 Abs. 2 Z 10 in eine von der Behörde zu führende Liste aufzunehmen. In dieser Liste können auch die für die erforderlichen Gutachten gem. Abs. 1 in Betracht kommenden Sachverständigen verzeichnet werden.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003909)
 
 ## § 4 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 4**
@@ -56,7 +56,7 @@ Version since 1991-03-01
 - c) es sich bei Exemplaren um in der Gefangenschaft gezüchtete oder künstlich vermehrte Exemplare handelt.
 (2) Tod oder Veräußerung von Tieren des Anhanges I des Übereinkommens sowie der Tod von gekennzeichneten Exemplaren sind innerhalb von zwei Wochen nach Eintritt des Ereignisses der Behörde anzuzeigen.
 (3) Die Behörde kann für bestimmte Personen oder Einrichtungen durch Bescheid eine Meldepflicht über den Besitz und eine Genehmigungspflicht für die Abgabe von Exemplaren, Teilen oder Erzeugnissen von Arten vorschreiben, wenn und solange dies für die Vollziehung dieses Gesetzes notwendig erscheint. Sie kann eine solche Melde- und Genehmigungspflicht für alle oder für einzelne Tier- und Pflanzenarten durch Verordnung festlegen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003910)
 
 ## § 5 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 5**
@@ -71,7 +71,7 @@ Version since 1991-03-01
 (8) Die Art der Kennzeichnung und die am Kennzeichen angeführte Nummer sind in der Bescheinigung festzuhalten.
 (9) Jede Beschädigung oder Entfernung eines Kennzeichens bei lebenden Tieren ist der Behörde unverzüglich zu melden. Die Entfernung des Kennzeichens ist nur zulässig, wenn dies zur Erhaltung des Lebens des Exemplares notwendig ist.
 (10) Zu kennzeichnende Arten und Formen der Kennzeichen können durch Verordnung der Landesregierung näher bestimmt werden.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003911)
 
 ## § 6 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 6**
@@ -87,7 +87,7 @@ verweigert (§ 9).
 (2) Der Versuch ist strafbar.
 (3) Bei mißbräuchlicher Verwendung eines Kennzeichens oder bei Nichterfüllung von Bedingungen und Auflagen gem. § 2 Abs. 5 endet das strafbare Verhalten erst mit der Beendigung der mißbräuchlichen Verwendung bzw. mit der Durchführung der vorgeschriebenen Maßnahmen.
 (4) Bescheinigungen und Kennzeichen, die den Gegenstand strafbarer Handlungen im Sinne dieses Gesetzes bilden, sind für ungültig zu erklären; in diesem Falle ist dem Inhaber die unverzügliche Rückgabe derselben aufzutragen.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015882)
 
 ## § 7 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 7**
@@ -98,13 +98,13 @@ Version since 2014-01-01 (LGBl. Nr. 79/2013)
 (4) Werden tote Exemplare, Teile oder Erzeugnisse für verfallen erklärt, so sind sie, soweit dies von wissenschaftlichem, kulturellem oder erzieherischem Interesse ist, wissenschaftlichen Einrichtungen, Schulen oder sonstigen in Betracht kommenden Stellen zur kostenlosen Übernahme anzubieten. Ist dies nicht der Fall, so sind solche Exemplare, Teile oder Erzeugnisse zu vernichten.
 (5) Kann ein Exemplar durch Verfall nicht erfaßt werden, so ist der Täter (§ 6) zur Zahlung eines Geldbetrages zu verurteilen, der dem Wert oder, wenn dieser nicht festgestellt werden kann, dem vermutlichen Wert des Exemplares entspricht. Der Wertersatz ist im Straferkenntnis, wenn sich aber die Unmöglichkeit der Erfassung erst später herausstellt, in einem besonderen Bescheid auszusprechen.
 (6) Zur Sicherung des Verfalles können Exemplare, Teile oder Erzeugnisse auch durch Organe der Behörde vorläufig beschlagnahmt werden. Diese Organe haben die Beschlagnahme der zur Strafverfolgung zuständigen Behörde ungesäumt anzuzeigen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003913)
 
 ## § 8 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 8**
 **Mitwirkung bei der Vollziehung**
 Die Naturschutzorgane haben bei der Vollziehung dieses Gesetzes und den auf Grund dieses Gesetzes erlassenen Verordnungen mitzuwirken. Die Landesregierung hat dafür Sorge zu tragen, daß die Naturschutzorgane zur Erfüllung ihrer Aufgaben nach den Bestimmungen dieses Gesetzes einer entsprechenden Aus- und Weiterbildung unterzogen werden.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003914)
 
 ## § 9 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 9**
@@ -112,21 +112,21 @@ Version since 1991-03-01
 (1) Den Organen der Behörde ist zum Zwecke amtlicher Erhebungen in Vollziehung dieses Gesetzes und der auf Grund dieses Gesetzes erlassenen Verordnungen ungehinderter Zutritt zu den in Betracht kommenden Grundstücken und Objekten, Geschäftsräumlichkeiten und Transportmitteln zu gewähren. Sie haben dabei allenfalls bestehende Sicherheitsvorschriften für das betreffende Grundstück oder die betreffende Anlage zu beachten.
 (2) Die nach Abs. 1 berechtigten Organe sind verpflichtet, sich auf Verlangen gegenüber dem Grundstückseigentümer oder sonstigen über ein Grundstück oder Objekt Verfügungsberechtigten auszuweisen und sind zur Wahrung von Betriebs- und Geschäftsgeheimnissen verpflichtet.
 (3) Jedermann ist verpflichtet, den im Abs. 1 genannten Organen auf deren Verlangen Auskünfte, insbesondere Einsicht in die zu führenden Unterlagen sowie in Transport- und Verwahrungsbehältnisse im Rahmen amtlicher Erhebungen in Vollziehung dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen zu erteilen.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003915)
 
 ## § 10 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 10**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
 (2) § 6 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft.
-Version since 2014-01-01 (LGBl. Nr. 79/2013)
+Version since 2014-01-01 (LGBl. Nr. 79/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40015883)
 
 ## § 11 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 11**
 **Übergangsbestimmungen**
 (1) Wer als Züchter von Arten, die im Anhang I des Übereinkommens angeführt sind, tätig ist, hat dies unter Angabe der Art, seiner Tätigkeit, des Standortes sowie der Zahl der Züchtungen binnen sechs Monaten nach Inkrafttreten dieses Gesetzes zu melden.
 (2) Eine Meldung gemäß Abs. 1 kann unterbleiben, wenn der im § 4 Abs. 1 geforderte Nachweis auf Verlangen der Behörde jederzeit erbracht werden kann. Nach Ablauf von sechs Monaten ab Inkrafttreten dieses Gesetzes dürfen Meldungen gemäß Abs. 1 von der Behörde nicht mehr entgegengenommen werden.
-Version since 1991-03-01
+Version since 1991-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG12003917)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

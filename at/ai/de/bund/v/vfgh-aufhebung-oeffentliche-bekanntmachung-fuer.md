@@ -7,7 +7,7 @@ Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. März 1993,
 V 47 - 49/92 - 8, dem Bundesminister für Land- und Forstwirtschaft zugestellt am 8.April 1993, die Z 1.2. und den Punkt 13 der
 - 106. Öffentlichen Bekanntmachung für den Import von Speck der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft, Zl. 37.224/01-III/B/7/90, kundgemacht im Verlautbarungsblatt dieser Kommission vom 28. August 1990,
 - 106. Stück, als gesetzwidrig aufgehoben.
-Version since 1993-06-10
+Version since 1993-06-10, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014561)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

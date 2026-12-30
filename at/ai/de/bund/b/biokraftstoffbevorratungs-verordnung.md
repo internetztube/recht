@@ -15,7 +15,7 @@ Ordinance, first published BGBl. II Nr. 283/2007. [in force today (official)](ht
     - aa) als „stärkehaltige Rohstoffe“ Weizen, Roggen, Gerste, Triticale, Mais, Kartoffel, und Reis;
     - bb) als „zuckerhaltige Rohstoffe“ Zuckerrohr, Zuckerrübenmelasse und Zuckerrübendicksaft;
   - b) gemäß Art. II § 1 Abs. 1 Z 3a lit. d EBMG 1982 als „Ethylalkohol gemäß der Position 2207 der Kombinierten Nomenklatur“ Rohsprit mit einem Ethanolgehalt von mindestens 80 Volumsprozent.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091428)
 
 ## § 2 Biokraftstoffbevorratungs-Verordnung
 **Festlegung des Umrechnungsschlüssels**
@@ -37,12 +37,12 @@ Version since 2007-04-01
 | Zuckerrohr | alle Zuckerrohrsorten | 0,038 | lit. a |
 | Zuckerrübenmelasse | - | 0,187 | lit. a |
 | Ethanol 80 Volumsprozent | Rohsprit mit Ethanolgehalt von mindestens 80 Volumsprozent | 0,730 | lit. d, Rohstoff gemäß Position 2207 der Kombinierten Nomenklatur |
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091429)
 
 ## § 3 Biokraftstoffbevorratungs-Verordnung
 **In-Kraft-Treten**
 § 3. Diese Verordnung tritt mit 1. April 2007 in Kraft.
-Version since 2007-04-01
+Version since 2007-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091430)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

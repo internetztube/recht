@@ -16,7 +16,7 @@ Federal act, first published BGBl. Nr. 15/1992. [in force today (official)](http
 (6) Die Bestimmungen dieses Bundesgesetzes finden auch Anwendungen auf Embleme und Bezeichnungen, die in den Abs. 3 bis 5 genannten verwechslungsfähig ähnlich sind, nicht jedoch auf verwechslungsfähig ähnliche Vor- und Familiennamen.
 Verwechslungsfähig ähnlich sind Embleme und Bezeichnungen, wenn die Gefahr besteht, daß sie im geschäftlichen Verkehr verwechselt werden. Daß ein Emblem oder eine Bezeichnung aus Worten, das andere aus bildlichen Darstellungen besteht, schließt für sich allein die Ähnlichkeit nicht aus.
 Bei Beurteilung, ob ein Zeichen verwechslungsfähig ist, sind alle Tatumstände nach Maßgabe der Auffassung der beteiligten Verkehrskreise zu berücksichtigen.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123771)
 
 ## § 2 Schutz der olympischen Embleme und Bezeichnungen
 **Inhaber des Schutzrechtes**
@@ -25,7 +25,7 @@ Version since 1992-01-01
 - 2. dem Österreichischen Olympischen Comite;
 - 3. juristischen Personen und Personenvereinigungen, an denen das Internationale Olympische Comite oder das Österreichische Olympische Comite maßgebend, das heißt mit mehr als 50%, beteiligt sind;
 - 4. dem Verein zur Förderung des Olympischen Gedankens.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123772)
 
 ## § 3 Schutz der olympischen Embleme und Bezeichnungen
 **Unbefugter Gebrauch**
@@ -35,7 +35,7 @@ Version since 1992-01-01
 - 3. für Vereinsabzeichen oder Vereinsfahnen
 verwenden.
 (2) Abs. 1 gilt nicht für Embleme oder Bezeichnungen, die bereits vor dem Inkrafttreten dieses Bundesgesetzes von Vereinen oder für wiederkehrende nationale oder internationale Veranstaltungen rechtmäßig verwendet wurden.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123773)
 
 ## § 4 Schutz der olympischen Embleme und Bezeichnungen
 **Verwaltungsübertretungen**
@@ -44,18 +44,18 @@ Version since 1992-01-01
 - 2. in einem Druckwerk Embleme oder Bezeichnungen (§ 1) auf eine Weise verwendet, die geeignet ist, den Anschein einer Veröffentlichung zu erwecken, die von einem Berechtigten gemäß § 2 herrührt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde in den Fällen der Z 1 mit einer Geldstrafe bis zu 100 000 S, in den Fällen der Z 2 mit einer Geldstrafe bis zu 300 000 S zu bestrafen.
 (2) Druckwerke gemäß Abs. 1 Z 2 sind für verfallen zu erklären.
 (3) Eine Verwaltungsübertretung gemäß Abs. 1 liegt nicht vor, wenn die Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123774)
 
 ## § 5 Schutz der olympischen Embleme und Bezeichnungen
 **Übergangsbestimmungen**
 § 5. Wohlerworbene Rechte Dritter, die auf Grund gesetzlicher Bestimmungen oder vertraglicher Vereinbarungen auf dem Gebiet des Vereins-, Marken-, Muster- und Handelsrechtes im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehen, bleiben unberührt.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123775)
 
 ## § 6 Schutz der olympischen Embleme und Bezeichnungen
 **Inkrafttreten und Vollziehung**
 § 6. (1) Dieses Bundesgesetz tritt am 1. Jänner 1992 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für wirtschaftliche Angelegenheiten betraut.
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123776)
 
 ## Anl. 1 Schutz der olympischen Embleme und Bezeichnungen
 **Anlage**
@@ -63,7 +63,7 @@ Version since 1992-01-01
 /Dokumente/Bundesnormen/NOR12123777/image001.png
 **Muster ./2 der Anlage (Emblem des ÖOC)**
 /Dokumente/Bundesnormen/NOR12123777/image002.png
-Version since 1992-01-01
+Version since 1992-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12123777)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

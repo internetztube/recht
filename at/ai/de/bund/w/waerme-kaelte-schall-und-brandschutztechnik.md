@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 136/2017. [in force today (official)](ht
 **Lehrberuf Wärme-, Kälte-, Schall- und Brandschutztechnik**
 § 1. (1) Der Lehrberuf Wärme-, Kälte-, Schall- und Brandschutztechnik ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Wärme-, Kälte-, Schall- und Brandschutztechniker oder Wärme-, Kälte-, Schall- und Brandschutztechnikerin) zu bezeichnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193288)
 
 ## § 2 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Berufsprofil**
@@ -21,7 +21,7 @@ Version since 2017-06-01
 - 8. Kontrollieren und Prüfen der ausgeführten Arbeiten sowie Erkennen und Beheben von Mängeln,
 - 9. Erfassen und Dokumentieren von technischen Daten über den Arbeitsablauf und die Arbeitsergebnisse,
 - 10. Ausführen von Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193289)
 
 ## § 3 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Berufsbild**
@@ -86,7 +86,7 @@ Version since 2017-06-01
 | 50. | Die für den Lehrberuf relevanten Maßnahmen und Vorschriften zum Schutz der Umwelt: Grundkenntnisse der betrieblichen Maßnahmen zum sinnvollen Energie- und Ressourceneinsatz im berufsrelevanten Arbeitsbereich; Grundkenntnisse der im berufsrelevanten Arbeitsbereich anfallenden Reststoffe und über deren Trennung, Wiederverwendung, Verwertung sowie über die Entsorgung des Abfalls |
 | 51. | Kenntnis der einschlägigen Sicherheitsvorschriften und Normen sowie der einschlägigen Vorschriften zum Schutz des Lebens und der Gesundheit |
 | 52. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193290)
 
 ## § 4 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Lehrabschlussprüfung**
@@ -95,7 +95,7 @@ Version since 2017-06-01
 (2) Die theoretische Prüfung umfasst die Gegenstände Isoliertechnik, Angewandte Mathematik und Fachzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193291)
 
 ## § 5 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Theoretische Prüfung**
@@ -103,7 +103,7 @@ Version since 2017-06-01
 § 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193292)
 
 ## § 6 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Isoliertechnik**
@@ -118,7 +118,7 @@ Version since 2017-06-01
 (2) Die Prüfung kann auch in programmierter Form mit Fragebögen geprüft werden. In diesem Fall sind aus jedem Bereich vier Aufgaben zu stellen.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193293)
 
 ## § 7 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Angewandte Mathematik**
@@ -130,14 +130,14 @@ Version since 2017-06-01
 (2) Das Verwenden von Rechenbehelfen, Tabellen und Formeln ist zulässig.
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193294)
 
 ## § 8 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer einfachen Zeichnung nach Angabe zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193295)
 
 ## § 9 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Praktische Prüfung**
@@ -154,7 +154,7 @@ Version since 2017-06-01
 - 2. fachgerechte Ausführung,
 - 3. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte und Maschinen,
 - 4. fachgerechte Arbeitsweise.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193296)
 
 ## § 10 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Fachgespräch**
@@ -162,13 +162,13 @@ Version since 2017-06-01
 (2) Das Fachgespräch hat sich aus der praktischen betrieblichen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Der Prüfungskandidat/die Prüfungskandidatin hat fachbezogene Probleme und deren Lösungen darzustellen, die für den Auftrag relevanten fachlichen Hintergründe aufzuzeigen und die Vorgehensweise bei der Ausführung des Auftrags zu begründen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen und Problemen zu führen.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis des Prüfungskandidaten/der Prüfungskandidatin zu entsprechen. Hierbei sind Materialproben, Demonstrationsobjekte, Werkzeuge, Bauteile oder Schautafeln heranzuziehen. Fragen über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen, Unfallverhütung und umweltrelevante Maßnahmen sowie über einschlägige Umweltschutz- und Entsorgungsmaßnahmen sind miteinzubeziehen.
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193297)
 
 ## § 11 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungs-gegenstände zu prüfen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193298)
 
 ## § 12 Wärme-, Kälte-, Schall- und Brandschutztechnik-Ausbildungsordnung
 **Inkrafttreten und Schlussbestimmungen**
@@ -176,7 +176,7 @@ Version since 2017-06-01
 (2) Die Ausbildungsordnung für den Lehrberuf Isoliermonteur, BGBl. Nr. 1090/1994, in der Fassung der Verordnung BGBl. II Nr. 177/2005, tritt unbeschadet Abs. 3 mit Ablauf des 31. Mai 2017 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2017 im Lehrberuf Isoliermonteur ausgebildet werden, können gemäß der in Abs. 2 angeführten Ausbildungsordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Ausbildungsordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeiten, die im Lehrberuf Isoliermonteur zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Wärme-, Kälte-, Schall- und Brandschutztechnik voll anzurechnen.
-Version since 2017-06-01
+Version since 2017-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40193299)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

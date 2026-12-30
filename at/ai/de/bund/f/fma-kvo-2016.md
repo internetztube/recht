@@ -4,10 +4,10 @@ Ordinance, first published BGBl. II Nr. 419/2015. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/1.md): 1. Hauptstück · Begriffsbestimmungen · 2. Abschnitt · Kostenvorschreibung · Rundungen · Datenmeldungen · Behördliche Festsetzung der Datenbasis
-- [§ 8 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/2.md): Fristen und Zahlungsart · 3. Abschnitt · 2. Hauptstück · Kostenpflicht von Zentralverwahrern · 2. Abschnitt · Mindestpauschale · „Kostenpflicht der Schwarmfinanzierungsdienstleister · Subrechnungskreis 1 (Meldepflichtige Institute) · Subrechnungskreis 2 (Emitt …
-- [§ 17a to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/3.md): Subrechnungskreis 8 (abwicklungsrelevante Wertpapierfirmen) · Subrechnungskreis 4 (Marktinfrastruktur) · Subrechnungskreis 5 (Clearingmitglieder) · Subrechnungskreis 6 (Verwalter kollektiver Portfolios) · Subrechnungskreis 7 (Administratoren) · Subrechnungskre …
-- [§ 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/4.md): Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/1.md): 1. Hauptstück · Begriffsbestimmungen · 2. Abschnitt · Kostenvorschreibung · Rundungen · Datenmeldungen
+- [§ 7 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/2.md): Behördliche Festsetzung der Datenbasis · Fristen und Zahlungsart · 3. Abschnitt · 2. Hauptstück · Kostenpflicht von Zentralverwahrern · 2. Abschnitt · Mindestpauschale · „Kostenpflicht der Schwarmfinanzierungsdienstleister · Subrechnungskreis 1 (Meldepflichtig …
+- [§ 17 to § 21a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/3.md): Subrechnungskreis 3 (Erbringer von Wertpapierdienstleistungen) · Subrechnungskreis 8 (abwicklungsrelevante Wertpapierfirmen) · Subrechnungskreis 4 (Marktinfrastruktur) · Subrechnungskreis 5 (Clearingmitglieder) · Subrechnungskreis 6 (Verwalter kollektiver Port …
+- [§ 22 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fma-kvo-2016/4.md): 3. Hauptstück · Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

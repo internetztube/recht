@@ -11,7 +11,7 @@ in § 74 Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259/1970, waren
 verfassungswidrig.
 2. Die Wortfolgen „... der Nichtigkeitsabteilung ...“ in §§ 70
 Abs. 3 und 138 Abs. 1 sowie § 139 Abs. 1 des Patentgesetzes 1970, BGBl. Nr. 259/1970, waren bis zum Ablauf des 30. Juni 2005 verfassungswidrig.“
-Version since 2006-04-25
+Version since 2006-04-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40076813)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

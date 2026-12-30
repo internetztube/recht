@@ -46,16 +46,16 @@ Ordinance, first published BGBl. II Nr. 212/2000. [in force today (official)](ht
 - 8. Abpuffern von hydraulischen Belastungsstößen und Schmutzfrachtspitzen durch Mengenausgleich;
 - 9. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren oder deren Kombinationen (zB Sedimentation, Neutralisation, Flotation, Fällung/Flockung, Strippung, Adsorption/Absorption, Extraktion, Oxidation/Reduktion, Membrantechnik) für Abwasserteilströme oder für das Gesamtabwasser bei Direkt- und Indirekteinleitern; Einsatz biologischer Abwasserreinigungsverfahren bei Direkteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder Verarbeitung sowie aus der Abwasserreinigung oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009063)
 
 ## § 2 AEV Pharmazeutika
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Chrom (Nr. 6), Kupfer (Nr. 7), Nickel (Nr. 8), Quecksilber (Nr. 9), Zink (Nr. 10), Zinn (Nr. 11), Ammonium (Nr. 12), Freies Chlor (Nr. 13), Gesamtchlor (Nr. 14), Nitrit (Nr. 16), AOX (Nr. 22), Kohlenwasserstoff-Index (Nr. 24), POX (Nr. 25), Phenolindex (Nr. 26) und BTXE (Nr. 28).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215028)
 
 ## § 3 AEV Pharmazeutika
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 2001-07-18
+Version since 2001-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009065)
 
 ## § 4 AEV Pharmazeutika
 § 4. (1) Eine Emissionsbegrenzung für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -75,13 +75,13 @@ Version since 2001-07-18
 - 5. Aufzeichnungen betreffend die monatlich extern entsorgten Abfälle vollständig und zeitlich durchgehend geführt werden und
 - 6. die Aufzeichnungen gemäß Z 2 bis 5 zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und diesbezüglich in zweijährlichen Intervallen der Wasserrechtsbehörde ein Bericht vorgelegt wird.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215029)
 
 ## § 5 AEV Pharmazeutika
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Bei einer Abwassereinleitung gemäß § 4 Abs. 4 gilt der erstmalige Bericht gemäß § 4 Abs. 4 Z 6 als Anpassung im Sinne des § 33c WRG 1959; dieser Bericht ist spätestens zwei Jahre nach Inkrafttreten dieser Verordnung vorzulegen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 5, Anlage A Pkt. 2.4, Pkt. 18 und Pkt. 24 und Anlage A Fußnote b), e), k) bis r) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215030)
 
 ## Anl. 1 AEV Pharmazeutika
 **Anlage A**
@@ -192,7 +192,7 @@ Die Festlegungen für den Parameter Abfiltrierbare Stoffe erübrigen eine Festle
     - – bei Einleitung in ein Fließgewässer eine Emissionsbegrenzung von 0,5 mg/l einzuhalten
     - – bei Einleitung in eine öffentliche Kanalisation eine Emissionsbegrenzung von 5 mg/l (davon für Benzol allein von 0,5 mg/l ber. als C6H6) einzuhalten. Fußnote n) Z 1 zweiter Satz kann sinngemäß angewendet werden, wenn im Ablauf der öffentlichen Abwasserreinigungsanlage eine Emissionsbegrenzung von 0,1 mg/l eingehalten wird.
   - 2. Für Abwasser aus der Formulierung (§ 1 Abs. 3 Z 3) ist bei Einleitung in ein Fließgewässer oder in eine öffentliche Kanalisation eine Emissionsbegrenzung von 0,1 mg/l einzuhalten.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215031)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

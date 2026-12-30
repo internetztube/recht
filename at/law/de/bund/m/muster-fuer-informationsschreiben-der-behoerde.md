@@ -4,6 +4,8 @@ short: "Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BSt
 type: "verordnungen"
 first_published: "BGBl. II Nr. 362/2021"
 source_id: "20011635"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011635"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

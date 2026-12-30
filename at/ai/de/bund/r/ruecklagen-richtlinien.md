@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 510/2012. [in force today (official)](ht
 ## § 1 Rücklagen-Richtlinien
 **Gegenstand und Anwendungsbereich**
 § 1. Gegenstand dieser Richtlinien gemäß § 56 Abs. 4 BHG 2013 ist der Inhalt des Antrages sowie das Verfahren bei der Entnahme und Auflösung von Rücklagen gemäß den §§ 55 f BHG 2013. Diese Richtlinien gelten für die haushaltsleitenden Organe gemäß § 6 BHG 2013 und die haushaltsführenden Stellen gemäß § 7 BHG 2013.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145955)
 
 ## § 2 Rücklagen-Richtlinien
 **Verbindlichkeitenprüfung**
@@ -22,7 +22,7 @@ Version since 2012-12-28
   - c. auf Grund der Erfahrungen mit dem Haushaltsvollzug im Wirkungsbereich des zuständigen haushaltsleitenden Organs die Einhaltung der Grundsätze gemäß Art. 51 Abs. 8 B-VG in Verbindung mit § 2 BHG 2013 sichergestellt ist,
   - d. die pflichtgemäße Wahrnehmung der Aufgaben der Bundesministerin für Finanzen oder des Bundesministers für Finanzen gemäß Art. 51 Abs. 8 B-VG nicht beeinträchtigt wird und
   - e. in hinreichendem Umfang im Sinne einer gesamthaften Abwägung auf das Ausmaß der beantragten Rücklagenverwendung im Verhältnis zum Jahresvoranschlagswert, den aktuellen Stand der Rücklagen und der Verbindlichkeiten, den Anstieg der Verbindlichkeiten gegenüber dem Stand zum Ende des abgelaufenen Finanzjahres und dessen Ursachen sowie die Fälligkeit der bestehenden Verbindlichkeiten Bedacht genommen wird.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145956)
 
 ## § 3 Rücklagen-Richtlinien
 **Antragstellung**
@@ -37,7 +37,7 @@ Diese Verwendungen sind im Rahmen der Begründung der Mittelverwendungsüberschr
 Weiters ist im Antrag das Ergebnis der Verbindlichkeitenprüfung gemäß § 2 darzustellen und unter Punkt 6. der Anlage zu § 5 MVÜ-VO „Begründung der Bedeckungs- / Ausgleichsmöglichkeit“ anzugeben, nach welchem der in § 2 Abs. 2 angeführten Grundsätze die Rücklagen verwendet werden sollen.
 (4) Die Änderung des Rücklagenstandes durch die Verwendung der Rücklage ist durch die Bundesministerin für Finanzen oder den Bundesminister für Finanzen laufend festzuhalten und bei der Ermittlung des Rücklagenstandes nach Ablauf des Finanzjahres zu berücksichtigen.
 (5) Die haushaltsleitenden Organe können schriftlich gegenüber der Bundesministerin für Finanzen oder dem Bundesminister für Finanzen auf die Verwendung von Rücklagen verzichten; in diesem Fall ist der Rücklagenstand durch die Bundesministerin für Finanzen oder den Bundesminister für Finanzen entsprechend zu vermindern.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145957)
 
 ## § 4 Rücklagen-Richtlinien
 **Rücklagen im Rahmen von Sondergebarungen**
@@ -48,17 +48,17 @@ Version since 2012-12-28
 - 4. Rücklagengebarungen auf Grund von speziellen bundesfinanzgesetzlichen Regelungen,
 sind gesondert zu stellen; die §§ 2 und 3 sind anzuwenden.
 (2) Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen ist ermächtigt, aus bestehenden Rücklagen für zweckgebundene Einzahlungen (§ 55 Abs. 5 BHG 2013) Beträge zu entnehmen oder bereitzustellen, soweit dies zur Erfüllung fälliger Verbindlichkeiten erforderlich ist. Weiters ist sie oder er ermächtigt, jene Rücklagen voranschlagswirksam zu entnehmen, die auf Grund spezieller Rechtsvorschriften auf Konten des Bundes zu veranlagen sind.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145958)
 
 ## § 5 Rücklagen-Richtlinien
 **Rücklagenauflösung**
 § 5. Rücklagen gemäß § 4 sind aufzulösen, sobald deren Zweckbestimmung weggefallen ist. Das haushaltsleitende Organ hat nach Kenntnis des Wegfalles der Zweckbestimmung einen Antrag auf Auflösung an die Bundesministerin für Finanzen oder den Bundesminister für Finanzen zu stellen. Die Bundesministerin für Finanzen oder der Bundesminister für Finanzen hat die entsprechenden Änderungen im System der Rücklagenkennzahlen durchzuführen.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145959)
 
 ## § 6 Rücklagen-Richtlinien
 **Rücklagenzuordnung**
 § 6. Rücklagen gemäß BHG 2013 dürfen im Sinne dieser Richtlinien erst verwendet werden, wenn in der jeweiligen Untergliederung die am Ende des Finanzjahres 2012 gebildeten Rücklagen gemäß § 121 Abs. 5 bis 7 BHG 2013 auf die entsprechenden Detailbudgets vollständig aufgeteilt wurden.
-Version since 2012-12-28
+Version since 2012-12-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145960)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

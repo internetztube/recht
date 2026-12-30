@@ -4,6 +4,8 @@ short: "Bundesinterne entgeltliche Sachgüterübertragung von beweglichem Bundes
 type: "verordnungen"
 first_published: "BGBl. II Nr. 26/2011"
 source_id: "20007107"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007107"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

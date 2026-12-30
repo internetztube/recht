@@ -15,21 +15,21 @@ Ordinance, first published BGBl. II Nr. 258/2025. [in force today (official)](ht
   - a) die in ihrer Eigenschaft als Hausbesitzerinnen und Hausbesitzer nicht Mitglieder einer kollektivvertragsfähigen Körperschaft sind oder
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird;
 - 3. fachlich: nur für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit Wohnungen und sonstigen Räumlichkeiten) durch die unter Z 2 genannten Personen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272942)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Betreuung von Aufzügen**
 § 2. (1) Die unter § 1 Z 2 genannten Personen erhalten monatlich von der Auftraggeberin bzw. vom Auftraggeber einen Pauschalbetrag von 139,90 €. Dieser Betrag erhöht sich in Häusern mit mehr als sieben Geschossen ab dem achten Geschoß für jedes weitere Geschoß um 10,04 €.
 (2) Unter Betreuung eines Aufzuges sind die tägliche Überprüfung im Sinne des § 12 Abs. 8 Wiener Aufzugsgesetz 2006, LGBl. Nr. 68/2006, idF LGBl. Nr. 71/2018, die notwendige Reinigung des Aufzuges und die Reinhaltung des Maschinenhauses, sowie die Aufzugswartung im Sinne der §§ 12 bis 14 dieses Gesetzes zu verstehen.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272943)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Freizeiteinrichtungen**
 § 3. (1) Für die Betreuung von Terrassenbädern, Hallenbädern und Saunas gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 20,69 € zu errechnen ist (an Sonn- und Feiertagen das Zweifache des Entgelts). Für die Betreuung von Hobbyräumen, Spielplätzen und ähnlichen Einrichtungen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 13,34 € zu errechnen ist.
 (2) Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272944)
 NOTE: in force only until 2026-12-31
 
 ## § 4 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
@@ -37,7 +37,7 @@ NOTE: in force only until 2026-12-31
 § 4. (1) Für das Reinigen (z. B. Entfernen von Papierabfällen) gebühren 0,4673 €, für das Bewässern 0,4844 € und für das maschinelle Mähen samt Entfernen des Grases 0,8346 € je Quadratmeter Grünfläche jährlich aufgeteilt auf zwölf Monatsbeträge.
 (2) Für das Betreuen von Bäumen und Sträuchern, Blumenbeeten usw. sowie das Entfernen von Laub und Ästen und ähnlichen Arbeiten gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 15,21 € zu errechnen ist.
 (3) Die sich aus Abs. 1 ergebende Summe ist kaufmännisch auf Cent zu runden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272945)
 NOTE: in force only until 2026-12-31
 
 ## § 5 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
@@ -49,19 +49,19 @@ NOTE: in force only until 2026-12-31
 (5) Für die Durchführung von zusätzlichen angeordneten Betreuungsarbeiten einfacher Art an der Anlage selbst oder an den dazugehörigen Teilen gebührt für jede Arbeitsstunde zusätzlich ein Betrag von 17,02 €.
 (6) Der Betreuerin bzw. dem Betreuer von Anlagen nach Abs. 1 bis 4 gebührt eine Schmutzzulage von 15% des jeweiligen Entgeltes, wenn die Anlage mit festen Brennstoffen betrieben wird oder wenn keine auf Kosten der Hausinhabung betriebene Badeanlage zur Verfügung steht.
 (7) Für die Betreuung von Warmwasser- oder Zentralheizungsanlagen, die durch ein Fernheizwerk gespeist werden, gebührt während der tatsächlichen Betriebsdauer ein Betrag von 289,- € monatlich; pro jede weitere Anlage oder Umformer gebührt während der tatsächlichen Betriebsdauer ein weiterer Betrag von 83,62 € monatlich.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272946)
 NOTE: in force only until 2026-12-31
 
 ## § 6 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Tief- und Palettengaragen**
 § 6. Für die Reinigung der Tief- und Palettengaragen, einschließlich der (allenfalls) notwendigen Wartung und Beaufsichtigung der in diesen Anlagen vorhandenen technischen Einrichtungen gebührt pro Quadratmeter der zu reinigenden Boden(Nutz-)fläche monatlich ein Entgelt in der in § 2 Abs. 1 Z 2 des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger, M 2/2025/XXVI/99/2, festgesetzten Höhe.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272947)
 NOTE: in force only until 2026-12-31
 
 ## § 7 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Einfache Reparaturarbeiten**
 § 7. Für die Durchführung von übertragenen Reparaturarbeiten einfacher Art gebührt ein Stundenlohn von 15,21 €.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272948)
 NOTE: in force only until 2026-12-31
 
 ## § 8 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
@@ -72,7 +72,7 @@ NOTE: in force only until 2026-12-31
 (2) Für Arbeiten an Sonn- und Feiertagen und während der Nachtstunden gebührt ein Zuschlag von 100%.
 (3) Für eine vereinbarte Reinigung von ekelerregenden Verschmutzungen (insbesondere Blut, Urin, Kot, Erbrochenes) in allgemein zugänglichen Räumen gebührt pro Beseitigung ein Pauschalbetrag von 83,46 €. Für eine vereinbarte Reinigung von ekelerregenden Verschmutzungen in allgemein zugänglichen Außenanlagen (Rasenfläche, Gehsteig, etc.) gebührt pro Reinigung ein Pauschalbetrag in Höhe von 50% des vorstehenden Pauschalbetrages.
 (4) Wird eine Arbeitsbereitschaft vereinbart, gebühren pro Stunde 50% des jeweiligen Stundenlohnes.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272949)
 NOTE: in force only until 2026-12-31
 
 ## § 9 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
@@ -80,19 +80,19 @@ NOTE: in force only until 2026-12-31
 § 9. (1) Den unter § 1 Z 2 genannten Personen gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezuges.
 (2) Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für Juni zustehenden Lohnes, die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen.
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272950)
 NOTE: in force only until 2026-12-31
 
 ## § 10 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Begünstigungsklausel**
 § 10. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272951)
 NOTE: in force only until 2026-12-31
 
 ## § 11 Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Wien
 **Geltungstermin**
 § 11. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 3/2024/XXVI/99/3, BGBl. II Nr. 348/2024, und tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272952)
 NOTE: in force only until 2026-12-31
 
 ---

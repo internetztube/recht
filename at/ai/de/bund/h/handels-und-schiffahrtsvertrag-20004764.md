@@ -4,7 +4,7 @@ Notice, first published BGBl. Nr. 152/1937. [in force today (official)](https://
 
 ## Art. 1 Handels- und Schiffahrtsvertrag
 Gemäß Artikel 24 des österreichisch-britischen Handels- und Schiffahrtsvertrages vom 22. Mai 1924 (B. G. Bl. Nr. 80/1925) hat Seine Majestät der König von Großbritannien, Irland und der britischen überseeischen Länder, Kaiser von Indien durch Erklärung des britischen Gesandten in Wien vom 30. März 1937 die Anwendung der Bestimmungen dieses Vertrages auf Kenia (Kolonie und Protektorrat) und auf das Protektorrat Uganda ausgedehnt.
-Version since 1937-05-15
+Version since 1937-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40077671)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

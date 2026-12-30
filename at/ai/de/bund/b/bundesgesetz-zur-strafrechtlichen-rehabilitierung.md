@@ -8,20 +8,20 @@ Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](h
 (2) Abs. 1 gilt für die Anordnung von mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen entsprechend.
 (3) Die Verfahren, die den in den Abs. 1 und 2 genannten Urteilen zugrunde liegen, werden eingestellt.
 (4) Über die Regelungen dieses Gesetzes hinaus entfaltet die Aufhebung der Urteile nach den Abs. 1 und 2 keine Rechtswirkungen.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258149)
 
 ## § 2 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Teilaufhebung von Urteilen**
 § 2. (1) Ist ein Urteil auch aufgrund anderer als der in § 1 Abs. 1 genannten Strafbestimmungen ergangen, so wird der Teil des Urteils aufgehoben, der auf den in § 1 Abs. 1 genannten Strafvorschriften beruht.
 (2) Abs. 1 gilt für die Anordnung von mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen entsprechend.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258150)
 
 ## § 3 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Feststellung der Aufhebung von Urteilen; Rehabilitierungsbescheinigung**
 § 3. (1) Der Einzelrichter bzw. die Einzelrichterin des Landesgerichts, das in erster Instanz erkannt hat oder in dessen Sprengel das Gericht liegt oder lag, das in erster oder einziger Instanz entschieden hat, stellt auf Antrag des bzw. der Verurteilten oder eines bzw. einer Angehörigen (§ 72 StGB) mit Beschluss fest, ob ein Urteil nach § 1 Abs. 1 aufgehoben ist. In den Fällen des § 2 Abs. 1 stellt er bzw. sie die Teilaufhebung des Urteils und deren Umfang fest. Über die Feststellungen nach dem ersten und zweiten Satz erteilt er bzw. sie dem Antragsteller bzw. der Antragstellerin eine Rehabilitierungsbescheinigung.
 (2) Können Umstände, die für die Entscheidung über einen Aufhebungsantrag wesentlich sind, weder aus Strafakten noch anderen öffentlichen Urkunden erhoben werden, so kann das Gericht die Aufhebung feststellen, wenn diese Umstände sonst hinreichend bescheinigt sind.
 (3) Die Abs. 1 und 2 gelten für die Anordnung von mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen entsprechend.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258151)
 
 ## § 4 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Entschädigung**
@@ -39,29 +39,29 @@ Version since 2024-02-01
 - 3. im Falle des Abs. 1 Z 3 einmalig 1 500 Euro.
 (3) Ist gemäß § 2 nur ein Teil des Urteils aufgehoben, so ist die Höhe der Entschädigung für eine erlittene Freiheitsentziehung nach Abs. 2 Z 1 lit. b unter Beachtung des Verhältnisses des aufgehobenen Teils zum gesamten Urteil geringer als nach Abs. 2 Z 1 lit. b zu bemessen.
 (4) Der Anspruch auf Entschädigung ist nicht pfändbar, nicht übertragbar und nicht vererbbar.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258152)
 
 ## § 5 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Entschädigungsverfahren**
 § 5. (1) Der Anspruch auf Entschädigung ist bis einschließlich 31. Dezember 2033 bei dem im § 3 Abs. 1 genannten Gericht geltend zu machen. Der Einzelrichter bzw. die Einzelrichterin des Landesgerichts setzt die Höhe der Entschädigung mit Beschluss fest.
 (2) Antragsberechtigt sind die im § 4 Abs. 1 genannten Personen. Der bzw. die Verurteilte kann einen Antrag auf Aufhebung mit einem Antrag auf Entschädigung verbinden.
 (3) Für die Gewährung einer Entschädigung nach § 4 Abs. 2 Z 1 lit. a ist eine Ausfertigung des nach § 1 Abs. 1 oder Abs. 2 aufgehobenen Urteils oder eine Rehabilitierungsbescheinigung nach § 3 Abs. 1 dritter Satz vorzulegen. Für die Gewährung einer Entschädigung nach § 4 Abs. 2 Z 1 lit. b, Z 2 oder Z 3 muss der Antragsteller bzw. die Antragstellerin das Vorliegen der jeweiligen Voraussetzungen bescheinigen.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258153)
 
 ## § 6 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Geltung der Strafprozeßordnung 1975**
 § 6. Soweit vorstehend nicht anderes bestimmt ist, gelten für das Aufhebungs- und das Entschädigungsverfahren die Bestimmungen der Strafprozeßordnung 1975, BGBl. Nr. 631/1975.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258154)
 
 ## § 7 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Inkrafttreten**
 § 7. Dieses Bundesgesetz tritt mit 1. Februar 2024 in Kraft.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258155)
 
 ## § 8 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister bzw. die Bundesministerin für Justiz betraut.
-Version since 2024-02-01
+Version since 2024-02-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40258156)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 124/1998. [in force today (official)](ht
 - 1. durchschnittlich ununterbrochen mehr als zwei Stunden oder
 - 2. durchschnittlich mehr als drei Stunden
 ihrer Tagesarbeitszeit mit Bildschirmarbeit beschäftigt werden.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115552)
 Decisions (2 of 2):
 - [VwGH 2011/11/0196](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/07/JWT_2011110196_20130724X00.md) 2013-07-24: Besondere Rechtsgebiete | cites: § 1 Abs. 4 BS-V), weil ab einem solchen Ausmaß zwar schon arbeitsrechtliche Schutzmaßnahmen zu ergreifen sind, die zeitliche Belastung aber noch nicht als "bestimmend" für die Gesamttätigkeit angesehen werden kann (vgl. das Erkenntnis vom 7. August 2002, Zl. 99/08/0101). …
 - [VwGH 2006/12/0152](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/05/JWT_2006120152_20070525X00.md) 2007-05-25: Gemeinschaftsrecht Richtlinie Umsetzungspflicht EURallg4/2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: … t (§ 68 Abs. 3 B-BSG), d.h., er oder sie muss durchschnittlich ununterbrochen mehr als zwei Stunden oder durchschnittlich mehr als drei Stunden seiner bzw. ihrer Tagesarbeitszeit mit Bildschirmarbeit beschäftigt werden (§ 1 Abs. 4 BS-V)."Aus den obzitierten Bestimmungen ergibt sich, dass die Zurverfügungstellung einer speziellen Sehhilfe nur dann in Betracht kommt, wenn ein Landeslehrer bzw. eine Landeslehrerin an einem Bildschirmarbeitsplatz tätig ist und bei einem nicht unwesentlichen Tei …
@@ -22,7 +22,7 @@ Decisions (2 of 2):
 ## § 2 BS-V
 **Arbeitsmittel**
 § 2. Als Arbeitsmittel im Sinne dieser Verordnung gelten Bildschirmgeräte, Eingabe- und Datenerfassungsvorrichtungen sowie unbedingt erforderliche Zusatzgeräte.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115553)
 
 ## § 3 BS-V
 **2. Abschnitt**
@@ -42,7 +42,7 @@ Version since 1998-05-01
 - 2. Zur Vermeidung von Reflexionen muß die Tastatur eine matte Oberfläche haben.
 - 3. Die Tastenbeschriftung muß sich vom Untergrund deutlich abheben und auch bei leicht wechselnden Arbeitshaltungen ohne Schwierigkeiten lesbar sein.
 - 4. Die Anordnung der Tastatur und die Beschaffenheit der Tasten müssen die Bedienung der Tastatur erleichtern.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115554)
 
 ## § 4 BS-V
 **Arbeitstisch und Arbeitsfläche**
@@ -57,7 +57,7 @@ Version since 2000-01-01
 - 3. Sie müssen so eingerichtet werden, daß unbequeme Kopf- und Augenbewegungen soweit wie möglich eingeschränkt werden.
 (3) Die Fläche vor der Tastatur oder vor dem Tastenfeld der Tastatur muß eine ausreichende Tiefe aufweisen, um den Arbeitnehmern/Arbeitnehmerinnen das Auflegen der Hände zu ermöglichen.
 (4) Der Beinfreiraum unter dem Arbeitstisch und der Arbeitsfläche ist so zu bemessen, daß ein unbehindertes und gefahrloses Erreichen und Bedienen der darauf angeordneten und häufig verwendeten Arbeitsmittel durch Verschieben oder Verdrehen des Arbeitsstuhls, unter Beibehaltung der Sitzposition, gewährleistet ist.
-Version since 2000-01-01
+Version since 2000-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115555)
 
 ## § 5 BS-V
 **Arbeitsstuhl**
@@ -67,31 +67,31 @@ Version since 2000-01-01
 - 3. Die Sitzhöhe muß verstellbar sein.
 - 4. Die Rückenlehne muß den Arbeitnehmer/innen eine gute Abstützung in verschiedenen Sitzhaltungen ermöglichen und in Höhe und Neigung verstellbar sein.
 (2) Den Arbeitnehmern/Arbeitnehmerinnen sind Fußstützen zur Verfügung zu stellen, wenn dies auf Grund der Körpermaße oder fehlenden Tischhöhenverstellung erforderlich ist.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115556)
 
 ## § 6 BS-V
 **Belichtung und Beleuchtung**
 § 6. (1) Bildschirmarbeitsplätze sind so einzurichten, daß Blendungen und störende Reflexionen auf dem Bildschirm und anderen Arbeitsmitteln durch Lichtquellen auch bei leicht wechselnden Arbeitshaltungen vermieden werden. Bei der Aufstellung des Bildschirms ist darauf zu achten, daß die Blickrichtung annähernd parallel zu Fensterflächen gerichtet ist, wenn dies auf Grund der Raumanordnung möglich ist.
 (2) Lichteintrittsöffnungen, die störende Reflexionen oder zu hohe Kontraste hervorrufen, müssen mit verstellbaren Lichtschutzvorrichtungen ausgestattet sein.
 (3) Die Beleuchtung ist so zu dimensionieren und anzuordnen, daß ausreichende Lichtverhältnisse und ein ausgewogener Kontrast zwischen Bildschirm und Umgebung gewährleistet sind. Dabei sind die Art der Tätigkeit sowie die sehkraftbedingten Bedürfnisse des/der Arbeitnehmers/Arbeitnehmerin zu berücksichtigen.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115557)
 
 ## § 7 BS-V
 **Strahlung**
 § 7. Alle Strahlungen mit Ausnahme des sichtbaren Teils des elektromagnetischen Spektrums müssen auf Werte verringert werden, die für die Sicherheit und Gesundheit der Arbeitnehmer/innen unerheblich sind.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115558)
 
 ## § 8 BS-V
 **3. Abschnitt**
 **Bildschirmarbeit**
 **Ermittlung und Beurteilung**
 § 8. Im Rahmen der Ermittlung und Beurteilung von Gefahren im Sinne des § 68 Abs. 1 ASchG ist insbesondere festzustellen, ob Bildschirmarbeit im Sinne des § 1 Abs. 4 vorliegt.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115559)
 
 ## § 9 BS-V
 **Unterlagen**
 § 9. Alle zur Programmbedienung notwendigen Informationen, wie Handbücher und Tastaturschablonen müssen, soweit sie für die Erfüllung der Arbeitsaufgabe notwendig sind, für die Arbeitnehmer/innen leicht erreichbar zur Verfügung stehen.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115560)
 
 ## § 10 BS-V
 **Pausen und Tätigkeitswechsel**
@@ -101,7 +101,7 @@ Version since 1998-05-01
 (4) Ein Tätigkeitswechsel im Sinne der Abs. 1 und 2 muß in Tätigkeiten bestehen, die geeignet sind, die durch die Arbeit am Bildschirmgerät auftretenden Belastungen zu verringern.
 (5) Pausen gemäß Abs. 1 sind in die Arbeitszeit einzurechnen.
 (6) Ist aus zwingenden technischen Gründen (zB beim Bedienen und Überwachen von Verkehrsleitsystemen) eine Pausenregelung oder ein Tätigkeitswechsel im Sinne der Abs. 1 und 3 nicht möglich, so ist eine gleichwertige andere Pausenregelung zu treffen oder ein gleichwertiger anderer Tätigkeitswechsel vorzusehen.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115561)
 
 ## § 11 BS-V
 **Untersuchungen**
@@ -113,7 +113,7 @@ Version since 1998-05-01
 - 4. Personen, die die Meisterprüfung im Augenoptikerhandwerk (§ 120 GewO 1994) erfolgreich abgelegt haben, zwecks Durchführung der Überprüfungen der Sehschärfe.
 (3) Die Kosten für Untersuchungen gemäß Abs. 1 sind von den Arbeitgebern/Arbeitgeberinnen zu tragen.
 (4) Der/die Arbeitgeber/in hat Arbeitnehmern/Arbeitnehmerinnen weiters eine augenfachärztliche Untersuchung zu ermöglichen, wenn sich diese auf Grund von Untersuchungen gemäß Abs. 1 als erforderlich erweist.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115562)
 
 ## § 12 BS-V
 **Sehhilfen**
@@ -125,7 +125,7 @@ Version since 1998-05-01
 - 1. Einstärkengläser für die Arbeitsdistanz zum Bildschirm,
 - 2. Mehrstärkengläser, entweder hohe Bifokalgläser für die Arbeitsdistanz zum Bildschirm und Beleg oder Trifokal- oder Multifokalgläser mit besonders breitem Korridor für die Arbeitsdistanz zum Bildschirm.
 (3) Die Kosten für Sehhilfen, die ausschließlich durch den notwendigen Schutz bei Bildschirmarbeit unter Beachtung der Abs. 1 und 2 entstehen, sind von den Arbeitgebern/Arbeitgeberinnen zu tragen, sofern nicht die Träger der Sozialversicherung diese übernehmen.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115563)
 Decisions (2 of 2):
 - [VwGH 2009/12/0174](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2009120174_20120904X00.md) 2012-09-04: … undesregierung in Verbindung mit der Bildschirmarbeitsverordnung der Bundesministerin für Arbeit, Gesundheit und Soziales, BGBI. römisch zwei Nr. 124 aus 1998,, BS-V betreffend 'Bildschirmbrillen' lauten: § 1 B-BS-V iVm § 12 BS-V betreffend Sehhilfen: Paragraph eins, B-BS-V in Verbindung mit Paragraph 12, BS-V betreffend Sehhilfen: (1)Absatz eins,Bediensteten sind spezielle Sehhilfen zur Verfügung zu stellen, wenn die Ergebnisse der Untersuchungen nach § 11 Abs. 1 und 4 ergeben, d …
 - [OGH 9ObA63/00f](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2000/09/JJT_20000906_OGH0002_009OBA00063_00F0000_000.md) 2000-09-06: Da die Tätigkeit des Klägers im nicht unwesentlichen Teil mit Bildschirmarbeit verbunden sei, das Tragen einer speziellen Arbeitsbrille medizinisch notwendig sei, seien die Kosten für diese Sehhilfe gemäß § 12 Abs 3 BS-V vom Arbeitgeber zu tragen, soferne diese nicht der Träger der Sozialversicherung übernehme.
@@ -136,7 +136,7 @@ Decisions (2 of 2):
 **Sonstige Pflichten der Arbeitgeber/innen**
 **Unterweisung**
 § 13. (1) Jeder/jede Arbeitnehmer/in ist vor Aufnahme seiner/ihrer Tätigkeit am Bildschirmgerät und bei jeder wesentlichen Veränderung der Organisation seines/ihres Arbeitsplatzes im Umgang mit dem Gerät sowie hinsichtlich der ergonomisch richtigen Einstellung und Anordnung der Arbeitsmittel zu unterweisen.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115564)
 
 ## § 14 BS-V
 **Information**
@@ -146,13 +146,13 @@ Version since 1998-05-01
 - 3. das Recht auf Zurverfügungstellung einer speziellen Sehhilfe bei Zutreffen der Voraussetzungen des § 68 Abs. 3 Z 4 ASchG und
 - 4. den Anspruch auf Pausen und Tätigkeitswechsel gemäß § 10.
 (2) Die Information der einzelnen Arbeitnehmer/innen kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt oder Belegschaftsorgane errichtet sind und diese im Sinne des Abs. 1 informiert werden.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115565)
 
 ## § 15 BS-V
 **Anhörung/Beteiligung**
 § 15. (1) Die an Bildschirmarbeitsplätzen beschäftigten Arbeitnehmer/innen sind zu den in dieser Verordnung geregelten Fragen anzuhören und an deren Behandlung zu beteiligen.
 (2) Die Anhörung und Beteiligung der einzelnen Arbeitnehmer/innen kann entfallen, wenn Sicherheitsvertrauenspersonen bestellt oder Belegschaftsorgane errichtet sind und diese im Sinne des Abs. 1 befaßt werden.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115566)
 
 ## § 16 BS-V
 **5. Abschnitt**
@@ -160,7 +160,7 @@ Version since 1998-05-01
 **Ausnahmen und Abweichungen**
 § 16. (1) Auf Arbeitsvorgänge, die fallweise kurzdauernde Eingaben und Abfragen von Informationen am Bildschirm mit nachfolgendem Tätigkeitswechsel (zB Kundenbetreuung in Kaufhäusern, Buchhandlungen, im Bankschalterdienst oder bei der Lagerhaltung) erfordern, sind die §§ 4 und 5 nicht anzuwenden.
 (2) Mit Ausnahme des Abs. 1 wird gemäß § 95 Abs. 1 ASchG festgelegt, daß die zuständige Behörde keine Ausnahmen von den §§ 3, 4 Abs. 1 und 3 sowie von den Bestimmungen des 3. und 4. Abschnitts dieser Verordnung zulassen darf.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115567)
 
 ## § 17 BS-V
 **Inkrafttreten**
@@ -170,7 +170,7 @@ Version since 1998-05-01
 - 1. wenn Arbeitsplätze wesentlich geändert werden,
 - 2. wenn die Ermittlung und Beurteilung der Gefahren gemäß § 68 Abs. 1 ASchG ergibt, daß durch die Arbeit an diesen Arbeitsplätzen Leben oder Gesundheit der Arbeitnehmer/innen gefährdet ist.
 (4) Die Abs. 2 und 3 gelten nicht für § 4 Abs. 4.
-Version since 1998-05-01
+Version since 1998-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12115568)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

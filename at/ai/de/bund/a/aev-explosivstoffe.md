@@ -40,17 +40,17 @@ Ordinance, first published BGBl. II Nr. 270/2003. [in force today (official)](ht
 - 8. Abpuffern von hydraulischen Belastungsstößen und Schmutzfrachtspitzen durch Mengenausgleich;
 - 9. Einsatz physikalischer, chemischer oder physikalisch-chemischer Abwasserreinigungsverfahren oder deren Kombinationen (zB. Sedimentation, Neutralisation, Flotation, Fällung/Flockung, Strippung, Adsorption/Absorption, Extraktion, Oxidation/Reduktion, Membrantechik) für Abwasserteilströme oder für das Gesamtabwasser bei Direkt- und Indirekteinleitern; Einsatz biologischer Abwasserreinigungsverfahren bei Direkteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung von Rückständen aus der Produktion oder der Verarbeitung sowie aus der Abwasserreinigung oder deren Entsorgung l (Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002).
-Version since 2004-05-27
+Version since 2004-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041373)
 
 ## § 2 AEV Explosivstoffe
 § 2. Durch nachstehend genannte Parameter des Anhangs A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfasst:
 Toxizität (Nr. 2), Blei (Nr. 6), Chrom VI (Nr. 7), Quecksilber (Nr. 8), Ammonium (Nr. 9), TNb (Nr. 10), Nitrit (Nr. 11), AOX (Nr. 18), Kohlenwasserstoff-Index (Nr. 19), Phenolindex (Nr. 20) und BTXE (Nr. 21).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214759)
 
 ## § 3 AEV Explosivstoffe
 § 3. (1) Eine Einleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
 (2) Die höchstzulässige Tagesfracht eines Abwasserinhaltsstoffes, dessen Emissionsbegrenzung in Anhang A als produktionsspezifische Fracht festgelegt ist, ergibt sich durch Multiplikation dieser Emissionsbegrenzung mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Tagesproduktionskapazität einer Anlage gemäß § 1 Abs. 3 Z 1 (ausgedrückt in Tonnen Explosivstoff pro Tag).
-Version since 2004-05-27
+Version since 2004-05-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40041375)
 
 ## § 4 AEV Explosivstoffe
 § 4. (1) Eine Emissionsbegrenzung für einen Parameter des Anhangs A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -63,13 +63,13 @@ Version since 2004-05-27
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Messwert eines Parameters Nr. 2, 3 oder 5 bis 21 des Anhangs A ermittelt, der zwischen der Emissionsbegrenzung und deren 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Messwert nicht größer als die Emissionsbegrenzung, so gilt diese als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Parameter des Anhangs A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214760)
 
 ## § 5 AEV Explosivstoffe
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des Anhangs A (für einen sonstigen Parameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung des Anhangs A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 4, Anhang A Pkt. 2.4, Anhang A Pkt. 19, Anhang A Fußnote a) und Anhang A Fußnote e) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214761)
 
 ## Anl. 1 AEV Explosivstoffe
 **Anhang A**
@@ -150,7 +150,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - j) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
 - k) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 600 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindesteliminationsleistung von 85% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
 - l) Bei einer BSB5-Zulaufkonzentration der Tagesmischprobe von größer als 1 000 mg/l (gemessen als arithmetisches Mittel der Konzentrationen eines Monates im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer BSB5-Mindesteliminationsleistung von 97,5% zulässig. Die Mindesteliminationsleistung bezieht sich auf das Verhältnis der BSB5-Tagesfrachten im Zulauf bzw. im Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Bei der Herstellung von Salpetersäureester-Explosivstoffen (§ 1 Abs. 3 Z 1) ist an Stelle der Emissionsbegrenzung für die Konzentration die produktionsspezifische Emissionsbegrenzung vorzuschreiben; diese bezieht sich auf die Tonne installierte Produktionskapazität für Salpetersäureester-Explosivstoffe.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214762)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

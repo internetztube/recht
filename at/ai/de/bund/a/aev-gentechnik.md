@@ -61,16 +61,16 @@ Beachtung der ökotoxikologischen Angaben in den Sicherheitsdatenblättern aller
 - 8. Einsatz physikalischer oder physikalisch-chemischer Abwasserreinigungsverfahren (zB Sedimentation, Siebung, Flotation, Fällung/Flockung, Neutralisation) im Gesamtabwasser oder in Teilströmen bei Indirekteinleitern;
 - 9. Einsatz physikalischer oder physikalisch-chemischer (Z 8) sowie biologischer Abwasserreinigungsverfahren zur Entfernung von Kohlenstoffverbindungen und Nitrifikation sowie zur Stickstoff- und Phosphorentfernung bei Direkteinleitern;
 - 10. vom Abwasser gesonderte Erfassung und Verwertung der anfallenden Reststoffe sowie der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140497)
 
 ## § 2 AEV Gentechnik
 § 2. Durch nachstehend genannte Parameter der Anlage A werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
 Toxizität (Nr. 2), Chrom (Nr. 5), Cobalt (Nr. 6), Kupfer (Nr. 8), Nickel (Nr. 9), Zink (Nr. 10), Freies Chlor (Nr. 11), Gesamt-Chlor (Nr. 12), Ammonium (Nr. 13), Sulfid (Nr. 17), AOX (Nr. 21), Kohlenwasserstoff-Index (Nr. 22) und Phenolindex (Nr. 23).
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214794)
 
 ## § 3 AEV Gentechnik
 § 3. Eine Abwassereinleitung gemäß § 1 Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Tagesfrachten der Abwasserinhaltsstoffe zu beurteilen (§ 6 AAEV).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140499)
 
 ## § 4 AEV Gentechnik
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -90,13 +90,13 @@ Version since 1998-11-28
 - 4. durch laufende und regelmäßige Aufzeichnungen nachgewiesen werden kann, daß die in Betracht kommenden Maßnahmen nach dem Stand der Technik gemäß § 1 Abs. 6 zur Vermeidung der Ableitung gefährlicher Abwasserinhaltsstoffe ständig beachtet werden und
 - 5. die Nachweise der Z 2 bis 4 zur jederzeitigen Einsichtnahme durch die Wasserrechtsbehörde bereitgehalten werden und in zweijährigen Intervallen der Wasserrechtsbehörde vorgelegt werden.
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214795)
 
 ## § 5 AEV Gentechnik
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach der Kundmachung in Kraft.
 (3) § 2, § 4 Abs. 5, Anlage A Pkt. 2.4 und Pkt. 22, Anlage A Fußnote h) und k) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214796)
 
 ## Anl. 1 AEV Gentechnik
 **Anlage A**
@@ -182,7 +182,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - k) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisation oder Kläranlage unter Berücksichtigung der Mischungsverhältnisse im öffentlichen Kanal entsprechend technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW festzulegen.
 - l) Bei einer TOC-Zulaufkonzentration der Tagesmischprobe von größer als 200 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer TOC-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der TOC-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als TOC-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
 - m) Bei einer CSB-Zulaufkonzentration der Tagesmischprobe von größer als 650 mg/l (gemessen als arithmetisches Monatsmittel im Zulauf zur biologischen Stufe der Abwasserreinigungsanlage) ist eine Ablaufkonzentration entsprechend einer CSB-Mindestabbauleistung von 85% zulässig. Die Abbauleistung bezieht sich auf das Verhältnis der CSB-Tagesfrachten im Zulauf bzw. Ablauf der biologischen Stufe der Abwasserreinigungsanlage. Als CSB-Tagesfracht im Zulauf ist die der wasserrechtlichen Bewilligung zugrundeliegende Belastung der biologischen Stufe der Abwasserreinigungsanlage maßgebend.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214797)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

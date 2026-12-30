@@ -4,6 +4,8 @@ short: "Schaffung eines Ehrenzeichens für Verdienste um die Befreiung Österrei
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 79/1976"
 source_id: "10005432"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005432"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

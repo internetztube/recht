@@ -29,7 +29,7 @@ Die königlich italienische Regierung hat auf Grund des Artikels 241, Absatz 1, 
 23. Staatsvertrag vom 13. Februar 1889 über die wechselseitige Unterstützung hilfsbedürftiger Seeleute (R. G. Bl. Nr. 101 ex 1889).
 24. Österreichisch-ungarische Ministerialerklärung vom 30. Mai 1872 an die italienische Regierung über die Vereinfachung der gegenseitigen Korrespondenz der Gerichtsbehörden; italienische Gegenerklärung vom 22. Juli 1872 (R. G. Bl. Nr. 131 ex 1872).
 Die vorstehenden Vertragsverhältnisse sind auf Grund des Artikels 241, Absatz 2, des Staatsvertrages von St. Germain im Verhältnis zwischen der Republik Österreich und dem Königreich Italien am 15. Jänner 1921 in Kraft getreten.
-Version since 1921-01-15
+Version since 1921-01-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12001362)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

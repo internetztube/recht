@@ -8,11 +8,11 @@ Ordinance, first published BGBl. Nr. 386/1980. [in force today (official)](https
 - 2. Für den Lehrberuf Former und Gießer (Metall und Eisen) in der Anlage 2 (Anm.: aufgehoben durch BGBl. II Nr. 188/2010);
 - 3. Für den Lehrberuf Oberteilherrichter in der Anlage 3;
 - 4. Für den Lehrberuf Werkzeugmaschineur in der Anlage 4 (Anm.: aufgehoben durch BGBl. II Nr. 182/2012).
-Version since 2020-02-29 (BGBl. II Nr. 42/2020)
+Version since 2020-02-29 (BGBl. II Nr. 42/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40221027)
 
 ## § 2 Ausbildungsvorschriften für Lehrberufe
 § 2. Die Bestimmungen des § 1 über die Berufsbilder sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesem Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebenden Lehrzeitdauer vermittelt werden.
-Version since 1980-08-30
+Version since 1980-08-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12072706)
 
 ## Anl. 3 Ausbildungsvorschriften für Lehrberufe
 **Anlage 3**
@@ -40,7 +40,7 @@ Version since 1980-08-30
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
 **(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
-Version since 2005-04-01 (BGBl. II Nr. 177/2005)
+Version since 2005-04-01 (BGBl. II Nr. 177/2005), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065333)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

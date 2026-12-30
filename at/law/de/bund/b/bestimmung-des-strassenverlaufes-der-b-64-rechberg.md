@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 64 Rechberg Straße und der B 72 
 type: "verordnungen"
 first_published: "BGBl. II Nr. 125/2002"
 source_id: "20001869"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001869"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

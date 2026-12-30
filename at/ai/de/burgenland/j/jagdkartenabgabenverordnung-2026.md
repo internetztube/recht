@@ -12,21 +12,21 @@ Die Höhe der Jagdkartenabgabe wird mit folgenden Beträgen festgesetzt:
 - 2. Jagdgastkarte für
   - a) einen Tag 24,30 Euro
   - b) einen Monat 46,90 Euro
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028753)
 NOTE: in force only until 2026-12-31
 
 ## § 2 JAGDKARTENABGABENVERORDNUNG-2026
 **§ 2**
 **Geltungsbereich**
 Die Jagdkartenabgabe gilt für Jagdkarten des Jagdjahres 2026, das ist vom 1. Jänner 2026 bis 31. Dezember 2026.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028754)
 NOTE: in force only until 2026-12-31
 
 ## § 3 JAGDKARTENABGABENVERORDNUNG-2026
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**
 Diese Verordnung tritt mit 1. Jänner 2026 in Kraft; gleichzeitig tritt die Burgenländische Jagdkartenabgabenverordnung 2025, LGBl. Nr. 77/2024, außer Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40028755)
 NOTE: in force only until 2026-12-31
 
 ---

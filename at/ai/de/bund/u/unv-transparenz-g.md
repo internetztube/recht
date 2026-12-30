@@ -8,11 +8,11 @@ Federal act, first published BGBl. Nr. 330/1983. [in force today (official)](htt
 - 2. die Bürgermeister, ihre Stellvertreter und die Mitglieder des Stadtsenates in den Städten mit eigenem Statut,
 - 3. die Mitglieder des Nationalrates, des Bundesrates und der Landtage.
 (BGBl. Nr. 545/1980, Art. I Z 2)
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010550)
 
 ## § 1a Unv-Transparenz-G
 § 1a. Die Mitglieder des Nationalrates, des Bundesrates und der Landtage dürfen keinen Lobbying-Auftrag (§ 4 Z 2 des Lobbying- und Interessenvertretungs-Transparenz-Gesetzes) annehmen. Ansonsten ist die Wahrnehmung von politischen oder wirtschaftlichen Interessen, sofern die gesetzlichen Meldepflichten erfüllt sind, zulässig.
-Version since 2013-01-01 (BGBl. I Nr. 59/2012)
+Version since 2013-01-01 (BGBl. I Nr. 59/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140748)
 
 ## § 2 Unv-Transparenz-G
 § 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte), der Präsident des Nationalrates, die Obmänner der Klubs im Nationalrat (im Falle der Bestellung eines geschäftsführenden Obmannes dieser) und der Präsident des Rechnungshofes dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
@@ -21,7 +21,7 @@ Version since 2013-01-01 (BGBl. I Nr. 59/2012)
 (3a) (Verfassungsbestimmung) Die Mitglieder der Bundesregierung und die Staatssekretäre haben, unabhängig von den Meldepflichten nach den vorstehenden Bestimmungen, dem Präsidenten des Nationalrates innerhalb der in Abs. 2 bezeichneten Frist auch jede leitende ehrenamtliche Tätigkeit unter Angabe des Rechtsträgers mitzuteilen.
 (4) Die Verwaltung des eigenen Vermögens sowie die Ausübung von Funktionen in einer politischen Partei, in einer gesetzlichen Interessenvertretung oder freiwilligen Berufsvereinigung, in die die Person gewählt wurde, gelten nicht als Ausübung eines Berufes (Abs. 1).
 (5) Die Landesgesetzgebung ist ermächtigt, für die öffentlichen Funktionäre der Länder und Gemeinden weitergehende Regelungen zu treffen.
-Version since 2019-01-01 (BGBl. I Nr. 138/2017)
+Version since 2019-01-01 (BGBl. I Nr. 138/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40196829)
 
 ## § 3 Unv-Transparenz-G
 § 3. (Verfassungsbestimmung) (1) Steht ein Unternehmen im Eigentum eines Mitgliedes der Bundesregierung, eines Staatssekretärs oder eines Mitgliedes der Landesregierung oder sind sie Eigentümer von Anteilsrechten an einer Gesellschaft oder sonstiger Anteilsrechte an einem Unternehmen, so sind sie verpflichtet, bei Antritt ihres Amtes oder unverzüglich nach Erwerb solchen Eigentums dies dem Unvereinbarkeitsausschuß des Nationalrates (§ 6) oder dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages anzuzeigen; dabei ist das Ausmaß bestehender Anteilsrechte einschließlich der des Ehegatten anzugeben. Liegt eine Beteiligung, einschließlich der des Ehegatten, über 25 vH, so dürfen solchen Gesellschaften oder Unternehmen,
@@ -32,7 +32,7 @@ erteilt werden.
 (3) In den Fällen der Abs. 1 und 2 kann für Mitglieder der Bundesregierung und für Staatssekretäre der Unvereinbarkeitsausschuß des Nationalrates (§ 6), für Mitglieder der Landesregierung der nach der Landesgesetzgebung zuständige Ausschuß des Landtages Ausnahmen zulassen, sofern durch geeignete Vorkehrungen die unbedenkliche Amtsführung sichergestellt ist.
 (4) Der Unvereinbarkeitsausschuß des Nationalrates (§ 6) hat dem Bundeskanzler jene Unternehmen und freiberuflich tätigen Personen im Sinne des Abs. 2 mitzuteilen, an die keine Aufträge erteilt werden dürfen. Der Bundeskanzler hat diese Mitteilung im Amtsblatt zur Wiener Zeitung kundzumachen. Diese Bestimmung ist im Bereich der Länder sinngemäß anzuwenden.
 (BGBl. Nr. 545/1980, Art. I Z 3)
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010552)
 
 ## § 3a Unv-Transparenz-G
 § 3a. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen und in Wien der Bürgermeister sowie die weiteren Mitglieder des Stadtsenates sind verpflichtet, jedes zweite Jahr sowie innerhalb von drei Monaten nach Amtsantritt und nach Ausscheiden aus ihrem Amt dem Präsidenten des Rechnungshofes ihre Vermögensverhältnisse offenzulegen.
@@ -42,19 +42,19 @@ Version since 1983-06-24
 - 3. Unternehmen und Anteilsrechte an Unternehmen unter Bezeichnung der Firma;
 - 4. die Verbindlichkeiten in einer Summe.
 (3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094036)
 
 ## § 4 Unv-Transparenz-G
 § 4. (1) Die im § 1 Z 1 und 2 bezeichneten Personen dürfen, sofern sich dies nicht bereits aus § 2 Abs. 1 ergibt, während ihrer Amtstätigkeit keine leitende Stellung in einer Aktiengesellschaft, einer auf den Gebieten des Bankwesens, des Handels, der Industrie oder des Verkehrs tätigen Gesellschaft mit beschränkter Haftung oder einer Sparkasse einnehmen; insbesondere dürfen sie weder Mitglied des Vorstandes oder Aufsichtsrates einer Aktiengesellschaft, Geschäftsführer oder Mitglied des Aufsichtsrates einer Gesellschaft mit beschränkter Haftung der bezeichneten Art noch Mitglied des Vorstandes oder Sparkassenrates einer Sparkasse sein, ausgenommen bei Gemeindesparkassen auf Grund von § 17 Abs. 6 Sparkassengesetz, BGBl. Nr. 64/1979. (BGBl. Nr. 545/1980, Art. I Z 4) (Anm.: richtig: § 17 Abs. 7)
 (2) Abs. 1 ist sinngemäß auf Versicherungsanstalten auf Gegenseitigkeit mit Ausnahme der Landesversicherungsanstalten anzuwenden.
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010554)
 
 ## § 5 Unv-Transparenz-G
 § 5. (1) Die im § 1 Z 1 und 2 bezeichneten Personen können jedoch eine der im § 4 angeführten Stellen unter folgenden Voraussetzungen bekleiden:
 - 1. Wenn der Bund an dem betreffenden Unternehmen beteiligt ist und die Bundesregierung erklärt, es sei im Interesse des Bundes gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätige, oder
 - 2. wenn das Land oder die Gemeinde, deren Funktionär die in Betracht kommende Person ist, an dem betreffenden Unternehmen beteiligt ist und die Landesregierung oder der Stadtsenat erklärt, es sei im Interesse des Landes oder der Gemeinde gelegen, daß sich die in Betracht kommende Person in der Leitung des Unternehmens betätige. (BGBl. Nr. 545/1980, Art. I Z 5)
 (2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
-Version since 1988-10-01 (BGBl. Nr. 263/1988)
+Version since 1988-10-01 (BGBl. Nr. 263/1988), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12012235)
 
 ## § 6 Unv-Transparenz-G
 § 6. (Verfassungsbestimmung) (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatz der Verhältniswahl je einen eigenen Ausschuss (Unvereinbarkeitsausschuss), der, sofern gesetzlich nicht ausdrücklich anderes bestimmt ist, seine Beschlüsse mit einfacher Mehrheit fasst.
@@ -79,55 +79,55 @@ Bei Aufnahme einer der in den Z 1 bis 3 genannten Tätigkeiten nach erfolgtem Ei
 - 5. über 12 000 Euro (Kategorie 5).
 (6) Über die Zulässigkeit der Ausübung der gemeldeten Tätigkeiten gemäß Abs. 2 Z 1 entscheidet der Unvereinbarkeitsausschuss (Abs. 1).
 (7) Die gemäß Abs. 2, 4 und 5 bestehenden Meldepflichten gelten für die Mitglieder der Landtage sinngemäß.
-Version since 2021-07-01 (BGBl. I Nr. 70/2021)
+Version since 2021-07-01 (BGBl. I Nr. 70/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231908)
 
 ## § 6a Unv-Transparenz-G
 § 6a. (1) Die Mitglieder des Nationalrates, des Bundesrates oder eines Landtages, die in einem Dienstverhältnis zu einer Gebietskörperschaft stehen, haben dies unter Angabe ihres Tätigkeitsbereiches innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, wenn das Dienstverhältnis nach erfolgter Wahl begründet wurde, innerhalb eines Monats dem Präsidenten des Vertretungskörpers anzuzeigen.
 (2) (Verfassungsbestimmung) Über die Zulässigkeit der weiteren Ausübung einer solchen Tätigkeit entscheidet der Unvereinbarkeitsausschuß – im Falle der Mitglieder der Landtage der zuständige Ausschuß der Landtage – mit einfacher Stimmenmehrheit. Richtern, Staatsanwälten, Beamten im Exekutivdienst (Wachebeamten) sowie im übrigen öffentlichen Sicherheitsdienst, Beamten im militärischen Dienst und Bediensteten im Finanz- oder Bodenschätzungsdienst ist die weitere Ausübung ihrer dienstlichen Aufgaben untersagt, es sei denn, der Ausschuß beschließt im Einzelfall, daß die weitere Ausübung zulässig ist, weil ungeachtet der Mitgliedschaft im Vertretungskörper auf Grund der im Einzelfall obliegenden Aufgaben eine objektive und unbeeinflußte Amtsführung gewährleistet ist. Sonstigen öffentlich Bediensteten ist die Ausübung einer Tätigkeit untersagt, wenn dies der Ausschuß beschließt, weil eine objektive und unbeeinflußte Amtsführung nicht gewährleistet ist. In diesen Fällen ist dem betroffenen Mitglied des Nationalrates oder Bundesrates innerhalb von zwei Monaten ein mindestens gleichwertiger, zumutbarer Arbeitsplatz zuzuweisen oder, wenn dies nicht möglich ist, mit seiner Zustimmung ein möglichst gleichwertiger Arbeitsplatz; verweigert das Mitglied seine Zustimmung, ist es mit Ablauf dieser Frist unter Entfall der Dienstbezüge außer Dienst zu stellen.
-Version since 1997-08-01 (BGBl. I Nr. 64/1997)
+Version since 1997-08-01 (BGBl. I Nr. 64/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12016233)
 
 ## § 7 Unv-Transparenz-G
 § 7. (1) Der Unvereinbarkeitsausschuß hat innerhalb dreier Monate Beschluß zu fassen; er teilt seine Beschlüsse dem Präsidenten oder Vorsitzenden mit, der sie dem Vertretungskörper zur Kenntnis bringt.
 (2) Lautet der Beschluß dahin, daß eine in § 6 Abs. 2 Z 1 erwähnte Tätigkeit mit der Ausübung des Mandates unvereinbar ist, so hat der Präsident oder Vorsitzende den Betroffenen hievon zu verständigen und ihn aufzufordern, ihm innerhalb von drei Monaten nachzuweisen, daß er dem Beschluß entsprochen habe. Der Präsident oder Vorsitzende hat nach Ablauf dieser Frist dem Vertretungskörper Bericht zu erstatten.
 (3) (Verfassungsbestimmung) Der Unvereinbarkeitsausschuss kann Mitglieder der Bundesregierung, Staatssekretäre sowie Mitglieder des Nationalrates oder des Bundesrates zur Vorlage weiterer Informationen oder Nachweise betreffend ihre Berufsausübung, ihr Eigentum oder ihre Anteilsrechte an einem Unternehmen, ihre leitenden Stellungen oder ihre Dienstverhältnisse zu einer Gebietskörperschaft auffordern, soweit diesbezüglich eine Melde- oder Anzeigepflicht besteht. Dazu hat er eine angemessene Frist zu setzen. Diese hemmt die Frist zur Beschlussfassung gemäß Abs. 1. Der Vorsitzende hat die betroffene Person über diesbezügliche Beschlüsse des Ausschusses schriftlich zu informieren.
-Version since 2021-04-14 (BGBl. I Nr. 70/2021)
+Version since 2021-04-14 (BGBl. I Nr. 70/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231909)
 
 ## § 8 Unv-Transparenz-G
 § 8. Mitglieder eines Landtages oder die im § 1 Z 2 bezeichneten Personen können eine der im § 6 Abs. 2 Z 1 oder § 4 erwähnten Stellen nur mit Zustimmung des betreffenden Landtages oder der betreffenden Gemeindevertretung bekleiden; das für diese Zustimmung einzuschlagende Verfahren richtet sich nach den landesgesetzlichen Bestimmungen. Wenn diese Zustimmung nicht erteilt wird, ist § 7 sinngemäß anzuwenden.
-Version since 2013-10-29 (BGBl. I Nr. 141/2013)
+Version since 2013-10-29 (BGBl. I Nr. 141/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153790)
 
 ## § 9 Unv-Transparenz-G
 § 9. Gegen die im § 1 aufgezählten Funktionäre kann auf Mandatsverlust erkannt werden, wenn sie ihre Stellung in gewinnsüchtiger Absicht mißbrauchen.
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010559)
 
 ## § 10 Unv-Transparenz-G
 § 10. (1) (Verfassungsbestimmung) Wenn eine der im § 1 genannten Personen entgegen dem Beschluß des Unvereinbarkeitsausschusses oder des nach der Landesgesetzgebung zuständigen Ausschusses des Landtages eine Berufstätigkeit im Sinne des § 2 ausübt oder eine der im § 4 oder § 6 Abs. 2 Z 1 bezeichneten Stellen trotz Versagens der Genehmigung inne hat, kann der nach diesem Bundesgesetz in Betracht kommende Vertretungskörper beim Verfassungsgerichtshof den Antrag stellen, auf Verlust des Amtes oder Mandates zu erkennen. Für den Nationalrat und den Bundesrat wird ein solcher Antrag durch den Unvereinbarkeitsausschuß (§ 6) gestellt. (BGBl. Nr. 545/1980, Art. I Z 7)
 (2) (Verfassungsbestimmung) Ob bestimmte Tatsachen unter § 9 fallen, hat der betreffende Vertretungskörper untersuchen zu lassen. Für den Nationalrat und den Bundesrat führt die Untersuchung der Unvereinbarkeitsausschuss (§ 6 Abs. 1).
 (3) (Verfassungsbestimmung) Wenn nach Abs. 2 festgestellt wurde, daß eine Handlungsweise unter § 9 fällt, ist Abs. 1 sinngemäß anzuwenden.
 (4) Dem Betroffenen sind in den Fällen der Abs. 1 und 2 vor der Antragstellung von der antragstellenden Körperschaft die gegen ihn vorgebrachten Tatsachen mitzuteilen; es ist ihm Gelegenheit zur Äußerung zu geben.
-Version since 2013-10-29 (BGBl. I Nr. 141/2013)
+Version since 2013-10-29 (BGBl. I Nr. 141/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40153791)
 
 ## § 11 Unv-Transparenz-G
 § 11. Scheidet eine der im § 1 Z 1 und 2 bezeichneten Personen aus einer dort genannten Funktion aus, derentwegen sie auf Grund dieses Bundesgesetzes einen Beruf (eine leitende Stellung) gemäß § 2 Abs. 1 bzw. § 4 Abs. 1 nicht ausüben durfte, ohne daß ihr bzw. ihren Hinterbliebenen auf Grund des Bezügegesetzes oder eines gleichartigen Landesgesetzes ein Ruhe-(Versorgungs)Bezug gebührt, so hat der Bund bzw. das Land, dessen Landesregierung bzw. die Gemeinde, deren Stadtsenat der Betreffende angehörte, dem nach den sozialversicherungsrechtlichen Bestimmungen jeweils in Betracht kommenden Pensionsversicherungsträger einen Überweisungsbetrag zu leisten. Für die Leistung des Überweisungsbetrages und die Rechtswirkung dieser Überweisung gelten die §§ 311 ff. des Allgemeinen Sozialversicherungsgesetzes, die §§ 175 ff. des Gewerblichen Sozialversicherungsgesetzes und die §§ 167 ff. des Bauern-Sozialversicherungsgesetzes entsprechend.
 (BGBl. Nr. 545/1980, Art. I Z 8)
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010561)
 
 ## § 12 Unv-Transparenz-G
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 1983-06-24
+Version since 1983-06-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010562)
 
 ## § 13 Unv-Transparenz-G
 § 13. (Verfassungsbestimmung) (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (Anm.: Abs. 2 durch Art. 2 § 2 Abs. 2 Z 17, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094037)
 
 ## § 14 Unv-Transparenz-G
 § 14. (Verfassungsbestimmung) (1) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 tritt mit 1. Jänner 2019 in Kraft.
 (2) In der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021 treten in Kraft:
 - 1. § 6 Abs. 5 mit 1. Juli 2021;
 - 2. § 7 Abs. 3 mit dem der Kundmachung folgenden Tag.
-Version since 2021-04-14 (BGBl. I Nr. 70/2021)
+Version since 2021-04-14 (BGBl. I Nr. 70/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231910)
 
 ## Art. 3 Unv-Transparenz-G
 **Artikel III**
@@ -135,7 +135,7 @@ Version since 2021-04-14 (BGBl. I Nr. 70/2021)
 **(Anm.: aus BGBl. I Nr. 59/2012, zu § 6, BGBl. Nr. 330/1983)**
 (Anm.: Abs. 1 Inkrafttretensbestimmung)
 (2) Meldungen auf Grund der durch dieses Bundesgesetz neu geschaffenen Meldepflichten gemäß § 6 Abs. 2 Unv-Transparenz-G sind innerhalb eines Monats nach Inkrafttreten dieses Bundesgesetzes zu erstatten. In der gemäß § 6 Abs. 3 Unv-Transparenz-G mit 30. Juni 2013 zu erstattenden Meldung sind bei Berechnung des durchschnittlichen monatlichen Bruttobezuges nur die in der Zeit von 1. Juli bis 31. Dezember 2012 erzielten Einkünfte zu berücksichtigen.
-Version since 2013-01-01
+Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140818)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

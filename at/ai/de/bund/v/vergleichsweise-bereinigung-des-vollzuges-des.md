@@ -10,19 +10,19 @@ Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](h
 - 3. sich die Gesellschaften der ÖBB zur ungeteilten Hand verpflichten, den Betrag von 216,5 Millionen Euro (in Worten: zweihundertsechzehn komma fünf Millionen Euro) innerhalb einer vom Bundesminister für Finanzen festzusetzenden Frist von längstens fünf Jahren ohne jegliche An- oder Aufrechnungsmöglichkeit zu bezahlen und
 - 4. die Gesellschaften der ÖBB gegenüber dem Bund (Bundesminister für Finanzen) unwiderruflich auf sämtliche Forderungen, die diesen gegen den Bund aufgrund des Vollzugs oder im Zusammenhang mit dem Vollzug des Bundespflegegeldes für die Jahre 1993 bis 2009 zustehen, verzichten ungeachtet dessen, ob diese schon geltend gemacht wurden oder nicht.
 (3) Für den Fall der nicht fristgerechten Zahlung gemäß Abs. 2 Z 3 ist sicherzustellen, dass der Bund gegen fällige Forderungen, die einer oder mehreren Gesellschaften der ÖBB gegen den Bund zustehen, aufrechnen kann.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124198)
 
 ## § 2 Vergleichsweise Bereinigung des Vollzuges des Bundespflegegeldgesetzes für die Jahre 1993 bis 2009
 § 2. Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben und Gebühren befreit.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124199)
 
 ## § 3 Vergleichsweise Bereinigung des Vollzuges des Bundespflegegeldgesetzes für die Jahre 1993 bis 2009
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124200)
 
 ## § 4 Vergleichsweise Bereinigung des Vollzuges des Bundespflegegeldgesetzes für die Jahre 1993 bis 2009
 § 4. Dieses Bundesgesetz tritt mit 1. Jänner 2011 in Kraft.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124201)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

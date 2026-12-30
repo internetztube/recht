@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 99/2015. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung regelt die Grundausbildung für jene Bediensteten im Ressortbereich des Bundesministeriums für Familien und Jugend, die auf Grund des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, oder dienstvertraglicher Vereinbarungen zur Absolvierung einer Grundausbildung verpflichtet sind, oder für die gemäß Beamten-Dienstrechtsgesetz 1979 – BDG 1979, der erfolgreiche Abschluss einer Grundausbildung als Ernennungs- oder Definitivstellungserfordernis vorgesehen ist.
 (2) Die Bestimmungen der §§ 23 bis 31 BDG 1979 i.d.g.F. sind sinngemäß anzuwenden, sofern die vorliegende Verordnung nichts anderes vorsieht.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170325)
 
 ## § 2 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Ziele der Grundausbildung**
@@ -15,19 +15,19 @@ Version since 2015-05-05
 - 1. die Vermittlung jener Kenntnisse, die zu einer qualitativ hochwertigen Erfüllung der Aufgaben auf dem Arbeitsplatz, den die/der Bedienstete innehat oder anstrebt, erforderlich sind,
 - 2. die Bediensteten mit den Besonderheiten des Dienstes im Ressortbereich des Bundesministeriums für Familien und Jugend umfassend vertraut zu machen und
 - 3. weitreichende Kenntnisse über die Funktionsweise der österreichischen staatlichen Institutionen und der Europäischen Union zu vermitteln.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170326)
 
 ## § 3 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Ausbildungsleiter/in**
 § 3. Ausbildungsleiter/in ist die/derjenige, die/der nach der Geschäftseinteilung des Bundesministeriums für Familien und Jugend für die Ausbildung zuständig ist.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170327)
 
 ## § 4 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Ausbildungsmodule**
 § 4. (1) Die Grundausbildung ist aus Modulen zusammengesetzt.
 - (2) Die einzelnen Module können in Seminarform, als Einzelunterricht, als e-learning-System oder als Training bzw. praktische Verwendung am Arbeitsplatz angeboten werden. Weiters können Projektarbeiten und Phasen des Selbststudiums vorgesehen sein.
 - (3) Als Vortragende/Ausbildner in den einzelnen Modulen sind nach Möglichkeit entsprechend qualifizierte Bedienstete des Bundesministeriums für Familien und Jugend heranzuziehen. Diese sind von der/dem Ausbildungsleiter/in im Einvernehmen mit den, den Lehrbeauftragten dienstvorgesetzten, Sektionsleiter/innen oder den im Rahmen der Organisationsstrukturen höchsten Dienstvorgesetzten zu bestimmen.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170328)
 
 ## § 5 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Ausbildungsplan**
@@ -37,7 +37,7 @@ Version since 2015-05-05
 (4) Mit der nachweislichen Kenntnisnahme des Ausbildungsplanes gilt die/der Bedienstete der Grundausbildung zugewiesen.
 (5) Die Teilnahme an Lehrveranstaltungen im Rahmen der Ausbildung gilt als Dienst.
 (6) Die Grundausbildung ist zu evaluieren. Zu diesem Zweck ist jedes Ausbildungsmodul von der/dem Auszubildenden zu beurteilen. Die Ergebnisse sind der/dem Ausbildungsleiter/in zu übermitteln.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170329)
 
 ## § 6 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Aufbau der Grundausbildung**
@@ -54,7 +54,7 @@ für die Verwendungs- bzw. Entlohnungsgruppen A1, A, v1.........................
 für die Verwendungs- bzw. Entlohnungsgruppen A2, B, v2.......................................24 Tage,
 für die Verwendungs- bzw. Entlohnungsgruppen A3, C, v3, h1.................................14 Tage,
 für die Verwendungs- bzw. Entlohnungsgruppen A4, A5, D, E, v4, h2, h3.................8 Tage.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170330)
 
 ## § 7 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Allgemeine theoretische Ausbildung**
@@ -64,7 +64,7 @@ Version since 2015-05-05
 - c) Angehörige der Verwendungs- bzw. Entlohnungsgruppen C / A3, v3 und h1 haben sechs Module zu absolvieren,
 - d) Angehörige der Verwendungs- bzw. Entlohnungsgruppen D / A4, E /A5, v4, h2 und h3 haben vier Module zu absolvieren.
 (2) Das Einführungsmodul „Staat – Bundesverwaltung Gesellschaft“ ist für alle Verwendungs- bzw. Entlohnungsgruppen verpflichtend, wenn organisatorisch möglich, als erstes Modul zu absolvieren.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170331)
 
 ## § 8 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Ressortspezifische theoretische Ausbildung**
@@ -79,7 +79,7 @@ Version since 2015-05-05
 | Präsidiale Angelegenheiten | A/B/C/D | 4/3/2/1 |
 * gilt analog für die Verwendungsgruppen A1, A2, A3, A4 und die Entlohnungsgruppen v1, v2, v3, v4 sowie h1, h2 und h3.
 (2) Für Bedienstete des Rechnungsdienstes ist als ein Fachbereich ein weiteres inhaltlich geeignetes Modul gem. § 6 Abs.1 Z 3 zu wählen.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170332)
 
 ## § 9 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Prüfungskommission**
@@ -88,7 +88,7 @@ Version since 2015-05-05
 (3) Bei Bedarf kann die Prüfungskommission für den Rest ihrer Funktionsdauer um neue Mitglieder ergänzt werden.
 (4) Die Zugehörigkeit zur Dienstprüfungskommission endet mit dem Ausscheiden aus dem Personalstand des Bundes. Sie ruht vom Tag der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, während der Zeit der (vorläufigen) Suspendierung vom Dienst, bei einer Außerdienststellung bzw. einer Karenzierung.
 (5) Die Mitglieder der Prüfungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170333)
 
 ## § 10 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Dienstprüfung**
@@ -99,20 +99,20 @@ Version since 2015-05-05
 (5) Über die bestandene Dienstprüfung ist von der/dem Leiter/in der Ausbildungsabteilung ein Dienstprüfungszeugnis auszustellen. Der Prüfungserfolg in jedem Ausbildungsmodul und Fachbereich ist im Dienstprüfungszeugnis zu vermerken. Als Kalkül sind „B“ für „Bestanden“, „N“ für „Nicht Bestanden“, „T“ „Teilgenommen“ und „A“ für „Mit Auszeichnung bestanden“ zu verwenden. Eine ausgezeichnete Bewertung ist anzuführen.
 (6) Eine nicht bestandene Teilprüfung kann zweimal wiederholt werden. Die Reprobationsfrist beträgt zwei Monate. Die zweite Wiederholung hat vor einem Prüfungssenat unter dem Vorsitz der/des Vorsitzenden der Dienstprüfungskommission stattzufinden.
 (7) Nach erfolgreicher Ablegung der Dienstprüfung ist die Grundausbildung abgeschlossen.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170334)
 
 ## § 11 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Anrechnung**
 § 11. (1) Nach den Grundsätzen des § 30 BDG 1979 können bestimmte, im Ermessen des Ressorts gelegene Ausbildungen, auf die Grundausbildung angerechnet werden. Anrechnungen sind im Zeugnis festzuhalten.
 (2) Bereits vorgelegte einschlägige wissenschaftliche Arbeiten können nicht angerechnet werden oder die Projektarbeit gem. § 6 Abs. 3 ersetzen.
 (3) Eine Anrechnung wird insbesondere bei Übernahme einer/eines Bediensteten aus einem anderen Ressort, die/der bereits die Grundausbildung absolviert hat, erfolgen.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170335)
 
 ## § 12 Grundausbildungsverordnung des Bundesministeriums für Familien und Jugend
 **Inkrafttreten und Übergangsphase**
 § 12. (1) Die Grundausbildungsverordnung der Bundesministerin für Familien und Jugend tritt mit Verlautbarung im Bundesgesetzblatt in Kraft.
 (2) Grundausbildungen, welche vor dem Inkrafttreten dieser Verordnung begonnen wurden, können nach den bis dahin gültigen Bestimmungen abgeschlossen werden.
-Version since 2015-05-05
+Version since 2015-05-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40170336)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

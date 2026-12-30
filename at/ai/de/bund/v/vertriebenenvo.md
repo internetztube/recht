@@ -11,7 +11,7 @@ sofern nach ukrainischem Recht allenfalls bestehenden militärischen Verpflichtu
 (2) Abs. 1 gilt nicht für Personen, die
 - 1. einen oder mehrere Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Richtlinie 2001/55/EG über Mindestnormen für die Gewährung vorübergehenden Schutzes im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastungen, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten, ABl. L 212 vom 7.8.2001 S. 12 (im Folgenden: Massenzustromrichtlinie), erfüllen oder
 - 2. bereits in einem anderen Mitgliedstaat über einen Aufenthaltstitel zum vorübergehenden Schutz im Sinne des Art. 8 Abs. 1 der Massenzustromrichtlinie verfügen.
-Version since 2026-10-16 (BGBl. II Nr. 304/2026)
+Version since 2026-10-16 (BGBl. II Nr. 304/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281160)
 Decisions (8 of 8):
 - [OGH 10Ob23/25t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250603_OGH0002_0100OB00023_25T0000_000.md) 2025-06-03 [before current version]: 3. Das trifft auf T* und Y* unstrittig zu, weil sie als Staatsangehörige der Ukraine mit Wohnsitz in der Ukraine aufgrund des bewaffneten Konflikts ab 24. Februar 2022 aus der Ukraine vertrieben wurden (§ 1 Z 1 VertriebenenVO [BGBl II 2022/92 idF BGBl II 2023/27]).
 - [OGH 10Ob16/25p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/03/JJT_20250318_OGH0002_0100OB00016_25P0000_000.md) 2025-03-18 [before current version]: 3. Das trifft auf S* unstrittig zu, weil sie als Staatsangehörige der Ukraine mit Wohnsitz in der Ukraine aufgrund des bewaffneten Konflikts ab 24. Februar 2022 aus der Ukraine vertrieben wurde (§ 1 Z 1 VertriebenenVO [BGBl II 2022/92 idF BGBl II 2023/27]).
@@ -29,7 +29,7 @@ Decisions (8 of 8):
 - 2. minderjährige ledige Kinder der in § 1 Z 1 und 2 angeführten Personen, von deren Ehegatten oder eingetragenen Partnern sowie
 - 3. sonstige enge Verwandte der in § 1 Z 1 und 2 angeführten Personen, die mit diesen vor der Vertreibung in häuslicher Gemeinschaft gelebt haben und vollständig oder größtenteils von diesen abhängig waren,
 sofern diese vor dem 24. Februar 2022 bereits als Familienangehörige einer in § 1 Z 1 oder 2 angeführten Person in der Ukraine aufhältig waren.
-Version since 2022-03-12
+Version since 2022-03-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242892)
 Decisions (1 of 1):
 - [VwGH Ro 2025/18/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/06/JWT_2025180001_20250630J00.md) 2025-06-30: 5 Die Zulassung der Revision begründete das BVwG damit, dass es keine Rechtsprechung des Verwaltungsgerichtshofes gebe, ob unter § 2 VertriebenenVO auch Lebensgefährten fallen können, die bereits in der Ukraine zusammenlebten.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VertriebenenVO%20%C2%A72)
@@ -37,7 +37,7 @@ Decisions (1 of 1):
 ## § 3 VertriebenenVO
 § 3. (1) Staatsangehörige der Ukraine, die am 24. Februar 2022 über einen gültigen Aufenthaltstitel nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, zuletzt geändert durch BGBl. I Nr. 234/2021, oder gemäß §§ 55 bis 57 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100/2005, zuletzt geändert durch BGBl. I Nr. 234/2021, verfügt haben, der mangels Erfüllung der Erteilungsvoraussetzungen nicht verlängert oder entzogen wurde und die aufgrund des bewaffneten Konfliktes nicht in die Ukraine zurückkehren können, haben nach Ablauf der Gültigkeitsdauer dieses Aufenthaltstitels ebenfalls ein vorübergehendes Aufenthaltsrecht im Bundesgebiet, sofern sie weder Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Massenzustromrichtlinie erfüllen noch in einem anderen Mitgliedstaat über einen Aufenthaltstitel zum vorübergehenden Schutz im Sinne des Art. 8 Abs. 1 der Massenzustromrichtlinie verfügen.
 (2) Staatsangehörige der Ukraine, die am 24. Februar 2022 rechtmäßig im Bundesgebiet aufhältig waren und die aufgrund des bewaffneten Konfliktes nicht in die Ukraine oder in den Staat ihres Wohnsitzes zurückkehren können, haben nach Ablauf ihres visumfreien oder visumpflichtigen Aufenthaltes ebenfalls ein vorübergehendes Aufenthaltsrecht im Bundesgebiet, sofern sie weder Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Massenzustromrichtlinie erfüllen noch in einem anderen Mitgliedstaat über einen Aufenthaltstitel zum vorübergehenden Schutz im Sinne des Art. 8 Abs. 1 der Massenzustromrichtlinie verfügen.
-Version since 2026-10-16 (BGBl. II Nr. 304/2026)
+Version since 2026-10-16 (BGBl. II Nr. 304/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281161)
 Decisions (2 of 2):
 - [VfGH E3249/2022](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/03/JFT_20230315_22E03249_00.md) 2023-03-15 [before current version]: Verletzung im Recht auf Gleichbehandlung von Fremdem untereinander betreffend die Anwendbarkeit der VertriebenenV; Verkennung des Umstands, dass der Wohnsitz in der Ukraine — trotz seines kurzzeitigen Verlassens — nicht aufgegeben wird | cites: Der Beschwerdeführer gehöre überdies nicht zur Gruppe jener Staatsangehörigen der Ukraine, die gemäß §3 VertriebenenVO in den Kreis der Schutzberechtigten einbezogen sei, auch wenn sie sich am 24. Februar 2022 außerhalb der Ukraine aufgehalten haben.
 - [VfGH E238/2023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/03/JFT_20230315_23E00238_00.md) 2023-03-15 [before current version]: Verletzung im Recht auf Gleichbehandlung von Fremdem untereinander betreffend die Anwendbarkeit der VertriebenenV; Verkennung des Umstands, dass der Wohnsitz in der Ukraine — trotz seines kurzzeitigen Verlassens — nicht aufgegeben wird | cites: Die Beschwerdeführerin gehöre überdies nicht zur Gruppe jener Staatsangehörigen der Ukraine, die gemäß §3 VertriebenenVO in den Kreis der Schutzberechtigten einbezogen sei, auch wenn sie sich am 24. Februar 2022 außerhalb der Ukraine aufgehalten habe.
@@ -49,20 +49,20 @@ Decisions (2 of 2):
 (3) Das Aufenthaltsrecht gemäß §§ 1 oder 3 erlischt, wenn der Betreffende das Bundesgebiet nicht bloß kurzfristig verlässt.
 (_____________
 Anm. 1: Das vorübergehende Aufenthaltsrecht besteht bis 4. März 2028 (vgl. Durchführungsbeschluss (EU) 2026/1912 des Rates)
-Version since 2023-02-06 (BGBl. II Nr. 27/2023)
+Version since 2023-02-06 (BGBl. II Nr. 27/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40250753)
 
 ## § 4a VertriebenenVO
 § 4a. (1) Anträge auf Erteilung eines Aufenthaltstitels nach dem NAG von Fremden mit einem Aufenthaltsrecht nach §§ 1 oder 3 sind abweichend von § 1 Abs. 2 Z 1 NAG zulässig, wenn der Fremde ausdrücklich für den Fall der Erteilung des Aufenthaltstitels auf das vorübergehende Aufenthaltsrecht unwiderruflich verzichtet. Solche Anträge können abweichend von § 21 Abs. 1 NAG im Inland gestellt werden. Der Verzicht hat schriftlich zu erfolgen und wird mit dem Zeitpunkt der Erteilung des Aufenthaltstitels nach dem NAG wirksam. Er ist nur bis zur Erlassung des Bescheides zulässig.
 (2) Bei Erteilung des Aufenthaltstitels hat die Niederlassungs- und Aufenthaltsbehörde das Bundesamt für Fremdenwesen und Asyl vom Verzicht und der Erteilung des Aufenthaltstitels zu verständigen.§ 61 Abs. 3 AsylG 2005 ist anzuwenden.
 (3) Der der Erteilung eines Aufenthaltstitels unmittelbar vorangehende rechtmäßige Aufenthalt aufgrund des vorübergehenden Aufenthaltsrechts gilt als Niederlassung im Sinne des § 2 Abs. 2 NAG, es sei denn, es wurde eine Aufenthaltsbewilligung erteilt.
 (4) Fremde, die bislang über ein vorübergehendes Aufenthaltsrecht gemäß §§ 1 oder 3 verfügt haben und vor dessen Ende einen Antrag auf Erteilung eines Aufenthaltstitels nach dem NAG gemäß Abs. 1 stellen, sind bis zur rechtskräftigen Entscheidung über diesen Antrag rechtmäßig im Bundesgebiet aufhältig, sofern nicht Ausschlussgründe gemäß § 1 Abs. 2 vorliegen.
-Version since 2026-10-16 (BGBl. II Nr. 304/2026)
+Version since 2026-10-16 (BGBl. II Nr. 304/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281163)
 
 ## § 5 VertriebenenVO
 § 5. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 4 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 27/2023, tritt eine Woche nach der Kundmachung in Kraft.
 (3) Die Promulgationsklausel sowie die §§ 1, 3 und 4a in der Fassung der Verordnung BGBl. II Nr. 304/2026 treten mit Ablauf des Tages der Kundmachung in Kraft. Der Schlussteil des § 1 Abs. 1 gilt nicht für Personen, die bereits vor dem oder am 30. Juli 2026 ein vorübergehendes Aufenthaltsrecht für Vertriebene innegehabt und seither nicht verloren haben.
-Version since 2026-10-16 (BGBl. II Nr. 304/2026)
+Version since 2026-10-16 (BGBl. II Nr. 304/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40281162)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

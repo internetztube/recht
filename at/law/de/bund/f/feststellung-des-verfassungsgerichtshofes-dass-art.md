@@ -4,6 +4,8 @@ short: "Feststellung des Verfassungsgerichtshofes, daß Art. I Z 2 ex 02.02 B li
 type: "kundmachungen"
 first_published: "BGBl. Nr. 397/1988"
 source_id: "10000980"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000980"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

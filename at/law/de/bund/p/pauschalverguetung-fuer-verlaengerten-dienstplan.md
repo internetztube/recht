@@ -4,6 +4,8 @@ short: "Pauschalvergütung für verlängerten Dienstplan für Beamte des Dienstz
 type: "verordnungen"
 first_published: "BGBl. Nr. 23/1975"
 source_id: "10008341"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008341"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -7,11 +7,11 @@ Federal act, first published BGBl. I Nr. 109/2016. [in force today (official)](h
 | BL: | EZ: | Grundstücke: | KG: |
 | OÖ | 130 | 52/2 (Teilung) | 45101 Asten |
 (2) Die Verwertung hat bestmöglich zu erfolgen.
-Version since 2016-12-21
+Version since 2016-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188787)
 
 ## § 2 Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2016-12-21
+Version since 2016-12-21, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188788)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

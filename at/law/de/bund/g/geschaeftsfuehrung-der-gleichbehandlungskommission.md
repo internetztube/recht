@@ -4,6 +4,8 @@ short: "Geschäftsführung der Gleichbehandlungskommission gemäß dem Bundes-Gl
 type: "verordnungen"
 first_published: "BGBl. Nr. 376/1993"
 source_id: "10008864"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008864"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

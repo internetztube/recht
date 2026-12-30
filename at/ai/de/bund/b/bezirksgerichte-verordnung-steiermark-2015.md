@@ -21,13 +21,13 @@ Ordinance, first published BGBl. II Nr. 298/2014. [in force today (official)](ht
 | 13. Schladming | Aich, Gröbming, Haus, Michaelerberg-Pruggern, Mitterberg-Sankt Martin, Öblarn, Ramsau am Dachstein, Schladming, Sölk. |
 | 14. Voitsberg | Bärnbach, Edelschrott, Geistthal-Södingberg, Hirschegg-Pack, Kainach bei Voitsberg, Köflach, Krottendorf-Gaisfeld, Ligist, Maria Lankowitz, Mooskirchen, Rosental an der Kainach, Sankt Martin am Wöllmißberg, Söding-Sankt Johann, Stallhofen, Voitsberg. |
 | 15. Weiz | Albersdorf-Prebuch, Anger, Birkfeld, Fischbach, Fladnitz an der Teichalm, Floing, Gasen, Gersdorf an der Feistritz, Gleisdorf, Gutenberg-Stenzengreith, Hofstätten an der Raab, Ilztal, Ludersdorf-Wilfersdorf, Markt Hartmannsdorf, Miesenbach bei Birkfeld, Mitterdorf an der Raab, Mortantsch, Naas, Passail, Pischelsdorf am Kulm, Puch bei Weiz, Ratten, Rettenegg, Sankt Kathrein am Hauenstein, Sankt Kathrein am Offenegg, Sankt Margarethen an der Raab, Sankt Ruprecht an der Raab, Sinabelkirchen, Strallegg, Thannhausen, Weiz. |
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165689)
 
 ## § 2 Bezirksgerichte-Verordnung Steiermark 2015
 **Inkrafttreten**
 § 2. (1) Diese Verordnung tritt mit 1. Jänner 2015 in Kraft.
 (2) Die Verordnung der Bundesregierung über die Zusammenlegung von Bezirksgerichten und über die Sprengel der verbleibenden Bezirksgerichte in der Steiermark (Bezirksgerichte-Verordnung Steiermark 2012), BGBl. II Nr. 243/2012, tritt mit Ablauf des 31. Dezember 2014 außer Kraft.
-Version since 2015-01-01
+Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40165690)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

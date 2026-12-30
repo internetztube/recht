@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass § 9 der Verordnung über Lizenzen für Marktordnun
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 25/2008"
 source_id: "20005640"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005640"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

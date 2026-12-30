@@ -37,11 +37,11 @@ Ordinance, first published BGBl. II Nr. 50/2021. [in force today (official)](htt
   - d) Teilnahme an arbeitsmarkt- oder bildungspolitischen Angeboten der Länder, der außerschulischen Jugendarbeit oder an weiteren Projekten, die eine Integration oder Reintegration in weiterführende Ausbildungs- und Bildungsangebote zum Ziel haben, mit zumindest 16 Wochenstunden Anwesenheitspflicht für die Teilnehmerinnen und Teilnehmer.
 - 6. Vorbereitende Maßnahmen bei gleichzeitiger Teilnahme an einer Perspektivenplanung des Sozialministeriumservice (SMS) oder in deren Auftrag:
 Teilnahme an arbeitsmarkt- oder bildungspolitischen Angeboten der Länder, der außerschulischen Jugendarbeit oder an weiteren Projekten, die eine Integration oder Reintegration in weiterführende Ausbildungs- und Bildungsangebote zum Ziel haben, mit einer Anwesenheitspflicht von bis zu 16 Wochenstunden für die Teilnehmerinnen und Teilnehmer.
-Version since 2022-10-19 (BGBl. II Nr. 382/2022)
+Version since 2022-10-19 (BGBl. II Nr. 382/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247606)
 
 ## § 2 APfl-VO
 § 2. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-Version since 2021-02-04
+Version since 2021-02-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231164)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

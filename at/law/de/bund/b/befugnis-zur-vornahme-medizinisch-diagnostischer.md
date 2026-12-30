@@ -4,6 +4,8 @@ short: "Befugnis zur Vornahme medizinisch-diagnostischer Untersuchungen und die 
 type: "verordnungen"
 first_published: "BGBl. Nr. 63/1948"
 source_id: "10010254"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010254"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes un
 type: "verordnungen"
 first_published: "BGBl. II Nr. 228/1999"
 source_id: "10005146"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005146"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

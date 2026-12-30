@@ -4,6 +4,8 @@ short: "Erklärung eines Bundesstraßenplanungsgebietes im Bereich der Gemeinden
 type: "verordnungen"
 first_published: "BGBl. II Nr. 172/2006"
 source_id: "20004713"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004713"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

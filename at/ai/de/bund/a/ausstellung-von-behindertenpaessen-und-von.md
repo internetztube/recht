@@ -104,21 +104,21 @@ für die Zusatzeintragung nach Abs. 4 Z 2 lit. c (Inhaber/Inhaberin besitzt eine
 /Dokumente/Bundesnormen/NOR40186879/image014.jpg
 für die Zusatzeintragung nach Abs. 4 Z 3 (Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel)
 Wird ein Behindertenpass mit einem oder mehreren Piktogrammen ausgestellt, ist deren Bedeutung dem Menschen mit Behinderung in einem beigelegten Merkblatt zur Kenntnis zu bringen.
-Version since 2016-09-22 (BGBl. II Nr. 263/2016)
+Version since 2016-09-22 (BGBl. II Nr. 263/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186879)
 
 ## § 2 Ausstellung von Behindertenpässen und von Parkausweisen
 § 2. Der Behindertenpass ist in deutscher Sprache auszustellen; die Bezeichnung „Behindertenpass“ ist auch in englischer und französischer Sprache anzubringen.
-Version since 2016-09-22 (BGBl. II Nr. 263/2016)
+Version since 2016-09-22 (BGBl. II Nr. 263/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186880)
 
 ## § 3 Ausstellung von Behindertenpässen und von Parkausweisen
 § 3. (1) Zum Nachweis, dass der Behindertenpassinhaber/die Behindertenpassinhaberin, der/die über die Eintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung“ verfügt, die im § 29b Abs. 2 bis 4 der Straßenverkehrsordnung 1960, BGBl. 159 (StVO), genannten Berechtigungen in Anspruch nehmen kann, ist ihm/ihr ein Parkausweis auszustellen. Die in einem gültigen Behindertenpass enthaltene Eintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit“ ist der Eintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauerhafter Mobilitätseinschränkung aufgrund einer Behinderung“ gleichzuhalten.
 (2) Der Ausweis ist plastifiziert und mit einer Höhe von 106 mm und einer Breite von 148 mm auszuführen. Der Ausweis ist mit einem 35 x 45 mm großen Lichtbild des Ausweisinhabers/der Ausweisinhaberin auszustatten.
 (3) Der Parkausweis hat dem in der Anlage B enthaltenen Muster zu entsprechen. Auf der Vorderseite der Anlage B ist zwischen dem mehrsprachigen Text und dem Textteil „Modell der Europäischen Gemeinschaften“ eine allfällige Befristung einzutragen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160413)
 
 ## § 4 Ausstellung von Behindertenpässen und von Parkausweisen
 § 4. Die Ausstellung des Behindertenpasses und des Parkausweises erfolgt gemäß § 51 des Bundesbehindertengesetzes gebührenfrei.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160414)
 
 ## § 5 Ausstellung von Behindertenpässen und von Parkausweisen
 § 5. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag, frühestens mit 1. Jänner 2014, in Kraft; die Verordnung über die Ausstellung von Behindertenpässen, BGBl. Nr. 86/1991, tritt mit Ablauf des 31. Dezember 2013 außer Kraft.
@@ -127,7 +127,7 @@ Version since 2014-01-01
 - 1. §§ 1, 2 und 5 in der Fassung der Verordnung, BGBl. II Nr. 263/2016 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
 - 2. Behindertenpässe, die vor dem in Z 1 genannten Zeitpunkt unbefristet ausgestellt wurden, bleiben weiterhin gültig; Gleiches gilt für bestehende Eintragungen in Behindertenpässen.
 - 3. Behindertenpässe im Scheckkartenformat werden nur bei Anträgen, die ab dem 1. September 2016 im Sozialministeriumservice einlangen, ausgestellt; ein automatischer Umtausch von Behindertenpässen findet nicht statt.
-Version since 2016-09-22 (BGBl. II Nr. 263/2016)
+Version since 2016-09-22 (BGBl. II Nr. 263/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186881)
 
 ## Anl. 1 Ausstellung von Behindertenpässen und von Parkausweisen
 **Anlage A**
@@ -139,12 +139,12 @@ Vorderseite
 Rückseite
 /Dokumente/Bundesnormen/NOR40186882/image002.jpg
 *Mikroschrift
-Version since 2016-09-22 (BGBl. II Nr. 263/2016)
+Version since 2016-09-22 (BGBl. II Nr. 263/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186882)
 
 ## Anl. 2 Ausstellung von Behindertenpässen und von Parkausweisen
 **Anlage B**
 (Anm.: Anlage B ist als PDF dokumentiert)
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40160417)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

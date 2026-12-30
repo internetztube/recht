@@ -4,6 +4,8 @@ short: "Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorge
 type: "verordnungen"
 first_published: "BGBl. II Nr. 266/2025"
 source_id: "20013027"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013027"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

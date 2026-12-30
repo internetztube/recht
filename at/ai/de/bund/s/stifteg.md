@@ -20,7 +20,7 @@ im Zeitpunkt der Zuwendung einen Wohnsitz, den gewöhnlichen Aufenthalt, den Sit
 - 3. Zuwendungen von Todes wegen von Kapitalvermögen im Sinne des § 27 Abs. 3 und 4 des Einkommensteuergesetzes 1988, ausgenommen Anteile an in- und ausländischen Kapitalgesellschaften, wenn auf die daraus bezogenen Einkünfte ein besonderer Steuersatz gemäß § 27a Abs. 1 des Einkommensteuergesetzes 1988 anwendbar ist.
 - 4. Zuwendungen an betriebliche Privatstiftungen im Sinne des § 4d Z 1 Einkommensteuergesetz 1988.
 - 5. Zuwendungen von Grundstücken im Sinne des § 2 des Grunderwerbsteuergesetzes 1987.
-Version since 2018-01-01 (BGBl. I Nr. 105/2017)
+Version since 2018-01-01 (BGBl. I Nr. 105/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195859)
 Decisions (1 of 1):
 - [VwGH 2012/17/0055](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012170055_20130130X00.md) 2013-01-30 [before current version]: Gemäß § 1 Abs. 1 StiftEG unterliegen unentgeltliche Zuwendungen an Privatstiftungen der Stiftungseingangssteuer.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StiftEG%20%C2%A71)
@@ -33,7 +33,7 @@ Decisions (1 of 1):
 - d) die Stiftung oder vergleichbare Vermögensmasse nicht unter Vorlage der Stiftungsurkunde (Statut) in das Firmenbuch oder ein vergleichbares ausländisches öffentliches Register eingetragen ist oder
 - e) mit dem Ansässigkeitsstaat der Stiftung oder vergleichbaren Vermögensmasse keine umfassende Amts- und Vollstreckungshilfe besteht.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 112/2011)
-Version since 2026-01-01 (BGBl. I Nr. 25/2025)
+Version since 2026-01-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269910)
 Decisions (2 of 2):
 - [VwGH 2012/17/0055](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012170055_20130130X00.md) 2013-01-30 [before current version]: Mit dem nunmehr vor dem Verwaltungsgerichtshof angefochtenen Bescheid wurde der Berufung Folge gegeben und die Stiftungseingangssteuer gemäß § 2 Abs. 1 StiftEG mit 2,5 v.H. von EUR 70.000,-- (dem zugewendeten, hier nicht strittigen Barvermögen), sohin mit EUR 1.750,--, festgesetzt.
 - [VfGH G150/10](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889698_10G00150_00.md) 2011-03-02 [before current version]: Gleichheitswidrigkeit der Anknüpfung an die historischen Einheitswerte bei Zuwendung von Grundstücken bei der Bewertung von Stiftungsvermögen im Stiftungseingangssteuergesetz; unsachliche bemessungsrechtliche Differenzierung | cites: 2. Die Steuer beträgt nach §2 StiftEG grundsätzlich 2,5 vH der Zuwendungen.
@@ -44,11 +44,11 @@ Decisions (2 of 2):
 (2) Der Steuerschuldner hat bis zum Fälligkeitstag eine Steuererklärung elektronisch einzureichen. Ist die elektronische Übermittlung nicht zumutbar, hat die Übermittlung unter Verwendung eines amtlichen Vordruckes zu erfolgen.
 (3) Der Bundesminister für Finanzen kann durch Verordnung das Verfahren und den Inhalt der elektronischen Übermittlung näher regeln.
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 112/2011)
-Version since 2012-01-01 (BGBl. I Nr. 112/2011)
+Version since 2012-01-01 (BGBl. I Nr. 112/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40133329)
 
 ## § 4 StiftEG
 § 4. Für die Erhebung der Steuer ist das Finanzamt für Großbetriebe zuständig.
-Version since 2020-07-01 (BGBl. I Nr. 104/2019)
+Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217983)
 
 ## § 5 StiftEG
 § 5. Dieses Bundesgesetz ist anzuwenden:
@@ -62,11 +62,11 @@ Version since 2020-07-01 (BGBl. I Nr. 104/2019)
 - 8. Zuwendungen von Vermögen der in § 718 Abs. 8 ASVG genannten Betriebskrankenkassen an eine gemäß § 718 Abs. 9 ASVG errichtete Privatstiftung unterliegen nicht der Stiftungseingangssteuer, wenn die Steuerschuld vor dem 1. Jänner 2021 entstehen würde.
 - 9. § 2 Abs. 1 lit. b und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 - 10. Der Titel in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, tritt mit dem auf die Kundmachung folgenden Tag in Kraft. § 2 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 2026 in Kraft und ist ab diesem Zeitpunkt auf Zuwendungen anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2025 entsteht.
-Version since 2025-07-01 (BGBl. I Nr. 25/2025)
+Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269911)
 
 ## § 6 StiftEG
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 2008-06-27
+Version since 2008-06-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099508)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

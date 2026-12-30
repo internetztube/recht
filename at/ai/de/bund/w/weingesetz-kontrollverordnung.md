@@ -33,14 +33,14 @@ Vorhandener Alkohol [g/l] mal 29 [kJ] plus Gesamtzucker [g/l] mal 17 [kJ] plus t
 Zur Berechnung des Brennwertes auf 100 ml, muss dieser durch 10 geteilt werden.
 Der Umrechnungsfaktor von kJ in kcal ist mit 0,239 anzunehmen.
 (6) Bei Weinen mit der Bezeichnung „Prädikatswein“ oder „DAC-Prädikatswein“ ist der Untersuchungsparameter “Brennwert“ auf der Basis des gemäß Abs. 4 Z 3 analytisch ermittelten Glyceringehalts zu bestimmen und auszuweisen.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265223)
 
 ## § 2 Weingesetz – Kontrollverordnung
 **Österreichischer Landwein**
 §2. (1) Die von den gemäß §9 Abs.6 Weingesetz2009 zuständigen Kontrollbehörden durchgeführte jährliche Kontrolle von Landweinen hat im Sinn von Art.25 Abs.1 lit.b der Verordnung (EG) Nr.607/2009 entweder nur in einer analytischen oder einer organoleptischen und analytischen Untersuchung, sowie im Sinn von Art.25 Abs.1 lit.c dieser Verordnung in einer Kontrolle der Einhaltung der Bedingungen der Produktspezifikation zu erfolgen.
 (2)Diese Kontrolle hat im Sinn von Art.25 Abs.1 Unterabsatz2 lit.b der Verordnung (EG) Nr.607/2009 anhand von Stichproben, die von Landweinen sämtlicher Wirtschaftsbeteiligter gezogen werden, zu erfolgen.
 (3)Die Bundeskellereiinspektion hat einen Kontrollplan gemäß Art.25 Abs.3 lit.b der Verordnung (EG) Nr.607/2009 zur Kontrolle der Einhaltung der Produktspezifikationen von Landweinen auszuarbeiten und diesen jährlich der Landwirtschaftskammer Österreich und der Wirtschaftskammer Österreich zur Kenntnis zu bringen.
-Version since 2010-04-30
+Version since 2010-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117418)
 
 ## § 3 Weingesetz – Kontrollverordnung
 **Österreichischer Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung**
@@ -48,7 +48,7 @@ Version since 2010-04-30
 (2) Bei diesen Weinen können gemäß Art.63 Abs.3 zweiter Unterabsatz der Verordnung (EG) Nr.607/2009 organoleptische sowie analytische Untersuchungen vorgenommen werden. Die Zertifizierung erfolgt gemäß Unterabsatz4 lit.b dieser Verordnung anhand von Stichproben.
 (3) Die Anerkennung der Erzeuger von Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung erfolgt im Sinn von Art.63 Abs.4 der Verordnung (EG) Nr.607/2009 durch die Vergabe der Betriebsnummer insbesondere nach Vorlage der Erntemeldung, aus der die Erzeugung dieser Weine hervorgeht.
 (4) Die Bundeskellereiinspektion hat im Sinn von Art.63 Abs.5 der Verordnung (EG) Nr.607/2009 durch interne Verwaltungsvorschriften zur Kontrolle von Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung die Anwendung von TitelV der Verordnung (EG) Nr.555/2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr.479/2008 des Rates über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handelns mit Drittländern, des Produktionspotenziales und der Kontrollen im Weinsektor, ABl. Nr.L170 vom 30.06.2008,S.1, sowie die Anwendung der Verordnung (EG) Nr.606/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr.479/2008 des Rates hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren und der diesbezüglichen Einschränkungen, ABl. Nr. L193 vom 24.07.2009,S.1, sicherzustellen.
-Version since 2010-04-30
+Version since 2010-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117419)
 
 ## § 4 Weingesetz – Kontrollverordnung
 **Analyse**
@@ -92,7 +92,7 @@ Version since 2010-04-30
 - – titrierbare Säure,
 - – gesamte schwefelige Säure.
 (6) Bei sämtlichen Erzeugnissen kann zusätzlich eine Sinnenprüfung durchgeführt werden.
-Version since 2024-09-17 (BGBl. II Nr. 250/2024)
+Version since 2024-09-17 (BGBl. II Nr. 250/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265224)
 
 ## § 5 Weingesetz – Kontrollverordnung
 **Nationales Vorverfahren zum Schutz von Ursprungsbezeichnungen oder geografischen Angaben**
@@ -101,7 +101,7 @@ Version since 2024-09-17 (BGBl. II Nr. 250/2024)
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat den Schutzantrag in einer einschlägigen Fachpublikation zu veröffentlichen, die sämtlichen Wirtschaftskreisen zugänglich ist.
 (4) Innerhalb einer Frist von 2Monaten ab dem Erscheinungsdatum der einschlägigen Fachpublikation gemäß Absatz 3 können sämtliche im Bundesgebiet ansässige natürliche oder juristische Personen mit einem berechtigten Interesse anhand einer ausreichend begründeten Erklärung beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft gegen den Antrag Einspruch erheben.
 (5) Ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Auffassung, dass der Schutzantrag die einschlägigen Anforderungen erfüllt, wird das einzige Dokument gemäß AnhangII der Verordnung607/2009 und die Produktspezifikation auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft veröffentlicht.
-Version since 2010-04-30
+Version since 2010-04-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40117421)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

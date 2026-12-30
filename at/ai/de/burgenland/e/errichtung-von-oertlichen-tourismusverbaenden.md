@@ -86,7 +86,7 @@ State law, first published LGBl. Nr. 79/1992. [in force today (official)](https:
 | Wiesfleck | II |
 | Wimpassing an der Leitha | II |
 | Wolfau | III |
-Version since 2000-11-21 (LGBl. Nr. 69/2000)
+Version since 2000-11-21 (LGBl. Nr. 69/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40001050)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

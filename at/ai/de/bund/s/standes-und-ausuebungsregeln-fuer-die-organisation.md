@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 397/2015. [in force today (official)](ht
 **Geltungsbereich, Begriffsbestimmungen**
 **Geltungsbereich**
 § 1. Diese Verordnung gilt für Gewerbetreibende, die das Gewerbe der Organisation von Personenbetreuung (§ 161 Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung) ausüben.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176651)
 
 ## § 2 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Begriffsbestimmungen**
@@ -17,7 +17,7 @@ Version since 2016-01-02
 - 3. „betreuungsbedürftige Personen“ Personen, die die Tätigkeit eines Vermittlers (§ 161 GewO 1994) in Anspruch nehmen,
 - 4. „Organisationsvertrag“ der Vertrag zwischen dem Vermittler und dem Personenbetreuer,
 - 5. „Vermittlungsvertrag“ der Vertrag zwischen dem Vermittler und der betreuungsbedürftigen Person oder einer Person, die den Vertrag mit dem Vermittler zugunsten der betreuungsbedürftigen Person abschließt.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176652)
 
 ## § 3 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **2. Abschnitt**
@@ -32,7 +32,7 @@ Version since 2016-01-02
 - 3. im Fall von angegebenen Preisbeispielen die Gesamtkosten für sämtliche Leistungsinhalte sowie für den Fall, dass diese Praxisbeispiele eine allfällige Förderung zur 24-Stunden-Betreuung gem. § 21b Bundespflegegeldgesetz beinhalten bzw. mit einer solchen geworben wird, die Voraussetzungen für diese Förderung anzugeben.
 (5) Der Vermittler hat in seiner Werbung auf seine Vermittlereigenschaft hinzuweisen und eine Telefonnummer oder eine Internetadresse anzuführen, unter der bzw. auf der die im Abs. 4 Z 2 bis 4 genannten Informationen abgerufen werden können.
 (6) Vermittler haben sich im Geschäftsverkehr jeder irreführenden Information, insbesondere zu Leistungsinhalten und Preisen, im Zusammenhang mit der Ausübung ihres Berufes zu enthalten.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262748)
 
 ## § 3a Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 § 3a. (1) Der Vermittler hat Interessenten das Kostenblatt bei erster Kontaktaufnahme sowie in Werbeunterlagen (zB Internet) zugänglich zu machen.
@@ -43,7 +43,7 @@ Version since 2024-09-01 (BGBl. II Nr. 168/2024)
 - 4. Zahlungsmodalitäten und
 - 5. Angabe, ob der Vermittler Inkassovollmacht für Personenbetreuer anbietet,
 transparent darzustellen.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262753)
 
 ## § 4 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **3. Abschnitt**
@@ -57,7 +57,7 @@ Version since 2024-09-01 (BGBl. II Nr. 168/2024)
 - 5. den Inhalt des Kostenblattes gemäß § 3a Abs. 2 und
 - 6. ob der Vermittler Inkassovollmacht für Personenbetreuer anbietet.
 (2) Das Kostenblatt gemäß § 3a ist dem Personenbetreuer vor Abschluss des Organisationsvertrages zu übermitteln.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262749)
 
 ## § 5 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Organisationsvertrag**
@@ -70,7 +70,7 @@ Version since 2024-09-01 (BGBl. II Nr. 168/2024)
 - 5. Bestimmungen über die Beendigung des Vertragsverhältnisses, wobei vorzusehen ist, dass der Organisationsvertrag durch den Tod des Personenbetreuers aufgehoben wird und der zur Ausübung des Gewerbes der Organisation von Personenbetreuung Berechtigte ein im Voraus gezahltes Entgelt anteilig zu erstatten hat sowie, dass der Vertrag von beiden Vertragsteilen unter Einhaltung einer zweiwöchigen Kündigungsfrist zum Ende eines Kalendermonats aufgelöst werden kann, und
 - 6. Angabe eines in einem zeitlich angemessenen Ausmaß erreichbaren Ansprechpartners des Vermittlers.
 (3) Die einzelnen Inhalte sind einfach und verständlich, aber doch umfassend und genau zu umschreiben.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262750)
 
 ## § 5a Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Inkassovollmacht**
@@ -80,12 +80,12 @@ Version since 2024-09-01 (BGBl. II Nr. 168/2024)
 ist zwischen dem Vermittler und dem Personenbetreuer im Einzelnen auszuverhandeln.
 (2) Der Vermittler hat dem Personenbetreuer eine schriftliche Ausfertigung dieser Vereinbarung auszufolgen.
 (3) In der Vereinbarung ist vorzusehen, dass die Inkassovollmacht jederzeit beendet werden kann.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262754)
 
 ## § 6 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Dokumentation**
 § 6. Die auf Basis des Organisationsvertrags vom Vermittler erbrachten laufenden Leistungen (§ 5 Abs. 2 Z 3) sind regelmäßig zu dokumentieren und dem Personenbetreuer auf Verlangen zugänglich zu machen oder abschriftlich auszufolgen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176656)
 
 ## § 7 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **4. Abschnitt**
@@ -95,7 +95,7 @@ Version since 2016-01-02
 - 1. den Betreuungsbedarf und die Betreuungssituation der betreuungsbedürftigen Person vor Ort erheben und
 - 2. prüfen, ob der im konkreten Fall für die Vermittlung vorgesehene Personenbetreuer den gemäß Z 1 festgestellten Betreuungsbedarf decken kann.
 (2) Der Vermittler hat die Ergebnisse der Erhebungen (Z 1) und der Prüfung (Z 2) zu dokumentieren und der betreuungsbedürftigen Person und dem Vertragspartner, sofern sich dieser von der betreuungsbedürftigen Person unterscheidet, auf Verlangen zugänglich zu machen oder abschriftlich auszufolgen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176657)
 
 ## § 8 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Aufklärung**
@@ -104,7 +104,7 @@ Version since 2016-01-02
 - 2. über die Pflichten des Personenbetreuers aufklären (wie zB die Verpflichtung, die im Zusammenhang mit der Personenbetreuung stehenden Steuern und Sozialversicherungsbeiträge selbst zu erklären und abzuführen),
 - 3. den Inhalt des Kostenblattes gemäß § 3a Abs. 2 aufklären.
 (2) Das Kostenblatt gemäß § 3a ist dem Interessenten vor Abschluss des Vermittlungsvertrages zu übermitteln.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262751)
 
 ## § 9 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Vermittlungsvertrag**
@@ -117,19 +117,19 @@ Version since 2024-09-01 (BGBl. II Nr. 168/2024)
 - 5. Bestimmungen über die Beendigung des Vertragsverhältnisses, wobei vorzusehen ist, dass der Vermittlungsvertrag durch den Tod der betreuungsbedürftigen Person aufgehoben wird und der zur Ausübung des Gewerbes der Organisation von Personenbetreuung Berechtigte ein im Voraus gezahltes Entgelt anteilig zu erstatten hat sowie, dass der Vertrag von beiden Vertragsteilen unter Einhaltung einer zweiwöchigen Kündigungsfrist zum Ende eines Kalendermonats aufgelöst werden kann, und
 - 6. Angabe eines in einem zeitlich angemessenen Ausmaß erreichbaren Ansprechpartners des Vermittlers.
 (3) Die einzelnen Inhalte sind einfach und verständlich, aber doch umfassend und genau zu umschreiben.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176659)
 
 ## § 10 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Dokumentation**
 § 10. Die auf Basis des Vermittlungsvertrags vom Vermittler erbrachten laufenden Leistungen (§ 9 Abs. 2 Z 3) sind regelmäßig zu dokumentieren und dem Vertragspartner auf Verlangen zugänglich zu machen oder abschriftlich auszufolgen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176660)
 
 ## § 11 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **5. Abschnitt**
 **Schluss- und Inkrafttretensbestimmungen**
 **Geschlechtsneutrale Bezeichnung**
 § 11. Die in dieser Verordnung verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
-Version since 2016-01-02
+Version since 2016-01-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176661)
 
 ## § 12 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **Inkrafttreten und Übergangsregelung**
@@ -137,7 +137,7 @@ Version since 2016-01-02
 (2) Bestehende Dokumentationen sind im Sinne der §§ 6, 7 Abs. 2 und 10 zugänglich zu machen. Sie müssen nicht rückwirkend für den Zeitraum vor dem Inkrafttreten dieser Verordnung ergänzt werden.
 (3) Auf Organisationsverträge, die bis zum Inkrafttreten der Verordnung von BGBl. II Nr. 168/2024 abgeschlossen worden sind, ist die Verordnung des Bundesministers für Wissenschaft, Forschung und Wirtschaft über Standes- und Ausübungsregeln für die Organisation von Personenbetreuung in der Fassung BGBl. II Nr. 397/2015 weiter anzuwenden.
 (4) Die Verordnung BGBl. II Nr. 168/2024 tritt am 1. September 2024 in Kraft.
-Version since 2024-09-01 (BGBl. II Nr. 168/2024)
+Version since 2024-09-01 (BGBl. II Nr. 168/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40262752)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

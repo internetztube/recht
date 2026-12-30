@@ -13,7 +13,7 @@ verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Anschlussstelle N�
   - a) an allen Samstagen vom 10. Jänner 2026 bis einschließlich 14. März 2026 und am Samstag 4. April 2026, sowie an allen Samstagen vom 4. Juli 2026 bis einschließlich 29. August 2026 jeweils in der Zeit von 7 bis 15 Uhr und
   - b) am Freitag 10. April 2026 in der Zeit von 7 bis 22 Uhr,
 verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Anschlussstelle Brenner Nord bis Anschlussstelle Nößlach in Fahrtrichtung Innsbruck erreicht werden soll.
-Version since 2026-03-28 (BGBl. II Nr. 70/2026)
+Version since 2026-03-28 (BGBl. II Nr. 70/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40276795)
 NOTE: in force only until 2026-12-31
 
 ## § 2 Lkw-Fahrverbote Generalerneuerung Luegbrücke 2026
@@ -21,12 +21,12 @@ NOTE: in force only until 2026-12-31
 - 1. Fahrten, die ausschließlich der Beförderung von Schlacht- oder Stechvieh, von Postsendungen sowie periodischen Druckwerken, der Getränkeversorgung in Ausflugsgebieten, der unaufschiebbaren Belieferung von Tankstellen, gastronomischen Betrieben und Veranstaltungen oder Reparaturen an Kühlanlagen, dem Abschleppdienst, der Pannenhilfe, dem Einsatz in Katastrophenfällen, der medizinischen Versorgung, dem Einsatz von Fahrzeugen des Straßenerhalters oder von Fahrzeugen in seinem Auftrag zur Aufrechterhaltung des Straßenverkehrs, dem Straßen- oder Bahnbau, dem Einsatz von Fahrzeugen des öffentlichen Sicherheitsdienstes, der Feuerwehr, der Müllabfuhr, der Entsorgung von Abfällen, dem Betrieb von Kläranlagen oder dem Einsatz von Fahrzeugen eines Linienverkehrsunternehmers zur Aufrechterhaltung des regelmäßigen Linienverkehrs dienen, sowie Fahrten mit Fahrzeugen nach Schaustellerart (§ 2 Abs. 1 Z 42 KFG 1967), Fahrten mit Fahrzeugen der Berufsgruppe der Beleuchter und Beschaller zum und vom Ort der Auftragserfüllung, Fahrten gemäß § 42 Abs. 3a StVO 1960, unaufschiebbare Fahrten mit Lastkraftwagen, Sattelkraftfahrzeugen oder Lastkraftwagen mit Anhängern des Bundesheeres oder ausländischer Truppen, die sich auf Grund des Truppenaufenthaltsgesetzes, BGBl. I Nr. 57/2001, in Österreich aufhalten oder Fahrten von Hilfstransporten anerkannter Organisationen;
 - 2. Fahrten, die ausschließlich der Beförderung von Gütern von oder zu Flughäfen (§ 64 Luftfahrtgesetz) oder Militärflugplätzen dienen, die gemäß § 62 Abs. 3 des Luftfahrtgesetzes für Zwecke der Zivilluftfahrt benützt werden;
 - 3. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
-Version since 2025-12-31
+Version since 2025-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274970)
 NOTE: in force only until 2026-12-31
 
 ## § 3 Lkw-Fahrverbote Generalerneuerung Luegbrücke 2026
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.
-Version since 2025-12-31
+Version since 2025-12-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274971)
 NOTE: in force only until 2026-12-31
 
 ---

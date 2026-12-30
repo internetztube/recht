@@ -4,6 +4,8 @@ short: "Grundausbildung für die Bediensteten der Entlohnungsgruppen v4 und v3 (
 type: "verordnungen"
 first_published: "BGBl. II Nr. 187/2009"
 source_id: "20006320"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006320"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 251/2019. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Mödling
 Im Sprengel des Landesgerichtes Wiener Neustadt wird mit Wirksamkeit vom 1. Februar 2021 eine weitere Notarstelle mit dem Amtssitz in Mödling errichtet.
-Version since 2019-08-24
+Version since 2019-08-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217164)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

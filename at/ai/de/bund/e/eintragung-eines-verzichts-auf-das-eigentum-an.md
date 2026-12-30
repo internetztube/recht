@@ -11,7 +11,7 @@ Für den Sitz der
 Binnenschiffsregistergerichte sind folgende Mittelbehörden der Reichswasserstraßenverwaltung zuständig:
 (gegenstandslos)
 für die Registergerichte Wien, Klagenfurt und Salzburg der Reichstatthalter – Wasserstraßendirektion – in Wien, (gegenstandslos)
-Version since 1941-05-03
+Version since 1941-05-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040664)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

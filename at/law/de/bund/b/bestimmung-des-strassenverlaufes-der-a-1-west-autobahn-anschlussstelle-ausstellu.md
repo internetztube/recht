@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der A 1 West Autobahn – Anschlußstel
 type: "verordnungen"
 first_published: "BGBl. II Nr. 338/1998"
 source_id: "10012819"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012819"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 568/2003. [in force today (official)](ht
 
 ## Art. 1 Beginn der Einhebung der fahrleistungsabhängigen Maut
 Der Beginn der Einhebung der fahrleistungsabhängigen Maut wird mit 1. Jänner 2004 festgelegt.
-Version since 2003-12-24
+Version since 2003-12-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047952)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

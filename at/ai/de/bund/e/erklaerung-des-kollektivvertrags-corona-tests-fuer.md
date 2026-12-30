@@ -11,7 +11,7 @@ Ordinance, first published BGBl. II Nr. 117/2021. [in force today (official)](ht
 Ausgenommen sind öffentlich-rechtliche Einrichtungen.
 - b) Räumlich: Republik Österreich.
 - c) Persönlich: Alle Arbeitgeberinnen und Arbeitgeber im fachlichen Geltungsbereich sowie die von diesen Arbeitgeberinnen und Arbeitgebern beschäftigten Arbeitnehmerinnen und Arbeitnehmer sowie Lehrlinge, sofern ihre Arbeitsverhältnisse nicht durch einen gültigen Kollektivvertrag (ausgenommen Kollektivverträge gemäß § 18 Abs. 4 ArbVG) oder durch ein Dienstrecht einer öffentlich-rechtlichen Körperschaft erfasst sind.
-Version since 2021-03-24
+Version since 2021-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231823)
 
 ## § 2 Erklärung des Kollektivvertrags Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen zur Satzung
 **Inhalt der Satzung**
@@ -19,12 +19,12 @@ Version since 2021-03-24
 **Kollektivvertrag Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen,**
 beim Bundesministerium für Arbeit unter Registerzahl KV 98/2021 hinterlegt und im „Amtsblatt zur Wiener Zeitung“ vom 18. Februar 2021 kundgemacht,
 **wird zur Satzung erklärt.**
-Version since 2021-03-24
+Version since 2021-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231824)
 
 ## § 3 Erklärung des Kollektivvertrags Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen zur Satzung
 **Beginn der Wirksamkeit und Geltungsdauer der Satzung**
 § 3. Die Wirksamkeit dieser Satzung beginnt am Tag nach ihrer Veröffentlichung im Bundesgesetzblatt. Die Geltungsdauer der Satzung richtet sich nach der Geltungsdauer des gesatzten Kollektivvertrages.
-Version since 2021-03-24
+Version since 2021-03-24, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231825)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

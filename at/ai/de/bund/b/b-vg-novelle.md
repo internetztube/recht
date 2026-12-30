@@ -5,12 +5,12 @@ Federal constitutional act, first published BGBl. Nr. 175/1983. [in force today 
 ## Art. 1 B-VG-Novelle
 **Artikel I**
 (Anm: Änderung des B-VG)
-Version since 1983-07-01
+Version since 1983-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010541)
 
 ## Art. 2 B-VG-Novelle
 **Artikel II**
 Ein Bundesgesetz betreffend Maßnahmen zur Abwehr von gefährlichen Belastungen der Umwelt, die durch Überschreitung von Immissionsgrenzwerten entstehen, kann erst nach Inkrafttreten einer Vereinbarung zwischen dem Bund und den Ländern (Art. 15a B-VG) über die Festlegung von Immissionsgrenzwerten erlassen werden.
-Version since 1983-07-01
+Version since 1983-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010542)
 Decisions (3 of 3):
 - [VfGH G390/2020 ua, V226/2021](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211216_20G00390_00.md) 2021-12-16: Keine Verfassungswidrigkeit von Bestimmungen des Hochschul-QualitätssicherungsG betreffend die Freistellung der AQ Austria von der Bindung an Weisungen bei Übertragung hoheitlicher Vollzugsaufgaben; Zuständigkeit des Boardes der AQ Austria  … | cites: … l von speziellen verfassungsgesetzlichen Sonderbestimmungen für einzelne weisungsfreie Verwaltungsbehörden seinen Niederschlag gefunden hat, siehe die mit dem Ersten Bundesverfassungsrechtsbereinigungsgesetz [1. BVRBG], Art2 der B-VG-Novelle BGBl I 2/2008, ihres Verfassungsranges "entkleideten" Regelungen).
 - [VfGH G11/10 ua, V17/10 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2010/06/JFT_09899376_10G00011_00.md) 2010-06-24: Verfassungswidrige Übertragung von Zuständigkeiten an den Arbeitsausschuss für externe Qualitätsprüfungen; keine Einholung der Zustimmung der Länder zur Einrichtung einer eigenen Bundesbehörde im Bereich der mittelbaren Bundesverwaltung; Ve … | cites: … arf bestanden hat, der aber bisher nur durch jeweils spezielle Verfassungsbestimmungen verwirklicht werden konnte (vgl. in diesem Zusammenhang zB auch die durch das Erste BundesverfassungsrechtsbereinigungsG [1. BVRBG], Art2 der B-VG-Novelle BGBl. I 2/2008, mit Blick auf Art20 Abs2 B-VG neu unter einem zu einfachgesetzlichen Bestimmungen zurückgestuften Verfassungsbestimmungen [§5 1. BVRBG]).
@@ -21,7 +21,7 @@ Decisions (3 of 3):
 **Artikel III**
 (1) Dieses Bundesverfassungsgesetz tritt mit 1. Juli 1983 in Kraft.
 (2) Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
-Version since 1983-07-01
+Version since 1983-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12010543)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

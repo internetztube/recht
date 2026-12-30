@@ -69,11 +69,11 @@ Ordinance, first published BGBl. II Nr. 206/2026. [in force today (official)](ht
 | 60. | FHG – Zentrum für Gesundheitsberufe Tirol GmbH | 106 964,67 |
 | 61. | Ferdinand Porsche Fernfachhochschule GmbH | 63 535,40 |
 | 62. | FH Gesundheitsberufe OÖ GmbH | 128 947,38 |
-Version since 2026-07-14
+Version since 2026-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279457)
 
 ## § 2 Leistungs- und Förderungsstipendien-Verordnung 2026
 § 2. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Verordnung über Leistungs- und Förderungsstipendien für das Studienjahr 2024/2025 (Leistungs- und Förderungsstipendien-Verordnung 2025), BGBl. II Nr. 177/2025, außer Kraft.
-Version since 2026-07-14
+Version since 2026-07-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40279458)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

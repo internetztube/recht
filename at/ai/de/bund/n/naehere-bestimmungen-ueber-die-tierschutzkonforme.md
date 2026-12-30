@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 56/2012. [in force today (official)](htt
 **Anwendungsbereich**
 § 1. Diese Verordnung ist auf die Ausbildung aller Hunde anzuwenden. Ausgenommen davon sind Diensthunde im Sinne des § 1 der Diensthunde-Ausbildungsverordnung, BGBl. II Nr. 494/2004.
 (2) Die persönlichen Voraussetzungen für die Ausübung eines Gewerbes, das die Ausbildung und das Verhaltenstraining von Hunden zum Gegenstand hat, richten sich nach den Bestimmungen der Gewerbeordnung 1994.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136911)
 
 ## § 2 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Grundsätze in der Hundeausbildung**
@@ -19,7 +19,7 @@ Version since 2012-04-01
 - 3. auf rassespezifische Eigenschaften und individuelle Eigenschaften des Hundes angemessen eingegangen wird.
 (3) Bei der Ausbildung des Hundes ist darauf zu achten, dass sie auf den Grundlagen der lerntheoretischen Erkenntnisse aufbaut und Methoden der positiven Motivation der Vorzug vor aversiven Methoden gegeben wird.
 (Anm.: Abs. 4 aufgehoben durch VfGH, BGBl. II Nr. 97/2026)
-Version since 2026-04-18 (BGBl. II Nr. 97/2026)
+Version since 2026-04-18 (BGBl. II Nr. 97/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277296)
 
 ## § 3 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Anforderungen an Personen, die Hunde ausbilden**
@@ -28,13 +28,13 @@ Version since 2026-04-18 (BGBl. II Nr. 97/2026)
 - 2. eigenberechtigt und zur Haltung von Tieren gemäß § 12 TSchG geeignet und
 - 3. verlässlich sein.
 (2) Wer Hunde ausbildet, ohne den Anforderungen gemäß Abs. 1 zu genügen, begeht eine Verwaltungsübertretung gemäß § 38 Abs. 3 TSchG.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136913)
 
 ## § 4 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Ausschließungsgründe**
 § 4. (1) Verlässlichkeit im Sinne des § 3 Abs. 1 Z 3 liegt keinesfalls vor, wenn eine Person wegen tierquälerischen Verhaltens von einem Gericht oder einer Verwaltungsbehörde rechtskräftig verurteilt bzw. bestraft worden oder die Staatsanwaltschaft auf Grund diversioneller Maßnahmen (§ 198 StPO) von der Strafverfolgung zurückgetreten ist.
 (2) Ebenso liegen diese Anforderungen nicht vor, wenn eine Person wegen eines vorsätzlich begangenen Verbrechens oder Vergehens gegen Leib und Leben rechtskräftig verurteilt worden ist.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136914)
 
 ## § 5 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **2. Abschnitt**
@@ -44,7 +44,7 @@ Version since 2012-04-01
 - 1. die erforderliche Qualifikation gemäß § 6 nachweisen können und
 - 2. darüber die Prüfung gemäß § 6 Abs. 1 Z 2 positiv absolviert haben.
 (2) Hundetrainerinnen bzw. Hundetrainern kann ein Gütesiegel, welches sie als „tierschutzqualifiziert“ auszeichnet, ausgestellt werden, wenn die Voraussetzungen gemäß Abs. 1 vorliegen.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136915)
 
 ## § 6 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Anforderungen an tierschutzqualifizierte Hundetrainerinnen bzw. tierschutzqualifizierte Hundetrainer**
@@ -59,7 +59,7 @@ Version since 2012-04-01
 - 1. einer Wissenschafterin bzw. einem Wissenschafter, die bzw. der auf einem oder mehreren Gebieten gemäß § 7 Abs. 1 Z 10 sowie 14 tätig ist,
 - 2. einer Hundetrainerin bzw. einem Hundetrainer mit Tierschutzkompetenz und Erfahrung in der Aus- und Weiterbildung von Hundetrainerinnen bzw. Hundetrainern und
 - 3. einer Person mit fachlich fundiertem Tierschutzwissen und veterinärmedizinischen oder verhaltensbiologischen Kenntnissen.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136916)
 
 ## § 7 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Ausbildungsinhalte**
@@ -80,7 +80,7 @@ Version since 2012-04-01
 - 14. Mensch-Tier-Beziehung, Grundlagen der Mensch-Tier-Beziehung im Allgemeinen und der Mensch-Hund-Beziehung im Besonderen, Kommunikation Mensch-Hund, Gefahrenquellen und –vermeidung;
 - 15. Hundesport, Sparten des Hundesports und anderer Beschäftigungsformen von Hunden inklusive ihrer Trainingsanforderungen, tierschutzrelevante Fragen in den verschiedenen Sparten/Trainingsprozessen.
 (2) Die geltenden Ausbildungsinhalte samt Erläuterungen werden von der Bundesministerin bzw. dem Bundesminister für Gesundheit auf der Homepage des Bundesministeriums für Gesundheit veröffentlicht.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136917)
 
 ## § 8 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Koordinierungsstelle**
@@ -91,7 +91,7 @@ Version since 2012-04-01
   - 3. Lernbiologie und Kognitionsforschung,
   - 4. Veterinärmedizin.
 (3) Die Koordinierungsstelle ist berechtigt, auf Antrag das Gütesiegel „Tierschutzqualifizierte Hundetrainerin“ bzw. „Tierschutzqualifizierter Hundetrainer“ zu verleihen, wenn die Antragstellerin oder der Antragsteller die Voraussetzungen der §§ 5 und 6 erfüllt. Zu diesem Zweck schließt sie mit der um das Gütesiegel ansuchenden Hundetrainerin bzw. dem um das Gütesiegel ansuchenden Hundetrainer einen Vertrag ab. Die Koordinierungsstelle entscheidet darüber hinaus über die Berechtigung zur Weiterführung sowie die Aberkennung des Gütesiegels.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136918)
 
 ## § 9 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Aufgabenbereich**
@@ -110,12 +110,12 @@ Version since 2012-04-01
 - 4. der Kostentragung und
 - 5. der Weiterführung und Aberkennung des Gütesiegels
 zu erarbeiten.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136919)
 
 ## § 10 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Genehmigung von Richtlinien**
 § 10. Die in § 9 Abs. 2 angeführten Richtlinien sind binnen drei Monaten ab Beauftragung von der Koordinierungsstelle auszuarbeiten und der Bundesministerin bzw. dem Bundesminister für Gesundheit zur Genehmigung vorzulegen. Nach Genehmigung sind die Richtlinien unverzüglich auf der Homepage der Koordinierungsstelle zu veröffentlichen. Jede Änderung der Richtlinien ist von der Bundesministerin bzw. dem Bundesminister für Gesundheit zu genehmigen.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136920)
 
 ## § 11 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **Führung des Gütesiegels**
@@ -124,7 +124,7 @@ Version since 2012-04-01
 - 1. der Nachweis der Fortbildung gemäß § 6 Abs. 1 Z 3 erbracht wird,
 - 2. kein Aberkennungsgrund vorliegt und
 - 3. die Verleihung nicht länger als vier Jahre zurückliegt oder innerhalb von drei Monaten vor Ablauf dieser Frist ein Antrag auf Weiterführung des Gütesiegels gestellt wird.
-Version since 2012-04-01
+Version since 2012-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40136921)
 
 ## § 12 Nähere Bestimmungen über die tierschutzkonforme Ausbildung von Hunden
 **3. Abschnitt**
@@ -132,7 +132,7 @@ Version since 2012-04-01
 **In-Kraft-Treten**
 § 12. (1) Diese Verordnung tritt mit 1. April 2012, jedoch nicht vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
 (2) § 2 Abs. 4 in der Fassung BGBl. II Nr. 33/2025 tritt mit 15. April 2025 in Kraft.
-Version since 2025-03-01 (BGBl. II Nr. 33/2025)
+Version since 2025-03-01 (BGBl. II Nr. 33/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268595)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

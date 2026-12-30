@@ -4,6 +4,8 @@ short: "Scheidemünzen zu 25 Schilling „300. Wiederkehr der Geburt des Baumeis
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 115/1968"
 source_id: "10004044"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004044"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

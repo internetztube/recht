@@ -10,15 +10,15 @@ Ordinance, first published BGBl. II Nr. 342/2025. [in force today (official)](ht
 - 3. für eine Halbwaise bis zur Vollendung des 24. Lebensjahres 481,23 € und nach diesem Zeitpunkt 855,16 €;
 - 4. für eine Vollwaise bis zur Vollendung des 24. Lebensjahres 722,58 € und nach diesem Zeitpunkt 1 308,39 €;
 - 5. für eine frühere Ehegattin oder einen früheren Ehegatten 1 308,39 €.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274982)
 
 ## § 2 ErgZV 2026
 § 2. § 1 Z 1 lit. b, Z 2 und Z 5 ist sinngemäß auf eingetragene Partnerinnen und Partner anzuwenden.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274983)
 
 ## § 3 ErgZV 2026
 § 3. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
-Version since 2026-01-01
+Version since 2026-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274984)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

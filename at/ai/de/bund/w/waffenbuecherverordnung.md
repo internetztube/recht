@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 252/1998. [in force today (official)](ht
 ## § 1 Waffenbücherverordnung
 **Behördenzuständigkeit**
 § 1. Behörden im Sinne dieser Verordnung sind die Bezirksverwaltungsbehörden, im Wirkungsbereich von Bundespolizeibehörden diese.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090622)
 
 ## § 2 Waffenbücherverordnung
 **Allgemeine Bestimmungen**
@@ -20,14 +20,14 @@ Version since 1999-01-01
 (3) Gewerbetreibende haben die Waffenbücher für Schußwaffen entsprechend den Mustern 1 und 2 der Anlage zu führen. Die Waffenbücher für Munition sind entsprechend den Mustern 3 und 4 der Anlage zu führen. Der Nachweis der Erwerbsberechtigung hat durch die jeweils erforderliche Urkunde oder den amtlichen Lichtbildausweis zu erfolgen.
 (4) Alle Eintragungen in die Waffenbücher müssen in deutscher Sprache vorgenommen werden.
 (5) Die Waffenbücher sind bei Endigung der Gewerbeberechtigung (§ 85 GewO 1994) zu schließen. Geschlossene Waffenbücher sind unverzüglich der Behörde abzuliefern. Teile der Waffenbücher können nach Ablauf von zehn Jahren nach der letzten Eintragung an die Behörde übergeben werden.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090623)
 
 ## § 3 Waffenbücherverordnung
 **In Buchform geführte Waffenbücher**
 § 3. (1) Die in Buchform geführten Waffenbücher müssen dauerhaft gebunden und mit fortlaufenden Seitenzahlen versehen sein. Vor Eröffnung eines Waffenbuches ist dieses der Behörde vorzulegen und von dieser zu vidieren.
 (2) Alle Eintragungen in die Waffenbücher müssen dauerhaft und gut lesbar vorgenommen werden. Eintragungen in die Waffenbücher dürfen auch im Fall einer Korrektur nicht unleserlich gemacht werden.
 (3) Gewerbetreibende sind verpflichtet, die Waffenbücher jederzeit auf Verlangen der Behörde vorzulegen. Dies gilt nicht, soweit gemäß § 2 Abs. 5 Waffenbücher oder Teile von diesen bereits an die Behörde übergeben worden sind.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090624)
 
 ## § 4 Waffenbücherverordnung
 **Automationsunterstützt geführte Waffenbücher**
@@ -38,13 +38,13 @@ Version since 1999-01-01
 - 1. in Form von Disketten oder anderen Datenträgern, wenn die darauf abgespeicherten Daten von der Behörde ausgewertet werden können, oder
 - 2. in Form von Ausdrucken
 vorzulegen. Zuvor hat der Vorlagepflichtige bei der Behörde anzufragen, in welcher der zulässigen Arten die Vorlage zu erfolgen hat. Dies ist von der Behörde rechtzeitig mitzuteilen.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090625)
 
 ## § 5 Waffenbücherverordnung
 **Inkrafttreten, Übergangsbestimmung**
 § 5. (1) Diese Verordnung tritt mit 1. Jänner 1999 in Kraft.
 (2) Die bisher in Karteiform geführten Waffenbücher sind spätestens bis 1. Jänner 2000 auf Führung in Buchform oder auf automationsunterstützte Führung umzustellen.
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090626)
 
 ## Anl. 1 Waffenbücherverordnung
 **Anlage**
@@ -66,7 +66,7 @@ Version since 1999-01-01
 **Ausgang Munition**
 | Kaliber | Datum | Erwerber | waffenrechtliche Urkunde | Stückzahl |
 | 1 | 2 | 3 | 4 | 5 |
-Version since 1999-01-01
+Version since 1999-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12090627)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

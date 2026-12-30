@@ -4,6 +4,8 @@ short: "Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapi
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 204/1965"
 source_id: "10003987"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003987"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

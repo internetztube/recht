@@ -10,7 +10,7 @@ Ordinance, first published BGBl. II Nr. 99/2026. [in force today (official)](htt
 - 2. erreichbar zu halten haben (Rufbereitschaft),
 gebühren hiefür Bereitschaftsentschädigungen nach Maßgabe der Bestimmungen des § 3.
 (3) Als Bezugsansatz nach dieser Verordnung gilt der besoldungsrechtliche Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 in der Höhe von 105,06 Prozent des vollen Gehalts einer Beamtin oder eines Beamten der Verwendungsgruppe A 2 in der Gehaltsstufe 8, einschließlich allfälliger Teuerungszulagen.
-Version since 2026-04-22
+Version since 2026-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277301)
 
 ## § 2 JDBEV BMLV 2026
 **Journaldienstzulage**
@@ -104,7 +104,7 @@ Von diesen Hundertsätzen gelten 37,5 vH als Überstundenzuschlag, wobei sich 25
 - 12. Journaldienst der Chargen vom Tag 0,48 vH
 - 13. Journaldienst der Bereitschaften 0,33 vH.
 Von diesen Hundertsätzen gelten 50 vH als Überstundenzuschlag.
-Version since 2026-04-22
+Version since 2026-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277302)
 
 ## § 3 JDBEV BMLV 2026
 **Bereitschaftsentschädigung**
@@ -113,12 +113,12 @@ Version since 2026-04-22
 - 2. für die im § 1 Abs. 2 Z 2 angeführten Personen folgende Tausendsätze des Bezugsansatzes
   - a) an Werktagen 0,5 vT
   - b) an Sonn- und Feiertagen 0,7 vT.
-Version since 2026-04-22
+Version since 2026-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277303)
 
 ## § 4 JDBEV BMLV 2026
 **Schlussbestimmung**
 § 4. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Landesverteidigung über die Festsetzung der Journaldienstzulagen und der Bereitschaftsentschädigung für den Bereich des Bundesministeriums für Landesverteidigung (Journaldienstzulagen- und Bereitschaftsentschädigungsverordnung – BMLV 2012 – JDBEV 2012), BGBl. II Nr. 444/2012, in der Fassung der Verordnung BGBl. II Nr. 67/2019, außer Kraft.
-Version since 2026-04-22
+Version since 2026-04-22, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277304)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

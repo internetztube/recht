@@ -4,11 +4,11 @@ Ordinance, first published BGBl. Nr. 525/1995. [in force today (official)](https
 
 ## § 1 Datenübermittlung an den Hauptverband der Sozialversicherungsträger
 § 1. Die Daten betreffend den Bezug von Familienbeihilfe sind dem Hauptverband der österreichischen Sozialversicherungsträger zu übermitteln. Die Übermittlung ist wöchentlich mittels maschinell lesbarer Datenträger durchzuführen.
-Version since 1995-08-09
+Version since 1995-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110803)
 
 ## § 2 Datenübermittlung an den Hauptverband der Sozialversicherungsträger
 § 2. Die erstmalige Übermittlung ist ab Veröffentlichung durchzuführen.
-Version since 1995-08-09
+Version since 1995-08-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12110804)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

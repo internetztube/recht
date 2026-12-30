@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 38/1992. [in force today (official)](https:
 
 ## § 0 UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0507
 *No text in this corpus, open it in RIS.*
-Version since 1992-06-01
+Version since 1992-06-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG30000536)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

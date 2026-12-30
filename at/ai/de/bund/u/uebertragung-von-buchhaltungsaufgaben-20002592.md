@@ -8,12 +8,12 @@ Bundespensionsamt
 Österreichisches Postsparkassenamt
 Amt der Münze Österreich Aktiengesellschaft
 auf die Buchhaltung des Bundesministeriums für Finanzen übertragen.
-Version since 2003-03-01
+Version since 2003-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039685)
 
 ## § 2 Übertragung von Buchhaltungsaufgaben
 § 2. (1) Diese Verordnung tritt mit dem der Verlautbarung im Bundesgesetzblatt folgenden Monatsersten in Kraft.
 (2) Gleichzeitig tritt die Verordnung des Bundesministers für Finanzen betreffend Übertragung von Buchhaltungsaufgaben, BGBl. Nr. 126/1988, hinsichtlich der Übertragung der Buchhaltungsaufgaben des anweisenden Organs Österreichisches Postsparkassenamt an das Bundespensionsamt, sowie BGBl. Nr. 91/1989 außer Kraft.
-Version since 2003-03-01
+Version since 2003-03-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039686)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

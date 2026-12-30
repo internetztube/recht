@@ -13,11 +13,11 @@ Ordinance, first published BGBl. II Nr. 72/2017. [in force today (official)](htt
 - 7. Wirtschaftskammer Tirol
 - 8. Wirtschaftskammer Vorarlberg
 - 9. Wirtschaftskammer Wien
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191634)
 
 ## § 2 IngG-Zertifizierungsstellenverordnung
 § 2. Diese Verordnung tritt mit 1. Mai 2017 in Kraft.
-Version since 2017-05-01
+Version since 2017-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40191635)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

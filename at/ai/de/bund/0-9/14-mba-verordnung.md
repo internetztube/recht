@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 229/2002. [in force today (official)](ht
 
 ## § 1 14. MBA-Verordnung
 § 1. Die Studiendekanin oder der Studiendekan der Rechtswissenschaftlichen Fakultät der Universität Salzburg hat an die Absolventinnen und Absolventen des Universitätslehrganges „Executive MBA in Public Management“ den akademischen Grad „Master of Business Administration (Public Management)“, abgekürzt „MBA“, zu verleihen.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032238)
 
 ## § 2 14. MBA-Verordnung
 § 2. Diese Verordnung tritt mit 1. Juli 2002 in Kraft.
-Version since 2002-07-01
+Version since 2002-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40032239)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

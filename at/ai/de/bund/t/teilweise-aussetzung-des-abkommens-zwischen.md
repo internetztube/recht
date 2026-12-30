@@ -43,7 +43,7 @@ für auswärtige Angelegenheiten
 Wien
 _____________________
 *) Kundgemacht in BGBl. Nr. 194/1955
-Version since 1990-05-30
+Version since 1990-05-30, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12062709)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

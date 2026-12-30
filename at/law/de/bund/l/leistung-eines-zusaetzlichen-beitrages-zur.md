@@ -4,6 +4,8 @@ short: "Leistung eines zusätzlichen Beitrages zur Internationalen Entwicklungso
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 374/1970"
 source_id: "10004070"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004070"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

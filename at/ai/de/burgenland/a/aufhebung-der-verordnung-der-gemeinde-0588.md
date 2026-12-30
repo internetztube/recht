@@ -4,7 +4,7 @@ State law, first published LGBl. Nr. 45/2006. [in force today (official)](https:
 
 ## Art. 1 AUFHEBUNG-DER-VERORDNUNG-DER-GEMEINDE-0588
 Die Verordnung des Gemeinderates der Gemeinde Bad Tatzmannsdorf vom 21. 06. 2006, Zahl 6-664-J-8-HPV-Ä1/2006, mit der ein Halte- und Parkverbot auf der Josef Hölzel Allee verfügt wird, wird als gesetzwidrig aufgehoben.
-Version since 2006-09-02
+Version since 2006-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40007193)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

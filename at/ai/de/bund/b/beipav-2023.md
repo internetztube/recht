@@ -9,7 +9,7 @@ Ordinance, first published BGBl. II Nr. 338/2023. [in force today (official)](ht
 § 1. Die Abwicklungsbehörde hat zur Erreichung der Zielausstattung des Abwicklungsfinanzierungsmechanismus gemäß § 125 BaSAG den in Österreich zugelassenen, zum Abwicklungsfinanzierungsmechanismus beitragspflichtigen Unternehmen, Beiträge vorzuschreiben und diese Beiträge einzuheben.
 (2) Die Abwicklungsbehörde hat hierbei die Beiträge von den einzelnen beitragspflichtigen Unternehmen anteilig zur Höhe ihrer Verbindlichkeiten (ohne Eigenmittel) abzüglich der gesicherten Einlagen im Verhältnis zu den aggregierten Verbindlichkeiten (ohne Eigenmittel) abzüglich der aggregierten gesicherten Einlagen aller in Österreich zugelassenen beitragspflichtigen Unternehmen einzuheben. Diese Beiträge sind entsprechend dem Risikoprofil der beitragspflichtigen Unternehmen anzupassen.
 (3) Diese Verordnung dient der Bestimmung von Parametern, die im Rahmen der Kriterien gemäß § 126 Abs. 5 BaSAG bei der Bemessung der Beiträge zum Abwicklungsfinanzierungsmechanismus anhand des Risikoprofils der in § 126 Abs. 1 BaSAG genannten Unternehmen zu berücksichtigen sind, sowie der Bestimmung, welchen Bestimmten Wertpapierfirmen und EU-Zweigstellen Pauschalbeiträge im Sinne der Delegierten Verordnung (EU) 2015/63 vorzuschreiben und in weiterer Folge einzuheben sind.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257092)
 
 ## § 2 BeiPaV 2023
 **Begriffsbestimmungen**
@@ -19,7 +19,7 @@ Version since 2024-01-01
 - 3. beitragspflichtige Unternehmen: die in § 126 Abs. 1 BaSAG genannten Unternehmen;
 - 4. Berechnungsgrundlagen: die für die Berechnung der Beiträge gemäß § 126 Abs. 1 BaSAG erforderlichen Daten und Parameter.
 (2) Im Übrigen gelten die Begriffsbestimmungen der Delegierten Verordnung (EU) 2015/63, mit Ausnahme von Art. 3 Nr. 3, 13, 14 und 18 der Delegierten Verordnung (EU) 2015/63.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257093)
 
 ## § 3 BeiPaV 2023
 **2. Teil**
@@ -32,7 +32,7 @@ Version since 2024-01-01
 - 4. wenn die Summe der Verbindlichkeiten minus Eigenmitteln und gedeckter Einlagen mehr als 150 Millionen Euro und höchstens 200 Millionen Euro und die Summe der Vermögenswerte weniger als 1 Milliarde Euro beträgt, beträgt der jährliche Beitrag für den Beitragszeitraum eine Pauschale in Höhe von 15 000 Euro;
 - 5. wenn die Summe der Verbindlichkeiten minus Eigenmitteln und gedeckter Einlagen mehr als 200 Millionen Euro und höchstens 250 Millionen Euro und die Summe der Vermögenswerte weniger als 1 Milliarde Euro beträgt, beträgt der jährliche Beitrag für den Beitragszeitraum eine Pauschale in Höhe von 26 000 Euro;
 - 6. wenn die Summe der Verbindlichkeiten minus Eigenmitteln und gedeckter Einlagen mehr als 250 Millionen Euro und höchstens 300 Millionen Euro und die Summe der Vermögenswerte weniger als 1 Milliarde Euro beträgt, beträgt der jährliche Beitrag für den Beitragszeitraum eine Pauschale in Höhe von 50 000 Euro.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257094)
 
 ## § 4 BeiPaV 2023
 **Relatives Gewicht der einzelnen Risikokriterien**
@@ -41,7 +41,7 @@ Version since 2024-01-01
 - 2. Stabilität und Diversifizierung der Finanzierungsquellen: 20 %,
 - 3. Relevanz eines beitragspflichtigen Unternehmens für die Stabilität des Finanzsystems oder der Wirtschaft: 10 %,
 - 4. sonstige Kriterien unter Anwendung von durch die Abwicklungsbehörde zu bestimmenden zusätzliche Risikoindikatoren: 20 %.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257095)
 
 ## § 5 BeiPaV 2023
 **Risikoparameter**
@@ -79,13 +79,13 @@ zu berücksichtigen; das zuzuweisende mathematische Vorzeichen unter Anwendung d
   - a) Quotient aus dem Nominalvolumen der Derivate des Anlagenbuches sowie des Handelsbuches und den Aktiva; das zuvor genannte Nominalvolumen wird um die Hälfte des Anteils der unter Anwendung der Methodik gemäß Art. 6 Abs. 6 Buchstabe b Punkt (i) der Delegierten Verordnung (EU) 2015/63 über eine zentrale Gegenpartei abgewickelten Derivatevolumina vermindert; sofern ein beitragspflichtiges Unternehmen keine Derivate führt, wird der minimale Wert der im Anhang I Schritt 3 der Delegierten Verordnung (EU) 2015/63 genannten Bandbreite angesetzt; dieser Parameter ist als Teilindikator mit einem Gewicht von 11,11 vH zu berücksichtigen;
   - b) Quotient aus dem Nominalvolumen der Derivate des Anlagenbuches sowie des Handelsbuches und den Eigenmitteln; das zuvor genannte Nominalvolumen wird um die Hälfte des Anteils der unter Anwendung der Methodik gemäß Art. 6 Abs. 6 Buchstabe b Punkt (i) der Delegierten Verordnung (EU) 2015/63 über eine zentrale Gegenpartei abgewickelte Derivatevolumina vermindert; sofern ein beitragspflichtiges Unternehmen keine Derivate führt, wird der minimale Wert der im Anhang I Schritt 3 der Delegierten Verordnung (EU) 2015/63 genannten Bandbreite angesetzt; dieser Parameter ist als Teilindikator mit einem Gewicht von 11,11 vH zu berücksichtigen;
   - c) Quotient aus dem Nominalvolumen der Derivate des Anlagenbuches sowie des Handelsbuches dividiert durch den höchsten der Beträge aus der Anforderung für fixe Gemeinkosten, berechnet gemäß Art. 13 der Verordnung (EU) 2019/2033, der permanenten Mindestkapitalanforderung gemäß Art. 14 der Verordnung (EU) 2019/2033 oder der K-Faktor-Anforderung, berechnet gemäß Art. 15 der Verordnung (EU) 2019/2033; das zuvor genannte Nominalvolumen wird um die Hälfte des Anteils der unter Anwendung der Methodik gemäß Art. 6 Abs. 6 Buchstabe b Punkt (i) der Delegierten Verordnung (EU) 2015/63 über eine zentrale Gegenpartei abgewickelten Derivatevolumina vermindert; sofern ein beitragspflichtiges Unternehmen keine Derivate führt, wird der minimale Wert der im Anhang I Schritt 3 der Delegierten Verordnung (EU) 2015/63 genannten Bandbreite angesetzt; dieser Parameter ist als Teilindikator mit einem Gewicht von 11,11 vH zu berücksichtigen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257096)
 
 ## § 6 BeiPaV 2023
 **Neu beaufsichtigte beitragspflichtige Unternehmen und Statusänderungen**
 § 6. (1) Wird ein beitragspflichtiges Unternehmen neu und nur für einen Teil eines Beitragszeitraums unter Aufsicht gestellt, wird der anteilige Beitrag gemeinsam mit dem im folgenden Beitragszeitraum berechneten Jahresbeitrag ermittelt, und zwar entsprechend der Zahl der vollen Monate des Beitragszeitraums, in denen das beitragspflichtige Unternehmen der Beaufsichtigung unterliegt.
 (2) Eine Statusänderung eines beitragspflichtigen Unternehmens während des Beitragszeitraums wirkt sich nicht auf die Höhe des im betreffenden Jahr zu zahlenden jährlichen Beitrags nach Maßgabe des Status zu Jahresanfang aus.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257097)
 
 ## § 7 BeiPaV 2023
 **Ausweisung der Berechnungsgrundlagen**
@@ -94,7 +94,7 @@ Version since 2024-01-01
 (3) Die Übermittlung des Ausweises über grundlegende Berechnungsgrundlagen hat in standardisierter, von der Finanzmarktaufsichtsbehörde (FMA) vorgegebenen Form mittels elektronischer Übermittlung zu erfolgen und muss den auf der Internetseite der Abwicklungsbehörde im Internetangebot der Finanzmarktaufsichtsbehörde bekannt gegebenen Mindestanforderungen genügen.
 (4) Soweit auszuweisende Berechnungsgrundlagen mit aufsichtlichen Meldedaten übereinstimmen, die der FMA zu übermitteln sind, sind sie übereinstimmend mit der letzten aufsichtlichen Meldung zu übermitteln.
 (5) Beitragspflichtige Unternehmen, mit Ausnahme der kleinen beitragspflichtigen Unternehmen gemäß § 3, haben eine Bestätigung der Richtigkeit der übermittelten Daten durch einen Wirtschaftsprüfer beizubringen.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257098)
 
 ## § 8 BeiPaV 2023
 **Ausgewiesene Berechnungsgrundlagen und behördliche Festsetzung der Beiträge zum nationalen Abwicklungsfinanzierungsmechanismus**
@@ -102,14 +102,14 @@ Version since 2024-01-01
 (2) Werden die auszuweisenden Berechnungsgrundlagen nicht innerhalb der Meldefrist übermittelt, kann die Abwicklungsbehörde diesem beitragspflichtigen Unternehmen den höchsten Risikoanpassungsmultiplikator gemäß § 5 zuweisen.
 (3) Bedürfen die der Abwicklungsbehörde von den beitragspflichtigen Unternehmen übermittelten Berechnungsgrundlagen einer Änderung oder Überarbeitung, passt die Abwicklungsbehörde den jährlichen Beitrag entsprechend dem aktualisierten Ausweis nachträglich bei der Berechnung des jährlichen Beitrags des betreffenden beitragspflichtigen Unternehmens für den folgenden Beitragszeitraum an.
 (4) Jede Differenz zwischen dem jährlichen Beitrag, der auf der Grundlage eines Ausweises, der nachträglich aktualisiert worden ist, berechnet und gezahlt wurde, und dem jährlichen Beitrag, der auf der Grundlage des aktualisierten Ausweises zu zahlen gewesen wäre, wird bei der Festsetzung des für den folgenden Beitragszeitraum zu zahlenden jährlichen Beitrags verrechnet. Die Anpassung erfolgt durch Herabsetzung oder Erhöhung des Beitrags im folgenden Beitragszeitraum.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257099)
 
 ## § 9 BeiPaV 2023
 **Zielausstattung**
 § 9. Die Methodik der Zusammensetzung der angemessenen Mittelausstattung gemäß § 125 Abs. 1 BaSAG wird wie folgt konkretisiert:
 - 1. Die Aufbauphase beginnt mit der erstmaligen Vorschreibung von jährlichen Beiträgen zum nationalen Abwicklungsfinanzierungsmechanismus durch die Abwicklungsbehörde. Der tatsächliche Beginn der Aufbauphase wird auf der Internetseite der Abwicklungsbehörde im Internetangebot der Finanzmarktaufsichtsbehörde bekanntgegeben.
 - 2. Die Zielausstattung beträgt das Zehnfache der gemäß den vorstehenden Bestimmungen jährlich aggregiert von allen beitragspflichtigen Unternehmen zu entrichtenden Beiträge.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257100)
 
 ## § 10 BeiPaV 2023
 **3. Teil**
@@ -120,13 +120,13 @@ Version since 2024-01-01
 (3) Soweit in dieser Verordnung auf die Delegierte Verordnung (EU) 2015/63 verwiesen wird, ist die Delegierte Verordnung (EU) 2015/63 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.01.2015 S. 44, in der Fassung der Delegierten Verordnung (EU) 2023/662, ABl. Nr. L 83 vom 20.03.2023 S. 58 anzuwenden.
 (4) Soweit in dieser Verordnung auf die Verordnung (EU) 2019/2033 verwiesen wird, ist die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60 anzuwenden.
 (5) Soweit in dieser Verordnung auf die Richtlinie (EU) 2019/2034 verwiesen wird, ist die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74 anzuwenden.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257101)
 
 ## § 11 BeiPaV 2023
 **Inkrafttreten und Anwendung**
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2024 in Kraft.
 (2) Der Ausweis über grundlegende Berechnungsgrundlagen ist durch zum Zeitpunkt des Inkrafttretens bestehende beitragspflichtige Unternehmen erstmalig bis zum 31. Jänner 2024 zu übermitteln. Für neu beaufsichtigte beitragspflichtige Unternehmen bestimmt sich die Frist zur erstmaligen Übermittlung gemäß § 7.
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257102)
 
 ## Anl. 1 BeiPaV 2023
 **Anlage 1 zur BeiPaV 2023**
@@ -149,7 +149,7 @@ Version since 2024-01-01
 | 15. | Nettoabflüsse in den nächsten 30 Tagen |
 | 16. | Summe der Handelsbuchpositionen |
 | 17. | Verbindlichkeiten aus Derivatkontrakten |
-Version since 2024-01-01
+Version since 2024-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257103)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

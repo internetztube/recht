@@ -4,6 +4,8 @@ short: "Name, Abkürzung und Emblem des Übereinkommens zum Schutz der Alpen (Al
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 182/2007"
 source_id: "20005406"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005406"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

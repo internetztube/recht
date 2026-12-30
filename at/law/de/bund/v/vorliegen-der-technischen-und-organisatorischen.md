@@ -4,6 +4,8 @@ short: "Vorliegen der technischen und organisatorischen Voraussetzungen für den
 type: "verordnungen"
 first_published: "BGBl. II Nr. 83/2026"
 source_id: "20013145"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013145"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

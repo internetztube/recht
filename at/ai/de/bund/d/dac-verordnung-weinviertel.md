@@ -24,7 +24,7 @@ Ordinance, first published BGBl. II Nr. 58/2010. [in force today (official)](htt
 - 14. Die kommissionelle Verkostung im Rahmen des Verfahrens zur Vergabe der staatlichen Prüfnummer für Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ hat ausschließlich an den Außenstellen Retz und Poysdorf des Bundesamtes für Weinbau und am Bundesamt für Wein- und Obstbau in Klosterneuburg zu erfolgen.
 - 15. Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ ist im Anbaugebiet Weinviertel herzustellen. Eine Herstellung außerhalb des Gebietes darf nur mit Genehmigung des Regionalen Weinkomitees Weinviertel erfolgen. Eine solche Genehmigung kann insbesondere dann erteilt werden, wenn die Weingärten des Herstellers im Weinviertel gelegen sind und die Herstellung des Weines in einem Betrieb des Herstellers außerhalb des Weinviertels erfolgt oder wenn Flächenverträge zwischen einem Hersteller mit einem Betrieb außerhalb des Weinviertels und Besitzern von Weingärten im Weinviertel bestehen. Auf bezughabenden Rechnungen, Lieferscheinen und Transportpapieren sind der Herkunftsort, Grundstücknummer(n) und Fläche(n) anzuführen.
 - 16. Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ darf lediglich mit einer staatlichen Prüfnummer für „Weinviertel DAC“ transportiert werden. Das gleiche gilt für sämtliche Verschnittanteile eines Weines mit der Verkehrsbezeichnung „Weinviertel DAC“, der durch Verschneiden mehrerer Teilmengen hergestellt wird. Die Prüfnummer ist auf der Rechnung, dem Lieferschein oder sonstigen Geschäftspapieren anzugeben.
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230115)
 
 ## § 2 DAC Verordnung „Weinviertel“
 § 2. Bei Weinen mit der Verkehrsbezeichnung „Weinviertel DAC“ ist die Verwendung der Zusatzbezeichnung „Reserve“ unter folgenden zusätzlichen oder abweichenden Bedingungen möglich:
@@ -36,19 +36,19 @@ Version since 2020-12-22 (BGBl. II Nr. 587/2020)
 - 6. „Weinviertel DAC Reserve“ hat folgender Weintypenbeschreibung zu entsprechen: dichte Weinstruktur und lang im Abgang; trocken; kräftige Stilistik, wobei ein zarter Botrytis- oder Holzton zulässig ist.
 - 7. Der vorhandene Alkoholgehalt muss mit mindestens 13,0% vol. am Etikett angegeben werden.
 - 8. Die Zusatzbezeichnung „Große Reserve“ kann verwendet werden, wenn sämtliche Bedingungen für die Verwendung der Zusatzbezeichnung „Reserve“ erfüllt werden und der Antrag auf Erteilung der staatlichen Prüfnummer nicht vor dem ersten November des auf die Ernte folgenden Jahres gestellt wird.
-Version since 2020-12-22 (BGBl. II Nr. 587/2020)
+Version since 2020-12-22 (BGBl. II Nr. 587/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230116)
 
 ## § 3 DAC Verordnung „Weinviertel“
 § 3. Wer beabsichtigt, erstmalig einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „Weinviertel DAC“ oder „Weinviertel DAC Reserve“ zu erlangen, hat dies dem Regionalen Weinkomitee Weinviertel schriftlich (auch e-Mail oder fax) mitzuteilen.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115907)
 
 ## § 4 DAC Verordnung „Weinviertel“
 § 4. Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ oder „Weinviertel DAC Reserve“ darf nur in Flaschen abgegeben oder am Ort der Verabreichung aus Flaschen ausgeschenkt werden, wenn die Flasche mit einer spezifischen Kapsel versehen ist, deren Aussehen das Regionale Weinkomitee Weinviertel festlegt und in einer in den Verkehrskreisen verbreiteten Fachpublikation veröffentlicht. Diese Kapsel kann lediglich mit einer entsprechenden Ermächtigung des Regionalen Weinkomitees Weinviertel bezogen werden. Dieses Komitee hat die Höhe des Betrages festzusetzen, der von ihm im Rahmen der Ermächtigungserteilung einzuheben ist, und die Veröffentlichung der Höhe des Betrages in einer dafür geeigneten und in den Verkehrskreisen verbreiteten Fachpublikation zu veranlassen. Die dadurch erworbenen Mittel sind – nach Abzug der Verwaltungskosten – für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Verkehrsbezeichnung „Weinviertel DAC“ zu verwenden. Bei Flaschen, die mit Wachsverschlüssen versiegelt sind, ist eine Banderole zu verwenden, die das Logo „Weinviertel DAC“ trägt, und sichtbar rund um den Flaschenhals anzubringen ist. Auf derartigen Banderolen ist auch die Füllmenge anzugeben.
-Version since 2018-07-24 (BGBl. II Nr. 184/2018)
+Version since 2018-07-24 (BGBl. II Nr. 184/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205557)
 
 ## § 5 DAC Verordnung „Weinviertel“
 § 5. Qualitätswein aus dem Weinviertel bis einschließlich des Jahrganges 2003 darf weiterhin unter Einhaltung der vor dem Jahr 2003 gültigen bezeichnungsrechtlichen Regeln in Verkehr gebracht werden.
-Version since 2010-02-23
+Version since 2010-02-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40115909)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

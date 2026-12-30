@@ -4,6 +4,8 @@ short: "Sonderregelungen zur Mittelstandsfinanzierung auf dem Gebiet der Gebühr
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 818/1993"
 source_id: "10004843"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004843"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

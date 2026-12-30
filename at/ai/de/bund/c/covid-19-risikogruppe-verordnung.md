@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 203/2020. [in force today (official)](ht
 **Allgemeines**
 § 1. (1) Diese Verordnung regelt die Definition der allgemeinen COVID-19-Risikogruppe.
 (2) COVID-19-Risiko-Atteste nach § 735 Abs. 2 ASVG bzw. § 258 Abs. 2 B-KUVG dürfen nur auf Grundlage der nach § 2 geregelten medizinischen Indikationen ausgestellt werden.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223150)
 
 ## § 2 COVID-19-Risikogruppe-Verordnung
 **Medizinische Indikationen**
@@ -38,12 +38,12 @@ Version since 2020-05-06
   - c) Typ I oder II mit Endorganschäden;
 - 9. arterielle Hypertonie mit bestehenden Endorganschäden, insbesondere chronische Herz- oder Niereninsuffizienz, oder nicht kontrollierbarer Blutdruckeinstellung.
 (2) Abgesehen von den in Abs.1 genannten medizinischen Indikationen ist die Ausstellung eines COVID19-Risiko-Attests nur dann zulässig, wenn sonstige schwere Erkrankungen mit funktionellen oder körperlichen Einschränkungen vorliegen, die einen ebenso schweren Krankheitsverlauf von COVID19 wie bei den in Abs. 1 gelisteten Krankheitsbildern annehmen lassen. Dies ist von dem/der das COVID19-Risiko-Attest ausstellenden Arzt/Ärztin in seinen/ihren Aufzeichnungen entsprechend zu begründen und zu dokumentieren.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223151)
 
 ## § 3 COVID-19-Risikogruppe-Verordnung
 **Inkrafttreten**
 § 3. Diese Verordnung tritt mit 6. Mai 2020 in Kraft. COVID-19-Risiko-Atteste können erstmals mit Wirksamkeit ab diesem Zeitpunkt ausgestellt werden.
-Version since 2020-05-06
+Version since 2020-05-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223152)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

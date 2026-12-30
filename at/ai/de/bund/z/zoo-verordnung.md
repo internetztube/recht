@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 491/2004. [in force today (official)](ht
 ## § 1 Zoo-Verordnung
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen des Tierschutzgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse und die Ansprüche der gehaltenen Tierarten die Mindestanforderungen für Zoos in Bezug auf die Ausstattung, Betreuung von Tieren, Betriebsführung, über die von den mit der Tierhaltung beschäftigten Personen nachzuweisende Ausbildung sowie über von Zoos, mit Ausnahme von Einrichtungen, in denen keine bedeutende Anzahl von Tieren oder Arten zur Schau gestellt werden und die nicht für den Schutz wildlebender Tiere oder die Erhaltung der biologischen Vielfalt bedeutend sind, zu erbringende Leistungen (Arterhaltung, Aufklärung der Öffentlichkeit, wissenschaftliche Forschung).
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059944)
 
 ## § 2 Zoo-Verordnung
 **Bewilligung und Schließung von Zoos**
@@ -20,12 +20,12 @@ Version since 2005-01-01
 - 8. der Zoo ein von einem Tierarzt mit entsprechender Facherfahrung erstelltes, dem aktuellen tiergartenbiologischen und veterinärmedizinischen Wissensstand entsprechendes Programm der tiermedizinischen Vorbeugung, Behandlung und Ernährung umsetzt und
 - 9. ein verantwortlicher Leiter bestellt wurde.
 (2) Wird ein Zoo gänzlich oder teilweise geschlossen, hat der Bewilligungsinhaber dafür zu sorgen, dass die Tiere entweder in einer, den Anforderungen des Tierschutzgesetzes und dieser Verordnung entsprechenden Weise gehalten oder an Einrichtungen (Zoos, Tierschutzhäuser etc.) weitergegeben werden, welche diesen Anforderungen entsprechen. Ist es dem Bewilligungsinhaber innerhalb einer angemessenen Frist nicht möglich, für eine den Tierschutzrechtsvorschriften entsprechende Haltung zu sorgen, so hat die Behörde gemäß § 26 Abs. 3 TSchG vorzugehen.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059945)
 
 ## § 3 Zoo-Verordnung
 **Register**
 § 3. Der Leiter des Zoos hat in einer den verzeichneten Arten jeweils angemessenen Form ein Register über die im Zoo gehaltenen Tiere zu führen, das stets auf dem neuesten Stand zu halten ist. Diese Aufzeichnungen müssen nach dem Ausscheiden des Tieres aus dem Zoo mindestens fünf Jahre lang aufbewahrt werden.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059946)
 
 ## § 4 Zoo-Verordnung
 **Zoos der Kategorie A**
@@ -38,7 +38,7 @@ Version since 2005-01-01
 - 3. am Austausch von Informationen über die Artenerhaltung und Aufzucht in Menschenobhut
 beteiligen.
 (5) Zoos der Kategorie A sind berechtigt, unter ihrer Verantwortung und Aufsicht an betriebsfremden geeigneten Standorten einzelne Wildtierarten zu halten.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059947)
 
 ## § 5 Zoo-Verordnung
 **Zoos der Kategorie B**
@@ -50,7 +50,7 @@ Version since 2005-01-01
 - 3. eine aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration einer Ausbildung nach Z 2 als gleichwertig anerkannte oder als gleichwertig zu geltende Ausbildung absolviert hat oder
 - 4. eine mindestens fünfjährige einschlägige Praxis unter der Anleitung und Aufsicht eines Tierpflegers gemäß § 4 Abs. 3 oder unter einem verantwortlichen Leiter für einen Zoo der Kategorie A vorweisen kann.
 (4) Zoos der Kategorie B müssen mindestens eine der in § 2 Abs. 1 Z 5 angeführten Aufgaben erfüllen.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268038)
 
 ## § 6 Zoo-Verordnung
 **Tiere, deren Haltung in Zoos der Kategorie B verboten ist oder besonderen Bewilligungskriterien unterliegt**
@@ -85,7 +85,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025)
 (2) Die für die Haltung von Vögeln, Reptilien und von Amphibien erforderliche Bewilligung ist nach Maßgabe des § 2 und nur dann zu erteilen, wenn die Tierarten eine Beziehung zur gegenwärtigen oder früheren heimischen Tierwelt haben oder üblicherweise gehalten werden.
 (3) Zoos, in denen eine Anzahl an Tieren gehalten wird, die unbeschadet des § 6 Abs. 1 und 2 über den Umfang der Kategorie B gemäß § 5 Abs. 1 hinausgeht, oder die eine Spezialisierung auf eine Klasse der Reptilien, Amphibien oder Fische aufweisen, gelten als Zoos der Kategorie B, wenn der verantwortliche Leiter oder die gemäß § 5 Abs. 2 für die laufende Betreuung bestellte qualifizierte Person oder Institution die jeweils erforderlichen spezifischen tiergartenbiologischen Kenntnisse und Haltungserfahrungen über die gehaltenen Tierarten nachweisen kann.
 (4) Auflagen gemäß § 23 Z 3 TSchG sind für Zoos, die unbeschadet des § 6 Abs. 1 und 2 den Umfang gemäß § 5 Abs. 1 übersteigen, in Bezug auf die zusätzlich erforderliche Betreuung der gehaltenen Tierarten unter Berücksichtigung der individuellen Betreuungserfordernisse der gehaltenen Tierarten zu erteilen.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059949)
 
 ## § 7 Zoo-Verordnung
 **Zoos der Kategorie C**
@@ -102,7 +102,7 @@ Version since 2005-01-01
 - 3. eine aufgrund eines Staatsvertrages im Rahmen der Europäischen Integration einer Ausbildung nach Z 2 als gleichwertig anerkannte oder als gleichwertig zu geltende Ausbildung absolviert hat oder
 - 4. eine mindestens fünfjährige einschlägige Praxis unter der Anleitung und Aufsicht eines Tierpflegers gemäß § 4 Abs. 3 oder unter einem verantwortlichen Leiter für einen Zoo der Kategorie A vorweisen kann.
 (3) Zoos der Kategorie C müssen mindestens eine der in § 2 Abs. 1 Z 5 angeführten Aufgaben erfüllen.
-Version since 2006-01-28 (BGBl. II Nr. 30/2006)
+Version since 2006-01-28 (BGBl. II Nr. 30/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074598)
 Decisions (1 of 1):
 - [VfGH G32/06](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2007/03/JFT_09929695_06G00032_00.md) 2007-03-05: Zurückweisung des Antrags auf Aufhebung der Begriffsdefinition von Schalenwild im Tierschutzgesetz mangels eigenständiger normativer Bedeutung der angefochtenen Wortfolge | cites: 2. Zur Präjudizialität der angefochtenen Wortfolge weist der UVS darauf hin, dass er im Zuge des - dem Antrag zugrunde liegenden - Berufungsverfahrens zunächst §7 Zoo-Verordnung anzuwenden habe. §7 Abs1 Z1 Zoo-Verordnung knüpfe wiederum an die Legaldefinition des §4 Z5 TSchG an, sodass auch diese Bestimmung im vorliegenden Fall anzuwenden sei.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Zoo-Verordnung%20%C2%A77)
@@ -110,7 +110,7 @@ Decisions (1 of 1):
 ## § 8 Zoo-Verordnung
 **Personenbezogene Bezeichnungen**
 § 8. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059951)
 
 ## § 9 Zoo-Verordnung
 **In-Kraft-Treten und Übergangsbestimmung**
@@ -119,12 +119,12 @@ Version since 2005-01-01
 (3) Für bestehende Anlagen gilt unbeschadet des Abs. 4 § 44 Abs. 5 Z 1 TSchG.
 (4) Zoos, die zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes einen Tierbestand betreuen, welcher der Zookategorie A zuzurechnen ist, können unter der bisherigen Leitung, auch wenn diese den Anforderungen dieser Verordnung nicht entspricht, weitergeführt werden, wenn keine neuen Tierarten der Kategorie A aufgenommen werden.
 (5) § 5 Abs. 2 in der Fassung BGBl. II Nr. 10/2025 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2025-01-29 (BGBl. II Nr. 10/2025)
+Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268039)
 
 ## § 10 Zoo-Verordnung
 **Umsetzungshinweis**
 § 10. Durch diese Verordnung wird die Richtlinie 1999/22/EG über die Haltung von Wildtieren in Zoos, ABl. Nr. L 94 vom 9.4.1999 S. 24, in österreichisches Recht umgesetzt.
-Version since 2005-01-01
+Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059953)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

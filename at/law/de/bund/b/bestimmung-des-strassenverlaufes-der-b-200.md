@@ -4,6 +4,8 @@ short: "Bestimmung des Straßenverlaufes der B 200 Bregenzerwald Straße im Bere
 type: "verordnungen"
 first_published: "BGBl. II Nr. 33/2000"
 source_id: "20000373"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000373"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

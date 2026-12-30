@@ -35,22 +35,22 @@ für die Jahre Faktor
 2006 1,066
 2007 1,050
 2008 1,032
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010303)
 
 ## § 2 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0777
 Höchstbeitragsgrundlage
 § 2. Die tägliche Höchstbeitragsgrundlage gemäß § 19 Abs. 4 LBPG 2002 beträgt für das Kalenderjahr 2010 137,00 Euro.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010304)
 
 ## § 3 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0777
 Geringfügigkeitsgrenze
 § 3. Die Geringfügigkeitsgrenze gemäß § 17 Abs. 4 Z 1 LBPG 2002 beträgt für das Kalenderjahr 2010 366,33 Euro.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010305)
 
 ## § 4 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0777
 Inkrafttreten
 § 4. Diese Verordnung tritt mit 1. Jänner 2010 in Kraft.
-Version since 2010-01-01
+Version since 2010-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40010306)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

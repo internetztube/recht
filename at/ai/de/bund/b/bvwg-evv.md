@@ -20,7 +20,7 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (7) Die Bundesrechenzentrum GmbH hat zu protokollieren, wann die Daten der Eingabe bei ihr eingelangt sind (Tag und Uhrzeit).
 (8) Schriftsätze und Beilagen zu Schriftsätzen sind mit dem Dateninhalt eingebracht, der entsprechend der Schnittstellenbeschreibung an die Bundesrechenzentrum GmbH übergeben wurde.
 (9) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 8 der Verordnung der Bundesministerin für Justiz über den elektronischen Rechtsverkehr – ERV 2021, BGBl. II Nr. 587/2021, ist sinngemäß anzuwenden.
-Version since 2021-12-24 (BGBl. II Nr. 587/2021)
+Version since 2021-12-24 (BGBl. II Nr. 587/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240385)
 Decisions (8 of 25):
 - [VwGH Ra 2025/18/0285](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/03/JWT_2025180285_20260331L00.md) 2026-03-31: … hebungsauftrages hinsichtlich des Umstands, dass die Revision beim BVwG entgegen § 21 Abs. 6 BVwGG postalisch und ohne Bescheinigung, dass die technischen Möglichkeiten zur Teilnahme am elektronischen Rechtsverkehr (iSd § 1 Abs. 1 Z 1 BVwG-EVV) nicht vorliegen, eingebracht wurde (vgl.
 - [VwGH Ra 2024/14/0479](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/09/JWT_2024140479_20250901L00.md) 2025-09-01: … hinsichtlich des Umstands, dass die Revision beim BVwG entgegen § 21 Abs. 6 BVwGG postalisch bzw. per E-Mail und ohne Bescheinigung, dass die technischen Möglichkeiten zur Teilnahme am elektronischen Rechtsverkehr (iSd § 1 Abs. 1 Z 1 BVwG-EVV) nicht vorliegen, eingebracht wurde (vgl.
@@ -38,7 +38,7 @@ Decisions (8 of 25):
 (2) Bei Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes und Kopien von Schriftsätzen und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs übermittelt werden, dient der Anschriftcode zur Bezeichnung des Empfängers. Bedient sich ein Teilnehmer am elektronischen Rechtsverkehr mehrerer Übermittlungsstellen, sind Ausfertigungen von Erledigungen und Kopien von Schriftsätzen und von Beilagen zu Schriftsätzen über jene Übermittlungsstelle elektronisch zu übermitteln, die vom Teilnehmer zuletzt beauftragt wurde. Die Übermittlungsstelle hat der Bundesrechenzentrum GmbH den Zeitpunkt der Beauftragung bekanntzugeben.
 (3) Die Übermittlungsstelle hat das Datum (Tag und Uhrzeit), an dem die Daten in den elektronischen Verfügungsbereich des Empfängers gelangt sind, zu protokollieren und der Bundesrechenzentrum GmbH zur Weiterleitung an das Bundesverwaltungsgericht zu übermitteln. Das Datum (Tag und Uhrzeit), an dem die Daten vom Empfänger tatsächlich übernommen wurden, ist ebenfalls zu protokollieren und auf Anfrage dem Bundesverwaltungsgericht bekanntzugeben; dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
 (4) Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes sind mit der Amtssignatur des Bundesverwaltungsgerichtes (§§ 19 und 20 EGovG) zu versehen. Jede Verwendung der Amtssignatur des Bundesverwaltungsgerichtes ist automationsunterstützt in einem Protokoll, das den Namen des Anwenders ausweist, festzuhalten. Dieses Protokoll ist mindestens drei Jahre lang aufzubewahren.
-Version since 2016-08-11 (BGBl. II Nr. 222/2016)
+Version since 2016-08-11 (BGBl. II Nr. 222/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186186)
 Decisions (4 of 4):
 - [VwGH Ro 2018/01/0011](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/11/JWT_2018010011_20181106J00.md) 2018-11-06: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: ..." 25 Entscheidend ist vorliegend, dass § 2 Abs. 1 BVwG-EVV hinsichtlich der Zustellung von Entscheidungen des BVwG bestimmt, dass diese unbeschadet sonstiger Möglichkeiten der elektronischen Zustellung nach den Bestimmungen des 3. Abschnittes des ZustG auch durch Anwendung eines Verfahrens im Sinne des § 1 Abs. 1 Z 1 …
 - [VwGH Fr 2015/01/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/03/JWT_2015010005_20150317F00.md) 2015-03-17 [before current version]: … echtlichen Zulässigkeit einer Zustellung an das BFA auf dem Fax-Wege, weil das BFA derzeit nicht über die technischen und organisatorischen Voraussetzungen für den Empfang von elektronischen Übermittlungen des BVwG iSd. § 2 Abs. 1 BVwG-EVV verfüge.
@@ -49,19 +49,19 @@ Decisions (4 of 4):
 ## § 3 BVwG-EVV
 **Schnittstellenbeschreibung**
 § 3. Der Präsident hat für den elektronischen Rechtsverkehr und die standardisierte Schnittstellenfunktion eine Beschreibung der Art der Datenübermittlung, der vollständigen Datenstruktur, der zulässigen Beilagenformate einschließlich der Regeln über die Feldinhalte und den höchstzulässigen Umfang für alle Dokumentarten auf der Website www.bvwg.gv.at bekanntzumachen (Schnittstellenbeschreibung). Dokumente, die im Wege des elektronischen Rechtsverkehrs oder der standardisierten Schnittstellenfunktion eingebracht bzw. übermittelt werden, haben der Schnittstellenbeschreibung zu entsprechen. Die Übermittlungsstelle hat sicherzustellen, dass Schriftsätze und Beilagen zu Schriftsätzen sowie Ausfertigungen von Erledigungen des Bundesverwaltungsgerichtes nur dann übernommen und weiterverarbeitet werden, wenn sie der Schnittstellenbeschreibung entsprechen.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159296)
 
 ## § 4 BVwG-EVV
 **Datensicherheit**
 § 4. (1) Die an der elektronischen Einbringung von Schriftsätzen und Beilagen Beteiligten haben durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass die Eingabe nur von demjenigen elektronisch eingebracht werden kann, der in der Eingabe als Einbringer bezeichnet wird. Bei der Registrierung einer natürlichen Person als Einbringer bei einer Übermittlungsstelle ist von dieser die Identität des Einbringers zu prüfen.
 (2) Ebenso ist sicherzustellen, dass die Daten von Dokumenten im Sinne des § 2 nur aus dem Verfügungsbereich des in der Zustellung bestimmten Empfängers abgerufen werden können und dort vor missbräuchlichen Zugriffen gesichert werden.
 (3) Zur Sicherstellung der Datenintegrität hat jede Übertragung im elektronischen Rechtsverkehr (§ 1 Abs. 1 Z 1) verschlüsselt zu erfolgen. Zur Sicherstellung der Authentizität sind von allen an der Übertragung Beteiligten Zertifikate, die von einem Vertrauensdiensteanbieter gemäß Art. 3 Z 19 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt und zur Aufhebung der Richtlinie 1999/93/EG, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, ausgestellt sind, zu verwenden. In der Kommunikation zwischen der Übermittlungsstelle und der Bundesrechenzentrum GmbH können auch von der Bundesrechenzentrum GmbH ausgestellte Zertifikate verwendet werden.
-Version since 2016-08-11 (BGBl. II Nr. 222/2016)
+Version since 2016-08-11 (BGBl. II Nr. 222/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186187)
 
 ## § 5 BVwG-EVV
 **Sprachliche Gleichbehandlung**
 § 5. Soweit in dieser Verordnung Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-Version since 2014-01-01
+Version since 2014-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40159298)
 
 ## § 6 BVwG-EVV
 **Inkrafttreten**
@@ -69,7 +69,7 @@ Version since 2014-01-01
 (2) § 1 Abs. 1 und § 2 Abs. 1 erster Satz in der Fassung der Verordnung BGBl. II Nr. 11/2015 treten mit 1. Februar 2015 in Kraft.
 (3) § 1 Abs. 1, § 2 Abs. 1 bis 3 und § 4 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 222/2016 treten mit Ablauf des Tages der Kundmachung dieser Verordnung in Kraft.
 (4) § 1 Abs. 9 in der Fassung der Verordnung BGBl. II Nr. 587/2021, tritt mit 24. Dezember 2021 in Kraft.
-Version since 2021-12-24 (BGBl. II Nr. 587/2021)
+Version since 2021-12-24 (BGBl. II Nr. 587/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40240386)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

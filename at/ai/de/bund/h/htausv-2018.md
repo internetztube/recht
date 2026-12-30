@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 387/2017. [in force today (official)](ht
 **Bearbeitung von Kundenaufträgen**
 **Ausnahme von der Pflicht zur Bekanntmachung von Kundenlimitaufträgen**
 § 1. Die Verpflichtung zur Bekanntmachung eines Kundenlimitauftrages, der zu den vorherrschenden Marktbedingungen nicht unverzüglich ausgeführt wird, besteht für einen Rechtsträger in Bezug auf Aktien, die zum Handel an einem geregelten Markt zugelassen sind oder an einem sonstigen Handelsplatz gehandelt werden, gemäß § 65 Abs. 2 WAG 2018 dann nicht, wenn dieser Limitauftrag gemäß Art. 4 der Verordnung (EU) Nr. 600/2014 im Vergleich zum marktüblichen Geschäftsumfang bei der betreffenden Aktie oder Aktiengattung ein großes Volumen aufweist. § 2 Abs. 4 ist anzuwenden.
-Version since 2018-01-03
+Version since 2018-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199724)
 
 ## § 2 HTAusV 2018
 **2. Abschnitt**
@@ -37,7 +37,7 @@ erreicht oder überstiegen wird.
 - 2. der Auftrag vor der Veröffentlichung gemäß Z 1 nicht mit anderen Handelsinteressen interagieren kann und
 - 3. der Auftrag nach der Veröffentlichung gemäß Z 1 im Einklang mit den zum Zeitpunkt der Veröffentlichung für diese Art von Aufträgen geltenden Vorschriften mit anderen Aufträgen interagiert,
 sofern der die Ausnahme nutzende Auftrag zum Zeitpunkt seiner Eingabe und nach jeder Änderung im Falle einer Reserve-Order gemäß Art. 8 Abs. 3 der Delegierten Verordnung (EU) 2017/587 mindestens einem Volumen von 10 000 EUR oder bei anderen Aufträgen mindestens einem Volumen entspricht, dass der Systembetreiber nach dessen Vorschriften und Protokollen im Voraus als Mindesthandelsmenge festgelegt hat.
-Version since 2025-12-01 (BGBl. II Nr. 254/2025)
+Version since 2025-12-01 (BGBl. II Nr. 254/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272895)
 
 ## § 3 HTAusV 2018
 **Ausnahmen von der Vorhandelstransparenz im Hinblick auf Nichteigenkapitalinstrumente**
@@ -60,7 +60,7 @@ zum Gegenstand hat.
 (5) Ein Auftragspaket ist ausgenommen, wenn
 - 1. mindestens einer der Teilaufträge ein Finanzinstrument betrifft, für das in Übereinstimmung mit der in Art. 13 der Delegierten Verordnung (EU) 2017/583 geregelten Methode kein liquider Markt besteht, es sei denn, es besteht ein liquider Markt für das Auftragspaket als Ganzes oder
 - 2. mindestens einer der Teilaufträge ein großes Volumen gemäß Abs. 2 hat, es sei denn, es besteht ein liquider Markt für das Auftragspaket als Ganzes.
-Version since 2025-12-01 (BGBl. II Nr. 254/2025)
+Version since 2025-12-01 (BGBl. II Nr. 254/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40272896)
 
 ## § 4 HTAusV 2018
 **Ausnahmen von der Nachhandelstransparenz im Hinblick auf Eigenkapitalinstrumente**
@@ -72,13 +72,13 @@ Version since 2025-12-01 (BGBl. II Nr. 254/2025)
 erreicht oder überstiegen wird.
 (3) Der Anwendungsbereich einer Ausnahme für an Handelsplätzen geschlossen Geschäfte gemäß Abs. 1 erstreckt sich gemäß Art. 20 Abs. 2 zweiter Satz der Verordnung (EU) Nr. 600/2014 auch auf die Pflicht zur Nachhandelstransparenz gemäß Art. 20 Abs. 1 der Verordnung (EU) Nr. 600/2014 für Rechtsträger im Hinblick auf Geschäfte, die außerhalb eines Handelsplatzes abgeschlossen werden.
 (4) Betreiber von Handelsplätzen und Rechtsträger, die von der Möglichkeit zur verzögerten Nachhandelstransparenz gemäß Abs. 1 bis 3 Gebrauch machen, haben die Marktteilnehmer und das anlagesuchende Publikum über die Regelungen für eine spätere Veröffentlichung auf geeignete Art, jedenfalls auf ihrer Internetseite zu informieren.
-Version since 2018-01-03
+Version since 2018-01-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40199727)
 
 ## § 5 HTAusV 2018
 **Ausnahmen von der Handelstransparenz im Hinblick auf öffentliche Schuldtitel, die von der Republik Österreich begeben werden**
 § 5. (1) Betreiber eines Handelsplatzes gemäß § 1 Z 26 WAG 2018 und Wertpapierfirmen, die außerhalb eines Handelsplatzes handeln, können Nachhandelsinformationen über abgeschlossene Geschäfte, die in die Kategorie 1 der Tabelle 2.6 des Anhangs III zur Delegierten Verordnung (EU) 2017/583 fallen (Geschäfte mittlerer Größe), im Hinblick auf öffentliche Schuldtitel der Republik Österreich, die in die Gruppe 1 der Tabelle 2.2 des Anhangs III zur Delegierten Verordnung (EU) 2017/583 fallen (liquide Instrumente), zeitlich verzögert in Bezug auf den gemäß Art. 10 der Verordnung (EU) Nr. 600/2014 festgelegten Zeitpunkt spätestens mit Ende des Handelstages veröffentlichen. Die zeitlich verzögerte Veröffentlichung hat durch eine zeitlich verzögerte Veröffentlichung des Volumens des Geschäfts gemäß Art. 11 Abs. 3 erster Unterabsatz Buchstabe a der Verordnung (EU) Nr. 600/2014 zu erfolgen.
 (2) Öffentlichen Schuldtiteln der Republik Österreich gleichgehalten sind öffentliche Schuldtitel eines oder mehrerer österreichischer Bundesländer.
-Version since 2026-05-04 (BGBl. II Nr. 108/2026)
+Version since 2026-05-04 (BGBl. II Nr. 108/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277638)
 
 ## § 7 HTAusV 2018
 **3. Abschnitt**
@@ -90,7 +90,7 @@ Version since 2026-05-04 (BGBl. II Nr. 108/2026)
 - 3. Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2024/2809, ABl. Nr. L 2024/2809 vom 14.11.2024;
 - 4. Delegierten Verordnung (EU) 2017/587 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards mit Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Aktien, Aktienzertifikate, börsengehandelte Fonds, Zertifikate und andere vergleichbare Finanzinstrumente und mit Ausführungspflichten in Bezug auf bestimmte Aktiengeschäfte an einem Handelsplatz oder über einen systematischen Internalisierer, ABl. Nr. L 87 vom 31.03.2017 S. 387, in der Fassung der Delegierten Verordnung (EU) 2025/1246, ABl. Nr. L 2025/1246 vom 03.11.2025;
 - 5. Delegierte Verordnung (EU) 2017/583 zur Ergänzung der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente durch technische Regulierungsstandards zu den Transparenzanforderungen für Handelsplätze und Wertpapierfirmen in Bezug auf Anleihen, strukturierte Finanzprodukte, Emissionszertifikate und Derivate, ABl. Nr. L 87 vom 31.03.2017 S. 229, in der Fassung der Delegierten Verordnung (EU) 2025/1246, ABl. Nr. L 2025/1246 vom 03.11.2025.
-Version since 2026-05-04 (BGBl. II Nr. 108/2026)
+Version since 2026-05-04 (BGBl. II Nr. 108/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277636)
 
 ## § 8 HTAusV 2018
 **Inkrafttreten**
@@ -98,7 +98,7 @@ Version since 2026-05-04 (BGBl. II Nr. 108/2026)
 (2) § 5 Abs. 6 und § 7 Z 1 bis 3 und 5 in der Fassung der Verordnung BGBl. II Nr. 332/2018 treten mit 1. Jänner 2019 in Kraft.
 (3) § 2 Abs. 1, § 3 und § 7 in der Fassung der Verordnung BGBl. II Nr. 254/2025 treten mit 1. Dezember 2025 in Kraft. Die §§ 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 332/2018 treten mit Ablauf des 30. November 2025 außer Kraft.
 (4) § 5 samt Überschrift sowie § 7 Z 1, 3 und 5 treten mit 4. Mai 2026 in Kraft.
-Version since 2026-05-01 (BGBl. II Nr. 108/2026)
+Version since 2026-05-01 (BGBl. II Nr. 108/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277637)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,6 +4,8 @@ short: "VfGH-Ausspruch, dass Punkt 2 und 3 des Erlasses des Bundesministers für
 type: "kundmachungen"
 first_published: "BGBl. II Nr. 264/2006"
 source_id: "20004822"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004822"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -4,6 +4,8 @@ short: "Akademischer Grad „Master of Science“, Universitätslehrgang „Prof
 type: "verordnungen"
 first_published: "BGBl. II Nr. 122/2003"
 source_id: "20002550"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002550"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

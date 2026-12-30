@@ -5,13 +5,13 @@ Ordinance, first published BGBl. II Nr. 22/2019. [in force today (official)](htt
 ## § 1 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt Inhalt und Verfahren der Vorausmeldung im Sinne des § 240a Abs. 1 BAO im Zusammenhang mit Anträgen auf Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212441)
 
 ## § 2 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Form der Vorausmeldung**
 § 2. (1) Die Vorausmeldung ist durch die beschränkt steuerpflichtige Person unter Verwendung der auf der Website des Bundesministeriums für Finanzen zur Verfügung gestellten Web-Formulare vorzunehmen.
 (2) Vorausmeldungen können in deutscher oder englischer Sprache erfolgen.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212442)
 
 ## § 3 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Inhalt der Vorausmeldung**
@@ -108,7 +108,7 @@ wobei die Z 1 bis 3 natürliche, die Z 4 bis 7 juristische Personen betreffen,
 - 9. Vertragsdaten zur Abrechnung: Rechnungsdatum und –nummer, ZKO-Transaktionsnummer, Zeitpunkt der Zahlung, Bruttoleistungsentgelt, Abrechnungszeitraum und einbehaltene Abzugsteuer;
 - 10. Daten zu den Arbeitnehmern: Vor- und Familienname, Geburtsdatum, Staatsbürgerschaft, Adresse und Staat des Wohnsitzes, Art der Tätigkeit und Verwendung des Arbeitnehmers, Ansässigkeitsstaat, allenfalls Anschrift im Ansässigkeitsstaat, Angaben über das Vorhandensein einer Ansässigkeitsbescheinigung des eingesetzten Arbeitnehmers, über die Beilage des Lohnkontos des Arbeitnehmers gemäß § 76 EStG 1988, über den Zeitraum der Beschäftigung in Österreich (Kalendermonat, Anzahl der Arbeitstage in Österreich, Anzahl der Aufenthaltstage in Österreich, Anzahl der angefangenen und vollen Kalendermonate des Beschäftigungsverhältnisses, Bruttobezug, abgeführte Lohnsteuer in Österreich und Steuer auf Lohn) und über die Gesamtzahl der Arbeitstage im Ausland.
 (7) Zusätzlich zu den nach Abs. 1 bis 6 erforderlichen Angaben können weitere ergänzende Angaben sowie die Übermittlung ergänzender Unterlagen vorgesehen werden.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230720)
 
 ## § 4 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Verfahren**
@@ -116,12 +116,12 @@ Version since 2020-12-19 (BGBl. II Nr. 579/2020)
 (2) Nach Einlangen des Web-Formulars (Vorausmeldung) ist elektronisch ein Antrag in einem plattformunabhängigen Dateiformat zu erzeugen, der mit einer zu generierenden Transaktionsnummer zu versehen ist.
 (3) Dieser Antrag ist der beschränkt steuerpflichtigen Person zur Verfügung zu stellen.
 (4) Das Dokument gemäß Abs. 2 ist bei der Stellung des Antrags im Sinne des § 240a Abs. 2 BAO zu verwenden.
-Version since 2019-01-01
+Version since 2019-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40212444)
 
 ## § 5 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Inkrafttreten**
 § 5. Die Verordnung tritt mit 1. Jänner 2019 in Kraft.
-Version since 2020-12-19 (BGBl. II Nr. 579/2020)
+Version since 2020-12-19 (BGBl. II Nr. 579/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230721)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,7 +4,7 @@ Ordinance, first published BGBl. II Nr. 520/2020. [in force today (official)](ht
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Landeck
 Im Sprengel des Landesgerichts Innsbruck wird mit Wirksamkeit vom 1. Juli 2021 eine weitere Notarstelle mit dem Amtssitz in Landeck errichtet.
-Version since 2020-11-25
+Version since 2020-11-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40227677)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

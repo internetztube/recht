@@ -4,6 +4,8 @@ short: "Gesonderte Festsetzung der Pauschalvergütung des Bundes für die von Re
 type: "verordnungen"
 first_published: "BGBl. II Nr. 309/2019"
 source_id: "20010784"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010784"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

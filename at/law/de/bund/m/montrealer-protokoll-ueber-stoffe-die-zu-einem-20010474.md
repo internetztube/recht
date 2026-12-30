@@ -4,6 +4,8 @@ short: "Montrealer Protokoll √ºber Stoffe, die zu einem Abbau der Ozonschicht f√
 type: "verordnungen"
 first_published: "BGBl. Nr. 642/1996"
 source_id: "20010474"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010474"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

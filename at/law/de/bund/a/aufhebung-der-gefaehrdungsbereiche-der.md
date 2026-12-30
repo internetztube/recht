@@ -4,6 +4,8 @@ short: "Aufhebung der Gefährdungsbereiche der Munitionslager Haschendorf, Pinka
 type: "verordnungen"
 first_published: "BGBl. II Nr. 137/2006"
 source_id: "20004684"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004684"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

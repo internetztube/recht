@@ -8,11 +8,11 @@ Ordinance, first published BGBl. II Nr. 152/2007. [in force today (official)](ht
 - 1. die Setzung von Maßnahmen zur Unfallverhütung bei der Erbringung haushaltsnaher Dienstleistungen,
 - 2. die Rücksichtnahme auf dem zu Betreuenden auferlegte Vorschriften bei der Zubereitung von Mahlzeiten und
 - 3. die Berücksichtigung der körperlichen Mobilität des zu Betreuenden.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088472)
 
 ## § 2 Maßnahmen für Gewerbetreibende in der Personenbetreuung zur Vermeidung einer Gefährdung von Leben oder Gesundheit
 § 2. Diese Verordnung tritt mit 1. Juli 2007 in Kraft.
-Version since 2007-07-01
+Version since 2007-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40088473)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

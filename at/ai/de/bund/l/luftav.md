@@ -13,7 +13,7 @@ Ordinance, first published BGBl. II Nr. 185/2019. [in force today (official)](ht
 - 5. Bauarbeiterschutzverordnung (BauV), BGBl. Nr. 340/1994, und
 - 6. Sprengarbeitenverordnung (SprengV), BGBl. II Nr. 358/2004,
 gelten für die in der Verordnung angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215570)
 
 ## § 2 LuftAV
 **2. Abschnitt**
@@ -23,7 +23,7 @@ Version since 2019-07-03
 - 1. Betreiber von Luftfahrzeugen im gewerblichen und nichtgewerblichen speziallisierten Flugbetrieb gemäß der Verordnung (EU) Nr. 965/2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Luftbetrieb, ABl. Nr. L 296 vom 25.10.2012 S. 1, sowie
 - 2. Tätigkeiten in und an der Außenseite von zivilen Luftfahrzeugen gemäß § 11 des Luftfahrtgesetzes, BGBl. Nr. 253/1957.
 (2) Dieser Abschnitt der Verordnung gilt nicht für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit eingesetzt werden.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215571)
 
 ## § 3 LuftAV
 **Allgemeine Anforderungen**
@@ -37,7 +37,7 @@ Version since 2019-07-03
 - 2. Sprengbefugte, die über einen Fachkenntnisnachweis für Lawinenauslösesprengarbeiten vom Hubschrauber gemäß § 6 Z 3 lit. f FK-V verfügen (folgend als „Sprengbefugte“ bezeichnet),
 - 3. erforderlichenfalls eine weitere Person, die mit den örtlichen Verhältnissen besonders vertraut ist (Einweiser/in).
 (5) Beim Auslösen von Lawinen ist die Sitzordnung an Bord des Hubschraubers so festzulegen, dass beim Abwerfen der Sprengladungen ein sicheres und unbehindertes Hantieren für alle Beteiligten möglich ist.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215572)
 
 ## § 4 LuftAV
 **Sprengladungen**
@@ -55,7 +55,7 @@ Version since 2019-07-03
 (8) An Bord des Hubschraubers dürfen nur so viele Sprengladungen mitgenommen werden, dass ein sicheres Manipulieren in der Hubschrauberkabine jederzeit gewährleistet ist. Die Sprengladungen müssen während des Lawinenauslösefluges in einem Behälter aus funkenarmem Material verwahrt werden.
 (9) Die Verladung der Schlagpatronen in den Hubschrauber darf nur durch die/den Sprengbefugte/n und erst unmittelbar vor dem Lawinenauslöseflug vorgenommen werden.
 (10) Der Behälter mit den Sprengladungen ist im Hubschrauber so unterzubringen, dass er nicht verrutschen oder kippen kann. Der Behälter darf die ausreichende Bewegungsfreiheit für Sprengbefugte und Pilot/innen nicht behindern. Der Behälter ist deutlich als Sprengstoffbehälter zu kennzeichnen.
-Version since 2024-01-01 (BGBl. II Nr. 368/2023)
+Version since 2024-01-01 (BGBl. II Nr. 368/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257579)
 
 ## § 5 LuftAV
 **Lawinenauslöseflug**
@@ -67,7 +67,7 @@ Version since 2024-01-01 (BGBl. II Nr. 368/2023)
 - 4. im Hubschrauber sowie im Bereich des Start- und Landeplatzes nicht rauchen oder mit offenem Feuer und Licht hantieren. Ausgenommen sind die im Hubschrauber unmittelbar für den Sprengvorgang nötigen Tätigkeiten.
 (3) Es muss sichergestellt sein, dass während des Lawinenauslösefluges eine eindeutige Verständigung zwischen allen an Bord anwesenden Personen gewährleistet ist. Dies ist durch Anschluss an das Bordkommunikationssystem, z. B. „Intercom“, zu gewährleisten. Zwischen dem/der Sprengbefugten und allfälligen Absperrposten am Boden muss während der Dauer des Lawinenauslösefluges eine sichere Funkverbindung gewährleistet sein.
 (4) Es ist dafür zu sorgen, dass der/die Sprengbefugte während des Lawinenauslösefluges einen Schutzhelm und ein Auffangsystem benützt.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215574)
 
 ## § 6 LuftAV
 **Sprengeinsatz**
@@ -86,7 +86,7 @@ Version since 2019-07-03
 - 2. Kontakt mit den Absperrposten am Boden,
 - 3. Entfernen der Schutzkappen, Zünden und Ausbringen der Ladung.
 (8) Wenn es aus Sicherheitsgründen erforderlich ist, hat der/die Pilot/in die Anweisung zum sofortigen Notabwurf aller an Bord befindlichen Sprengladungen zu geben.
-Version since 2024-01-01 (BGBl. II Nr. 368/2023)
+Version since 2024-01-01 (BGBl. II Nr. 368/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257580)
 
 ## § 7 LuftAV
 **Versagerbeseitigung**
@@ -102,20 +102,20 @@ Version since 2024-01-01 (BGBl. II Nr. 368/2023)
 - 3. Verwendung eines Schutzhelmes mit Sende- und Empfangseinrichtung sowie mit Mikrophon und Hörer.
 (2) Ein Aushängen aus dem Bergetau oder der Winde an der Bergestelle ist verboten.
 (3) § 18 Abs. 2 Z 1 und 2 sowie Abs. 3 SprengV gilt nicht.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215576)
 
 ## § 8 LuftAV
 **Unterweisung**
 § 8. (1) Die Unterweisung der Pilotinnen/Piloten nach § 14 ASchG vor dem ersten Einsatz zum Auslösen von Lawinen vom Hubschrauber aus muss zumindest die Ausbildungsinhalte des § 6 Z 3 lit. f FK-V umfassen.
 (2) Die wiederkehrende Unterweisung der Sprengbefugten nach § 14 ASchG muss mindestens alle fünf Jahre erfolgen und muss zumindest die Ausbildungsinhalte des § 6 Z 3 lit. f FK-V umfassen.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215577)
 
 ## § 9 LuftAV
 **3. Abschnitt**
 **Sonderbestimmungen für Flughäfen**
 **Geltungsbereich**
 § 9. Dieser Abschnitt der Verordnung gilt für Flughäfen gemäß § 64 des Luftfahrtgesetzes, BGBl. Nr. 253/1957, sowie für Militärflugplätze, die gemäß § 62 Abs. 3 Luftfahrtgesetz, BGBl. Nr. 253/1957, für Zwecke der Zivilluftfahrt benützt werden.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215578)
 
 ## § 10 LuftAV
 **Gesicherte Fluchtbereiche**
@@ -129,7 +129,7 @@ Version since 2019-07-03
 - 3. Einrichtung organisatorischer Brandschutzeinrichtungen (Brandschutzbeauftragte, Betriebsfeuerwehr, Nachrichtenzentrale mit Einsatzleitsystem) und
 - 4. Erstellung eines Brandschutz- und Evakuierungskonzeptes mit regelmäßiger Überprüfung der Wirksamkeit und erforderlichenfalls Anpassung an sich ändernde Gegebenheiten oder neue Erkenntnisse.
 (4) Die Bestimmungen des § 17 Abs. 1 Z 1 sowie Abs. 1a bis 1c AStV, BGBl. II Nr. 368/1998, werden durch Abs. 1 bis 3 nicht berührt.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215579)
 
 ## § 11 LuftAV
 **Notausgänge**
@@ -143,41 +143,41 @@ Version since 2019-07-03
 - 2. Errichtung von Sicherheitsüberwachungseinrichtungen (mit der Sicherheitszentrale verbundene Kameraüberwachung) und
 - 3. jederzeitige Möglichkeit zur Öffnung der Notausgänge durch die Sicherheitszentrale (auch bei zeitverzögerter Öffnung) und
 - 4. geprüfte Ausführung nach dem Stand der Technik.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215580)
 
 ## § 12 LuftAV
 **Lichteintrittsflächen und Sichtverbindung**
 § 12. In Terminal- und Pierbereichen von Flughäfen gelten technische und betriebliche Erfordernisse, die sich aus dem Luftfahrtbetrieb zwingend ergeben, als technisch unmöglich im Sinne des § 25 Abs. 4 Z 1 und Z 2 AStV.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215581)
 
 ## § 13 LuftAV
 **Abweichende Regelungen für Container**
 § 13. Für Container, die in Hangars und großen Hallen von Flughäfen betriebsbedingt nachträglich als Arbeitsräume eingerichtet werden müssen, dürfen die abweichenden Regelungen gemäß § 30 Abs. 5 Z 1 AStV angewendet werden.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215582)
 
 ## § 14 LuftAV
 **Raumklima**
 § 14. In Terminal- und Pierbereichen von Flughäfen sind Arbeitsvorgänge und Arbeitsplätze abweichend von § 28 Abs. 3 AStV entsprechend zu gestalten und alle geeigneten Maßnahmen zu treffen, damit die Arbeitnehmer/innen keinen erheblichen Beeinträchtigungen durch Zugluft ausgesetzt sind sowie diese Einwirkungen möglichst gering gehalten werden.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215583)
 
 ## § 15 LuftAV
 **4. Abschnitt**
 **Kennzeichnung**
 **Geltungsbereich**
 § 15. Dieser Abschnitt der Verordnung gilt für Arbeitsstätten, auswärtige Arbeitsstellen und Baustellen auf Flugplätzen gemäß § 63 des Bundesgesetzes über die Luftfahrt (Luftfahrtgesetz – LFG), BGBl. Nr. 253/1957.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215584)
 
 ## § 16 LuftAV
 **Einwinkzeichen**
 § 16. Zur Abwicklung des Flugbetriebes sind anstelle der Bestimmungen des Anhangs 3 (Handzeichen) KennV die Einwinkzeichen gemäß Durchführungsverordnung (EU) Nr. 923/2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und Verfahren der Flugsicherung und zur Änderung der Durchführungsverordnung (EG) Nr. 1035/2011 sowie der Verordnungen (EG) Nr. 1265/2007, (EG) Nr. 1794/2006, (EG) Nr. 730/2006, (EG) Nr. 1033/2006 und (EU) Nr. 255/2010, ABl. Nr. L 281 vom 13.10.2012 S. 1, anzuwenden.
-Version since 2019-07-03
+Version since 2019-07-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40215585)
 
 ## § 17 LuftAV
 **5. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 3. Juli 2019 in Kraft.
 (2) § 4 Abs. 4 und § 6 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 368/2023 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
-Version since 2023-12-13 (BGBl. II Nr. 368/2023)
+Version since 2023-12-13 (BGBl. II Nr. 368/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257581)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

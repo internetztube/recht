@@ -7,7 +7,7 @@ Die Anschlußstelle „Paß Lueg (Vollausbau)“ der A 10 Tauern Autobahn wird i
 Die neu herzustellenden Zu- und Abfahrtsrampen zur Erweiterung der bestehenden Halbanschlußstelle zu einem Vollanschluß liegen zwischen AB-km 33,80 und AB-km 34,26 und stellen die Verbindung mit der B 159 Salzachtal Straße von und in Richtung Bischofshofen her.
 Im einzelnen ist der Verlauf der neu herzustellenden Zu- und Abfahrtsrampen aus den beim Bundesministerium für wirtschaftliche Angelegenheiten, beim Amt der Salzburger Landesregierung sowie bei der Marktgemeinde Werfen aufliegenden Planunterlagen (Plan Nr. 1566.20c im Maßstab 1:1000) zu ersehen.
 § 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
-Version since 1997-12-06
+Version since 1997-12-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12157570)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

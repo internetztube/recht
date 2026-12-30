@@ -8,13 +8,13 @@ State law, first published LGBl. Nr. 87/2022. [in force today (official)](https:
 (1) Das Feuchtwiesengebiet „Bachaue Lug“ im Bereich der Ried Verwandtschaftsäcker, Gst. Nr. 5992, KG Neuberg, wird zum Naturschutzgebiet erklärt.
 (2) Die Fläche des Naturschutzgebietes „Bachaue Lug“ wurde über Koordinaten im Gauß-Krüger-System BMN M34 erstellt und ist im Koordinatenverzeichnis (Anlage 1) im PDF-Format ausgewiesen. Diese Aufzählung ist konstitutiv. Bestehen Zweifel über den Grenzverlauf, ist die koordinatenbezogene Darstellung der Anlage 1 maßgeblich.
 (3) In Anlage 2 erfolgt in einem Übersichtsplan im Maßstab 1 : 2 500 die deklarative Darstellung der Ausdehnungsfläche des Naturschutzgebietes „Bachaue Lug“.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025137)
 
 ## § 2 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 2**
 **Schutzgegenstand und Schutzzweck**
 Schutzgegenstand und Schutzzweck ist die Erhaltung der Tier- und Pflanzenarten und der Lebensräume des in § 1 angeführten Gebiets.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025138)
 
 ## § 3 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 3**
@@ -37,14 +37,14 @@ beeinträchtigt, verboten, soweit ein solcher nicht im Interesse der Sicherheit 
 - 9. störenden Lärm zu erregen;
 - 10. Wildäcker anzulegen, Fütterungen durchzuführen, mobile Hochstände aufzustellen oder ortsfeste Hochstände zu errichten;
 - 11. das Gebiet außerhalb von gekennzeichneten Wegen zu betreten oder zu befahren.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025139)
 
 ## § 4 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 4**
 **Land- und forstwirtschaftliche Nutzung, Jagd**
 (1) Die übliche land- und forstwirtschaftliche Nutzung ist, eingeschränkt durch die Verbote des § 3 Abs. 2 Z 1 bis 3, weiterhin erlaubt.
 (2) Die rechtmäßige Ausübung der Jagd wird, eingeschränkt durch das Verbot des § 3 Abs. 2 Z 10, durch diese Verordnung nicht berührt.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025140)
 
 ## § 5 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 5**
@@ -53,35 +53,35 @@ Version since 2022-11-18
 (2) Eine Ausnahmebewilligung nach Abs. 1 ist entweder befristet oder unter Auflagen und Bedingungen zu erteilen, sofern dies erforderlich ist, um
 - 1. den Schutzzweck (§ 2) soweit als möglich zu wahren oder
 - 2. sicherzustellen, dass der Eingriff nur zum Zweck, den die Antragstellerin oder der Antragsteller geltend macht und nur unter den Voraussetzungen erfolgt, die der Behörde als Grundlage für eine Ausnahmebewilligung nach Abs. 1 dienen.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025141)
 
 ## § 6 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 6**
 **Erlaubte Maßnahmen**
 Die Landesregierung kann entgegen den Bestimmungen des § 3 Maßnahmen (Pflegemaßnahmen oder Maßnahmen zur Verbesserung der Voraussetzungen für Flora und Fauna) durchführen oder durchführen lassen, sofern diese zur Erhaltung der Ursprünglichkeit der Natur, der Tier- und Pflanzenwelt, der traditionell durch extensive landwirtschaftliche Nutzung entstandenen Grünlandlebensräume oder des ökologischen Gleichgewichtes und zur Wahrung oder Verbesserung des Schutzzweckes notwendig sind.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025142)
 
 ## § 7 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 7**
 **Strafbestimmungen, Wiederherstellung**
 (1) Übertretungen der §§ 3 und 5 werden gemäß § 78 des Burgenländischen Naturschutz- und Landschaftspflegegesetzes - NG 1990, LGBl. Nr. 27/1991, in der Fassung des Gesetzes LGBl. Nr. 70/2020, geahndet.
 (2) § 55 NG 1990 gilt sinngemäß.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025143)
 
 ## § 8 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **§ 8**
 **Inkrafttreten, Außerkrafttreten**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Verordnung, mit der das Feuchtwiesengebiet „Bachaue Lug“ im Bereich der Ried Verwandtschaftsäcker in der KG. Neuberg zum Teilnaturschutzgebiet (Tierschon- und Pflanzenschutzgebiet) erklärt wird, LGBl. Nr. 13/1991, gemäß den Bestimmungen des § 81 Abs. 2 des Burgenländischen Naturschutz- und Landschaftspflegegesetzes außer Kraft.
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025144)
 
 ## Anl. 1 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **Anlage 1**
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025146)
 
 ## Anl. 2 NATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE-LUG
 **Anlage 2**
-Version since 2022-11-18
+Version since 2022-11-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Landesnormen&Dokumentnummer=LBG40025147)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -20,17 +20,17 @@ Ordinance, first published BGBl. II Nr. 47/2015. [in force today (official)](htt
   - a) European Association of Establishments for Veterinary Education – EAEVE;
   - b) European Foundation for Management Development – EFMD;
   - c) European League of Institutes of the Arts – ELIA.
-Version since 2015-04-01
+Version since 2015-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169506)
 
 ## § 2 Hochschul-Qualitätssicherungsagenturenverordnung 2015
 **Inkrafttreten**
 § 2. Diese Verordnung tritt mit 1. April 2015 in Kraft.
-Version since 2015-04-01
+Version since 2015-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169507)
 
 ## § 3 Hochschul-Qualitätssicherungsagenturenverordnung 2015
 **Außerkrafttreten**
 § 3. Die Hochschul-QualitätssicherungsagenturenV, BGBl. II Nr. 321/2013, tritt mit Ablauf des 31. März 2015 außer Kraft.
-Version since 2015-04-01
+Version since 2015-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40169508)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

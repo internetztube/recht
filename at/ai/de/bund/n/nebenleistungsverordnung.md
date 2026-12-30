@@ -7,7 +7,7 @@ Ordinance, first published BGBl. II Nr. 481/2004. [in force today (official)](ht
 ## § 1 Nebenleistungsverordnung
 § 1. Dem mit der ständigen Stellvertretung des Leiters einer mittleren oder höheren Schule für eine Expositur dieser Schule betrauten Lehrer ist die mit der Stellvertretung verbundene Tätigkeit in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
 Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bis 7 Klassen im Ausmaß von 12 Wochenstunden, mit 8 Klassen im Ausmaß von 14 Wochenstunden, mit 9 bis 12 Klassen im Ausmaß von 16 Wochenstunden, mit mehr als 12 Klassen im Ausmaß von 18 Wochenstunden der Lehrverpflichtungsgruppe III.
-Version since 2004-12-01
+Version since 2004-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059418)
 
 ## § 1a Nebenleistungsverordnung
 § 1a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Lehrpersonen an Praxisschulen.
@@ -17,13 +17,13 @@ Version since 2004-12-01
 (5) An Praxisschulen mit mindestens 15 Klassen hat die Schulleitung bis zu vier Lehrpersonen mit der Funktion des mittleren Managements zu betrauen. Die Anzahl der für die Ausübung des mittleren Managements zur Verfügung stehenden Werteinheiten richtet sich nach der mit der Zahl zwei verminderten Klassenanzahl des Schulstandortes. Ausgehend von dieser verminderten Klassenanzahl hat die Schulleitung die Lehrverpflichtung der betrauten Lehrpersonen pro Schulstandort in Summe um 0,909 Werteinheit je Klasse herabzusetzen. Es können hierfür höchstens Ressourcen im Ausmaß der Lehrverpflichtung von zwei vollbeschäftigten Lehrpersonen gemäß § 2 Abs. 1 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer – BLVG, BGBl. Nr. 244/1965, zur Verfügung gestellt werden.
 (6) Die Schulleitung kann von der Betrauung eines mittleren Managements teilweise Abstand nehmen, wenn die zur Verfügung stehenden Ressourcen aufgrund des Organisationsplans nicht zweckmäßig eingesetzt werden können oder die personellen Voraussetzungen für eine sachgerechte Aufgabenwahrnehmung am Schulstandort nicht erfüllt sind.
 (7) Die Abs. 1 bis 6 sind sinngemäß auf das Bundes-Blindeninstitut in Wien und das Bundesinstitut für Gehörlosenbildung in Wien mit der Maßgabe anzuwenden, dass an die Stelle der Schulleitung die Institutsleitung tritt.
-Version since 2026-09-01 (BGBl. II Nr. 120/2026)
+Version since 2026-09-01 (BGBl. II Nr. 120/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277810)
 NOTE: in force only until 2027-08-31
 NOTE: new version from 2027-09-01: [future text](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277812)
 
 ## § 2 Nebenleistungsverordnung
 § 2. Die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer und Nächtigung ist im Ausmaß von 4,33 Stunden der Lehrverpflichtungsgruppe III für die Woche, in der die jeweilige Schulveranstaltung endet, in die Lehrverpflichtung einzurechnen.
-Version since 2004-12-01
+Version since 2004-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059419)
 
 ## § 3 Nebenleistungsverordnung
 § 3. (1) Die Verwaltung folgender auftragsgemäß erbrachter Nebenleistungen an den mittleren und höheren Schulen für wirtschaftliche Berufe, an den mittleren und höheren Schulen für Tourismus sowie an den Fachschulen für Sozialberufe werden im nachstehenden Ausmaß in die Lehrverpflichtung eingerechnet:
@@ -35,7 +35,7 @@ Version since 2004-12-01
 | 3. Die Praktikumsbetreuung an Fachschulen für Sozialberufe, bei der die Lehrkraft in jeder Woche der Praxis Schüler auswärts betreut: |
 | 0,25 Werteinheiten je Schüler. |
 (2) Sind an einer Schule jeweils mehrere Lehrer mit der Wahrnehmung der in Z 1 bis 3 genannten Tätigkeiten betraut, so ist die in diesen Ziffern bestimmte Gesamteinrechnung auf diese Lehrer in aliquotem Ausmaß aufzuteilen. Die in Abs. 1 Z 3 vorgesehene Einrechnung je Schülerin bzw. je Schüler gebührt für Abschlussklassen bis zum Beginn der Hauptferien.
-Version since 2011-08-31 (BGBl. II Nr. 288/2011)
+Version since 2011-08-31 (BGBl. II Nr. 288/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40131454)
 
 ## § 4 Nebenleistungsverordnung
 § 4. (1) Für
@@ -49,7 +49,7 @@ sind, sofern es sich um öffentliche oder mit dem Öffentlichkeitsrecht ausgesta
 - 3. bei einer Anzahl von 201 bis einschließlich 300 Schülern im Ausmaß von 1,5 Werteinheiten,
 - 4. bei einer Anzahl von mehr als 300 Schülern im Ausmaß von 2 Werteinheiten.
 (3) Für Studienkoordinatoren an Schulen im Sinne des Abs. 1 erhöht sich die Zahl der in Abs. 2 Z 1 bis 4 angeführten Werteinheiten um je eine Werteinheit, wenn diese Schulen als selbstständige Abendschulen geführt werden.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192130)
 
 ## § 5 Nebenleistungsverordnung
 § 5. (1) Ist eine Lehrperson mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung an technischen Lehranstalten oder am Werkschulheim Felbertal in Ebenau betraut, ist die Tätigkeit je Schule in folgendem Ausmaß in die Lehrverpflichtung einzurechnen:
@@ -68,7 +68,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 (6) Für die der Bundesministerin oder dem Bundesminister für Bildung unterstellten Schulen sind Abs. 1, 2 und 4 anzuwenden. Abs. 5 ist mit der Maßgabe anzuwenden, dass an die Stelle der Bildungsdirektion das Bundesministerium für Bildung tritt.
 (7) Sind an einer Schule mehrere Lehrpersonen mit der Werkstättenleitung, der Werkstättenlaborleitung oder der Bauhofleitung betraut, so ist die nach Abs. 1 bis 5 zu bestimmende Gesamteinrechnung auf diese Lehrpersonen unter Bedachtnahme auf die Anzahl der von diesen zu leitenden Werkstätten, Werkstättenlabore oder Bauhöfe und auf die Anzahl der Klassen, für die die betreffenden Werkstätten, Werkstättenlabore und Bauhöfe in Betracht kommen, aufzuteilen.
 (8) Jahrgänge gelten als Klassen.
-Version since 2025-06-18 (BGBl. II Nr. 109/2025)
+Version since 2025-06-18 (BGBl. II Nr. 109/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269612)
 
 ## § 6 Nebenleistungsverordnung
 § 6. (1) Die pädagogische Betreuung von Informationstechnologie-Arbeitsplätzen (IT-Arbeitsplätzen) für pädagogisch-fachliche Einsatzbereiche an berufsbildenden mittleren und höheren Schulen, an allgemein bildenden höheren Schulen sowie am Bundes-Blindenerziehungsinstitut und am Bundesinstitut für Gehörlosenbildung ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich insbesondere
@@ -122,7 +122,7 @@ für am informations- und kommunikationstechnologie-gestützten Unterricht gemä
 Abs. 2 vorletzter Satz ist anzuwenden.
 (5) Zur Ausübung der IT-Betreuung ist eine entsprechende fachliche Eignung durch einen facheinschlägigen Studienabschluss, durch den Nachweis einer mindestens dreijährigen facheinschlägigen Tätigkeit in der Schule oder Wirtschaft oder entsprechende IT-Zertifikate, die sich auf eine Betreuung von komplexen IT-Anlagen beziehen, nachzuweisen. Überdies ist je Schuljahr eine facheinschlägige Weiterbildung im Ausmaß von 15 Stunden zu absolvieren.
 (6) Die Einrechnungen in die Lehrverpflichtung gemäß Abs. 3, 4 und 4a gebühren zusätzlich zu den sich gemäß den Abs. 1 und 2 für die genannten Schulen ergebenden Einrechnungen.
-Version since 2021-09-06 (BGBl. II Nr. 399/2021)
+Version since 2021-09-06 (BGBl. II Nr. 399/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237993)
 
 ## § 7 Nebenleistungsverordnung
 § 7. Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an Handelsakademien, Handelsschulen, deren Sonderformen sowie an Lehranstalten für Tourismus (nicht jedoch dem Vorbereitungslehrgang für Tourismus), an Lehranstalten für wirtschaftliche Berufe und an Lehranstalten für Mode und Bekleidungstechnik und für künstlerische Gestaltung erforderlichen facheinschlägigen betriebswirtschaftlichen und im Rechnungswesen eingesetzten serverunterstützten Software und webbasierten Arbeitsumgebungen wie mySAP, einschließlich der laufend zu aktualisierenden Programme und Datenbestände (beispielsweise im computerunterstützten Rechnungswesen: Finanzbuchführung, Anlagenbuchführung, Fakturierung, Kostenrechnung und Personalverrechnung) sowie der für die Ausbildungsschwerpunkte notwendigen facheinschlägigen praxisrelevanten Anwendersoftware wie Kundenbetreuungs-, Buchungs- und Rezeptionsprogramme und eCommerce-Plattformen, ist zusätzlich zu den gemäß § 6 gebührenden Einrechnungen wie folgt in die Lehrverpflichtung einzurechnen:
@@ -133,7 +133,7 @@ Version since 2021-09-06 (BGBl. II Nr. 399/2021)
 | 501 bis 800 | 2,762 |
 | mehr als 800 | 3,315 |
 § 6 Abs. 2 vorletzter Satz findet sinngemäß Anwendung.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192132)
 
 ## § 8 Nebenleistungsverordnung
 § 8. (1) Die pädagogisch-fachliche Betreuung der für den lehrplanmäßigen Unterricht an technischen und gewerblichen Lehranstalten zur Erreichung facheinschlägiger Berufsqualifikationen erforderlichen IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz (insbesondere CAD-, CAM-, CAE- oder CAX- Anlagen) ist in dem in Abs. 2 angeführten Ausmaß in die Lehrverpflichtung einzurechnen. Diese Betreuung umfasst im pädagogisch-fachlichen Bereich jedenfalls
@@ -147,19 +147,19 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 (2) Das Ausmaß der Einrechnung in die Lehrverpflichtung beträgt bis 10 IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz 2 Wochenstunden der Lehrverpflichtungsgruppe II, von 11 bis 15 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz 3 Wochenstunden der Lehrverpflichtungsgruppe II und für jede weitere begonnene Einheit von 5 IT-Arbeitsplätzen mit hochwertigem und umfassendem Softwareeinsatz je eine weitere Wochenstunde, höchstens jedoch 10 Wochenstunden der Lehrverpflichtungsgruppe II.
 (3) Für die Bemessung der Anzahl der IT-Arbeitsplätze mit hochwertigem und umfassendem Softwareeinsatz ist § 6 Abs. 3 letzter Satz sinngemäß anzuwenden.
 (4) Gebührt eine Einrechnung gemäß Abs. 1 und 2, so sind die von diesen Absätzen erfassten ITArbeitsplätze bei der Bemessung der Einrechnung nach § 6 nicht neuerlich zu berücksichtigen.
-Version since 2007-10-01 (BGBl. II Nr. 294/2007)
+Version since 2007-10-01 (BGBl. II Nr. 294/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40091575)
 
 ## § 9 Nebenleistungsverordnung
 § 9. Sind an einer Schule mehrere Lehrer mit der Betreuung von IT-Arbeitsplätzen befasst, so sind die nach den §§ 6 bis 8 bestimmten Einrechnungen auf diese Lehrer unter Bedachtnahme auf die übertragenen Aufgaben aufzuteilen.
-Version since 2004-12-01
+Version since 2004-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40059426)
 
 ## § 10 Nebenleistungsverordnung
 § 10. Werden dieselben IT-Arbeitsplätze von mehreren Schulen gemeinsam benutzt, so darf die Gesamteinrechnung gemäß den §§ 6 bis 8 nur einmal erfolgen, wobei im Fall der §§ 6 und 7 die Schülerinnen und Schüler der betreffenden Schulen zusammenzuzählen sind.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192133)
 
 ## § 10a Nebenleistungsverordnung
 § 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
-Version since 2017-04-01 (BGBl. II Nr. 90/2017)
+Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40192135)
 
 ## § 11 Nebenleistungsverordnung
 § 11. (1) Diese Verordnung tritt mit 1. Dezember 2004 in Kraft.
@@ -178,7 +178,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017)
 - 1. § 1a Abs. 1 bis 3 und Abs. 5 bis 7 mit 1. September 2026,
 - 2. § 1a Abs. 4 mit 1. September 2027.
 § 11 Abs. 10 zweiter Satz tritt mit dem der Kundmachung folgenden Tag außer Kraft.
-Version since 2026-05-13 (BGBl. II Nr. 120/2026)
+Version since 2026-05-13 (BGBl. II Nr. 120/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277813)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

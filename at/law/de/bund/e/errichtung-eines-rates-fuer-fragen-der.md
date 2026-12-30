@@ -4,6 +4,8 @@ short: "Errichtung eines Rates für Fragen der österreichischen Integrations- u
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 368/1989"
 source_id: "10001007"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001007"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"

@@ -68,18 +68,18 @@ bei Einsatz nasser Verfahren zur Abluftreinigung Kreislaufführung des Waschwass
   - g) Einsatz von Ausgleichsbecken zur Abminderung von Abwassermengen- und -konzentrationsspitzen bei Direkt- und Indirekteinleitern;
   - h) Einsatz physikalischer, physikalisch-chemischer oder chemischer Abwasserreinigungsverfahren (Siebung, Sedimentation, Filtration, Flockung/Fällung, Neutralisation) für hochbelastete Abwasserteilströme oder für das Gesamtabwasser bei Direkt- und Indirekteinleitern;
   - i) vom Abwasser gesonderte Erfassung und Verwertung der bei der Abwasserreinigung anfallenden Rückstände oder deren Entsorgung als Abfall (AWG, BGBl. Nr. 325/1990).
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237904)
 
 ## § 2 AEV Industrieminerale
 § 2. (1) Durch nachstehend genannte Parameter der Anlagen A bis C werden gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959 erfaßt:
 Blei (Nr. 6), Cadmium (Nr. 7), Chrom-Gesamt (Nr. 8), Chrom-VI (Nr. 9), Cobalt (Nr. 10), Kupfer (Nr. 12), Nickel (Nr. 13), Zink (Nr. 14), Ammonium (Nr. 15), AOX (Nr. 19), Kohlenwasserstoff-Index (Nr. 20) und Phenolindex (Nr. 21).
 (2) Zusätzlich zu Abs. 1 erfaßt bei einer Einleitung gemäß § 1 Abs. 2, bei welcher für die Herstellung von Faserzementprodukten Asbestfasern (BGBl. Nr. 324/1990) eingesetzt werden, der Parameter Abfiltrierbare Stoffe (Nr. 3) der Anlage B gefährliche Abwasserinhaltsstoffe gemäß § 33a WRG 1959.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214947)
 
 ## § 3 AEV Industrieminerale
 § 3. (1) Eine Abwassereinleitung gemäß § 1 Abs. 1 bis 3 in ein Fließgewässer oder in eine öffentliche Kanalisation ist unter Bedachtnahme auf § 3 Abs. 10 AAEV an Hand der eingeleiteten Stundenfrachten der Abwasserinhaltsstoffe zu beurteilen. Für einen Abwasserinhaltsstoff der Anlagen A bis C, dessen Emissionswert mit einer Konzentration festgelegt ist, ergibt sich die höchstzulässige Stundenfracht durch Multiplikation des Emissionswertes mit der bei der wasserrechtlichen Bewilligung festzulegenden Größe der maximalen Stundenabwassermenge.
 (2) Bei einer Anlage gemäß § 1 Abs. 2 ergibt sich im Fall der Abwassereinleitung bei Reinigungs- oder Wartungsarbeiten die höchstzulässige Gesamtfracht für einen Abwasserinhaltsstoff, dessen Emissionswert in Anlage B als produktionsspezifische Fracht festgelegt ist, durch Multiplikation dieses Emissionswertes mit der zwischen zwei aufeinanderfolgenden Reinigungs- und Wartungsvorgängen hergestellten höchstzulässigen Faserzementproduktmenge (festgelegt durch Multiplikation der installierten Herstellungskapazität für Faserzementprodukte in Tonnen pro Stunde mit der Anzahl der Stunden zwischen zwei aufeinanderfolgenden Reinigungen und Wartungen).
-Version since 1998-11-28
+Version since 1998-11-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12140543)
 
 ## § 4 AEV Industrieminerale
 § 4. (1) Ein Emissionswert für einen Abwasserparameter der Anlagen A bis C ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -92,7 +92,7 @@ Version since 1998-11-28
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Überwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2, 3 oder 5 bis 21 der Anlagen A bis C ermittelt, der zwischen dem Emissionswert und dessen 1,5fachem liegt, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Überwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
 - 2. Für die Parameter Temperatur und pH-Wert gilt Abs. 2.
 (4) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen. Insbesondere sind die abweichenden oder speziellen Bestimmungen zur Probenahme gemäß Abschnitt V der Anlage A der MVW einzuhalten.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214948)
 
 ## § 5 AEV Industrieminerale
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 bis 3 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlagen A bis C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen. Innerhalb von zwei Jahren hat eine Abwassereinleitung gemäß
@@ -102,7 +102,7 @@ zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (3) § 2 Abs. 1, § 4 Abs. 4, Anlage A Pkt. 20, Anlage A Fußnote b), Anlage B Pkt. 2 und Pkt. 20, Anlage B Fußnote e), Anlage C Pkt. 2 und Pkt. 20 und Anlage C Fußnote c) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
 (4) § 1 Abs. 7 Z 3 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2021-09-10 (BGBl. II Nr. 389/2021)
+Version since 2021-09-10 (BGBl. II Nr. 389/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40237905)
 
 ## Anl. 1 AEV Industrieminerale
 **Anlage A**
@@ -125,7 +125,7 @@ Version since 2021-09-10 (BGBl. II Nr. 389/2021)
 - b) Im Einzelfall ist ein höherer Emissionswert zulässig, wenn sichergestellt ist, daß keine Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage besteht (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - c) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - d) Bei Abwasser aus der Herstellung von Kalksandstein (§ 1 Abs. 4 Z 7) 150 mg/l.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214950)
 
 ## Anl. 2 AEV Industrieminerale
 **Anlage B**
@@ -153,7 +153,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - e) Der Emissionswert ist im Einzelfall bei Korrosionsgefahr für zementgebundene Werkstoffe im Bereich der öffentlichen Kanalisations- und Kläranlage festzulegen (technische Norm betreffend „Ausführung von Kanalanlagen“ gemäß Anlage A Abschnitt IV der MVW).
 - f) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - g) Die Festlegung für den Parameter AOX erübrigt eine Festlegung für den Parameter POX.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214951)
 
 ## Anl. 3 AEV Industrieminerale
 **Anlage C**
@@ -188,7 +188,7 @@ Version since 2019-05-24 (BGBl. II Nr. 128/2019)
 - d) Die Festlegung für den Parameter CSB erübrigt eine Festlegung für die Parameter TOC und BSB5.
 - e) Bei einer Kreislaufführungsrate des Abwassers von größer als 50% des stündlichen Gesamtwasserverbrauches einer Anlage gemäß § 1 Abs. 6 ist ein Emissionswert von 100 mg/l zulässig.
 - f) Vorschreibung nur bei Abwasser gemäß § 1 Abs. 3 aus der Schleifmittelherstellung erforderlich, wenn Phenol-Formaldehyd-Harze als Bindemittel eingesetzt werden.
-Version since 2019-05-24 (BGBl. II Nr. 128/2019)
+Version since 2019-05-24 (BGBl. II Nr. 128/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40214952)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

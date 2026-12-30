@@ -57,7 +57,7 @@ Ist abzusehen, dass der Übernahmekommission im Zuge eines Verfahrens Barauslage
 - 8.7. Diese Gebührenordnung tritt am 1. Jänner 2011 in Kraft und ist auf alle Fälle anzuwenden, die nach ihrem Inkrafttreten bei der Übernahmekommission anhängig werden.
 Die aufgrund eines Beschlusses der Geschäftsleitung der Wiener Börse AG vom 9. Juni 2006 erlassene Gebührenordnung der Wiener Börse AG für das Verfahren vor der Übernahmekommission, kundgemacht mit Veröffentlichung der Wiener Börse AG Nr. 824 vom 12. Juni 2006, und verlautbart im Bundesgesetzblatt für die Republik Österreich Teil II Nr. 369 vom 2. Oktober 2006 tritt zu diesem Zeitpunkt mit der Maßgabe außer Kraft, dass sie auf zu diesem Zeitpunkt bei der Übernahmekommission anhängige Fälle anwendbar bleibt.
 Kundgemacht mit Veröffentlichung des Börseunternehmens Wiener Börse AG Nr. 1756 vom 25. November 2010.
-Version since 2011-01-01
+Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40122809)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

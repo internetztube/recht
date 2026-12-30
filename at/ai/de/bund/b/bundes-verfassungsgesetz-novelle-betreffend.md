@@ -5,7 +5,7 @@ Federal constitutional act, first published BGBl. Nr. 59/1964. [in force today (
 ## Art. 1 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
 **Artikel I.**
 (Anm.: Änderung des B-VG, BGBl. Nr. 1/1930)
-Version since 1964-04-07
+Version since 1964-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006339)
 
 ## Art. 2 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
 **Artikel II.**
@@ -21,12 +21,12 @@ Die nachstehenden Staatsverträge und in Staatsverträgen enthaltenen Bestimmung
 (Anm.: Z 8 und 10 durch Art. 2 § 1 Abs. 2 Z 9, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (Anm.: Z 11 durch Art. 2 § 1 Abs. 3 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (Anm.: Z 12 und 13 durch Art. 2 § 1 Abs. 2 Z 9, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-Version since 2008-01-01 (BGBl. I Nr. 2/2008)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093607)
 
 ## Art. 3 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
 **Artikel III.**
 Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
-Version since 1964-04-07
+Version since 1964-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006341)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

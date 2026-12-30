@@ -28,7 +28,7 @@ ein im Nostrifikationsbescheid oder im Lehrplan vorgeschriebenes Berufspraktikum
 - 14a. Staatsangehörige der Vereinigten Staaten von Amerika, die das 18. Lebensjahr vollendet und das 31. Lebensjahr nicht überschritten haben, hinsichtlich ihrer Beschäftigung während eines längstens zwölfmonatigen Ferienaufenthalts im Bundesgebiet, sofern österreichische Staatsangehörige in den Vereinigten Staaten von Amerika im Rahmen eines bilateralen Programmes für berufliche Entwicklung und kulturellen Austausch eine Beschäftigung aufnehmen dürfen;
 - 15. Staatsangehörige der Volksrepublik China, die nachweislich ausgebildete Spezialitätenköche/köchinnen in der gehobenen Gastronomie sind, für eine Beschäftigung als Spezialitätenkoch/köchin in der gehobenen Gastronomie über einen Zeitraum von längstens drei Jahren, sofern österreichische Staatsbürger/innen in der Volksrepublik China auf Basis der Gegenseitigkeit unter den gleichen Voraussetzungen eine Beschäftigung aufnehmen dürfen;
 - 16. AusländerInnen, die seit mindestens drei Monaten zum Asylverfahren zugelassen sind, hinsichtlich der Erbringung von einfachen haushaltstypischen Dienstleistungen in Privathaushalten gemäß § 1 Abs. 1 des Dienstleistungsscheckgesetzes (DLSG), BGBl. I Nr. 45/2005.
-Version since 2026-05-12 (BGBl. II Nr. 117/2026)
+Version since 2026-05-12 (BGBl. II Nr. 117/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277701)
 Decisions (7 of 7):
 - [OGH 8ObA25/21s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/05/JJT_20210526_OGH0002_008OBA00025_21S0000_000.md) 2021-05-26 [before current version]: Ihrer Ansicht nach wäre der Kläger aber als „Ferialarbeitnehmer“ im Sinn des Kollektivvertrags einzustufen, weil er über eine Bestätigung des AMS nach § 3 Abs 8 AuslBG (iVm § 1 Abs 4 AuslBG) verfügte, dass die in § 1 Z 14 AuslBVO normierten Voraussetzungen erfüllt sind.
 - [VwGH Ra 2019/22/0154](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2020/01/JWT_2019220154_20200123L00.md) 2020-01-23 [before current version]: Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfechtungsrecht VwRallg9/2 | cites: … ngeachtet der Frage, ob die Erteilung zu Recht erfolgt sei - der Österreichische Austauschdienst sei nicht mehr als Verein konstituiert -, habe die Erstrevisionswerberin stets Aufenthaltsbewilligungen gemäß § 62 NAG iVm § 1 Z 5 AuslBVO innegehabt, welche gemäß § 8 Abs. 1 Z 12 NAG als "Aufenthaltsbewilligungen - Sonderfälle unselbständiger Erwerbstätigkeit" weitergälten.
@@ -54,7 +54,7 @@ Decisions (7 of 7):
 (12) § 1 Z 6 in der Fassung der Verordnung BGBl. II Nr. 13/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 1 Z 14 und 14a in der Fassung der Verordnung BGBl. II Nr. 59/2024 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (14) § 1 Z 2 und Z 6a in der Fassung der Verordnung BGBl. II Nr. 117/2026 treten mit dem der Kundmachung folgenden Tag in Kraft.
-Version since 2026-05-12 (BGBl. II Nr. 117/2026)
+Version since 2026-05-12 (BGBl. II Nr. 117/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40277702)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

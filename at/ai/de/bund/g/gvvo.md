@@ -5,7 +5,7 @@ Ordinance, first published BGBl. II Nr. 190/2008. [in force today (official)](ht
 ## § 1 GVVO
 **Geltungsbereich**
 § 1. Diese Verordnung findet Anwendung auf die Meldung schwerwiegender unerwünschter Reaktionen bei der Gewinnung von menschlichen Zellen oder Geweben, die Meldung schwerwiegender unerwünschter Reaktionen bei der Verwendung dieser Produkte und die Meldung schwerwiegender Zwischenfälle im Zusammenhang mit der Gewinnung, Verarbeitung, Lagerung oder Verteilung und bei der Verwendung von menschlichen Zellen oder Geweben zur Anwendung beim Menschen.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099003)
 
 ## § 2 GVVO
 **Begriffsbestimmungen**
@@ -16,7 +16,7 @@ Version since 2008-06-14
 (5) „Gewebebank“ ist jede Einrichtung, in der Tätigkeiten im Zusammenhang mit der Verarbeitung, Lagerung oder Verteilung menschlicher Zellen und Geweben zur Anwendung beim Menschen ausgeführt werden.
 (6) „Verantwortliche Person“ ist eine Person im Sinne des § 9 Gewebesicherheitsgesetz (GSG), BGBl. I Nr. 49/2008.
 (7) „Anwender“ sind Krankenanstalten oder freiberuflich tätige Ärzte oder Zahnärzte, die für die Verwendung von menschlichen Zellen oder Gewebe beim Menschen verantwortlich sind.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099004)
 
 ## § 3 GVVO
 **Meldungen schwerwiegender unerwünschter Reaktionen**
@@ -26,7 +26,7 @@ Version since 2008-06-14
 (4) Nach Aufklärung der Verdachtsfälle gemäß Abs. 3 hat der Anwender der Gewebebank bzw. der Einrichtung umgehend eine Meldung über die Schlussfolgerungen der Untersuchung der schwerwiegenden unerwünschten Reaktion zu übermitteln. Diese hat das klinische Ergebnis (vollständige Genesung, leichte Folgeerscheinungen, schwerwiegende Folgeerscheinungen oder Tod), das Untersuchungsergebnis und die daraus gezogenen Schlussfolgerungen und allfällige Empfehlungen für Präventiv- und Korrekturmaßnahmen zu enthalten.
 (5) Jede Gewebebank bzw. bei Direktverwendung jede Einrichtung hat dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich alle vermuteten schwerwiegenden unerwünschten Reaktionen gemäß Abs. 1 und Abs. 3 zu melden. Diese Meldungen haben die Art der gewonnenen Zellen oder Gewebe bzw. die Art der an der vermuteten schwerwiegenden unerwünschten Reaktion beteiligten Zellen oder Gewebe und die Art der vermuteten schwerwiegenden unerwünschten Reaktion zu enthalten. Gegebenenfalls ist auch zu melden, welche Maßnahmen in Bezug auf andere betroffene, zur Verwendung beim Menschen verteilte Zellen oder Gewebe ergriffen wurden.
 (6) Nach Aufklärung der Verdachtsfälle hat die Gewebebank bzw. bei Direktverwendung die Einrichtung zur Gewinnung dem Bundesamt für Sicherheit im Gesundheitswesen umgehend einen Bericht über die Schlussfolgerungen der Untersuchung der schwerwiegenden unerwünschten Reaktion zu übermitteln. Dieser hat das klinische Ergebnis (vollständige Genesung, leichte Folgeerscheinungen, schwerwiegende Folgeerscheinungen oder Tod), das Untersuchungsergebnis und die daraus gezogenen Schlussfolgerungen und allfällige Präventiv- und Korrekturmaßnahmen zu enthalten.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099005)
 
 ## § 4 GVVO
 **Jahresmeldungen schwerwiegender unerwünschter Reaktionen**
@@ -39,7 +39,7 @@ Dabei hat eine Zuordnung zu den folgenden Punkten zu erfolgen:
 - 4. übertragene maligne Erkrankungen,
 - 6. sonstige Krankheitsübertragungen und
 - 7. sonstige schwerwiegenden Reaktion.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099006)
 
 ## § 5 GVVO
 **Meldungen schwerwiegender Zwischenfälle**
@@ -49,29 +49,29 @@ Version since 2008-06-14
 (4) Nach Aufklärung der Verdachtsfälle gemäß Abs. 3 hat der Anwender der Gewebebank bzw. der Einrichtung umgehend eine Meldung über die Schlussfolgerungen der Untersuchung des schwerwiegenden Zwischenfalls zu übermitteln. Diese hat eine eingehende Analyse der Hauptursache und Einzelheiten zu den getroffenen Korrekturmaßnahmen zu enthalten.
 (5) Jede Gewebebank bzw. bei Direktverwendung jede Einrichtung hat dem Bundesamt für Sicherheit im Gesundheitswesen unverzüglich alle vermuteten schwerwiegenden Zwischenfälle gemäß Abs. 1 und Abs. 3 zu melden. Jede Gewebebank hat weiters alle vermuteten schwerwiegenden Zwischenfälle beim Transport, bei der Verarbeitung, Lagerung oder Verteilung, die die Qualität und Sicherheit der Zellen und Gewebe beeinflussen können, unverzüglich dem Bundesamt für Sicherheit im Gesundheitswesen zu melden. Bei der Meldung ist dahingehend zu differenzieren, ob es sich um einen Defekt bei Zellen oder Geweben, um ein Ausrüstungsversagen, um menschliches Versagen oder einen sonstigen schwerwiegenden Zwischenfall handelt. Gegebenenfalls ist auch zu melden, welche Maßnahmen in Bezug auf andere betroffene, zur Verwendung beim Menschen verteilte Zellen oder Gewebe ergriffen wurden.
 (6) Nach Aufklärung der Verdachtsfälle hat die Gewebebank bzw. bei Direktverwendung die Einrichtung dem Bundesamt für Sicherheit im Gesundheitswesen umgehend einen Bericht über die Schlussfolgerungen der Untersuchung des schwerwiegenden Zwischenfalls zu übermitteln. Dieser hat eine eingehende Analyse der Hauptursache und Einzelheiten zu den getroffenen Korrekturmaßnahmen zu enthalten.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099007)
 
 ## § 6 GVVO
 **Jahresmeldungen schwerwiegender Zwischenfälle**
 § 6. (1) Jede Gewebebank bzw. jede Einrichtung hat bis spätestens 30. April für das zurückliegende Kalenderjahr dem Bundesamt für Sicherheit im Gesundheitswesen einen vollständigen Bericht über alle schwerwiegenden Zwischenfälle gemäß § 5 aus ihrem Bereich zu übermitteln.
 (2) Dieser hat die Zahl der schwerwiegenden Zwischenfälle, differenziert nach Ursachen (Defekt bei Zellen oder Geweben, Ausrüstungsversagen, menschliches Versagen oder sonstiger schwerwiegender Zwischenfall) und die Gesamtzahl der verteilten Zellen und Gewebe zu enthalten.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099008)
 
 ## § 7 GVVO
 **Form der Meldungen**
 § 7. Meldungen gemäß dieser Verordnung haben mittels Formularen zu erfolgen, die auf der Homepage des Bundesamtes für Sicherheit im Gesundheitswesen veröffentlicht sind.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099009)
 
 ## § 8 GVVO
 **Jahresberichte an die Europäische Kommission**
 § 8. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat der Europäischen Kommission bis zum 30. Juni des Folgejahres einen Bericht über die Meldungen der schwerwiegenden unerwünschten Reaktionen und Zwischenfälle zu übermitteln.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen veröffentlicht auf seiner Homepage die von der Europäischen Kommission verfasste Zusammenfassung der von den Mitgliedstaaten eingegangenen Berichte.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099010)
 
 ## § 9 GVVO
 **Bezugnahme auf Rechtsakte der Europäischen Gemeinschaft**
 § 9. Durch diese Verordnung wird die Richtlinie 2006/86/EG der Kommission vom 24. Oktober 2006 zur Durchführung der Richtlinie 2004/23/EG des Europäischen Parlaments und des Rates hinsichtlich der Anforderungen an die Rückverfolgbarkeit, der Meldung schwerwiegender Zwischenfälle und unerwünschter Reaktionen sowie bestimmter technischer Anforderungen an die Kodierung, Verarbeitung, Konservierung, Lagerung und Verteilung von menschlichen Geweben und Zellen, ABl. Nr. L 294 vom 25. Oktober 2006 S 32, umgesetzt.
-Version since 2008-06-14
+Version since 2008-06-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40099011)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

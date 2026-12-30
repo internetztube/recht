@@ -6,7 +6,7 @@ Ordinance, first published BGBl. II Nr. 250/2024. [in force today (official)](ht
 § 1. Im Sinne dieser Verordnung bezeichnet der Begriff
 - 1. „Schauetikett“ das Etikett, das nicht sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, enthält, und
 - 2. „Hauptetikett“ das Etikett, das sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 enthält.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265237)
 
 ## § 2 DAC-Verordnung „Kamptal“
 § 2. (1) Das Herkunftsgebiet für Kamptal DAC entspricht dem Weinbaugebiet Kamptal.
@@ -14,7 +14,7 @@ Version since 2024-09-17
 - 1. Gebietswein: Der Wein wird aus Trauben bereitet, die im Weinbaugebiet Kamptal geerntet wurden. Diese Weine weisen folgende Charakteristik auf: leichte bis mittlere Stilistik, keine Botrytis-Dominanz, kein wahrnehmbarer Holzton, ausgewogen, in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
 - 2. Ortswein: Der Wein wird aus Trauben bereitet, die in einer im Anhang definierten ortsübergreifenden Weinbaugemeinde geerntet wurden. Diese Weine weisen folgende Charakteristik auf: mittelkräftige Stilistik, keine Botrytisdominanz, ortsübliche Reife, kein wahrnehmbarer Holzton, ausgewogen, in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
 - 3. Riedenwein: Der Wein wird aus Trauben bereitet, die aus einer gemäß Niederösterreichischem Landesweinbaugesetz 2002, LGBl. 6150-0, in der Fassung LGBl. Nr. 3/2020, verordneten Ried des Weinbaugebietes Kamptal geerntet wurden. Diese Weine weisen folgende Charakteristik auf: mittlere bis kräftige Stilistik, geprägt von den spezifischen Eigenschaften hinsichtlich Boden und Klima der entsprechenden Ried, würzig bis mittleres Aroma, keine Botrytisdominanz, kein oder nur leichter bis mittlerer Holzton, ausgewogen, in der Dichte der Typizität des angegebenen Jahrgangs entsprechend.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265238)
 
 ## § 3 DAC-Verordnung „Kamptal“
 § 3. Wein kann unter der Bezeichnung ‚DAC‘ oder ‚Districtus Austriae Controllatus‘ in Verbindung mit der Angabe des Weinbaugebietes Kamptal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden weiteren Anforderungen entspricht:
@@ -33,31 +33,31 @@ Version since 2024-09-17
 - 13. Die Angabe des Erntejahres ist verpflichtend.
 - 14. Bei Verwendung des Begriffes „Reserve“ wird der Wein erst ab 1. Juli des auf die Ernte zweitfolgenden Jahres zur Prüfnummer eingereicht.
 - 15. Eine Bezeichnung gemäß §1 Abs. 1 Z 6 lit. g Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, in der jeweils geltenden Fassung, ist unzulässig.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265239)
 
 ## § 4 DAC-Verordnung „Kamptal“
 § 4. Geografische Einheiten des Weinbaugebiets Kamptal, die kleiner als das Weinbaugebiet sind, dürfen nur für die Bezeichnung von Weinen gemäß § 3 verwendet werden.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265240)
 
 ## § 5 DAC-Verordnung „Kamptal“
 § 5. Wein mit der Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebiets Kamptal ist im Weinbaugebiet Kamptal herzustellen und abzufüllen. Die Herstellung und Abfüllung von Wein mit der Bezeichnung „DAC‘ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kamptal außerhalb des Weinbaugebiets Kamptal darf nur nach Meldung an das Regionale Weinkomitee Kamptal erfolgen.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265241)
 
 ## § 6 DAC-Verordnung „Kamptal“
 § 6. Wer erstmalig beabsichtigt, einen Antrag auf Erteilung der staatlichen Prüfnummer für einen Wein mit der Bezeichnung „DAC‘ oder „Districtus Austriae Controllatus‘ in Verbindung mit der Angabe des Weinbaugebietes Kamptal zu stellen, hat dies dem Regionalen Weinkomitee Kamptal schriftlich (auch E-Mail oder Fax) mitzuteilen.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265242)
 
 ## § 7 DAC-Verordnung „Kamptal“
 § 7. Der Wein darf nur in Glasflaschen an den Verbraucher abgegeben werden, außer er wird am Ort der Verabreichung sofort verbraucht. Bei der Abgabe in Glasflaschen sind Nennvolumina von 1,0 Liter und 2,0 Liter nicht zulässig.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265243)
 
 ## § 8 DAC-Verordnung „Kamptal“
 § 8. Für die Durchführung von Maßnahmen zur Verbesserung der Kenntnis und Transparenz von Wein mit der Bezeichnung „DAC‘ oder „Districtus Austriae Controllatus‘ in Verbindung mit der Angabe des Weinbaugebietes Kamptal wird das Regionale Weinkomitee Kamptal ermächtigt, Beiträge einzuheben. Die Art und Höhe der Beiträge ist vom Regionalen Weinkomitee Kamptal festzusetzen und hat sich am für die Durchführung der Maßnahme erforderlichen Ausmaß zu orientieren.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265244)
 
 ## § 9 DAC-Verordnung „Kamptal“
 § 9. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; zugleich tritt die DAC-Verordnung „Kamptal“, BGBl. II Nr. 273/2017, außer Kraft. Weine bis einschließlich des Jahrgangs 2023 dürfen weiterhin unter Einhaltung der bislang geltenden bezeichnungsrechtlichen Vorschriften in Verkehr gebracht werden.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265245)
 
 ## Anl. 1 DAC-Verordnung „Kamptal“
 **Anhang**
@@ -74,7 +74,7 @@ Ortsübergreifende Weinbaugemeinden gemäß § 2 Z 2
 - 10. SCHILTERN – umfasst die Rieden der Katastralgemeinde Schiltern bestehend aus: Anger, Einöd, Haide, Ried in der Ried Steinberg, Kellerberg, Laaberg, Tanzer.
 - 11. SCHÖNBERG – umfasst die Rieden der Katastralgemeinde Schönberg bestehend aus: Hofstatt, Bernthal, Ried in der Ried Bühel, Ried in der Ried Ogratzthal, Ried in der Ried Obere Hofstatt, Im Renner, Rosenberg, Kalvarienberg und Wolfsgraben. Weiters die Rieden der Katastralgemeinde Neustift bei Schönberg bestehend aus: Wolfsgraben, Gerichtsthal, Obere Hofstatt und Untere Hofstatt. Weiters die Rieden der Katastralgemeinde Mollands bestehend aus: Steinleiten, Schöntal und Mollandser Berg (ehemals Oberer Albling). Weiters die Rieden der Katastralgemeinde Stiefern bestehend aus: Jägerkreuz, Irbling, Spittalern, Gehen, Goldnagel, Gleißeln und Klopfhartsberg. Weiters die Rieden der Katastralgemeinde Thürneustift bestehend aus: Goldnagel und Rothgraben. Weiters die Rieden der Katastralgemeinde Altenhof bestehend ausbestehend aus: Goldberg und Bründlgraben.
 - 12. LENGENFELD – umfasst die Rieden der Katastralgemeinde Lengenfeld bestehend aus: Sand, Schlickenpfening, Kittmannsberg, Wechselberg, Kiesling, Friesenrock, Riedel, Frauenberg, Schreckenstein, Ametsberg, Leimer und Pfeiffenberg.
-Version since 2024-09-17
+Version since 2024-09-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40265246)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,15 +4,15 @@ Ordinance, first published BGBl. Nr. 277/1979. [in force today (official)](https
 
 ## § 1 Einräumung von Privilegien und Immunitäten
 § 1. Die Ständige Beobachtermission der Kommission der Europäischen Gemeinschaften, die bei einer oder mehreren internationalen Organisationen im Sinne des § 1 Abs. 7 Z 1 des Bundesgesetzes BGBl. Nr. 677/1977, die ihren Sitz in Österreich haben, in Übereinstimmung mit deren Satzungen und Beschlüssen akkreditiert ist, genießt die gleichen Privilegien und Immunitäten wie die Ständige Vertretung eines Mitgliedstaates der internationalen Organisation, bei der die Beobachtermission akkreditiert ist.
-Version since 1979-04-01
+Version since 1979-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009352)
 
 ## § 2 Einräumung von Privilegien und Immunitäten
 § 2. Die Mitglieder der Ständigen Beobachtermission im Sinne des § 1 genießen die gleichen Privilegien und Immunitäten wie die Mitglieder vergleichbaren Ranges der Ständigen Vertretung eines Mitgliedstaates der internationalen Organisation, bei der die Beobachtermission akkreditiert ist.
-Version since 1979-04-01
+Version since 1979-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009353)
 
 ## § 3 Einräumung von Privilegien und Immunitäten
 § 3. Diese Verordnung tritt mit 1. April 1979 in Kraft.
-Version since 1979-04-01
+Version since 1979-04-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12009354)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.
