@@ -1,0 +1,133 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { chunks, splitLong } from "../src/build.ts";
+import { Matcher } from "../src/caselaw.ts";
+import { at } from "../src/countries/at.ts";
+import { articles, shortName } from "../src/eu.ts";
+import { compare, order, select } from "../src/sync.ts";
+
+const versions = [
+  { id: "a", from: "1988-07-01", to: "1993-12-31" },
+  { id: "b", from: "1994-01-01", to: null },
+  { id: "c", from: "2027-01-01", to: null },
+];
+
+test("current and future version", () => {
+  const { current, next } = select(versions, "2026-12-30");
+  assert.deepEqual([current?.id, next?.id], ["b", "c"]);
+});
+
+test("a new version applies from its first day", () => {
+  assert.equal(select(versions, "2027-01-01").current?.id, "c");
+});
+
+test("a repealed provision has no current version", () => {
+  assert.equal(select(versions.slice(0, 1), "2026-12-30").current, undefined);
+});
+
+test("provisions sort in their natural order", () => {
+  const labels = ["Anl. 1", "§ 10", "§ 2a", "§ 0", "Art. 2 § 1", "§ 2", "Art. 1"];
+  assert.deepEqual(labels.sort((a, b) => compare(order(a), order(b))), ["§ 0", "§ 2", "§ 2a", "§ 10", "Art. 1", "Art. 2 § 1", "Anl. 1"]);
+});
+
+const matcher = new Matcher(
+  at,
+  { MRG: ["mrg", "MRG"], ABGB: ["abgb", "ABGB"], WEG: ["weg-2002", "WEG 2002"] },
+  { "mrg|§|16": ["§ 16"], "mrg|§|30": ["§ 30"], "abgb|§|1295": ["§ 1295"], "weg-2002|§|16": ["§ 16"] },
+);
+const targets = (text: string) => [...matcher.cited(text)].flatMap((c) => c.targets.map((t) => t.join(" "))).sort();
+
+test("section with subsection", () => {
+  assert.deepEqual(targets("gemäß § 16 Abs 8 Satz 2 MRG präkludiert"), ["mrg § 16"]);
+});
+
+test("list of sections", () => {
+  assert.deepEqual(targets("nach §§ 16, 30 MRG und § 1295 Abs. 1 ABGB"), ["abgb § 1295", "mrg § 16", "mrg § 30"]);
+});
+
+test("an older act of the same name does not count", () => {
+  assert.deepEqual(targets("§ 16 WEG 1975"), []);
+  assert.deepEqual(targets("§ 16 WEG 2002"), ["weg-2002 § 16"]);
+});
+
+test("EU act cited by name", () => {
+  assert.deepEqual(targets("Art 6 Abs 1 lit f DSGVO"), ["eu/32016r0679 Art. 6"]);
+});
+
+test("EU acts cited by number", () => {
+  const text = "VO (EG) Nr 44/2001, VO (EU) 2016/679, RL 93/13/EWG, Richtlinie (EU) 2019/771, Richtlinie 2011/83/EU";
+  assert.deepEqual([...at.euCitations(text)].sort(), ["31993L0013", "32001R0044", "32011L0083", "32016R0679", "32019L0771"]);
+});
+
+test("the excerpt is one sentence without the repeated form", () => {
+  const text = "Davor. Der Antrag ist nach § 16 Abs 8 MRG verfristet.“„Der Antrag ist nach Paragraph 16";
+  const a = text.indexOf("§ 16");
+  assert.equal(matcher.excerpt(text, a, a + 14), "Der Antrag ist nach § 16 Abs 8 MRG verfristet.");
+});
+
+test("a decision is linked through its text and its list of norms", () => {
+  const file = `---\nid: "X1"\ndocket: "5Ob1/26a (5Ob2/26b)"\ndecided: "2026-01-02"\nsource_url: "https://example.org/X1"\nnorms: ["ABGB §1295", "MRG §30 Abs2"]\n---\n\nBegründung\nDie Kündigung nach § 30 MRG ist berechtigt.`;
+  const d = matcher.decision("OGH", file);
+  assert.deepEqual(d.base, { id: "X1", court: "OGH", docket: "5Ob1/26a", date: "2026-01-02", url: "https://example.org/X1" });
+  assert.deepEqual(d.hits.map((h) => [h.target.join(" "), h.count, h.quote]).sort(), [
+    ["abgb § 1295", 1, ""],
+    ["mrg § 30", 2, "… Begründung Die Kündigung nach § 30 MRG ist berechtigt."],
+  ]);
+});
+
+test("files split at the limit", () => {
+  const groups = chunks([["a", "x".repeat(60)], ["b", "x".repeat(60)], ["c", "x".repeat(10)]], 100);
+  assert.deepEqual(groups.map((g) => g.map((b) => b[0])), [["a"], ["b", "c"]]);
+});
+
+test("a huge annex is split without losing text", () => {
+  const text = Array.from({ length: 400 }, (_, i) => `line ${i}\n`).join("");
+  const pieces = [...splitLong([["Anl. 1", text]], 500)];
+  assert.ok(pieces.length > 5);
+  assert.ok(pieces.every(([, t]) => t.length <= 560));
+  assert.equal(pieces.map(([, t]) => t).join("").match(/line/g)?.length, 400);
+});
+
+test("every topic names an act once", () => {
+  for (const [topic, items] of Object.entries(at.topics)) assert.equal(new Set(items.map(([act]) => act)).size, items.length, topic);
+});
+
+test("EU articles without recitals and annexes", () => {
+  const xhtml = "<p>Erw&auml;gung</p><p>Artikel 1</p><p>Gegenstand &amp; Ziel</p><div><span>(1)</span><div>Erster Absatz</div></div><p>Artikel 2</p><p>a)</p><p>Punkt</p><p>ANHANG I</p><p>Tabelle</p>";
+  assert.deepEqual(articles(xhtml), [["Art. 1", "Gegenstand & Ziel\n(1) Erster Absatz"], ["Art. 2", "a) Punkt"]]);
+});
+
+test("EU short names", () => {
+  assert.deepEqual([shortName("32004R0261"), shortName("31985L0374"), shortName("32014R0910")], ["Fluggastrechte-VO", "RL 1985/374", "VO 910/2014"]);
+});
+
+test("links to the official source", () => {
+  assert.equal(at.actUrl("bund", "10002864"), "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002864");
+  assert.match(at.caselawUrl("MRG", "§ 16")!, /Norm=MRG%20%C2%A716$/);
+});
+
+test("bulk queries only at night, on weekends and on public holidays", async () => {
+  const { allowed, holidays } = await import("../src/ris.ts");
+  assert.equal(allowed(new Date("2026-12-30T11:00:00Z")), false, "Wednesday noon");
+  assert.equal(allowed(new Date("2026-12-30T19:30:00Z")), true, "Wednesday 20:30 in Vienna");
+  assert.equal(allowed(new Date("2026-12-30T03:30:00Z")), true, "Wednesday 04:30 in Vienna");
+  assert.equal(allowed(new Date("2026-07-01T03:30:00Z")), false, "Wednesday 05:30 in Vienna, summer time");
+  assert.equal(allowed(new Date("2027-01-02T11:00:00Z")), true, "Saturday");
+  assert.equal(allowed(new Date("2027-01-06T11:00:00Z")), true, "Epiphany");
+  assert.ok(holidays(2027).has("03-29"), "Easter Monday 2027");
+  assert.ok(holidays(2027).has("05-27"), "Corpus Christi 2027");
+});
+
+test("the spelled-out repetition of a paragraph is removed, other text is left alone", async () => {
+  const { single, convert } = await import("../src/decisions.ts");
+  const a = "Die Vermutung nach § 163 Abs. 1 ABGB kann auch durch den Beweis der relativen Unwahrscheinlichkeit entkräftet werden.";
+  const b = "Die Vermutung nach Paragraph 163, Absatz eins, ABGB kann auch durch den Beweis der relativen Unwahrscheinlichkeit entkräftet werden.";
+  assert.equal(single(a + b), a);
+  assert.equal(single(a), a);
+  assert.equal(single(b), b);
+  const plain = "Der Kläger begehrt Zahlung. Der Kläger begehrt Zahlung von 1.000 EUR samt Zinsen und brachte vor, der Beklagte habe nicht gezahlt.";
+  assert.equal(single(plain), plain);
+  const d = convert(at, "OGH", `---\nid: "X1"\ncourt: "Oberster Gerichtshof (OGH)"\ndecided: "1973-12-06"\nsource: "RIS"\n---\n\n# OGH 1\n\n${a}${b}\n`)!;
+  assert.equal(d.path, "at/caselaw/de/ogh/1973/12/X1.md");
+  assert.equal(d.text, `---\nid: "X1"\ncourt: "OGH"\ndecided: "1973-12-06"\ncountry: "at"\nlanguage: "de"\nlanguage_status: "official"\n---\n\n# OGH 1\n\n${a}\n`);
+});

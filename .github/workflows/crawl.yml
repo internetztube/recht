@@ -1,0 +1,51 @@
+name: Crawl official sources
+
+# Fetches raw data from the Austrian legal information system (RIS) into at/raw/.
+# The crawler itself keeps the operator's rules: one request every two seconds, never in parallel,
+# bulk queries only at night (20:00 to 05:00 Vienna time), on weekends and on public holidays.
+# The operator asks to be told before bulk queries start: set the repository variable
+# CRAWL_ANNOUNCED to true once that has been done. Until then this workflow does nothing.
+
+on:
+  schedule:
+    - cron: "7 19 * * *" # evening in Vienna
+    - cron: "37 0 * * *" # night in Vienna; stops by itself at 05:00
+    - cron: "7 6,12 * * 6,0" # weekends
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Never two crawls at once: the source allows no parallel connections.
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    if: vars.CRAWL_ANNOUNCED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/caselaw/
+            !/*/law/
+            !/*/ai/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Crawl in four parts and save after each
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for part in 1 2 3 4; do
+            node src/cli.ts crawl --into at/raw --minutes 75
+            git add -A at/raw
+            git commit -q -m "Raw data, $(date -u +%F\ %H:%M) UTC" || continue
+            git push -q || (git pull -q --rebase && git push -q)
+          done

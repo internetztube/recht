@@ -1,0 +1,19 @@
+{
+  "name": "recht",
+  "version": "0.1.0",
+  "description": "Law in force as plain text: versioned in git, linked to case law, laid out for AI assistants",
+  "keywords": ["law", "legislation", "case-law", "legal", "austria", "eu", "llm", "ai", "open-data", "ris", "eur-lex"],
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "update": "node src/cli.ts update",
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.0"
+  }
+}
