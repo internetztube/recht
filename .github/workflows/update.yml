@@ -51,5 +51,7 @@ jobs:
         run: |
           node src/cli.ts decisions --into .
           git reset -q
+      - name: Check links, acts and sizes before publishing
+        run: node src/cli.ts check --base "https://raw.githubusercontent.com/${{ github.repository }}/main/"
       - name: Push
         run: git push || (git pull -q --rebase && git push)

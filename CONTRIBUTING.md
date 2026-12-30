@@ -11,6 +11,7 @@
 npm ci
 npm run typecheck
 npm test
+node src/cli.ts check --base https://raw.githubusercontent.com/internetztube/recht/main/
 ```
 
 ## Adding a country

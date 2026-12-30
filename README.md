@@ -26,7 +26,7 @@ The start file tells the assistant how to navigate: topic → act → provision 
 | Austria, Burgenland | `at/law/de/burgenland` | All 1,428 state acts and ordinances | as above | – |
 | Austria, other eight states | `at/law/de/<state>` | Being crawled from the official source, state by state; an act appears once all its provisions are stored | as above | – |
 | Austria, municipalities | – | Not included | – | – |
-| European Union | `eu/ai/de` | The in-force regulations and directives most cited by the covered courts (currently 113), consolidated German text | Court of Justice and General Court: judgments in German, being fetched newest first (26,194 in total); national decisions citing each article | – |
+| European Union | `eu/ai/de` | The treaties (TEU, TFEU) and the Charter of Fundamental Rights; the in-force regulations and directives most cited by the covered courts (currently 113), consolidated German text | Court of Justice and General Court: judgments in German, being fetched newest first (26,194 in total), listed under the treaty article or act they interpret; national decisions citing each article | – |
 
 Not covered: legal maxims (*Rechtssätze*), lower and administrative courts of first instance, orders and Advocate General opinions of the EU courts, collective agreements.
 
@@ -96,6 +96,10 @@ All three are plain files with a documented format ([FORMAT.md](FORMAT.md)) and 
 The folder `at/raw/` holds what the official source returned, unchanged: for every version of every provision the record of the search interface and the document itself. Everything else can be rebuilt from it, so a change to the conversion never causes a new download; the crawler only fetches what it does not have yet.
 
 The crawler (`src/ris.ts`, workflow `crawl.yml`) keeps the rules of the Austrian legal information system for automated access: one request every two seconds, never in parallel, bulk queries only between 20:00 and 05:00 Vienna time, on weekends and on public holidays, and only after the operator has been told. Federal and state law together are about 730,000 documents, which takes several weeks at that pace.
+
+## Traceability
+
+Nothing here stands without its source. Every act names its address at the official source, every provision its document there, every decision its record, every EU text the CELEX number of the exact document used, and every raw record the address and day it was fetched ([FORMAT.md](FORMAT.md#traceability)). Before anything is published, `node src/cli.ts check` verifies that every link between the files resolves and that every act carries its source.
 
 ## Limits
 
