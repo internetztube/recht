@@ -9,7 +9,7 @@
  *
  * Layout of the store, one line of JSON per document:
  *   <level>/meta/<act number>.jsonl   the record of the search interface, unchanged
- *   <level>/text/<act number>.jsonl   {"id", "type", "fetched", "content"}
+ *   <level>/text/<act number>.jsonl   {"id", "url", "type", "fetched", "content"}
  *   state.json                        how far the crawl has come
  */
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync } from "node:fs";
@@ -187,7 +187,7 @@ export async function crawl(root: string, minutes: number, limit: number): Promi
     for (const t of todo) {
       if (!budget.open()) break;
       const content = t.url ? await budget.get(t.url) : null;
-      append(t.path, { id: t.id, type: content === null ? "none" : t.type, fetched: new Date().toISOString().slice(0, 10), content: content ?? "" });
+      append(t.path, { id: t.id, url: t.url ?? "", type: content === null ? "none" : t.type, fetched: new Date().toISOString().slice(0, 10), content: content ?? "" });
       stored++;
     }
     if (!budget.open()) break;

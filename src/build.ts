@@ -13,7 +13,7 @@ import { basename, join } from "node:path";
 import type { Caselaw } from "./caselaw.ts";
 import { countries, type Country, type PlannedItem } from "./countries/index.ts";
 import { identify, judgments, pathOf, type Judgment } from "./cjeu.ts";
-import type { EuAct } from "./eu.ts";
+import { TREATIES, type EuAct } from "./eu.ts";
 import { CACHE, OUT, bucket, lawDir, loadJson, readAct, write, type Head, type Provision } from "./store.ts";
 
 /** Characters per file, about 7,000 tokens. */
@@ -148,7 +148,7 @@ const about = (d: { summary?: string; quote: string }): string =>
   (d.summary ? `: ${d.summary}` : "") + (d.quote ? `${d.summary ? " | cites:" : ":"} ${d.quote}` : "");
 
 function provisionMd(w: Writer, country: Country, head: Head, name: string, p: Provision, cases: Caselaw[string]): string {
-  const t = [`## ${p.label} ${name}`, p.text, `Version since ${p.since}${p.amended_by ? ` (${p.amended_by})` : ""}`];
+  const t = [`## ${p.label} ${name}`, p.text, `Version since ${p.since}${p.amended_by ? ` (${p.amended_by})` : ""}, [source](${country.documentUrl(head.level, p.id)})`];
   if (p.stale) t.push(`NOTE: amended recently, the text here is still the old one: [official text](${country.documentUrl(head.level, p.id)})`);
   if (p.until) t.push(`NOTE: in force only until ${p.until}`);
   if (p.next_from) {
@@ -300,8 +300,20 @@ function buildEu(w: Writer): number {
   if (stored.length) {
     w.write("eu/ai/de/caselaw.md", "Judgments of the EU courts by year", [...byYear.keys()].sort().reverse().map((y) => `- ${w.link(`eu/ai/de/caselaw/${y}.md`, y)}: ${byYear.get(y)!.length} judgments`).join("\n"));
   }
+  const eurlex = (celex: string) => `https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:${celex}`;
   for (const x of acts) {
-    const interpreting = stored.filter((s) => s.j.interprets.includes(x.celex));
+    w.footer = `${w.link("eu/ai/de.md", "EU law")} · Source of this text: [EUR-Lex, CELEX ${x.source}](${eurlex(x.source)}), © European Union. Consolidated texts are documentation tools; only the Official Journal is authentic.`;
+    const treaty = TREATIES.find((t) => t.celex === x.celex);
+    // A judgment names the article of a treaty it interprets, so it is listed there; for other acts it names the act.
+    const byArticle = new Map<string, typeof stored>();
+    if (treaty) {
+      for (const s of stored) {
+        for (const label of new Set(s.j.interprets.flatMap((i) => i.match(treaty.editions)?.[1] ?? []).map((n) => `Art. ${Number(n)}`))) {
+          byArticle.set(label, [...(byArticle.get(label) ?? []), s]);
+        }
+      }
+    }
+    const interpreting = treaty ? [] : stored.filter((s) => s.j.interprets.includes(x.celex));
     const courts = interpreting.length
       ? `\n\nJudgments of the EU courts interpreting this act (${Math.min(interpreting.length, 30)} of ${interpreting.length}, newest first):\n${interpreting.slice(0, 30).map((s) => line(s, 260)).join("\n")}`
       : "";
@@ -312,12 +324,20 @@ function buildEu(w: Writer): number {
         t.push(`National decisions (${c.list.length} of ${c.total}):`);
         for (const y of c.list) t.push(`- [${y.court} ${y.docket}](${y.url}) ${y.date}${about(y)}`);
       }
+      const eu = byArticle.get(label);
+      if (eu) {
+        t.push(`Judgments of the EU courts (${Math.min(eu.length, 12)} of ${eu.length}, newest first):`);
+        t.push(...eu.slice(0, 12).map((s) => line(s, 260)));
+      }
       return [label, `${t.join("\n")}\n`];
     });
     w.parts(`eu/ai/de/${x.celex.toLowerCase()}`, x.title, x.short,
-      `CELEX ${x.celex}, consolidated version ${x.version}. [EUR-Lex, with recitals and annexes](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:${x.celex})${courts}`, blocks);
+      treaty
+        ? `Primary law, consolidated version of ${x.version} (OJ C 202). Article numbers as in force since 1 December 2009; older decisions cite the former numbers. [EUR-Lex, with protocols and declarations](${eurlex(x.source)})`
+        : `CELEX ${x.celex}, consolidated version ${x.version}. [EUR-Lex, with recitals and annexes](${eurlex(x.celex)})${courts}`, blocks);
   }
-  w.register("eu/ai/de", "EU law in German: the regulations and directives national courts cite most",
+  w.footer = `${w.link("start.md", "Start")} · Source: [EUR-Lex](https://eur-lex.europa.eu/homepage.html?locale=de), © European Union. Only the Official Journal is authentic.`;
+  w.register("eu/ai/de", "EU law in German: the treaties, the Charter, and the regulations and directives national courts cite most",
     acts.map((x) => [`${x.short}: ${x.title}`.slice(0, 220), `eu/ai/de/${x.celex.toLowerCase()}.md`]),
     `Language: de (official; all 24 official EU languages are equally authentic). Any other act: [EUR-Lex](https://eur-lex.europa.eu/homepage.html?locale=de)${stored.length ? `\n\n${w.link("eu/ai/de/caselaw.md", "Judgments of the EU courts by year")}` : ""}`);
   return acts.length;

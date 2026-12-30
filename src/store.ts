@@ -23,6 +23,10 @@ export interface Head {
   first_published: string;
   /** Identifier of the act in the official source. */
   source_id: string;
+  /** The act as in force today in the official source. */
+  source_url: string;
+  /** A single provision in the official source; "{id}" stands for the provision's id. */
+  provision_url: string;
   country: string;
   level: string;
   language: string;

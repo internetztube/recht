@@ -15,6 +15,9 @@
  * Judgments of the EU courts in German (fetches what is not stored yet, newest first):
  * node src/cli.ts cjeu [--minutes 300] [--limit N] [--offline]
  *
+ * Before publishing: links, acts, file and folder sizes (fails on any problem):
+ * node src/cli.ts check --base URL
+ *
  * Once, to create the dated history the weekly update continues:
  * node src/cli.ts history --into <git repository> [--branch main]
  */
@@ -26,6 +29,7 @@ import { countries } from "./countries/index.ts";
 import { eu } from "./eu.ts";
 import { history } from "./history.ts";
 import { crawl } from "./ris.ts";
+import { check } from "./check.ts";
 import { cjeu } from "./cjeu.ts";
 import { importRaw } from "./risimport.ts";
 import { decisions } from "./decisions.ts";
@@ -55,6 +59,10 @@ if (step === "import") {
 }
 if (step === "cjeu") {
   await cjeu(Number(values.minutes ?? 300), Number(values.limit ?? Infinity), values.offline);
+  process.exit(0);
+}
+if (step === "check" && values.base) {
+  check(values.base);
   process.exit(0);
 }
 if (step === "crawl") {

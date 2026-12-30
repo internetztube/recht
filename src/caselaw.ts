@@ -146,7 +146,8 @@ export class Matcher {
     }
     return {
       base: { id: head.id, court, docket: String(head.docket).replace(/\s*\(.*/, ""), date: head.decided, url: head.source_url, ...(summary(head, text) ? { summary: summary(head, text) } : {}) },
-      hits: [...found.values()].map((f) => ({ target: f.target, count: f.count, quote: f.span ? this.excerpt(text, ...f.span) : "" })),
+      // The EU treaties were renumbered on 1 December 2009; an older decision means a different article.
+      hits: [...found.values()].filter((f) => !/^eu\/1/.test(f.target[0]) || String(head.decided) >= "2009-12-01").map((f) => ({ target: f.target, count: f.count, quote: f.span ? this.excerpt(text, ...f.span) : "" })),
       eu: this.country.euCitations(text),
     };
   }

@@ -96,6 +96,8 @@ export function headOf(country: Country, level: string, a: any, folder: string):
     type: folder.split("/")[0],
     first_published: a.stamm,
     source_id: a.gesetzesnummer,
+    source_url: country.actUrl(level, a.gesetzesnummer),
+    provision_url: country.documentUrl(level, "{id}"),
     country: country.code,
     level,
     language: country.language,

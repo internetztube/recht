@@ -150,3 +150,13 @@ test("EU judgments: case number, keywords, authentic language", async () => {
   assert.match(d.text, /^language_status: "official"$/m);
   assert.match(convert({ celex: "62012CJ0131", ecli: "", decided: "2014-05-13", language: "SPA", interprets: [] }, html)!.text, /^language_status: "translation"$/m);
 });
+
+test("EU treaties: articles stop before the protocols, old numbering is not matched", async () => {
+  const { articles, TREATIES } = await import("../src/eu.ts");
+  const found = articles("<p>Artikel 1</p><p>Erster Text</p><p>Artikel 2</p><p>(1)</p><p>Zweiter Text</p><p>PROTOKOLLE</p><p>Artikel 1</p><p>Protokolltext</p>");
+  assert.deepEqual(found, [["Art. 1", "Erster Text"], ["Art. 2", "(1) Zweiter Text"]]);
+  const tfeu = TREATIES.find((t) => t.short === "AEUV")!;
+  assert.equal("12008E267".match(tfeu.editions)?.[1], "267");
+  assert.equal("11997E234".match(tfeu.editions), null);
+  assert.equal("12008E/PRO/07".match(tfeu.editions), null);
+});

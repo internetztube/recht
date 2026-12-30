@@ -46,6 +46,6 @@ jobs:
             node src/cli.ts crawl --into at/raw --minutes 75
             node src/cli.ts import
             git add -A at/raw at/law
-            git commit -q -m "Raw data, $(date -u +%F\ %H:%M) UTC" || continue
+            git commit -q -m "Raw data, $(date -u +%F\ %H:%M) UTC" -m "Source: https://data.bka.gv.at/ris/api/v2.6/" || continue
             git push -q || (git pull -q --rebase && git push -q)
           done

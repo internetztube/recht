@@ -83,6 +83,7 @@ export const at: Country = {
     "eisenbahn-befoerderungs-und-fahrgastrechtegesetz": "EisbBFG",
   },
   euNames: {
+    AEUV: "12016E", EUV: "12016M", GRC: "12016P", "EU-GRC": "12016P", "EU-Grundrechtecharta": "12016P",
     DSGVO: "32016R0679", "Datenschutz-Grundverordnung": "32016R0679", "EuGVVO 2012": "32012R1215",
     EuErbVO: "32012R0650", EuKoPfVO: "32014R0655", UZK: "32013R0952",
   },

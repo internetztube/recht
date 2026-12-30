@@ -110,7 +110,8 @@ export function importRaw(country: Country, only?: string[]): void {
       writeAct(join(lawDir(country.code, country.language, level), bucket(name), `${name}.md`), {
         title, short, type: level === "bund" ? String(k.Typ ?? "") : "landesrecht",
         first_published: `${k.StammnormPublikationsorgan ?? ""} ${k.StammnormBgblnummer ?? ""}`.trim(),
-        source_id: String(k.Gesetzesnummer), country: country.code, level, language: country.language, language_status: country.languageStatus,
+        source_id: String(k.Gesetzesnummer), source_url: country.actUrl(level, String(k.Gesetzesnummer)), provision_url: country.documentUrl(level, "{id}"),
+        country: country.code, level, language: country.language, language_status: country.languageStatus,
       }, provisions);
       written++;
     }

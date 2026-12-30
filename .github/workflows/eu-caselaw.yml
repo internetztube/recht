@@ -37,6 +37,6 @@ jobs:
           for part in 1 2 3 4; do
             node src/cli.ts cjeu --minutes 75
             git add -A eu/raw eu/caselaw
-            git commit -q -m "EU case law, $(date -u +%F\ %H:%M) UTC" || break
+            git commit -q -m "EU case law, $(date -u +%F\ %H:%M) UTC" -m "Source: https://publications.europa.eu/" || break
             git push -q || (git pull -q --rebase && git push -q)
           done

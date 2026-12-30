@@ -32,6 +32,8 @@ short: "Produkthaftungsgesetz"
 type: "bundesgesetze"
 first_published: "BGBl. Nr. 99/1988"
 source_id: "10002864"
+source_url: "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002864"
+provision_url: "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer={id}"
 country: "at"
 level: "bund"
 language: "de"
@@ -58,6 +60,8 @@ One `key: value` per line; every value is a JSON value, so the block parses as Y
 | `type` | Kind of act as named by the source |
 | `first_published` | Citation of the original promulgation |
 | `source_id` | Identifier of the act at the official source (Austria: RIS *Gesetzesnummer*; EU: CELEX) |
+| `source_url` | The act as in force today at the official source |
+| `provision_url` | Address of a single provision at the official source; replace `{id}` with the provision's `id` |
 | `country`, `level`, `language` | As in the path |
 | `language_status` | `official`: this language version has legal force. `translation`: it has none |
 
@@ -128,6 +132,18 @@ Entry points: `start.md` (all jurisdictions), `<country>/ai/<language>/start.md`
 - Dates are ISO 8601. Lines starting with `NOTE:` flag a version that is stale, expiring or about to be replaced.
 - Under a provision, `Decisions (n of m)` lists up to eight decisions that cite it (the most recent and the most cited) as `[court docket](official URL) date: one-sentence excerpt`. `[before current version]` marks a decision older than the current wording.
 - The last line of each file names the source and its licence.
+
+## Traceability
+
+Every text can be followed back to the official document it was taken from:
+
+- an act by `source_url`, each provision by `provision_url` and its `id`;
+- a decision by `source_url` in its front matter;
+- an EU act by the CELEX number of the exact (consolidated) document, linked in the last line of each file;
+- a raw record by its `url` and the day it was `fetched`;
+- in the files for assistants, every provision ends with a link to its source, every decision listed links to the full text here, which in turn names its source.
+
+A file without such a link is a defect; `node src/cli.ts check` fails on acts without one.
 
 ## Identifiers
 
