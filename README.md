@@ -24,7 +24,7 @@ The start file tells the assistant how to navigate: topic → act → provision 
 |---|---|---|---|---|
 | Austria, federal | `at/law/de/bund` | All 7,138 acts and ordinances in force | Supreme Court (OGH), Constitutional Court (VfGH), Supreme Administrative Court (VwGH): 312,000 decisions in full text, 1.7 million links to provisions | Ministerial drafts and government bills of the last six months |
 | Austria, Burgenland | `at/law/de/burgenland` | All 1,428 state acts and ordinances | as above | – |
-| Austria, other eight states | – | Not included yet; the index links to the official search | as above | – |
+| Austria, other eight states | `at/law/de/<state>` | Being crawled from the official source, state by state; an act appears once all its provisions are stored | as above | – |
 | Austria, municipalities | – | Not included | – | – |
 | European Union | `eu/ai/de` | The in-force regulations and directives most cited by the covered courts (currently 113), consolidated German text | National decisions citing each article | – |
 

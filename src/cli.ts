@@ -9,6 +9,9 @@
  * Full text of the decisions, committed to the given repository under <country>/caselaw/ (only what is new or changed):
  * node src/cli.ts decisions --into <git repository> [--branch main]
  *
+ * Law book from the stored raw data, for the levels that have no other source (or the ones named):
+ * node src/cli.ts import [--levels wien,tirol]
+ *
  * Once, to create the dated history the weekly update continues:
  * node src/cli.ts history --into <git repository> [--branch main]
  */
@@ -20,6 +23,7 @@ import { countries } from "./countries/index.ts";
 import { eu } from "./eu.ts";
 import { history } from "./history.ts";
 import { crawl } from "./ris.ts";
+import { importRaw } from "./risimport.ts";
 import { decisions } from "./decisions.ts";
 import { CACHE, saveJson } from "./store.ts";
 import { sync } from "./sync.ts";
@@ -35,10 +39,14 @@ async function optional(name: string, step: () => Promise<void>): Promise<void> 
   }
 }
 
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { base: { type: "string" }, offline: { type: "boolean" }, into: { type: "string" }, branch: { type: "string" }, minutes: { type: "string" }, limit: { type: "string" } } });
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { base: { type: "string" }, offline: { type: "boolean" }, into: { type: "string" }, branch: { type: "string" }, minutes: { type: "string" }, limit: { type: "string" }, levels: { type: "string" } } });
 const step = positionals[0];
 if (step === "decisions" && values.into) {
   await decisions(countries, values.into, values.branch ?? "main");
+  process.exit(0);
+}
+if (step === "import") {
+  for (const country of countries) importRaw(country, values.levels?.split(","));
   process.exit(0);
 }
 if (step === "crawl") {

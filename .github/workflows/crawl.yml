@@ -34,18 +34,18 @@ jobs:
           sparse-checkout: |
             /*
             !/*/caselaw/
-            !/*/law/
             !/*/ai/
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - name: Crawl in four parts and save after each
+      - name: Crawl in four parts; after each, convert what is complete and save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for part in 1 2 3 4; do
             node src/cli.ts crawl --into at/raw --minutes 75
-            git add -A at/raw
+            node src/cli.ts import
+            git add -A at/raw at/law
             git commit -q -m "Raw data, $(date -u +%F\ %H:%M) UTC" || continue
             git push -q || (git pull -q --rebase && git push -q)
           done

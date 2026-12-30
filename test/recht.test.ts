@@ -131,3 +131,9 @@ test("the spelled-out repetition of a paragraph is removed, other text is left a
   assert.equal(d.path, "at/caselaw/de/ogh/1973/12/X1.md");
   assert.equal(d.text, `---\nid: "X1"\ncourt: "OGH"\ndecided: "1973-12-06"\ncountry: "at"\nlanguage: "de"\nlanguage_status: "official"\n---\n\n# OGH 1\n\n${a}\n`);
 });
+
+test("official XML becomes plain text with headings, paragraphs and list items", async () => {
+  const { text } = await import("../src/risimport.ts");
+  const xml = `<nutzdaten><ueberschrift typ="titel">Kurztitel</ueberschrift><absatz>Produkthaftungsgesetz</absatz><ueberschrift typ="titel" halign="j">Text</ueberschrift><ueberschrift typ="para" ct="text">Haftung</ueberschrift><absatz typ="abs"><gldsym>§ 1.</gldsym> (1) Wird ein Mensch getötet &amp; verletzt, so haftet</absatz><liste><aufzaehlung><listelem ct="text"><symbol stellen="2">1.</symbol>der Unternehmer,</listelem></aufzaehlung></liste><table><tr><td>A</td><td>B</td></tr></table><ueberschrift typ="titel">Anmerkung</ueberschrift><absatz>nicht Teil des Textes</absatz></nutzdaten>`;
+  assert.equal(text(xml), "**Haftung**\n§ 1. (1) Wird ein Mensch getötet & verletzt, so haftet\n- 1. der Unternehmer,\nA | B");
+});
