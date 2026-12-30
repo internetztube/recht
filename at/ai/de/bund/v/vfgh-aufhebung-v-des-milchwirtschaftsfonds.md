@@ -1,5 +1,7 @@
 # VfGH-Aufhebung V des Milchwirtschaftsfonds
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Aufhebung V des Milchwirtschaftsfonds](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-des-milchwirtschaftsfonds-10001094.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 517/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000984) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-des-milchwirtschaftsfonds.md)
 
 ## Art. 1 VfGH-Aufhebung V des Milchwirtschaftsfonds

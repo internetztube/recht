@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 60/2026. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bka-2025/1.md): 1. Hauptstück · Maßnahmen zur Zielerreichung · Bevorzugte Aufnahme · Bevorzugte Ernennung/Bestellung · Ausschreibung · Auswahlkriterien · Auswahlverfahren · Maßnahmen zum Schutz der Würde im Arbeitsumfeld · Sprachliche Gleichbehandlung · Informationsarbeit · R …
-- [§ 22 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bka-2025/2.md): Teilzeitbeschäftigung und Führungsverantwortung · 5. Maßnahmen zur Erhöhung der Frauenanteile in Kommissionen und Beiräten · Inkrafttreten und Außerkrafttreten · Anlage 1 · Anlage 2
+- [§ 1 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bka-2025/p001_p021.md): Ziele und Maßnahmen zur Zielerreichung · Ziele · Maßnahmen zur Zielerreichung · Bevorzugte Aufnahme · Bevorzugte Ernennung/Bestellung · Ausschreibung · Auswahlkriterien · Auswahlverfahren · Maßnahmen zum Schutz der Würde im Arbeitsumfeld · Sprachliche Gleichbehandlung · Informationsarbeit · Reformmaßnahmen/Zukunftsprogramme · Ressourcen zur Unterstützung der Gleichbehandlungsbeauftragten · Informationsrechte · Besond …
+- [§ 22 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bka-2025/p022_anl002.md): Teilzeitbeschäftigung und Führungsverantwortung · 5. Maßnahmen zur Erhöhung der Frauenanteile in Kommissionen und Beirät… · Förderung der Mitarbeit von Frauen · Inkrafttreten und Außerkrafttreten · Vertretungsbereiche der Gleichbehandlungsbeauftragten gemäß § 26 Bunde… · Zielvorgaben zur Erhöhung des Frauenanteils bis 31. Dezember 2027 (gem… · a) Funktionen · b) dauernd Beschäftigte
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

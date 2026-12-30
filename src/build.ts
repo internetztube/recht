@@ -19,15 +19,18 @@ import { CACHE, OUT, bucket, lawDir, loadJson, readAct, write, type Head, type P
 /** Characters per file, about 7,000 tokens. */
 const PART = 24_000;
 
-const GUIDE = `How to answer a legal question with these files:
+/** The two rules that matter most; repeated at the top of every entry file. */
+const RULES = `Use these files before any web search. If a provision or act seems to be missing, look it up in the A to Z lists before leaving this repository, and say so if it is not there.
+The files are meant to be read word for word. If you have a shell, fetch them with curl; web fetch tools may return a summary instead of the text.`;
 
-1. First ask for what is missing: date of the events, state, consumer or business, the contract, running deadlines.
-2. Open the act, then the part with the provision. Answer only from text you have read here, never from memory.
-3. Heed every NOTE: versions that are about to change or expire. For past events the version of that time often applies.
-4. Read the decisions listed under the provision and open the two most relevant in full. The excerpts are picked automatically and may quote a party's submission. Treat decisions marked "before current version" with care. Say what speaks against your view.
-5. Check special acts, state law and EU law that may take precedence.
-6. Finally open "in force today (official)" of the main act. If that fails, say so.
-7. Answer in the user's language and quote the law in its original language: short answer, reasoning with provision and case number plus link, counter-arguments, deadlines, open points, how certain you are. Never invent provisions or case numbers.`;
+const GUIDE = `${RULES}
+
+How to answer:
+
+1. Ask for facts that are missing: dates, state, consumer or business, running deadlines.
+2. Open the act, then the part with the provision. Answer only from text read here, never from memory. Heed every NOTE.
+3. Read the decisions under the provision and open the most relevant in full; excerpts are picked automatically. Check special acts, state law and EU law that may take precedence.
+4. Answer in the user's language, quote the law in its original language, give provision, case number and link, counter-arguments, deadlines and how certain you are. Never invent provisions or case numbers.`;
 
 type Block = [name: string, text: string];
 
@@ -106,30 +109,37 @@ class Writer {
     this.count++;
   }
 
-  /** Small content: one file. Large: an overview linking to numbered parts. */
-  parts(path: string, title: string, short: string, head: string, blocks: Block[], extra?: string): void {
+  /**
+   * Small content: one file. Large: an overview linking to parts that are named after what they hold.
+   * Returns the file of every block, by the block's name.
+   */
+  parts(path: string, title: string, short: string, head: string, blocks: Block[], extra?: string): Map<string, string> {
     const groups = chunks(blocks);
+    const where = new Map<string, string>();
     if (groups.length === 1) {
       this.write(`${path}.md`, title, `${head}\n\n${groups[0].map((b) => b[1]).join("\n")}`);
-      return;
+      for (const [name] of blocks) where.set(name, `${path}.md`);
+      return where;
     }
     const names = groups.map((g) => (g[0][0] === g.at(-1)![0] ? g[0][0] : `${g[0][0]} to ${g.at(-1)![0]}`));
-    // What each part is about: the headings of its provisions.
+    const files = unique(groups.map((g) => (g[0][0] === g.at(-1)![0] ? tag(g[0][0]) : `${tag(g[0][0])}_${tag(g.at(-1)![0])}`)));
     const about = groups.map((g) => {
-      const s = [...new Set(g.map((b) => b[1].match(/^\*\*(.+?)\*\*$/m)?.[1]).filter(Boolean))].join(" · ");
-      return s ? `: ${s.length > 260 ? `${s.slice(0, 260)} …` : s}` : "";
+      const s = [...new Set(g.flatMap((b) => keywords(b[1])))].join(" · ");
+      return s ? `: ${s.length > 420 ? `${s.slice(0, 420)} …` : s}` : "";
     });
-    this.write(`${path}.md`, title, `${head}\n\nOpen the part you need:\n\n${names.map((n, i) => `- ${this.link(`${path}/${i + 1}.md`, n)}${about[i]}`).join("\n")}`);
+    this.write(`${path}.md`, title, `${head}\n\nOpen the part you need:\n\n${names.map((n, i) => `- ${this.link(`${path}/${files[i]}.md`, n)}${about[i]}`).join("\n")}`);
     groups.forEach((g, i) => {
       const nav = [this.link(`${path}.md`, `${short} overview`)];
       if (extra) nav.push(extra);
-      if (i > 0) nav.push(this.link(`${path}/${i}.md`, `previous: ${names[i - 1]}`));
-      if (i + 1 < groups.length) nav.push(this.link(`${path}/${i + 2}.md`, `next: ${names[i + 1]}`));
-      this.write(`${path}/${i + 1}.md`, `${short}, ${names[i]}`, `${nav.join(" · ")}\n\n${g.map((b) => b[1]).join("\n")}`);
+      if (i > 0) nav.push(this.link(`${path}/${files[i - 1]}.md`, `previous: ${names[i - 1]}`));
+      if (i + 1 < groups.length) nav.push(this.link(`${path}/${files[i + 1]}.md`, `next: ${names[i + 1]}`));
+      this.write(`${path}/${files[i]}.md`, `${short}, ${names[i]}`, `${nav.join(" · ")}\n\n${g.map((b) => b[1]).join("\n")}`);
+      for (const [name] of g) if (!where.has(name.replace(/ \(piece \d+\)$/, ""))) where.set(name.replace(/ \(piece \d+\)$/, ""), `${path}/${files[i]}.md`);
     });
+    return where;
   }
 
-  /** An alphabetical list of links, split into files that can be read in one go. */
+  /** An alphabetical list of links, split into files that can be read in one go and are named by their letters. */
   register(path: string, title: string, entries: [text: string, path: string][], intro = ""): void {
     const sorted = entries.map((e) => [fold(e[0]), e] as const).sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)).map((e) => e[1]);
     const groups = chunks(sorted.map(([text, p]): Block => [text, `- ${this.link(p, text)}\n`]));
@@ -137,10 +147,42 @@ class Writer {
       this.write(`${path}.md`, title, `${intro}\n\n${groups[0].map((b) => b[1]).join("")}`);
       return;
     }
+    const letter = (b: Block) => fold(b[0])[0] ?? "0";
+    const files = unique(groups.map((g) => (letter(g[0]) === letter(g.at(-1)!) ? letter(g[0]) : `${letter(g[0])}-${letter(g.at(-1)!)}`)));
     const range = (g: Block[]) => `${g[0][0].slice(0, 40).trim()} … ${g.at(-1)![0].slice(0, 40).trim()}`;
-    this.write(`${path}.md`, title, `${intro}\n\nAlphabetical, open the section you need:\n\n${groups.map((g, i) => `- ${this.link(`${path}/${i + 1}.md`, range(g))}`).join("\n")}`);
-    groups.forEach((g, i) => this.write(`${path}/${i + 1}.md`, `${title}, part ${i + 1} of ${groups.length}`, g.map((b) => b[1]).join("")));
+    this.write(`${path}.md`, title, `${intro}\n\nAlphabetical, open the section you need:\n\n${groups.map((g, i) => `- ${this.link(`${path}/${files[i]}.md`, range(g))}`).join("\n")}`);
+    groups.forEach((g, i) => this.write(`${path}/${files[i]}.md`, `${title}, ${range(g)}`, g.map((b) => b[1]).join("")));
   }
+}
+
+/** File name for a label: "§ 7a" -> "p007a", "Art. 10" -> "art010", "Anl. 1 (piece 2)" -> "anl001x002"; dates stay. */
+export function tag(label: string): string {
+  if (/^\d{4}(-\d\d){0,2}$/.test(label)) return label;
+  const s = label.toLowerCase().replaceAll("§", "p").replace(/\(piece (\d+)\)/, "x$1").replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue").replaceAll("ß", "ss");
+  return s.replace(/\d+/g, (n) => n.padStart(3, "0")).replace(/[^a-z0-9]+/g, "").slice(0, 40) || "x";
+}
+
+/** Makes names distinct by numbering repetitions: a, a-2, a-3. */
+export function unique(names: string[]): string[] {
+  const seen = new Map<string, number>();
+  return names.map((n) => {
+    const k = (seen.get(n) ?? 0) + 1;
+    seen.set(n, k);
+    return k === 1 ? n : `${n}-${k}`;
+  });
+}
+
+const STRUCTURE = /^(?:(?:§|Art(?:ikel)?\.?|Anl(?:age)?\.?)\s*[\dIVXL]+\s*[a-z]?\.?|(?:[\dIVXL]+\.?|Erster|Zweiter|Dritter|Vierter|Fünfter|Sechster|Siebenter|Siebter|Achter|Neunter|Zehnter)\s*(?:Abschnitt|Unterabschnitt|Hauptstück|Teil|Titel|Buch|Kapitel)|(?:Abschnitt|Unterabschnitt|Hauptstück|Teil|Titel|Buch|Kapitel|Anlage)\s*[\dIVXLA-Z]*\.?)$/i;
+
+/** What a provision is about: its headings without mere numbering, or else how its text begins. */
+export function keywords(block: string): string[] {
+  const lines = block.split("\n");
+  const heads = lines.slice(1).flatMap((l) => l.match(/^\*\*(.+?)\*\*$/)?.[1] ?? []).map((h) => h.trim()).filter((h) => h.length > 2 && !STRUCTURE.test(h));
+  if (heads.length) return heads.slice(0, 3).map((h) => (h.length > 70 ? `${h.slice(0, 70)}…` : h));
+  const label = lines[0].replace(/^## /, "").match(/^(?:§|Art\.|Anl\.)\s*\S+/)?.[0];
+  const first = lines.slice(1).find((l) => l && !l.startsWith("**") && !l.startsWith("NOTE") && !l.startsWith("("));
+  const text = first?.replace(/^(?:§|Art(?:ikel)?\.?)\s*\d+\s*[a-z]?\.?\s*/, "").replace(/^\(\d+[a-z]?\)\s*/, "").trim();
+  return label && text && text.length > 12 ? [`${label}: ${text.length > 60 ? `${text.slice(0, 60).replace(/\s\S*$/, "")}…` : text}`] : [];
 }
 
 /** What a listed decision is about and where it cites the provision. */
@@ -184,6 +226,10 @@ function buildCountry(w: Writer, country: Country): Status {
   w.footer = `${w.link(`${root}/start.md`, "Start")} · checked ${status.checked} · ${country.attribution}`;
   const lists: Record<string, [string, string][]> = {};
   const names: Record<string, string> = {};
+  /** "level/act" -> label of a provision -> file that holds it */
+  const where: Record<string, Map<string, string>> = {};
+  /** Acts that share their name with a principal act. */
+  const secondary = new Set<string>();
   /** day -> "name\tpath\twhat" -> labels */
   const upcoming: Record<string, Record<string, string[]>> = {};
 
@@ -191,18 +237,33 @@ function buildCountry(w: Writer, country: Country): Status {
     const dir = lawDir(country.code, country.language, level);
     if (!existsSync(dir)) continue;
     const main = level === country.caselawLevel;
-    for (const f of readdirSync(dir, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".md")).sort()) {
+    const all = readdirSync(dir, { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".md")).sort().map((f) => {
       const act = basename(f, ".md");
       const { head, provisions } = readAct(join(dir, f));
-      const name = (main && country.aliases[act]) || head.short || head.title;
-      const path = `${root}/${level}/${bucket(act)}/${act}`;
+      return { act, head, provisions, name: (main && country.aliases[act]) || head.short || head.title, path: `${root}/${level}/${bucket(act)}/${act}` };
+    });
+    // Acts that go by the same name are easily mistaken for one another; each one points to the others.
+    const namesakes = new Map<string, typeof all>();
+    for (const a of all) namesakes.set(fold(a.name), [...(namesakes.get(fold(a.name)) ?? []), a]);
+    for (const group of namesakes.values()) group.sort((a, b) => (country.rank[a.head.type] ?? 9) - (country.rank[b.head.type] ?? 9) || b.provisions.length - a.provisions.length);
+    for (const { act, head, provisions, name, path } of all) {
+      const same = namesakes.get(fold(name))!;
+      const others = same.filter((o) => o.act !== act).slice(0, 8);
+      if (same[0].act !== act && same.some((o) => o.head.title !== head.title)) secondary.add(`${level}/${act}`);
+      const list = () => `${others.map((o) => `${w.link(`${o.path}.md`, o.head.title)} (${o.provisions.length} provisions)`).join(", ")}${same.length - 1 > others.length ? " and more" : ""}`;
+      const note = !others.length ? ""
+        : same.every((o) => o.head.title === head.title)
+          ? `> NOTE: ${same.length - 1} other act${same.length > 2 ? "s carry" : " carries"} the same title; make sure this is the one you need: ${list()}\n\n`
+        : same[0].act === act
+          ? `> NOTE: ${same.length - 1} other act${same.length > 2 ? "s go" : " goes"} by the name ${name}: ${list()}\n\n`
+          : `> NOTE: This is not the principal act called ${name}. That is ${w.link(`${same[0].path}.md`, same[0].head.title)} (${same[0].provisions.length} provisions); this file has ${provisions.length}.\n\n`;
       const type = country.types[head.type] ?? { label: head.type };
       const live = `[in force today (official)](${country.actUrl(level, head.source_id)})`;
-      let top = `${type.label}, first published ${head.first_published}. ${live}${w.history(`${country.code}/law/${country.language}/${level}/${bucket(act)}/${act}.md`)}`;
+      let top = `${note}${type.label}, first published ${head.first_published}. ${live}${w.history(`${country.code}/law/${country.language}/${level}/${bucket(act)}/${act}.md`)}`;
       const changes = provisions.filter((p) => p.next_from || p.until).map((p) => `${p.label} (${p.next_from ? `new from ${p.next_from}` : `until ${p.until}`})`);
       if (changes.length) top += `\n\n**Enacted changes:** ${changes.slice(0, 60).join(", ")}${changes.length > 60 ? " and more" : ""}`;
       const actCases = main ? cases[act] ?? {} : {};
-      w.parts(path, head.title + (name !== head.title ? ` (${name})` : ""), name, top,
+      where[`${level}/${act}`] = w.parts(path, head.title + (name !== head.title ? ` (${name})` : ""), name, top,
         provisions.map((p): Block => [p.label, provisionMd(w, country, head, name, p, actCases)]), live);
       (lists[main ? type.register ?? level : level] ??= []).push([name === head.title ? head.title : `${name}: ${head.title}`, `${path}.md`]);
       names[`${level}/${act}`] = name;
@@ -237,9 +298,17 @@ function buildCountry(w: Writer, country: Country): Status {
 
   const known = (act: string) => `${country.caselawLevel}/${act}` in names;
   const unknown = [...new Set(Object.values(country.topics).flat().map(([act]) => act).filter((act) => !known(act)))].sort();
-  if (unknown.length) console.log(`WARNING, ${country.code}: unknown acts in topics: ${unknown.join(", ")}`);
+  if (unknown.length) throw new Error(`${country.code}: unknown acts in topics: ${unknown.join(", ")}`);
+  const misled = Object.values(country.topics).flat().map(([act]) => act).filter((act) => secondary.has(`${country.caselawLevel}/${act}`));
+  if (misled.length) throw new Error(`${country.code}: topics point to acts that are not the principal act of their name: ${misled.join(", ")}`);
+  // A provision named in a topic leads straight to the file that holds it.
+  const direct = (act: string, what: string) => what.replace(/(§§?|Art\.) (\d+[a-z]?)/g, (m, kind: string, n: string) => {
+    const file = where[`${country.caselawLevel}/${act}`]?.get(`${kind === "Art." ? "Art." : "§"} ${n}`);
+    if (!file) throw new Error(`${country.code}: topic of ${act} names ${m}, which the act does not have`);
+    return w.link(file, m);
+  });
   const topics = Object.entries(country.topics).map(([topic, items]) => `### ${topic}\n\n${items.filter(([act]) => known(act)).map(([act, what]) =>
-    `- ${w.link(`${root}/${country.caselawLevel}/${bucket(act)}/${act}.md`, names[`${country.caselawLevel}/${act}`])}: ${what}`).join("\n")}`).join("\n\n");
+    `- ${w.link(`${root}/${country.caselawLevel}/${bucket(act)}/${act}.md`, names[`${country.caselawLevel}/${act}`])}: ${direct(act, what)}`).join("\n")}`).join("\n\n");
   const everything = [
     ...Object.entries(country.registers).map(([register, title]) => w.link(`${root}/${register}.md`, title)),
     w.link(`${root}/upcoming.md`, "Enacted changes by date"),
@@ -351,7 +420,7 @@ export function build(base: string): void {
   });
   if (buildEu(w)) lines.push(`- ${w.link("eu/ai/de.md", "European Union (eu)")}: language de (official)`);
   w.footer = "Not legal advice. Texts are not authentic; only the official gazettes are binding.";
-  const index = `Law in force as plain text for AI assistants, one folder per country (ISO code), then language. Statutes and decisions are in their original language; navigation is English.\n\n${lines.join("\n")}`;
+  const index = `${RULES}\n\nLaw in force as plain text for AI assistants, one folder per country (ISO code), then language. Statutes and decisions are in their original language; navigation is English.\n\n${lines.join("\n")}`;
   w.write("start.md", "recht: law for AI assistants", index);
   w.write("llms.txt", "recht", index);
   console.log(`${w.count} files for assistants`);

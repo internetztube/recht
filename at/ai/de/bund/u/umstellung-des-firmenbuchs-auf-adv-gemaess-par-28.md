@@ -1,5 +1,7 @@
 # Umstellung des Firmenbuchs auf ADV gemäß § 28 Firmenbuchgesetz
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Umstellung des Firmenbuchs auf ADV gemäß § 28 Firmenbuchgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-28-firmenbuchgesetz.md) (2 provisions)
+
 Ordinance, first published BGBl. Nr. 351a/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002977) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-par-28.md)
 
 ## § 1 Umstellung des Firmenbuchs auf ADV gemäß § 28 Firmenbuchgesetz

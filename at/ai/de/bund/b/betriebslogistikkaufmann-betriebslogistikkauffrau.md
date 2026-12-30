@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 47/2020. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebslogistikkaufmann-betriebslogistikkauffrau/1.md): Lehrberuf Betriebslogistikkaufmann/Betriebslogistikkauffrau · Berufsprofil · Berufsbild
-- [§ 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebslogistikkaufmann-betriebslogistikkauffrau/2.md): Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebslogistikkaufmann-betriebslogistikkauffrau/p001_p003.md): Lehrberuf Betriebslogistikkaufmann/Betriebslogistikkauffrau · Berufsprofil · Berufsbild
+- [§ 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebslogistikkaufmann-betriebslogistikkauffrau/p004.md): Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

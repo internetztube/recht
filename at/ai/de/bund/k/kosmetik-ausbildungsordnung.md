@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 389/2023. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/1.md): Lehrberuf Kosmetik (Kosmetologie) · Berufsprofil
-- [§ 3 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung
-- [§ 6 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/3.md): Gegenstand Fachkunde · Gegenstand Wirtschaftsrechnen · Praktische Prüfung · Gegenstand Prüfarbeit · Gegenstand Fachgespräch · Wiederholungsprüfung · Doppellehre · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/p001_p002.md): Lehrberuf Kosmetik (Kosmetologie) · Berufsprofil
+- [§ 3 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/p003_p005.md): Berufsbild · Lehrabschlussprüfung · Allgemeine Bestimmungen · Theoretische Prüfung
+- [§ 6 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-ausbildungsordnung/p006_p014.md): Gegenstand Fachkunde · Gegenstand Wirtschaftsrechnen · Praktische Prüfung · Gegenstand Prüfarbeit · Gegenstand Fachgespräch · Wiederholungsprüfung · Doppellehre · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

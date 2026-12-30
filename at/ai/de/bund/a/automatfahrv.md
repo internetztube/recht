@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 402/2016. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/automatfahrv/1.md): 1. Abschnitt · Lenker · Fahrten mit Fahrzeugen, die nicht zum Verkehr zugelassen sind · Unfalldatenspeicher · Testdaten · 2. Abschnitt · Automatisiertes Fahrzeug zur Güterbeförderung · Autobahnpilot mit automatischem Spurwechsel · Autobahnpilot mit automatisie …
-- [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/automatfahrv/2.md): 3. Abschnitt · Autobahn-Assistent mit automatischer Spurhaltung · 4. Abschnitt · Übergangsbestimmungen
+- [§ 1 to § 9c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/automatfahrv/p001_p009c.md): Allgemeines · Anwendungsbereich · § 2: Soweit sich in dieser Verordnung verwendete Bezeichnungen… · Lenker · Fahrten mit Fahrzeugen, die nicht zum Verkehr zugelassen sind · Unfalldatenspeicher · Testdaten · Anwendungsfälle für Testzwecke · Automatisiertes Fahrzeug zur Personenbeförderung · Automatisiertes Fahrzeug zur Güterbeförderung · Autobahnpilot mit automatischem Spurwechsel · Autobahnpilot mit automatisiertem A …
+- [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/automatfahrv/p010_p013.md): Anwendungsfälle für genehmigte Systeme in Serie · Einparkhilfe · Autobahn-Assistent mit automatischer Spurhaltung · Schlussbestimmungen · Inkrafttreten · Übergangsbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

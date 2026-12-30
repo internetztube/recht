@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 542/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/crr-bv-2021/1.md): 1. Abschnitt · Vorabgenehmigung für die Rückzahlung von Geschäftsguthaben im Kalenderjahr 2026 aufgrund von gekündigten Genossenschaftsanteilen · 2. Abschnitt · 3. Abschnitt · Gedeckte Schuldverschreibungen – Immobilienbewertung · Übergangsbestimmung ECAI-Boni …
-- [§ 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/crr-bv-2021/2.md): In- und Außerkrafttretensbestimmungen
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/crr-bv-2021/p001_p012.md): Bestimmungen zu Eigenmitteln · Anrechnung von Zwischengewinnen und Gewinnen zum Jahresende · Vorabgenehmigung für die Rückzahlung von Geschäftsguthaben im Kalender… · Bestimmungen zu Beteiligungen außerhalb des Finanzsektors · Risikogewicht von 1 250 vH · Bestimmungen zum Kreditrisiko · Wesentlichkeit einer Verbindlichkeit im Rahmen der Schuldnerausfallqua… · Gedeckte Schuldverschreibungen – Immobilienbewertung · Übe …
+- [§ 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/crr-bv-2021/p013.md): In- und Außerkrafttretensbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

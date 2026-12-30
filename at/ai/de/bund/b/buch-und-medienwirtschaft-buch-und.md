@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 48/2020. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buch-und-medienwirtschaft-buch-und/1.md): Lehrberuf Buch- und Medienwirtschaft – Buch- und Musikalienhandel · Berufsprofil
-- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buch-und-medienwirtschaft-buch-und/2.md): Berufsbild · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buch-und-medienwirtschaft-buch-und/p001_p002.md): Lehrberuf Buch- und Medienwirtschaft – Buch- und Musikalienhandel · Berufsprofil
+- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buch-und-medienwirtschaft-buch-und/p003_p004.md): Berufsbild · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

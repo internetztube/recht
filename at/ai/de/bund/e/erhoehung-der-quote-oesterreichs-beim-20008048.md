@@ -1,5 +1,7 @@
 # Erhöhung der Quote Österreichs beim Internationalen Währungsfonds
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Erhöhung der Quote Österreichs beim Internationalen Währungsfonds](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhoehung-der-quote-oesterreichs-beim-20006340.md) (2 provisions)
+
 Federal act, first published BGBl. I Nr. 93/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008048) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhoehung-der-quote-oesterreichs-beim-20008048.md)
 
 ## § 1 Erhöhung der Quote Österreichs beim Internationalen Währungsfonds

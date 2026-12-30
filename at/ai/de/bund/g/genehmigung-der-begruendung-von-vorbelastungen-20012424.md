@@ -1,5 +1,7 @@
 # Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20012099.md) (2 provisions), [Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20011779.md) (2 provisions)
+
 Federal act, first published BGBl. I Nr. 150/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012424) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20012424.md)
 
 ## § 2 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie

@@ -4,10 +4,10 @@ State law, first published LGBl. Nr. 7/2024. [in force today (official)](https:/
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · 2. Abschnitt · § 7 · § 8 · § 9
-- [§ 10 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/2.md): § 10 · § 11 · 3. Abschnitt · § 13 · § 14 · § 15 · § 16 · 4. Abschnitt · § 18 · § 19 · § 20 · § 21 · § 22
-- [§ 23 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/3.md): 5. Abschnitt · § 24 · § 25 · § 26 · 6. Abschnitt · § 28 · § 29 · § 30 · 7. Abschnitt · § 32 · § 33
-- [§ 34 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/4.md): § 34 · 8. Abschnitt · § 36 · § 37 · § 38 · § 39
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/p001_p009.md): Allgemeine Bestimmungen · Aufgaben und Ziele · Sprachliche Gleichbehandlung · Grundsätze · Begriffsbestimmungen · Leistungsumfang · Voraussetzungen · Persönliche Voraussetzungen · Berücksichtigung von Leistungen Dritter · Einsatz des Einkommens · Einsatz des Vermögens
+- [§ 10 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/p010_p022.md): Einsatz der Arbeitskraft · Arbeits- und integrationsbezogene Sanktionen · Leistungen · Leistungsarten und allgemeine Richtlinien · Höchstsätze für den Lebensunterhalt und den Wohnbedarf · Begrenzung von Geldleistungen · Zusatzleistungen zur Vermeidung besonderer Härtefälle · Hilfe durch Einbeziehung in die Krankenversicherung · Verfahrensbestimmungen · Einbringung von Anträgen · Zuständigkeit · Informations- und Mitw …
+- [§ 23 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/p023_p033.md): Rückerstattung und Ersatz · Anzeige- und Rückerstattungspflicht · Ersatzansprüche, Anspruchsübergang · Ersatz durch den Geschenknehmer · Geltendmachung von Ersatzansprüchen · Träger, Kostentragung · Träger der Sozialunterstützung · Kostentragung durch Land und Gemeinden · Eigener Wirkungsbereich der Gemeinden · Befreiung von Verwaltungsabgaben · Amtshilfe, Datenschutz und Strafbestimmungen · Amtshilfe und Auskunftspf …
+- [§ 34 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sug/p034_p039.md): Kontrollsystem · Übergangs- und Schlussbestimmungen · Anwendbarkeit des AVG · Verweise · Umsetzungshinweise · Übergangsbestimmungen · Inkrafttreten, Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

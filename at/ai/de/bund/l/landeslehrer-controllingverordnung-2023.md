@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 185/2023. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landeslehrer-controllingverordnung-2023/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Informationsrechte und -pflichten der Bundesländer · 3. Abschnitt · Besetzte Planstellen eines Schuljahres · Abrechnung der Stellenpläne eines Schuljahres · 4. Abschnitt · Personenbezogene Bezeichnungen · Üb …
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landeslehrer-controllingverordnung-2023/2.md): Anlage1
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landeslehrer-controllingverordnung-2023/p001_p011.md): Allgemeine Bestimmungen · Geltungsbereich · Begriffsbestimmungen · Datenbringung · Datenübermittlung, Erhebungsstichtage und Berichtstermine · Informationsrechte und -pflichten der Bundesländer · Abrechnung der Stellenpläne · Abrechnungsgrundlage · Besetzte Planstellen eines Schuljahres · Abrechnung der Stellenpläne eines Schuljahres · Schlussbestimmungen · Geltung und Wirksamkeit anderer Rechtsvorschriften · Persone …
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landeslehrer-controllingverordnung-2023/anl001.md): zu § 3 Abs. 1 · Personal- und Besoldungsdatensatz
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

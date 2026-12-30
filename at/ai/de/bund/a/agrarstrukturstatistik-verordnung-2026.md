@@ -6,9 +6,9 @@ Ordinance, first published BGBl. II Nr. 49/2026. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/1.md): Anordnung zur Erstellung der Statistik · Statistische Einheiten, Erhebungsmasse · Stichtage, Referenzzeiträume · Erhebungsart, Erhebungsmerkmale · Durchführung der Erhebung · Auskunftspflicht · Mitwirkungspflicht der Auskunftspflichtigen · Sonstige Mitwirkungs …
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/2.md): Anlage I
-- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/3.md): Anlage II
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/p001_p015.md): Anordnung zur Erstellung der Statistik · Statistische Einheiten, Erhebungsmasse · Stichtage, Referenzzeiträume · Erhebungsart, Erhebungsmerkmale · Durchführung der Erhebung · Auskunftspflicht · Mitwirkungspflicht der Auskunftspflichtigen · Sonstige Mitwirkungspflichten · Information über Auskunftspflichten · Mitwirkungspflichten der Inhaber von Verwaltungsdaten · Veröffentlichung der Ergebnisse · Datenübermittlung in …
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/anl001.md): Anl. 1: - 1. STAMMDATEN
+- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarstrukturstatistik-verordnung-2026/anl002.md): Anl. 2: - A) GARTEN- UND FELDGEMÜSEANBAU
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

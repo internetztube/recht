@@ -1,5 +1,7 @@
 # ADR - Beförderung von Peressigsäure mit höchstens 40% - Widerruf
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Beförderung von Peressigsäure mit höchstens 40% - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-peressigsaeure-mit-hoechstens-40-widerruf.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 262/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012195) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-peressigsaeure-mit-hoechstens.md)
 
 ## Art. 1 ADR - Beförderung von Peressigsäure mit höchstens 40% - Widerruf

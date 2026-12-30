@@ -4,11 +4,11 @@ State law, first published LGBl. Nr. 10/1998. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/1.md): I. Abschnitt · § 2 · § 3 · § 3a · § 4
-- [§ 5 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/2.md): § 5 · § 6 · § 7 · II. Abschnitt · § 9 · § 10 · III. Abschnitt · § 12 · § 13 · IV. Abschnitt · § 15 · § 16
-- [§ 17 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/3.md): § 17 · § 18 · § 18a · § 18b · § 18c · § 18d · § 19 · § 20
-- [§ 21 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/4.md): § 21 · § 22 · § 23 · § 23a · V. Abschnitt · § 24 a · § 25 · § 26 · § 27 · § 28 · § 29 · VI. Abschnitt · § 31 · § 32 · § 33 · § 34
-- [§ 35 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/5.md): § 35 · § 36 · Artikel II · Anlage 1
+- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/p001_p004.md): Allgemeines · Geltungsbereich · Begriffsbestimmungen · Zulässigkeit von Bauvorhaben (Baupolizeiliche Interessen) · Bauerleichterungen bei besonders schützenswerten Bauten · Bauverordnung
+- [§ 5 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/p005_p016.md): Bebauungsweisen und Abstände · § 6: Version since 2013-01-01 (LGBl. Nr. 11/2013),… · Bauprodukte · Anliegerleistungen · Grundabtretung für öffentliche Verkehrsflächen · Kostenbeiträge für Aufschließungsmaßnahmen · Rechtsnatur der Kostenbeiträge, Verfahren · Sonstige Beschränkungen des Eigentumsrechtes · Duldung öffentlicher Einrichtungen · Zeitweise Benützung fremden Grundes · Pflege von Grundstücken im Bauland · Bau …
+- [§ 17 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/p017_p020.md): Bewilligungsverfahren · Mündliche Bauverhandlung · Verfahren für Seveso-Betriebe · Besondere Verfahrensbestimmungen für Anlagen zur Erzeugung erneuerbare… · Sonderregelungen für Solarenergieanlagen · Erlöschen der Baubewilligung · Abbruch von Gebäuden
+- [§ 21 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/p021_p034.md): Parteien · Dingliche Bescheidwirkung · Widmungskonformität von Altbauten · Rechtmäßiger Bestand · Durchführung des Bauvorhabens und Bauaufsicht · Verantwortlichkeit des Bauwerbers · Verantwortlichkeit des Bauführers · Bauüberprüfung durch Organe der Baubehörde · Mangelhafte und nichtgenehmigte Bauführung · Fertigstellungsanzeige, Schlussüberprüfung · Baugebrechen · Nachträgliche Vorschreibung von Auflagen · Baubehörd …
+- [§ 35 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/baug/p035_anl001.md): Inkrafttreten und Übergangsbestimmungen · Umsetzungs- und Informationsverfahrenshinweis · (LGBl. Nr. 11/2013) · Anl. 1: Version since 2019-04-11 (LGBl. Nr. 29/2019),…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

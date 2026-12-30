@@ -6,9 +6,9 @@ Ordinance, first published BGBl. II Nr. 63/2008. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/1.md): Lehrberuf Installations- und Gebäudetechnik · Berufsprofil
-- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/2.md): Berufsbild
-- [§ 4 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/3.md): Lehrabschlussprüfung · Theoretische Prüfung · Grundlagen der Installations- und Gebäudetechnik · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · Übergangsbestimmungen · Schlussbestimmungen und I …
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/p001_p002.md): Lehrberuf Installations- und Gebäudetechnik · Berufsprofil
+- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/p003.md): Berufsbild
+- [§ 4 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/installations-und-gebaeudetechnik/p004_p015.md): Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Grundlagen der Installations- und Gebäudetechnik · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · § 13: Ablegung der Teilprüfung über den Fachbereich der… · Übergangsbestimmungen · Schlussbestimmungen und Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

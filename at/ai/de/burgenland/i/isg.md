@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 14/2007. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · § 6 · 2. Abschnitt · § 8 · § 8a · § 9 · § 10 · § 11 · § 12 · § 13 · § 14
-- [§ 15 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/2.md): § 15 · § 16 · § 17 · § 18 · § 18a · § 18b · § 19 · § 20 · 3. Abschnitt · § 22 · § 23 · § 24 · § 25 · § 26 · § 27
-- [§ 28 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/3.md): § 28 · § 29 · § 30 · 4. Abschnitt · § 32 · § 33
+- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/p001_p014.md): Datenschutz · Datenschutzbeauftragte oder Datenschutzbeauftragter · § 2: Version since 2025-08-31 (LGBl. Nr. 58/2025),… · § 3: Version since 2025-08-31 (LGBl. Nr. 58/2025),… · § 4: Version since 2025-08-31 (LGBl. Nr. 58/2025),… · § 5: Version since 2025-08-31 (LGBl. Nr. 58/2025),… · § 6: Version since 2025-08-31 (LGBl. Nr. 58/2025),… · Weiterverwendung von Dokumenten öffentlicher Stellen · Ziel · Sachlicher Geltungsb …
+- [§ 15 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/p015_p027.md): Bedingungen für die Weiterverwendung · Transparenz und praktische Vorkehrungen · Diskriminierungsverbot · Verbot von Ausschließlichkeitsvereinbarungen · Hochwertige Datensätze · Forschungsdaten · Rechtsschutz bei ablehnenden Mitteilungen gemäß § 12 Abs. 3 Z 2 und 4 · Rechtsschutz bei Nutzungsverträgen gemäß § 12 Abs. 3 Z 3 · Landesstatistik · Einrichtung und Aufgaben der Landesstatistik · Grundsätze · Ermittlung und  …
+- [§ 28 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/isg/p028_p033.md): Zähl-, Erhebungs- und Kontrollorgane · Veröffentlichung von Ergebnissen statistischer Erhebungen · Strafbestimmungen · Gemeinsame Bestimmungen · Verweise auf Landesgesetze · Umsetzungshinweis · Inkrafttretensbestimmung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

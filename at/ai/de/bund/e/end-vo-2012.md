@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 477/2012. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/end-vo-2012/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Netzzugang · Netzrechnungslegung · Abschaltung und Wiederherstellung des Netzzugangs · Versorgungsunterbrechungen · Spannungsqualität · Datenübermittlung, -bereitstellung und -sicherheit · Zählerstandsermitt …
-- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/end-vo-2012/2.md): 3. Abschnitt · 4. Abschnitt · Übergangsbestimmung
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/end-vo-2012/p001_p013.md): Allgemeines · Regelungsgegenstand · Begriffsbestimmungen · Standards · Netzzutritt · Netzzugang · Netzrechnungslegung · Abschaltung und Wiederherstellung des Netzzugangs · Versorgungsunterbrechungen · Spannungsqualität · Datenübermittlung, -bereitstellung und -sicherheit · Zählerstandsermittlung und Messgeräte · Termineinhaltung · Kundeninformation und Beschwerdemanagement · Erfüllung der Standards
+- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/end-vo-2012/p014_p016.md): Kennzahlen · Überwachung der Einhaltung der Standards · Inkrafttreten und Übergangsbestimmungen · Inkrafttreten · Übergangsbestimmung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

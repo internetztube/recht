@@ -1,5 +1,7 @@
 # Aktionsprogramm Nitrat 2012 - Novelle
 
+> NOTE: 1 other act goes by the name Aktionsprogramm Nitrat 2012 - Novelle: [Aktionsprogramm Nitrat 2012 – Novelle](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aktionsprogramm-nitrat-2012-novelle.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 319/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009327) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aktionsprogramm-nitrat-2012-novelle-20009327.md)
 
 ## Art. 1 Aktionsprogramm Nitrat 2012 - Novelle

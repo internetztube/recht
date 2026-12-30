@@ -6,20 +6,20 @@ Federal act, first published BGBl. Nr. 267/1957. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/1.md): I. Abschnitt.
-- [§ 6 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/2.md): II. Abschnitt.
-- [§ 12 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/3.md)
-- [§ 14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/4.md): 1 Abschriften
-- [§ 14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/5.md): 9 Reisedokumente
-- [§ 14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/6.md): 20 Zivilluftfahrtwesen
-- [§ 14 (piece 4) to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/7.md): III. Abschnitt.
-- [§ 18 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/8.md)
-- [§ 22 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/9.md)
-- [§ 30 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/10.md)
-- [§ 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/11.md): 1 Annahmeverträge
-- [§ 34 to § 35](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/12.md): IV. Abschnitt.
-- [§ 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/13.md)
-- [§ 38 to Art. 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/14.md): Artikel II · ARTIKEL III · Artikel IV · Artikel VI · Artikel 18 · (Anm.: aus BGBl. I Nr. 75/2009, zu den §§ 33 und 37, BGBl. Nr. 267/1957) · Artikel 79
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p001_p005.md): I. Abschnitt. · Allgemeine Bestimmungen. · § 2: Von der Entrichtung von Gebühren sind befreit: · § 3: Die Gebühren sind entweder feste Gebühren oder… · § 5: Unter Papier ist jeder zur Ausfertigung stempelpflichtiger…
+- [§ 6 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p006_p011.md): § 6: Bei Schriften mit einer vom ersten Bogen festen Gebühr (§… · § 7: Besteht zwischen zwei oder mehreren Personen eine solche… · § 8: Unter dem Ausdruck „Amtlicher Gebrauch“ wird die Verwendung… · § 9: Wird eine feste Gebühr, die nicht vorschriftsmäßig… · II. Abschnitt. · Feste Stempelgebühren für Schriften und Amtshandlungen. · § 11: Die Gebührenschuld entsteht
+- [§ 12 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p012_p013.md): § 12: Werden in einer Eingabe mehrere Ansuchen gestellt, so ist… · § 13: Zur Entrichtung der Stempelgebühren sind verpflichtet:
+- [§ 14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p014x001.md): 1 Abschriften · 2 Amtliche Ausfertigungen · 4 Auszüge
+- [§ 14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p014x002.md): 9 Reisedokumente · 10 Schriften in Patent-, Gebrauchsmuster-, Marken- und Musterangelegen… · 11 Waffendokumente
+- [§ 14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p014x003.md): 20 Zivilluftfahrtwesen · 21 Ausweise für Personenbeförderungsgewerbe mit Pkw (Taxi) · 22 Fahrerqualifizierungsnachweise
+- [§ 14 (piece 4) to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p014x004_p017.md): § 14a: Der Bundesminister für Finanzen wird ermächtigt, zur… · III. Abschnitt. · Gebühren für Rechtsgeschäfte. · § 16: Die Gebührenschuld entsteht, wenn die Urkunde über das… · § 17: Für die Festsetzung der Gebühren ist der Inhalt der über…
+- [§ 18 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p018_p021.md): § 18: Der handschriftlichen Unterzeichnung durch den Aussteller… · § 19: Hat eine der Gebühr nach der Größe des Geldwertes… · § 20: Der Gebührenpflicht unterliegen nicht · § 21: Werden durch einen Zusatz oder Nachtrag zu einer bereits…
+- [§ 22 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p022_p029.md): § 22: Ist zwischen zwei oder mehreren Rechten oder… · § 23: Sind in einer Urkunde über ein Rechtsgeschäft schätzbare… · § 24: Im Fall eines Neuerungsvertrages (Novation) kommt die… · § 26: Für die Bewertung der gebührenpflichtigen Gegenstände… · § 28: Zur Entrichtung der Gebühren sind verpflichtet: · § 29: Hat jemand im Namen eines anderen, ohne von diesem…
+- [§ 30 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p030_p032.md): § 30: Für die Gebühr haften neben den Gebührenschuldnern die… · § 31: Rechtsgeschäfte, für die eine Hundertsatzgebühr mit… · § 32: Sind die Gebühren bescheidmäßig festzusetzen, so kann das…
+- [§ 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p033.md): 1 Annahmeverträge · Anweisungen · Bestandverträge
+- [§ 34 to § 35](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p034_p035.md): IV. Abschnitt. · Schlußbestimmungen. · § 35: Stempel- und Rechtsgebührenbefreiungen, die in…
+- [§ 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p037.md): § 37: § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes…
+- [§ 38 to Art. 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebg/p038_art079.md): § 38: Mit der Vollziehung dieses Bundesgesetzes ist der… · (Anm.: aus BGBl. Nr. 661/1989, zu § 33, TP 17, BGBl. Nr. 267/1957) · Gebührenrechtliche Bestimmungen · (Anm.: aus BGBl. Nr. 170/1983, zu § 14 TP 2, BGBl. Nr. 267/1957) · Gebührengesetz 1957 · (Anm.: aus BGBl. Nr. 797/1996, zu den §§ 31 und 33, BGBl. Nr. 267/1957… · Schlußbestimmungen · (Anm.: aus BGBl. Nr. 292/1986, zu § 33 TP 17, BGBl. Nr. 267/1957) · Überga …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

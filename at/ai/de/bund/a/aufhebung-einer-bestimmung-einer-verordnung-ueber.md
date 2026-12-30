@@ -1,5 +1,7 @@
 # Aufhebung einer Bestimmung einer Verordnung über den Importausgleich für bestimmte Erzeugnisse der Geflügelwirtschaft durch den Verfassungsgerichtshof
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Aufhebung einer Bestimmung einer Verordnung über den Importausgleich für bestimmte Erzeugnisse der Geflügelwirtschaft durch den Verfassungsgerichtshof](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-einer-bestimmung-einer-verordnung-ueber-den-importausgleich-fuer-besti.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 38/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001520) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-einer-bestimmung-einer-verordnung-ueber.md)
 
 ## Art. 1 Aufhebung einer Bestimmung einer Verordnung über den Importausgleich für bestimmte Erzeugnisse der Geflügelwirtschaft durch den Verfassungsgerichtshof

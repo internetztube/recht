@@ -1,5 +1,7 @@
 # Errichtung einer weiteren Notarstelle in Feldkirch
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Errichtung einer weiteren Notarstelle in Feldkirch](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-feldkirch-20012564.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 283/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006430) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-feldkirch.md)
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Feldkirch

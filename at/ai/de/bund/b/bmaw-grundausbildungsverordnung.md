@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 35/2023. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmaw-grundausbildungsverordnung/1.md): Anwendungsbereich · Ziele der Grundausbildung · Ausbildungsleiterin/Ausbildungsleiter, Lehrbeauftragte · Ausbildungsformen · Aufbau der Grundausbildung · Erstorientierung · Theoretische Ausbildung · Ressortinterne theoretische Ausbildung · Praktische Verwendun …
-- [Anl. 3 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmaw-grundausbildungsverordnung/2.md): Anlage 3 · Anlage 4
+- [§ 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmaw-grundausbildungsverordnung/p001_anl002.md): Anwendungsbereich · Ziele der Grundausbildung · Ausbildungsleiterin/Ausbildungsleiter, Lehrbeauftragte · Ausbildungsformen · Aufbau der Grundausbildung · Erstorientierung · Theoretische Ausbildung · Ressortinterne theoretische Ausbildung · Praktische Verwendung · Ausbildungsplan · Prüfungsordnung · Prüfungskommission · Anrechnung · Inkrafttreten und Übergangsphase · Inhalte und Anzahl der Unterrichtseinheiten der all …
+- [Anl. 3 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmaw-grundausbildungsverordnung/anl003_anl004.md): Inhalte und Anzahl der Unterrichtseinheiten der allgemeinen und spezif…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

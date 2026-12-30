@@ -4,10 +4,10 @@ Ordinance, first published BGBl. II Nr. 385/2014. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/1.md)
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/2.md): Anlage 1
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/3.md): Artikel 13
-- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/4.md)
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/p001_p002.md): § 1: Bei in Österreich oder im Gebiet, das dem vom… · § 2: Diese Verordnung findet Anwendung:
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/anl001x001.md): ABKOMMEN · ZWISCHEN · DEM ÖSTERREICH BÜRO IN TAIPEH
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/anl001x002.md): GEWINNE AUS DER VERÄUSSERUNG VON VERMÖGEN · EINKÜNFTE AUS UNSELBSTÄNDIGER ARBEIT · AUFSICHTSRATS- UND VERWALTUNGSRATSVERGÜTUNGEN
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis/anl001x003.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

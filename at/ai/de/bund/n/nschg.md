@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 354/1981. [in force today (official)](htt
 
 Open the part you need:
 
-- [Art. 1 to Art. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nschg/1.md): ARTIKEL I · ARTIKEL II · ARTIKEL III · ARTIKEL IV · ARTIKEL VI · ARTIKEL VII · ARTIKEL VIII · ARTIKEL IX · ARTIKEL X · ARTIKEL XI · ARTIKEL XII
-- [Art. 12a to Art. 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nschg/2.md): ARTIKEL XIIa · ARTIKEL XIII · ARTIKEL XIV · ARTIKEL XV
+- [Art. 1 to Art. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nschg/art001_art012.md): Schutzmaßnahmen · (Anm.: Änderung des Urlaubsgesetzes, BGBl. Nr. 390/1976) · (Anm.: Änderung des Arbeitszeitgesetzes, BGBl. Nr. 461/1969) · Anwendung der gesetzlichen Abfertigungsbestimmungen · (Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) · Nachtarbeit und Nachtschwerarbeit · Meldungen · Maßnahmen der Gesundheitsvorsorge · Sonderruhegeld · Finanzielle Maßnahmen · Verfahren
+- [Art. 12a to Art. 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nschg/art012a_art015.md): Zusatzurlaub für Arbeitnehmer, die dem Bauarbeiter-Urlaubs- und Abfert… · Übergangsbestimmungen · Inkrafttreten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

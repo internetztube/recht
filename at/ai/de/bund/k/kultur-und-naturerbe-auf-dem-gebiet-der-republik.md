@@ -1,5 +1,7 @@
 # Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in die Liste des Erbes der Welt aufgenommen wurde
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in die Liste des Erbes der Welt aufgenommen wurde](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik-oesterreich-das-in-die-liste-de.md) (1 provisions)
+
 Notice, first published BGBl. III Nr. 105/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007927) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik.md)
 
 ## Art. 1 Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in die Liste des Erbes der Welt aufgenommen wurde

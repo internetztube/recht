@@ -1,5 +1,7 @@
 # Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile
 
+> NOTE: This is not the principal act called Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile. That is [Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-bank-fuer-wiederaufbau-und-10003987.md) (2 provisions); this file has 2.
+
 Federal act, first published BGBl. Nr. 211/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003903) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationale-bank-fuer-wiederaufbau-und.md)
 
 ## § 1 Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile

@@ -1,5 +1,7 @@
 # Auflassung einer Notarstelle in Wien
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Auflassung einer Notarstelle in Wien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auflassung-einer-notarstelle-in-wien.md) (1 provisions)
+
 Ordinance, first published BGBl. Nr. 106/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010392) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auflassung-einer-notarstelle-in-wien-20010392.md)
 
 ## Art. 1 Auflassung einer Notarstelle in Wien

@@ -4,11 +4,11 @@ Ordinance, first published BGBl. II Nr. 232/2017. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to Art. 4 § 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/1.md): Lehrplan · Inkrafttreten · Artikel 4
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/2.md): Anlage
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/3.md): Verbindliche Übung:
-- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/4.md): Lehrstoff:
-- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/5.md): Lehrstoff:
+- [§ 1 to Art. 4 § 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/p001_art004p001.md): Lehrplan · Inkrafttreten · Bekanntmachung der Lehrpläne für den Religionsunterricht
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/anl001x001.md): LEHRPLAN DER ZWEIJÄHRIGEN FORSTFACHSCHULE · I. STUNDENTAFEL1 · ALLGEMEINES BILDUNGSZIEL, DIDAKTISCHE GRUNDSÄTZE UND SCHULAUTONOME LEH…
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/anl001x002.md): Verbindliche Übung: · Freigegenstände, Unverbindliche Übungen: · Schulautonome Aufteilung der Bildungs- und Lehraufgaben und des Lehrst…
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/anl001x003.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-zweijaehrigen-forstfachschule/anl001x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

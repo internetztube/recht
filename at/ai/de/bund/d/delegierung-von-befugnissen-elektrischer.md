@@ -1,5 +1,7 @@
 # Delegierung von Befugnissen elektrischer Leitungsanlagen an den LH von Niederösterreich und an den LH der Steiermark
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Delegierung von Befugnissen elektrischer Leitungsanlagen an den LH von Niederösterreich und an den LH der Steiermark](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/delegierung-von-befugnissen-elektrischer-leitungsanlagen-an-den-lh-von-niederoes.md) (1 provisions)
+
 Ordinance, first published BGBl. Nr. 558/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006754) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/delegierung-von-befugnissen-elektrischer.md)
 
 ## Art. 1 Delegierung von Befugnissen elektrischer Leitungsanlagen an den LH von Niederösterreich und an den LH der Steiermark

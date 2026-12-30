@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 30/2019. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lsg/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · 2. Abschnitt · § 10 · § 11 · § 12 · § 13 · § 14 · 3. Abschnitt
-- [§ 16 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lsg/2.md): § 16 · § 17 · § 18 · § 19 · § 20 · § 21 · § 22 · § 23 · § 24 · § 25 · § 26 · § 27 · 4. Abschnitt · § 29 · § 30 · 5. Abschnitt · § 32 · § 33 · § 34
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lsg/p001_p015.md): Aufrechterhaltung der öffentlichen Sicherheit und Ordnung · Begriffsbestimmung · Wahrung des öffentlichen Anstandes · Schutz vor störendem Lärm oder belästigendem Geruch · Verwendung von Flugobjekten · Bettelei · Verordnungsermächtigungen · Gelindere Mittel · Sicherstellung · Prostitution · Begriffsbestimmungen · Verbot der Prostitution · Anzeigepflicht für die Ausübung der Prostitution · Anzeigepflicht für den Betri …
+- [§ 16 to § 34](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lsg/p016_p034.md): Grundsätze der Tierhaltung · Maßnahmen gegen entwichene Tiere · Örtliches Tierhalteverbot · Meldepflicht für Hunde · Leinen- und Maulkorbpflicht für Hunde · Hundeauslaufzone · Halten auffälliger Hunde · Persönliche Eignung · Sachkunde · Befristung · Führen auffälliger Hunde · Gemeinsame Bestimmungen für die Tierhaltung · Sonstige Bestimmungen · Unbefugte Führung oder Verwendung öffentlicher Wappen, Siegel, Titel u… · …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,138 +1,50 @@
-# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - August 2007
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – Oktober 2020
 
-Ordinance, first published BGBl. II Nr. 208/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005431) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung.md)
+Ordinance, first published BGBl. II Nr. 432/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011294) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung.md)
 
-## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - August 2007
-Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftzulagen nach § 21b Abs. 1 GehG für den Monat August 2007 jeweils wie folgt festgesetzt:
-Abidjan ........................................................ 25
-Abu Dhabi ...................................................... –
-Abuja .......................................................... 3
-Addis Abeba .................................................... –
-Agram .......................................................... 2
-Albacete ....................................................... 4
-Algier ......................................................... –
-Amman .......................................................... –
-Ankara ......................................................... 9
-Astana ......................................................... 8
-Athen .......................................................... 8
-Bagdad ......................................................... 40
-Bangkok ........................................................ –
-Barcelona ...................................................... 5
-Beirut ......................................................... –
-Belgrad ........................................................ –
-Berlin ......................................................... 8
-Bern ........................................................... 11
-Bogota ......................................................... –
-Bonn ........................................................... 5
-Brasilia ....................................................... 2
-Brüssel ........................................................ 7
-Budapest ....................................................... 5
-Buenos Aires ................................................... –
-Bukarest ....................................................... –
-Calgary ........................................................ –
-Canberra ....................................................... –
-Caracas ........................................................ –
-Casablanca ..................................................... –
-Chicago ........................................................ –
-Chisinau ....................................................... –
-Dakar .......................................................... 20
-Damaskus ....................................................... –
-Den Haag ....................................................... 12
-Dublin ......................................................... 16
-Duino .......................................................... 1
-Ferney-Voltaire ................................................ 6
-Frankfurt ...................................................... 7
-Genf ........................................................... 12
-Givors ......................................................... 6
-Guatemala ...................................................... –
-Hamburg ........................................................ 8
-Hanoi .......................................................... –
-Harare ......................................................... –
-Havanna ........................................................ –
-Helsinki ....................................................... 8
-Hongkong ....................................................... 4
-Islamabad ...................................................... –
-Istanbul ....................................................... 19
-Jakarta ........................................................ –
-Jeddah ......................................................... –
-Johannesburg ................................................... –
-Kairo .......................................................... –
-Kapstadt ....................................................... –
-Kiew ........................................................... –
-Kopenhagen ..................................................... 30
-Krakau ......................................................... 2
-Kuala Lumpur ................................................... –
-Kuwait ......................................................... –
-Lagos .......................................................... 3
-Laibach ........................................................ –
-Lemberg ........................................................ –
-Leon ........................................................... 4
-Lima ........................................................... –
-Lissabon ....................................................... 4
-London ......................................................... 34
-Los Angeles .................................................... –
-Luxemburg ...................................................... 3
-Lyon ........................................................... 6
-Madrid ......................................................... 4
-Mailand ........................................................ 16
-Manila ......................................................... –
-Maskat ......................................................... –
-Mediasch ....................................................... –
-Mesöbereny ..................................................... –
-Mexiko ......................................................... –
-Montreal ....................................................... –
-Moskau ......................................................... 40
-München ........................................................ 8
-Nairobi ........................................................ 5
-New Delhi ...................................................... –
-New York ....................................................... –
-Nikosia ........................................................ –
-Odessa ......................................................... –
-Oslo ........................................................... 32
-Ottawa ......................................................... –
-Padua .......................................................... 1
-Paris .......................................................... 13
-Peking ......................................................... 3
-Pessac ......................................................... 6
-Podgorica ...................................................... –
-Prag ........................................................... 8
-Pressburg ...................................................... 17
-Pretoria ....................................................... –
-Prishtina ...................................................... –
-Rabat .......................................................... –
-Riga ........................................................... 5
-Rio de Janeiro ................................................. 8
-Riyadh ......................................................... –
-Rom ............................................................ 13
-Sankt Petersburg ............................................... 19
-Santiago de Chile .............................................. –
-Sao Paulo ...................................................... 5
-Sarajewo ....................................................... –
-Seoul .......................................................... 28
-Shanghai ....................................................... 1
-Shkodra ........................................................ –
-Singapur ....................................................... 7
-Skopje ......................................................... –
-Sofia .......................................................... –
-Stockholm ...................................................... 11
-Strassburg ..................................................... 3
-Sydney ......................................................... 11
-Taipei ......................................................... –
-Tallinn ........................................................ –
-Teheran ........................................................ –
-Tel Aviv ....................................................... –
-Tirana ......................................................... –
-Tokio .......................................................... 11
-Toronto ........................................................ 2
-Tripolis ....................................................... –
-Tunis .......................................................... –
-Valletta ....................................................... –
-Warschau ....................................................... 2
-Washington ..................................................... –
-Wilna .......................................................... –
-Yverdon-les-Bains .............................................. 12
-Zürich ......................................................... 15
-Version since 2007-08-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40090658)
+## § 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – Oktober 2020
+§ 1. Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Oktober 2020 wie folgt festgesetzt:
+| Abu Dhabi | 13 | Djerba | – | Los Angeles | 17 | Rio de Janeiro | – |
+| Abuja | – | Doha | – | Luxemburg | 7 | Riyadh | 1 |
+| Addis Abeba | – | Dublin | 6 | Lyon | 5 | Rom | 12 |
+| Agram | – | Duino | 4 | Madrid | 3 | Sankt Petersburg | – |
+| Algier | – | Ferney-Voltaire | 5 | Mailand | 15 | San Francisco | 15 |
+| Almaty | – | Frankfurt | 7 | Manila | 3 | Santiago de Chile | – |
+| Amman | 12 | Genf | 47 | Maskat | 1 | Santo Domingo | – |
+| Ankara | – | Guangzhou | 27 | Mediasch | – | Sao Paulo | – |
+| Athen | 1 | Guatemala | 1 | Mexiko | – | Sarajewo | – |
+| Bagdad | 40 | Hamburg | 5 | Minsk | – | Seoul | 30 |
+| Baku | – | Hanoi | – | Montreal | – | Shanghai | 32 |
+| Bangkok | 12 | Harare | 15 | Moskau | – | Shkodra | – |
+| Barcelona | 4 | Havanna | 3 | Mostar | – | Singapur | 37 |
+| Beirut | 14 | Helsinki | 12 | München | 5 | Skopje | – |
+| Belgrad | – | Ho Chi Minh City | – | Nairobi | 1 | Sofia | – |
+| Berlin | 6 | Hongkong | 43 | Ndjamena | 28 | Stockholm | – |
+| Bern | 45 | Islamabad | – | New Delhi | – | Strassburg | 6 |
+| Bogotá | – | Istanbul | – | New York | 24 | Stuttgart | 2 |
+| Bonn | 3 | Jakarta | – | Nikosia | – | Sydney | 7 |
+| Brasilia | – | Jeddah | 2 | Nur-Sultan | – | Taipei | 23 |
+| Brüssel | 12 | Johannesburg | – | Odessa | – | Tallinn | 3 |
+| Budapest | – | Kairo | – | Oslo | 7 | Teheran | – |
+| Buenos Aires | – | Kapstadt | – | Ottawa | – | Tel Aviv | 31 |
+| Bukarest | – | Kiew | – | Padua | 4 | Tiflis | – |
+| Calgary | – | Kopenhagen | 32 | Paris | 12 | Tirana | – |
+| Canberra | 1 | Krakau | – | Peking | 32 | Tokio | 41 |
+| Caracas | – | Kuala Lumpur | – | Podgorica | – | Toronto | – |
+| Casablanca | – | Kuwait | – | Prag | 3 | Tripolis | 2 |
+| Chengdu | 15 | Lagos | 18 | Pressburg | 4 | Tunis | – |
+| Chicago | 16 | Laibach | – | Pretoria | – | Valletta | 1 |
+| Chişinău | – | Lemberg | – | Pristina | – | Warschau | – |
+| Dakar | 19 | Lima | – | Querétaro | – | Washington | 12 |
+| Damaskus | – | Lissabon | 2 | Rabat | – | Wilna | 4 |
+| Den Haag | 13 | London | 5 | Riga | 10 | Zürich | 49 |
+Version since 2020-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226853)
+
+## § 2 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – Oktober 2020
+§ 2. Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Juli 2020 wie folgt festgesetzt:
+| Jeddah | 5 |
+| Riyadh | 4 |
+Version since 2020-10-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226854)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

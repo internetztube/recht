@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 6/2010. [in force today (official)](https:/
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8
-- [§ 9 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/2.md): § 9 · § 10
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/p001_p008.md): Anwendungsbereich · Begriffsbestimmungen · Notifikationsverfahren · Stillhaltefristen · Zuständigkeit · Verfahren im Landtag (Verfassungsbestimmung) · Eigener Wirkungsbereich · Kundmachung und Übermittlung des endgültigen Wortlauts
+- [§ 9 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/p009_p010.md): Inkrafttreten · Umsetzungshinweis
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

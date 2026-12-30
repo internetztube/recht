@@ -2,18 +2,18 @@
 
 Alphabetical, open the section you need:
 
-- [1. DVOEheG: Erste Durchführungsverordnun … Aufhebungs- und Rehabilitierungsgesetz 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/1.md)
-- [Auflassung und Übertragung von Bundesstr … AWG 2002: Abfallwirtschaftsgesetz 2002](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/2.md)
-- [AWSG: Austria Wirtschaftsservice-Gesetz … Bundesgesetz betreffend die Veräußerung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/3.md)
-- [Bundesgesetz, mit dem im Zivilrecht begl … Erklärung von Verstößen gegen bestimmte](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/4.md)
-- [Ermächtigung zum Verzicht auf Darlehensf … GEF 4: Vierte Wiederauffüllung des Globa](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/5.md)
-- [GEG: Gerichtliches Einbringungsgesetz … HBI-Bundesholdinggesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/6.md)
-- [HDG 2014: Heeresdisziplinargesetz 2014 … KindRÄG 2001: Kindschaftsrechts-Änderung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/7.md)
-- [KJBG: Kinder- und Jugendlichen-Beschäfti … OeADG: OeAD-Gesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/8.md)
-- [Öffnungszeitengesetz 2003 … Scheidemünzen zu 50 Schilling „150 Jahre](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/9.md)
-- [Scheidemünzen zu 50 Schilling „300 Jahre … UmwG: Umwandlungsgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/10.md)
-- [Unabhängigkeitserklärung … WettbG: Wettbewerbsgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/11.md)
-- [WEviG: Wählerevidenzgesetz 2018 … Zwölfte Wiederauffüllung der Mittel der](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/12.md)
+- [1. DVOEheG: Erste Durchführungsverordnun … Aufhebungs- und Rehabilitierungsgesetz 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/1-a.md)
+- [Auflassung und Übertragung von Bundesstr … AVG: Allgemeines Verwaltungsverfahrensge](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/a.md)
+- [AVRAG: Arbeitsvertragsrechts-Anpassungsg … Bundesforste-Dienstordnung 1986](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/a-b.md)
+- [Bundesforstegesetz 1996 … Erhöhung des Grundkapitals der VERBUND A](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/b-e.md)
+- [Erinnerungszuwendung für Widerstandskämp … Gebühren für Verwahrnisse der gerichtlic](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/e-g.md)
+- [Gebührenbefreiung für Anleihen von Gebie … Haftung der Gastwirte und anderer Untern](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/g-h.md)
+- [Haftungsgesetz-Kärnten … KHVG 1994: Kraftfahrzeug-Haftpflichtvers](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/h-k.md)
+- [KIG 2017: Kommunalinvestitionsgesetz 201 … NRWO: Nationalrats-Wahlordnung 1992](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/k-n.md)
+- [NSB-G: Grenzüberschreitende Verschmelzun … Scheidemünzen zu 25 Schilling „Ferdinand](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/n-s.md)
+- [Scheidemünzen zu 25 Schilling „Maria The … UHG: Urkundenhinterlegungsgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/s-u.md)
+- [UIG: Umweltinformationsgesetz … Wechselgesetz 1955](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/u-w.md)
+- [WEG 2002: Wohnungseigentumsgesetz 2002 … Zwölfte Wiederauffüllung der Mittel der](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/acts/w-z.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

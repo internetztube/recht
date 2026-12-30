@@ -1,5 +1,7 @@
 # Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber.md) (3 provisions), [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20008793.md) (2 provisions), [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20009889.md) (2 provisions)
+
 Federal act, first published BGBl. I Nr. 37/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009551) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20009551.md)
 
 ## § 1 Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen

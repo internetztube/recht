@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 51/2008. [in force today (official)](https:
 
 Open the part you need:
 
-- [Art. 1 to Art. 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich/1.md): 1. Abschnitt · Artikel 2 · Artikel 3 · 2. Abschnitt · Artikel 5 · Artikel 6 · Artikel 7 · Artikel 8 · Artikel 9
-- [Art. 10 to Art. 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich/2.md): 3. Abschnitt · Artikel 11 · Artikel 12 · Artikel 13 · Artikel 14 · 4. Abschnitt · Artikel 16 · 5. Abschnitt · Artikel 18 · Artikel 19
+- [Art. 1 to Art. 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich/art001_art009.md): Geltungsbereich, Zweck der Vereinbarung, Begriffsbestimmungen · Geltungsbereich · Zweck der Vereinbarung · Begriffsbestimmungen · Organe des Verwaltungs-, Begleitungs- und Kontrollsystems in Österreic… · Verwaltungsbehörden · Bescheinigungsbehörden, Programmkonto · Prüfbehörden · Prüfsystem gemäß Art. 16 EFRE-Verordnung · Begleitausschüsse · Organisationsverantwortung und Kostentragung
+- [Art. 10 to Art. 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich/art010_art019.md): Verfahrensbestimmungen zur Programmdurchführung · Koordination · Zuschussfähigkeit von Ausgaben · Auswahl von Vorhaben und rechtsverbindliche Kofinanzierungszusage · Abrechnung, Prüfung und Auszahlung · Meldepflichten · Kontrolle, Finanzkorrekturen und Haftung · Kontrolle durch die Prüfbehörden · Finanzkorrekturen und Haftung · Schlussbestimmungen · Konsultationen bei Streitigkeiten · In-Kraft-Treten und Befristung d …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 45/1981. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragungsgesetz/1.md): I. Allgemeine Bestimmungen · § 2 · § 2a · II. Einleitungsverfahren · § 4 · § 5 · § 6 · III. Vorbereitung der Volksbefragung · § 8 · § 9 · § 10 · IV. Abstimmungsverfahren · § 12 · § 12a · § 13 · § 14 · V. Feststellung des Stimmenergebnisses · § 16 · § 17 · § 18 …
-- [§ 20 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragungsgesetz/2.md): § 20 · VI. Schlußbestimmungen · § 22 · § 22a · § 22b · § 23 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragungsgesetz/p001_p019.md): I. Allgemeine Bestimmungen · Volksbefragungen · Wahlbehörden · Ausschluss des Widerspruchsrechts und des Rechts auf Einschränkung der… · II. Einleitungsverfahren · Volksbefragung auf Grund eines Beschlusses der Landesregierung · Volksbefragung auf Grund eines Antrages · Antragslisten · Zulässigkeit · III. Vorbereitung der Volksbefragung · Anordnung der Volksbefragung · Stimmberechtigung · Stimmlisten · Kundmachung ·  …
+- [§ 20 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragungsgesetz/p020_anl005.md): Kundmachung des Ergebnisses der Volksbefragung · VI. Schlußbestimmungen · Strafen · Fristen, Notmaßnahmen, Kostenersatz, Gebührenfreiheit · Verweisungen auf Landesgesetze · Sprachliche Gleichbehandlung · Inkrafttreten · Anl. 1: Version since 2021-12-23 (LGBl. Nr. 90/2021),… · Anl. 2: Version since 2005-07-27 (LGBl. Nr. 58/2005),… · Anl. 3: Version since 2024-09-03 (LGBl. Nr. 53/2024),… · Anl. 4: Version since 2024-09 …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

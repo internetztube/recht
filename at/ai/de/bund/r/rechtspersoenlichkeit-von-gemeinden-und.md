@@ -1,5 +1,7 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-einrichtungen-der-evangelischen-kirche.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 450/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche

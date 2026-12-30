@@ -1,5 +1,7 @@
 # Hoheitszeichen – Großbritannien
 
+> NOTE: 3 other acts go by the name Hoheitszeichen – Großbritannien: [Hoheitszeichen - Großbritannien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien-10002381.md) (1 provisions), [Hoheitszeichen - Großbritannien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien-10003099.md) (1 provisions), [Hoheitszeichen - Großbritannien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 309/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002290) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-grossbritannien-10002290.md)
 
 ## Art. 1 Hoheitszeichen – Großbritannien

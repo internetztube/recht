@@ -1,15 +1,16 @@
-# Internationaler Währungsfonds - Quotenerhöhung
+# Internationaler Währungsfonds – Quotenerhöhung
 
-Federal act, first published BGBl. Nr. 560/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung.md)
+> NOTE: This is not the principal act called Internationaler Währungsfonds – Quotenerhöhung. That is [Internationaler Währungsfonds - Quotenerhöhung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung-10004288.md) (2 provisions); this file has 2.
 
-## § 1 Internationaler Währungsfonds - Quotenerhöhung
-§ 1. (1) Die Quote der Republik Österreich beim Internationalen Währungsfonds wird um 165 Millionen Sonderziehungsrechte auf 495 Millionen Sonderziehungsrechte erhöht. Der Erhöhungsbetrag ist spätestens am 1. Dezember 1980 einzuzahlen.
-(2) Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich dem Internationalen Währungsfonds gegenüber die Erhöhung der österreichischen Quote zu notifizieren.
-Version since 1980-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047161)
+Federal act, first published BGBl. Nr. 203/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003986) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung.md)
 
-## § 2 Internationaler Währungsfonds - Quotenerhöhung
-§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1980-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12047162)
+## § 1 Internationaler Währungsfonds – Quotenerhöhung
+§ 1. Die der Republik Österreich gemäß Artikel III Absatz 1 des Abkommens des Internationalen Währungsfonds, BGBl. Nr. 105/1949, zugeteilte Quote von 75 Millionen US-Dollar wird auf Vorschlag des Internationalen Währungsfonds mit Wirkung vom 1. Jänner 1966 um 100 Millionen US-Dollar auf 175 Millionen US-Dollar erhöht. Dies ist dem Internationalen Währungsfonds durch den Bundesminister für Finanzen namens der Republik Österreich im Sinne des Artikels III Absatz 2 letzter Satz des Abkommens des Internationalen Währungsfonds zur Kenntnis zu bringen.
+Version since 1965-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12044653)
+
+## § 4 Internationaler Währungsfonds – Quotenerhöhung
+§ 4. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+Version since 1965-07-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12044656)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

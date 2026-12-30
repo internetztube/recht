@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 71/2021. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/1.md): Gewährung eines Umsatzersatzes an Unternehmen, die von den Einschränkungen gemäß den folgenden Verordnungen indirekt erheblich betroffen sind: · Inkrafttreten
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/2.md): Anhang 1
-- [Anl. 1 (piece 2) to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/3.md): Anhang 2
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/p001_p002.md): Gewährung eines Umsatzersatzes an Unternehmen, die von den Einschränku… · Inkrafttreten
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/anl001x001.md): Anhang 1 · zu Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des A… · RICHTLINIEN
+- [Anl. 1 (piece 2) to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-lockdown-umsatzersatz-ii/anl001x002_anl002.md): Anhang 2
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

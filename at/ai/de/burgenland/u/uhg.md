@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 5/2010. [in force today (official)](https:/
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7
-- [§ 8 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/2.md): § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15 · § 16 · Anhang 1
-- [Anl. 2 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/3.md): Anhang 2 · Anhang 3 · Anhang 4
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/p001_p007.md): Ziel · Geltungsbereich · Ausnahmen · Begriffsbestimmungen · Vermeidungstätigkeit · Sanierungstätigkeit · Bestimmung von Sanierungstätigkeit
+- [§ 8 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/p008_anl001.md): Kosten der Vermeidungs- und Sanierungstätigkeit · Behörde · Grenzüberschreitende Umweltschäden · Umweltbeschwerde · Parteistellung · § 13: Version since 2014-01-01 (LGBl. Nr. 79/2013),… · Strafbestimmungen · Umsetzungshinweise · Inkrafttreten und Übergangsbestimmungen · Anhang 1 · Tätigkeiten im Sinne des § 2 Abs. 1
+- [Anl. 2 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg/anl002_anl004.md): Anhang 2 · Kriterien im Sinne des § 4 Z 1 lit. a · Anhang 3 · Sanierung von Umweltschäden im Sinne des § 4 Z 1 lit. a · (Schädigungen geschützter Arten und natürlicher Lebensräume) · Anhang 4 · Sanierung von Umweltschäden im Sinne des § 4 Z 1 lit. b (Schädigungen …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,5 +1,7 @@
 # Gebührenanspruchsgesetz - Zuschlag zu den festen Beträgen
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Gebührenanspruchsgesetz - Zuschlag zu den festen Beträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehrenanspruchsgesetz-zuschlag-zu-den-festen-10003039.md) (3 provisions), [Gebührenanspruchsgesetz - Zuschlag zu den festen Beträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehrenanspruchsgesetz-zuschlag-zu-den-festen.md) (3 provisions)
+
 Ordinance, first published BGBl. II Nr. 407/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003505) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehrenanspruchsgesetz-zuschlag-zu-den-festen-10003505.md)
 
 ## § 1 Gebührenanspruchsgesetz - Zuschlag zu den festen Beträgen

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 377/2001. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess/1.md)
-- [§ 4 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess/2.md)
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess/p001_p003.md): § 1: Für die Studienjahre 1998/1999 und 1999/2000 werden jeweils… · § 2: Für die Studienjahre 2000/2001, 2001/2002 und 2002/2003… · § 3: Jede Universität und Universität der Künste hat die für…
+- [§ 4 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess/p004_p007.md): § 4: Den Vorsitzenden der Senate, der Universitätskollegien und… · § 4a: Für die Monate Oktober bis Dezember 2003 gebühren 25 vH der… · § 5: Im Falle eines vorzeitigen Ausscheidens des Rektors aus… · § 6: Die Verordnung über die Amtszulagen der akademischen… · § 7: Die §§ 2 und 4a in der Fassung der Verordnung BGBl. II Nr.…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

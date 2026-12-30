@@ -3,8 +3,8 @@
  * One paragraph per line means `git diff` shows exactly which paragraph was removed or added.
  * The format is specified in FORMAT.md.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { basename, dirname, join } from "node:path";
 
 export const ROOT = join(import.meta.dirname, "..");
 /** The law book of a country: <country>/law/<language>/<level>/<first letter>/<act>.md */
@@ -55,6 +55,22 @@ export function write(path: string, content: string): void {
 
 /** Every commit is made in the name of the automation that runs the updates. */
 export const COMMITTER = "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>";
+
+/** A name for paths: lower case, ASCII, words joined by hyphens. */
+export const slugify = (s: string): string =>
+  s.toLowerCase().replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue").replaceAll("ß", "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80).replace(/-$/, "");
+
+/** Source identifier -> file name of every act stored in a folder of the law book. */
+export function assigned(dir: string): Map<string, string> {
+  const out = new Map<string, string>();
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir, { recursive: true, encoding: "utf8" })) {
+    if (!f.endsWith(".md")) continue;
+    const id = readFileSync(join(dir, f), "utf8").slice(0, 2000).match(/^source_id: "(.+)"$/m)?.[1];
+    if (id) out.set(id, basename(f, ".md"));
+  }
+  return out;
+}
 
 /** Subfolder of an act: its first letter, so that no folder grows beyond what a web interface lists. */
 export const bucket = (slug: string): string => (/^[a-z]/.test(slug) ? slug[0] : "0-9");

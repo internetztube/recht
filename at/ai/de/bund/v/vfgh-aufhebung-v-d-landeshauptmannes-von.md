@@ -1,5 +1,7 @@
 # VfGH-Aufhebung V d. Landeshauptmannes von Steiermark
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Aufhebung V d. Landeshauptmannes von Steiermark](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-steiermark.md) (1 provisions)
+
 Other, first published BGBl. Nr. 593/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000929) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von.md)
 
 ## Art. 1 VfGH-Aufhebung V d. Landeshauptmannes von Steiermark

@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 1/2022. [in force today (official)](https:/
 
 Open the part you need:
 
-- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15
-- [§ 16 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/2.md): § 16 · § 17 · § 18 · § 19 · § 20 · § 21 · § 22 · § 23 · § 24 · § 25 · § 26 · § 27 · § 28 · § 29 · § 30 · § 31
-- [§ 32 to § 40](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/3.md): § 32 · § 33 · § 34 · § 35 · § 36 · § 37 · § 38 · § 39 · § 40
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/p001_p015.md): Ziele · Geltungsbereich · Begriffsbestimmungen · Fischereirecht · Fischereireviere · Eigenreviere · Pachtreviere · Verpachtung von Fischereirevieren · Versteigerungen · Freie Vergabe · Aufhebung und Erlöschen von Verpachtungen · Angelteiche · Fischereigebiete · Fischereikataster · Fischereigebietsvertretung
+- [§ 16 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/p016_p031.md): Ordnungsgemäße Bewirtschaftung · Besatz · Fischereischutz · Bestellung und Widerruf von Fischereischutzorganen · Rechtsstellung und Befugnisse der Fischereischutzorgane · Inanspruchnahme von fremden Grundstücken · Fischfolge · Schutz des Fischbestandes · Schutz der Wassertiere vor wildlebenden Tieren · Fischereikarte · Jahresfischereikarte · Fischereigastkarte · Verhinderungs- oder Entziehungsgründe · Fischereiliche  …
+- [§ 32 to § 40](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022/p032_p040.md): Schonzeiten · Fischereiliche Verbote und waidgerechte Fischereiausübung · Behörden und Verfahren · Mitwirkung von Organen · Landesfischereibeirat, Landesfischereimeisterin oder Landesfischereime… · Strafbestimmungen, Verfall · Übergangsbestimmungen · Umsetzungshinweise · Inkrafttreten, Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

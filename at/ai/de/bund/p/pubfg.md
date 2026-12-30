@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 369/1984. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pubfg/1.md): ABSCHNITT I · ABSCHNITT II
-- [§ 9 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pubfg/2.md): ABSCHNITT III · Artikel II
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pubfg/p001_p008.md): Förderung der staatsbürgerlichen Bildungsarbeit der politischen Partei… · § 2: Die Förderungsmittel sind nach Maßgabe dieses… · § 3: Die Feststellung, ob ein Rechtsträger die im § 1 Abs. 1… · § 4: Der Bund darf förderungswürdige Rechtsträger nur dann… · § 5: Für Rechtsstreitigkeiten über den Anspruch auf Förderung (§… · § 5a: Nach diesem Bundesgesetz geförderte Rechtsträger dürfen… · Förderung der Publizistik, die de …
+- [§ 9 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pubfg/p009_art002.md): § 9: Bei der KommAustria ist ein Beirat einzurichten. · § 10: Verlegern periodischer Druckwerke, die unter Bedachtnahme… · § 12: § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der… · § 13: Mit der Vollziehung von Abschnitt I und mit der Vertretung… · (Anm.: aus BGBl. Nr. 239/1991, zu §§ 1, 2 und 3, BGBl. Nr. 369/1984)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

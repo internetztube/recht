@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 15/2015. [in force today (official)](https:
 
 Open the part you need:
 
-- [Art. 1 to Art. 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich/1.md): Artikel 1 · Artikel 2 · Artikel 3 · Artikel 4 · Artikel 5 · Artikel 6 · Artikel 7 · Artikel 8 · Artikel 9 · Artikel 10 · Artikel 11
-- [Art. 12 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich/2.md): Artikel 12 · Artikel 13 · Artikel 14 · Artikel 15 · Artikel 16 · Artikel 17 · Anlage 1
+- [Art. 1 to Art. 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich/art001_art011.md): Zielsetzung · Grundsätze · Finanzierung · Zielgruppen, Fördersätze und Berechnungsmodalitäten · Steuerungsgruppe · Geschäftsstelle · Akkreditierungsgruppe · Zahlungen des Bundes und der Länder · Verwendung frei werdender Mittel · Publizitätsbestimmungen · Monitoring, Evaluierung und Controlling
+- [Art. 12 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich/art012_anl001.md): Förderverträge · Inanspruchnahme von Mitteln des Europäischen Sozialfonds (ESF) (ausgen… · Übergangsbestimmungen · Inkrafttreten · Geltungsdauer · Hinterlegung · Anl. 1: Version since 2015-01-01,…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

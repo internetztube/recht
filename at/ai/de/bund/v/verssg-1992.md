@@ -6,8 +6,8 @@ Federal act, first published BGBl. Nr. 380/1992. [in force today (official)](htt
 
 Open the part you need:
 
-- [Art. 1 to Art. 2 § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verssg-1992/1.md): Artikel I · Artikel II · Lenkungsmaßnahmen · Lenkungsbehörden · Kundmachung von Verordnungen · Beschlagnahme · Begleitende Bestimmungen · Errichtung und Aufgaben der Versorgungssicherungsausschüsse
-- [Art. 2 § 15 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verssg-1992/2.md): Strafbestimmungen · Schluß- und Übergangsbestimmungen · Geltungsdauer und Vollziehung · Personenbezogene Bezeichnungen · Anlage
+- [Art. 1 to Art. 2 § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verssg-1992/art001_art002p014.md): (Verfassungsbestimmung) · Erlassung von Lenkungsmaßnahmen · Lenkungsmaßnahmen · Art. 2: Lenkungsmaßnahmen können in ihrer Gesamtheit, einzeln oder… · Lenkungsbehörden · Art. 2: Falls der Bundesminister für Wissenschaft, Forschung und… · Kundmachung von Verordnungen · Beschlagnahme · Begleitende Bestimmungen · Art. 2: Der Bundesminister für Wissenschaft, Forschung und… · Art. 2: Die gemäß § 4 Abs. 3 mit der Durchführu …
+- [Art. 2 § 15 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verssg-1992/art002p015_anl001.md): Art. 2: Den Vorsitz im Bundes-Versorgungssicherungsausschuß führt… · Art. 2: Dem Landes-Versorgungssicherungsausschuß haben als… · Art. 2: Die Mitglieder des Bundes-Versorgungssicherungsausschusses,… · Strafbestimmungen · Art. 2: Die Organe des öffentlichen Sicherheitsdienstes, haben an… · Schluß- und Übergangsbestimmungen · Geltungsdauer und Vollziehung · Art. 2: Mit der Vollziehung des Art. II dieses Bundesgesetzes …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

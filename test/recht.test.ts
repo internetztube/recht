@@ -160,3 +160,38 @@ test("EU treaties: articles stop before the protocols, old numbering is not matc
   assert.equal("11997E234".match(tfeu.editions), null);
   assert.equal("12008E/PRO/07".match(tfeu.editions), null);
 });
+
+test("naming: the principal act gets the shared name, the others their title or number", async () => {
+  const { naming } = await import("../src/sync.ts");
+  const acts = [
+    { slug: "stbg", id: "10005577", title: "Staatsbürgerschafts-Übergangsrecht 1985", rank: 1, size: 5 },
+    { slug: "stbg-10005579", id: "10005579", title: "Staatsbürgerschaftsgesetz 1985", rank: 1, size: 75 },
+    { slug: "tarif", id: "1", title: "Tarif", rank: 2, size: 3 },
+    { slug: "tarif-2", id: "2", title: "Tarif", rank: 2, size: 2 },
+    { slug: "tarif-3", id: "3", title: "Tarif", rank: 2, size: 2 },
+    { slug: "x", id: "9", title: "X", rank: 2, size: 90 },
+    { slug: "x-8", id: "8", title: "X-Gesetz", rank: 1, size: 4 },
+  ];
+  const names = naming(acts);
+  assert.equal(names.get("10005579"), "stbg");
+  assert.equal(names.get("10005577"), "staatsbuergerschafts-uebergangsrecht-1985");
+  assert.deepEqual([names.get("1"), names.get("2"), names.get("3")], ["tarif", "tarif-2", "tarif-3"]);
+  // A statute outranks a larger ordinance.
+  assert.equal(names.get("8"), "x");
+  assert.equal(new Set(names.values()).size, acts.length);
+  // An act that has a file keeps its name, whatever the rule would say today.
+  const kept = naming(acts, new Map([["10005577", "stbg"]]));
+  assert.equal(kept.get("10005577"), "stbg");
+  assert.notEqual(kept.get("10005579"), "stbg");
+});
+
+test("parts are named after their provisions and described by their headings", async () => {
+  const { tag, unique, keywords } = await import("../src/build.ts");
+  assert.equal(tag("§ 7a"), "p007a");
+  assert.equal(tag("Art. 10"), "art010");
+  assert.equal(tag("Anl. 1 (piece 2)"), "anl001x002");
+  assert.equal(tag("2027-01-01"), "2027-01-01");
+  assert.deepEqual(unique(["s", "s", "t", "s"]), ["s", "s-2", "t", "s-3"]);
+  assert.deepEqual(keywords("## § 57 StbG\n**ABSCHNITT VI**\n**Erwerb der Staatsbürgerschaft durch Anzeige**\n§ 57. (1) Ein Fremder erwirbt"), ["Erwerb der Staatsbürgerschaft durch Anzeige"]);
+  assert.deepEqual(keywords("## § 9 StbG\n§ 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen bleibt außer Betracht."), ["§ 9: Der Aufenthalt von Fremden als Träger von Vorrechten und…"]);
+});

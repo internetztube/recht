@@ -1,5 +1,7 @@
 # Schutzmaßnahmen für das Krankenpflegepersonal
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Schutzmaßnahmen für das Krankenpflegepersonal](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal.md) (10 provisions)
+
 Ordinance, first published BGBl. Nr. 286/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008901) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal-10008901.md)
 
 ## § 1 Schutzmaßnahmen für das Krankenpflegepersonal

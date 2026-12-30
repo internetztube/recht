@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 398/2009. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/museumsordnung-fuer-die-albertina/1.md): 1. Teil · Vermitteln · Sammeln · Bewahren · Dokumentieren · Forschen · Ausstellen · 2. Abschnitt · Direktor/innenkonferenz · Kuratorium · Vollversammlung · Grundsätze der Organisationsstruktur · 2. Teil · Gliederung der Sammlung · Dauerleihgaben · Erweiterung  …
-- [§ 17 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/museumsordnung-fuer-die-albertina/2.md): Verzeichnisse und Dokumentationen · 3. Teil · Außerkrafttreten
+- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/museumsordnung-fuer-die-albertina/p001_p016.md): Allgemeiner Teil · Rechtsform und Aufgaben · Rechtsform · Vermitteln · Sammeln · Bewahren · Dokumentieren · Forschen · Ausstellen · Organisation · Geschäftsführung · Direktor/innenkonferenz · Kuratorium · Vollversammlung · Grundsätze der Organisationsstruktur · Besonderer Teil · Leitlinien für die besondere Zweckbestimmung · Gliederung der Sammlung · Dauerleihgaben · Erweiterung der Sammlung
+- [§ 17 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/museumsordnung-fuer-die-albertina/p017_p019.md): Verzeichnisse und Dokumentationen · Schlussbestimmungen · Verweisungen · Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

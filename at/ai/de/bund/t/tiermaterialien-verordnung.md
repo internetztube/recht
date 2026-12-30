@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 484/2008. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermaterialien-verordnung/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Gemeinsamer Transport von TNP mit Lebensmitteln und von TNP verschiedener Kategorien · 3. Abschnitt · Aufzeichnungen · 4. Abschnitt · Durchführung des Kontrollplanes · 5. Abschnitt · Ehemalige Lebensmittel t …
-- [§ 17 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermaterialien-verordnung/2.md): Ausnahme für entlegene Gebiete · 7. Abschnitt · Tierfriedhöfe · 8. Abschnitt · Verweise · Inkrafttreten · Anhang I · Anhang II · Anhang III · Anhang IV
+- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermaterialien-verordnung/p001_p016.md): Geltungsbereich und Begriffsbestimmungen · Geltungsbereich · Begriffsbestimmungen · Lagerung und Transport · Sammelbehälter · Gemeinsamer Transport von TNP mit Lebensmitteln und von TNP verschiede… · Handelspapiere und Aufzeichnungen · Handelspapiere · Aufzeichnungen · Amtliche Kontrollen · Kontrollplan · Durchführung des Kontrollplanes · Bestimmungen über den Umgang mit Küchen- und Speiseabfällen, ehemalige… · Küche …
+- [§ 17 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermaterialien-verordnung/p017_anl004.md): Ausnahme für entlegene Gebiete · Vergraben von toten Heimtieren · Vergraben von toten Heimtieren durch den Tierhalter · Tierfriedhöfe · Schlussbestimmungen · Personenbezogene Bezeichnungen · Verweise · Inkrafttreten · Anhang I · Kennzeichnung · Anhang II · Reinigung · Anhang III · Handelspapiere · Anhang IV · Verarbeitung von Küchen- und Speiseabfällen und ehemaligen Lebensmitte…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

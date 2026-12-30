@@ -1,5 +1,7 @@
 # Internationaler Währungsfonds - Beitrag zum ESAF Treuhandfonds
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Internationaler Währungsfonds - Beitrag zum ESAF Treuhandfonds](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-waehrungsfonds-beitrag-zum-esaf-treuhandfonds.md) (3 provisions)
+
 Federal act, first published BGBl. Nr. 689/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-waehrungsfonds-beitrag-zum-esaf.md)
 
 ## § 1 Internationaler Währungsfonds - Beitrag zum ESAF Treuhandfonds

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 356/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkv-infov-2021/1.md): Allgemeine Bestimmungen · Allgemeine Informationen · Informationen an Beitrittsberechtigte bei Einbeziehung in die Betriebliche Kollektivversicherung · Jährliche Information an Anwartschaftsberechtigte · Jährliche Information an Leistungsberechtigte · Informat …
-- [§ 9 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkv-infov-2021/2.md): Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine Pensionskasse · Information vor Wechsel im Leistungsfall in eine betriebliche Kollektivversicherung · Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine betriebliche Kollektivversic …
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkv-infov-2021/p001_p008.md): Allgemeine Bestimmungen · Allgemeine Informationen · Informationen an Beitrittsberechtigte bei Einbeziehung in die Betriebl… · Jährliche Information an Anwartschaftsberechtigte · Jährliche Information an Leistungsberechtigte · Information bei Erreichen des im Versicherungsvertrag festgelegten Pen… · Information bei Eintritt des Leistungsfalls · Information vor Wechsel im Leistungsfall in eine Pensionskasse
+- [§ 9 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkv-infov-2021/p009_p013.md): Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine Pensi… · Information vor Wechsel im Leistungsfall in eine betriebliche Kollekti… · Information vor Wechsel bei aufrechtem Arbeitsverhältnis in eine betri… · Gliederung · Inkrafttreten und Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

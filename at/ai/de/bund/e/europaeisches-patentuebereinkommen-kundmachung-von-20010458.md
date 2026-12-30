@@ -1,5 +1,7 @@
 # Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung
 
+> NOTE: This is not the principal act called Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung. That is [Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/europaeisches-patentuebereinkommen-kundmachung-von-20010452.md) (1 provisions); this file has 1.
+
 Ordinance, first published BGBl. Nr. 549/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/europaeisches-patentuebereinkommen-kundmachung-von-20010458.md)
 
 ## Art. 1 Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung

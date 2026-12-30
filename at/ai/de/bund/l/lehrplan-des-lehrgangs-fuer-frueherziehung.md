@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 395/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [Art. 1 Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/1.md): Anlage
-- [Art. 1 Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/2.md): Unterrichtstechnologie:
-- [Art. 1 Anl. 1 (piece 3) to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/3.md): Praxiswoche: · Lehrplan · Lehrverpflichtungsgruppen · Inkrafttreten · Artikel 2
+- [Art. 1 Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/art001anl001x001.md): LEHRPLAN DES LEHRGANGS FÜR FRÜHERZIEHUNG · (einschließlich des Lehrgangs für Berufstätige) · I. STUNDENTAFEL1
+- [Art. 1 Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/art001anl001x002.md): Unterrichtstechnologie: · Praxis in elementaren Bildungseinrichtungen: · Pflichtpraktikum:
+- [Art. 1 Anl. 1 (piece 3) to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-lehrgangs-fuer-frueherziehung/art001anl001x003_art002.md): Praxiswoche: · B. Pflichtpraktikum · Bildungs- und Lehraufgabe: · Lehrplan · Lehrverpflichtungsgruppen · Inkrafttreten · Bekanntmachung der Lehrpläne für den Religionsunterricht
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

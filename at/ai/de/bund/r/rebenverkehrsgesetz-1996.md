@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 418/1996. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rebenverkehrsgesetz-1996/1.md): 1. ABSCHNITT · Begriffsbestimmungen · 2. ABSCHNITT · Zulassungsverfahren · Rebsortenverzeichnis · 3. ABSCHNITT · Anforderungen für die Anerkennung von Vorstufen-, Basis- und Zertifiziertem Vermehrungsgut · Anforderungen für die Kontrolle von Standardvermehrung …
-- [§ 16 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rebenverkehrsgesetz-1996/2.md): Überwachung · Aufzeichnungen · Gebühren · Beitrag zur Förderung der Pflanzengesundheit von Reben · Strafbestimmungen · Zuständigkeit · Anwendbarkeit der Bestimmungen anderer Rechtsvorschriften · In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften · Ü …
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rebenverkehrsgesetz-1996/p001_p015.md): Allgemeines · Geltungsbereich · Begriffsbestimmungen · Zulassung von Rebsorten zur Anerkennung und Kontrolle · Allgemeine Anforderungen · Zulassungsverfahren · Rebsortenverzeichnis · Verkehrsfähigkeit von Vermehrungsgut · Anerkennung und Kontrolle · Anforderungen für die Anerkennung von Vorstufen-, Basis- und Zertifizi… · Anforderungen für die Kontrolle von Standardvermehrungsgut · Vermehrungsgut mit herabgesetzten A …
+- [§ 16 to § 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rebenverkehrsgesetz-1996/p016_p024.md): Überwachung · Aufzeichnungen · Gebühren · Beitrag zur Förderung der Pflanzengesundheit von Reben · Strafbestimmungen · Zuständigkeit · Anwendbarkeit der Bestimmungen anderer Rechtsvorschriften · In-Kraft-Treten und Außer-Kraft-Treten von Rechtsvorschriften · Übergangsbestimmungen · Vollzugsklausel
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

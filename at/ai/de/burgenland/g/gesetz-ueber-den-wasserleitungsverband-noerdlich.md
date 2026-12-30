@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 73/2007. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/1.md): 1. ABSCHNITT · § 1a · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15 · § 16 · § 17 · § 18
-- [§ 19 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/2.md): 2. ABSCHNITT · § 20 · § 21 · § 22 · § 23 · § 24 · 3. ABSCHNITT · § 26 · § 27 · § 28 · § 28a · § 29 · § 30 · § 31 · § 32 · § 33 · § 34 · 4. ABSCHNITT · § 36 · 5. ABSCHNITT · § 38 · § 39
-- [§ 40 to § 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/3.md): § 40 · § 41
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/p001_p018.md): Mitglieder, Rechtsform und Aufgaben · Begriffsbestimmungen · Organe · Verbandsversammlung · Aufgaben der Verbandsversammlung · Sitzungen der Verbandsversammlung · Vorstand · Aufgaben des Vorstandes · Sitzungen des Vorstandes · Aufgaben der Obfrau oder des Obmannes · Kontrollausschuss · Geschäftsführung der Organe · Entschädigung der Organe · Unvereinbarkeit · § 14: Version since 2017-07-01 (LGBl. Nr. 33/2017),… · Wir …
+- [§ 19 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/p019_p039.md): Anschlusspflicht · Ausnahmen von der Anschlusspflicht · Feststellung der Anschlusspflicht · Freiwilliger Anschluss · Wasserbezug und Wasserzähler · Wasserleitungsordnung · Wasserabgaben · Wasserleitungsabgabe · Grundgebühr und Wasserbezugsgebühr · Gemeinsame Bestimmungen für die Wasserbezugsgebühr und Grundgebühr · Information über den Wasserpreis · Wasserbezug für öffentliche Zwecke · Wasserabgabenordnung · Veränder …
+- [§ 40 to § 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich/p040_p041.md): Inkrafttreten, Außerkrafttreten · Umsetzungshinweis
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

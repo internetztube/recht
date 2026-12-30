@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 343/2011. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 2 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-ausswv-2011/1.md): 2. Abschnitt · 3. Abschnitt · Nationale Allgemeingenehmigung für Ventile und Pumpen · Nationale Allgemeingenehmigung für Frequenzumwandler · Zollrechtliche Bestimmungen für nationale Allgemeingenehmigungen · Meldepflichten bei Verwendung von Globalgenehmigunge …
-- [§ 14 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-ausswv-2011/2.md): Meldepflichten · 7. Abschnitt · 8. Abschnitt · 9. Abschnitt · 10. Abschnitt · 11. Abschnitt · 12. Abschnitt · Inkrafttreten · Anlage
+- [§ 2 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-ausswv-2011/p002_p013.md): Endverwendung · Beurteilung der Endverwendung · Beschränkungen im Verkehr mit Drittstaaten · Nationale Allgemeingenehmigung für Bagatellsendungen · Nationale Allgemeingenehmigung für Ventile und Pumpen · Nationale Allgemeingenehmigung für Frequenzumwandler · Zollrechtliche Bestimmungen für nationale Allgemeingenehmigungen · Meldepflichten bei Verwendung von Globalgenehmigungen · Meldepflichten im Zusammenhang mit der …
+- [§ 14 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-ausswv-2011/p014_anl001.md): Meldepflichten · Auflagen · Nachweis des Einlangens von Gütern beim Empfänger · Meldepflichten bei der Verwendung von Allgemeingenehmigungen · Aufzeichnungspflichten · Aufzeichnungen bei Waffen · Voranfragen · Inhalt der Anträge · Befreiungsbestimmungen bei Einfuhrbeschränkungen · Befreiungsbestimmungen · Schlussbestimmungen · Hinweis auf Notifikation · Inkrafttreten · CHEMIKALISCHER ANNEX
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

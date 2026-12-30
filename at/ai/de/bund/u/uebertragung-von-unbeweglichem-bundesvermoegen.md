@@ -1,5 +1,7 @@
 # Übertragung von unbeweglichem Bundesvermögen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Übertragung von unbeweglichem Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-unbeweglichem-bundesvermoegen-20008969.md) (1 provisions)
+
 Federal act, first published BGBl. I Nr. 144/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005156) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-unbeweglichem-bundesvermoegen.md)
 
 ## § 1 Übertragung von unbeweglichem Bundesvermögen

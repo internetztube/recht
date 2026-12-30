@@ -1,5 +1,7 @@
 # ADR - Widerruf von sieben Vereinbarungen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Widerruf von sieben Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-sieben-vereinbarungen.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 13/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012347) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-sieben-vereinbarungen-10012347.md)
 
 ## Art. 1 ADR - Widerruf von sieben Vereinbarungen

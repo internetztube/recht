@@ -1,48 +1,29 @@
-# Staatsbürgerschafts-Übergangsrecht 1985 (StbG)
+# Staatsbürgerschaftsgesetz 1985 (StbG)
 
-Federal act, first published BGBl. Nr. 311/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stbg.md)
+> NOTE: 1 other act goes by the name StbG: [Staatsbürgerschafts-Übergangsrecht 1985](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatsbuergerschafts-uebergangsrecht-1985.md) (5 provisions)
 
-## Art. 1 § 1 StbG
-**Artikel I**
-§ 1. (1) Vor dem 1. September 1983 geborene eheliche und legitimierte Kinder erwerben unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 des Staatsbürgerschaftsgesetzes 1985 die Staatsbürgerschaft durch die Erklärung, der Republik als getreue Staatsbürger angehören zu wollen, wenn
-- 1. sie ledig sind und am 1. September 1983 das 19. Lebensjahr noch nicht vollendet haben,
-- 2. sie nie Staatsbürger waren oder die mit der Geburt erworbene Staatsbürgerschaft durch Legitimation verloren haben und
-- 3. die Mutter Staatsbürger ist und die Staatsbürgerschaft auch am Tag der Geburt des Kindes besessen hat.
-(2) Die Erklärung ist bis 31. Dezember 1988 schriftlich bei der nach § 39 des Staatsbürgerschaftsgesetzes 1985 zuständigen Behörde abzugeben. § 19 Abs. 2 und 3 des Staatsbürgerschaftsgesetzes 1985 ist sinngemäß mit der Maßgabe anzuwenden, daß die Zustimmung des gesetzlichen Vertreters und des Minderjährigen, der das 14. Lebensjahr vollendet hat, oder die Genehmigung des Gerichtes auch nach der Abgabe der Erklärung erteilt werden kann.
-(3) Ist das Kind nicht eigenberechtigt, im Gebiet der Republik geboren und hat es in diesem seit der Geburt ununterbrochen seinen Hauptwohnsitz, so kann die Erklärung auch von der Mutter kraft eigenen Rechtes abgegeben werden. Die Erklärung bedarf der schriftlichen Zustimmung des Minderjährigen, der das 14. Lebensjahr vollendet hat.
-(4) Liegen die in den Abs. 1 bis 3 angeführten Voraussetzungen vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß die Staatsbürgerschaft mit dem Tag des Einlangens der Erklärung bei der zuständigen Behörde erworben wurde. Die Form des Bescheides wird durch Verordnung des Bundesministers für Inneres bestimmt. § 46 des Staatsbürgerschaftsgesetzes 1985 gilt sinngemäß.
-Version since 1995-01-01 (BGBl. Nr. 505/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12064736)
+Federal act, first published BGBl. Nr. 311/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005579) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stbg.md)
 
-## Art. 1 § 2 StbG
-§ 2. Der Erwerb der Staatsbürgerschaft durch Erklärung nach § 1 ist von den Stempelgebühren gemäß § 14 TP 2 des Gebührengesetzes 1957 befreit.
-(BGBl. Nr. 170/1983, Art. III lit. A)
-Version since 1985-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12061205)
+**Enacted changes:** § 41 (new from open)
 
-## Art. 2 StbG
-**Artikel II (Zu § 14)**
-Ist ein Fremder nach den im § 14 Abs. 1 Z 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung vor dem 1. Jänner 1975 angeführten Gesetzesstellen rechtskräftig verurteilt worden, so ist § 14 Abs. 1 Z 3 des Staatsbürgerschaftsgesetzes 1965 in der Fassung vor dem 1. Jänner 1975 weiterhin anzuwenden; sie lautet:
-„§ 14. (1) Einem Fremden ist die Staatsbürgerschaft ferner zu verleihen, wenn er 3. nicht von einem inländischen Gericht rechtskräftig nach einer der folgenden Gesetzesstellen verurteilt worden ist:
-§§ 58, 60, 61, 65, 67, 68, 69, 73, 76, 78, 80, 81, 90 und 92 des Österreichischen Strafgesetzes 1945, ASlg. Nr. 2, §§ 1, 2, 4, 5, 10, 11 und 17 des Bundesgesetzes zum Schutz des Staates (Staatsschutzgesetz), BGBl. Nr. 223/1936, § 1 des Bundesgesetzes zur Bekämpfung staatsfeindlicher Druckwerke, BGBl. Nr. 33/1935, §§ 3a und 3b sowie 3d bis 3g des Verbotsgesetzes 1947; (BGBl. Nr. 250/1965, § 14 Abs. 1 Z 3)“
-(BGBl. Nr. 703/1974, Art. II Abs. 1)
-Version since 1985-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12061206)
+Open the part you need:
 
-## Art. 3 StbG
-**Artikel III (Zu § 15)**
-§ 15 lit. b des Staatsbürgerschaftsgesetzes 1965 in der Fassung vor dem 1. Jänner 1975 gilt entsprechend für den Aufenthalt in einem Arbeitshaus des In- oder Auslandes infolge Verurteilung wegen einer nach österreichischem Recht gerichtlich strafbaren Handlung vor dem 1. Jänner 1975. Jene Fassung lautet:
-„§ 15. Der Lauf der Fristen nach § 10 Abs. 1 Z 1 und Abs. 3 sowie § 12 lit. a und b letzter Halbsatz wird unterbrochen durch b) ein rechtskräftiges gerichtliches Urteil, womit auf Landesverweisung oder Abschaffung aus dem gesamten Gebiet der Republik erkannt ist;
-(BGBl. Nr. 250/1965, § 15 lit. b)“
-(BGBl. Nr. 703/1974, Art. II Abs. 2)
-Version since 1985-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12061207)
-
-## Art. 4 StbG
-**Artikel IV**
-Mit der Vollziehung der Art. I bis III sind betraut:
-- 1. soweit sie dem Bund zukommt, hinsichtlich
-  - a) des Art. I § 2 der Bundesminister für Finanzen, sonst
-  - b) der Bundesminister für Inneres;
-- 2. soweit sie dem Land zukommt, die Landesregierung.
-(BGBl. Nr. 703/1974, Art. IV; BGBl. Nr. 170/1983, Art. V Z 1 lit. d und e sowie Z 2; BGBl. Nr. 202/1985, Art. IV)
-Version since 1985-07-31, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12061208)
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p001_p005.md): ALLGEMEINE BESTIMMUNGEN · § 2: Im Sinne dieses Bundesgesetzes bedeutet: · § 3: Von den im § 8 geregelten Fällen abgesehen, ist eine… · § 4: Soweit dieses Bundesgesetz nicht ausdrücklich etwas anderes… · § 5: Gelingt es dem Fremden nicht, eine behauptete und auf Grund…
+- [§ 6 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p006_p008.md): ERWERB DER STAATSBÜRGERSCHAFT · Abstammung · Legitimation · § 8: Bis zum Beweis des Gegenteiles gilt als Staatsbürger kraft…
+- [§ 9 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p009_p010.md): § 9: Der Aufenthalt von Fremden als Träger von Vorrechten und… · Verleihung
+- [§ 10a to § 11a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p010a_p011a.md): § 10a: Voraussetzung jeglicher Verleihung der Staatsbürgerschaft… · § 11: Bei Entscheidungen nach diesem Bundesgesetz ist das… · § 11a: Einem Fremden ist nach einem rechtmäßigen und…
+- [§ 11b to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p011b_p014.md): § 11b: Einem im Bundesgebiet aufhältigen Kind, das das 14.… · § 12: Einem Fremden ist unter den Voraussetzungen des § 10 Abs. 1… · § 13: Einem Fremden ist unter den Voraussetzungen des § 10 Abs. 1… · § 14: Einem Fremden ist die Staatsbürgerschaft ferner zu…
+- [§ 15 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p015_p017.md): § 15: Die Frist des rechtmäßigen und ununterbrochenen Aufenthalts… · § 16: Die Verleihung der Staatsbürgerschaft an einen Fremden ist… · § 17: Die Verleihung der Staatsbürgerschaft ist unter den…
+- [§ 18 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p018_p022.md): § 18: Die Erstreckung der Verleihung darf nur gleichzeitig mit… · § 19: Anträge auf Verleihung und Erstreckung der Verleihung der… · § 20: Die Verleihung der Staatsbürgerschaft ist einem Fremden… · § 21: Die Verleihung der Staatsbürgerschaft hat in einem diesem… · § 22: Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik,…
+- [§ 23 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p023_p027.md): § 23: Der Bescheid über die Verleihung der Staatsbürgerschaft… · § 24: Die Wiederaufnahme eines Verleihungsverfahrens darf aus den… · § 25: Einem Fremden, der nicht mehr minderjährig ist, ist unter… · VERLUST DER STAATSBÜRGERSCHAFT · Erwerb einer fremden Staatsangehörigkeit
+- [§ 28 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p028_p033.md): § 28: Einem Staatsbürger ist für den Fall des Erwerbes einer… · § 29: Der Verlust der Staatsbürgerschaft gemäß § 27 erstreckt… · § 30: Strebt ein Staatsbürger eine fremde Staatsangehörigkeit an… · Eintritt in den Militärdienst eines fremden Staates · Entziehung
+- [§ 34 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p034_p039.md): § 34: Einem Staatsbürger ist die Staatsbürgerschaft ferner zu… · § 35: Die Entziehung der Staatsbürgerschaft (§§ 32 bis 34) oder… · § 36: Hält sich derjenige, dem die Staatsbürgerschaft entzogen… · Verzicht · § 38: Die Verzichtserklärung ist in schriftlicher Form bei der… · BEHÖRDEN UND VERFAHREN
+- [§ 39a to § 43](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p039a_p043.md): § 39a: Die Behörden nach diesem Bundesgesetz dürfen… · § 40: (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei… · § 41: Von Fällen des Abs. 2 abgesehen, ist zur Ausstellung von… · § 42: Außer den in den §§ 38 und 58c besonders geregelten Fällen… · § 43: Außer den in diesem Bundesgesetz besonders geregelten…
+- [§ 44 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p044_p056.md): § 44: Bestätigungen, dass eine bestimmte Person die… · § 46: Die Form der gemäß §§ 23 Abs. 1, 28 Abs. 5, 30 Abs. 1, 38… · § 47: Gemeinden, die zu einem Standesamtsverband vereinigt sind… · § 48: Die Gemeinden (Gemeindeverbände) haben die Kosten, die… · STAATSBÜRGERSCHAFTSEVIDENZ · § 50: Die Staatsbürgerschaftsevidenz ist für jede Gemeinde… · § 51: Die Evidenzstelle hat einen Staatsbürger in der… · § 52: Die Evidenzst …
+- [§ 56a to § 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p056a_p057.md): Zentrales Staatsbürgerschaftsregister (ZSR) · § 56b: Die Evidenzstellen sind berechtigt, die im ZSR… · § 56c: Die Staatsbürgerschaftsdaten gemäß § 56a Abs. 1 stehen,… · Erwerb der Staatsbürgerschaft durch Anzeige
+- [§ 58c to § 63c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p058c_p063c.md): § 58c: Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs.… · § 59: Ein Fremder, der der Behörde unter Bezugnahme auf dieses… · Schluss- und Übergangsbestimmungen · Eingetragene Partnerschaften · § 61: Die nach dem Muster der Anlage 1 zur… · § 62: Die Gemeinden sind verpflichtet, die auf Grund der… · Einziehung von Personalpapieren · Sprachliche Gleichbehandlung · Verweisungen · Verwaltungsübertretungen
+- [§ 64 to § 66](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p064_p066.md): Unrechtmäßige Inanspruchnahme von sozialen Leistungen · In-Kraft-Treten und Übergangsbestimmungen · Vollziehung
+- [Art. 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/art079.md): Inkrafttreten und Übergangsbestimmungen · (Anm.: aus BGBl. I Nr. 135/2009, zu den §§ 16 und 60, BGBl. 311/1985)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

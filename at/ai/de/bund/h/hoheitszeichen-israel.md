@@ -1,5 +1,7 @@
 # Hoheitszeichen - Israel
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Hoheitszeichen - Israel](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-israel-10002254.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 37/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001920) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-israel.md)
 
 ## Art. 1 Hoheitszeichen - Israel

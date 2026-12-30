@@ -6,10 +6,10 @@ Ordinance, first published BGBl. II Nr. 69/2017. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/1.md): Geltungsbereich · Allgemeine Bestimmungen · Kostenartenrechnung · Kostenstellenrechnung · Kostenträgerrechnung/Leistungsrechnung
-- [§ 20 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/2.md): Drittinformationspflicht – Berichtswesen · Prüfung · Inkrafttreten und Übergangsbestimmungen · Anlage 1
-- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/3.md): Anlage 2
-- [Anl. 2 (piece 2) to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/4.md): Anlage 3
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/p001_p019.md): Geltungsbereich · Allgemeine Bestimmungen · § 3: Die Universitäten haben im Rahmen der Kosten- und… · § 4: Die im Rahmen der Gewinn- und Verlustrechnung der… · § 5: Die im Rahmen der Gewinn- und Verlustrechnung der… · Kostenartenrechnung · § 7: Die Personalkosten gemäß § 6 Abs. 1 Z 1 sind nach den… · § 8: Als laufende Sachkosten gemäß § 6 Abs. 1 Z 2 sind die zur… · § 9: Als Kosten für Mieten und Abschreibungen für Ge …
+- [§ 20 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/p020_anl001.md): § 20: Leistungszeitanteile zur Erbringung der Leistungen gemäß §… · § 21: Die Kosten der Lehre sind zumindest auf jene… · Drittinformationspflicht – Berichtswesen · Prüfung · Inkrafttreten und Übergangsbestimmungen · zu § 18 Abs. 2 · Raumkategorien und Gewichtungsfaktoren · Die Raumkategorien entsprechen den Nutzungsarten gemäß Z 2.3.1 bis Z 2…
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/anl002x001.md): zu § 16 Abs. 2 · KLR-Disziplinengruppen
+- [Anl. 2 (piece 2) to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten/anl002x002_anl003.md): zu § 20 Abs. 8 · Bewertung der Lehre
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

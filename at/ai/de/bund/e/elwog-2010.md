@@ -6,9 +6,9 @@ Federal act, first published BGBl. I Nr. 110/2010. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 51 to § 53](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/1.md): 2. Hauptstück · Netznutzungsentgelt · Netzverlustentgelt
-- [§ 54 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/2.md): Netzzutrittsentgelt · Netzbereitstellungsentgelt · Systemdienstleistungsentgelt
-- [§ 57 to § 58a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/3.md): Entgelt für Messleistungen · Entgelt für sonstige Leistungen · Ausnahmen von Systemnutzungsentgelten für Forschungs-und Demonstrationsprojekte
+- [§ 51 to § 53](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/p051_p053.md): Entgeltkomponenten · Bestimmung der Systemnutzungsentgelte · Netznutzungsentgelt · Netzverlustentgelt
+- [§ 54 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/p054_p056.md): Netzzutrittsentgelt · Netzbereitstellungsentgelt · Systemdienstleistungsentgelt
+- [§ 57 to § 58a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwog-2010/p057_p058a.md): Entgelt für Messleistungen · Entgelt für sonstige Leistungen · Ausnahmen von Systemnutzungsentgelten für Forschungs-und Demonstration…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

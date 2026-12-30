@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 135a des Allgemeinen Sozialversicherungsgesetzes verfassungswidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 135a des Allgemeinen Sozialversicherungsgesetzes verfassungswidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-135a-des-allgemeinen-sozialversicherungsgesetzes-verfassungs.md) (1 provisions)
+
 Notice, first published BGBl. I Nr. 21/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002666) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-135a-des-allgemeinen.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 135a des Allgemeinen Sozialversicherungsgesetzes verfassungswidrig war

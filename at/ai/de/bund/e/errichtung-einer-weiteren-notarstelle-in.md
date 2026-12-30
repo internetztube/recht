@@ -1,5 +1,7 @@
 # Errichtung einer weiteren Notarstelle in Klagenfurt
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Errichtung einer weiteren Notarstelle in Klagenfurt](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-20012673.md) (1 provisions), [Errichtung einer weiteren Notarstelle in Klagenfurt](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-20013058.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 361/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006518) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in.md)
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Klagenfurt

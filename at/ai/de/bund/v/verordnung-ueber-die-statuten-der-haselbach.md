@@ -4,8 +4,8 @@ Ordinance, first published GVBlTirVbg.Nr. 40/1913. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-statuten-der-haselbach/1.md): Statuten der Haselbach-Genossenschaft · § 2. · § 3. · § 4. · § 5. · § 6. · § 7. · § 8. · § 9. · § 10. · § 11. · § 12. · § 13. · § 14. · § 15. · § 16. · § 17. · § 18. · § 19. · § 20. · § 21. · § 22.
-- [§ 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-statuten-der-haselbach/2.md): § 23.
+- [§ 1 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-statuten-der-haselbach/p001_p022.md): Statuten der Haselbach-Genossenschaft · Name, Zweck und Sitz · Mitglieder · Genossenschaftskataster · Genossenschaftsbeiträge · Geschäftsführung · Der Ausschuß · Wahlrecht · Wählbarkeit · Wahlhandlung · Obmann · Annahme der Wahl · Ausscheiden aus dem Ausschusse · Gebühren · Wirkungskreis des Ausschusses · Ausschußsitzungen. Berufung · Wirkungskreis des Obmannes und seines Stellvertreters · Technischer und administrat …
+- [§ 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-statuten-der-haselbach/p023.md): Auflösung der Genossenschaft
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

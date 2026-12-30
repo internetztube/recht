@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 6/2018. [in force today (official)](https:/
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/1.md): 1. Hauptstück · § 2 · § 3 · § 4 · 2. Abschnitt · 3. Abschnitt · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13
-- [§ 14 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/2.md): § 14 · § 15 · § 16 · § 17 · § 18 · 4. Abschnitt · § 20 · § 21 · § 21a · 5. Abschnitt · 3. Hauptstück · § 24 · § 25
-- [§ 26 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/3.md): § 26 · § 27 · 4. Hauptstück · § 29
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/p001_p013.md): Krankenanstaltenfinanzierung und weitere Aufgaben nach den Vereinbarun… · Allgemeine Bestimmungen · Burgenländischer Gesundheitsfonds · Begriffsbestimmungen · Aufgaben des Burgenländischen Gesundheitsfonds · Abgabenbefreiung · Finanzielle Bestimmungen · Mittel des Burgenländischen Gesundheitsfonds · Organisation · Organe des Burgenländischen Gesundheitsfonds · Geschäftsstelle · Vertretung des Burgenländischen Gesundh …
+- [§ 14 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/p014_p025.md): Geschäftsordnung der Landes-Zielsteuerungskommission · Aufgaben der Landes-Zielsteuerungskommission · Präsidium · § 17: Version since 2024-01-01 (LGBl. Nr. 61/2025),… · § 18: Version since 2024-01-01 (LGBl. Nr. 61/2025),… · Informationspflicht, Aufsicht, Datenverarbeitung · Informationspflicht gegenüber der Bundesgesundheitsagentur · Informationspflicht gegenüber der Landesregierung, Aufsicht über den B… · Informatio …
+- [§ 26 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg/p026_p029.md): Regelungen bei Nicht-Zustandekommen des Zielsteuerungsvertrages oder d… · Schlichtungsverfahren für Streitigkeiten aus dem Zielsteuerungsvertrag… · Schlussbestimmungen · Verweisungen auf Bundes- und Landesgesetze · Übergangsbestimmung, Inkrafttreten, Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

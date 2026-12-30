@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 104/1997. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polkg/1.md): 1. Hauptstück · Begriffsbestimmungen · 2. Hauptstück · Zuständigkeit · Aufgabenerfüllung · 2. Abschnitt · Verfahren · 3. Abschnitt · Teilnahme an internationalen Datenverarbeitungen · Verarbeitungsbeschränkung · Protokollierung · Verfahren zur Auskunftserteilu …
-- [§ 20 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polkg/2.md): Inkrafttreten · Außerkrafttreten · Vollziehung
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polkg/p001_p019.md): Allgemeine Bestimmungen · Anwendungsbereich · Begriffsbestimmungen · Amtshilfe · Leisten von Amtshilfe · Aufgabe · Zuständigkeit · Aufgabenerfüllung · Inanspruchnahme von Amtshilfe · Grundsatz · Verfahren · Gemeinsame Bestimmungen · Zulässigkeit der Übermittlung personenbezogener Daten · Teilnahme an internationalen Datenverarbeitungen · Verarbeitungsbeschränkung · Protokollierung · Verfahren zur Auskunftserteilung · …
+- [§ 20 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polkg/p020_p022.md): Inkrafttreten · Außerkrafttreten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

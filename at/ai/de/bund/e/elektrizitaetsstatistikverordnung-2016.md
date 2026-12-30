@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 17/2016. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektrizitaetsstatistikverordnung-2016/1.md): 1. Hauptstück · Begriffsbestimmungen · 2. Hauptstück · Wochenwerte · Monatswerte · Jahreswerte · 2. Abschnitt
-- [§ 8 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektrizitaetsstatistikverordnung-2016/2.md): 3. Abschnitt · 4. Abschnitt · 5. Abschnitt · 6. Abschnitt · Statistik über die Spannungsqualität · 7. Abschnitt · 3. Hauptstück · Meldepflicht · Meldetermine · Auswertung und Publikationen · 4. Hauptstück
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektrizitaetsstatistikverordnung-2016/p001_p007.md): Allgemeine Bestimmungen · Gegenstand der Elektrizitätsstatistik · Begriffsbestimmungen · Statistiken · Betriebsstatistik · Viertelstundenwerte · Wochenwerte · Monatswerte · Jahreswerte · Bestandsstatistik
+- [§ 8 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektrizitaetsstatistikverordnung-2016/p008_p018.md): Marktstatistik · Statistik über erneuerbare Energieträger · Ökostromförderstatistik · Statistiken über die Versorgungsqualität · Ausfall- und Störungsstatistik · Statistik über die Spannungsqualität · Nichtverfügbarkeitsstatistik · Durchführung der Erhebungen und Auswertungen und Publikationen · Durchführung der Erhebungen · Meldepflicht · Meldetermine · Auswertung und Publikationen · Übergangs- und Schlussbestimmung …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

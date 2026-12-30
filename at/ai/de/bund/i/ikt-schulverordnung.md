@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 382/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ikt-schulverordnung/1.md): 1. Abschnitt · Regelungszweck · Personenbezogene Bezeichnungen · Begriffsbestimmungen · 2. Abschnitt · Datenmanagement im Bildungsportal · Anforderungen an IT-Systeme und Dienste · Hosting · Organisatorische Datensicherheitsmaßnahmen · 3. Abschnitt · Anwendung …
-- [§ 13 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ikt-schulverordnung/2.md): Funktionalitäten der Endgeräte im IKT-gestützten Unterricht · Elektronische Kommunikation mit Erziehungsberechtigten · 6. Abschnitt · Verweise auf Bundesgesetze · Inkrafttreten
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ikt-schulverordnung/p001_p012.md): Allgemeine Bestimmungen · Geltungsbereich · Regelungszweck · Personenbezogene Bezeichnungen · Begriffsbestimmungen · Technische und organisatorische Maßnahmen zur Gewährleistung der Siche… · Authentifizierung · Datenmanagement im Bildungsportal · Anforderungen an IT-Systeme und Dienste · Hosting · Organisatorische Datensicherheitsmaßnahmen · Technische und organisatorische Maßnahmen bei digitalen Endgeräten · Endgerä …
+- [§ 13 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ikt-schulverordnung/p013_p018.md): Funktionalitäten der Endgeräte im IKT-gestützten Unterricht · Elektronische Kommunikation mit Erziehungsberechtigten · Schlussbestimmungen · Übergangsbestimmung · Verweise auf Bundesgesetze · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 40/2010. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/1.md): Geltungsbereich · Begriffsbestimmungen · Bildungsziel · Didaktische Grundsätze · Mindeststundenausmaß der Vorbereitungslehrgänge · Inkrafttreten · Anlage 1
-- [Anl. 2 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/2.md): Anlage 2 · Anlage 3
-- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/3.md): Anlage 4
+- [§ 1 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/p001_anl001.md): Geltungsbereich · Begriffsbestimmungen · Bildungsziel · Didaktische Grundsätze · Mindeststundenausmaß der Vorbereitungslehrgänge · Inkrafttreten · Kompetenzbasiertes Curriculum Deutsch
+- [Anl. 2 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/anl002_anl003.md): Kompetenzbasiertes Curriculum Lebende Fremdsprache · Kompetenzbasiertes Curriculum Mathematik · (bzw. Mathematik und angewandte Mathematik)
+- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brpcv/anl004.md): Kompetenzbasiertes Curriculum zum Fachbereich
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

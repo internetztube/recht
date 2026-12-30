@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 70/2007. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mpbv/1.md): Geltungsbereich · Begriffsbestimmungen · Eingangsprüfung · Einweisung · Instandhaltung · Wiederkehrende sicherheitstechnische Prüfung · Messtechnische Kontrollen · Gerätedatei · Bestandsverzeichnis · Implantatregister · Weiteres Bereitstellen auf dem Markt
-- [§ 12 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mpbv/2.md): Übergangs- und Schlussbestimmungen · Inkrafttreten, Außerkrafttreten · Anhang 1 · Anhang 2 · Anhang 3 · Anhang 4
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mpbv/p001_p011.md): Geltungsbereich · Begriffsbestimmungen · Eingangsprüfung · Einweisung · Instandhaltung · Wiederkehrende sicherheitstechnische Prüfung · Messtechnische Kontrollen · Gerätedatei · Bestandsverzeichnis · Implantatregister · Weiteres Bereitstellen auf dem Markt
+- [§ 12 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mpbv/p012_anl004.md): Übergangs- und Schlussbestimmungen · Inkrafttreten, Außerkrafttreten · Anhang 1 · Produkte, für die besondere Sicherheitsvorkehrungen zu treffen sind · Anhang 2 · Medizinprodukte, die messtechnischen Kontrollen unterliegen · Anhang 3 · Eignung für wiederkehrende sicherheitstechnische Prüfungen Anforderung… · Anhang 4 · Eignung für messtechnische Kontrollen · Anforderungen an die Prüferin/den Prüfer und Stellen:
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

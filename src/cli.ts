@@ -15,6 +15,8 @@
  * Judgments of the EU courts in German (fetches what is not stored yet, newest first):
  * node src/cli.ts cjeu [--minutes 300] [--limit N] [--offline]
  *
+ * Once after a change to the naming rule (src/sync.ts, naming): node src/cli.ts sync --offline --rename
+ *
  * Before publishing: links, acts, file and folder sizes (fails on any problem):
  * node src/cli.ts check --base URL
  *
@@ -47,7 +49,7 @@ async function optional(name: string, step: () => Promise<void>): Promise<void> 
   }
 }
 
-const { values, positionals } = parseArgs({ allowPositionals: true, options: { base: { type: "string" }, offline: { type: "boolean" }, into: { type: "string" }, branch: { type: "string" }, minutes: { type: "string" }, limit: { type: "string" }, levels: { type: "string" } } });
+const { values, positionals } = parseArgs({ allowPositionals: true, options: { base: { type: "string" }, offline: { type: "boolean" }, rename: { type: "boolean" }, into: { type: "string" }, branch: { type: "string" }, minutes: { type: "string" }, limit: { type: "string" }, levels: { type: "string" } } });
 const step = positionals[0];
 if (step === "decisions" && values.into) {
   await decisions(countries, values.into, values.branch ?? "main");
@@ -79,7 +81,7 @@ if (!STEPS.includes(step) || ((step === "build" || step === "update") && !values
 }
 const all = step === "update";
 for (const country of countries) {
-  if (all || step === "sync") sync(country, !values.offline);
+  if (all || step === "sync") sync(country, !values.offline, values.rename);
   if (all || step === "planned") {
     const run = async () => saveJson(join(CACHE, country.code, "planned.json"), await country.planned());
     await (all ? optional(`${country.code} planned legislation`, run) : run());

@@ -1,5 +1,7 @@
 # Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen an der Ybbs
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen an der Ybbs](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an-der-donau-und-waidhofen-an-der-y.md) (3 provisions)
+
 Ordinance, first published BGBl. II Nr. 173/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009912) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an.md)
 
 ## § 1 Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen an der Ybbs

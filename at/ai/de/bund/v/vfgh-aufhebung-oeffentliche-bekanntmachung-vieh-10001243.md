@@ -1,5 +1,7 @@
 # VfGH-Aufhebung öffentliche Bekanntmachung Vieh- und Fleischkommission
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [VfGH-Aufhebung öffentliche Bekanntmachung Vieh- und Fleischkommission](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-oeffentliche-bekanntmachung-vieh-10001390.md) (1 provisions), [VfGH-Aufhebung öffentliche Bekanntmachung Vieh- und Fleischkommission](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-oeffentliche-bekanntmachung-vieh.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 798/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001243) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-oeffentliche-bekanntmachung-vieh-10001243.md)
 
 ## Art. 1 VfGH-Aufhebung öffentliche Bekanntmachung Vieh- und Fleischkommission

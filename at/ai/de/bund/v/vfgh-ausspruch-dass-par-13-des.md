@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 13 des Regionalradiogesetzes verfassungswidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 13 des Regionalradiogesetzes verfassungswidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-13-des-regionalradiogesetzes-verfassungswidrig-war.md) (1 provisions)
+
 Notice, first published BGBl. I Nr. 98/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000863) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-13-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 13 des Regionalradiogesetzes verfassungswidrig war

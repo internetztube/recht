@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 24/2000. [in force today (official)](ht
 
 Open the part you need:
 
-- [Art. 1 § 1 to Art. 1 § 9b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeiag-gesetz-2000/1.md): Artikel I · Hauptversammlung · Aufsichtsrat · Wahl der Aufsichtsratsmitglieder, Interessenvertreter der Arbeitnehmer im Aufsichtsrat · Qualifikation und Wahl von Aufsichtsratsmitgliedern der Beteiligungsgesellschaften · Vorstand · Beteiligungsmanagement · Exte …
-- [Art. 1 § 9c to Art. 3 § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeiag-gesetz-2000/2.md): Übertragung von Anteilen des Bundes · Umstrukturierungen · Allgemeines · Artikel II · Artikel III · Geschlechtsneutrale Bezeichnung · Inkrafttreten und Außerkrafttreten · Vollziehung
+- [Art. 1 § 1 to Art. 1 § 9b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeiag-gesetz-2000/art001p001_art001p009b.md): Organisation/Satzung/Aufgaben der ÖBAG · Umwandlung, Firma, Gegenstand, Grundkapital · Hauptversammlung · Aufsichtsrat · Wahl der Aufsichtsratsmitglieder, Interessenvertreter der Arbeitnehmer… · Qualifikation und Wahl von Aufsichtsratsmitgliedern der Beteiligungsge… · Vorstand · Beteiligungsmanagement · Externes Beteiligungsmanagement · Privatisierungsmanagement · Privatisierungsverfahren · Übertragung der Anteilsrec …
+- [Art. 1 § 9c to Art. 3 § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeiag-gesetz-2000/art001p009c_art003p017.md): Übertragung von Anteilen des Bundes · Umstrukturierungen · Allgemeines · Rechtsnachfolge PTBG/PTA · Art. 2: Der Vorstand kann nach Beginn des Geschäftsjahres an den… · Schlussbestimmungen · Verweise · Geschlechtsneutrale Bezeichnung · Inkrafttreten und Außerkrafttreten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

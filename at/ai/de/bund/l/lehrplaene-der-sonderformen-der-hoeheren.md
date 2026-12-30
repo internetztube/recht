@@ -4,136 +4,136 @@ Ordinance, first published BGBl. II Nr. 368/2022. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/1.md): Lehrpläne · Lehrverpflichtungsgruppen · Zusätzliche Lehrplanbestimmungen · Inkrafttreten
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/2.md): Anlage 1
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/3.md): II. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/4.md): Anwendungsbereich gemäß der I.1 Stundentafel und der I.3 Stundentafel
-- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/5.md): Lehrstoff:
-- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/6.md): Lehrstoff:
-- [Anl. 1/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/7.md): Anlage 1.1
-- [Anl. 1/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/8.md): Baubetrieb und Baumanagement:
-- [Anl. 1/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/9.md): Umwelttechnologie:
-- [Anl. 1/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/10.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/11.md): Lehrstoff:
-- [Anl. 1/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/12.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/13.md): SMART BUILDING
-- [Anl. 1/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/14.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/15.md): Lehrstoff:
-- [Anl. 1/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/16.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/17.md): SMART BUILDING
-- [Anl. 1/10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/18.md): Anlage 1.10
-- [Anl. 1/10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/19.md): 2. Berufsbezogene Lernergebnisse des Abschnittes B:
-- [Anl. 1/10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/20.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/10 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/21.md): Lehrstoff:
-- [Anl. 1/10 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/22.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/10 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/23.md): Lehrstoff:
-- [Anl. 1/10 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/24.md): Lehrstoff:
-- [Anl. 1/11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/25.md): Anlage 1.11
-- [Anl. 1/11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/26.md): Fertigungstechnik:
-- [Anl. 1/11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/27.md): Lehrstoff:
-- [Anl. 1/11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/28.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/11 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/29.md): Lehrstoff:
-- [Anl. 1/11 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/30.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/31.md): Anlage 1.12
-- [Anl. 1/12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/32.md): Fachspezifische Informationstechnik:
-- [Anl. 1/12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/33.md): Bildungs- und Lehraufgabe aller Bereiche:
-- [Anl. 1/12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/34.md): Lehrstoff:
-- [Anl. 1/12 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/35.md): Lehrstoff:
-- [Anl. 1/13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/36.md): Anlage 1.13
-- [Anl. 1/13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/37.md): 2. Berufsbezogene Lernergebnisse des Abschnittes B:
-- [Anl. 1/13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/38.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/13 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/39.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/13 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/40.md): Lehrstoff:
-- [Anl. 1/13 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/41.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/13 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/42.md): Lehrstoff:
-- [Anl. 1/13 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/43.md): B.3 Film
-- [Anl. 1/13 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/44.md): Lehrstoff:
-- [Anl. 1/13 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/45.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/46.md): Anlage 1.14
-- [Anl. 1/14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/47.md): Lehrstoff:
-- [Anl. 1/14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/48.md): Lehrstoff aller Bereiche:
-- [Anl. 1/14 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/49.md): Lehrstoff aller Bereiche:
-- [Anl. 1/14 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/50.md): Lehrstoff aller Bereiche:
-- [Anl. 1/15 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/51.md): Anlage 1.15
-- [Anl. 1/15 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/52.md): PROJEKT- UND QUALITÄTSMANAGEMENT
-- [Anl. 1/15 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/53.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/16 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/54.md): Anlage 1.16
-- [Anl. 1/16 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/55.md): TECHNOLOGIE
-- [Anl. 1/16 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/56.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/17 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/57.md): Anlage 1.17
-- [Anl. 1/17 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/58.md): Mechanische Technologie:
-- [Anl. 1/17 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/59.md): Lehrstoff:
-- [Anl. 1/17 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/60.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/17 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/61.md): Lehrstoff:
-- [Anl. 1/18 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/62.md): Anlage 1.18
-- [Anl. 1/18 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/63.md): Werkstoff- und Fertigungstechnik:
-- [Anl. 1/18 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/64.md): Lehrstoff:
-- [Anl. 1/18 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/65.md): Lehrstoff:
-- [Anl. 1/18 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/66.md): BETRIEBSTECHNIK
-- [Anl. 1/18 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/67.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/18 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/68.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/69.md): Anlage 1.2
-- [Anl. 1/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/70.md): 3. Berufsbezogene Lernergebnisse des Abschnittes B:
-- [Anl. 1/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/71.md): 7. Berufsbezogene Lernergebnisse des Abschnittes B.3 gemäß Stundentafel I.3 und I.4:
-- [Anl. 1/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/72.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/73.md): Lehrstoff:
-- [Anl. 1/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/74.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/75.md): Lehrstoff:
-- [Anl. 1/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/76.md): Anlage 1.3
-- [Anl. 1/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/77.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-- [Anl. 1/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/78.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/79.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/80.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/81.md): Lehrstoff:
-- [Anl. 1/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/82.md): Lehrstoff:
-- [Anl. 1/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/83.md): Lehrstoff:
-- [Anl. 1/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/84.md): Lehrstoff:
-- [Anl. 1/3 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/85.md): Lehrstoff:
-- [Anl. 1/3 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/86.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/3 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/87.md): Lehrstoff:
-- [Anl. 1/3 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/88.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/3 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/89.md): Lehrstoff:
-- [Anl. 1/3 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/90.md): Lehrstoff:
-- [Anl. 1/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/91.md): Anlage 1.4
-- [Anl. 1/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/92.md): Kommunikationssysteme und -netze:
-- [Anl. 1/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/93.md): Lehrstoff:
-- [Anl. 1/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/94.md): Lehrstoff:
-- [Anl. 1/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/95.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/96.md): Lehrstoff:
-- [Anl. 1/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/97.md): Anlage 1.5
-- [Anl. 1/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/98.md): Lehrstoff:
-- [Anl. 1/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/99.md): Bereich Netzwerktechnik
-- [Anl. 1/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/100.md): Bereich Elektrische Energiesysteme
-- [Anl. 1/5 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/101.md): Bereich Energiesysteme
-- [Anl. 1/6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/102.md): Anlage 1.6
-- [Anl. 1/6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/103.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-- [Anl. 1/6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/104.md): COMPUTERUNTERSTÜTZTE PROJEKTENTWICKLUNG
-- [Anl. 1/6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/105.md): Pflichtgegenstände der schulautonomen Ausbildungsschwerpunkte
-- [Anl. 1/6 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/106.md): Lehrstoff:
-- [Anl. 1/6 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/107.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/6 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/108.md): Pflichtgegenstände der schulautonomen Ausbildungsschwerpunkte
-- [Anl. 1/6 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/109.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/110.md): Anlage 1.7
-- [Anl. 1/7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/111.md): Elektro-, Regelungs- und Leittechnik:
-- [Anl. 1/7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/112.md): ENERGIE- UND PROJEKTMANAGEMENT
-- [Anl. 1/7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/113.md): Lehrstoff:
-- [Anl. 1/7 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/114.md): Lehrstoff:
-- [Anl. 1/8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/115.md): Anlage 1.8
-- [Anl. 1/8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/116.md): Typografie:
-- [Anl. 1/8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/117.md): Lehrstoff:
-- [Anl. 1/8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/118.md): Bildungs- und Lehraufgabe:
-- [Anl. 1/8 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/119.md): Lehrstoff:
-- [Anl. 1/9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/120.md): Anlage 1.9
-- [Anl. 1/9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/121.md): Lehrstoff:
-- [Anl. 1/9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/122.md): NETZWERKSYSTEME UND VERTEILTE SYSTEME
-- [Anl. 1/9 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/123.md): Lehrstoff:
-- [Anl. 1/9 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/124.md): Lehrstoff:
-- [Anl. 1/9 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/125.md): Lehrstoff:
-- [Anl. 1/9 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/126.md): Lehrstoff:
-- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/127.md): Anlage 2
-- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/128.md): 2. Semester:
-- [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/129.md): Lehrstoff:
-- [Anl. 2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/130.md): Lehrstoff:
+- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/p001_p004.md): Lehrpläne · Lehrverpflichtungsgruppen · Zusätzliche Lehrplanbestimmungen · Inkrafttreten
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001x001.md): ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN, DIDAKTIS… · I. ALLGEMEINES BILDUNGSZIEL · LERNERGEBNISSE DES PFLICHTGEGENSTANDES DEUTSCH
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001x002.md): II. SCHULAUTONOME LEHRPLANBESTIMMUNGEN · Allgemeine Bestimmungen · Schulautonome Abweichungen von der Stundentafel und vom Lehrstoff
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001x003.md): Anwendungsbereich gemäß der I.1 Stundentafel und der I.3 Stundentafel · Positionen und Begriffe der Ethik · Moral und Recht
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001x005.md): Lehrstoff: · POLITISCHE BILDUNG · Bildungs- und Lehraufgabe:
+- [Anl. 1/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x001.md): Anlage 1.1 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR BAU… · I.1 Stundentafel1
+- [Anl. 1/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x002.md): Baubetrieb und Baumanagement: · Darstellung und Gestaltung: · Infrastruktur:
+- [Anl. 1/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x003.md): Umwelttechnologie: · Gebäude- und Energiemanagement: · Sanierungstechnik und nachhaltiges ökologisches Bauen:
+- [Anl. 1/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x004.md): Bildungs- und Lehraufgabe: · Lehrstoff: · BAUBETRIEB UND BAUMANAGEMENT
+- [Anl. 1/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x005.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x006.md): Bildungs- und Lehraufgabe: · Lehrstoff: · GEBÄUDE- UND ENERGIEMANAGEMENT
+- [Anl. 1/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x007.md): SMART BUILDING · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x008.md): Bildungs- und Lehraufgabe: · Lehrstoff: · INFRASTRUKTUR
+- [Anl. 1/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x009.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x010.md): Bildungs- und Lehraufgabe: · Lehrstoff: · SANIERUNGSTECHNIK UND NACHHALTIGES ÖKOLOGISCHES BAUEN
+- [Anl. 1/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001001x011.md): SMART BUILDING · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x001.md): Anlage 1.10 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR INN… · I.1 STUNDENTAFEL1
+- [Anl. 1/10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x002.md): 2. Berufsbezogene Lernergebnisse des Abschnittes B: · Konstruktion: · Darstellungstechniken:
+- [Anl. 1/10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x003.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/10 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/10 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x005.md): Bildungs- und Lehraufgabe: · Lehrstoff: · BASICS KONSTRUKTION
+- [Anl. 1/10 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x006.md): Lehrstoff: · Schularbeiten (Bereich „Grundlagen der Konstruktion“): · HOLZBAU
+- [Anl. 1/10 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001010x007.md): Lehrstoff: · HISTORISCHE FERTIGUNG · Bildungs- und Lehraufgabe aller Bereiche:
+- [Anl. 1/11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x001.md): Anlage 1.11 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR MAS… · I.1 STUNDENTAFEL1
+- [Anl. 1/11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x002.md): Fertigungstechnik: · Maschinen und Anlagen: · Automatisierungstechnik:
+- [Anl. 1/11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x003.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x004.md): Bildungs- und Lehraufgabe: · Lehrstoff: · MASCHINENELEMENTE
+- [Anl. 1/11 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x005.md): Lehrstoff: · Pflichtgegenstände der schulautonomen Wahlmodul-Vertiefungen · Gemäß Stundentafel I.1, Stundentafel I.2, Stundentafel I.3 und Stunden…
+- [Anl. 1/11 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001011x006.md): Bildungs- und Lehraufgabe: · Lehrstoff: · VERFAHRENSTECHNIK
+- [Anl. 1/12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001012x001.md): Anlage 1.12 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR MEC… · I.1 STUNDENTAFEL1
+- [Anl. 1/12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001012x002.md): Fachspezifische Informationstechnik: · 3. Berufsbezogene Lernergebnisse des Abschnittes B.1 gemäß Stundentafe… · IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 1/12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001012x003.md): Bildungs- und Lehraufgabe aller Bereiche: · Lehrstoff: · FACHSPEZIFISCHE INFORMATIONSTECHNIK
+- [Anl. 1/12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001012x004.md): Lehrstoff: · B. Fachtheorie und Fachpraxis · Gemäß Stundentafel I.3 und Stundentafel I.4.
+- [Anl. 1/12 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001012x005.md): Lehrstoff: · Bildungs- und Lehraufgabe aller Bereiche:
+- [Anl. 1/13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x001.md): Anlage 1.13 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR MED… · I.1 STUNDENTAFEL1
+- [Anl. 1/13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x002.md): 2. Berufsbezogene Lernergebnisse des Abschnittes B: · Medientechnologie und Angewandte Informatik: · Medientheorie und Kunstgeschichte:
+- [Anl. 1/13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x003.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/13 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x004.md): Bildungs- und Lehraufgabe: · Lehrstoff: · MEDIENPROJEKTE
+- [Anl. 1/13 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x005.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/13 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x006.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/13 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x007.md): Lehrstoff: · MEDIENTHEORIE UND KUNSTGESCHICHTE · MEDIENGESTALTUNG
+- [Anl. 1/13 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x008.md): B.3 Film · MEDIENTECHNOLOGIE UND ANGEWANDTE INFORMATIK · MEDIENTHEORIE UND KUNSTGESCHICHTE
+- [Anl. 1/13 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x009.md): Lehrstoff: · MEDIENGESTALTUNG · Bildungs- und Lehraufgabe:
+- [Anl. 1/13 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001013x010.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001014x001.md): Anlage 1.14 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR MED… · I.1 STUNDENTAFEL1
+- [Anl. 1/14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001014x002.md): Lehrstoff: · MEDIENTECHNOLOGIE · Bildungs- und Lehraufgabe:
+- [Anl. 1/14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001014x003.md): Lehrstoff aller Bereiche: · MEDIENINFORMATIK UND DATENTECHNIK · Bildungs- und Lehraufgabe:
+- [Anl. 1/14 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001014x004.md): Lehrstoff aller Bereiche: · MEDIENPRODUKTION
+- [Anl. 1/14 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001014x005.md): Lehrstoff aller Bereiche: · MEDIENWIRTSCHAFT · Bildungs- und Lehraufgabe:
+- [Anl. 1/15 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001015x001.md): Anlage 1.15 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR OFE… · I.1 STUNDENTAFEL1
+- [Anl. 1/15 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001015x002.md): PROJEKT- UND QUALITÄTSMANAGEMENT · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/15 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001015x003.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/16 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001016x001.md): Anlage 1.16 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR OPT… · I.1 STUNDENTAFEL1
+- [Anl. 1/16 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001016x002.md): TECHNOLOGIE · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/16 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001016x003.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/17 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001017x001.md): Anlage 1.17 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR WIR… · I.1 STUNDENTAFEL1
+- [Anl. 1/17 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001017x002.md): Mechanische Technologie: · IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN · V. DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 1/17 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001017x003.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/17 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001017x004.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/17 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001017x005.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x001.md): Anlage 1.18 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR WIR… · I.1 STUNDENTAFEL1
+- [Anl. 1/18 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x002.md): Werkstoff- und Fertigungstechnik: · Maschinen, Anlagen, Automatisierung: · IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 1/18 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x003.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x005.md): BETRIEBSTECHNIK · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/18 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x006.md): Bildungs- und Lehraufgabe: · Lehrstoff: · GRUNDLAGEN DES MASCHINENBAUS
+- [Anl. 1/18 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001018x007.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x001.md): Anlage 1.2 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR CHE… · I.1 STUNDENTAFEL1
+- [Anl. 1/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x002.md): 3. Berufsbezogene Lernergebnisse des Abschnittes B: · Anorganische Chemie und Technologie: · Analytische Chemie und Qualitätsmanagement:
+- [Anl. 1/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x003.md): 7. Berufsbezogene Lernergebnisse des Abschnittes B.3 gemäß Stundentafe… · Materialtechnologie: · Chemische Technologie:
+- [Anl. 1/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x004.md): Bildungs- und Lehraufgabe: · Lehrstoff: · ORGANISCH-PRÄPARATIVES LABORATORIUM
+- [Anl. 1/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x005.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x006.md): Bildungs- und Lehraufgabe: · Lehrstoff: · ANALYTISCHES LABORATORIUM
+- [Anl. 1/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001002x007.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x001.md): Anlage 1.3 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR DES… · I.1 STUNDENTAFEL1
+- [Anl. 1/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x002.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN · V. DIDAKTISCHE GRUNDSÄTZE · VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 1/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x003.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x004.md): Bildungs- und Lehraufgabe: · Lehrstoff: · CAID UND DIGITALE PRODUKTION
+- [Anl. 1/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x005.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x006.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x007.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x008.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x009.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x010.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x011.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/3 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x012.md): Lehrstoff: · DESIGNTHEORIE · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x013.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/3 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x014.md): Lehrstoff: · DARSTELLUNGSTECHNIKEN · Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001003x015.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x001.md): Anlage 1.4 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR ELE… · I.1 STUNDENTAFEL1
+- [Anl. 1/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x002.md): Kommunikationssysteme und -netze: · Fachspezifische Softwaretechnik: · 3. Berufsbezogene Lernergebnisse des Abschnittes B.1 gemäß Stundentafe…
+- [Anl. 1/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x003.md): Lehrstoff: · DIGITALE SYSTEME UND COMPUTERSYSTEME · Bildungs- und Lehraufgabe:
+- [Anl. 1/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x005.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001004x006.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001005x001.md): Anlage 1.5 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR ELE… · I.1 STUNDENTAFEL1
+- [Anl. 1/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001005x002.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001005x003.md): Bereich Netzwerktechnik · Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001005x004.md): Bereich Elektrische Energiesysteme · Bereich Energiewirtschaft · Lehrstoff:
+- [Anl. 1/5 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001005x005.md): Bereich Energiesysteme · Bildungs- und Lehraufgabe: · Bereich Antriebstechnik
+- [Anl. 1/6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x001.md): Anlage 1.6 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR ERN… · I.1 STUNDENTAFEL1
+- [Anl. 1/6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x002.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN · V. DIDAKTISCHE GRUNDSÄTZE · VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 1/6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x003.md): COMPUTERUNTERSTÜTZTE PROJEKTENTWICKLUNG · Bildungs- und Lehraufgabe: · Lehrstoff für alle Bereiche:
+- [Anl. 1/6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x004.md): Pflichtgegenstände der schulautonomen Ausbildungsschwerpunkte · Gemäß Stundentafel I.1 und Stundentafel I.2. · B.1 Energiesysteme
+- [Anl. 1/6 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x005.md): Lehrstoff: · INFORMATIK UND FACHSPEZIFISCHE INFORMATIONSTECHNIK · Bildungs- und Lehraufgabe:
+- [Anl. 1/6 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x006.md): Bildungs- und Lehraufgabe: · Lehrstoff: · COMPUTERUNTERSTÜTZTE PROJEKTENTWICKLUNG
+- [Anl. 1/6 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x007.md): Pflichtgegenstände der schulautonomen Ausbildungsschwerpunkte · Gemäß Stundentafel I.3 und Stundentafel I.4. · B.1 Energiesysteme
+- [Anl. 1/6 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001006x008.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001007x001.md): Anlage 1.7 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR GEB… · I.1 STUNDENTAFEL1
+- [Anl. 1/7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001007x002.md): Elektro-, Regelungs- und Leittechnik: · IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN · V. DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 1/7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001007x003.md): ENERGIE- UND PROJEKTMANAGEMENT · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001007x004.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/7 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001007x005.md): Lehrstoff: · GRUNDLAGEN DES MASCHINENBAUES · Bildungs- und Lehraufgabe:
+- [Anl. 1/8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001008x001.md): Anlage 1.8 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR GRA… · I.1 STUNDENTAFEL1
+- [Anl. 1/8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001008x002.md): Typografie: · Kommunikationsdesign: · Marketing und Werbung:
+- [Anl. 1/8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001008x003.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001008x004.md): Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/8 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001008x005.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x001.md): Anlage 1.9 · LEHRPLAN DES FÜNFSEMESTRIGEN AUFBAULEHRGANGES FÜR BERUFSTÄTIGE FÜR INF… · I.1 STUNDENTAFEL1
+- [Anl. 1/9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x002.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x003.md): NETZWERKSYSTEME UND VERTEILTE SYSTEME · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 1/9 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x004.md): Lehrstoff: · DATENBANKEN UND INFORMATIONSSYSTEME · NETZWERKSYSTEME UND VERTEILTE SYSTEME
+- [Anl. 1/9 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x005.md): Lehrstoff: · PROGRAMMIEREN UND SOFTWARE ENGINEERING · Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x006.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl001009x007.md): Lehrstoff: · Bildungs- und Lehraufgabe:
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl002x001.md): LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE FÜR TECHNISCHE F… · I. STUNDENTAFEL1 · II. ALLGEMEINES BILDUNGSZIEL
+- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl002x002.md): 2. Semester: · Medien und Kommunikation · Natur und Wirtschaft
+- [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl002x003.md): Lehrstoff: · B.3 Design · GRUNDLAGEN DES DESIGNS
+- [Anl. 2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-sonderformen-der-hoeheren/anl002x004.md): Lehrstoff: · FERTIGUNG UND PRODUKTION · Bildungs- und Lehraufgabe aller Bereiche:
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

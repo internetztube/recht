@@ -6,69 +6,69 @@ Ordinance, first published BGBl. Nr. 134/1963. [in force today (official)](https
 
 Open the part you need:
 
-- [Art. 1 § 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/1.md): Bekanntmachung.
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/2.md): Anlage A
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/3.md): Grundsatz 8: Lehrerinnen und Lehrer geben im Lernprozess Rückmeldung und sorgen für eine transparente und kompetenzorientierte Leistungsbeurteilung.
-- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/4.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung
-- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/5.md): 7. Schularbeiten
-- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/6.md): c) Stundentafeln der Deutschförderklassen einschließlich der Orientierungsklasse
-- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/7.md): Didaktische Grundsätze:
-- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/8.md): Naturwissenschaftlicher Kompetenzbereich: Natur und Umwelt
-- [Anl. 1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/9.md): Technik und Design
-- [Anl. 1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/10.md): SPIEL
-- [Anl. 1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/11.md): Zentrale fachliche Konzepte (1. bis 4. Schulstufe):
-- [Anl. 1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/12.md): Zentrale fachliche Konzepte (Vorschulstufe und 1. bis 4. Schulstufe):
-- [Anl. 1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/13.md): LEBENDE FREMDSPRACHE (3. UND 4. SCHULSTUFE)
-- [Anl. 1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/14.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Schulstufe):
-- [Anl. 1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/15.md): Kompetenzbeschreibungen, Lehrstoff (1. bis 4. Schulstufe):
-- [Anl. 1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/16.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Schulstufe):
-- [Anl. 1 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/17.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Schulstufe):
-- [Anl. 1 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/18.md): 2. Schulstufe:
-- [Anl. 1 (piece 18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/19.md): BEWEGUNG UND SPORT
-- [Anl. 1 (piece 19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/20.md): Kompetenzbereich Methodenkompetenz
-- [Anl. 1 (piece 20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/21.md): Zentrale fachliche Konzepte (Vorschulstufe und 1. bis 4. Schulstufe):
-- [Anl. 1 (piece 21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/22.md): Lernbereich 1:
-- [Anl. 1 (piece 22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/23.md): Lernbereich 1:
-- [Anl. 3/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/24.md): Anlage C 1
-- [Anl. 3/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/25.md): 3.12 Gender Mainstreaming
-- [Anl. 3/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/26.md): 4.2 Konzentration der Bildung
-- [Anl. 3/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/27.md): 5. STUNDENTAFELN
-- [Anl. 3/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/28.md): Grundstufe I
-- [Anl. 3/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/29.md): Didaktische Grundsätze:
-- [Anl. 3/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/30.md): Didaktische Grundsätze:
-- [Anl. 3/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/31.md): Lehrstoff:
-- [Anl. 3/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/32.md): Mathematik
-- [Anl. 3/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/33.md): Didaktische Grundsätze:
-- [Anl. 3/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/34.md): Grundstufe II
-- [Anl. 3/1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/35.md): Didaktische Grundsätze:
-- [Anl. 3/1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/36.md): Grundstufe I
-- [Anl. 3/1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/37.md): Grundstufe I und II
-- [Anl. 3/1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/38.md): Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren
-- [Anl. 3/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/39.md): Anlage C 2
-- [Anl. 3/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/40.md): e) Lerngesetzmäßigkeiten und Lerntechniken
-- [Anl. 3/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/41.md): 4.15 Betreuungsplan für ganztägige Schulformen
-- [Anl. 3/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/42.md): 5.3 Methodenvielfalt beim Spracherwerb
-- [Anl. 3/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/43.md): 5.14 Bewusste Koedukation
-- [Anl. 3/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/44.md): 7. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-- [Anl. 3/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/45.md): Lebens- und Identitätskunde
-- [Anl. 3/2 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/46.md): Didaktische Grundsätze:
-- [Anl. 3/2 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/47.md): 9 C) GRUNDSTUFE I UND II, SEKUNDARSTUFE I
-- [Anl. 3/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/48.md): Anlage C 3
-- [Anl. 3/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/49.md): d) Lernformen
-- [Anl. 3/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/50.md): 4.15 Betreuungsplan für ganztägige Schulformen
-- [Anl. 3/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/51.md): 5.11 Stärken von Selbsttätigkeit und Eigenverantwortung
-- [Anl. 3/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/52.md): 6. STUNDENTAFELN
-- [Anl. 3/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/53.md): Lebenspraktische Fertigkeiten
-- [Anl. 3/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/54.md): Didaktische Grundsätze:
-- [Anl. 3/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/55.md): Lebende Fremdsprache
-- [Anl. 3/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/56.md): Verkehrserziehung
-- [Anl. 3/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/57.md): Anlage C 4
-- [Anl. 3/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/58.md): 13. Unterrichtserteilung nach dem Lehrplan der Volksschule, der Hauptschule, der Neuen Mittelschule oder der Polytechnischen Schule
-- [Anl. 3/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/59.md): VIERTER TEIL
-- [Anl. 3/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/60.md): Handlungsfelder
-- [Anl. 3/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/61.md): 1.7 Mathematik
-- [Anl. 3/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/62.md): 2. Werkerziehung
-- [Anl. 3/4 (piece 7) to Anl. 3/5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/63.md): 2. Vorbereitung auf die Arbeits- und Berufswelt: · Anlage C5
+- [Art. 1 § 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/art001p001_art002.md): Art. 1: Für die Volksschule wird der in Anlage A enthaltene… · Art. 1: Für Sonderschulen werden (mit Ausnahme der darin… · Art. 1: Die Bildungsdirektionen werden gemäß § 6 Abs. 1 des… · Art. 1: Artikel I § 4 Abs. 1 lit. f sowie die Änderungen der… · Bekanntmachung.
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x001.md): LEHRPLAN DER VOLKSSCHULE · ALLGEMEINES BILDUNGSZIEL · 1. Funktion und Gliederung des Lehrplans
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x002.md): Grundsatz 8: Lehrerinnen und Lehrer geben im Lernprozess Rückmeldung u… · ÜBERGREIFENDE THEMEN · 1. Bildungs-, Berufs- und Lebensorientierung
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x003.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung · 8.1 Bedeutung des übergreifenden Themas · 8.2 Kompetenzziele am Ende der Grundschule
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x004.md): 7. Schularbeiten · 8. Förderunterricht · 9. Gestaltung von Nahtstellen
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x005.md): c) Stundentafeln der Deutschförderklassen einschließlich der Orientier… · LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT · (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x006.md): Didaktische Grundsätze: · Zentrale fachliche Konzepte: · Kompetenzmodell und Kompetenzbereiche:
+- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x007.md): Naturwissenschaftlicher Kompetenzbereich: Natur und Umwelt · Geografischer Kompetenzbereich: Raum · Historischer Kompetenzbereich: Zeit
+- [Anl. 1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x008.md): Technik und Design · Bildungs- und Lehraufgabe: · Didaktische Grundsätze:
+- [Anl. 1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x009.md): SPIEL · Bildungs- und Lehraufgabe: · Didaktische Grundsätze:
+- [Anl. 1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x010.md): Zentrale fachliche Konzepte (1. bis 4. Schulstufe): · Kompetenzmodell und Kompetenzbereiche (1. bis 4. Schulstufe): · Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. S…
+- [Anl. 1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x011.md): Zentrale fachliche Konzepte (Vorschulstufe und 1. bis 4. Schulstufe): · Kompetenzmodell und Kompetenzbereiche (Vorschulstufe und 1. bis 4. Sch… · Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (Vorschulstu…
+- [Anl. 1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x012.md): LEBENDE FREMDSPRACHE (3. UND 4. SCHULSTUFE) · Bildungs- und Lehraufgabe (1. bis 4. Schulstufe): · Didaktische Grundsätze (1. bis 4. Schulstufe):
+- [Anl. 1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x013.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. S… · MATHEMATIK · Bildungs- und Lehraufgabe (1. bis 4. Schulstufe):
+- [Anl. 1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x014.md): Kompetenzbeschreibungen, Lehrstoff (1. bis 4. Schulstufe): · 1. Schulstufe: · Kompetenzbereich Zahlen und Daten
+- [Anl. 1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x015.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. S… · 1. Schulstufe: · Sozialwissenschaftlicher Kompetenzbereich
+- [Anl. 1 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x016.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. S… · 1. Schulstufe: · Kompetenzbereich Singen und Musizieren
+- [Anl. 1 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x017.md): 2. Schulstufe: · Kompetenzbereich Bildnerische Praxis · Kompetenzbereich Wahrnehmen und Reflektieren
+- [Anl. 1 (piece 18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x018.md): BEWEGUNG UND SPORT · Bildungs- und Lehraufgabe (1. bis 4. Schulstufe): · Didaktische Grundsätze (1. bis 4. Schulstufe):
+- [Anl. 1 (piece 19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x019.md): Kompetenzbereich Methodenkompetenz · Kompetenzbereich Sozialkompetenz · Kompetenzbereich Selbstkompetenz
+- [Anl. 1 (piece 20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x020.md): Zentrale fachliche Konzepte (Vorschulstufe und 1. bis 4. Schulstufe): · Kompetenzmodell und Kompetenzbereiche (Vorschulstufe und 1. bis 4. Sch… · Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (Vorschulstu…
+- [Anl. 1 (piece 21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x021.md): Lernbereich 1: · Kompetenzbereich Sprechen/Mündliches Sprachhandeln · Kompetenzbereich Phonologische Bewusstheit
+- [Anl. 1 (piece 22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl001x022.md): Lernbereich 1: · Kompetenzbereich Sprechen/Mündliches Sprachhandeln · Kompetenzbereich Lesen und Leseverstehen
+- [Anl. 3/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x001.md): Anlage C 1 · LEHRPLAN DER ALLGEMEINEN SONDERSCHULE · 1. PRÄAMBEL
+- [Anl. 3/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x002.md): 3.12 Gender Mainstreaming · 3.13 Schulautonome Lehrplanbestimmungen · 3.14 Betreuungsplan für ganztägige Schulformen
+- [Anl. 3/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x003.md): 4.2 Konzentration der Bildung · 4.3 Anschaulichkeit und Herstellen von Bezügen zur Lebenswelt · 4.4 Sachgerechtheit
+- [Anl. 3/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x004.md): 5. STUNDENTAFELN · A. Stundentafeln der Grundstufen I und II (1. bis 4. Schulstufe) · Ergänzende Anmerkungen
+- [Anl. 3/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x005.md): Grundstufe I · Lehrstoff: · 1. und 2. Schulstufe
+- [Anl. 3/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x006.md): Didaktische Grundsätze: · Sekundarstufe I · Lehrstoff:
+- [Anl. 3/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x007.md): Didaktische Grundsätze: · Grundstufe I · Lehrstoff:
+- [Anl. 3/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x008.md): Lehrstoff: · 7. Schulstufe
+- [Anl. 3/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x009.md): Mathematik · Bildungs- und Lehraufgabe: · Didaktische Grundsätze:
+- [Anl. 3/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x010.md): Didaktische Grundsätze: · Grundstufe I · Lehrstoff:
+- [Anl. 3/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x011.md): Grundstufe II · Lehrstoff: · 3. und 4. Schulstufe
+- [Anl. 3/1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x012.md): Didaktische Grundsätze: · Grundstufe I · Lehrstoff:
+- [Anl. 3/1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x013.md): Grundstufe I · Lehrstoff: · 1. und 2. Schulstufe
+- [Anl. 3/1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x014.md): Grundstufe I und II · Lehrstoff: · 1. bis 4. Schulstufe
+- [Anl. 3/1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003001x015.md): Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentli… · Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer… · 8. Schulstufe:
+- [Anl. 3/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x001.md): Anlage C 2 · LEHRPLAN DER SONDERSCHULE FÜR GEHÖRLOSE KINDER · 1. PRÄAMBEL
+- [Anl. 3/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x002.md): e) Lerngesetzmäßigkeiten und Lerntechniken · f) Schularbeiten · 4.5 Fächerverbindender und fächerübergreifender Unterricht
+- [Anl. 3/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x003.md): 4.15 Betreuungsplan für ganztägige Schulformen · 4.16 Politische Bildung · 5. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 3/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x004.md): 5.3 Methodenvielfalt beim Spracherwerb · 5.4 Kommunikatives Prinzip · 5.5 Konzentration der Bildung
+- [Anl. 3/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x005.md): 5.14 Bewusste Koedukation · 5.15 Sicherung des Unterrichtsertrages und Rückmeldungen · 6. STUNDENTAFELN
+- [Anl. 3/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x006.md): 7. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT · a) Katholischer Religionsunterricht · b) Evangelischer Religionsunterricht
+- [Anl. 3/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x007.md): Lebens- und Identitätskunde · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 3/2 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x008.md): Didaktische Grundsätze: · Lebende Fremdsprache · Bildungs- und Lehraufgabe:
+- [Anl. 3/2 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003002x009.md): 9 C) GRUNDSTUFE I UND II, SEKUNDARSTUFE I · FREIGEGENSTÄNDE, UNVERBINDLICHE ÜBUNGEN · Darstellendes Spiel
+- [Anl. 3/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x001.md): Anlage C 3 · LEHRPLAN DER SONDERSCHULE FÜR BLINDE KINDER · 1. PRÄAMBEL
+- [Anl. 3/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x002.md): d) Lernformen · e) Lerngesetzmäßigkeiten und Lerntechniken · f) Schularbeiten
+- [Anl. 3/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x003.md): 4.15 Betreuungsplan für ganztägige Schulformen · 5. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE · 5.1 Orientierung an den Schülerinnen und Schülern sowie Berücksichtigu…
+- [Anl. 3/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x004.md): 5.11 Stärken von Selbsttätigkeit und Eigenverantwortung · 5.12 Individualisieren, Differenzieren und Fördern · 5.13 Förderunterricht in der Sekundarstufe I
+- [Anl. 3/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x005.md): 6. STUNDENTAFELN · A. Stundentafel der Vorschulstufe · Ergänzende Anmerkungen
+- [Anl. 3/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x006.md): Lebenspraktische Fertigkeiten · Bildungs- und Lehraufgabe: · Lehrstoff:
+- [Anl. 3/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x007.md): Didaktische Grundsätze: · Verkehrserziehung · Lehrstoff:
+- [Anl. 3/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x008.md): Lebende Fremdsprache · Didaktische Grundsätze: · Mathematik
+- [Anl. 3/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003003x009.md): Verkehrserziehung · Lehrstoff: · Didaktische Grundsätze:
+- [Anl. 3/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x001.md): Anlage C 4 · LEHRPLAN DER SONDERSCHULE FÜR KINDER MIT ERHÖHTEM FÖRDERBEDARF · ALLGEMEINE BESTIMMUNGEN
+- [Anl. 3/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x002.md): 13. Unterrichtserteilung nach dem Lehrplan der Volksschule, der Haupts… · ALLGEMEINES BILDUNGSZIEL · ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 3/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x003.md): Gesamtstundenanzahl und Stundenausmaß der Pflichtgegenstände und der u… · (Stundentafel) · 1. Ermächtigung für schulautonome Lehrplanbestimmungen:
+- [Anl. 3/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x004.md): Handlungsfelder · 1.4. Strukturgitter 4: Erfahren, Erleben und Auseinandersetzen mit der…
+- [Anl. 3/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x005.md): 1.7 Mathematik · 1.8 Musikalisch-rhythmische Erziehung · 1.9 Ästhetisch-bildnerische Erziehung
+- [Anl. 3/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x006.md): 2. Werkerziehung · 3. Ernährung und Haushalt · 4. Bewegungserziehung
+- [Anl. 3/4 (piece 7) to Anl. 3/5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule/anl003004x007_anl003005.md): 2. Vorbereitung auf die Arbeits- und Berufswelt: · 3. Musikalisch-rhythmische und Ästhetisch-bildnerische Erziehung · 4. Freizeiterziehung · LEHRPLAN DER SONDERERZIEHUNGSSCHULE · (SONDERSCHULE FÜR ERZIEHUNGSSCHWIERIGE KINDER) · 1. PRÄAMBEL
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

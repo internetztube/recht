@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 49/2016. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/1.md): 1. Abschnitt · 2. Abschnitt · Rechnungen, Lieferscheine oder sonstige Transportbegleitpapiere · 3. Abschnitt · Kleine Mengen · 4. Abschnitt · 5. Abschnitt · Personenbezogene Bezeichnungen · Außerkrafttreten
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/2.md): Anlage zu § 4
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/3.md)
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/p001_p009.md): Geltungsbereich · Vermarktungsnormen und zulässige Mindestgrößen · Kontrollvorgang · Rechnungen, Lieferscheine oder sonstige Transportbegleitpapiere · Verbraucherinformation · Handelsbezeichnung · Kleine Mengen · Berichterstattung · Jahreskontrollberichte · Straf- und Schlussbestimmungen, Außerkrafttreten · Strafbestimmungen · Personenbezogene Bezeichnungen · Außerkrafttreten
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/anl001x001.md): Anlage zu § 4
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der/anl001x002.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

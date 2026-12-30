@@ -1,5 +1,7 @@
 # Festlegung der Gruppen- und Abteilungsleiterfunktionen
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Festlegung der Gruppen- und Abteilungsleiterfunktionen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-gruppen-und-20000365.md) (2 provisions), [Festlegung der Gruppen- und Abteilungsleiterfunktionen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-gruppen-und-20000714.md) (2 provisions), [Festlegung der Gruppen- und Abteilungsleiterfunktionen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-gruppen-und.md) (2 provisions)
+
 Ordinance, first published BGBl. II Nr. 199/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001592) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-gruppen-und-10001592.md)
 
 ## § 1 Festlegung der Gruppen- und Abteilungsleiterfunktionen

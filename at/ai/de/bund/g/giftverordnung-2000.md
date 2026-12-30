@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 24/2001. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/1.md): Anwendungsbereich · Besondere Sorgfalts- und Unterweisungspflicht · Giftbezug durch Betriebe und selbständige berufsmäßige Verwender · Giftbezug durch private Verwender · Fachliche Qualifikation · Kenntnisse der Ersten Hilfe · Bestätigung des Rektors, der Leit …
-- [§ 13 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/2.md): Schlussbestimmungen · Anlage 1 · Anlage 2 · Anlage 3
-- [Anl. 4 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/3.md): Anlage 4 · Anlage 5
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/p001_p012.md): Anwendungsbereich · Besondere Sorgfalts- und Unterweisungspflicht · Giftbezug durch Betriebe und selbständige berufsmäßige Verwender · Giftbezug durch private Verwender · Fachliche Qualifikation · Kenntnisse der Ersten Hilfe · Bestätigung des Rektors, der Leitung oder der Aufsichtsbehörde · Aufbewahrungspflicht · Bezug und Abgabe von Giften · Aufzeichnungspflichten · Register · Rufnummer der Vergiftungsinformationsze …
+- [§ 13 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/p013_anl003.md): Schlussbestimmungen · 1.1 MELDUNG ZUR ERLANGUNG EINER BESCHEINIGUNG FÜR DEN BEZUG VON GIFTEN · Angaben zur Qualifikation der Person gemäß §§ 4 und 5 der Giftverordnu… · MERKBLATT · GIFTBEZUGSSCHEIN FÜR PRIVATE VERWENDER · BESCHEINIGUNG ZUM BEZUG VON GIFTEN · Hinweise
+- [Anl. 4 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000/anl004_anl005.md): Erforderliche Kenntnisse im Hinblick auf den sachgerechten und sichere… · 4.1 Erforderliche Kenntnisse im Hinblick auf den sachgerechten und sic… · 4.2 Erforderliche Kenntnisse im Hinblick auf den sachgerechten und sic… · Mindesterfordernisse für einen Erste-Hilfe-Kurs zum Nachweis der notwe…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

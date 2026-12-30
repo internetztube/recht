@@ -1,5 +1,7 @@
 # Erhebung von Kirchenbeiträgen in Österreich
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.md) (8 provisions), [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.md) (6 provisions)
+
 Federal act, first published GBlÖ. Nr. 543/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009211) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.md)
 
 ## § 1 Erhebung von Kirchenbeiträgen in Österreich

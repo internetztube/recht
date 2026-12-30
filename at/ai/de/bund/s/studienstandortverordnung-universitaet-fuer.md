@@ -1,21 +1,21 @@
-# Studienstandortverordnung Universität für Bodenkultur Wien
+# Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
 
-Ordinance, first published BGBl. II Nr. 317/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002800) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer.md)
+Ordinance, first published BGBl. II Nr. 431/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002923) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer.md)
 
-## § 1 Studienstandortverordnung Universität für Bodenkultur Wien
-§ 1. An der Universität für Bodenkultur Wien werden eingerichtet:
-| Studienrichtung | Art des Studiums | Studiendauer in Semestern | akademischer Grad |
-| Forst- und Holzwirtschaft | Bakkalaureatsstudium Forstwirtschaft, Bakkalaureatsstudium Holz- und Naturfasertechnologie, Bakkalaureatsstudium Umwelt- und Bio- Ressourcenmanagement | 6 6 6 | für alle Bakkalaureatsstudien: „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
-| Magisterstudium Forstwissenschaft, Magisterstudium Holztechnologie und Management, Magisterstudium Management natürlicher Ressourcen, Magisterstudium Applied Life Sciences | 4 4 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-| Kulturtechnik und Wasserwirtschaft | Bakkalaureatsstudium Kulturtechnik und Wasserwirtschaft | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
-| Magisterstudium Kulturtechnik und Wasserwirtschaft, Magisterstudium Wasserwirtschaft und Umwelt, Magisterstudium Landmanagement, Infrastruktur und Bautechnik | 4 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-| Lebensmittel- und Biotechnologie | Bakkalaureatsstudium Lebensmittel- und Biotechnologie | 6 | „Bakkalaurea der technischen Wissenschaften“ bzw. „Bakkalaureus der technischen Wissenschaften“, abgekürzt jeweils „Bakk. techn.“ |
-| Magisterstudium Lebensmittelwissenschaft und -technologie, Magisterstudium Biotechnologie | 4 4 | für alle Magisterstudien: „Diplom-Ingenieurin“ bzw. „Diplom-Ingenieur“, abgekürzt jeweils „Dipl.-Ing.“ oder „DI“ |
-Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042237)
+## § 1 Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
+§ 1. An der Universität für künstlerische und industrielle Gestaltung Linz werden eingerichtet:
+| Studienrichtung | Art des Studiums | Studiendauer in Semestern | Akademischer Grad |
+| Kunst und Gestaltung | Bakkalaureatsstudium Keramik Bakkalaureatsstudium Textil/Kunst Design Bakkalaureatsstudium Raum- und Designstrategien | 6 6 6 | Für alle Bakkalaureatsstudien: „Bakkalaurea der Künste“ bzw. „Bakkalaureus der Künste“, abgekürzt jeweils „Bakk. art.“ |
+| Magisterstudium Keramik Magisterstudium Textil/Kunst Design Magisterstudium Raum- und Designstrategien | 4 4 4 | für alle Magisterstudien: „Magistra der Künste“ bzw. „Magister der Künste“, abgekürzt jeweils „Mag. art.“ |
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045069)
 
-## § 2 Studienstandortverordnung Universität für Bodenkultur Wien
+## § 2 Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
 § 2. Die Bestimmungen der Verordnung über die befristete Einrichtung von Diplom- und Doktoratsstudien an den Universitäten, BGBl. II Nr. 212/1997, bleiben unberührt.
-Version since 2003-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40042238)
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045070)
+
+## § 3 Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
+§ 3. Diese Verordnung tritt mit 1. Oktober 2003 in Kraft.
+Version since 2003-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045071)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

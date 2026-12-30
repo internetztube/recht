@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 316/2022. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunststoffverfahrenstechnik-ausbildungsordnung/1.md): Lehrberuf Kunststoffverfahrenstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung
-- [§ 6 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunststoffverfahrenstechnik-ausbildungsordnung/2.md): Angewandte Mathematik · Fachtechnologie · Werkstoffkunde · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Schlussbestimmungen
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunststoffverfahrenstechnik-ausbildungsordnung/p001_p005.md): Lehrberuf Kunststoffverfahrenstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Allgemeine Bestimmungen · Theoretische Prüfung
+- [§ 6 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunststoffverfahrenstechnik-ausbildungsordnung/p006_p013.md): Angewandte Mathematik · Fachtechnologie · Werkstoffkunde · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

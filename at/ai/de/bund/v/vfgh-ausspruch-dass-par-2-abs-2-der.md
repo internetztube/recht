@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 2 Abs. 2 der Rechtsanwaltsordnung verfassungswidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 2 Abs. 2 der Rechtsanwaltsordnung verfassungswidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-2-abs-2-der-rechtsanwaltsordnung-verfassungswidrig-war.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 207/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001176) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-2-abs-2-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 2 Abs. 2 der Rechtsanwaltsordnung verfassungswidrig war

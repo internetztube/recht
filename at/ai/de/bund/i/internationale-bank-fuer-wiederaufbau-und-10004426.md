@@ -1,5 +1,7 @@
 # Internationale Bank für Wiederaufbau und Entwicklung - Kapitalanteile
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Internationale Bank für Wiederaufbau und Entwicklung - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-bank-fuer-wiederaufbau-und-10004333.md) (2 provisions), [Internationale Bank für Wiederaufbau und Entwicklung - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-bank-fuer-wiederaufbau-und-10004353.md) (2 provisions), [Internationale Bank für Wiederaufbau und Entwicklung - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-bank-fuer-wiederaufbau-und-10004582.md) (2 provisions)
+
 Federal act, first published BGBl. Nr. 114/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationale-bank-fuer-wiederaufbau-und-10004426.md)
 
 ## § 1 Internationale Bank für Wiederaufbau und Entwicklung - Kapitalanteile

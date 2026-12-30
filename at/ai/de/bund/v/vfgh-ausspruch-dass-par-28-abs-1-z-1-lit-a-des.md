@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 28 Abs. 1 Z 1 lit. a des Ausländerbeschäftigungsgesetzes verfassungswidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 28 Abs. 1 Z 1 lit. a des Ausländerbeschäftigungsgesetzes verfassungswidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-28-abs-1-z-1-lit-a-des-auslaenderbeschaeftigungsgesetzes-ver.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 105/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001164) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-28-abs-1-z-1-lit-a-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 28 Abs. 1 Z 1 lit. a des Ausländerbeschäftigungsgesetzes verfassungswidrig war

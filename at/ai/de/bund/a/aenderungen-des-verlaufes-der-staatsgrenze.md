@@ -1,34 +1,40 @@
-# Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
+# Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
 
-Federal act, first published BGBl. I Nr. 117/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003567) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderungen-des-verlaufes-der-staatsgrenze.md)
+Federal act, first published BGBl. I Nr. 38/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004632) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderungen-des-verlaufes-der-staatsgrenze.md)
 
-## § 1 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
+## § 1 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+**Begriffsbestimmungen**
 § 1. Im Sinne dieses Bundesgesetzes sind
-- 1. Staatsgrenze: die Staatsgrenze zwischen der Republik Österreich und der Tschechischen Republik
-- 2. Anlage: eine der Anlagen 1 bis 10 zum Vertrag zwischen der Republik Österreich und der Tschechischen Republik vom 26. Oktober 2001 über Änderungen des Verlaufes der gemeinsamen Staatsgrenze.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097015)
+- 1. Staatsgrenze: die Staatsgrenze zwischen der Republik Österreich (Land Burgenland) und der Republik Ungarn.
+- 2. Vertrag: der Vertrag zwischen der Republik Österreich und der Republik Ungarn vom 8. April 2002 über Änderungen und Ergänzungen des Vertrages zwischen der Republik Österreich und der Ungarischen Volksrepublik zur Sichtbarerhaltung der gemeinsamen Staatsgrenze und Regelung der damit im Zusammenhang stehenden Fragen vom 31. Oktober 1964 in der Fassung des Vertrages über Änderungen und Ergänzungen vom 29. April 1987.
+- 3. Anlagen: die Anlagen zu dem in Ziffer 2 genannten Vertrag.
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097025)
 
-## § 2 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
-**Änderungen des Verlaufes der Staatsgrenze in den Sektionen II, III, IV, VI und X**
-§ 2. (1) Der Verlauf der Staatsgrenze wird bestimmt
-- 1. in der Sektion II vom Grenzzeichen II/38-03 bis zum Grenzzeichen II/38-05 – Wirtschaftsobjekt (österreichische Gemeinde Schönegg, politischer Bezirk Rohrbach, einerseits und tschechische Gemeinde Predni Vyton, Bezirk Cesky Krumlov, andererseits) durch die Anlage 1;
-- 2. in der Sektion II vom Grenzzeichen II/40-6 bis zum Grenzzeichen II/40-8 – Freibach (österreichische Gemeinde Schönegg, politischer Bezirk Rohrbach, einerseits und tschechische Gemeinde Loucovice, Bezirk Cesky Krumlov, andererseits) durch die Anlage 2;
-- 3. in der Sektion II vom Grenzzeichen II/44-2 bis zum Grenzzeichen II/44-4 – Freibach (österreichische Gemeinde Schönegg, politischer Bezirk Rohrbach, einerseits und tschechische Gemeinde Loucovice, Bezirk Cesky Krumlov, andererseits) durch die Anlage 3;
-- 4. in der Sektion III vom Grenzzeichenpaar III/35 bis zum Grenzzeichenpaar III/37-5 – Maltsch (österreichische Gemeinde Leopoldschlag, politischer Bezirk Freistadt, einerseits und tschechische Gemeinde Dolni Dvoriste, Bezirk Cesky Krumlov, andererseits) durch die Anlage 4;
-- 5. in der Sektion IV vom Grenzzeichen IV/13-04 bis zum Grenzzeichen IV/14-1 – Ascherbach (österreichische Gemeinde St. Martin, politischer Bezirk Gmünd, einerseits und tschechische Gemeinde Phorska Ves, Bezirk Cesky Krumlov, andererseits) durch die Anlage 5;
-- 6. in der Sektion VI vom Grenzzeichen VI/27-2 bis zum Grenzzeichen VI/27-7 – Neumühlbach (österreichische Gemeinde Haugschlag, politischer Bezirk Gmünd, einerseits und tschechische Gemeinde Straz nad Nezarkou, Bezirk Jindrichuv Hradec, andererseits) durch die Anlage 6;
-- 7. in der Sektion VI vom Grenzzeichen VI/33-06 bis zum Grenzzeichen VI/34-05 – Grenzbach (österreichische Gemeinde Haugschlag, politischer Bezirk Gmünd, einerseits und tschechische Gemeinde Nova Bystrice, Bezirk Jindrichuv Hradec, andererseits) durch die Anlage 7;
-- 8. in der Sektion VI vom Grenzzeichen VI/47-5 bis zum Grenzzeichen VI/48-4 und vom Grenzzeichen VI/49-04 bis zum Grenzzeichen VI/49-4 – gemeinsamer Grenzweg (österreichische Gemeinde Reingers, politischer Bezirk Gmünd, einerseits und tschechische Gemeinde Nova Bystrice, Bezirk Jindrichuv Hradec, andererseits) durch die Anlage 8;
-- 9. in der Sektion VI vom Grenzzeichen VI/51 bis zum Grenzzeichen VI/52-3 – Braunschlägerbach (österreichische Gemeinde Reingers, politischer Bezirk Gmünd, einerseits und tschechische GeBGBl. meinde Stare Mesto pod Landstejnem, Bezirk Jindrichuv Hradec, andererseits) durch die Anlage 9;
-- 10. in der Sektion X vom Grenzzeichen X/27-1 bis zum Grenzzeichen X/27-2 – gemeinsamer Grenzweg (österreichische Gemeinde Bernhardsthal, politischer Bezirk Mistelbach, einerseits und tschechische Gemeinde Valtice, Bezirk Breclav, andererseits) durch die Anlage 10;
-(2) Spätere Veränderungen der Lage der in den Anlagen genannten Grenzgewässer und Grenzgräben haben auf den Verlauf der Staatsgrenze keinen Einfluss.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097016)
+## § 2 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+**Grundsatz der Unbeweglichkeit**
+§ 2. Auf den in den §§ 3 und 5 festgelegten Verlauf der Staatsgrenze haben spätere Veränderungen des Verlaufes der Pinka und der Strem keinen Einfluss.
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097026)
 
-## § 3 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
-**In-Kraft-Treten und Vollziehung**
-§ 3. (1) Dieses Bundesgesetz tritt – vorbehaltlich der zur Wirksamkeit seines § 2 erforderlichen übereinstimmenden Verfassungsgesetze der Länder Oberösterreich und Niederösterreich – zum gleichen Zeitpunkt in Kraft wie der Vertrag zwischen der Republik Österreich und der Tschechischen Republik über Änderungen des Verlaufes der gemeinsamen Staatsgrenze vom 26. Oktober 2001.
+## § 3 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+**Änderungen der Staatsgrenze im Unterabschnitt C II**
+§ 3. Der Verlauf der Staatsgrenze wird im Unterabschnitt C II zwischen den Grenzzeichen C 30 Ö, C 30 M und C 34/1M (regulierte Pinka) bestimmt durch:
+Anlage 1 (Beschreibung und Plan der Staatsgrenze) Anlage 2 (Koordinatenverzeichnis)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097027)
+
+## § 4 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+§ 4. Der Verlauf der Staatsgrenze wird im Unterabschnitt C II zwischen den Grenzzeichen C 38 ÖM und C 39 Ö, C 39 M (Entwässerungsgraben) bestimmt durch :
+Anlage 4 (Beschreibung und Plan der Staatsgrenze) Anlage 5 (Koordinatenverzeichnis)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097028)
+
+## § 5 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+§ 5. Der Verlauf der Staatsgrenze wird im Unterabschnitt C IV zwischen den Grenzzeichen C 67/1 Ö, C 67/1 M und C 67/5 Ö, C 67/5 M sowie zwischen den Grenzzeichen C 70/3 Ö, C 70/3 M und C 70/5 Ö, C 70/5 M (regulierte Pinka) und zwischen den Grenzzeichen C 71 ÖM und C 72/4 Ö, C 72/4 M (regulierte Strem) bestimmt durch:
+Anlage 7 (Beschreibung und Plan der Staatsgrenze) Anlage 8 (Koordinatenverzeichnis)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097029)
+
+## § 6 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich – Ungarn
+§ 6. (1) Dieses Bundesgesetz tritt – vorbehaltlich des zur Wirksamkeit seiner §§ 3 bis 5 erforderlichen übereinstimmenden Verfassungsgesetzes des Landes Burgenland – zum gleichen Zeitpunkt in Kraft wie der Vertrag.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
-Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097017)
+Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097030)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,5 +1,7 @@
 # Sicherheitsgebühren-Verordnung (SGV)
 
+> NOTE: 1 other act goes by the name SGV: [Suchtgift-Grenzmengenverordnung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/suchtgift-grenzmengenverordnung.md) (4 provisions)
+
 Ordinance, first published BGBl. Nr. 389/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005982) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sgv.md)
 
 ## § 1 SGV

@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 53/2016. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famzeitbg/1.md): Leistungsart · Anspruchsberechtigung · Höhe, Anspruchsdauer und Antragstellung · Zuständigkeit und Krankenversicherung · Geltendmachung und Entscheidung · Art der Auszahlung
-- [§ 7 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famzeitbg/2.md): Rückforderung · Anzuwendende Bestimmungen · Verarbeitung von personenbezogenen Daten · Verweisungen · Vollzug · Inkrafttreten
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famzeitbg/p001_p006.md): Leistungsart · Anspruchsberechtigung · Höhe, Anspruchsdauer und Antragstellung · Zuständigkeit und Krankenversicherung · Geltendmachung und Entscheidung · Art der Auszahlung
+- [§ 7 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famzeitbg/p007_p012.md): Rückforderung · Anzuwendende Bestimmungen · Verarbeitung von personenbezogenen Daten · Verweisungen · Vollzug · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

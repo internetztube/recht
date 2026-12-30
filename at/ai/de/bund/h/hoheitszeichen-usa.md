@@ -1,5 +1,7 @@
 # Hoheitszeichen - USA
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Hoheitszeichen - USA](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-usa-10002415.md) (1 provisions), [Hoheitszeichen - USA](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-usa-10002436.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 644/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-usa.md)
 
 ## Art. 1 Hoheitszeichen - USA

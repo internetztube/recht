@@ -1,5 +1,7 @@
 # Festsetzung eines Zuschlags zu den im Rechtsanwaltstarifgesetz angeführten festen Beträgen
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Festsetzung eines Zuschlags zu den im Rechtsanwaltstarifgesetz angeführten festen Beträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012551.md) (3 provisions), [Festsetzung eines Zuschlags zu den im Rechtsanwaltstarifgesetz angeführten festen Beträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012552.md) (3 provisions)
+
 Ordinance, first published BGBl. II Nr. 131/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012550) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012550.md)
 
 ## § 1 Festsetzung eines Zuschlags zu den im Rechtsanwaltstarifgesetz angeführten festen Beträgen

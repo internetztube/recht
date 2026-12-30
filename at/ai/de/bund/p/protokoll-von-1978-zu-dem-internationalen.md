@@ -1,5 +1,7 @@
 # Protokoll von 1978 zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Protokoll von 1978 zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/protokoll-von-1978-zu-dem-internationalen-uebereinkommen-von-1973-zur-verhuetung.md) (1 provisions)
+
 Ordinance, first published BGBl. Nr. 547/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010593) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/protokoll-von-1978-zu-dem-internationalen.md)
 
 ## Art. 1 Protokoll von 1978 zu dem Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe

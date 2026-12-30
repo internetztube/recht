@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 28/1985. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzraumverordnung-0178/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7
-- [§ 8 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzraumverordnung-0178/2.md): § 8 · § 9 · § 10 · § 11 · Anlage 1 · Anlage 2 · Anlage 3
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzraumverordnung-0178/p001_p007.md): Verpflichtung zur Errichtung von Schutzräumen · Allgemeines · Raumbedarf · Lage des Schutzraumes · Umfassungsbauteile · Eingang und Notausgang · Abschlüsse
+- [§ 8 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzraumverordnung-0178/p008_anl003.md): Luftversorgung · Installationen und sonstige zur widmungsgemäßen Benützung erforderlich… · Nachweis der vorschriftsmäßigen Ausführung · Inkrafttreten · Anl. 1: Version since 1985-07-01,… · Anl. 2: Version since 1985-07-01,… · Anl. 3: Version since 1985-07-01,…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

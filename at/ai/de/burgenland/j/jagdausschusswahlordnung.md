@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 50/2021. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdausschusswahlordnung/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13
-- [§ 14 to Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdausschusswahlordnung/2.md): § 14 · § 15 · § 16 · § 17 · § 18 · § 19 · § 20 · § 21 · § 22 · § 23 · § 24 · § 25 · § 26 · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5 · Anlage 6
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdausschusswahlordnung/p001_p013.md): Wahlberechtigung · Wählbarkeit · Wahlkommissionen · Aufgaben der Wahlkommission · Wahlliste · Auflage der Wahllisten · Einspruchsverfahren · Entscheidung über Einsprüche; Abschluss der Wahlliste · Wahlausschreibung · Wahlvorschläge · Zulassung von Wahlvorschlägen · Wahlzeuginnen und Wahlzeugen · Wahlhandlung; Leitung der Wahl
+- [§ 14 to Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdausschusswahlordnung/p014_anl006.md): Wahlkuverts; Stimmzettel · Ausübung des Wahlrechts · Abstimmungsverfahren · Gültige und ungültige Stimmzettel · Unvorhergesehenes Ereignis · Ermittlungsverfahren · Niederschrift · Verlautbarung des Wahlergebnisses · Anfechtung · Ausschreibung einer neuen Wahl · Wahl der Obfrau oder des Obmannes und deren oder dessen Stellvertretun… · Drucksorten · Inkrafttreten; Außerkrafttreten · Anl. 1: Version since 2021-07-09,… · …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

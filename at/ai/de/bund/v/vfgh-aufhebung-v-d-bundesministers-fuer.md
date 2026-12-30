@@ -1,5 +1,7 @@
 # VfGH-Aufhebung V. d. Bundesministers für Wissenschaft und Verkehr
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Aufhebung V. d. Bundesministers für Wissenschaft und Verkehr](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wissenschaft-und-verkehr.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 287/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000886) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer.md)
 
 ## Art. 1 VfGH-Aufhebung V. d. Bundesministers für Wissenschaft und Verkehr

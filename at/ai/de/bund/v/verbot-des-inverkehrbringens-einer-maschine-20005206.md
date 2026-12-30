@@ -1,5 +1,7 @@
 # Verbot des Inverkehrbringens einer Maschine
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Verbot des Inverkehrbringens einer Maschine](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-inverkehrbringens-einer-maschine-20005357.md) (2 provisions), [Verbot des Inverkehrbringens einer Maschine](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-inverkehrbringens-einer-maschine-20005390.md) (2 provisions), [Verbot des Inverkehrbringens einer Maschine](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-inverkehrbringens-einer-maschine.md) (2 provisions)
+
 Notice, first published BGBl. II Nr. 535/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005206) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-des-inverkehrbringens-einer-maschine-20005206.md)
 
 ## Art. 1 Verbot des Inverkehrbringens einer Maschine

@@ -1,5 +1,7 @@
 # Neufestsetzung einer Pauschalvergütung des Bundes für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Neufestsetzung einer Pauschalvergütung des Bundes für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/neufestsetzung-einer-pauschalverguetung-des-bundes-20011390.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 30/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neufestsetzung-einer-pauschalverguetung-des-bundes-20012167.md)
 
 ## Art. 1 Neufestsetzung einer Pauschalvergütung des Bundes für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte

@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 28/1967. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/1.md): Abschnitt I · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15 · § 16 · § 17
-- [§ 18 to § 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/2.md): § 18 · § 19 · § 20 · § 21 · § 22 · § 23 · § 24 · § 25 · § 26 · § 27 · § 28 · Abschnitt II · § 30 · § 31 · § 32 · § 33 · § 34 · § 35 · § 36 · § 37 · Abschnitt III · § 39 · § 40 · § 41 · § 42
-- [§ 43 to § 46](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/3.md): § 43 · Abschnitt IV · Abschnitt V · § 46
+- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/p001_p017.md): Errichtung von Dienststellenausschüssen · Dienststellenwahlausschuß · § 2: - a) Die Anzahl der auf die Wählergruppen entfallenden… · § 3: Auf die Geschäftsführung des Dienststellenwahlausschusses… · § 4: Beabsichtigt eine Wählergruppe, einen Bediensteten als… · Ausschreibung der Wahl; Wahlkundmachung · Verzeichnis der Bediensteten · Wählerliste · § 8: Version since 2024-10-04 (LGBl. Nr. 62/2024),… · Wahlvorschläge ·  …
+- [§ 18 to § 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/p018_p042.md): Wahlhandlung · § 19: Version since 1967-09-30,… · § 20: Version since 1987-03-19 (LGBl. Nr. 22/1987),… · § 21: Version since 1967-09-30,… · Briefwahl · Ermittlung des Wahlergebnisses · § 24: - a) Die Zahlen der für jede Wählergruppe abgegebenen… · § 25: Version since 1996-03-21 (LGBl. Nr. 29/1996),… · Wahlakten · Verkündung des Wahlergebnisses · Wahlanfechtung · Errichtung von Zentralausschüssen · § 30: Der Zentralau …
+- [§ 43 to § 46](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung/p043_p046.md): § 43: Version since 1967-09-30,… · Gemeinsame Bestimmungen · Übergangsbestimmungen · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

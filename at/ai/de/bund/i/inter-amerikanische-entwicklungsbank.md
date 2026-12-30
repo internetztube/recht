@@ -1,5 +1,7 @@
 # Inter-Amerikanische Entwicklungsbank - Kapitalanteile
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Inter-Amerikanische Entwicklungsbank - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inter-amerikanische-entwicklungsbank-10004317.md) (2 provisions), [Inter-Amerikanische Entwicklungsbank - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inter-amerikanische-entwicklungsbank-10004386.md) (2 provisions), [Inter-Amerikanische Entwicklungsbank - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inter-amerikanische-entwicklungsbank-10004614.md) (2 provisions)
+
 Federal act, first published BGBl. Nr. 559/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004287) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inter-amerikanische-entwicklungsbank.md)
 
 ## § 1 Inter-Amerikanische Entwicklungsbank - Kapitalanteile

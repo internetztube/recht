@@ -4,9 +4,9 @@ Federal act, first published BGBl. Nr. 746/1996. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/1.md)
-- [§ 5 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/2.md)
-- [§ 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/3.md)
+- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/p001_p004.md): § 1: Unternehmer, die nach § 6 Abs. 1 Z 7 UStG 1994 befreite… · § 1a: Zusätzlich zur Beihilfe nach § 1 ist eine pauschalierte… · § 2: Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994… · § 3: Ärzte, Dentisten und sonstige Vertragspartner haben… · § 4: Auf die Beihilfe nach diesem Bundesgesetz sind die…
+- [§ 5 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/p005_p015.md): § 5: Ändert sich nachträglich die Bemessungsgrundlage im Sinne… · § 6: Die Geltendmachung der Beihilfe nach §§ 1 und 2 hat von den… · § 7: Die Beihilfe nach § 1a wird in zwölf Teilbeträgen, jeweils… · § 8: Für die Erhebung der Beihilfe mit Ausnahme des § 1a ist… · § 9: Soweit 10% der Entgelte aus Leistungen gegenüber… · § 10: Die Auszahlung des Ausgleichs nach § 3 Abs. 1 durch die… · § 11: Leistet ein Unternehmer, de …
+- [§ 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsbg/p016.md): § 16: § 2 Abs. 1 und § 8 in der Fassung des Bundesgesetzes BGBl.…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

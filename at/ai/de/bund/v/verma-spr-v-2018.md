@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 234/2018. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verma-spr-v-2018/1.md)
-- [§ 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verma-spr-v-2018/2.md)
+- [§ 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verma-spr-v-2018/p001.md): § 1: Die Sprengel der Vermessungsämter werden wie folgt bestimmt:
+- [§ 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verma-spr-v-2018/p002.md): § 2: Diese Verordnung tritt mit Ablauf des Tages ihrer…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

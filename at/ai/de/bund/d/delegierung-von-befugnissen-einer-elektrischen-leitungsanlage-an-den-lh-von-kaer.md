@@ -1,0 +1,10 @@
+# Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Kärnten und an den LH der Steiermark
+
+Ordinance, first published BGBl. Nr. 440/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006753) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/delegierung-von-befugnissen-einer-elektrischen-leitungsanlage-an-den-lh-von-kaer.md)
+
+## Art. 1 Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Kärnten und an den LH der Steiermark
+Die Landeshauptmänner von Kärnten und der Steiermark werden ermächtigt, an Stelle des Bundesministers für Handel, Gewerbe und Industrie, die auf Grund des Starkstromwegegesetzes 1968 zum Bau und Betrieb erforderlichen Amtshandlungen einschließlich der Erlassung der Bescheide im Rahmen ihres jeweiligen Wirkungsbereiches für die elektrische Leitungsanlage der Bewilligungswerberin Murauer Stadtwerke Gesellschaft m. b. H. „5 (10)-kV-Hochspannungsanlage Auwinkel“, Teilstück: „Mast 41 – Trafostation Auner Auen“ einschließlich der Trafostationen „Ebner, Pauli Auen, Haider Auen und Auner Auen“ vorzunehmen.
+Version since 1983-09-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12073636)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

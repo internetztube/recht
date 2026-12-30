@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 161/2024. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bevorratung-von-humanarzneispezialitaeten/1.md): Anwendungsbereich · Arzneimittelvorrat · Ausnahmen · Meldepflichten · Notifizierungsverfahren · Inkrafttreten
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bevorratung-von-humanarzneispezialitaeten/2.md): Anlage
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bevorratung-von-humanarzneispezialitaeten/p001_p006.md): Anwendungsbereich · Arzneimittelvorrat · Ausnahmen · Meldepflichten · Notifizierungsverfahren · Inkrafttreten
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bevorratung-von-humanarzneispezialitaeten/anl001.md): 4 Monate:
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

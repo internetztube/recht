@@ -1,5 +1,7 @@
 # Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst und Entfall der ergänzenden Lehramtsausbildung in bestimmten Verwendungen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst und Entfall der ergänzenden Lehramtsausbildung in bestimmten Verwendungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im-paedagogischen-dienst-und-entfal.md) (6 provisions)
+
 Ordinance, first published BGBl. II Nr. 86/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009841) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im.md)
 
 ## § 1 Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst und Entfall der ergänzenden Lehramtsausbildung in bestimmten Verwendungen

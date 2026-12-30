@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 209/2003. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbvo-2003/1.md): 1. Hauptstück · Allgemeine Begriffsbestimmungen · 2. Hauptstück · 2. Abschnitt · Dienstanweisungen · 3. Abschnitt · Betriebsaufsicht · Tätigkeitsbericht des verantwortlichen Betriebsleiters · Eignung für die Betriebsaufsicht · 4. Abschnitt
-- [§ 14 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbvo-2003/2.md): Antragsunterlagen · 5. Hauptstück · 6. Hauptstück · Ausnahmen · 7. Hauptstück · 8. Hauptstück
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbvo-2003/p001_p013.md): Allgemeines · Geltungsbereich · Allgemeine Begriffsbestimmungen · Betriebsleitung · Eisenbahnunternehmen · Allgemeine Pflichten des Eisenbahnunternehmens · Vorschriften · Dienstvorschriften · Dienstanweisungen · Betriebsaufsicht · Aufgaben des verantwortlichen Betriebsleiters · Tätigkeitsbericht des verantwortlichen Betriebsleiters · Eignung für die Betriebsaufsicht · Genehmigung der Bestellung des verantwortlichen B …
+- [§ 14 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbvo-2003/p014_p025.md): Antragsunterlagen · Instandhaltung · Aufsicht, Ausnahmen · Technische Aufsicht · Ausnahmen · Übergangsbestimmungen · In-Kraft-Treten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 37/1999. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstv/1.md): Betreuung · Hilfe · Hilfsmittel · Anleitung, Beaufsichtigung und Motivationsgespräch
-- [§ 5 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstv/2.md): Ständiger Pflegebedarf · Außergewöhnlicher Pflegeaufwand · Zeitlich unkoordinierbare Betreuungsmaßnahmen · Sachverständigengutachten · Inkrafttreten
+- [§ 1 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstv/p001_p004.md): Betreuung · Hilfe · Hilfsmittel · Anleitung, Beaufsichtigung und Motivationsgespräch
+- [§ 5 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstv/p005_p009.md): Ständiger Pflegebedarf · Außergewöhnlicher Pflegeaufwand · Zeitlich unkoordinierbare Betreuungsmaßnahmen · Sachverständigengutachten · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

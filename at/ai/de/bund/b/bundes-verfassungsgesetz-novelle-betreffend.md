@@ -1,32 +1,45 @@
-# Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
+# Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
 
-Federal constitutional act, first published BGBl. Nr. 59/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000391) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-verfassungsgesetz-novelle-betreffend.md)
+Federal constitutional act, first published BGBl. Nr. 316/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-verfassungsgesetz-novelle-betreffend.md)
 
-## Art. 1 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
-**Artikel I.**
-(Anm.: Änderung des B-VG, BGBl. Nr. 1/1930)
-Version since 1964-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006339)
+## Art. 1 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel I**
+(Anm.: Änderung des B-VG)
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008083)
 
-## Art. 2 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
-**Artikel II.**
-Die nachstehenden Staatsverträge und in Staatsverträgen enthaltenen Bestimmungen, die vom Nationalrat als verfassungsändernd behandelt und in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen genehmigt worden sind, sind, obwohl sie weder im Beschluß des Nationalrates noch anläßlich ihrer Kundmachung im Bundesgesetzblatt ausdrücklich als verfassungsändernd bezeichnet wurden, gemäß Artikel 50 Absatz 2 in Verbindung mit Artikel 44 Absatz 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 genehmigt:
-- 1. Artikel 3 des Kulturübereinkommens zwischen der Republik Österreich und der Französischen Republik, BGBl. Nr. 220/1947.
-- 2. Artikel 4 des Übereinkommens zwischen der Republik Österreich und der Italienischen Republik zur Förderung der kulturellen Beziehungen zwischen den beiden Ländern, BGBl. Nr. 270/1954.
-- 3. Artikel 4, Artikel 7 Ziffern 2, 3 und 4, Artikel 8, Artikel 9, Artikel 10 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955.
-(Anm.: Z 4 durch Art. 2 § 1 Abs. 2 Z 9, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-- 5. Artikel IV und VI der Konvention über die Verhütung und Bestrafung des Völkermordes, BGBl. Nr. 91/1958.
-(Anm.: Z 6 durch Art. 2 § 1 Abs. 3 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-- 7. Konvention zum Schutze der Menschenrechte und Grundfreiheiten samt Zusatzprotokoll, BGBl. Nr. 210/1958.
-(Anm.: Z 8 durch Art. 2 § 1 Abs. 3 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(Anm.: Z 8 und 10 durch Art. 2 § 1 Abs. 2 Z 9, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(Anm.: Z 11 durch Art. 2 § 1 Abs. 3 Z 10, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-(Anm.: Z 12 und 13 durch Art. 2 § 1 Abs. 2 Z 9, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
-Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093607)
+## Art. 2 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel II**
+Die Bestimmungen des § 3 Abs. 2 letzter Satz des Finanz-Verfassungsgesetzes 1948, BGBl. Nr. 45, stehen der Umlegung des Bedarfes von Gemeindeverbänden, die für Zwecke der Errichtung und Erhaltung von öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen und von öffentlichen Schülerheimen, die ausschließlich oder vorwiegend für Schüler solcher Schulen bestimmt sind, geschaffen werden, nicht entgegen. Die Regelung der Umlegung des Bedarfes solcher Gemeindeverbände ist in Gesetzgebung und Vollziehung Landessache.
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008084)
 
-## Art. 3 Bundes-Verfassungsgesetz-Novelle betreffend Staatsverträge
-**Artikel III.**
+## Art. 3 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel III**
+Auf die Bundes-Gartenbaufachschule in Wien-Schönbrunn, die Bundeslehr- und Versuchsanstalt für Bienenkunde in Wien-Grinzing, die Bundeslehr- und Versuchsanstalt für Milchwirtschaft in Wolfpassing, Niederösterreich, die Bundeslehr- und Versuchsanstalt für Hartkäserei in Rotholz, Tirol, sowie die Bundeslehr- und Versuchsanstalt für Gewässerforschung und Fischereiwirtschaft in Scharfling/Mondsee ist die Bestimmung des Art. 14a Abs. 5 des Bundes-Verfassungsgesetzes in der Fassung von 1929 nicht anzuwenden.
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008085)
+
+## Art. 4 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel IV**
+(1) Insoweit keine anderweitige bundesgesetzliche Regelung besteht, trägt der Bund die Kosten der Besoldung (Aktivitäts- und Pensionsaufwand) der unter Art. 14a Abs. 3 lit. b des Bundes-Verfassungsgesetzes in der Fassung von 1929 fallenden Lehrer, unbeschadet allfälliger gesetzlicher Beitragsleistungen der Länder zum Personalaufwand für diese Lehrer.
+(2) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, haben die Länder jährlich einen Dienstpostenplan für diese Lehrer zu erstellen. Hiebei sind die für die Erstellung der Dienstpostenpläne für die Lehrer des Bundes jeweils geltenden Bestimmungen sinngemäß anzuwenden.
+(3) Solange der Bund ganz oder teilweise für die Kosten der Besoldung der im Abs. 1 genannten Lehrer aufkommt, bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen:
+- a) Die gemäß Abs. 2 zu erstellenden Dienstpostenpläne der Länder. Die Zustimmung kann aus dem Grunde einer zu geringen Landesdurchschnittszahl der Schüler je Klasse nicht verweigert werden, wenn sie bei land- und forstwirtschaftlichen Fachschulen mindestens 25 und bei land- und forstwirtschaftlichen Berufsschulen mindestens 18 beträgt.
+- b) Alle im freien Ermessen liegenden Personalmaßnahmen über die im Abs. 1 genannten Lehrer, einschließlich der Heranziehung dieser Lehrer zu schulfremden Dienstverrichtungen, die finanzielle Auswirkungen für den Bund nach sich ziehen. Der Bundesminister für Land- und Forstwirtschaft kann jedoch im Einvernehmen mit dem Bundesminister für Finanzen im Interesse der Zweckmäßigkeit, Raschheit und Einheitlichkeit jene Arten von Personalmaßnahmen festlegen, für die die erforderliche Zustimmung allgemein als erteilt gilt.
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008086)
+
+## Art. 5 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel V**
+Im Rahmen der Gewährung von Subventionen zum Personalaufwand konfessioneller land- und forstwirtschaftlicher Privatschulen obliegt es nach Maßgabe der gesetzlichen Vorschriften dem zuständigen Bundesminister, die Aufteilung der diesen Schulen zur Verfügung zu stellenden Lehrerdienstposten auf die einzelnen Schulen vorzunehmen. Die Gebietskörperschaft, welche die Diensthoheit über die Lehrer für die entsprechenden öffentlichen Schulen ausübt, ist verpflichtet, nach Maßgabe der bundesgesetzlichen Vorschriften über die Subventionierung die Zuweisung der einzelnen Lehrer an die Schulen durchzuführen.
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008087)
+
+## Art. 9 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel IX**
+Mit der Vollziehung der nach Art. I Z 3 und Art. III ergehenden Bundesgesetze in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes, soweit sie nicht den Ländern obliegt, und mit der Wahrnehmung der dem Bund gemäß Art. 14a Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte in Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes ist der Bundesminister für Land- und Forstwirtschaft, und zwar, soweit deren Mitwirkungsbereich berührt wird, im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen zu betrauen.
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008089)
+
+## Art. 10 Bundes-Verfassungsgesetz-Novelle betreffend Schulwesen
+**Artikel X**
 Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
-Version since 1964-04-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12006341)
+Version since 1975-04-28, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12008090)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

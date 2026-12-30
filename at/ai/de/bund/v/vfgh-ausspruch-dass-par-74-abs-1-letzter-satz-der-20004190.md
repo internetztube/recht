@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung verfassungswidrig war und eine Wortfolge in Tarifpost 7 Abs. 1 des Rechtsanwaltstarifgesetzes aufgehoben wird
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung verfassungswidrig war und eine Wortfolge in Tarifpost 7 Abs. 1 des Rechtsanwaltstarifgesetzes aufgehoben wird](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-74-abs-1-letzter-satz-der.md) (1 provisions)
+
 Notice, first published BGBl. I Nr. 53/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004190) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-74-abs-1-letzter-satz-der-20004190.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung verfassungswidrig war und eine Wortfolge in Tarifpost 7 Abs. 1 des Rechtsanwaltstarifgesetzes aufgehoben wird

@@ -6,9 +6,9 @@ Ordinance, first published BGBl. II Nr. 200/2008. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/1.md): 1. Abschnitt · Mindestanforderungen an die Ausbildung · Gestaltung der Ausbildung – fachliche Grundsätze · Gestaltung der Ausbildung – didaktische Grundsätze · 2. Abschnitt · Mindestanforderungen an die Lehrenden · Mindestanforderungen an die Praktikumsanleitu …
-- [Anl. 1 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/2.md): Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4
-- [Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/3.md): Anlage 5
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/p001_p007.md): Qualifikationsprofil und Ausbildung · Qualifikationsprofil · Mindestanforderungen an die Ausbildung · Gestaltung der Ausbildung – fachliche Grundsätze · Gestaltung der Ausbildung – didaktische Grundsätze · Mindestanforderungen an die Ausbildungspartner · Mindestanforderungen an die Studierenden · Mindestanforderungen an die Lehrenden · Mindestanforderungen an die Praktikumsanleitung
+- [Anl. 1 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/anl001_anl004.md): Fachkompetenz · I. Individuumsbezogene Fachkompetenz · Der Absolvent/Die Absolventin · Sozialkommunikative Kompetenz und Selbstkompetenz · I. Sozialkommunikative Kompetenz · Wissenschaftliche Kompetenz · Mindestinhalte der Ausbildung in der allgemeinen Gesundheits- und Kran… · Berufs- und pflegespezifische Fachgebiete: · Grundlagen- und Bezugswissen anderer Fachgebiete:
+- [Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av/anl005.md): Mindestanforderungen an die praktische Ausbildung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

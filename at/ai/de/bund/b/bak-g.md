@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 72/2009. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bak-g/1.md): Einrichtung · Organisation · Geschäftsordnung des Bundesamts · Aufgaben · Ermittlungs- und Beschwerdestelle Misshandlungsvorwürfe · Meldestelle · Zusammenarbeit mit anderen Behörden und Dienststellen · Weisungen
-- [§ 8 to Art. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bak-g/2.md): Rechtsschutzkommission · Aufgaben und Rechte der Rechtsschutzkommission · Unabhängiger Beirat Ermittlungs- und Beschwerdestelle Misshandlungsvorwürfe · Beirat als Meldestelle · Erfüllung der Aufgaben des Beirats · Berichte und Empfehlungen des Beirats · Person …
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bak-g/p001_p007.md): Einrichtung · Organisation · Geschäftsordnung des Bundesamts · Aufgaben · Ermittlungs- und Beschwerdestelle Misshandlungsvorwürfe · Meldestelle · Zusammenarbeit mit anderen Behörden und Dienststellen · Weisungen
+- [§ 8 to Art. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bak-g/p008_art005.md): Rechtsschutzkommission · Aufgaben und Rechte der Rechtsschutzkommission · Unabhängiger Beirat Ermittlungs- und Beschwerdestelle Misshandlungsvor… · Beirat als Meldestelle · Erfüllung der Aufgaben des Beirats · Berichte und Empfehlungen des Beirats · Personalvertretung · Verweisungen · Sprachliche Gleichbehandlung · Inkrafttreten · Verordnungen · Übergangsbestimmungen und vorbereitende Maßnahmen · Vollziehung · Umsetz …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

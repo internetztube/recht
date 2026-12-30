@@ -1,5 +1,7 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.B. in Österreich
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.B. in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20012187.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 90/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011841) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20011841.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.B. in Österreich

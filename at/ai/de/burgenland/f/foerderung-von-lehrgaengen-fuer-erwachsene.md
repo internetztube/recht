@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 31/2012. [in force today (official)](https:
 
 Open the part you need:
 
-- [Art. 1 to Art. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-lehrgaengen-fuer-erwachsene/1.md): Artikel 1 · Artikel 2 · Artikel 3 · Artikel 4 · Artikel 5 · Artikel 6 · Artikel 7 · Artikel 8 · Artikel 9 · Artikel 10 · Artikel 11 · Artikel 12
-- [Art. 13 to Art. 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-lehrgaengen-fuer-erwachsene/2.md): Artikel 13 · Artikel 14 · Artikel 15 · Artikel 16
+- [Art. 1 to Art. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-lehrgaengen-fuer-erwachsene/art001_art012.md): Zielsetzung · Grundsätze · Finanzierung · Zielgruppen, Fördersätze und Berechnungsmodalitäten · Steuerungsgruppe · Geschäftsstelle · Akkreditierungsgruppe · Monitoringgruppe · Zahlungen des Bundes · Verwendung frei werdender Mittel · Publizitätsbestimmungen · Monitoring, Evaluierung und Controlling
+- [Art. 13 to Art. 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-lehrgaengen-fuer-erwachsene/art013_art016.md): Förderverträge · In-Kraft-Treten · Geltungsdauer · Hinterlegung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

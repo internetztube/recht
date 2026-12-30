@@ -4,10 +4,10 @@ Ordinance, first published BGBl. II Nr. 196/2019. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/1.md): Lehrberuf Mechatronik · Berufsprofil
-- [§ 3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/2.md): Berufsbild
-- [§ 3 (piece 2) to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/3.md): Lehrabschlussprüfung · Theoretische Prüfung · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Fachgespräch · Wiederholungsprüfung
-- [§ 12 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/4.md): Zusatzprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Übergangsbestimmungen · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/p001_p002.md): Lehrberuf Mechatronik · Berufsprofil
+- [§ 3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/p003x001.md): Berufsbild
+- [§ 3 (piece 2) to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/p003x002_p011.md): Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung
+- [§ 12 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mechatronik-ausbildungsordnung/p012_p015.md): Zusatzprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung a… · Übergangsbestimmungen · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

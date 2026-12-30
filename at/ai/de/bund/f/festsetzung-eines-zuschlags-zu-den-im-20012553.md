@@ -1,5 +1,7 @@
 # Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012555.md) (3 provisions)
+
 Ordinance, first published BGBl. II Nr. 217/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012553) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012553.md)
 
 ## § 1 Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen

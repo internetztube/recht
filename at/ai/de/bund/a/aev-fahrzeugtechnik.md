@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 265/2003. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-fahrzeugtechnik/1.md)
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-fahrzeugtechnik/2.md): Anhang A
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-fahrzeugtechnik/p001_p005.md): § 1: Bei der wasserrechtlichen Bewilligung einer Einleitung von… · § 2: Durch nachstehend genannte Parameter des Anhangs A werden… · § 3: Eine Einleitung gemäß § 1 Abs. 1 in ein Fließgewässer oder… · § 4: Eine Emissionsbegrenzung für einen Parameter des Anhangs A… · § 5: Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig…
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-fahrzeugtechnik/anl001.md): Anhang A · Emissionsbegrenzungen gemäß § 1
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

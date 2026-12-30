@@ -1,5 +1,7 @@
 # Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002454.md) (1 provisions), [Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 170/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002607) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002607.md)
 
 ## Art. 1 Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG

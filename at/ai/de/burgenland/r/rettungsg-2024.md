@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 18/2024. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rettungsg-2024/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11
-- [§ 12 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rettungsg-2024/2.md): § 12 · § 13 · § 14 · 2. Abschnitt · § 16 · 3. Abschnitt · § 18 · § 19 · § 20 · § 21
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rettungsg-2024/p001_p011.md): Allgemeiner und besonderer Rettungsdienst · Allgemeine Bestimmungen · Begriffsbestimmungen · Allgemeiner örtlicher Rettungsdienst · Allgemeiner überörtlicher Rettungsdienst · Anerkennung von Rettungsorganisationen des allgemeinen Rettungsdienste… · Verträge der Gemeinde mit anerkannten Rettungsorganisationen · Verträge des Landes mit anerkannten Rettungsorganisationen · Richtlinien für den Rettungs- und Notarztrettun …
+- [§ 12 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rettungsg-2024/p012_p021.md): Rettungsbeitrag · Kostenersatz · Aufsicht über anerkannte Rettungsorganisationen · Allgemeine Hilfeleistungspflichten · Allgemeine Hilfeleistungs- und Verständigungspflicht · Pflichten und Befugnisse bei Hilfs- und Rettungseinsätzen · Behördenzuständigkeit; Datenschutz-, Straf-, Übergangs- und Schlussbes… · Behörden · Eigener Wirkungsbereich der Gemeinden · Verarbeitung von Daten · Strafbestimmungen · Inkrafttreten,  …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

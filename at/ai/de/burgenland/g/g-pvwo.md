@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 33/2000. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/g-pvwo/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15 · § 16 · § 17
-- [§ 18 to § 35](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/g-pvwo/2.md): § 18 · § 19 · § 20 · § 21 · § 22 · § 23 · § 24 · § 25 · § 26 · 2. Abschnitt · § 28 · § 29 · § 30 · 3. Abschnitt · § 32 · 4. Abschnitt · 5. Abschnitt · § 35
+- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/g-pvwo/p001_p017.md): Errichtung von Personalvertreterausschüssen · Personalvertreterwahlausschuss · Wahlzeugen · Ausschreibung der Wahl; Wahlkundmachung · Verzeichnis der Bediensteten · Verfassen der Wählerliste · Auflegen der Wählerliste; Einwendungen gegen die Wählerliste · Einbringung und Inhalt der Wahlvorschläge · Entscheidung über die Zulassung der Wahlvorschläge · Stimmabgabe auf dem Weg durch die Post · Wahlvorbereitung · Wahlzel …
+- [§ 18 to § 35](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/g-pvwo/p018_p035.md): Vornahme der Wahl · Stimmabgabe · Briefwahl · Vorbereitung der Ermittlung des Wahlergebnisses · Ermittlung des Wahlergebnisses, Mandatszuteilung an die Wählergruppen · Mandatszuteilung an die Bewerber · Wahlakten · Verkündung des Wahlergebnisses · Wahlanfechtung · Errichtung von Zentralausschüssen · Zentralwahlausschuss · Einladung zur Wahl des Zentralausschusses · Wahlvorschläge · Wahlverfahren · Wahl der Vertrauens …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,10 @@
+# Errichtung einer zweiten Notarstelle in Bruck an der Mur
+
+Ordinance, first published BGBl. II Nr. 301/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-bruck-an-der-mur.md)
+
+## Art. 1 Errichtung einer zweiten Notarstelle in Bruck an der Mur
+Im Sprengel des Landesgerichtes Leoben wird mit Wirksamkeit vom 1. Jänner 2000 eine weitere Notarstelle mit dem Amtssitz in Bruck an der Mur errichtet.
+Version since 1999-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12040712)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

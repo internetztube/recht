@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 267/2024. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sogl-datenaustausch-v-2024/1.md): Regelungsgegenstand · Anwendungsbereich · Begriffsbestimmungen · Echtzeitdatenaustausch gemäß Art. 44 der Verordnung (EU) 2017/1485 · Stammdatenaustausch von signifikanten Stromerzeugungsanlagen gemäß Art. 48 der Verordnung (EU) 2017/1485 · Verfügbarkeitsdaten …
-- [§ 11 to Anl. 1a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sogl-datenaustausch-v-2024/2.md): Datenaustausch zwischen Netzbetreibern und signifikanten Verbrauchsanlagen gemäß den Art. 52 und 53 der Verordnung (EU) 2017/1485 · Inkrafttreten und Befristung · Anlage 1 · Anlage 1a
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sogl-datenaustausch-v-2024/p001_p010.md): Regelungsgegenstand · Anwendungsbereich · Begriffsbestimmungen · Echtzeitdatenaustausch gemäß Art. 44 der Verordnung (EU) 2017/1485 · Stammdatenaustausch von signifikanten Stromerzeugungsanlagen gemäß Art… · Verfügbarkeitsdaten von Stromerzeugungsanlagen gemäß Art. 49 der Veror… · Fahrplandaten gemäß Art. 49 der Verordnung (EU) 2017/1485 · Gemeinsame Bestimmungen zu Verfügbarkeitsdaten und Fahrplandaten · Echtzeitdat …
+- [§ 11 to Anl. 1a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sogl-datenaustausch-v-2024/p011_anl001a.md): Datenaustausch zwischen Netzbetreibern und signifikanten Verbrauchsanl… · Inkrafttreten und Befristung · zur Verordnung des Vorstands der E-Control betreffend die Festlegung v… · Technologien gemäß § 5 Abs. 2 Z 4 SOGL Datenaustausch-V 2024 · Brennstoffe der thermischen Anlagen gemäß § 5 Abs. 2 Z 4 SOGL Datenaus…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

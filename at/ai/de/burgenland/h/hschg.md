@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 26/2022. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hschg/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · 2. Abschnitt · § 10 · § 11 · § 12
-- [§ 13 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hschg/2.md): 3. Abschnitt · § 14 · § 15 · § 16 · § 17 · 4. Abschnitt · § 19 · § 20 · § 21 · § 22 · § 23
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hschg/p001_p012.md): Allgemeine Bestimmungen · Gegenstand · Persönlicher Geltungsbereich · Sachlicher Geltungsbereich · Begriffsbestimmungen · Voraussetzungen für den Schutz von Hinweisgebern · Vertraulichkeit, Geheimhaltungspflicht und Schutz der Identität des Hi… · Dokumentation, Aufzeichnung und Aufbewahrung von Hinweisen · Verarbeitung personenbezogener Daten · Internes Hinweisgebersystem · Einrichtung interner Hinweisgebersysteme, I …
+- [§ 13 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hschg/p013_p023.md): Externes Hinweisgebersystem · Einrichtung eines externen Hinweisgebersystems, Informationspflicht · Zugang zum externen Hinweisgebersystem · Ausgestaltung des externen Hinweisgebersystems · Verfahren für externe Hinweise und Folgemaßnahmen · Berichterstattung, Evaluierung · Bestimmungen zum Schutz von Hinweisgebern, Schlussbestimmungen · Schutz vor Vergeltungsmaßnahmen · Rechtsschutz, Haftungsbefreiung · Strafbestimm …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

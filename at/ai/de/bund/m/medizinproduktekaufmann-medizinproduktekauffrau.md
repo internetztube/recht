@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 200/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/1.md): Lehrberuf Medizinproduktekaufmann/Medizinproduktekauffrau · Berufsprofil
-- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/2.md): Berufsbild · Lehrabschlussprüfung
-- [§ 5 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/3.md): Theoretische Prüfung · Geschäftsfall · Praktische Prüfung · Geschäftsprozesse · Beratungs- und Verkaufsgespräch · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/p001_p002.md): Lehrberuf Medizinproduktekaufmann/Medizinproduktekauffrau · Berufsprofil
+- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/p003_p004.md): Berufsbild · Lehrabschlussprüfung · Allgemeine Bestimmungen
+- [§ 5 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/p005_p010.md): Theoretische Prüfung · Allgemeine Bestimmungen · Geschäftsfall · Praktische Prüfung · Geschäftsprozesse · Beratungs- und Verkaufsgespräch · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,5 +1,7 @@
 # Zusätzliche Dienstfreistellungen von Personalvertretern
 
+> NOTE: 4 other acts carry the same title; make sure this is the one you need: [Zusätzliche Dienstfreistellungen von Personalvertretern](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-dienstfreistellungen-von-10008809.md) (1 provisions), [Zusätzliche Dienstfreistellungen von Personalvertretern](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-dienstfreistellungen-von-20002224.md) (1 provisions), [Zusätzliche Dienstfreistellungen von Personalvertretern](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-dienstfreistellungen-von-20005053.md) (1 provisions), [Zusätzliche Dienstfreistellungen von Personalvertretern](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-dienstfreistellungen-von.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 134/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004084) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zusaetzliche-dienstfreistellungen-von-20004084.md)
 
 ## Art. 1 Zusätzliche Dienstfreistellungen von Personalvertretern

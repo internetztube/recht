@@ -14,7 +14,9 @@ Paste this link into a chat with web access (for example the Claude app on a pho
 https://raw.githubusercontent.com/internetztube/recht/main/start.md
 ```
 
-Example: *"Read https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md – my landlord in Vienna raised the rent by 12 %. Is that allowed?"*
+Example: *"Answer only from https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md and the files it links. If something is missing there, tell me before you look elsewhere. My landlord in Vienna raised the rent by 12 %. Is that allowed?"*
+
+Say "answer only from", not "read": an assistant treats a link it is merely asked to read as background and may search the web instead.
 
 The start file tells the assistant how to navigate: topic → act → provision → decisions → official source. Every file is small (about 7,000 tokens at most), every link is a full URL, and nothing needs JavaScript. An [`llms.txt`](https://raw.githubusercontent.com/internetztube/recht/main/llms.txt) is provided as well.
 

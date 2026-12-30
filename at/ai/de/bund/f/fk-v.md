@@ -1,24 +1,13 @@
-# Fahrtkosten-Verordnung für Zivildienstleistende (FK-V)
+# Fachkenntnisnachweis-Verordnung (FK-V)
 
-Ordinance, first published BGBl. Nr. 671/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005950) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fk-v.md)
+> NOTE: 1 other act goes by the name FK-V: [Fahrtkosten-Verordnung für Zivildienstleistende](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrtkosten-verordnung-fuer-zivildienstleistende.md) (4 provisions)
 
-## § 1 FK-V
-§ 1. Für Fahrten nach § 31 Abs. 1 Z 6 ZDG gebührt ein monatlicher Pauschalbetrag von 21,80 €, sofern sich nicht bei einem im Bereich eines Verkehrsverbundes gelegenen Dienstort durch die Möglichkeit der Inanspruchnahme einer Zeitkarte ein anderer Vergütungsbetrag ergibt.
-Version since 2002-01-01 (BGBl. II Nr. 403/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025012)
+Ordinance, first published BGBl. II Nr. 13/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005222) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fk-v.md)
 
-## § 2 FK-V
-§ 2. Der Rechtsträger der Einrichtung hat dem Bundesministerium für Inneres binnen zwei Wochen ab Dienstantritt, bei einer allfälligen Änderung ab Wirksamwerden derselben, die für die Zuerkennung der Fahrtkostenverordnung notwendigen Daten bekanntzugeben.
-Version since 1995-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12065340)
+Open the part you need:
 
-## § 3 FK-V
-§ 3. Die Fahrtkostenvergütung ist erstmals spätestens drei Monate ab Bekanntgabe der Daten nach § 2 und in der Folge jeweils zum Monatsersten im voraus auszuzahlen.
-Version since 1995-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12065341)
-
-## § 4 FK-V
-§ 4. (1) Diese Verordnung tritt mit 1. November 1995 in Kraft.
-(1a) § 1 in der Fassung der Verordnung BGBl. II Nr. 403/2001 tritt mit 1. Jänner 2002 in Kraft.
-(2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres, BGBl. Nr. 788/1994, außer Kraft.
-Version since 2001-11-22 (BGBl. II Nr. 403/2001), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025013)
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fk-v/p001_p011.md): Geltungsbereich · Beschäftigung der Arbeitnehmer/innen mit Fachkenntnissen · Ausnahmen vom Fachkenntnisnachweis · Nachweis der Fachkenntnisse · Ausbildung zum Erwerb von Fachkenntnissen · Fachkenntnisausbildungsgebiete · Verkürzte Ausbildung (Kombinationsausbildung, Ergänzungsausbildung) · Ausbildungsteilnahme · Durchführung der Ausbildung · Prüfungen · Zeugnisse zum Nachweis der Fachkenntnisse
+- [§ 12 to Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fk-v/p012_anl006.md): Ausbildung im Ausland · Melde- und Auskunftspflichten · Ermächtigung von Ausbildungseinrichtungen · Unterrichtsanstalten · Übergangs- und Schlussbestimmungen · Anhang 1 · Ausbildungsgebiet gemäß § 6 Z 1 · FÜHREN VON KRANEN · Anhang 2 · Ausbildungsgebiet gemäß § 6 Z 2 · FÜHREN VON HUBSTAPLERN · Anhang 3 · Ausbildungsgebiet gemäß § 6 Z 3 · DURCHFÜHRUNG VON SPRENGARBEITEN · Anhang 4 · Ausbildungsgebiet gemäß § 6 Z 4 · D …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

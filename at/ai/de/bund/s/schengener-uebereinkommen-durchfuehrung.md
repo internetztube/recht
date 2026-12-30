@@ -1,5 +1,7 @@
 # Schengener Übereinkommen - Durchführung - Inkraftsetzen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Schengener Übereinkommen - Durchführung - Inkraftsetzen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schengener-uebereinkommen-durchfuehrung-inkraftsetzen.md) (1 provisions)
+
 Notice, first published BGBl. III Nr. 205/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006001) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schengener-uebereinkommen-durchfuehrung.md)
 
 ## Art. 1 Schengener Übereinkommen - Durchführung - Inkraftsetzen

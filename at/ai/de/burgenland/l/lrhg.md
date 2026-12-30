@@ -4,9 +4,9 @@ State law, first published LGBl. Nr. 23/2002. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/1.md): 1. Abschnitt · § 2 · § 3 · § 4 · 2. Abschnitt · § 6 · § 7
-- [§ 8 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/2.md): § 8 · 3. Abschnitt · § 10 · § 11 · § 12 · § 13 · § 14 · § 14a · 4. Abschnitt · § 16 · § 17
-- [§ 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/3.md): 5. Abschnitt
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/p001_p007.md): Grundlagen und Aufgaben · Einrichtung eines Burgenländischen Landes-Rechnungshofs · Aufgaben · Gemeinschaftsrechtliche Finanzkontrolle · Maßstäbe der Prüfungen und Begutachtungen · Verfahren · Einleitung von Prüfungen · Befugnisse des Landes-Rechnungshofs bei Durchführung seiner Prüfungs- … · Vorläufige Prüfungsergebnisse
+- [§ 8 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/p008_p017.md): Prüfungsberichte · Organisation · Grundsätzliches · Bestellung und Abberufung des Direktors des Landes-Rechnungshofs · Rechtsstellung des Direktors des Landes-Rechnungshofs · Sonstige Bedienstete des Landes-Rechnungshofs · Unvereinbarkeiten · Geschäftsordnung · § 14a: Verarbeitung personenbezogener Daten · Übergangs- und Schlussbestimmungen (Verfassungsbestimmungen) · Verweisungen · Geschlechtsspezifische Bezeichnung …
+- [§ 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lrhg/p018.md): Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

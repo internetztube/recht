@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 27/1990. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kanalanschlussgesetz-1989/1.md): § 1 · § 2 · § 2a · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12
-- [§ 13 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kanalanschlussgesetz-1989/2.md): § 13 · § 14
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kanalanschlussgesetz-1989/p001_p012.md): Begriffsbestimmungen · Anschlußpflicht · Kanalanschlußpflicht der Gemeinden · Anschlußverpflichtung und Festsetzung der Anschlußfrist · Befreiung von der Anschlußpflicht · Anschluß · Inanpruchnahme fremden Grundes · Auflassung bestehender Anlagen · Einleitungsverbote in öffentliche Kanalisationsanlagen · Schmutzwasserentsorgung von Bauten oder sonstigen Anlagen in oder an G… · Strafbestimmungen · Behörden, eigener Wi …
+- [§ 13 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kanalanschlussgesetz-1989/p013_p014.md): Übergangsbestimmungen · Inkrafttreten, Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

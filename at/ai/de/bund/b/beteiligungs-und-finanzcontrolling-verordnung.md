@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 18/2019. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beteiligungs-und-finanzcontrolling-verordnung/1.md): Ziele · Begriffsbestimmungen · Organisation und Durchführung · Planungs-, Informations- und Berichterstattungssystem · In- und Außerkrafttreten · Anlage 1 · Anlage 2 · Anlage 3
-- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beteiligungs-und-finanzcontrolling-verordnung/2.md): Anlage 4
+- [§ 1 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beteiligungs-und-finanzcontrolling-verordnung/p001_anl003.md): Ziele · Begriffsbestimmungen · Organisation und Durchführung · Planungs-, Informations- und Berichterstattungssystem · Beteiligungs- und Finanzcontrolling · In- und Außerkrafttreten · Anl. 1: /Dokumente/Bundesnormen/NOR40212247/image001.png · Anl. 2: /Dokumente/Bundesnormen/NOR40212248/image001.png · Anl. 3: /Dokumente/Bundesnormen/NOR40212249/image001.png
+- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beteiligungs-und-finanzcontrolling-verordnung/anl004.md): Erläuterungen · A. Unternehmensbericht · Unternehmenskennzahlen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,14 +1,14 @@
-# Zeichnung von zusätzlichen Kapitalanteilen bei der MIGA
+# Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwicklungsbank
 
-Federal act, first published BGBl. I Nr. 185/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005135) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichnung-von-zusaetzlichen-kapitalanteilen-bei.md)
+Federal act, first published BGBl. Nr. 149/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichnung-von-zusaetzlichen-kapitalanteilen-bei.md)
 
-## § 1 Zeichnung von zusätzlichen Kapitalanteilen bei der MIGA
-§ 1. Der Bund zeichnet bei der Multilateralen Investitions-Garantie Agentur 591 zusätzliche Kapitalanteile in Höhe von je 10 820 US-Dollar (= 10 000 Sonderziehungsrechte nach MIGA-Umrechnungsschlüssel: 1 Sonderziehungsrecht = 1,082 US-Dollar).
-Version since 1998-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12057134)
+## § 1 Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwicklungsbank
+§ 1. Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich bei der Asiatischen Entwicklungsbank zusätzliche Kapitalanteile in Höhe von 7,500.000 US-Dollar mit dem Gewicht und Feingehalt vom 31. Jänner 1966 zu zeichnen.
+Version since 1974-01-16 (BGBl. Nr. 30/1974), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12045650)
 
-## § 2 Zeichnung von zusätzlichen Kapitalanteilen bei der MIGA
+## § 2 Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwicklungsbank
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
-Version since 1998-12-05, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12057135)
+Version since 1972-06-07, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12045651)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

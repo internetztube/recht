@@ -1,5 +1,7 @@
 # Lehrplan – Evangelischer Religionsunterricht an Hauptschulen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Lehrplan – Evangelischer Religionsunterricht an Hauptschulen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-10009874.md) (2 provisions)
+
 Notice, first published BGBl. II Nr. 201/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001986) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-20001986.md)
 
 ## Art. 1 Lehrplan – Evangelischer Religionsunterricht an Hauptschulen

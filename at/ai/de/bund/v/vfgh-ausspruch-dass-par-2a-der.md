@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 2a der Sondernotstandshilfeverordnung gesetzwidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 2a der Sondernotstandshilfeverordnung gesetzwidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-2a-der-sondernotstandshilfeverordnung-gesetzwidrig-war.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 44/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001559) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-2a-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 2a der Sondernotstandshilfeverordnung gesetzwidrig war

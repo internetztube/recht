@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 274/2014. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/1.md): 1. Abschnitt · Ziele der bestmöglichen ökologisch verträglichen Wasserkraftnutzung im Tiroler Oberland · Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwirtschaftlichen Ordnung als öffentliches Interesse · 2. Abschnitt · 3. Abschnitt · Reih …
-- [§ 14 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/2.md): Tourismus · Naturschutz · 5. Abschnitt · Außer Kraft Treten · Anhang 1
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/p001_p013.md): Allgemeines · Gegenstand · Ziele der bestmöglichen ökologisch verträglichen Wasserkraftnutzung im… · Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwir… · Zusammenfassung der Planungsschwerpunkte · Hauptinhalte der künftigen wasserwirtschaftlichen Ordnung im Tiroler O… · Festlegungen betreffend die künftige wasserwirtschaftliche Ordnung im … · Sehr gute und sehr sensible Gewässerstrecken und Versc …
+- [§ 14 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/p014_anl001.md): Tourismus · Naturschutz · Schlussbestimmungen · Veröffentlichung und Auflage · Außer Kraft Treten · Anhang 1 · Gewässerstrecken
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

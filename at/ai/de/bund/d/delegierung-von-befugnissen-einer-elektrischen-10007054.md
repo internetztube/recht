@@ -1,5 +1,7 @@
 # Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Burgenland und an den LH von Niederösterreich
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Burgenland und an den LH von Niederösterreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/delegierung-von-befugnissen-einer-elektrischen-10006831.md) (1 provisions)
+
 Ordinance, first published BGBl. Nr. 291/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/delegierung-von-befugnissen-einer-elektrischen-10007054.md)
 
 ## Art. 1 Delegierung von Befugnissen einer elektrischen Leitungsanlage an den LH von Burgenland und an den LH von Niederösterreich

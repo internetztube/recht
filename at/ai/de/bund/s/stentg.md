@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 110/2018. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stentg/1.md): 1. Teil: ALLGEMEINE BESTIMMUNGEN · Standortrelevante Vorhaben im besonderen öffentlichen Interesse der Republik Österreich · 2. Teil: BESONDERER TEIL · Einholung von Stellungnahmen · Aufbereitung der Vorhabensunterlagen · Standortentwicklungsbeirat · Entscheid …
-- [§ 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stentg/2.md): Vollziehung
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stentg/p001_p018.md): 1. Teil: ALLGEMEINE BESTIMMUNGEN · Anwendungsbereich · Standortrelevante Vorhaben im besonderen öffentlichen Interesse der Re… · 2. Teil: BESONDERER TEIL · 1. Hauptstück: Erlangung der Bestätigung des besonderen öffentlichen I… · Anregung auf Erteilung einer Bestätigung des besonderen öffentlichen I… · Einholung von Stellungnahmen · Aufbereitung der Vorhabensunterlagen · Standortentwicklungsbeirat · Entscheidung der  …
+- [§ 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stentg/p019.md): Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

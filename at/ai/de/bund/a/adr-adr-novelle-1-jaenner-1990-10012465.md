@@ -1,5 +1,7 @@
 # ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-adr-novelle-1-jaenner-1990-10012463.md) (1 provisions), [ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-adr-novelle-1-jaenner-1990-10012464.md) (1 provisions), [ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-adr-novelle-1-jaenner-1990.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 443/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012465) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-adr-novelle-1-jaenner-1990-10012465.md)
 
 ## Art. 1 ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf

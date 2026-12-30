@@ -4,10 +4,10 @@ Ordinance, first published BGBl. II Nr. 151/2026. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/1.md): 1. Abschnitt · Verweisungen · 2. Abschnitt · Qualifikationen für Führungsaufgaben in der Gesundheits- und Krankenpflege · 3. Abschnitt · Führungsaufgaben · Übergangsbestimmung · 4. Abschnitt · 5. Abschnitt
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/2.md): Anlage 1
-- [Anl. 2 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/3.md): Anlage 2 · Anlage 3
-- [Anl. 4 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/4.md): Anlage 4 · Anlage 5
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/p001_p009.md): Allgemeine Bestimmungen · Geltungsbereich · Verweisungen · Qualifikationsprofile · Qualifikationen für Lehraufgaben in der Gesundheits- und Krankenpflege · Qualifikationen für Führungsaufgaben in der Gesundheits- und Krankenpf… · Anerkannte Ausbildungen · Lehraufgaben · Führungsaufgaben · Übergangsbestimmung · EWR-Anerkennungen · Ausgleichsmaßnahmen · Schlussbestimmungen · In- und Außerkrafttreten
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/anl001.md): Lehraufgaben in der Gesundheits- und Krankenpflege · QUALIFIKATIONSPROFIL · II.1. Curriculumsentwicklung
+- [Anl. 2 to Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/anl002_anl003.md): Führungsaufgaben in der Gesundheits- und Krankenpflege · QUALIFIKATIONSPROFIL · I. Leadership – Pflege: fachliches Führen · Anerkannte Ausbildungen · LEHRAUFGABEN
+- [Anl. 4 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026/anl004_anl005.md): Anerkannte Ausbildungen · FÜHRUNGSAUFGABEN · ÜBERGANGSRECHT · (Beginn vor 1. September 1998)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

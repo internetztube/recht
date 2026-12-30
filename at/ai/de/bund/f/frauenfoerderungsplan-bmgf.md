@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 314/2017. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmgf/1.md): Frauenförderungsplan des Bundesministeriums für Gesundheit und Frauen · 1. Hauptstück · 2. Maßnahmen zur Zielerreichung · Schutz der Menschenwürde am Arbeitsplatz · Sprachliche Gleichbehandlung · Informationsarbeit · Ressourcen · 2. Hauptstück · 2. Maßnahmen z …
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmgf/2.md): Anlage
+- [§ 1 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmgf/p001_p022.md): Frauenförderungsplan des Bundesministeriums für Gesundheit und Frauen · Ziele und Maßnahmen zur Zielerreichung · 1. Ziele · 2. Maßnahmen zur Zielerreichung · Gleichbehandlung und Frauenförderung als Teil der Organisationsentwick… · Schutz der Menschenwürde am Arbeitsplatz · Sprachliche Gleichbehandlung · Informationsarbeit · Ressourcen · Besondere Fördermaßnahmen · 1. Maßnahmen zur Anhebung des Frauenanteils an den B …
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmgf/anl001.md): Zielvorgaben zur Erhöhung der Frauenanteile bis 31.12.2018 (gemäß § 11… · Ausgangspunkt ist der IST-Stand zum 31.12.2016*)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

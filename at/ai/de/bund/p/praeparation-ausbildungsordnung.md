@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 202/2026. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/1.md): Lehrberuf Präparation · Berufsprofil
-- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/2.md): Berufsbild
-- [§ 4 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/3.md): Lehrabschlussprüfung · Theoretische Prüfung · Gegenstand „Fachkunde“ · Gegenstand „Fachzeichnen“ · Praktische Prüfung · Gegenstand „Prüfarbeit“ · Gegenstand „Fachgespräch“ · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/p001_p002.md): Lehrberuf Präparation · Berufsprofil
+- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/p003.md): Berufsbild
+- [§ 4 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praeparation-ausbildungsordnung/p004_p012.md): Lehrabschlussprüfung · Theoretische Prüfung · Gegenstand „Fachkunde“ · Gegenstand „Fachzeichnen“ · Praktische Prüfung · Gegenstand „Prüfarbeit“ · Gegenstand „Fachgespräch“ · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

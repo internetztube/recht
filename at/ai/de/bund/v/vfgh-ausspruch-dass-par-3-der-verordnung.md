@@ -1,5 +1,7 @@
 # VfGH-Ausspruch, dass § 3 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig war
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Ausspruch, dass § 3 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig war](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-3-der-verordnung-betreffend-vorlaeufige-massnahmen-zur-verhi.md) (1 provisions)
+
 Notice, first published BGBl. II Nr. 486/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011334) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-3-der-verordnung.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 3 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig war

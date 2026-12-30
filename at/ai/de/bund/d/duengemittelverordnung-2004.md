@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 100/2004. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/1.md): 1. Abschnitt · Allgemeine Anforderungen · Kennzeichnung · Verpackung · Werbung · 2. Abschnitt · Kultursubstrate · Bodenhilfsstoffe und Pflanzenhilfsmittel · 3. Abschnitt · Toleranzen · Gebühren · 4. Abschnitt · Außer-Kraft-Treten von Rechtsvorschriften
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/2.md): Anlage 1
-- [Anl. 2 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/3.md): Anlage 2 · Anlage 3 · Anlage 4
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/p001_p012.md): Allgemeine Bestimmungen · Begriffsbestimmungen · Allgemeine Anforderungen · Kennzeichnung · Verpackung · Werbung · Besondere Kennzeichnungsbestimmungen · Düngemittel · Kultursubstrate · Bodenhilfsstoffe und Pflanzenhilfsmittel · Sonstige Bestimmungen · Probenahme und Analysemethoden · Toleranzen · Gebühren · Schlussbestimmungen · In-Kraft-Treten · Außer-Kraft-Treten von Rechtsvorschriften
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/anl001.md): Typen · I. Typenbezeichnungen · II. Allgemeine Bestimmungen
+- [Anl. 2 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/duengemittelverordnung-2004/anl002_anl004.md): Besondere Anforderungen · I. Schwermetall-Frachtenregelung · II. Grenzwerte · Probenahme für Kultursubstrate, Bodenhilfsstoffe und Pflanzenhilfsmitt… · 1. Bildung und Anzahl der Endproben verpackter Produkte · 2. Probenahme für Biogasgülle sowie lose Kultursubstrate und Bodenhilf… · Toleranzen · 1. Mineralische Stickstoffdünger · 2. Mineralische Phosphatdünger
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

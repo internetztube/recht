@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 193/2019. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrradmechatronik-ausbildungsordnung/1.md): Lehrberuf Fahrradmechatronik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung
-- [§ 10 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrradmechatronik-ausbildungsordnung/2.md): Fachgespräch · Wiederholungsprüfung · Verhältniszahlen · Evaluierung · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrradmechatronik-ausbildungsordnung/p001_p009.md): Lehrberuf Fahrradmechatronik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Prüfarbeit
+- [§ 10 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrradmechatronik-ausbildungsordnung/p010_p014.md): Fachgespräch · Wiederholungsprüfung · Verhältniszahlen · Evaluierung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

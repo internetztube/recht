@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 50/2024. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-jsvo/1.md): Allgemeine Bestimmungen · Arbeiten mit gefährlichen Arbeitsstoffen · Arbeiten unter physikalischen Einwirkungen · Arbeiten unter psychischen und physischen Belastungen · Arbeiten mit gefährlichen Arbeitsmitteln · Sonstige gefährliche sowie belastende Arbeiten  …
-- [§ 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-jsvo/2.md): Inkrafttreten und Aufhebung von Rechtsvorschriften
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-jsvo/p001_p007.md): Allgemeine Bestimmungen · Arbeiten mit gefährlichen Arbeitsstoffen · Arbeiten unter physikalischen Einwirkungen · Arbeiten unter psychischen und physischen Belastungen · Arbeiten mit gefährlichen Arbeitsmitteln · Sonstige gefährliche sowie belastende Arbeiten und Arbeitsvorgänge · Abweichungen und weitergehende Schutzmaßnahmen
+- [§ 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-jsvo/p008.md): Inkrafttreten und Aufhebung von Rechtsvorschriften
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

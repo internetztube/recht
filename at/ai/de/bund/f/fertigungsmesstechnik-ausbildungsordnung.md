@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 277/2020. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fertigungsmesstechnik-ausbildungsordnung/1.md): Lehrberuf Fertigungsmesstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde · Angewandte Mathematik
-- [§ 8 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fertigungsmesstechnik-ausbildungsordnung/2.md): Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Evaluierung · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fertigungsmesstechnik-ausbildungsordnung/p001_p007.md): Lehrberuf Fertigungsmesstechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Fachkunde · Angewandte Mathematik
+- [§ 8 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fertigungsmesstechnik-ausbildungsordnung/p008_p013.md): Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung a… · Evaluierung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

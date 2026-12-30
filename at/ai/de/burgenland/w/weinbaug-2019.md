@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 90/2019. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbaug-2019/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13
-- [§ 14 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbaug-2019/2.md): § 14 · § 15 · § 16 · § 17
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbaug-2019/p001_p013.md): Ziele · Begriffsbestimmungen · Beschränkungen des Weinbaus · Weinbaufluren · Weinbauriede · Wiederbepflanzung · Neuanpflanzungen · Vorstufen- oder Basisanlagen zur Gewinnung von Rebvermehrungsgut · Pflanzungen zu Versuchszwecken · Überwachungsorgane, Pflichten der Weinbautreibenden · Ländervereinbarung · Weinbaukataster · Automatisierte Verarbeitung von personenbezogenen und anderen Daten
+- [§ 14 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbaug-2019/p014_p017.md): Strafbestimmungen · EU-Rechtsakte · Übergangsbestimmungen · Inkrafttreten, Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -6,11 +6,11 @@ Ordinance, first published BGBl. II Nr. 18/2026. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/1.md): Ziel · Zuordnung zu Produktgruppen · Anteilsfestlegung · Erfüllung der Verpflichtungen · Umsetzung von Unionsrecht · Notifikation · Inkrafttreten und Außerkrafttreten
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/2.md): Anhang
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/3.md)
-- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/4.md)
-- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/5.md)
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/p001_p007.md): Ziel · Zuordnung zu Produktgruppen · Anteilsfestlegung · Erfüllung der Verpflichtungen · Umsetzung von Unionsrecht · Notifikation · Inkrafttreten und Außerkrafttreten
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/anl001x001.md): Anhang · Produktgruppen und Anteile
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/anl001x002.md)
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/anl001x003.md)
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpackungsabgrenzungsverordnung/anl001x004.md)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

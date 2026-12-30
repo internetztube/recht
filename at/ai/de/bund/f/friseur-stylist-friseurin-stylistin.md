@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 135/2019. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/1.md): Lehrberuf Friseur (Stylist)/Friseurin (Stylistin) · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde · Fachzeichnen · Wirtschaftsrechnen · Praktische Prüfung
-- [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/2.md): Fachgespräch · Wiederholungsprüfung · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/p001_p009.md): Lehrberuf Friseur (Stylist)/Friseurin (Stylistin) · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Fachkunde · Fachzeichnen · Wirtschaftsrechnen · Praktische Prüfung · Prüfarbeit
+- [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/p010_p013.md): Fachgespräch · Wiederholungsprüfung · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

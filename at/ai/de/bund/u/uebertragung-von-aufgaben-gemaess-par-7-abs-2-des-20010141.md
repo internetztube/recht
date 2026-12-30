@@ -1,5 +1,7 @@
 # Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013
 
+> NOTE: 3 other acts carry the same title; make sure this is the one you need: [Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-gemaess-par-7-abs-2-des.md) (4 provisions), [Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-gemaess-par-7-abs-2-des-20007692.md) (3 provisions), [Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-gemaess-par-7-abs-2-des-20007834.md) (2 provisions)
+
 Ordinance, first published BGBl. II Nr. 22/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010141) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-aufgaben-gemaess-par-7-abs-2-des-20010141.md)
 
 ## § 1 Übertragung von Aufgaben gemäß § 7 Abs. 2 des BHG 2013

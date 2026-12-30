@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 87/1990. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bodenschutzgesetz/1.md): 1. Abschnitt · § 2 · 2. Abschnitt · § 4 · § 5 · 3. Abschnitt · § 7 · § 8 · § 9 · § 10 · § 11 · 4. Abschnitt · § 13
-- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bodenschutzgesetz/2.md): 5. Abschnitt · § 15 · 6. Abschnitt
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bodenschutzgesetz/p001_p013.md): Allgemeines · Ziel des Bodenschutzes · Begriffsbestimmungen · Düngung; Bodenabtrag und Bodenverdichtung · Düngung · Düngeverordnung · Bodenabtrag, Bodenverdichtung · Klärschlamm und Müllkompost · Voraussetzungen für das Aufbringen von Klärschlamm und Müllkompost · Verbote · Abgabe und Annahme von Klärschlamm und Müllkompost · Aufzeichnungspflicht; Überwachung · Klärschlamm- und Müllkompostverordnung · Unmittelbare be …
+- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bodenschutzgesetz/p014_p016.md): Behörden; Strafbestimmungen · § 15: - a) als Betreiber einer Anlage Klärschlamm oder… · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

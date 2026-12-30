@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 630/1992. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weinverordnung/1.md): Weinbehandlung · Schönungsmittel · Reduktionsmittel · Weitere Weinbehandlungsmittel · Wiederherstellung von Wein · Haltbarmachung von Traubenmost und Verwertung von in Gärung geratenem Traubensaft
-- [§ 7 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weinverordnung/2.md): Untersuchungsanstalten · Mindestwerte für österreichische Tafelweine · Ausländische versetzte Weine · Kosten · Inkrafttreten
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weinverordnung/p001_p006.md): Weinbehandlung · Weinbehandlungsmittel · Schönungsmittel · Reduktionsmittel · Weitere Weinbehandlungsmittel · Wiederherstellung von Wein · Haltbarmachung von Traubenmost und Verwertung von in Gärung geratenem …
+- [§ 7 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weinverordnung/p007_p011.md): Untersuchungsanstalten · Mindestwerte für österreichische Tafelweine · Ausländische versetzte Weine · Kosten · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

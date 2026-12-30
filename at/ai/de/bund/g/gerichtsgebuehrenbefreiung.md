@@ -1,5 +1,7 @@
 # Gerichtsgebührenbefreiung
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Gerichtsgebührenbefreiung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gerichtsgebuehrenbefreiung-20004329.md) (1 provisions)
+
 Federal act, first published BGBl. I Nr. 156/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002223) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gerichtsgebuehrenbefreiung.md)
 
 ## § 1 Gerichtsgebührenbefreiung

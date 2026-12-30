@@ -1,5 +1,7 @@
 # VfGH-Aufhebung V d. Bundesministers für Wirtschaft und Arbeit
 
+> NOTE: This is not the principal act called VfGH-Aufhebung V d. Bundesministers für Wirtschaft und Arbeit. That is [VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft.md) (1 provisions); this file has 1.
+
 Notice, first published BGBl. II Nr. 66/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003948) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20003948.md)
 
 ## Art. 1 VfGH-Aufhebung V d. Bundesministers für Wirtschaft und Arbeit

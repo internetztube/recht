@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 212/2026. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-fuer-die-parlamentsdirektion/1.md): 1. Abschnitt · Maßnahmen zur Zielerreichung · Beseitigung von Unterschieden · Schutz der Würde am Arbeitsplatz · Sprachliche Gleichstellung · Ausschreibungen · Auswahlkriterien · Unterstützung der bzw. des Gleichbehandlungsbeauftragten · 2. Abschnitt · Laufbah …
-- [§ 18 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-fuer-die-parlamentsdirektion/2.md): Inkrafttreten · Anlage 1
+- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-fuer-die-parlamentsdirektion/p001_p017.md): Ziele und Maßnahmen zur Zielerreichung · Ziele · Maßnahmen zur Zielerreichung · Frauenförderung · Beseitigung von Unterschieden · Schutz der Würde am Arbeitsplatz · Sprachliche Gleichstellung · Ausschreibungen · Auswahlkriterien · Unterstützung der bzw. des Gleichbehandlungsbeauftragten · Besondere Fördermaßnahmen · Maßnahmen im Bereich der Aus- und Weiterbildung · Laufbahn- und Karriereplanung · Förderung des Wieder …
+- [§ 18 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-fuer-die-parlamentsdirektion/p018_anl001.md): Inkrafttreten · Darstellung der Bediensteten gegliedert nach Geschlecht sowie nach Ver… · Stichtag: 30.06.2026
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

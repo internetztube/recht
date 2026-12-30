@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 156/2026. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vnep-v/1.md): 1. Hauptstück · Begriffsbestimmungen · Anzeige und Aufforderung zur Abänderung · Aufbau des Verteilernetzentwicklungsplans · 2. Hauptstück · Darstellung des Versorgungsgebiets · Darstellung des Verteilernetzes · Bestand an Stromerzeugungsanlagen · Bestand an E …
-- [§ 18 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vnep-v/2.md): Netzentwicklungsprogramm · Weitere und längerfristige Planungsüberlegungen · 4. Abschnitt · Darstellung der beschafften und zu beschaffenden Flexibilität · Flexibler Netzzugang · 5. Abschnitt · 6. Abschnitt · 7. Abschnitt · 3. Hauptstück · Inkrafttreten
+- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vnep-v/p001_p017.md): Allgemeine Bestimmungen · Regelungsgegenstand · Begriffsbestimmungen · Anzeige und Aufforderung zur Abänderung · Aufbau des Verteilernetzentwicklungsplans · Inhaltliche Vorgaben zum Verteilernetzentwicklungsplan · Ausgangssituation · Allgemeines · Darstellung des Versorgungsgebiets · Darstellung des Verteilernetzes · Bestand an Stromerzeugungsanlagen · Bestand an Elektrizitätsspeicheranlagen · Bestand an anzeigepflic …
+- [§ 18 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vnep-v/p018_p027.md): Netzentwicklungsprogramm · Weitere und längerfristige Planungsüberlegungen · Flexibilität · Maßnahmen zur Flexibilitätsbeschaffung · Darstellung der beschafften und zu beschaffenden Flexibilität · Flexibler Netzzugang · Standorte für einen systemdienlichen Betrieb von Energiespeicheranlage… · Geeignete Standorte für einen systemdienlichen Betrieb · Stellungnahmen · Mehrkostenfaktor für die Verkabelung von 110-kV-Frei …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

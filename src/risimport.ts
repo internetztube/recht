@@ -5,7 +5,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import type { Country } from "./countries/index.ts";
-import { ROOT, bucket, lawDir, writeAct, type Provision } from "./store.ts";
+import { ROOT, bucket, lawDir, slugify, writeAct, type Provision } from "./store.ts";
 import { compare, order, select, type Version } from "./sync.ts";
 
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -41,7 +41,6 @@ export function text(xml: string): string {
   return lines.join("\n");
 }
 
-const slug = (s: string) => s.toLowerCase().replaceAll("ä", "ae").replaceAll("ö", "oe").replaceAll("ü", "ue").replaceAll("ß", "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 80);
 const lines = (file: string) => (existsSync(file) ? readFileSync(file, "utf8").split("\n").filter(Boolean) : []);
 
 /** Writes the acts of the given levels; an act is written only once all its provisions in force are stored. */
@@ -103,7 +102,7 @@ export function importRaw(country: Country, only?: string[]): void {
       if (!provisions.length || !law) continue;
       const k = law.BrKons ?? law.LrKons;
       const title = plain(String(law.Kurztitel ?? ""));
-      let name = slug(short || title) || k.Gesetzesnummer;
+      let name = slugify(short || title) || k.Gesetzesnummer;
       if (used.has(name)) name = `${name}-${k.Gesetzesnummer}`;
       used.add(name);
       provisions.sort((a, b) => compare(order(a.label), order(b.label)));

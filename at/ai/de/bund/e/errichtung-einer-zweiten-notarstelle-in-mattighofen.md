@@ -1,0 +1,10 @@
+# Errichtung einer zweiten Notarstelle in Mattighofen
+
+Ordinance, first published BGBl. II Nr. 187/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003331) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-mattighofen.md)
+
+## Art. 1 Errichtung einer zweiten Notarstelle in Mattighofen
+Im Sprengel des Landesgerichtes Ried im Innkreis wird mit Wirksamkeit vom 1. Oktober 2004 eine weitere Notarstelle mit dem Amtssitz in Mattighofen errichtet.
+Version since 2004-05-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40051871)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

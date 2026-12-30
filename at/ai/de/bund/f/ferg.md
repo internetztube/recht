@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 85/2001. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/1.md): Geltungsbereich · Ereignisse von erheblicher gesellschaftlicher Bedeutung · Verpflichtungen der Fernsehveranstalter · Verordnung über Ereignisse von erheblicher gesellschaftlicher Bedeutung · Kurzberichterstattung
-- [§ 6 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/2.md): Berichterstattung bei beschränkt zugänglichen Ereignissen · Regulierungsbehörde · Strafbestimmungen und Verfahren · Verweisungen · Vollziehung · Umsetzungshinweis · In-Kraft-Treten
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/p001_p005.md): Geltungsbereich · Ereignisse von erheblicher gesellschaftlicher Bedeutung · Verpflichtungen der Fernsehveranstalter · Verordnung über Ereignisse von erheblicher gesellschaftlicher Bedeutun… · Kurzberichterstattung
+- [§ 6 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/p006_p012.md): Berichterstattung bei beschränkt zugänglichen Ereignissen · Regulierungsbehörde · Strafbestimmungen und Verfahren · Verweisungen · Vollziehung · Umsetzungshinweis · In-Kraft-Treten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

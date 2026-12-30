@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 51/2014. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsa/1.md): Allgemeine Bestimmungen · Abbaueinheit · Aufgabe und zulässige Tätigkeiten der Abbaueinheit · Anforderungen an die Geschäftsleiter · Abbauplan · Berichte und Rechenschaftspflichten
-- [§ 7 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsa/2.md): Insolvenz- und gesellschaftsrechtliche Bestimmungen · Beaufsichtigung der Abbaueinheit · Schlussbestimmungen · Verweise · Gebühren und Abgaben · Vollziehung · Inkrafttreten · Artikel 1
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsa/p001_p006.md): Allgemeine Bestimmungen · Übertragungsanordnung · Abbaueinheit · Schaffung einer Abbaueinheit · Aufgabe und zulässige Tätigkeiten der Abbaueinheit · Anforderungen an die Geschäftsleiter · Abbauplan · Berichte und Rechenschaftspflichten
+- [§ 7 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsa/p007_art001.md): Insolvenz- und gesellschaftsrechtliche Bestimmungen · Beaufsichtigung der Abbaueinheit · Schlussbestimmungen · Sprachliche Gleichbehandlung · Verweise · Gebühren und Abgaben · Vollziehung · Inkrafttreten · Umsetzungshinweis · (Anm.: aus BGBl. I Nr. 107/2017, zu § 3, BGBl. I Nr. 51/2014)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

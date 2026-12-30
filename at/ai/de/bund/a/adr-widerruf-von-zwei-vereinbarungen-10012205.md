@@ -1,5 +1,7 @@
 # ADR - Widerruf von zwei Vereinbarungen
 
+> NOTE: 5 other acts carry the same title; make sure this is the one you need: [ADR - Widerruf von zwei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012260.md) (1 provisions), [ADR - Widerruf von zwei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012319.md) (1 provisions), [ADR - Widerruf von zwei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012386.md) (1 provisions), [ADR - Widerruf von zwei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012721.md) (1 provisions), [ADR - Widerruf von zwei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-zwei-vereinbarungen.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 475/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012205.md)
 
 ## Art. 1 ADR - Widerruf von zwei Vereinbarungen

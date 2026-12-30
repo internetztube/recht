@@ -6,18 +6,18 @@ Ordinance, first published BGBl. II Nr. 268/2021. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/1.md): 1. Abschnitt · Personenbezogene Bezeichnungen · Begriffsbestimmungen · 2. Abschnitt · Datenübermittlung und Berichtstermine der Schulleiterin oder des Schulleiters · Erhebungsstichtage der Bildungsdirektorin oder des Bildungsdirektors · Datenübermittlung und B …
-- [§ 13 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/2.md): Datenübermittlung und Berichtstermine der Ergebnisse aller Prüfungsgebiete · Daten- und Berichtsübermittlung sowie Berichtstermine der Bundesanstalt „Statistik Österreich“ · 5. Unterabschnitt · 3. Abschnitt · Datenübermittlung · 4. Abschnitt · Verfahrensabläuf …
-- [§ 26 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/3.md): 2. Unterabschnitt · 6. Abschnitt · Übergangsbestimmung · Inkrafttreten; Außerkrafttreten
-- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/4.md): Anlage 1
-- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/5.md): Teil II
-- [Anl. 1 (piece 3) to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/6.md): Teil III · Anlage 2
-- [Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/7.md): Anlage 3
-- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/8.md): Anlage 4
-- [Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/9.md): Anlage 5
-- [Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/10.md): Anlage 6
-- [Anl. 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/11.md): Anlage 7
-- [Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/12.md): Anlage 8
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/p001_p012.md): Allgemeine Bestimmungen · Geltungsbereich · Personenbezogene Bezeichnungen · Begriffsbestimmungen · Datenverarbeitungen hinsichtlich der Schülerinnen und Schüler · Gesamtevidenz · Erhebungsstichtage der Schulleiterin oder des Schulleiters · Datenübermittlung und Berichtstermine der Schulleiterin oder des Schul… · Erhebungsstichtage der Bildungsdirektorin oder des Bildungsdirektors · Datenübermittlung und Berichtsterm …
+- [§ 13 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/p013_p025.md): Datenübermittlung und Berichtstermine der Ergebnisse aller Prüfungsgeb… · Daten- und Berichtsübermittlung sowie Berichtstermine der Bundesanstal… · Urkundenarchiv · Hinterlegung und Überprüfung amtssignierter Urkunden · Datenverarbeitungen hinsichtlich des Aufwands der Bildungseinrichtunge… · Erhebungsstichtage und Berichtstermine · Datenübermittlung · Datenverarbeitungen hinsichtlich des Bildungscontrollings · Kompe …
+- [§ 26 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/p026_p029.md): Personal-, Betriebs- und Erhaltungsaufwand für Zwecke der Bundesstatis… · Erhebungsstichtage, Datenübermittlung und Berichtstermine · Schlussbestimmungen · Verweisungen · Übergangsbestimmung · Inkrafttreten; Außerkrafttreten
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl001x001.md): zu § 5 Abs. 1, § 7 Abs. 1 und § 25 · Daten der Schulen für die Gesamtevidenz
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl001x002.md): Daten der Bildungsdirektorinnen oder der Bildungsdirektoren für die Ge…
+- [Anl. 1 (piece 3) to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl001x003_anl002.md): Daten zur Sommerschule für die Gesamtevidenz · zu § 8 und § 9 · Daten für die Feststellung der Erfüllung der allgemeinen Schulpflicht
+- [Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl003.md): zu § 10a · Daten für den Datenverbund der Schulen im Zusammenhang mit der Anmeldu… · Daten für den Datenverbund der Schulen im Zusammenhang mit der Aufnahm…
+- [Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl004.md): zu § 12 Abs. 1 und 2, § 13 Abs. 1 und § 14 Abs. 1 · Daten hinsichtlich der Aufgabenebene für standardisierte Prüfungsgebie… · Daten hinsichtlich des Gesamterfolgs der abschließenden Prüfungen, der…
+- [Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl005.md): zu § 26 Abs. 3 · Daten des Personalaufwands bei Bildungseinrichtungen · Daten des Betriebs- und Erhaltungsaufwands bei Bildungseinrichtungen
+- [Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl006.md): zu § 17 Abs. 1, § 18 Abs. 2, § 19 Abs. 1, § 19a Abs. 1 und § 20 Abs. 1 · Daten der Schulen und der Testadministration für die individuellen Kom… · Daten der Übermittlungen durch die Leiterin oder den Leiter des IQS
+- [Anl. 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl007.md): zu § 22 · Daten hinsichtlich sozioökonomischer Faktoren
+- [Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021/anl008.md): zu § 24 · Daten hinsichtlich Bildungs- und Erwerbskarrieren
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

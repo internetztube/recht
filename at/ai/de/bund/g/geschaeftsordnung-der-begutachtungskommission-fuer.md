@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 72/2019. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-begutachtungskommission-fuer/1.md): 1. Abschnitt · Beschlussfähigkeit · Verhandlungsführung · Abstimmung · Schriftverkehr · Beratung · Sitzungen der Begutachtungskommission · 2. Abschnitt · Beurteilung der Führungs- und Managementkompetenzen durch eine qualifizierte Einrichtung · Überprüfung der …
-- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-begutachtungskommission-fuer/2.md): Gutachten · 3. Abschnitt · Inkrafttreten
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-begutachtungskommission-fuer/p001_p013.md): Allgemeine Bestimmungen · Einberufung der Sitzungen · Beschlussfähigkeit · Verhandlungsführung · Abstimmung · Schriftverkehr · Beratung · Sitzungen der Begutachtungskommission · Auswahlverfahren · Erste Sitzung der Begutachtungskommission · Beurteilung der Führungs- und Managementkompetenzen durch eine qualifi… · Überprüfung der Eignung und Abstimmung über die Eignung durch die Begu… · Niederschrift · Verlesung und G …
+- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-begutachtungskommission-fuer/p014_p016.md): Gutachten · Schlussbestimmungen · Ausfertigungen · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

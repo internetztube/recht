@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 108/2012. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/otpg/1.md): 1. Abschnitt · Geltungsbereich · Begriffsbestimmungen · 2. Abschnitt · 3. Abschnitt · Widerspruchsregister · Verpflichtung der Entnahmeeinheiten · Lebendspende · Nachsorge für Lebendspenderinnen/Lebendspender · 4. Abschnitt · Organ- und Spendercharakterisierun …
-- [§ 14 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/otpg/2.md): Organvigilanz · Aufzeichnungen und Berichte · Automationsunterstützter Datenverkehr · 6. Abschnitt · 7. Abschnitt · 8. Abschnitt · Anlage A · Anlage B
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/otpg/p001_p013.md): Gegenstand, Geltungsbereich und Begriffsbestimmungen · Gegenstand · Geltungsbereich · Begriffsbestimmungen · Grundsätze der Organspende · Grundsätze der Spende · Schutz der Spenderin/des Spenders und der Empfängerin/des Empfängers s… · Entnahme von Organen Verstorbener zum Zwecke der Transplantation · Widerspruchsregister · Verpflichtung der Entnahmeeinheiten · Lebendspende · Nachsorge für Lebendspenderinnen/Lebendsp …
+- [§ 14 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/otpg/p014_anl002.md): Organvigilanz · Aufzeichnungen und Berichte · Automationsunterstützter Datenverkehr · Internationaler Organaustausch · Verwaltungsstrafbestimmungen · Schlussbestimmungen · § 19a: Die § 4 Abs. 6, § 6 Abs. 2, 5, 6, und 11 sowie § 7 in der… · § 19b: § 2 Abs. 2, § 4 Abs. 4 und 5, § 14 Abs. 3 und 4, § 15 Abs.… · § 20: Mit der Vollziehung dieses Bundesgesetzes ist die/der für… · § 21: Durch dieses Bundesgesetz wird die Ric …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

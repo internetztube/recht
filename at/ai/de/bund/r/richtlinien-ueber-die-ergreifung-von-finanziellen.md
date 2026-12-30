@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 143/2020. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen/1.md): Text
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen/2.md): Anhang
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen/p001_p002.md): Text · § 2: Diese Verordnung samt Anhang tritt mit dem auf die…
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen/anl001.md): Anhang · zur Verordnung des Bundesministers für Finanzen gemäß § 3b Abs. 3 des … · RICHTLINIEN
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

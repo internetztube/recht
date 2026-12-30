@@ -4,8 +4,8 @@ Federal act, first published BGBl. Nr. 898/1993. [in force today (official)](htt
 
 Open the part you need:
 
-- [Art. 1 § 1 to Art. 1 § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/austro-control-gesellschaft-mit-beschraenkter/1.md): Artikel I · Aufgaben, Befugnisse · Aufsicht · Vermögensübertragung, Rechnungslegung · Abgabenbefreiung · Gebühren · Dienst-, Besoldungs- und Pensionsrecht · Vertragsbedienstete · Richtlinien für die Unternehmensführung · Haftung
-- [Art. 1 § 11 to Art. 1 § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/austro-control-gesellschaft-mit-beschraenkter/2.md): Leistungen für den Bund · Bildung der ersten Organe · Vertretung der Gesellschaft · Nutzerbeirat · Verweisungen · Übergangsbestimmung · Inkrafttreten · Vollziehung
+- [Art. 1 § 1 to Art. 1 § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/austro-control-gesellschaft-mit-beschraenkter/art001p001_art001p010.md): Art. 1: Der Bundesminister für öffentliche Wirtschaft und Verkehr… · Aufgaben, Befugnisse · Aufsicht · Vermögensübertragung, Rechnungslegung · Abgabenbefreiung · Gebühren · Dienst-, Besoldungs- und Pensionsrecht · Art. 1: Alle öffentlich-rechtlichen Bediensteten, die zum Zeitpunkt… · Vertragsbedienstete · Richtlinien für die Unternehmensführung · Haftung
+- [Art. 1 § 11 to Art. 1 § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/austro-control-gesellschaft-mit-beschraenkter/art001p011_art001p018.md): Leistungen für den Bund · Bildung der ersten Organe · Vertretung der Gesellschaft · Nutzerbeirat · Verweisungen · Übergangsbestimmung · Inkrafttreten · Vollziehung
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

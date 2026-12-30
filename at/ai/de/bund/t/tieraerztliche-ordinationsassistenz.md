@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 161/2018. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerztliche-ordinationsassistenz/1.md): Lehrberuf Tierärztliche Ordinationsassistenz · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Veterinärmedizinische Grundlagen · Fachkunde · Kaufmännisches Rechnen · Praktische Prüfung · Praxistechnologie
-- [§ 12 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerztliche-ordinationsassistenz/2.md): Behandlungsassistenz · Wiederholungsprüfung · Eingeschränkte außerordentliche Lehrabschlussprüfung gemäß § 23 Abs. 10 BAG · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerztliche-ordinationsassistenz/p001_p011.md): Lehrberuf Tierärztliche Ordinationsassistenz · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Veterinärmedizinische Grundlagen · Fachkunde · Kaufmännisches Rechnen · Praktische Prüfung · Praxisorganisation · Praxistechnologie
+- [§ 12 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerztliche-ordinationsassistenz/p012_p016.md): Behandlungsassistenz · Wiederholungsprüfung · Eingeschränkte außerordentliche Lehrabschlussprüfung gemäß § 23 Abs. 1… · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

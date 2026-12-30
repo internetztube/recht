@@ -4,9 +4,9 @@ Federal act, first published BGBl. I Nr. 49/2002. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/1.md): I. Teil · II. Teil · 2. Abschnitt · Vermögensübergang und Bewertung · Aufgaben der ADA · Richtlinien für die Unternehmensführung · Finanzierung der ADA · Geschäftsführung
-- [§ 12 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/2.md): Aufsichtsrat · Koordinationsbüros · Arbeitnehmer der ADA · Überleitung von Beamten · Überleitung von vertraglich Bediensteten · Bestimmungen für Bedienstete, die Arbeitnehmer der Gesellschaft werden · Gleichbehandlung · Beurlaubung · 3. Abschnitt · III. Teil · …
-- [§ 24 to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/3.md): V. Teil
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/p001_p011.md): Begriffsbestimmungen und Grundsätze · § 2: Entwicklungszusammenarbeit im Sinne dieses Bundesgesetzes… · § 3: Als Entwicklungsländer im Sinne dieses Bundesgesetzes… · Durchführung der Entwicklungszusammenarbeit im Sinne des § 2 Abs. 2 · Allgemeine Bestimmungen · § 5: Der Bund kann zum Zweck der Durchführung von Vorhaben der… · Österreichische Gesellschaft für Entwicklungszusammenarbeit mit beschr… · Errichtung der ADA …
+- [§ 12 to § 23](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/p012_p023.md): Aufsichtsrat · Koordinationsbüros · Arbeitnehmer der ADA · Überleitung von Beamten · Überleitung von vertraglich Bediensteten · Bestimmungen für Bedienstete, die Arbeitnehmer der Gesellschaft werden · Gleichbehandlung · Beurlaubung · Förderungen · Beratung und Koordination · § 22: Alle vom Bund erbrachten und an den… · Planung und Finanzierung
+- [§ 24 to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eza-g/p024_p028.md): Schlussbestimmungen · § 25: Art. 34 des Budgetbegleitgesetzes 2001, BGBl. I Nr.… · § 26: Die in diesem Bundesgesetz verwendeten personenbezogenen… · § 27: Das Entwicklungshilfegesetz 1974, BGBl. Nr. 474, in der… · § 28: Mit der Vollziehung dieses Bundesgesetzes ist der…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

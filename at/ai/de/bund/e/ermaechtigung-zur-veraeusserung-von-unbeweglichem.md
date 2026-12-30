@@ -1,5 +1,7 @@
 # Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem-bundesvermoegen.md) (2 provisions)
+
 Federal act, first published BGBl. I Nr. 109/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009745) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem.md)
 
 ## § 1 Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen

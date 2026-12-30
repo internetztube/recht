@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 263/2026. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmwet/1.md): I. Abschnitt · II. Abschnitt · A. Maßnahmen zur Bewusstseinsbildung · Verantwortung der Führungskräfte bei Gleichstellungsmaßnahmen · Gleichbehandlung und Frauenförderung als Teil der Personal- und Organisationsentwicklung · Schutz der Menschenwürde im Arbeits …
-- [§ 20 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmwet/2.md): Unterstützung der Gleichbehandlungsbeauftragten, Frauenbeauftragten und der Arbeitsgruppe für Gleichbehandlungsfragen · Berichte · III. Abschnitt · Dienstpflichten · IV. Abschnitt · ANLAGE I · Anlage II
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmwet/p001_p019.md): Grundsätze der Gleichbehandlung im BMWET · Ziele · A. Maßnahmen zur Bewusstseinsbildung · Gleichstellungsmaßnahmen · Verantwortung der Führungskräfte bei Gleichstellungsmaßnahmen · Gleichbehandlung und Frauenförderung als Teil der Personal- und Organi… · Schutz der Menschenwürde im Arbeitsumfeld · Informationsarbeit · B. Besondere Förderungsmaßnahmen · Maßnahmen zur Anhebung des Frauenanteils · Grundausbildung · Maßn …
+- [§ 20 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmwet/p020_anl002.md): Unterstützung der Gleichbehandlungsbeauftragten, Frauenbeauftragten un… · Berichte · Umsetzung der Frauenförderungsmaßnahmen · Zuständigkeit · Dienstpflichten · Schlussbestimmungen · Inkrafttreten und Außerkrafttreten · Darstellung des Ist- Zustandes (Stand 31.12.2024) · Anl. 2: Version since 2026-09-03,…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

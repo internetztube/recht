@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 322/2024. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pk-fjmv-2025/1.md): 1. Abschnitt · Elektronische Jahresmeldung · Meldetechnische Bestimmungen · 2. Abschnitt · In- und Außerkrafttreten · Anlage 1 · Anlage 2 · Anlage 3 · Anlage 4 · Anlage 5
-- [Anl. 6 to Anl. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pk-fjmv-2025/2.md): Anlage 6 · Anlage 7 · Anlage 8 · Anlage 9 · Anlage 10 · Anlage 11 · Anlage 12
+- [§ 1 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pk-fjmv-2025/p001_anl005.md): Gliederung und Meldung der Formblätter für Jahresabschlussdaten · Gliederung der Formblätter für die Bilanz und die Gewinn- und Verlustr… · Elektronische Jahresmeldung · Meldetechnische Bestimmungen · Übergangs- und Schlussbestimmungen · Abkürzungen und Verweise · In- und Außerkrafttreten · zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Gliederu… · Bilanz sowie Gewinn- und Verlustrechnung der Pensionsk …
+- [Anl. 6 to Anl. 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pk-fjmv-2025/anl006_anl012.md): zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) über die Gliederu… · Anwartschafts- und Leistungsberechtigte · Anzahl der Anwartschafts- und Leistungsberechtigten · Angaben zur grenzüberschreitenden Tätigkeit je Tätigkeitsland · Auflistung der Vermögenswerte · Durchrechnung der Vermögenswerte · Auflistung der Derivate · Zu- und Abflüsse von Beiträgen und Leistungen · Stammdaten zur VRG
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

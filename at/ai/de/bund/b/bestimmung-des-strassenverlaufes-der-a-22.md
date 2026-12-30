@@ -1,5 +1,7 @@
 # Bestimmung des Straßenverlaufes der A 22 Donauufer Autobahn – Anschlußstelle Korneuburg West/Leobendorf und der B 208 Eibesbrunner Straße sowie der B 3 Donau Straße und der B 6 Laaer Straße im Bereich der Gemeinden Korneuburg und Leobendorf
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Bestimmung des Straßenverlaufes der A 22 Donauufer Autobahn – Anschlußstelle Korneuburg West/Leobendorf und der B 208 Eibesbrunner Straße sowie der B 3 Donau Straße und der B 6 Laaer Straße im Bereich der Gemeinden Korneuburg und Leobendorf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-22-donauufer-autobahn-anschlussstelle-kor.md) (1 provisions)
+
 Ordinance, first published BGBl. Nr. 395/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011981) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-22.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 22 Donauufer Autobahn – Anschlußstelle Korneuburg West/Leobendorf und der B 208 Eibesbrunner Straße sowie der B 3 Donau Straße und der B 6 Laaer Straße im Bereich der Gemeinden Korneuburg und Leobendorf

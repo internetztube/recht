@@ -1,5 +1,7 @@
 # Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen
 
+> NOTE: This is not the principal act called Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen. That is [Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vertrag-ueber-die-internationale-zusammenarbeit-20010445.md) (1 provisions); this file has 1.
+
 Ordinance, first published BGBl. III Nr. 31/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011142) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vertrag-ueber-die-internationale-zusammenarbeit-20011142.md)
 
 ## Art. 1 Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen

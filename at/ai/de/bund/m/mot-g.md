@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 140/2024. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mot-g/1.md): 1. Abschnitt · Geltungsbereich · 2. Abschnitt · Zuständigkeit für die Marktüberwachung · Zuständigkeit für die Benennung und Notifizierung von technischen Diensten · 3. Abschnitt · Daten- und Informationsaustausch · 4. Abschnitt · 5. Abschnitt · 6. Abschnitt · …
-- [§ 13 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mot-g/2.md): Vollziehung · In- und Außerkrafttreten
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mot-g/p001_p012.md): Allgemeine Bestimmungen · Gegenstand · Geltungsbereich · Zuständigkeit · Zuständigkeit für die Erteilung von Genehmigungen · Zuständigkeit für die Marktüberwachung · Zuständigkeit für die Benennung und Notifizierung von technischen Dien… · Marktüberwachung · Marktüberwachungsbefugnisse und -maßnahmen · Daten- und Informationsaustausch · Benennung von technischen Diensten · Benennungsverfahren · Strafbestimmungen · Sc …
+- [§ 13 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mot-g/p013_p014.md): Vollziehung · In- und Außerkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 44/2020. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/assistent-assistentin-in-der-sicherheitsverwaltung/1.md): Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung · Berufsprofil
-- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/assistent-assistentin-in-der-sicherheitsverwaltung/2.md): Berufsbild · Inkrafttreten
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/assistent-assistentin-in-der-sicherheitsverwaltung/p001_p002.md): Lehrberuf Assistent/Assistentin in der Sicherheitsverwaltung · Berufsprofil
+- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/assistent-assistentin-in-der-sicherheitsverwaltung/p003_p004.md): Berufsbild · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

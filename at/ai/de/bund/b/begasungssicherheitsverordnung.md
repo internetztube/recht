@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 287/2005. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begasungssicherheitsverordnung/1.md): Anwendungsbereich · Begriffsbestimmungen · Persönliche Anforderungen · Anwendung von Phosphorwasserstoff entwickelnden Produkten · Sachliche Voraussetzungen · Meldepflicht · Protokoll · Organisatorische und sicherheitstechnische Maßnahmen · Verfügbarkeit des B …
-- [§ 14 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begasungssicherheitsverordnung/2.md): In-Kraft-Treten, Schlussbestimmungen · Anlage 1 · Anlage 2
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begasungssicherheitsverordnung/p001_p013.md): Anwendungsbereich · Begriffsbestimmungen · Persönliche Anforderungen · Anwendung von Phosphorwasserstoff entwickelnden Produkten · Sachliche Voraussetzungen · Meldepflicht · Protokoll · Organisatorische und sicherheitstechnische Maßnahmen · Verfügbarkeit des Begasungsleiters · Vorläufige und endgültige Freigabe · Schutzausrüstung · Transportbehälter · Hinweis betreffend Brommethan (Methylbromid)
+- [§ 14 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begasungssicherheitsverordnung/p014_anl002.md): In-Kraft-Treten, Schlussbestimmungen · Anl. 1: - 1. Der Lehrgang kann von einem Hersteller oder Vertreiber… · MELDUNG EINER BEGASUNG MIT BEGASUNGSMITTELN, DIE GIFTE i.S.d. § 35 DES… · Anmerkung zum Meldungsformular für Begasungen mit Begasungsmitteln, di…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

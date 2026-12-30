@@ -1,5 +1,7 @@
 # Hoheitszeichen - Kanada
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [Hoheitszeichen - Kanada](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-kanada-10002089.md) (1 provisions), [Hoheitszeichen - Kanada](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-kanada-10002130.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 163/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-kanada.md)
 
 ## Art. 1 Hoheitszeichen - Kanada

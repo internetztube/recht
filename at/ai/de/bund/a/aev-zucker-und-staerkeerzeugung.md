@@ -4,8 +4,8 @@ Ordinance, first published BGBl. Nr. 1073/1994. [in force today (official)](http
 
 Open the part you need:
 
-- [§ 1 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-zucker-und-staerkeerzeugung/1.md): Anlage A
-- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-zucker-und-staerkeerzeugung/2.md): Anlage B
+- [§ 1 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-zucker-und-staerkeerzeugung/p001_anl001.md): § 1: Bei der wasserrechtlichen Bewilligung einer Einleitung von… · § 2: Durch nachstehend genannte Parameter der Anlagen A und B… · § 3: Eine Abwassereinleitung gemäß § 1 Abs. 1 oder 2 in ein… · § 4: Eine Emissionsbegrenzung für einen Abwasserparameter der… · § 5: Eine bei Inkrafttreten dieser Verordnung rechtmäßig… · § 6: Durch diese Verordnung werden die Vorgaben folgender… · Emissionsbegrenzungen für die Direkt- u …
+- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-zucker-und-staerkeerzeugung/anl002.md): Emissionsbegrenzungen für die Direkt- und Indirekteinleitung von Abwas…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

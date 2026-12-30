@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 111/2010. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ewstv-2010/1.md): Anordnung zur Erstellung der Erwerbs- und Wohnungsstatistik · Begriffsbestimmungen · Periodizität, Kontinuität · Erhebungsmerkmale, Statistische Einheiten · Art der Erhebung · Auswahl der Mikrozensus-Stichprobe · Durchführung der Erhebung · Auskunftspflicht ·  …
-- [§ 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ewstv-2010/2.md): Inkrafttreten
+- [§ 1 to § 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ewstv-2010/p001_p017.md): Anordnung zur Erstellung der Erwerbs- und Wohnungsstatistik · Begriffsbestimmungen · Periodizität, Kontinuität · Erhebungsmerkmale, Statistische Einheiten · Art der Erhebung · Auswahl der Mikrozensus-Stichprobe · Durchführung der Erhebung · Auskunftspflicht · Mitwirkungspflicht der Auskunftspflichtigen · Pflichten der Inhaber von Verwaltungsdaten · Information über Erhebungszweck, Datenschutz sowie Auskunfts- und Mit …
+- [§ 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ewstv-2010/p018.md): Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

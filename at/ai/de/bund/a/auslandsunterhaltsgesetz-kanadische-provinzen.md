@@ -1,5 +1,7 @@
 # Auslandsunterhaltsgesetz - Kanadische Provinzen
 
+> NOTE: This is not the principal act called Auslandsunterhaltsgesetz - Kanadische Provinzen. That is [Auslandsunterhaltsgesetz - Kanadische Provinzen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslandsunterhaltsgesetz-kanadische-provinzen-10003403.md) (1 provisions); this file has 1.
+
 Ordinance, first published BGBl. Nr. 495/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003061) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auslandsunterhaltsgesetz-kanadische-provinzen.md)
 
 ## Art. 1 Auslandsunterhaltsgesetz - Kanadische Provinzen

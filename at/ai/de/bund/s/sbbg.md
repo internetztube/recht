@@ -6,9 +6,9 @@ Federal act, first published BGBl. I Nr. 113/2015. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/1.md): 1. Abschnitt · Anwendungsbereich · 2. Abschnitt · Zusammenarbeit · Sozialbetrugsdatenbank – Datenaustausch · Ermittlungsbefugnisse der Organe des Amtes für Betrugsbekämpfung · Privatbeteiligung
-- [§ 8 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/2.md): 3. Abschnitt · Nicht-Abwicklung von Geldtransaktionen · Haftung für Entgelt · 4. Abschnitt · Vollziehung
-- [§ 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/3.md): Inkrafttreten
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/p001_p007.md): Allgemeine Bestimmungen · Zweck des Gesetzes · Anwendungsbereich · Behördenkooperation · Kooperations- und Informationsstellen · Zusammenarbeit · Sozialbetrugsdatenbank – Datenaustausch · Ermittlungsbefugnisse der Organe des Amtes für Betrugsbekämpfung · Privatbeteiligung
+- [§ 8 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/p008_p011.md): Maßnahmen gegen Scheinunternehmen · Verfahren zur Feststellung des Scheinunternehmens · Nicht-Abwicklung von Geldtransaktionen · Haftung für Entgelt · Schlussbestimmungen · Verweisungen · Vollziehung
+- [§ 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sbbg/p012.md): Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

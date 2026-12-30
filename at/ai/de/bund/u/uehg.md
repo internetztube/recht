@@ -1,5 +1,7 @@
 # Überbrückungshilfengesetz (ÜHG)
 
+> NOTE: This is not the principal act called ÜHG. That is [Urkundenhinterlegungsgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhg.md) (40 provisions); this file has 16.
+
 Federal act, first published BGBl. Nr. 174/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008193) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uehg.md)
 
 ## Art. 1 § 1 ÜHG

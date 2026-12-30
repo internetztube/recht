@@ -1,5 +1,7 @@
 # Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auflassung-mehrerer-abschnitte-von-bundesstrassen-20000836.md) (1 provisions)
+
 Ordinance, first published BGBl. II Nr. 65/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000395) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auflassung-mehrerer-abschnitte-von-bundesstrassen-20000395.md)
 
 ## Art. 1 Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark

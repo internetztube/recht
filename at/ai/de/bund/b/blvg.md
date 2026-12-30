@@ -4,15 +4,15 @@ Federal act, first published BGBl. Nr. 244/1965. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/1.md): Anwendungsbereich · Ausmaß der Lehrverpflichtung
-- [§ 4 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/2.md)
-- [§ 9 to § 9a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/3.md): Einrechnung von Nebenleistungen
-- [§ 10 to § 14a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/4.md): Einrechnung von Erziehertätigkeiten und Aufsichtsführung in die Lehrverpflichtung · Mitverwendung an einer Schule im Ausland · Einrechnung von Tätigkeiten in ganztägigen Schulformen in die Lehrverpflichtung · Übergangs- und Schlußbestimmungen · Ermäßigung der  …
-- [§ 15 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/5.md): Artikel II
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/6.md): Anlage 1
-- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/7.md): Anlage 2
-- [Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/8.md): Anlage 3
-- [Anl. 4 to Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/9.md): Anlage 4 · Anlage 4a · Anlage 4b · Anlage 5 · Anlage 5a · Anlage 6
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/p001_p003.md): Anwendungsbereich · Ausmaß der Lehrverpflichtung · § 2a: Das Ausmaß der Lehrverpflichtung der Schulcluster-Leitung… · § 3: Das Ausmaß der Lehrverpflichtung der Leiter der unter § 1…
+- [§ 4 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/p004_p008.md): § 4: Die §§ 2 und 3 sind · § 5: Bei Unterrichtserteilung an · § 6: Soweit für einzelne Unterrichtsgegenstände lehrplanmäßig… · § 7: Der zuständige Bundesminister hat für… · § 8: Über das Ausmaß der Lehrverpflichtung hinaus kann ein…
+- [§ 9 to § 9a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/p009_p009a.md): Einrechnung von Nebenleistungen · § 9a: Die von einem Unterrichtspraktikanten in einem…
+- [§ 10 to § 14a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/p010_p014a.md): Einrechnung von Erziehertätigkeiten und Aufsichtsführung in die Lehrve… · Mitverwendung an einer Schule im Ausland · Einrechnung von Tätigkeiten in ganztägigen Schulformen in die Lehrverp… · Übergangs- und Schlußbestimmungen · § 14: Soweit durch die Bestimmungen dieses Bundesgesetzes für… · Ermäßigung der Lehrverpflichtung
+- [§ 15 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/p015_art002.md): § 15: Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft. · § 16: Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin… · (Anm.: aus BGBl. Nr. 567/1981, zu § 7, BGBl. Nr. 244/1965)
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/anl001.md): Lehrverpflichtungsgruppe I
+- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/anl002.md): Lehrverpflichtungsgruppe II
+- [Anl. 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/anl003.md): Lehrverpflichtungsgruppe III
+- [Anl. 4 to Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blvg/anl004_anl006.md): Lehrverpflichtungsgruppe IV · Lehrverpflichtungsgruppe IVa · Lehrverpflichtungsgruppe IVb · Lehrverpflichtungsgruppe V · Lehrverpflichtungsgruppe Va · Lehrverpflichtungsgruppe VI
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

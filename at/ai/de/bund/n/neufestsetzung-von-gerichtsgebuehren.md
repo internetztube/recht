@@ -1,5 +1,7 @@
 # Neufestsetzung von Gerichtsgebühren
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Neufestsetzung von Gerichtsgebühren](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/neufestsetzung-von-gerichtsgebuehren-20013263.md) (2 provisions)
+
 Ordinance, first published BGBl. II Nr. 51/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neufestsetzung-von-gerichtsgebuehren.md)
 
 ## Art. 1 Neufestsetzung von Gerichtsgebühren

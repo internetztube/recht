@@ -1,5 +1,7 @@
 # VfGH-Aufhebung V d. Landeshauptmannes von Salzburg
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [VfGH-Aufhebung V d. Landeshauptmannes von Salzburg](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-salzburg.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 60/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001144) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-salzburg-10001144.md)
 
 ## Art. 1 VfGH-Aufhebung V d. Landeshauptmannes von Salzburg

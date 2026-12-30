@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 158/2018. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rauchfangkehrer-rauchfangkehrerin/1.md): Lehrberuf Rauchfangkehrer/Rauchfangkehrerin · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachtechnologie und Sicherheit · Angewandte Mathematik · Praktische Prüfung · Kehr- und Reinigungsverfahren · Messtechnik
-- [§ 11 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rauchfangkehrer-rauchfangkehrerin/2.md): Überprüfungstätigkeiten · Demontage und Montage · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rauchfangkehrer-rauchfangkehrerin/p001_p010.md): Lehrberuf Rauchfangkehrer/Rauchfangkehrerin · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Fachtechnologie und Sicherheit · Angewandte Mathematik · Praktische Prüfung · Kehr- und Reinigungsverfahren · Messtechnik
+- [§ 11 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rauchfangkehrer-rauchfangkehrerin/p011_p015.md): Überprüfungstätigkeiten · Demontage und Montage · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

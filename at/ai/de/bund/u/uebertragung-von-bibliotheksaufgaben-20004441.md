@@ -1,5 +1,7 @@
 # Übertragung von Bibliotheksaufgaben
 
+> NOTE: 5 other acts carry the same title; make sure this is the one you need: [Übertragung von Bibliotheksaufgaben](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-bibliotheksaufgaben-20003906.md) (2 provisions), [Übertragung von Bibliotheksaufgaben](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-bibliotheksaufgaben-20004436.md) (2 provisions), [Übertragung von Bibliotheksaufgaben](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-bibliotheksaufgaben-20004477.md) (2 provisions), [Übertragung von Bibliotheksaufgaben](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-bibliotheksaufgaben-20004525.md) (2 provisions), [Übertragung von Bibliotheksaufgaben](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-bibliotheksaufgaben.md) (2 provisions)
+
 Ordinance, first published BGBl. II Nr. 401/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004441) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-bibliotheksaufgaben-20004441.md)
 
 ## § 1 Übertragung von Bibliotheksaufgaben

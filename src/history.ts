@@ -10,8 +10,8 @@ import { spawn, spawnSync } from "node:child_process";
 import { once } from "node:events";
 import { join } from "node:path";
 import type { Country } from "./countries/index.ts";
-import { COMMITTER, SOURCES, actText, bucket, type Head, type Provision } from "./store.ts";
-import { acts, clean, compare, folders, git, headOf, order, select, type Version } from "./sync.ts";
+import { COMMITTER, SOURCES, actText, bucket, lawDir, type Head, type Provision } from "./store.ts";
+import { acts, clean, compare, folders, git, headOf, names, order, select, type Version } from "./sync.ts";
 
 interface Act {
   path: string;
@@ -55,14 +55,19 @@ function events(country: Country, level: string): Event[] {
   const repo = join(SOURCES, name);
   if (git(repo, "rev-parse", "--is-shallow-repository") === "true") git(repo, "fetch", "-q", "--unshallow", "origin");
   const folder = folders(repo);
+  const named = names(country, repo, lawDir(country.code, country.language, level));
   const byFolder = new Map<string, Act>();
   for (const a of acts(repo)) {
     if (!folder[a.slug]) continue;
-    const head = headOf(country, level, a, folder[a.slug]);
+    // The files of the history carry no links to the source: those came with a later commit, and leaving
+    // them out keeps every version identical to the one first published, whatever the file is called.
+    const { source_url: _, provision_url: __, ...rest } = headOf(country, level, a, folder[a.slug]);
+    const head = rest as Head;
+    const slug = named.get(String(a.gesetzesnummer)) ?? a.slug;
     byFolder.set(folder[a.slug].split("/").at(-1)!, {
-      path: `${country.code}/law/${country.language}/${level}/${bucket(a.slug)}/${a.slug}.md`,
+      path: `${country.code}/law/${country.language}/${level}/${bucket(slug)}/${slug}.md`,
       head,
-      name: country.aliases[a.slug] || (head.short && head.short.toLowerCase() !== a.slug ? head.short : head.title),
+      name: country.aliases[slug] || (head.short && head.short.toLowerCase() !== slug ? head.short : head.title),
       files: new Map(a.provisions.map((p: any) => [p.file, { label: p.apa, versions: p.versions }])),
       state: new Map(),
       last: "",

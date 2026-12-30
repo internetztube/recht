@@ -6,8 +6,8 @@ Ordinance, first published BGBl. II Nr. 187/2010. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glasbautechnik-ausbildungsordnung/1.md): Lehrberuf Glasbautechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung
-- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glasbautechnik-ausbildungsordnung/2.md): Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung · Übergangsbestimmungen · Inkrafttreten und Schlussbestimmungen
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glasbautechnik-ausbildungsordnung/p001_p009.md): Lehrberuf Glasbautechnik · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Gliederung · Theoretische Prüfung · Allgemeine Bestimmungen · Technologie · Angewandte Mathematik · Fachzeichnen · Praktische Prüfung · Prüfarbeit
+- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glasbautechnik-ausbildungsordnung/p010_p015.md): Fachgespräch · Wiederholungsprüfung · Zusatzprüfung · Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung a… · Übergangsbestimmungen · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

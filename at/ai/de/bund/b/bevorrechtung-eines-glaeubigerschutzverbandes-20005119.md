@@ -1,5 +1,7 @@
 # Bevorrechtung eines Gläubigerschutzverbandes
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Bevorrechtung eines Gläubigerschutzverbandes](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bevorrechtung-eines-glaeubigerschutzverbandes.md) (2 provisions)
+
 Ordinance, first published BGBl. II Nr. 442/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005119) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bevorrechtung-eines-glaeubigerschutzverbandes-20005119.md)
 
 ## § 1 Bevorrechtung eines Gläubigerschutzverbandes

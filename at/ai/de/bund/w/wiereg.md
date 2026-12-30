@@ -6,17 +6,17 @@ Federal act, first published BGBl. I Nr. 136/2017. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 2a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/1.md): Anwendungsbereich · Definition des wirtschaftlichen Eigentümers · Definition der Nominee-Vereinbarungen
-- [§ 3 to § 4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/2.md): Sorgfaltspflichten der Rechtsträger in Bezug auf ihre wirtschaftlichen Eigentümer · Pflichten der rechtlichen und wirtschaftlichen Eigentümer · Pflichten von Nominees und Nominee-Direktoren
-- [§ 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/3.md): Meldung der Daten durch die Rechtsträger
-- [§ 5a to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/4.md): Übermittlung der Dokumentation über die Anwendung der Sorgfaltspflichten zur Feststellung und Überprüfung der Identität von wirtschaftlichen Eigentümern (Compliance-Package) · Befreiung von der Meldepflicht
-- [§ 7 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/5.md): Führung des Registers der wirtschaftlichen Eigentümer · Beauftragung der Bundesrechenzentrum GmbH und der Bundesanstalt Statistik Österreich
-- [§ 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/6.md): Einsicht der Verpflichteten in das Register
-- [§ 10 to § 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/7.md): Einsicht bei Vorliegen eines berechtigten Interesses · Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständen
-- [§ 10b to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/8.md): Verfahrensbestimmungen für die Einsicht bei Vorliegen eines berechtigten Interesses · Sorgfaltspflichten der Verpflichteten gegenüber Kunden
-- [§ 12 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/9.md): Behördliche Einsicht in das Register · Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher Vermerk
-- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/10.md): Behördliche Aufsicht · Zusammenarbeit zwischen der Registerbehörde und anderen Behörden im Rahmen der Bekämpfung der Geldwäscherei und Terrorismusfinanzierung sowie zur Durchführung von Sanktionsmaßnahmen · Strafbestimmungen · Zwangsstrafen
-- [§ 17 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/11.md): Nutzungsentgelte · Übergangsvorschriften · Inkrafttreten · Verweisungen · Sprachliche Gleichbehandlung · Vollzugsklausel · Artikel 1
+- [§ 1 to § 2a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p001_p002a.md): Anwendungsbereich · Definition des wirtschaftlichen Eigentümers · Definition der Nominee-Vereinbarungen
+- [§ 3 to § 4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p003_p004a.md): Sorgfaltspflichten der Rechtsträger in Bezug auf ihre wirtschaftlichen… · Pflichten der rechtlichen und wirtschaftlichen Eigentümer · Pflichten von Nominees und Nominee-Direktoren
+- [§ 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p005.md): Meldung der Daten durch die Rechtsträger
+- [§ 5a to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p005a_p006.md): Übermittlung der Dokumentation über die Anwendung der Sorgfaltspflicht… · Befreiung von der Meldepflicht
+- [§ 7 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p007_p008.md): Führung des Registers der wirtschaftlichen Eigentümer · Beauftragung der Bundesrechenzentrum GmbH und der Bundesanstalt Statis…
+- [§ 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p009.md): Einsicht der Verpflichteten in das Register
+- [§ 10 to § 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p010_p010a.md): Einsicht bei Vorliegen eines berechtigten Interesses · Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständ…
+- [§ 10b to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p010b_p011.md): Verfahrensbestimmungen für die Einsicht bei Vorliegen eines berechtigt… · Sorgfaltspflichten der Verpflichteten gegenüber Kunden
+- [§ 12 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p012_p013.md): Behördliche Einsicht in das Register · Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher …
+- [§ 14 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p014_p016.md): Behördliche Aufsicht · Zusammenarbeit zwischen der Registerbehörde und anderen Behörden im Ra… · Strafbestimmungen · Zwangsstrafen
+- [§ 17 to Art. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg/p017_art001.md): Nutzungsentgelte · Übergangsvorschriften · Inkrafttreten · Verweisungen · Sprachliche Gleichbehandlung · Vollzugsklausel · Umsetzungshinweis · (Anm.: aus BGBl. I Nr. 94/2026, zu den §§ 3, 4a, 5, 7, 9, 10, 10a, 10b…
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

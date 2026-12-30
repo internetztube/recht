@@ -4,8 +4,8 @@ State law, first published LGBl. Nr. 20/1987. [in force today (official)](https:
 
 Open the part you need:
 
-- [§ 1 to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverbandsgesetz/1.md): 1. Abschnitt · § 2 · § 3 · 2. Abschnitt · § 5 · § 6 · § 7 · § 8 · § 9 · § 10 · § 11 · § 12 · § 13 · § 14 · § 15 · § 16 · § 17 · 3. Abschnitt · § 19 · § 20 · 4. Abschnitt · § 22 · § 23 · § 24 · § 25 · 5. Abschnitt · 6. Abschnitt · § 28
-- [§ 29 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverbandsgesetz/2.md): § 29 · § 30 · 7. Abschnitt
+- [§ 1 to § 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverbandsgesetz/p001_p028.md): Allgemeine Bestimmungen · Anwendungsbereich · Bildung von Gemeindeverbänden · Rechtliche Stellung · Freiwillige Bildung von Gemeindeverbänden · Bildung durch Vereinbarung · Satzung · Name und Sitz des Gemeindeverbandes · Organe des Gemeindeverbandes · Verbandsversammlung · Verbandsvorstand · Verbandsobmann · Geschäftsführung · Schriftliche Ausfertigungen, Urkunden · Kostenersätze · Entscheidung über Streitigkeiten ·  …
+- [§ 29 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverbandsgesetz/p029_p031.md): Verbandsversammlung · Kostenaufteilung · Übergangsbestimmungen und Wirksamkeitsbeginn
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

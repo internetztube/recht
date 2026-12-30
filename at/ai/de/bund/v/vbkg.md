@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 148/2006. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 8c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbkg/1.md): 1. Abschnitt · Zentrale Verbindungsstelle · Zuständige Behörden · 2. Abschnitt · Verhältnismäßigkeitsgrundsatz · Ausübung der Befugnisse unmittelbar durch die zuständige Behörde · Ausübung von Befugnissen im Wege eines Antrags an das Zivilgericht · Heranziehun …
-- [§ 9 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbkg/2.md): 3. Abschnitt · Informationsaustausch · 4. Abschnitt · 5. Abschnitt · Vollziehung · Inkrafttreten · Verweisungen · Artikel 4 · Anhang
+- [§ 1 to § 8c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbkg/p001_p008c.md): Allgemeine Bestimmungen · Anwendungsbereich und Begriffsbestimmung · Zentrale Verbindungsstelle · Zuständige Behörden · Tätigkeit der zuständigen Behörde · Ausübung der Befugnisse · Verhältnismäßigkeitsgrundsatz · Ausübung der Befugnisse unmittelbar durch die zuständige Behörde · Ausübung von Befugnissen im Wege eines Antrags an das Zivilgericht · Heranziehung der Organe des öffentlichen Sicherheitsdienstes · Unterla …
+- [§ 9 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbkg/p009_anl001.md): Koordination der Durchsetzung und der Verwaltungszusammenarbeit · Aufgaben der zentralen Verbindungsstelle · Informationsaustausch · Übertragung von Befugnissen · Beauftragung einer benannten Stelle mit der Durchsetzung · Schlussbestimmungen · Evaluierung · Vollziehung · Inkrafttreten · Verweisungen · Umsetzungshinweis · (Anm.: aus BGBl. I Nr. 60/2026, zu Anlage 1, BGBl. I Nr. 148/2006) · Anhang · 1. Richtlinien und  …
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

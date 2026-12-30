@@ -1,5 +1,7 @@
 # Nahrungsmittelhilfe-Übereinkommen von 1999 - Verlängerung
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Nahrungsmittelhilfe-Übereinkommen von 1999 - Verlängerung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nahrungsmittelhilfe-uebereinkommen-von-1999-verlaengerung.md) (1 provisions)
+
 Notice, first published BGBl. III Nr. 74/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006381) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nahrungsmittelhilfe-uebereinkommen-von-1999.md)
 
 ## Art. 1 Nahrungsmittelhilfe-Übereinkommen von 1999 - Verlängerung

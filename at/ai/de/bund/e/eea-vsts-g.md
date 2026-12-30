@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 50/2018. [in force today (official)](ht
 
 Open the part you need:
 
-- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eea-vsts-g/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Übermittlung der Europäischen Ermittlungsanordnung · 3. Abschnitt · Vollstreckung einer Europäischen Ermittlungsanordnung · Besondere Verfahrens- oder Formvorschriften · Rückgriff auf eine andere Ermittlungs …
-- [§ 20 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eea-vsts-g/2.md): Sprachliche Gleichbehandlung · Vollziehung · Inkrafttreten · Anlage 1 (entspricht dem Anhang A der Richtlinie EEA) · Anlage 2 (entspricht dem Anhang B der Richtlinie EEA)
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eea-vsts-g/p001_p019.md): Allgemeine Bestimmungen · Anwendungsbereich · Begriffsbestimmungen · Erwirkung der Vollstreckung einer Europäischen Ermittlungsanordnung in… · Vorverfahren · Übermittlung der Europäischen Ermittlungsanordnung · Vollstreckung einer Europäischen Ermittlungsanordnung eines anderen Mi… · Anzuwendendes Recht · Vollstreckung einer Europäischen Ermittlungsanordnung · Besondere Verfahrens- oder Formvorschriften · Rückgriff a …
+- [§ 20 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eea-vsts-g/p020_anl002.md): Sprachliche Gleichbehandlung · Vollziehung · Inkrafttreten · Anlage 1 (entspricht dem Anhang A der Richtlinie EEA) · Anlage 2 (entspricht dem Anhang B der Richtlinie EEA)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 179/2004. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gqg/1.md): Zielsetzung und Grundsätze · Begriffsbestimmungen · Anwendungsbereich · Qualitätsstandards · Dimensionen der Qualitätsarbeit · Qualitätsberichterstattung · Fördermaßnahmen und Anreizmechanismen · Kontrolle
-- [§ 8a to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gqg/2.md): Verfahrensgrundsätze zur Evaluierung und Kontrolle · Unterstützung durch das Bundesinstitut für Qualität im Gesundheitswesen · Wissenschaftlicher Beirat · Verordnung zur Qualitätssicherung der gesundheitsberuflichen Versorgung · Evaluierungsbeirat · Strafbesti …
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gqg/p001_p008.md): Zielsetzung und Grundsätze · Begriffsbestimmungen · Anwendungsbereich · Qualitätsstandards · Dimensionen der Qualitätsarbeit · Qualitätsberichterstattung · Fördermaßnahmen und Anreizmechanismen · Kontrolle
+- [§ 8a to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gqg/p008a_p011.md): Verfahrensgrundsätze zur Evaluierung und Kontrolle · Unterstützung durch das Bundesinstitut für Qualität im Gesundheitswese… · Wissenschaftlicher Beirat · Verordnung zur Qualitätssicherung der gesundheitsberuflichen Versorgun… · Evaluierungsbeirat · Strafbestimmungen · Schluss- und In-Kraft-Tretensbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

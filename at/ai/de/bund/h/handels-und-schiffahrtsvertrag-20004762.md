@@ -1,5 +1,7 @@
 # Handels- und Schiffahrtsvertrag
 
+> NOTE: 5 other acts carry the same title; make sure this is the one you need: [Handels- und Schiffahrtsvertrag](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handels-und-schiffahrtsvertrag-20004719.md) (1 provisions), [Handels- und Schiffahrtsvertrag](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handels-und-schiffahrtsvertrag-20004761.md) (1 provisions), [Handels- und Schiffahrtsvertrag](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handels-und-schiffahrtsvertrag-20004763.md) (1 provisions), [Handels- und Schiffahrtsvertrag](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handels-und-schiffahrtsvertrag-20004764.md) (1 provisions), [Handels- und Schiffahrtsvertrag](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handels-und-schiffahrtsvertrag.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 172/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004762) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/handels-und-schiffahrtsvertrag-20004762.md)
 
 ## Art. 1 Handels- und Schiffahrtsvertrag

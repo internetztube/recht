@@ -4,8 +4,8 @@ Federal act, first published BGBl. I Nr. 103/2009. [in force today (official)](h
 
 Open the part you need:
 
-- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fluorierte-treibhausgase-gesetz-2009/1.md): Ziel des Gesetzes · Zuständige Behörde · Ausbildungs- und Zertifizierungsanforderungen für Personen und Unternehmen · Prüf-, Zertifizierungs- und Bescheinigungsstellen · Überwachung · Marktüberwachungsbehörden · Anbieten und Verkauf von Erzeugnissen und Einric …
-- [§ 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fluorierte-treibhausgase-gesetz-2009/2.md): Inkrafttreten
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fluorierte-treibhausgase-gesetz-2009/p001_p008.md): Ziel des Gesetzes · Zuständige Behörde · Ausbildungs- und Zertifizierungsanforderungen für Personen und Unterne… · Prüf-, Zertifizierungs- und Bescheinigungsstellen · Überwachung · Marktüberwachungsbehörden · Anbieten und Verkauf von Erzeugnissen und Einrichtungen · Strafbestimmungen · Vollziehung
+- [§ 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fluorierte-treibhausgase-gesetz-2009/p009.md): Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

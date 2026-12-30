@@ -1,5 +1,7 @@
 # Hoheitszeichen - Großbritannien
 
+> NOTE: This is not the principal act called Hoheitszeichen - Großbritannien. That is [Hoheitszeichen – Großbritannien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien-10002290.md) (1 provisions); this file has 1.
+
 Notice, first published BGBl. Nr. 32/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002381) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-grossbritannien-10002381.md)
 
 ## Art. 1 Hoheitszeichen - Großbritannien

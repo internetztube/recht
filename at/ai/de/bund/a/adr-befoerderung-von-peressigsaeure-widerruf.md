@@ -1,5 +1,7 @@
 # ADR - Beförderung von Peressigsäure - Widerruf
 
+> NOTE: 2 other acts carry the same title; make sure this is the one you need: [ADR - Beförderung von Peressigsäure - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-peressigsaeure-widerruf-10012076.md) (1 provisions), [ADR - Beförderung von Peressigsäure - Widerruf](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-peressigsaeure-widerruf-10012210.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 660/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012008) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-peressigsaeure-widerruf.md)
 
 ## Art. 1 ADR - Beförderung von Peressigsäure - Widerruf

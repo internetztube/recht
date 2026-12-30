@@ -4,8 +4,8 @@ Ordinance, first published BGBl. II Nr. 85/2019. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-einer-mustergeschaeftsordnung-fuer-den/1.md): Geltungsbereich · Sprachliche Gleichbehandlung · Wirksamkeitsbeginn
-- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-einer-mustergeschaeftsordnung-fuer-den/2.md): Anlage
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-einer-mustergeschaeftsordnung-fuer-den/p001_p003.md): Geltungsbereich · Sprachliche Gleichbehandlung · Wirksamkeitsbeginn
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-einer-mustergeschaeftsordnung-fuer-den/anl001.md): Mitglieder des Verwaltungsrates · Angelobung · Einberufung von Sitzungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

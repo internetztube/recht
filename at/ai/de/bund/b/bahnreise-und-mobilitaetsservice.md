@@ -4,9 +4,9 @@ Ordinance, first published BGBl. II Nr. 95/2022. [in force today (official)](htt
 
 Open the part you need:
 
-- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/1.md): Lehrberuf Bahnreise- und Mobilitätsservice · Berufsprofil
-- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/2.md): Berufsbild
-- [§ 4 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/3.md): Lehrabschlussprüfung · Allgemeine Bestimmungen · Theoretische Prüfung · Berufliche Basiskompetenzen · Praktische Prüfung · Kaufmännische Grundkompetenzen · Geschäftsprozesse · Fachgespräch · Wiederholungsprüfung · Evaluierung · Inkrafttreten und Schlussbestimm …
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/p001_p002.md): Lehrberuf Bahnreise- und Mobilitätsservice · Berufsprofil
+- [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/p003.md): Berufsbild
+- [§ 4 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bahnreise-und-mobilitaetsservice/p004_p015.md): § 4: Die für die im vierten Kompetenzbereich… · Lehrabschlussprüfung · Besondere Voraussetzungen für die Zulassung zur Lehrabschlussprüfung · Allgemeine Bestimmungen · Theoretische Prüfung · Berufliche Basiskompetenzen · Praktische Prüfung · Kaufmännische Grundkompetenzen · Geschäftsprozesse · Fachgespräch · Wiederholungsprüfung · Evaluierung · Inkrafttreten und Schlussbestimmungen
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,5 +1,7 @@
 # Vollstreckung gerichtlicher Entscheidungen - Ausführung
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Vollstreckung gerichtlicher Entscheidungen - Ausführung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vollstreckung-gerichtlicher-entscheidungen-ausfuehrung.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 84/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002120) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vollstreckung-gerichtlicher-entscheidungen.md)
 
 ## Art. 1 Vollstreckung gerichtlicher Entscheidungen - Ausführung

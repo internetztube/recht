@@ -1,5 +1,7 @@
 # Amtliche Gewährzeichen - Niederlande
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Amtliche Gewährzeichen - Niederlande](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtliche-gewaehrzeichen-niederlande.md) (1 provisions)
+
 Notice, first published BGBl. Nr. 351/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002355) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-gewaehrzeichen-niederlande-10002355.md)
 
 ## Art. 1 Amtliche Gewährzeichen - Niederlande

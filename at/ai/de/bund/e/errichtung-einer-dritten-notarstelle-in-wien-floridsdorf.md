@@ -1,0 +1,10 @@
+# Errichtung einer dritten Notarstelle in Wien-Floridsdorf
+
+Ordinance, first published BGBl. Nr. 435/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010404) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-wien-floridsdorf.md)
+
+## Art. 1 Errichtung einer dritten Notarstelle in Wien-Floridsdorf
+Im Sprengel des Landesgerichtes für Zivilrechtssachen Wien wird mit Wirksamkeit vom 1. August 1977 eine weitere Notarstelle mit dem Amtssitz in Wien-Floridsdorf errichtet.
+Version since 1976-08-19, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40209422)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

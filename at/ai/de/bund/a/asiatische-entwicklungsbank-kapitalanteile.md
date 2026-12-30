@@ -1,5 +1,7 @@
 # Asiatische Entwicklungsbank - Kapitalanteile
 
+> NOTE: 1 other act carries the same title; make sure this is the one you need: [Asiatische Entwicklungsbank - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asiatische-entwicklungsbank-kapitalanteile-10004384.md) (2 provisions)
+
 Federal act, first published BGBl. Nr. 321/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004250) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/asiatische-entwicklungsbank-kapitalanteile.md)
 
 ## § 1 Asiatische Entwicklungsbank - Kapitalanteile
